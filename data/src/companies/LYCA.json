@@ -1,0 +1,611 @@
+{
+ "ticker": "LYCA",
+ "name": "Lycia Therapeutics, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "South San Francisco, California",
+ "website": "https://lyciatx.com",
+ "status": "independent",
+ "statusNote": "Listed on Nasdaq on 23 Oct 2026 at $18.00 a share. It has no partner: Eli Lilly ended their 2021 collaboration without cause, effective 12 Feb 2026, having paid $37.0M and no milestones. No takeover approach, merger or strategic review was found in the SEC filing list to 25 Dec 2026. Two directors joined on 1 Dec 2026. Insider buying after the IPO: a director bought 11,325 shares at $44.50 on 15 Dec 2026, and Venrock funds bought 33,309 shares at about $25 to $27 from 28 Oct to 2 Nov.",
+ "profile": "clinical_stage",
+ "oneLiner": "Lycia, listed in October 2026, makes injected medicines that pull harmful proteins out of the blood and destroy them; the company reports that one dose of its lead drug cut IgE, the allergy antibody, by as much as 96% on average in a first small group of volunteers, and data in food allergy patients are due in 2027.",
+ "whyOnList": "Added on request on 25 Dec 2026. At $46.81 the market value is $2,701M on 57.70M shares, or $2,903M on the 62.02M diluted shares used here. Less about $473.2M of cash, the market pays about $2,430M for two medicines in Phase 1. The model values the IgE programme at $59.6M (15% odds, $1,800M of peak sales, launch at the start of 2034) and LCA-0321 in Graves' disease at -$27.8M (10% odds, $600M), so with the cash the shares come to $8.14 (-83%). Overhead and other research have a present value of $442.9M; after them and a $985M raise the value is $5.72 (-88%). For the price to hold at these odds the two medicines would have to sell about $25,700M a year together, or $3,900M with both approvals certain. The next events are data on both in 2027.",
+ "therapeuticAreas": [
+  "Allergy and immunology",
+  "Endocrinology"
+ ],
+ "market": {
+  "price": 46.81,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 2701.1,
+  "sharesBasicM": 57.704,
+  "sharesDilutedM": 62.02,
+  "sharesNote": "Basic: 57,703,731 common shares at 23 Nov 2026 (10-Q cover), after the preferred stock became 34,141,408 shares and the IPO added 20,286,000. Diluted 62.02M by the treasury-stock method at $46.81: 4,473,582 options at an average $2.72 (30 Sep 2026) add 4.214M, and 172,670 granted in October at $18.00 add 0.106M. No preferred stock is left, and no warrants, pre-funded warrants or stock units were found in the part of the filing read. Options granted to two directors on 1 Dec 2026 (at most 60,000 shares each, at that day's price) are left out. The plan can grow by up to 5% of the shares each January. Float: the 20,286,000 shares sold in the IPO (17,640,000, and 2,646,000 under the underwriters' option), 35% of the count, trade freely; up to about 37.4M more are held under a lock-up that ends 180 days after the prospectus of 22 Oct 2026, about 20 Apr 2027, unless two underwriters release them earlier.",
+  "cashUSDm": 473.2,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and securities $138.157M at 30 Sep 2026, plus about $335.0M net from the IPO closed on 26 Oct 2026 (20,286,000 shares at $18.00, $365.2M gross) = $473.2M. This is a sum, not a figure the company has reported, and cash used since September is not deducted. It is slightly low: $1.9M of the offering costs had been paid before 30 Sep. Operations used $26.2M in nine months and about $8.1M in the third quarter.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note or royalty financing on the balance sheet. Left out, as in the other records: operating leases of $2.8M.",
+  "quarterlyOpexUSDm": 13.5,
+  "runwayGuidance": "2 Dec 2026: cash with the IPO money is expected to last into 2030. The October prospectus said into the second half of 2029, before the underwriters took their full option. The prospectus sets aside about $80.0M for LCA-0061, $70.0M for LCA-0062 and $90.0M for LCA-0321, each substantially through its planned Phase 2, and says the money will not be enough to reach approval.",
+  "ltmRevenueUSDm": 1.9,
+  "consensusPriceTargetUSD": 56.25,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 25 Dec 2026): five analysts, average target $56.25, range $48 to $75. No published peak-sales forecast was found. Revenue of $1.9M in the twelve months to September 2026 was the last of Lilly's payments; there has been none in 2026."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing is counted. No contracted payment is due: Lilly's agreement ended in February 2026. The platform and the unnamed early programmes have no value line. Tax losses: the filings read give no amount and say ownership changes, possibly including the IPO, may limit their use; none is valued.",
+ "thesis": {
+  "bull": [
+   "The company reports that one 70 mg injection of LCA-0061 cut IgE by a mean maximum of 96%, that most people were still more than 95% down four weeks later, and that no safety signal was seen.",
+   "Lowering IgE is a proven treatment: Xolair is approved for food allergy, hives and allergic asthma, and its US sales were CHF 2,521M in nine months of 2026, up 20%.",
+   "An estimated 20% to 30% of people with food allergy have too much IgE for Xolair's dosing table.",
+   "About $473.2M of cash with the IPO money and no debt; the company expects it to last into 2030.",
+   "Both drugs and the platform are unpartnered, and a second IgE molecule is close behind the first."
+  ],
+  "bear": [
+   "The market pays about $2,430M for two Phase 1 drugs. GSK paid about $2.2B, about $1.9B net of its cash, for the owner of ozureprubart, which is a stage ahead on the same target.",
+   "All the human evidence is one dose in about six people, measured in the blood. Nobody has been shown to tolerate more of a food.",
+   "A cheaper interchangeable copy of Xolair has been on the US market since 5 Oct 2026.",
+   "In Graves' disease three rivals are in late-stage trials; LCA-0321 has no human data.",
+   "The IPO money is meant for Phase 2 only. The model needs about $985M more to reach the market.",
+   "A newer IgE drug has failed to beat Xolair before: ligelizumab was no better than omalizumab in two Phase 3 hives trials."
+  ],
+  "keyDebate": "Is a deep fall in IgE worth much more than what Xolair already gives, now that Xolair has a cheaper copy? The model has 15% odds and $1,800M of peak sales and gets $59.6M. The market pays $2,430M for the whole company less its cash. Better odds alone do not close that gap: with the IgE drug certain to be approved the shares are worth $24.01, 51% of the price. The price needs a much larger market as well, and only trials with a food challenge, after Phase 1, can show whether that is likely."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "First annual report: cash after the IPO, 2027 spending, patents and licence terms",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "winLooksLike": "Cash near the $473.2M counted here less one quarter of spending, a runway still into 2030, and the royalty rate on the platform licence disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyciaex991.htm"
+  },
+  {
+   "date": "2027-04-20",
+   "windowEnd": "2027-04-20",
+   "dateLabel": "About 20 Apr 2027",
+   "certainty": "estimated",
+   "event": "IPO lock-up ends (180 days from the prospectus of 22 Oct 2026): up to about 37.4M more shares can be sold; two underwriters may release them earlier",
+   "assetId": "",
+   "type": "Share supply",
+   "importance": "medium",
+   "winLooksLike": "Nothing to win or lose for the drugs: this is the date from which the locked-up shares may be sold. The record takes no view on it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026067048/lyciatherapeutics-424b4.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, no quarter)",
+   "certainty": "guided",
+   "event": "LCA-0061: more Phase 1 data in people with raised IgE and in people with food allergy",
+   "assetId": "lca-0061-food-allergy",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Repeated doses keep IgE more than 95% down for at least four weeks between injections, also in people above Xolair's IgE limit, with weaker skin and blood-cell reactions to the food, no antibodies against the drug and no safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076820/lyca-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, no quarter)",
+   "certainty": "guided",
+   "event": "LCA-0321: first Phase 1 data in Graves' disease",
+   "assetId": "lca-0321-graves-disease",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "One dose takes the harmful antibodies down by 80% or more for weeks while total IgG stays level, with no safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyciaex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided by GSK)",
+   "certainty": "guided",
+   "event": "Rival: GSK's ozureprubart Phase 2b in food allergy (primary completion 16 Mar 2027)",
+   "assetId": "",
+   "type": "Rival readout",
+   "importance": "high",
+   "winLooksLike": "For Lycia, a success with a middling response rate: it would prove that long-acting IgE drugs work in food allergy and leave room for a deeper one. A very strong result at 12-weekly dosing would raise the bar.",
+   "sourceUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-rapt-therapeutics/"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided, if the trial is cleared)",
+   "certainty": "guided",
+   "event": "LCA-0062: first Phase 1 data from the second IgE drug; no separate line in the model",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "IgE as low as with LCA-0061 for longer, and a clear choice of one molecule for the food challenge trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyciaex991.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "April 2028 (registry)",
+   "certainty": "estimated",
+   "event": "LCA-0061 Phase 1 trial primary completion",
+   "assetId": "lca-0061-food-allergy",
+   "type": "Trial completion",
+   "importance": "low",
+   "winLooksLike": "A Phase 2 food challenge trial has started by then.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07701954"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lca-0061-food-allergy",
+   "drug": "LCA-0061",
+   "brand": "none yet",
+   "codes": "LCA-0061; back-up LCA-0062",
+   "indication": "Food allergy, with later use in other allergic disease driven by IgE",
+   "modality": "antibody-small molecule conjugate",
+   "target": "IgE (removed from the blood)",
+   "mechanism": "An injected antibody joined to a small molecule. The antibody holds IgE, the antibody that triggers allergic reactions; the small molecule takes the pair to a receptor that carries it into cells, where it is destroyed. Xolair (omalizumab) only blocks IgE and leaves it in the blood. LCA-0062, a two-ended antibody without the small molecule, does the same job and is simpler to make.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1, NCT07701954, one Canadian site, started 26 Jun 2026: single doses in people with allergies but otherwise healthy (Part A), then repeated doses in people with peanut allergy (Part B); 72 planned, primary completion April 2028. One dose level has reported. No food challenge is registered. The tracker normally gives a line only to a drug in, or about to start, a trial meant to support approval; the two Phase 1 drugs have lines by exception, because they carry the company. This line stands for whichever of LCA-0061 and LCA-0062 goes forward.",
+   "designations": "None found. Whether a US trial application (IND) is open for LCA-0061 was not established; the only registered site is in Canada.",
+   "rights": "Held by Lycia; no partner. A platform licence takes up to $1.9M of milestones for each licensed product plus royalties on sales. The 10-Q part that was read names neither the licensor nor the rate, and the exhibit list of the registration statement, as read, holds no platform licence.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate; the company has given no price, cost of goods or sales plan. 100 less about 12 for making a conjugate, 26 for selling to allergists against established drugs, 9 for overhead and later trials, and 3 for royalties owed. The 3 is this record's assumption, not a filed term: the 10-Q says royalties are due on the platform licence and gives no rate, the licence itself was not found among the filed exhibits, and a search on 25 Dec 2026 found no rate; academic licences are often in the low single digits. Each point of margin on both lines is worth about $0.08 a share. The tracker uses 47% for Kymera's and Celldex's lead drugs in allergic disease and the first-pass row 60%. With both lines at 40%: $7.35 a share; at 60%: $8.94.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "My estimate, from patients, for about 2041. About 17.0M Americans have a diagnosed food allergy (3.4M children, 13.6M adults; Genentech). More than 100,000 had been prescribed Xolair for it by 2025 (Lycia's draft filing). I take about 350,000 on an IgE-lowering medicine by about 2041, 2% of the diagnosed. Xolair's dosing table leaves out an estimated 20% to 30% of patients because their IgE is too high for their weight; at a quarter that is about 115,000 more, the clearest gap for a drug that removes IgE. LCA-0061 takes about 25% of that group (29,000) and 8% of the rest (28,000), behind Xolair, its copies, GSK's ozureprubart and the pill remibrutinib: 57,000 patients. At about $25,000 net a year that is $1,425M. Hives and allergic asthma add about $150M (6,000 patients) and other countries about $225M: $1,800M. Price: Xolair is net of discounts at about $2,120 a claim in Oregon, about $25,000 a year (search extract, not confirmed: PDF only), but an interchangeable copy has been sold in the US since 5 Oct 2026, at a list price about 15% lower (press). To hold today's price a new drug must do what the copies cannot: treat people above Xolair's IgE limit, act more deeply, or be given far less often. None of that has been shown, and a newer IgE drug has failed that test before: in two Phase 3 hives trials of 2,057 adults, ligelizumab beat placebo but not omalizumab (Lancet 2024). The 57,000 are 12% of the 465,000 people assumed to be on such a medicine by then; that total, the two shares and the price are estimates, not sourced figures. The size of the class: US Xolair sales were CHF 2,521M in nine months of 2026 for all uses, about $2.9B at $1.1555 per franc (24 Dec 2026); the food allergy part is not reported. Range: $500M if it is one more IgE drug priced against copies, $4,000M or more if it is clearly deeper and given every three months. The company cites a forecast of more than $15B for food allergy worldwide in the coming decade.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.0,
+   "yearsToPeak": 7,
+   "loeYear": 2046.0,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval at the start of 2034 (general law; how the company describes it was not read). The product patents are applications, not grants; if granted they are projected to expire between 2045 and 2047 (search extract of the prospectus, not confirmed at the source).",
+   "remainingDevCostUSDm": 455,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1 about 10%. Up, 8 points: lowering IgE is a proven way to treat allergic disease (omalizumab let 67% of patients tolerate 600 mg or more of peanut protein against 7% on placebo), so the fall in IgE says more here than a marker usually does; and a second molecule, LCA-0062, stands ready if this one fails for reasons of its own (its cost through Phase 2 is charged to this line). Down, 3 points: the data are one dose in about six people on the drug, reported by the company without the number of people or the placebo figures, with no repeat dosing, no food challenge and no patients chosen for food allergy; a conjugate of this kind has never been approved and may provoke antibodies against itself; and the only registered site is in Canada, with no US trial application found. Result 15%. The second check kept it. The tracker's checked records give 15% to 20% to a Phase 1 drug on a proven target with results in volunteers (15% for Viridian's VRDN-008) and 6% to Celldex's early drug for asthma and allergy; and 65% for good 2027 data times the Phase 2 base rate of 25% is 16%. Whether the drug can win patients from Xolair and its copies is a question for peak sales, not for these odds. Next event: more data in 2027, with repeated doses in people with food allergy, 65% for a result that supports going on; a good one would lift the odds to 23%.",
+   "keyTrial": "NCT07701954: randomised, double-blind, placebo-controlled, ages 18 to 55, under the skin. The design is eight people a dose level, three on drug for each on placebo, with total IgE of 300 IU/mL or more in Part A (draft registration statement). Primary measures are safety only.",
+   "efficacy": "First dose level, one 70 mg injection. The company's prospectus (October 2026) and its results release of 2 Dec 2026 say that the mean maximum fall in IgE was 96% from baseline and that most people were still more than 95% down at day 28. Neither gives the number of people, the placebo figures or a figure for free IgE; the release says only that total and free IgE fell. Secondary reports put the group at eight people, six on the drug and two on placebo, which is the trial's design. A press report of a company talk adds a 96% fall in free IgE and a 92% fall within 24 hours; no filing read gives those figures. This is a marker in the blood, stated by the company; no peer-reviewed report was found. No clinical benefit has been measured.",
+   "safety": "No safety signals or dose-limiting toxicity at the first dose level (company). A press report of a talk mentions two mild treatment-related events, resolved, with the arm still blinded. Nothing is known about repeated doses.",
+   "evidenceGaps": "Not found: the actual number of people treated (primary source), how often the drug must be given, immune reactions to it, whether a US trial application is open, the royalty rate owed, planned price, cost of goods.",
+   "nextCatalyst": "More Phase 1 data, including people with food allergy, guided for 2027 with no quarter.",
+   "competition": "Xolair (Roche, Novartis) has been approved for food allergy since February 2024 and is given every two to four weeks; its interchangeable copy, Omlyclo (Celltrion), launched in the US on 5 Oct 2026. Ozureprubart (GSK, the same target, every 8 or 12 weeks) is in Phase 2b with 110 people, enrolment closed, primary completion 16 Mar 2027 and data due in 2027; GSK paid about $2.2B for its owner, completed in March 2026. Remibrutinib (Novartis, a pill) is in Phase 3 with 576 people, primary completion March 2029. DBV's peanut patch for ages 4 to 7 has been filed with the FDA (the tracker's DBV record). LP-003 (Longbio) and MY006 (Mabylon) are earlier. Palforzia sales ended in July 2026.",
+   "categoryName": "Food allergy",
+   "categoryArea": "Allergy and immunology",
+   "categoryComparators": "Xolair (Roche, Novartis); Omlyclo (Celltrion, biosimilar); ozureprubart (GSK; Phase 2b); remibrutinib (Novartis; Phase 3); Viaskin Peanut (DBV; filed)",
+   "risks": [
+    "The deep fall in IgE does not last with repeated doses, or the body reacts against the drug",
+    "Ozureprubart arrives years earlier with dosing every 8 or 12 weeks",
+    "Copies of Xolair pull prices down for the whole class",
+    "The conjugate is costly or hard to make, and the company restarts with LCA-0062",
+    "A safety problem from removing IgE quickly and almost completely"
+   ],
+   "sources": [
+    {
+     "name": "Lycia Q3 2026 results release (8-K Exhibit 99.1; first LCA-0061 data, dates of coming data)",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyciaex991.htm"
+    },
+    {
+     "name": "Lycia Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, licences)",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076820/lyca-20260930.htm"
+    },
+    {
+     "name": "Lycia IPO prospectus 424B4 (use of proceeds, lock-up, risks, year figures)",
+     "date": "2026.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026067048/lyciatherapeutics-424b4.htm"
+    },
+    {
+     "name": "Lycia draft registration statement (trial design, animal data, patient numbers)",
+     "date": "2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162827926000815/filename1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07701954 (LCA-0061, Phase 1)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07701954"
+    },
+    {
+     "name": "Investing.com report on a company conference talk (secondary; extra LCA-0061 data, choice between the two IgE drugs)",
+     "date": "2026.11",
+     "url": "https://au.investing.com/news/stock-market-news/lycia-therapeutics-at-jefferies-global-healthcare-conference-pipeline-gains-93CH-4780984"
+    },
+    {
+     "name": "Renaissance Capital on the IPO filing (secondary; first cohort of eight, two on placebo)",
+     "date": "2026.10",
+     "url": "https://www.renaissancecapital.com/IPO-Center/News/122064/Lycia-Therapeutics-files-for-a-$100-million-IPO-targeting-food-allergies-an"
+    },
+    {
+     "name": "Genentech: Xolair approved for food allergy; diagnosed patients",
+     "date": "2024.02",
+     "url": "https://gene.com/media/news-features/fda-approves-the-first-and-only-medicine-for-children-and-adults-with-one-or-more-food-allergies"
+    },
+    {
+     "name": "Omalizumab for multiple food allergies, N Engl J Med (PubMed; read as a search extract)",
+     "date": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38407394/"
+    },
+    {
+     "name": "Ligelizumab in chronic spontaneous urticaria: two Phase 3 trials, Lancet 2024;403:147 (PubMed 38008109)",
+     "date": "2024.01.13",
+     "url": "https://doi.org/10.1016/S0140-6736(23)01684-7"
+    },
+    {
+     "name": "The Medical Letter: price of a year of Xolair",
+     "date": "2025.06.09",
+     "url": "https://secure.medicalletter.org/TML-article-1730f"
+    },
+    {
+     "name": "Goodwin: Omlyclo, interchangeable omalizumab biosimilar, launched in the US",
+     "date": "2026.10.14",
+     "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/10/celltrion-launches-omalizumab-biosimilar-in-the-united-states"
+    },
+    {
+     "name": "Roche nine-month 2026 sales release (US Xolair sales)",
+     "date": "2026.10.22",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-10-22"
+    },
+    {
+     "name": "pharmaphorum: Xolair growth slows with biosimilars (secondary)",
+     "date": "2026.10.22",
+     "url": "https://pharmaphorum.com/news/roche-posts-solid-results-ahead-looming-patent-cliff"
+    },
+    {
+     "name": "GSK release: RAPT acquisition completed (ozureprubart)",
+     "date": "2026.03.03",
+     "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-rapt-therapeutics/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07220811 (ozureprubart, Phase 2b, food allergy)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07220811"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07768371 (remibrutinib, Phase 3, food allergy)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07768371"
+    }
+   ]
+  },
+  {
+   "id": "lca-0321-graves-disease",
+   "drug": "LCA-0321",
+   "brand": "none yet",
+   "codes": "LCA-0321",
+   "indication": "Graves' disease",
+   "modality": "protein-small molecule conjugate",
+   "target": "Autoantibodies to the TSH receptor",
+   "mechanism": "An injected protein joined to a small molecule. The protein looks like the TSH receptor of the thyroid, so the harmful antibodies that cause Graves' disease bind to it and are carried into cells and destroyed. Other antibodies should be left alone, unlike with the drugs ahead of it, which lower all IgG antibodies.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 on the EU register (2025-524053-14-00; no ClinicalTrials.gov record found): 44 people planned, 22 in the Netherlands and 22 in the United States. Trial start 2 Apr 2026, first recruitment 18 May 2026, planned end 1 Sep 2028. Single doses in people whose hormones are normal but whose antibodies are raised, then repeated doses, then people with an overactive thyroid. The US trial application was filed in September 2026; clearance was not found. A line by exception, as for LCA-0061.",
+   "designations": "None found.",
+   "rights": "Held by Lycia. RSR Limited's TSH-receptor patents are licensed without exclusivity: up to $12.0M of milestones ($0.3M reached in September 2026, the rest redacted), yearly fees of $50,000 rising to $250,000, a share of sublicence income, and no royalty on product sales. The platform licence takes up to $1.9M a product plus royalties at a rate not found.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate, built as for LCA-0061: 100 less about 12 for making it, 26 for a sales force among endocrinologists, 9 for overhead and later trials, and an assumed 3 for the platform royalty. The tracker uses 52% to 58% for the three Graves' disease drugs ahead of it.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate. The tracker's Immunovant, argenx and Biohaven records all use about 330,000 US patients whose disease has come back, is not controlled, or who cannot take the pills (Immunovant's claims analysis). They give imeroprubart about 22,000 patient-years and efgartigimod and BHV-1300 about 6,000 each. I give LCA-0321 about 5,000, on top of those, because it would arrive about four years after the first of them. At about $100,000 net a year, below the $120,000 of the other records because it would be the fourth or later drug, that is $500M, plus about $100M in other countries: $600M. The four together would treat about 39,000 people, 12% of the 330,000. Range: $300M as a late copy of a crowded idea; $1,200M or more if sparing the other antibodies shows in fewer infections or longer remission. Lycia's filing cites about 3 million US adults with the disease and a forecast of about $7B of worldwide sales by 2032; most of the 3 million do well on cheap pills.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.0,
+   "yearsToPeak": 7,
+   "loeYear": 2046.0,
+   "loeBasis": "Twelve years of US biologic exclusivity from the start of 2034 (general law). The one owned patent family is projected to expire in 2045 if granted (search extract of the prospectus, not confirmed at the source); RSR's patents run to about 2035.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1 about 10%. Up, 3 points: the disease is caused by one known antibody that a blood test can follow, and lowering antibodies has worked in Graves' disease (Immunovant's batoclimab, an open-label study). Down, 3 points: no human data at all, a conjugate of a new kind with no approved example, and clearance of the US application not found. Result 10%. Next event: first data in 2027, 60% for a clear fall in the harmful antibodies; that would lift the odds to 17%.",
+   "keyTrial": "EU trial 2025-524053-14-00 (protocol LCA-0321-01): randomised, double-blind, placebo-controlled, first in people. Six on drug and two on placebo at each dose level (press report of a company talk).",
+   "efficacy": "No human data. In mice one dose removed patient-derived antibodies and brought thyroid hormone back to normal (company website).",
+   "safety": "No human data reported.",
+   "evidenceGaps": "Not found: US clearance of the trial application, how many people have been dosed, how often it would be given, remaining RSR milestones, a peer-reviewed report.",
+   "nextCatalyst": "First Phase 1 data, guided for 2027 with no quarter.",
+   "competition": "Imeroprubart (IMVT-1402, Immunovant): two trials meant to support approval, results due in 2027. Efgartigimod (argenx): two Phase 3 trials of 230 people, primary completion June 2028. BHV-1300 (Biohaven), which also sends IgG antibodies to be destroyed: Phase 3, 300 people, primary completion January 2028. YB-101 (Yarrow, blocks the receptor) and felzartamab (Biogen): Phase 2. MER511 (Merida): Phase 1. Regeneron and Viridian have drugs about to start.",
+   "categoryName": "Graves' disease",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Imeroprubart (Immunovant; late stage); efgartigimod (argenx; Phase 3); BHV-1300 (Biohaven; Phase 3); YB-101 (Yarrow; Phase 2); MER511 (Merida; Phase 1)",
+   "risks": [
+    "The harmful antibody comes back between doses",
+    "Three better-funded rivals reach patients about four years earlier",
+    "Doctors see no benefit in sparing other antibodies",
+    "The US does not clear the trial application, or asks for more work"
+   ],
+   "sources": [
+    {
+     "name": "Lycia Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, licences)",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076820/lyca-20260930.htm"
+    },
+    {
+     "name": "Lycia Q3 2026 results release (8-K Exhibit 99.1; first LCA-0061 data, dates of coming data)",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyciaex991.htm"
+    },
+    {
+     "name": "Lycia IPO prospectus 424B4 (use of proceeds, lock-up, risks, year figures)",
+     "date": "2026.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026067048/lyciatherapeutics-424b4.htm"
+    },
+    {
+     "name": "Lycia draft registration statement (trial design, animal data, patient numbers)",
+     "date": "2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162827926000815/filename1.htm"
+    },
+    {
+     "name": "RSR licence for LCA-0321 (S-1 exhibit; milestones redacted)",
+     "date": "2025.07.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026064973/exhibit108-sx1.htm"
+    },
+    {
+     "name": "EU trial 2025-524053-14-00 (LCA-0321, Phase 1; third-party view of the EU register)",
+     "date": "2026.12.25",
+     "url": "https://ctis.eu/trial/2025-524053-14-00"
+    },
+    {
+     "name": "Investing.com report on a company conference talk (secondary; extra LCA-0061 data, choice between the two IgE drugs)",
+     "date": "2026.11",
+     "url": "https://au.investing.com/news/stock-market-news/lycia-therapeutics-at-jefferies-global-healthcare-conference-pipeline-gains-93CH-4780984"
+    },
+    {
+     "name": "Lycia programmes page",
+     "date": "2026.12.25",
+     "url": "https://lyciatx.com/pipeline/programs/"
+    },
+    {
+     "name": "Immunovant pipeline page (US Graves' disease patient analysis; read as a search extract)",
+     "date": "2026.12.25",
+     "url": "https://immunovant.com/pipeline"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07018323 (IMVT-1402, Graves' disease)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07018323"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07570316 (efgartigimod, Phase 3, Graves' disease)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07570316"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07661056 (BHV-1300, Phase 3, Graves' disease)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07661056"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lycia Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, licences)",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076820/lyca-20260930.htm"
+  },
+  {
+   "name": "Lycia Q3 2026 results release (8-K Exhibit 99.1; first LCA-0061 data, dates of coming data)",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyciaex991.htm"
+  },
+  {
+   "name": "Lycia 8-K: results and two new directors",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyca-20261201.htm"
+  },
+  {
+   "name": "Lycia IPO prospectus 424B4 (use of proceeds, lock-up, risks, year figures)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026067048/lyciatherapeutics-424b4.htm"
+  },
+  {
+   "name": "Lycia draft registration statement (trial design, animal data, patient numbers)",
+   "date": "2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162827926000815/filename1.htm"
+  },
+  {
+   "name": "RSR licence for LCA-0321 (S-1 exhibit; milestones redacted)",
+   "date": "2025.07.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026064973/exhibit108-sx1.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Lycia, CIK 1806540",
+   "date": "2026.12.25",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1806540&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "Form 4: a director bought 11,325 shares at $44.50",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806540/000187256426000016/xslF345X06/form4-12172026_101242.xml"
+  },
+  {
+   "name": "Form 4: Venrock funds bought shares after the IPO",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1615979/000123191926001519/xslF345X06/form4-10302026_111001.xml"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07701954 (LCA-0061, Phase 1)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07701954"
+  },
+  {
+   "name": "EU trial 2025-524053-14-00 (LCA-0321, Phase 1; third-party view of the EU register)",
+   "date": "2026.12.25",
+   "url": "https://ctis.eu/trial/2025-524053-14-00"
+  },
+  {
+   "name": "Lycia programmes page",
+   "date": "2026.12.25",
+   "url": "https://lyciatx.com/pipeline/programs/"
+  },
+  {
+   "name": "Investing.com report on a company conference talk (secondary; extra LCA-0061 data, choice between the two IgE drugs)",
+   "date": "2026.11",
+   "url": "https://au.investing.com/news/stock-market-news/lycia-therapeutics-at-jefferies-global-healthcare-conference-pipeline-gains-93CH-4780984"
+  },
+  {
+   "name": "Renaissance Capital on the IPO filing (secondary; first cohort of eight, two on placebo)",
+   "date": "2026.10",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122064/Lycia-Therapeutics-files-for-a-$100-million-IPO-targeting-food-allergies-an"
+  },
+  {
+   "name": "Roche nine-month 2026 sales release (US Xolair sales)",
+   "date": "2026.10.22",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-10-22"
+  },
+  {
+   "name": "pharmaphorum: Xolair growth slows with biosimilars (secondary)",
+   "date": "2026.10.22",
+   "url": "https://pharmaphorum.com/news/roche-posts-solid-results-ahead-looming-patent-cliff"
+  },
+  {
+   "name": "Genentech: Xolair approved for food allergy; diagnosed patients",
+   "date": "2024.02",
+   "url": "https://gene.com/media/news-features/fda-approves-the-first-and-only-medicine-for-children-and-adults-with-one-or-more-food-allergies"
+  },
+  {
+   "name": "Omalizumab for multiple food allergies, N Engl J Med (PubMed; read as a search extract)",
+   "date": "2024",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38407394/"
+  },
+  {
+   "name": "Ligelizumab in chronic spontaneous urticaria: two Phase 3 trials, Lancet 2024;403:147 (PubMed 38008109)",
+   "date": "2024.01.13",
+   "url": "https://doi.org/10.1016/S0140-6736(23)01684-7"
+  },
+  {
+   "name": "The Medical Letter: price of a year of Xolair",
+   "date": "2025.06.09",
+   "url": "https://secure.medicalletter.org/TML-article-1730f"
+  },
+  {
+   "name": "Goodwin: Omlyclo, interchangeable omalizumab biosimilar, launched in the US",
+   "date": "2026.10.14",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/10/celltrion-launches-omalizumab-biosimilar-in-the-united-states"
+  },
+  {
+   "name": "GSK release: RAPT acquisition completed (ozureprubart)",
+   "date": "2026.03.03",
+   "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-rapt-therapeutics/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07220811 (ozureprubart, Phase 2b, food allergy)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07220811"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07768371 (remibrutinib, Phase 3, food allergy)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07768371"
+  },
+  {
+   "name": "Immunovant pipeline page (US Graves' disease patient analysis; read as a search extract)",
+   "date": "2026.12.25",
+   "url": "https://immunovant.com/pipeline"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07018323 (IMVT-1402, Graves' disease)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07018323"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07570316 (efgartigimod, Phase 3, Graves' disease)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07570316"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07661056 (BHV-1300, Phase 3, Graves' disease)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07661056"
+  },
+  {
+   "name": "StockAnalysis forecast page (secondary; analyst targets)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/lyca/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for LYCA (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/LYCA?range=1y&interval=1d"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets), from SEC filings, registries and company pages, and from a few pages opened by the writer (analyst targets, daily prices). A separate source check the same day opened the main figures again; its corrections are taken in here. A second check of the record followed the same day and is set out in the last paragraph. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $46.81, the 24 Dec 2026 close): the IgE programme $59.6M ($1,043.7M if approval were certain; present value of profits $1,348.0M, of development $304.3M, or $142.6M at the model's 47% weight), LCA-0321 -$27.8M ($248.7M; profits $449.3M, development $200.6M, or $72.7M at 36%), plus cash $473.2M = equity $505.0M; $8.14 per diluted share (-83%). After costs $5.72 (-88%; spending with a present value of $442.9M, and the $985M raise counted as 121.0M new shares at $8.14, the model value, because the price is above it). Stress test $7.63 (-84%), which is the cash alone, because that test gives nothing for a drug before Phase 3; stress test after costs $4.37 (-91%), which also takes off $215.4M of development. What the market pays for. The diluted shares are worth $2,903M; less cash the drugs are priced at $2,430M ($2,228M on basic shares). The two drugs explain $31.8M of that, which leaves $2,398M. A holder also pays for the spending the model leaves out ($442.9M), so the drugs have to be worth about $2,873M to support the price. At the odds used, the model value equals the price when the two drugs sell about $25,700M a year together at peak, 10.7 times the $2,400M used here, in the same proportions; $17,000M at the odds good 2027 data would support (23% and 17%); $3,900M with both certain. After costs it takes $30,000M. From the IgE drug alone it takes $23,100M at 15%, 13 times the figure used, or $3,700M if certain. At the sales used here no odds up to 100% are enough; with $4,000M of peak sales it takes 92%. Why LCA-0321 has a value below zero. The model charges development at 36% for a Phase 1 drug with 10% odds ($72.7M) against $44.9M for a tenth of its profits. A fourth or later drug in a disease with three strong rivals does not earn its trials back on these inputs. The company can stop it after the first data, which the model only partly credits. Without the line the value would be $8.59 a share ($5.47 after costs, raise $685M). The cost is real and counted once: the $90M through Phase 2 is the company's own budget, close to the $72.7M the model charges, and the drug's outside cost ($1.1M in the third quarter) is in this line and not in the yearly spending. Sensitivities (value per share, then after costs): LCA-0061 certain $24.01 and $19.71; failed, with its development spent at the model's weight, $4.88 and $3.20; its odds 10% $7.58 and $5.27, 25% $9.27 and $6.64, 40% $10.97 and $8.05; its peak sales halved $6.51 and $4.44, doubled $11.40 and $8.42, $4,000M $12.13 and $9.03. LCA-0321 certain $12.60 and $9.44; failed $7.42 and $5.14; odds 15% $8.16 and $5.74; peak sales halved $7.78 and $5.43, doubled $8.87 and $6.31. Every approval certain $28.47 and $23.88, 61% of the price. Good 2027 data on LCA-0061 $9.06 and $6.46, on LCA-0321 $8.17 and $5.74, on both $9.08 and $6.48. Launches, exclusivity and spending a year and a half earlier (raise $870M) $8.61 and $6.18, later (raise $1,100M) $7.83 and $5.46. Margins 40% $7.35 and $5.09, 60% $8.94 and $6.37. Discount rate 10.5% (the commercial-stage rate) $8.87 and $6.17, 13.5% $7.59 and $5.39. After costs only: yearly spending doubled ($156M, raise $1,710M) $4.89; 20% higher ($93.6M, raise $1,130M) $5.50; 20% lower ($62.4M, raise $840M) $6.00; without stock pay $5.78. What drives the result: the cash ($7.63 a share of the $8.14), LCA-0061's odds and peak sales, and the time to launch; after costs, the yearly spending. Shares since the IPO (daily closes, secondary source): sold at $18.00, first close $30.00 on 23 Oct 2026 (up 67%), a low close of $25.05 on 28 Oct, $34.16 on 1 Dec, $37.81 on 2 Dec (up 11%), when the third-quarter report moved the runway to 2030 and repeated the LCA-0061 data, $42.96 on 3 Dec (up 14%; no company news was found and no reason is offered), $46.82 on 18 Dec, $42.48 on 23 Dec and $46.81 on 24 Dec (up 10% on a thin half day; no news found). The LCA-0061 result was already in the October prospectus. No further group has reported since; a company talk in November gave more detail on the same first group (press report), so the rise since the IPO rests on no new trial result. How double counting was avoided: the IPO money is in the cash once and its shares in the count once; LCA-0061 and LCA-0062 share one line, one count of patients, one set of late trials and one development figure, which holds both molecules' budgets through Phase 2, so nothing of LCA-0062 is in the yearly spending; LCA-0321's patients come on top of those the tracker already gives its rivals, not out of them; the RSR and platform milestones are in development cost, and the assumed platform royalty is in the margin; financing risk is in the raise, not in the odds. LCA-0062 is an alternative by judgement. The filings budget for both through Phase 2 and say they may compete for patients and sales. A press report of a November talk has management choosing one for the food challenge trial, and also saying IgE could support two products. If both reached the market, most of the second one's sales would come from the first. Both Phase 2 budgets are charged in full, which is cautious if only one molecule enters the food challenge trial. Development cost, my estimate beyond the prospectus figures. The IgE line: $80M for LCA-0061 and $70M for LCA-0062 through Phase 2 (prospectus), two late-stage trials with about 800 adults and children and food challenges $170M, long-term safety $50M, scaling up manufacture and an injector $60M, filing and other studies $23M, platform milestones $2M = $455M. LCA-0321: $90M through Phase 2 (prospectus), two late-stage trials of about 230 people $105M, long-term safety $35M, manufacture $40M, filing and other studies $16M, RSR and platform milestones about $14M = $300M. The first-pass row has $450M and $250M. Launch for both at the start of 2034: Phase 1 ends in 2028, Phase 2 from late 2028 to early 2030, late-stage trials from late 2030 to the end of 2032, filing in early 2033 and a standard review. The company gives no date beyond 2027. Differences from the tracker. First-pass row (one unchecked pass, 25 Nov to 7 Dec 2026): cash $440M is the prospectus figure without the underwriters' option ($473.2M here); debt of $3M is a lease; shares 52M and 58M (57.70M and 62.02M here); quarterly burn of $12M is the net loss (about $8.1M of cash used in the third quarter); trailing revenue $4M ($1.9M, now ended); 'about 3.5 times cash' was at an earlier price (about 5.7 times now). Its drug lines had LCA-0061 at $2,000M and 10% odds, LCA-0321 at $800M and 10%, 60% margins, launches in 2032 and exclusivity to 2044; with those lines in this record the value would be $10.01 ($7.25 after costs). A launch in 2032 leaves four years for Phase 2, late-stage trials and review after a Phase 1 that ends in 2028, which is too short. It did not mention LCA-0062. Other records. Graves' disease: the same 330,000 patients as Immunovant, argenx and Biohaven, at a lower net price ($100,000 against $120,000) for a later drug; with argenx's $900M of sales LCA-0321 would lift the value to $8.50. The tracker's Graves' disease comparison does not list LCA-0321, and calls BHV-1300's trial pivotal, as here. DBV's record says a Xolair copy is expected in the second half of 2026 (it launched on 5 Oct 2026). DBV prices its patch at about $8,500 a year in young children; the $25,000 here is for an injection that covers all foods. Celldex's record takes about $35,000 net for a new hives drug. Could not be confirmed from a primary source: the six and two people in the first LCA-0061 group; its 24-hour and free-IgE figures; US clearance of the LCA-0321 application; the patent dates; the platform licensor (one search extract names Stanford for one platform family) and its royalty; Xolair's net price; the 330,000 Graves' patients; the analyst targets and daily prices. Not found: the filing sections on legal matters and controls, and the prospectus's business section and notes, which the page tool cut off; tax loss balances; redacted RSR milestones. The company relies on WuXi companies to make its drugs, one of which was put on a US defence list on 8 Jun 2026 and is contesting it in court. SEC filings were read through a page tool that returns extracts, so wording should be checked before it is quoted. People are referred to by role. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the company's results release on sec.gov, read through a page tool, PubMed, and the tracker's Immunovant, argenx, Biohaven, Viridian, Celldex, Kymera, DBV and Septerna records). What changed. (1) The IgE line now carries LCA-0062: its development went from $385M to $455M, with the $70M the prospectus sets aside for LCA-0062 through Phase 2. The line stands for whichever molecule goes forward and its odds count the back-up, while the draft charged the back-up only in the yearly spending, outside the model value; this lowers the line from $81.5M to $59.6M. (2) The yearly spending went from $57M to $78M and the raise from $720M to $985M. LCA-0062's $7.6M a year came out, and the growth allowance, $12M a year with no source, was rebuilt on the company's plan: $473.2M to last into 2030 with $240M for the three molecules leaves about $68M a year of other cash spending, against $27.1M today. (3) Wording: the 96% figure is given as the company's statement in its prospectus and release, which state no number of people, no placebo figures and no figure for free IgE (the release was opened again for this check); the odds no longer cite the need to win a market against copies of Xolair, which belongs to peak sales; the lock-up and the float are stated as facts in the share note and the calendar, and no longer as a fear or a trap risk; 'no new drug data since the IPO' became 'no further trial result', because a November talk added detail on the same group; GSK's $2.2B is also given net of cash (about $1.9B); the annual-report event no longer names a cash figure; and a published precedent was added: ligelizumab did not beat omalizumab in two Phase 3 hives trials (Lancet 2024, read on PubMed). Values per share, first draft to checked: model $8.50 to $8.14; after costs $6.29 to $5.72; stress test $7.63, unchanged, because that test gives nothing for a drug before Phase 3 and so equals the cash a share ($7.63), a result of the engine and not an input; stress test after costs $4.61 to $4.37. What was kept. Cash $473.2M ($138.157M plus $335.0M, the IPO money counted once; about $1.9M low, as the note says), no debt, and 62.02M diluted shares (the cover count of 23 Nov 2026 holds the IPO shares, the full underwriters' option and the converted preferred; options add 4.214M and 0.106M net shares by the treasury method at $46.81; the 23,172 shares added since June, probably option exercises, and the December director grants would move the count by under 0.1%). LCA-0061's 15%: the tracker's checked records give 15% to 20% to a Phase 1 drug on a proven target with results in volunteers, and this is the bottom of that range. Its $1,800M: 57,000 US food allergy patients at $25,000, all of them estimates, with $500M to $4,000M as the range. LCA-0321's 10%, its $600M and its negative value: the cost is real and counted once. Launches at 2034.0, later than the median (2033) of the 103 Phase 1 and earlier lines in the tracker's checked records, though the timeline to it has no slack; exclusivity to 2046.0; margins of 50%; both grades and the verdict. The platform royalty of 3 points stays an assumption: no filing read and no search gives the rate. Not confirmed from a primary source: the number of people in the first group; the free-IgE and 24-hour figures; US clearance for LCA-0321; the patent years; the platform licensor and royalty; Xolair's net price; the Graves' patient count. The largest call is the yearly spending: at the draft's level, with the same drug lines, the value after costs is $6.28, not $5.72.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: the price is 5.7 times the model value of $8.14 a share, and $7.63 of that value is cash. The shares were sold at $18.00 on 22 Oct 2026, closed their first day at $30.00 and have risen to $46.81 with no further trial result since (a November talk gave more detail on the same first group). At this price the market pays about $2,430M for two medicines in Phase 1, more than the $2.2B (about $1.9B net of cash) GSK paid for a company whose IgE drug was already in Phase 2b. The model finds $31.8M in the two. What the price needs: at the odds used, about $25,700M a year of peak sales from the two together, 10.7 times the figure used; at the sales used no odds are enough, since both approvals certain give $28.47. The rest of the price rests on a far larger market for IgE removal than assumed here, on a method that could yield many drugs, or on a takeover; the model counts none of these.",
+  "marketFears": [
+   "The fall in IgE does not turn into protection against food",
+   "Copies of Xolair and GSK's long-acting drug take the market first",
+   "The body reacts against a new kind of conjugate with repeated doses",
+   "The cash pays for Phase 2 only, and the later trials need new money"
+  ],
+  "closesGap": [
+   {
+    "event": "LCA-0061 repeated-dose data in people with food allergy (guided for 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "LCA-0321 first data in Graves' disease (guided for 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "GSK's ozureprubart Phase 2b in food allergy (2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "If LCA-0061 fails, the model value is $4.88 a share before costs and $3.20 after them; cash is $7.63 a share.",
+   "Good 2027 data on both drugs lift the model value only to $9.08, far below the price.",
+   "With both approvals certain at the sales used here the shares are worth $28.47, 61% of the price.",
+   "A weak result for ozureprubart, on the same target, would hit LCA-0061 as well."
+  ],
+  "financing": "Cash about $473.2M with the IPO money, no debt. The company expects it to last into 2030 and says it will not reach approval. This record's schedule fits that: $240M for the three molecules through Phase 2 and about $68M a year of other cash spending use it up by about early 2030. After that the late-stage trials and the running costs to the start of 2036 need about $985M more. The model counts those shares at its own value, which makes 121.0M of them; at today's price it would take 21.0M, and the model does not count on that.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $8.14 a share against $46.81 (-83%). After $78M a year of other spending and a $985M raise it is $5.72 (-88%); the stress test gives $7.63 (-84%), and $4.37 with the costs as well. Even with both approvals certain the value is $28.47. The first result is striking for one dose, but it is a blood marker in a handful of people, reported by the company without the placebo figures, and the price already assumes success in a market much larger than the one used here."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "LCA-0061, IgE degrader, food allergy",
+  "reason": "The method, joining a harmful protein in the blood to a receptor that destroys it, has by the company's account lowered IgE in people after one dose, and could be turned on other proteins; two drugs and a back-up came from it. But no drug made this way has shown clinical benefit, Lilly walked away from the platform without earning a milestone, the product patents are still applications, and larger rivals are ahead in both diseases. Exclusivity would run to about 2046 if a drug is approved.",
+  "exclusivityThrough": "2046",
+  "threats": [
+   "GSK's ozureprubart and copies of Xolair",
+   "Biohaven's degraders, already in Phase 3 in Graves' disease",
+   "Product patents are applications, not grants"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 78,
+  "annualBasis": "From the Q3 2026 accounts, times four, then raised to the company's own plan. General and administrative cost $2.605M a quarter = $10.4M. Research staff $2.166M = $8.7M. Other outside research $1.306M, buildings and other $0.776M, and other programmes $0.380M = $9.8M. That is $28.9M a year today, in a quarter before the listing and with about 31 employees. The company plans far more: it expects $473.2M to last into 2030 and has set aside $240M of it for LCA-0061, LCA-0062 and LCA-0321 through Phase 2, which leaves $233M for everything else over about 3.4 years, about $68M a year in cash (my arithmetic; the company gives no such figure). With $1.8M of stock pay that is $69.8M, $40.9M above today's rate (the first draft added $12M, an estimate with no source). Added, my estimate: about $80M to prepare to sell before 2034, spread over 9.25 years = $8.6M a year. Total $78.4M, entered as $78M. The outside cost of LCA-0061, LCA-0062 and LCA-0321 is in the two drug lines, not here (LCA-0062 cost $3.8M in the quarter, mostly manufacturing). Stock pay of $0.4M a quarter ($1.8M a year) is in the figure and will rise with options granted at today's price; without it the value after costs is $5.78. Interest on the cash ($1.4M in the quarter, before the IPO money) is not credited. The guidance allows a range for the other cash spending: about $55M a year if the cash lasts to the end of 2030, about $81M if it is gone by the start of 2030 and interest of about 4% a year on the balance is spent as well. The cases 20% lower and higher in the research notes ($62.4M and $93.6M a year in all) reach just past the two ends.",
+  "untilYear": 2036.0,
+  "untilBasis": "LCA-0061, the drug with the most value, is modelled to launch at 2034.0, and the tracker charges these costs to two years after the lead drug's launch: 2036.0, 9.1 years from the valuation date.",
+  "raiseUSDm": 985,
+  "raiseBasis": "From 30 Sep 2026 to 2036.0 is 9.25 years. Yearly spending in cash $76.2M ($78M less $1.8M of stock pay) x 9.25 = about $705M, plus $755M of development for the two lines, not weighted by odds = $1,460M, against $473.2M of cash, which holds the IPO money once: short by about $985M. Check against the company's guidance: the $240M of Phase 2 budgets and $68M a year of other cash spending use the cash by about early 2030, which fits 'into 2030'. The engine's own even spread of all development (about $104M a year) would empty it by about mid-2029, because it brings the late-stage trials forward. Not credited: interest, sales in the first two years, a partner's money, or the savings if a drug is stopped. The new shares are counted at $8.14, the model value, because the price is above it: 121.0M of them. At the share price it would take 21.0M.",
+  "_checkNote": "Changed by the second check of 25 Dec 2026: the yearly figure from $57M to $78M and the raise from $720M to $985M; the end year, 2036.0, follows the rule (the lead drug's modelled launch plus two years) and is kept. Two changes. LCA-0062's $70M went out of the yearly figure and into the IgE line's development, because that line stands for whichever molecule goes on and its odds count the back-up: by itself this takes the yearly figure to $49.5M and leaves the raise at about $725M (value after costs $6.28). And the allowance for growth, $12M a year in the draft with no source, was rebuilt on the company's own plan: $473.2M to last into 2030, less $240M for the three molecules through Phase 2, leaves $233M for everything else, about $68M a year in cash against $27.1M today. The draft's check, that an even spread of all development used the cash by late 2029, passed only because the even spread brings late-stage costs forward into years in which the company plans none. The third-quarter figures behind today's rate were confirmed at the source by an independent checker: research cost 10.915 less the three named drugs (1.359, 3.841 and 1.087) = 4.628, plus general and administrative cost 2.605 = 7.233 a quarter, $28.9M a year. The $80M of selling preparation is an estimate of the kind the tracker's other checked records carry (Septerna, BioAge, First Tracks). Stock pay ($1.8M a year) is in the yearly figure and out of the cash schedule. The raise: $76.2M x 9.25 years = $705M, plus $755M, less $473.2M. The engine charges the yearly spending from 25 Nov 2026, so the 56 days from the balance sheet to that date are in the raise but are taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "lca-0061-food-allergy",
+  "drug": "LCA-0061",
+  "indication": "Food allergy",
+  "evidence": "One 70 mg dose in the first group of a blinded, placebo-controlled trial, as the company reports it: mean maximum fall in IgE 96%, most people still more than 95% down at day 28, no safety signal. No placebo figures and no number of people in the filings read; about six on the drug (secondary source). One dose, a blood marker, no clinical measure.",
+  "vsStandard": "Xolair let 67% of patients tolerate 600 mg or more of peanut protein against 7% on placebo, and its cheaper copy is on the market. LCA-0061 beat omalizumab on depth and length in mice only; there is no comparison in people. GSK's ozureprubart is in Phase 2b. Ligelizumab, a newer IgE antibody, did not beat omalizumab in two Phase 3 hives trials.",
+  "mechanism": "Lowering IgE is proven in food allergy, hives and asthma. Removing it, rather than blocking it, is new, and so is this kind of conjugate.",
+  "path": "More data in 2027, a food challenge trial with the better of the two IgE molecules after that, late-stage trials from about 2030 and a launch about the start of 2034 (my estimates beyond 2027).",
+  "risk": "A deeper fall in IgE may give no more protection than Xolair does, or may not last with repeated doses.",
+  "provesIt": {
+   "event": "First placebo-controlled food challenge trial (my estimate: early 2030)",
+   "date": "2030-03-31"
+  }
+ }
+}

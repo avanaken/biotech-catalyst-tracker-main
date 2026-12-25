@@ -1,0 +1,1704 @@
+{
+ "ticker": "BIIB",
+ "name": "Biogen Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.biogen.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Biogen sells ageing multiple sclerosis medicines ($919.3M in Q3 2026) and rare disease drugs led by Spinraza ($676.3M), collects a royalty on Roche's Ocrevus ($369.9M), shares Leqembi with Eisai, and bought Apellis in May 2026. Its late-stage drugs treat transplant rejection, lupus and nerve diseases.",
+ "whyOnList": "Added on request on 25 Dec 2026; there was no first-pass row. At $304.43 the market value is $45,859M on 150.64M diluted shares, or $52,357M with debt and without cash and stakes. The model has the drugs at $35,150M and the shares at $190.20 (-37.5%), or $97.95 (-67.8%) after spending that the drug lines do not charge.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Rare disease",
+  "Immunology",
+  "Nephrology"
+ ],
+ "market": {
+  "price": 304.43,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 45000.8,
+  "sharesBasicM": 147.82,
+  "sharesDilutedM": 150.64,
+  "sharesNote": "Basic: 147,820,223 at 26 Oct 2026 (10-Q cover). Awards at 31 Dec 2025: 3,076,000 time-based and 805,000 performance units. The share count rose by 1,061,695 from 4 Feb to 26 Oct 2026; I take these as units already turned into shares, which leaves 2.82M. Options: 81,000 at an average $301.85, under 0.001M net. Total 150.64M. Units granted in 2026 were not found and are not counted. No warrants, preferred shares or convertible notes were found.",
+  "cashUSDm": 1303.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash of $1,303.9M; no marketable securities are left after the Apellis purchase. No financing or deal closed since was found. About $50M of upfront payments expected in Q4 (transcript) is not taken off.",
+  "debtUSDm": 7967.3,
+  "debtNote": "Face value: $6,567.3M of notes due 2030 to 2055, the total of the 10-K's own table of maturities ($1,500.0M in 2030 and $5,067.3M later; the 10-Q reports no repayment of notes in 2026), plus $1,400.0M of term loans ($400M due May 2027, $1,000M due May 2028). Carried at $7,692.0M; fair value $6,710.7M. Left out: payments that depend on success ($273.9M on the books, of which the $269.8M owed to the HI-Bio sellers is charged in full on the felzartamab rejection line); a $124.3M judgment for Genentech over Tysabri, under appeal ($0.83 a share); about $101M for ending a Texas lease; staff awards from Apellis still to be paid; operating leases.",
+  "quarterlyOpexUSDm": 2074.4,
+  "runwayGuidance": "Profitable, so no runway guidance. Free cash flow was $1,602.7M in nine months of 2026. 2026 guidance (28 Oct 2026): non-GAAP earnings of $12.20 to $13.00 a share, after about $3.20 of acquired research; revenue up by a mid-single-digit percentage; research plus selling and administration about $4.95B. The company plans to repay the $1.4B of term loans by the end of 2027 (transcript).",
+  "ltmRevenueUSDm": 10297.3,
+  "consensusPriceTargetUSD": 299.32,
+  "analystRatingSummary": "36 analysts (stockanalysis.com, 22 Dec 2026, secondary): mean target $299.32, median $295.35, range $210 to $383. Estimates: revenue $10.57B in 2026 and $10.81B in 2027; earnings $12.54 and $16.26 a share. Trailing revenue is Q4 2025 plus nine months of 2026."
+ },
+ "otherAssetsUSDm": 166.1,
+ "otherAssetsNote": "Strategic investments of $166.1M at 30 Sep 2026; whether the $97.1M of listed shares is inside that figure is not clear, so only the larger one is counted. Not valued: contract manufacturing and the Sobi royalty (booked at $380.0M when Apellis was bought), which are in the revenue of the spending block; deferred tax assets; early drugs. Tax: the model taxes every line's profit at 21%, against a 2026 non-GAAP rate that the company guided in April at about 17% to 18% and a nine-month rate of 20.9%; at 17.5% the model value would be $201.07 a share. What the method leaves out: a drug that is not yet in a trial meant to support approval, and anything Biogen has still to discover or acquire, gets no value, while the research that pays for it is charged for five years in the spending block.",
+ "thesis": {
+  "bull": [
+   "Litifilimab won in cutaneous lupus, where nothing targeted is approved.",
+   "Spinraza, Skyclarys, Zurzuvae, Leqembi and Empaveli all grew in Q3 2026.",
+   "Free cash flow was $1.6B in nine months, and the loan for Apellis is being repaid fast.",
+   "Felzartamab reports in transplant rejection in the first half of 2027."
+  ],
+  "bear": [
+   "Multiple sclerosis medicines and the Ocrevus royalty are 36% of the drug value, and all are fading or about to.",
+   "The Ocrevus royalty halves on the day of the first US copy.",
+   "Spinraza faces two generic makers in court in May 2028.",
+   "Research and overhead outside the drug lines cost $92.25 a share over five years.",
+   "Debt is $8.0B against $1.3B of cash."
+  ],
+  "keyDebate": "Can new drugs outrun the fading ones? After the older products, the market pays $28,154M for Leqembi, the Apellis drugs and the pipeline; the model has them at $10,947M."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-04",
+   "windowEnd": "2027-02-04",
+   "dateLabel": "4 Feb 2027 (search extract of a company notice)",
+   "certainty": "estimated",
+   "event": "Q4 results and first 2027 guidance",
+   "assetId": "spinraza-sma",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Spinraza near $375M after the switch to the high dose, and 2027 earnings guided above 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "28 Feb 2027 (trial tracker)",
+   "certainty": "estimated",
+   "event": "Celltrion's Ocrevus copy completes its trial",
+   "assetId": "ocrevus-royalty",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "No filing that would allow a launch when exclusivity ends in March 2029.",
+   "sourceUrl": "https://www.goodwinlaw.com/en/insights/blogs/2026/07/teva-and-polpharma-biologics-announce-global-licensing-agreement-for-ocrelizumab-biosimilar-for-mult"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "April 2027",
+   "certainty": "guided",
+   "event": "Tysabri patent damages trial against Sandoz",
+   "assetId": "tysabri",
+   "type": "Legal",
+   "importance": "low",
+   "winLooksLike": "Damages for Biogen.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027",
+   "certainty": "guided",
+   "event": "Arbitration hearing with Eisai over Leqembi in Europe",
+   "assetId": "leqembi-alzheimers",
+   "type": "Legal",
+   "importance": "low",
+   "winLooksLike": "Not known: the filings do not say what Biogen seeks. A budget and sales plan for Europe that both sides adopt would end the dispute; no outcome is in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "TRANSCEND: felzartamab in transplant rejection",
+   "assetId": "felzartamab-amr",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 72,
+   "winLooksLike": "Rejection gone on biopsy in far more patients than on placebo, near the 82% against 20% of Phase 2.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "date": "2027-07-09",
+   "windowEnd": "2027-11-09",
+   "dateLabel": "Mid-2027 by Larimar's guidance; about 9 Jul 2027 (priority review) to 9 Nov 2027 (standard review), as in the Larimar record",
+   "certainty": "estimated",
+   "event": "FDA decision on nomlabofusp, a Skyclarys rival",
+   "assetId": "skyclarys-fa",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "winLooksLike": "A narrow label or a delay.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462054/lrmr-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Third quarter of 2027",
+   "certainty": "guided",
+   "event": "EMPEROR: zorevunersen in Dravet syndrome",
+   "assetId": "zorevunersen-dravet",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Clearly fewer seizures than sham at week 28.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "date": "2027-11-16",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Primary completion 16 Nov 2027 (registry)",
+   "certainty": "estimated",
+   "event": "BRAVE: Skyclarys in ages 2 to 15",
+   "assetId": "skyclarys-fa",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Slower decline than placebo, which widens the label.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06953583"
+  },
+  {
+   "date": "2028-05-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "May 2028",
+   "certainty": "guided",
+   "event": "Spinraza patent trial against Somerset and Cipla",
+   "assetId": "spinraza-sma",
+   "type": "Legal",
+   "importance": "high",
+   "winLooksLike": "Patents to 2034 and later upheld.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+  },
+  {
+   "date": "2028-05-25",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Primary completion 25 May 2028 (registry)",
+   "certainty": "estimated",
+   "event": "ATLAS: Qalsody in carriers without symptoms",
+   "assetId": "qalsody-sod1-als",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Later onset of disease than on placebo.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04856982"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Primary completion 31 May 2028 (registry)",
+   "certainty": "estimated",
+   "event": "PHOENYCS FLY: dapirolizumab in systemic lupus",
+   "assetId": "dapirolizumab-sle",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 58,
+   "winLooksLike": "Repeats the first trial's 15-point gain.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06617325"
+  },
+  {
+   "date": "2028-06-23",
+   "windowEnd": "2028-10-31",
+   "dateLabel": "Primary completion 23 Jun 2028 (registry)",
+   "certainty": "estimated",
+   "event": "SOLAR: salanersen at ages 15 to 60",
+   "assetId": "salanersen-sma",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 72,
+   "winLooksLike": "Motor function kept or improved with one dose a year.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07444476"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tysabri",
+   "drug": "natalizumab",
+   "brand": "Tysabri",
+   "codes": "",
+   "indication": "Relapsing multiple sclerosis and Crohn's disease",
+   "modality": "antibody",
+   "target": "Alpha-4 integrin",
+   "mechanism": "Keeps immune cells from crossing into the brain.",
+   "stage": "Approved",
+   "stageDetail": "On sale since 2006. A copy, Tyruko (Sandoz), is sold in Europe since 2023 and in the US since 17 Nov 2025 (search extract).",
+   "designations": "None counted.",
+   "rights": "Biogen owns it and owes 18% of yearly sales up to $2.0B and 25% above; Royalty Pharma receives part of that.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "60%, my estimate: 100 less the 18% contingent payment, about 10 for making it and about 12 for selling. Biogen does not disclose profit by product.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Falling. $437.1M in Q3 2026 x 4 = $1,749M, helped by US stock timing. US sales have held for three quarters after the copy's launch ($253.3M in Q3, +2%). The path falls in a straight line to $1,000M in 2033, the Royalty Pharma record's path (that record starts at $1,760M): $1,535M in 2028, $1,214M in 2031.",
+   "currentAnnualSalesUSDm": 1749,
+   "launchYear": 2006.5,
+   "yearsToPeak": 26.5,
+   "loeYear": 2035,
+   "loeBasis": "The copy is already here, so its effect is in the falling path. 2035 is where the Royalty Pharma record lets sales fade faster; the last patents, on methods and safety tests, end in 2034.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None running that decides value.",
+   "efficacy": "Approved on controlled trials; not studied again here.",
+   "safety": "A rare brain infection (PML) limits use.",
+   "evidenceGaps": "Tyruko's US share and discount.",
+   "nextCatalyst": "Damages trial against Sandoz, April 2027.",
+   "competition": "Tyruko, Ocrevus, Kesimpta, Briumvi.",
+   "categoryName": "Multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Tyruko (natalizumab biosimilar), Ocrevus (ocrelizumab), Kesimpta (ofatumumab), Briumvi (ublituximab).",
+   "risks": [
+    "US copy takes share faster",
+    "Anti-CD20 drugs take new patients"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Form 10-Q for Q3 2026",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm"
+    },
+    {
+     "name": "Biogen 10-K for 2025, commitments note",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R30.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, litigation note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+    },
+    {
+     "name": "Biogen Form 10-K for 2025 (products and patents)",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "vumerity",
+   "drug": "diroximel fumarate",
+   "brand": "Vumerity",
+   "codes": "ALKS 8700",
+   "indication": "Relapsing multiple sclerosis",
+   "modality": "small molecule (oral)",
+   "target": "Nrf2 pathway",
+   "mechanism": "A fumarate pill, gentler on the stomach than Tecfidera.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US in October 2019. A Zydus generic has FDA approval (November 2025); suits with Teva and Zydus are settled and the entry date is not public.",
+   "designations": "None counted.",
+   "rights": "Licensed from Alkermes, which receives 15% of sales.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "66%, my estimate: 100 less the 15% royalty in the Alkermes record, about 6 for making and about 13 for selling.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "The Alkermes record's path: $192.0M in Q3 2026 x 4 = $768M, falling to $650M by 2030. Q3 fell 11% on US drug-plan lists.",
+   "currentAnnualSalesUSDm": 768,
+   "launchYear": 2019.8,
+   "yearsToPeak": 10.2,
+   "loeYear": 2033,
+   "loeBasis": "Three US patents end in 2033 (month not given). It is the latest date, not a confirmed one: the settlements may let generics in sooner. The Alkermes record uses 2033.0 too.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "NCT07483632, children, to 2034.",
+   "efficacy": "Same active substance in the blood as Tecfidera.",
+   "safety": "Low white cells, flushing.",
+   "evidenceGaps": "The settled generic entry date.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Generic dimethyl fumarate, Kesimpta and other drugs.",
+   "categoryName": "Multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Generic dimethyl fumarate, Kesimpta (ofatumumab), Mavenclad (cladribine).",
+   "risks": [
+    "Undisclosed generic date",
+    "Drug-plan lists"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Form 10-K for 2025 (products and patents)",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "older-ms-medicines",
+   "drug": "interferon beta-1a, peginterferon beta-1a and dimethyl fumarate",
+   "brand": "Avonex, Plegridy, Tecfidera",
+   "codes": "",
+   "indication": "Relapsing multiple sclerosis",
+   "modality": "peptide and oral small molecule",
+   "target": "Interferon receptor; Nrf2 pathway",
+   "mechanism": "Two injected interferons and a pill that calm the immune system.",
+   "stage": "Approved",
+   "stageDetail": "Old products. Tecfidera has generics in North America and part of Europe; its European patent was revoked in November 2025.",
+   "designations": "None counted.",
+   "rights": "Biogen.",
+   "econType": "owned",
+   "netMarginPct": 74,
+   "econNote": "74%, my estimate: about 12 for making and 14 for the little selling that is left.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Falling. Q3 2026: Avonex $156.6M (-17%), Plegridy $51.6M (-12%), Tecfidera $82.0M (-51%); together $290.2M x 4 = $1,161M. Over nine months the two interferons fell 8% and Tecfidera 50% (my arithmetic from the quarterly table). I take a straight line to $400M in 2034: $971M in 2028, $685M in 2031. Grouped because all three fade and none has a date that matters.",
+   "currentAnnualSalesUSDm": 1161,
+   "launchYear": 1996.4,
+   "yearsToPeak": 37.6,
+   "loeYear": 2034,
+   "loeBasis": "No patent protects the group (Plegridy's US patent ends in 2027). 2034 is only where the modelled line ends and a faster fade begins.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "NCT03958877, Plegridy in children, May 2027.",
+   "efficacy": "Approved on controlled trials.",
+   "safety": "Known for decades.",
+   "evidenceGaps": "How fast patients leave.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Generics and stronger drugs.",
+   "categoryName": "Multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Generic dimethyl fumarate, Copaxone (glatiramer), Rebif (interferon beta-1a).",
+   "risks": [
+    "A faster decline",
+    "Damages claims from European generic makers"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Form 10-K for 2025 (products and patents)",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, litigation note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+    }
+   ]
+  },
+  {
+   "id": "spinraza-sma",
+   "drug": "nusinersen",
+   "brand": "Spinraza",
+   "codes": "",
+   "indication": "Spinal muscular atrophy",
+   "modality": "antisense oligonucleotide",
+   "target": "SMN2 RNA",
+   "mechanism": "Injected into the spine; makes the backup gene produce the missing protein.",
+   "stage": "Approved",
+   "stageDetail": "High dose approved by the FDA on 30 Mar 2026.",
+   "designations": "None counted.",
+   "rights": "Licensed from Ionis: royalty 11% to 15%.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "62%, my estimate: 100 less 13.6% royalty (the Ionis record's rate; $212.3M in 2025), about 10 for making and 14 for selling.",
+   "peakSalesUSDm": 1600,
+   "peakSalesBasis": "Level at $1,600M, as in the Ionis record. The last four quarters add to $1,593M. Q3 2026 ($460.6M) held one-time doses for patients moving to the high dose, worth $90,000 each, so I do not annualise it; the call points to about $375M in Q4 (my arithmetic; unofficial transcript). At that rate, $1,500M a year: $188.56 ($96.31 after costs).",
+   "currentAnnualSalesUSDm": 1593,
+   "launchYear": 2016.95,
+   "yearsToPeak": 11,
+   "loeYear": 2031,
+   "loeBasis": "Patent 8,361,977 ends on 23 Dec 2030 with its extension (Ionis record), hence 2031.0. Later patents, to 2036, are challenged by Somerset and Cipla, with trial in May 2028. Lost at that trial, with copies from mid-2028: $182.39 ($90.13 after costs). Held to 2035: $201.46 ($109.21 after costs).",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. $30M of trials left, my estimate.",
+   "keyTrial": "NCT05067790: high dose after risdiplam, September 2027.",
+   "efficacy": "High dose in 75 untreated babies: 26.19 points better on a motor scale than a matched group from an older trial.",
+   "safety": "Spinal injection; pneumonia was common in babies.",
+   "evidenceGaps": "Patients on drug in 2026.",
+   "nextCatalyst": "Q4 sales after the switch, 4 Feb 2027 (date from a search extract).",
+   "competition": "Evrysdi, Zolgensma, Itvisma; salanersen from Biogen itself.",
+   "categoryName": "Spinal muscular atrophy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Evrysdi (risdiplam), Zolgensma and Itvisma (gene therapy), Isembyld (apitegromab, add-on).",
+   "risks": [
+    "Generics from 2028",
+    "Pills and gene therapy"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, litigation note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+    },
+    {
+     "name": "Biogen Form 10-K for 2025 (products and patents)",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+    },
+    {
+     "name": "Biogen 10-K for 2025, collaborations note",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R27.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 call, unofficial transcript (secondary)",
+     "date": "2026.10.28",
+     "url": "https://singjupost.com/biogen-biib-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "skyclarys-fa",
+   "drug": "omaveloxolone",
+   "brand": "Skyclarys",
+   "codes": "",
+   "indication": "Friedreich ataxia, age 16 and over",
+   "modality": "small molecule (oral)",
+   "target": "Nrf2",
+   "mechanism": "A pill that switches on the cell's own defence against damage.",
+   "stage": "Approved",
+   "stageDetail": "US approval February 2023, EU February 2024. A Phase 3 in ages 2 to 15 (255 patients) ends in November 2027.",
+   "designations": "None counted.",
+   "rights": "Biogen, through Reata. AbbVie receives a low single-digit royalty (rate redacted).",
+   "econType": "owned",
+   "netMarginPct": 68,
+   "econNote": "68%, my estimate: about 10 for making and royalties, 22 for selling to a rare disease.",
+   "peakSalesUSDm": 950,
+   "peakSalesBasis": "Q3 2026 $178.2M (+34%) less about $12M of stock-building, x 4 = $665M. Peak $950M in 2031, my estimate: growth abroad ($81.0M in Q3) and use in children from 2028, held back by Larimar's nomlabofusp, possible in mid-2027. US sales run at about $389M a year on a list price of $370,000 at launch, against about 5,000 US patients (Larimar record).",
+   "currentAnnualSalesUSDm": 665,
+   "launchYear": 2023.4,
+   "yearsToPeak": 8,
+   "loeYear": 2033,
+   "loeBasis": "Five US patents end in 2029 and two in 2033; all may be extended, but no granted extension was found. US orphan exclusivity ends in 2030, European in 2034. I use the start of 2033. If copies come when orphan exclusivity ends (February 2030): $184.21 ($91.96 after costs). A first generic filing is possible from about 28 Feb 2027 (data site).",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. $60M for the trial in children, my estimate.",
+   "keyTrial": "BRAVE (NCT06953583).",
+   "efficacy": "mFARS 2.40 points better than placebo at 48 weeks (p=0.014; 82 analysed).",
+   "safety": "Liver enzymes rise, reversibly.",
+   "evidenceGaps": "Net price, patients on drug.",
+   "nextCatalyst": "FDA decision on nomlabofusp: Larimar guides to approval in mid-2027 and a launch in Q3 2027 if approved (its release of 16 Nov 2026).",
+   "competition": "Nomlabofusp (filed), vatiquinone, gene therapies.",
+   "categoryName": "Friedreich ataxia",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Nomlabofusp (Larimar, filed), vatiquinone (PTC), DT-216P2 (Design).",
+   "risks": [
+    "A rival in 2027",
+    "Generics from 2030"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Form 10-K for 2025 (products and patents)",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+    },
+    {
+     "name": "MOXIe, Ann Neurol",
+     "date": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33068037/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06953583: BRAVE",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06953583"
+    },
+    {
+     "name": "Reata and AbbVie amended licence (royalty on omaveloxolone; rates redacted)",
+     "date": "2019",
+     "url": "https://www.sec.gov/Archives/edgar/data/1358762/000156459019036739/reta-ex101_174.htm"
+    },
+    {
+     "name": "Larimar Q3 2026 release (nomlabofusp application complete; approval guided for mid-2027)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462054/lrmr-ex99_1.htm"
+    }
+   ]
+  },
+  {
+   "id": "qalsody-sod1-als",
+   "drug": "tofersen",
+   "brand": "Qalsody",
+   "codes": "",
+   "indication": "ALS with a SOD1 mutation",
+   "modality": "antisense oligonucleotide",
+   "target": "SOD1 RNA",
+   "mechanism": "Lowers the toxic SOD1 protein.",
+   "stage": "Approved",
+   "stageDetail": "US accelerated approval in April 2023 on a nerve-damage marker.",
+   "designations": "None counted.",
+   "rights": "Licensed from Ionis: 11% to 15%.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "58%, my estimate: 12% royalty, 10 for making, 20 for selling.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Q3 2026 $37.5M x 4 = $150M, to $200M, as in the Ionis record. About 2% of ALS.",
+   "currentAnnualSalesUSDm": 150,
+   "launchYear": 2023.3,
+   "yearsToPeak": 7,
+   "loeYear": 2035.5,
+   "loeBasis": "Patent to 2035, as in the Ionis record.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The chance that approval is withdrawn is in the low peak.",
+   "keyTrial": "ATLAS (NCT04856982): 158 carriers, May 2028.",
+   "efficacy": "The Phase 3 missed at week 28 (p=0.97), with lower SOD1 and neurofilament.",
+   "safety": "Inflammation around the spinal cord.",
+   "evidenceGaps": "A controlled clinical benefit.",
+   "nextCatalyst": "ATLAS, May 2028.",
+   "competition": "None approved for SOD1.",
+   "categoryName": "ALS",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Riluzole, edaravone; no other SOD1 drug approved.",
+   "risks": [
+    "ATLAS fails"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Tofersen Phase 3, N Engl J Med",
+     "date": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36129998/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04856982: ATLAS",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT04856982"
+    },
+    {
+     "name": "Biogen Form 10-K for 2025 (products and patents)",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "zurzuvae-ppd",
+   "drug": "zuranolone",
+   "brand": "Zurzuvae",
+   "codes": "",
+   "indication": "Postpartum depression",
+   "modality": "small molecule (oral)",
+   "target": "GABA-A receptor",
+   "mechanism": "A two-week course of pills that calms overactive brain circuits.",
+   "stage": "Approved",
+   "stageDetail": "US 2023; UK August 2025, EU September 2025.",
+   "designations": "None counted.",
+   "rights": "US profit shared equally with Supernus, which merged with Indivior in November 2026. Biogen sells alone abroad and owes royalties.",
+   "econType": "profit_share",
+   "netMarginPct": 30,
+   "econNote": "30%: half of a US margin of about 60%, as in the Supernus record, and about the same abroad after royalties in the high teens to low twenties. Biogen books US sales and paid Supernus $28.8M in Q3 2026.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "The Supernus record's sales: $84.4M in Q3 2026 (+53%) x 4 = $338M, to $900M in 2031. The same sales are in both records and each takes its own share.",
+   "currentAnnualSalesUSDm": 338,
+   "launchYear": 2024,
+   "yearsToPeak": 7,
+   "loeYear": 2037.6,
+   "loeBasis": "2037.6, as in the Supernus record: patents to 2034 with an extension that is not confirmed.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Surveys only.",
+   "efficacy": "HAM-D 4.0 points better than placebo at day 15 (95% CI 1.7 to 6.3).",
+   "safety": "Sleepiness; no driving for 12 hours.",
+   "evidenceGaps": "Net price; the extension.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Generic antidepressants.",
+   "categoryName": "Postpartum depression",
+   "categoryArea": "Neuroscience",
+   "categoryComparators": "Sertraline and other generic antidepressants.",
+   "risks": [
+    "Growth slows",
+    "Extension refused"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "Biogen 10-K for 2025, collaborations note",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R27.htm"
+    },
+    {
+     "name": "Zuranolone in postpartum depression, Am J Psychiatry",
+     "date": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37491938/"
+    }
+   ]
+  },
+  {
+   "id": "leqembi-alzheimers",
+   "drug": "lecanemab",
+   "brand": "Leqembi, Leqembi Iqlik",
+   "codes": "BAN2401",
+   "indication": "Early Alzheimer's disease",
+   "modality": "antibody",
+   "target": "Amyloid-beta protofibrils",
+   "mechanism": "Clears amyloid from the brain.",
+   "stage": "Approved",
+   "stageDetail": "US 2023, EU April 2025. Leqembi Iqlik, a weekly injection under the skin given at home, was approved by the FDA for maintenance in August 2025 and to start treatment on 13 Jul 2026; the starting dose went on sale in the US on 24 Aug 2026 (search extract).",
+   "designations": "None counted.",
+   "rights": "Eisai leads, has the final say and books all sales. Costs, profits and losses are shared equally. Biogen records its half of sales less cost of sales as revenue ($68.4M in Q3 2026) and its half of selling and development in its own costs; it also makes the drug, under a supply agreement to the end of 2031. In June 2025 Biogen filed an arbitration at the International Chamber of Commerce over the adoption of a budget and sales plan for Europe; the hearing is set for May 2027. The filings do not say what Biogen seeks, and no outcome is assumed here.",
+   "econType": "profit_share",
+   "netMarginPct": 22,
+   "econNote": "22%: half of a mature margin of about 44% after making it, selling it and what Eisai owes others, my estimate. Today it still loses money: Biogen had $68.4M of revenue in Q3 2026 against $83.9M of selling cost and $28.7M of development, a loss of $44.2M (my arithmetic). The model credits a profit already; the spending block takes the difference back for five years. At 30%: $195.93 ($103.68 after costs).",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "Worldwide sales, booked by Eisai. $202M in Q3 2026 (+67%; US $107M) x 4 = $808M. Peak $2,500M in 2032, my estimate: about 125,000 patients at $20,000 net. Each quarter of 2026 added $16M to $34M. The home starting dose had five weeks on sale in Q3; its effect is not yet in a reported quarter, and it is part of the peak, not an addition to it. Kisunla grew faster ($193M, +175%; search extract). Highest view: Eisai's about $8.8B in fiscal 2032 (secondary); Bloomberg Intelligence once had $3.2B for 2030 (search extract). Path: $933M in 2027, $2,061M in 2030. Peak halved: $183.39 ($91.14 after costs); doubled: $203.83 ($111.58 after costs). The model value equals the price only at $23,453M a year.",
+   "currentAnnualSalesUSDm": 808,
+   "launchYear": 2023.5,
+   "yearsToPeak": 8.5,
+   "loeYear": 2035,
+   "loeBasis": "2035: regulatory exclusivity in the US and the EU ends that year (10-K). Patents end in 2027 and may be extended.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. $100M is Biogen's half of the trials left, mostly AHEAD 3-45 and follow-up, my estimate.",
+   "keyTrial": "AHEAD 3-45 (NCT04468659): 1,400 people before symptoms, December 2028. Not in the peak.",
+   "efficacy": "CDR-SB 0.45 points less decline than placebo at 18 months (95% CI 0.23 to 0.67; 1,795 patients).",
+   "safety": "Brain swelling on scans in 12.6%; infusion reactions in 26.4%.",
+   "evidenceGaps": "US patients treated; the present Medicare coverage text was not opened.",
+   "nextCatalyst": "Eisai arbitration hearing, May 2027; no outcome is assumed.",
+   "competition": "Kisunla (Lilly); trontinemab (Roche, Phase 3).",
+   "categoryName": "Alzheimer's disease",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Kisunla (donanemab), trontinemab (Phase 3).",
+   "risks": [
+    "Kisunla wins the class",
+    "A better antibody",
+    "Selling costs stay high"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "Clarity AD, N Engl J Med",
+     "date": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36449413/"
+    },
+    {
+     "name": "FDA: first home starting dose for an Alzheimer's drug",
+     "date": "2026.07.13",
+     "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-home-starting-dose-alzheimers-disease-treatment"
+    },
+    {
+     "name": "Biogen Form 10-K for 2025 (products and patents)",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04468659: AHEAD 3-45",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT04468659"
+    },
+    {
+     "name": "Fierce Pharma: Eisai's long-term Leqembi target (search extract; secondary)",
+     "date": "2024",
+     "url": "https://www.fiercepharma.com/pharma/eisai-dials-sales-ambitions-alzheimers-med-leqembi-amid-launch-growing-pains"
+    }
+   ]
+  },
+  {
+   "id": "syfovre-ga",
+   "drug": "pegcetacoplan",
+   "brand": "Syfovre",
+   "codes": "APL-2",
+   "indication": "Geographic atrophy",
+   "modality": "peptide",
+   "target": "Complement C3",
+   "mechanism": "Injected into the eye; slows the spread of dead patches in the retina.",
+   "stage": "Approved",
+   "stageDetail": "US approval February 2023; refused in the EU. A Phase 2 with APL-3007 reports in 2027.",
+   "designations": "None counted.",
+   "rights": "Biogen, bought with Apellis on 14 May 2026. The University of Pennsylvania receives a low single-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "55%, my estimate: 13 for making and royalties, 32 for selling, samples and patient aid.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "Q3 2026 $191.3M less about $11M of stock-building, x 4 = $721M. Peak $900M in 2031, my estimate: Q3 was up 27% on Apellis's $151M a year earlier, but 2025 fell from $611.8M to $586.9M and Astellas's Izervay is growing fast. Peak halved: $183.46 ($91.20 after costs); doubled: $203.68 ($111.43 after costs). Former Apellis holders are owed $2.00 a share if yearly sales reach $1.5B by 2030 and $2.00 at $2.0B by 2031, at most about $582M. My path tops out at $900M, so nothing is counted, in line with the $4.1M on Biogen's books. In the doubled case the first payment, about $291M, would fall due and is not in the figure.",
+   "currentAnnualSalesUSDm": 721,
+   "launchYear": 2023.2,
+   "yearsToPeak": 8,
+   "loeYear": 2035.4,
+   "loeBasis": "2035.4: composition patents end in 2032 or 2033, an extension has been applied for, and it cannot run beyond 14 years from approval; I count those from pegcetacoplan's first approval, May 2021 (my reading). Without the extension, both pegcetacoplan lines at 2033.0: $185.39 ($93.13 after costs).",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. $60M for the Phase 2 with APL-3007 and small trials, my estimate.",
+   "keyTrial": "NCT07215390: with APL-3007, 240 patients, June 2027.",
+   "efficacy": "Growth slowed 16% to 22% at 24 months; no difference on the key measures of sight.",
+   "safety": "More wet macular degeneration (up to 13% against 2% to 4%); rare inflammation of retinal vessels.",
+   "evidenceGaps": "Net price; status of the pre-filled syringe.",
+   "nextCatalyst": "Vonaprument month-24 data, a rival, Q3 2027 (search extract).",
+   "competition": "Izervay; vonaprument, which missed its month-15 mark (search extract); tinlarebant.",
+   "categoryName": "Geographic atrophy",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Izervay (avacincaptad pegol), vonaprument (Phase 3), tinlarebant (Phase 3).",
+   "risks": [
+    "Izervay",
+    "No proven gain in sight"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, acquisitions note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R9.htm"
+    },
+    {
+     "name": "Biogen 8-K: Apellis closing, contingent right and term loans",
+     "date": "2026.05.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312526222908/d109852d8k.htm"
+    },
+    {
+     "name": "Apellis Form 10-K for 2025",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526065179/apls-20251231.htm"
+    },
+    {
+     "name": "OAKS and DERBY, Lancet",
+     "date": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37865470/"
+    }
+   ]
+  },
+  {
+   "id": "empaveli-pnh-c3g",
+   "drug": "pegcetacoplan",
+   "brand": "Empaveli",
+   "codes": "APL-2",
+   "indication": "C3 glomerulopathy, primary IC-MPGN and PNH",
+   "modality": "peptide",
+   "target": "Complement C3",
+   "mechanism": "Injected under the skin; stops the complement attack on kidneys and red cells.",
+   "stage": "Approved",
+   "stageDetail": "PNH May 2021; both kidney diseases 28 Jul 2025. A Phase 2/3 in FSGS (270 patients) runs to October 2029.",
+   "designations": "None counted.",
+   "rights": "Biogen in the US. Sobi sells it elsewhere as Aspaveli and pays low single digits until a cap is reached.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "58%, my estimate: 13 for making and royalties, 29 for selling. The Sobi royalty ($18.4M in Q3 2026) is not in this line; it is in other revenue in the spending block.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Q3 2026 $51.5M x 4 = $206M, up from $27M a year earlier. Peak $700M in 2032, my estimate: about 1,350 of 5,000 US kidney patients at $420,000 net, plus about $130M in PNH. FSGS is not counted. Biogen booked the product at about $2.4B.",
+   "currentAnnualSalesUSDm": 206,
+   "launchYear": 2021.4,
+   "yearsToPeak": 10.6,
+   "loeYear": 2035.4,
+   "loeBasis": "As Syfovre: 2035.4, the same substance.",
+   "remainingDevCostUSDm": 130,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. $130M: the FSGS trial and an extension, my estimate.",
+   "keyTrial": "NCT07213960, FSGS.",
+   "efficacy": "VALIANT, 124 patients: urine protein down 68.1% against placebo at week 26.",
+   "safety": "Serious infections (boxed warning).",
+   "evidenceGaps": "Patients on drug since the purchase; net price.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Fabhalta (pill), Ultomiris.",
+   "categoryName": "Complement kidney disease",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Fabhalta (iptacopan), Ultomiris (ravulizumab).",
+   "risks": [
+    "Fabhalta is a pill",
+    "Small populations"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, acquisitions note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R9.htm"
+    },
+    {
+     "name": "Apellis Form 10-K for 2025",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526065179/apls-20251231.htm"
+    },
+    {
+     "name": "VALIANT, N Engl J Med",
+     "date": "2025.12.04",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41337715/"
+    }
+   ]
+  },
+  {
+   "id": "ocrevus-royalty",
+   "drug": "ocrelizumab",
+   "brand": "Ocrevus (royalty from Roche)",
+   "codes": "",
+   "indication": "Relapsing and primary progressive multiple sclerosis",
+   "modality": "royalty on an antibody",
+   "target": "CD20",
+   "mechanism": "Removes B cells twice a year.",
+   "stage": "Approved",
+   "stageDetail": "Approved on 28 Mar 2017. Roche sells it.",
+   "designations": "None counted.",
+   "rights": "Biogen receives 13.5% to 24.0% of US sales (the top rate above $900M a year) and 3.0% elsewhere for 11 years from each first sale. The royalty halves when the first FDA-approved biosimilar enters.",
+   "econType": "royalty",
+   "netMarginPct": 18.17,
+   "econNote": "18.17% is a blended rate, not the contract's, and all of it is profit. The agreement pays 24% of Roche's US sales until the first US copy and half of that from the day it enters. (24% is the top rate, which I use as the whole-year average because the lower tiers up to $900M are about made up by the 3.0% received abroad. Check: $1,414.9M of royalty in 2025 on US sales of CHF 4.9B, about $5.9B at $1.20 a franc, my rate for the year, is 24%; the franc figure is secondary.) The engine takes one rate for a line, so the two-rate path was worked out by hand (24% to late March 2029, then 12% of sales that fade as the tracker's biologics do) and the single rate with the same present value over the same dates is entered here. The line therefore shows less than Biogen will book before the copy ($1,129M in 2027 and $1,183M in 2028, against $1,492M and $1,562M at 24%) and more after it ($803M in 2030 against $531M; $489M in 2032 against $323M); the present value is the same.",
+   "peakSalesUSDm": 6667,
+   "peakSalesBasis": "Roche's US sales, worked back from the royalty: $385.9M in Q4 2025 plus $1,068.5M in nine months of 2026 = $1,454M, over 24% = $6,058M. Peak $6,667M by the start of 2029, a royalty of $1,600M a year at 24% ($6,509M of sales in 2028 on the way); Ocrevus grew 9% worldwide in Q3 (search extract).",
+   "currentAnnualSalesUSDm": 6058,
+   "launchYear": 2017.24,
+   "yearsToPeak": 11.76,
+   "loeYear": 2029.24,
+   "loeBasis": "I assume the first US copy in late March 2029 (2029.24), when twelve years of biologic exclusivity end: the earliest date the law allows, and so the cautious one. The TG Therapeutics record assumes about 2029 too. Celltrion's trial ends in February 2027 and Teva licensed another copy in July 2026; no filing, settlement or dated launch was found, and the filings give no end date for the US royalty itself. From that date sales fade as the tracker's biologics do, and the halving of the rate on the same day is inside the blended rate (see the economics note). Copies two years sooner: $177.09 ($84.84 after costs) (not possible before exclusivity ends; for scale). Two years later: $201.54 ($109.29 after costs). Without the halving: $198.21.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "NCT05906992: Celltrion's copy, 512 patients (search extract).",
+   "efficacy": "Not gathered: Biogen is paid on sales.",
+   "safety": "See Roche's label.",
+   "evidenceGaps": "Any end date for the US royalty; Roche's settlements.",
+   "nextCatalyst": "Celltrion trial completes, 28 Feb 2027.",
+   "competition": "Kesimpta, Briumvi.",
+   "categoryName": "Multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Kesimpta (ofatumumab), Briumvi (ublituximab).",
+   "risks": [
+    "A copy enters and the rate halves the same day"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "Biogen 10-K for 2025, collaborations note",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R27.htm"
+    },
+    {
+     "name": "Goodwin: Teva and Polpharma ocrelizumab copy (secondary)",
+     "date": "2026.07",
+     "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/07/teva-and-polpharma-biologics-announce-global-licensing-agreement-for-ocrelizumab-biosimilar-for-mult"
+    }
+   ]
+  },
+  {
+   "id": "cd20-profit-share",
+   "drug": "obinutuzumab, rituximab, mosunetuzumab, glofitamab",
+   "brand": "Gazyva, Rituxan, Lunsumio, Columvi (profit share)",
+   "codes": "",
+   "indication": "Blood cancers, rheumatoid arthritis, lupus nephritis and systemic lupus (sold by Roche)",
+   "modality": "profit share on antibodies",
+   "target": "CD20",
+   "mechanism": "Antibodies against B cells.",
+   "stage": "Approved",
+   "stageDetail": "On sale. Gazyva was approved in systemic lupus on 4 Dec 2026 (secondary).",
+   "designations": "None counted.",
+   "rights": "35.0% of US Gazyva profit; 30.0% of the first $50M and 35.0% above of US Rituxan and Lunsumio profit; a mid-single-digit royalty on Columvi.",
+   "econType": "royalty",
+   "netMarginPct": 17.5,
+   "econNote": "17.5%: 35% of a US profit that I put at half of sales. Only the product of sales and margin is reported, so the two are my split of one known figure.",
+   "peakSalesUSDm": 3430,
+   "peakSalesBasis": "Biogen's share: $127.4M in Q3 2026 ($118.3M, and $9.1M of other anti-CD20 income) x 4 = $510M, or $2,914M of US sales at 17.5% (my gross-up; Roche's sales were not gathered). To a share of $600M in 2031 ($3,430M of sales), my estimate: Gazyva's lupus uses against a shrinking Rituxan.",
+   "currentAnnualSalesUSDm": 2914,
+   "launchYear": 2013.9,
+   "yearsToPeak": 17.1,
+   "loeYear": 2033,
+   "loeBasis": "No end date was found. 2033 is my cautious estimate for copies of Gazyva, approved in 2013.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "ALLEGORY: lupus response 76.7% against 53.5% (secondary).",
+   "efficacy": "As above.",
+   "safety": "See Roche's label.",
+   "evidenceGaps": "Profit by product; end of the agreement.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Rituximab copies, Benlysta, Saphnelo.",
+   "categoryName": "Anti-CD20 antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Rituximab biosimilars, Epkinly (epcoritamab), Benlysta (belimumab).",
+   "risks": [
+    "End date unknown"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "Biogen 10-K for 2025, collaborations note",
+     "date": "2026.02.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R27.htm"
+    },
+    {
+     "name": "HCPLive: Gazyva approved in systemic lupus (secondary)",
+     "date": "2026.12.04",
+     "url": "https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus"
+    }
+   ]
+  },
+  {
+   "id": "biosimilars-europe",
+   "drug": "etanercept, adalimumab, infliximab",
+   "brand": "Benepali, Imraldi, Flixabi",
+   "codes": "",
+   "indication": "Inflammatory diseases, Europe",
+   "modality": "biosimilar antibodies",
+   "target": "TNF",
+   "mechanism": "Copies of Enbrel, Humira and Remicade.",
+   "stage": "Approved",
+   "stageDetail": "On sale in Europe since 2016.",
+   "designations": "None counted.",
+   "rights": "Made by Samsung Bioepis; profit shared equally. The agreement was extended by five years in July 2024.",
+   "econType": "profit_share",
+   "netMarginPct": 27,
+   "econNote": "27%, my estimate. Biogen paid Samsung $49.0M in Q3 2026, 30% of sales, as Samsung's half of the profit; Biogen's half is the same less some cost.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Q3 2026 $165.9M (-16%) x 4 = $664M, falling to $500M by mid-2031.",
+   "currentAnnualSalesUSDm": 664,
+   "launchYear": 2016.1,
+   "yearsToPeak": 15.4,
+   "loeYear": 2031.5,
+   "loeBasis": "2031.5, my estimate of the end of the extended agreement; the date was not found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None.",
+   "efficacy": "As the originals.",
+   "safety": "As the originals.",
+   "evidenceGaps": "End date of the agreement.",
+   "nextCatalyst": "Imraldi patent hearing in Germany, February 2027.",
+   "competition": "Other copies.",
+   "categoryName": "Biosimilars",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Other etanercept and adalimumab biosimilars.",
+   "risks": [
+    "Price cuts",
+    "Fresenius claims over Imraldi"
+   ],
+   "sources": [
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, litigation note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+    }
+   ]
+  },
+  {
+   "id": "felzartamab-amr",
+   "drug": "felzartamab",
+   "brand": "",
+   "codes": "MOR202, HIB202",
+   "indication": "Late antibody-mediated rejection of a kidney transplant",
+   "modality": "antibody",
+   "target": "CD38",
+   "mechanism": "Removes the plasma cells and killer cells that attack the graft.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 TRANSCEND: 132 patients, fully enrolled, against placebo; registry primary completion 4 Nov 2026.",
+   "designations": "FDA Breakthrough Therapy (search extract); US orphan.",
+   "rights": "Biogen, worldwide since April 2026. Up to $350M is left for the HI-Bio sellers; MorphoSys is owed milestones and royalties in the high single digits to mid-teens.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "55%, my estimate: a hospital drug at about 67% less about 12% of royalty.",
+   "peakSalesUSDm": 950,
+   "peakSalesBasis": "$950M, my estimate: management counts about 11,000 US patients (transcript). A quarter, 2,750, at $250,000 net a year = $690M, plus $260M abroad. No price is known. Microvascular inflammation, about 30% more patients, is in Phase 2 and not counted.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.2,
+   "yearsToPeak": 6,
+   "loeYear": 2040.2,
+   "loeBasis": "Twelve years of US biologic exclusivity from launch. No patent date was found.",
+   "remainingDevCostUSDm": 465,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 72,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "65% against a base of 60%: 72% for the trial, 90% for approval. For it: the same endpoint was met in 9 of 11 against 2 of 10 in Phase 2, and there is no approved drug. Against: 22 patients, relapse in 3 of 9 responders, and clazakizumab failed. Biogen's books assume 75% to 95% for the payments to HI-Bio. Certain: $195.02 ($102.77 after costs); failed: $181.25 ($89.00 after costs). Costs left: $465M: $120M of trials, filing and launch supply; $270M for what is still owed to the HI-Bio sellers, which is the $269.8M Biogen carries for those payments on its balance sheet (up to $350M; its books assume 75% to 95% and payment in 2027 and 2028), charged here in full because the terms are not public and the dates fit this line; and $75M of MorphoSys milestones, risk-weighted by me because the engine charges a Phase 3 drug's costs in full.",
+   "keyTrial": "TRANSCEND (NCT06685757).",
+   "efficacy": "Phase 2, 22 patients: rejection gone on biopsy at week 24 in 82% against 20%.",
+   "safety": "Serious events in 1 patient against 4 on placebo in Phase 2.",
+   "evidenceGaps": "A second controlled trial; price; how long the effect lasts.",
+   "nextCatalyst": "Phase 3 result, first half of 2027.",
+   "competition": "Nothing approved. Phase 2: efgartigimod, mezagitamab, ALXN2030.",
+   "categoryName": "Transplant rejection",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "IVIg and plasma exchange (off label), mezagitamab (Phase 2), efgartigimod (Phase 2).",
+   "risks": [
+    "A small trial fails",
+    "Relapse after treatment"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06685757: TRANSCEND",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06685757"
+    },
+    {
+     "name": "Felzartamab Phase 2 in rejection, N Engl J Med",
+     "date": "2024",
+     "url": "https://doi.org/10.1056/NEJMoa2400763"
+    },
+    {
+     "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, fair value note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R15.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 call, unofficial transcript (secondary)",
+     "date": "2026.10.28",
+     "url": "https://singjupost.com/biogen-biib-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "felzartamab-igan",
+   "drug": "felzartamab",
+   "brand": "",
+   "codes": "MOR202, HIB202",
+   "indication": "IgA nephropathy",
+   "modality": "antibody",
+   "target": "CD38",
+   "mechanism": "Removes the plasma cells that make the harmful antibody.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 PREVAIL, 454 patients, recruiting. The registry still shows urine protein at week 36 as the primary endpoint and 31 May 2027 as primary completion; management said on the October call that it is moving to eGFR (unofficial transcript).",
+   "designations": "EU orphan.",
+   "rights": "As in transplant rejection.",
+   "econType": "owned",
+   "netMarginPct": 54,
+   "econNote": "54%, as in rejection, with more selling against rivals.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "$600M, my estimate: 2,000 US patients at $250,000 net = $500M, plus $100M abroad. That is 8% of the 24,900 US patients on an injected B-cell drug in the Vera record. It comes about five years after Voyxact; its edge is 24 weeks of dosing and then none.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.7,
+   "yearsToPeak": 6,
+   "loeYear": 2042.7,
+   "loeBasis": "Twelve years from launch.",
+   "remainingDevCostUSDm": 230,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "45%, below the base of 60%: urine protein fell 29.5% against 5.7% in Phase 2, less than the leaders showed, and eGFR is a harder goal. Launch 2030.7 is my inference: eGFR at two years puts the result near the registry's June 2029 end, not 31 May 2027. Certain: $194.02 ($101.77 after costs); failed: $187.08 ($94.83 after costs). Costs left: $230M: $180M of trial and filing and $50M for MorphoSys, risk-weighted. The payments to the HI-Bio sellers are all on the rejection line.",
+   "keyTrial": "PREVAIL (NCT06935357).",
+   "efficacy": "Phase 2a, 54 patients: urine protein down 44.5% at 24 months on nine doses (search extract).",
+   "safety": "Infusion reactions.",
+   "evidenceGaps": "New trial design and date.",
+   "nextCatalyst": "New PREVAIL date; none given.",
+   "competition": "Voyxact and Trutakna (on sale), povetacicept (decision by 28 Feb 2027).",
+   "categoryName": "IgA nephropathy",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Voyxact (sibeprenlimab), Trutakna (atacicept), povetacicept (filed).",
+   "risks": [
+    "Late to a crowded market",
+    "eGFR endpoint"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06935357: PREVAIL",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06935357"
+    },
+    {
+     "name": "Biogen Q3 2026 call, unofficial transcript (secondary)",
+     "date": "2026.10.28",
+     "url": "https://singjupost.com/biogen-biib-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    }
+   ]
+  },
+  {
+   "id": "litifilimab-cle",
+   "drug": "litifilimab",
+   "brand": "",
+   "codes": "BIIB059",
+   "indication": "Cutaneous lupus",
+   "modality": "antibody",
+   "target": "BDCA2",
+   "mechanism": "Quiets the cells that make interferon in lupus skin.",
+   "stage": "Phase 3",
+   "stageDetail": "AMETHYST, a two-part Phase 2/3 study (455 patients in all by the release; the registry plans 450), met its Phase 3 goal on 3 Dec 2026. Nothing filed. Both systemic lupus trials (549 and 561 patients) missed the same day.",
+   "designations": "FDA Breakthrough Therapy in cutaneous lupus.",
+   "rights": "Biogen. Royalty Pharma gave $250M towards trials and is owed up to $250M on approvals and a mid-single-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "57%, my estimate: 62% for an owned monthly injection less the 5% royalty in the Royalty Pharma record.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "$1,000M, the Royalty Pharma record's figure: 25,000 patients at $40,000 net, 8% of the 300,000 US patients Biogen cites. Fewer than 5% are treated today (transcript). Saphnelo met the same goal on 22 Dec 2026, is already sold for systemic lupus and may be first, so I do not go higher. No sales in systemic lupus are counted.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 6,
+   "loeYear": 2040.3,
+   "loeBasis": "Twelve years from launch, as in the Royalty Pharma record.",
+   "remainingDevCostUSDm": 190,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "70%, the Royalty Pharma record's odds, above the base of 60%: p=0.0001 and every key secondary goal met. Not higher: no response rates are published, it is one trial, and there is no filing date. Certain: $194.68 ($102.43 after costs); failed: $179.76 ($87.51 after costs). Costs left: $190M: $100M of follow-up and filing, and $90M for Royalty Pharma: 70% of about half of the $250M, because the split by disease is not disclosed.",
+   "keyTrial": "AMETHYST (NCT05531565).",
+   "efficacy": "CLASI-70 at week 24 met (p=0.0001), rates not given. In Phase 2: 21.7% against 5.8% (secondary).",
+   "safety": "Fewer adverse events and serious infections than placebo.",
+   "evidenceGaps": "Response rates, filing plan.",
+   "nextCatalyst": "Full data at a congress; no date.",
+   "competition": "Saphnelo; enpatoran and deucravacitinib in trials.",
+   "categoryName": "Cutaneous lupus",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Saphnelo (anifrolumab), hydroxychloroquine, enpatoran (Phase 3).",
+   "risks": [
+    "Saphnelo arrives first",
+    "Doctors wait for systemic data"
+   ],
+   "sources": [
+    {
+     "name": "Biogen: litifilimab Phase 3 results (repost of the release)",
+     "date": "2026.12.03",
+     "url": "https://www.placera.se/pressmeddelanden/biogen-biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus-20261203"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05531565: AMETHYST",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05531565"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "AstraZeneca: Saphnelo in cutaneous lupus (repost)",
+     "date": "2026.12.22",
+     "url": "https://www.miragenews.com/saphnelo-phase-iii-trial-meets-primary-and-key-1799042/"
+    }
+   ]
+  },
+  {
+   "id": "dapirolizumab-sle",
+   "drug": "dapirolizumab pegol",
+   "brand": "",
+   "codes": "",
+   "indication": "Systemic lupus",
+   "modality": "antibody fragment",
+   "target": "CD40 ligand",
+   "mechanism": "Blocks a signal between T and B cells without the clotting risk of older antibodies.",
+   "stage": "Phase 3",
+   "stageDetail": "One Phase 3 met its goal; the second, PHOENYCS FLY, 450 patients, is recruiting (registry primary completion 31 May 2028).",
+   "designations": "None counted.",
+   "rights": "Costs and profit shared equally with UCB.",
+   "econType": "profit_share",
+   "netMarginPct": 26,
+   "econNote": "26%: half of about 52%, my estimate for an infused drug.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "$1,200M worldwide, my estimate: 30,000 patients at $40,000 net, about 10% of the 300,000 US patients with systemic lupus only. Gazyva, approved on 4 Dec 2026, makes it harder and pays Biogen on another line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 6,
+   "loeYear": 2041.8,
+   "loeBasis": "Twelve years from launch.",
+   "remainingDevCostUSDm": 130,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 52,
+   "posBaseRatePct": 60,
+   "posRationale": "52% against a base of 60%: the first Phase 3 won (49.5% against 34.6%, p=0.011), but systemic lupus trials often fail to repeat, as litifilimab and Sotyktu showed this year. Costs left: $130M: Biogen's half, which ran at $48.5M in nine months of 2026.",
+   "keyTrial": "PHOENYCS FLY (NCT06617325).",
+   "efficacy": "BICLA response 49.5% against 34.6% at week 48; severe flares 11.6% against 23.4% (search extract).",
+   "safety": "Adverse events 83% against 75%.",
+   "evidenceGaps": "The second trial.",
+   "nextCatalyst": "PHOENYCS FLY, about mid-2028.",
+   "competition": "Benlysta, Saphnelo, Gazyva.",
+   "categoryName": "Systemic lupus",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Benlysta (belimumab), Saphnelo (anifrolumab), Gazyva (obinutuzumab).",
+   "risks": [
+    "Second trial fails",
+    "Infusion in a market with pens"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06617325: PHOENYCS FLY",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06617325"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    },
+    {
+     "name": "HCPLive: Gazyva approved in systemic lupus (secondary)",
+     "date": "2026.12.04",
+     "url": "https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus"
+    }
+   ]
+  },
+  {
+   "id": "salanersen-sma",
+   "drug": "salanersen",
+   "brand": "",
+   "codes": "BIIB115, ION306",
+   "indication": "Spinal muscular atrophy",
+   "modality": "antisense oligonucleotide",
+   "target": "SMN2 RNA",
+   "mechanism": "Works like Spinraza with one spinal dose a year.",
+   "stage": "Phase 3",
+   "stageDetail": "Three Phase 3 trials recruiting (30, 42 and 90 patients); a fourth is planned.",
+   "designations": "FDA Breakthrough Therapy, June 2026.",
+   "rights": "From Ionis: up to $110M for development and approval and $400M on sales; royalty mid-teens to high twenties.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "55%, my estimate: 75% less a 20% royalty, the Ionis record's rate. Making and selling use what Spinraza already has.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "$1,000M of sales added to the Spinraza line, the Ionis record's figure, not the drug's total. It stands for keeping the business after Spinraza's patents end.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 5,
+   "loeYear": 2040.5,
+   "loeBasis": "Mid-2040, as in the Ionis record; no patent date was found.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 72,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "65%, as in the Ionis record: a proven target, but 24 children in an open-label study. Costs left: $300M: $210M of trials, my estimate, and $90M of milestones to Ionis, risk-weighted.",
+   "keyTrial": "SOLAR (NCT07444476), ages 15 to 60.",
+   "efficacy": "12 of 24 children reached a new motor milestone after gene therapy (open label).",
+   "safety": "Mostly mild to moderate events.",
+   "evidenceGaps": "Controlled data.",
+   "nextCatalyst": "SOLAR primary completion, 23 Jun 2028.",
+   "competition": "Evrysdi, Itvisma, nusinersen copies.",
+   "categoryName": "Spinal muscular atrophy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Spinraza (nusinersen), Evrysdi (risdiplam), Itvisma (gene therapy).",
+   "risks": [
+    "Cheap nusinersen copies",
+    "Pills"
+   ],
+   "sources": [
+    {
+     "name": "Biogen: salanersen Breakthrough Therapy status (repost)",
+     "date": "2026.06.04",
+     "url": "https://finviz.com/news/359563/biogens-salanersen-receives-fda-breakthrough-therapy-designation-for-spinal-muscular-atrophy"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07444476: SOLAR",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07444476"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07221669: STELLAR-1",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07221669"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    }
+   ]
+  },
+  {
+   "id": "zorevunersen-dravet",
+   "drug": "zorevunersen",
+   "brand": "",
+   "codes": "STK-001",
+   "indication": "Dravet syndrome, outside North America",
+   "modality": "antisense oligonucleotide",
+   "target": "SCN1A RNA",
+   "mechanism": "Raises the missing sodium channel protein.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 EMPEROR, run by Stoke, fully enrolled (162 in the main group); result guided for Q3 2027.",
+   "designations": "EMA orphan; FDA Breakthrough.",
+   "rights": "Biogen sells it outside the US, Canada and Mexico. It owes Stoke royalties in the low double digits to high teens and up to $385M.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "47%, my estimate: 62% less a 15% royalty.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "$600M, the part outside North America of the Stoke record's $1,800M: about 22,000 patients x 15% x $180,000. Biogen speaks of at least $1 billion (transcript).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "2041, as in the Stoke record.",
+   "remainingDevCostUSDm": 225,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 54,
+   "posBaseRatePct": 60,
+   "posRationale": "54%, as in the Stoke record: 60% for the trial, 90% for approval. All efficacy so far is open label. Costs left: $225M: the Stoke record counts the whole $385M as milestones, so 54% of it, $208M, is charged here, plus $17M for Biogen's 30% of outside trial costs.",
+   "keyTrial": "EMPEROR (NCT06872125).",
+   "efficacy": "No controlled data. See the Stoke record.",
+   "safety": "Spinal-fluid protein rises.",
+   "evidenceGaps": "Controlled data; a European filing date.",
+   "nextCatalyst": "EMPEROR, Q3 2027.",
+   "competition": "Fintepla, stiripentol; bexicaserin (Phase 3).",
+   "categoryName": "Dravet syndrome",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Fintepla (fenfluramine), Diacomit (stiripentol), bexicaserin (Phase 3).",
+   "risks": [
+    "Sham group improves too",
+    "European prices"
+   ],
+   "sources": [
+    {
+     "name": "Stoke Q3 2026 release (repost)",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/412057/stoke-therapeutics-announces-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06872125: EMPEROR",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06872125"
+    },
+    {
+     "name": "Biogen Q3 2026 10-Q, collaborations note",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Biogen Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "name": "Biogen Form 10-Q for Q3 2026",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 10-Q, acquisitions note",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R9.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 10-Q, fair value note",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R15.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 10-Q, debt note",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R20.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 10-Q, collaborations note",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R26.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 10-Q, litigation note",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/R28.htm"
+  },
+  {
+   "name": "Biogen Form 10-K for 2025 (products and patents)",
+   "date": "2026.02.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+  },
+  {
+   "name": "Biogen 10-K for 2025, debt note (principal of the notes)",
+   "date": "2026.02.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R21.htm"
+  },
+  {
+   "name": "Biogen 10-K for 2025, share awards note",
+   "date": "2026.02.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R24.htm"
+  },
+  {
+   "name": "Biogen 10-K for 2025, collaborations note",
+   "date": "2026.02.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R27.htm"
+  },
+  {
+   "name": "Biogen 10-K for 2025, commitments note",
+   "date": "2026.02.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/R30.htm"
+  },
+  {
+   "name": "Biogen 8-K: Apellis closing, contingent right and term loans",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312526222908/d109852d8k.htm"
+  },
+  {
+   "name": "Apellis Form 10-K for 2025",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526065179/apls-20251231.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 call, unofficial transcript (secondary)",
+   "date": "2026.10.28",
+   "url": "https://singjupost.com/biogen-biib-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Biogen: litifilimab Phase 3 results (repost of the release)",
+   "date": "2026.12.03",
+   "url": "https://www.placera.se/pressmeddelanden/biogen-biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus-20261203"
+  },
+  {
+   "name": "AstraZeneca: Saphnelo in cutaneous lupus (repost)",
+   "date": "2026.12.22",
+   "url": "https://www.miragenews.com/saphnelo-phase-iii-trial-meets-primary-and-key-1799042/"
+  },
+  {
+   "name": "Stoke Q3 2026 release (repost)",
+   "date": "2026.10.29",
+   "url": "https://finviz.com/news/412057/stoke-therapeutics-announces-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Biogen: salanersen Breakthrough Therapy status (repost)",
+   "date": "2026.06.04",
+   "url": "https://finviz.com/news/359563/biogens-salanersen-receives-fda-breakthrough-therapy-designation-for-spinal-muscular-atrophy"
+  },
+  {
+   "name": "Biogen: diranersen Phase 2 results",
+   "date": "2026.05.14",
+   "url": "https://www.biospace.com/press-releases/topline-results-from-phase-2-celia-study-of-diranersen-biib080-first-study-to-show-reduction-in-tau-pathology-and-cognitive-benefit-in-patients-with-early-alzheimers-disease"
+  },
+  {
+   "name": "Ionis Q3 2026 release (diranersen Phase 3 start listed for 2027)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+  },
+  {
+   "name": "HCPLive: Gazyva approved in systemic lupus (secondary)",
+   "date": "2026.12.04",
+   "url": "https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus"
+  },
+  {
+   "name": "Goodwin: Teva and Polpharma ocrelizumab copy (secondary)",
+   "date": "2026.07",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/07/teva-and-polpharma-biologics-announce-global-licensing-agreement-for-ocrelizumab-biosimilar-for-mult"
+  },
+  {
+   "name": "Reata and AbbVie amended licence (royalty on omaveloxolone; rates redacted)",
+   "date": "2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358762/000156459019036739/reta-ex101_174.htm"
+  },
+  {
+   "name": "Larimar Q3 2026 release (nomlabofusp application complete; approval guided for mid-2027)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462054/lrmr-ex99_1.htm"
+  },
+  {
+   "name": "Yahoo Finance: Biogen to acquire Apellis (secondary)",
+   "date": "2026.03.31",
+   "url": "https://finance.yahoo.com/sectors/healthcare/articles/biogen-acquire-apellis-pharmaceuticals-5-162000353.html"
+  },
+  {
+   "name": "Trefis: share price move of 3 Dec 2026 (secondary)",
+   "date": "2026.12.04",
+   "url": "https://www.trefis.com/stock/biib/articles/631456/what-just-happened-to-biogen-stock/2026-12-04"
+  },
+  {
+   "name": "stockanalysis.com: BIIB analyst forecasts (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/biib/forecast/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06685757: TRANSCEND",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06685757"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06935357: PREVAIL",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06935357"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05531565: AMETHYST",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05531565"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06617325: PHOENYCS FLY",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06617325"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07444476: SOLAR",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07444476"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. I looked up the face value of the notes, analyst figures, the share price moves, the AbbVie royalty on Skyclarys and Ocrevus biosimilar news myself; all but the first are secondary or search extracts. Share price. The shares were at about $178 to $187 around 31 Mar 2026, when the Apellis deal was announced and they fell (reports differ on how much). They rose 18.7% on 3 Dec 2026 to $308.25 on the litifilimab result, and are up about 73% in 2026 (secondary). What the market pays: 150.64M shares x $304.43 = $45,859M, plus $7,967M of debt, less $1,304M of cash and $166M of stakes = $52,357M. The model has multiple sclerosis medicines at $8,909M, rare disease $6,825M, the Ocrevus royalty and other CD20 income $6,526M, Zurzuvae and biosimilars $1,942M: $24,202M. That leaves $28,154M for Leqembi ($2,273M in the model), the Apellis drugs ($4,233M) and drugs in trials ($4,441M), before $13,897M of spending that the lines leave out. Model check (engine run on these inputs, valuation date 2026.9, 9%, tax 21%), rNPV and dollars a share: Tysabri (tysabri) $4,231M, $28.09; Vumerity (vumerity) $1,839M, $12.20; Avonex, Plegridy, Tecfidera (older-ms-medicines) $2,840M, $18.85; Spinraza (spinraza-sma) $3,958M, $26.28; Skyclarys (skyclarys-fa) $2,265M, $15.03; Qalsody (qalsody-sod1-als) $602M, $4.00; Zurzuvae (zurzuvae-ppd) $1,299M, $8.62; Leqembi, Leqembi Iqlik (leqembi-alzheimers) $2,273M, $15.09; Syfovre (syfovre-ga) $2,582M, $17.14; Empaveli (empaveli-pnh-c3g) $1,651M, $10.96; Ocrevus (royalty from Roche) (ocrevus-royalty) $3,757M, $24.94; Gazyva, Rituxan, Lunsumio, Columvi (profit share) (cd20-profit-share) $2,769M, $18.38; Benepali, Imraldi, Flixabi (biosimilars-europe) $643M, $4.27; felzartamab (felzartamab-amr) $908M, $6.03; felzartamab (felzartamab-igan) $275M, $1.83; litifilimab (litifilimab-cle) $1,394M, $9.26; dapirolizumab pegol (dapirolizumab-sle) $452M, $3.00; salanersen (salanersen-sma) $977M, $6.49; zorevunersen (zorevunersen-dravet) $434M, $2.88. Total $35,150M, less net debt of $6,663M, plus $166M = $28,652M, $190.20 a share (-37.5%). After costs $97.95 (-67.8%); stress test $119.19 (-60.8%); both $26.94 (-91.2%). No line is before Phase 3. Profile: profitable_commercial, 9%, because pre-tax income was $501.1M in nine months of 2026 even after $481.8M of acquired research and $408.1M of inventory step-up. At 7.5%: $207.73 ($112.44 after costs); at 10.5%, the rate for a company that sells at a loss: $174.68 ($85.29 after costs). Taxed at 17.5% in place of the engine's 21%: $201.07 ($108.82 after costs). Sensitivities, model value and value after costs. Leqembi's peak halved $183.39 ($91.14 after costs); doubled $203.83 ($111.58 after costs). First US Ocrevus copy two years earlier $177.09 ($84.84 after costs); two years later $201.54 ($109.29 after costs). Spinraza patents lost at the 2028 trial $182.39 ($90.13 after costs); Spinraza level at $1,500M a year $188.56 ($96.31 after costs). Felzartamab in rejection certain $195.02 ($102.77 after costs); failed $181.25 ($89.00 after costs). In IgA nephropathy certain $194.02 ($101.77 after costs); failed $187.08 ($94.83 after costs). Litifilimab certain $194.68 ($102.43 after costs); failed $179.76 ($87.51 after costs). Syfovre's peak halved $183.46 ($91.20 after costs); doubled $203.68 ($111.43 after costs). Multiple sclerosis medicines falling 5 points a year faster $179.60 ($87.35 after costs). Every unapproved drug certain $214.87 ($122.62 after costs); none counted $160.72 ($68.47 after costs). Yearly spending 20% higher: $79.50 after costs; 20% lower: $116.40. Break-even: the model value equals the price at Leqembi peak sales of $23,453M, against $2,500M here, or with every unapproved drug peaking 3.9 times higher. Lines left out by the 1% test. Diranersen in Alzheimer's (Phase 2 done; Phase 3 start listed for 2027) at the Ionis record's $3,000M, 10% and 2032.5, with a 45% margin and $700M of cost: $285M before costs, $21M after. It missed its main goal in May 2026; the best dose was the lowest, and the two-year gain is against an open-label group. Felzartamab in membranous nephropathy (Phase 3, 180 patients, January 2030) at $350M and 50%: $215M. Text only: felzartamab in microvascular inflammation, Graves' disease and myasthenia gravis (Phase 2), BIIB091 and BIIB147, the RayThera pills (Phase 1). Stopped: BIIB122 in Parkinson's disease, felzartamab in lupus nephritis. Their costs are in the spending block. There are 19 lines, over the usual limit, because so many products have their own end date and partner. No double counting. Leqembi carries only Biogen's half; Zurzuvae only its share; Ionis, Stoke, Alkermes, MorphoSys and Royalty Pharma royalties come out of margins. Salanersen counts only sales added to Spinraza. Milestones owed are in one drug's cost each. RayThera's up to $775M (the $225M upfront is paid) is left out with the drugs it pays for. Against other records: Spinraza, Qalsody and salanersen use the Ionis record's sales, odds and dates; zorevunersen the Stoke record's, for its $600M outside North America, though a launch in Europe may come later than the 2028.5 used; Zurzuvae the Supernus record's; Vumerity the Alkermes record's; Tysabri and litifilimab the Royalty Pharma record's. The Royalty Pharma record counts no milestone on litifilimab because the split is not disclosed; this record, on the paying side, takes the cautious view and charges about half, risk-weighted. The Annexon and Ocugen records use the same Q3 Syfovre sales. The Ionis record says no Spinraza trial date was found; the 10-Q now gives May 2028. The Vera record still lists felzartamab's 31 May 2027 date, which the endpoint change puts in doubt. The Larimar record's count of 5,000 US patients is used for Skyclarys. Not found or not confirmed: the 10-Q's management discussion; litifilimab response rates; the Vumerity settlement date; the end of the CD20 agreements; net prices; units granted in 2026; the present Medicare rule on amyloid drugs. The PREVAIL change, the 11,000 patients and the Q4 remarks rest on an unofficial transcript. The margins by product are my estimates; the company does not disclose them. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the cost calculator and the tracker's other records). Two inputs changed, and the wording in several places. (1) The Ocrevus royalty. The draft stood in for the halving of the rate with an end year of 2027.85, a date nobody assumes, which the page showed as the end of exclusivity. The line now carries the assumed date of the first US copy (2029.24), Roche's sales as they are, and one blended rate, 18.17% in place of 24%, with the same present value; the note beside the line says so and gives both paths. Two lines, one before and one after the copy, would not say it exactly either, because the engine fades every line for six years after its end date and cannot stop one dead; a lower sales level would show Roche's sales as they are not. The line is worth $3,757M, against $3,753M in the draft, whose date was rounded. (2) What is still owed to the HI-Bio sellers is charged at the $269.8M that Biogen carries for it on its balance sheet (10-Q, fair value note), on the transplant rejection line, in place of $185M split over the two felzartamab lines. The draft had weighted the payments by its own odds of approval; Biogen's books assume 75% to 95% and payment in 2027 and 2028, which an approval in IgA nephropathy cannot decide. The rejection line's costs rose from $310M to $465M and the IgA nephropathy line's fell from $300M to $230M. With that the model value moved from $190.76 to $190.20 a share, the value after costs from $98.51 to $97.95, the stress test from $119.75 to $119.19 and both together from $27.50 to $26.94. (3) Wording: what Biogen records for Leqembi and who has the final say; the arbitration as a fact with no outcome assumed (the draft's calendar entry said a win would be a larger European budget, which no filing supports); the two approvals of the home injection; AMETHYST as a two-part study of 455 patients; the nine-month slope of the older multiple sclerosis medicines; the date of the FDA decision on nomlabofusp, now Larimar's own guidance and the window in the Larimar record, where the draft cited Biogen's release; and a sentence each on tax and on what the method leaves out. Kept after checking: cash and shares; debt (the notes' face value of $6,567.3M is the total of the 10-K's own table of maturities, opened again today, and the 10-Q reports no repayment of notes in 2026); the cost base, rebuilt line by line with no cost counted twice, and the five-year end (see the check note in the spending block); all 19 lines, each a product or group that Biogen reports apart with its own partner or end date, or an unapproved drug in a trial meant to support approval that is worth about 1% of the value or more (the IgA nephropathy line is 1.0% of it now that the HI-Bio payments sit where Biogen's books put them); every other peak, date, margin and probability, including those shared with the Ionis, Supernus, Stoke, Alkermes and Royalty Pharma records. One point for the owner: Spinraza is level at $1,600M to agree with the Ionis record, but 2025 sales were $1,546.8M, the last four quarters hold the one-time switching doses, and the call points to about $375M in Q4, about $1,500M a year, which would give $188.56 a share here and would lower the royalty in the Ionis record too. Not confirmed at a primary source: the change of PREVAIL's endpoint and the Q4 Spinraza remark (unofficial transcript); any filing for a US copy of Ocrevus, so March 2029 is the earliest date the law allows and not a known one; the end of the CD20 and Samsung Bioepis agreements; the terms of the HI-Bio payments; the extension of the pegcetacoplan patent (applied for, not granted); litifilimab's response rates.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $304.43 on 24 Dec 2026, near the top of a 52-week range of $160.36 to $310.84, after an 18.7% jump on 3 Dec on the litifilimab result. The market pays $52,357M for the business. The older products, rare disease drugs and royalties are worth $24,202M in the model, so $28,154M rides on Leqembi, the Apellis drugs and the pipeline, which the model has at $10,947M. That gives $190.20 a share (-37.5%), and $97.95 (-67.8%) after $13,897M of spending outside the drug lines.",
+  "marketFears": [
+   "Copies of Ocrevus from 2029, which halve the royalty",
+   "Spinraza generics after the 2028 trial",
+   "The steady fall of the multiple sclerosis medicines",
+   "Kisunla growing faster than Leqembi"
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 results and 2027 guidance (date from a search extract)",
+    "date": "2027-02-04"
+   },
+   {
+    "event": "Felzartamab in transplant rejection (first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Zorevunersen in Dravet syndrome (Q3 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Spinraza patent trial",
+    "date": "2028-05-31"
+   }
+  ],
+  "trapRisks": [
+   "Spinraza copies from mid-2028: $182.39 a share, $90.13 after costs.",
+   "Every drug in trials worth nothing, with its costs stopped: $160.72.",
+   "Multiple sclerosis medicines falling 5 points a year faster: $179.60.",
+   "Leqembi peaking at half: $183.39."
+  ],
+  "financing": "No need for new shares. Cash was $1,303.9M at 30 Sep 2026, free cash flow $1,602.7M in nine months, and a $1.5B credit line is unused. $1.4B of term loans falls due by May 2028.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $190.20 a share against $304.43 (-37.5%), $97.95 after costs (-67.8%), $119.19 under the stress test (-60.8%) and $26.94 with both (-91.2%). No single input closes the gap: with every drug in trials certain it is $214.87, and Leqembi would have to peak at $23,453M a year."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "pegcetacoplan (Syfovre and Empaveli), complement C3 inhibitor, eye and kidney disease",
+  "reason": "The largest earners today have copies on sale or due by 2031. What lasts longer is spread over several drugs: Leqembi and pegcetacoplan to about 2035, Zurzuvae to 2037 in the model, and litifilimab, felzartamab and salanersen past 2040 if approved. None leads a large market alone, so the mix is Solid, not Franchise.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "Ocrevus copies from 2029",
+   "Spinraza generics",
+   "Izervay and Kisunla",
+   "Late-stage trials failing"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 3421,
+  "untilYear": 2031.9,
+  "raiseUSDm": 0,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $7,830M: research $574.0M and selling and administration $752.0M in Q3 2026, x 4 = $5,304M; cost of sales $748.4M less $194.8M of inventory step-up, x 4 = $2,214M; profit shared with Supernus and Samsung Bioepis $77.8M x 4 = $311M. The third quarter is used because it is the first with Apellis for all three months; the guided 2026 figure of about $4.95B holds seven and a half. Stock pay of about $325M is counted; acquired research, amortisation and restructuring are out. Revenue base $10,988M: today's sales of the lines at the share Biogen books, plus $680M of contract manufacturing (about the 2025 level; quarters swing) and $55M of other royalties. Operating result $3,158M. With the royalty as booked the model credits $6,860M of profit at today's sales and charges $739M of trials in the next 12 months (milestones owed and the payments to the HI-Bio sellers are left out here, because they are not in the cost base). In the calculator itself the Ocrevus royalty enters at the line's blended rate on both sides ($1,101M a year in place of the $1,454M booked), so that it adds nothing to the gap in any year; its printed revenue, result and credit are $353M lower for that reason alone. The gap by year from 2026: 2563, 3038, 3381, 3310, 3291, 3299 ($M, costs flat); 2563, 3129, 3627, 3717, 3863, 4032 (costs growing 3% a year). The midpoint is a level $3,421M a year, $13,897M in all, $92.25 a share. It pays for research on drugs without a line, head office, and today's loss on Leqembi; the lines' margins already carry cost of sales, royalties and each product's own selling. Other bases: the guided $4.95B gives $3,054M a year ($107.85 a share after costs); $250M of Apellis savings, which the company plans by the end of 2027, $3,162M ($104.94); research and overhead 10% higher $3,970M ($83.15); without stock pay $3,084M ($107.03).",
+  "untilBasis": "Five years, to 2031.9, the rule's limit, set by hand. The calculator would stop at 2029.2, the assumed date of the first US copy of Ocrevus, because that royalty is the largest profit the model credits today ($3,266M a year to then, $144.26 a share after costs). But a royalty has none of Biogen's costs behind it; of the products Biogen markets itself the largest is Tysabri, whose line runs to 2035, past the five-year limit. The research goes on, so the charge runs the full five years, as in the Regeneron and Genmab records. Nothing is charged after 2031.9; at the same figure for ten years the value after costs would be $38.00.",
+  "raiseBasis": "No raise. Free cash flow was $1,602.7M in nine months of 2026, before $360.0M paid for acquired research, and at that rate covers the $1.4B of term loans due by May 2028; $1,303.9M of cash and an unused $1.5B credit line stand behind it.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set by hand at 2031.9 (CAP). Cost of sales by line, royalties and shared profit included: Tysabri 28%, Vumerity 21%, older multiple sclerosis medicines 12%, Spinraza 23.6%, Skyclarys 10%, Qalsody 22%, Zurzuvae 40%, Syfovre and Empaveli 13%, biosimilars 72%, royalties and Leqembi none (Biogen books 33.9% of Leqembi sales, after cost; the Ocrevus royalty enters at the line's blended 18.17% as both the share booked and the margin). At today's sales they add to $2,000M; the other $526M belongs to contract manufacturing and unallocated cost.",
+  "_checkNote": "Checked on 25 Dec 2026 by a second model. The yearly figure is $3,421M to 2031.9, with no raise; the review changed none of the three. Rebuilt by hand from the 10-Q: the cost base (574.0 + 752.0 + 748.4 - 194.8 + 77.8 = 1,957.4 a quarter, x 4 = $7,830M) and the revenue base (the lines at the share Biogen books, $10,253M, plus $735M that no line holds). No cost is counted twice: the margins carry cost of sales, royalties and each product's own selling, and the block carries what is left, which is research that no line pays for ($1,557M a year: $2,296M less the trials the lines charge in the next twelve months), the selling and administration outside the margins, and unallocated cost of sales, less contract manufacturing and other royalty income. With the royalty as booked, the model credits $6,860M at today's sales and charges $739M of trials in the next twelve months; against an operating result of $3,158M that leaves a gap of $2,963M today, which the calculator follows year by year and levels at $3,421M. The $3,158M was set beside Biogen's own operating profit on the same footing (GAAP with stock pay; amortisation, acquired research, restructuring, inventory step-up and deal costs out; my arithmetic from the 10-Q): $846.7M in Q3 2026, or $3,387M a year, and $2,442.5M in nine months, or $3,257M a year; the 2026 guidance implies about $3.0B to $3.2B (my arithmetic from guided earnings before acquired research, a 17.5% tax rate and my estimate of net interest). The base is 7% under the third quarter x 4 because one-time sales are taken out (Spinraza switching doses, about $249M a year; stock-building in Skyclarys and Syfovre, $92M; the royalty at its four-quarter level, $26M) and contract manufacturing is put at its yearly level (+$136M). It is 3% under the nine-month rate, which holds Apellis for four and a half months only, and inside the range the guidance implies. Each difference is a few percent and is explained, so no margin or cost was changed. The calculator was run again on the changed record; the Ocrevus royalty now enters it at the blended rate on both sides, which leaves the gap as it was."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "litifilimab-cle",
+  "drug": "litifilimab",
+  "indication": "cutaneous lupus",
+  "evidence": "Phase 3 AMETHYST met its main goal, a 70% improvement in skin disease at week 24, against placebo (p=0.0001), and all key secondary goals. Response rates are not published. Phase 2 agreed: 21.7% against 5.8% (secondary).",
+  "vsStandard": "No targeted drug is approved in cutaneous lupus. Saphnelo met the same goal in its own Phase 3 on 22 Dec 2026; there is no head-to-head trial.",
+  "mechanism": "Quiets the plasmacytoid dendritic cells that make interferon in lupus skin.",
+  "path": "Talks with regulators, then a filing; no date is given. Launch about early 2028 (my estimate).",
+  "risk": "Saphnelo arrives first; both systemic lupus trials failed; one trial may not be enough.",
+  "provesIt": {
+   "event": "Full Phase 3 data and an FDA filing (no date given; my estimate)",
+   "date": "2027-06-30"
+  },
+  "_note": "Chosen as the largest unapproved line ($1,394M). Felzartamab in transplant rejection ($908M) would grade Strong signal, on 22 randomised patients."
+ }
+}

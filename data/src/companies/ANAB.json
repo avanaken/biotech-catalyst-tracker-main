@@ -1,0 +1,705 @@
+{
+ "ticker": "ANAB",
+ "name": "AnaptysBio, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "San Diego, California, USA",
+ "website": "https://www.anaptysbio.com",
+ "status": "independent",
+ "statusNote": "No offer for the company was found in the filing list to 14 Dec 2026. Its drug business left on 20 Apr 2026 as First Tracks Biotherapeutics (TRAX), one share for one, with $100.0M of cash, rosnilimab, ANB033, ANB101 and the $35.0M of Vanda milestones. AnaptysBio kept the royalties on Jemperli and imsidolimab. A judgment in its case against GSK's Tesaro is pending. Investment funds with a seat on the board held 27.8% on 18 Nov 2026 and bought more that month.",
+ "profile": "profitable_commercial",
+ "oneLiner": "AnaptysBio is now a royalty company: it is owed 8% to 25% of GSK's sales of the cancer drug Jemperli, which another investor, Sagard, collects until it has had $600M, and 10% of any sales of Vanda's imsidolimab.",
+ "whyOnList": "Added on request on 25 Dec 2026, in place of a rough first-pass row. At $49.10 the market value is $1,722M on 35.07M diluted shares. With what Sagard is still owed, less cash, the market pays $1,784M for the royalties. The model has $1,275M: Jemperli $1,252M, imsidolimab $22M. That makes $34.58 a share (-29.6%), $30.99 after costs. The model reaches the price only with Jemperli sales 27% above the path used here in every use. The lawsuit for the drug's return is outside the model and could move the value far in either direction.",
+ "therapeuticAreas": [
+  "Royalties",
+  "Oncology",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 49.1,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1470.1,
+  "sharesBasicM": 29.941,
+  "sharesDilutedM": 35.068,
+  "sharesNote": "Basic: 29,940,623 at 30 Sep 2026, the date of the cash balance (10-Q). The cover of the 10-Q gives 29,729,847 on 9 Nov 2026, 210,776 fewer, and no filing read says why. If shares were bought back after September, the cash paid is not yet out of the September balance, so the count of that date is used; on the cover count the value would be $34.79. Diluted, treasury-stock method at $49.10: 5,870,059 options at an average $18.70 add 3.63M net; 1,493,166 stock units count in full: 35.068M. No warrants, pre-funded warrants or performance units were found. The company's own diluted average for the quarter was 35.07M.",
+  "cashUSDm": 153,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $135.4M and short-term investments $17.6M at 30 Sep 2026 (10-Q). No share sale or deal payment since was found. Receivables of $30.5M are about the quarter's GSK royalties, which are owed on to Sagard and DRI: not counted. The $75M sales milestone of December 2025 was the company's own and is already inside. Accrued costs of $19.3M at that date ($10.0M for trials now closed, $2.9M owed to First Tracks) are working capital and are not taken off, as in the tracker's other records.",
+  "debtUSDm": 215,
+  "debtNote": "No loan, note or convertible. This is what Sagard still has to collect. It paid $300.0M ($250.0M in 2021, $50.0M in 2024) and takes every Jemperli royalty, and the $15.0M of milestones still to come, until it has had $600.0M (by 31 Mar 2031; $675.0M if later). It had received $300.8M at 30 Sep 2026 and about $330M had accrued (royalties are paid a quarter late), so about $270M was left. Less about $26M earned from then to the model's start date, late November, $244M is left. On my sales path the last of it is earned about July 2028; discounted at 9% that is $226.2M. The Jemperli line holds the whole royalty and the engine taxes all of it at 21%, so Sagard is paid out of income the model has taxed, and only the interest part of what it collects saves tax. The accounts carry the sale as a loan of $228.9M against $299.2M still to be paid in cash ($600.0M less $300.8M), so $70.3M, 23.5%, of what is still to be paid is interest. Taking 21% of that share off gives $215.0M. The tracker's Zymeworks record enters a loan repaid out of a royalty in the same way. The first draft took 21% off the whole amount ($178.7M, value $35.61 a share). That holds only if none of Sagard's royalties are taxed to the company, and the accounts point the other way: they hold a tax asset of $22.9M at 30 Jun 2026 for interest not yet deducted, the mark of a loan for tax. With no tax saving at all the value is $34.26. Left out: the $249.8M liability in the accounts, which is the bookkeeping of the same sale and of the Zejula one; $12.6M of leases; $3.6M of long-term tax.",
+  "quarterlyOpexUSDm": 10.4,
+  "runwayGuidance": "The 10-Q says funds cover at least twelve months; the 10-KT does not expect a need for more capital. Costs in the September quarter were $11.6M of overhead less a $1.3M research credit from closed trials. Target: under $10M a year of operating costs.",
+  "ltmRevenueUSDm": 191.6,
+  "consensusPriceTargetUSD": 69.81,
+  "analystRatingSummary": "Average target $69.81, range $20 to $100, 14 analysts (data site, late September 2026, from a search summary; the page was not opened). The first-pass row had $87.25. No published peak for the royalty was found beyond the company's own $390M."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing. Zejula's royalty was sold to DRI and no return is stated. Cobolimab, returned by GSK after a failed Phase 3, has no value here, and which company holds it was not found. The Vanda milestones are First Tracks'. Tax: federal losses were $174.2M at 30 Jun 2026, usable at only $6.4M a year, with $22.7M of federal research credits and a tax asset of $22.9M for interest on the royalty sale not yet deducted. The accounts carry a $107.2M net tax asset, so the company expects to save about that much tax. The tracker does not value it. All of it, undiscounted, would add $3.06 a share ($37.64); part of it is the shelter for the royalties that Sagard collects.",
+ "thesis": {
+  "bull": [
+   "Jemperli sales rose 20% to $365M in Q3 2026 and 29% over nine months.",
+   "The royalty climbs with sales: 20% of every dollar between $1.5B and $2.5B, 25% above.",
+   "Sagard has had more than half of its $600M. After payoff, guided for H2 2027, I have about $223M a year of royalty by 2029.",
+   "Almost no costs: about $9M a year of recurring overhead before stock pay.",
+   "A win in court could bring back a drug with more than $1.4B of yearly sales."
+  ],
+  "bear": [
+   "One drug, sold by a partner the company is suing.",
+   "Cheaper copies of Keytruda are expected from 2028 and could pull down prices across the class.",
+   "US growth slowed to 13% in Q3 2026.",
+   "No royalty cash reaches holders before late 2027 at best, and about July 2028 on my path; the company's payoff date has already slipped from Q2 to H2 2027.",
+   "The US patent on the antibody ends in April 2035. The royalty's last three years rest on later patents that the filings do not describe: if it ended in April 2035 the value would be $29.85, and in 2033 $22.82."
+  ],
+  "keyDebate": "How big does Jemperli get before cheap Keytruda arrives, and how long does it last? At $2,000M in the approved uses from 2030, fading from 2035, the shares are worth $34.58. At $1,500M they are worth $23.18; at GSK's $2.7B for all uses, $48.38; with sales level to June 2038, $38.97. The rate bands make the shares move faster than sales."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "31 Dec 2026",
+   "certainty": "fixed",
+   "event": "The $100.0M buyback authorisation expires; none of it was used by 30 September",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "winLooksLike": "A new or longer authorisation.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R15.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-16",
+   "dateLabel": "Q4 2026 (company) or 16 Mar 2027 (registry)",
+   "certainty": "guided",
+   "event": "AZUR-4 primary completion: dostarlimab with chemotherapy in ordinary (not dMMR) colon cancer; no date for the data is given and there is no line in the model",
+   "assetId": "",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "Completed on time, with a date for the data.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06567782"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "15 Jan 2027",
+   "certainty": "fixed",
+   "event": "The chief executive's consulting agreement has run its stated minimum term; no extension was found",
+   "assetId": "",
+   "type": "Management",
+   "importance": "low",
+   "winLooksLike": "An extension.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526164330/d120122d8k.htm"
+  },
+  {
+   "date": "2027-02-03",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "GSK full-year results: Jemperli sales in Q4 and any outlook for 2027",
+   "assetId": "jemperli-approved",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "Q4 above $385M and US growth back above 13%.",
+   "sourceUrl": "https://www.proactiveinvestors.com/rns/details/1955551"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By the end of Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Delaware judgment on whether Jemperli goes back to AnaptysBio",
+   "assetId": "jemperli-approved",
+   "type": "Court decision",
+   "importance": "high",
+   "posPct": 20,
+   "winLooksLike": "The court finds a material breach and orders the return, with terms that leave the drug on sale.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Vanda refiles imsidolimab",
+   "assetId": "imsidolimab-gpp",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "A new filing with the plant issues closed and a decision date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526495615/anab-20261214.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided)",
+   "certainty": "guided",
+   "event": "GSK files Jemperli in rectal cancer in Japan",
+   "assetId": "jemperli-approved",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "winLooksLike": "Filed on time.",
+   "sourceUrl": "https://www.proactiveinvestors.com/rns/details/1955551"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "Sagard paid off: the Jemperli royalties return to AnaptysBio",
+   "assetId": "jemperli-approved",
+   "type": "Financing",
+   "importance": "high",
+   "winLooksLike": "Payoff inside 2027. My sales path has it about July 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "European filing and decision, and Chinese filing, in rectal cancer ($5.0M and $10.0M of milestones, paid to Sagard)",
+   "assetId": "jemperli-approved",
+   "type": "Regulatory decision",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Both European milestones in 2027.",
+   "sourceUrl": "https://www.proactiveinvestors.com/rns/details/1955551"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2029-03-19",
+   "dateLabel": "2028 (company); 19 Mar 2029 (registry)",
+   "certainty": "guided",
+   "event": "AZUR-2 data in dMMR colon cancer",
+   "assetId": "jemperli-colon",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "A clear gain in event-free survival over standard care.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+  },
+  {
+   "date": "2028-07-01",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (guided)",
+   "certainty": "guided",
+   "event": "JADE data in head and neck cancer",
+   "assetId": "jemperli-head-neck",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 22,
+   "winLooksLike": "Event-free survival better than placebo.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "jemperli-approved",
+   "drug": "dostarlimab (royalty, approved uses)",
+   "brand": "Jemperli",
+   "codes": "TSR-042, GSK4057190",
+   "indication": "Endometrial cancer; mismatch repair deficient (dMMR) solid tumors; dMMR rectal cancer (US)",
+   "modality": "antibody",
+   "target": "PD-1",
+   "mechanism": "An antibody that blocks PD-1, a brake on T cells, so that they can attack the tumor. GSK sells it; AnaptysBio is paid a share of sales.",
+   "stage": "Approved",
+   "stageDetail": "US approvals: dMMR endometrial cancer (April 2021), dMMR solid tumors (August 2021), first treatment of endometrial cancer with chemotherapy (July 2023 for dMMR, August 2024 for all adults) and, on 19 Oct 2026, dMMR rectal cancer (accelerated). Europe has the endometrial uses. Rectal filings are guided for Japan in H1 2027 and for Europe and China in H2 2027.",
+   "designations": "Rectal cancer: breakthrough therapy, fast track, priority review and a national priority voucher.",
+   "rights": "GSK (through Tesaro) holds the licence and does all development, making and selling; it may end the agreement on 90 days' notice. AnaptysBio is paid 8% of yearly net sales up to $1.0B, 12% from $1.0B to $1.5B, 20% from $1.5B to $2.5B and 25% above.",
+   "econType": "royalty",
+   "netMarginPct": 10.67,
+   "econNote": "Set from the four bands, year by year, on the sales modelled here. The average rate climbs with sales: 10.0% at $1.6B, 12.0% at $2.0B, 13.6% at $2.5B, 14.4% at $2.7B; each dollar between $1.5B and $2.5B pays 20%. Bands restart each January. 10.67% is the one flat rate at which the engine's line is worth what the bands pay until the royalty stops in June 2038. It is below the average of the bands because the engine lets a line run for six years after protection ends and the royalty does not. No cost is set against it; the company's overhead is in spending. The figure is for the whole royalty: the part that Sagard still collects is taken off once, in debt.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "GSK's worldwide sales. Reported: $598M in 2024 and $1,128M in 2025 (about $220M, $262M, $303M and $343M by quarter); $313M, $331M and $365M in the first three quarters of 2026, $1.0B in nine months. Growth over a year earlier has slowed each quarter: about 42%, 26% and 20%. Q3 x 4 = $1,460M. By region in Q3: US £191M (+13%), Europe £57M (+30%), other countries £25M (+60%), at about $1.34 to the pound $1,020M, $305M and $135M a year. GSK said US growth slowed as fewer new patients started. The path is the engine's curve from $1,460M to $2,000M in 2030: $1,544M in 2027, $1,730M in 2028 and $1,916M in 2029. A path whose yearly increase shrinks every year ($1,600M, $1,760M, $1,880M, $1,960M, then $2,000M) is worth the same ($34.65 a share). The first draft reached $2,000M in 2029 ($1,600M in 2027, $1,860M in 2028); on that path the value is $35.61. Why $2,000M. By region, from the Q3 rates: about $1,350M in the US, where growth is 13% and slowing; $400M in Europe; $250M elsewhere. US rectal cancer is about $100M of the US figure: about 1,400 patients, my estimate, 60% treated, nine doses at about $113,000. The US figure needs about 6,000 women on treatment through a year at about $205,000 (my arithmetic from the Medicare limit less 6%: $11,819 per 500 mg). As a check on the whole: sales rose by $530M in 2025 and will rise by about $270M in 2026 if Q4 brings $385M (my estimate). Increases that go on shrinking by a quarter to a third each year add $530M to $800M more, which gives $1.9B to $2.2B; if they halved each year, as they did from 2025 to 2026, sales would stop near $1.65B (my arithmetic). Sales then stay at $2,000M until copies of dostarlimab can be sold, in April 2035 (see the exclusivity note), and fade after. The level years stand for some further growth offset by lower prices: AnaptysBio's own filing expects cheaper copies of Keytruda in 2028 to 2029 and Keytruda's loss of European protection in 2031. Published range for all uses: GlobalData $2,560M in 2030 (secondary, undated); GSK speaks of far more than £2B at peak, which AnaptysBio turns into more than $2.7B. With the two trial lines at their odds I have $2,295M, and $2,800M if both succeed.",
+   "currentAnnualSalesUSDm": 1460,
+   "launchYear": 2021.3,
+   "yearsToPeak": 8.7,
+   "loeYear": 2035.3,
+   "loeBasis": "Two dates: when copies can be sold, and when the royalty ends. Copies: the US patent on the antibody (US 9,815,897, filed 2 May 2014) shows an adjusted expiry of 22 Apr 2035 on Google Patents. That is fourteen years after the US approval, the longest an extension may run; the page does not show the extension itself. The twelve years of US exclusivity for a biologic end in April 2033 (my arithmetic from the April 2021 approval). So copies of dostarlimab could be sold in the US, about 70% of sales, from April 2035. European dates were not found. Sales fade from then as the engine fades any biologic: 80%, 62% and 48% of the level in the first three years. No copy in development was found, and later patents could delay one: with sales level to the end the value is $38.97, with the fade a year later $36.62. The royalty: by the agreement it lasts, product by product, until the later of 12 years from first sale (2033) and the last patent. The 10-KT counts 27 patents and applications on the antibody, variants and methods of use that 'could provide protection for aspects of this product until June 2038'. It does not say which patent gives that date, whether it is granted, or in which countries. I stop the royalty dead at 2038.45 (mid-June 2038), on the faded sales. No clause that cuts the rate once copies are sold appears in the filings; the agreement itself was not read. If the royalty ended with the antibody patent in April 2035 the shares would be worth $29.85; in April 2033, $22.82; the base is $34.58.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 12,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The rectal approval is accelerated and could be withdrawn; it is about 5% of this line. The lawsuit is not in the odds: see the research notes for each outcome. Milestones: $15.0M is left in the filing ($5.0M on a European filing and $10.0M on a European approval in a second use). It goes to Sagard and so shortens the time until the royalty comes back; I count $12M, about 95% and 75% odds.",
+   "keyTrial": "RUBY (NCT03981796, 785 patients) in endometrial cancer; AZUR-1 (NCT05723562, 154 patients, one arm) in rectal cancer.",
+   "efficacy": "RUBY, US label: risk of death cut by 31% with chemotherapy (hazard ratio 0.69, 0.54 to 0.89; median 44.6 against 28.2 months), and 0.34 (0.18 to 0.62) in dMMR tumors. AZUR-1, US label: 54 of 116 patients (47%, 37% to 56%) kept a complete response at 12 months by central review, 98 of 144 (68%) by the investigators.",
+   "safety": "Immune side effects typical of the class. In AZUR-1 10% had related events of grade 3 or higher and none was fatal (conference report, not opened at the source).",
+   "evidenceGaps": "No US net price from the seller; which patent runs to June 2038, and in which countries; whether the rate falls once copies are sold; how Sagard's rights would be treated if the drug came back to AnaptysBio.",
+   "nextCatalyst": "Delaware judgment, guided for Q4 2026 or Q1 2027.",
+   "competition": "Keytruda with chemotherapy (all endometrial patients) and Imfinzi (dMMR in the US). In dMMR disease Keytruda showed a survival hazard ratio of 0.56 at ASCO 2026. The trials are not like for like. Copies of Keytruda are the price risk.",
+   "categoryName": "PD-1 antibodies in endometrial and dMMR cancers",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Keytruda (pembrolizumab), Imfinzi (durvalumab)",
+   "risks": [
+    "Copies of Keytruda pull down class prices from 2028",
+    "US growth is slowing: +13% in Q3 2026",
+    "The antibody patent ends in April 2035; the later patents are not described",
+    "A court or a settlement changes the royalty"
+   ],
+   "sources": [
+    {
+     "name": "10-Q note 4: GSK and Vanda agreements",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R12.htm"
+    },
+    {
+     "name": "AnaptysBio results release (8-K exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+    },
+    {
+     "name": "AnaptysBio 10-KT for the six months to 30 Jun 2026",
+     "date": "2026.09.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526396696/anab-20260630.htm"
+    },
+    {
+     "name": "GSK Q3 2026 results (repost on Proactive Investors)",
+     "date": "2026.10.28",
+     "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+    },
+    {
+     "name": "FDA: accelerated approval of dostarlimab in rectal cancer",
+     "date": "2026.10.19",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer"
+    },
+    {
+     "name": "Jemperli US label (DailyMed)",
+     "date": "2026.10.23",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/095eab9f-545a-4f12-bfb7-19477fb901a5.xml"
+    },
+    {
+     "name": "Medicare payment limits for J9272 (third-party copy; search extract)",
+     "date": "2026.10",
+     "url": "https://hcpcs.codes/j-codes/J9272/"
+    },
+    {
+     "name": "Clinical Trials Arena: GlobalData forecast for Jemperli in 2030 (secondary, undated; search extract)",
+     "date": "2026.12.25",
+     "url": "https://www.clinicaltrialsarena.com/analyst-comment/jemperli-keytruda-in-endometrial-cancer/"
+    },
+    {
+     "name": "Google Patents: US 9,815,897, antibodies directed against PD-1 (copy of the US patent record)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US9815897B2/en"
+    }
+   ]
+  },
+  {
+   "id": "jemperli-colon",
+   "drug": "dostarlimab (royalty, colon cancer)",
+   "brand": "Jemperli",
+   "codes": "TSR-042, GSK4057190",
+   "indication": "Operable dMMR colon cancer, before and after surgery (T4N0 or stage III)",
+   "modality": "antibody",
+   "target": "PD-1",
+   "mechanism": "An antibody that blocks PD-1, a brake on T cells, so that they can attack the tumor. GSK sells it; AnaptysBio is paid a share of sales.",
+   "stage": "Phase 3",
+   "stageDetail": "AZUR-2: open-label, randomised against standard care, 892 patients planned plus a China extension of 134. Data in 2028 by the company; the registry gives March 2029 for primary completion. No reason for the gap was found; an early look at the data would explain it.",
+   "designations": "None found for colon cancer.",
+   "rights": "GSK (through Tesaro) holds the licence and does all development, making and selling; it may end the agreement on 90 days' notice. AnaptysBio is paid 8% of yearly net sales up to $1.0B, 12% from $1.0B to $1.5B, 20% from $1.5B to $2.5B and 25% above.",
+   "econType": "royalty",
+   "netMarginPct": 16.49,
+   "econNote": "The band these sales fall in: on top of $2,000M of approved-use sales they pay 20%, and 25% where the total passes $2.5B; from 2035 the approved uses fade and these sales drop into lower bands. 16.49% is the flat rate that gives the expected royalty over the outcomes of this trial and JADE until June 2038. GSK pays for the trial.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate; no published figure was found. US: 108,860 new colon cancers in 2026. About 60% are stage II or III and about 15% of those are dMMR (both my estimates), 9,800; about 6,500 are stage III or T4. A quarter, 1,600, at about $118,000 for ten doses of 500 mg at $11,819 each is $190M, plus about $110M elsewhere. The ten doses are an assumption: the registry gives no dose. If the doses after surgery were the label's 1,000 mg, a course would cost about $189,000 and the peak would be about $400M ($35.27 a share). The share is held down because Tecentriq with chemotherapy was approved in stage III on 8 Oct 2026 and because Opdivo with Yervoy before surgery had no recurrence in 111 patients.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2035.3,
+   "loeBasis": "As in the approved uses: sales fade from April 2035 and the royalty stops in June 2038.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%. Up: dMMR tumors are the ones PD-1 drugs treat best, dostarlimab cleared rectal tumors of the same type, and two rivals have shown benefit in operable colon cancer. Down: open-label, the standard it is tested against has just changed, and AZUR-2 itself has shown nothing yet. I set 65%. Next decisive event: event-free survival, guided for 2028.",
+   "keyTrial": "AZUR-2, NCT05855200; main measure event-free survival by blinded central review.",
+   "efficacy": "None from this trial. Same tumor type in the rectum: 47% kept a complete response at 12 months by central review.",
+   "safety": "As in the approved uses.",
+   "evidenceGaps": "No colon data; whether regulators accept a comparison with chemotherapy alone after the Tecentriq approval.",
+   "nextCatalyst": "AZUR-2 data, 2028.",
+   "competition": "Tecentriq with chemotherapy after surgery (disease-free hazard ratio 0.50); Opdivo with Yervoy, and Keytruda, before surgery.",
+   "categoryName": "dMMR colon cancer around surgery",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Tecentriq (atezolizumab) with chemotherapy, Opdivo (nivolumab) with Yervoy (ipilimumab)",
+   "risks": [
+    "Rivals set the standard first",
+    "Data slip to 2029",
+    "The royalty ends about eight years after launch, on fading sales"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05855200 (dostarlimab before and after surgery in colon cancer)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05855200"
+    },
+    {
+     "name": "AnaptysBio results release (8-K exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+    },
+    {
+     "name": "American Cancer Society: colorectal cancer statistics",
+     "date": "2026",
+     "url": "https://www.cancer.org/cancer/types/colon-rectal-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "OncLive: atezolizumab approved in stage III dMMR colon cancer (search extract)",
+     "date": "2026.10",
+     "url": "https://www.onclive.com/view/fda-approves-atezolizumab-plus-chemo-for-stage-iii-dmmr-colon-cancer"
+    }
+   ]
+  },
+  {
+   "id": "jemperli-head-neck",
+   "drug": "dostarlimab (royalty, head and neck cancer)",
+   "brand": "Jemperli",
+   "codes": "TSR-042, GSK4057190",
+   "indication": "Unresected head and neck cancer after chemoradiation, PD-L1 positive",
+   "modality": "antibody",
+   "target": "PD-1",
+   "mechanism": "An antibody that blocks PD-1, a brake on T cells, so that they can attack the tumor. GSK sells it; AnaptysBio is paid a share of sales.",
+   "stage": "Phase 3",
+   "stageDetail": "JADE: double-blind against placebo, 864 patients planned; the registry says recruiting, GSK says active and not recruiting. Primary completion 28 Feb 2028, data guided for 2028.",
+   "designations": "None found.",
+   "rights": "GSK (through Tesaro) holds the licence and does all development, making and selling; it may end the agreement on 90 days' notice. AnaptysBio is paid 8% of yearly net sales up to $1.0B, 12% from $1.0B to $1.5B, 20% from $1.5B to $2.5B and 25% above.",
+   "econType": "royalty",
+   "netMarginPct": 17.46,
+   "econNote": "20% on sales that lift the total to $2.5B and 25% above; less from 2035, when the approved uses fade. 17.46% is the flat rate that gives the expected royalty over the outcomes of this trial and AZUR-2 until June 2038. GSK pays for the trial.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate; no published figure and no US patient count were found. I assume about 10,000 US patients a year who finish cisplatin with radiation, are PD-L1 positive and are not operated on; 20% of them for most of a year at about $150,000 is $300M, plus $200M elsewhere. With no approved immunotherapy in this setting the share could be higher if it works.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2035.3,
+   "loeBasis": "As in the approved uses: sales fade from April 2035 and the royalty stops in June 2038.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 22,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%, cut to 20%. A drug of the same kind given at the same point failed: Tecentriq after local treatment had an event-free hazard ratio of 0.94 (0.70 to 1.26) in 406 patients (IMvoke010), and Bavencio with chemoradiation also missed (JAVELIN Head and Neck 100). JADE admits only PD-L1 positive tumors, which gives it some chance. Keytruda has worked around surgery, a different setting. Next decisive event: event-free survival, 2028.",
+   "keyTrial": "JADE, NCT06256588; main measure event-free survival by blinded central review.",
+   "efficacy": "None in this setting.",
+   "safety": "As in the approved uses.",
+   "evidenceGaps": "No data; patient numbers are my assumption.",
+   "nextCatalyst": "JADE data, 2028.",
+   "competition": "No immunotherapy approved after chemoradiation was found. Keytruda is approved around surgery (June 2025).",
+   "categoryName": "Head and neck cancer after chemoradiation",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Observation; Keytruda (pembrolizumab) around surgery",
+   "risks": [
+    "The same idea has failed with another drug",
+    "Small patient pool"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06256588 (JADE)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06256588"
+    },
+    {
+     "name": "AnaptysBio results release (8-K exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+    },
+    {
+     "name": "OncLive: IMvoke010, atezolizumab after local treatment of head and neck cancer (secondary)",
+     "date": "2025.03",
+     "url": "https://onclive.com/view/atezolizumab-fails-to-improve-survival-outcomes-after-definitive-local-therapy-in-high-risk-hnscc"
+    }
+   ]
+  },
+  {
+   "id": "imsidolimab-gpp",
+   "drug": "imsidolimab (royalty)",
+   "brand": "Quimilza",
+   "codes": "ANB019",
+   "indication": "Generalized pustular psoriasis",
+   "modality": "antibody",
+   "target": "IL-36 receptor",
+   "mechanism": "Blocks the IL-36 receptor, the signal behind flares. Vanda owns the rights and would sell it; AnaptysBio is paid a share of sales.",
+   "stage": "Filed",
+   "stageDetail": "The FDA turned the application down on 11 Dec 2026, a day before its action date: inspection faults at an outside plant and more proof needed on vial sealing. Vanda reports no efficacy or safety fault and an agreed label; AnaptysBio says it relies on Vanda for this. No refiling date.",
+   "designations": "Orphan status in the US, Japan and Europe (10-KT).",
+   "rights": "Exclusive worldwide licence to Vanda, January 2025. AnaptysBio keeps a 10% royalty. All $35.0M of milestones belong to First Tracks and are not counted here.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "10% of net sales; no cost against it.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "The figure in the tracker's Vanda record: a second drug behind Spevigo, about 500 patients at about $200,000. No published estimate was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.1,
+   "yearsToPeak": 5,
+   "loeYear": 2038.9,
+   "loeBasis": "As in the Vanda record: twelve years of US biologic exclusivity. The company gives patents to May 2042. How long the royalty lasts was not found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 90,
+   "posRationale": "55% and an early 2028 launch, as in the Vanda record: the tracker's range for a refusal over manufacturing alone is 50% to 60%, with no date for a new filing and a possible new inspection.",
+   "keyTrial": "GEMINI-1, NCT05352893: 45 patients against placebo.",
+   "efficacy": "Clear or almost clear skin at week 4 in 8 of 15 patients at each dose, against 2 of 15 on placebo.",
+   "safety": "No safety fault in the refusal, on Vanda's word.",
+   "evidenceGaps": "Which plant, and when Vanda refiles; price; Spevigo's sales.",
+   "nextCatalyst": "Refiling (no date given; H1 2027 is my estimate and the Vanda record's).",
+   "competition": "Spevigo (spesolimab), approved first and now with LEO Pharma.",
+   "categoryName": "Generalized pustular psoriasis: IL-36 receptor antibodies",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Spevigo (spesolimab)",
+   "risks": [
+    "The plant fails a second inspection",
+    "Very small market"
+   ],
+   "sources": [
+    {
+     "name": "AnaptysBio 8-K: imsidolimab response letter",
+     "date": "2026.12.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526495615/anab-20261214.htm"
+    },
+    {
+     "name": "10-Q note 4: GSK and Vanda agreements",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R12.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05352893 (GEMINI-1)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05352893"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "AnaptysBio 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/anab-20260930.htm"
+  },
+  {
+   "name": "10-Q note 4: GSK and Vanda agreements",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R12.htm"
+  },
+  {
+   "name": "10-Q note 5: royalties sold to Sagard and DRI",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R13.htm"
+  },
+  {
+   "name": "10-Q note 7: shares and buyback",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R15.htm"
+  },
+  {
+   "name": "10-Q note 8: options and stock units",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R16.htm"
+  },
+  {
+   "name": "10-Q note 9: lease",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R17.htm"
+  },
+  {
+   "name": "10-Q note 12: income taxes",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/R20.htm"
+  },
+  {
+   "name": "AnaptysBio results release (8-K exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm"
+  },
+  {
+   "name": "AnaptysBio 10-KT for the six months to 30 Jun 2026",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526396696/anab-20260630.htm"
+  },
+  {
+   "name": "AnaptysBio results release, September 2026",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526396690/anab-ex99_1.htm"
+  },
+  {
+   "name": "AnaptysBio results release, May 2026",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526219500/anab-ex99_1.htm"
+  },
+  {
+   "name": "AnaptysBio 10-K for 2025",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526088290/anab-20251231.htm"
+  },
+  {
+   "name": "AnaptysBio 8-K: separation of First Tracks",
+   "date": "2026.04.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526164330/d120122d8k.htm"
+  },
+  {
+   "name": "AnaptysBio 8-K: Delaware trial held",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526326097/anab-20260728.htm"
+  },
+  {
+   "name": "AnaptysBio 8-K: imsidolimab response letter",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526495615/anab-20261214.htm"
+  },
+  {
+   "name": "GSK Q3 2026 results (repost on Proactive Investors)",
+   "date": "2026.10.28",
+   "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+  },
+  {
+   "name": "GSK statement on the AnaptysBio dispute (6-K)",
+   "date": "2025.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425013351/a4566i.htm"
+  },
+  {
+   "name": "FDA: accelerated approval of dostarlimab in rectal cancer",
+   "date": "2026.10.19",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer"
+  },
+  {
+   "name": "Jemperli US label (DailyMed)",
+   "date": "2026.10.23",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/095eab9f-545a-4f12-bfb7-19477fb901a5.xml"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05855200 (dostarlimab before and after surgery in colon cancer)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05855200"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06256588 (JADE)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06256588"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06567782 (AZUR-4)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06567782"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05352893 (GEMINI-1)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05352893"
+  },
+  {
+   "name": "OncLive: IMvoke010, atezolizumab after local treatment of head and neck cancer (secondary)",
+   "date": "2025.03",
+   "url": "https://onclive.com/view/atezolizumab-fails-to-improve-survival-outcomes-after-definitive-local-therapy-in-high-risk-hnscc"
+  },
+  {
+   "name": "OncLive: atezolizumab approved in stage III dMMR colon cancer (search extract)",
+   "date": "2026.10",
+   "url": "https://www.onclive.com/view/fda-approves-atezolizumab-plus-chemo-for-stage-iii-dmmr-colon-cancer"
+  },
+  {
+   "name": "American Cancer Society: colorectal cancer statistics",
+   "date": "2026",
+   "url": "https://www.cancer.org/cancer/types/colon-rectal-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "Medicare payment limits for J9272 (third-party copy; search extract)",
+   "date": "2026.10",
+   "url": "https://hcpcs.codes/j-codes/J9272/"
+  },
+  {
+   "name": "Clinical Trials Arena: GlobalData forecast for Jemperli in 2030 (secondary, undated; search extract)",
+   "date": "2026.12.25",
+   "url": "https://www.clinicaltrialsarena.com/analyst-comment/jemperli-keytruda-in-endometrial-cancer/"
+  },
+  {
+   "name": "Fierce Pharma: grounds of the Tesaro and AnaptysBio claims (search extract)",
+   "date": "2025.11",
+   "url": "https://www.fiercepharma.com/pharma/gsks-tesaro-and-licensor-anaptysbio-lock-horns-court-over-jemperli-agreement"
+  },
+  {
+   "name": "Google Patents: US 9,815,897, antibodies directed against PD-1 (copy of the US patent record)",
+   "date": "2026.12.25",
+   "url": "https://patents.google.com/patent/US9815897B2/en"
+  },
+  {
+   "name": "SEC tagged data for AnaptysBio (share counts; tax assets in the 10-KT)",
+   "date": "2026.12.25",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001370053.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from two fact files (finance and pipeline), a separate source check, and a few pages opened by the writer. SEC pages were read through a page-reading tool; the management discussion and Part II of the 10-Q could not be opened. What the market pays: 35.068M diluted shares x $49.10 = $1,722M, plus $215.0M for Sagard, less $153.0M of cash = $1,784M. Against that the model has $1,275M. The spending outside the lines takes off $126M. Model check (valuation date 2026.9, 9%, tax 21%): Jemperli approved uses $1139.3M ($32.49 a share), colon cancer $68.5M ($1.95), head and neck cancer $44.3M ($1.26), imsidolimab $22.5M ($0.64); plus cash $4.36, less Sagard $6.13: $34.58 (-29.6%). After costs $30.99 (-36.9%); stress test $24.53 (-50.0%); stress test after costs $20.94 (-57.4%).\n\nThe contract path. A side model in the writer's folder runs GSK's sales through the four yearly bands, gives Sagard its part first and stops the royalty dead in June 2038; the engine's flat rates are set to match it. Sales of the approved uses: $1,544M in 2027, $1,730M in 2028, $1,916M in 2029, $2,000M from 2030 to 2034, then $1,720M in 2035, $1,348M in 2036, $1,044M in 2037 and a yearly rate of $820M in the first half of 2038. Royalty: $149M, $186M and $223M, then $240M a year, then $184M, $122M, $85M and $30M for the last half year. Sagard takes all of 2027 and $77M of 2028, so the royalty returns about July 2028, later than the company's H2 2027. Payoff by the end of 2027 needs about $1,930M of 2027 sales, or about $1,860M with both European milestones, against $1,544M on my path. The company's first date, the end of Q2 2027, assumed sales growing about 10% each quarter; the last three quarters brought a fall of 9% and rises of 6% and 10%. Every quarter's royalty is received a quarter late; the engine ignores that.\n\nSensitivities, value per share with the value after costs in brackets; all runs with other sales go through the bands again. Jemperli peak sales in every use halved $14.25 ($10.66), doubled $94.00 ($90.41); approved uses at $1,500M $23.18 ($19.58), at GlobalData's $2,560M in 2030 for all uses $44.60 ($41.01), at GSK's $2,700M for all uses by 2030 $48.38 ($44.79). Reaching $2,000M in 2029, as the first draft had it, $35.61 ($32.02). Prices 25% lower from 2030 $25.12 ($21.53). Sales level to June 2038, with no copies, $38.97 ($35.38); copies a year later, from April 2036, $36.62 ($33.03). Both trials at nothing $31.36 ($27.77); colon at nothing $32.60 ($29.01), head and neck at nothing $33.29 ($29.70). Every approval certain $41.46 ($37.87). Royalty ending in April 2033 $22.82 ($19.23); in April 2035, with the antibody patent, $29.85 ($26.26); in June 2038 is the base. Sagard keeping every royalty for one more year $29.31 ($25.72). Imsidolimab approved in early 2028 for certain $35.10 ($31.51), never $33.94 ($30.35). Discount rate 7.5% $37.40 ($33.69), 10.5% $32.07 ($28.59), 12% $29.83 ($26.45). Yearly spending 20% higher $30.27, 20% lower $31.71 after costs. No tax $43.92 ($40.33). The price equals the model value if Jemperli's sales in every use are 1.27 times those used, about $2,544M in the approved uses, or 1.33 times after costs ($2,665M).\n\nThe lawsuit (Delaware Court of Chancery; each side sued on 20 Nov 2025). What AnaptysBio asks: a finding that Tesaro materially broke the agreement and that GSK interfered with it, and an order that Tesaro return the rights to dostarlimab under the agreement's reversion clause. The grounds, from press reports: too little effort, GSK drugs paired with rival PD-1 antibodies, and a trial of Zejula with Keytruda. What Tesaro asks: a finding that it did not break the agreement. It also claimed that AnaptysBio had broken it; GSK said that claim, if upheld, would let Tesaro end the agreement, keep a permanent licence and halve the royalties and milestones. The court dismissed that claim on 24 Apr 2026. Trial 14 to 17 July, argument 20 October, judgment guided by both sides for Q4 2026 or Q1 2027. None was found by 25 December: the company's last filing on the case is its release of 12 November, its 8-K of 14 December is about imsidolimab only, and a search on 25 December found no report of a ruling. The court docket itself was not opened. The value of each outcome. If Tesaro wins what it now asks, the contract stands: that is the base case and the model value, $34.58. If the halving it first asked for came back, from April 2027: $17.64. If the drug goes back I assume AnaptysBio licenses it again and keeps 30% of sales from 2028 to June 2038, with Sagard still paid in full: $83.68; at 20% of sales, $56.68. Those rates are illustrations; no document read says how compensation, supply or Sagard's rights would work, and GSK may also end the agreement on 90 days' notice. My odds, a judgment with no source behind it: 75% that the contract stands, 20% that the drug goes back, 5% that a later ruling or settlement halves the royalty. Weighted by them: $43.55 ($39.96 after costs), against a price of $49.10; the price matches these terms at odds of about 31% for the drug's return. None of this is in the model value, and none will be until a judgment is final.\n\nNothing is counted twice. Sagard's part comes off once, in debt, less only the tax saved on its interest; the accounting liability is not deducted. The $15.0M of European milestones is a benefit because it shortens the payoff. The two trial lines hold only sales above the approved uses, at the bands those sales reach. The $75M milestone of 2025 is in cash. The Vanda milestones are in First Tracks' record alone. Trial risk is in the odds, cheap Keytruda in the level sales from 2030, copies of dostarlimab in the fade from 2035, the lawsuit in none of them.\n\nProfile: profitable_commercial (9%), as for the tracker's other royalty companies. Nine months of 2026 show $83.3M of revenue against $31.1M of operating costs. That profit is not cash: the royalties go to Sagard and DRI, and operations used $10.9M in the nine months. At 10.5% the value is $32.07. Effective tax: the September quarter booked a $0.6M benefit; the tracker applies 21% to the royalty.\n\nAgainst other records. Vanda: same odds, launch and peak for imsidolimab; that record still says the milestones are owed to AnaptysBio, but the 10-Q gives all $35.0M to First Tracks. First Tracks: agrees on who holds what. The first-pass row is out of date: rosnilimab is no longer the company's, imsidolimab is licensed out for 10% and not wholly owned, the $262M of debt was the accounting liability plus leases, and its flat 10% royalty on $3,000M to 2033 is replaced by the bands on $2,000M plus the two trials to June 2038. Zymeworks: the same treatment of a royalty pledged to a lender (what the lender still takes, in debt, less the tax saved on its interest).\n\nText only, no value: dostarlimab under the skin (SAPPHIRE), AZUR-4 in ordinary colon cancer, and its use with GSK's mocertatug rezetecan. Sources that differ: the FDA's web page prints 27% to 56% for the AZUR-1 result where the label has 37% to 56%; the label is used. The company and the registry differ on AZUR-2 (2028 or March 2029) and AZUR-4 (Q4 2026 or March 2027). Share price: the 52-week range is $28.00 to $72.36 and spans the separation; whether the feed adjusts for it was not checked. The 10-Q's option table implies about $50.55 on 30 Sep 2026. Not found: any buyback after September, patent ends by country, the dose in AZUR-2, a published yearly forecast from GSK.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code, the tracker's Vanda, First Tracks and Zymeworks records, and four sources opened for the review: the 10-KT, the SEC's tagged data, Google Patents and ClinicalTrials.gov). Five inputs changed. (1) Shares: the count of 30 Sep 2026 (29,940,623) in place of the 10-Q cover's (29,729,847), so that shares and cash stand on one date. Nothing read explains the fall of 210,776, and a buyback would have cost cash that the September balance still holds. On the cover count the value would be $34.79. (2) Jemperli reaches $2,000M in 2030, not 2029. The draft had $1,600M in 2027 and $1,860M in 2028, growth of 15% and then 16% if 2026 ends at $1,394M, while reported growth has slowed every quarter (about 42%, 26%, 20%) and US growth is 13%. The review has $1,544M and $1,730M, 11% and 12%; the engine's curve cannot slow evenly, but a path that does ($1,600M, $1,760M, $1,880M, $1,960M) is worth the same ($34.65). On the draft's path the value would be $35.61. The $2,000M level is kept: yearly increases that go on shrinking by a quarter to a third point to $1.9B to $2.2B, the regions add up to it, and with both trials the total is $2,800M, at GSK's ambition of more than $2.7B. (3) Sales now fade from April 2035, when the US antibody patent ends, and the royalty runs on the faded sales to June 2038. The draft held sales level until the royalty stopped. The filings give June 2038 only as the date to which patents and applications 'could' protect 'aspects' of the product. The base lies between the two cases that hang together: the later patents hold, no copies come and the royalty runs to June 2038 ($38.97); or they do not, and the royalty ends with the antibody patent ($29.85). (4) Sagard: $215.0M of debt in place of $179.4M, because only the interest part of what Sagard collects saves tax (see the debt note). (5) The launch in colon cancer moved from 2029.6 to 2030.0, between the company's date for the AZUR-2 data (2028) and the registry's primary completion (March 2029); at 2029.6 the value would be $34.81. Result: model value $41.53 to $34.58; value after costs $37.91 to $30.99; stress test $29.71 to $24.53; stress test after costs $26.10 to $20.94. The read is unchanged. Text corrected: the lawsuit paragraph gives what each side asks and the value of each outcome; the AZUR-4 date is its primary completion, with no date for data; the AZUR-2 window runs to the registry's date; the colon course of ten 500 mg doses is marked as an assumption. Kept after checking: cash; the royalty bands (the royalties reported for 2025 and for the first and third quarters of 2026 match them within $0.5M); the $2,000M level; the odds of 65%, 20% and 55%; imsidolimab on the Vanda record's inputs; the $12M of milestones; the yearly spending and its five-year limit; no raise; both grades; every other catalyst date. Not confirmed from a primary source: why the share count fell; which patent runs to June 2038, whether it is granted and where; any clause that cuts the royalty once copies are sold; European patent dates; the extension behind the 2035 date; the dose in AZUR-2; that no judgment has been issued (company filings and a search, not the court docket); how the Sagard sale is taxed, beyond the interest tax asset; GSK's own sales tables (PDF only; the company's releases were used); the analyst figures. The lawsuit odds are a judgment.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $1,784M for royalties that the model puts at $1,275M. That gives $34.58 a share (-29.6%) and $30.99 after costs. The difference is 27% more Jemperli sales than I assume, or patents that keep copies away until 2038 together with faster growth, or value for the lawsuit.",
+  "marketFears": [
+   "Copies of Keytruda from 2028 cut prices across PD-1 drugs.",
+   "US sales growth keeps slowing.",
+   "The court leaves the contract as it is, after heavy legal bills.",
+   "The payoff to Sagard slips again, into 2028."
+  ],
+  "closesGap": [
+   {
+    "event": "Delaware judgment on the return of Jemperli",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Sagard paid off and royalties returning",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "AZUR-2 and JADE data",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Reported revenue is not cash until Sagard is paid.",
+   "The whole value rests on one drug and one partner.",
+   "The rate bands cut both ways: at $1,500M of sales the value is $23.18."
+  ],
+  "financing": "$153.0M of cash, no loans. Sagard's claim is only on the royalties. Costs after the lawsuit are about $15M a year in cash, so no raise is modelled.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value of $34.58 is below $49.10, and so are the value after costs ($30.99), the stress test ($24.53) and the stress test after costs ($20.94). Closing the gap takes approved-use sales of about $2,584M; sales held level to June 2038 would bring only $38.97. A court win would be worth far more, but it is outside the model: at my 20% odds the weighted value is $43.55, and the price matches it only at about 31%."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Royalty on Jemperli (GSK)",
+  "reason": "A growing cancer drug with proven survival benefit and a rate that rises with sales. The US antibody patent runs to April 2035 and the royalty could run to June 2038. The weaknesses: a single product in a class led by Keytruda, copies of Keytruda years before Jemperli's own patents end, and a royalty whose last years rest on patents the filings do not describe.",
+  "exclusivityThrough": "April 2035 for the US antibody patent; the royalty could run to June 2038, or end in 2033 if no patent covers the product after that",
+  "threats": [
+   "Copies of Keytruda from 2028 to 2029",
+   "The lawsuit with GSK",
+   "Copies of dostarlimab from 2035"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 31,
+  "annualBasis": "The tracker's rule for companies with products on the market, worked with its calculator. Cost base $27.4M a year: the September quarter's overhead of $11.6M, less $4.8M of GSK litigation, x 4. It holds $2.2M of recurring cost, $3.2M of stock pay and $1.4M the release does not explain, per quarter. The $1.3M research credit is one-off and left out. The royalty lines carry no cost, so all of it is charged, with growth of 0% to 3% a year. Added once: $9.6M for two more quarters of litigation. That averages $31M a year, $126M in present value or $3.59 a share. Without stock pay it is $17M a year and the value after costs $32.61. At the company's target of under $10M a year it would be $33.42.",
+  "untilYear": 2031.9,
+  "untilBasis": "The rule charges the gap for up to five years, to 2031.9. The overhead goes on as long as the royalty does; charged for ten years the value after costs would be $28.65.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. Cash of $153.0M covers about nine years at $15M to $17M a year of cash costs, before any royalty returns.",
+  "_method": "costgap.js with gen/gap.json in the writer's folder: share equal to each royalty rate, no cost of sales, stock compensation 12.9, extraPV 9.6 for litigation.",
+  "_checkNote": "Second check, 25 Dec 2026: kept. The calculator was run again on the reviewed lines; the cost base does not depend on them. Checked: the $27.4M base is the September quarter's overhead ($11.6M) less the $4.8M of GSK litigation, times four. It holds $12.9M a year of stock pay, which the tracker's rule counts, and $1.4M a quarter that the release does not explain, kept in as the cautious reading. The $1.3M research credit is left out as one-off. Two more quarters of litigation ($9.6M) are added once; an appeal would add more. The five-year limit is the rule's. No raise: from $153.0M of cash, about $15M a year of cash costs, the litigation, the $19.3M of accrued costs at 30 September and up to about $40M of tax on the royalties Sagard collects leave more than $50M when the royalty returns in 2028 (my arithmetic)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "jemperli-colon",
+  "drug": "dostarlimab (Jemperli)",
+  "indication": "Operable dMMR colon cancer",
+  "evidence": "No colon data yet. In dMMR rectal cancer 54 of 116 patients (47%, 37% to 56%) kept a complete response at 12 months by central review, without a control group; in a smaller trial 93% of 50 did.",
+  "vsStandard": "AZUR-2 compares it with surgery and chemotherapy. Since October 2026 Tecentriq with chemotherapy is approved in stage III, a stronger standard.",
+  "mechanism": "dMMR tumors carry many mutations and respond to PD-1 drugs better than almost any other; this is proven in several cancers.",
+  "path": "AZUR-2 event-free survival in 2028 by the company (the registry gives March 2029 for primary completion), then GSK files; launch about the start of 2030 (my estimate).",
+  "risk": "Rivals are established before it arrives, and the royalty ends in 2038 on sales that fade from 2035.",
+  "provesIt": {
+   "event": "AZUR-2 event-free survival",
+   "date": "2028-12-31"
+  },
+  "_note": "AnaptysBio owns a royalty, not the drug. The line is worth $69M, $1.95 a share. It is graded because it is the largest line not yet approved."
+ }
+}

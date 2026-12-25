@@ -1,0 +1,845 @@
+{
+ "ticker": "RYTM",
+ "name": "Rhythm Pharmaceuticals, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.rhythmtx.com",
+ "status": "pending_acquisition",
+ "statusNote": "On 14 Dec 2026 AstraZeneca signed an agreement, announced on 15 Dec, to buy the company for $128.00 a share in cash plus one non-tradeable right to $14.00, paid once if the FDA approves bivamelagon or RM-718 alone for Prader-Willi hunger by 31 Dec 2030, or an unnamed pipeline compound or a combination with one of the two by 31 Dec 2032. It still needs the holders' vote and antitrust clearances; no merger proxy had been filed by 25 Dec 2026. Closing is expected in the first half of 2027; the end date is 14 Jun 2027, extendable to 14 Dec 2027. The model value is a stand-alone value with nothing of the offer in it: the tracker does not model acquisitions. The terms and their sources are in the research notes under The takeover.",
+ "profile": "commercial_stage",
+ "oneLiner": "AstraZeneca agreed on 14 Dec 2026 to buy Rhythm for $128.00 a share in cash plus a right to $14.00; that offer sets the share price, and the model value here is a stand-alone value of the business with nothing of the offer in it. Rhythm sells Imcivree (setmelanotide), an injection for rare obesity caused by brain injury or gene faults, and plans to start Phase 3 of a pill version, bivamelagon, in January 2027.",
+ "whyOnList": "Added on 25 Dec 2026. The stand-alone model value is $44.02 a share, -65% against $127.55, and $36.86 (-71%) after costs. The stress test gives $25.34 (-80%), and $16.10 (-87%) with the costs as well. The price follows the offer, not the model: $127.55 is $0.45 below the cash part. Before the first press report of a deal the shares closed at $86.44 (3 Nov 2026), which is also above the model value. Imcivree sold $92.1M in Q3 2026, up 29% on the quarter, after the US approval in acquired hypothalamic obesity in March 2026.",
+ "therapeuticAreas": [
+  "Endocrinology",
+  "Rare disease",
+  "Obesity"
+ ],
+ "market": {
+  "price": 127.55,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 8862,
+  "sharesBasicM": 69.479023,
+  "sharesDilutedM": 79.2,
+  "sharesNote": "Basic: 69,479,023 shares at 10 Dec 2026 (merger agreement). Diluted 79.2M: plus options 5,692,746 at an average $34.15, by the treasury method at $127.55 = 4.169M; stock units 2.836M; performance units 0.290M at target; and 2.424M shares from the convertible preferred, which converts at $48.00 and is therefore not in debt. No warrants. At $128.00 the count is about 79.2M, which gives the stated $10.1B. Counted instead as a claim of its $116.7M liquidation preference, the preferred would leave the model value at $43.88.",
+  "cashUSDm": 498.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "$498.4M = cash and short-term investments of $320.9M at 30 Sep 2026, plus $247.5M from the first loan draw of 2 Nov 2026 ($250M less a 1% discount), less $70M due to LG Chem within 15 business days of that date. No filing confirms that the draw arrived (it was expected on 6 Nov) or that the $70M was paid. Two things fit a loan in place: a security interest in the setmelanotide composition patent was recorded for Wilmington Trust on 6 Nov 2026 (Google Patents, legal events), and the merger agreement provides for repayment of the loan at closing. Ordinary spending since September is not deducted. Leaving the loan out of both cash and debt gives $44.05 ($36.89 after costs).",
+  "debtUSDm": 662,
+  "debtNote": "$662M in four parts. (1) $250M drawn on the term loan of up to $750M, due 2 Nov 2031, at face value. (2) $280M of fixed payments still owed to LG Chem: $100M in September 2027, $100M in September 2028 and $80M in September 2029, at face value (discounted at 10.5%, the model value would be $44.57 ($37.41 after costs)). (3) $118M for HealthCare Royalty: the present value, at 10.5%, of its share of the model's own setmelanotide sales until the cap. It has received $59.5M of a cap that is $200M if reached by 30 Jun 2031; on the model that happens in 2030, after $141M more. The balance sheet carries $102.7M; at that figure the model value would be $44.20 ($37.05 after costs). The royalty is therefore not taken from Imcivree's margin. (4) $14M of accrued milestones: $12.0M to Ipsen (my reading of the filing) and $2.0M in hyperinsulinism. The convertible preferred ($113.6M carried) is counted as shares. Leases ($3.5M) are left out.",
+  "quarterlyOpexUSDm": 131.4,
+  "runwayGuidance": "Cash at 30 Sep 2026 lasts at least 24 months, before the loan and the LG Chem payments (release of 3 Nov 2026). 2026 cost guidance: $360M to $380M before stock compensation and licence payments. No sales guidance.",
+  "ltmRevenueUSDm": 280.8,
+  "consensusPriceTargetUSD": 139.76,
+  "analystRatingSummary": "Average target $139.76 from a data service, read between 25 Nov and 7 Dec 2026, before the takeover (secondary; not checked). Same source: revenue estimates of $875M for 2028, $1,735M for 2030 and $2,410M for 2032."
+ },
+ "otherAssetsUSDm": -62,
+ "otherAssetsNote": "A liability, entered as a negative. LG Chem can earn sales milestones: $175M at yearly MC4R sales of $0.75B, $1.5B and $2.25B and $200M at $3B (thresholds and the $175M not confirmed; the split across the three was not found, so I use a third each). Each tier is tested against the model's sales with the pill approved (second check): at the pill's odds the expected sales peak at $1,495M, just short of the second tier. The first falls due after 2028 (90% counted, because some need approval of the pill) and the second after 2033 (50%); the third is not reached. Ipsen's last $15.0M is taken at half. Present value $62M. Without them $44.80 ($37.64 after costs). The takeover's contingent right is not here: it is paid to holders by the buyer. Tax: the model taxes every line at 21%. The company makes losses and booked $0.5M of foreign tax in 2025. Its 10-K shows $382.2M of deferred tax assets, $237.0M of them from past losses, fully reserved; the tracker does not value them, though a buyer may.",
+ "thesis": {
+  "bull": [
+   "An agreed cash offer of $128.00 a share sets the price while the deal stands; AstraZeneca pays $405M if antitrust approval is the only thing that fails.",
+   "Imcivree sales rose 29% in one quarter to $92.1M; US start forms passed 700 in six months.",
+   "In TRANSCEND, BMI fell 16.5% on drug and rose 3.3% on placebo, and it is the only approved drug for this disease.",
+   "Bivamelagon carries the franchise to 2042 on one granted compound patent: without it the model value is $38.08."
+  ],
+  "bear": [
+   "If the deal fails, the model supports $44.02 a share, and $36.86 after costs.",
+   "The key US patents end in 2032 and 2034, six to eight years after the main launch.",
+   "Early demand draws on a backlog: more than a third of start forms came from people injured over ten years ago.",
+   "About $724M is owed to lenders, LG Chem, HealthCare Royalty and Ipsen on the model's sales.",
+   "The $14.00 right needs an approval in Prader-Willi syndrome, where neither qualifying drug has reported a patient result."
+  ],
+  "keyDebate": "While the deal stands: does it close, and is the contingent right worth anything? Without the deal: can hypothalamic obesity reach far more than a quarter of known patients before generics arrive in the early 2030s?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "AstraZeneca takeover: merger proxy, holders' vote, antitrust clearances and closing. No vote date is set; the US antitrust filing is due about 13 Jan 2027 (my count of 20 business days from 14 Dec 2026).",
+   "assetId": "",
+   "type": "Takeover",
+   "importance": "high",
+   "winLooksLike": "Holders receive $128.00 in cash and one contingent right a share. The proxy will show the board's projections and valuation ranges.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (Q3 2026 release; the Q2 call said the first half)",
+   "certainty": "guided",
+   "event": "German launch in acquired hypothalamic obesity, the first full launch in Europe",
+   "assetId": "imcivree-acquired-hypothalamic-obesity-ex-us",
+   "type": "Commercial launch",
+   "importance": "medium",
+   "winLooksLike": "Public cover in force and a price that supports about $130,000 net a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, subject to FDA)",
+   "certainty": "guided",
+   "event": "Start of the 26-week bivamelagon study in Prader-Willi hunger",
+   "assetId": "bivamelagon-prader-willi",
+   "type": "Trial start",
+   "importance": "high",
+   "winLooksLike": "FDA accepts 26 weeks and the hunger score. A start after 2027 would leave little chance of an approval before the contingent right's first deadline, 31 Dec 2030.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+  },
+  {
+   "date": "2027-01-25",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Late January 2027 (registry)",
+   "certainty": "guided",
+   "event": "First patients in BEACON, the Phase 3 trial of bivamelagon in acquired hypothalamic obesity",
+   "assetId": "bivamelagon-acquired-hypothalamic-obesity",
+   "type": "Trial start",
+   "importance": "medium",
+   "winLooksLike": "The registry moves to recruiting, and this line then moves from Phase 2 to Phase 3. The company had guided to a start by the end of 2026.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07989774"
+  },
+  {
+   "date": "2027-02-22",
+   "windowEnd": "2027-03-02",
+   "dateLabel": "Late February 2027 (my estimate; no date announced)",
+   "certainty": "estimated",
+   "event": "Q4 2026 results, with start forms in acquired hypothalamic obesity",
+   "assetId": "imcivree-acquired-hypothalamic-obesity-us",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "US sales above $75M without a stock build, and 300 or more new start forms. A large accounting charge for the LG Chem payments is likely.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+  },
+  {
+   "date": "2027-05-07",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "From May 2027 (registry; no company date)",
+   "certainty": "estimated",
+   "event": "RM-718, 26-week data in Prader-Willi syndrome (open label)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "winLooksLike": "A mean fall in the hunger score, which no Rhythm drug has yet reported here. It bears on the odds of bivamelagon and on the contingent right.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06239116"
+  },
+  {
+   "date": "2027-06-14",
+   "windowEnd": "2027-06-14",
+   "dateLabel": "14 Jun 2027 (contract)",
+   "certainty": "fixed",
+   "event": "End date of the merger agreement; extends to 14 Sep and 14 Dec 2027 if only antitrust or foreign-investment approvals are open",
+   "assetId": "",
+   "type": "Takeover",
+   "importance": "medium",
+   "winLooksLike": "The deal has closed, or only those approvals remain.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_ex2-1.htm"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "September 2027 (contract)",
+   "certainty": "fixed",
+   "event": "$100M payment to LG Chem",
+   "assetId": "bivamelagon-acquired-hypothalamic-obesity",
+   "type": "Payment",
+   "importance": "low",
+   "winLooksLike": "Paid from cash; already counted as debt.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069485/rytm-20260930.htm"
+  },
+  {
+   "date": "2029-02-26",
+   "windowEnd": "2029-06-30",
+   "dateLabel": "First half of 2029 (registry)",
+   "certainty": "estimated",
+   "event": "BEACON: Phase 3 result for bivamelagon in acquired hypothalamic obesity",
+   "assetId": "bivamelagon-acquired-hypothalamic-obesity",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 82,
+   "winLooksLike": "A placebo-adjusted BMI fall near Imcivree's. With approval then certain the value is about $46.61 on today's inputs; $38.08 if it fails.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07989774"
+  }
+ ],
+ "assets": [
+  {
+   "id": "imcivree-acquired-hypothalamic-obesity-us",
+   "drug": "setmelanotide",
+   "brand": "Imcivree",
+   "codes": "RM-493",
+   "modality": "peptide",
+   "target": "Melanocortin-4 receptor (MC4R)",
+   "mechanism": "A daily injection that switches on the brain receptor which tells the body it has eaten enough. It replaces a signal lost through a gene fault or damage to the hypothalamus.",
+   "indication": "Acquired hypothalamic obesity (weight gain after damage to the hypothalamus), age 4 and up: United States",
+   "stage": "Approved",
+   "stageDetail": "FDA approval 19 Mar 2026. More than 700 start forms from more than 500 prescribers by 30 Sep 2026; a start form is a request for treatment, not a patient on paid drug, and the company gives no count of those.",
+   "designations": "New-indication exclusivity to 19 Mar 2029. No orphan exclusivity is listed for this use, and the 10-K names orphan designations for it in the EU and Japan only.",
+   "rights": "Owned worldwide. Ipsen is owed a mid-single-digit royalty and up to $27.0M more of milestones ($12.0M of it accrued). LG Chem takes 1% from 2029 at the latest. HealthCare Royalty takes 11.5%, 7.5% and 2.5% of yearly sales by tier until a cap; that is counted as debt.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "My estimate, 62%: 100 less cost of sales and Ipsen's royalty 13, LG Chem 1, selling, medical and patient support 20, and a share of overhead 4. Behind it: cost of sales, royalties included, was 13.2% of sales in Q3 2026. Selling and overhead are $267M a year today, far above this share; the difference is in the yearly spending. At 52% $40.97 ($33.82 after costs); at 72% $47.06 ($39.90 after costs).",
+   "peakSalesUSDm": 715,
+   "peakSalesBasis": "US sales, entered as a level figure. The sales path behind it is a count of patients. Today: US sales were $67.5M in Q3 2026; less a $4.5M stock build and about $41M for the older genetic uses (my split; the company gives none), $22M a quarter is left, $88M a year. The second check rebuilt this from the reported quarters: US sales were $39.0M in Q4 2025 and $36.9M in Q1 2026, when the new use was approved on 19 March, then $51.0M and $67.5M, so about $11M and then $22M came from the new use; $22M a quarter at $300,000 a year is about 290 patients on paid drug on average, in a quarter when start forms went from more than 400 to more than 700. The company counts about 10,000 US patients and 500 new cases a year, and last said about 2,000 were identified (September 2025, from a call). My path: about 500 on paid drug at the end of 2026; new start forms of 1,200 in 2027 (the third-quarter pace of about 300), 1,040 in 2028, 800 in 2029, 640 in 2030 and 560 after; 75% become paid patients; 15% of those treated stop each year. The forms fall because more than a third of the first ones came from people injured over ten years ago. Average patients and sales at $300,000 net each: 2027 913 ($274M), 2028 1,616 ($485M), 2029 2,063 ($619M), 2030 2,294 ($688M), 2031 2,400 ($720M), 2032 2,460 ($738M), 2033 2,511 ($753M). The price: 3 mg a day at a list price near $3,667 a vial, less the 14% taken by discounts, is about $345,000 at full dose (my estimate; the list price is derived from the call), cut to $300,000 for lower doses and missed days. That path means about 25% of today's patients on drug, and start forms for nearly half of all patients, old and new, by 2033. With no pill it is worth a level $813M. The pill then takes up to 55% of the injection's patients between 2030.8 and 2035.8; at its 70% odds that brings the level to $715M. The engine's curve for this level starts slowly ($153M in 2027 and $309M in 2028) and runs above the path later; the two have the same present value. Model value with injection sales halved in this disease, in and outside the US: $32.00 ($24.84 after costs); doubled $68.34 ($61.18 after costs). Start forms 30% lower from 2027 $39.26 ($32.10 after costs). At a net price of $345,000: $46.77 ($39.61 after costs); at $250,000: $41.02 ($33.87 after costs).",
+   "currentAnnualSalesUSDm": 88,
+   "launchYear": 2026.2,
+   "yearsToPeak": 4.8,
+   "loeYear": 2033.6,
+   "loeBasis": "A weighted date. The substance patent, extended, ends 21 Aug 2032; two composition patents end 4 Jul 2034 (FDA Orange Book). I give even odds to each: 2033.6. The second check read the claims of the first of the two, US 11,129,869 (Google Patents, 25 Dec 2026). Claim 1 covers an ionic complex of the peptide with two named inactive ingredients, mPEG-2,000-DSPE and carboxymethylcellulose, at 3 to 6 molecules of the first for each one of peptide; further claims give 10, 100 and 8 mg a mL. The label lists the same two at 100 and 8 mg a mL with 10 mg of setmelanotide, about 4 to 1 (my arithmetic, on molecular weights of about 2,800 and 1,117 that are not from the filings). FDA's rule for generic injections, 21 CFR 314.94(a)(9)(iii), asks for the same inactive ingredients at the same concentration, preservatives, buffers and antioxidants excepted, so a plain generic would have to copy what claim 1 covers. That is the case for 2034. The case for 2032: the patent has not been tested in court as far as I found, a narrow formulation patent can be struck down, and a maker could bring a different formulation with studies of its own. The claims of the second patent, US 12,285,460, were not read. The 2038 patent covers Bardet-Biedl syndrome only. An orphan exclusivity to March 2033 is not listed and not counted ($43.61 ($36.45 after costs) if protection in this use ended then). Valued at the earlier date, all setmelanotide lines ending in August 2032, the result is $41.19 ($34.03 after costs); in July 2034: $45.07 ($37.91 after costs). The engine gives a peptide a slow decline; setmelanotide is a short synthetic peptide approved as a drug, and with the fast decline of a small molecule the value is $39.20 ($32.04 after costs). Medicare negotiation is not modelled: the 10-K says Medicare Part D does not cover the drug.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market, so certain in the engine. The risk is in the patient path.",
+   "keyTrial": "TRANSCEND (NCT05774756), Phase 3, placebo-controlled, 52 weeks, 120 patients in the main group.",
+   "efficacy": "BMI fell 16.5% on drug and rose 3.3% on placebo (P<0.001). The label, on 142 patients, gives a difference of 18.4%. Hunger score -2.73 against -1.45.",
+   "safety": "Serious adverse events 28% against 8% on placebo. Serious acute adrenal insufficiency 5% against none. Injection-site reactions and skin darkening are common.",
+   "evidenceGaps": "No count of patients on paid drug, no sales by use, no measured rate of stopping.",
+   "nextCatalyst": "Q4 2026 sales, late February 2027 (my estimate).",
+   "competition": "The only approved drug. GLP-1 drugs are used off label: 4.6% mean weight loss in a French series of 116 adults, without a control group. Bivamelagon, the company's own pill, is the main later rival. Academic trials of semaglutide and tirzepatide run to 2031.",
+   "categoryName": "Hypothalamic obesity",
+   "categoryArea": "Endocrinology (rare)",
+   "categoryComparators": "bivamelagon and RM-718 (Rhythm), PL2001 (Palatin), semaglutide off label (Novo Nordisk)",
+   "risks": [
+    "The backlog of long-injured patients clears and new start forms fall faster",
+    "A generic from August 2032",
+    "Payers tighten a therapy that costs over $300,000 a year"
+   ],
+   "sources": [
+    {
+     "name": "Rhythm Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+    },
+    {
+     "name": "Rhythm 10-Q for Q3 2026 (balance sheet, notes 9, 13, 14 and 16)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069485/rytm-20260930.htm"
+    },
+    {
+     "name": "N Engl J Med 2026;395:138-150: setmelanotide in acquired hypothalamic obesity",
+     "date": "2026.07.09",
+     "url": "https://doi.org/10.1056/NEJMoa2512275"
+    },
+    {
+     "name": "Imcivree US label (DailyMed)",
+     "date": "2026.11.18",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9"
+    },
+    {
+     "name": "FDA Orange Book: Imcivree patents and exclusivity",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213793&Appl_type=N"
+    },
+    {
+     "name": "Google Patents: US 11,129,869 (Rhythm; claims and legal events)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US11129869B2/en"
+    },
+    {
+     "name": "21 CFR 314.94(a)(9)(iii): inactive ingredients of a generic injection (edition of 1 Apr 2024)",
+     "date": "2024.04.01",
+     "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol5/xml/CFR-2024-title21-vol5-sec314-94.xml"
+    },
+    {
+     "name": "Rhythm Q3 2026 call (third-party transcript; secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/rhythm-pharma-rytm-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Rhythm Q2 2026 call (automated transcript; secondary)",
+     "date": "2026.08.04",
+     "url": "https://www.webull.com/news/15344816715932672"
+    },
+    {
+     "name": "Rhythm Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026012399/rytm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "imcivree-acquired-hypothalamic-obesity-ex-us",
+   "drug": "setmelanotide",
+   "brand": "Imcivree",
+   "codes": "RM-493",
+   "modality": "peptide",
+   "target": "Melanocortin-4 receptor (MC4R)",
+   "mechanism": "A daily injection that switches on the brain receptor which tells the body it has eaten enough. It replaces a signal lost through a gene fault or damage to the hypothalamus.",
+   "indication": "Acquired hypothalamic obesity, age 4 and up: Europe, Japan, Canada and other countries",
+   "stage": "Approved",
+   "stageDetail": "Approved in the EU (announced 1 May 2026), UK (11 Aug), Japan (24 Aug) and Canada (22 Sep 2026). On sale in Japan since 13 Oct 2026; paid early access in France and Italy; Germany to launch in 2027. A German decision of 17 Dec 2026 is not yet in force, and its outcome was readable only in a PDF.",
+   "designations": "Orphan in the EU (13 Oct 2023) and Japan (March 2025).",
+   "rights": "Owned worldwide. Ipsen is owed a mid-single-digit royalty and up to $27.0M more of milestones ($12.0M of it accrued). LG Chem takes 1% from 2029 at the latest. HealthCare Royalty takes 11.5%, 7.5% and 2.5% of yearly sales by tier until a cap; that is counted as debt.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "My estimate, 48%: the vial costs the same but sells for less (Japan at about 60% of the US list price), so cost of sales and royalties take about 20, selling 27 and overhead 5.",
+   "peakSalesUSDm": 255,
+   "peakSalesBasis": "A level figure. About 10,000 patients in Europe and 5,000 to 8,000 in Japan (company). My path: 2026 $20M, 2027 $45M, 2028 $95M, 2029 $155M, 2030 $210M, 2031 $255M, 2032 $290M, 2033 $320M. The last is about 1,150 patients in Europe at $130,000 net ($150M), 800 in Japan at $190,000 ($150M), and $20M elsewhere. Net prices are my estimates; Japan's list price is about $2,200 a vial. More than 1,000 Japanese patients have been identified; a two-week prescription limit holds sales back until November 2027. Today's $20M a year is my reading of well over 100 patients ever treated in French and Italian early access. The pill takes up to 45%, at its odds: a level $303M without it becomes $255M.",
+   "currentAnnualSalesUSDm": 20,
+   "launchYear": 2026.8,
+   "yearsToPeak": 5.2,
+   "loeYear": 2036.4,
+   "loeBasis": "Ten years of EU orphan protection from the 2026 approval would run to spring 2036, and Japan usually gives an orphan drug ten years, to August 2036: 2036.4. Neither date was confirmed for this use. The filings name no European patent extension.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so certain in the engine. Country prices and cover are still open; that is in the sales path.",
+   "keyTrial": "TRANSCEND (NCT05774756), as in the US.",
+   "efficacy": "As in the US. French early access: adults lost 19.2% of BMI at six months (10 patients).",
+   "safety": "As in the US.",
+   "evidenceGaps": "Net prices; the German decision; NICE has not ruled on this use.",
+   "nextCatalyst": "German launch in 2027 (Q3 2026 release; the Q2 call said the first half).",
+   "competition": "No other approved drug.",
+   "categoryName": "Hypothalamic obesity",
+   "categoryArea": "Endocrinology (rare)",
+   "categoryComparators": "bivamelagon (Rhythm), GLP-1 drugs off label",
+   "risks": [
+    "European price talks fail or drag",
+    "Germany keeps weight-loss drugs out of public cover",
+    "The Japanese limit is extended"
+   ],
+   "sources": [
+    {
+     "name": "Rhythm Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+    },
+    {
+     "name": "Rhythm Q3 2026 call (third-party transcript; secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/rhythm-pharma-rytm-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "EMA: Imcivree",
+     "date": "2026.12.25",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imcivree"
+    },
+    {
+     "name": "German federal joint committee: decision on setmelanotide (not yet in force)",
+     "date": "2026.12.17",
+     "url": "https://www.g-ba.de/beschluesse/8201/"
+    },
+    {
+     "name": "Rhythm Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026012399/rytm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "imcivree-bbs-genetic-obesity",
+   "drug": "setmelanotide",
+   "brand": "Imcivree",
+   "codes": "RM-493",
+   "modality": "peptide",
+   "target": "Melanocortin-4 receptor (MC4R)",
+   "mechanism": "A daily injection that switches on the brain receptor which tells the body it has eaten enough. It replaces a signal lost through a gene fault or damage to the hypothalamus.",
+   "indication": "Obesity from Bardet-Biedl syndrome or POMC, PCSK1 or LEPR deficiency, age 2 and up: worldwide",
+   "stage": "Approved",
+   "stageDetail": "US approval in November 2020 (gene deficiencies) and June 2022 (Bardet-Biedl); EU in July 2021 and September 2022. NICE extended cover to adults with Bardet-Biedl on 4 Nov 2026. The EMANATE Phase 3 in four further gene groups missed in all four (16 Mar 2026); those groups are not counted.",
+   "designations": "US orphan exclusivity to 25 Nov 2027, 16 Jun 2029 and 20 Dec 2031 by use and age.",
+   "rights": "Owned worldwide. Ipsen is owed a mid-single-digit royalty and up to $27.0M more of milestones ($12.0M of it accrued). LG Chem takes 1% from 2029 at the latest. HealthCare Royalty takes 11.5%, 7.5% and 2.5% of yearly sales by tier until a cap; that is counted as debt.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "My estimate, 58%: a blend of 62% in the US and about 50% elsewhere, built as on the other lines.",
+   "peakSalesUSDm": 370,
+   "peakSalesBasis": "Worldwide sales, reached about 2030. Today about $243M a year (my split): $164M in the US, about 475 patients at $345,000, and $79M elsewhere. Peak: about 700 US patients at $330,000 ($230M) and about 900 elsewhere at $155,000 ($140M). The US figure is about one in nine of roughly 6,000 patients: 4,000 to 5,000 with Bardet-Biedl syndrome and 600 to 2,500 with the gene deficiencies. Patients added slowed to about 10% a quarter worldwide by late 2025, before the new use. At $300M $42.19 ($35.04 after costs); at $450M $46.26 ($39.11 after costs).",
+   "currentAnnualSalesUSDm": 243,
+   "launchYear": 2020.9,
+   "yearsToPeak": 9.1,
+   "loeYear": 2034.5,
+   "loeBasis": "A weighted date. US: 2033.6 as on the first line, or 2038.1 on the patent for treating Bardet-Biedl syndrome. I give that patent one chance in three, because a generic could be approved for the other uses and be dispensed for this one: about 2035. EU orphan protection for Bardet-Biedl runs ten years from 6 Sep 2022, twelve if a paediatric plan is completed: about 2033.5. By sales: 2034.5. If the 2038 patent held in the US: $45.85 ($38.70 after costs).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market since 2020; certain in the engine.",
+   "keyTrial": "NCT03746522, Phase 3 in Bardet-Biedl syndrome, 52 patients.",
+   "efficacy": "32.3% of patients aged 12 and up met the main weight goal (P=0.0006); adults lost 9.1% of BMI on average.",
+   "safety": "Skin darkening in about 60%; injection-site reactions; nausea.",
+   "evidenceGaps": "Sales are not split by use. About 30% stop in Bardet-Biedl syndrome (call).",
+   "nextCatalyst": "Q4 2026 sales; NHS funding for adults by about February 2027.",
+   "competition": "No other approved drug for this obesity.",
+   "categoryName": "Genetic obesity (MC4R pathway)",
+   "categoryArea": "Endocrinology (rare genetic)",
+   "categoryComparators": "bivamelagon (Rhythm), GLP-1 drugs off label",
+   "risks": [
+    "Few diagnosed patients",
+    "Clawbacks in France ($3.8M in Q2 2026)",
+    "A generic from August 2032"
+   ],
+   "sources": [
+    {
+     "name": "Rhythm Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+    },
+    {
+     "name": "Rhythm Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026012399/rytm-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: Imcivree patents and exclusivity",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213793&Appl_type=N"
+    },
+    {
+     "name": "Release on NICE guidance for adults with Bardet-Biedl syndrome",
+     "date": "2026.11.04",
+     "url": "https://www.biospace.com/press-releases/rhythm-pharmaceuticals-announces-nice-guidance-for-imcivree-setmelanotide-updated-to-include-adults-living-with-bardet-biedl-syndrome"
+    },
+    {
+     "name": "EMANATE results (8-K exhibit)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026018211/ex991rytm20260616emanatepr.htm"
+    }
+   ]
+  },
+  {
+   "id": "bivamelagon-acquired-hypothalamic-obesity",
+   "drug": "bivamelagon",
+   "brand": "",
+   "codes": "LB54640, RM-MC72",
+   "modality": "oral small molecule",
+   "target": "Melanocortin-4 receptor (MC4R)",
+   "mechanism": "A daily pill acting on the same receptor as Imcivree, designed to spare the skin receptor (MC1R) that causes darkening.",
+   "indication": "Acquired hypothalamic obesity, age 4 and up (starting at 12)",
+   "stage": "Phase 2",
+   "stageDetail": "BEACON (NCT07989774): 150 patients, 2:1 against placebo, BMI at 55 weeks. The registry record, read on 25 Dec 2026, is a Phase 3 trial not yet recruiting: start 25 Jan 2027, primary completion 26 Feb 2029, no sites listed, and no start has been announced. Entered as Phase 2, the last stage finished, by the tracker's rule that a drug is in Phase 3 only once its registrational trial is announced as started or recruiting; the first draft had Phase 3. The stage moves when the registry shows recruiting.",
+   "designations": "None found for this use; US orphan designation for LEPR deficiency only.",
+   "rights": "Licensed worldwide from LG Chem: $350M fixed over 2026 to 2029, 1% of all MC4R sales, up to 3 points more on this drug in some regions, and up to $405M of milestones.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "My estimate, 66%: no Ipsen royalty and a pill is cheap to make. 100 less making it 4, LG Chem 2 (1% plus a part of the possible 3 points), selling and medical 22, overhead 6.",
+   "peakSalesUSDm": 640,
+   "peakSalesBasis": "Worldwide sales in this disease, on top of what is left on the injection. Each patient is counted once: the pill takes up to 55% of US and 45% of other injection patients, and those are taken off the two injection lines at the pill's odds. It also brings in 15% more patients. US: 1,400 moved and 380 new, 1,780 patients at $250,000 (below the injection, because a generic injection is likely by then), $445M. Elsewhere: $145M moved and $50M new. $640M in all. If nothing were taken off the injection the value would be $47.66 ($40.50 after costs), which is the size of the double count avoided.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.8,
+   "yearsToPeak": 5,
+   "loeYear": 2042.9,
+   "loeBasis": "US 12,516,047, granted to LG Chem on 6 Jan 2026, is shown by Google Patents as ending 18 Nov 2042: twenty years from its filing on 6 Nov 2020 plus a term adjustment, a date the site marks as an estimate. The second check read the claims (25 Dec 2026): claim 1 covers compounds of one formula and their salts, claim 8 lists three compounds by name, and claim 10 recites the first of them alone, under the chemical name PubChem gives for bivamelagon. ChEMBL draws one group of the molecule a position away, so the two databases differ; no filing read here gives the structure, and the 10-K gives no year. No extension is counted. Ending in November 2040, with no adjustment: $42.60 ($35.44 after costs). If only the seven years after launch held, $39.97 ($32.82 after costs).",
+   "remainingDevCostUSDm": 141,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 25,
+   "posRationale": "Entered as Phase 2, where the base rate for approval is about 25%. As the tracker's Edgewise and Incyte records do for a drug whose pivotal trial is designed but not begun, the odds are set on what still stands between the drug and approval: the Phase 3 itself, with a base rate of about 60%. Up 15: the target is proven by an approved drug in the same disease, and the placebo-controlled Phase 2 showed an effect that grew with dose. Down 5: that trial had 28 patients and 14 controlled weeks, and Phase 3 is a full year blinded (FDA's wish, from a call) on a new molecule with one serious bleeding event so far. The first draft added 5 because the end-of-Phase 2 meeting with FDA is done; the second check took that out, since every drug behind the 60% has had that meeting. 70%: about 82% that BEACON succeeds x about 85% that the drug is then approved. The need to pay for the trial is not in the odds. Cost $141M: $120M for the trial, supply and filing (my estimate) and $21M, the $30M of LG Chem development milestones at the odds (that split was not confirmed). Readout about mid-2029, filing late 2029, approval about autumn 2030. Certain: $46.61 ($39.46 after costs). Failed, with the trial paid for: $38.08 ($30.92 after costs). At the plain 60%: $42.98 ($35.83 after costs). A year later: $43.77 ($36.61 after costs). Certainty adds little because the patients come largely from the injection. Entered as Phase 3 at the same odds the model value is the same, and the stress test, which leaves out every drug before Phase 3, reads $28.88 and not $25.34.",
+   "keyTrial": "SIGNAL (NCT06046443), Phase 2, 28 patients, 14 weeks, placebo-controlled.",
+   "efficacy": "BMI at week 14: -9.3% (600 mg), -7.7% (400 mg), -2.7% (200 mg), +2.2% on placebo. At week 52, open label: -16.6% in the 7 patients on 600 mg throughout.",
+   "safety": "One patient stopped for rectal bleeding, a serious event. Diarrhoea and nausea, mostly mild. Mild local skin darkening in 4 patients, one on placebo.",
+   "evidenceGaps": "Small numbers; no long controlled data; no comparison with the injection.",
+   "nextCatalyst": "First patients in BEACON, about 25 Jan 2027.",
+   "competition": "Imcivree itself, and its generics from the early 2030s. Palatin's PL2001 enters the clinic in 2027.",
+   "categoryName": "Hypothalamic obesity",
+   "categoryArea": "Endocrinology (rare)",
+   "categoryComparators": "Imcivree setmelanotide (Rhythm), PL2001 (Palatin)",
+   "risks": [
+    "A year on placebo is hard to fill where Imcivree is sold",
+    "A new-drug safety finding",
+    "Generic setmelanotide sets the price"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07989774 (BEACON, bivamelagon; not yet recruiting)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07989774"
+    },
+    {
+     "name": "Bivamelagon Phase 2 release (repost)",
+     "date": "2025.07.09",
+     "url": "https://www.biospace.com/press-releases/rhythm-pharmaceuticals-announces-oral-mc4r-agonist-bivamelagon-achieved-statistically-significant-clinically-meaningful-bmi-reductions-in-placebo-controlled-phase-2-trial-in-acquired-hypothalamic-obesity"
+    },
+    {
+     "name": "Bivamelagon one-year data (repost of company release)",
+     "date": "2026.06.15",
+     "url": "https://www.stocktitan.net/news/RYTM/rhythm-pharmaceuticals-announces-multiple-new-data-presentations-mhb35k68dv8m.html"
+    },
+    {
+     "name": "Rhythm 10-Q for Q3 2026 (balance sheet, notes 9, 13, 14 and 16)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069485/rytm-20260930.htm"
+    },
+    {
+     "name": "LG Chem amendment (repost of company release)",
+     "date": "2026.11.02",
+     "url": "https://www.stocktitan.net/news/RYTM/rhythm-pharmaceuticals-and-lg-chem-enter-into-amendment-to-tk95f2mq40ei.html"
+    },
+    {
+     "name": "Google Patents: US 12,516,047 (LG Chem; claims)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US12516047B2/en"
+    },
+    {
+     "name": "PubChem: bivamelagon, chemical name (CID 165152355)",
+     "date": "2026.12.25",
+     "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bivamelagon/property/IUPACName,MolecularFormula,InChIKey,IsomericSMILES/JSON"
+    },
+    {
+     "name": "ChEMBL: bivamelagon (CHEMBL5314508; read through a data connector)",
+     "date": "2026.12.25",
+     "url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL5314508/"
+    }
+   ]
+  },
+  {
+   "id": "bivamelagon-prader-willi",
+   "drug": "bivamelagon",
+   "brand": "",
+   "codes": "LB54640, RM-MC72",
+   "modality": "oral small molecule",
+   "target": "Melanocortin-4 receptor (MC4R)",
+   "mechanism": "A daily pill acting on the same receptor as Imcivree, designed to spare the skin receptor (MC1R) that causes darkening.",
+   "indication": "Hyperphagia (constant hunger) in Prader-Willi syndrome",
+   "stage": "Phase 2",
+   "stageDetail": "No patient with this syndrome has been reported on the drug. A 26-week placebo-controlled study with a hunger score as its main measure is planned to start in 2027, \"pending alignment with the FDA\"; no registry entry was found. Entered as Phase 2: the drug has finished a Phase 2 in another disease, and the pivotal design is not agreed.",
+   "designations": "None found.",
+   "rights": "As the other bivamelagon line.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "My estimate, 62%: as the other bivamelagon line, with 4 points more for a selling effort in a new disease.",
+   "peakSalesUSDm": 390,
+   "peakSalesBasis": "Patients on the basis of the tracker's Neurocrine record: 11,000 in the US (its 10,000 to 12,000), 80% of them with hyperphagia, 8,800. The company's own count of June 2026 is higher: 12,500 to 16,000, of whom 8,500 to 12,750 with hunger and obesity, and as many in Europe. I take 1,150 US patients, 13% of the 8,800, at $250,000 net, $288M, and 800 in Europe at $130,000, $104M: about $390M. $250,000 is the pill's US price in hypothalamic obesity: one product, one price, unless the dose here proves different. The first draft had $300,000 and $450M. The Neurocrine record has Vykat XR at 1,900 US patients if it is kept, 21% of those with hunger, at $450,000 net. Those 1,900 and these 1,150 are different patients: about 35% of the 8,800 on one drug or the other.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2042.9,
+   "loeBasis": "As the other bivamelagon line: 2042.9.",
+   "remainingDevCostUSDm": 110,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 15,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Phase 2 base rate about 25%. Down 10: there are no data for this drug in this syndrome, setmelanotide failed a placebo-controlled trial here in 2016, its BMI fall of 3.1% in the open-label study missed the company's own 5% bar, at least three programmes have missed a controlled hunger endpoint, and FDA has not yet agreed the design. Nothing is added for the open-label study, where the first draft added 5: its support is a count of responders, a fall of 7 points or more in 8 of the 10 patients who began with a hunger score above 13, with no mean change reported, no placebo group and no blinding. 15%. Cost $110M for the study and filing (my estimate), charged at 54% by the engine's rule for Phase 2. Certain: $49.64 ($42.48 after costs). Worth nothing, with the engine's 35% of the study charged: $43.33 ($36.17 after costs); not run at all: $43.72 ($36.57 after costs). On the first draft's 20% and $450M: $44.53 ($37.37 after costs).",
+   "keyTrial": "Planned Phase 3, 26 weeks, HQ-CT score. Setmelanotide's NCT06772597 (18 patients, open label) is the supporting evidence.",
+   "efficacy": "None for bivamelagon. Setmelanotide at six months: BMI -3.06% (17 patients).",
+   "safety": "As in hypothalamic obesity; not tested in this syndrome.",
+   "evidenceGaps": "Everything specific to this disease; FDA's view of the design.",
+   "nextCatalyst": "Study start in 2027, if FDA agrees.",
+   "competition": "Vykat XR (Neurocrine), the only approved drug, with an open safety question. ARD-101 (Aardvark) restarts in 2027. RM-718 is Rhythm's own back-up.",
+   "categoryName": "Prader-Willi syndrome",
+   "categoryArea": "Endocrinology (rare genetic)",
+   "categoryComparators": "Vykat XR (Neurocrine), ARD-101 (Aardvark), RM-718 (Rhythm)",
+   "risks": [
+    "Hunger scores fall on placebo too",
+    "FDA asks for a longer study",
+    "Vykat XR is entrenched by 2031"
+   ],
+   "sources": [
+    {
+     "name": "Rhythm Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+    },
+    {
+     "name": "Rhythm Q3 2026 slides",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/rytmq3-26_vf.htm"
+    },
+    {
+     "name": "Setmelanotide in Prader-Willi, six months (8-K exhibit)",
+     "date": "2026.06.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026043170/ex991rytmprpwsatendo2026.htm"
+    },
+    {
+     "name": "Merger agreement and form of contingent right (8-K exhibit 2.1)",
+     "date": "2026.12.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_ex2-1.htm"
+    },
+    {
+     "name": "Rhythm Q3 2026 call (third-party transcript; secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/rhythm-pharma-rytm-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "setmelanotide-congenital-hypothalamic-obesity",
+   "drug": "setmelanotide",
+   "brand": "Imcivree",
+   "codes": "RM-493",
+   "modality": "peptide",
+   "target": "Melanocortin-4 receptor (MC4R)",
+   "mechanism": "A daily injection that switches on the brain receptor which tells the body it has eaten enough. It replaces a signal lost through a gene fault or damage to the hypothalamus.",
+   "indication": "Congenital hypothalamic obesity (present from birth), age 4 and up",
+   "stage": "Phase 3",
+   "stageDetail": "A placebo-controlled part of the Phase 3 programme (NCT06760546): 39 patients planned, 26 weeks. Enrolment has slipped from late 2026 to 2027; the registry's March 2027 completion looks out of date.",
+   "designations": "None found.",
+   "rights": "Owned worldwide. Ipsen is owed a mid-single-digit royalty and up to $27.0M more of milestones ($12.0M of it accrued). LG Chem takes 1% from 2029 at the latest. HealthCare Royalty takes 11.5%, 7.5% and 2.5% of yearly sales by tier until a cap; that is counted as debt.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "58%, the blend used for the genetic uses.",
+   "peakSalesUSDm": 70,
+   "peakSalesBasis": "More than 1,000 patients in the US and as many in Europe (company). 20% of 1,000 US patients at $300,000 and 8% in Europe at $130,000: $70M. They are not in the acquired-disease lines.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 4,
+   "loeYear": 2033.6,
+   "loeBasis": "2033.6, as the first line.",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up 15 for the same drug working in the acquired form; down 5 for a very small trial. 70%. Cost $15M (my estimate). Readout about mid-2028, approval about mid-2029.",
+   "keyTrial": "NCT06760546.",
+   "efficacy": "Early access in France only: three children with a z-score fall of 0.4 at six months; one adult lost 14.8% of BMI.",
+   "safety": "As the label.",
+   "evidenceGaps": "No controlled data yet.",
+   "nextCatalyst": "End of enrolment in 2027.",
+   "competition": "None approved.",
+   "categoryName": "Hypothalamic obesity",
+   "categoryArea": "Endocrinology (rare)",
+   "categoryComparators": "none approved",
+   "risks": [
+    "Slow enrolment",
+    "Four years at most before generics"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06760546 (congenital substudy)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06760546"
+    },
+    {
+     "name": "Rhythm Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rhythm 8-K on the merger agreement",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm"
+  },
+  {
+   "name": "Merger agreement and form of contingent right (8-K exhibit 2.1)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_ex2-1.htm"
+  },
+  {
+   "name": "Joint release on the takeover (8-K exhibit 99.1)",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_ex99-1.htm"
+  },
+  {
+   "name": "AstraZeneca release on the takeover",
+   "date": "2026.12.15",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+  },
+  {
+   "name": "Rhythm 10-Q for Q3 2026 (balance sheet, notes 9, 13, 14 and 16)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069485/rytm-20260930.htm"
+  },
+  {
+   "name": "Rhythm Q3 2026 results release",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+  },
+  {
+   "name": "Rhythm Q3 2026 slides",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/rytmq3-26_vf.htm"
+  },
+  {
+   "name": "Rhythm Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026012399/rytm-20251231.htm"
+  },
+  {
+   "name": "Rhythm 10-K for 2025, deferred tax table",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026012399/R76.htm"
+  },
+  {
+   "name": "FDA Orange Book: Imcivree patents and exclusivity",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213793&Appl_type=N"
+  },
+  {
+   "name": "Imcivree US label (DailyMed)",
+   "date": "2026.11.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9"
+  },
+  {
+   "name": "N Engl J Med 2026;395:138-150: setmelanotide in acquired hypothalamic obesity",
+   "date": "2026.07.09",
+   "url": "https://doi.org/10.1056/NEJMoa2512275"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07989774 (BEACON, bivamelagon; not yet recruiting)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07989774"
+  },
+  {
+   "name": "Bivamelagon Phase 2 release (repost)",
+   "date": "2025.07.09",
+   "url": "https://www.biospace.com/press-releases/rhythm-pharmaceuticals-announces-oral-mc4r-agonist-bivamelagon-achieved-statistically-significant-clinically-meaningful-bmi-reductions-in-placebo-controlled-phase-2-trial-in-acquired-hypothalamic-obesity"
+  },
+  {
+   "name": "Bivamelagon one-year data (repost of company release)",
+   "date": "2026.06.15",
+   "url": "https://www.stocktitan.net/news/RYTM/rhythm-pharmaceuticals-announces-multiple-new-data-presentations-mhb35k68dv8m.html"
+  },
+  {
+   "name": "Setmelanotide in Prader-Willi, six months (8-K exhibit)",
+   "date": "2026.06.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026043170/ex991rytmprpwsatendo2026.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06239116 (RM-718)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06239116"
+  },
+  {
+   "name": "EMANATE results (8-K exhibit)",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026018211/ex991rytm20260616emanatepr.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06760546 (congenital substudy)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06760546"
+  },
+  {
+   "name": "LG Chem amendment (repost of company release)",
+   "date": "2026.11.02",
+   "url": "https://www.stocktitan.net/news/RYTM/rhythm-pharmaceuticals-and-lg-chem-enter-into-amendment-to-tk95f2mq40ei.html"
+  },
+  {
+   "name": "Google Patents: US 12,516,047 (LG Chem; claims)",
+   "date": "2026.12.25",
+   "url": "https://patents.google.com/patent/US12516047B2/en"
+  },
+  {
+   "name": "Google Patents: US 11,129,869 (Rhythm; claims and legal events)",
+   "date": "2026.12.25",
+   "url": "https://patents.google.com/patent/US11129869B2/en"
+  },
+  {
+   "name": "21 CFR 314.94(a)(9)(iii): inactive ingredients of a generic injection (edition of 1 Apr 2024)",
+   "date": "2024.04.01",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol5/xml/CFR-2024-title21-vol5-sec314-94.xml"
+  },
+  {
+   "name": "PubChem: bivamelagon, chemical name (CID 165152355)",
+   "date": "2026.12.25",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bivamelagon/property/IUPACName,MolecularFormula,InChIKey,IsomericSMILES/JSON"
+  },
+  {
+   "name": "ChEMBL: bivamelagon (CHEMBL5314508; read through a data connector)",
+   "date": "2026.12.25",
+   "url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL5314508/"
+  },
+  {
+   "name": "EMA: Imcivree",
+   "date": "2026.12.25",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imcivree"
+  },
+  {
+   "name": "German federal joint committee: decision on setmelanotide (not yet in force)",
+   "date": "2026.12.17",
+   "url": "https://www.g-ba.de/beschluesse/8201/"
+  },
+  {
+   "name": "Release on NICE guidance for adults with Bardet-Biedl syndrome",
+   "date": "2026.11.04",
+   "url": "https://www.biospace.com/press-releases/rhythm-pharmaceuticals-announces-nice-guidance-for-imcivree-setmelanotide-updated-to-include-adults-living-with-bardet-biedl-syndrome"
+  },
+  {
+   "name": "Rhythm Q3 2026 call (third-party transcript; secondary)",
+   "date": "2026.11.03",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/rhythm-pharma-rytm-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Rhythm Q2 2026 call (automated transcript; secondary)",
+   "date": "2026.08.04",
+   "url": "https://www.webull.com/news/15344816715932672"
+  }
+ ],
+ "researchNotes": "First draft, 25 Dec 2026, from three fact files and a separate source check made that day; second check the same day (last paragraph). SEC pages were read through a tool that returns extracts, so figures are preferred to quotations. The discussion section of the Q3 10-Q could not be read. Call remarks and analyst figures are secondary.\n\nThe takeover. Terms: $128.00 in cash and one contingent right a share, about $10.1B, with the rights worth up to about $1.1B more. That was 48% above the $86.44 close of 3 Nov 2026. Conditions, all still open on 25 Dec 2026: a majority of the votes, common and preferred together (directors and executive officers have signed voting agreements; no meeting date is set); the US antitrust waiting period, with the filing due within 20 business days of 14 Dec 2026, about 13 Jan 2027 by my count, and other approvals that the filings read here do not list by country; no legal bar; no material adverse effect. There is no financing condition. The buyer need not sell assets worth more than $100M to win approval. Fees if it fails: Rhythm pays $304M if it takes a better offer or its board changes its advice; AstraZeneca pays $405M if the end date passes or a final antitrust or foreign-investment block falls while the other conditions are met. Timetable: closing expected in the first half of 2027; end date 14 Jun 2027, extending to 14 Sep and 14 Dec 2027 if only those approvals are open. No proxy, vote date, projections or fairness ranges had been filed by 25 Dec 2026, and no antitrust clearance or rival bid was found. What a change of control sets off: the buyer repays the term loan at closing; holders of the convertible preferred may ask for 1.75 times its liquidation preference and unpaid dividends, about $204M, where the same holding converted is worth about $310M at $128.00, so the record counts it as shares; and HealthCare Royalty may demand its cap less what it has received, about $125M on my arithmetic (185% of $100M less $59.5M). Sources: the 8-K of 15 Dec 2026, the merger agreement (exhibit 2.1), the joint release (exhibit 99.1) and the Q3 10-Q. Nothing of the offer or of the right is in the model value, and the record takes no view on whether the deal completes.\n\nThe contingent right. It pays $14.00 once, or nothing, on the first FDA approval, accelerated approval included, for hunger in Prader-Willi syndrome at age four and up. Deadlines: 31 Dec 2030 for bivamelagon or RM-718 alone; 31 Dec 2032 for an unnamed pipeline compound alone, or for a combination that includes bivamelagon or RM-718. Setmelanotide alone does not count, nor does approval in hypothalamic obesity. It cannot be traded. The buyer owes commercially reasonable efforts on two designated products; holders cannot ask a court to order them (my reading of the form of agreement). Its worth, rebuilt by the second check from the odds of the line: bivamelagon is approved in this use at all, 15%; by the end of 2030 if so, 45% (a start in the second half of 2027, a result about mid-2029 and a standard review end near that date), so 7%; RM-718 alone in time, 1%; the 2032 routes, 4%. Together about 12%, where the first draft had 14% on odds of 20%. 12% x $14.00 = $1.68, discounted at 10.5% from about mid-2031 (early 2031 for the 2030 routes, later for the others): $1.07 a share. At odds of 10% $0.89, 25% $2.23, 50% $4.46. What the price says, as arithmetic only: $127.55 is $0.45 below the cash alone, so at face value it gives the right nothing. If the cash came on 1 Jun 2027 and is discounted at 4% a year (my assumption), it is worth $125.81 today, which leaves $1.74 for the right before any allowance for the deal failing; the price cannot tell the two apart.\n\nWhat the market pays for. $127.55 x 79.2M diluted shares = $10,102M. Plus debt of $662M and milestones of $62M, less cash of $498M, that is $10,328M for the drugs. The model has $1,493M for Imcivree in US acquired hypothalamic obesity, $469M for the same use elsewhere, $998M for the genetic uses, $676M for bivamelagon in hypothalamic obesity, $37M for it in Prader-Willi syndrome and $38M for the congenital use: $3,712M. The costs the lines leave out are worth $567M more. At the $86.44 close before the deal reports the market value was about $6,783M (my arithmetic, today's share count), and hypothalamic obesity sales would have had to be 2.2 times the modelled ones.\n\nFrom the stand-alone value to the offer, one input at a time, each added to the one before (model value; the injection's levels, HealthCare Royalty and the milestones are worked out again at each step). As modelled $44.02. Every approval certain: $52.51. Setmelanotide protected to July 2034 on every line as well: $53.52. The 9% discount rate of a profitable company as well: $59.85. Hypothalamic obesity sales, injection and pill, doubled as well: $102.11. With the first three in place those sales must still be 2.6 times the modelled ones to reach $128.00. In the US that is about 7,200 patients on paid drug at $300,000, where the modelled path is worth a level of about 2,700 patients and the company counts about 10,000. So the odds, the patents and the discount rate explain about $15.83 of the $83.98 between the two. The rest is the number of patients treated in hypothalamic obesity, or things the tracker does not value: a buyer's own costs and tax position, RM-718, and uses not yet in trials.\n\nModel check (valuation date 2026.9, 10.5% because it sells a product at a loss, tax 21%): drugs $3,712M, plus cash $498M, less debt $662M, less milestones $62M = equity $3,486M, $44.02 a share. The stand-alone model value is $44.02 a share, -65% against $127.55, and $36.86 (-71%) after costs. The stress test gives $25.34 (-80%), and $16.10 (-87%) with the costs as well. Expected sales of all products in the model, at the odds and on the path behind the levels: 2027 $582M, 2028 $886M, 2030 $1,276M, 2032 $1,468M. The secondary estimates are $875M, $1,735M and $2,410M for 2028, 2030 and 2032: close in 2028, far lower here after it.\n\nSensitivities (model value, then after costs with the yearly spending unchanged). Imcivree sales in hypothalamic obesity halved $32.00 ($24.84 after costs); doubled $68.34 ($61.18 after costs). The same with the pill scaled too: $27.00 ($19.84 after costs) and $78.34 ($71.18 after costs). For the model value to equal the $128.00 cash offer, hypothalamic obesity sales, injection and pill together, would have to be 3.4 times the modelled ones: a level $3,410M for the injection (US $2,520M) and $2,199M for the pill. In the US that is about 9,500 patients at $300,000, close to every one of the 10,000 the company counts. After costs the multiple is 3.6. At today's $127.55 the multiple is 3.42. Setmelanotide exclusivity ending August 2032 $41.19 ($34.03 after costs); July 2034 $45.07 ($37.91 after costs); fast generic decline $39.20 ($32.04 after costs). The pill certain $46.61 ($39.46 after costs); failed $38.08 ($30.92 after costs); its patent ending in November 2040 $42.60 ($35.44 after costs). The pill entered as Phase 3: model value unchanged, stress test $28.88, and $21.10 with the costs. Prader-Willi use certain $49.64 ($42.48 after costs); worth nothing $43.33 ($36.17 after costs). Every approval certain $52.51 ($45.36 after costs). Discount rate 9%, the rate for a profitable company, $48.60 ($41.22 after costs); 12% $40.00 ($33.06 after costs). Yearly spending 20% higher $35.43 after costs; 20% lower $38.29. In these runs the injection's level and what is owed to HealthCare Royalty and LG Chem are worked out again.\n\nCounted once. Hypothalamic obesity was built as one pool of patients and then split: those who move to the pill leave the injection lines at the pill's odds. HealthCare Royalty is in debt and not in the margin. LG Chem: fixed payments in debt, development milestones in the pill's cost, sales milestones in other assets, the 1% in the margins. Ipsen: the royalty in cost of sales, $12.0M in debt, the rest in other assets. The preferred is shares, not debt. The loan is in cash and in debt. Prader-Willi patients are counted on the Neurocrine record's basis, and the pill has one US price in both uses. One thing is not symmetrical: the stress test leaves the pill out, as it does every drug before Phase 3, while the injection lines stay net of the patients the pill takes at its odds; with those patients left on the injection the stress test would read $28.27.\n\nAgainst other records. Neurocrine: Prader-Willi patients here are on that record's basis, 11,000 in the US and 80% with hyperphagia, so 8,800; this line takes 13% of them at $250,000 and that record gives Vykat XR 21% at $450,000, different patients. Rhythm's own count of June 2026 is higher (12,500 to 16,000). That record's text still names setmelanotide, in Phase 2, as Rhythm's drug for the syndrome; since November 2026 the company's choice for a pivotal study is bivamelagon. This record does not change that one. Edgewise and Incyte: the odds of a drug whose pivotal trial is designed but not started are set there as here, on the Phase 3 base rate with the stage left at Phase 2. Syndax: the cost gap follows the path behind a level peak there as here. Harmony: its pitolisant trial measures sleepiness, not hunger, so nothing is shared.\n\nAgainst the first-pass screen (never checked). It had Imcivree at $1,700M of peak sales on one line; here the three marketed lines total $1,340M at level peaks, because the patient path does not support more, and the move to the pill is on its own line. It ended exclusivity in 2033, which matches no listed patent; 2033.6 here is a weighted date. It had bivamelagon only in Prader-Willi syndrome ($600M, 20%) and left out its lead use. It gave RM-718 $500M at 10% and called it a small molecule: it is an injected peptide in an open-label Phase 1/2, so it has no line here. It used 69.3M undiluted shares and left out Ipsen's royalty.\n\nLeft out of the lines: RM-718 (weekly injection; BMI -11.6% at week 16 in 7 patients with hypothalamic obesity, no placebo; 26-week Prader-Willi data possible from May 2027), setmelanotide in Prader-Willi syndrome (no Phase 3 planned), weekly setmelanotide (paused), and hyperinsulinism (preclinical). Their cost is in the yearly spending.\n\nNot confirmed or not found: that the $250M was drawn and the $70M paid (a lien recorded on 6 Nov 2026 and the merger agreement fit a loan in place); patients on paid drug; sales by use (my split throughout); net prices; the US list price from a primary source; the LG Chem split and thresholds; the German decision's outcome (PDF only); the claims of US 12,285,460; that the compound named in LG Chem's claims is bivamelagon, other than from chemical databases; US orphan status for acquired hypothalamic obesity (FDA's database was not searched); the EU and Japanese orphan dates for that use; FDA's wish for a 12-month trial and the 5% BMI bar, which come from call transcripts; any antitrust filing; the name of the unnamed compound; the countries whose approval the deal needs.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the fact files, the figures an independent checker opened again at the source that day, the engine's code, ClinicalTrials.gov, the label and the claims of two patents). Changed, the first draft's figure first. Bivamelagon in hypothalamic obesity: Phase 3 to Phase 2, and 75% to 70%. The registry showed BEACON not yet recruiting on 25 Dec 2026 and no start has been announced, so by the tracker's rule the stage is Phase 2; the odds lose the 5 points the draft added for a finished FDA meeting. The model value does not turn on the stage, but the stress test leaves out every drug before Phase 3, and that is most of its fall from $28.94 to $25.34; with the line as Phase 3 it would read $28.88. Bivamelagon in Prader-Willi syndrome: 20% to 15%, because an open-label count of responders earns no lift, and $450M to $390M, because the pill has one US price; patients restated on the Neurocrine record's basis. The contingent right: 14% to 12% and $1.07 a share, rebuilt from those odds. LG Chem's sales milestones: tested against sales with the pill approved, because the expected sales now stop just short of the second tier and the liability would have dropped out; it stays at $62M, where the expected sales alone would have given $48M. Yearly spending: $185M to $144M, the gap now followed along the patient path behind the level peaks, as in the Syndax record; along the engine's curves it is $184M and $34.87 a share after costs. Catalyst windows the sources do not give (a takeover date of 15 Jan, a study start in July, a German launch in the first half) were widened to what is guided. Added to the text: the conditions still open, the fees and the claims a change of control sets off; the steps from the model value to $128.00; what the claims of the two patents cover. In all: model value $44.85 to $44.02, after costs $35.66 to $36.86, stress test $28.94 to $25.34, stress test after costs $19.05 to $16.10. Checked and kept: 79.2M diluted shares with the preferred as shares; cash of $498M, with the loan in both cash and debt ($44.05 with it in neither); LG Chem's $280M at face in debt and its $70M off cash; HealthCare Royalty at $118M, the present value of its share of the model's sales, and not in the margin; the US patient path, with $22M a quarter today rebuilt from the reported quarters, $300,000 net, 75% of start forms becoming paid patients and 15% stopping each year; the paths outside the US; the genetic uses at $370M; the margins; the weighted 2033.6 for setmelanotide in the US, now with the claims read; 2042.9 for the pill; the congenital line; a launch in late 2030; no raise; the 10.5% rate; the verdict and both grades. What could not be confirmed from a primary source is in the paragraph above.",
+ "valueCase": {
+  "whyCheap": "AstraZeneca's agreed offer of $128.00 in cash and a contingent right sets the price, and the model value is a stand-alone value of the business with nothing of the offer in it; against that business the shares are not cheap. The record shows what the business alone supports and what the buyer is paying for. The market pays $10,328M for the drugs; the model gives them $3,712M, and the costs it leaves out are worth $567M. The shares closed at $86.44 on 3 Nov 2026, before the first press report. The agreement of 14 Dec put $128.00 on them, and they closed at $127.55 on 24 Dec. The $14.00 right is worth about $1.07 on my odds of 12%; it is not in the model value.",
+  "marketFears": [
+   "The deal is delayed or blocked and the shares fall back towards the price before it",
+   "The contingent right pays nothing: no Prader-Willi data exist for the drugs that count",
+   "Without the deal: the hypothalamic obesity backlog clears, and generics come from 2032"
+  ],
+  "closesGap": [
+   {
+    "event": "Takeover: proxy, vote and closing (first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Q4 2026 sales and start forms (my date)",
+    "date": "2027-02-22"
+   },
+   {
+    "event": "RM-718 in Prader-Willi syndrome (registry date)",
+    "date": "2027-05-07"
+   },
+   {
+    "event": "BEACON, Phase 3 of the pill",
+    "date": "2029-02-26"
+   }
+  ],
+  "trapRisks": [
+   "A failed deal leaves a stand-alone value of $44.02, $36.86 after costs. The $405M fee, if it were due, is about $5.11 a share before tax.",
+   "Nothing limits the fall to the $86.44 close before the deal reports; that price already assumed much more than this model does.",
+   "With setmelanotide generic in August 2032 and the fast decline of a small molecule the value is nearer $39.20."
+  ],
+  "financing": "No raise is assumed, and the merger agreement bars new share sales, with limited exceptions. My schedule, on the path behind the levels: Q4 2026: gross profit $76M, cash costs $93M, HealthCare Royalty $6M, loan interest $3M, LG Chem $0M, milestones $0M, cash at the end $475M; 2027: gross profit $503M, cash costs $381M, HealthCare Royalty $35M, loan interest $21M, LG Chem $100M, milestones $14M, cash at the end $434M; 2028: gross profit $767M, cash costs $393M, HealthCare Royalty $42M, loan interest $21M, LG Chem $100M, milestones $0M, cash at the end $651M; 2029: gross profit $961M, cash costs $404M, HealthCare Royalty $48M, loan interest $21M, LG Chem $80M, milestones $58M, cash at the end $1,013M; 2030: gross profit $1,091M, cash costs $416M, HealthCare Royalty $10M, loan interest $21M, LG Chem $0M, milestones $0M, cash at the end $1,680M; 2031: gross profit $1,176M, cash costs $429M, HealthCare Royalty $0M, loan interest $21M, LG Chem $0M, milestones $0M, cash at the end $2,200M. Cash costs start at the 2026 guidance midpoint of $370M, before stock compensation, and grow 3% a year; loan interest is my 8.5%; the loan is repaid in 2031. Tax is left out. With costs growing 15% a year the low point is $390M at the end of 2027, and 2031 ends with $1,323M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The stand-alone model value is $44.02 a share, -65% against $127.55, and $36.86 (-71%) after costs. The stress test gives $25.34 (-80%), and $16.10 (-87%) with the costs as well. For the model value to equal the $128.00 cash offer, hypothalamic obesity sales, injection and pill together, would have to be 3.4 times the modelled ones: a level $3,410M for the injection (US $2,520M) and $2,199M for the pill. In the US that is about 9,500 patients at $300,000, close to every one of the 10,000 the company counts. After costs the multiple is 3.6. The price is explained by the cash offer; it sits $0.45 below it. What a share pays now depends on the vote and the clearances and, for up to $14.00 more, on a Prader-Willi approval; the model takes no view on either."
+ },
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "setmelanotide (Imcivree)",
+  "reason": "The only approved drug for a severe disease, with strong controlled data and fast early sales. The clear weakness is time: its key US patents end in 2032 and 2034, and the pill meant to follow it has yet to start Phase 3. The grade is for the business alone; if the deal closes there are no shares to hold.",
+  "exclusivityThrough": "2032 to 2034 (Imcivree, US); 2042 (bivamelagon, compound patent)",
+  "threats": [
+   "Generic setmelanotide from August 2032",
+   "Failure of BEACON",
+   "A smaller pool of findable patients than the company counts"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 144,
+  "annualBasis": "$144M a year, from the tracker's cost calculator, by the README's rule for companies with drugs on the market. Revenue $351M a year (Q3 2026 without the $4.5M stock build, x 4). Costs $518M a year: Q3 cost of sales $12.2M, research $52.5M and selling and overhead $66.8M, less a $2.0M one-off milestone, x 4. That includes $100M of stock compensation. The 2026 guidance ($360M to $380M before stock compensation and licence fees) plus stock compensation and cost of sales comes to about the same. At today's sales the model credits $167M of profit before tax and charges $51M of trials in the next twelve months, against an operating loss of $167M, so $282M a year is not charged. Followed along the engine's curves, as the rule is worded and as the first draft did, the gap runs 2026 $282M, 2027 $248M, 2028 $182M, 2029 $154M, 2030 $100M, 2031 $109M with costs flat and 2026 $282M, 2027 $255M, 2028 $202M, 2029 $187M, 2030 $147M, 2031 $169M with costs growing 3% a year: a midpoint worth $726M, $184M a year, $34.87 a share after costs. The second check follows the patient path behind the two level peaks in hypothalamic obesity instead, as the tracker's Syndax record does for its level peak. The levels stand for sales lost later to the pill and to generics, and the engine's curve towards them starts below the path, and below the pace of sales today: by $128M in 2027, $190M in 2028, $142M in 2029, $54M in 2030, $3M in 2031. Those sales carry gross profit that the cost base does not rise with, less the margin the model already credits on them: $64M in 2027, $72M in 2028, $37M in 2029, $15M in 2030, $2M in 2031, present value $161M. With that taken off, the gap runs 2026 $282M, 2027 $184M, 2028 $110M, 2029 $117M, 2030 $85M, 2031 $107M with costs flat and 2026 $282M, 2027 $191M, 2028 $130M, 2029 $150M, 2030 $132M, 2031 $167M with costs growing 3% a year, and the midpoint has a present value of $567M, $7.16 a share. The two bivamelagon trials are charged on their lines although little of their cost was in the quarter; with the Prader-Willi study, not yet begun, left out of that, $157M and $36.21. Not in it: loan interest, HealthCare Royalty and LG Chem's fixed payments, which are debt. Without stock compensation $39M and $42.08 a share after costs. On nine-month costs ($485M a year) $110M and $38.55. Costs 10% higher $197M and $34.22. The yearly figure 20% higher $35.43, 20% lower $38.29.",
+  "untilYear": 2031.9,
+  "untilBasis": "2031.9: the five-year limit; the gap is still open then in the later of the two cases. The largest marketed line keeps exclusivity to 2034.5.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. My cash schedule from $498M (after the loan and LG Chem's first $70M) is lowest at $434M at the end of 2027 with cash costs growing 3% a year, and at $390M at the end of 2027 with costs growing 15% a year. The loan requires at least $50.0M. The company says its September cash alone lasts at least 24 months.",
+  "_method": "Worked out on 25 Dec 2026 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market): the gap between what the company spends, stock compensation counted and one-off items left out, and what the model charges, followed along the patient path behind the two level peaks (as the basis explains) with the cost base flat and growing 3% a year, midpoint taken, for five years at most. The inputs are in cost-base.json in the generator's folder.",
+  "_checkNote": "Second check, 25 Dec 2026. Changed: the yearly figure, from $185M in the first draft to $144M. The calculator was run again on the reviewed lines ($184M along the engine's curves) and the gap is now followed along the patient path behind the level peaks, which takes $161M of present value off; the basis gives the years. Checked and kept: revenue of $351M (Q3 x 4 with the stock build out); the cost base of $518M, with $100M of stock compensation in it and the $2.0M milestone out; the shares of cost of sales; the trials the model charges, taken off once; interest, the royalty financing and the licence payments kept out because they are debt; and the five-year limit, with the gap still open in 2031 in both cases. The raise was rebuilt on a cash schedule: lowest at $434M at the end of 2027, above the loan's $50.0M floor, with the rest of the $750M loan undrawn. Not confirmed: the management discussion of the Q3 10-Q, any cost guidance for 2027, and that the first draw arrived."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bivamelagon-acquired-hypothalamic-obesity",
+  "drug": "bivamelagon",
+  "indication": "Acquired hypothalamic obesity",
+  "evidence": "Placebo-controlled Phase 2, 28 patients, 14 weeks: BMI -9.3% and -7.7% at the two higher doses against +2.2% on placebo. Open label to one year: -16.6% in 7 patients.",
+  "vsStandard": "Close to Imcivree at one year in its best group, in separate trials and with very few patients. A pill in place of a daily injection.",
+  "mechanism": "Proven: Imcivree acts on the same receptor in the same disease.",
+  "path": "BEACON, 150 patients, registry start 25 Jan 2027 and primary completion 26 Feb 2029; launch about autumn 2030 (my estimate).",
+  "risk": "Small numbers so far. The pivotal trial had not started on 25 Dec 2026, which is what keeps the grade below Strong signal.",
+  "provesIt": {
+   "event": "BEACON, Phase 3 (registry primary completion)",
+   "date": "2029-02-26"
+  }
+ },
+ "_verified": true
+}
