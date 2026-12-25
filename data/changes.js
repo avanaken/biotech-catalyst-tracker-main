@@ -9600,5 +9600,22 @@ window.BT.changes = [
    "down": 0
   },
   "companies": []
+ },
+ {
+  "date": "2026-12-25",
+  "builtAt": "2026-12-25T23:34:37.435Z",
+  "checked": [
+   "NGEN",
+   "COGT",
+   "BBIO"
+  ],
+  "summary": "No rNPV moved. Christmas Day, markets closed; the scan found only a routine financing date (NervGen), and two web leads (Cogent's required safety programme, BridgeBio's Welgemda approval) were already on file.",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
  }
 ];

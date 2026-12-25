@@ -41727,7 +41727,7 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 1157.275,
+   "price": 1157.28,
    "priceDate": "2026-12-24",
    "marketCapUSDm": 72376,
    "sharesBasicM": 62.54,
