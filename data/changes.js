@@ -11228,7 +11228,7 @@ window.BT.changes = [
  },
  {
   "date": "2026-12-26",
-  "builtAt": "2026-12-26T04:27:05.878Z",
+  "builtAt": "2026-12-26T23:39:46.442Z",
   "checked": [
    "PRAX",
    "BBIO",
@@ -11241,7 +11241,7 @@ window.BT.changes = [
    "RVMD",
    "SMMT"
   ],
-  "summary": "Ten company records (Praxis, BridgeBio, Axsome, Cytokinetics, NewAmsterdam, TG Therapeutics, Cullinan, Rigel, Revolution Medicines and Summit) were given a full review on 26 Dec 2026, each checked by a second model and given its first costs test. The model value fell for nine and rose slightly for Rigel, and at the 24 Dec 2026 close only Rigel trades below its model value or its value after costs.",
+  "summary": "Ten company records (Praxis, BridgeBio, Axsome, Cytokinetics, NewAmsterdam, TG Therapeutics, Cullinan, Rigel, Revolution Medicines and Summit) were given a full review on 26 Dec 2026, each checked by a second model and given its first costs test. The model value fell for nine and rose slightly for Rigel, and at the 24 Dec 2026 close only Rigel trades below its model value or its value after costs. Later the same day: Evening run on Saturday 26 Dec 2026: the news scan found nothing for any of the 278 tracked companies and a web search found no tracked-company news, so no rNPV moved in this run.",
   "totals": {
    "companies": 10,
    "assets": 57,

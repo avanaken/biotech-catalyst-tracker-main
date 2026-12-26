@@ -241,7 +241,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 42.56,
    "analystRatingSummary": "StockAnalysis (secondary source, read 22 Dec 2026): 9 Strong Buy and 2 Hold; mean target $42.56, median $52, low $15, high $56; sales forecast for next year $69.62M. One broker cut its peak sales figure to $2.4B and its target to $44 after the approval. Reported as facts, not used as inputs.",
-   "week52High": 37.75,
+   "week52High": 37.7,
    "week52Low": 12.41
   },
   "valuation": {
@@ -17199,7 +17199,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 1427.9,
    "consensusPriceTargetUSD": 693,
    "analystRatingSummary": "18 analysts (stockanalysis.com, updated 24 Dec 2026, secondary): 14 strong buy, 3 buy, 1 hold; mean target $693, median $650, range $504 to $962. Average revenue estimate for 2026: about $1.6B. For 2027: about $2.19B in the tracker's November reading; Citi $2.25B (press).",
-   "week52High": 608.34,
+   "week52High": 599.98,
    "week52Low": 353.54
   },
   "valuation": {
@@ -21060,7 +21060,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 72.83,
    "analystRatingSummary": "19 analysts: 14 Strong Buy, 5 Buy, 0 Hold, 0 Sell; mean target $72.83, median $71, range $55 to $91 (stockanalysis.com, updated 24 Nov 2026)",
    "week52High": 49.7,
-   "week52Low": 12.7
+   "week52Low": 12.85
   },
   "valuation": {
    "discountRatePct": 12,
@@ -29259,7 +29259,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 519.2,
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
-   "week52High": 19.531,
+   "week52High": 19.4,
    "week52Low": 7.21
   },
   "valuation": {
@@ -45376,7 +45376,7 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 1157.28,
+   "price": 1157.275,
    "priceDate": "2026-12-24",
    "marketCapUSDm": 72376,
    "sharesBasicM": 62.54,
@@ -81161,7 +81161,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 46.78,
    "analystRatingSummary": "10 analysts (S&P Global data on stockanalysis.com, updated 18 Nov 2026; secondary): 9 Strong Buy, 1 Buy; mean target $46.78, median $45, range $40 to $59. Latest named: Wedbush $40 (18 Nov 2026), H.C. Wainwright $45 and LifeSci Capital $45 (16 Nov), Guggenheim $59 from $60 (6 Nov), Leerink $51 (5 Nov). No published peak-sales estimate for DMR-001 was found; consensus revenue for 2027 and later is behind a paywall.",
-   "week52High": 38.325,
+   "week52High": 36,
    "week52Low": 16.5
   },
   "valuation": {
@@ -87283,7 +87283,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 25.4,
    "analystRatingSummary": "StockAnalysis (secondary source, updated 18 Dec 2026): 10 analysts, average $25.40, median $23, range $21 to $35; 6 strong buy, 2 buy, 2 hold.",
    "week52High": 24.28,
-   "week52Low": 3.355
+   "week52Low": 3.36
   },
   "valuation": {
    "discountRatePct": 12,
@@ -94232,7 +94232,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 40,
    "analystRatingSummary": "Secondary sources, November 2026: nine analysts, average target about $40, range $32 to $65; one other average is $41.78. The tracker's data service has consensus sales of $201M in 2030 and $889M in 2032. No published peak-sales figure for GH001 was found.",
    "week52High": 31.439,
-   "week52Low": 12.242
+   "week52Low": 12.395
   },
   "valuation": {
    "discountRatePct": 12,
@@ -99754,7 +99754,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 78.4,
    "consensusPriceTargetUSD": 75.33,
    "analystRatingSummary": "StockAnalysis (secondary source, read 26 Dec 2026): eight analysts, average target $75.33, median $77, range $9 to $160. The targets are recent: the four latest shown were restated on 1 and 11 Dec 2026, after the split and the FDA's acceptance, at $9 (Barclays, rated sell), $33 (Wedbush, rated hold), $64, cut from $100 (Leerink, rated buy) and $90 (H.C. Wainwright, rated buy). Even a sure approval gives $16.32 in this model, so the higher targets rest on much larger sales, or on a share count without the pre-funded warrants; what they assume was not found. Revenue of $78.4M in twelve months was all from Chiesi and has ended; $37.1M of it was a release of deferred revenue with no cash.",
-   "week52High": 276.8,
+   "week52High": 268,
    "week52Low": 7.62
   },
   "valuation": {
@@ -113300,7 +113300,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0.3,
    "consensusPriceTargetUSD": 6.33,
    "analystRatingSummary": "StockAnalysis (secondary, estimates of 30 Nov 2026, read 22 Dec 2026): 3 analysts, average target $6.33, range $5 to $8, consensus Strong Buy; average sales forecast for 2027 $83.9M. Reported as facts, not used as inputs. The company gives no sales guidance.",
-   "week52High": 2.31,
+   "week52High": 2.17,
    "week52Low": 0.56
   },
   "valuation": {
@@ -123229,7 +123229,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 40.8,
    "consensusPriceTargetUSD": 20,
    "analystRatingSummary": "StockAnalysis (secondary, November 2026, not re-checked): 7 analysts, average $20, median $19, range $16 to $25. Revenue is the last four quarters; $40.0M of the $40.8M is two one-off Takeda milestones.",
-   "week52High": 21.45,
+   "week52High": 21.055,
    "week52Low": 8.98
   },
   "valuation": {
@@ -134907,7 +134907,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 37.88,
    "analystRatingSummary": "Data sites, not a primary source (read 22 Dec 2026): an average target of about $37.88 (Investing.com, seven positive ratings and one negative). Lucid Capital Markets, when it began coverage on 26 Sep 2025 (a news report on Investing.com), had peak ronde-cel sales of about $2.2 billion by 2039 before any weighting for risk, with odds of 55% in third line and 35% in second line. A consensus of $1.1 billion of revenue in 2032 is in the tracker's first-pass screen; its source could not be checked.",
-   "week52High": 38.63,
+   "week52High": 37,
    "week52Low": 7.195
   },
   "valuation": {
@@ -148791,7 +148791,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 201.7,
    "consensusPriceTargetUSD": 12.4,
    "analystRatingSummary": "8 Strong Buy, 3 Buy, 1 Hold (12 analysts); mean target $12.40, median $11.50, range $7 to $21 per stockanalysis.com, Nov 2026. Finviz shows 13 analysts (12 Buy, 1 Hold).",
-   "week52High": 9.56,
+   "week52High": 9.435,
    "week52Low": 3.71
   },
   "valuation": {
@@ -166435,7 +166435,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 4.15,
-   "week52Low": 1.03
+   "week52Low": 1.04
   },
   "valuation": {
    "discountRatePct": 12,
@@ -204993,7 +204993,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 10.3,
    "consensusPriceTargetUSD": 69.93,
    "analystRatingSummary": "14 analysts (StockAnalysis, read 22 Dec 2026, secondary): 10 Strong Buy, 1 Buy, 3 Hold; average target $69.93, median $75, range $29 to $100. Average sales estimates: $30.0M in 2026 and $250.0M in 2027.",
-   "week52High": 55.465,
+   "week52High": 53.76,
    "week52Low": 25.08
   },
   "valuation": {
@@ -213518,7 +213518,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 11,
    "consensusPriceTargetUSD": 49.13,
    "analystRatingSummary": "StockAnalysis (secondary source, read 22 Dec 2026): 8 analysts, average target $49.13, range $44 to $59. Other data sites show averages from about $35 to $48 and look older. The $11.0M of revenue is licence income ($1.0M from Tenacia and $10.0M from Bristol Myers Squibb); Zenas has no product sales. Quarterly operating cost is Q3 2026 research and overhead ($58.5M and $27.4M), without $27.5M of licence milestones.",
-   "week52High": 43.17,
+   "week52High": 42.685,
    "week52Low": 13.5
   },
   "valuation": {
