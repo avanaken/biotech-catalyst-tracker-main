@@ -11227,7 +11227,7 @@
   },
   {
    "date": "2026-12-26",
-   "builtAt": "2026-12-26T04:27:05.878Z",
+   "builtAt": "2026-12-26T17:24:56.338Z",
    "checked": [
     "PRAX",
     "BBIO",
@@ -11238,9 +11238,10 @@
     "CGEM",
     "RIGL",
     "RVMD",
-    "SMMT"
+    "SMMT",
+    "BIIB"
    ],
-   "summary": "Ten company records (Praxis, BridgeBio, Axsome, Cytokinetics, NewAmsterdam, TG Therapeutics, Cullinan, Rigel, Revolution Medicines and Summit) were given a full review on 26 Dec 2026, each checked by a second model and given its first costs test. The model value fell for nine and rose slightly for Rigel, and at the 24 Dec 2026 close only Rigel trades below its model value or its value after costs.",
+   "summary": "Ten company records (Praxis, BridgeBio, Axsome, Cytokinetics, NewAmsterdam, TG Therapeutics, Cullinan, Rigel, Revolution Medicines and Summit) were given a full review on 26 Dec 2026, each checked by a second model and given its first costs test. The model value fell for nine and rose slightly for Rigel, and at the 24 Dec 2026 close only Rigel trades below its model value or its value after costs. Later the same day: A line for felzartamab in primary membranous nephropathy, a kidney disease, was added to the Biogen record on request, and the end of exclusivity of the same drug's IgA nephropathy line was corrected from 2042.7 to 2040.2. Biogen's model value moves from $190.20 to $189.63 a share and its value after costs from $97.95 to $97.76. Biogen has no row in this entry because its record joined the tracker after the last nightly update, so the log starts it at the new value.",
    "totals": {
     "companies": 10,
     "assets": 57,
