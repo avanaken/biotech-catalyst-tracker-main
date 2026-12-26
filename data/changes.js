@@ -9603,8 +9603,11 @@ window.BT.changes = [
  },
  {
   "date": "2026-12-25",
-  "builtAt": "2026-12-25T15:23:04.465Z",
+  "builtAt": "2026-12-26T02:20:02.253Z",
   "checked": [
+   "NGEN",
+   "COGT",
+   "BBIO",
    "MDGL",
    "VIR",
    "GPCR",
@@ -9616,7 +9619,7 @@ window.BT.changes = [
    "CMPX",
    "GNLX"
   ],
-  "summary": "Ten company records (Madrigal, Vir, Structure, Omeros, MoonLake, Ardelyx, Solid Biosciences, Immuneering, Compass and Genelux) were given a full review on 25 Dec 2026, each checked by a second model. The model value fell for all ten and, at the 24 Dec 2026 close, all ten trade above their value after costs; only Ardelyx and Immuneering trade below their model value before those costs.",
+  "summary": "No rNPV moved. Christmas Day, markets closed; the scan found only a routine financing date (NervGen), and two web leads (Cogent's required safety programme, BridgeBio's Welgemda approval) were already on file. Later the same day: Ten company records (Madrigal, Vir, Structure, Omeros, MoonLake, Ardelyx, Solid Biosciences, Immuneering, Compass and Genelux) were given a full review on 25 Dec 2026, each checked by a second model. The model value fell for all ten and, at the 24 Dec 2026 close, all ten trade above their value after costs; only Ardelyx and Immuneering trade below their model value before those costs.",
   "totals": {
    "companies": 10,
    "assets": 27,
