@@ -1,0 +1,714 @@
+{
+  "ticker": "KARD",
+  "name": "Kardigan, Inc.",
+  "exchange": "Nasdaq",
+  "hq": "South San Francisco, California",
+  "website": "https://kardigan.bio",
+  "status": "independent",
+  "statusNote": "Independent; listed on Nasdaq since June 2026. SEC's filing list, read on 26 Dec 2026, shows nothing after the 10-Q and results of 12 Nov 2026: no offering, takeover filing or strategic review. A headline of 17 Dec 2026 about a $460M raise matches the June IPO exactly and no filing supports a new one. One director, affiliated with a holder of 8.8%, resigned on 29 Sep 2026, not over any disagreement. Web searches on 26 Dec 2026, in the second check, found no company news after 12 Nov 2026. The company's own news page could not be opened, so a release that was not filed with the SEC could still be missing.",
+  "profile": "clinical_stage",
+  "oneLiner": "Kardigan develops heart drugs that larger companies set aside: danicamtiv for genetic dilated cardiomyopathy, ataciguat for aortic stenosis and tonlamarsen for severe hypertension. All three report placebo-controlled data in 2027.",
+  "whyOnList": "Added on request on 26 Dec 2026. At $13.63 the market value is $1,275.7M. Less $591.4M of cash, the market pays about $684M for three drugs with no controlled win on a measure that supports approval. The model gives danicamtiv -$55.5M, ataciguat -$59.3M and tonlamarsen -$49.3M after their odds and costs, so the shares come to $3.90 (-71%), less than the $5.40 of cash per share, and $1.29 (-91%) after the overhead and staff the drug lines leave out. Even if all three approvals were certain the value would be $10.58, below the price.",
+  "therapeuticAreas": [
+    "Cardiovascular",
+    "Dilated cardiomyopathy",
+    "Aortic stenosis",
+    "Hypertension"
+  ],
+  "market": {
+    "price": 13.63,
+    "priceDate": "2026-12-24",
+    "marketCapUSDm": 1275.7,
+    "sharesBasicM": 93.597,
+    "sharesDilutedM": 109.62,
+    "sharesNote": "Basic: 93,597,398 common shares at 9 Nov 2026 (10-Q cover). Diluted 109.62M by the treasury-stock method at $13.63. Options: 26,045,046 at an average $6.36 (30 Sep 2026). Of these, 12,946,475 are the chief executive's (4,277,389 at $1.35, 1,400,974 at $5.80 and 7,268,112 at $9.42) and add 6.90M net; the other 13.1M, at about $6.36, add 6.99M net; 2,131,436 stock units are counted in full: 93.60 + 6.90 + 6.99 + 2.13 = 109.62M. The chief executive's awards vest on service (to 6 June 2027 for the first two) and on the company reaching market valuation levels that the filing does not give. They are counted, which is the cautious reading and the one the tracker's reviewed records take for awards whose price or valuation hurdles are not disclosed (First Tracks, Celcuity, Adlai Nortye). The first draft left them out because none had vested; the first two cannot vest before the service date whatever the valuation, so that says little about the levels. Without them the count is 102.72M and the value $4.16 before costs and $1.37 after. The other options are counted at their average price because the filing gives no table by price. Options granted above $13.63 since the IPO add nothing, and the rest then add more than the average suggests: by my estimate from the 14,683,439 options granted in nine months of 2026 at an average $9.19, between nothing and about 1.0M more shares, under 1%. 1,752,080 warrants at $13.41 can be used only at a $5.0 billion valuation and are left out. No pre-funded warrants, preferred stock or convertible notes. The basic count includes about 1.3M shares not yet vested.",
+    "cashUSDm": 591.4,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash and equivalents $78.9M, short-term investments $392.9M and long-term investments $119.6M at 30 Sep 2026 = $591.4M (10-Q). Restricted cash of $0.5M is left out. No financing has closed since. Spending since that date is not deducted, as in the other records; operating cash use was $59.9M in Q3 2026 and $167.2M in nine months.",
+    "debtUSDm": 0,
+    "debtNote": "No loans, notes or royalty financing. Left out: $29.6M of contingent payments on the balance sheet. $25.6M of that is the fair value of up to $200.0M owed to former holders of Prolaio, a data company bought in 2025, but only if Kardigan is valued at $5.0B, $6.0B and $12.0B by May 2032; insiders are among the recipients. $4.0M is for sales milestones of an older Prolaio purchase. Counting the whole $29.6M would take $0.27 off each share. Leases ($12.7M) are in the yearly spending.",
+    "quarterlyOpexUSDm": 86.6,
+    "runwayGuidance": "12 Nov 2026: cash supports data readouts across all programmes through 2027 and the start of Phase 3 trials; no end date is given. The IPO prospectus (17 June 2026) said into 2028.",
+    "ltmRevenueUSDm": 0,
+    "consensusPriceTargetUSD": 41,
+    "analystRatingSummary": "The $41 average target comes from the data service behind the tracker's first-pass screen and was not confirmed; the number of analysts was not found. The same service showed forecast revenue of $411M in 2030 and $2,706M in 2032, also not confirmed; whether these are weighted for the odds is not known. A stock data site showed an average target of $38.80 from five analysts on 26 Dec 2026 (a search summary of stockanalysis.com; not confirmed)."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is counted. No partner owes Kardigan a payment. Not valued: KAR-141, an oral PAR4 blocker for clotting licensed from Bristol Myers Squibb, for which no Kardigan trial is registered (its cost is in the yearly spending); the Prolaio data platform, carried at about $26.6M with other intangibles; and tax losses, about $56.5M federal at the end of 2025 with $7.6M of research credits, because the tracker does not value tax losses. The company pays no income tax now; the model taxes future profit at 21%.",
+  "thesis": {
+    "bull": [
+      "Danicamtiv raised the ejection fraction by 8.8 points in people with MYH7 variants and 5.9 with TTN variants (open-label, 26 people), and no drug is approved for genetic dilated cardiomyopathy.",
+      "Three placebo-controlled readouts fall within 2027, and the cash of $591.4M covers them.",
+      "Ataciguat aims at about one million US patients with moderate aortic stenosis who have no drug at all, and slowed valve calcium in a small placebo-controlled trial.",
+      "Bristol Myers Squibb kept a right to negotiate first after danicamtiv's Phase 2 data, so a good result could bring a partner quickly.",
+      "The model counts no patent extension for danicamtiv, because none can be requested before approval; the law allows up to five years, which would lift the value to $4.60 before costs and $1.67 after."
+    ],
+    "bear": [
+      "The closest drug to danicamtiv, omecamtiv mecarbil, failed to improve peak oxygen uptake in 276 people, and that is danicamtiv's Phase 3 measure.",
+      "Tonlamarsen missed on blood pressure (difference 0.1 mm Hg, p = 0.97) and was moved to a narrower, untested use.",
+      "The only patent family found for ataciguat expires in 2033, about when it could launch, and three royalties are owed on it.",
+      "The ataciguat and tonlamarsen readouts both slipped from the first to the second half of 2027.",
+      "Overhead and staff cost about $250M a year beyond the trials, a present value of $1,036.5M to 2032.5, and on the model about $1,120M more must be raised."
+    ],
+    "keyDebate": "Are three unproven heart drugs worth the $684M the market pays beyond cash? The model says no: they come to -$164.1M after their own costs, because the odds are low (25%, 10% and 6%), royalties take part of each sale, and the protected years the rules count are few for danicamtiv and ataciguat. The price would need danicamtiv to sell about $10,550M a year at 25% odds, or about $2,650M if its approval were certain. The danicamtiv result in the second quarter of 2027 is the first real test."
+  },
+  "catalysts": [
+    {
+      "date": "2027-03-31",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "By about 31 Mar 2027 (my estimate)",
+      "certainty": "estimated",
+      "event": "First annual report and full-year 2026 results: cash, runway wording and the patent list",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "low",
+      "winLooksLike": "Cash near $530M at 31 Dec 2026, a dated runway, and a composition patent or longer protection for ataciguat.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+    },
+    {
+      "date": "2027-04-01",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "2Q 2027 (guided)",
+      "certainty": "guided",
+      "event": "Danicamtiv Phase 2b topline (KINSHIP-DCM): left atrial function at week 26 against placebo in genetic DCM",
+      "assetId": "danicamtiv-genetic-dcm",
+      "type": "Phase 2 readout",
+      "importance": "high",
+      "posPct": 58,
+      "winLooksLike": "A clear gain in atrial function and ejection fraction against placebo in MYH7 and TTN carriers, a trend on peak oxygen uptake, and no new liver or heart-rhythm signal.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+    },
+    {
+      "date": "2027-04-01",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "1H 2027 (guided); the week-24 look it follows cannot be complete before about late April, 24 weeks after enrolment ended on 6 Nov 2026 (my arithmetic)",
+      "certainty": "guided",
+      "event": "Ataciguat Phase 3 plan update, after an internal look at week-24 data",
+      "assetId": "ataciguat-aortic-stenosis",
+      "type": "Pipeline",
+      "importance": "medium",
+      "winLooksLike": "A design with a measure the FDA has agreed, a stated size and cost, and a start date.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+    },
+    {
+      "date": "2027-07-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2H 2027 (guided; was 1H 2027)",
+      "certainty": "guided",
+      "event": "Ataciguat Phase 2b topline (KATALYST-AV): aortic valve calcium at week 48",
+      "assetId": "ataciguat-aortic-stenosis",
+      "type": "Phase 2 readout",
+      "importance": "high",
+      "posPct": 45,
+      "winLooksLike": "Slower calcium growth against placebo, with valve area moving the same way.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+    },
+    {
+      "date": "2027-07-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2H 2027 (guided; was 1H 2027)",
+      "certainty": "guided",
+      "event": "Tonlamarsen Phase 2b topline (KARDINAL-ASH) after acute severe hypertension",
+      "assetId": "tonlamarsen-acute-severe-hypertension",
+      "type": "Phase 2 readout",
+      "importance": "medium",
+      "posPct": 40,
+      "winLooksLike": "A blood pressure fall against placebo, not only lower angiotensinogen.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+    },
+    {
+      "date": "2027-09-30",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "Sep 2027 (registry primary completion; results would follow)",
+      "certainty": "estimated",
+      "event": "Omecamtiv mecarbil COMET-HF Phase 3 completes: the same drug class in severe heart failure",
+      "assetId": "danicamtiv-genetic-dcm",
+      "type": "Competitor readout",
+      "importance": "medium",
+      "winLooksLike": "A clear cut in heart failure events would support the class; a miss would weigh on danicamtiv.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06736574"
+    },
+    {
+      "date": "2028-01-01",
+      "windowEnd": "2028-05-31",
+      "dateLabel": "By about early 2028 (my estimate)",
+      "certainty": "estimated",
+      "event": "Share sale or partnership to pay for the Phase 3 trials",
+      "assetId": "",
+      "type": "Financing",
+      "importance": "medium",
+      "winLooksLike": "Money raised after good data, above the $16.00 IPO price, or a partner taking a share of the Phase 3 cost.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "danicamtiv-genetic-dcm",
+      "drug": "Danicamtiv",
+      "brand": "none yet",
+      "codes": "danicamtiv; formerly MYK-491",
+      "indication": "Genetic dilated cardiomyopathy (DCM), mainly from MYH7 and TTN variants, adults",
+      "modality": "small molecule, oral",
+      "target": "Cardiac myosin (activator)",
+      "mechanism": "An oral drug, taken twice a day, that makes more myosin heads available to pull on the heart muscle fibre, so that a weakly pumping heart contracts harder. It works in the opposite direction to Camzyos and Myqorzo, which calm an over-contracting heart.",
+      "stage": "Phase 3",
+      "stageDetail": "Entered as Phase 3, because the Phase 3 part of the Phase 2b/3 trial, meant to support approval, has been enrolling since August 2026. That runs ahead of the evidence: the Phase 2b part, the first placebo-controlled test in this disease, has not read out. KINSHIP-DCM (NCT07210723, 332 planned, 2:1 against placebo): Part 1, about 80 people, measures left atrial function at week 26 and is fully enrolled in both cohorts; Part 2, about 250 people, measures peak oxygen uptake at week 26 in Cohort 1 (MYH7 and TTN variants; the split by part is a search extract). The Phase 2b result is due in the second quarter of 2027 and may change Part 2. The registry gives a start of 13 Feb 2026 and primary completion in September 2027, which looks early; the prospectus says the trial was initiated in October 2025.",
+      "designations": "None found in the filings and releases read; absence only, not proof.",
+      "rights": "Licensed worldwide from MyoKardia (Bristol Myers Squibb) in November 2024. Owed: up to $42.5M of development and regulatory milestones, up to $265.0M of sales milestones for each of the first two products, and tiered royalties from a subteen to a high-teen percentage of sales. No milestone had been paid at 30 Sep 2026. Bristol has a right of first negotiation after the first Phase 2 and the first Phase 3 data.",
+      "econType": "owned",
+      "netMarginPct": 39,
+      "econNote": "My estimate. US sales (84%) at 60% before royalties, the bottom of the tracker's range for an owned specialty drug and the figure its Edgewise record uses; elsewhere (16%) at 25%: 54.4%. Less about 14 points for the royalty: the filed range runs from a subteen to a high-teen percentage, the tiers are blacked out, and 14 is a middle reading. Less about 1.4 points for sales milestones, of which I assume a part of the $265.0M falls due. Result 39%. The development milestones are in the development cost, not here. With no royalty or milestone owed (54%) the value is $4.25 before costs and $1.47 after.",
+      "peakSalesUSDm": 900,
+      "peakSalesBasis": "My estimate, built from patients. No forecast for this drug was confirmed. US patients (company figures, search extracts of the S-1): 40,000 to 50,000 people have DCM with a harmful sarcomere variant, mostly MYH7 and TTN, and up to 150,000 to 200,000 have genetic DCM in the wider sense. Group 1: 45,000, of whom 60% are known from a gene test by the mid 2030s, 60% of those fit the label (ejection fraction 45% or less and symptoms on full treatment) and 45% are treated = 7,290. Group 2, the other 130,000: 40% identified, half of them eligible = 26,000; 27% treated if the label or payers cover them, which I put at one chance in two = 3,510. Together 10,800 people at about $70,000 net a year, the net price the tracker's Cytokinetics and Edgewise records assume for heart muscle drugs (Myqorzo lists at $108,400) = $756M. Elsewhere $144M, 16% of the total as in those records. Total $900M. Because the model ends exclusivity six years after launch, modelled sales reach $833M in 2035, not the full $900M. Every percentage is mine. The one-in-two for Group 2 is about the width of the label; the odds below are for approval in Group 1, so no risk is counted twice. Half: $3.44 before costs and $1.06 after. Double: $4.81 before costs and $1.78 after.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2030.5,
+      "yearsToPeak": 6,
+      "loeYear": 2036.5,
+      "loeBasis": "Mid 2036. The patent on the molecule (US 9,925,177) was filed on 21 Jan 2016, so it ends on 21 Jan 2036 before any adjustment (patent database, read 26 Dec 2026; its claims were not read). The prospectus also gives 2036 (search extract). Five years of US new-drug exclusivity from a mid-2030 approval end in mid 2035, and a generic filed then needs about a year to be cleared, the reckoning this record also uses for ataciguat; one filed a year sooner with a patent challenge would still wait for the patent to end unless it won. Both point to 2036. A granted US patent on the solid form is expected to expire in 2040, and families on use and manufacture in 2039 to 2041, but these rest on search extracts of the prospectus, could not be confirmed at the source, and their claims were not read, so they are not relied on. The tracker's reviewed records of unapproved pills (Braveheart, Edgewise, GH Research) also use the patent on the molecule and leave crystal-form patents out. If the solid-form patent kept generics out to mid 2040: $4.53 before costs and $1.63 after. If it only delayed them while it was fought in court, the law can hold a generic's approval for up to seven and a half years from the brand's approval, to about the start of 2038: $4.17 before costs and $1.43 after. No extension is counted, because none can be requested before approval; five years on the 2036 patent would reach January 2041: $4.60 before costs and $1.67 after. The first draft used mid 2040. Medicare price-setting could reach a small molecule about nine years after approval, after exclusivity ends here, so no cut is modelled.",
+      "remainingDevCostUSDm": 190,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 58,
+      "posApprovalPct": 25,
+      "posBaseRatePct": 60,
+      "posRationale": "Base rate for Phase 3 about 60%. That rate assumes a finished, positive Phase 2, and there is none here, so the odds start in practice from the Phase 2 base of about 25%. For: the drug acts on the fault itself in a group chosen by gene; in the open-label Phase 2a the ejection fraction rose 8.8 points with MYH7 variants (12 people) and 5.9 with TTN (14), a measure less open to placebo effect than symptoms; and peak oxygen uptake has carried approvals in hypertrophic cardiomyopathy. Against, and just as heavy: the closest precedent failed on this very measure. Omecamtiv mecarbil, the same class, did not improve peak oxygen uptake in 276 people with heart failure (METEORIC-HF, JAMA 2022, 20 weeks, ejection fraction 35% or less: -0.45 mL/kg/min against placebo, p = 0.13; read again on PubMed in the second check), and the FDA turned that drug down in February 2023 (Cytokinetics annual report, as the tracker's Cytokinetics record cites it). No drug of the class is approved. The danicamtiv data have no placebo group and are mostly two weeks long. Liver enzymes stopped two people on the top dose (search extract). My chain: 58% that the Phase 2b succeeds, about 48% that the Phase 3 then does, about 90% that approval follows = 25%. At 15%: $3.54 before costs and $1.10 after. At 35%: $4.26 before costs and $1.48 after. At the plain Phase 3 rate of 60%: $5.17 before costs and $1.99 after.",
+      "keyTrial": "KINSHIP-DCM (NCT07210723): randomised, placebo-controlled Phase 2b/3; ejection fraction 45% or less, NYHA class II to IV, peak oxygen uptake 80% or less of predicted, on stable full treatment. Part 1 primary: left atrial function index at week 26. Part 2 primary: peak oxygen uptake at week 26, both in Cohort 1.",
+      "efficacy": "Phase 2a, open-label, 41 people, no placebo (J Am Coll Cardiol 2025): from an average ejection fraction of 33.4%, the change after the second treatment was +8.8 points with MYH7 variants (12 people; 95% interval 5.0 to 12.6), +5.9 with TTN (14; 2.6 to 9.3) and +4.4 with other causes (15; -0.9 to 9.7, so not clearly different from zero). A longer part with 19 people found week 2 gains like the first part; Bristol ended it early for business reasons (search extract).",
+      "safety": "Phase 2a: side effects in 22 of 41 (53.7%), all mild or moderate, one stop; troponin rose without symptoms in 3. Longer part: two people on the highest dose stopped for raised liver enzymes and five of 19 had serious events (search extracts, not confirmed). Across trials the prospectus lists as treatment-related, in the investigators' view, one complete heart block, and severe liver injury with kidney injury in one person; the sponsor at the time judged the liver and kidney events unrelated to the drug, citing other causes.",
+      "evidenceGaps": "No placebo-controlled result in this disease; no peak oxygen uptake data; safety beyond a few months; whether the FDA has agreed the endpoint; how many patients are diagnosed; exact royalty tiers.",
+      "nextCatalyst": "Phase 2b topline, second quarter of 2027 (guided).",
+      "competition": "No drug is approved for genetic DCM; care is guideline heart failure medicine. Omecamtiv mecarbil (Cytokinetics), the same class, is in a second Phase 3, COMET-HF, in severely reduced ejection fraction, with primary completion in September 2027. Gene therapies and silencing drugs for BAG3, LMNA and PLN forms are in early trials; none found targets MYH7 or TTN.",
+      "categoryName": "Dilated cardiomyopathy: myosin activators",
+      "categoryArea": "Cardiovascular",
+      "categoryComparators": "Omecamtiv mecarbil (Cytokinetics, Phase 3 in heart failure); guideline heart failure drugs; early gene therapies for other DCM genes",
+      "risks": [
+        "The Phase 2b shows no gain against placebo, or a gain in atrial function that does not carry to exercise",
+        "Peak oxygen uptake misses, as it did for omecamtiv mecarbil",
+        "Liver injury or heart block appears in the larger trial",
+        "Few patients are gene-tested, or the label covers MYH7 and TTN variants only",
+        "Protection ends in 2036 unless the solid-form patent holds or an extension is granted"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07210723 (KINSHIP-DCM, danicamtiv Phase 2b/3)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07210723"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07771465 (danicamtiv open-label extension)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07771465"
+        },
+        {
+          "name": "Danicamtiv Phase 2 open-label trial in dilated cardiomyopathy, J Am Coll Cardiol 2025 (PubMed)",
+          "date": "2025.09.29",
+          "url": "https://doi.org/10.1016/j.jacc.2025.09.1511"
+        },
+        {
+          "name": "METEORIC-HF: omecamtiv mecarbil and exercise capacity, JAMA 2022;328:259-269 (PubMed 35852527)",
+          "date": "2022.07.19",
+          "url": "https://doi.org/10.1001/jama.2022.11016"
+        },
+        {
+          "name": "Kardigan Q3 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+        },
+        {
+          "name": "Kardigan Q2 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.08.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343395/ck0002123613-ex99_1.htm"
+        },
+        {
+          "name": "Kardigan Q3 2026 Form 10-Q, licence note (milestones, royalties, Prolaio)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/R14.htm"
+        },
+        {
+          "name": "Licence with MyoKardia (Bristol Myers Squibb) for danicamtiv (S-1 Exhibit 10.10)",
+          "date": "2026.05.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1010.htm"
+        },
+        {
+          "name": "Kardigan IPO prospectus (424B4; safety, lock-up, use of proceeds; patents and market sizes seen only as search extracts)",
+          "date": "2026.06.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526276096/d107928d424b4.htm"
+        },
+        {
+          "name": "Google Patents: US 9,925,177 B2, MyoKardia, 4-methylsulfonyl-substituted piperidine urea compounds (filing date and anticipated expiry; claims not read)",
+          "date": "2026.12.26",
+          "url": "https://patents.google.com/patent/US9925177B2/en"
+        },
+        {
+          "name": "Cytokinetics 10-K for 2025 (the FDA's February 2023 complete response letter for omecamtiv mecarbil), as cited in the tracker's Cytokinetics record",
+          "date": "2026.02.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/cytk-20251231.htm"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT06736574 (COMET-HF, omecamtiv mecarbil Phase 3)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT06736574"
+        },
+        {
+          "name": "Managed Healthcare Executive: Myqorzo list price (trade press)",
+          "date": "2026.02.01",
+          "url": "https://www.managedhealthcareexecutive.com/view/myqorzo-is-now-available-for-rare-heart-condition-at-a-108-400-annual-price"
+        }
+      ]
+    },
+    {
+      "id": "ataciguat-aortic-stenosis",
+      "drug": "Ataciguat",
+      "brand": "none yet",
+      "codes": "ataciguat; formerly HMR1766",
+      "indication": "Moderate calcific aortic valve stenosis, adults",
+      "modality": "small molecule, oral",
+      "target": "Soluble guanylate cyclase (activator)",
+      "mechanism": "An oral drug that switches soluble guanylate cyclase back on after oxidation has disabled it. In the aortic valve this is meant to slow the build-up of calcium that stiffens and narrows it.",
+      "stage": "Phase 2",
+      "stageDetail": "Phase 2. KATALYST-AV (NCT07001800) is filed on the registry as Phase 2/3, but no Phase 3 part has started. The Phase 2b is placebo-controlled and fully enrolled at 156 people (6 Nov 2026). On that date the primary measure, valve calcium, was moved from week 24 to week 48, so the public result slipped from the first to the second half of 2027; the company says the change was made blind and not for safety. The week-24 look is now internal. An update on the Phase 3 plan is due in the first half of 2027. The registry still shows a Phase 3 part of about 1,144 people with valve area and peak oxygen uptake as joint primary measures; the company now says size and measures will be set after the Phase 2b.",
+      "designations": "None found in the filings and releases read; absence only.",
+      "rights": "Three parties are paid. Former holders of Rancho Santa Fe Bio, bought in June 2024: up to $26.5M of development and $249.5M of sales milestones and a low single-digit royalty; $3.0M has been paid for a first development milestone. Sanofi: $525,000 upfront, up to $14.8M of commercial milestones and a low- to mid-single-digit royalty. Mayo: $0.3M and $1.3M of milestones and a royalty from mid single digits to a subteen percentage.",
+      "econType": "owned",
+      "netMarginPct": 34,
+      "econNote": "My estimate. US sales (85%) at 55% before royalties, lower than for danicamtiv because about a million patients need a larger sales force; elsewhere (15%) at 25%: 50.5%. Less about 15 points for three stacked royalties: I read the filed ranges as about 8% to 20% together. Less about 1.5 points for sales milestones ($265.6M in all; I assume a part falls due). Result 34%.",
+      "peakSalesUSDm": 1500,
+      "peakSalesBasis": "My estimate; no treatment exists, so no price does. The company counts about one million US patients with moderate disease (search extract). I take 13% of them, 130,000 people, at about $9,800 net a year = $1,275M; elsewhere $225M, 15%. Total $1,500M. If the label is limited to those whose disease moves fast, about 27% in the company's own analysis (270,000 people), the same US sales need 65,000 of them at about $19,600. For scale, Baxfendy, a new blood pressure pill, lists at $10,950. A first drug that delays valve replacement could sell far more, and one that only slows calcium could sell very little. Because exclusivity ends six years after launch, modelled sales peak at $1,470M in 2038. Half: $3.70 before costs and $1.19 after. Double: $4.29 before costs and $1.49 after.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2033,
+      "yearsToPeak": 6,
+      "loeYear": 2039,
+      "loeBasis": "The short life is the main problem. The only patent family found is Mayo's, on the method of use, expected to expire in 2033, the year I model the launch. The patent years come from search extracts of the prospectus: the pages could not be opened that far, so they are not confirmed at the source. No composition patent was found; the molecule was in trials by 2007. What protects sales is regulatory: five years of US exclusivity for a new chemical entity from an early-2033 approval, to 2038 if the drug qualifies, plus about a year before a generic filed then could be cleared = 2039. A patent extension of up to five years on the 2033 patent would also end about 2038. Europe's ten years of data and market protection would run to about 2043, but on a small part of sales. If protection held to 2043 everywhere: $4.17 before costs and $1.43 after.",
+      "remainingDevCostUSDm": 300,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 45,
+      "posApprovalPct": 10,
+      "posBaseRatePct": 25,
+      "posRationale": "Base rate for Phase 2 about 25%. Down 15 points. No drug has slowed aortic stenosis in an adequately sized trial; statins and bone drugs failed. The supporting trial was small: 35 enrolled and 23 in the efficacy set at the main dose (search extract); it slowed calcium but only tended to slow the loss of valve function. In the company's own analysis of about 45,000 people, valve calcium did not tell fast progressors from normal ones, yet it is the Phase 2b's primary measure, so a win may say little about the valve area and exercise a Phase 3 must show. Two serious liver events were reported in earlier trials (search extract). In its favour, the earlier trial was randomised and placebo-controlled, and the calcium effect was large (a 69.8% slower rise at six months, Mayo's release, search extract). Next event: 45% that week-48 calcium separates clearly from placebo. At the plain Phase 2 rate of 25%: $4.10 before costs and $1.39 after.",
+      "keyTrial": "KATALYST-AV Phase 2b (NCT07001800): randomised, placebo-controlled, 156 people with moderate disease; primary, change in aortic valve calcium at week 48.",
+      "efficacy": "Mayo's randomised, placebo-controlled Phase 2 over six months (Circulation 2025): slower progression of valve calcium; the slowing of valve and heart-muscle dysfunction was only a tendency.",
+      "safety": "Nine serious events judged treatment-related across the programme, two of them in the liver, and no sign of low blood pressure (search extracts of the S-1 and prospectus).",
+      "evidenceGaps": "Any effect on valve area, exercise, valve replacement or survival; a composition patent; the Phase 3 design; whether the FDA would accept a measure short of outcomes; a price.",
+      "nextCatalyst": "Phase 3 plan update, first half of 2027; week-48 calcium result, second half of 2027.",
+      "competition": "No approved drug; care is watchful waiting, then valve replacement. Evogliptin's trial (NCT05143177) was stopped with 486 enrolled, for business reasons. Pelacarsen (Novartis) is in a Phase 2 in people with high Lp(a), to 2030. Colchicine is in a 150-person academic Phase 3.",
+      "categoryName": "Calcific aortic stenosis: disease-slowing drugs",
+      "categoryArea": "Cardiovascular",
+      "categoryComparators": "Watchful waiting and valve replacement; pelacarsen (Novartis, Phase 2); colchicine (academic Phase 3)",
+      "risks": [
+        "Valve calcium falls but valve area and exercise do not improve",
+        "About six years of protected sales at best on what was found",
+        "A Phase 3 of more than a thousand people that costs more or takes longer",
+        "Three royalties leave a thin margin",
+        "Liver safety in older patients on long treatment"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07001800 (KATALYST-AV, ataciguat Phase 2/3)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07001800"
+        },
+        {
+          "name": "Kardigan release: KATALYST-AV enrolled, primary endpoint moved to week 48 (8-K Exhibit 99.1)",
+          "date": "2026.11.06",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526451836/ck0002123613-ex99_1.htm"
+        },
+        {
+          "name": "Kardigan Q3 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+        },
+        {
+          "name": "Kardigan Q2 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.08.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343395/ck0002123613-ex99_1.htm"
+        },
+        {
+          "name": "Ataciguat in aortic stenosis, Circulation 2025;151:913-930 (PubMed)",
+          "date": "2025.02.01",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.123.066523"
+        },
+        {
+          "name": "Mayo Clinic release on the ataciguat Phase 2 (seen as a search extract)",
+          "date": "2025.02.01",
+          "url": "https://newsnetwork.mayoclinic.org/discussion/new-drug-may-reduce-need-for-aortic-valve-surgeries-by-slowing-disease-progression/"
+        },
+        {
+          "name": "Aortic valve stenosis in 2026, Atherosclerosis 2026 (PubMed)",
+          "date": "2026.01.01",
+          "url": "https://doi.org/10.1016/j.atherosclerosis.2026.121865"
+        },
+        {
+          "name": "Kardigan Q3 2026 Form 10-Q, licence note (milestones, royalties, Prolaio)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/R14.htm"
+        },
+        {
+          "name": "Licence with Sanofi for ataciguat (S-1 Exhibit 10.13)",
+          "date": "2026.05.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1013.htm"
+        },
+        {
+          "name": "Licence with Mayo for ataciguat (S-1 Exhibit 10.14)",
+          "date": "2026.05.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1014.htm"
+        },
+        {
+          "name": "Kardigan IPO prospectus (424B4; safety, lock-up, use of proceeds; patents and market sizes seen only as search extracts)",
+          "date": "2026.06.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526276096/d107928d424b4.htm"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05143177 (evogliptin in aortic stenosis, terminated)",
+          "date": "2026.08.18",
+          "url": "https://clinicaltrials.gov/study/NCT05143177"
+        }
+      ]
+    },
+    {
+      "id": "tonlamarsen-acute-severe-hypertension",
+      "drug": "Tonlamarsen",
+      "brand": "none yet",
+      "codes": "tonlamarsen; formerly ION904",
+      "indication": "High blood pressure after a hospital stay for acute severe hypertension, adults",
+      "modality": "antisense oligonucleotide",
+      "target": "Angiotensinogen messenger RNA in the liver",
+      "mechanism": "A monthly injection under the skin of an antisense medicine that stops the liver making angiotensinogen, the starting point of the hormone chain that raises blood pressure.",
+      "stage": "Phase 2",
+      "stageDetail": "Phase 2. KARDINAL-ASH (NCT07511361, Phase 2b, 140 planned) is enrolling people recently in hospital with acute severe hypertension. The main measure of its controlled part is angiotensinogen in blood at week 4, not blood pressure, so it is not a trial meant to support approval. The result moved from the first to the second half of 2027; the registry still gives primary completion in December 2026. Its earlier Phase 2 in uncontrolled hypertension missed on blood pressure, and no trial in that wider group is registered now.",
+      "designations": "None found in the filings and releases read; absence only.",
+      "rights": "Licensed worldwide from Ionis in June 2024 for $20.0M. Owed: up to $35.0M of development and regulatory milestones, up to $340.0M of sales milestones and tiered royalties from a subteen to a high-teen percentage. If a large drug company buys Kardigan before approval at a price above a set level, Ionis is also owed a payment in the low tens of millions of dollars.",
+      "econType": "owned",
+      "netMarginPct": 36,
+      "econNote": "My estimate. US sales (85%) at 52% before royalties and elsewhere (15%) at 25%: about 48%. Less about 11 points for the royalty, near the bottom of the filed range because sales are modest, and about 1 point for sales milestones. Result 36%.",
+      "peakSalesUSDm": 500,
+      "peakSalesBasis": "My estimate. The company counts about two million US hospital stays a year with acute severe hypertension (search extract; stays, not people). About 95,000 patient-years of treatment, equal to about one stay in 20, at about $4,500 net, the net price the tracker's Mineralys record assumes for a new blood pressure pill (its Alnylam record assumes $3,300 for a coming injection with this target) = $428M. Elsewhere $72M. Total $500M. Generic pills cost little, and staying on treatment is the hard part in this group, which is the case for a monthly injection. Half: $3.83 before costs and $1.25 after. Double: $4.04 before costs and $1.36 after.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2033,
+      "yearsToPeak": 6,
+      "loeYear": 2041.5,
+      "loeBasis": "The patent family on tonlamarsen itself, granted in the US, Europe, Japan and China, is expected to expire in 2041. The patent years come from search extracts of the prospectus: the pages could not be opened that far, so they are not confirmed at the source. One earlier extract said 2040; two later ones say 2041. I use mid 2041. No extension and no pending family (2043 to 2044) is counted.",
+      "remainingDevCostUSDm": 215,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 40,
+      "posApprovalPct": 6,
+      "posBaseRatePct": 25,
+      "posRationale": "Base rate for Phase 2 about 25%. Down 19 points. In the Phase 2, KARDINAL, five monthly doses lowered angiotensinogen by 67% but blood pressure fell no more than after a single dose: a difference of 0.1 mm Hg (p = 0.97), a missed co-primary measure. The lead author said the fall in angiotensinogen did not track with blood pressure. There was no arm without the drug, so a single dose may have done all the work, but that is a hope, not a result. The new use is untested, the running trial can win without showing a blood pressure effect, and zilebesiran (Alnylam and Roche), the same target, is years ahead in an 11,000-person outcomes trial. In its favour, the target is a validated pathway and the drug does lower its protein. Next event: 40% that the 2027 result shows both the protein and blood pressure falling. At the plain Phase 2 rate of 25%: $4.01 before costs and $1.35 after.",
+      "keyTrial": "KARDINAL-ASH (NCT07511361): two-part Phase 2b, three monthly doses, 15 sites; Part B primary, angiotensinogen at week 4; blood pressure secondary.",
+      "efficacy": "KARDINAL (J Am Coll Cardiol 2026): 206 people took one 90 mg dose and 198 were then randomised to four more monthly doses or placebo. At week 20 angiotensinogen was down 67.2% against 23.0% (met). Office systolic pressure was down 6.7 mm Hg in both groups, difference -0.1, p = 0.97 (missed). Home pressure and the share reaching target did not differ either.",
+      "safety": "Serious events were infrequent and similar between groups in KARDINAL. The prospectus adds three serious events that investigators called related to the drug: raised blood sugar, loss of consciousness, and a fatal kidney failure, which the sponsor judged unrelated.",
+      "evidenceGaps": "Any placebo-controlled blood pressure effect at scale; data in people just out of hospital; the approval path for this use; whether fewer readmissions can be shown.",
+      "nextCatalyst": "KARDINAL-ASH topline, second half of 2027 (guided; first half until November 2026).",
+      "competition": "Zilebesiran (Alnylam and Roche), the same target, in the ZENITH Phase 3 outcomes trial to 2030. Baxfendy (baxdrostat), approved in May 2026, and lorundrostat (Mineralys) lower pressure in hard-to-control hypertension. Many generic pills.",
+      "categoryName": "Hypertension: angiotensinogen-lowering medicines",
+      "categoryArea": "Cardiovascular",
+      "categoryComparators": "Zilebesiran (Alnylam and Roche, Phase 3); Baxfendy (AstraZeneca); lorundrostat (Mineralys); generic blood pressure drugs",
+      "risks": [
+        "Lowering angiotensinogen again fails to lower blood pressure",
+        "Zilebesiran arrives first with outcomes data and fewer injections",
+        "No clear approval path for use after a hospital stay",
+        "Kidney safety in a frail group",
+        "Generic pills and new oral drugs set a low price"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07511361 (KARDINAL-ASH, tonlamarsen Phase 2b)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07511361"
+        },
+        {
+          "name": "KARDINAL Phase 2 of tonlamarsen, J Am Coll Cardiol 2026 (PubMed)",
+          "date": "2026.05.12",
+          "url": "https://doi.org/10.1016/j.jacc.2026.03.034"
+        },
+        {
+          "name": "American College of Cardiology release on KARDINAL",
+          "date": "2026.03.28",
+          "url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/28/18/33/Investigational-Drug-Delivers-Mixed-Results-for-Uncontrolled-Blood-Pressure"
+        },
+        {
+          "name": "Kardigan Q3 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+        },
+        {
+          "name": "Kardigan Q2 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.08.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343395/ck0002123613-ex99_1.htm"
+        },
+        {
+          "name": "Kardigan Q3 2026 Form 10-Q, licence note (milestones, royalties, Prolaio)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/R14.htm"
+        },
+        {
+          "name": "Licence with Ionis for tonlamarsen (S-1 Exhibit 10.12)",
+          "date": "2026.05.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1012.htm"
+        },
+        {
+          "name": "Kardigan IPO prospectus (424B4; safety, lock-up, use of proceeds; patents and market sizes seen only as search extracts)",
+          "date": "2026.06.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526276096/d107928d424b4.htm"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07181109 (ZENITH, zilebesiran Phase 3)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07181109"
+        },
+        {
+          "name": "AJMC: Baxfendy list price and the ICER draft (trade press, search extract)",
+          "date": "2026.08.14",
+          "url": "https://www.ajmc.com/view/icer-draft-flags-high-cost-of-new-hypertension-drug-class"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kardigan Q3 2026 Form 10-Q (balance sheet, shares at 9 Nov 2026, costs)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456903/ck0002123613-20260930.htm"
+    },
+    {
+      "name": "Kardigan Q3 2026 Form 10-Q, licence note (milestones, royalties, Prolaio)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/R14.htm"
+    },
+    {
+      "name": "Kardigan Q3 2026 Form 10-Q, share award note (options, chief executive awards, units)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/R20.htm"
+    },
+    {
+      "name": "Kardigan Q3 2026 Form 10-Q, equity note (shares, warrants)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/R19.htm"
+    },
+    {
+      "name": "Kardigan Q3 2026 results release (8-K Exhibit 99.1)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002123613/000119312526456885/ck0002123613-ex99_1.htm"
+    },
+    {
+      "name": "Kardigan Q2 2026 results release (8-K Exhibit 99.1)",
+      "date": "2026.08.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343395/ck0002123613-ex99_1.htm"
+    },
+    {
+      "name": "Kardigan release: KATALYST-AV enrolled, primary endpoint moved to week 48 (8-K Exhibit 99.1)",
+      "date": "2026.11.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526451836/ck0002123613-ex99_1.htm"
+    },
+    {
+      "name": "Kardigan IPO prospectus (424B4; safety, lock-up, use of proceeds; patents and market sizes seen only as search extracts)",
+      "date": "2026.06.18",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526276096/d107928d424b4.htm"
+    },
+    {
+      "name": "Licence with MyoKardia (Bristol Myers Squibb) for danicamtiv (S-1 Exhibit 10.10)",
+      "date": "2026.05.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1010.htm"
+    },
+    {
+      "name": "Licence with Sanofi for ataciguat (S-1 Exhibit 10.13)",
+      "date": "2026.05.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1013.htm"
+    },
+    {
+      "name": "Licence with Mayo for ataciguat (S-1 Exhibit 10.14)",
+      "date": "2026.05.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1014.htm"
+    },
+    {
+      "name": "Licence with Ionis for tonlamarsen (S-1 Exhibit 10.12)",
+      "date": "2026.05.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526239298/d107928dex1012.htm"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07210723 (KINSHIP-DCM, danicamtiv Phase 2b/3)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07210723"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07771465 (danicamtiv open-label extension)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07771465"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07001800 (KATALYST-AV, ataciguat Phase 2/3)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07001800"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07511361 (KARDINAL-ASH, tonlamarsen Phase 2b)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07511361"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06736574 (COMET-HF, omecamtiv mecarbil Phase 3)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT06736574"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05143177 (evogliptin in aortic stenosis, terminated)",
+      "date": "2026.08.18",
+      "url": "https://clinicaltrials.gov/study/NCT05143177"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07181109 (ZENITH, zilebesiran Phase 3)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07181109"
+    },
+    {
+      "name": "Danicamtiv Phase 2 open-label trial in dilated cardiomyopathy, J Am Coll Cardiol 2025 (PubMed)",
+      "date": "2025.09.29",
+      "url": "https://doi.org/10.1016/j.jacc.2025.09.1511"
+    },
+    {
+      "name": "METEORIC-HF: omecamtiv mecarbil and exercise capacity, JAMA 2022;328:259-269 (PubMed 35852527)",
+      "date": "2022.07.19",
+      "url": "https://doi.org/10.1001/jama.2022.11016"
+    },
+    {
+      "name": "Ataciguat in aortic stenosis, Circulation 2025;151:913-930 (PubMed)",
+      "date": "2025.02.01",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.123.066523"
+    },
+    {
+      "name": "Mayo Clinic release on the ataciguat Phase 2 (seen as a search extract)",
+      "date": "2025.02.01",
+      "url": "https://newsnetwork.mayoclinic.org/discussion/new-drug-may-reduce-need-for-aortic-valve-surgeries-by-slowing-disease-progression/"
+    },
+    {
+      "name": "Aortic valve stenosis in 2026, Atherosclerosis 2026 (PubMed)",
+      "date": "2026.01.01",
+      "url": "https://doi.org/10.1016/j.atherosclerosis.2026.121865"
+    },
+    {
+      "name": "KARDINAL Phase 2 of tonlamarsen, J Am Coll Cardiol 2026 (PubMed)",
+      "date": "2026.05.12",
+      "url": "https://doi.org/10.1016/j.jacc.2026.03.034"
+    },
+    {
+      "name": "American College of Cardiology release on KARDINAL",
+      "date": "2026.03.28",
+      "url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/28/18/33/Investigational-Drug-Delivers-Mixed-Results-for-Uncontrolled-Blood-Pressure"
+    },
+    {
+      "name": "Managed Healthcare Executive: Myqorzo list price (trade press)",
+      "date": "2026.02.01",
+      "url": "https://www.managedhealthcareexecutive.com/view/myqorzo-is-now-available-for-rare-heart-condition-at-a-108-400-annual-price"
+    },
+    {
+      "name": "AJMC: Baxfendy list price and the ICER draft (trade press, search extract)",
+      "date": "2026.08.14",
+      "url": "https://www.ajmc.com/view/icer-draft-flags-high-cost-of-new-hypertension-drug-class"
+    },
+    {
+      "name": "Cytokinetics 10-K for 2025 (the FDA's February 2023 complete response letter for omecamtiv mecarbil), as cited in the tracker's Cytokinetics record",
+      "date": "2026.02.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/cytk-20251231.htm"
+    },
+    {
+      "name": "Google Patents: US 9,925,177 B2, MyoKardia, 4-methylsulfonyl-substituted piperidine urea compounds (filing date and anticipated expiry; claims not read)",
+      "date": "2026.12.26",
+      "url": "https://patents.google.com/patent/US9925177B2/en"
+    },
+    {
+      "name": "SEC EDGAR filing list for Kardigan, CIK 2123613",
+      "date": "2026.12.26",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002123613&type=&dateb=&owner=include&count=100"
+    },
+    {
+      "name": "Yahoo Finance daily price history for KARD (secondary source; read 26 Dec 2026)",
+      "date": "2026.12.24",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KARD?range=1y&interval=1d"
+    }
+  ],
+  "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC pages were read through a page tool that cuts long documents, so the patent years, US patient counts, part of the safety data and the split of the danicamtiv trial by part rest on search extracts of the prospectus and S-1. They are marked where used. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $13.63, the 24 Dec 2026 close): danicamtiv -$55.5M ($242.9M if approval were certain), ataciguat -$59.3M ($213.9M), tonlamarsen -$49.3M ($111.7M); drug lines -$164.1M, plus cash $591.4M = equity $427.3M, $3.90 per diluted share (-71%). After costs $1.29 (-91%). Stress test $4.44 (-67%): it drops the two Phase 2 drugs with their costs, which is why it is above the model value. Stress test after costs $1.01 (-93%). What the market pays for. Market value $1,275.7M on basic shares, plus no debt, less $591.4M of cash = $684.3M ($902.7M on diluted shares). Against that the model has -$164.1M for the drugs, and a further $1,036.5M of overhead and staff cost that the drug lines leave out. The drug lines are worth less than nothing in this model: -$164.1M together, each one negative. That is not a cost counted twice. The lines carry only outside trial, manufacturing and filing costs and the development milestones owed; staff, other research and overhead are only in the yearly spending. A line is negative when the cost to finish is more than the profit weighted by the odds: danicamtiv $154.9M of cost against $99.5M of weighted profit, ataciguat $101.9M against $42.6M, tonlamarsen $65.1M against $15.8M. Two things make the figure harsher than what the company would probably do. The engine charges a Phase 3 drug's cost in full, although about $135M of danicamtiv's $190M would not be spent if the Phase 2b fails in 2027; entered as Phase 2 it would be charged about two thirds and the value would be $4.36 before costs and $1.53 after. And the company can stop ataciguat or tonlamarsen after their 2027 results, having spent about $70M on the two and not $515M: with both stopped then, about $4.25 before costs; with both at zero value and zero cost, $4.89 before costs and $1.83 after. This is why the model value is below the cash per share ($5.40) and why the stress test, which drops the two Phase 2 drugs with their costs, comes out above it. Sensitivities. Danicamtiv at zero: $4.40 before costs and $1.56 after. Ataciguat at zero: $4.44 before costs and $1.58 after. Tonlamarsen at zero: $4.35 before costs and $1.53 after. Danicamtiv peak at half ($450M): $3.44 before costs and $1.06 after; at twice ($1,800M): $4.81 before costs and $1.78 after. Danicamtiv odds at the plain Phase 3 rate of 60%: $5.17 before costs and $1.99 after; at 15%: $3.54 before costs and $1.10 after; at 35%: $4.26 before costs and $1.48 after. Danicamtiv entered as Phase 2, which charges less of its cost: $4.36 before costs and $1.53 after. Danicamtiv launch a year later (2031.5, same patent end, spending to 2033.5, raise $1,340M): $3.70 before costs and $1.24 after. Danicamtiv approval certain: $6.62 before costs and $2.90 after. All three certain: $10.58 before costs and $5.77 after. Discount rate 10.5%, the rate for a company with sales: $3.99 before costs and $1.24 after; 13.5%: $3.82 before costs and $1.33 after. Yearly spending 20% higher ($300M): $0.76 after costs; 20% lower ($200M): $1.81. Without the chief executive's awards (102.72M shares, the first draft's count): $4.16 before costs and $1.37 after. Danicamtiv protected to mid 2040 by the solid-form patent: $4.53 before costs and $1.63 after; to the start of 2038: $4.17 before costs and $1.43 after; to January 2041 by a five-year extension: $4.60 before costs and $1.67 after. Danicamtiv peak sales at which the model value equals the price: about $10,550M at 25% odds, $2,650M if approval were certain. The raise. New shares are counted at the model value of $3.90, because the price is above it. Half the share price ($6.82) is still above the model value, so the engine would not use it; at that price the value after costs would be $1.86. The share price. The IPO was at $16.00 on 17 June 2026. The shares closed at $22.00 on the first day in the price record (18 June), peaked at a $25.90 close on 29 June and were $21.92 on 2 September. They then fell to $14.52 by 23 September; no news that explains it was found, in the fact files or in web searches on 26 Dec 2026. The lowest close was $11.54 on 20 November. The limit on sales by insiders and early holders covered 64,301,057 shares, 72.0% of the total, and ran 180 days from the prospectus, so by my count those shares could be sold from 15 December. The close was $11.87 on heavy volume on 11 December, the last trading day but one before the limit ended, then $12.85 on 14 December, $12.86 on 15 December, $14.77 on 17 December and $13.63 on 24 December. So the end of the limit did not push the price down; no insider sale report was found. Stages. Danicamtiv is Phase 3 because its Phase 3 part is enrolling; the odds, not the label, carry the fact that no Phase 2b result exists. Ataciguat and tonlamarsen are Phase 2. Tonlamarsen is given a line because it has been given to patients, although no trial meant to support approval is running. Launch years, my estimates. Danicamtiv: about 250 people from August 2026, enrolled by about mid 2028, 26 weeks of treatment, results about early 2029, filing in mid 2029 and approval about mid 2030. Ataciguat: Phase 3 from about early 2028, two years to enrol, a year or more of follow-up, results about late 2031, approval about the start of 2033. Tonlamarsen: a Phase 3 from 2028 to about 2031 and approval about the start of 2033. Development cost still to pay. Danicamtiv, $190M, my estimate: about $45M to the Phase 2b result (outside costs were $11.7M in Q3 2026), about $85M for the 250-person Phase 3 and the extension study, about $40M for manufacturing and filing, and $20M for the $42.5M of milestones owed, counted at about half because part would fall due only on success. As a cross-check, the prospectus set aside $80M to $90M to reach the Phase 2b result and start the Phase 3. Company staff are in the yearly spending. Ataciguat, $300M, my estimate: about $45M to finish the Phase 2b (outside costs were $10.9M in Q3 2026), about $200M for a Phase 3 of about 1,150 people followed for a year or more, about $40M for manufacturing and filing, and about $15M for the development milestones owed, counted at a little over half. The engine charges 48% of it, because the Phase 3 follows only a good Phase 2b. Tonlamarsen, $215M, my estimate: about $25M to finish the Phase 2b (outside costs were $4.4M in Q3 2026), about $150M for one Phase 3 with blood pressure and readmissions, about $20M for filing, and about $20M for the $35.0M of development milestones owed, counted at a little over half. The engine charges 43% of it. Nothing is counted twice: royalties and sales milestones are in the margins; development milestones and outside trial costs are in the development figures; company staff, other research and overhead are in the yearly spending; the need for money is in the raise, not in the odds. Against the tracker's first-pass row ($7.83 a share on 93.6M basic shares). The row called all three drugs wholly owned; each carries royalties, so margins fall from 60% and 55% to 39%, 34% and 36%. It gave ataciguat exclusivity to 2043, which no patent found supports. It had danicamtiv at $1,500M, against $900M here on counted patients, and ataciguat at $2,000M, against $1,500M. Its development costs were higher ($1,600M in all against $705M here). It called tonlamarsen a small molecule for heart failure; it is an antisense medicine for severe hypertension. It did not count dilution. Against other records. The net price for danicamtiv is the one in the Cytokinetics and Edgewise records. The Cytokinetics record gives omecamtiv mecarbil 40% odds in heart failure on event reduction; danicamtiv has 25% because its measure is exercise and it has no controlled data. Tonlamarsen's net price follows the Mineralys record. The hypertension comparison file lists tonlamarsen as not comparable for the same reason given here: KARDINAL compared monthly doses with a single dose, not with placebo. Not found and material: the patent years at the source, apart from the composition patent's dates in a patent database; exact royalty tiers and milestone triggers; any FDA feedback; peak oxygen uptake data for danicamtiv; the valuation levels in the chief executive's awards; third-quarter management discussion on funding. People are referred to by role. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the list of figures an independent checker opened again at the source, the engine's code, the 10-Q's share award note, PubMed and a patent database). Two inputs changed. First, the diluted share count, from 102.72M to 109.62M: the chief executive's 12,946,475 options are now counted by the treasury-stock method (6.90M net). They vest on service and on market valuation levels that the filing does not give. The tracker's reviewed records count awards whose price or valuation hurdles are not disclosed (First Tracks, Celcuity, Adlai Nortye) and leave them out only where a filed hurdle is far above the price (Agenus, Alnylam). The draft's reason, that none had vested, says little about the hurdles: two of the three awards cannot vest before 6 June 2027 whatever the valuation. If the levels turn out to be far above today's market value, as the $5.0 billion on the warrants is, the awards belong outside the count. Second, danicamtiv's exclusivity, from mid 2040 to mid 2036. The draft relied on a solid-form patent that is known only from a search extract and whose claims were not read. The reviewed records of unapproved pills (Braveheart, Edgewise, GH Research) use the patent on the molecule, leave crystal-form patents out and count no extension before approval. A patent database shows that patent (US 9,925,177) filed on 21 Jan 2016, so ending in January 2036, and five years of new-drug exclusivity plus a year for a generic's review give the same year. Values, draft to checked: model $4.84 to $3.90 a share; after costs $1.74 to $1.29; stress test $5.07 to $4.44; stress test after costs $1.31 to $1.01. The share count alone takes the model value to $4.53, the exclusivity alone to $4.16. Kept after checking: cash of $591.4M and no debt; nothing in other assets; yearly spending of $250M, rebuilt from the third-quarter lines, with no cost in both a drug line and the yearly figure; the end year 2032.5; the raise of $1,120M, rebuilt as $182.1M a year for 5.75 years plus $663.8M of development not weighted by odds, less the cash; the odds of 25%, 10% and 6% (the omecamtiv mecarbil exercise trial that the 25% leans on was read again on PubMed: 276 people, a difference of -0.45 mL/kg/min, p = 0.13); the three peaks, margins, launch years and development costs; ataciguat's 2039, which rests on regulatory exclusivity and not on its 2033 patent; tonlamarsen as a line at 6%, with the missed blood pressure measure and the three serious events, one of them fatal, both stated; the stage labels; the catalysts; the verdict and both grades. Text corrected: the first draft called the price about equal to the value with every approval certain, which is now $10.58; the negative drug lines are set out plainly; the share note gives the vesting terms of the chief executive's awards. Not confirmed from a primary source: the solid-form patent and the ataciguat and tonlamarsen patent years (search extracts of the prospectus, which could not be opened that far); the claims of the composition patent; the valuation levels in the chief executive's awards; the royalty tiers and milestone triggers, which are blacked out; any FDA agreement on the trial measures; analyst targets; and the cause of September's price fall (web searches on 26 Dec 2026 found no company news after 12 Nov 2026 and nothing that explains it).",
+  "valueCase": {
+    "whyCheap": "It is not cheap on this model. The shares are below the $16.00 IPO price and about 47% below the June high close of $25.90, after two readouts slipped by about half a year and the price fell in September with no news found to explain it. The market still pays $684M beyond the cash, where the model finds -$164.1M.",
+    "marketFears": [
+      "Danicamtiv fails on exercise capacity, as omecamtiv mecarbil did",
+      "Valve calcium turns out to be the wrong measure for ataciguat, and its protection is short",
+      "Tonlamarsen has already missed on blood pressure",
+      "Large share sales to pay for the Phase 3 trials",
+      "A large block of early holders' shares can be sold since mid-December 2026"
+    ],
+    "closesGap": [
+      {
+        "event": "First annual report and full-year 2026 results: cash, runway wording and the patent list (By about 31 Mar 2027 (my estimate))",
+        "date": "2027-03-31"
+      },
+      {
+        "event": "Danicamtiv Phase 2b topline (KINSHIP-DCM): left atrial function at week 26 against placebo in genetic DCM (2Q 2027 (guided))",
+        "date": "2027-04-01"
+      },
+      {
+        "event": "Ataciguat Phase 3 plan update, after an internal look at week-24 data (1H 2027 (guided); the week-24 look it follows cannot be complete before about late April, 24 weeks after enrolment ended on 6 Nov 2026 (my arithmetic))",
+        "date": "2027-04-01"
+      },
+      {
+        "event": "Ataciguat Phase 2b topline (KATALYST-AV): aortic valve calcium at week 48 (2H 2027 (guided; was 1H 2027))",
+        "date": "2027-07-01"
+      },
+      {
+        "event": "Tonlamarsen Phase 2b topline (KARDINAL-ASH) after acute severe hypertension (2H 2027 (guided; was 1H 2027))",
+        "date": "2027-07-01"
+      },
+      {
+        "event": "Share sale or partnership to pay for the Phase 3 trials (By about early 2028 (my estimate))",
+        "date": "2028-01-01"
+      }
+    ],
+    "trapRisks": [
+      "If the danicamtiv Phase 2b fails after about $55M more has been spent and its Phase 3 is closed, the value is about $3.90 a share before costs. If it succeeds, $4.56.",
+      "Even with danicamtiv's approval certain the value is $6.62 before costs and $2.90 after, below the price.",
+      "A win for ataciguat on calcium, or for tonlamarsen on angiotensinogen, would not show that patients do better.",
+      "On the model the company must raise about $1,120M before it could fund itself, a little less than today's market value."
+    ],
+    "financing": "Cash of $591.4M at 30 Sep 2026 and no debt. On the model's even spread spending averages about $315M a year with development, so the cash lasts to about the third quarter of 2028; the prospectus said into 2028. To mid 2032 the need is about $1,711M, a shortfall of about $1,119M. Partnering a drug would cut it. The last raise was the June 2026 IPO: 28,750,000 shares at $16.00, $422.5M net.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model value is $3.90 a share against $13.63 (-71%), $1.29 after costs (-91%), $4.44 under the stress test (-67%) and $1.01 with both (-93%). No reading reaches the price, and all of them are below the $5.40 of cash per share, because each drug costs more to finish than its profit weighted by the odds. Even with every approval certain the value is $10.58, below the price. The read would change with a clear danicamtiv win against placebo that carries to exercise, a wider label, protection for danicamtiv beyond 2036, or patents on ataciguat that run past 2033."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Unproven",
+    "anchorAsset": "Danicamtiv, oral cardiac myosin activator, genetic dilated cardiomyopathy",
+    "reason": "Danicamtiv would be the first drug for its disease, but its data are open-label and short, its class has failed on the measure its Phase 3 uses, and its composition patent ends in January 2036; a solid-form patent to 2040 is unconfirmed and no extension can be counted before approval. Ataciguat's only patent family found ends in 2033. Tonlamarsen has a patent to 2041 but no blood pressure effect in its main trial. All three carry royalties. Graded Unproven.",
+    "exclusivityThrough": "2036",
+    "threats": [
+      "The 2027 readouts miss",
+      "Short protection for danicamtiv and ataciguat",
+      "Omecamtiv mecarbil and zilebesiran, further ahead in the same classes"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-26",
+    "checked": true,
+    "annualUSDm": 250,
+    "annualBasis": "From the Q3 2026 accounts. Outside costs of danicamtiv ($11.7M), ataciguat ($10.9M) and tonlamarsen ($4.4M) are left out, because the drug lines carry them. In: research staff $23.8M, other research $13.5M (platform, KAR-141 and shared work) and general and administrative $22.2M = $59.6M a quarter, about $238M a year. Launch preparation before mid 2030, about $60M in all (my estimate), adds about $11M a year. Total about $249M, entered as $250M. The $21.8M non-cash gain on the Prolaio payments is not counted. Stock compensation was $17.0M in Q3, about $68M a year; without it the value after costs is $2.00. Interest income ($6.2M in Q3) is not credited. Staff cost has risen every quarter of 2026, so the figure could prove low; it could also be cut if a drug fails.",
+    "untilYear": 2032.5,
+    "untilBasis": "Danicamtiv carries the most value and is modelled to launch at 2030.5; the tracker charges these costs to two years after the lead drug's launch: 2032.5, 5.6 years from the valuation date.",
+    "raiseUSDm": 1120,
+    "raiseBasis": "From 30 Sep 2026 to 2032.5 is 5.75 years. Spending in cash: $182M a year ($250M less stock compensation) = $1,047M. Development falling in the period, not weighted by odds: danicamtiv $190M, ataciguat $276M and tonlamarsen $198M = $664M. Need $1,711M against $591.4M of cash: short by about $1,119M, entered as $1,120M. Danicamtiv's early sales are not credited. The new shares are counted at the model value, $3.90: about 287M of them. With development weighted as the engine weights it the raise would be about $860M and the value after costs $0.76; with no raise it would be -$5.56. A larger raise lifts the figure, because buyers at the model value pay more than a share is worth after the spending.",
+    "_checkNote": "Checked on 26 Dec 2026 against the Q3 2026 cost lines, which an independent checker had confirmed at the source. Kept: $250M a year. Research staff 23.816, other research 13.499 and general and administrative 22.245 make $59.56M a quarter, about $238M a year; about $11M a year of launch preparation is an estimate. The outside costs of the three drugs (11.739, 10.898 and 4.407 a quarter) are in the drug lines and not here, and no staff cost is in a drug line, so nothing is charged twice. Stock compensation, about $68M a year, is in the yearly figure and out of the raise, as the README rules. Kept: 2032.5, two years after danicamtiv's modelled launch; danicamtiv is still the lead drug by weighted profit after its exclusivity was shortened. Kept: the raise of $1,120M. Rebuilt from the balance sheet date: $182.1M a year in cash for 5.75 years = $1,047M, plus development not weighted by odds ($190M, $276M and $198M), less $591.4M of cash = $1,119M. The tracker's reviewed records count development unweighted in the same way (Voyager, Braveheart, Lycia, First Tracks). The review changed the share count and danicamtiv's exclusivity, not these three inputs. Those changes lower the model value, at which the new shares are counted, from $4.84 to $3.90, so the value after costs moved from $1.74 to $1.29. Limit: the schedule pays for three Phase 3 programmes, although on the model's own odds two would probably be stopped; with development weighted as the engine weights it the raise would be about $860M and the value after costs $0.76."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-26",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "danicamtiv-genetic-dcm",
+    "drug": "Danicamtiv",
+    "indication": "Genetic dilated cardiomyopathy",
+    "evidence": "Open-label Phase 2a in 41 people: ejection fraction +8.8 points with MYH7 variants, +5.9 with TTN and +4.4, not clearly above zero, with other causes. No placebo group and no exercise result.",
+    "vsStandard": "No drug is approved for genetic dilated cardiomyopathy. Danicamtiv is tested on top of guideline heart failure treatment.",
+    "mechanism": "Raising the heart's pumping force by activating myosin improves ejection fraction in people, but the class has no approved drug, and omecamtiv mecarbil did not improve exercise capacity.",
+    "path": "One Phase 2b/3 trial. The Phase 3 part, about 250 people on peak oxygen uptake at week 26, is already enrolling. No agreement with the FDA was found.",
+    "risk": "The gain in pumping does not carry to exercise, or liver or rhythm problems appear with longer use.",
+    "provesIt": {
+      "event": "Danicamtiv Phase 2b topline, against placebo (guided for 2Q 2027)",
+      "date": "2027-04-01"
+    }
+  }
+}

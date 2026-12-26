@@ -1991,7 +1991,7 @@ window.BT.value = {
      "url": "https://app.artemis.xyz"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 62,
     "picked": false,
@@ -9267,7 +9267,7 @@ window.BT.value = {
      "url": "https://sec.gov/cgi-bin/browse-edgar?action=getcompany&company=harrow"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 103,
     "picked": false,
@@ -15947,7 +15947,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/wwb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16787,7 +16787,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/kard/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18356,7 +18356,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/avln/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18920,7 +18920,7 @@ window.BT.value = {
      "url": "https://sec.gov/cgi-bin/browse-edgar?action=getcompany&company=eton"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19809,7 +19809,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/obx/company/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20604,7 +20604,7 @@ window.BT.value = {
      "url": "https://clinicaltrials.gov/study/NCT07657182"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -21420,7 +21420,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/vcre/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
