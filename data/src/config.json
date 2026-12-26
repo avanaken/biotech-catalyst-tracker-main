@@ -2177,6 +2177,86 @@
    "week52Low": 22.19,
    "name": "Lycia Therapeutics, Inc.",
    "exchange": "NasdaqGS"
+  },
+  "AXGN": {
+   "price": 67.41,
+   "date": "2026-12-24",
+   "week52High": 68,
+   "week52Low": 27.54,
+   "name": "Axogen, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "VCRE": {
+   "price": 10.7949,
+   "date": "2026-12-23",
+   "week52High": 17.8,
+   "week52Low": 7.88,
+   "name": "Vicore Pharma Holding AB (publ)",
+   "exchange": "NasdaqCM"
+  },
+  "ETON": {
+   "price": 69.28,
+   "date": "2026-12-24",
+   "week52High": 75.37,
+   "week52Low": 14.27,
+   "name": "Eton Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "GOSS": {
+   "price": 9.86,
+   "date": "2026-12-24",
+   "week52High": 276.8,
+   "week52Low": 7.62,
+   "name": "Gossamer Bio, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "WWB": {
+   "price": 27.96,
+   "date": "2026-12-24",
+   "week52High": 34.38,
+   "week52Low": 18.35,
+   "name": "Windward Bio Group AG",
+   "exchange": "NasdaqGS"
+  },
+  "AVLN": {
+   "price": 37.53,
+   "date": "2026-12-24",
+   "week52High": 40.17,
+   "week52Low": 22.24,
+   "name": "Avalyn Pharma Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "KARD": {
+   "price": 13.63,
+   "date": "2026-12-24",
+   "week52High": 27,
+   "week52Low": 11.49,
+   "name": "Kardigan, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "HROW": {
+   "price": 38,
+   "date": "2026-12-24",
+   "week52High": 54.85,
+   "week52Low": 25.76,
+   "name": "Harrow, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "OBX": {
+   "price": 15.18,
+   "date": "2026-12-24",
+   "week52High": 49.97,
+   "week52Low": 9.6,
+   "name": "Obsidian Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "VALN": {
+   "price": 4.9,
+   "date": "2026-12-24",
+   "week52High": 12.18,
+   "week52Low": 4.55,
+   "name": "Valneva SE",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -2542,6 +2622,16 @@
   "ANAB",
   "TRVI",
   "COLL",
-  "LYCA"
+  "LYCA",
+  "AXGN",
+  "VCRE",
+  "ETON",
+  "GOSS",
+  "WWB",
+  "AVLN",
+  "KARD",
+  "HROW",
+  "OBX",
+  "VALN"
  ]
 }

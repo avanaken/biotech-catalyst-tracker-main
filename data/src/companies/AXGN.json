@@ -1,0 +1,673 @@
+{
+ "ticker": "AXGN",
+ "name": "Axogen, Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "Alachua, Florida, US",
+ "website": "https://www.axogeninc.com",
+ "status": "independent",
+ "statusNote": "No offer or strategic review was found. Axogen is a buyer: it paid $200.0M for BioCircuit Technologies on 1 Oct 2026.",
+ "profile": "commercial_stage",
+ "oneLiner": "Axogen sells Avance, a processed human nerve graft licensed by the FDA in December 2025, with devices for joining and protecting nerves. Revenue was $75.8M in Q3 2026, up 26.2%, most of the growth from breast reconstruction. It has no unapproved drug in trials.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $67.41 the market value is $4,431M on 65.730M diluted shares; without $143.1M of cash the market pays $4,288M for the business. The model values the four product lines at $1,406M, or $23.57 a share with cash (-65.0%); after $449M of overhead, research and other costs the lines do not carry it is $16.74 (-75.2%).",
+ "therapeuticAreas": [
+  "Surgery",
+  "Neurology"
+ ],
+ "market": {
+  "price": 67.41,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 4026.4,
+  "sharesBasicM": 59.730715,
+  "sharesDilutedM": 65.73,
+  "sharesNote": "Basic: 59,730,715 shares at 26 Oct 2026 (10-Q cover), which includes the 10,246,500 sold in January and September 2026. Diluted at $67.41, my estimate: 1,560,795 options at $10.97 at 30 Jun 2026 less 412,224 exercised in Q3 leave 1,148,571, which add 0.962M; 4,486,211 stock units at 30 Jun 2026; and 550,787 vested but deferred units at 31 Dec 2025, which the filings do not say are in that count: 65.730M. Without the deferred units it is 65.179M and the value $23.77 ($16.88) (after costs in brackets). The company's own Q3 dilution (6,367,365) added to the cover gives 66.098M and $23.44 ($16.65). Balances at 30 Sep 2026 were not found. Some 2026 performance units can pay up to 200% of target. No warrants found.",
+  "cashUSDm": 143.1,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and investments $348.068M at 30 Sep 2026 (10-Q), less $200.0M paid for BioCircuit on 1 Oct and about $5.0M of further deal costs the 10-Q expects in Q4: about $143.1M. The September share sale ($225.0M net) is already in the balance. The $350.1M in the release includes $2.0M of restricted cash, left out here. The final BioCircuit price was not found; it can move up by at most $1.0M, and down by the $1.0M held back. Q4 cash flow is not counted.",
+  "debtUSDm": 0,
+  "debtNote": "None. The Oberland loan was repaid on 28 Jan 2026 for $69.7M. Left out: leases of $19.5M and purchase commitments of $7.5M.",
+  "quarterlyOpexUSDm": 53.8,
+  "runwayGuidance": "Operating cash flow was $25.3M in nine months of 2026 and free cash flow $18.9M, helped by a $13.4M rise in payables; $9.4M of tax on staff shares is not in it. The company guides to positive free cash flow in 2026 and expects its cash to last at least twelve months. 2026 guidance (28 Oct): revenue at least $290M, of which BioCircuit at least $7M; gross margin at least 73%.",
+  "ltmRevenueUSDm": 266.9,
+  "consensusPriceTargetUSD": 60.09,
+  "analystRatingSummary": "11 analysts (stockanalysis.com, updated 19 Nov 2026, secondary, from the tracker's first-pass row): mean target $60.09, range $56 to $65. Revenue estimates: $290.3M for 2026 and $372.7M for 2027. Trailing revenue is $266.9M."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Not valued: 18.9% of Trace Biosciences, a private company with a nerve-imaging drug in Phase 1, bought for $7.0M in July 2026 ($0.11 a share at cost), and $2.0M of restricted cash. Up to about $0.95M of Ohio grants may have to be repaid. Tax: the engine takes 21%. Axogen books almost no tax and holds a full allowance against its deferred tax assets, of which $46.5M is for past losses (tax-effected, 31 Dec 2025); these are not valued, and their use may be limited. If all could be used at once they would add about $0.71 a share. At 25% tax the value is $22.49 ($15.66).",
+ "thesis": {
+  "bull": [
+   "Revenue grew 26.2% in Q3 2026 and guidance rose at every report this year, from about $265.7M to at least $290M.",
+   "Breast revenue grew more than 60% in Q3 by the call, with about 590 active surgeons, 140 more than a year before.",
+   "Avance is the only licensed nerve graft found, with 12 years of protection from copies.",
+   "Insurers covering about 96% of US insured lives now pay for Avance in some uses, and Medicare raised its hospital payment by about 40% for 2026.",
+   "No debt, and operations bring in cash."
+  ],
+  "bear": [
+   "The price is 14.8 times 2026 guided revenue after cash.",
+   "Operating income was $1.0M in Q3 2026 and a loss of $4.0M over nine months; operating expenses grew 30% in those months against 25% for sales.",
+   "Outside the breast, sales grew 10.7%.",
+   "Mixed, motor and long-gap uses rest on accelerated approval, and the confirmatory trial ends in December 2030.",
+   "Two randomised trials cut against the prostate use the market has begun to discuss."
+  ],
+  "keyDebate": "How large does breast reconstruction get, and does profit appear as it grows? The price needs total sales of about $2,584M by about 2033, 3.5 times the model's $740M, before any overhead. With breast growth halved the value is $21.67 ($14.84) (after costs in brackets)."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "31 Dec 2026 (10-Q)",
+   "certainty": "fixed",
+   "event": "Agreement ends for the Dayton plant whose operator processes Avive+; no renewal found",
+   "assetId": "axoguard-avive",
+   "type": "Other",
+   "importance": "low",
+   "winLooksLike": "A renewal or a new processor is announced.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000108/axgn-20260930.htm"
+  },
+  {
+   "date": "2027-02-23",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late February 2027 (my estimate from last year's date, 24 February; guidance is due in Q1)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance with BioCircuit",
+   "assetId": "avance-breast",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "2027 revenue guided at or above $373M, gross margin of 74% or more, and breast still growing above 40%.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262247776-tradingkey"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (call transcript)",
+   "certainty": "guided",
+   "event": "Investor day: long-term plan and the cost and size of the prostate use",
+   "assetId": "avance-nerve-repair",
+   "type": "Commercial update",
+   "importance": "medium",
+   "winLooksLike": "An operating margin target, and a controlled trial in the prostate.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262247776-tradingkey"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "31 Mar 2027 (registry, main data collected)",
+   "certainty": "estimated",
+   "event": "NTX-001 Phase 3: last main data in cut nerves joined directly",
+   "assetId": "nervetape-conformawrap",
+   "type": "Competitor readout",
+   "importance": "low",
+   "winLooksLike": "For Axogen: no clear gain over stitches alone. Results come later.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06616025"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "December 2027 (registry, main data collected)",
+   "certainty": "estimated",
+   "event": "NeuroSpan Bridge trial against a cuff or the patient's own nerve: last main data",
+   "assetId": "avance-nerve-repair",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "winLooksLike": "For Axogen: the implant does not match the patient's own nerve in gaps of 11 to 30 mm.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06529835"
+  },
+  {
+   "date": "2030-12-05",
+   "windowEnd": "2031-06-05",
+   "dateLabel": "By 5 Dec 2030; final report by 5 Jun 2031 (10-K)",
+   "certainty": "guided",
+   "event": "Nerve-RESTORE: Avance against the patient's own nerve in mixed and motor nerves",
+   "assetId": "avance-nerve-repair",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Avance is no worse on motor and sensory recovery, and the FDA turns the accelerated uses into full approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm"
+  },
+  {
+   "date": "2030-12-31",
+   "windowEnd": "2030-12-31",
+   "dateLabel": "31 Dec 2030 (10-K)",
+   "certainty": "fixed",
+   "event": "Evergen agreements for the Axoguard connector, protector and cap end",
+   "assetId": "axoguard-avive",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "Renewed on similar terms well before the date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "avance-breast",
+   "drug": "acellular nerve allograft-arwx (breast use)",
+   "brand": "Avance, breast reconstruction",
+   "codes": "BLA 125816",
+   "indication": "Restoring feeling after mastectomy: grafts joined to chest nerves during breast reconstruction (US)",
+   "modality": "biologic (processed human nerve graft)",
+   "target": "Cut sensory nerves of the breast",
+   "mechanism": "Donated human nerve with the cells removed. The patient's own nerve fibres grow through it.",
+   "stage": "Approved",
+   "stageDetail": "Avance was licensed as a biologic on 3 Dec 2025. Full approval covers sensory gaps of 25 mm or less; longer sensory gaps are under accelerated approval. Breast repairs use long grafts, so I read most breast sales as resting on the accelerated part of the licence. No filing read says what share.",
+   "designations": "12 years of US protection from copies that rely on Avance's data, to 3 Dec 2037 (the company's stated belief; the FDA's list was not checked).",
+   "rights": "Wholly owned. No royalty: both university licences ended in 2023.",
+   "econType": "owned",
+   "netMarginPct": 36,
+   "econNote": "My estimate, 36%: gross margin 70% less selling cost of 34% of sales at maturity. The company's gross margin was 74.8% in Q3 2026; long breast grafts cost more to make and are not priced for their length (Q2 call), so I take 70% here. Sales and marketing was 40.0% of revenue in Q3 2026 ($30.4M), 42.7% in Q3 2025, and 43.4% in nine months of 2026. The 34% is today's selling cost ($132.6M a year with NerveTape) plus 30 cents of each added dollar of sales, taken to the modelled peak of $740M for all four lines. Thirty cents is what selling cost took of the added sales between Q3 2025 and Q3 2026; in the first half of 2026 it took 56 cents. The first draft used 28%, which no reported period supports. With no fall from 40%: $20.37 ($14.32) a share (after costs in brackets). Research, overhead and stock pay are charged in the spending block.",
+   "peakSalesUSDm": 260,
+   "peakSalesBasis": "US sales of Avance in breast reconstruction. Today $103M a year: breast was about $30.3M in Q3 2026 (my estimate from two call figures: breast up 60%, everything else 10.7%, total 26.2%), of which I take 85% as Avance and the rest as connectors, in the Axoguard line. That split is a guess: no filing gives one. The 85% leaves other Avance sales of $22.8M a quarter. Peak $260M in 2031: $285M if the licence stays whole, less 10% odds that long sensory gaps are lost from 2032 and take 80% of breast sales with them. With connectors, $260M means about $306M of breast revenue, 45% of the $677M a year the company puts on this market. That market counts flap reconstructions ($417M) and only 10% to 15% of implant ones ($260M), so it could prove larger. What drives sales: surgeons trained (about 590 active at Q3, up 140 in a year), accounts (about 485 active; the company counts about 1,200 sites) and payment by insurers under the federal reconstruction law. Price and patients per year are not published, so the peak cannot be turned into patients. It can be set beside the surgeons: breast revenue runs at about $205,000 a year for each active surgeon ($30.3M x 4 over 590), and 30 to 35 surgeons are added a quarter (560 at Q2, 590 at Q3). At that pace to 2031, with revenue per surgeon rising 5% a year (my assumption), breast revenue would be about $305M to $330M in 2031, against $306M at the modelled peak and $335M before the licence risk. Modelled path: 2027 $119M, 2028 $158M, 2029 $205M, 2030 $244M, 2031 $260M, 2032 $260M, 2033 $260M; after protection 2038 $204M, 2040 $123M, 2043 $57M.",
+   "currentAnnualSalesUSDm": 103.0,
+   "launchYear": 2008,
+   "launchBasis": "On sale for years before the licence: the company's registry of Avance repairs began in November 2008. The exact first sale was not found. The year only sets when the peak is reached; the margin is counted in full from today.",
+   "yearsToPeak": 23,
+   "loeYear": 2037.92,
+   "loeBasis": "3 Dec 2037: 12 years from the licence. After it I let sales fall as a biologic's do. There is no patent cliff to date: the 10-K gives no expiry years for its 45 US patents. The date does not stop a rival graft with its own full licence; the company thinks that would take at least eight years, and none was found in US trials. A copy of processed human tissue may be hard to make, so sales could last longer: four years more is a sensitivity.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On sale: 100%. The risk of losing the accelerated uses is in the peak sales.",
+   "keyTrial": "EMBRACE (NCT07967895): 220 women with implant reconstruction, open label, not randomised, sensation at 24 months; not yet recruiting, main results July 2030. An outside randomised trial of nerve reconnection in flap surgery (156 women, NCT04533373) was ended in 2024 with no results posted.",
+   "efficacy": "No controlled result for Avance in the breast was found. The registry arm in flap surgery finished enrolling in November 2025 without results so far.",
+   "safety": "Most common reactions in the licence data: pain after the procedure 4%, oversensitive skin 3%. Donated tissue carries a theoretical infection risk; the FDA knows of no viral case.",
+   "evidenceGaps": "Breast revenue in dollars, Avance's share of it, grafts and price per patient, how much feeling returns against no graft, and whether the FDA would keep long sensory gaps on the label if the confirmatory trial fails.",
+   "nextCatalyst": "2027 guidance and pricing plans, about late February 2027; investor day in March 2027.",
+   "competition": "No repair at all, which is still usual; the patient's own nerve; direct joining of the nipple nerves (small uncontrolled series). No rival licensed graft was found.",
+   "categoryName": "Nerve repair in breast reconstruction",
+   "categoryArea": "Surgery",
+   "categoryComparators": "No repair, own-nerve graft, direct reconnection",
+   "risks": [
+    "Growth slows once the large centres are trained",
+    "No controlled proof of benefit until 2030 at the earliest",
+    "Long grafts press on gross margin",
+    "The FDA narrows the use in long sensory gaps",
+    "Insurers tighten payment"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 earnings call transcript (third party)",
+     "date": "2026.10.28",
+     "url": "https://www.tradingkey.com/news/transcripts/262247776-tradingkey"
+    },
+    {
+     "name": "Q2 2026 earnings call transcript (third party)",
+     "date": "2026.07.29",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/07/axogen-axgn-q2-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Axogen Form 10-K for 2025 (read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07967895 (EMBRACE)",
+     "date": "2026.11",
+     "url": "https://clinicaltrials.gov/study/NCT07967895"
+    },
+    {
+     "name": "FDA release on the approval of Avance",
+     "date": "2025.12.03",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-nerve-scaffold-treatment-sensory-nerve-discontinuity"
+    }
+   ]
+  },
+  {
+   "id": "avance-nerve-repair",
+   "drug": "acellular nerve allograft-arwx (limbs, jaw, head and neck)",
+   "brand": "Avance, nerve repair",
+   "codes": "BLA 125816",
+   "indication": "Bridging gaps in cut or damaged nerves of the limbs, mouth and jaw, head and neck, from one month of age (US)",
+   "modality": "biologic (processed human nerve graft)",
+   "target": "Cut sensory, mixed and motor nerves",
+   "mechanism": "Donated human nerve with the cells removed. The patient's own nerve fibres grow through it.",
+   "stage": "Approved",
+   "stageDetail": "Licensed 3 Dec 2025. Full approval: sensory gaps of 25 mm or less. Accelerated approval: longer sensory gaps and all mixed and motor nerves, on a surrogate (two-point touch at 12 months in short sensory gaps). The FDA requires a trial against the patient's own nerve, due by 5 Dec 2030, report by 5 Jun 2031. It can narrow or withdraw those uses.",
+   "designations": "12 years of US protection from copies that rely on Avance's data, to 3 Dec 2037 (the company's stated belief; the FDA's list was not checked).",
+   "rights": "Wholly owned. No royalty: both university licences ended in 2023.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "My estimate, 42%: gross margin 76.5% less selling cost of 34% of sales at maturity (rounded down; the breast line gives the basis of the 34%). Group gross margin was 74.8% in Q3 2026 and management calls 75% right for the long term. I put shorter grafts above that and breast grafts below it, so that the lines add up to the reported cost of sales. The licensed version, sold since April 2026, costs more to make, and guidance for 2026 is at least 73%.",
+   "peakSalesUSDm": 190,
+   "peakSalesBasis": "US and other sales outside the breast. Avance was 64% of revenue in Q3 2026 (call), $48.5M, less my $25.8M for breast: $22.8M, or $91M a year. Limb, jaw, head and neck sales of all products grew 10.7% in Q3; management expects high single to low double digits for limbs over time. Peak $190M in 2033, about 11% a year: $215M if the licence stays whole, less 20% odds that the accelerated uses are lost from 2032 and take 60% of these sales. The 20% is 35% odds that the confirmatory trial fails or stalls, times 55% that the FDA then cuts the uses. The share of sales in accelerated uses was not found: 60% is my estimate. The company puts the limb market at $2,900M and mouth and jaw at $1,200M a year; both rest on injury counts far above what surgeons repair, so I treat them as a ceiling. Grafts sold and price are not published. Modelled path: 2027 $97M, 2028 $111M, 2029 $130M, 2030 $151M, 2031 $170M, 2032 $185M, 2033 $190M; after protection 2038 $149M, 2040 $90M, 2043 $42M.",
+   "currentAnnualSalesUSDm": 91.1,
+   "launchYear": 2008,
+   "launchBasis": "On sale for years before the licence: the company's registry of Avance repairs began in November 2008. The exact first sale was not found. The year only sets when the peak is reached; the margin is counted in full from today.",
+   "yearsToPeak": 25,
+   "loeYear": 2037.92,
+   "loeBasis": "3 Dec 2037: 12 years from the licence, as for the breast line. It stops copies that rely on Avance's data, not a rival graft with its own full licence and not cuffs, wraps or stitching. No rival licensed graft, or one in a US licensing trial, was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On sale: 100%. The risk of losing the accelerated uses is in the peak sales.",
+   "keyTrial": "RECON (NCT01809002, 220 enrolled, 183 evaluable), against a collagen cuff, was the basis of approval. Nerve-RESTORE (NCT07657182): 178 adults, mixed or motor nerves of the arm, gaps over 25 mm, against the patient's own nerve, non-inferiority on motor and sensory recovery at 24 months; recruiting since June 2026.",
+   "efficacy": "RECON, gaps of 15 to 25 mm: two-point touch 6.1 mm against 7.5 mm for the cuff, normal feeling in 40% against 18%. Gaps of 5 to 14 mm: no real difference (7.3 against 7.5 mm). Registry, 385 patients and 624 repairs: 82% had meaningful recovery, 69% in gaps of 50 to 70 mm; compared with the literature only.",
+   "safety": "Pain after the procedure 4%, oversensitive skin 3%. Donated tissue carries a theoretical infection risk; the FDA knows of no viral case.",
+   "evidenceGaps": "No randomised comparison with the patient's own nerve yet. Nerve-RESTORE leaves out purely sensory nerves, so it does not test long sensory gaps directly. The approval letter and label are PDF only and were not read.",
+   "nextCatalyst": "2027 guidance, about late February 2027. Nerve-RESTORE results are due by the end of 2030.",
+   "competition": "The patient's own nerve, direct stitching, collagen cuffs (NeuraGen), and new cleared devices for short gaps: NeuroSpan Bridge (cleared 17 Jan 2026) and SILKBridge (9 Apr 2026).",
+   "categoryName": "Nerve repair",
+   "categoryArea": "Surgery",
+   "categoryComparators": "Own-nerve graft, direct suture, collagen cuffs and wraps",
+   "risks": [
+    "Nerve-RESTORE fails or enrols slowly: about six patients a month are needed, from six listed sites",
+    "Cuffs win the shorter gaps, where Avance showed no edge",
+    "Aetna covers only sensory gaps of 30 mm or less in the arm",
+    "A single plant and donated tissue"
+   ],
+   "sources": [
+    {
+     "name": "FDA release on the approval of Avance",
+     "date": "2025.12.03",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-nerve-scaffold-treatment-sensory-nerve-discontinuity"
+    },
+    {
+     "name": "Axogen Form 10-K for 2025 (read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07657182 (Nerve-RESTORE)",
+     "date": "2026.10",
+     "url": "https://clinicaltrials.gov/study/NCT07657182"
+    },
+    {
+     "name": "RECON trial, Journal of Hand Surgery",
+     "date": "2023.09",
+     "url": "https://doi.org/10.1016/j.jhsa.2023.05.020"
+    },
+    {
+     "name": "RANGER registry, Microsurgery",
+     "date": "2020.07",
+     "url": "https://doi.org/10.1002/micr.30574"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (third party)",
+     "date": "2026.10.28",
+     "url": "https://www.tradingkey.com/news/transcripts/262247776-tradingkey"
+    },
+    {
+     "name": "Aetna policy 0416 on nerve repair",
+     "date": "read 2026.12.26",
+     "url": "https://www.aetna.com/cpb/medical/data/400_499/0416.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06529835 (NeuroSpan Bridge)",
+     "date": "2026",
+     "url": "https://clinicaltrials.gov/study/NCT06529835"
+    }
+   ]
+  },
+  {
+   "id": "axoguard-avive",
+   "drug": "Axoguard connector, protectors and cap; Avive+ membrane",
+   "brand": "Axoguard and Avive+",
+   "codes": "",
+   "indication": "Joining, wrapping and capping nerves, and separating tissue layers in surgery (US)",
+   "modality": "medical devices and human tissue membrane",
+   "target": "Injured nerves",
+   "mechanism": "Sleeves, wraps and caps of processed pig tissue, one with a gel coating; Avive+ is a membrane from donated placenta.",
+   "stage": "Approved",
+   "stageDetail": "On sale. The Axoguard products are FDA-cleared devices; Avive+ is sold as human tissue with no licence or clearance (launched June 2024). None is a drug. \"Approved\" is the tracker's nearest label.",
+   "designations": "None. The main US patents on the Axoguard material have expired (10-K).",
+   "rights": "Axoguard is made by Evergen. The connector, protector and cap agreements end on 31 Dec 2030, the HA+ supply in mid-2030. The agreement for the plant in Dayton whose operator also processes Avive+ ends on 31 Dec 2026; no renewal was found.",
+   "econType": "owned",
+   "netMarginPct": 44,
+   "econNote": "My estimate, 44%: gross margin 78% less selling cost of 34% of sales at maturity (the breast line gives the basis of the 34%). Margins by product are not published; 78% is what makes the lines add up to the reported cost of sales.",
+   "peakSalesUSDm": 180,
+   "peakSalesBasis": "Everything that is not Avance: 36% of Q3 2026 revenue, $27.3M, or $109M a year. No split is published. These products go into the same operations as Avance, so I let them grow about as fast as nerve repair outside the breast (10.7% in Q3), less what NerveTape takes from the connector: $180M in 2033, about 7% a year. That is $200M less 20% odds that the Evergen agreements end or are repriced in 2030 and cost half the line. Modelled path: 2027 $113M, 2028 $123M, 2029 $137M, 2030 $152M, 2031 $166M, 2032 $176M, 2033 $180M; after protection 2038 $86M, 2040 $54M, 2043 $0M.",
+   "currentAnnualSalesUSDm": 109.2,
+   "launchYear": 2008,
+   "launchBasis": "On sale for years before the licence: the company's registry of Avance repairs began in November 2008. The exact first sale was not found. The year only sets when the peak is reached; the margin is counted in full from today.",
+   "yearsToPeak": 25,
+   "loeYear": 2036,
+   "loeBasis": "2036, my choice. These are devices with no exclusivity and no patent cliff: sales can go on for a long time, but any rival may copy them. I take about ten years at today's position and then a biologic-like decline.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On sale: 100%. A cleared device or tissue product, not a licensed drug.",
+   "keyTrial": "REPOSE (NCT03940963): Axoguard Nerve Cap against cutting the nerve alone in painful foot nerves, 86 enrolled.",
+   "efficacy": "REPOSE at 12 months: 76.9% free of pain with the cap against 48.3%. Cutting alone did better on function and pain at two weeks; no difference from three months.",
+   "safety": "No recall found in the filings read.",
+   "evidenceGaps": "Sales by product, cost by product, the Avive+ agreement after 31 Dec 2026, and terms after 2030.",
+   "nextCatalyst": "End of the Dayton agreement on 31 Dec 2026; 2027 guidance.",
+   "competition": "Collagen wraps and cuffs (Integra), Remplir (Orthocell), allay nerve cap (Tulavi).",
+   "categoryName": "Nerve connectors, wraps and caps",
+   "categoryArea": "Surgery",
+   "categoryComparators": "NeuraGen, Remplir, allay, direct suture",
+   "risks": [
+    "The Evergen agreements end in 2030",
+    "No patent protection",
+    "NerveTape replaces the connector",
+    "Aetna lists the connector and protector as unproven"
+   ],
+   "sources": [
+    {
+     "name": "Axogen Form 10-K for 2025 (read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm"
+    },
+    {
+     "name": "Axogen Form 10-Q for Q3 2026",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000108/axgn-20260930.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (third party)",
+     "date": "2026.10.28",
+     "url": "https://www.tradingkey.com/news/transcripts/262247776-tradingkey"
+    },
+    {
+     "name": "REPOSE nerve cap trial, Journal of Foot and Ankle Surgery",
+     "date": "2026.06.12",
+     "url": "https://doi.org/10.1053/j.jfas.2026.06.008"
+    },
+    {
+     "name": "Aetna policy 0416 on nerve repair",
+     "date": "read 2026.12.26",
+     "url": "https://www.aetna.com/cpb/medical/data/400_499/0416.html"
+    }
+   ]
+  },
+  {
+   "id": "nervetape-conformawrap",
+   "drug": "NerveTape and ConformaWrap",
+   "brand": "NerveTape",
+   "codes": "K210665, K233533, K242113",
+   "indication": "Joining cut nerve ends without stitches, and wrapping injured nerves (US)",
+   "modality": "medical device (tissue wrap with microhooks)",
+   "target": "Cut nerves whose ends can meet",
+   "mechanism": "A strip of pig tissue with tiny hooks that grips both nerve ends and holds them together.",
+   "stage": "Approved",
+   "stageDetail": "On sale. FDA-cleared, not approved: July 2022 and 12 Feb 2024. A wrap was cleared on 2 Apr 2025; I take it to be ConformaWrap, which no source confirms. None is a drug. \"Approved\" is the tracker's nearest label.",
+   "designations": "None found.",
+   "rights": "Bought with BioCircuit Technologies for $200.0M in cash on 1 Oct 2026, with no earn-out in the parts of the agreement read. It rests on an exclusive licence of 6 Sep 2016 from a foundation of Virginia Commonwealth University. The royalty rate was not found.",
+   "econType": "owned",
+   "netMarginPct": 41,
+   "econNote": "My estimate, 41%: gross margin about 80% (company), less 5% for a royalty whose rate was not found, less selling cost of 34% of sales at maturity (the breast line gives the basis of the 34%).",
+   "peakSalesUSDm": 110,
+   "peakSalesBasis": "$11M in 2025, a rate of about $24M a year in Q2 2026, at least $7M guided for Q4 2026 ($28M a year), about $34M expected in 2027 after what it takes from the connector (that last point from the call). Peak $110M in 2032, my estimate. Direct stitching is 40% to 50% of cut-nerve operations by the company's count, and Axogen reaches nearly 3,000 accounts against about 400 for BioCircuit. The rate is about four times today's because the evidence is thin and the bill is paid as a cuff repair. Modelled path: 2027 $34M, 2028 $49M, 2029 $69M, 2030 $89M, 2031 $104M, 2032 $110M, 2033 $110M; after protection 2038 $53M, 2040 $33M, 2043 $0M.",
+   "currentAnnualSalesUSDm": 28,
+   "launchYear": 2022.5,
+   "launchBasis": "First clearance, July 2022. The year only sets when the peak is reached; the margin is counted in full from today.",
+   "yearsToPeak": 9.5,
+   "loeYear": 2036,
+   "loeBasis": "2036, my estimate: about 20 years from the 2016 licence. Patent dates were not found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On sale: 100%. A cleared device or tissue product, not a licensed drug.",
+   "keyTrial": "None controlled. BioCircuit states that it has never run a clinical trial. A 20-patient study in finger nerves is due to start in January 2027.",
+   "efficacy": "19 patients with 21 repairs of facial feeling nerves: 81% had useful recovery by six months, within the range published for stitches.",
+   "safety": "No safety signal found; few patients reported.",
+   "evidenceGaps": "Any randomised comparison with stitches, the royalty rate, patent dates, the maker, and quarterly sales.",
+   "nextCatalyst": "First full quarter of sales inside Axogen, reported about late February 2027.",
+   "competition": "Stitches and glue; Axogen's own connector; NTX-001, a treatment for cut nerves in Phase 3 (main data March 2027).",
+   "categoryName": "Sutureless nerve repair",
+   "categoryArea": "Surgery",
+   "categoryComparators": "Microsuture, fibrin glue, NTX-001",
+   "risks": [
+    "Surgeons stay with stitches",
+    "It replaces the connector instead of adding to it",
+    "NTX-001 succeeds in Phase 3",
+    "An unknown royalty"
+   ],
+   "sources": [
+    {
+     "name": "FDA clearance K233533, NerveTape",
+     "date": "2024.02.12",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233533"
+    },
+    {
+     "name": "FDA clearance K242113, Nerve Wrap",
+     "date": "2025.04.02",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242113"
+    },
+    {
+     "name": "BioCircuit deal presentation (exhibit 99.2)",
+     "date": "2026.09.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061208/exhibit992-8xk09102026.htm"
+    },
+    {
+     "name": "Form 8-K on the BioCircuit agreement",
+     "date": "2026.09.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061208/axgn-20260909.htm"
+    },
+    {
+     "name": "BioCircuit merger agreement",
+     "date": "2026.09.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061393/exhibit21-8xka.htm"
+    },
+    {
+     "name": "Release on completing the BioCircuit purchase",
+     "date": "2026.10.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000104/ex991axgnpressreleasedated.htm"
+    },
+    {
+     "name": "NerveTape trigeminal repairs, Journal of Oral and Maxillofacial Surgery",
+     "date": "2026.09",
+     "url": "https://doi.org/10.1016/j.joms.2026.04.009"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06616025 (NTX-001 Phase 3)",
+     "date": "2026",
+     "url": "https://clinicaltrials.gov/study/NCT06616025"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (third party)",
+     "date": "2026.10.28",
+     "url": "https://www.tradingkey.com/news/transcripts/262247776-tradingkey"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Axogen Form 10-Q for Q3 2026",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000108/axgn-20260930.htm"
+  },
+  {
+   "name": "Axogen Q3 2026 results release (repost)",
+   "date": "2026.10.28",
+   "url": "https://www.biospace.com/press-releases/axogen-inc-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Axogen Form 10-K for 2025 (read in part)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm"
+  },
+  {
+   "name": "Axogen Form 10-Q for Q2 2026",
+   "date": "2026.07.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000094/axgn-20260630.htm"
+  },
+  {
+   "name": "Prospectus supplement, September 2026 share sale",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061394/axogen-424b5.htm"
+  },
+  {
+   "name": "Form 8-K on the BioCircuit agreement",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061208/axgn-20260909.htm"
+  },
+  {
+   "name": "BioCircuit merger agreement",
+   "date": "2026.09.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061393/exhibit21-8xka.htm"
+  },
+  {
+   "name": "BioCircuit deal presentation (exhibit 99.2)",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061208/exhibit992-8xk09102026.htm"
+  },
+  {
+   "name": "Release on completing the BioCircuit purchase",
+   "date": "2026.10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000104/ex991axgnpressreleasedated.htm"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript (third party)",
+   "date": "2026.10.28",
+   "url": "https://www.tradingkey.com/news/transcripts/262247776-tradingkey"
+  },
+  {
+   "name": "Q2 2026 earnings call transcript (third party)",
+   "date": "2026.07.29",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/07/axogen-axgn-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "FDA release on the approval of Avance",
+   "date": "2025.12.03",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-nerve-scaffold-treatment-sensory-nerve-discontinuity"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07657182 (Nerve-RESTORE)",
+   "date": "2026.10",
+   "url": "https://clinicaltrials.gov/study/NCT07657182"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07967895 (EMBRACE)",
+   "date": "2026.11",
+   "url": "https://clinicaltrials.gov/study/NCT07967895"
+  },
+  {
+   "name": "RECON trial, Journal of Hand Surgery",
+   "date": "2023.09",
+   "url": "https://doi.org/10.1016/j.jhsa.2023.05.020"
+  },
+  {
+   "name": "RANGER registry, Microsurgery",
+   "date": "2020.07",
+   "url": "https://doi.org/10.1002/micr.30574"
+  },
+  {
+   "name": "REPOSE nerve cap trial, Journal of Foot and Ankle Surgery",
+   "date": "2026.06.12",
+   "url": "https://doi.org/10.1053/j.jfas.2026.06.008"
+  },
+  {
+   "name": "NerveTape trigeminal repairs, Journal of Oral and Maxillofacial Surgery",
+   "date": "2026.09",
+   "url": "https://doi.org/10.1016/j.joms.2026.04.009"
+  },
+  {
+   "name": "FDA clearance K233533, NerveTape",
+   "date": "2024.02.12",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233533"
+  },
+  {
+   "name": "FDA clearance K242113, Nerve Wrap",
+   "date": "2025.04.02",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242113"
+  },
+  {
+   "name": "Prostate presentation (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000110/prostatecall11926deckfin.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01770340 (Swiss prostate trial, ended early)",
+   "date": "2021.02",
+   "url": "https://clinicaltrials.gov/study/NCT01770340"
+  },
+  {
+   "name": "M.D. Anderson nerve graft trial, European Urology",
+   "date": "2009.05",
+   "url": "https://doi.org/10.1016/j.eururo.2008.08.051"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06529835 (NeuroSpan Bridge)",
+   "date": "2026",
+   "url": "https://clinicaltrials.gov/study/NCT06529835"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06616025 (NTX-001 Phase 3)",
+   "date": "2026",
+   "url": "https://clinicaltrials.gov/study/NCT06616025"
+  },
+  {
+   "name": "Aetna policy 0416 on nerve repair",
+   "date": "read 2026.12.26",
+   "url": "https://www.aetna.com/cpb/medical/data/400_499/0416.html"
+  },
+  {
+   "name": "SEC filing list for Axogen (no 8-K after 9 Nov 2026)",
+   "date": "read 2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000805928"
+  },
+  {
+   "name": "SEC ownership reports for Axogen (insiders' sales of December 2026)",
+   "date": "read 2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/own-disp?action=getissuer&CIK=0000805928"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; the 10-K was read in part. Sales by use, Avance's 64% and the March 2027 investor day come only from third-party call transcripts. In this note a second figure in brackets is the value after costs.\n\nWhat the market pays: 65.730M diluted shares x $67.41 = $4,431M, less $143.1M of cash = $4,288M. The model has $1,406M of products, nothing in trials, and $449M of costs outside the lines, so $957M net. The market pays 3.0 times what the model gives the products before those costs. The shares have ranged from $27.54 to $68 in a year and closed near the top. Axogen sold shares at $31.00 in January and $42.50 in September. In between came growth of 26.6%, 23.1% and 26.2% in three quarters, higher guidance each time, wider insurance cover, the end of its debt and BioCircuit. Which day moved the shares by how much was not researched.\n\nWhat the price needs: all four lines together at a peak of $2,584M (3.5 times the model), reached by about 2033 and held to about 2037. That is 37% growth a year from the $290M guided for 2026, and 53% of the $4,846M a year the company puts on its present markets (at least $5.6B less $754M for prostate). After costs it is $2,871M: 39% a year and 59%. If Avance alone had to do it, its peak would have to be $2,251M against $450M modelled, 5.0 times ($2,531M after costs).\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): Avance in breast $467M ($7.11 a share); Avance elsewhere $384M ($5.85); Axoguard and Avive+ $368M ($5.60); NerveTape $187M ($2.84). Sum $1,406M, plus cash $143.1M = $1,549M, $23.57 a share. After costs $16.74, stress test $18.22, both $11.39. Everything is on sale, so the value with every approval certain is the same $23.57. Total sales in the model: 2027 $363M, 2028 $441M, 2029 $541M, 2030 $636M, 2031 $700M, 2032 $731M, 2033 $740M. The 2027 figure is a little below the $372.7M analysts expect (secondary). The peak of $740M is 14.3% a year from 2026 guidance to 2033; the company's plan was 15% to 20% a year for 2025 to 2028. It is 15% of the company's figure for its present markets, against about 7% today.\n\nThis tracker values drugs. About a third of sales are devices or tissue products: no approval risk and no patent cliff, but rivals can copy them. The end years are my choices: December 2037 for Avance (12 years from the licence) and 2036 for the rest. After them sales fall as a biologic's do, which is cautious for surgical products that surgeons are trained on.\n\nAvance's licence: mixed and motor nerves and long sensory gaps are under accelerated approval. The FDA requires a trial against the patient's own nerve, complete by 5 Dec 2030. Nerve-RESTORE tests mixed and motor nerves over 25 mm; it leaves out purely sensory nerves, so nothing found tests long sensory gaps, the group I believe breast grafts fall in. The risk is in the peaks: 20% odds that 60% of non-breast Avance sales go from 2032, and 10% that 80% of breast sales go. With the licence kept whole: $24.79 ($17.96). Mixed, motor and long uses outside the breast lost from 2032: $22.56 ($15.73). Long sensory gaps in the breast lost as well: $19.17 ($12.34).\n\nSensitivities. Avance's peak halved: $18.09 ($11.26); doubled: $34.52 ($27.70). Breast growth halved (a peak of $182M): $21.67 ($14.84); no more breast growth: $19.77 ($12.94). Avance's sales ending four years earlier: $20.93 ($14.10); four years later: $25.34 ($18.51); every line four years later: $26.87 ($20.05). The share kept five points lower on every line: $20.90 ($14.08); five points higher: $26.23 ($19.41). Selling cost staying at 40% of sales, with no fall (margins of 30% to 38%, the calculator run again): $20.37 ($14.32). Selling cost falling to the first draft's 28% (margins of 42% to 50%, the calculator run again): $26.77 ($19.34). The 26% growth of 2026 held for seven years, which takes sales to $1,462M in 2033, about twice the model's peak: $40.74 ($33.92). BioCircuit's products at zero: $20.73 ($13.90). Discount rate 9%, which is also the rate for a profitable company: $25.40 ($18.35); 12%: $21.95 ($15.33). Yearly costs 10% higher (all operating costs, run again in the calculator: $145M a year outside the lines): $14.89 after costs. Spending outside the lines 20% higher: $15.38; 20% lower: $18.11 after costs. In every bracket but the two selling-cost cases and the 10% case the cost figure is held the same.\n\nProfile: commercial stage (10.5%), because the 2026 figures before one-off items still show a small operating loss: -$4.0M over nine months, -$2.1M without $2.0M of BioCircuit costs. Q3 alone was a profit of $2.9M on that footing.\n\nNerveTape: the model gives it $187M against the $200.0M paid.\n\nNew uses, text only. Prostate: more than 220 men treated, 117 followed for six months or more, results reported by surgeons and set against past patients; the best-documented series scores 20 and 10 men. Market development starts in 2027 and guidance leaves it out. A Swiss randomised trial of Avance in this use was ended at 30 of 60 patients, for poor recruitment and because fewer patients than expected reached the endpoints; no results by group were posted. An M.D. Anderson trial of the patient's own nerve was stopped for futility: potency 71% against 67% among those who completed (p=0.777), 48.5% against 34% counting everyone (p=0.271). The company's $754M market assumes a graft in nearly every one of 110,000 operations, including the 60% where the nerves are spared. Whether the label covers these nerves was not found. EMBRACE in implant reconstruction supports a use already sold, so it is inside the breast line.\n\nCounted once: breast revenue is split between two lines that add up to reported revenue; NerveTape's 2027 figure is net of what it takes from the connector, and the Axoguard peak is lowered for the same reason; the BioCircuit price is off cash and nothing is left in debt; trial costs are in the research cost inside the spending block, so no line carries a development cost; the licence risk is in the peaks only.\n\nAgainst the tracker. No other company record or comparison covers nerve repair. The first-pass row (rough, not checked; about $15.79 a share) had Avance at a $400M peak with a 28% margin and the rest at $330M with 26%. My sales are close ($450M and $290M). My margins are higher (36% to 44%) because they leave out research, overhead and stock pay, which I charge separately to 2031.9; the row took them inside the margin for the whole life of the products. With a 27% margin on all four lines and no separate charge my value would be $16.57, close to my value after costs ($16.74). The model here charges no research or overhead after 2031.9: with the same yearly charge run to 2037.9 the value after costs is $11.99. The row put Avance at 60% of sales; it was 64% in Q3. It said the prostate slides could not be read; they can. It used 66.1M shares.\n\nNot confirmed: breast revenue in dollars and Avance's part of it; the split of the devices; option and unit balances at 30 Sep 2026; NerveTape's royalty and patents; the final BioCircuit price; renewal of the Dayton agreement; the FDA's exclusivity entry; the approval letter and label (PDF only).\n\nSecond check, 26 Dec 2026 (a review by a second model of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source, the engine's code and the tracker's cost calculator). Two things changed. First, the share of sales kept on each line: 42%, 48%, 50% and 47% became 36%, 42%, 44% and 41%. The draft took selling cost at 28% of sales at maturity and called it a guess. Reported selling cost was 42.7% of sales in Q3 2025 and 40.0% in Q3 2026. It took 30 cents of each added dollar of sales between those two quarters, and 56 cents in the first half of 2026. Today's $132.6M a year plus 30 cents per added dollar is 34% of sales at the modelled peak, so 34% is used. Second, the yearly spending outside the lines: $91M became $114M. The rule's run held selling cost at today's dollars while sales more than doubled, which is 19% to 22% of 2031 sales and contradicts the margins. The check let selling cost rise by 30 cents per added dollar, the step the Omeros review added on 25 Dec 2026. Model value $26.77 to $23.57 a share; after costs $21.32 to $16.74; stress test $20.62 to $18.22; with both $15.17 to $11.39. The reading is unchanged. Bridge to reported profit: at today's sales the lines credit $135M and the charge takes $114M, which leaves $21M a year, against an operating result of $22M at the Q3 2026 rate with NerveTape and before one-off items. The nine months of 2026, without NerveTape, ran at a loss of $2.8M a year before one-off items, and operating cash flow of $25.3M in those months had $24.4M of stock pay added back. No cost is counted twice: research and overhead are only in the charge, and cost of sales and selling cost at 34% only in the lines. Kept: cash ($348.068M less $200.0M and $5.0M); the share count (the treasury-method sum was rebuilt; 65.730M lies between the 65.2M and 66.1M of the other two methods); the 10.5% rate (nine months of 2026 show an operating loss before one-off items, the test the Madrigal review applied); the four peaks; the end years; the odds put on losing the accelerated uses; no raise; every dated event. Is the Avance peak of $450M too low? Avance sells at about $194M a year (Q3 x 4), up about 35% in a year if its share of sales a year ago was the 60% of 2025 as a whole (it is 64% now). The model has all sales growing 23% a year from the $290M guided for 2026 to 2029, and levelling off by 2033. Even the 26% pace of 2026 held for seven years gives $40.74 ($33.92), and doubling Avance's peak gives $34.52 ($27.70), so the answer does not turn on this input. No pipelinePromise block is added: the company has no unapproved drug, and the tracker's reviewed records of companies with only marketed products (Collegium, Innoviva, Amarin) have none. News: a search on 26 Dec 2026 found no company release after 3 Nov 2026 and no 8-K after 9 Nov 2026. The SEC list for December holds only insiders' forms: five insiders, among them the chief executive, reported selling about 160,000 shares between 14 and 21 Dec 2026, most after exercising options (SEC ownership page, read as an extract). The lock-up from the September share sale ended about 9 Dec. Limits: gross margin is taken at Q3's 74.8%, while guidance for 2026 is at least 73% and 2027 is expected about level with 2026; each point on all four lines is worth about $0.53 a share. After 2031.9 the model charges no research or overhead, although the gap is still about $115M a year; charged to the end of Avance's protection the value after costs is $11.99. Not confirmed from a primary source: sales by use, Avance's 64%, and the counts of surgeons and of sales representatives at Q3 2026 (call transcripts only; the call gives breast growth as over 60% in one place and more than 50% in another); selling cost by product; option and unit balances at 30 Sep 2026; NerveTape's royalty; the final BioCircuit price; the approval letter and label (PDF only).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on these inputs. The market pays $4,288M for the business after cash, 14.8 times 2026 guided revenue. The model has $1,406M: Avance $852M (breast $467M, other uses $384M), Axoguard and Avive+ $368M, NerveTape $187M. That is $23.57 a share with $2.18 of cash, and $16.74 after costs the lines do not carry. The price reflects growth of 26%, breast sales up more than 60%, wider insurance cover, a first biologic licence in this field and hope for the prostate use.",
+  "marketFears": [
+   "Breast growth slows after the large centres are trained",
+   "Gross margin slips as long grafts grow (guidance was cut from 74%-76% to at least 73% in July 2026)",
+   "Profit does not appear as sales grow",
+   "The confirmatory trial fails or runs late"
+  ],
+  "closesGap": [
+   {
+    "event": "2026 results and first 2027 guidance (my estimate of the date)",
+    "date": "2027-02-23"
+   },
+   {
+    "event": "Investor day with prostate figures (call transcript)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Nerve-RESTORE due to finish",
+    "date": "2030-12-05"
+   }
+  ],
+  "trapRisks": [
+   "Breast growth halved: $21.67 ($14.84) after costs in brackets.",
+   "Avance's peak halved: $18.09 ($11.26).",
+   "Accelerated uses lost from 2032: $19.17 ($12.34).",
+   "Selling cost stays at 40% of sales: $20.37 ($14.32).",
+   "Research and overhead charged to 2037.9, not 2031.9: $11.99 after costs.",
+   "More purchases paid for with new shares: 10.2M were sold in 2026."
+  ],
+  "financing": "No raise is assumed. Cash is about $143.1M with no debt, and operations bring in cash. My sketch takes modelled profit less the spending above and 21% tax, adds back $35M of stock pay and takes off $10M a year for equipment (my estimate). Year-end cash: 2027 $195M, 2028 $270M, 2029 $377M, 2030 $513M, 2031 $670M. The sketch is kind: its first year brings in about twice the free cash flow of 2026 ($18.9M in nine months), and it leaves out working capital and tax paid on staff shares ($9.4M in nine months of 2026). No shortfall appears even with no growth in cash flow.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $23.57 a share against $67.41 (-65.0%), $16.74 after costs (-75.2%), $18.22 under the stress test (-73.0%) and $11.39 with both (-83.1%). No single input tested closes the gap: twice the Avance sales gives $34.52 ($27.70), and a 9% rate $25.40 ($18.35). The price needs total sales of about $2,584M by about 2033, 37% growth a year for seven years, or $2,871M after costs. What would change the reading: breast sales still growing above 40% through 2027 with gross margin at 75%, selling cost falling faster than the 34% of sales assumed here, or a controlled result in the prostate."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Avance, processed nerve graft, US",
+  "reason": "Licensed, wholly owned, no royalty, no licensed rival found, and 12 years of protection from copies. The weak points are that part of the licence rests on a trial due in 2030, that the graft showed no edge over a cuff in short gaps, and that a rival with its own licence is not blocked. The devices have no protection.",
+  "exclusivityThrough": "December 2037 (12-year biologic exclusivity, the company's belief); patent dates not found",
+  "threats": [
+   "Nerve-RESTORE fails and uses are cut",
+   "Cleared devices take the shorter gaps",
+   "A rival graft with its own licence in the mid-2030s",
+   "Evergen agreements end in 2030"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 114,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, plus one step added by the second check. Cost base $309.8M a year. Q3 2026: cost of sales $19.1M, sales and marketing $30.4M, research $9.0M, general and administrative $16.5M less $2.0M of BioCircuit deal and integration cost, $72.9M, x 4 = $291.6M. Plus NerveTape, which joined after the quarter: 25% of its $28M for cost of sales and royalty and 40% for selling and other costs (my estimate), $18.2M. Amortisation of BioCircuit rights is not in it. Revenue $331.3M: Q3 x 4 plus NerveTape. Operating result $22M. The model credits $135M at today's sales, so the gap today is $113M: research ($35.8M a year), overhead ($58.0M) and about $20M of selling cost above the 34% in the margins. Stock pay of $35.2M is inside those costs. By its letter the rule holds every cost but cost of sales flat, or growing 3% a year, while sales rise from $331M to $700M in 2031. It then gives $61M a year ($19.92 after costs), with the gap closing when costs are flat (2026 $113M, 2027 $103M, 2028 $76M, 2029 $42M, 2030 $10M, 2031 -$12M). That cannot hold beside the margins, which leave room for selling cost of 34% of sales: $252M a year at the peak, against $132.6M today. Selling cost has grown with sales: the direct sales force went from 138 representatives at the end of 2025 (10-K) to 163 at Q3 2026, and the company says it will keep hiring (call transcript). The added step lets selling cost rise by 30 cents for each added dollar of sales, its rate between Q3 2025 and Q3 2026, as the Omeros record does. The gap is then 2026 $113M, 2027 $112M, 2028 $109M, 2029 $105M, 2030 $101M, 2031 $98M with the other costs flat, and 2026 $113M, 2027 $116M, 2028 $120M, 2029 $123M, 2030 $126M, 2031 $131M with all costs but cost of sales growing 3% a year as well. The middle is $114M a year, present value $449M ($6.83 a share). Set beside reported profit: the lines credit $135M at today's sales and the charge takes $114M, leaving $21M a year, against an operating result of $22M at the Q3 rate; nine months of 2026 ran at a loss of $2.8M a year before one-off items. Without stock pay: $79M a year, $18.84 after costs. 20% more or less: $15.38 and $18.11. The cost of the confirmatory trial is not published; it is in the research cost, so no line carries it.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit. The gap does not close in either case (about $115M a year is still open in 2031), and Avance keeps its protection to December 2037. Run to 2037.9 at the same rate: $11.99 after costs.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise: about $143.1M of cash, no debt, and cash coming in ($25.3M from operations in nine months of 2026). Year-end cash in my sketch: 2027 $195M, 2028 $270M, 2029 $377M, 2030 $513M, 2031 $670M. The sketch is kind in its later years; no shortfall appears even with no growth in cash flow.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted: revenue 331.3, costs 309.8, stock pay 35.2. Cost of sales by line: avance-breast 30%, avance-nerve-repair 23.5%, axoguard-avive 22.1% (together the reported $76.4M a year), nervetape-conformawrap 25% with a 5% royalty allowance. Added step: selling cost of 30% of added sales, entered with each line's cost of sales on added sales; the base of the 3% case is held at $226.4M, every cost but cost of sales. The Omeros and Zevra records use the same kind of step.",
+  "_checkNote": "Second check, 26 Dec 2026: changed from $91M to $114M a year; end year and raise kept. The cost base was rebuilt from the Q3 2026 statement, whose figures an independent checker confirmed at the source: 19.103 + 30.361 + 8.950 + 16.465 - 1.969 = 72.910 a quarter, plus the writer's estimate for NerveTape. The calculator was run again on the first draft as built and returned its $91M, so the rule had been applied correctly by its letter. The check then set that run beside the margins. The draft's margins took selling cost at 28% of sales, which no reported period supports, and the run held selling cost at today's dollars while sales more than doubled, which is 19% to 22% of 2031 sales. Both cannot hold. Selling cost was 42.7% of sales in Q3 2025 and 40.0% in Q3 2026; it took 30 cents of each added dollar between those quarters and 56 cents in the first half of 2026. The check reset the margins on 34% (today's $132.6M plus 30 cents per added dollar, at the modelled peak) and let selling cost rise at that rate in the calculator. On the new margins the rule by its letter gives $61M a year. Against reported profit: $135M credited less $114M charged is $21M a year, beside $22M of operating result at the Q3 rate. Raise: none; the cash sketch was rebuilt on the new figures and shows no shortfall. Not charged, by the tracker's five-year limit: research and overhead after 2031.9."
+ }
+}

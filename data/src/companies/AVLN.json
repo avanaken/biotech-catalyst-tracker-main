@@ -1,0 +1,634 @@
+{
+ "ticker": "AVLN",
+ "name": "Avalyn Pharma Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.avalynpharma.com",
+ "status": "independent",
+ "statusNote": "No takeover approach, merger or strategic review was found in the SEC filing list to 26 Dec 2026: after the results of 12 Nov 2026 the list shows only insider forms, the latest on 17 Dec, and a news search on 26 Dec found nothing after the AP03 release of 15 Dec. The company, once called Genoa Pharmaceuticals, listed on 30 Apr 2026 at $18.00. Four officers adopted plans on 30 Jul 2026 to sell up to 537,000 shares between them from 17 Nov 2026 (chief executive 300,000). The chief executive sold 97,500 option shares on 1 and 2 Dec at average prices of $31.27 to $34.27. Not every insider form was read, so this is not a total.",
+ "profile": "clinical_stage",
+ "oneLiner": "Avalyn turns the two old lung-scarring pills, pirfenidone and nintedanib, into mists breathed in through a nebuliser. The first placebo-controlled result, for inhaled pirfenidone in progressive pulmonary fibrosis, is due in the second half of 2027.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $37.53 the market value is $1,671M on 44.52M shares, or $1,864M on the 49.66M diluted shares used here. Add $15.0M of debt and take off $386.6M of cash, and the market pays about $1,492M for the drugs. The model finds a present value of $167M for AP01's profits and $255M for AP02's if each were certain to be approved. After the odds and the cost of the trials AP01 is worth -$92.7M and AP02 -$50.6M: on the protection that can be named today, to mid-2035 for AP01, neither drug repays its trials. With the cash the shares come to $4.60 (-88%); the net cash alone is $7.48 a share. Overhead, early research and launch preparation that the drug lines leave out have a present value of $361.7M; after them and a $590M raise the value is $2.56 (-93%). With AP01 certain of approval and protected to September 2041 the model value is $16.08, and the price would still need about $2,300M a year of AP01 sales, against $875M here.",
+ "therapeuticAreas": [
+  "Respiratory"
+ ],
+ "market": {
+  "price": 37.53,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1670.9,
+  "sharesBasicM": 44.521,
+  "sharesDilutedM": 49.66,
+  "sharesNote": "Basic: 44,521,494 voting shares at 10 Nov 2026 (10-Q cover). Diluted 49.66M: plus 4.95M for 6,799,641 options at an average $10.20 and 0.19M for 222,830 warrants at $5.58, both by the treasury-stock method at $37.53. No preferred stock, non-voting shares, pre-funded warrants or stock units were found. The warrants probably end about 1 May 2027 (my reading of the terms). The count is after the 1-for-19.2417 reverse split of 22 Apr 2026. The options are counted at 30 Sep 2026 and the shares at 10 Nov; the 131,987 shares issued between the two dates are probably option exercises (not stated), so up to 0.1M shares may be counted twice.",
+  "cashUSDm": 386.598,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $145.424M, current securities $182.032M and longer-dated securities $59.142M = $386.598M at 30 Sep 2026 (10-Q). The listing, 19,166,667 shares at $18.00 with about $316.6M net, closed on 1 May 2026 and is already in it. No share sale or new debt was found since. Spending since September is not deducted. Operations used $26.3M in the third quarter (derived) and $82.2M in nine months.",
+  "debtUSDm": 15.0,
+  "debtNote": "A bank term loan from Banc of California, $15.0M at face value ($14.8M carried), due in steps from 2028 to 30 Jun 2030. The interest rate is the higher of prime or 5%. Another $15.0M can be drawn to 31 Dec 2027. Left out: leases of $2.1M.",
+  "quarterlyOpexUSDm": 33.1,
+  "runwayGuidance": "12 Nov 2026: cash is projected to fund operations into 2029. The August release and the April prospectus gave the same year. No statement was found that the cash pays for a full Phase 3 trial of either drug.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 64,
+  "analystRatingSummary": "StockAnalysis (secondary source, updated 22 Dec 2026): 7 analysts, average target $64, range $52 to $80. The tracker's first-pass row holds a sales consensus of $116.2M in 2032 from a data service (not checked). No product and no revenue."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No contract pays Avalyn anything. Tax losses are not valued, as in the other records: $190.3M federal and $58.8M state at 31 Dec 2025. The company pays no tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "Both medicines already slow lung scarring as pills, so the open question is whether breathing them in works as well with fewer side effects.",
+   "In ATLAS, 91 patients with IPF, lung capacity fell 34 mL over 48 weeks on 100 mg twice a day against 188 mL on 50 mg once a day.",
+   "MIST is a serious trial: 398 patients, 52 weeks, placebo-controlled, on the measure regulators accept, and fully enrolled.",
+   "$386.6M of cash, $15.0M of debt, and no partner: Avalyn keeps the drugs, less small royalties.",
+   "Management says US rules offer no simple route to copy a nebulised drug of this kind, so protection could outlast the early patents."
+  ],
+  "bear": [
+   "The market pays $1,492M for the drugs. The model finds less than zero after trial costs.",
+   "No placebo-controlled result exists for either drug. ATLAS had no placebo group and everyone knew what they took.",
+   "New IPF patients in the extension study lost 120 to 134 mL a year (company releases), much worse than ATLAS suggested.",
+   "Oral pirfenidone is generic, generic nintedanib was approved in the US in April 2026, and MIST does not test AP01 against either pill.",
+   "Management's own base case needs one more pivotal trial of AP01, so launch is about 2032, when the granted patents read here have a year or so to run."
+  ],
+  "keyDebate": "Can a mist version of a cheap generic pill hold a brand price? The model has 7,500 US patients on AP01 at $100,000 net a year. At $40,000 for both drugs the value is $3.44 a share; at $170,000, the tracker's net price for inhaled Tyvaso, it is $5.95. MIST decides whether the drug works. It cannot settle the price, because it does not compare AP01 with the pills, or how long a price would last: the AP01 patents read here end in 2033."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (Bristol Myers Squibb guidance)",
+   "certainty": "guided",
+   "event": "Rival: admilparant Phase 3 result in progressive pulmonary fibrosis (about 1,057 patients)",
+   "assetId": "ap01-ppf",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For Avalyn: a modest effect or poor tolerability. A strong pill would raise the bar for MIST and take patients.",
+   "sourceUrl": "https://www.ajmc.com/view/admilparant-phase-3-aloft-ipf-trial-meets-primary-end-point-in-ipf"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "About late April 2027 (FDA action date, trade press; the tracker's United Therapeutics record gives 26 Apr 2027)",
+   "certainty": "guided",
+   "event": "Rival: FDA decision on nebulised Tyvaso in IPF",
+   "assetId": "ap02-ipf",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Approval at a brand price would show that payers will cover a nebulised drug in lung scarring, though it would also be a rival.",
+   "sourceUrl": "https://www.hcplive.com/view/fda-accepts-nebulized-treprostinil-snda-for-idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "First Phase 1 results of AP03, the fixed combination, in healthy volunteers",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Both drugs reach the blood and lungs as each does alone, with no bronchospasm and little cough.",
+   "sourceUrl": "https://finviz.com/news/433604/avalyn-announces-first-participant-dosed-in-phase-1-healthy-volunteer-trial-of-ap03-an-investigational-inhaled-combination-therapy-for-pulmonary-fibrosis"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "MIST Phase 2b results: AP01 in progressive pulmonary fibrosis, lung capacity after 52 weeks against placebo",
+   "assetId": "ap01-ppf",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "The 100 mg dose beats placebo by 80 mL or more with p below 0.05, on top of other treatment as well as alone, with few patients stopping because of cough.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457053/ck0001540171-ex99_1.htm"
+  },
+  {
+   "date": "2027-11-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Late 2027 (guided; the registry still says December 2026)",
+   "certainty": "guided",
+   "event": "AURA Phase 2 results: AP02 in IPF, lung capacity after 12 weeks against placebo",
+   "assetId": "ap02-ipf",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A clear gap to placebo at one dose, with much less diarrhoea than the pill causes.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457053/ck0001540171-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "31 Dec 2027 (contract date)",
+   "certainty": "fixed",
+   "event": "The option to negotiate a PARI nebuliser licence for AP02 and AP03 ends",
+   "assetId": "ap02-ipf",
+   "type": "Contract deadline",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "A signed licence on terms close to those for AP01, before the date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526147573/ck0001540171-ex10_23.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ap01-ppf",
+   "drug": "inhaled pirfenidone",
+   "brand": "",
+   "codes": "AP01",
+   "indication": "Progressive pulmonary fibrosis (PPF)",
+   "modality": "small molecule, inhaled (nebulised)",
+   "target": "Not fully known; lowers scar-forming signals such as TGF-beta",
+   "mechanism": "Pirfenidone, sold as a pill for IPF since 2014, slows scarring by a route not fully understood. AP01 is a liquid form breathed in through a PARI eFlow nebuliser, about eight minutes twice a day. The aim is more drug in the lung and less in the blood, where it causes nausea and rash.",
+   "stage": "Phase 2",
+   "stageDetail": "MIST (NCT06329401), Phase 2b: 398 patients with PPF, 100 mg twice a day, 50 mg twice a day or placebo (2:1:2), on top of standard care, for 52 weeks. Main measure: change in lung capacity (FVC, in mL). Enrolment is closed; the registry gives June 2027 for completion. Entered as Phase 2, not Phase 3. Management says the trial was designed as a pivotal study, but its base case is one more pivotal trial, similar to MIST, and approval on MIST alone is an upside to raise with the FDA (September 2026 talk, read in a third-party account). No FDA agreement on either was found. The paper and the registry text speak of 300 patients; the June 2026 release says the trial was designed to enrol 375. Background nintedanib or nerandomilast is capped at 30% in the registry and the paper, and at 50% in management's talk. Patients on oral pirfenidone are excluded.",
+   "designations": "FDA orphan designation in IPF (July 2014). None was found for PPF, the disease MIST studies. No fast track or breakthrough designation was found.",
+   "rights": "Worldwide, no partner. The nebuliser is licensed from PARI, exclusive for inhaled pirfenidone: a mid-single-digit royalty on net sales with a yearly minimum, and milestones of a low-to-mid single-digit million euro total, one already met. A legal settlement adds 0.25% of net sales.",
+   "econType": "owned",
+   "netMarginPct": 49,
+   "econNote": "My estimate; no price or cost of goods is published. US at 55%: 100 less 8 for the drug, the nebuliser and supplies, about 5.25 for the PARI and settlement royalties, 26 for selling and medical staff, and about 6 for overhead and later trials. Elsewhere at 12%: a partner's royalty of about 18% less what Avalyn owes. Weighted: 49%. The tracker uses 60% for Tyvaso in PPF, whose owner already has a sales force. Both drugs at 40%: $4.24 a share; at 60%: $5.03. The first-pass row used 65% and no royalty.",
+   "peakSalesUSDm": 875,
+   "peakSalesBasis": "My estimate, for about 2037. Patients: the company counts about 180,000 people with PPF in the US. Its own paper gives that number for the world, but the tracker's United Therapeutics record, which uses 200,000, says that company's annual report cites more than 180,000, so the US reading is kept. A 2026 study of US records found only 17.1% of PPF patients at academic centres and 9.8% elsewhere on a drug that slows scarring. I take 35% treated by the late 2030s, as Jascayd and others widen use = 63,000, and AP01 with 12% of those = about 7,560, entered as 7,500, 4% of all patients. The United Therapeutics record has 7.5% on Tyvaso. Price: $100,000 net a year is the crux and is my estimate: a list price near $150,000, the lowest brand price and the figure management uses to size the market, less a third. What holds it down: oral pirfenidone is generic; generic nintedanib won US approval in April 2026 with launch stated as immediate; Medicare's price for Ofev starts on 1 Jan 2027 (reported as $6,350 a month, about $76,000 a year; not confirmed: PDF only) and lapses on 1 Jan 2028 as Ofev leaves the programme. What holds it up: Jascayd lists at about $195,000 a year, and no pirfenidone pill is approved for PPF. Payers can still ask for a generic pill first. US 7,500 x $100,000 = $750M, plus $125M elsewhere through a partner = $875M. IPF use is not counted: no controlled AP01 trial in IPF is planned in what was read. AP01 price halved: $4.09 a share; doubled: $5.60. Both drugs at $40,000 $3.44, $50,000 $3.63, $75,000 $4.11, $100,000 $4.60, $125,000 $5.08, $150,000 $5.56, $170,000 $5.95. Peak sales halved: $4.09. No price in that range comes near the share price: $37.53 needs AP01 certain of approval, protected to September 2041 and selling about $2,300M a year. On the exclusivity date used, the model's AP01 sales top out at $397M in 2035 and never reach $875M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2035.5,
+   "loeBasis": "Mid-2035 (2035.5), set at the second check; the draft used mid-2039, halfway between September 2041 and an estimated copy in spring 2037. There is no patent on the molecule, which is old. Two granted US patents on nebulised pirfenidone were looked up: 12,226,407 ends on 24 Jul 2033 and 11,452,718 on 17 Dec 2033 (Google Patents). The prospectus, in search extracts only, gives 2032 to January 2035 for the formulation families and September 2041 for a drug-and-device family. Whether that last family is granted in the US could not be confirmed, so it is not counted; the tracker's Insmed record leaves out pending patents in the same way. What can be named after 2033 is the three years of exclusivity that US law gives a new form of an old drug approved on new trials: three years from a mid-2032 approval is mid-2035 (my reading of the law; no filing read says it). The seven years of orphan exclusivity would apply to IPF, not PPF. Not counted, because neither is a patent or an exclusivity: management says the FDA has no equivalence route for nebulised drugs of this kind, so a copy would need its own device and trials (a company claim), and PARI licenses its nebuliser for pirfenidone to Avalyn alone. Both could delay a copy for years, so this date is the cautious end. Value per share with AP01's protection ending at other dates: December 2033, the granted patents alone, $3.96; spring 2037 $5.63; mid-2039, the draft's date, $6.76; September 2041 $7.64. The engine cuts sales fast after the date, as for a pill; a device-bound drug may fade more slowly.",
+   "remainingDevCostUSDm": 265,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up, 11 points: pirfenidone slows IPF as a pill; in ATLAS the higher inhaled dose held lung capacity better than the lower one (-34 mL against -188 mL at week 48); and MIST is large, a year long and on the measure used for approval. Down, 6 points: ATLAS was open-label with no placebo; new IPF patients in the extension lost 120 to 134 mL a year (company releases, not reopened in the source check), and the good PPF figures (-13 to +11 mL a year) come from 28 people, with those who did well over-represented; the trial is sized for a 100 mL gain, about what nintedanib showed (107 mL) and above nerandomilast (65 mL), partly on top of those drugs; the authors of the design paper say oral pirfenidone missed its main goal in smaller PPF trials; and a second trial is needed. Result 30%: MIST 45%, then Phase 3 about 75%, then approval about 90%. Financing is in the spending and the raise, not here. At the plain 25%: $4.68 a share; at 50%: $4.26; certain: $5.94. Between 25% and 50%, higher odds lower the value: more of the trial cost is then counted as likely to be spent, and about three protected years of sales do not repay it. If MIST works the odds rise to about 67% and the value is $4.82.",
+   "keyTrial": "MIST (NCT06329401), 398 patients, 52 weeks, placebo-controlled; results guided for the second half of 2027.",
+   "efficacy": "ATLAS, 91 patients with IPF, open-label, no placebo: lung capacity change at week 48 -34 mL on 100 mg twice a day and -188 mL on 50 mg once a day (about -0.4 and -4.9 points of predicted). The p-value of 0.0222 for that gap was read in a search extract only. Extension study, yearly change at 2025: IPF patients carried over from ATLAS -69 mL, new IPF patients -120 mL, PPF patients +11 mL (28 people). No controlled result exists.",
+   "safety": "ATLAS, treatment-related: cough 15.4%, rash 12.1%, nausea 8.8%, throat irritation 5.5%, fatigue 4.4%. On the pirfenidone pill nausea was 36% and rash 30% in label studies; the trials cannot be compared directly. In the extension 23 of 100 patients were still on the drug after more than four and a half years.",
+   "evidenceGaps": "Not found: any placebo-controlled result; MIST baseline data; an FDA agreement on what follows MIST; the cost of goods; the exact PARI royalty; whether the 2041 patent family is granted. The prospectus's business section and the management discussion in the 10-Q could not be opened.",
+   "nextCatalyst": "MIST results, guided for the second half of 2027.",
+   "competition": "In PPF: Ofev, now with a US generic of nintedanib approved for IPF, and Jascayd (approved December 2025, 65 mL better than placebo). In Phase 3: admilparant (Bristol Myers Squibb, result early 2027), nebulised Tyvaso (United Therapeutics, 754 patients, result second half of 2027) and Insmed's inhaled powder (800 planned, to 2030). All are likely to be on the market before AP01 if they work.",
+   "categoryName": "Idiopathic and progressive pulmonary fibrosis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Nintedanib (Ofev and generics), nerandomilast (Jascayd), inhaled treprostinil (Tyvaso), admilparant",
+   "risks": [
+    "MIST misses, as oral pirfenidone did in small PPF trials",
+    "A result that works but looks no better than cheap pills",
+    "Payers ask for a generic pill first",
+    "A second pivotal trial takes longer or costs more",
+    "PARI is the only maker of the device",
+    "The 2041 patent family is not granted or does not hold"
+   ],
+   "sources": [
+    {
+     "name": "Avalyn Q3 2026 results release (8-K Exhibit 99.1: cash, runway, trial dates)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457053/ck0001540171-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06329401 (MIST)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06329401"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06951217 (SAIL extension)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06951217"
+    },
+    {
+     "name": "Avalyn release: MIST enrolment target reached (8-K exhibit)",
+     "date": "2026.06.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526273405/ck0001540171-ex99_1.htm"
+    },
+    {
+     "name": "MIST design paper, BMJ Open Respiratory Research",
+     "date": "2025.12.25",
+     "url": "https://doi.org/10.1136/bmjresp-2024-003059"
+    },
+    {
+     "name": "ATLAS trial of inhaled pirfenidone in IPF, Thorax (PubMed)",
+     "date": "2023.03.22",
+     "url": "https://doi.org/10.1136/thorax-2022-219391"
+    },
+    {
+     "name": "Avalyn release: extension data at ATS 2025 (repost; not reopened in the source check)",
+     "date": "2025.05.20",
+     "url": "https://www.financialcontent.com/article/gnwcq-2025-5-20-avalyn-showcases-clinical-data-across-multiple-pulmonary-fibrosis-programs-at-ats-2025"
+    },
+    {
+     "name": "Avalyn prospectus (patients, royalty settlement, orphan status, risks; first part only read)",
+     "date": "2026.04.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526197686/424b4.htm"
+    },
+    {
+     "name": "PARI licence for inhaled pirfenidone (S-1 Exhibit 10.16)",
+     "date": "2026.04.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526147573/ck0001540171-ex10_16.htm"
+    },
+    {
+     "name": "Avalyn Q3 2026 Form 10-Q, PARI licence",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R24.htm"
+    },
+    {
+     "name": "Investing.com account and transcript of a September 2026 investor talk (secondary)",
+     "date": "2026.09.14",
+     "url": "https://uk.investing.com/news/stock-market-news/avalyn-at-morgan-stanley-healthcare-conference-inhaled-pf-push-93CH-4868379"
+    },
+    {
+     "name": "Antifibrotic use in US lung-fibrosis patients, PLOS ONE (PubMed)",
+     "date": "2026.10.22",
+     "url": "https://doi.org/10.1371/journal.pone.0360987"
+    },
+    {
+     "name": "Google Patents: US 12,226,407 B2 (aerosol pirfenidone)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US12226407B2/en"
+    },
+    {
+     "name": "Google Patents: US 11,452,718 B2 (aerosol pirfenidone)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US11452718B2/en"
+    },
+    {
+     "name": "CMS: drugs with negotiated Medicare prices (dates for Ofev)",
+     "date": "2026.12.26",
+     "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+    },
+    {
+     "name": "Cipla release: US approval of generic nintedanib (repost, read as a search extract)",
+     "date": "2026.04",
+     "url": "https://www.barchart.com/story/news/1128846/cipla-expands-u-s-respiratory-portfolio-with-approval-of-nintedanib-capsules-100mg-150mg-for-idiopathic-pulmonary-fibrosis"
+    },
+    {
+     "name": "Managed Healthcare Executive: Jascayd list price (secondary)",
+     "date": "2025.10.09",
+     "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+    },
+    {
+     "name": "AJMC: admilparant Phase 3 in IPF (secondary)",
+     "date": "2026.10.14",
+     "url": "https://www.ajmc.com/view/admilparant-phase-3-aloft-ipf-trial-meets-primary-end-point-in-ipf"
+    }
+   ]
+  },
+  {
+   "id": "ap02-ipf",
+   "drug": "inhaled nintedanib",
+   "brand": "",
+   "codes": "AP02",
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "modality": "small molecule, inhaled (nebulised)",
+   "target": "VEGF, FGF and PDGF receptor kinases",
+   "mechanism": "Nintedanib, sold as the pill Ofev, blocks several growth signals that drive scar-forming cells. AP02 is a liquid form for a nebuliser. In Phase 1 the drug in the blood was at least ten times lower than with the pill, which may spare patients the diarrhoea and liver effects.",
+   "stage": "Phase 2",
+   "stageDetail": "AURA-IPF (NCT07194382), Phase 2: 160 patients planned, two doses or placebo twice a day for 12 weeks, main measure lung capacity (FVC) at week 12, 49 sites, none in the US. Recruiting since March 2026. The company guides to results in late 2027; the registry's December 2026 date looks out of date. The trial is not meant to support approval. It has a line because it is a placebo-controlled trial in patients, it is funded, and management plans to go straight to a single pivotal Phase 3 (third-party account of a talk). No US trial application is open for it; the company plans one with the Phase 2 data.",
+   "designations": "None found.",
+   "rights": "Worldwide, no partner, but no licence for the nebuliser. AP02 and the combination AP03 have no device licence, only an exclusive option to negotiate one with PARI. It ends on 31 Dec 2027, with no extension clause seen, about when the AP02 Phase 2 reports. The terms are to be substantially the same as for AP01, which suggests a mid-single-digit royalty (inference). If it lapses, PARI could license the device to others for nintedanib and AP02 would need a new device and bridging work. A legal settlement takes 0.5% of net sales.",
+   "econType": "owned",
+   "netMarginPct": 49,
+   "econNote": "My estimate. As AP01, with a PARI royalty assumed though no licence is signed, and 0.5% for the settlement: US 54%, elsewhere 12%, weighted 49%.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate, for about 2038. Patients: 120,000 people with IPF in the US (the company; the tracker's United Therapeutics record counts 100,000 and its Trevi record uses 120,000). About 30% are on a drug that slows scarring and about half of those stop within a year (company figures). I take 40% treated by the late 2030s = 48,000, and AP02 with 10% = 4,800, mostly people who cannot stand the pills. Net price $100,000, as for AP01. US $480M, plus $70M elsewhere = $550M. The tracker's MannKind record gives its rival inhaled nintedanib powder $500M. No patient is counted twice: AP01 is counted in PPF only and AP02 in IPF only. AP02 price halved: $4.13 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 5,
+   "loeYear": 2039.6,
+   "loeBasis": "August 2039 (2039.6), set at the second check on granted patents; the draft used mid-2039, its date for AP01. Two US patents on formulations of inhaled nintedanib are granted to Avalyn and in force, 11,123,290 (granted 21 Sep 2021) and 12,090,225 (granted 17 Sep 2024), each with an expected end on 22 Aug 2039 (Google Patents; their claims were not read). That agrees with the August 2039 the prospectus gives for the nintedanib formulations, in search extracts; an older family ends in July 2034. A dry-powder patent family to 2043 does not cover AP02. A copy would also need its own nebuliser and trials, on management's account. If the formulation patents did not hold, three years of exclusivity from a mid-2033 approval would end in mid-2036: $4.01 a share.",
+   "remainingDevCostUSDm": 240,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up, 5 points: nintedanib is proven in IPF as a pill, and Phase 1 found no serious side effects at up to 8 mg twice a day. Down, 12 points: there is no efficacy result at all by this route; the pill reaches the lung through the blood, and AP02 puts at least ten times less there; AURA is short and small for a measure as noisy as lung capacity; a year-long Phase 3 must follow; and neither a US trial application nor a device licence is in place. Result 18%: AURA 50%, Phase 3 about 45%, approval with a licensed device about 80%. The tracker's MannKind record gives its rival powder 15%. At 25%: $4.65 a share; certain: $7.42. Both values are low because the cost of a year-long Phase 3 takes most of what 6 protected years return.",
+   "keyTrial": "AURA-IPF (NCT07194382), 160 patients planned, 12 weeks, placebo-controlled; results guided for late 2027.",
+   "efficacy": "None yet by this route. As a pill, nintedanib cut the yearly loss of lung capacity by about 94 to 131 mL against placebo in IPF.",
+   "safety": "Two Phase 1 trials, 98 people of whom 6 had IPF: no serious side effects; doses up to 8 mg twice a day for 7 days. Longer use is untested.",
+   "evidenceGaps": "Not found: enrolment to date in AURA, a signed device licence, a Phase 3 plan or budget. The claims of the two granted formulation patents were not read.",
+   "nextCatalyst": "AURA results, guided for late 2027; the PARI option ends on 31 Dec 2027.",
+   "competition": "Direct rival: MannKind's nintedanib dry powder, in Phase 2 with about 210 patients and a simpler inhaler. In IPF also: generic pirfenidone and nintedanib, Jascayd, nebulised Tyvaso (FDA decision about late April 2027), admilparant (Phase 3 met its goal at one of two doses in October 2026) and Vicore's buloxibutid (Phase 2b).",
+   "categoryName": "Idiopathic and progressive pulmonary fibrosis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Nintedanib (Ofev and generics), MannKind nintedanib powder, inhaled treprostinil (Tyvaso), nerandomilast (Jascayd)",
+   "risks": [
+    "No effect in a 12-week trial",
+    "The PARI option lapses without a licence",
+    "MannKind arrives first with a simpler inhaler",
+    "Generic nintedanib sets the price",
+    "No money for Phase 3 without a share sale"
+   ],
+   "sources": [
+    {
+     "name": "Avalyn Q3 2026 results release (8-K Exhibit 99.1: cash, runway, trial dates)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457053/ck0001540171-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07194382 (AURA-IPF)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07194382"
+    },
+    {
+     "name": "AP02 Phase 1 trials, Respiratory Research (PubMed)",
+     "date": "2026.09.21",
+     "url": "https://doi.org/10.1186/s12931-026-03910-0"
+    },
+    {
+     "name": "PARI option for AP02 and AP03 (S-1 Exhibit 10.23)",
+     "date": "2026.04.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526147573/ck0001540171-ex10_23.htm"
+    },
+    {
+     "name": "Avalyn prospectus (patients, royalty settlement, orphan status, risks; first part only read)",
+     "date": "2026.04.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526197686/424b4.htm"
+    },
+    {
+     "name": "Avalyn Q3 2026 Form 10-Q, cost by programme",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R20.htm"
+    },
+    {
+     "name": "Investing.com account and transcript of a September 2026 investor talk (secondary)",
+     "date": "2026.09.14",
+     "url": "https://uk.investing.com/news/stock-market-news/avalyn-at-morgan-stanley-healthcare-conference-inhaled-pf-push-93CH-4868379"
+    },
+    {
+     "name": "Google Patents: US 11,123,290 B2 (inhaled nintedanib formulations)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US11123290B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,090,225 B2 (inhaled nintedanib formulations)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US12090225B2/en"
+    },
+    {
+     "name": "MannKind release: inhaled nintedanib powder Phase 1b (repost)",
+     "date": "2026.07.29",
+     "url": "https://www.biospace.com/press-releases/mannkind-reports-positive-phase-1b-inflo-1-results-demonstrating-safety-and-tolerability-of-nintedanib-dpi-and-clinical-validation-of-its-dpi-technology-in-ipf"
+    },
+    {
+     "name": "HCPLive: FDA accepts nebulised Tyvaso in IPF (secondary)",
+     "date": "2026.09.03",
+     "url": "https://www.hcplive.com/view/fda-accepts-nebulized-treprostinil-snda-for-idiopathic-pulmonary-fibrosis"
+    },
+    {
+     "name": "AJMC: admilparant Phase 3 in IPF (secondary)",
+     "date": "2026.10.14",
+     "url": "https://www.ajmc.com/view/admilparant-phase-3-aloft-ipf-trial-meets-primary-end-point-in-ipf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Avalyn Q3 2026 results release (8-K Exhibit 99.1: cash, runway, trial dates)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457053/ck0001540171-ex99_1.htm"
+  },
+  {
+   "name": "Avalyn Q3 2026 Form 10-Q (statements, cover share count)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001540171/000119312526457071/ck0001540171-20260930.htm"
+  },
+  {
+   "name": "Avalyn Q3 2026 Form 10-Q, listing, conversion and reverse split",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R10.htm"
+  },
+  {
+   "name": "Avalyn Q3 2026 Form 10-Q, warrants and options",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R18.htm"
+  },
+  {
+   "name": "Avalyn Q3 2026 Form 10-Q, cost by programme",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R20.htm"
+  },
+  {
+   "name": "Avalyn Q3 2026 Form 10-Q, term loan",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R22.htm"
+  },
+  {
+   "name": "Avalyn Q3 2026 Form 10-Q, PARI licence",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R24.htm"
+  },
+  {
+   "name": "Avalyn Q3 2026 Form 10-Q, insider sale plans",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/R9.htm"
+  },
+  {
+   "name": "Avalyn prospectus (patients, royalty settlement, orphan status, risks; first part only read)",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526197686/424b4.htm"
+  },
+  {
+   "name": "PARI option for AP02 and AP03 (S-1 Exhibit 10.23)",
+   "date": "2026.04.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526147573/ck0001540171-ex10_23.htm"
+  },
+  {
+   "name": "PARI licence for inhaled pirfenidone (S-1 Exhibit 10.16)",
+   "date": "2026.04.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526147573/ck0001540171-ex10_16.htm"
+  },
+  {
+   "name": "Avalyn release: MIST enrolment target reached (8-K exhibit)",
+   "date": "2026.06.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526273405/ck0001540171-ex99_1.htm"
+  },
+  {
+   "name": "Avalyn release: first person dosed with AP03 (repost)",
+   "date": "2026.12.15",
+   "url": "https://finviz.com/news/433604/avalyn-announces-first-participant-dosed-in-phase-1-healthy-volunteer-trial-of-ap03-an-investigational-inhaled-combination-therapy-for-pulmonary-fibrosis"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06329401 (MIST)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06329401"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06951217 (SAIL extension)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06951217"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07194382 (AURA-IPF)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07194382"
+  },
+  {
+   "name": "MIST design paper, BMJ Open Respiratory Research",
+   "date": "2025.12.25",
+   "url": "https://doi.org/10.1136/bmjresp-2024-003059"
+  },
+  {
+   "name": "ATLAS trial of inhaled pirfenidone in IPF, Thorax (PubMed)",
+   "date": "2023.03.22",
+   "url": "https://doi.org/10.1136/thorax-2022-219391"
+  },
+  {
+   "name": "Avalyn release: extension data at ATS 2025 (repost; not reopened in the source check)",
+   "date": "2025.05.20",
+   "url": "https://www.financialcontent.com/article/gnwcq-2025-5-20-avalyn-showcases-clinical-data-across-multiple-pulmonary-fibrosis-programs-at-ats-2025"
+  },
+  {
+   "name": "AP02 Phase 1 trials, Respiratory Research (PubMed)",
+   "date": "2026.09.21",
+   "url": "https://doi.org/10.1186/s12931-026-03910-0"
+  },
+  {
+   "name": "Antifibrotic use in US lung-fibrosis patients, PLOS ONE (PubMed)",
+   "date": "2026.10.22",
+   "url": "https://doi.org/10.1371/journal.pone.0360987"
+  },
+  {
+   "name": "Investing.com account and transcript of a September 2026 investor talk (secondary)",
+   "date": "2026.09.14",
+   "url": "https://uk.investing.com/news/stock-market-news/avalyn-at-morgan-stanley-healthcare-conference-inhaled-pf-push-93CH-4868379"
+  },
+  {
+   "name": "Google Patents: US 12,226,407 B2 (aerosol pirfenidone)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US12226407B2/en"
+  },
+  {
+   "name": "Google Patents: US 11,452,718 B2 (aerosol pirfenidone)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US11452718B2/en"
+  },
+  {
+   "name": "Google Patents: US 11,123,290 B2 (inhaled nintedanib formulations)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US11123290B2/en"
+  },
+  {
+   "name": "Google Patents: US 12,090,225 B2 (inhaled nintedanib formulations)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US12090225B2/en"
+  },
+  {
+   "name": "CMS: drugs with negotiated Medicare prices (dates for Ofev)",
+   "date": "2026.12.26",
+   "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "name": "Cipla release: US approval of generic nintedanib (repost, read as a search extract)",
+   "date": "2026.04",
+   "url": "https://www.barchart.com/story/news/1128846/cipla-expands-u-s-respiratory-portfolio-with-approval-of-nintedanib-capsules-100mg-150mg-for-idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "name": "Managed Healthcare Executive: Jascayd list price (secondary)",
+   "date": "2025.10.09",
+   "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "name": "AJMC: admilparant Phase 3 in IPF (secondary)",
+   "date": "2026.10.14",
+   "url": "https://www.ajmc.com/view/admilparant-phase-3-aloft-ipf-trial-meets-primary-end-point-in-ipf"
+  },
+  {
+   "name": "HCPLive: FDA accepts nebulised Tyvaso in IPF (secondary)",
+   "date": "2026.09.03",
+   "url": "https://www.hcplive.com/view/fda-accepts-nebulized-treprostinil-snda-for-idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "name": "MannKind release: inhaled nintedanib powder Phase 1b (repost)",
+   "date": "2026.07.29",
+   "url": "https://www.biospace.com/press-releases/mannkind-reports-positive-phase-1b-inflo-1-results-demonstrating-safety-and-tolerability-of-nintedanib-dpi-and-clinical-validation-of-its-dpi-technology-in-ipf"
+  },
+  {
+   "name": "StockAnalysis: analyst targets (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/avln/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for AVLN (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVLN?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC filing index for Avalyn, CIK 1540171",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1540171&type=&dateb=&owner=exclude&count=40"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a source check that opened the main figures again. The writer also opened two patent records, the September talk account, an analyst page and the daily closes. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $37.53, the 24 Dec 2026 close): AP01 -$92.7M, AP02 -$50.6M, plus cash $386.6M less debt $15.0M = equity $228.2M; $4.60 per diluted share (-88%). After costs $2.56 (-93%; spending with a present value of $361.7M, and the $590M raise counted as 128.4M new shares at $4.60, the model value, because the price is above it). Stress test $7.48 (-80%); stress test after costs $2.03 (-95%). The stress test is just the net cash per share: it counts nothing for a drug before Phase 3. It comes out above the model value because each drug is worth less than zero here; that is not a sign of strength. AP01's profits weighted by its odds are $50.0M, against $142.8M of trial costs weighted by the chance that they are spent; AP02's are $45.8M against $96.4M. No cost is in both places: the outside trial costs of AP01 and AP02 are only in the drug lines, and staff, overhead, AP03 and launch preparation only in the yearly spending. Without AP02 and its trials the value would be $5.62. What the market pays for. The diluted shares are worth $1,864M; with debt added and cash taken off, the drugs are priced at $1,492M, against -$143.4M in the model ($166.8M and $254.5M of profits if certain, before odds and $192.9M and $165.1M of trial costs). A holder also pays for the spending the model leaves out ($361.7M). What the price needs: on the protection counted here no sales level is plausible; in AP01 alone it would take peak sales of about $29,500M at 30% odds and $9,100M with approval certain. With approval certain and protection to September 2041 it takes about $2,300M, which is about 21,000 US patients at $100,000; on those terms and this record's sales the value is $16.08. With both drugs certain, AP01 protected to September 2041 and both at $170,000 net, the value is $31.94, still below the price. Sensitivities (value per share, then after costs). AP01 net price halved $4.09 and $2.23; doubled $5.60 and $3.27. Both drugs at $40,000 $3.44 and $1.80; $50,000 $3.63 and $1.93; $75,000 $4.11 and $2.24; $125,000 $5.08 and $2.90; $150,000 $5.56 and $3.24; $170,000 $5.95 and $3.52. AP01 peak sales halved or doubled give the same figures as the price; at the $2,550M that 15,000 patients at $170,000 give, the tracker's basis for Tyvaso in PPF, $6.52 and $3.94. AP01 odds 25% $4.68 and $2.62; 50% $4.26 and $2.34; certain $5.94 and $3.51; failed, with part of its development spent, $5.10 and $2.91; between 25% and 50% the value falls as the odds rise, because more of the trial cost is counted. AP02 at 25% $4.65 and $2.60; certain $7.42 and $4.62; not developed at all (raise unchanged) $5.62 and $3.28. Both certain $8.76 and $5.67; both failed $4.96 and $2.81. AP01 launch a year later, its three years of exclusivity moving with it, $4.65 and $2.58; both a year later $4.49 and $2.48 (spending to 2035.5, raise $645M); a delay moves the value little because both lines lose money either way. Approval on MIST alone, launch in spring 2029, no second trial, same odds and raise, protection to December 2033, $7.79 and $5.85. AP01's protection ending in December 2033 $3.96 and $2.14; spring 2037 $5.63 and $3.29; mid-2039, the draft's date, $6.76 and $4.12; September 2041 $7.64 and $4.79. AP02's ending in mid-2036 $4.01 and $2.17. Peak in six years, not five $4.28 and $2.35. Margins 40% $4.24 and $2.33; 60% $5.03 and $2.86. AP01 development half as much again $3.16 and $1.63. Discount rate 10.5% (the commercial-stage rate) $4.67 and $2.52; 13.5% $4.55 and $2.61. Yearly spending 20% higher (raise $700M) $2.45 after costs, 20% lower (raise $480M) $2.72; without stock pay $2.92. The raise priced at half the share price ($18.77, 31.4M new shares) $5.63 after costs, and at the full share price $6.98: both are higher than the tracker's figure, because the tracker prices new shares at the lower model value. What drives the result: the years of protection after a 2032 launch, then AP01's net price and patients and the cost of a second trial. If MIST succeeds the model gives $4.82. The model's AP01 sales are $91M in 2033, $308M in 2034 and $397M in 2035, the year copies are assumed, and fall after that, with almost none in the launch half-year of 2032; the sales consensus of $116.2M in 2032 in the first-pass row assumes an earlier launch. Timing, my estimate; the company gives no launch date. MIST reports in the second half of 2027. A second trial starts in spring 2028, enrols in about 20 months (MIST took 26), treats for 12 months, reports about spring 2031 and is filed that autumn; a new form of an old drug has a ten-month review (my reading), so launch is mid-2032 (2032.5). AP02 follows a year later (2033.5): a US application and a Phase 3 of about 500 patients after AURA. Development cost, my estimates because the company gives none; outside costs only. AP01 $265M: rest of MIST $35M (AP01 cost $12.0M in the third quarter), long-term extension $35M, second pivotal trial $150M, drug and device supply and small studies $30M, filing and PARI milestones $15M. AP02 $240M: rest of Phase 2 $25M, Phase 3 $165M, supply, US application and device work $35M, filing and an expected licence $15M. A search extract of the April filing plans $150.0M of the listing money for AP01 and $90.0M for AP02, through the present trials and into Phase 3; the page itself could not be opened. Cash against the company's statement: on this record's yearly spending and an even spread of development, the $386.6M lasts 2.8 years from September 2026, to about mid-2029, which fits 'into 2029'. How double counting was avoided: AP01 is counted in PPF and AP02 in IPF; royalties are only in the margins and PARI milestones only in development; staff costs are only in the yearly spending; the listing money is in the cash and its shares in the count once; the fixed combination AP03 has no value and its small cost is in the spending. AP03 would replace AP01 and AP02 rather than add to them. The two drugs are separate chances but share a device, a price and a market. Pool and prices for comparison with other lung-fibrosis records: PPF 180,000 US patients, 35% treated, 12% of those on AP01, 7,500; IPF 120,000 US patients, 40% treated, 10% of those on AP02, 4,800; $100,000 net a year for both. Shares in 2026 (daily closes, secondary source): sold at $18.00 and closed at $29.49 on the first day, 30 Apr; $37.38 on 12 Aug, the day of second-quarter results; a high of $39.25 on 14 Aug; $24.80 on 12 Oct (down 4%), when admilparant met its Phase 3 goal in IPF; a low of $23.33 on 19 Oct; $35.32 on 14 Dec (up 15%), when a broker began coverage and a day before AP03's first dosing was announced; $37.53 on 24 Dec. No other company news was found for the December rise. Differences from the tracker. First-pass row (one unchecked pass): AP01 $1,500M at 25%, a 65% margin, launch 2031, protection to 2042 and $450M of development; AP02 $1,000M at 10%. With those lines this record would give $12.33 and $8.62, and $13.73 on the row's own cash, debt and 44.5M shares. The row has AP02 in Phase 1 (it is in Phase 2), debt of $17M (the loan is $15.0M; the rest matches leases), no royalties, no AP03, and names generic pills as what MIST must beat (it is run against placebo). United Therapeutics record: about 200,000 PPF patients, 7.5% on Tyvaso at $170,000 net; this record is lower on price because a cheap pill of the same molecule exists. MannKind record: rival inhaled nintedanib $500M at 15%, launch 2033 and protection to 2043, which is assumed there; here $550M at 18%, 2033.5 and 2039.6, on granted patents. Trevi record: the same 120,000 IPF patients, but $70,000 net for a cough pill. Vicore record, as written and reviewed on 26 Dec 2026: the same 120,000 IPF patients; 35% on a drug that slows scarring there and 40% here, both judgements about the late 2030s; buloxibutid, a new pill, has 8,000 patients at $110,000 net, and AP02 4,800 at $100,000. At 35% AP02 would have 4,200 patients and the value would be $4.48. Insmed record: its inhaled powder in PPF has 5,300 US patients at $170,000 net, and its protection is counted only to the granted patents, as here. Lung-fibrosis comparison: it lists AP01's schedule as not verified (it is twice a day), US generic timing for Ofev as not verified (approved April 2026) and no controlled data for AP01, which is still right. Not settled: the real cap on background treatment in MIST; whether the 2041 patent family is granted; whether the FDA would accept MIST alone. Not confirmed from a primary source: the extension-study figures, the ATLAS p-value, patent families other than the four patents opened, the use of the listing money, the Phase 3 plan (a talk account), Ofev's Medicare price, the generic approval, the Tyvaso decision date, rival prices, analyst targets and daily prices. SEC filings were read through a page tool that returns extracts, so wording should be checked before it is quoted. People are referred to by role. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code, four patent records on Google Patents, the SEC filing list, a news search, and the tracker's Insmed, United Therapeutics, MannKind, Trevi and Vicore records). Three inputs changed. (1) AP01's exclusivity ends in mid-2035, not mid-2039. The draft's date was halfway between September 2041, the end of a drug-and-device patent family whose grant could not be confirmed, and an estimated copy in spring 2037. The tracker counts what is granted plus exclusivity that can be named: the two granted patents read end in 2033, and three years of exclusivity from a mid-2032 approval end in mid-2035. AP01 moved from $14.6M to -$92.7M. (2) AP02's exclusivity is August 2039, on two granted US formulation patents opened at this check; the draft's mid-2039 was borrowed from AP01 and rested on a search extract. (3) Yearly spending fell from $75M to $71M and the raise from $620M to $590M: the draft spread $90M of launch preparation over the 5.6 years to launch, but the engine charges the yearly figure for 7.6 years, which would have charged about $122M. Value per share, draft to now: model $6.74 to $4.60; after costs $4.04 to $2.56; stress test $7.48, unchanged; stress test after costs $2.61 to $2.03. Nearly all of the change is AP01's exclusivity: on the draft's dates and the new spending the model value would be $6.74 and the value after costs $4.10. What the check confirmed about the stress test: it is above the model value because each drug's trials cost more than its profits after odds, not because a cost is counted twice. The third-quarter research cost of $25.491M is the outside costs of AP01 ($11.964M) and AP02 ($6.384M), which only the drug lines carry, plus $7.143M that only the yearly spending carries. Kept: cash, debt and shares; both drugs as Phase 2, because the company's own base case is one more pivotal trial of AP01; odds of 30% and 18%; 7,500 and 4,800 US patients at $100,000 net; margins; launch years; development costs; no other assets; the catalysts; both grades and the read. The cash schedule was rebuilt and agrees with the company's 'into 2029'. Not confirmed from a primary source: whether the September 2041 patent family is granted in the US; the claims of the four patents opened; the prospectus's patent list, use of proceeds and business section, which the page tool does not reach; and the items listed above. A news search and the SEC filing list on 26 Dec 2026 showed nothing after the AP03 release of 15 Dec and the insider forms of 17 Dec.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: the price is 8.2 times the model value of $4.60 a share. The shares have doubled from the $18.00 listing price without a new trial result. At $37.53 the market pays about $1,492M for two drugs in Phase 2. It appears to assume that MIST works, that MIST may be enough for approval, and that an inhaled form keeps a full brand price in a large market for many years after the granted patents read here end.",
+  "marketFears": [
+   "MIST misses its goal",
+   "A second pivotal trial pushes launch to 2032",
+   "Payers insist on generic pills first",
+   "Stronger pills arrive before AP01",
+   "The PARI option for AP02 lapses at the end of 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "MIST results in progressive pulmonary fibrosis (guided H2 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "AURA results for AP02 and the end of the PARI option (late 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "FDA view on whether MIST alone can support approval (my estimate: first half of 2028)",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "With AP01 certain of approval the value is $5.94, still 84% below the price.",
+   "If both drugs fail the model value is $4.96 a share, and $2.81 after costs.",
+   "Cheap generic pills could pull the price down: at half the net price for both drugs ($50,000) the value is $3.63.",
+   "A win against placebo does not show that the mist beats the pill.",
+   "AP01's granted patents read here end in 2033, about a year after the modelled launch; three years of exclusivity would end in mid-2035."
+  ],
+  "financing": "Cash $386.6M, a $15.0M bank loan and another $15.0M that can be drawn to the end of 2027. The company says the cash lasts into 2029. Neither Phase 3 is said to be fully funded. On this record's schedule about $590M more is needed by mid-2034. The model counts the new shares at its own value, 128.4M of them; at today's price it would take 15.7M. No share sale since the listing and no shelf registration was found.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $4.60 a share against $37.53 (-88%). After $71M a year of other spending and a $590M raise it is $2.56 (-93%); the stress test gives $7.48 (-80%), which is the net cash alone, and $2.03 with the costs as well. On the protection that can be named, each drug's trials cost more than its profits after odds. Even with AP01 certain of approval and protected to September 2041 the value is $16.08, and the price would need about $2,300M a year of AP01 sales, against $875M here."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "AP01, inhaled pirfenidone, in progressive pulmonary fibrosis",
+  "reason": "Avalyn keeps worldwide rights and the medicine is known to work as a pill. But no placebo-controlled result exists by this route, the molecule is an old generic, AP01's granted patents read here end in 2033, and longer protection rests on three years of exclusivity, on a 2041 patent family whose grant could not be confirmed and on a device owned by PARI. AP02 has granted formulation patents to August 2039 but no efficacy result and no device licence. A clear MIST result and an FDA path would be the case for a higher grade.",
+  "exclusivityThrough": "AP01: mid-2035 on three years of exclusivity (granted patents read end in 2033; September 2041 if the drug-and-device family is granted and holds). AP02: August 2039 on two granted formulation patents",
+  "threats": [
+   "Generic pirfenidone and nintedanib pills",
+   "Jascayd, admilparant and inhaled Tyvaso",
+   "Loss of the PARI option for AP02 and AP03"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 71,
+  "annualBasis": "From the Q3 2026 accounts, times four: general and administrative $7.603M, research staff $4.022M, research stock pay $1.205M, facilities and other research $0.708M, and AP03, which has no line, $1.208M = $59.0M a year. The outside costs of AP01 ($11.964M) and AP02 ($6.384M) are left to the drug lines. Added, my estimate: about $90M to prepare the launch and hire a sales force before mid-2032, spread over the 7.6 years for which the yearly figure is charged = $12M a year. Total $71M. Stock pay of $12.4M a year is in it; without it the value after costs is $2.92. Not credited: interest on the cash ($3.8M in the quarter). Not counted: a Phase 2 of AP03.",
+  "untilYear": 2034.5,
+  "untilBasis": "AP01 is the company's lead drug: the furthest advanced, the first to launch, and the line with the larger profits after odds ($50.0M against $45.8M for AP02), though neither repays its trials here. It is modelled to launch in mid-2032 (2032.5), and the tracker charges these costs to two years after that: 2034.5, 7.6 years from the valuation date. Charged to two years after AP02's launch instead (2035.5, raise $645M), the value after costs would be $2.54.",
+  "raiseUSDm": 590,
+  "raiseBasis": "From 30 Sep 2026 to 2034.5 is 7.75 years. Yearly spending in cash $58.6M ($71M less $12.4M of stock pay) x 7.75 = about $454M, plus $505M of development not weighted by odds ($265M and $240M) and $15M to repay the loan = about $974M, against $386.6M of cash: short by about $590M. With development counted at the engine's chance that it is run (74% and 58%) it would be about $420M; with no Phase 3 of AP02, about $375M. On an even spread the cash lasts about 2.8 years, which fits the company's 'into 2029'. Not credited: interest, the undrawn $15.0M, and product profit in the first two years on sale. The new shares are counted at $4.60, the model value, because the price is above it: 128.4M of them. At the share price it would take 15.7M.",
+  "_checkNote": "Changed by the second check of 26 Dec 2026: the yearly figure fell from $75M to $71M and the raise from $620M to $590M; the end year is kept. The base was rebuilt from the third-quarter cost note, which an independent checker confirmed at the source: research cost of $25.491M less the outside costs of AP01 ($11.964M) and AP02 ($6.384M) leaves $7.143M, plus general and administrative cost of $7.603M = $14.746M a quarter, $59.0M a year. No trial cost is in both the drug lines and this figure, and stock pay of $12.4M a year is in it as a cost. The draft spread its $90M of launch preparation over the 5.6 years to launch ($16M a year), but the engine charges the yearly figure for 7.6 years, which would have charged about $122M; spread over 7.6 years it is $12M a year. The $90M is the writer's estimate and sits inside the range the tracker's other records use for a first launch ($45M to $100M). The end year follows the rule: the lead drug, AP01, is modelled to launch in mid-2032. The cash schedule was rebuilt: $58.6M a year in cash x 7.75 years = $454M, plus $505M of development and $15M to repay the loan, less $386.6M of cash = $588M, entered as $590M. On an even spread the cash lasts to about mid-2029, which fits the company's 'into 2029'. The engine charges the yearly spending from 25 Nov 2026 and the schedule runs from the balance sheet of 30 Sep 2026, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "ap01-ppf",
+  "drug": "AP01 (inhaled pirfenidone)",
+  "indication": "Progressive pulmonary fibrosis",
+  "evidence": "One randomised but open-label trial in IPF with no placebo group: 91 patients, the higher dose held lung capacity better than the lower (-34 mL against -188 mL at week 48). In PPF itself, 28 patients in an uncontrolled extension study.",
+  "vsStandard": "Unknown. Nintedanib saved 107 mL a year against placebo in PPF and nerandomilast 65 mL. AP01 has no placebo comparison and is not being tested against a pill.",
+  "mechanism": "The same molecule is approved as a pill in IPF, but small trials of the pill in PPF missed their main goal, by the design paper's own account.",
+  "path": "MIST in the second half of 2027, one more pivotal trial, launch about mid-2032 (my estimate). Approval on MIST alone is an upside the company means to discuss with the FDA.",
+  "risk": "The effect seen without a placebo group may shrink against one, as the extension data in new IPF patients hint.",
+  "provesIt": {
+   "event": "MIST results at week 52 (guided H2 2027)",
+   "date": "2027-12-31"
+  }
+ }
+}
