@@ -5,299 +5,274 @@
  "hq": "Naarden, Netherlands (US office in Miami, Florida)",
  "website": "https://www.newamsterdampharma.com",
  "status": "independent",
- "statusNote": "No merger, tender offer or going-private filing appears on EDGAR or in company press releases through 25 Nov 2026. Filings after the 4 Nov 2026 10-Q are a Form 144 and Schedule 13G amendments only.",
+ "statusNote": "Independent. No merger, tender offer, strategic review or financing filing was found in the EDGAR list to 26 Dec 2026; the last 8-K is of 4 Nov 2026.",
  "profile": "clinical_stage",
- "oneLiner": "Dutch-American late-stage company whose single asset is obicetrapib, an oral once-daily cholesteryl ester transfer protein (CETP) inhibitor for LDL cholesterol lowering, approved in the EU in September 2026 (partner Menarini) and awaiting its cardiovascular outcomes trial before a US filing.",
- "whyOnList": "The 9,541-patient PREVAIL outcomes trial has an interim efficacy analysis with a data monitoring board recommendation guided for Q1 2027 and, if the trial continues, completion by the end of 2027. PREVAIL decides whether obicetrapib launches in the US with its own outcomes data against Merck's oral PCSK9 inhibitor Lipfendra or becomes a niche add-on. The stock sits 43% below its 52-week high of $42.21, with $643M of cash and no debt.",
+ "oneLiner": "NewAmsterdam has one drug, obicetrapib, a daily pill (a CETP inhibitor) that lowers LDL cholesterol. It is approved in the EU and the UK, where Menarini sells it, and awaits the result of its heart-outcomes trial, PREVAIL, before a US filing.",
+ "whyOnList": "PREVAIL, a heart-outcomes trial in 9,541 patients, decides the company's US future. The chief executive said on 1 Dec 2026 that enough events had occurred for the interim analysis; the monitoring board's advice is due in Q1 2027. If the trial goes on, it ends about the end of 2027. At $23.15 (24 Dec 2026 close) the market pays $2,115.1M for the drug beyond the cash; the model gives it $1,236.0M, for $14.27 a share (-38%), and $10.16 (-56%) after the costs the model leaves out.",
  "therapeuticAreas": [
   "Cardiovascular",
   "Lipid disorders",
   "Alzheimer's disease"
  ],
  "market": {
-  "price": 24.18,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 2899.9,
+  "price": 23.15,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 2776.4,
   "sharesBasicM": 119.93,
-  "sharesDilutedM": 133.5,
-  "sharesNote": "Basic = 119,929,998 ordinary shares outstanding at 2 Nov 2026 (10-Q cover); one share class, no ADR. Diluted adds: about 4.59M pre-funded warrants (derived, not stated in the pages I could open: about 9.62M issued in the February and December 2024 offerings per my recollection, unverified this session, less 2,105,248 exercised in 2024, 1,293,938 in 2025 and 1,632,646 in Q3 2026; cross-check: Q3 2026 weighted-average basic shares of 124.1M exceed average issued shares by about 6.2M before the Q3 exercise); 1.27M net shares from 2,420,632 public and private warrants struck at $11.50 (treasury method at $24.18); about 6.75M net shares from 18.92M options (weighted average exercise price $16.94, aggregate intrinsic value $168.1M at 30 Sep 2026; the 2.45M options granted in 2026 at $34.61 are out of the money); 0.95M RSUs. No equity financing since quarter end: no 424B or financing 8-K on EDGAR after 4 Nov 2026 and nothing sold under the $250M at-the-market programme in the nine months to 30 Sep 2026, so cash is the 30 Sep 2026 balance.",
+  "sharesDilutedM": 133,
+  "sharesNote": "Basic: 119,929,998 ordinary shares at 2 Nov 2026 (10-Q cover). Diluted 133.0M adds, at $23.15: about 4.59M pre-funded warrants ($0.0001 strike; worked out from 4,736,841 and 4,882,653 issued in 2024, less 3,399,207 exercised by the end of 2025 and 1,632,646 shares issued on exercise in Q3 2026; the filings read state no closing count); 6.3M net for options; 0.95M stock units; 1.22M net for 2,420,632 warrants at $11.50, which run to about 23 Nov 2027; and 0.03M purchase-plan shares. Options: 18,919,313 at an average $16.94. The 2,449,140 granted in 2026 at $34.61 are out of the money; the rest average about $14.3, which gives 6.3M by the treasury method. The company may redeem the public warrants at $0.01 once the shares hold $18.00, or by a second route at $0.10 when they are at $10.00 or more; no notice was found. The old record had 133.5M at a higher price. With every security counted and its exercise money received (146.8M shares, $348.3M) the values are $15.30 and $11.54 after costs.",
   "cashUSDm": 643.1,
   "cashDate": "2026-09-30",
   "debtUSDm": 0,
-  "debtNote": "No borrowings, convertibles or royalty financing. Lease liabilities are $0.08M. The $31.3M derivative warrant liability is a non-cash fair-value item; the warrant shares are in the diluted count.",
+  "debtNote": "No borrowings, convertible notes or royalty financing. Leases are $0.08M. The $31.3M warrant liability is a non-cash fair value; those shares are in the diluted count.",
   "quarterlyOpexUSDm": 63.4,
-  "runwayGuidance": "Latest explicit wording (18 Feb 2026 results release): cash runway \"expected to be sufficient to fund operations through the PREVAIL readout\" and to support the subsequent US launch if approved. The 4 Nov 2026 results release gave no runway statement; the 4 Nov 2026 deck says funding is secured to support a US commercial launch, if approved. Nine-month 2026 operating cash burn was $109.6M.",
+  "runwayGuidance": "18 Feb 2026: cash \"expected to be sufficient to fund operations through the PREVAIL readout\" and to support a US launch if approved. The 4 Nov 2026 release says nothing on it. On 30 Nov management said \"We have enough cash to do it\" about the longer trial (transcript). Operations used $109.6M in nine months, $39.8M of it in Q3. The liquidity section of the 10-Q could not be opened.",
   "ltmRevenueUSDm": 25.9,
   "consensusPriceTargetUSD": 50.72,
-  "analystRatingSummary": "12 Strong Buy, 3 Buy, 1 Hold, 0 Sell (16 analysts); mean target $50.72, median $52.45, range $37.38 to $60 per stockanalysis.com, Nov 2026 (finviz shows $51.73)"
+  "analystRatingSummary": "Data site, not a primary source (Nov 2026, not refreshed): mean target $50.72, median $52.45, range $37.38 to $60, sixteen analysts."
  },
- "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. Menarini milestones and royalties are carried in the Europe asset line. No equity stakes, royalty interests or priority review vouchers.",
+ "otherAssetsUSDm": 18.2,
+ "otherAssetsNote": "$18.2M: the licence fee receivable at 30 Sep 2026 ($18.168M), which matches the EUR 16M Menarini owed for the European approval. It is booked and not in the cash (my reading: the 10-Q gives the balance, not the date of payment). It has left the EUR 817M still to be earned, so no line holds it. Without it: $14.13 and $10.03 after costs. Tax losses are not valued: $362.5M in the Netherlands, $153.1M US federal and $72.8M US state at the end of 2025, with a full allowance. With losses in most quarters an effective tax rate means nothing yet ($1.2M of tax was booked in Q3 2026); the engine taxes profit at 21%.",
  "thesis": {
   "bull": [
-   "PREVAIL stops early in Q1 2027 or reads out positive around end-2027 with a 15-20% reduction in major adverse cardiovascular events (MACE), in line with the BROADWAY signal (hazard ratio 0.79) and with what a 33% LDL-C reduction from a 103 mg/dL baseline over about 3.5 years predicts.",
-   "Obicetrapib launches as a 10 mg once-daily pill with no food effect, its own outcomes data and a fixed-dose combination with ezetimibe that lowers LDL-C about 49%, against Lipfendra's fasting requirement and an outcomes trial that completes in late 2029.",
-   "Europe starts to pay: Menarini launched in Germany in November 2026 and plans the UK for 2027, with tiered royalties from low double digits to mid-twenties percent and up to EUR 817M of remaining milestones.",
-   "$643M of cash, no debt and about $110M of nine-month operating burn fund the company through PREVAIL without a forced raise.",
-   "A positive outcomes result could draw strategic interest from large cardiovascular franchises after the Lp(a) setback (pelacarsen HORIZON failure, September 2026); no deal talks are disclosed."
+   "PREVAIL may stop early in Q1 2027, and would give the first outcomes data for a cholesterol pill since bempedoic acid, about two years before the trials of the oral PCSK9 drugs from Merck and AstraZeneca end.",
+   "Obicetrapib is one small pill with no fasting rule, and with ezetimibe in one tablet it lowered LDL-C by 48.6% to 52.2% against placebo.",
+   "In BROADWAY the exploratory count of heart events went the right way (hazard ratio 0.79, not significant).",
+   "Europe and the UK have approved it, and Menarini pays royalties and up to EUR 817M more.",
+   "Cash of $643.1M and no debt; my schedule has about $134M left at the US launch."
   ],
   "bear": [
-   "CETP inhibitors have a poor outcomes record: torcetrapib, dalcetrapib and evacetrapib failed and anacetrapib delivered only a 9% reduction. BROADWAY's MACE finding was exploratory with a confidence interval of 0.54 to 1.15, and stroke was numerically higher.",
-   "PREVAIL was amended mid-trial (all coronary revascularisations instead of urgent only, powering cut from a 20% to a 15% risk reduction, follow-up extended a year) and the FDA's view of the amendment is not public. Management reads low blinded event rates as drug effect, but blinded data cannot show that.",
-   "A recommendation to continue at the interim, which I rate the more likely outcome (70%), pushes the answer to around end-2027 and a US launch to mid-2029, by which time Lipfendra will have had about three years on the market and AZD0780 will have Phase 3 LDL data.",
-   "The HORIZON failure weakens the argument that obicetrapib's Lp(a) lowering adds benefit beyond LDL-C, and the Lipfendra label already links LDL-C lowering to lower MACE risk without its own outcomes trial.",
-   "US launch in a rebated primary-care market needs a large sales force; a raise or partnership is likely after data, and European pricing is at Menarini's sole discretion."
+   "Three of four earlier drugs of this kind failed their outcomes trials, and the fourth cut events by only 9%.",
+   "The endpoint was widened during PREVAIL; the FDA had it under review in August and its view is not public.",
+   "Merck's Lipfendra lowers LDL-C by 56% to 59%, is on sale in the US and has a positive EU opinion; AstraZeneca's pill may follow.",
+   "The granted US patents on the tablet end in February 2034 and no extension can be asked for before approval. The model counts US protection to late 2036, and to 2043 only if the untested salt-form patents hold.",
+   "A US launch against two of the largest drug companies costs more than the model's drug lines show."
   ],
-  "keyDebate": "Does a 33% LDL-C reduction with a CETP inhibitor translate into a 15% or greater MACE reduction in PREVAIL, and will the answer come at the Q1 2027 interim or only at the final analysis around the end of 2027?"
+  "keyDebate": "Does a drug of this class that lowers LDL-C by a third prevent heart attacks, and how much is that worth beside stronger pills? If PREVAIL succeeds the model value is about $19.72 a share; if it fails, about $4.36. The price is above the model value even with US approval certain ($19.40). It needs larger sales or longer protection than modelled: if the salt-form patents hold to 2043 and PREVAIL succeeds the model gives $29.38."
  },
  "catalysts": [
   {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
-   "certainty": "guided",
-   "event": "PREVAIL reaches the predefined event count that triggers the interim efficacy analysis (process step; the company may or may not announce it)",
-   "assetId": "obicetrapib-us-row-ldl-cv-risk",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "Company confirms the event trigger was reached before year end, keeping the Q1 2027 data monitoring board recommendation on schedule.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "H2 2026 (guidance of 7 May 2026; not repeated in the 4 Nov 2026 release)",
-   "certainty": "guided",
-   "event": "UK and Swiss regulatory decisions on obicetrapib and the ezetimibe combination (Menarini filings); no decision reported by 25 Nov 2026 and the UK launch has moved to 2027, so this may slip into early 2027",
-   "assetId": "obicetrapib-europe-menarini",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "UK and Swiss approvals with the same indication as the EU label, clearing the way for a 2027 UK launch.",
-   "sourceUrl": "https://finviz.com/news/351832/newamsterdam-pharma-provides-corporate-update-and-reports-first-quarter-financial-results"
-  },
-  {
-   "date": "2027-01-31",
+   "date": "2027-01-15",
    "windowEnd": "2027-03-31",
-   "dateLabel": "around year-end 2026 per the 4 Nov 2026 release; management said on 18 Nov 2026 that data move into early 2027",
+   "dateLabel": "Around year-end 2026 (release of 4 Nov); early 2027 (management, 18 Nov)",
    "certainty": "guided",
-   "event": "RUBENS Phase 3 topline: obicetrapib and the ezetimibe fixed-dose combination in type 2 diabetes or metabolic syndrome (n=347), LDL-C at day 84",
+   "event": "RUBENS Phase 3: obicetrapib with and without ezetimibe in type 2 diabetes or metabolic syndrome (347 patients), LDL-C at day 84. No result was found by 26 Dec 2026.",
    "assetId": "obicetrapib-us-row-ldl-cv-risk",
    "type": "Phase 3 readout",
    "importance": "low",
    "posPct": 90,
-   "winLooksLike": "LDL-C reduction versus placebo of about 30% or more for monotherapy and about 45% or more for the combination, with no glycaemic or safety signal.",
-   "sourceUrl": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-provides-corporate-update-and-reports-third-eo202m8swsoo.html"
+   "winLooksLike": "LDL-C lower by about 30% alone and 45% or more with ezetimibe, against placebo, with no harm to blood sugar.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-10",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "About Feb 2027 (\"in the next two months\", 11 Dec 2026)",
+   "certainty": "estimated",
+   "event": "Rival: EU decision on Merck's Lipfendra",
+   "assetId": "obicetrapib-europe-menarini",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 95,
+   "winLooksLike": "For NewAmsterdam, a slow or narrowly paid launch of Lipfendra in Europe.",
+   "sourceUrl": "https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-for-lipfendra-enlicitide-to-reduce-ldl-c-in-adults-with-primary-hypercholesterolemia-or-mixed-dyslipidemia/"
   },
   {
    "date": "2027-02-15",
    "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
+   "dateLabel": "Q1 2027 (guided)",
    "certainty": "guided",
-   "event": "PREVAIL interim analysis: data monitoring board (DSMB) recommendation to stop early for efficacy or continue",
+   "event": "PREVAIL interim analysis: the monitoring board advises to stop early for benefit or to continue. The chief executive said on 1 Dec 2026 that the number of events needed had been reached (transcript).",
    "assetId": "obicetrapib-us-row-ldl-cv-risk",
    "type": "Phase 3 readout",
    "importance": "high",
    "posPct": 30,
-   "winLooksLike": "DSMB recommends stopping for efficacy, which management says requires 4-point MACE at p<0.01, a statistically significant 3-point MACE and no safety issue. The first release will say only stop or continue; the hazard ratio follows weeks to months later. A recommendation to continue is not a failure but delays the answer to around end-2027.",
-   "sourceUrl": "https://stockanalysis.com/stocks/nams/transcripts/795541-jefferies-global-healthcare-conference/"
-  },
-  {
-   "date": "2027-02-17",
-   "windowEnd": "2027-02-28",
-   "dateLabel": "Feb 2027",
-   "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results: first Ubeslo and Evlarco royalty print after the November 2026 German launch, 2027 spending and US filing plan",
-   "assetId": "obicetrapib-europe-menarini",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "First royalty revenue reported, German reimbursement and uptake commentary from Menarini, and a stated US NDA plan.",
+   "winLooksLike": "A stop for benefit, which needs p<0.01 on four-point heart events, a significant three-point result at an undisclosed level and no safety issue. The first news will say only stop or continue. Continuing is not a failure: it moves the answer to about the end of 2027.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
   },
   {
-   "date": "2027-04-15",
+   "date": "2027-02-28",
    "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
+   "dateLabel": "First half of 2027 (registry: main measurement complete 11 Jan 2027)",
    "certainty": "estimated",
-   "event": "VINCENT Phase 2 data: obicetrapib alone and with Repatha on Lp(a) (n=69; registry primary completion Nov 2026, study completion Feb 2027; no company timing given)",
+   "event": "Rival: Phase 3 LDL-C result of AstraZeneca's oral PCSK9 drug AZD0780 (3,103 patients)",
    "assetId": "obicetrapib-us-row-ldl-cv-risk",
-   "type": "Phase 2 readout",
-   "importance": "low",
-   "posPct": 70,
-   "winLooksLike": "Lp(a) reduction of 40% or more with monotherapy and additive lowering with evolocumab.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=obicetrapib&pageSize=40&fields=NCTId,BriefTitle,Acronym,OverallStatus,PrimaryCompletionDate,CompletionDate,EnrollmentCount,Phase,LeadSponsorName,LastUpdatePostDate,StartDate"
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "For NewAmsterdam, a result no better than Lipfendra's.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07000123"
   },
   {
-   "date": "2027-04-30",
+   "date": "2027-03-31",
    "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
+   "dateLabel": "Registry: complete in Jan 2027; no date given for the result",
    "certainty": "estimated",
-   "event": "MEDICI Phase 3 topline (Menarini-sponsored, n=426): obicetrapib versus bempedoic acid on LDL-C at about 84 days (registry primary completion Jan 2027)",
+   "event": "Menarini Phase 3 against bempedoic acid (426 patients), LDL-C at day 84",
    "assetId": "obicetrapib-europe-menarini",
    "type": "Phase 3 readout",
    "importance": "low",
    "posPct": 85,
-   "winLooksLike": "Obicetrapib shows statistically greater LDL-C lowering than bempedoic acid, supporting European positioning and pricing.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=obicetrapib&pageSize=40&fields=NCTId,BriefTitle,Acronym,OverallStatus,PrimaryCompletionDate,CompletionDate,EnrollmentCount,Phase,LeadSponsorName,LastUpdatePostDate,StartDate"
+   "winLooksLike": "Clearly more LDL-C lowering than bempedoic acid.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07614958"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Registry: complete in Mar 2027; no company date",
+   "certainty": "estimated",
+   "event": "VINCENT Phase 2: obicetrapib alone and with evolocumab on Lp(a) (69 patients)",
+   "assetId": "obicetrapib-us-row-ldl-cv-risk",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A clear fall in Lp(a), larger with both drugs.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06496243"
   },
   {
    "date": "2027-06-30",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2027",
+   "dateLabel": "2027 (guided)",
    "certainty": "guided",
-   "event": "Menarini launches Ubeslo and Evlarco in the UK (follows the Germany launch of November 2026)",
+   "event": "UK launch of Ubeslo and Evlarco by Menarini (approved 26 Nov 2026)",
    "assetId": "obicetrapib-europe-menarini",
    "type": "Launch",
    "importance": "low",
    "posPct": 80,
-   "winLooksLike": "UK approval and reimbursed launch during 2027, with further EU country launches announced.",
-   "sourceUrl": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-provides-corporate-update-and-reports-third-eo202m8swsoo.html"
+   "winLooksLike": "On sale and paid for by the health service in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
   },
   {
    "date": "2027-08-31",
    "windowEnd": "2027-12-31",
-   "dateLabel": "mid to late 2027, only if the DSMB stops PREVAIL in Q1 2027 (my estimate; management says weeks to months after the recommendation)",
+   "dateLabel": "2027, only if PREVAIL is stopped early (my estimate; no date given)",
    "certainty": "estimated",
-   "event": "PREVAIL topline hazard ratio after an early stop: close-out visits, final adjudication and database lock precede unblinding",
+   "event": "PREVAIL hazard ratio after an early stop, once final visits, case review and database lock are done",
    "assetId": "obicetrapib-us-row-ldl-cv-risk",
    "type": "Phase 3 readout",
    "importance": "high",
    "posPct": 90,
-   "winLooksLike": "Conditional on an early stop: 4-point MACE reduction of 15% or more with a significant 3-point MACE and no safety signal, and no stroke excess. The event does not occur if the trial continues (70% likely).",
-   "sourceUrl": "https://stockanalysis.com/stocks/nams/transcripts/745786-wells-fargo-21st-annual-healthcare-conference/"
+   "winLooksLike": "If the trial was stopped: a cut in heart events of 15% or more, strokes included, with no safety signal.",
+   "sourceUrl": "https://stockanalysis.com/stocks/nams/transcripts/812698-citi-annual-global-healthcare-conference-2026/"
   },
   {
    "date": "2027-12-15",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "not guided; about Q4 2027 if PREVAIL stops early, otherwise mid-2028 or later",
-   "certainty": "estimated",
-   "event": "US NDA submission for obicetrapib monotherapy (fixed-dose combination NDA shortly after)",
-   "assetId": "obicetrapib-us-row-ldl-cv-risk",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "NDA submitted by 31 May 2028 with PREVAIL outcomes data included. Probability is the chance of a filing inside the window: 30% early stop, plus part of the continue-and-succeed path, plus a small chance the FDA lets the company file on LDL-C data before PREVAIL completes.",
-   "sourceUrl": "https://stockanalysis.com/stocks/nams/transcripts/795492-3rd-annual-guggenheim-healthcare-innovation-conference/"
-  },
-  {
-   "date": "2027-12-15",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "trial completion by end of 2027 if not stopped at the interim; topline could fall in Q1 2028",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "About the end of 2027 if not stopped (guided); the result may fall in early 2028",
    "certainty": "guided",
-   "event": "PREVAIL final analysis topline: 4-point MACE in 9,541 patients with atherosclerotic cardiovascular disease",
+   "event": "PREVAIL final result: four-point heart events in 9,541 patients",
    "assetId": "obicetrapib-us-row-ldl-cv-risk",
    "type": "Phase 3 readout",
    "importance": "high",
    "posPct": 50,
-   "winLooksLike": "Statistically significant reduction in 4-point MACE of 15% or more (hazard ratio 0.85 or lower) with a significant 3-point MACE and no safety signal. The 50% is conditional on a recommendation to continue at the interim; the unconditional probability that PREVAIL succeeds is 65%.",
-   "sourceUrl": "https://finviz.com/news/351832/newamsterdam-pharma-provides-corporate-update-and-reports-first-quarter-financial-results"
+   "winLooksLike": "A significant cut of 15% or more. The 50% applies if the board says continue; over both routes the odds are 65%.",
+   "sourceUrl": "https://stockanalysis.com/stocks/nams/transcripts/812698-citi-annual-global-healthcare-conference-2026/"
   },
   {
    "date": "2027-12-15",
    "windowEnd": "2028-03-31",
-   "dateLabel": "around end of 2027 (management, Nov 2026; registry primary completion Nov 2027)",
+   "dateLabel": "Around the end of 2027 (management); registry Nov 2027, study end Feb 2028",
    "certainty": "guided",
-   "event": "REMBRANDT Phase 3 topline: obicetrapib plus ezetimibe on non-calcified coronary plaque volume by CT angiography at 18 months (n=323)",
+   "event": "REMBRANDT Phase 3: obicetrapib with ezetimibe on coronary plaque by CT scan at 18 months (323 patients)",
    "assetId": "obicetrapib-us-row-ldl-cv-risk",
    "type": "Phase 3 readout",
    "importance": "low",
    "posPct": 60,
-   "winLooksLike": "Statistically significant reduction in non-calcified plaque volume versus placebo, giving the combination its own imaging evidence.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06305559"
+   "winLooksLike": "Less non-calcified plaque than on placebo.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06305559"
   }
  ],
  "assets": [
   {
    "id": "obicetrapib-us-row-ldl-cv-risk",
    "drug": "obicetrapib (monotherapy and fixed-dose combination with ezetimibe)",
-   "brand": "none in the US (Ubeslo and Evlarco in the EU)",
+   "brand": "none in the US (Ubeslo and Evlarco in Europe)",
    "codes": "TA-8995, AMG 899",
    "indication": "LDL cholesterol lowering and cardiovascular risk reduction in adults with atherosclerotic cardiovascular disease (ASCVD) or heterozygous familial hypercholesterolaemia (HeFH) on maximally tolerated lipid therapy: United States and all markets outside Europe",
    "modality": "small molecule",
    "target": "Cholesteryl ester transfer protein (CETP)",
    "mechanism": "Oral 10 mg once-daily CETP inhibitor that lowered LDL-C by about 32-33% versus placebo in Phase 3 (about 49% when combined with ezetimibe 10 mg), lowers ApoB and Lp(a) and raises HDL-C.",
    "stage": "Phase 3",
-   "stageDetail": "LDL-C Phase 3 trials BROOKLYN, BROADWAY and TANDEM read out positive in 2024. The PREVAIL outcomes trial (n=9,541) reaches its interim event trigger in Q4 2026 with the DSMB recommendation due in Q1 2027, and completes by end-2027 if it continues. No US NDA was filed as of 25 Nov 2026.",
+   "stageDetail": "LDL-C Phase 3 trials BROOKLYN, BROADWAY and TANDEM were positive in 2024. PREVAIL (outcomes, 9,541 patients, enrolled by April 2024) has reached the number of events for its interim analysis, according to the chief executive on 1 Dec 2026 (transcript; no filing says so). The board's advice is due in Q1 2027; otherwise the trial runs to about the end of 2027. No US application has been made and no date is given.",
    "designations": "None found",
-   "rights": "NewAmsterdam holds rights outside Europe, plans to commercialise in the US itself and says it will consider partners for other regions including Japan and China. Menarini holds exclusive European rights (separate line).",
+   "rights": "NewAmsterdam holds all rights outside Menarini's territory (most of Europe), plans to sell in the US itself and would consider partners in Japan and China.",
    "econType": "mixed",
-   "netMarginPct": 41,
-   "econNote": "US $3,000M at 45% (wholly owned primary-care drug needing a large sales force) plus rest of world ex-Europe $500M at an assumed 20% partner royalty: (1,350 + 100) / 3,500 = 41%. No royalty owed to Amgen or Mitsubishi Tanabe appears in the 10-K sections I could read (earnout shares were issued to them in March 2025); treat as unverified.",
-   "peakSalesUSDm": 3500,
-   "peakSalesBasis": "My estimate, not consensus (no published consensus peak found). US: about 30M treated patients not at LDL goal (company deck); 1.5M patients on obicetrapib or the combination at about $2,000 net per year = $3,000M, roughly Repatha's current size (over $3B per management). Rest of world ex-Europe $500M through partners. The company cites an $8B+ global opportunity, which I haircut for Lipfendra and AZD0780 competition and for oral PCSK9 pricing below injectables.",
+   "netMarginPct": 42,
+   "econNote": "42%: US sales of $2,400M at 45% and $300M elsewhere at a 20% partner royalty. US, per 100 of sales, my estimates: making and distributing 10, selling and medical 35, overhead 5, follow-up research 5; 45 is kept. Selling at 35 is $840M a year, for a pill sold against Merck and AstraZeneca. The tracker's Mineralys record keeps 48 before milestones on a similar pill sold to fewer doctors. No royalty to Amgen or Mitsubishi Tanabe was found; the filings read do not prove that there is none. With 37% kept: $13.35 and $9.26 after costs; 47%: $15.18 and $11.06.",
+   "peakSalesUSDm": 2700,
+   "peakSalesBasis": "My estimate of sales if PREVAIL succeeds: $2,700M at the peak; with copies from late 2036 the line tops out at about $2,620M in 2035. Published estimates, most of them older than Lipfendra's approval: William Blair, just under $2.0B of US peak sales (19 Dec 2022; page read at the second check); RBC, $1.6B to $2.7B in the US; Needham, more than $2B; a further estimate of $2.7B in the US and $4.3B worldwide (the last three from search summaries; the pages could not be opened); and a third-party summary of a company talk of 3 Dec 2025 gives a consensus of $2B to $3B beside the company's own figure of more than $8B. The US $2,400M used here is inside the published range, in its upper half. US $2,400M: 5.0 million Americans on a branded cholesterol drug beyond statins and ezetimibe in the mid-2030s x 24% x $2,000 net a year = 1.2 million patients. Pool: the 10-K counts about 30 million treated Americans who miss their LDL-C goal, 13 million of them with artery disease; 5.0 million is one in six of the 30 million. That needs about a tripling of today's use, which is possible with two or three pills (management says branded use grows by more than 40% a year). Shares I leave: Lipfendra 28%, AZD0780 17%, obicetrapib 24%, injections (Repatha, Praluent, Leqvio, Lerochol) 26%, bempedoic acid 5%. Merck's pill lowers LDL-C by 56% to 59%, obicetrapib by about 33% alone and 49% with ezetimibe, and Merck started in July 2026, so it leads. Obicetrapib gets a quarter because this case has outcomes data about two years before either oral PCSK9 trial ends (October and November 2029), no fasting, and one tablet with ezetimibe. Price: Lipfendra lists at $315 a month (search summary of a state filing), about $3,830 a year; I take a little over half as the net price. Elsewhere $300M through partners not yet found. Yardsticks: Repatha sold $1,085M in Q3 2026 worldwide, $4,340M a year, and the tracker's Amgen record peaks it at $5,800M; bempedoic acid, a pill with outcomes data, sold only $159.6M in the US in 2025, which shows that such data do not sell a weak drug by themselves. The old record had $3,500M on 1.5 million US patients at the same price, a 30% share of my pool. At $3,500M: $16.55 and $12.41 after costs. At a 17% share $12.27 and $8.20; 30% $15.98 and $11.84. At $1,500 net $12.55 and $8.48; $2,500 $15.98 and $11.84. Halved: $10.42 and $6.40.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2029.2,
    "yearsToPeak": 7,
-   "loeYear": 2039.6,
-   "loeBasis": "Low-dose (species-selection) patents expire Feb 2034; the company shows protection to Aug 2039 with patent term extension and 6 months of paediatric exclusivity. A solid salt form patent (US 12,006,305), which the company calls composition of matter, runs to Jul 2043 and is upside I do not count because solid-form patents are more often challenged or designed around; the genus patent expires Aug 2027.",
+   "loeYear": 2036.7,
+   "loeBasis": "2036.7: seven and a half years after the modelled US approval (2029.2). Set at the second check; the draft used 2039.1. The compound patent ends in August 2027, before any approval. The four granted US patents on the 5 to 10 mg tablets end in February 2034. A new drug has five years of exclusivity from approval, here to early 2034, and a copy filed with a patent challenge in the fifth year is held back until seven and a half years after approval when a listed patent is asserted against it (21 U.S.C. 355(j)(5)(F)(ii)), unless a court clears it sooner. Two granted US patents on the solid salt form run to July 2043 and could be listed and asserted. They are untested and their claims were not read, so the model counts the stay they would bring and not the patents themselves, as the tracker's Roivant record does for mosliciguat. No patent extension is counted: the tracker counts one only where a request is on record, and none can be made before approval (as in its Ionis, Insmed and Immuneering records). The law allows up to five years on one patent, so the tablet patents could reach February 2039 at most. Cases: no listed patent asserted and copies in early 2034 (2034.2): $10.86 and $6.84 after costs; the draft's 2039.1 on every line: $17.29 and $13.14; the salt-form patents hold to 2043 in the US, with Europe at 2039.1: $20.58 and $16.39. Medicare could set a price from about nine years after approval, 2038 or 2039, which is after the exclusivity counted here (my reading of the law).",
    "remainingDevCostUSDm": 200,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 65,
    "posApprovalPct": 60,
-   "posBaseRatePct": 55,
-   "posRationale": "Base rate for Phase 3 is 50-58%. Raised because LDL-C and ApoB lowering has reduced events for prior classes including the one CETP inhibitor with meaningful lipid lowering (anacetrapib, hazard ratio 0.91 on an 11 mg/dL LDL-C cut), PREVAIL is powered above 90% for a 15% risk reduction at the final analysis, and a 33% cut from a 103 mg/dL baseline over about 3.5 years predicts 15-19%. Held back by three failed CETP outcomes trials, an exploratory BROADWAY signal (hazard ratio 0.79, CI 0.54-1.15), mid-trial amendments whose FDA review is not public, and the HORIZON Lp(a) failure. I put PREVAIL success at 65% (30% stop at the interim, 50% at the final if it continues) and approval given success at about 93%.",
-   "keyTrial": "PREVAIL (NCT05202509): Phase 3 cardiovascular outcomes trial, n=9,541 with ASCVD and LDL-C of 55 mg/dL or higher with risk factors or 100 mg/dL or higher on maximally tolerated therapy (blinded mean baseline LDL-C 103 mg/dL), obicetrapib 10 mg versus placebo 1:1. Primary endpoint is 4-point MACE (coronary heart disease death, non-fatal myocardial infarction, ischaemic stroke, any coronary revascularisation); minimum follow-up 2.5 years, expected median about 42 months.",
-   "efficacy": "BROADWAY (n=2,530): LDL-C change at day 84 was -29.9% versus +2.7% for placebo, a difference of -32.6 points (95% CI -35.8 to -29.5; p<0.001). TANDEM (n=407): the fixed-dose combination lowered LDL-C 48.6% versus placebo at day 84. Exploratory first 4-point MACE in BROADWAY at one year: 4.2% versus 5.2%, hazard ratio 0.79 (95% CI 0.54-1.15); pooled with BROOKLYN 3.9% versus 5.1%, hazard ratio 0.75 (0.53-1.08).",
-   "safety": "Adverse events were similar to placebo in BROADWAY, with no blood pressure or aldosterone increase reported. ALT or AST above 3x the upper limit: 0.6% versus 0.9%; new-onset diabetes or worsening glycaemic control: 35.1% versus 40.1% (p=0.015); all-cause death 1.1% versus 1.4%. Stroke was numerically higher (14 [0.8%] versus 5 [0.6%], hazard ratio 1.39, CI 0.50-3.86). TANDEM adverse events: 51% combination versus 37% placebo; serious events 3% versus 4%. Discontinuation rates were not in the sources opened. No clinical holds; management said on 18 Nov 2026 that the PREVAIL DSMB has met 12 times without raising a safety issue.",
-   "evidenceGaps": "No outcomes proof yet. The interim event count (the original plan targeted about 959 to 1,000 events and the broader endpoint adds about 20%) and the 3-point MACE threshold are undisclosed. Year-2 blinded event rates are described as lower than expected with no numbers given, and blinded rates cannot separate drug effect from a lower-risk population. The FDA's view of the amended endpoint and statistical plan, and whether it will accept an NDA before PREVAIL completes, are not public.",
-   "nextCatalyst": "PREVAIL interim DSMB recommendation, Q1 2027 (event trigger Q4 2026); RUBENS topline around year-end 2026 to early 2027.",
-   "competition": "Merck's oral PCSK9 inhibitor Lipfendra (enlicitide) was approved in the US in 2026 with 56-59% LDL-C lowering at week 24, but must be taken fasting 30 minutes before food and its outcomes trial (n=14,550) completes in late 2029. AstraZeneca's oral PCSK9 inhibitor AZD0780 has Phase 3 LDL trials completing in January 2027 and an outcomes trial (n=15,100) completing in October 2029. Injectable PCSK9 drugs (Repatha, Praluent, Leqvio) and bempedoic acid hold the branded market today; obicetrapib lowers LDL-C less than the PCSK9 pills, so its case rests on a small once-daily pill with no food effect, its own outcomes data, Lp(a) lowering and the ezetimibe combination.",
+   "posBaseRatePct": 60,
+   "posRationale": "60%, which is the Phase 3 base rate, reached in two steps: PREVAIL succeeds 65%, and approval follows 93%. PREVAIL. My spread of the true effect: none 15%, a 10% cut in events 25%, 15% 35%, 20% 25%. For: lower LDL-C has cut events with statins, ezetimibe, bempedoic acid and PCSK9 drugs; obicetrapib lowers it by a third from a baseline of about 103 mg/dL; BROADWAY pointed the right way (hazard ratio 0.79, 0.54 to 1.15; with BROOKLYN 0.75, 0.53 to 1.08), though neither is significant. Against: torcetrapib did harm, dalcetrapib and evacetrapib did nothing, and anacetrapib cut events by 9%; BROADWAY had more strokes on the drug (14 against 5, twice as many patients on the drug); the endpoint was changed during the trial. Interim, early stop 30%: with 950 events and p<0.01 needed, a true 15% cut wins about 47% of the time, 10% about 17% and 20% about 81%, 41% over my spread; I take a quarter off for the undisclosed three-point test and because the board may continue even if the rule is met. Final, about 1,590 events for the stated 90% power at a 15% cut: about 70% over the spread, 65% after the three-point and safety tests. So 30% stop early, and half of the remaining 70% win at the end. Approval 93%: three clean LDL-C trials, EU and UK approval, against an FDA whose view of the changed endpoint is unknown. If PREVAIL fails I give the US nothing, although the FDA has approved other drugs on LDL-C alone: the company plans to launch with a positive outcome in hand. Next decisive event: the board's advice in Q1 2027. A certain approval: $19.40 and $15.22 after costs; 70%: $15.55 and $11.42; 50%: $12.98 and $8.90; none: $6.57 and $2.74.",
+   "keyTrial": "PREVAIL (NCT05202509): Phase 3, 9,541 patients with artery disease and LDL-C of 55 mg/dL or more on the most treatment they tolerate, 10 mg or placebo 1:1. Main goal: death from coronary disease, heart attack, ischaemic stroke or any coronary revascularisation. Planned median follow-up about 42 months. The interim counts more than 950 events (investor day).",
+   "efficacy": "BROADWAY (2,530): LDL-C 33% lower than placebo at day 84 (mean; median 36%). BROOKLYN (354, inherited high cholesterol): down 36.3% on the drug and up 0.3% on placebo. TANDEM (407), with ezetimibe: 48.6% lower than placebo by the main statistical model, 52.2% by simple mean. Heart events in BROADWAY, exploratory, one year: 4.2% v 5.2%, hazard ratio 0.79 (0.54 to 1.15).",
+   "safety": "BROADWAY: serious side effects 12.5% v 13.9% on placebo; stopping for side effects 4.0% v 5.1%; deaths hazard ratio 0.83 (0.40 to 1.71); strokes 14 v 5 (hazard ratio 1.39, 0.50 to 3.86; from the old record's sources). TANDEM: side effects 51% v 37%. The UK regulator lists high blood pressure and raised blood glucose among common side effects (up to 1 in 10); the company says it sees no blood pressure rise and fewer new diabetes cases. No clinical hold was found.",
+   "evidenceGaps": "Outcomes; the exact number of interim events; the three-point threshold; the FDA's view of the changed endpoint; a US filing date; a US price. Management says event rates in the blinded trial fall after year one because the drug works; blinded data cannot show that.",
+   "nextCatalyst": "PREVAIL interim advice, Q1 2027. RUBENS at about the turn of the year.",
+   "competition": "Lipfendra (Merck, daily pill, taken fasting): US approval July 2026, EU positive opinion December 2026, LDL-C down 56% to 59%, outcomes trial of 14,550 to November 2029. AZD0780 (AstraZeneca, daily pill): down 50.7% in Phase 2, LDL-C Phase 3 complete in January 2027, outcomes trial of 15,100 to October 2029. Injections: Repatha, Praluent, Leqvio, Lerochol. Bempedoic acid: pill with outcomes data (heart events down 13%). Ezetimibe is generic. All comparisons are across trials.",
    "categoryName": "LDL-C lowering: oral non-statin add-on therapies",
    "categoryArea": "Cardiovascular",
    "categoryComparators": "enlicitide/Lipfendra (Merck), AZD0780 (AstraZeneca), bempedoic acid/Nexletol and Nexlizet (Esperion; Daiichi Sankyo in Europe), ezetimibe (generic), evolocumab/Repatha (Amgen), alirocumab/Praluent (Regeneron), inclisiran/Leqvio (Novartis), lerodalcibep (LIB Therapeutics)",
    "risks": [
-    "PREVAIL misses or shows a reduction below 15%, repeating the CETP class history",
-    "A recommendation to continue at the interim delays the readout to around end-2027 and US launch to mid-2029",
-    "Lipfendra and AZD0780 take the oral add-on slot and compress net price before obicetrapib launches",
-    "US launch funding: a primary-care sales force likely requires new capital or a partner"
+    "PREVAIL fails, as three of four trials of this drug class did",
+    "The board says continue, and US launch waits until 2029",
+    "Lipfendra and AZD0780 take the place of a second pill and push prices down",
+    "The salt-form patents are not asserted or fall early, and copies arrive between 2034 and 2036",
+    "A US launch needs new shares or a partner"
    ],
    "sources": [
     {
-     "name": "NewAmsterdam Q3 2026 results press release (SEC exhibit 99.1)",
+     "name": "NewAmsterdam Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.04",
      "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
     },
     {
-     "name": "NewAmsterdam Q1 2026 results and PREVAIL update press release",
-     "date": "2026.05.07",
-     "url": "https://finviz.com/news/351832/newamsterdam-pharma-provides-corporate-update-and-reports-first-quarter-financial-results"
-    },
-    {
-     "name": "PREVAIL Update slides",
-     "date": "2026.05.07",
-     "url": "https://ir.newamsterdampharma.com/static-files/d8d3b62b-fb6f-4e15-b115-a0f157a84c49"
-    },
-    {
-     "name": "Investor Presentation as of 4 November 2026 (MACE tables, safety events, IP slide)",
+     "name": "NewAmsterdam 10-Q for the quarter to 30 Sep 2026",
      "date": "2026.11.04",
-     "url": "https://ir.newamsterdampharma.com/static-files/e391b584-1a46-45f2-9af8-dbd415d71516"
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/nams-20260930.htm"
     },
     {
-     "name": "Investor Day 2026 transcript (stockanalysis.com): PREVAIL amendment details",
-     "date": "2026.08.05",
-     "url": "https://stockanalysis.com/stocks/nams/transcripts/664230-investor-day-2026/"
+     "name": "NewAmsterdam 10-K for 2025 (trials, patents, Menarini licence, market)",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526056029/nams-20251231.htm"
     },
     {
-     "name": "Jefferies conference transcript (stockanalysis.com)",
+     "name": "Citi conference transcript (third party): event trigger reached, stopping rule, US filing",
+     "date": "2026.12.01",
+     "url": "https://stockanalysis.com/stocks/nams/transcripts/812698-citi-annual-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "Evercore conference transcript (third party): launch 2028 or 2029, interim design",
+     "date": "2026.11.30",
+     "url": "https://stockanalysis.com/stocks/nams/transcripts/812696-9th-annual-evercore-isi-healthconx-conference/"
+    },
+    {
+     "name": "Jefferies conference transcript (third party): stopping rule, German launch, RUBENS",
      "date": "2026.11.18",
      "url": "https://stockanalysis.com/stocks/nams/transcripts/795541-jefferies-global-healthcare-conference/"
     },
     {
-     "name": "Guggenheim conference transcript (stockanalysis.com): US filing plan",
+     "name": "Guggenheim conference transcript (third party): US filing plan",
      "date": "2026.11.10",
      "url": "https://stockanalysis.com/stocks/nams/transcripts/795492-3rd-annual-guggenheim-healthcare-innovation-conference/"
     },
     {
-     "name": "Wells Fargo conference transcript (stockanalysis.com): interim disclosure sequence",
-     "date": "2026.09.09",
-     "url": "https://stockanalysis.com/stocks/nams/transcripts/745786-wells-fargo-21st-annual-healthcare-conference/"
+     "name": "Investor Day transcript (third party): PREVAIL amendment, market, price",
+     "date": "2026.08.05",
+     "url": "https://stockanalysis.com/stocks/nams/transcripts/664230-investor-day-2026/"
     },
     {
-     "name": "ClinicalTrials.gov PREVAIL NCT05202509",
-     "date": "2024.06.04",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05202509"
+     "name": "ClinicalTrials.gov NCT05202509 (PREVAIL)",
+     "date": "2026.12.15",
+     "url": "https://clinicaltrials.gov/study/NCT05202509"
     },
     {
      "name": "BROADWAY, N Engl J Med 2025;393:51-61 (PubMed 40337982) and TANDEM, Lancet 2025;405:1757-68 (PubMed 40347969)",
@@ -305,24 +280,39 @@
      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=40347969,40347968,40337982"
     },
     {
+     "name": "Investor Presentation as of 4 November 2026 (MACE tables, safety events, IP slide)",
+     "date": "2026.11.04",
+     "url": "https://ir.newamsterdampharma.com/static-files/e391b584-1a46-45f2-9af8-dbd415d71516"
+    },
+    {
      "name": "DailyMed: Lipfendra (enlicitide) label",
-     "date": "2026.07.15",
+     "date": "2026.07",
      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=100ec543-fbd0-44fc-b740-db9cdff39145"
     },
     {
-     "name": "ClinicalTrials.gov AZD0780 studies (AZURE-LDL, AZURE-Outcomes)",
-     "date": "2026.11.25",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AZD0780&pageSize=30&fields=NCTId,BriefTitle,Acronym,OverallStatus,PrimaryCompletionDate,CompletionDate,EnrollmentCount,Phase,LeadSponsorName,LastUpdatePostDate"
+     "name": "Merck release: positive EU opinion for Lipfendra",
+     "date": "2026.12.11",
+     "url": "https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-for-lipfendra-enlicitide-to-reduce-ldl-c-in-adults-with-primary-hypercholesterolemia-or-mixed-dyslipidemia/"
     },
     {
-     "name": "ClinicalTrials.gov enlicitide studies (CORALreef Outcomes NCT06008756)",
-     "date": "2026.11.25",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=enlicitide&pageSize=30&fields=NCTId,BriefTitle,Acronym,OverallStatus,PrimaryCompletionDate,CompletionDate,EnrollmentCount,Phase,LeadSponsorName,LastUpdatePostDate"
+     "name": "ClinicalTrials.gov NCT07000123 (AZD0780, LDL-C Phase 3)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07000123"
     },
     {
-     "name": "finviz: Novartis pelacarsen HORIZON failure and NAMS reaction",
-     "date": "2026.09.08",
-     "url": "https://finviz.com/news/389763/novartis-trial-failure-sparks-biopharma-options-frenzy"
+     "name": "William Blair initiation note on NewAmsterdam (US peak sales of just under $2.0B)",
+     "date": "2022.12.19",
+     "url": "https://www.williamblair.com/News/NewAmsterdam-Pharma-Company-NV-Initiation"
+    },
+    {
+     "name": "Quartr summary of a Citi conference talk (third party): consensus peak sales of $2B to $3B, company estimate above $8B",
+     "date": "2025.12.03",
+     "url": "https://quartr.com/events/newamsterdam-pharma-company-n-v-nams-citi-annual-global-healthcare-conference-2025_FL4Oz7lm"
+    },
+    {
+     "name": "Benzinga report of an analyst note on obicetrapib sales (search summary; the page refused automated reading)",
+     "date": "2024.08",
+     "url": "https://www.benzinga.com/analyst-ratings/analyst-color/24/08/40608427/newamsterdam-pharmas-cholesterol-drug-to-see-blockbuster-sales-bullish-analyst-sees"
     }
    ]
   },
@@ -336,70 +326,100 @@
    "target": "Cholesteryl ester transfer protein (CETP)",
    "mechanism": "Oral 10 mg once-daily CETP inhibitor that lowered LDL-C by about 32-33% versus placebo alone and about 49% with ezetimibe 10 mg in Phase 3.",
    "stage": "Approved",
-   "stageDetail": "European Commission approval of Ubeslo and Evlarco was announced on 21 Sep 2026 (CHMP positive opinion 24 Jul 2026). Management said on 18 Nov 2026 that Menarini launched in Germany the day before; a UK launch is planned for 2027. This is an EU approval, not an FDA approval; the line covers European royalties and milestones only.",
+   "stageDetail": "European Commission approval announced 21 Sep 2026 (EU, Iceland, Liechtenstein, Norway), with a duty to submit the final PREVAIL results. The UK approved both products on 26 Nov 2026. On 1 Dec management also spoke of Swiss approval; no page of the Swiss agency was found. On sale in Germany since November 2026; UK launch planned for 2027. This line holds royalties and milestones only.",
    "designations": "None found",
-   "rights": "A. Menarini International Licensing holds exclusive rights in most European countries (June 2022 licence), sets price at its sole discretion and runs regulatory affairs; NewAmsterdam supplies bulk tablets at cost plus a mark-up. Menarini has a first-offer right on a possible diabetes combination in its territory.",
+   "rights": "Menarini has exclusive rights in most of Europe (licence of June 2022), sets prices alone and buys the tablets at cost plus a mark-up. NewAmsterdam bears half of certain development costs there; Menarini bears half of the cost of studies in children. Royalties run in each country to the latest of patent expiry, end of exclusivity or 12 years from first sale.",
    "econType": "royalty",
-   "netMarginPct": 18,
-   "econNote": "Tiered royalties from low double digits to mid-twenties percent of Menarini net sales; I assume an 18% average at $800M of sales (tier thresholds undisclosed). Supply mark-up is small and ignored. Step-downs apply on generic entry or third-party IP payments. No licensor royalty found (unverified).",
-   "peakSalesUSDm": 800,
-   "peakSalesBasis": "My estimate, weighted for the PREVAIL outcome because the line is already approved and carries 100% in the model: about $1,100M of European sales if PREVAIL is positive (65%) and about $200M if it is not (35%), which gives about $785M, rounded to $800M. Europe prices lipid drugs well below the US and Menarini controls pricing; no consensus figure found.",
+   "netMarginPct": 17,
+   "econNote": "17%, my average of a royalty that rises from low double digits to the mid-twenties percent. The sales levels of the steps are not disclosed; at $620M I assume most sales fall in the lower and middle steps (the old record had 18% on $800M). The mark-up on tablets is small and left out ($7.6M of supply sales in nine months of 2026).",
+   "peakSalesUSDm": 620,
+   "peakSalesBasis": "$620M a year of Menarini's sales by 2033, weighted for PREVAIL because an approved line carries no odds: $850M if the trial succeeds (65%) and $200M if it fails (35%). $850M is about 1.2 million patients at $700 net a year; $200M about 290,000. My estimates: European patient counts and net prices were not found. The German pharmacy price is EUR 217.66 for 30 tablets of Ubeslo, about EUR 2,650 a year at retail; Germany normally renegotiates after its benefit review and other countries pay less, so I take about a quarter of that. Lipfendra could reach Europe in 2027. Leqvio, sold worldwide, had about $1.2B in 2025. The old record had $800M ($1,100M and $200M). Halved: $13.22 and $9.13 after costs; the old record's sales and milestones: $15.63 and $11.50.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2026.9,
    "yearsToPeak": 7,
-   "loeYear": 2039.6,
-   "loeBasis": "EU data and market exclusivity of 8+2 years runs to about Sep 2036; the company shows low-dose patents with a supplementary protection certificate to Feb 2039 plus 6 months of paediatric extension, and a proprietary-form patent family to Jul 2043. Menarini royalties run to the later of patent expiry, regulatory exclusivity or 12 years from first sale, by product and country.",
+   "loeYear": 2036.7,
+   "loeBasis": "2036.7: ten years of EU data and market protection from the approval of September 2026 (my arithmetic), the earliest that copies could be sold if no patent stops them. Set at the second check; the draft used 2039.1. The European low-dose patents end about February 2034. A supplementary certificate could carry them to February 2039, but none is granted and no application was found; it must be made within six months of approval, so by about March 2027, and the tracker counts an extension only where a request is on record. Royalties are owed for at least 12 years from first sale in each country, to about November 2038 in Germany, but the rate is cut once copies are sold, and copies take most of the sales. With the certificate (2039.1): $14.67 and $10.55 after costs.",
    "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 380,
+   "milestonesUSDm": 205,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved by the European Commission in September 2026, so regulatory risk is nil for this territory. Commercial value still depends on PREVAIL, which I reflect in the outcome-weighted peak sales figure, not in the probability. Headline remaining milestones are up to EUR 817M (about $940M at 1.15 USD/EUR); I enter $380M, my PREVAIL-weighted estimate of what is collected (about 60% of the total if PREVAIL is positive, about 5% if not), because the split between regulatory and sales triggers is undisclosed and most of a package this size is normally tied to sales thresholds.",
+   "posRationale": "Approved, so 100% by rule. PREVAIL is in the sales and milestone figures instead. Milestones: up to EUR 817M are left (4 Nov 2026), $927M at $1.135 per euro, the rate at which the 10-Q carries the EUR 16M approval payment. The split is not disclosed, and packages of this size are mostly tied to high sales. I expect 40% ($370M) if PREVAIL succeeds and 3% ($28M) if it fails: $250M on the 65% odds. The engine pays half of any milestone today; I assume 40% in about mid-2028 and 60% in about 2034, so $205M is entered, which has the same present value. With no more milestones: $13.38 and $9.29 after costs.",
    "keyTrial": "BROADWAY (Phase 3, n=2,530, obicetrapib 10 mg versus placebo 2:1, 365 days), BROOKLYN (Phase 3, n=354, HeFH) and TANDEM (Phase 3, n=407, combination versus placebo, ezetimibe and obicetrapib); MEDICI (Menarini Phase 3, n=426, versus bempedoic acid) is recruiting.",
-   "efficacy": "BROADWAY: LDL-C difference versus placebo at day 84 of -32.6 points (p<0.001). TANDEM: combination -48.6% versus placebo, -27.9% versus ezetimibe and -16.8% versus obicetrapib at day 84.",
-   "safety": "Tolerability comparable to placebo across the Phase 3 programme per the EU approval release; TANDEM serious adverse events 3% combination versus 4% placebo. Label warnings are in the EU product information, which I did not open.",
-   "evidenceGaps": "No sales reported yet. German price, reimbursement terms, royalty tier thresholds and the split of the remaining EUR 817M of milestones are undisclosed. UK and Swiss decisions were guided for H2 2026 and no outcome was reported by 25 Nov 2026. The German launch date rests on a management remark; I found no Menarini release.",
-   "nextCatalyst": "UK and Swiss decisions (guided H2 2026, may slip); first royalty print with Q4 2026 results (about Feb 2027); MEDICI head-to-head versus bempedoic acid in H1 2027 (estimated).",
-   "competition": "Daiichi Sankyo sells bempedoic acid (Nilemdo, Nustendi) in Europe and Novartis sells Leqvio; PCSK9 antibodies are reimbursed narrowly. Enlicitide's EU status is unverified. Obicetrapib offers stronger LDL-C lowering than bempedoic acid in a single small pill, with MEDICI testing that head to head.",
+   "efficacy": "BROADWAY: LDL-C 33% below placebo at day 84. TANDEM, with ezetimibe: 48.6% below placebo, 27.9% below ezetimibe and 16.8% below obicetrapib alone.",
+   "safety": "Common side effects by the UK regulator (up to 1 in 10): high blood pressure, dizziness, headache, diarrhoea, abdominal pain, raised blood glucose and raised creatine phosphokinase. In the trials side effects were close to placebo for obicetrapib alone.",
+   "evidenceGaps": "Sales since launch (none reported); prices after negotiation; royalty steps; what triggers the EUR 817M; whether the UK approval pays anything; European patient counts.",
+   "nextCatalyst": "EU decision on Lipfendra, about February 2027; the result against bempedoic acid in 2027; the UK launch in 2027.",
+   "competition": "Bempedoic acid (Nilemdo, Nustendi; Daiichi Sankyo), Leqvio (Novartis), Repatha and Praluent. Lipfendra has had a positive EU opinion since December 2026.",
    "categoryName": "LDL-C lowering: oral non-statin add-on therapies",
    "categoryArea": "Cardiovascular",
    "categoryComparators": "bempedoic acid/Nilemdo and Nustendi (Daiichi Sankyo), ezetimibe (generic), inclisiran/Leqvio (Novartis), evolocumab/Repatha (Amgen), alirocumab/Praluent (Sanofi), enlicitide (Merck), AZD0780 (AstraZeneca)",
    "risks": [
-    "European uptake stays small without outcomes data or if PREVAIL fails",
-    "Menarini controls pricing and launch sequencing, and country-by-country reimbursement is slow",
-    "Most of the EUR 817M of milestones may never be earned if sales thresholds are high",
-    "Royalty step-downs on generic entry or third-party IP payments"
+    "Uptake stays small without outcomes data, or stops if PREVAIL fails",
+    "Menarini alone decides price and order of launches",
+    "Most of the milestones may never fall due",
+    "Lipfendra reaches Europe in 2027"
    ],
    "sources": [
     {
-     "name": "European Commission approval press release for Ubeslo and Evlarco",
+     "name": "NewAmsterdam 8-K: European approval of Ubeslo and Evlarco",
      "date": "2026.09.21",
-     "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-and-menarini-group-receive-european-commission-ryoxb7p4b26o.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526396716/nams-20260921.htm"
     },
     {
-     "name": "NewAmsterdam Q3 2026 results press release",
+     "name": "NewAmsterdam Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.04",
-     "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-provides-corporate-update-and-reports-third-eo202m8swsoo.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
     },
     {
-     "name": "Form 10-K for 2025 (Menarini licence terms, patent expiries)",
+     "name": "NewAmsterdam 10-K for 2025 (trials, patents, Menarini licence, market)",
      "date": "2026.02.18",
      "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526056029/nams-20251231.htm"
     },
     {
-     "name": "Jefferies conference transcript (German launch remark)",
+     "name": "NewAmsterdam 10-Q for the quarter to 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/nams-20260930.htm"
+    },
+    {
+     "name": "UK regulator approves obicetrapib",
+     "date": "2026.11.26",
+     "url": "https://www.gov.uk/government/news/obicetrapib-approved-to-lower-ldl-cholesterol-in-adults-with-primary-hypercholesterolaemia-andor-mixed-dyslipidaemia"
+    },
+    {
+     "name": "UK regulator approves obicetrapib with ezetimibe",
+     "date": "2026.11.26",
+     "url": "https://gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient"
+    },
+    {
+     "name": "apotheke adhoc: German launch and pharmacy prices (trade press)",
+     "date": "2026.11.11",
+     "url": "https://apotheke-adhoc.de/nachrichten/detail/pharmazie/berlin-chemie-bringt-obicetrapib"
+    },
+    {
+     "name": "Pharmazeutische Zeitung: obicetrapib on the German market (trade press)",
+     "date": "2026.11.30",
+     "url": "https://www.pharmazeutische-zeitung.de/lipidsenker-obicetrapib-im-handel-172169/"
+    },
+    {
+     "name": "Jefferies conference transcript (third party): stopping rule, German launch, RUBENS",
      "date": "2026.11.18",
      "url": "https://stockanalysis.com/stocks/nams/transcripts/795541-jefferies-global-healthcare-conference/"
     },
     {
-     "name": "Menarini news page (no German launch or UK approval release found)",
-     "date": "2026.11.04",
-     "url": "https://www.menarini.com/en-us/news"
+     "name": "Citi conference transcript (third party): event trigger reached, stopping rule, US filing",
+     "date": "2026.12.01",
+     "url": "https://stockanalysis.com/stocks/nams/transcripts/812698-citi-annual-global-healthcare-conference-2026/"
     },
     {
-     "name": "ClinicalTrials.gov obicetrapib studies (MEDICI NCT07614958)",
-     "date": "2026.11.25",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=obicetrapib&pageSize=40&fields=NCTId,BriefTitle,Acronym,OverallStatus,PrimaryCompletionDate,CompletionDate,EnrollmentCount,Phase,LeadSponsorName,LastUpdatePostDate,StartDate"
+     "name": "ClinicalTrials.gov NCT07614958 (Menarini trial against bempedoic acid)",
+     "date": "2026.06.09",
+     "url": "https://clinicaltrials.gov/study/NCT07614958"
+    },
+    {
+     "name": "Merck release: positive EU opinion for Lipfendra",
+     "date": "2026.12.11",
+     "url": "https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-for-lipfendra-enlicitide-to-reduce-ldl-c-in-adults-with-primary-hypercholesterolemia-or-mixed-dyslipidemia/"
     }
    ]
   },
@@ -413,237 +433,283 @@
    "target": "Cholesteryl ester transfer protein (CETP)",
    "mechanism": "CETP inhibition is proposed to improve cholesterol handling in the brain, most of all in ApoE4 carriers, and slow tau pathology, measured by plasma p-tau217.",
    "stage": "Phase 2",
-   "stageDetail": "SPINOZA Phase 2b (n about 400, 52 weeks, placebo-controlled) announced its first participant dosed on 29 Sep 2026; registry primary completion is Sep 2028, after the tracker window.",
+   "stageDetail": "SPINOZA (Phase 2b, about 400 people, 52 weeks, placebo-controlled) dosed its first participant by 29 Sep 2026 and is recruiting. Main measurement complete Sep 2028 (registry); management expects the result about the end of 2028.",
    "designations": "None found",
    "rights": "NewAmsterdam outside Europe. The Menarini licence covers obicetrapib 10 mg for any use in its European territory per the 10-K risk factors, so European economics would be royalties.",
-   "econType": "owned",
-   "netMarginPct": 40,
-   "econNote": "Wholly owned outside Europe but a prevention indication would need a partner or large primary-care infrastructure; 40% assumed. No licensor royalty found (unverified).",
-   "peakSalesUSDm": 2500,
-   "peakSalesBasis": "Speculative: about 1M treated biomarker-positive people worldwide, mostly ApoE4 carriers, at $2,500 net per year. No analyst estimate found; I treat this line as an option with near-zero risk-adjusted value.",
+   "econType": "royalty",
+   "netMarginPct": 20,
+   "econNote": "20%: I assume that a partner pays for and runs the large prevention trial that approval would need and pays NewAmsterdam a royalty of about 20%. No such deal exists. The old record kept 40% and left the cost of that trial out.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "$1,200M, a rough guess: 600,000 people with early biomarkers, most with the ApoE4 gene, at $2,000 net a year. It is the same tablet as the cholesterol drug, so it cannot cost more. The old record had one million at $2,500. No published estimate was found.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2033,
-   "yearsToPeak": 7,
-   "loeYear": 2039.6,
-   "loeBasis": "Same low-dose patents with extension to Aug 2039 as the lipid lines; the solid salt form patent to Jul 2043 is upside. Method-of-use patents for Alzheimer's were not verified.",
+   "launchYear": 2035,
+   "yearsToPeak": 5,
+   "loeYear": 2036.7,
+   "loeBasis": "2036.7, as the cholesterol line: it is the same tablet, and copies of it would be used for this purpose too. Patents on use in nerve disease run from 2042 to 2045 (10-K) but would not keep generic cholesterol tablets off the market. A launch in 2035 leaves under two protected years.",
    "remainingDevCostUSDm": 40,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 30,
    "posApprovalPct": 5,
-   "posBaseRatePct": 10,
-   "posRationale": "Neurology Phase 2 base rate is about 10%. Lowered because the only human evidence is a BROADWAY sub-analysis (p-tau217 change 2.84 points better than placebo, p=0.025, in a trial not designed for Alzheimer's and not controlled for baseline differences), SPINOZA's primary endpoint is a biomarker and a pivotal prevention trial would still be needed. The $40M cost covers SPINOZA only; a pivotal programme would cost several hundred million dollars and is unfunded.",
+   "posBaseRatePct": 12,
+   "posRationale": "Base rate for a Phase 2 drug in neurology about 12%; 7 points off. The human evidence is a blood marker, p-tau217, measured in BROADWAY, a cholesterol trial, and not corrected for differences at the start. The company's papers give p=0.002 and p=0.025 for the same 1,535 people, which is unexplained. SPINOZA measures the same marker, and approval would need a further trial of memory and thinking. Launch 2035, not 2033: the SPINOZA result comes at the end of 2028 and a prevention trial takes about four years more. The line is worth -$8.7M, less than its cost. Without it: $14.33 and $10.22 after costs.",
    "keyTrial": "SPINOZA (NCT07794670): Phase 2b, n about 400, randomised 1:1 double-blind, obicetrapib 10 mg versus placebo for 52 weeks, stratified by ApoE genotype; primary endpoint change in plasma p-tau217 at week 52; other plasma biomarkers and cognition (PACC5) secondary; open-label extension of at least 26 weeks.",
-   "efficacy": "BROADWAY pre-specified sub-analysis over 12 months (n=1,535): p-tau217 rose 2.09% on obicetrapib versus 4.94% on placebo (p=0.025); ApoE4 carriers (n=367) 5.74-point benefit (p=0.022); ApoE4 homozygotes (n=29) 20.5-point benefit (p=0.010).",
+   "efficacy": "BROADWAY, 12 months, 1,535 people: p-tau217 rose 2.09% on the drug and 4.94% on placebo (p=0.025 in the release of 29 Sep 2026, 0.002 in that of 4 Nov). ApoE4 carriers (367): p about 0.02. No memory or imaging data. In an open-label Phase 2a of 13 patients two brain cholesterol markers fell by 11% and 12%.",
    "safety": "No safety analysis was done in the Alzheimer's biomarker subset; overall BROADWAY tolerability was comparable to placebo.",
    "evidenceGaps": "No cognitive or clinical outcome data, no amyloid or tau imaging, biomarker subset not controlled for baseline differences, homozygote result rests on 29 patients.",
-   "nextCatalyst": "SPINOZA enrolment updates in 2027; primary completion Sep 2028 (outside the window).",
+   "nextCatalyst": "SPINOZA result, about the end of 2028.",
    "competition": "Anti-amyloid antibodies lecanemab and donanemab are in prevention trials in preclinical disease, and oral agents such as valiltramiprosate target ApoE4 homozygotes. Obicetrapib would be the only oral lipid-pathway approach but has the weakest evidence of the group.",
    "categoryName": "Alzheimer's disease: preclinical and prevention",
    "categoryArea": "Neurology",
    "categoryComparators": "lecanemab/Leqembi (Eisai, Biogen), donanemab/Kisunla (Eli Lilly), remternetug (Eli Lilly), trontinemab (Roche), valiltramiprosate/ALZ-801 (Alzheon)",
    "risks": [
-    "Biomarker effect does not replicate in a dedicated trial",
-    "A pivotal prevention programme is long, costly and unfunded",
-    "Short remaining patent life by a 2033 launch"
+    "The marker effect does not repeat in a trial built to test it",
+    "No partner pays for a prevention trial",
+    "Few years of protection are left by 2035"
    ],
    "sources": [
     {
-     "name": "SPINOZA first participant dosed press release",
+     "name": "NewAmsterdam release: first SPINOZA participant dosed",
      "date": "2026.09.29",
-     "url": "https://www.stocktitan.net/news/NAMS/new-amsterdam-pharma-doses-first-participant-in-phase-2b-spinoza-wb0ju64nyqw2.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526406063/nams-ex99_1.htm"
     },
     {
-     "name": "Investor Presentation as of 4 November 2026 (Alzheimer's biomarker slides)",
+     "name": "NewAmsterdam Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.04",
-     "url": "https://ir.newamsterdampharma.com/static-files/e391b584-1a46-45f2-9af8-dbd415d71516"
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
     },
     {
-     "name": "ClinicalTrials.gov SPINOZA NCT07794670",
+     "name": "NewAmsterdam 10-K for 2025 (trials, patents, Menarini licence, market)",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526056029/nams-20251231.htm"
+    },
+    {
+     "name": "Evercore conference transcript (third party): launch 2028 or 2029, interim design",
+     "date": "2026.11.30",
+     "url": "https://stockanalysis.com/stocks/nams/transcripts/812696-9th-annual-evercore-isi-healthconx-conference/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07794670 (SPINOZA)",
      "date": "2026.09.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794670"
+     "url": "https://clinicaltrials.gov/study/NCT07794670"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Form 10-Q for the quarter ended 30 Sep 2026",
+   "name": "NewAmsterdam 10-Q for the quarter to 30 Sep 2026",
    "date": "2026.11.04",
    "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/nams-20260930.htm"
   },
   {
-   "name": "Q3 2026 results press release (8-K exhibit 99.1)",
+   "name": "NewAmsterdam Q3 2026 results release (8-K exhibit 99.1)",
    "date": "2026.11.04",
    "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
   },
   {
-   "name": "Investor Presentation as of 4 November 2026",
-   "date": "2026.11.04",
-   "url": "https://ir.newamsterdampharma.com/static-files/e391b584-1a46-45f2-9af8-dbd415d71516"
-  },
-  {
-   "name": "PREVAIL Update slides",
-   "date": "2026.05.07",
-   "url": "https://ir.newamsterdampharma.com/static-files/d8d3b62b-fb6f-4e15-b115-a0f157a84c49"
-  },
-  {
-   "name": "Form 10-K for 2025",
+   "name": "NewAmsterdam 10-K for 2025 (trials, patents, Menarini licence, market)",
    "date": "2026.02.18",
    "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526056029/nams-20251231.htm"
   },
   {
-   "name": "Full-year 2025 results press release (runway wording, pre-funded warrant exercises)",
+   "name": "NewAmsterdam full-year 2025 release (how long the cash lasts)",
    "date": "2026.02.18",
-   "url": "https://finviz.com/news/313974/newamsterdam-pharma-reports-full-year-2025-financial-results-and-provides-corporate-update"
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526056020/nams-ex99_1.htm"
   },
   {
-   "name": "10-Q XBRL detail: equity roll-forward (R5), options (R41), RSUs (R43), antidilutive securities (R48), ATM (R39)",
+   "name": "10-Q data page: equity movements, pre-funded warrant exercises",
    "date": "2026.11.04",
    "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R5.htm"
   },
   {
-   "name": "EDGAR filing list for NewAmsterdam Pharma (no deal or financing filings after 4 Nov 2026)",
-   "date": "2026.11.24",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001936258&type=&dateb=&owner=include&count=40"
+   "name": "10-Q data page: revenue by kind",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R11.htm"
+  },
+  {
+   "name": "10-Q data page: licence fee receivable",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R37.htm"
+  },
+  {
+   "name": "10-Q data page: options",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R41.htm"
+  },
+  {
+   "name": "10-Q data page: stock compensation",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R44.htm"
+  },
+  {
+   "name": "10-Q data page: costs by kind",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R46.htm"
+  },
+  {
+   "name": "10-Q data page: securities left out of the share count",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R48.htm"
+  },
+  {
+   "name": "10-K data page: pre-funded warrants issued and exercised",
+   "date": "2026.02.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526056029/R20.htm"
+  },
+  {
+   "name": "NewAmsterdam 8-K: European approval of Ubeslo and Evlarco",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526396716/nams-20260921.htm"
+  },
+  {
+   "name": "UK regulator approves obicetrapib",
+   "date": "2026.11.26",
+   "url": "https://www.gov.uk/government/news/obicetrapib-approved-to-lower-ldl-cholesterol-in-adults-with-primary-hypercholesterolaemia-andor-mixed-dyslipidaemia"
+  },
+  {
+   "name": "UK regulator approves obicetrapib with ezetimibe",
+   "date": "2026.11.26",
+   "url": "https://gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient"
+  },
+  {
+   "name": "Citi conference transcript (third party): event trigger reached, stopping rule, US filing",
+   "date": "2026.12.01",
+   "url": "https://stockanalysis.com/stocks/nams/transcripts/812698-citi-annual-global-healthcare-conference-2026/"
+  },
+  {
+   "name": "Evercore conference transcript (third party): launch 2028 or 2029, interim design",
+   "date": "2026.11.30",
+   "url": "https://stockanalysis.com/stocks/nams/transcripts/812696-9th-annual-evercore-isi-healthconx-conference/"
+  },
+  {
+   "name": "Jefferies conference transcript (third party): stopping rule, German launch, RUBENS",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/nams/transcripts/795541-jefferies-global-healthcare-conference/"
+  },
+  {
+   "name": "Guggenheim conference transcript (third party): US filing plan",
+   "date": "2026.11.10",
+   "url": "https://stockanalysis.com/stocks/nams/transcripts/795492-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  },
+  {
+   "name": "Investor Day transcript (third party): PREVAIL amendment, market, price",
+   "date": "2026.08.05",
+   "url": "https://stockanalysis.com/stocks/nams/transcripts/664230-investor-day-2026/"
+  },
+  {
+   "name": "stockanalysis.com: NAMS closing prices (data site)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/nams/history/"
+  },
+  {
+   "name": "EDGAR filing list for NewAmsterdam (nothing on a deal or financing after 4 Nov 2026)",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001936258&type=&dateb=&owner=include&count=100"
+  },
+  {
+   "name": "DailyMed: Lipfendra (enlicitide) label",
+   "date": "2026.07",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=100ec543-fbd0-44fc-b740-db9cdff39145"
+  },
+  {
+   "name": "Merck release: positive EU opinion for Lipfendra",
+   "date": "2026.12.11",
+   "url": "https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-for-lipfendra-enlicitide-to-reduce-ldl-c-in-adults-with-primary-hypercholesterolemia-or-mixed-dyslipidemia/"
+  },
+  {
+   "name": "William Blair initiation note on NewAmsterdam (US peak sales of just under $2.0B)",
+   "date": "2022.12.19",
+   "url": "https://www.williamblair.com/News/NewAmsterdam-Pharma-Company-NV-Initiation"
+  },
+  {
+   "name": "Quartr summary of a Citi conference talk (third party): consensus peak sales of $2B to $3B, company estimate above $8B",
+   "date": "2025.12.03",
+   "url": "https://quartr.com/events/newamsterdam-pharma-company-n-v-nams-citi-annual-global-healthcare-conference-2025_FL4Oz7lm"
   },
   {
    "name": "stockanalysis.com analyst forecast and statistics for NAMS",
    "date": "2026.11.25",
    "url": "https://stockanalysis.com/stocks/nams/forecast/"
-  },
-  {
-   "name": "stockanalysis.com transcript index for NAMS (Investor Day, Wells Fargo, Cantor, Guggenheim, Stifel, Jefferies)",
-   "date": "2026.11.18",
-   "url": "https://stockanalysis.com/stocks/nams/transcripts/"
-  },
-  {
-   "name": "finviz quote page and headline list for NAMS",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=NAMS"
-  },
-  {
-   "name": "NewAmsterdam Pharma press release list (stocktitan.net): only inducement grants on 6 Nov and an investor-conference notice on 24 Nov after the 4 Nov results; no financing, trial, FDA or partner release",
-   "date": "2026-11-28",
-   "url": "https://www.stocktitan.net/news/NAMS/"
-  },
-  {
-   "name": "10-Q XBRL detail R39: $250M at-the-market programme, 3.00% commission, zero shares sold (period label unclear)",
-   "date": "2026-11-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/R39.htm"
-  },
-  {
-   "name": "Jefferies conference transcript (stockanalysis.com): interim trigger Q4 2026, stop criteria and board discretion, possible mortality trend, German launch, RUBENS and REMBRANDT timing; no runway discussion",
-   "date": "2026-11-18",
-   "url": "https://stockanalysis.com/stocks/nams/transcripts/795541-jefferies-global-healthcare-conference/"
-  },
-  {
-   "name": "Guggenheim conference transcript (stockanalysis.com): file as soon as possible after a positive interim, filing before completion to be discussed with the FDA; no funding discussion",
-   "date": "2026-11-10",
-   "url": "https://stockanalysis.com/stocks/nams/transcripts/795492-3rd-annual-guggenheim-healthcare-innovation-conference/"
-  },
-  {
-   "name": "Form 4 for Kastelein (period 24 Nov 2026): exercise and sale of 24,784 shares at a weighted $25.03 under a Rule 10b5-1 plan adopted 31 Mar 2026",
-   "date": "2026-11-27",
-   "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526480324/xslF345X06/ownership.xml"
-  },
-  {
-   "name": "stockanalysis.com price history: closes from 18 Sep to 27 Nov 2026 (low 18.41 on 20 Nov, 20.91 on 23 Nov, 24.45 on 24 Nov, 24.18 on 25 Nov, 24.14 on 27 Nov), largest drops 23 Oct and 5 Nov, RBC target cut to $42 from $50",
-   "date": "2026-11-27",
-   "url": "https://stockanalysis.com/stocks/nams/history/"
-  },
-  {
-   "name": "finviz article on Novartis HORIZON failure: NAMS $25.00 on 8 Sep 2026 near 52-week lows; Stifel calls PREVAIL implications nuanced",
-   "date": "2026-09-08",
-   "url": "https://finviz.com/news/389763/novartis-trial-failure-sparks-biopharma-options-frenzy"
-  },
-  {
-   "name": "DailyMed Lipfendra (enlicitide) label: US approval 2026, label July 2026, 20 mg fasting, LDL-C difference -56% and -59% at week 24",
-   "date": "2026-07-15",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=100ec543-fbd0-44fc-b740-db9cdff39145"
   }
  ],
- "researchNotes": "MODEL CHECK: with the revised inputs my rough arithmetic gives about $1.7B rNPV for the US and rest-of-world line (value if approved about $2.95B x 60%, less risk-weighted development cost), about $0.7B for Europe (royalties about $0.48B plus milestones), about zero for Alzheimer's, plus $643M cash and no debt: roughly $3.1B, or about $23 per diluted share against a $24.18 price. No gap to close. The analyst mean target of $50.72 implies PREVAIL success near certainty, peak sales well above my $3.5B or exclusivity to 2043; I did not move inputs toward it. Using the Jul 2043 solid salt form patent instead of 2039.6 would add about $0.5B.\n\nCHANGES VERSUS THE DRAFT THAT MOVE VALUE: (1) PREVAIL success cut from 70% to 65% and approval from 65% to 60%; the draft's own split (30% interim, 60% final) summed to 72%, and three of four CETP outcomes trials failed. (2) US launch moved from 2028.9 to 2029.2: an early stop still needs close-out, adjudication and a standard 12-month review (launch about early 2029), and a full-duration trial points to mid-2029. (3) Menarini milestones entered at $380M expected instead of the $940M headline, which the model was valuing at more than $500M.\n\nUNVERIFIED OR ESTIMATED: (1) Pre-funded warrants outstanding (about 4.59M): the 10-Q notes I could open give no count. The figure is issuance of about 9.62M (my recollection of the 2024 offering terms, not re-opened) less disclosed exercises, and it matches the gap between weighted-average and issued shares in both Q3 2025 and Q3 2026. (2) Royalties or milestones owed to Amgen (Saga) or Mitsubishi Tanabe: none found in the 10-K business, IP and risk-factor sections; the financial statement notes did not load. Margins assume none. (3) Peak sales are my estimates; no published consensus peak figure was found. (4) US NDA timing is not guided. Management said in November 2026 it would file as soon as possible after an early stop, that about 90% of the US dossier matches the European one, and that filing before a full-duration trial completes is still to be discussed with the FDA; a September 2026 remark put filing and launch 12 to 18 months out. (5) The German launch date of 17 Nov 2026 comes from a management remark on 18 Nov 2026; Menarini's news page shows no launch release. UK and Swiss approvals were guided for H2 2026 and are unconfirmed. (6) Lipfendra: DailyMed shows initial US approval 2026 and a label dated July 2026; the exact approval date, price and EU status were not checked. (7) BROOKLYN numbers and trial discontinuation rates were not re-verified. (8) The Menarini milestone split and royalty tier thresholds are undisclosed; my $380M is a judgement. (9) The draft cited management speculation about acquirer interest at the Stifel conference; I did not find it in that transcript and removed it. (10) Schedule 13D amendments filed 14 May and 22 Sep 2026 were not opened.\n\nCONFLICTS: Menarini remaining milestones are EUR 833M in the 21 Sep 2026 release and EUR 817M in the 4 Nov 2026 release; the later figure reflects $18.3M of licence revenue recognised in Q3 and is the one used. RUBENS topline is around year-end 2026 in the Q3 release, management said on 18 Nov 2026 that data move into the new year, and one transcript summary says completion by end of next year, which looks like a transcription error; ClinicalTrials.gov lists primary completion Mar 2028, which includes the 40-week open-label extension. The ClinicalTrials.gov PREVAIL record (last updated Jun 2024) still shows completion Nov 2026 and predates the May 2026 amendment; company guidance is more credible. RUBENS and REMBRANDT show 300 planned patients on the registry against 347 and 323 enrolled per the company. Analyst mean target is $50.72 on stockanalysis.com and $51.73 on finviz; finviz shows 119.82M shares (30 Sep count) against 119.93M on the 10-Q cover.\n\nPREVAIL DETAIL: on 7 May 2026 the company said blinded year-1 MACE rates matched BROADWAY and year-2 rates were lower than expected, added an interim analysis at the 2.5-year minimum follow-up and said the trial completes by end-2027 if not stopped. Per the August 2026 Investor Day, the primary endpoint now counts all coronary revascularisations (about 20% more events), coronary heart disease death and ischaemic stroke only; powering moved from a 20% to a 15% risk reduction; the interim needs 4-point MACE at p<0.01 plus a significant 3-point MACE (threshold undisclosed); the amendment was still going through the FDA. The DSMB can continue the trial even if the criteria are met.\n\nLEFT OUT OF ASSET LINES: VERMEER Phase 2 antioxidant study in healthy volunteers, the VINCENT Lp(a) study (catalyst only), future fixed-dose combinations and a possible diabetes combination on which Menarini has a first-offer right. Competitor events that could move the stock but are not in the catalyst list: AstraZeneca AZURE-LDL Phase 3 for AZD0780 (registry primary completion Jan 2027) and Lipfendra launch metrics. Investor conferences on 30 Nov, 1 Dec and 2 Dec 2026 are not listed as catalysts. The 10-Q main document loaded only through Note 4, so the liquidity discussion was not read directly; share, option, RSU and warrant figures come from the XBRL detail pages.",
+ "researchNotes": "Full review of 26 Dec 2026, replacing a record written in November, from two fact files compiled that day and a separate check of the main figures at the source. SEC filings were read through a page-reading tool, as extracts. Model check (valuation date 2026.9, 12% because the company sells nothing itself, tax 21%, price $23.15): US and other markets $848.4M, Europe $396.3M (royalties $278.6M, milestones $117.6M), Alzheimer's -$8.7M, cash $643.1M, receivable $18.2M, no debt = $1,897.3M; $14.27 a share (-38%). After costs $10.16 (-56%). Stress test $9.74 (-58%); after costs as well $5.84 (-75%).\n\nWhat the market is paying for: $2,776.4M of market value less $661.3M of cash and receivable is $2,115.1M ($2,417.7M on diluted shares), against $1,236.0M for the three lines, before $582.0M of spending (present value) that the lines leave out.\n\nSensitivities (model value and value after costs). PREVAIL succeeds, with US odds 93% and Europe at its good case: $19.72 and $15.54; fails: $4.36 on the model; after costs is not quoted because spending would be cut. US peak halved $10.42 and $6.40; launch a year later, with the copies also a year later because the stay runs from approval, $13.52 and $8.73, and with the copy date unchanged $12.36 and $7.60; launch in 2028.5, the early-stop route, $14.94 and $11.36; 2029.5, the full trial, $14.12 and $9.80. The odds already equal the 60% base rate; 50% $12.98 and $8.90, 70% $15.55 and $11.42, certain $19.40 and $15.22. Every approval certain $19.55 and $15.37. Discount rate 10.5% $15.31 and $11.07, 13.5% $13.34 and $9.36. Yearly spending 20% higher $9.34 after costs, 20% lower $10.98. Raise priced at half the share price $10.02; no raise $9.89; $400M raised $10.65. Exclusivity: US copies in early 2034 $10.86 and $6.84; 2039.1 on every line, the draft's date, $17.29 and $13.14; 2043 in the US $20.58 and $16.39, and with a PREVAIL success as well $29.38 and $24.93. The model value equals the price at US and other peak sales of about $5,820M; no odds do, because a certain US approval gives $19.40. The value after costs equals the price at peak sales of about $7,350M.\n\nThe two routes. An early stop (30%) would allow a US launch in 2028 and the full trial one in 2029, by management. My own steps are slower: after a stop in March 2027 come final visits for almost 10,000 patients in 28 countries, a filing about the end of 2027 and a standard twelve-month review, so late 2028 or the first weeks of 2029; after a full trial a filing in mid-2028 and launch in mid-2029. Of the 65% that succeed, 30 points stop early and 35 do not; the blend is 2029.2. The company says the FDA would take PREVAIL data during its review, which could save months, and also that it plans to launch with the outcome in public; no filing date exists.\n\nCounted once: PREVAIL's risk is in the US odds and in Europe's sales and milestones, which are different territories; the approval payment is in other assets and out of the EUR 817M; trial costs are in the lines and other research in the yearly spending; selling after launch is charged only for the part the margin has no room for; new shares are in the raise and not in the odds; Alzheimer's sales are separate patients.\n\nWhy the value fell from $22.38 to $14.27: US and other peak sales from $3,500M to $2,700M; Menarini's sales from $800M to $620M and its milestones from $380M to $205M; and copies counted from 2036.7 on every line, where the old record had 2039.6. The first draft of this review kept 2039.1 and gave $17.29; the second check moved the date. The receivable adds $18.2M. The old record charged no yearly costs, so this is its first value after costs.\n\nConsistency with the tracker. The LDL-cholesterol comparison gives Lipfendra 56% to 59% and bempedoic acid's outcomes result, used here; it still calls the German price undisclosed and Lipfendra's EU status open, and does not have the UK approvals. The Alzheimer's comparison quotes only p=0.025. The Amgen record's Repatha run-rate and peak are used as yardsticks. No first-pass row, Candidates record or separate owner's valuation of this company was found. The exclusivity date follows the rule that the tracker's Ionis, Insmed, Immuneering and Roivant records use: no patent extension before a request is on record, and for a new drug the stay on a first copy.\n\nNot found or not confirmed. The event trigger, the stopping rule, the 2028 and 2029 launch years, the FDA's agreement on PREVAIL data, Swiss approval and the German launch date rest on third-party transcripts. Unread: the liquidity and risk sections of the 10-Q, so going-concern wording is not ruled out, though cash covers about four years at the present rate. Lipfendra's list price, Leqvio's and bempedoic acid's sales are from search summaries; German prices are from trade press. Lipfendra's first sales were not found in a second search, and bempedoic acid's European sales were not looked up before the web search limit was reached again. The analysts' peak figures rest on two pages read at the second check and on search summaries, and none is newer than December 2025. The interim and final power figures and the spread of effects are my own arithmetic. The share price: it fell to a close of $18.41 on 20 Nov 2026, rose to $24.45 by 24 Nov with no release or filing to explain it, reached $26.10 on 3 Dec and closed at $23.15 on 24 Dec; the 52-week range is $17.90 to $42.21. People are referred to by role.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's records that set its rule on exclusivity; read again for it: a William Blair page and a third-party summary of a company talk, with a web search that found no PREVAIL or RUBENS result by that day). Two inputs changed. First, exclusivity, from 2039.1 to 2036.7 on every line. The draft added a full five-year patent extension to the low-dose patents, which end in February 2034. An extension can be asked for only after approval, and the tracker counts one only where a request is on record (its Ionis, Insmed and Immuneering records). What US law gives without one is five years of new-drug exclusivity and, where a listed patent is asserted, a stay on the first copy until seven and a half years after approval: 2029.2 plus 7.5 is 2036.7, the rule the tracker's Roivant record uses for mosliciguat. The two granted salt-form patents (July 2043) can bring that stay; they are untested and are counted no further. In Europe ten years of data protection end in September 2036, and no application for a supplementary certificate was found. Second, the yearly spending, from $175M to $171M: the draft charged $23M of the Alzheimer's trial here because the engine weighs the cost of a Phase 2 drug at 41.5%, but the rule leaves the development of a modelled drug to its line. Per share, draft to checked: model value $17.29 to $14.27; after costs $13.04 to $10.16; stress test $11.33 to $9.74; stress test after costs $7.32 to $5.84. The read does not change. Checked and kept: cash, debt and the share count (119.93M + 4.59M + 6.3M + 0.95M + 1.22M + 0.03M = 133.0M); the $18.2M receivable; the 60% odds (the interim and final power arithmetic was rebuilt and agrees; my own range for an early stop is about 21% to 31%, beside the 30% used, because the three-point test is not disclosed); the US peak of $2,400M, in the upper half of the published range of $1.6B to $2.7B; the 42% kept; the launch in 2029.2; Menarini's sales, royalty and milestones; the raise (my own schedule is short by about $30M to $160M); every catalyst date; both grades. Not confirmed from a primary source: the event trigger and the stopping rule (transcripts); whether the salt-form patents cover the tablet as sold; whether a certificate has been applied for in Europe; the split of the EUR 817M; Lipfendra's sales and net price; the analysts' figures other than William Blair's. The largest call is the exclusivity date: on the draft's 2039.1 the model value is $17.29, and with the salt-form patents holding to 2043 in the US it is $20.58. Both are below the price.",
  "_verified": true,
  "valueCase": {
-  "whyCheap": "The market is pricing a single-asset binary, not an overlooked asset: about 70% of the model's asset value is the US line, which depends on PREVAIL (an amended outcomes trial in a class where three of four outcomes trials failed), and Merck's oral PCSK9 Lipfendra (US label July 2026, 56-59% LDL-C lowering at week 24, taken fasting) sets a higher LDL-C bar. The shares were $25.00 on 8 Sep after Novartis's pelacarsen HORIZON failure, fell to $18.90 by 6 Nov (down 8.7% on 23 Oct and 9.8% on 5 Nov, the day after Q3 results, and RBC cut its target to $42 from $50) and touched a 52-week low of $17.90; I found no complete response letter, failed trial, partner exit or going-concern warning behind it. The $24.18 price is a 31% rebound from $18.41 on 20 Nov (+13.6% on 23 Nov, +16.9% on 24 Nov on 3.7M shares) with no company release or filing to explain it, so the '7% below model' gap is timing-sensitive; there is no financing event yet, but a $250M at-the-market programme (3% commission, nothing sold) and the 10-K's well-known-issuer status mean one can start at any time.",
+  "whyCheap": "It is not cheap on these inputs. The market pays $2,115.1M for the drug and the model gives $1,236.0M, before $582.0M of costs it leaves out. The shares are 45% below their 52-week high of $42.21. They fell after a rival heart trial (Novartis's pelacarsen, against another blood fat) failed in September and again around the Q3 results, to a close of $18.41 on 20 Nov, and rose to $24.45 in the next two sessions with no company news.",
   "marketFears": [
-   "PREVAIL fails or reads below a 15% MACE reduction, repeating the CETP class history (torcetrapib, dalcetrapib, evacetrapib failed; anacetrapib gave 9%), with the amended endpoint and powering (20% cut to 15%), the undisclosed 3-point MACE threshold and the FDA's view of the amendment all unresolved",
-   "The interim does not settle it: the record puts a continue recommendation at about 70%, and on 18 Nov management said the board has discretion to continue even when stop criteria are met and cited a possible all-cause mortality trend that is not yet significant (direction not stated in the summary I opened), pushing the answer to around end-2027 and a US launch to about mid-2029, by which time Lipfendra will have had about three years on the market",
-   "Obicetrapib lowers LDL-C about 33% (about 49% with ezetimibe) versus 56-59% for Lipfendra, so even a win may leave it a niche add-on at compressed net prices; the HORIZON failure also weakens the Lp(a) add-on argument",
-   "A primary-care US launch needs capital or a partner after data, so shareholders face a raise at or near the moment of success"
+   "PREVAIL fails, as three of four trials in this class did",
+   "The board says continue in Q1 2027, and the answer waits about a year",
+   "Even a success leaves a weaker pill than Lipfendra, at falling prices",
+   "A US launch needs new shares or a partner"
   ],
   "closesGap": [
    {
-    "event": "PREVAIL reaches the event count that triggers the interim analysis (company guided Q4 2026; management has said it will happen but may not announce it)",
-    "date": "2026-12-31"
+    "event": "PREVAIL interim advice: stop or continue",
+    "date": "2027-03-31"
    },
    {
-    "event": "RUBENS Phase 3 topline (obicetrapib and ezetimibe combination in type 2 diabetes or metabolic syndrome, n=347): management said on 18 Nov that completion is by year-end 2026 with data moving into 2027",
-    "date": "2027-02-28"
-   },
-   {
-    "event": "Q4 and full-year 2026 results (record estimate of date): first Menarini royalty print after the November German launch, 2027 spending, any runway or US filing statement, and whether the ATM or a shelf is used",
-    "date": "2027-02-17"
-   },
-   {
-    "event": "PREVAIL interim analysis: data monitoring board recommends stopping for efficacy or continuing (company guided the outcome for Q1 2027; the hazard ratio follows weeks to months later). The single event that decides the thesis",
-    "date": "2027-03-15"
-   },
-   {
-    "event": "AstraZeneca AZD0780 Phase 3 AZURE-LDL primary completion (registry January 2027; data follow) and early Lipfendra launch figures",
-    "date": "2027-01-31"
-   },
-   {
-    "event": "MEDICI Phase 3 (Menarini-sponsored, n=426): obicetrapib versus bempedoic acid on LDL-C (registry primary completion January 2027; record estimate of topline)",
-    "date": "2027-04-30"
-   },
-   {
-    "event": "Menarini UK launch and UK and Swiss approvals (UK launch guided for 2027; approvals were guided for H2 2026 and may slip)",
+    "event": "First Lipfendra sales and AZD0780's Phase 3 LDL-C result",
     "date": "2027-06-30"
    },
    {
-    "event": "PREVAIL topline hazard ratio if the board stops the trial at the interim (close-out, adjudication and database lock first; record estimate)",
-    "date": "2027-08-31"
+    "event": "PREVAIL hazard ratio, if stopped early",
+    "date": "2027-12-31"
    },
    {
-    "event": "REMBRANDT Phase 3 plaque-imaging topline for the combination (around end-2027 per management)",
-    "date": "2027-12-15"
-   },
-   {
-    "event": "PREVAIL final analysis topline if not stopped (trial completes by end of 2027; topline could fall in Q1 2028); an equity raise or partnership is my expectation shortly after a positive result, not company guidance",
-    "date": "2028-02-15"
-   },
-   {
-    "event": "US NDA submission for obicetrapib (not guided; about Q4 2027 after an early stop, otherwise mid-2028 or later; whether the FDA allows filing before PREVAIL completes is unresolved)",
-    "date": "2028-03-31"
-   },
-   {
-    "event": "Any equity financing: a first sale under the $250M ATM, a new shelf or an underwritten offering (none through 27 Nov 2026; timing depends on the PREVAIL outcome)",
-    "date": ""
+    "event": "PREVAIL final result, if not stopped",
+    "date": "2028-04-30"
    }
   ],
   "trapRisks": [
-   "Cash and securities of $643.1M cover PREVAIL (about 10 quarters at the $63.4M Q3 operating expense) but not a self-run US primary-care launch; a raise of $400M or more at launch could be priced off a $24 stock, and a partnership could hand a large share of US economics away, both cutting what the model's 45% US margin assumes (the raise size is my estimate, not company guidance)",
-   "The model charges no corporate overhead or early research: SG&A was $24.0M in Q3 2026 alone, about $96M a year, and carrying that for about five years to self-funding at 10% costs about $2.7 per share (about $1.4 if half of SG&A is already inside the 45% US margin); pipeline spending beyond SPINOZA (a pivotal Alzheimer's programme would cost several hundred million dollars and is unfunded per the record) is also outside the $22.38",
-   "The value rests on a 65% PREVAIL success probability and 60% approval probability that are the record's own judgement; analyst targets near $51 assume near-certain success, so on a miss or a continue-to-2028 outcome the downside is cushioned only by cash of about $4.80 per diluted share against a $24 price",
-   "Europe is only worth about $0.7B in the model but Menarini sets price, controls launch sequencing and most of the up to EUR 817M of remaining milestones depend on undisclosed sales thresholds, so that value may arrive late or thin",
-   "The $643M of cash is 30 Sep 2026; the diluted count of 133.5M includes about 4.59M pre-funded warrants that the record derived rather than read, so per-share cash and value could be off by a few percent"
+   "If PREVAIL fails the model value is about $4.36 a share. That is below the cash of $4.97, because the trial costs still to pay stay in.",
+   "At half the US and other sales the value after costs is $6.40.",
+   "If no listed patent is asserted against a copy, US protection ends with the new-drug exclusivity in early 2034 and the value after costs is $6.84.",
+   "The board may advise to continue even if the stopping rule is met."
   ],
-  "financing": "Cash, equivalents and marketable securities were $643.1M at 30 Sep 2026 ($423.1M cash plus $220.0M securities), no debt (lease liabilities $0.08M), down $85.8M from $728.9M at 31 Dec 2025 against nine-month operating cash burn of $109.6M. Q3 operating expense was $63.4M (R&D $39.4M, SG&A $24.0M), which gives about 10 quarters at that rate and about 11 at the first-half net loss run-rate (about $56M a quarter); the 17 quarters implied by the $36.5M-a-quarter nine-month cash burn is flattered by $19.2M of Q3 revenue (mostly Menarini milestones), interest and non-cash items whose split I did not open, so I would plan on about 8 to 10 quarters with launch preparation, which reaches roughly the US launch date (early 2029) but not the launch build. Funding statements: the February 2026 release said runway is sufficient through the PREVAIL readout and to support the subsequent US launch if approved; the 4 Nov 2026 release has no runway wording (the record says the 4 Nov deck says funding is secured for a US launch, which I could not open); the 10-K says it expects to finance future needs through equity offerings or debt. A $250M ATM (3% commission, zero shares sold) is in place and the 10-K cover shows well-known-issuer status, so a raise needs no new registration; I did not read the 10-Q liquidity section, going-concern wording or subsequent-events note because the filing text I could open ends in Note 4, and EDGAR shows no 424B, S-3 or financing 8-K after 4 Nov. My estimate of the next need is a $300M to $500M raise in 2028-29 for the US build; $400M at $24.18 is about 16.5M shares, roughly 12% of 133.5M diluted shares, about 6% at a post-success price near $45, and much cheaper to the buyer after a miss or a continue; fees and discount on such a raise cost existing holders about $0.1 to $0.3 a share on top of the overhead charge.",
+  "financing": "Cash and securities $643.1M at 30 Sep 2026, no debt. Operations use about $146M a year at the nine-month rate. On my schedule about $134M is left at a US launch in early 2029, and the first two years of selling leave it about $125M short. A $250M at-the-market programme was unused at 30 Sep. The company says its cash supports a launch. A larger sale of shares after a good PREVAIL result is likely in practice; with $400M sold the value after costs is $10.65.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "The tracker model is already 7% below the price ($22.38 vs $24.18) before charging about $96M a year of SG&A until self-funding, which takes about $2.7 per share (about $1.4 if half is already in the 45% US margin), plus about $0.1 to $0.3 of raise fees and discount, leaving roughly $19 to $21, 13% to 20% below the price. The price also rebounded 31% in four sessions from $18.41 on no company news, so there is no mispricing to harvest before the Q1 2027 interim."
+  "verdictReason": "The model gives $14.27 a share against $23.15 (-38%), before about $171M a year of overhead, other research and launch cost. After those and a sale of about $125M of shares it is $10.16 (-56%), and with the stress test as well $5.84. No odds of US approval lift the model value to the price: with approval certain it is $19.40. PREVAIL decides which way it goes: about $19.72 on the model if it succeeds ($15.54 after costs) and $4.36 if it fails. On these sales, with copies from late 2036, a success alone does not lift even the model value above the price; that needs larger sales than modelled or longer protection. With the salt-form patents holding to 2043 a success gives $29.38 and $24.93 after costs."
  },
  "longTermAssets": {
   "grade": "Unproven",
-  "anchorAsset": "Obicetrapib (monotherapy and fixed-dose combination with ezetimibe), oral once-daily CETP inhibitor",
-  "reason": "Obicetrapib is approved in the EU (September 2026) with three positive Phase 3 LDL-C trials (BROADWAY -32.6 points vs placebo, TANDEM -48.6%), but about 70% of the model's asset value is the US line, which rests on PREVAIL, an amended 9,541-patient outcomes trial of a mechanism where three of four earlier CETP outcomes trials failed, and there is no second proven leg (Alzheimer's is a Phase 2b that dosed its first patient in September 2026) while Europe belongs to Menarini on royalties. The 10-K shows the compound patent expiring in August 2027 and the formulation family in February 2034, so the August 2039 protection in the record rests on patent term extension and paediatric exclusivity and the July 2043 salt-form patent is untested.",
-  "exclusivityThrough": "2039",
+  "anchorAsset": "obicetrapib",
+  "reason": "One molecule, approved in Europe and the UK on its cholesterol effect, with 69% of the drug value in a US line that waits on an outcomes trial in a class where three of four failed. The compound patent ends in August 2027 and the low-dose patents in February 2034; no extension can be asked for before approval, so the model counts protection to late 2036 (the stay on a first copy in the US, data protection in Europe), and the 2043 salt-form patents are untested. No second drug exists; the Alzheimer's trial tests the same pill.",
+  "exclusivityThrough": "2036",
   "threats": [
-   "PREVAIL misses or shows a MACE reduction below 15% (or a stroke excess), leaving obicetrapib a modest LDL-C add-on and stranding the US build, the way earlier CETP inhibitors ended",
-   "Oral PCSK9 inhibitors (Merck's Lipfendra, already approved; AstraZeneca's AZD0780, outcomes trials completing 2029) lower LDL-C about 1.7 times as much and will have their own outcomes data and primary-care rebates, compressing net price and share",
-   "Patent exposure: the compound patent expires August 2027, the formulation family February 2034 (the path to 2039 needs extension and paediatric exclusivity) and the 2043 salt patent is untested, while European economics sit with Menarini, which sets price and whose milestones depend on undisclosed sales thresholds"
+   "PREVAIL fails or shows a small effect",
+   "Oral PCSK9 drugs from Merck and AstraZeneca lower LDL-C more and will have their own outcomes data from about 2029",
+   "Copies between 2034 and 2036 if the salt-form patents are not asserted or fall and no extension is granted",
+   "Menarini controls Europe"
   ],
   "checked": true
  },
- "_valueCaseDate": "2026-11-28"
+ "_valueCaseDate": "2026-12-26",
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 171,
+  "annualBasis": "The rule for a company with no product sales of its own (Menarini's sales pay a royalty). Selling, general and administrative cost was $24.0M in Q3 2026, $96M a year with its stock pay. Research that is in no line: $33M a year ($17.7M of stock pay at the Q3 rate and about $15M of small studies and staff, my estimate). To the launch in 2029.2, 2.3 years: overhead $221M, other research $76M, and launch preparation of $100M at the 65% odds of a PREVAIL success, $65M. After it, two years: a US team at $220M and then $300M (my estimates; no budget is published), $192M of overhead and $66M of other research, less $198M that the drug's margin has room for on sales of $14M in 2029, $245M in 2030 and $683M in 2031 (a fifth of it counted), all at the 60% odds: $348M; and $30M a year of remaining overhead if the drug fails, at 40%: $24M. Total $734M over 4.3 years, $171M a year, entered as $171M. Cross-check: Q3 research of $39.4M is $157M a year; for 2027 I have about $115M in the US line, $10M for SPINOZA and $33M here, $158M. The present value is $582.0M. The 10-Q gives no such split.",
+  "untilYear": 2031.2,
+  "untilBasis": "The US line carries the most value. Its modelled launch in early 2029 (2029.2) plus two years.",
+  "raiseUSDm": 125,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2031.2 on the path where PREVAIL succeeds, stock pay left out. Overhead at $60M a year $267M; other research at $15M a year $67M; US line $220M (the $200M from December and $20M for October and November); SPINOZA $40M; launch preparation $100M; selling $520M. Total $1,214M. Less gross profit after follow-up research $308M, European royalties $119M, cash $643.1M and the $18.2M receivable: short by $125M, entered as $125M. Not counted: interest ($5.2M in Q3 2026) and new Menarini milestones, which could close the gap; stock for launch, a larger sales team or a slower start, which would widen it. About $134M is left at launch, in line with the company's statement that its cash supports a launch but not much beyond it. The engine sells the shares at $14.27: 8.8M new shares.",
+  "_checkNote": "Changed by the second check of 26 Dec 2026: the yearly figure fell from $175M to $171M; the end year (2031.2) and the raise ($125M) are kept. The parts were traced to the Q3 2026 figures that an independent checker confirmed at the source (selling, general and administrative cost $23.995M, of which stock pay $8.1M; research $39.357M, of which stock pay $4.416M): overhead $96M a year, research on no line $33M, launch preparation of $100M at the 65% odds, and after the launch the selling, overhead and research that the engine's stepped margin has no room for, at the 60% odds, as the tracker's MoonLake record charges it. Taken out: $23M of SPINOZA. The draft charged it because the engine weighs the cost of a Phase 2 drug at 41.5% although the trial is running; the rule leaves the development of a modelled drug to its line, and the trial may not be finished if PREVAIL fails. With the draft's $175M: $10.06 after costs. The end year follows the rule: the US line carries the most value, and its modelled launch (2029.2) plus two years is 2031.2. The raise: the writer's schedule is short by $125M. My own adds what that one leaves out (about $48M of interest, $50M to $150M of Menarini milestones on the path where PREVAIL succeeds, and $100M to $130M of stock and receivables for the launch) and is short by about $30M to $160M, so $125M is kept; with no raise the value after costs is $9.89. It fits the company's statement of 18 Feb 2026 that its cash funds operations through the PREVAIL readout and supports a launch: about $134M is left at the launch. Estimates, not company figures: the $100M of launch preparation, the $220M and $300M of selling, the $15M of other research and the $30M a year of overhead after a failure."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "obicetrapib-us-row-ldl-cv-risk",
+  "drug": "obicetrapib",
+  "indication": "LDL cholesterol lowering and prevention of heart attack and stroke in adults with artery disease (US)",
+  "evidence": "Three controlled Phase 3 trials show LDL-C about 33% lower than placebo, and 48.6% lower with ezetimibe. Fewer heart events are not proven: BROADWAY 4.2% v 5.2%, hazard ratio 0.79 (0.54 to 1.15), exploratory.",
+  "vsStandard": "No head-to-head trial against a PCSK9 drug. Across trials Lipfendra lowers LDL-C more (56% to 59%) but must be taken fasting and has no outcomes data until about 2029.",
+  "mechanism": "Blocking CETP lowers LDL-C, which is proven. That it prevents heart events is contested: three of four earlier drugs failed and anacetrapib cut events by 9%.",
+  "path": "PREVAIL interim advice in Q1 2027; if it continues, the end about the end of 2027; then a US filing. Launch 2028 or 2029 by management.",
+  "risk": "PREVAIL shows no benefit, or one too small to matter beside stronger pills.",
+  "provesIt": {
+   "event": "PREVAIL interim advice (final result about the end of 2027 if it continues)",
+   "date": "2027-03-31"
+  }
+ }
 }
