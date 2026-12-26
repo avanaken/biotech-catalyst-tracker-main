@@ -1,0 +1,477 @@
+{
+ "ticker": "CBIO",
+ "name": "Crescent Biopharma, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://www.crescentbiopharma.com",
+ "status": "independent",
+ "statusNote": "Independent. The company took over the listing of GlycoMimetics in June 2025 with a financing of about $200M, and is a Cayman Islands company. No takeover proposal, strategic review or listing notice was found in the SEC list to 18 Dec 2026. Fairmount's fund, which has two board representatives, reported 8,128,895 shares (14.69%) on 8 Dec 2026. A sale of the company before about December 2027 would owe Kelun a low single-digit to low double-digit percentage of the proceeds (the end date is my reading of a 24-month term). Company insiders and certain holders agreed not to sell for 60 days from 2 Dec 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Crescent develops CR-001, an antibody that blocks PD-1 and VEGF, for solid tumours outside Greater China. More than 125 patients have been treated and no result has been published; first data are due in the first quarter of 2027.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $21.30 the market value is $1,232M, or $1,323M on the 62.09M diluted shares used here. Less cash of $562.0M, the market pays $761M for three drugs with no published patient result. The model gives CR-001 -$217.8M: counted as a late follower with $550M of peak sales and 16% odds, its trials cost more than the drug is worth ($72.5M of weighted profit against $290.3M of weighted cost). With the cash that is $5.54 a share (-74%), less than the $9.05 of cash per share, and $3.10 after overhead, other research and a raise of $860M (-85%). Approval treated as certain gives $7.97, below the cash per share and far below the price. The price needs far more than a follower: about $8,100M of peak sales at these odds. The first test is single-drug data in the first quarter of 2027.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Lung cancer",
+  "Solid tumors"
+ ],
+ "market": {
+  "price": 21.3,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1232,
+  "sharesBasicM": 57.84,
+  "sharesDilutedM": 62.09,
+  "sharesNote": "38,895,442 ordinary shares on 11 Nov 2026 (10-Q cover) + 13,068,182 sold on 4 Dec 2026 = 51,963,624. Add 2,986,872 pre-funded warrants ($0.001 to exercise) and 2,890,000 shares from the Series A preferred = 57.84M, used as the basic count. By the treasury method at $21.30: 6,746,504 options at an average $10.51 add 3.42M; 337,240 later options at $13.37 add 0.13M; 515,205 stock units add 0.52M; 437,297 warrants held by Paragon's affiliate ($11.86 and $13.50; prices not re-checked) add 0.19M. Total 62.09M. Paragon's affiliate was due warrants for 1% of the fully diluted shares at each year-end. On my reading of the filing extracts that agreement ended with effect from 26 Mar 2026 and the 34,566 warrants settled it, though one reading of the 10-Q leaves a grant at 31 Dec 2026 open. The two grants so far carry exercise prices of $11.86 and $13.50; a further grant priced at the market, which I assume, would add little to this count. The 59,843 unvested restricted shares are not added, on the assumption that they are already in the ordinary count. The December prospectus gives 51,249,339 ordinary shares after the sale because it leaves out 714,285 sold at the market after 30 Sep. Sites that show about 38.9M or 42.8M shares are out of date.",
+  "cashUSDm": 562.0,
+  "cashDate": "2026-12-04",
+  "cashNote": "My estimate from filed figures; the company has not published a balance since the sale. $289.4M of cash at 30 Sep 2026 (10-Q) + about $267.9M net from the share sale closed on 4 Dec 2026 + about $9.7M net from shares sold at the market after 30 Sep (estimated from the unused capacity: no price is stated) - $5.0M owed to Paragon when the first CR-002 patient was treated in November 2026 (my reading of the licence; payment not confirmed) = $562.0M. Spending since 30 Sep is not deducted.",
+  "debtUSDm": 0,
+  "debtNote": "None. Leases of $2.5M are paid through the yearly spending. Milestones owed to Paragon on CR-001 are in the drug's development cost. Up to $1,247.5M that Kelun could receive on CR-003 is not debt: nothing was triggered at 30 Sep 2026.",
+  "quarterlyOpexUSDm": 43.0,
+  "runwayGuidance": "4 Dec 2026: existing cash and the sale proceeds are expected to last \"into 2029\". On 12 Nov 2026, before the sale, it was the second half of 2028. Operations used $55.3M in the first nine months of 2026 and about $26.9M in the third quarter (by subtraction). The first Phase 3 trial is planned for early 2028; whether the guidance covers all of that programme was not found.",
+  "ltmRevenueUSDm": 15.0,
+  "consensusPriceTargetUSD": 32.33,
+  "analystRatingSummary": "Mean target $32.33 from the tracker's first-pass row (a data service, between 25 Nov and 7 Dec 2026); not confirmed. The revenue of the last twelve months came from Kelun's one-time upfront payment and is used up."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Not valued: CR-002 and CR-003, which are in early trials with no result and no dated trial meant to support approval; Kelun's royalty to Crescent on CR-001 in Greater China, low to mid single digit. At 3.5% of $600M a year (both my assumptions) with the odds and dates of the main line, that royalty would be worth $6.2M, or $0.10 a share. Possible payments on two old GlycoMimetics drugs sold in April 2026 have no filed size. Tax losses are not valued: the accumulated deficit was $257.7M at 30 Sep 2026, and the size of the loss carryforwards was not found. The company pays no income tax now; the model taxes profit at 21%.",
+ "thesis": {
+  "bull": [
+   "The drug class works: on 30 Nov 2026 ivonescimab beat Keytruda with chemotherapy on delayed progression in squamous lung cancer (hazard ratio 0.70, 603 patients).",
+   "Large companies have paid for the same kind of drug: AbbVie agreed to $650M upfront for RC148 in January 2026, close to what the market pays for all of Crescent's drugs.",
+   "More than 125 patients were treated between February and October 2026, and seven chemotherapy cohorts are open.",
+   "Kelun has seven trials of CR-001 registered in China, three of them recruiting, mostly with its own cancer drugs. Their results could guide Crescent's choices at no cost to it.",
+   "About $562.0M of cash and no debt, expected to last into 2029.",
+   "Crescent owns CR-001 and CR-002 outside China subject to low to mid single-digit royalties."
+  ],
+  "bear": [
+   "No response rate, side-effect rate or chosen dose has been published for any of the three drugs.",
+   "Rivals are years ahead. Ivonescimab has a worldwide Phase 3 win; BioNTech and Pfizer have Phase 3 trials that list completion in early 2029. Crescent's first Phase 3 starts in early 2028.",
+   "The first readout has a lung cancer response rate from at most 12 patients. It cannot show that the drug is better.",
+   "At the odds used here the trials cost more than the weighted profit, so the model gives CR-001 -$217.8M.",
+   "A Phase 3 programme needs much more money: the schedule here is $859M short.",
+   "Pfizer's ITGB6 conjugate missed its survival goal in a Phase 3 in June 2026. CR-003 hits the same target."
+  ],
+  "keyDebate": "Is CR-001 one more drug in a crowded class, or something better? The market pays $761M for the drugs. To match that, CR-001 would need peak sales of about $8,100M at 16% odds, $5,500M at 25%, or $1,600M with approval certain. The tracker's Summit record gives ivonescimab, the first drug of the class, $7,250M in four uses. This record uses $550M, for a drug that would arrive about four years after ivonescimab, with pumitamig and Pfizer's drug also ahead of it in Phase 3. It could be worth more if it proves safer or stronger, if a pairing with an antibody-drug conjugate becomes a new standard, or if a large company buys it. None of that has patient evidence yet."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "CR-001 alone (ASCEND): first data. Safety and drug levels in more than 125 patients; response rate in up to 12 first-line lung cancer patients",
+   "assetId": "cr-001-solid-tumors",
+   "type": "Phase 1/2 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "About half of the lung patients respond, as with rival drugs given alone (five or more of 12); little severe bleeding and no excess of deaths; one clear dose to take forward. That would lift the odds of approval from 16% to about 27%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "CR-003 (SKB105): first patient data from Kelun's trial in China",
+   "assetId": "",
+   "type": "Phase 1/2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Confirmed responses in lung cancer at a dose patients tolerate, better than the rate that Pfizer's failed drug showed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "First trial of CR-001 with CR-003 starts",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First patient treated on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided by Summit; the result may follow later)",
+   "certainty": "guided",
+   "event": "Rival result: ivonescimab with chemotherapy in non-squamous lung cancer (HARMONi-3)",
+   "assetId": "cr-001-solid-tumors",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A win supports the class and Crescent's odds, and also raises the bar: ivonescimab could become the control in later trials. The 60% is the tracker's Summit record.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (second or third quarter)",
+   "certainty": "guided",
+   "event": "CR-001 with chemotherapy (ASCEND): first data in up to seven tumour settings",
+   "assetId": "cr-001-solid-tumors",
+   "type": "Phase 1/2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Lung responses near pumitamig's 57% to 68%, and a clear signal in a setting where rivals are not already in Phase 3. Rivals have Phase 3 trials in first-line lung, colorectal, biliary, gastric and endometrial cancer.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (second or third quarter)",
+   "certainty": "guided",
+   "event": "CR-001 with sacituzumab tirumotecan in lung cancer: first data from Kelun's Phase 2 in China",
+   "assetId": "cr-001-solid-tumors",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "More responses than sacituzumab tirumotecan with Keytruda, without much more harm. Crescent has no found right to sell this pair outside China.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "CR-002 (APOLLO): first data",
+   "assetId": "",
+   "type": "Phase 1/2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Confirmed responses in several tumour types at tolerable doses.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Early 2028, if the data and regulators allow",
+   "certainty": "guided",
+   "event": "First of several CR-001 Phase 3 trials starts",
+   "assetId": "cr-001-solid-tumors",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A trial agreed with the FDA, in a setting where rivals have not already reported, with the money to finish it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "cr-001-solid-tumors",
+   "drug": "CR-001",
+   "brand": "",
+   "codes": "SKB118 (Kelun, China)",
+   "indication": "Solid tumours outside Greater China: first-line lung cancer (NSCLC) without driver mutations, first-line colorectal and first-line biliary cancer, with chemotherapy",
+   "modality": "bispecific antibody",
+   "target": "PD-1 and VEGF",
+   "mechanism": "One antibody with four binding sites that blocks PD-1, a brake on immune cells, and VEGF, a signal tumours use to grow blood vessels. In the laboratory it blocked PD-1 more than ten times as strongly when VEGF was present. Ivonescimab is the same kind of drug.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2, entered as Phase 2 because patients get repeated doses. ASCEND (NCT07335497) started on 17 Feb 2026, is open-label and plans 540 patients, up from 290. Dose escalation finished in October 2026 with more than 125 patients treated. Seven cohorts add chemotherapy; none has a control group. No recommended dose has been published. No Phase 3 trial is registered; the company plans the first for early 2028. The line is here because the drug is most of the company, not because a trial meant to support approval is about to start.",
+   "designations": "None found.",
+   "rights": "Licensed from Paragon. Crescent holds the world outside Greater China; Kelun holds Greater China and pays Crescent a low to mid single-digit royalty and up to $30.0M of milestones. Either company may test its own combinations.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "My estimate; the company has published no sales plan. If it sells the drug itself: 8% of sales to make it, 33% to sell it, 9% for medical and other work, which leaves 50%. The tracker's Summit record has 58% at this point; Crescent's sales would be less than a tenth of Summit's, so selling costs weigh more. Less 5% for Paragon = 45%. Paragon's royalty is low to mid single digit, or mid single digit for \"multispecific\" products; the filing extract does not say which applies to a two-target antibody, so I take the higher. The royalty is counted here and nowhere else. A royalty of under 1% to WuXi applies only if another maker supplies the drug and is left out. A partner that took half the profit would also pay half the trials. At 35% the model value is $5.29.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate, outside Greater China, for about 2039; the second check cut it from the first draft's $1,000M. Three uses if all are approved. Patients and prices are those of the tracker's Summit and BioNTech records. (1) First-line lung cancer without driver mutations: 55,000 US patients a year x 2.5% = 1,375 at $150,000 = $206M, and 130,000 elsewhere x 2% = 2,600 at $70,000 = $182M: $388M. The Summit record puts the class at about half of US patients: 30% for ivonescimab, 12% for pumitamig and about 10% for Pfizer's drug and all later ones. Pfizer's drug is in worldwide Phase 3 trials, AbbVie's is in Phase 3 in China and Merck's has reported patient data, so CR-001 gets a quarter of that last group; the draft took half. (2) First-line colorectal: 48,000 US x 4% = 1,920 at $100,000 = $192M, and 110,000 elsewhere x 2% = 2,200 at $45,000 = $99M: $291M. That is a third of the 12% the tracker gives pumitamig. Ivonescimab, pumitamig and Pfizer's drug all have Phase 3 trials in this cancer that complete between May 2028 and February 2030; the draft had 6% and 4%. (3) First-line biliary: 10,000 US x 12% = 1,200 at $100,000 = $120M, and 12,000 elsewhere x 6% = 720 at $50,000 = $36M: $156M. The draft had 20% and 12%, because no Phase 3 of this class had been seen in this cancer. The registry has two trials of ivonescimab: Akeso's Phase 3 against durvalumab (NCT06591520, 682 patients, no longer recruiting) and a US cooperative-group Phase 2/3 (NCT07765433, 336 patients). CR-001 would be second at best, so it gets the 12% of US patients that the tracker gives a second drug, and half that elsewhere. The biliary counts are my assumptions; the American Cancer Society gives about 8,000 US bile duct cancers a year, and gallbladder cancer comes on top. Total $835M if all three succeed. If the drug is approved at all I assume two thirds of that is reached: $557M, entered as $550M, about 6,700 patients a year. Beside the Summit record: the full lung figure is 9% of ivonescimab's $4,500M, the colorectal figure 16% of its $1,800M, and $550M is 8% of its $7,250M in four uses. Gastric and endometrial cancer are left out, because the cost here pays for three trials and rivals are ahead in both. What would make it more than a follower: fewer bleeds and deaths than ivonescimab, or a clear win with an antibody-drug conjugate of its own. Neither has patient evidence yet. The first-pass row had $1,800M. At half the model value is $4.97, at double $6.69, at the first draft's $1,000M $6.48. No published peak estimate was found. The first-pass row quotes an unchecked analyst mean of $666M of revenue for 2032, before this record has the drug on sale.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6,
+   "loeYear": 2045.0,
+   "loeBasis": "Twelve years of US exclusivity for a biologic from a first approval in early 2033. Patent applications on CR-001 would run to 2045 or 2046 if granted; none has been issued. No extension is counted. Europe's shorter protection would end a little earlier. Medicare could set a price only after about 13 years on the market, later than this.",
+   "remainingDevCostUSDm": 735,
+   "milestonesUSDm": 30,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 16,
+   "posBaseRatePct": 25,
+   "posRationale": "No patient result exists, so this rests on the class. Base rate about 25% for Phase 2 and 10% for Phase 1; CR-001 is in a Phase 1/2 and sits between them. My build: 45% that the 2027 data are close enough to ivonescimab's for a Phase 3 trial to start, times 36% that it then succeeds and is approved = 16%. The 36% is two points below the tracker's 38% for pumitamig in lung cancer, which has patient data and a running trial. For: the class has a worldwide Phase 3 win, the design is like ivonescimab's, and several cancers give more than one chance. Against: nothing is known about responses, bleeding or dose; the control in a trial that starts in 2028 may be ivonescimab and not Keytruda; and the FDA refused ivonescimab in another lung cancer in November 2026 for lack of a significant survival gain. Next event: single-drug data in the first quarter of 2027, 60% that they are good enough to go on, which would lift approval to 27%. What would count, on my reading: about half of the first-line lung patients responding (five or more of 12; Merck's drug given alone had 55% and 44% in small groups, unconfirmed), no excess of severe bleeding or treatment deaths among more than 125 patients, and one dose chosen. In this model that does not raise the value: the line would go from -$217.8M to -$241.6M and the model value from $5.54 to $5.16, because better odds make it more likely that the trials are run, and at $550M of peak sales the trials cost more than the profits are worth. For the value to rise, the data must also point to a larger market than a follower's. A weak result, such as three or fewer responders or a bleeding signal, ends the line in this model; if spending then stopped at the end of 2027, about $6.18 a share would be left. Twelve lung patients cannot settle the matter: at a true rate of 50%, between 3 and 9 responders would be normal. At 10% the model value is $5.76, at 25% $5.22, at 50% $4.32, certain $7.97. It is lowest at 50%, where the engine first charges the whole trial cost. The line stays below zero at any odds: with approval certain it is -$67.0M. Timing: Summit's HARMONi-3 started in October 2023 and the tracker expects its first approval in late 2028, about five years. The same from early 2028 gives early 2033. The first-pass row had 2031. Development cost, $735M, all my estimates because the company gives none: the rest of ASCEND $75M (about 415 patients at $180,000), three Phase 3 trials $528M (2,400 patients at $220,000, the cost per patient in the Summit record), making and validating the drug $70M, filings $45M, and Paragon's remaining milestones $16.5M (it may be $15.0M). These are outside costs; staff are in the yearly spending. The full amount is entered, as the tracker's Spyre and Oruka records do for trials that are years away, and the engine sets how much of it is likely to be spent: for a Phase 2 drug, 35% plus 65% times the odds over 50%. That is 56% here, or $290.3M of the $520.2M present value. My own weighting, ASCEND in full and the rest at the 45% chance that Phase 3 starts, gives 51% and $263.3M; the line would then be -$190.8M and the model value $5.98. Milestones: Kelun's $30.0M at the same odds.",
+   "keyTrial": "ASCEND (NCT07335497): open-label Phase 1/2, 540 planned, US, Europe and South Korea; safety and response rate; completion February 2029. Kelun has seven trials registered in China, three of them recruiting; the largest plans 530 patients (NCT07586943).",
+   "efficacy": "None published. Laboratory only: PD-1 blocking more than ten times stronger with VEGF present, and activity in one mouse tumour model. For comparison: MK-2010 alone, 55% of 11 and 44% of 9 first-line lung patients (unconfirmed responses, press report); pumitamig with chemotherapy, 57.1% and 68.4% (40 patients).",
+   "safety": "None published in patients. Monkeys tolerated a single dose. The class causes bleeding and more serious side effects: in HARMONi-3, related deaths were 5.1% with ivonescimab against 4.1% with Keytruda.",
+   "evidenceGaps": "Response rate, side effects, drug levels, half-life and recommended dose. (The registry lists planned Chinese doses of 3, 10 and 20 mg/kg.) Phase 3 design, control and budget; any FDA agreement; the exact Paragon royalty; whether the sacituzumab tirumotecan pairing can be sold outside China.",
+   "nextCatalyst": "Single-drug data from more than 125 patients in the first quarter of 2027, then chemotherapy combinations in mid-2027.",
+   "competition": "Ivonescimab (Summit) has a Phase 3 win in squamous lung cancer. Pumitamig (BioNTech and Bristol Myers Squibb; completion January 2029) and PF-08634404 (Pfizer; February 2029) are in worldwide Phase 3 lung trials, and both are in Phase 3 in colorectal and gastric cancer. In first-line biliary cancer ivonescimab has Akeso's Phase 3 (NCT06591520, 682 patients) and a US cooperative-group Phase 2/3 (NCT07765433, 336 patients). MK-2010 (Merck) and RC148 (AbbVie) are earlier outside China. Sacituzumab tirumotecan with Keytruda cut progression or death by 51% in one lung trial (hazard ratio 0.49) and 65% in another (0.35). Keytruda is the standard; its US patents begin to expire in 2028.",
+   "categoryName": "PD-(L)1 x VEGF bispecific antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "ivonescimab (Summit/Akeso), pumitamig (BioNTech/Bristol Myers Squibb), PF-08634404 (Pfizer), MK-2010 (Merck), RC148 (AbbVie/RemeGen)",
+   "risks": [
+    "First data show no advantage over rivals, or more bleeding",
+    "Rivals become the standard before CR-001 reports a Phase 3 result",
+    "Large trials cannot be paid for without a partner or heavy share sales",
+    "The FDA asks for a survival gain against a stronger control"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07335497 (ASCEND; read on this date)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07335497"
+    },
+    {
+     "name": "Crescent release: third-quarter 2026 results (8-K exhibit)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+    },
+    {
+     "name": "Crescent 8-K: pipeline update, chemotherapy cohorts",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026066006/cbio-20261015.htm"
+    },
+    {
+     "name": "Crescent 10-Q for the quarter to 30 Sep 2026 (licences)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026073389/cbio-20260930.htm"
+    },
+    {
+     "name": "Crescent 10-K for 2025 (preclinical data, patents, royalties)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026011983/cbio-20251231.htm"
+    },
+    {
+     "name": "Crescent 8-K: Kelun agreements",
+     "date": "2025.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828025055221/cbio-20251202.htm"
+    },
+    {
+     "name": "Summit release: HARMONi-3 squamous result (8-K exhibit)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"
+    },
+    {
+     "name": "BioNTech release: pumitamig in first-line lung cancer (repost; secondary)",
+     "date": "2026.05.30",
+     "url": "https://finviz.com/news/358246/global-data-for-biontech-and-bristol-myers-squibbs-pd-l1xvegf-a-bispecific-pumitamig-shows-encouraging-efficacy-in-patients-with-non-small-cell-lung-cancer-in-rosetta-lung-02-trial"
+    },
+    {
+     "name": "BioSpace: Merck MK-2010 early data (press; read as a search listing)",
+     "date": "2026",
+     "url": "https://www.biospace.com/drug-development/mercks-early-pd-1-vegf-data-competitive-in-lung-cancer-but-summit-looms-large"
+    },
+    {
+     "name": "AbbVie release: RC148 licence from RemeGen (read as a search listing)",
+     "date": "2026.01.12",
+     "url": "https://news.abbvie.com/2026-01-12-AbbVie-and-RemeGen-Announce-Exclusive-Licensing-Agreement-to-Develop-A-Novel-Bispecific-Antibody-for-Advanced-Solid-Tumors"
+    },
+    {
+     "name": "Healio: FDA refuses ivonescimab in EGFR-mutated lung cancer (press; read as a search listing)",
+     "date": "2026.11.16",
+     "url": "https://www.healio.com/news/hematology-oncology/20261116/fda-rejects-ivonescimab-for-egfrmutated-locally-advanced-or-metastatic-nsclc"
+    },
+    {
+     "name": "OncLive: sacituzumab tirumotecan with pembrolizumab, OptiTROP-Lung06 (read as a search listing)",
+     "date": "2026.10.28",
+     "url": "https://www.onclive.com/view/sacituzumab-tirumotecan-plus-pembrolizumab-improves-pfs-in-pd-l1-negative-nonsquamous-nsclc"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06591520: ivonescimab in first-line biliary cancer, Akeso (read on this date)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06591520"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07765433: ivonescimab in biliary cancer, ECOG-ACRIN (read on this date)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07765433"
+    },
+    {
+     "name": "American Cancer Society: lung cancer key statistics",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "National Cancer Institute SEER: colorectal cancer, 2026 estimates",
+     "date": "2026",
+     "url": "https://seer.cancer.gov/statfacts/html/colorect.html"
+    },
+    {
+     "name": "American Cancer Society: bile duct cancer key statistics (read as a search summary)",
+     "date": "2026",
+     "url": "https://www.cancer.org/cancer/types/bile-duct-cancer/about/key-statistics"
+    },
+    {
+     "name": "Keytruda US list price",
+     "date": "2026.09",
+     "url": "https://www.keytruda.com/financial-support"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Crescent 10-Q for the quarter to 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026073389/cbio-20260930.htm"
+  },
+  {
+   "name": "Crescent release: third-quarter 2026 results (8-K exhibit)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026073409/pressrelease-livefile.htm"
+  },
+  {
+   "name": "Crescent prospectus supplement: share sale at $22.00",
+   "date": "2026.12.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026077305/crescent-prospectussupplem.htm"
+  },
+  {
+   "name": "Crescent 8-K: share sale closed, cash into 2029",
+   "date": "2026.12.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001253689/000162828026077307/cbio-20261202.htm"
+  },
+  {
+   "name": "Crescent S-3: shelf and later option grants",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026080395/a2026crescent-sx3dec.htm"
+  },
+  {
+   "name": "Crescent 8-K: pipeline update",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026066006/cbio-20261015.htm"
+  },
+  {
+   "name": "Crescent 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026011983/cbio-20251231.htm"
+  },
+  {
+   "name": "Crescent 8-K: Kelun agreements",
+   "date": "2025.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828025055221/cbio-20251202.htm"
+  },
+  {
+   "name": "Crescent 8-K: merger with GlycoMimetics",
+   "date": "2025.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000110465925060714/tm2518203d1_8k.htm"
+  },
+  {
+   "name": "Schedule 13D/A: Fairmount's holding",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000110465926135621/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "SEC filing list for Crescent, CIK 1253689 (read on this date)",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1253689&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07335497 ASCEND (read on this date)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07335497"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07909031 APOLLO, CR-002 (read on this date)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07909031"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07380386, CR-003 in China (read on this date)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07380386"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07697586, CR-001 with sacituzumab tirumotecan (read on this date)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07697586"
+  },
+  {
+   "name": "Summit release: HARMONi-3 squamous result",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"
+  },
+  {
+   "name": "Summit release: third-quarter 2026 results (timing of HARMONi-3)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm"
+  },
+  {
+   "name": "AJMC: Pfizer's sigvotatug vedotin misses its survival goal (press)",
+   "date": "2026.06.23",
+   "url": "https://www.ajmc.com/view/mixed-phase-3-results-for-ib6-targeting-adc-raise-questions-on-optimal-use-in-nsclc"
+  },
+  {
+   "name": "Yahoo Finance daily closes for CBIO (data site; read on this date)",
+   "date": "2026.12.26",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/CBIO?range=1y&interval=1d"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. Filings were read through a page-reading tool as extracts, not as raw text.\n\nModel check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $21.30): CR-001 -$217.8M (-$67.0M if approval were certain). That is $72.5M of weighted profit and milestones (present value before odds: profits $444.2M, milestones $8.9M) less $290.3M of development (present value $520.2M, charged at 56%). Plus cash $562.0M = equity $344.2M, $5.54 a share (-74%). After costs $3.10 (-85%): less $530.0M of spending ($100M a year to 2035.0) plus $860M raised = $674.2M, over 62.09M shares and 155.1M new ones at $5.54. Stress test $9.05 (-58%); stress test after costs $2.77 (-87%). The stress test is above the model value because it drops a drug before Phase 3 altogether, and this one has a negative value: $9.05 is simply the cash.\n\nWhat the market is paying for: $1,323M of diluted market value less $562.0M of cash is $761M ($670M on the 57.84M shares and share equivalents in issue), against -$217.8M in the model, before $530.0M (present value) of costs outside the drug line. What the negative line means: at these inputs the trials cost more than the drug is worth. Weighted by the odds, the profits and milestones are worth $72.5M today and the trials $290.3M. The market disagrees by $978M. The price needs peak sales of about $8,100M at 16% odds, 15 times the figure used and more than the $7,250M that the tracker's Summit record gives ivonescimab in four uses; $5,500M at 25%; $1,600M with approval certain; and $12,200M for the value after costs. No odds alone reach the price: with approval certain the value is $7.97. The negative figure is a result of the method and not a forecast: trials are charged at the engine's rate for a Phase 2 drug, while a real company can stop, share the cost with a partner or run fewer trials. Good single-drug data (27% odds) would make the line more negative, not less (-$241.6M), because at $550M of peak sales the trials cost more than the profits are worth even with approval certain (-$67.0M). So on these inputs Crescent would need a larger market, a partner or cheaper trials before paying for three Phase 3 trials alone. If CR-001 were dropped at the end of 2027 after ASCEND, about $6.18 a share would be left, before the cost of closing trials. A market price above cash is what one expects before a first readout; the size of the gap is the question.\n\nWhy the price moved. The shares closed at $8.94 on 13 Feb 2026 (low of the range $8.72), $26.98 on 22 Apr, $11.84 on 16 Oct and $13.06 on 27 Nov. On 30 Nov they rose 45% to $18.97, the day Summit said ivonescimab had met its goal in squamous lung cancer. They closed at $26.48 on 2 Dec, before the sale at $22.00, and at $21.30 on 24 Dec. The link to Summit is an inference from the date; the news check of 26 Dec found no Crescent news for that day. What reads across is that the target pair works. What does not is anything about CR-001: whether it responds as well, bleeds less or can catch up. The first-quarter data must show a response rate near the rivals' and a clean safety record in more than 125 patients. The lung figure, from 12 patients or fewer, will be too small to rank it.\n\nSensitivities (model value a share, after costs in brackets): odds 10%, the plain Phase 1 base rate, $5.76 ($3.25); 25% $5.22 ($2.88); 50% $4.32 ($2.29); certain $7.97 ($4.85). The value falls as the odds rise to 50%, because the engine charges more of the trial cost as the odds rise and, at this peak, that outweighs the added profit; above 50% the whole cost is charged and the value rises again. Peak sales halved $4.97 ($2.72); doubled $6.69 ($3.91); doubled with 25% odds $7.01 ($4.14); doubled and certain $15.13 ($10.67); the first draft's $1,000M $6.48 ($3.76). Launch, exclusivity and the end of the spending a year later, with a raise of $940M, $5.68 ($3.18); launch in 2031 with exclusivity to 2043 and a raise of $690M, $5.28 ($3.00). Share kept 35% $5.29 ($2.93). Development $500M $7.04 ($3.51), $1,000M $3.86 ($2.35), each with its own raise. Discount rate 10.5%, the rate for a company with sales, $5.58 ($3.01); 13.5% $5.54 ($3.21). Yearly spending 20% higher, raise $1,020M, $2.96 after costs; 20% lower, raise $690M, $3.27. No raise -$2.99 after costs. The raise priced at half the share price, $10.65, $4.72 after costs; at the share price $6.58; both prices are above the model value per share, at which the tracker counts new shares. No Kelun milestones $5.52. The line breaks even at about $2,200M of peak sales at 16% odds; at $550M no odds are enough, because approval certain still gives -$67.0M.\n\nMain judgment calls: 16% odds with no patient data; $550M of sales for a late entrant; a launch in 2033; three Phase 3 trials paid for alone; and a line at all, since the first of those trials is more than a year away. Leaving the line out would give the cash, $9.05 a share.\n\nText only. CR-002, an antibody-drug conjugate against PD-L1: first patient in November 2026, 219 planned, first data in the second half of 2027; Paragon is owed up to $46.0M in all. CR-003 (Kelun's SKB105), a conjugate against ITGB6: 256 patients planned in China, first data in the first quarter of 2027. Crescent paid $80.0M for it and could owe up to $345.0M of development and $902.5M of sales milestones, royalties from mid single to low double digit, and a share of any sublicence or sale income that starts at a low double-digit percentage and rises to a mid double-digit one after a set milestone. Pfizer's drug against that target missed its survival goal in June 2026. A trial of CR-001 with CR-003 is due to start in the first half of 2027. The first pairing of CR-001 with a conjugate, sacituzumab tirumotecan, began in China in 2026 as planned.\n\nCounted once: Paragon's CR-001 royalty is in the share kept and its milestones in development; its CR-002 payment of $5.0M is off the cash; Kelun's milestones to Crescent are on the line; Kelun's CR-003 milestones are counted nowhere, because no value is given to CR-003; CR-001's outside costs are on the line and staff in the yearly spending; the December money is in the cash and its shares in the count; the need for money is in the raise and not in the odds.\n\nConsistency with the tracker. The lung patients, prices and cost per trial patient are the Summit record's; its own margin before royalties is 58% against 50% here. The Summit record leaves about 10% of US lung patients for Pfizer and later drugs; 2.5% here takes a quarter of that. The BioNTech record gives pumitamig 12% and $1,900M in lung cancer, 4.9 times the full lung figure here, and 12% of US colorectal patients against 4% here. Neither record has a biliary line. The class comparison file still says HARMONi-3 has not reported and does not list CR-001. The tracker's candidates list says only that the drug follows ivonescimab in a crowded class, which agrees. First-pass row: it had $1,800M for CR-001 at 10% with 50% kept, a 2031 launch and $1,000M of cost, plus a CR-002 line of $800M at 8%, on $289.4M of cash and 42.8M shares, and gave $2.93 a share. Its CR-001 inputs on this record's cash and shares give $6.19. Most of the difference is the December cash, the later share count and the CR-002 line, which has no place here because no trial meant to support approval is dated. It described CR-002 as shared with Kelun; it comes from Paragon.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code, ClinicalTrials.gov, two news searches and the tracker's Summit, BioNTech, Spyre and Oruka records). One input changed: peak sales, from $1,000M to $550M. Biliary cancer: the draft gave CR-001 20% of US patients and 12% elsewhere because no Phase 3 trial of its class had been seen there. The registry has two trials of ivonescimab in first-line biliary cancer, Akeso's Phase 3 against durvalumab (NCT06591520, 682 patients, no longer recruiting) and a US cooperative-group Phase 2/3 (NCT07765433, 336 patients), so CR-001 would be second at best and gets the 12% of US patients that the tracker gives a second drug, and 6% elsewhere. Lung cancer: the draft's 5% of US patients was half of the 10% that the Summit record leaves for Pfizer's drug and all later ones; Pfizer's Phase 3 trial is due to complete in February 2029 and Merck and AbbVie hold drugs of the class, so CR-001 gets a quarter, 2.5%, and 2% elsewhere. Colorectal cancer: three rivals have Phase 3 trials that complete between May 2028 and February 2030, and the share fell from 6% and 4% to 4% and 2%, a third of what the tracker gives pumitamig. The three uses sum to $835M, not $1,535M, and two thirds of that, the draft's own allowance for uses that fail, is $557M. Values per share, draft to now: model $6.48 to $5.54; after costs $3.76 to $3.10; stress test $9.05, unchanged, because it is the cash alone; stress test after costs $3.09 to $2.77. The read is unchanged. Kept after checking: cash of $562.0M (289.357 + 267.9 + 9.7 - 5.0, with no ordinary spending taken off); 57.84M shares with pre-funded warrants and preferred, and 62.09M diluted (the cover count rose after 30 Sep by exactly the 714,285 shares sold at the market, so no warrant is counted twice); odds of 16%, between the tracker's 10% for Phase 1 and 25% for Phase 2, for a drug with no patient result in a class that has a Phase 3 win; development of $735M in full, outside costs only; launch in 2033.0, exclusivity to 2045.0 and 45% kept; yearly spending of $100M to 2035.0 and a raise of $860M, both rebuilt from the third-quarter figures; and the grades, Early signal and Unproven. The news searches found nothing about Crescent after the share sale of 4 Dec, the holder report of 8 Dec and the shelf filing of 18 Dec 2026. Not settled: the engine charges 56% of the trial cost where this record's own chain gives 51%, a difference of $0.43 a share; and every share of patients here is a judgment made before any patient result. What could not be confirmed is listed next.\n\nNot confirmed from a primary source: the country of Akeso's biliary trial and the start date of the cooperative group's trial (the registry shows 27 Jul 2027 beside a recruiting status); the FDA's clearance of the CR-001 trial in January 2026 (not used); payment of the $5.0M on CR-002; whether a $1.5M payment to Paragon counts toward its $22.0M; which Paragon royalty applies; the price of the shares sold at the market in October and November; the exercise prices of the affiliate's warrants; the AbbVie deal terms, the Merck and sacituzumab tirumotecan data and the Pfizer miss, which were read in press reports or search listings; the analyst target; daily closes, which come from a data site. Sales of shares by insiders were notified in September and December 2026; the amounts were not read. The management discussion and risk factors of the third-quarter 10-Q could not be read.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on these inputs. At $21.30 the diluted market value is $1,323M. Less $562.0M of cash, the market pays $761M for the drugs. The model gives CR-001 -$217.8M and nothing for CR-002 and CR-003, before $530.0M (present value) of overhead and other research. In plain terms: counted as a late follower, CR-001 costs more to test than it is worth, and the market disagrees by $978M. The shares rose 45% to $18.97 on 30 Nov 2026, the day a rival drug of the same kind won in lung cancer, reached $26.48 on 2 Dec, and have come back since the company sold 13.07M shares at $22.00.",
+  "marketFears": [
+   "First data fall short of ivonescimab and its rivals",
+   "The drug arrives too late to matter in lung cancer",
+   "Phase 3 trials need several more share sales",
+   "Bleeding or deaths, as seen in the class"
+  ],
+  "closesGap": [
+   {
+    "event": "CR-001 alone: first data",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Ivonescimab in non-squamous lung cancer (rival)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "CR-001 with chemotherapy: first data",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First Phase 3 trial starts",
+    "date": "2028-01-31"
+   }
+  ],
+  "trapRisks": [
+   "With approval certain the model value is $7.97, still below the price.",
+   "Cash is $9.05 a share, less than half the price, and it is being spent.",
+   "A small, uncontrolled first readout can move the shares without settling anything.",
+   "A new shelf for up to $500M was filed on 18 Dec 2026, $200M of it for sales at the market.",
+   "A buyer of the company or of CR-003 would owe Kelun a share."
+  ],
+  "financing": "About $562.0M after the December sale and no debt; the company expects it to last into 2029. My schedule to the start of 2035, with three Phase 3 trials, needs $1,421M and is $859M short, entered as $860M. A partner could pay part of it for part of the profit.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $5.54 a share against $21.30 (-74%), and $3.10 after costs (-85%). The stress test gives $9.05, which is only the cash, and $2.77 with costs. The model value is below the cash because, at $550M of peak sales and 16% odds, the trials cost more than the drug is worth. The price needs peak sales of about $1,600M with approval certain, or $8,100M at the odds used. No patient result has been published. Strong first data, or a deal like AbbVie's for RC148, could change this; the inputs would then need to be redone."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "CR-001, solid tumours",
+  "reason": "No drug has a published patient result. CR-001 copies a proven idea and could be protected to about 2045, but it is years behind at least three rivals and has no issued patent. CR-002 and CR-003 are earlier, and CR-003's target failed once in a Phase 3. Good data in 2027 that set it apart from the drugs ahead of it would be the first step to a higher grade.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "Ivonescimab, pumitamig and Pfizer's drug become standard first",
+   "Antibody-drug conjugates with Keytruda take first-line lung patients",
+   "No issued patents; terms rest on applications"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 100,
+  "annualBasis": "The rule for a company with no product sales, at the third-quarter 2026 rate (10-Q). (1) General and administrative cost $8.7M a quarter, $34.9M a year. (2) Research that is not outside cost of CR-001: $34.3M less $19.7M for CR-001 and a one-time $3.0M Paragon milestone = $11.6M a quarter, $46.3M a year. It holds CR-002's outside cost ($3.3M a quarter), discovery and all staff, those on CR-001 included. (3) The trial of CR-001 with CR-003 from 2027 and Crescent's own work on CR-003, about $15M a year (my estimate; Kelun pays for its trials in China). (4) Preparing a launch: $120M at a 25% chance, spread over 8 years, about $4M a year (my estimate). Total $100.2M, entered as $100M. It includes $16.9M a year of stock pay. Possible milestones to Kelun on CR-003 and to Paragon on CR-002 are left out, because nothing is counted for those drugs. Interest earned ($2.2M in the quarter) is not counted. If CR-001 fails in 2027 most of this spending would stop.",
+  "untilYear": 2035.0,
+  "untilBasis": "The modelled launch of CR-001, 2033.0, plus two years. If approved, the model has $11M of sales in 2033, $86M in 2034 and $207M in 2035.",
+  "raiseUSDm": 860,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to 2035.0, 8.25 years, on the path where the trials go ahead. Out: yearly spending without stock pay, $83.1M a year, $686M in all; development of CR-001 $735M, not weighted by odds. Need $1,421M against $562.0M: short by $859M, entered as $860M. Nothing is counted for Kelun's milestones, early sales or interest. On this schedule, with most trial cost after early 2028, the cash runs out in about 2029, in line with the company's \"into 2029\". The tracker counts new shares at the lower of the price and the model value: 155.1M at $5.54, 2.5 times today's count. At half the share price it would be 80.8M.",
+  "_checkNote": "Checked on 26 Dec 2026 against the third-quarter cost lines, which an independent checker had confirmed at the source. Kept: $100M a year to 2035.0 and a raise of $860M. General and administrative cost was 8.719 a quarter, $34.9M a year. Research of 34.305 less CR-001's outside cost of 19.727 and the one-time Paragon milestone of 3.000 leaves 11.578 a quarter, $46.3M a year. The $15M a year for CR-003 and its trial with CR-001 and the $4M for launch preparation are estimates; the launch figure is weighted at 25%, and in full it would add about $11M a year. CR-001's outside cost is on the drug line and not here, and no staff cost is on the drug line, so nothing is charged twice. The end year is the modelled launch, 2033.0, plus two years. The raise: $83.1M a year without stock pay x 8.25 years = $685.6M, plus $735M of development in full, less $562.0M of cash = $859M. The check cut peak sales. That leaves these three inputs alone but lowers the model value at which the new shares are counted, from $6.48 to $5.54: 155.1M new shares, and $3.10 after costs in place of $3.76."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "cr-001-solid-tumors",
+  "drug": "CR-001",
+  "indication": "Solid tumours, lung cancer first",
+  "evidence": "The lowest grade for a drug that is not contested, and generous here: no result in patients has been published. More than 125 have been treated. The support comes from the laboratory and from other drugs of the same kind.",
+  "vsStandard": "Not known. The standard in first-line lung cancer is Keytruda with chemotherapy, and ivonescimab has beaten it on delayed progression in squamous disease.",
+  "mechanism": "Blocking PD-1 and VEGF with one antibody has worked in a worldwide Phase 3 trial of ivonescimab. That CR-001 does the same in patients is not shown.",
+  "path": "Single-drug data in the first quarter of 2027, chemotherapy combinations in mid-2027, first Phase 3 in early 2028, first approval in early 2033 (the last is my estimate).",
+  "risk": "It turns out as good as its rivals and no better, four or more years later.",
+  "provesIt": {
+   "event": "CR-001 with chemotherapy: first data",
+   "date": "2027-06-30"
+  }
+ }
+}

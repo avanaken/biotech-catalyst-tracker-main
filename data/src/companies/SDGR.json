@@ -1,0 +1,582 @@
+{
+ "ticker": "SDGR",
+ "name": "Schrödinger, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "New York, New York, US",
+ "website": "https://www.schrodinger.com",
+ "status": "independent",
+ "statusNote": "No offer, merger or strategic review was found in the SEC filing list or in searches on 26 Dec 2026. Schrödinger is a small buyer: it paid about EUR 22M in cash for ENPICOM on 25 Nov 2026 (reposted release; no filing).",
+ "profile": "commercial_stage",
+ "oneLiner": "Schrödinger sells drug-design software to drug makers, with trailing sales of $172.8M, and does paid drug discovery for partners. It has two cancer drugs of its own in Phase 1, SGR-1505 and SGR-3515, and wants partners to take them further.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $24.27 the market value is $1,938M on 79.85M diluted shares. After $342.2M of cash and $48.5M of other assets the market pays $1,547M for the business. The model gives the software $785M and the two drugs $5M, or $14.78 a share with cash (-39.1%); after $803M of overhead, research and other costs the lines do not carry it is $5.69 (-76.6%).",
+ "therapeuticAreas": [
+  "Drug-design software",
+  "Oncology"
+ ],
+ "market": {
+  "price": 24.27,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1822.1,
+  "sharesBasicM": 75.077794,
+  "sharesDilutedM": 79.85,
+  "sharesNote": "Basic: 65,913,601 common and 9,164,193 limited common shares at 28 Oct 2026 (10-Q cover), 75,077,794 in all. The limited shares exchange one for one, so both count. Diluted at $24.27, my estimate: 3,063,778 stock units at 30 Sep 2026 in full, plus 1.71M for options. There were 11,303,183 options at 30 Sep 2026. Their average price was last given at the end of 2025: $29.06 on 11,970,052 options, above today's share price, but some are cheap. The 10-K gives them $22.554M of value at that day's $17.88 close; at $6.84 each (the average exercised in 2026) that is 2.04M options, less 0.58M exercised since. I add the 1.11M granted in 2025 at $21.79. Options were also granted in 2026: the 10-Q gives their value at grant, $7.65 each, but not their number. The second check takes as many as in 2025, 1.11M, at the $12.34 at which stock units were granted that year, which adds 0.55M shares (an estimate). All options counted in full would give 89.4M shares. No warrants.",
+  "cashUSDm": 342.2,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and securities $366.358M at 30 Sep 2026 (10-Q), less EUR 22M paid for ENPICOM on 25 Nov 2026 at 1.099 dollars per euro (ECB, 20 Nov 2026; the rate of the day was not found), $24.2M: $342.2M. The $373.4M in the release includes $7.0M of restricted cash, left out here. Cash used since September is not taken off.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loans, notes or royalty financing. Left out: leases of $104.6M, whose rent is in the costs, and a cloud contract with minimum payments of $82.0M over three years from December 2025.",
+  "quarterlyOpexUSDm": 64.4,
+  "runwayGuidance": "The company says its cash lasts at least the next 24 months (10-Q, 4 Nov 2026). Operations used $96.5M in nine months of 2026, $47.6M of it in Q3. It aims for a positive adjusted EBITDA by the end of 2028. 2026 guidance: contract value $222M to $232M, drug discovery revenue $75M to $85M, operating expenses below the $309.5M of 2025.",
+  "ltmRevenueUSDm": 269.2,
+  "consensusPriceTargetUSD": 32.57,
+  "analystRatingSummary": "7 analysts (stockanalysis.com, updated 15 Dec 2026, secondary): mean target $32.57, range $29 to $36. Revenue estimates: $254.1M for 2026 and $245.3M for 2027. Trailing revenue is $269.2M, grants included."
+ },
+ "otherAssetsUSDm": 48.5,
+ "otherAssetsNote": "$48.5M, in four parts. (1) $19.2M: shares in Structure ($13.4M), Tectora ($3.3M) and Nimbus ($2.4M). The 10-Q of 30 Sep 2026 carries the three at $27.1M, of which Structure $21.3M at that day's share price. Structure closed at $31.27 then (the price the first draft read; not opened again) and at $19.72 on 24 Dec 2026 (the tracker's price feed), so the second check takes its shares at the later close, as the Ligand and Innoviva records do for listed holdings. The number of shares held, and any sold since September, are not disclosed. (2) $12.0M: the milestone Structure owed at that date. Structure's 10-Q, seen through a search summary, has $21.0M of milestones achieved and $9.0M paid by 30 Sep 2026, and the Structure record holds the $12.0M as a debt. If it was paid before that date it is already in cash and the value is $0.15 a share lower. (3) $6.8M: zasocitinib. Takeda owes $1B when yearly sales reach $4B and $1B at $5B, to a company of which Schrödinger holds 5.3% (31 Dec 2025), so about $53M each. I take 90% odds of approval, then 25% that sales pass $4B, paid in mid-2033, and 12% that they pass $5B, paid in mid-2035, after 21% tax. Both for certain on those dates would be worth $39.4M. In 2023 Schrödinger received 3.7% of the upfront, not 5.3%; at that rate the part is $4.7M. (4) $10.5M: Structure's amylin drug ACCG-2671. The Structure record's odds (12%), sales ($1,500M) and dates, a 3% royalty (the filing says low single digits) and half of the $68M of milestones still possible; the other half would fall before 2032 and sits inside the $50M a year of drug discovery revenue in the spending block. Not valued, because no filing sizes a dated payment: Lilly's payments on the former Ajax drug, Novartis (up to $1.424B), Bristol Myers Squibb (up to $482.0M), Lilly (up to $420.0M), Structure's lung drug (up to $17.0M), Otsuka, Simcere, Tectora's milestones, and 7.9% of the company owed Gilead payments. Tax: the engine takes 21%. Schrödinger pays almost none. It has federal losses of $208.5M and credits of $44.0M (31 Dec 2025), not valued.",
+ "thesis": {
+  "bull": [
+   "Contract value is guided up 12% to 17% in 2026, after 4% in 2025, and rose 17% in Q3.",
+   "All of the top 20 drug makers are customers, and commercial customers kept 96% of their spending in 2025 before upgrades.",
+   "Operating expenses fell 13% in Q3 2026 from a year before, helped by the end of SGR-2921.",
+   "No debt, and stakes in drugs it helped design keep paying: $57.2M from Ajax in June 2026.",
+   "SGR-1505 brought responses in 10 of 12 patients with Waldenström macroglobulinemia."
+  ],
+  "bear": [
+   "The price is 9.0 times trailing software sales after cash and other assets.",
+   "The business lost $116.5M from operations in nine months of 2026.",
+   "Spending by commercial customers did not grow in 2025 (100% kept, against 113% in 2024).",
+   "The company no longer runs its own later trials, and neither drug has a partner.",
+   "Zasocitinib pays only at $4B of yearly sales, inside a peak range of $3B to $6B that Takeda does not adjust for risk (press and search summaries)."
+  ],
+  "keyDebate": "Can software sales grow fast enough to carry a cost base built for something larger? The price needs software sales of about $995M by 2036 (19.1% a year from today) before overhead, and $1,572M (24.7%) after it. The model has $450M (10.0%)."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "31 Dec 2026 (registry)",
+   "certainty": "estimated",
+   "event": "SGR-3515 Phase 1: listed end of the trial",
+   "assetId": "sgr-3515-solid-tumors",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "A first tumor response, or a partner. Results come later.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06463340"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027 (Takeda)",
+   "certainty": "guided",
+   "event": "FDA decision on zasocitinib in plaque psoriasis (Takeda). Approval itself pays Schrödinger nothing that was found",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Approval on time with a clean label. Payments start only at $4B of yearly sales.",
+   "sourceUrl": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+  },
+  {
+   "date": "2027-02-20",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late February 2027 (my estimate from last year's date, 25 February)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results, first 2027 guidance, yearly retention and customer counts",
+   "assetId": "schrodinger-software",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Contract value of $232M or more, growth of 12% or more guided for 2027, and spending kept above 100% at commercial customers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000009/sdgr-20251231xexx991.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (Structure)",
+   "certainty": "guided",
+   "event": "ACCG-2671, Structure's oral amylin drug: repeated-dose data. Schrödinger is owed milestones and a low single-digit royalty",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Weight loss at a dose people tolerate.",
+   "sourceUrl": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
+  },
+  {
+   "date": "2027-11-01",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "November 2027 (registry)",
+   "certainty": "estimated",
+   "event": "SGR-1505 Phase 1: last main data",
+   "assetId": "sgr-1505-b-cell",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "winLooksLike": "A partner is paying for a trial meant to support approval by then.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05544019"
+  },
+  {
+   "date": "2028-12-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "End of 2028 (company aim)",
+   "certainty": "guided",
+   "event": "Aim of a positive adjusted EBITDA, which leaves out stock pay",
+   "assetId": "schrodinger-software",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Reached with software gross margin in the high 70s.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000009/sdgr-20251231xexx991.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "schrodinger-software",
+   "drug": "Molecular simulation and drug-design software",
+   "brand": "Schrödinger platform",
+   "codes": "FEP+, Glide, LiveDesign",
+   "indication": "Software for designing drugs and materials, licensed to drug makers and universities (worldwide)",
+   "modality": "software (licences and hosted contracts)",
+   "target": "Not a drug",
+   "mechanism": "Physics-based calculation of how tightly a molecule binds its target, joined with machine learning, so that fewer molecules need to be made and tested.",
+   "stage": "Approved",
+   "stageDetail": "On sale. It is software, so no regulator approves it. \"Approved\" is the tracker's nearest label.",
+   "designations": "None. Not a medicine.",
+   "rights": "Owned, with some parts under Columbia University licences: a low single-digit royalty on the 2024 master licence, and low single to low double digits on older ones.",
+   "econType": "owned",
+   "netMarginPct": 33,
+   "econNote": "My estimate, 33% at maturity: gross margin 77%, less selling 18% and software research 26% of sales. Gross margin was 74% in 2025 and 75% in Q3 2026; the company aims for the high 70s by 2028. Sales and marketing was $10.0M in Q3 2026, $40.2M a year or 23.2% of trailing sales. The 10-Q splits research in three: outside costs of drug programmes ($7.0M in Q3 2026), internal costs for discovery, preclinical and clinical development ($6.8M), and \"all other research and development\" ($20.3M), which it calls non-program costs. It does not say that the third part is software research. Taking all of it as such is a judgement, kept by the second check because the drug-discovery staff are listed apart: $81.3M a year or 47.0% of sales ($90.0M at the nine-month rate). It sits in the margin because it lasts as long as the software sells. Charged to the spending block instead, which stops in 2031.9, the share kept would be 59% and the value $22.53 ($10.59), after costs in brackets: higher only because the charge would stop while the sales go on. At today's sales the software alone would keep about 4.7%, so the 33% needs these costs to grow more slowly than sales: 28 cents of new cost for each new dollar, which lets research grow 3.7% a year and selling 7.3% while sales grow 10.0%. Overhead ($81.0M a year) is in the spending block, not here.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Trailing sales $172.8M: $66.6M in Q4 2025 and $106.3M in nine months of 2026, grants left out of both. In 2025 they were $183.5M on this basis and $199.5M with grants inside, as then reported, up 10.6%. Peak $450M in 2036, which is 10.0% a year for ten years. Reported sales fell 9% in nine months of 2026 because hosted contracts are booked over their term (45% of Q3 software sales, 32% over four quarters). Yearly contract value, which that change does not distort, was $198.5M in 2025 (up 4%) and is guided to $222M to $232M in 2026 (up 12% to 17%). It includes grants: in Q3 2026 it grew 17% with them and 24% without. From $227M, the middle, $450M in 2036 is only 7.1% a year. The company aims for 10% to 15% growth in contract value to 2028. I do not carry 15% on: commercial customers kept 100% of their spending in 2025, against 113% in 2024, all top-20 drug makers are already customers, and customers of $1M or more went from 29 to 27. Modelled path: 2027 $181M, 2028 $202M, 2029 $233M, 2030 $270M, 2031 $311M, 2033 $390M, 2036 $450M. Highest and lowest cases tried: 15% a year ($699M) and 5% ($281M). No published forecast of software sales alone was found.",
+   "currentAnnualSalesUSDm": 172.8,
+   "launchYear": 1996,
+   "launchBasis": "Placeholder. The company was founded in 1990 and the first software sale was not found. The build accepts no year before 1995. The year only sets when the peak is reached; sales start from today's level.",
+   "yearsToPeak": 40,
+   "loeYear": 2046,
+   "loeBasis": "2046, my choice: ten years at the peak. Software has no patent cliff. The 10-K puts its software patents at 2026 to 2038, and copyright, trade secrets and yearly renewals (96% of commercial spending kept in 2025) protect it more than they do. I stop there because cheap AI models could replace physics-based tools well before 2046, and because sales are held flat in dollars from 2036. After 2046 sales fade over six years.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On sale: 100%. The risk is in the growth and in the end year.",
+   "keyTrial": "None: not a medicine. Peer-reviewed benchmarks exist for its binding calculations (AI tab entry, not opened again here).",
+   "efficacy": "All of the top 20 drug makers held licences in 2025. Drugs that came from its joint work include zasocitinib, now under FDA review.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "Research cost for software against drug discovery, contract value without grants, 2026 retention and customer counts, ENPICOM's sales, list prices.",
+   "nextCatalyst": "Q4 2026 results and 2027 guidance, about late February 2027. More than half of the year's contract value is signed in Q4.",
+   "competition": "BIOVIA (Dassault), Chemical Computing Group, Cadence, Cresset, Certara, Simulations Plus, and AI groups such as XtalPi, Iktos and Insilico.",
+   "categoryName": "Drug-design software",
+   "categoryArea": "Software",
+   "categoryComparators": "Certara, Simulations Plus, BIOVIA, Cadence",
+   "risks": [
+    "AI models that predict binding cheaply",
+    "Large customers merge or cut research budgets: two customers made 18% and 16% of nine-month revenue",
+    "The move to hosted contracts lowers reported sales for longer than planned",
+    "A cloud contract with minimum payments of $82.0M over three years",
+    "The Novartis software agreement reaches its three-year term in November 2027"
+   ],
+   "sources": [
+    {
+     "name": "Schrödinger 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/sdgr-20260930.htm"
+    },
+    {
+     "name": "Same 10-Q, full text (research cost table, liquidity, Structure milestone)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/0001490978-26-000076.txt"
+    },
+    {
+     "name": "Same 10-Q, segment note",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/R21.htm"
+    },
+    {
+     "name": "Schrödinger Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000075/sdgr-20260930x8kxexx991.htm"
+    },
+    {
+     "name": "Schrödinger full-year 2025 results release (2028 aims)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000009/sdgr-20251231xexx991.htm"
+    },
+    {
+     "name": "Schrödinger 10-K for 2025 (read in part)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (third party)",
+     "date": "2026.11.04",
+     "url": "https://stockanalysis.com/stocks/sdgr/transcripts/725300-q3-2026/"
+    }
+   ]
+  },
+  {
+   "id": "sgr-1505-b-cell",
+   "drug": "SGR-1505",
+   "brand": "",
+   "codes": "SGR-1505",
+   "indication": "Relapsed or refractory B-cell cancers, first of all Waldenström macroglobulinemia",
+   "modality": "small molecule",
+   "target": "MALT1",
+   "mechanism": "A pill that blocks MALT1, a protein B-cell cancers use to keep growth signals on. It acts below BTK, so it may work after BTK drugs fail.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 dose escalation, open label (NCT05544019), 98 patients planned. The company says escalation is complete and will not start another trial alone.",
+   "designations": "Fast Track (June 2025) for Waldenström after two lines including a BTK drug. Orphan status for mantle cell lymphoma (2023) and Waldenström (2025).",
+   "rights": "Wholly owned today. The company is looking for a partner; none was found.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "12%, my estimate: the royalty-like share of a drug handed to a partner after Phase 1, with upfront fees and milestones folded in. No deal exists, so no milestone is counted.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, $300M worldwide. The US has 1,000 to 1,500 new Waldenström cases a year (search summary). I take about 1,300 patients on the drug in the US after a BTK drug at $150,000 net and 1,000 elsewhere at $60,000, $255M, plus about $45M for use with other drugs in other lymphomas. The quick record had $600M; the abstract's 3 responses in 25 patients with chronic lymphocytic leukemia do not support that. Patients in third line and net prices were not found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "launchBasis": "2033: a partner in 2027, a trial meant to support approval from 2028 and a review. My estimate.",
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "2043, an assumption. No patent year is in the parts of the 10-K read. It is ten years from launch, inside the usual life of a composition patent with an extension.",
+   "remainingDevCostUSDm": 10,
+   "devCostBasis": "$10M to finish Phase 1: outside spending was $1.7M in Q3 2026 and the registry ends the main part in November 2027. A partner pays for what follows.",
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posRationale": "10%, the base rate. Up: 10 of 12 Waldenström patients responded, 7 of 9 after both a BTK drug and chemoimmunotherapy, for a median of 12.5 months across all responders. Down: 12 patients without a control, few responses elsewhere, grade 3 or worse drug-related events in 41%, and later trials that depend on a partner. After a BTK drug, pirtobrutinib reached 81% (search summary; the measures differ). J&J's and Ono's drugs of this class have not moved past Phase 1. Next event: a partner or a trial meant to support approval, about 35%.",
+   "keyTrial": "NCT05544019: 79 treated, 72 evaluable at 1 Jun 2026 (ASH abstract 240).",
+   "efficacy": "Responses: Waldenström 10 of 12, marginal zone 2 of 8, mantle cell 1 of 7, chronic lymphocytic leukemia 3 of 25, non-GCB large B-cell 1 of 10. The abstract gives no overall rate. An earlier cut had 7 of 7 in Waldenström.",
+   "safety": "Drug-related events in 63%, grade 3 or worse in 41%. Grade 3 or 4 low neutrophils 22%, raised bilirubin 14%, rash 10%. No dose-limiting toxicity and no drug-related death.",
+   "evidenceGaps": "What the ASH talk of 12 Dec 2026 added, the dose for later trials, any FDA agreement on a path, and patent years.",
+   "nextCatalyst": "A partner; no date given.",
+   "competition": "Zanubrutinib and ibrutinib first; pirtobrutinib and BTK degraders after them. MALT1 rivals: J&J, AbbVie, Recursion.",
+   "categoryName": "Waldenström macroglobulinemia and B-cell lymphoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pirtobrutinib, zanubrutinib, tacabrutideg",
+   "risks": [
+    "No partner is found and the drug stops",
+    "BTK degraders fill the place after BTK drugs",
+    "The response rate falls as more patients are treated"
+   ],
+   "sources": [
+    {
+     "name": "ASH 2026 abstract 240, SGR-1505",
+     "date": "2026.11.04",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689804"
+    },
+    {
+     "name": "Form 8-K correcting the SGR-1505 abstract",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000075/sdgr-20261104.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05544019 (SGR-1505)",
+     "date": "2026.02",
+     "url": "https://clinicaltrials.gov/study/NCT05544019"
+    },
+    {
+     "name": "Schrödinger 10-K for 2025 (read in part)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+    },
+    {
+     "name": "Same 10-Q, full text (research cost table, liquidity, Structure milestone)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/0001490978-26-000076.txt"
+    },
+    {
+     "name": "American Cancer Society, Waldenström statistics (search summary)",
+     "date": "read 2026.12.26",
+     "url": "https://www.cancer.org/cancer/types/waldenstrom-macroglobulinemia/key-statistics.html"
+    }
+   ]
+  },
+  {
+   "id": "sgr-3515-solid-tumors",
+   "drug": "SGR-3515",
+   "brand": "",
+   "codes": "SGR-3515",
+   "indication": "Advanced solid tumors, mostly ovarian so far",
+   "modality": "small molecule",
+   "target": "Wee1 and Myt1",
+   "mechanism": "A pill that blocks two proteins that let damaged cancer cells pause before dividing. Without the pause they divide and die.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 dose escalation, single arm (NCT06463340), 52 patients planned. The registry gives 14 Oct 2026 for the main part and 31 Dec 2026 for the end.",
+   "designations": "None found.",
+   "rights": "Wholly owned today. The company is looking for a partner; none was found.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "10%, my estimate: as for SGR-1505, lower because no tumor response has been reported.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate, $250M worldwide. About 12,450 US women die of ovarian cancer a year, a rough count of those whose cancer no longer responds to platinum. Half may carry the Cyclin E1 marker (a rival's estimate, search summary): 6,200. A 15% share behind earlier rivals is about 930 patients, at $140,000 a course $130M. The rest of the world and uterine cancer bring it to $250M. No drug of this class is on the market, so the price is a guess.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "launchBasis": "2034: one year behind SGR-1505 and well behind azenosertib, which is in Phase 3. My estimate.",
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "2044, an assumption: ten years from launch. No patent year was found.",
+   "remainingDevCostUSDm": 4,
+   "devCostBasis": "$4M to close Phase 1: outside spending was $0.9M in Q3 2026.",
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 10,
+   "posRationale": "5%, half the base rate. No response was reported among 23 evaluable patients; disease was stable in 8 (third-party copy of the abstract). Rival drugs of this kind have shown responses of about 35% in selected ovarian cancer. Next event: a partner, about 20%.",
+   "keyTrial": "NCT06463340: 33 treated at 15 to 175 mg at 31 Oct 2025.",
+   "efficacy": "Stable disease in 8 of 23, and in 7 of 9 at 100 to 135 mg (third-party copy). In May 2026 the company gave disease control of 65% at 100 mg or higher, without a patient count.",
+   "safety": "Drug-related events in 64%, grade 3 or worse in 15%. No dose-limiting toxicity (third-party copy).",
+   "evidenceGaps": "Any tumor response, the chosen dose and the intended patients. The Q3 2026 release does not mention the drug.",
+   "nextCatalyst": "Final Phase 1 data; no date given.",
+   "competition": "Azenosertib (Zentalis, Phase 3), zedoresertib with lunresertib (Debiopharm), ACR-2316 (Acrivon), and Incyte's CDK2 drug in the same patients.",
+   "categoryName": "Wee1 and Myt1 inhibitors in ovarian cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Azenosertib, zedoresertib plus lunresertib",
+   "risks": [
+    "No partner is found",
+    "Rivals are years ahead",
+    "No tumor response so far"
+   ],
+   "sources": [
+    {
+     "name": "AACR 2026 abstract on SGR-3515 (third-party copy)",
+     "date": "2026.04",
+     "url": "https://aacr2026-wiki.vercel.app/references/9769"
+    },
+    {
+     "name": "Schrödinger Q1 2026 results release",
+     "date": "2026.05.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000036/sdgr-20260331x8kxexx991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06463340 (SGR-3515)",
+     "date": "2026.11",
+     "url": "https://clinicaltrials.gov/study/NCT06463340"
+    },
+    {
+     "name": "Same 10-Q, full text (research cost table, liquidity, Structure milestone)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/0001490978-26-000076.txt"
+    },
+    {
+     "name": "American Cancer Society, ovarian cancer statistics",
+     "date": "read 2026.12.26",
+     "url": "https://www.cancer.org/cancer/types/ovarian-cancer/about/key-statistics.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Schrödinger 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/sdgr-20260930.htm"
+  },
+  {
+   "name": "Same 10-Q, full text (research cost table, liquidity, Structure milestone)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/0001490978-26-000076.txt"
+  },
+  {
+   "name": "Same 10-Q, equity investments note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/R19.htm"
+  },
+  {
+   "name": "Same 10-Q, segment note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/R21.htm"
+  },
+  {
+   "name": "Schrödinger Q3 2026 results release",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000075/sdgr-20260930x8kxexx991.htm"
+  },
+  {
+   "name": "Form 8-K correcting the SGR-1505 abstract",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000075/sdgr-20261104.htm"
+  },
+  {
+   "name": "Schrödinger Q1 2026 results release",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000036/sdgr-20260331x8kxexx991.htm"
+  },
+  {
+   "name": "Schrödinger full-year 2025 results release (2028 aims)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000009/sdgr-20251231xexx991.htm"
+  },
+  {
+   "name": "Schrödinger 10-K for 2025 (read in part)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+  },
+  {
+   "name": "Same 10-K, statement of operations",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/R5.htm"
+  },
+  {
+   "name": "Same 10-K, option table",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/R64.htm"
+  },
+  {
+   "name": "Same 10-Q, stock compensation note (options and stock units granted in 2026)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/R17.htm"
+  },
+  {
+   "name": "ENPICOM purchase release (repost)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/news/427298/schrodinger-acquires-enpicom-to-establish-end-to-end-computational-platform-for-biologics-discovery"
+  },
+  {
+   "name": "Takeda release on the priority review of zasocitinib",
+   "date": "2026.09.14",
+   "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+  },
+  {
+   "name": "Takeda release on the TYK2 purchase (sales milestones)",
+   "date": "2023.02.08",
+   "url": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-completes-acquisition-of-nimbus-therapeutics-tyk2-program-subsidiary/"
+  },
+  {
+   "name": "ASH 2026 abstract 240, SGR-1505",
+   "date": "2026.11.04",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689804"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05544019 (SGR-1505)",
+   "date": "2026.02",
+   "url": "https://clinicaltrials.gov/study/NCT05544019"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06463340 (SGR-3515)",
+   "date": "2026.11",
+   "url": "https://clinicaltrials.gov/study/NCT06463340"
+  },
+  {
+   "name": "AACR 2026 abstract on SGR-3515 (third-party copy)",
+   "date": "2026.04",
+   "url": "https://aacr2026-wiki.vercel.app/references/9769"
+  },
+  {
+   "name": "Structure Therapeutics 10-K for 2025 (amylin agreement)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm"
+  },
+  {
+   "name": "Structure Q3 2026 results release (BioSpace copy)",
+   "date": "2026.11.09",
+   "url": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
+  },
+  {
+   "name": "Q3 2026 call transcript (third party)",
+   "date": "2026.11.04",
+   "url": "https://stockanalysis.com/stocks/sdgr/transcripts/725300-q3-2026/"
+  },
+  {
+   "name": "American Cancer Society, Waldenström statistics (search summary)",
+   "date": "read 2026.12.26",
+   "url": "https://www.cancer.org/cancer/types/waldenstrom-macroglobulinemia/key-statistics.html"
+  },
+  {
+   "name": "American Cancer Society, ovarian cancer statistics",
+   "date": "read 2026.12.26",
+   "url": "https://www.cancer.org/cancer/types/ovarian-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "ECB euro reference rates (the 20 Nov 2026 rate was seen in a search result)",
+   "date": "2026.11.20",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "name": "Daily share prices, stockanalysis.com",
+   "date": "read 2026.12.26",
+   "url": "https://stockanalysis.com/stocks/sdgr/history/"
+  },
+  {
+   "name": "Press note on the 28 Oct 2026 rise (Tickeron)",
+   "date": "2026.10.28",
+   "url": "https://tickeron.com/blogs/why-is-schr-dinger-sdgr-stock-up-13-44-today-23517/"
+  },
+  {
+   "name": "Analyst forecasts, stockanalysis.com",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/sdgr/forecast/"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; the 10-K and 10-Q were read in part. A second model checked the record input by input the same day; what that changed is in the last paragraph. In this note a second figure in brackets is the value after costs.\n\nWhat the market pays: 79.85M diluted shares x $24.27 = $1,938M, less $342.2M of cash and $48.5M of other assets = $1,547M. The model has $785M of software, $5M of drugs in trials and $803M of costs outside the lines, so less than nothing (-$13M) net. The market pays 2.0 times what the model gives the business before those costs.\n\nWhat moved the shares (daily closes from the tracker's price feed and stockanalysis.com). They closed 2025 at $17.88, fell 12.1% to $11.98 on 11 Feb 2026 and reached their 52-week low of $10.95 on 27 March. They were still at $15.14 at the end of July. They rose after the Q2 results of 5 August ($17.81 on 6 August), and from $20.75 on 14 September to $30.24 on 17 September, 26.4% of it on the last day. That was the week of Takeda's priority review and followed the Tectora deal of 9 September, but no source for the jump was found. On 28 October they rose 15.5% with other AI drug-discovery shares (press note, no company news). They closed at $33.39 on 9 November, five days after higher guidance, and touched $34.00 on 11 November. From the 9 November close they have fallen 27% to $24.27, with drops of 12.9% on 20 November and 11.5% on 3 December whose cause was not found.\n\nWhat the price needs: software sales of $995M by 2036, 2.2 times the model and 19.1% a year for ten years, held to 2046. After costs it is $1,572M, 24.7% a year. The company's own aim is 10% to 15% to 2028.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): software $785M ($9.83 a share); SGR-1505 $3.6M ($0.05); SGR-3515 $1.3M ($0.02). Sum $790M, plus cash $342.2M and other assets $48.5M = $1,180M, $14.78 a share. After costs $5.69, stress test $12.26, both $3.37. Modelled software sales: 2027 $181M, 2028 $202M, 2029 $233M, 2030 $270M, 2031 $311M, 2033 $390M, 2036 $450M. The model's 2027 total, with $50M of drug discovery and $9M of grants, is about $240M, against the $245.3M analysts expect (secondary).\n\nMethod. This tracker values drugs. Here most of the value is software, so the software is entered as one product on the market, with a growth path, a share kept and an end year. A multiple of sales is a different method and gives a different answer. My line equals 4.5 times trailing software sales before overhead and less than zero after the spending block; the market pays 9.0 times. The AI tab's quick record used 4.0 times, from one listed peer (Certara, 4.18).\n\nSensitivities. Software growing 5% a year to 2036 ($281M): $11.84 ($2.96); 15% ($699M): $19.12 ($9.83). Starting from the $227M of guided contract value in place of booked sales, same peak: $15.41 ($6.28), with the cost figure held. Share kept ten points lower (23%): $11.80 ($3.53); ten points higher (43%): $17.76 ($7.93), the calculator run again. Sales ending in 2036, ten years earlier: $11.89 ($3.00); in 2056: $15.85 ($6.70). SGR-1505's odds halved: $14.75 ($5.66); doubled: $14.84 ($5.74). SGR-3515's odds halved: $14.77 ($5.68); doubled: $14.80 ($5.71). Both drugs certain: $15.87 ($6.72). Zasocitinib payments left out: $14.70 ($5.61). All other assets left out: $14.17 ($5.12). Discount rate 9%, which is also the rate for a profitable company: $16.09 ($6.63); 12%, the rate for a company without sales: $13.69 ($4.94). Spending outside the lines 20% higher: $3.87; 20% lower: $7.51 after costs. The company's aim met, so that nothing is charged after 2028: $10.59 ($10.15 with no raise). The same charge run to 2036.9: $0.17. Overhead alone ($81.0M a year) charged on to 2046, the end of the software line: $1.48 after costs (worked by hand: the engine stops a charge after 12 years). The research booked to no drug programme charged to the spending block and not to the margin (59% kept, $259M a year of spending): $22.53 ($10.59). In every bracket but the share-kept cases the yearly cost figure is held the same, and in every case the money raised is held at $125M unless the text says otherwise.\n\nProfile: commercial stage (10.5%), because it sells software at an operating loss: $26.1M in Q3 2026, or $38.1M without the $12.0M Structure milestone.\n\nDrug discovery for partners has no line because it does not earn a margin. In 2025 revenue was $56.4M and its cost $62.3M (grants inside both). In nine months of 2026 revenue of $70.7M (segment figures, grants inside) beat a cost of $47.2M only with $22.0M of one-off milestones and revenue booked early when a programme stopped. The company puts normal revenue at about $50M a year. Its income and costs are in the spending block, once. Novartis's $150.0M is already in cash; the part not yet booked is charged there as work still owed.\n\nCounted once: Ajax's $57.2M is in cash; the $12.0M from Structure is in other assets and out of the cost calculator's revenue; ENPICOM is off cash and its sales are not added; SGR-2921, stopped in August 2025, has no value.\n\nAgainst the tracker. The AI tab's quick record (9 Dec 2026, one pass) had about $1,078M of value on 75.1M shares. Mine is $1,180M on 79.8M. It put software at $702.4M on trailing sales of $175.6M, which mix two bases; on one basis they are $172.8M. It converted ENPICOM at 1.16 dollars per euro. It had SGR-1505 at $600M of sales and SGR-3515 at $500M and 6%. It left out the zasocitinib stake and the costs above. It quotes 13 of 52 responses, now out of date. The Structure record holds the same amylin terms, and the $12.0M as owed. The psoriasis records (Alumis, Protagonist, Oruka) give the same zasocitinib status and results; a crowded oral market with Icotyde is why I put only 25% on $4B of sales. The bowel disease comparison lists MORF-057, on which Schrödinger's remaining right was not confirmed, so it is not counted. The Recursion record's figure of $32.0M in milestones from Bristol Myers Squibb agrees with the 10-Q.\n\nNot confirmed: the SGR-3515 abstract (third-party copy); ENPICOM's terms (reposted release); how Structure's payments are split between agreements; what the ASH talk of 12 Dec 2026 showed beyond the abstract; a second name for SGR-1505 seen in one fact file; whether the 5.3% has changed since 31 Dec 2025; option prices at 30 Sep 2026 and the number of options granted in 2026; Structure's share price on 30 Sep 2026; that Structure's $12.0M was unpaid on that date (a search summary of Structure's 10-Q); the cause of the September, November and December price moves.\n\nSecond check, 26 Dec 2026 (a review by a second model of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source, the engine's code and the tracker's cost calculator; the 10-Q's research table, segment table and stock pay note were opened again). Two inputs changed. First, the share count: 79.85M diluted, not 79.30M. The 10-Q says options were granted in 2026, at a grant value of $7.65 each, and stock units at $12.34. The draft counted none of those options because their number is not given. The check counts as many as in 2025 (1.11M, an estimate), which adds 0.55M shares. Second, the Structure shares: $13.4M at the 24 Dec 2026 close, not the $21.3M carried on 30 Sep 2026. Other assets are $48.5M, not $56.4M, and the money to raise is $125M, not $115M. Model value $14.98 to $14.78 a share; after costs $5.75 to $5.69; stress test $12.45 to $12.26; with both $3.40 to $3.37. The reading is unchanged. Kept, after a rebuild: the software line. The 10-Q's research table has $7.0M of outside programme costs, $6.8M of internal costs for discovery, preclinical and clinical development and $20.3M of all other research in Q3 2026, so charging the third part to the software is a judgement the table supports; the line's note now says so and gives the value the other way ($22.53 ($10.59)). The 33% kept, the $450M peak and the 2046 end are estimates with their sensitivities beside them. The yearly spending was run again with the calculator and came to the same $204M: the gap of $187M at today's sales is overhead, drug research, the loss on discovery work and the selling and software research the margin does not yet cover, each counted once. The $73M for fees paid in advance is a one-time amount, not a yearly one. In its first year the model loses $147M before tax, $115M in cash, against $129M a year of cash used by operations in nine months of 2026. Drug discovery revenue is in the spending block and on no line. The zasocitinib and ACCG-2671 amounts are small, risk-weighted and dated in the open. The odds of the two drugs, the catalyst dates and the grades were kept. A news search found nothing new in December 2026 except stock units for three new employees: no FDA decision on zasocitinib and no partner for either drug. Two limits: the method stops charging overhead in 2031.9 while the software line runs to 2046 (with overhead charged on, the value after costs is $1.48); and Q3 2026 was the lowest-cost quarter of the year (at the nine-month rate the value after costs is $4.08). Not confirmed from a primary source by this check: Structure's share price on 30 Sep 2026; that its $12.0M was unpaid on that date; the number of options granted in 2026; the SGR-3515 abstract; ENPICOM's terms.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on these inputs. The market pays $1,547M for the business after cash and other assets, 9.0 times trailing software sales. The model gives the software $785M and the two drugs $5M: $14.78 a share with $4.29 of cash, and $5.69 after costs the lines do not carry. The price reflects faster contract growth in 2026, lower costs, hope for AI in drug design and the drugs it helped create.",
+  "marketFears": [
+   "AI models make physics-based software less needed",
+   "Losses last past 2028",
+   "Drug makers cut research budgets",
+   "No partner comes for the two drugs"
+  ],
+  "closesGap": [
+   {
+    "event": "Full-year 2026 results and 2027 guidance (my estimate of the date)",
+    "date": "2027-03-05"
+   },
+   {
+    "event": "FDA decision on zasocitinib",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Company aim of a positive adjusted EBITDA",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Software growth of 5% a year: $11.84 ($2.96), after costs in brackets.",
+   "Sales end in 2036: $11.89 ($3.00).",
+   "Ten points less kept: $11.80 ($3.53).",
+   "Overhead and research charged to 2036.9, not 2031.9: $0.17 after costs."
+  ],
+  "financing": "I assume $125M of new shares by 2031. The company says its cash lasts at least 24 months, and my schedule agrees: cash and stakes stand at $133M at the end of 2028. It turns negative in 2030. A programme to sell shares at market prices has $241.1M left; none was used in nine months of 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $14.78 a share against $24.27 (-39.1%), $5.69 after costs (-76.6%), $12.26 under the stress test (-49.5%) and $3.37 with both (-86.1%). Growth of 15% a year for ten years gives $19.12 ($9.83). The price needs 19.1% a year before overhead. What would change the reading: contract value growing 15% or more through 2027 with spending per customer rising again, and an operating loss that shrinks as fast as the company plans."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Drug-design software platform",
+  "reason": "Used by all of the top 20 drug makers, renewed at 96% before upgrades, owned, and without a patent cliff. The weak points: it does not yet pay for the company's overhead, spending by existing customers stood still in 2025, and AI models may do the same work for less.",
+  "exclusivityThrough": "No single date: software patents run from 2026 to 2038; I model sales to 2046",
+  "threats": [
+   "AI models that predict binding without physics",
+   "Mergers and budget cuts among large customers",
+   "Rivals with free or open tools"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 204,
+  "annualBasis": "The tracker's rule for companies with products on the market, worked with its calculator. Costs $362.5M a year: Q3 2026 cost of revenue $26.2M, research $34.1M, sales and marketing $10.0M and overhead $20.3M, x 4. Stock pay of $31.7M is inside. Q3 already holds the savings of 2025 and was the lowest quarter of the year: the first half ran at $103.9M a quarter against $90.6M, and nine months at $397.9M a year. Part of the fall is the end of drug trials. Part may be the season: research booked to no programme was $20.3M in the third quarter of both 2025 and 2026, against $22.5M a quarter over nine months of 2026. Revenue $231.4M: trailing software sales of $172.8M (four quarters, because Q4 is far larger than the others), the $50M a year the company calls normal for drug discovery, and $8.6M of grants. The $12.0M Structure milestone is out. Operating result -$131M. The model credits $57M at today's sales and charges $0.7M of development, so the gap today is $187M: overhead ($81.0M), research tied to drug programmes (about $54M after what the model charges), a loss of about $8M on drug discovery work, and about $43M of selling and software research above the shares in the margin. Selling and software research rise by 28 cents for each new dollar of sales, the step that leads from today's costs to the margin's 44% of sales at the peak. The gap is then 2026 $187M, 2027 $186M, 2028 $183M, 2029 $178M, 2030 $171M, 2031 $165M with other costs flat, and 2026 $187M, 2027 $190M, 2028 $192M, 2029 $194M, 2030 $194M, 2031 $194M with the other costs growing 3% a year. To the middle of the two I add $73M, once and not each year: drug discovery fees already in cash but not yet booked ($99.2M less $16.1M not yet received from Novartis), whose release is inside the $50M a year and brings no new money. That gives $204M a year, present value $803M ($10.06 a share). By the letter of the rule, with selling and software research held flat or growing 3%: $192M a year, $6.22 after costs. At the nine-month cost rate: $240M, $4.08. With $80M a year of drug discovery revenue, the 2026 guidance, in place of $50M: $174M, $7.03. Without the $73M: $185M, $6.54. Without stock pay: $172M, $7.12. Set beside reported cash: the lines credit $57M at today's sales and the charge takes $204M, a loss of $147M a year before tax, or $115M in cash once stock pay is added back. Operations used $96.5M of cash in nine months of 2026, $129M at a yearly rate, and $47.6M in Q3, when the least is billed. Operating expense is guided below the $309.5M of 2025; it ran at $257.5M a year at the Q3 rate and $288.9M over nine months, cost of revenue apart.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit. The gap does not close in either case. The company aims for a positive adjusted EBITDA by the end of 2028, but that measure leaves out stock pay. With nothing charged after 2028.9 the value after costs is $10.59; with the charge run to 2036.9 it is $0.17. After 2031.9 nothing outside the lines is charged, though the software line runs to 2046 and needs its overhead for as long: with the $81.0M a year of overhead alone charged on to 2046, the value after costs is $1.48.",
+  "raiseUSDm": 125,
+  "raiseBasis": "Start: cash $342.2M, the $12.0M from Structure and $19.2M from selling the stakes, $373M. Each year: the software profit in the model, less the $204M, plus $31.7M of stock pay that takes no cash, less $5M for equipment (my estimate), no tax. Year-end balance: 2026 $361M, 2027 $244M, 2028 $133M, 2029 $32M, 2030 -$56M, 2031.9 -$123M. The shortfall is $123M, entered as $125M. The engine prices the new shares at the model value ($14.78), below the share price. That flatters the result: with no raise counted the value after costs is $4.73.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted; inputs in the writer's folder (costgap-inputs.json). Revenue 231.4, costs 362.5, stock pay 31.7. Cost on added software sales 50.6%: 23% cost of sales and 27.6% selling and research. The 3% growth applies to $203.3M: every cost but software cost of sales, selling and software research, which grow by the step.",
+  "_checkNote": "Second check, 26 Dec 2026: yearly figure and end year kept; raise $115M to $125M, because the Structure shares that open the cash schedule are now counted at the 24 Dec 2026 close. The cost base was rebuilt from the Q3 2026 statement, whose figures an independent checker confirmed at the source: 26.238 + 34.090 + 10.040 + 20.252 = 90.620 a quarter. The research table was opened again: 6.963 + 6.807 + 20.320 = 34.090. The calculator was run again on the built record and returned $204M to 2031.9. Each part was traced once: overhead, drug research less what the lines charge, the loss on discovery work, grants, and the selling and software research above the margin's share. Drug discovery revenue is here and on no line, and the $12.0M from Structure is out of it. The step for selling and software research is of the kind the Axogen and Omeros records use. The $73M for fees paid in advance is added once to the present value, not each year. The schedule behind the raise was rebuilt and agrees. Not settled: Q3 was the lowest-cost quarter of the year, and how much of that is the season is not known; the nine-month rate is given beside it."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "sgr-1505-b-cell",
+  "drug": "SGR-1505",
+  "indication": "Waldenström macroglobulinemia and other B-cell cancers after earlier treatment",
+  "evidence": "Open-label Phase 1, 72 evaluable patients: responses in 10 of 12 with Waldenström, but 3 of 25 with chronic lymphocytic leukemia and 1 to 2 in each of three lymphomas. Median response 12.5 months.",
+  "vsStandard": "No comparison. After a BTK drug, pirtobrutinib reached 81% in a larger group (search summary; the measures differ).",
+  "mechanism": "MALT1 sits below BTK in the same growth signal, so it can work when BTK drugs no longer do. No MALT1 drug is approved, and none was found past Phase 1.",
+  "path": "No later trial is planned by the company alone. A partner would have to run it. Fast Track and orphan status help in Waldenström.",
+  "risk": "Twelve patients is a small count, the market is small, and BTK degraders are ahead.",
+  "provesIt": {
+   "event": "Phase 1 main data complete (registry); no controlled trial is planned yet",
+   "date": "2027-11-30"
+  },
+  "_note": "The line is worth $3.6M, $0.05 a share. The company's value is its software."
+ }
+}

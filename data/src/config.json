@@ -2257,6 +2257,86 @@
    "week52Low": 4.55,
    "name": "Valneva SE",
    "exchange": "NasdaqGS"
+  },
+  "NBTX": {
+   "price": 21.58,
+   "date": "2026-12-24",
+   "week52High": 57.14,
+   "week52Low": 19.5,
+   "name": "Nanobiotix S.A.",
+   "exchange": "NasdaqGS"
+  },
+  "CBIO": {
+   "price": 21.3,
+   "date": "2026-12-24",
+   "week52High": 27.41,
+   "week52Low": 8.72,
+   "name": "Crescent Biopharma, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "SLGL": {
+   "price": 254.98,
+   "date": "2026-12-24",
+   "week52High": 286.55,
+   "week52Low": 40.1,
+   "name": "Sol-Gel Technologies Ltd.",
+   "exchange": "NasdaqCM"
+  },
+  "SDGR": {
+   "price": 24.27,
+   "date": "2026-12-24",
+   "week52High": 34,
+   "week52Low": 10.945,
+   "name": "Schrödinger, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "JBIO": {
+   "price": 16.78,
+   "date": "2026-12-24",
+   "week52High": 28,
+   "week52Low": 12.45,
+   "name": "Jade Biosciences, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "CTY": {
+   "price": 22.08,
+   "date": "2026-12-24",
+   "week52High": 31.89,
+   "week52Low": 15.81,
+   "name": "City Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "SGP": {
+   "price": 26.27,
+   "date": "2026-12-24",
+   "week52High": 39.92,
+   "week52Low": 17.06,
+   "name": "SpyGlass Pharma, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "KMDA": {
+   "price": 9.01,
+   "date": "2026-12-24",
+   "week52High": 9.35,
+   "week52Low": 6.77,
+   "name": "Kamada Ltd.",
+   "exchange": "NasdaqGS"
+  },
+  "OCS": {
+   "price": 8.34,
+   "date": "2026-12-24",
+   "week52High": 34.475,
+   "week52Low": 6.78,
+   "name": "Oculis Holding AG",
+   "exchange": "NasdaqGM"
+  },
+  "IRLA": {
+   "price": 72.53,
+   "date": "2026-12-24",
+   "week52High": 744,
+   "week52Low": 15.1,
+   "name": "IRulya Therapeutics Inc.",
+   "exchange": "NasdaqCM"
   }
  },
  "categoryMap": {
@@ -2632,6 +2712,16 @@
   "KARD",
   "HROW",
   "OBX",
-  "VALN"
+  "VALN",
+  "NBTX",
+  "CBIO",
+  "SLGL",
+  "SDGR",
+  "JBIO",
+  "CTY",
+  "SGP",
+  "KMDA",
+  "OCS",
+  "IRLA"
  ]
 }

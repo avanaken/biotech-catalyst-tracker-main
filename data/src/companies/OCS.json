@@ -1,0 +1,648 @@
+{
+ "ticker": "OCS",
+ "name": "Oculis Holding AG",
+ "exchange": "NasdaqGM",
+ "hq": "Zug, Switzerland",
+ "website": "https://oculis.com",
+ "status": "independent",
+ "statusNote": "Swiss company, also listed on Nasdaq Iceland. It files Forms 20-F and 6-K and reports in Swiss francs. No takeover approach, merger or strategic review was found in the filing list to 26 Dec 2026. The healthcare investor that bought $50.0M of new shares on 7 Dec 2026 holds 9.0%. A new chief scientific officer was named on 2 Nov 2026, and the director who chaired the pay committee resigned on 30 Sep 2026, citing a personal decision.",
+ "profile": "clinical_stage",
+ "oneLiner": "Oculis has two late-stage drugs, an eye drop for dry eye in people with one genetic variant and an infusion for optic neuritis. The dry eye trial, PREDICT-1, is due to report by the beginning of January 2027, within days of this record: on this model a success makes the shares worth $4.95 and a failure $4.83, against $4.89 today. The 2024 paper that first reported the gene marker the trial selects patients by was retracted at its authors' request.",
+ "whyOnList": "Added on request on 26 Dec 2026. PREDICT-1 reports within days: the model value is $4.89 a share now, $4.95 if it succeeds and $4.83 if it fails. The gene marker that trial tests was first reported in a 2024 paper that its authors had retracted that October, calling the data exploratory; before PREDICT-1 it rests on two small groups, of 12 and about 22 patients. At $8.34 the market value is $561M on 67.33M shares, or $596M on the 71.51M diluted shares used here. Less $296.7M of net cash the market pays $300M for the drugs. The model values privosegtor in optic neuritis at $48.7M (40% odds, $425M of peak sales, launch at the start of 2031) and licaminlimab in dry eye at $4.4M (22%, $300M, the same year), so with the cash the shares come to $4.89 (-41%). Overhead and other costs have a present value of $224.6M; after them and a raise of $95M the value is $2.42 (-71%). For the price to hold at these odds the two drugs would have to sell about $1,660M a year together, 2.3 times the figure used.",
+ "therapeuticAreas": [
+  "Ophthalmology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 8.34,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 561.5,
+  "sharesBasicM": 67.325,
+  "sharesDilutedM": 71.51,
+  "sharesNote": "Basic: 67,325,014 = 61,919,609 outstanding at 30 Sep 2026 (68,123,712 issued less 6,204,103 the company holds itself) plus 5,405,405 sold on 7 Dec 2026. The total is the one the buyer used in its ownership filing; the company has not published its own. Diluted 71.51M: plus 1,484,500 stock units (30 Jun 2026), 0.65M for options and 2,050,000 for the Accure purchase. Options: 2,661,095 that could be exercised at the end of 2025 at an average CHF 5.27 ($6.31 at 1.198 dollars per franc), by the treasury-stock method at $8.34; they include the earnout options at CHF 0.01 (211,148). The other options, about 3.5M of the 6,116,349 open at 30 Jun 2026, cost more than today's price on average (the average of all is CHF 10.22, about $12.24) and add nothing; no table by price was found. The Accure shares are counted in full although part is earned only on milestones and the closing is not confirmed, because the model uses the better terms the purchase brings. Not counted: 1,858,667 public and private warrants at $11.50 (to 2 Mar 2028) and a lender's warrant at $12.17 and $18.64, all above the price. Counts at 30 Sep 2026 could not be read.",
+  "cashUSDm": 300.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and bank deposits of CHF 210.3M at 30 Sep 2026, $252.0M by the company's own conversion (1.198 dollars per franc, the one rate used in this record), plus $48.5M from the share sale of 7 Dec 2026 ($50.0M less an agent's fee of up to 3%; net proceeds are not stated) = $300.5M. This is a sum, not a reported figure, and cash used since September is not deducted. Operations used CHF 54.5M in nine months and about CHF 18.9M (about $23M) in the third quarter. Most deposits are in francs, so the dollar value moves with the franc.",
+  "debtUSDm": 3.8,
+  "debtNote": "No borrowings. The $3.8M is the cash part of the Accure purchase, due at the first closing. Left out, as in the other records: leases of about $3.3M and the warrant liability (CHF 4.7M, not a cash debt). A loan facility of up to CHF 100M was never drawn; by its terms two parts lapsed on 15 Nov 2026 and the third ends on 31 Dec 2026. No extension was found, so it is not counted as money available.",
+  "quarterlyOpexUSDm": 28.3,
+  "runwayGuidance": "8 Dec 2026: cash into 2030, after the $50.0M sale (3 Nov 2026: into the second half of 2029). The 7 Dec release names optic neuritis, optic nerve stroke and MS relapses as fully funded into 2030. Dry eye is not in that list, although the drug is among the uses of the money.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 35.34,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 26 Dec 2026): 10 analysts, average target $35.34, range $17.05 to $40.34; the latest change, on 16 Dec 2026, was a cut from $20 to $17, and many of the others look older than the fall. The tracker's first-pass row holds a sales consensus of $277M in 2030 and $950M in 2032 from a data service (not checked). No product sales; the only income is Icelandic research tax credits (CHF 0.5M in nine months)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing is counted. OCS-01 has no value here: no filing is planned. ACT-02, before human trials, comes with the Accure purchase and has no value line. Tax losses: CHF 106.9M carried forward without a tax asset at the end of 2025 (annual report), not valued. The company's average tax rate was 12.8% in 2025; the engine taxes every line at 21%, which is cautious for a Swiss company.",
+ "thesis": {
+  "bull": [
+   "In a placebo-controlled Phase 2 trial, patients with optic neuritis on privosegtor and steroids read 18 more low-contrast letters at three months than those on steroids alone (two-sided P=0.004, nominal).",
+   "The FDA gave privosegtor Breakthrough status in January 2026 and agreed the design of PIONEER-1 in May 2026. No drug is approved to protect the optic nerve.",
+   "PREDICT-1 is a full test of the dry eye gene marker in 176 patients and reports within days.",
+   "About $300.5M of cash with the December sale and no loans; the company says it lasts into 2030.",
+   "A specialist fund paid $9.25 a share for $50.0M of new stock on 7 Dec 2026, 11% above today's price."
+  ],
+  "bear": [
+   "Before PREDICT-1 the gene marker rested on 12 patients in one trial and about 22 in another. The paper that reported it was retracted in 2024 at its authors' request, because the data were exploratory.",
+   "Even a win in PREDICT-1 leaves at least one trial on the signs of dry eye, and three more trials in management's base case.",
+   "Vision was a secondary measure in the optic neuritis trial, with about 31 patients in the comparison. A larger trial of another nerve-protecting drug, erythropoietin, failed on the same letter chart.",
+   "PIONEER-2, needed for the filing, slipped from late 2026 to the second quarter of 2027.",
+   "The granted patents on both drugs run out in 2031.",
+   "OCS-01 failed two Phase 3 trials in 2026; patients on the vehicle gained more letters than those on the drug."
+  ],
+  "keyDebate": "What are the two drugs worth beside $296.7M of net cash? The market pays $300M for them; the model finds $53.1M, and sets $224.6M of overhead against it. PREDICT-1 will move the news more than the value: a win adds $0.06 a share here, because the dry eye market pays little per patient, the drug costs a lot to make and owes royalties, and more trials follow. The larger question is privosegtor, which reports around the end of 2027: with approval certain the shares are worth $7.82."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-05",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "By the beginning of January 2027 (guided)",
+   "certainty": "guided",
+   "event": "PREDICT-1: main result of licaminlimab in dry eye, in patients with the TNFR1 genotype",
+   "assetId": "licaminlimab-dry-eye",
+   "type": "Phase 2b/3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Eye discomfort at Day 29 clearly lower than on the vehicle in genotype patients (P below 0.05, ideally a gap of 8 points or more on the 100-point scale), and little effect in the others, which would prove the marker.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_2.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By 28 Feb and 31 Mar 2027 (contract dates)",
+   "certainty": "guided",
+   "event": "Accure purchase: closings for privosegtor and ACT-02, if not already done",
+   "assetId": "privosegtor-optic-neuritis",
+   "type": "Deal closing",
+   "importance": "medium",
+   "winLooksLike": "Both close on the published terms, which ends milestones of up to $110.9M and royalties up to the low to mid teens.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526341298/project_axis_6-k.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided)",
+   "certainty": "guided",
+   "event": "PIONEER-2 starts: privosegtor in optic neuritis linked to MS, about 210 patients",
+   "assetId": "privosegtor-optic-neuritis",
+   "type": "Trial start",
+   "importance": "medium",
+   "winLooksLike": "First patient by the end of June 2027. The date was the fourth quarter of 2026 until November.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "September 2027 (registry)",
+   "certainty": "estimated",
+   "event": "Rival: Dompe's cenegermin nasal spray in optic nerve stroke (NAION), Phase 3 primary completion",
+   "assetId": "",
+   "type": "Rival trial",
+   "importance": "low",
+   "winLooksLike": "For Oculis, a result that shows the disease can be treated and leaves room for a second drug.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07453888"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027 (guided)",
+   "certainty": "guided",
+   "event": "PIONEER-3 opens its first site: privosegtor in MS relapses that affect movement, Phase 2/3; no line in the model",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "winLooksLike": "The trial opens on time with its size published.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Around year-end 2027 (third-party transcript)",
+   "certainty": "guided",
+   "event": "PIONEER-1: main result of privosegtor in optic neuritis",
+   "assetId": "privosegtor-optic-neuritis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A clearly larger share of patients gain 15 low-contrast letters at three months than on steroids alone, with less thinning of the retina's nerve layer.",
+   "sourceUrl": "https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "privosegtor-optic-neuritis",
+   "drug": "Privosegtor",
+   "brand": "none yet",
+   "codes": "OCS-05; ACT-01; BN201",
+   "indication": "Acute optic neuritis (inflammation of the optic nerve)",
+   "modality": "small molecule (peptoid)",
+   "target": "SGK2 (as named in the Phase 1 paper)",
+   "mechanism": "A small molecule infused once a day for five days on top of high-dose steroids. It is meant to keep nerve cells alive while the optic nerve is inflamed. The Phase 1 paper says it binds SGK2, an enzyme in cell survival. No approved drug works this way.",
+   "stage": "Phase 3",
+   "stageDetail": "PIONEER-1 (NCT07623668): about 210 patients, two on drug for each on placebo, all on steroids, ages 18 to 50, first episode, treated within 12 days; first patient August 2026; registry primary completion December 2027; the registry listed four sites when last verified in August 2026. PIONEER-2, about 210 patients with optic neuritis linked to MS, starts in Q2 2027 (the fourth quarter of 2026 until November), is not yet on the registry and is also needed for the filing. No count of patients enrolled in PIONEER-1 has been published.",
+   "designations": "FDA Breakthrough Therapy (January 2026); EMA PRIME (spring 2026); orphan status in the US and EU for optic neuritis only; FDA special protocol agreement on PIONEER-1 (May 2026). All from company statements.",
+   "rights": "Licensed from Accure in 2022. On 10 Aug 2026 Oculis agreed to buy the drug and ACT-02 for $3.8M in cash and up to 2,050,000 shares. That ends the Accure milestones (up to $110.9M) and royalties (mid-single digit to low to mid teens) and leaves low single-digit royalties to academic licensors. The purchase is signed; whether it has closed is not confirmed. This record uses the new terms and counts their price in full.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "My estimate; no price, cost or sales plan has been published. 100 less about 5 for making and shipping, 24 for a specialist sales force calling on hospitals and nerve-eye specialists, 10 for overhead and later studies, and 3 for the academic royalties. If the Accure purchase does not close, the old royalties would take about six points more. The first-pass row uses 60%.",
+   "peakSalesUSDm": 425,
+   "peakSalesBasis": "My estimate, for about 2036. US cases: Olmsted County, Minnesota finds 3.9 per 100,000 people a year and the UK 3.7, which for about 340M people is about 13,000. The company says more than 30,000, and shows claims data for about 90,000. I take 18,000 attacks a year: the two studies count first attacks, and repeat attacks come on top (in the Olmsted County study most patients with the two antibody-linked forms had more than one). About 60% are adults who reach a specialist in time and can have the drug (10,800); the trials take only patients treated within 12 days. Of those 45% get it (about 4,900), since many recover well on steroids and insurers will ask for severe cases first. At about $75,000 net for one course that is $365M. The company sizes its market at $100,000, which it calls the lowest US price for such drugs. Europe and other countries add about $60M at much lower prices: $425M, about 4,900 US patients a year. Range: $200M if use is held to severe cases, $1,100M if the company's 30,000 patients are right and half get it. Company claim: more than $7B for optic neuritis and optic nerve stroke together, which is a total market, not a forecast.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 5,
+   "loeYear": 2038.0,
+   "loeBasis": "Seven years of US orphan exclusivity from an approval at the start of 2031. The granted patents on the molecule end in 2031, or 2036 at best with an extension (2024 annual report, a search extract; not confirmed at the source); no extension is counted, as none can be requested before approval. Applications on dosing and combined use would run to 2040 if granted; with one of them holding to mid-2040 the value is $5.51 a share. A small molecule loses its sales fast once copies arrive. Orphan status covers optic neuritis only.",
+   "remainingDevCostUSDm": 115,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up: the Phase 2 trial was blinded and placebo-controlled, the vision gain was large and seen at three and six months, the nerve layer thinned 43% less (one-sided P of about 0.05, short of the usual two-sided test), and the FDA has agreed the trial design. Down, by more: vision was one of many secondary measures (the main goal was heart safety), the comparison at the chosen dose rested on about 31 patients, and all P values are nominal. The main Phase 3 measure, the share of patients gaining 15 letters, is different from the average gain in Phase 2, and patients on steroids alone also recover much of their sight. Earlier drugs failed here: erythropoietin in 108 patients showed no gain on the same low-contrast chart (Phase 3, 2021), and opicinumab in 82 missed its main goal (Phase 2, 2017). And two trials must succeed, not one. 55% for PIONEER-1, 80% for PIONEER-2 if the first works, 90% for safety, manufacture and review: 40%. A PIONEER-1 success would lift the odds to 73%.",
+   "keyTrial": "PIONEER-1, NCT07623668: 3 mg/kg a day for five days plus 1 g a day of methylprednisolone, against placebo plus the same steroid. Main measure: share of patients gaining at least 15 letters on a low-contrast chart at three months. Safety is followed to month 12. No assumption about the size of the effect was found.",
+   "efficacy": "ACUITY (NCT04762017, 36 patients randomised, 33 analysed): at 3 mg/kg against placebo, +18.2 low-contrast letters at three months (two-sided nominal P=0.004) and +14.8 at six months (P=0.012). The retina's nerve cell layer thinned 43% less at three and six months (one-sided nominal P=0.049 and 0.052). Two blood markers of nerve damage rose less on the drug in 29 patients (no P values).",
+   "safety": "In ACUITY no side effect led to stopping the drug (company). Rates by group were not found. Phase 1, 48 healthy volunteers: no serious side effects on the drug.",
+   "evidenceGaps": "Not found: trial size assumptions, enrolment so far (the sources conflict even on the number of open sites), side effects by group, patent dates at the source, price, any filing date.",
+   "nextCatalyst": "PIONEER-1 main result, around year-end 2027 (third-party transcript); at the pace of earlier trials in this disease it would come in 2028.",
+   "competition": "High-dose steroids speed recovery but do not change the final result. No company-run Phase 3 of a nerve-protecting drug in optic neuritis was found in the registry pages read. Smaller or academic trials: efgartigimod (20 patients), clemastine (90) and early plasma exchange (Phase 3, 382, primary completion April 2029).",
+   "categoryName": "Acute optic neuritis",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "High-dose methylprednisolone (standard care); early plasma exchange (academic Phase 3); clemastine (academic Phase 2); efgartigimod (pilot Phase 2)",
+   "risks": [
+    "PIONEER-1 does not repeat the gain seen in about 31 patients",
+    "PIONEER-2 enrols slowly and moves the launch past the start of 2031",
+    "Patent applications are not granted, and copies arrive when orphan protection ends",
+    "Insurers limit it to the worst cases because many patients recover on steroids"
+   ],
+   "sources": [
+    {
+     "name": "Oculis R&D Day slides (6-K Exhibit 99.1; trial designs, Phase 2 data, timelines, dry eye funnel)",
+     "date": "2026.12.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm"
+    },
+    {
+     "name": "R&D Day transcript (third party, not a primary document; trials needed before filing, PIONEER dates)",
+     "date": "2026.12.08",
+     "url": "https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07623668 (PIONEER-1, privosegtor)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07623668"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04762017 (ACUITY, privosegtor)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT04762017"
+    },
+    {
+     "name": "Oculis Q3 2026 management discussion (6-K Exhibit 99.2; research cost by drug, stock pay, regulators)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm"
+    },
+    {
+     "name": "Oculis 6-K: purchase of privosegtor and ACT-02 from Accure",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526341298/project_axis_6-k.htm"
+    },
+    {
+     "name": "Oculis annual report 2025, commitments note (Novartis and Accure licences)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/R26.htm"
+    },
+    {
+     "name": "Oculis annual report 2024, Form 20-F (patent dates; read as a search extract)",
+     "date": "2025.03.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm"
+    },
+    {
+     "name": "Sci Rep 2023: Phase 1 of the drug now called privosegtor (PubMed 36991169)",
+     "date": "2023.03",
+     "url": "https://doi.org/10.1038/s41598-023-32278-0"
+    },
+    {
+     "name": "Am J Ophthalmol 2020;220:110: optic neuritis incidence, Olmsted County (PubMed 32707199)",
+     "date": "2020.12",
+     "url": "https://doi.org/10.1016/j.ajo.2020.07.014"
+    },
+    {
+     "name": "JAMA Neurol 2020: optic neuritis incidence in the UK",
+     "date": "2020.10.05",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7536630"
+    },
+    {
+     "name": "Lancet Neurol 2021;20:991: erythropoietin in optic neuritis, TONE (PubMed 34800417)",
+     "date": "2021.12",
+     "url": "https://doi.org/10.1016/S1474-4422(21)00322-7"
+    },
+    {
+     "name": "Lancet Neurol 2017;16:189: opicinumab in optic neuritis, RENEW (PubMed 28229892)",
+     "date": "2017.03",
+     "url": "https://doi.org/10.1016/S1474-4422(16)30377-5"
+    }
+   ]
+  },
+  {
+   "id": "licaminlimab-dry-eye",
+   "drug": "Licaminlimab",
+   "brand": "none yet",
+   "codes": "OCS-02",
+   "indication": "Dry eye disease in patients with the TNFR1 genotype",
+   "modality": "antibody fragment (eye drop)",
+   "target": "TNF-alpha",
+   "mechanism": "An eye drop holding a small piece of an antibody that blocks TNF-alpha, a signal that drives inflammation. The company believes it works best in people with one version of a gene for a TNF receptor (TNFR1), found by a laboratory test.",
+   "stage": "Phase 3",
+   "stageDetail": "PREDICT-1 (NCT07548632), Phase 2b/3: 176 patients, finished; primary completion 27 Oct 2026, result due by the beginning of January 2027. It counts as a trial meant to support approval, but it covers symptoms only. FDA guidance is to show a benefit on both signs and symptoms: management expects at least one trial on signs, and in its base case two of each (third-party transcript).",
+   "designations": "None found.",
+   "rights": "Licensed from Novartis (first signed with Alcon, December 2018). Up to $97.0M of milestones remain and none has been reached; the triggers are not disclosed. Royalties: the company's documents conflict, from mid-single digit to mid teens (April 2026) or high single digit to low teens (annual report note). This record uses the wider range, about 11% on average.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate. 100 less about 15 for making a costly protein drop given three times a day (the annual report calls it costly and slow to make), 11 for the Novartis royalty and 1 for its sales milestones, 30 for selling to eye doctors and paying for the gene test, and 8 for overhead. The tracker uses 44% for Vevye, a cheaper dry eye drop with a sales force in place. The first-pass row uses 50%. The company has no sales force; a partner would leave it a royalty instead.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, for about 2037. The company counts about 1.5M US patients with moderate to severe dry eye and the genotype, out of 10M. Only 13% of patients get prescription treatment, and 90% stop within a year (company figures). About 65,000 patient-years of treatment, 4% of the 1.5M, at about $3,900 net a year is $254M, and other countries add $46M: $300M. With so many stopping, 65,000 patient-years means more than 100,000 people starting each year; about one patient in six carries the genotype (13% to 19% on the company's figures), so more than 600,000 would have to be tested each year. Price: the company shows $7,700 to $12,000 a year before discounts. No rival's price after discounts was found. $3,900 is half of the low end of that range, my estimate, and still well above the tracker's figure for Vevye, a cyclosporine drop, of about $1,150 a patient a year (Harrow record). The first draft used $4,600 and $350M. For scale: Miebo sold $119M in the third quarter of 2026 and Xiidra about $89M (search extract), both open to every patient; the tracker gives Vevye a peak of $400M. Range: $150M if testing stays a barrier, $800M if the effect is as large as in the first small group.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 6,
+   "loeYear": 2043.0,
+   "loeBasis": "Twelve years of US biologic exclusivity from the start of 2031 (general law). The core patents from Novartis end in 2031 and the one on choosing patients by genotype in 2037 (annual reports for 2024 and 2023, search extracts; not confirmed at the source).",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%, cut hard because the evidence is that of a Phase 2 drug (about 25%) with several trials to go. Was the marker planned? In the first trial (134 patients) looking at genes was a planned exploratory aim: seven variants were tested and one stood out, in 4 patients on the drug and 8 on the vehicle. In the second, RELIEF (122 patients), the genotype group was planned in advance (trade press), with 12 against 10 patients on the slide, and its interval excludes zero only at the 90% level. The first finding's paper was retracted at the authors' request in October 2024. The notice, confirmed in PubMed, says the data were exploratory and that the authors would wait for more before drawing conclusions; no error is named. That takes away the only peer-reviewed support for the marker but changes no data, and the odds here never leaned on the paper. PREDICT-1: 50%. The drug did beat its vehicle on this same measure in all patients (4.3 points, P=0.041). If the genotype group does only that well, about 117 patients give roughly even odds of a significant result; with a true gap of about 7 points the odds are 90% (my arithmetic, on that trial's spread). A real gene effect lifts the odds, and a first result that flattered the drug lowers them. After a win: 44% for the rest, since RELIEF found no clear effect on signs in all patients, and the FDA has refused reproxalap for dry eye three times. 50% x 44% = 22%. A win lifts the odds to 44%.",
+   "keyTrial": "PREDICT-1, NCT07548632: 60 mg/mL three times a day against vehicle. Main measure: change in the global eye discomfort score at Day 29 in patients with the genotype; the same in all patients comes second. About two thirds of the 176 carry it, about 59 a group (my arithmetic). The slides speak of six weeks of treatment, the registry of 29 days.",
+   "efficacy": "Phase 2a (134 patients): discomfort fell 7.9 points against 3.6 on the vehicle at Day 29 (P=0.041); in the genotype group the gap was 28.4 points, in 4 against 8 patients. RELIEF (122 patients), staining of the lower cornea at Day 43: -0.12 against vehicle in all patients (90% interval -0.378 to 0.134, no clear effect) and -0.59 in the genotype group (90% interval -1.165 to -0.017).",
+   "safety": "RELIEF: irritation at the site 8.2%, itching 3.3%, no serious side effects from treatment. Little drug reaches the blood.",
+   "evidenceGaps": "Not found: the PREDICT-1 result (searched on 26 Dec 2026), its size assumptions, FDA's view of the number of trials in a primary source, net prices of rivals, cost of goods, the milestone triggers.",
+   "nextCatalyst": "PREDICT-1 main result, by the beginning of January 2027.",
+   "competition": "Sold today: cyclosporine drops (Restasis and its generics, Cequa, Vevye), Xiidra, Miebo, Tyrvaya, Eysuvis and Tryptyr (Alcon, launched in July 2025). Aldeyra's reproxalap was refused a third time on 16 Mar 2026 and is under appeal. In Phase 3: CAM-101 and, in China, OT202 and VVN001. None picks patients by a gene.",
+   "categoryName": "Dry eye disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Miebo (Bausch + Lomb); Xiidra (Bausch + Lomb); Vevye (Harrow); Restasis and generics; Tryptyr (Alcon); reproxalap (Aldeyra; refused, under appeal)",
+   "risks": [
+    "PREDICT-1 fails, and the gene marker with it",
+    "It wins on symptoms but the trials on signs fail",
+    "Eye doctors do not order a gene test for a disease they treat by trial and error",
+    "The drug costs too much to make at dry eye prices",
+    "Novartis royalties and milestones take a large share"
+   ],
+   "sources": [
+    {
+     "name": "Oculis R&D Day slides (6-K Exhibit 99.1; trial designs, Phase 2 data, timelines, dry eye funnel)",
+     "date": "2026.12.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm"
+    },
+    {
+     "name": "Oculis R&D Day release (6-K Exhibit 99.2; PREDICT-1 date, runway into 2030)",
+     "date": "2026.12.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_2.htm"
+    },
+    {
+     "name": "R&D Day transcript (third party, not a primary document; trials needed before filing, PIONEER dates)",
+     "date": "2026.12.08",
+     "url": "https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07548632 (PREDICT-1, licaminlimab)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07548632"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05896670 (RELIEF, licaminlimab)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05896670"
+    },
+    {
+     "name": "Clin Ophthalmol 2022;16:2167: licaminlimab Phase 2a (PubMed 35821785)",
+     "date": "2022.07.06",
+     "url": "https://doi.org/10.2147/OPTH.S366836"
+    },
+    {
+     "name": "Cornea 2024;43:e36: genotype and response to licaminlimab (PubMed 38416549; RETRACTED)",
+     "date": "2024.02.28",
+     "url": "https://doi.org/10.1097/ICO.0000000000003510"
+    },
+    {
+     "name": "Cornea 2024;43:e43: retraction notice, at the authors' request",
+     "date": "2024.10.01",
+     "url": "https://doi.org/10.1097/ICO.0000000000003640"
+    },
+    {
+     "name": "HCPLive: RELIEF results; genotype group prespecified (trade press)",
+     "date": "2024.06.10",
+     "url": "https://www.hcplive.com/view/relief-licaminlimab-improves-signs-dry-eye-disease-phase-2b-trial"
+    },
+    {
+     "name": "Ophthalmology Management: RELIEF genotype analyses shown at ARVO 2025 (trade press)",
+     "date": "2025",
+     "url": "https://ophthalmologymanagement.com/news/2025/data-presented-at-arvo-highlight-licaminlimab-in-the-treatment-of-ded"
+    },
+    {
+     "name": "Oculis annual report 2025, commitments note (Novartis and Accure licences)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/R26.htm"
+    },
+    {
+     "name": "Oculis 6-K exhibit of April 2026 (royalty ranges, milestones in dollars)",
+     "date": "2026.04.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526166790/ocs-ex99_4.htm"
+    },
+    {
+     "name": "Oculis annual report 2024, Form 20-F (patent dates; read as a search extract)",
+     "date": "2025.03.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm"
+    },
+    {
+     "name": "Oculis annual report 2023, Form 20-F (biomarker patent date; read as a search extract)",
+     "date": "2024.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm"
+    },
+    {
+     "name": "Oculis 6-K exhibit of August 2026 (risk factors: companion test, OCS-01's future)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_4.htm"
+    },
+    {
+     "name": "Bausch + Lomb Q3 2026 release (Miebo sales)",
+     "date": "2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001860742/000186074226000108/ex991q3-2026.htm"
+    },
+    {
+     "name": "Aldeyra 8-K: appeal over reproxalap (read as a search extract)",
+     "date": "2026.12.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341235/000119312526491550/aldx-20261207.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Oculis R&D Day slides (6-K Exhibit 99.1; trial designs, Phase 2 data, timelines, dry eye funnel)",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm"
+  },
+  {
+   "name": "Oculis R&D Day release (6-K Exhibit 99.2; PREDICT-1 date, runway into 2030)",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_2.htm"
+  },
+  {
+   "name": "R&D Day transcript (third party, not a primary document; trials needed before filing, PIONEER dates)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/"
+  },
+  {
+   "name": "Oculis Q3 2026 interim statements (6-K Exhibit 99.1; balance sheet, costs, shares)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm"
+  },
+  {
+   "name": "Oculis Q3 2026 management discussion (6-K Exhibit 99.2; research cost by drug, stock pay, regulators)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm"
+  },
+  {
+   "name": "Oculis Q3 2026 results release (6-K Exhibit 99.3; cash in dollars)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_3.htm"
+  },
+  {
+   "name": "Oculis release: $50.0M share sale at $9.25",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526489659/ocs-ex99_1.htm"
+  },
+  {
+   "name": "Schedule 13G of the December buyer (67,325,014 shares outstanding)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526495957/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Oculis half-year accounts, equity awards note (options, stock units, earnout options)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/R13.htm"
+  },
+  {
+   "name": "Oculis half-year accounts, financing note (loan facility, lender's warrant)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/R10.htm"
+  },
+  {
+   "name": "Oculis annual report 2025, Exhibit 2.5 (warrant terms)",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-ex2_5.htm"
+  },
+  {
+   "name": "Oculis annual report 2025, Form 20-F (exclusivity, manufacture, rivals)",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm"
+  },
+  {
+   "name": "Oculis annual report 2025, commitments note (Novartis and Accure licences)",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/R26.htm"
+  },
+  {
+   "name": "Oculis 6-K exhibit of April 2026 (royalty ranges, milestones in dollars)",
+   "date": "2026.04.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526166790/ocs-ex99_4.htm"
+  },
+  {
+   "name": "Oculis 6-K: purchase of privosegtor and ACT-02 from Accure",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526341298/project_axis_6-k.htm"
+  },
+  {
+   "name": "Oculis slides: DIAMOND-1 and DIAMOND-2 results of OCS-01",
+   "date": "2026.06.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm"
+  },
+  {
+   "name": "Oculis 6-K exhibit of August 2026 (risk factors: companion test, OCS-01's future)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_4.htm"
+  },
+  {
+   "name": "Oculis annual report 2024, Form 20-F (patent dates; read as a search extract)",
+   "date": "2025.03.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm"
+  },
+  {
+   "name": "Oculis annual report 2023, Form 20-F (biomarker patent date; read as a search extract)",
+   "date": "2024.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm"
+  },
+  {
+   "name": "Oculis release: FDA clears the MS relapse application (repost)",
+   "date": "2026.11.16",
+   "url": "https://finviz.com/news/422888/oculis-announces-fda-ind-clearance-enabling-acceleration-of-privosegtor-development-program-in-acute-multiple-sclerosis-relapses"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07548632 (PREDICT-1, licaminlimab)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07548632"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05896670 (RELIEF, licaminlimab)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05896670"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07623668 (PIONEER-1, privosegtor)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07623668"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04762017 (ACUITY, privosegtor)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT04762017"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07453888 (cenegermin in NAION, Phase 3)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07453888"
+  },
+  {
+   "name": "Clin Ophthalmol 2022;16:2167: licaminlimab Phase 2a (PubMed 35821785)",
+   "date": "2022.07.06",
+   "url": "https://doi.org/10.2147/OPTH.S366836"
+  },
+  {
+   "name": "Cornea 2024;43:e36: genotype and response to licaminlimab (PubMed 38416549; RETRACTED)",
+   "date": "2024.02.28",
+   "url": "https://doi.org/10.1097/ICO.0000000000003510"
+  },
+  {
+   "name": "Cornea 2024;43:e43: retraction notice, at the authors' request",
+   "date": "2024.10.01",
+   "url": "https://doi.org/10.1097/ICO.0000000000003640"
+  },
+  {
+   "name": "HCPLive: RELIEF results; genotype group prespecified (trade press)",
+   "date": "2024.06.10",
+   "url": "https://www.hcplive.com/view/relief-licaminlimab-improves-signs-dry-eye-disease-phase-2b-trial"
+  },
+  {
+   "name": "Ophthalmology Management: RELIEF genotype analyses shown at ARVO 2025 (trade press)",
+   "date": "2025",
+   "url": "https://ophthalmologymanagement.com/news/2025/data-presented-at-arvo-highlight-licaminlimab-in-the-treatment-of-ded"
+  },
+  {
+   "name": "Sci Rep 2023: Phase 1 of the drug now called privosegtor (PubMed 36991169)",
+   "date": "2023.03",
+   "url": "https://doi.org/10.1038/s41598-023-32278-0"
+  },
+  {
+   "name": "Am J Ophthalmol 2020;220:110: optic neuritis incidence, Olmsted County (PubMed 32707199)",
+   "date": "2020.12",
+   "url": "https://doi.org/10.1016/j.ajo.2020.07.014"
+  },
+  {
+   "name": "JAMA Neurol 2020: optic neuritis incidence in the UK",
+   "date": "2020.10.05",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7536630"
+  },
+  {
+   "name": "Lancet Neurol 2021;20:991: erythropoietin in optic neuritis, TONE (PubMed 34800417)",
+   "date": "2021.12",
+   "url": "https://doi.org/10.1016/S1474-4422(21)00322-7"
+  },
+  {
+   "name": "Lancet Neurol 2017;16:189: opicinumab in optic neuritis, RENEW (PubMed 28229892)",
+   "date": "2017.03",
+   "url": "https://doi.org/10.1016/S1474-4422(16)30377-5"
+  },
+  {
+   "name": "Bausch + Lomb Q3 2026 release (Miebo sales)",
+   "date": "2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001860742/000186074226000108/ex991q3-2026.htm"
+  },
+  {
+   "name": "Aldeyra 8-K: appeal over reproxalap (read as a search extract)",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001341235/000119312526491550/aldx-20261207.htm"
+  },
+  {
+   "name": "StockAnalysis forecast page (secondary; analyst targets)",
+   "date": "2026.12.26",
+   "url": "https://stockanalysis.com/stocks/ocs/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily and weekly closes for OCS (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/OCS?range=1y&interval=1wk"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files (finances; drugs, trials and markets), a separate source check the same day, and pages the writer opened (journal records, share prices, analyst targets, awards note, stock pay). Second-checked the same day (see the last paragraph). The dry eye result is due within days and will date this record.\n\nModel check (engine run on these inputs, valuation date 2026.9, 12% because the company sells nothing, tax 21%, price $8.34, the 24 Dec 2026 close): privosegtor $48.7M (profits $349.6M before odds, development $91.2M), licaminlimab $4.4M (profits $236.4M, development $47.6M), plus net cash $296.7M = equity $349.8M; $4.89 per diluted share (-41%). After costs $2.42 (-71%; spending with a present value of $224.6M, and the $95M raise as 19.4M new shares at $4.89, the model value, because the price is above it). Stress test $3.55 (-57%); stress test after costs $1.37 (-84%).\n\nWhat the market pays for. The diluted shares are worth $596M. With $3.8M still owed to Accure, less $300.5M of cash, the drugs are priced at $300M. The model finds $53.1M in them, which leaves $247M. A holder also pays for the spending the model leaves out ($224.6M), so the drugs have to be worth $524M to support the price. Model value equals the price at combined peak sales of $1,660M (2.3 times the figure used: $970M for privosegtor and $690M for licaminlimab), or $2,510M after costs. From privosegtor alone it takes $1,170M; from licaminlimab alone $1,720M. At the sales used here even certainty for privosegtor gives $7.82, just short of the price. With both approvals certain the price needs $600M together.\n\nWhat happened to the shares (daily and weekly closes, secondary source). They peaked at $34.48 in the week of 11 May 2026. On 29 May, when both DIAMOND trials of OCS-01 were reported as missed, they closed at $22.70, down 23% from $29.65. The next trading day, 1 June, when the company filed slides showing that vehicle patients had gained more letters than those on the drug, they closed at $14.51, down 36%, and at $11.21 on 5 June. So the failure took about 62% in a week. They recovered to about $14 in early July, then slid to $7.06 on 20 Nov; no single cause was found for that second fall. They closed at $8.34 on 24 Dec.\n\nPREDICT-1. Success (odds to 44%, full $120M of development, raise worked out again): $4.95 ($2.77 after costs). Failure (line removed, its money not spent): $4.83 ($1.98). The share price may move far more than that. If a win brought odds of 60% the value would be $5.48 ($3.23).\n\nSensitivities (value a share, then after costs). Licaminlimab approved for certain $6.81 and $4.42; failed $4.83 and $1.98; odds 15% $4.66 and $2.22; peak sales halved $4.53 and $2.10, doubled $5.62 and $3.08. Privosegtor's odds halved to 20% $3.91 and $1.57; at the plain Phase 3 base rate of 60% $5.87 and $3.31; certain $7.82 and $5.14; after a PIONEER-1 success (73%) $6.50 and $3.90; failed with its development spent $2.94 and $0.77; peak sales halved $3.91 and $1.57, doubled $6.85 and $4.22; exclusivity to mid-2040 $5.51 and $2.98, to 2036 $4.25 and $1.86. Both approvals certain $9.74 and $6.96. Both peaks doubled $7.57 and $4.90. Launches and exclusivity a year later (spending a year longer, raise $130M) $4.71 and $2.20. Margins ten points lower $4.35 and $1.94, higher $5.44 and $2.91. Discount rate 10.5% (the commercial-stage rate, one and a half points lower) $5.22 and $2.62; 13.5% $4.62 and $2.27. After costs only: yearly spending 20% higher ($61.2M, raise $160M) $2.31; 20% lower ($40.8M, raise $35M) $2.61; the raise sold at half the share price (22.8M shares) $2.34. If the Accure purchase never closes (old royalties, about $25M more development, no new shares): $4.60 and $2.25.\n\nWhy licaminlimab's development is entered at half. The full programme after a win is about $120M. None of it is committed, and the company decides after PREDICT-1, so the line carries $60M, the cost times the 50% odds of a win. The engine charges a Phase 3 drug's development in full whatever happens; entering $120M would charge money that a failure in January would save. On that harder footing the line is worth -$43.1M and the shares $4.23 ($2.15). The success case above uses the full figure; the company page's own figures for a hit and a miss use $60M for both, so they overstate both the loss on a failure and the gain on a success. The second check kept it. The engine weights development by the odds only for a drug entered as Phase 1 or Phase 2, so nothing is weighted twice here, and the tracker's reviewed records treat a trial that nobody has committed to in the same way: the Summit record carries 30% of the cost of such a trial, and the Monopar record weights its remaining cost by hand at about 60%. Entered as Phase 2 with the full $120M, which the engine would charge at 64%, the shares would be worth $4.71.\n\nDevelopment, my estimates (no budget by trial is published). Privosegtor $115M: the rest of PIONEER-1 $30M, PIONEER-2 $45M, commercial manufacture $20M, supporting studies $12M, filing $8M. Check: the drug cost CHF 6.5M in the third quarter, about $31M a year, which over the 4.1 years to launch would be about $127M; the build-up is a little lower because spending falls once the trials are done. Licaminlimab $120M: three trials with about 450 patients $35M (management puts the whole programme at 600 to 650 patients), long-term safety $15M, manufacture at scale $30M, gene test $8M, filing $7M, and $25M of the Novartis milestones, an assumption because the triggers are not disclosed.\n\nTiming. PIONEER-1 is guided to around the end of 2027 (transcript), which needs 210 patients in about 13 months. The three earlier trials in this disease were much slower: TONE took 108 patients in 35 months at 12 centres, RENEW 82 at 33 sites in a trial that ran 22 months in all, and the drug's own Phase 2 trial, ACUITY, 36 at four sites in a trial that ran 43 months: at most about 0.3 patients a site a month. At the best of those rates, and with the 50 or more sites the company aims for (transcript) all open, PIONEER-1 fills in early 2028. PIONEER-2 starts in Q2 2027 and on the same footing fills around the end of 2028 and reports in the first half of 2029. A filing around the end of 2029 and a priority review give approval in the second half of 2030, and the launch is entered at the start of 2031; the first draft had mid-2030, on the company's dates. Licaminlimab: FDA meeting in 2027, trials to 2029, filing in early 2030, launch at the start of 2031. The company gives no filing date for either.\n\nLeft out of the model, value and cost alike: privosegtor in MS relapses (PIONEER-3, Phase 2/3, first site guided for Q4 2027, size not set) and in optic nerve stroke, NAION (PIONEER-4, 2027 to 2028, design not final). Neither trial is running or about to start, and neither has patient data. Dompe's cenegermin is ahead in NAION (Phase 3, 272 patients, primary completion September 2027). As a guide only: a relapse line with $600M of peak sales, 20% odds, $120M of cost and a launch in 2032 would be worth $10.4M, taking the value to $5.04 ($3.07 after costs, raise $215M). The company says its cash pays for these trials too, so its real spending will be higher than the figure here.\n\nOCS-01, the steroid drop, has no line. Week 52 in diabetic macular edema: +1.2 letters against +5.1 on vehicle in DIAMOND-1 and +4.6 against +5.2 in DIAMOND-2, neither significant; the retina did become thinner. No FDA filing is planned for that use; other uses, regions or a third party are undecided. In inflammation after cataract surgery one trial finished in 2023 and the second was stopped when a third party's administrative error made it unusable; no filing is planned or dated. A 28-patient outside trial in macular edema from uveitis runs to 2027.\n\nCounted once: the December sale is in the cash and its shares in the count; the Accure price is in the debt ($3.8M) and the share count (2.05M), and its old milestones and royalties are in no figure; academic royalties are in the margin; Novartis royalties and sales milestones are in the margin and its earlier milestones in development; research cost on the two modelled drugs is in their lines and not in the yearly spending; US patients with MS-linked optic neuritis are inside the 18,000, not added; financing risk is in the raise, not in the odds.\n\nAgainst the tracker. The first-pass row (one unchecked pass) had $12.23 a share. With its two main drug lines in this record's cash and shares the value would be $12.01 ($8.79). It differs on: privosegtor at $700M with MS relapse and other uses inside it, launched in 2029 and protected to 2041 ($425M, optic neuritis alone, 2031 and 2038 here); licaminlimab at $600M, 40% odds, 50% margin and a 2029 launch ($300M, 22%, 35% and 2031 here: it needs more trials, is licensed and not wholly owned, and blocks TNF-alpha, not TNFR1); OCS-01 at 5% (no line here); 61.7M shares (71.51M here); $3M of debt, which is leases. BioAge's record says OCS-01 failed two Phase 3 trials, as here. The comparison on macular edema from uveitis lists OCS-01's ownership as unverified: the drug is Oculis's. The registry watch gives PREDICT-1 as due at year-end; it is now the beginning of January. Harrow's record puts Vevye, a cyclosporine drop, at about $1,150 net a patient a year, well below the $3,900 used here for licaminlimab; no net price of a nearer rival was found.\n\nNot confirmed from a primary source: patent dates; the PIONEER-1 result date and the need for trials on signs (third-party transcript); whether the Accure purchase has closed (the 3 Nov release says the agreement was completed, which may mean signed); Xiidra's sales; net prices in dry eye; the net proceeds of the December sale; share prices and analyst targets; that RELIEF's genotype group was planned in advance. The notes to the 30 Sep 2026 accounts could not be read, so options, stock units and warrants are June 2026 or December 2025 counts. SEC pages were read through a tool that returns extracts. Journal facts come from PubMed records. People are referred to by role.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code, PubMed and ClinicalTrials.gov; a news search that day found no PREDICT-1 result and nothing after 9 Dec). Two inputs changed, and the spending with one of them. Privosegtor's launch moved from mid-2030 to the start of 2031, its exclusivity from mid-2037 to the start of 2038 and the end of the spending charge from mid-2032 to the start of 2033, which took the yearly figure from $52M to $51M and the raise from $85M to $95M. The company's dates need about 16 patients a month from the first day. The fastest of the three earlier trials in this disease would bring 13 a month once the 50 or more sites the company aims for are all open, and the other two fewer; PIONEER-1's first patient came about nine months later than planned in October 2025 (a search extract), and PIONEER-2's start has been put back twice. On the draft's dates the value would be $5.02 a share. Licaminlimab's peak sales fell from $350M to $300M: the draft credited its price of $4,600 a year after discounts to the Harrow record, which has no such figure (it puts Vevye at about $1,150), so the price is now $3,900 on the same 65,000 patient-years. At $350M the value would be $5.01. One event was removed: an FDA meeting on licaminlimab in the first half of 2027, which no source dates. The text now says that the P values for the nerve layer are one-sided, and the retraction is in the first lines of the record. Kept: the cash ($252.0M at 30 Sep 2026 plus $48.5M from the December sale, at the company's own rate of 1.198 dollars per franc), the $3.8M owed to Accure and the share count, where the options could add about 0.3M more shares if the cheap ones lie unevenly round their average price (about two cents a share); privosegtor's 40% and $425M; licaminlimab's 22%, both margins and its development at half, for the reason in the paragraph above; and no line for OCS-01, MS relapse or optic nerve stroke. The retraction was confirmed at the source: PubMed marks the paper as retracted, and the notice says the authors called the data exploratory and would wait for more. It leaves the 22% where it was, because the 50% for PREDICT-1 rests on the trial's own arithmetic and not on the paper. The model value went from $5.14 to $4.89 a share, the value after costs from $2.69 to $2.42, the stress test from $3.65 to $3.55 and the stress test after costs from $1.48 to $1.37. Not confirmed from a primary source: whether the Accure purchase has closed (the notes to the September accounts could not be opened in the review either); the patent dates; the net proceeds of the December sale; option, stock unit and warrant counts after June 2026; the date of the PIONEER-1 result; net prices in dry eye; the stock pay inside general cost.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model, although cash is a large part of the price: net cash is $4.15 a share against $8.34. The shares fell from a peak of $34.48 in May 2026 because OCS-01, the lead drug, failed both Phase 3 trials, and patients on the plain vehicle did better. At $8.34 the market still pays $300M for two unproven drugs. The model finds $53.1M in them and sets $224.6M of overhead against that.",
+  "marketFears": [
+   "PREDICT-1 fails, as many dry eye trials have",
+   "The optic neuritis result, from about 31 patients, does not repeat",
+   "Cash goes into several large trials at once, with PIONEER-2 already late",
+   "Trust is low after the OCS-01 failure"
+  ],
+  "closesGap": [
+   {
+    "event": "PREDICT-1 main result in dry eye",
+    "date": "2027-01-31"
+   },
+   {
+    "event": "PIONEER-2 starts",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "PIONEER-1 main result in optic neuritis",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "If PREDICT-1 fails the model value is $4.83 a share before costs and $1.98 after them.",
+   "If it succeeds the model value is still only $4.95: more trials, royalties and low prices follow.",
+   "If privosegtor fails after its trials are paid for, the value is $2.94, and $0.77 after costs.",
+   "The cash looks like a floor, but the company plans to spend it: overhead and other costs alone have a present value of $224.6M."
+  ],
+  "financing": "About $300.5M with the December sale, no loans; the company says into 2030. This record's schedule needs about $397M to the start of 2033 and is short by about $95M. The model counts those shares at its own value, $4.89, which adds 19.4M; at half today's price it would be 22.8M and the value after costs $2.34. The trials in MS relapse and optic nerve stroke would come on top. About $75M can still be sold through the at-the-market programme (my reading of the filing).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $4.89 a share against $8.34 (-41%), $2.42 after costs (-71%), $3.55 under the stress test (-57%) and $1.37 with both (-84%). A win in dry eye in January lifts the first figure only to $4.95. The price needs privosegtor to be far larger than optic neuritis alone supports here, or to work in other diseases where it has not been tested."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Privosegtor, acute optic neuritis",
+  "reason": "If it works, privosegtor would be the first drug to protect the optic nerve, and the same five-day course could be tried in MS relapses and optic nerve stroke. But the proof is one small trial, the granted patents end in 2031, and protection after that rests on seven years of orphan status and on applications not yet granted. Licaminlimab would have twelve years as a biologic but owes royalties and faces cheap rivals.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Failure to repeat the Phase 2 result",
+   "Copies once orphan protection ends in about 2038",
+   "Generic cyclosporine and a crowded dry eye market"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 51,
+  "annualBasis": "From the third quarter of 2026, times four, at 1.198 dollars per franc. General and administrative cost CHF 8.591M = $41.2M a year. Research on no modelled drug CHF 0.421M = $2.0M. Closing out OCS-01, whose trials have ended: $10M in all, my estimate, spread over the 6.1 years = $1.6M (it cost CHF 3.6M in the quarter). Preparing to sell before the launch: $40M, my estimate, spread the same way = $6.6M. Total $51.4M, entered as $51M. Stock pay of $16.1M a year within general cost is in the figure. The company speaks of one-off initiatives in 2026 without a size, so nothing is taken out. The cost of privosegtor and licaminlimab is in their lines. The planned trials in MS relapse and optic nerve stroke are not in today's rate and are left out with their value.",
+  "untilYear": 2033.0,
+  "untilBasis": "Privosegtor, the drug with the most value, is modelled to launch at the start of 2031, and the tracker charges these costs to two years after the lead drug's launch: the start of 2033, 6.1 years from the valuation date.",
+  "raiseUSDm": 95,
+  "raiseBasis": "From 30 Sep 2026 to the start of 2033 is 6.25 years. Yearly spending in cash $34.9M ($51M less $16.1M of stock pay) x 6.25 = $218M, plus $115M and $60M of development and $3.8M to Accure = $397M, against $300.5M of cash: short by about $95M. Check against the company's guidance of cash into 2030: this schedule spends about $78M a year until the launches and lasts to about the middle of 2030. Not credited: interest, sales in the first two years, a partner's money. If PREDICT-1 succeeds the licaminlimab cost doubles; if it fails it falls away. The new shares are counted at $4.89, the model value, because the price is above it.",
+  "_checkNote": "Checked on 26 Dec 2026 against the third-quarter costs that an independent checker confirmed at the source (general and administrative CHF 8.591M; research CHF 15.054M, of which CHF 0.421M on no named drug). Each part is in once: general cost with its stock pay, research on no modelled drug, the close-out of OCS-01 and the preparation to sell; the cost of the two modelled drugs is in their lines. Stock pay in the quarter was CHF 6.7M in all; the CHF 3.360M taken out of the cash schedule is the part inside general cost, by the writer's reading of a filing the review could not open. The end year follows the rule, the lead drug's launch plus two years. The review moved that launch from mid-2030 to the start of 2031, so the charge now runs to 2033.0; the yearly figure became $51M (it was $52M: the two one-off sums are spread over half a year more) and the raise, rebuilt on the same schedule, $95M (it was $85M). Against the company's statement that cash lasts into 2030: the schedule spends about $78M a year and lasts to about the middle of 2030. Not in it: the planned trials in MS relapse and optic nerve stroke, which are not in today's rate and have no line; they would add to both the spending and the raise."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "privosegtor-optic-neuritis",
+  "drug": "Privosegtor",
+  "indication": "Acute optic neuritis",
+  "evidence": "A blinded, placebo-controlled Phase 2 trial in 36 patients: 18 more low-contrast letters than steroids alone at three months (nominal P=0.004) and 43% less thinning of the nerve cell layer (one-sided P=0.049). The trial's main goal was safety, and the comparison at the Phase 3 dose rests on about 31 patients.",
+  "vsStandard": "Added to high-dose steroids, the standard, which speed recovery but do not improve the final result. Erythropoietin, tested the same way in 108 patients, added nothing.",
+  "mechanism": "Not proven: no approved drug works by keeping nerve cells alive in this disease.",
+  "path": "PIONEER-1 result around the end of 2027 on the company's guidance and more likely in 2028, PIONEER-2 from Q2 2027 to the first half of 2029, filing around the end of 2029 and a launch about the start of 2031 (my estimates beyond the guidance).",
+  "risk": "A small trial can overstate an effect, and most patients recover much of their sight on steroids alone.",
+  "provesIt": {
+   "event": "PIONEER-1 main result",
+   "date": "2028-03-31"
+  }
+ }
+}
