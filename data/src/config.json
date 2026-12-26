@@ -2097,6 +2097,86 @@
    "week52Low": 13.912,
    "name": "Alto Neuroscience, Inc.",
    "exchange": "NYSE"
+  },
+  "AMGN": {
+   "price": 476.44,
+   "date": "2026-12-24",
+   "week52High": 488.53,
+   "week52Low": 318.21,
+   "name": "Amgen Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "BIIB": {
+   "price": 304.43,
+   "date": "2026-12-24",
+   "week52High": 310.84,
+   "week52Low": 160.36,
+   "name": "Biogen Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "GILD": {
+   "price": 163.33,
+   "date": "2026-12-24",
+   "week52High": 179.68,
+   "week52Low": 116.88,
+   "name": "Gilead Sciences, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "INSM": {
+   "price": 169.85,
+   "date": "2026-12-24",
+   "week52High": 186.19,
+   "week52Low": 90.39,
+   "name": "Insmed Incorporated",
+   "exchange": "NasdaqGS"
+  },
+  "RYTM": {
+   "price": 127.55,
+   "date": "2026-12-24",
+   "week52High": 129,
+   "week52Low": 74.5,
+   "name": "Rhythm Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "NVAX": {
+   "price": 7.66,
+   "date": "2026-12-24",
+   "week52High": 13.39,
+   "week52Low": 6.6,
+   "name": "Novavax, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "ANAB": {
+   "price": 49.1,
+   "date": "2026-12-24",
+   "week52High": 72.36,
+   "week52Low": 28,
+   "name": "AnaptysBio, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "TRVI": {
+   "price": 15.02,
+   "date": "2026-12-24",
+   "week52High": 20.22,
+   "week52Low": 9.82,
+   "name": "Trevi Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "COLL": {
+   "price": 26.33,
+   "date": "2026-12-24",
+   "week52High": 50.787,
+   "week52Low": 21.43,
+   "name": "Collegium Pharmaceutical, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "LYCA": {
+   "price": 46.81,
+   "date": "2026-12-24",
+   "week52High": 51.26,
+   "week52Low": 22.19,
+   "name": "Lycia Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -2452,6 +2532,16 @@
   "COAG",
   "TRAX",
   "BIOA",
-  "ANRO"
+  "ANRO",
+  "AMGN",
+  "BIIB",
+  "GILD",
+  "INSM",
+  "RYTM",
+  "NVAX",
+  "ANAB",
+  "TRVI",
+  "COLL",
+  "LYCA"
  ]
 }

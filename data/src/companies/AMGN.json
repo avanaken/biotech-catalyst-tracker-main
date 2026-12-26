@@ -1,0 +1,1826 @@
+{
+ "ticker": "AMGN",
+ "name": "Amgen Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Thousand Oaks, California",
+ "website": "https://www.amgen.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found in the filings read.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Amgen sells about 25 medicines ($9,883M of product sales in Q3 2026, +8%). Repatha, Evenity, Tezspire, Uplizna and Imdelltra are growing fast while Prolia, Xgeva, Otezla and Enbrel lose sales to copies and Medicare prices. Its largest bet is MariTide, a monthly obesity injection whose first Phase 3 trials finish in January 2027.",
+ "whyOnList": "Added on request on 25 Dec 2026. At $476.44 the market value is $261.5B on 548.91M diluted shares, and $298.8B for the business after debt, cash and stakes. The model has the products on the market at $119.3B and the drugs in trials at $8.3B: $164.54 a share (-65.5%), or $100.94 (-78.8%) after research and overhead that the lines do not charge.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Bone health",
+  "Immunology",
+  "Oncology",
+  "Metabolic and endocrine"
+ ],
+ "market": {
+  "price": 476.44,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 257711.9,
+  "sharesBasicM": 540.911,
+  "sharesDilutedM": 548.91,
+  "sharesNote": "Basic: 540,911,490 at 29 Oct 2026 (10-Q cover). Options: 6.1M at an average $234.45 at 31 Dec 2025, 3.10M net shares at $476.44. Stock units 3.7M and performance units 1.2M, added in full. Total 548.91M. The reported diluted average was 546M in Q3 2026. Award counts after December 2025 were not found.",
+  "cashUSDm": 11826.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "$13,190M of cash and equivalents at 30 Sep 2026; there are no other interest-bearing securities. Less the $2.52 dividend payable in December 2026 ($1,363M). Not taken off: the $500M upfront to Souffle, signed on 19 Dec 2026. It is payable within 30 days of the agreement taking effect, which waits on US antitrust clearance (outside date 30 Sep 2027), and the tracker counts a deal once it has closed; paid, it would take $0.91 a share. Also not taken off: $150M to $200M of Souffle shares, which would be an asset of about the same size, and the $2.64 dividend of March 2027. The $630M of pound notes due in 2026 lowers cash and debt alike.",
+  "debtUSDm": 55765.0,
+  "debtNote": "Principal of $55,765M at 30 Sep 2026, from the table in the borrowings note (carried at $54,007M after discounts and hedge adjustments). The fixed-rate debt had a market value of $49.0B, because most of it pays low interest; at the carrying value the shares would be worth $167.74. Left out: $367M of contingent payments to sellers of acquired businesses, which is a fair value that depends on events and not a fixed sum; leases ($831M at December 2025); $967M of swap liabilities (against $253M of currency assets); and contingent milestones of up to about $7.2B. The $2,934M of long-term tax liabilities is counted once, in other assets.",
+  "quarterlyOpexUSDm": 5689,
+  "runwayGuidance": "Profitable, so no runway guidance. Operating cash flow was $10,432M in nine months of 2026 and $9,958M in 2025. 2026 guidance (3 Nov 2026): revenue $38.9B to $39.7B, non-GAAP earnings $22.90 to $23.70 a share, capital spending about $2.6B. On the call the company expected no step down in operating margin in 2027 (transcript, secondary).",
+  "ltmRevenueUSDm": 38903,
+  "consensusPriceTargetUSD": 445.71,
+  "analystRatingSummary": "35 analysts (stockanalysis.com, 22 Dec 2026, secondary): mean target $445.71, median $446, range $230 to $550. Revenue estimates $39.5B for 2026 and $41.3B for 2027. Trailing revenue is Q4 2025 plus nine months of 2026."
+ },
+ "otherAssetsUSDm": 6680.3,
+ "otherAssetsNote": "Two things. (1) Stakes, $9,614M. BeOne: about 18.94M ADS equivalents x $452.53 (24 Dec 2026) = $8,572M. The holding is my arithmetic: $6,932M at 30 Sep 2026 (quoted holdings of $7,330M less $398M of others) over that day's close of $365.94; it matches 'about 17%'. Tax on the gain, which I put at about $1,212M on a cost of about $2.8B (from memory), is not taken off; with it the value is $162.33 a share. Amgen may not sell more than 5% of BeOne in a year. Other quoted stakes $398M, private stakes $314M, partnerships $330M, at 30 Sep 2026. (2) Tax in dispute, -$2,934M, counted here and nowhere else. That is the long-term tax liabilities on the balance sheet at 30 Sep 2026: what the accounts carry for uncertain tax positions of all years. The filings give no separate figure for the years before the Tax Court and say the outcome could be substantially greater than the amounts accrued; at 31 Dec 2025 gross unrecognised tax benefits were $4,371M and accrued interest and penalties $1,900M, for all matters. The rest of the claim is disputed and not accrued, so by the tracker's rule it is described and not counted. The tax authority claims about $8.7B of tax for 2010 to 2015 and about $2.0B of penalties, before interest and before offsets of up to $3.1B: $7,600M on the filed figures. Interest is not disclosed; I put it at about $5.6B, roughly doubling the net tax over 11 to 16 years, or $4.4B after it is deducted, which makes about $12.0B in all. Paid in full on the filed figures: $156.04 a share ($92.44 after costs); with my estimate of interest: $148.02 ($84.42); nothing owed and the accrual released: $169.88 ($106.28). Later years (2016 on) are also under audit and are not counted. Not counted: the $406.8M Regeneron verdict, suits over the data breach, deferred tax assets.",
+ "thesis": {
+  "bull": [
+   "Five products are growing 37% or more a year: Repatha, Evenity, Tezspire, Uplizna and Imdelltra. The model has them at $57.6B.",
+   "Imdelltra cut the risk of death by 58% as first-line maintenance in small cell lung cancer.",
+   "MariTide is the most advanced monthly obesity drug, and its Phase 3 results are due in the first half of 2027.",
+   "Free cash flow was $8,620M in nine months of 2026. Guidance was raised three times in the year.",
+   "The model takes off the $2,934M that the accounts carry for disputed tax; a clean win in the Tax Court could release up to $5.35 a share."
+  ],
+  "bear": [
+   "The products on the market carry $119.3B, against the $298.8B that the market pays.",
+   "Prolia and Xgeva fell 45% in a year. Otezla meets a Medicare price in 2027 and generics in 2028, and Enbrel meets copies in 2029.",
+   "Repatha, the largest product, loses its US antibody patent in August 2029 and already faces a pill.",
+   "Debt is $55.8B at face value, and a tax claim of $10.7B before interest is undecided.",
+   "Pelacarsen failed against the target olpasiran shares."
+  ],
+  "keyDebate": "Can MariTide and the newer drugs fill the gap that lapsing patents leave after 2029? On this model the products sell $39.9B in 2027, $42.6B in 2029 and $31.1B in 2032 before new drugs. For the model value to equal the price MariTide would have to sell $166.9B a year at peak, more than the whole obesity market assumed here ($131B)."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By the end of 2026 (company); no decision found by 25 Dec",
+   "certainty": "guided",
+   "event": "FDA decision on ABP 206, a copy of Opdivo",
+   "assetId": "biosimilars",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Approval, ready for the US launch allowed from 1 Oct 2028.",
+   "sourceUrl": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Completion Q4 2026 (company); result may slip to early 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Dazodalibep: second Phase 3 in Sjogren's disease (OASIZ-303)",
+   "assetId": "dazodalibep-sjogrens",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "A clear gain in symptoms in patients with low disease activity, and a filing plan.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06245408"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027 (CMS)",
+   "certainty": "fixed",
+   "event": "Medicare price for Otezla takes effect",
+   "assetId": "otezla",
+   "type": "Pricing",
+   "importance": "medium",
+   "winLooksLike": "2027 sales hold above $1.4B.",
+   "sourceUrl": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "date": "2027-02-02",
+   "windowEnd": "2027-02-16",
+   "dateLabel": "Early February 2027 (my estimate; last year 3 Feb)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results, first 2027 guidance",
+   "assetId": "repatha",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "2027 revenue guidance at or above $39.9B, the model's figure, with operating margin near 45% of product sales.",
+   "sourceUrl": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (my estimate; registry completion 21 Jan 2027)",
+   "certainty": "estimated",
+   "event": "MariTide: MARITIME-1 and MARITIME-2 results",
+   "assetId": "maritide-obesity",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Both trials meet their weight goals with nothing in safety that blocks a filing. To compete, the drug also needs about 18% weight loss with everyone counted, vomiting below a quarter and under 8% stopping for side effects.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06858839"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "No earlier than late 2026 or early 2027 (company)",
+   "certainty": "estimated",
+   "event": "US Tax Court decision for 2010 to 2015",
+   "assetId": "",
+   "type": "Litigation",
+   "importance": "high",
+   "winLooksLike": "The tax authority's claim is cut to a small part. An appeal would follow either way.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R12.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Not dated; page current to 14 Dec 2026",
+   "certainty": "estimated",
+   "event": "FDA proposed order on withdrawing Tavneos",
+   "assetId": "established-other",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "A hearing is granted and the drug stays on sale.",
+   "sourceUrl": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/cder-proposes-withdraw-approval-tavneos-avacopan-used-treat-severe-active-anti-neutrophil"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "30 Jun 2027 (registry); data later",
+   "certainty": "estimated",
+   "event": "Lumakras in first-line lung cancer (CodeBreaK 202) reaches primary completion",
+   "assetId": "established-other",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "Longer survival than pembrolizumab with chemotherapy.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05920356"
+  },
+  {
+   "date": "2027-08-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Aug 2027 (registry); data later",
+   "certainty": "estimated",
+   "event": "MariTide in sleep apnea (two trials) reaches primary completion",
+   "assetId": "maritide-obesity",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Fewer breathing stops, in line with Zepbound.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07226765"
+  },
+  {
+   "date": "2028-02-16",
+   "windowEnd": "2028-08-16",
+   "dateLabel": "After 16 Feb 2028 (compound patent; court ruling); child exclusivity may move it to 16 Aug 2028",
+   "certainty": "guided",
+   "event": "US generics of Otezla",
+   "assetId": "otezla",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "Entry waits for the end of child exclusivity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q2 2028 (my estimate; registry completion 31 Mar 2028)",
+   "certainty": "estimated",
+   "event": "Olpasiran outcomes trial, OCEAN(a)-Outcomes",
+   "assetId": "olpasiran-lpa",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Fewer heart attacks and coronary deaths, where pelacarsen showed none.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05581303"
+  }
+ ],
+ "assets": [
+  {
+   "id": "repatha",
+   "drug": "evolocumab",
+   "brand": "Repatha",
+   "codes": "AMG 145",
+   "indication": "High LDL cholesterol; prevention of heart attack and stroke",
+   "modality": "antibody",
+   "target": "PCSK9",
+   "mechanism": "An antibody that blocks PCSK9, so the liver clears more LDL cholesterol.",
+   "stage": "Approved",
+   "stageDetail": "On sale since 2015. Q3 2026: $1,085M (+37%), US $666M. The FDA widened the label in August 2025 to adults at raised risk without a past event.",
+   "designations": "None counted.",
+   "rights": "Owned by Amgen. A Delaware jury awarded Regeneron $406.8M in May 2025 over rebate bundling with this drug; Amgen has booked nothing for it.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 78%: a mature antibody made in house, with some consumer advertising.",
+   "peakSalesUSDm": 5800,
+   "peakSalesBasis": "Start: $1,085M x 4 = $4,340M. Peak $5,800M in 2028, 34% above today. Demand is rising fast (new US prescriptions up over 60%, call transcript) after VESALIUS-CV, but the company expects the net price to fall by a mid-single digit in 2026, cash buyers pay $239 a month, and Merck's daily pill Lipfendra was approved on 16 Jul 2026 at a list price of about $315 a month (search summary). Medicare could set a price from January 2029 (10-Q, read in a third-party copy). Old GlobalData forecasts of about $3.9B at peak are already passed. Modelled: $5,070M in 2027, below a straight continuation of the last four quarters (about $5.4B), so the reported slope supports a peak as early as 2028; it does not call for more than $5,800M once the pill and the falling net price are counted. Peak 20% lower: $159.27 a share; higher: $169.81.",
+   "currentAnnualSalesUSDm": 4340,
+   "launchYear": 2015.65,
+   "yearsToPeak": 12.35,
+   "loeYear": 2030.2,
+   "loeBasis": "The US antibody patent ends 27 Aug 2029 and method patents 10 May 2032. In Europe the main patent ends in August 2028, with extensions to 2031 in the large markets. Weighted by sales (61% US at 2029.65, the rest near 2031) that is 2030.2. The method patents are untested and are not counted. No biosimilar trial against Repatha was found on the registry on 25 Dec 2026. Copies in all markets in August 2029: $162.32 a share; none until May 2032: $172.25.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $150M is my estimate for follow-up trials.",
+   "keyTrial": "VESALIUS-CV, 12,257 people without a past heart attack or stroke, median 4.6 years.",
+   "efficacy": "LDL cholesterol 63% to 71% lower than placebo (label). VESALIUS-CV: major heart events 25% lower; death from any cause 20% lower (nominal).",
+   "safety": "Close to placebo; stops for side effects 2.2% against 1.0% (label, as given in the LDL comparison of this tracker).",
+   "evidenceGaps": "Net price; how much of the Q3 rise in the US was timing; the EU decision on wider use was not confirmed.",
+   "nextCatalyst": "Q4 2026 results, early February 2027 (my estimate of the date).",
+   "competition": "Lipfendra (Merck, daily pill), Praluent (Regeneron, Sanofi), Leqvio (Novartis), Lerochol; AZD0780 (AstraZeneca) in Phase 3.",
+   "categoryName": "LDL cholesterol lowering",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Lipfendra (enlicitide), Praluent (alirocumab), Leqvio (inclisiran), obicetrapib (NewAmsterdam).",
+   "risks": [
+    "A daily PCSK9 pill takes new patients",
+    "Medicare price from 2029",
+    "US patent ends in August 2029"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q4 and full-year 2025 results release",
+     "date": "2026.02.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "Amgen 10-K for 2025, contingencies note",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/R29.htm"
+    },
+    {
+     "name": "Merck: Lipfendra approval release",
+     "date": "2026.07.16",
+     "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-is-the-first-and-only-once-daily-oral-pcsk9-inhibitor-approved-by-the-u-s-fda-to-reduce-ldl-c-in-adults-with-hypercholesterolemia/"
+    },
+    {
+     "name": "Q3 2026 call, third-party transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15862253561158656"
+    }
+   ]
+  },
+  {
+   "id": "evenity",
+   "drug": "romosozumab",
+   "brand": "Evenity",
+   "codes": "AMG 785",
+   "indication": "Osteoporosis in women at high risk of fracture",
+   "modality": "antibody",
+   "target": "Sclerostin",
+   "mechanism": "An antibody that blocks sclerostin, which builds bone as well as slowing its loss.",
+   "stage": "Approved",
+   "stageDetail": "On sale since 2019. Q3 2026: $751M (+39%), US $557M.",
+   "designations": "None counted.",
+   "rights": "Developed with UCB; costs and profits are shared equally. Amgen books sales everywhere except most of Europe, where UCB does.",
+   "econType": "profit_share",
+   "netMarginPct": 36,
+   "econNote": "36% of Amgen's booked sales. Amgen expensed $721M to UCB on $2,100M of sales in 2025: 34.3%. An equal split means Amgen keeps about the same, and I add under two points because profit rises faster than cost as sales grow. UCB's own European sales (EUR 88M in the first half of 2026) are not in the line.",
+   "peakSalesUSDm": 4500,
+   "peakSalesBasis": "Start: $751M x 4 = $3,000M. Peak $4,500M in 2029, half as much again. About 2 million US women fit the high-risk profile (company, search summary); at the 2019 launch price of $21,900 a course, less rebates, $3.3B of US sales would be roughly 200,000 courses a year, a tenth of them. Falling Prolia prices make the drug that follows it cheaper. No broker figure was found. Modelled: $3,389M in 2027, below a straight continuation of the last four quarters (about $3.7B).",
+   "currentAnnualSalesUSDm": 3000,
+   "launchYear": 2019.27,
+   "yearsToPeak": 9.73,
+   "loeYear": 2031.3,
+   "loeBasis": "The US antibody patent ended in April 2026. Twelve years of US biologic exclusivity from the approval of April 2019 run to April 2031 (my arithmetic), and a formulation patent ends on 11 May 2031; UCB gives 2031 for Europe and Japan. I enter 2031.3. Method patents run to 9 Apr 2033, the year UCB gives for the US, but they are untested and are not counted, as for Repatha and Tezspire. If they held: $166.85 a share. One copy is in the clinic: Salubris compared SAL023 with Evenity in 118 volunteers in China.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $40M is my estimate for the trial in children and follow-up.",
+   "keyTrial": "NCT05972551: children with brittle bone disease, 111 patients, primary completion 4 May 2027.",
+   "efficacy": "Fewer fractures than on alendronate in the trial behind approval (general knowledge, not checked today).",
+   "safety": "The label carries a warning on heart attack and stroke.",
+   "evidenceGaps": "Current list and net price; courses sold.",
+   "nextCatalyst": "Q4 2026 results, early February 2027 (my estimate of the date).",
+   "competition": "Prolia and its copies; teriparatide; Tymlos (abaloparatide).",
+   "categoryName": "Osteoporosis: bone builders",
+   "categoryArea": "Endocrine",
+   "categoryComparators": "Tymlos (abaloparatide), teriparatide, denosumab.",
+   "risks": [
+    "One-year course: new patients needed every year",
+    "Copies from 2031"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen 10-K for 2025, collaborations note",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/R18.htm"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07384104: SAL023 against Evenity",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07384104"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05972551: children with osteogenesis imperfecta",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05972551"
+    }
+   ]
+  },
+  {
+   "id": "prolia-xgeva",
+   "drug": "denosumab",
+   "brand": "Prolia, Xgeva",
+   "codes": "AMG 162",
+   "indication": "Osteoporosis (Prolia); bone damage from cancer (Xgeva)",
+   "modality": "antibody",
+   "target": "RANKL",
+   "mechanism": "An antibody that blocks RANKL, the signal that starts bone breakdown.",
+   "stage": "Approved",
+   "stageDetail": "Both are losing sales to US biosimilars that have been sold since June 2025. Q3 2026: Prolia $632M (-45%), Xgeva $288M (-47%).",
+   "designations": "None.",
+   "rights": "Owned by Amgen. BeOne sells Xgeva in China.",
+   "econType": "owned",
+   "netMarginPct": 80,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 80%: selling effort falls with the sales.",
+   "peakSalesUSDm": 3400,
+   "peakSalesBasis": "Both drugs together sold $1,678M in Q3 2025, then $1,501M, $1,138M, $1,111M and $920M in the four quarters to Q3 2026. I start from about $850M for the current quarter, $3,400M a year, below the Q3 rate of $3,680M because sales are still falling. From there the engine's biologic curve gives $2,634M in 2027, $2,063M in 2028 and $1,296M in 2030, about 22% lower a year. 2027 would be about a third below 2026. Falling 10 points a year faster: $162.49 a share, $98.89 after costs.",
+   "currentAnnualSalesUSDm": 3400,
+   "launchYear": 2010.42,
+   "yearsToPeak": 5,
+   "loeYear": 2025.42,
+   "loeBasis": "US antibody patents ended in February 2025 and European ones by November 2025. The date entered, 2025.42, is the first permitted US biosimilar date (31 May 2025). The engine stops these sales in 2031, though a small tail will probably go on.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "None pending that matters to value.",
+   "efficacy": "Standard treatment.",
+   "safety": "Low calcium warning in kidney disease; bone loss after stopping.",
+   "evidenceGaps": "Net price; share by biosimilar.",
+   "nextCatalyst": "Q4 2026 results, early February 2027 (my estimate of the date).",
+   "competition": "Biosimilars from Sandoz, Celltrion, Fresenius Kabi, Hikma, Biocon and others; more were approved in December 2026.",
+   "categoryName": "Osteoporosis: denosumab",
+   "categoryArea": "Endocrine",
+   "categoryComparators": "Jubbonti, Stoboclo and other denosumab biosimilars; Evenity.",
+   "risks": [
+    "Price war among more than six copies"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q4 and full-year 2025 results release",
+     "date": "2026.02.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "Amgen Q3 2026 10-Q, contingencies note",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R21.htm"
+    }
+   ]
+  },
+  {
+   "id": "enbrel",
+   "drug": "etanercept",
+   "brand": "Enbrel",
+   "codes": "",
+   "indication": "Rheumatoid arthritis, psoriasis and related diseases",
+   "modality": "fusion protein",
+   "target": "Tumor necrosis factor (TNF)",
+   "mechanism": "A fusion protein that mops up TNF, a driver of inflammation.",
+   "stage": "Approved",
+   "stageDetail": "On sale since 1998, almost all in the US. Q3 2026: $611M (+5%), lifted by revised rebate estimates (+15%) and stocking (+8%); the net price fell 14%.",
+   "designations": "None.",
+   "rights": "Amgen holds US and Canadian rights.",
+   "econType": "owned",
+   "netMarginPct": 80,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 80%: an old product with little promotion.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Start $2,000M, close to my 2026 total ($1,511M in nine months plus about $500M), not the Q3 rate, which one-off items lifted. A Medicare negotiated price has applied since 1 Jan 2026 (CMS confirms the date; the price in dollars could not be confirmed and is not quoted). Net price fell 36% in 2025. Sales fall to $1,500M by 2029. Modelled: $1,833M in 2027 and $1,667M in 2028.",
+   "currentAnnualSalesUSDm": 2000,
+   "launchYear": 1998.84,
+   "yearsToPeak": 30.16,
+   "loeYear": 2029.3,
+   "loeBasis": "Two approved US copies (Samsung Bioepis, Sandoz) are held off until 2029 at the earliest (search summary). A patent ends 24 Apr 2029; I enter 2029.3. Formulation patents to 2037 and 2038 are not counted.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "None pending.",
+   "efficacy": "Standard treatment for 25 years.",
+   "safety": "Boxed warning on infection and cancer.",
+   "evidenceGaps": "Net price by payer; the effect of the Colorado price limit, not before 1 Jan 2027.",
+   "nextCatalyst": "Colorado limit and Medicare rebate pilot, from January 2027.",
+   "competition": "Humira and its copies, JAK pills, IL-17 and IL-23 antibodies.",
+   "categoryName": "Rheumatoid arthritis",
+   "categoryArea": "Immunology",
+   "categoryComparators": "adalimumab, Rinvoq (upadacitinib), Cosentyx (secukinumab).",
+   "risks": [
+    "Price cuts faster than modelled",
+    "Antitrust suits (Sandoz appeal, CareFirst)"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q4 and full-year 2025 results release",
+     "date": "2026.02.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "CMS: drugs with negotiated prices",
+     "date": "2026.12.25",
+     "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+    },
+    {
+     "name": "Amgen Q3 2026 10-Q, contingencies note",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R21.htm"
+    }
+   ]
+  },
+  {
+   "id": "otezla",
+   "drug": "apremilast",
+   "brand": "Otezla",
+   "codes": "",
+   "indication": "Plaque psoriasis, psoriatic arthritis, Behcet's disease",
+   "modality": "small molecule",
+   "target": "PDE4",
+   "mechanism": "A pill that blocks the enzyme PDE4 and so lowers several inflammation signals.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $481M (-18%): volume -13%, price -4%, revised rebates -9%. Generics are on sale in parts of Europe.",
+   "designations": "None.",
+   "rights": "Owned by Amgen, bought from Celgene in 2019.",
+   "econType": "owned",
+   "netMarginPct": 80,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 80%: a cheap pill to make.",
+   "peakSalesUSDm": 1450,
+   "peakSalesBasis": "Start: $1,900M a year ($481M x 4). From 1 Jan 2027 Medicare pays a negotiated price (CMS confirms the date; the price in dollars could not be confirmed and is not quoted). I take 2027 at $1,450M: volume still falling, and the Medicare cut on what a search summary puts at about $1.0B of gross Medicare spending. Then US generics: $693M in 2028 and $328M in 2029.",
+   "currentAnnualSalesUSDm": 1900,
+   "launchYear": 2014.22,
+   "yearsToPeak": 12.78,
+   "loeYear": 2028.13,
+   "loeBasis": "A court ruling keeps Sandoz and Zydus out of the US until February 2028; the compound patent ends 16 Feb 2028. Child exclusivity to 16 Aug 2028 might add six months: not established, so not counted. The once-daily form is protected to 2042, but plain generics will take most use.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $20M for two small trials in children.",
+   "keyTrial": "NCT04804553: children with psoriatic arthritis.",
+   "efficacy": "Clear or almost clear skin in about a third of patients (general knowledge, not checked today).",
+   "safety": "Diarrhoea, nausea, low mood.",
+   "evidenceGaps": "Net price; Medicare share of net sales.",
+   "nextCatalyst": "Medicare price starts 1 Jan 2027.",
+   "competition": "Sotyktu (deucravacitinib), icotrokinra (a pill against the IL-23 receptor), injected antibodies.",
+   "categoryName": "Psoriasis: pills",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Sotyktu (deucravacitinib), generic apremilast.",
+   "risks": [
+    "Generics in February 2028",
+    "New psoriasis pills"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q3 2026 10-Q, intangible assets note",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R16.htm"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "CMS: drugs with negotiated prices",
+     "date": "2026.12.25",
+     "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+    }
+   ]
+  },
+  {
+   "id": "tezspire",
+   "drug": "tezepelumab",
+   "brand": "Tezspire",
+   "codes": "AMG 157, MEDI9929",
+   "indication": "Severe asthma, nasal polyps; eosinophilic esophagitis and COPD in trials (US sales)",
+   "modality": "antibody",
+   "target": "TSLP",
+   "mechanism": "An antibody that blocks TSLP, an early alarm signal in airway inflammation.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $538M in the US (+43%). Eosinophilic esophagitis trial positive (August and November 2026), no filing found. Two COPD trials, 990 patients each, end in March 2029.",
+   "designations": "None counted.",
+   "rights": "Shared equally with AstraZeneca. Amgen books US sales; AstraZeneca books the rest and pays a mid-single-digit royalty.",
+   "econType": "profit_share",
+   "netMarginPct": 41,
+   "econNote": "41% of US sales. Amgen expensed $587M to AstraZeneca on $1,478M of US sales in 2025: 39.7%, which is the partner's half; Amgen keeps the other half. The royalty and Amgen's share of profit abroad are not given apart, and I leave them out of the line rather than risk counting them twice with other revenue.",
+   "peakSalesUSDm": 4300,
+   "peakSalesBasis": "US sales only. Start: $538M x 4 = $2,150M. Peak $4,300M in 2030, by use: asthma and polyps $3,400M (the 10-K cites a forecast above $3.0B in severe asthma in 2032); esophagitis $700M at 85% = $600M (over 470,000 US patients; Dupixent is there first); COPD $300M: about $1,200M at 40% would be $500M once established (the Phase 2a trial missed, and Nucala and Dupixent are ahead), but the two trials end only in March 2029, which leaves three or four years of sales before the patent ends in 2034. Those odds sit in the peak because the engine treats an approved drug as certain. AstraZeneca's figure of about $429M in Q3 includes its half of US profit and must not be added. Modelled: $2,486M in 2027, below a straight continuation of the last four quarters (about $2.7B).",
+   "currentAnnualSalesUSDm": 2150,
+   "launchYear": 2021.96,
+   "yearsToPeak": 8.04,
+   "loeYear": 2034.1,
+   "loeBasis": "The US antibody patent ends 3 Feb 2034, before any extension; a method patent runs to 2038 and is not counted. I enter 2034.1.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $350M is half of the cost of the COPD, esophagitis and children's trials, my estimate.",
+   "keyTrial": "CROSSING (NCT05583227): 368 patients with eosinophilic esophagitis.",
+   "efficacy": "Week 24: tissue remission in 64.8% and 68.9% against 3.5% on placebo; swallowing score down 18.8 and 22.0 points against 14.7.",
+   "safety": "No new signal reported.",
+   "evidenceGaps": "Filing date in esophagitis; profit abroad.",
+   "nextCatalyst": "Filing in eosinophilic esophagitis (not dated).",
+   "competition": "Dupixent, Nucala, Fasenra, Exdensur; verekitug (Upstream) and GB-0895 (Generate), longer-acting TSLP antibodies.",
+   "categoryName": "Severe asthma",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Dupixent (dupilumab), Exdensur (depemokimab), verekitug (Upstream).",
+   "risks": [
+    "Twice-yearly rivals",
+    "COPD trials fail as Phase 2a did"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen 10-K for 2025, collaborations note",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/R18.htm"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05583227: CROSSING",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05583227"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06883305: COPD",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06883305"
+    }
+   ]
+  },
+  {
+   "id": "tepezza",
+   "drug": "teprotumumab",
+   "brand": "Tepezza",
+   "codes": "HZN-001",
+   "indication": "Thyroid eye disease",
+   "modality": "antibody",
+   "target": "IGF-1 receptor",
+   "mechanism": "An antibody that blocks the IGF-1 receptor, which drives swelling behind the eye.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $526M (-6%, lower stocks). An on-body injector worked in Phase 3 (April 2026); no filing found. The first rival, Lumvoa, was approved on 26 Jun 2026.",
+   "designations": "US biologic exclusivity to 2032.",
+   "rights": "From Horizon. A mid-single-digit royalty goes to Genmab until about January 2030 in the US.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 70%: a specialist drug with a royalty of about 5.8% to Genmab (that record's arithmetic) until 2030 and a rival to fight.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "Start $2,100M ($526M x 4). Falling to $1,800M by 2030 as Viridian's Lumvoa ($24.7M in its first quarter; five infusions, not eight) and its self-injected follower take share. The Genmab record has $1,900M from 2028; this path gives $1,950M that year. The Viridian record gives its two drugs $1.8B at peak, much of it after 2030, so this line may be generous.",
+   "currentAnnualSalesUSDm": 2100,
+   "launchYear": 2020.05,
+   "yearsToPeak": 9.95,
+   "loeYear": 2032.05,
+   "loeBasis": "US biologic exclusivity runs to January 2032 (12 years from approval). The antibody patent ends 3 Mar 2029 and method patents 2039. I enter 2032.05. If the antibody patent were the limit (2029.2): $161.49 a share.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $50M for the injector filing and Japan.",
+   "keyTrial": "NCT06248619: on-body injector, 89 patients.",
+   "efficacy": "Injector: eye bulging improved in 76.7% against 19.6% on placebo.",
+   "safety": "Hearing loss, high blood sugar.",
+   "evidenceGaps": "Patient numbers; filing date of the injector.",
+   "nextCatalyst": "Filing of the on-body injector (not dated).",
+   "competition": "Lumvoa (veligrotug) and elegrobart (Viridian).",
+   "categoryName": "Thyroid eye disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Lumvoa (veligrotug), elegrobart (Viridian).",
+   "risks": [
+    "Viridian takes share faster",
+    "No filing yet for the injector"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q1 2026 results release",
+     "date": "2026.04.30",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/04/amgen-reports-first-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06248619: subcutaneous teprotumumab",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06248619"
+    }
+   ]
+  },
+  {
+   "id": "krystexxa",
+   "drug": "pegloticase",
+   "brand": "Krystexxa",
+   "codes": "",
+   "indication": "Gout that other drugs do not control",
+   "modality": "enzyme (pegylated protein)",
+   "target": "Uric acid",
+   "mechanism": "An infused enzyme that breaks down uric acid.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $419M (+31%), all US. Growth came mainly from price (+20% and +23% in the first two quarters).",
+   "designations": "Orphan drug; exclusivity has ended.",
+   "rights": "From Horizon.",
+   "econType": "owned",
+   "netMarginPct": 76,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 76%.",
+   "peakSalesUSDm": 1700,
+   "peakSalesBasis": "Start: the last four quarters, $1,509M, because first quarters are low. Peak $1,700M in 2029: price rises of 20% cannot go on, and volume is not growing. The FDA rejected the rival from Sobi on 26 Jun 2026 over manufacturing, not efficacy, and Sobi will refile.",
+   "currentAnnualSalesUSDm": 1510,
+   "launchYear": 2011.0,
+   "yearsToPeak": 18.0,
+   "loeYear": 2032.0,
+   "loeBasis": "The composition patent ended on 11 Apr 2026. A method patent (use with methotrexate) runs to October 2040. No biosimilar filing was found, and the enzyme is hard to copy, so copies in 2032 are my judgement. In 2029: $161.26 a share.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $40M for the injected form.",
+   "keyTrial": "NCT07388498: injected form, 270 patients, primary completion 30 Apr 2028.",
+   "efficacy": "71% of patients controlled with methotrexate against 39% without (MIRROR, general knowledge, not checked today).",
+   "safety": "Infusion and allergic reactions (boxed warning).",
+   "evidenceGaps": "Patient numbers; any copy in development.",
+   "nextCatalyst": "Sobi's second filing (not dated).",
+   "competition": "NASP (SEL-212, Sobi).",
+   "categoryName": "Uncontrolled gout",
+   "categoryArea": "Rheumatology",
+   "categoryComparators": "NASP (Sobi).",
+   "risks": [
+    "Sobi approved in 2027 or 2028",
+    "Price rises stop"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q2 2026 results release",
+     "date": "2026.08.04",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/08/amgen-reports-second-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07388498: subcutaneous pegloticase",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07388498"
+    }
+   ]
+  },
+  {
+   "id": "uplizna",
+   "drug": "inebilizumab",
+   "brand": "Uplizna",
+   "codes": "MEDI-551",
+   "indication": "NMOSD, IgG4-related disease, generalized myasthenia gravis",
+   "modality": "antibody",
+   "target": "CD19",
+   "mechanism": "An antibody that removes B cells; two infusions a year after the first doses.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $451M, nearly three times a year earlier; US $352M. Myasthenia gravis approved in December 2025 (US) and February 2026 (EU).",
+   "designations": "Orphan drug.",
+   "rights": "From Horizon. Owned by Amgen; partners sell it in some countries.",
+   "econType": "owned",
+   "netMarginPct": 74,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 74%.",
+   "peakSalesUSDm": 3600,
+   "peakSalesBasis": "Start $1,600M: US $352M x 4 = $1,408M plus $198M abroad over the last four quarters. Sales abroad jumped from $18M to $99M in Q3 with no reason given, so that quarter is not multiplied. Peak $3,600M in 2030, my estimate: IgG4-related disease $1,200M (10,000 to 30,000 US patients), myasthenia gravis $1,400M, NMOSD $600M, abroad $400M. Nothing is added for the hepatitis and kidney disease trials, which end in July and September 2031, or for the nerve disease trial, which has not started: an approval would come a year or two before the US patent ends in June 2034. That is above TD Cowen's $2B to $3B (older, from a search summary), because Q3 already runs near $1.8B a year. Modelled: $1,912M in 2027, which may prove low. Peak $2,500M: $158.33 a share.",
+   "currentAnnualSalesUSDm": 1600,
+   "launchYear": 2020.45,
+   "yearsToPeak": 9.55,
+   "loeYear": 2034.45,
+   "loeBasis": "US patent to 11 Jun 2034; Europe September 2027 before extensions. US biologic exclusivity ends in June 2032. I enter 2034.45.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $300M for trials in hepatitis (180 patients), kidney disease (159) and nerve disease (starting by mid-2027), my estimate.",
+   "keyTrial": "NCT07598825 (autoimmune hepatitis) and NCT07851220 (membranous nephropathy), both to 2031.",
+   "efficacy": "IgG4-related disease: 87% fewer flares than placebo (general knowledge, not checked today).",
+   "safety": "Infections, low antibodies.",
+   "evidenceGaps": "Sales by disease; the cause of the Q3 jump abroad.",
+   "nextCatalyst": "Q4 2026 results, early February 2027 (my estimate of the date).",
+   "competition": "Vyvgart, Rystiggo and other FcRn drugs, Ultomiris; obexelimab in IgG4-related disease; CAR-T.",
+   "categoryName": "Generalized myasthenia gravis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart (efgartigimod), Ultomiris (ravulizumab), obexelimab (Zenas).",
+   "risks": [
+    "A crowded myasthenia market",
+    "Obexelimab in IgG4-related disease"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q4 and full-year 2025 results release",
+     "date": "2026.02.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07598825: autoimmune hepatitis",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07598825"
+    }
+   ]
+  },
+  {
+   "id": "imdelltra",
+   "drug": "tarlatamab",
+   "brand": "Imdelltra",
+   "codes": "AMG 757",
+   "indication": "Small cell lung cancer",
+   "modality": "bispecific T-cell engager antibody",
+   "target": "DLL3 and CD3",
+   "mechanism": "An antibody that ties immune cells to tumor cells carrying DLL3.",
+   "stage": "Approved",
+   "stageDetail": "Approved after chemotherapy fails. Q3 2026: $406M (+128%), US $224M. First-line maintenance trial positive (October 2026); the company is working to file.",
+   "designations": "Orphan drug (general knowledge).",
+   "rights": "Owned by Amgen; BeOne sells it in China. A royalty of about 7% goes to Royalty Pharma and BeOne.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 70%, after the royalty of about 7% (Royalty Pharma record) and hospital selling costs.",
+   "peakSalesUSDm": 4500,
+   "peakSalesBasis": "The Royalty Pharma record's path, so that both sides of the royalty agree: start $406M x 4 = $1,624M, peak $4,500M in 2031, which is $5,000M less a tenth for the chance that first-line use is refused or narrowed. The company says about 23,000 US patients could take it first-line. Goldman Sachs had $3.8B in 2035 before the trial (search summary). Two cautions: US sales did not grow from Q2 ($233M) to Q3 ($224M), and sales abroad jumped from $55M to $182M without a stated reason. Peak 20% lower: $159.36; higher: $169.71.",
+   "currentAnnualSalesUSDm": 1624,
+   "launchYear": 2024.4,
+   "yearsToPeak": 6.6,
+   "loeYear": 2036.6,
+   "loeBasis": "US antibody patent to 12 Aug 2036, extension possible; Europe 1 Aug 2036. I enter 2036.6 and count no extension.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $500M for four late trials, my estimate.",
+   "keyTrial": "DeLLphi-305 (NCT06211036): 563 patients, with durvalumab as maintenance.",
+   "efficacy": "Risk of death 58% lower (hazard ratio 0.42, 0.32 to 0.54); median survival 21.1 against 12.7 months; progression 0.34 (0.28 to 0.42). Median follow-up 15.9 and 16.1 months.",
+   "safety": "Severe events 46.8% against 40.6%; cytokine release 49.6%, mostly mild.",
+   "evidenceGaps": "Filing and decision dates; the reason for the Q3 jump abroad. Only patients who had not progressed on chemotherapy could enter.",
+   "nextCatalyst": "FDA filing in first-line maintenance (not dated).",
+   "competition": "Zepzelca; ifinatamab deruxtecan (US filing withdrawn 25 Sep 2026); obrixtamig; zocilurtatug pelitecan (Zai Lab).",
+   "categoryName": "Small cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Zepzelca (lurbinectedin, Jazz), ifinatamab deruxtecan, obrixtamig.",
+   "risks": [
+    "US sales flat in Q3",
+    "B7-H3 and DLL3 rivals",
+    "First-line label narrower than the trial"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "DeLLphi-305 paper (PubMed 42929702)",
+     "date": "2026.10",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42929702/"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06211036: DeLLphi-305",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06211036"
+    },
+    {
+     "name": "Q3 2026 call, third-party transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15862253561158656"
+    }
+   ]
+  },
+  {
+   "id": "blincyto",
+   "drug": "blinatumomab",
+   "brand": "Blincyto",
+   "codes": "AMG 103",
+   "indication": "B-cell acute lymphoblastic leukemia",
+   "modality": "bispecific T-cell engager antibody",
+   "target": "CD19 and CD3",
+   "mechanism": "An antibody that ties immune cells to leukemia cells; given by pump over weeks.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $496M (+27%). Both trials of an injected form are on partial FDA hold; its Phase 3 is listed to start only in June 2028.",
+   "designations": "Orphan drug.",
+   "rights": "Owned by Amgen; BeOne sells it in China.",
+   "econType": "owned",
+   "netMarginPct": 80,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 80%: a small group of hospitals.",
+   "peakSalesUSDm": 2400,
+   "peakSalesBasis": "Start $1,950M (close to $496M x 4). Peak $2,400M in 2029 as first-line use spreads; volume grew 16% to 19% in the first half. Nothing is counted for the injected form or for rheumatoid arthritis and lupus (Phase 2).",
+   "currentAnnualSalesUSDm": 1950,
+   "launchYear": 2014.92,
+   "yearsToPeak": 14.08,
+   "loeYear": 2030.2,
+   "loeBasis": "US composition patent to 6 Apr 2030 and a method patent to 26 Aug 2031; extensions in the large European markets to 2029. I enter 2030.2. No copy was found on the registry. At the method patent: $166.80 a share.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. $200M for the older-adult trial and the injected form, my estimate.",
+   "keyTrial": "Golden Gate (NCT04994717): 303 older adults, primary completion 7 Sep 2029.",
+   "efficacy": "Longer survival when added to chemotherapy first-line (label).",
+   "safety": "Cytokine release, nerve effects (boxed warning).",
+   "evidenceGaps": "Why the injected form is on hold.",
+   "nextCatalyst": "Lifting of the partial hold (not dated).",
+   "competition": "CAR-T (Kymriah, Tecartus, Aucatzyl), Besponsa.",
+   "categoryName": "Acute lymphoblastic leukemia",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Aucatzyl (obecabtagene, Autolus), Tecartus, Besponsa (inotuzumab).",
+   "risks": [
+    "The hold keeps patients on a pump",
+    "Copies in 2030"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04994717: Golden Gate",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT04994717"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07223190: injected form",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07223190"
+    }
+   ]
+  },
+  {
+   "id": "biosimilars",
+   "drug": "biosimilars of adalimumab, aflibercept, bevacizumab, ustekinumab and others",
+   "brand": "Pavblu, Amjevita, Mvasi, Wezlana, Kanjinti, Riabni, Avsola, Bkemv",
+   "codes": "ABP 206, ABP 234, ABP 692 and ABP 938 in development",
+   "indication": "Copies of other companies' antibodies",
+   "modality": "antibody",
+   "target": "Several",
+   "mechanism": "Close copies of antibodies whose patents have ended.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $977M (+26%): Pavblu $300M, Amjevita $191M, Mvasi $168M, Wezlana $60M and $258M inside other products. The copy of Opdivo is filed, with an FDA decision due by the end of 2026.",
+   "designations": "None.",
+   "rights": "Owned by Amgen. The Opdivo copy may launch in the US on 1 Oct 2028 under a settlement with Bristol Myers Squibb and Ono.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "I use 50%, my estimate: higher making cost and lower prices than the branded drugs. No figure is reported.",
+   "peakSalesUSDm": 4000,
+   "peakSalesBasis": "Start $3,900M ($977M x 4). Peak $4,000M in 2030, the bottom of the company's target (more than $4B by 2030, BioSpace, September 2025). Pavblu was the only US copy of Eylea in Q2 2026 and its price was already down 18% in Q3; Yesafili and Enzeevu have arrived and Celltrion and Samsung Bioepis may enter around 1 Jan 2027. The Keytruda copy (submitted) and the Opdivo copy (from October 2028) replace what Pavblu, Mvasi and Amjevita lose.",
+   "currentAnnualSalesUSDm": 3900,
+   "launchYear": 2018.8,
+   "yearsToPeak": 11.2,
+   "loeYear": 2032.0,
+   "loeBasis": "No patents. Prices wear down instead: I start the decline in 2032.0, which stands for a portfolio that is only partly renewed.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. No FDA decision on the Opdivo copy was found by 25 Dec 2026. $250M is for trials of the Ocrevus and Eylea HD copies and filings.",
+   "keyTrial": "ABP 692 (NCT06700343): Ocrevus copy, primary completion 19 Apr 2027.",
+   "efficacy": "Equivalent to the original drugs, by design.",
+   "safety": "As the original drugs.",
+   "evidenceGaps": "Profit; launch date of the Keytruda copy; the 1 Dec 2026 hearing in Regeneron's Pavblu suit.",
+   "nextCatalyst": "FDA decision on ABP 206, by 31 Dec 2026.",
+   "competition": "Sandoz, Celltrion, Samsung Bioepis, Biocon, Teva.",
+   "categoryName": "Biosimilars",
+   "categoryArea": "Several",
+   "categoryComparators": "Enzeevu (Sandoz), Yesafili (Biocon), Eydenzelt (Celltrion), Jyelei.",
+   "risks": [
+    "Eylea copies cut Pavblu's price",
+    "Regeneron's patent suits"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen: ABP 206 settlement release",
+     "date": "2026.11.24",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
+    },
+    {
+     "name": "Goodwin: aflibercept biosimilars (secondary)",
+     "date": "2026.12",
+     "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/sandoz-launches-aflibercept-biosimilar-in-the-united-states-and-announces-private-label-agreement"
+    },
+    {
+     "name": "Amgen Q3 2026 10-Q, contingencies note",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R21.htm"
+    },
+    {
+     "name": "Q3 2026 call, third-party transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15862253561158656"
+    }
+   ]
+  },
+  {
+   "id": "established-other",
+   "drug": "romiplostim, carfilzomib, panitumumab, darbepoetin, pegfilgrastim, avacopan and other products",
+   "brand": "Nplate, Kyprolis, Vectibix, Aranesp, Neulasta, Parsabiv, Lumakras, Tavneos, Procysbi and others",
+   "codes": "AMG 531 (Nplate)",
+   "indication": "Low platelets, cancer, anemia, kidney disease and rare diseases",
+   "modality": "proteins, antibodies and small-molecule drugs (mixed)",
+   "target": "Several",
+   "mechanism": "Older products, grouped because most are flat or falling.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: Nplate $472M (of which $65M was a US government order), Vectibix $335M, Kyprolis $330M, Aranesp $329M, Neulasta $195M, ultra-rare drugs $110M, Tavneos $105M, Lumakras $102M, Parsabiv $82M, others $162M (without biosimilars): $2,222M.",
+   "designations": "None that affects the value.",
+   "rights": "Mostly owned. BeOne keeps Kyprolis in China and Kyowa Kirin sells Nplate in Japan.",
+   "econType": "owned",
+   "netMarginPct": 72,
+   "econNote": "Amgen reports no profit by product. For the whole company in Q3 2026, cost of sales without amortisation was 19.3% of product sales (7.5 points of it profit shares and royalties) and selling and marketing 11.3%, which leaves about 69%. I use 72%: 70%, about the company's average, for most of the group and 82% for Nplate, which needs little promotion, weighted by sales.",
+   "peakSalesUSDm": 5850,
+   "peakSalesBasis": "Start $8,350M. Nplate $1,650M: about $1,585M of ordinary sales a year (nine months without $125M of government orders) and $65M of government orders. The rest $6,700M, below $1,750M x 4 = $7,000M, because rebate revisions lifted Neulasta and other products in Q3 and Kyprolis faces licensed generics in 2027 or sooner (search summary; the date is confidential). My 2030 sum is $5,850M: Vectibix $1,300M, Nplate $1,250M, Aranesp $950M, Kyprolis $600M, Lumakras $500M, others $500M, Neulasta $300M, ultra-rare $200M, Parsabiv $150M, Tavneos $100M. Nplate had a line of its own in the first draft (copies from 2029, $1,085M in 2030). It is folded in here beside products of its size, at the 2030 figure that keeps the value of its sales within $0.05 a share of that line. The straight glide puts the group $0.15B below the two separate lines in 2027 and $0.3B in 2028, while Nplate still holds, and $0.1B to $0.4B above them from 2030 to 2036. Nplate in low platelets from chemotherapy (one positive trial; no filing found) is not counted. Tavneos: the EU revoked it on 4 Aug 2026 and the FDA's drug centre is preparing a proposed order to withdraw it (page current to 14 Dec 2026). The journal retracted the main paper. I start it at $380M and keep $100M, which is 30% odds of $350M a year; a hearing could take a year or more. Withdrawn at once: $163.59 a share, $99.99 after costs; kept for good: $165.48. The $2.2B at which Amgen carries it is an accounting figure and is not in the value.",
+   "currentAnnualSalesUSDm": 8350,
+   "launchYear": 2001.7,
+   "yearsToPeak": 28.3,
+   "loeYear": 2031.0,
+   "loeBasis": "A blend. Nplate: US formulation patent to 12 Feb 2028 and Europe 20 Apr 2027; no US or EU filing of a copy was found (a Russian copy finished a Phase 3 trial in 2023) and a filing takes about a year, so copies are taken from about 2029. Kyprolis: US patent December 2027, licensed generics earlier. Vectibix: no patent listed; Qilu's copy is at Phase 1. Others: copies already on sale. Sales glide down to 2030 and the engine's curve takes over in 2031.0.",
+   "remainingDevCostUSDm": 270,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. The Tavneos risk is in the sales path, not here. $270M: $250M for the two Lumakras Phase 3 trials and $20M for Nplate, my estimates.",
+   "keyTrial": "CodeBreaK 202 (NCT05920356): Lumakras in first-line lung cancer, 750 patients, primary completion 30 Jun 2027.",
+   "efficacy": "Tavneos: the FDA says effectiveness is not shown after 9 of 331 patients were judged again; Amgen disputes this.",
+   "safety": "Tavneos: Japan reported 20 fatal liver cases among over 8,500 patients; Amgen says none is known in the US.",
+   "evidenceGaps": "The Kyprolis licence date; the FDA's timetable for Tavneos.",
+   "nextCatalyst": "FDA proposed order on Tavneos (not dated).",
+   "competition": "Generics and biosimilars of most; Krazati and others against Lumakras; Promacta and its generics, Doptelet and Wayrilz against Nplate.",
+   "categoryName": "Established products",
+   "categoryArea": "Several",
+   "categoryComparators": "Generic carfilzomib, epoetin and pegfilgrastim copies, Krazati (adagrasib).",
+   "risks": [
+    "Tavneos withdrawn in the US",
+    "Kyprolis generics in 2027",
+    "Rebate revisions reverse",
+    "A copy of Nplate before 2029"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "FDA: proposal to withdraw Tavneos",
+     "date": "2026.12.14",
+     "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/cder-proposes-withdraw-approval-tavneos-avacopan-used-treat-severe-active-anti-neutrophil"
+    },
+    {
+     "name": "Amgen Q3 2026 10-Q, intangible assets note",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R16.htm"
+    },
+    {
+     "name": "Amgen Form 10-K for 2025 (patents, products)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "Amgen Q3 2026 10-Q, contingencies note",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R21.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05920356: CodeBreaK 202",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05920356"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07829588: QL1203 against Vectibix",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07829588"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05220878: GNR-069 against Nplate",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05220878"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03937154: PROCLAIM",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT03937154"
+    }
+   ]
+  },
+  {
+   "id": "other-revenue",
+   "drug": "royalties and partner income",
+   "brand": "",
+   "codes": "",
+   "indication": "Income from drugs that other companies sell",
+   "modality": "royalties, mostly on biologic drugs",
+   "target": "Not applicable",
+   "mechanism": "Royalties and payments from partners, reported as other revenues.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: $482M (+15%); nine months $1,399M. The company expects about $1.9B in 2026 (call transcript).",
+   "designations": "None.",
+   "rights": "The split between royalties and partner income is not disclosed.",
+   "econType": "royalty",
+   "netMarginPct": 80,
+   "econNote": "80%, my estimate: royalties carry no cost, but part of the line is paid work for partners.",
+   "peakSalesUSDm": 1900,
+   "peakSalesBasis": "About $1.9B a year, held flat. It is entered as a line because five years of it would otherwise appear nowhere. Tezspire's royalty from AstraZeneca may be in here, which is why the Tezspire line does not count it.",
+   "currentAnnualSalesUSDm": 1900,
+   "launchYear": 2010.0,
+   "yearsToPeak": 16,
+   "loeYear": 2031.0,
+   "loeBasis": "End dates are not disclosed. I let it fade from 2031.0. Without the line the value is $153.40 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "Not applicable.",
+   "efficacy": "Not applicable.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "What the licences are and when they end.",
+   "nextCatalyst": "Q4 2026 results, early February 2027 (my estimate of the date).",
+   "competition": "Not applicable.",
+   "categoryName": "Royalties",
+   "categoryArea": "Several",
+   "categoryComparators": "Not applicable.",
+   "risks": [
+    "Unknown licence end dates"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Form 10-Q for Q3 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm"
+    },
+    {
+     "name": "Q3 2026 call, third-party transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15862253561158656"
+    }
+   ]
+  },
+  {
+   "id": "maritide-obesity",
+   "drug": "maridebart cafraglutide",
+   "brand": "MariTide",
+   "codes": "AMG 133",
+   "indication": "Obesity and overweight, with or without type 2 diabetes",
+   "modality": "antibody-peptide conjugate",
+   "target": "GLP-1 receptor and GIP receptor",
+   "mechanism": "An antibody that blocks the GIP receptor, carrying two GLP-1 peptides. It is given monthly at first, then perhaps every two or three months.",
+   "stage": "Phase 3",
+   "stageDetail": "Fourteen Phase 3 trials. MARITIME-1 (3,853 people) and MARITIME-2 (1,105 with diabetes) are full; primary completion for both is 21 Jan 2027. This record is written before any Phase 3 result.",
+   "designations": "None found.",
+   "rights": "Owned by Amgen. No partner or royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "40%, the rate of the tracker's Viking record for an owned injection. A conjugate of an antibody and peptides costs more to make than a peptide, but it needs 4 to 12 doses a year, not 52, and Amgen has its own plants and pays no royalty; I let these offset. That allows about 15% of sales for making it. At 30%: $161.63 a share.",
+   "peakSalesUSDm": 6000,
+   "peakSalesBasis": "$6,000M in about 2036, my estimate, built from patients, share and price. Price: today a cash buyer pays from $149 a month for a pill (Foundayo) and from $299 for an injection (Zepbound), and Wegovy's list price falls from about $1,349 to $675 on 1 Jan 2027 (search summaries). I take $245 a month net in the US, which the tracker's Kailera record gives as today's Medicare price, and $120 elsewhere; a monthly injection ten years from now may well sell for less. Patients: about 30 million people a year on treatment in the US and as many elsewhere (the same record), a market of $131 billion. Share: 4.6%, twice the 2.3% that the Kailera and Viking records give a sixth or later weekly injection, for monthly or rarer dosing and Amgen's size; it follows Zepbound, Wegovy, probably CagriSema and retatrutide, and Pfizer's monthly berobenatide is about a year behind. That is 1.38 million people in the US at $2,940 a year ($4,060M) and 1.38 million elsewhere at $1,440 ($1,990M). Older estimates of $5B to $10B rest on higher prices. Evaluate had $3.7B for 2030 (September 2025); the model has $797M that year before odds. Halved: $158.72 a share; doubled: $176.17.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.9,
+   "yearsToPeak": 7,
+   "loeYear": 2040.9,
+   "loeBasis": "Twelve years of US biologic exclusivity from a launch in 2028.9: 2040.9. Launch: the two main trials finish on 21 Jan 2027, the trial of the home injector on 16 Jun 2027 and the two extension trials on 26 Dec 2027 (registry). I take a filing late in 2027 and a review of about a year; the company has given no filing date. The composition patent ends in 2038 before any extension; ending there gives $162.50. Medicare could set a price about 13 years after approval, outside the period.",
+   "remainingDevCostUSDm": 2600,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%. Up 15 points, to 75%, level with the injections at this stage in the tracker's Viking and Kailera records. A rough sum. For a positive result, 88%: weight loss against placebo was large in a controlled Phase 2 of 592 people (12.3% to 16.2% against 2.5% at 52 weeks, everyone counted) and GLP-1 drugs have not failed on this endpoint, so about 95%, times about 93% that tolerability or safety in about 5,000 people does not spoil the result. For approval after that, 85%. What holds it back: one-dose vomiting in about one in four even with a low start; stops for stomach and gut effects of up to 7.8% with stepped doses and more without; a dose that stays in the body for weeks and cannot be withdrawn; no approved drug blocks the GIP receptor (general knowledge) and there are no safety data beyond the Phase 2; and the home injector is still in a trial that ends on 16 Jun 2027. Monthly dosing is a reason to use the drug, not a reason to approve it, so it sits in the peak. Phase 3 must show at least the Phase 2 weight loss at 72 weeks with fewer stops than Phase 2 had. Certain: $168.42 a share; failed: $152.91. $2,600M of trials left is my estimate: about 30,000 people in all, two outcomes trials with 17,856 of them to mid-2028.",
+   "keyTrial": "MARITIME-1 (NCT06858839): 3,853 adults without diabetes, weight change at week 72.",
+   "efficacy": "Phase 2, 52 weeks, everyone counted: 12.3% to 16.2% weight loss against 2.5%; with diabetes 8.4% to 12.3% against 1.7%. In those who stayed on it: 16.3% to 19.9%. Second year: a \"large majority\" kept the loss, no percentages.",
+   "safety": "Stops for stomach and gut effects up to 7.8% with stepped doses, more without. Vomiting 24.4% and 22.5% with a low start (Phase 1).",
+   "evidenceGaps": "Phase 3 tolerability; second-year figures; price; making capacity; filing date.",
+   "nextCatalyst": "MARITIME-1 and MARITIME-2 results, first half of 2027 (registry completion 21 Jan 2027).",
+   "competition": "Zepbound, Wegovy, Foundayo; CagriSema (decision due) and retatrutide (filing Q1 2027); berobenatide (Pfizer), monthly.",
+   "categoryName": "Obesity: incretins",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Zepbound (tirzepatide), retatrutide (Lilly), berobenatide (Pfizer), VK2735 (Viking), ribupatide (Kailera).",
+   "risks": [
+    "Weight loss below Zepbound with more vomiting",
+    "Prices keep falling",
+    "Pfizer's monthly drug"
+   ],
+   "sources": [
+    {
+     "name": "MariTide Phase 2 release",
+     "date": "2025.06.23",
+     "url": "https://www.amgen.com/newsroom/press-releases/2025/06/results-from-amgens-phase-2-obesity-study-of-monthly-maritide-presented-at-the-american-diabetes-association-85th-scientific-sessions"
+    },
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "BioSpace: MariTide estimates (secondary)",
+     "date": "2025.09.10",
+     "url": "https://www.biospace.com/business/beyond-maritide-amgen-makes-portfolio-play-amid-scrutiny-of-obesity-prospect"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06858839: MARITIME-1",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06858839"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06858878: MARITIME-2",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06858878"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07037433: MARITIME-CV",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07037433"
+    }
+   ]
+  },
+  {
+   "id": "dazodalibep-sjogrens",
+   "drug": "dazodalibep",
+   "brand": "",
+   "codes": "HZN-4920, VIB4920",
+   "indication": "Sjogren's disease",
+   "modality": "fusion protein",
+   "target": "CD40 ligand",
+   "mechanism": "A protein that blocks CD40 ligand, a signal from T cells that wakes B cells. It is built without the part that caused clots in older drugs.",
+   "stage": "Phase 3",
+   "stageDetail": "First Phase 3 (OASIZ-301) positive, September and November 2026. The second (OASIZ-303, 434 patients with heavy symptoms but low disease activity) had a registered completion of 22 Oct 2026; no result was found by 25 Dec.",
+   "designations": "None checked.",
+   "rights": "Owned by Amgen, from Horizon. No royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "60%, my estimate: an infusion for specialists, sold beside Uplizna and Krystexxa.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "$1,500M, my estimate, as the second drug on the market. More than 500,000 people are diagnosed in the US, up to a quarter of them with severe disease (125,000). 9% of those, about 11,000, at about $100,000 net is $1,100M; $400M abroad. Novartis's Khondaya, approved on 15 Dec 2026 for severe disease only, is put at about $2.2B at peak by analysts (Pharmaphorum). It is a monthly home injection; dazodalibep is an infusion every 4 or 12 weeks, but it did more on disease activity (1.8 points against 1.0 to 1.3, separate trials) and helped dryness. Halved: $162.44 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 7,
+   "loeYear": 2040.5,
+   "loeBasis": "Twelve years of US biologic exclusivity from 2028.5: 2040.5. US patent 2034, Europe 2032.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%. Up to 70%: one controlled Phase 3 of 648 patients has succeeded on its main goal at both doses, and the FDA has just approved a drug with a smaller effect. Held back by a small gain (1.4 to 1.8 points on a scale where placebo improved 3.8), the second trial, which is out of its registered date without news, and the risk of a label for severe disease only. Certain: $166.34; failed: $160.35.",
+   "keyTrial": "OASIZ-301 (NCT06104124): 648 patients, disease activity (ESSDAI) at week 48.",
+   "efficacy": "ESSDAI down 5.6 (every 4 weeks) and 5.2 (every 12 weeks) against 3.8: differences 1.8 (p<0.001) and 1.4 (p=0.010). Dryness better by 1.17 and 0.93 points.",
+   "safety": "Serious events balanced; no excess of clots or rare infections. No counts by arm were given.",
+   "evidenceGaps": "OASIZ-303; safety by arm; filing plan.",
+   "nextCatalyst": "OASIZ-303 result, due now; I allow to 31 Mar 2027.",
+   "competition": "Khondaya (ianalumab, Novartis), approved; telitacicept (Vor), nipocalimab, deucravacitinib in Phase 3.",
+   "categoryName": "Sjogren's disease",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Khondaya (ianalumab), telitacicept (Vor), nipocalimab.",
+   "risks": [
+    "OASIZ-303 fails or stays unpublished",
+    "Label limited to severe disease",
+    "A home injection is preferred"
+   ],
+   "sources": [
+    {
+     "name": "Dazodalibep Phase 3 release",
+     "date": "2026.11.11",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-announces-positive-phase-3-results-for-dazodalibep-in-sjgrens-disease"
+    },
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "AJMC: FDA approves ianalumab (Khondaya) (secondary)",
+     "date": "2026.12.15",
+     "url": "https://ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
+    },
+    {
+     "name": "Pharmaphorum: ianalumab sales estimate (secondary)",
+     "date": "2026.12.15",
+     "url": "https://pharmaphorum.com/news/novartis-nabs-first-approval-ianalumab-sjogrens"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06104124: OASIZ-301",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06104124"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06245408: OASIZ-303",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06245408"
+    }
+   ]
+  },
+  {
+   "id": "xaluritamig-prostate",
+   "drug": "xaluritamig",
+   "brand": "",
+   "codes": "AMG 509",
+   "indication": "Metastatic castration-resistant prostate cancer",
+   "modality": "bispecific T-cell engager antibody",
+   "target": "STEAP1 and CD3",
+   "mechanism": "An antibody that ties immune cells to prostate cancer cells carrying STEAP1.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials with overall survival as the goal: XALute after chemotherapy (707 patients, full, primary completion 2 Jan 2029) and XALience before it (750, recruiting, to 7 Jan 2030).",
+   "designations": "None checked.",
+   "rights": "From a collaboration with Xencor, which is owed milestones and royalties; the terms were not confirmed (a search summary says mid to high single digits).",
+   "econType": "owned",
+   "netMarginPct": 56,
+   "econNote": "56%, my estimate: about the 70% of Imdelltra without its royalty, less about 7 points for Xencor and a heavier start in a crowded field.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "$2,000M, my estimate: about 16,000 patients a year at about $125,000, half of them in the US. No US patient count was found. Pluvicto, the largest new drug in this disease, sold $1,994M in 2025 (Janux record). One database has $2.0B at peak (weak). Halved: $162.94 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 6,
+   "loeYear": 2041.8,
+   "loeBasis": "Twelve years of US biologic exclusivity from 2029.8: 2041.8. The US patent ends in 2039 before any extension.",
+   "remainingDevCostUSDm": 450,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%. Cut to 45%: the evidence is one uncontrolled trial of 97 patients, the goal is survival, and Johnson & Johnson's pasritamig should report first with less cytokine release. Two separate trials help. Certain: $168.46 a share; failed: $161.33. $450M is my estimate of the trial cost left.",
+   "keyTrial": "XALute (NCT06691984): against cabazitaxel or a second hormone drug.",
+   "efficacy": "Phase 1: PSA halved in 49% (43 of 87), 59% at high doses; tumors shrank in 24% (16 of 67), 41% at high doses.",
+   "safety": "Cytokine release 72% (2% severe); severe drug-related events 55%; 19% stopped for them.",
+   "evidenceGaps": "No controlled data; interim dates; Xencor terms.",
+   "nextCatalyst": "XALute primary completion, 2 Jan 2029.",
+   "competition": "Pluvicto (Novartis), pasritamig (Johnson & Johnson), mevrometostat (Pfizer).",
+   "categoryName": "Metastatic castration-resistant prostate cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pluvicto, pasritamig (Johnson & Johnson), JANX007 (Janux), VIR-5500 (Vir).",
+   "risks": [
+    "Pasritamig arrives first and is gentler",
+    "Survival benefit missed"
+   ],
+   "sources": [
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Xaluritamig Phase 1, Cancer Discovery",
+     "date": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10784743"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06691984: XALute",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06691984"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07213674: XALience",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07213674"
+    }
+   ]
+  },
+  {
+   "id": "olpasiran-lpa",
+   "drug": "olpasiran",
+   "brand": "",
+   "codes": "AMG 890, ARO-LPA",
+   "indication": "Heart disease with high lipoprotein(a)",
+   "modality": "siRNA",
+   "target": "LPA messenger RNA",
+   "mechanism": "An injection that stops the liver making lipoprotein(a), Lp(a).",
+   "stage": "Phase 3",
+   "stageDetail": "Outcomes trial in 7,297 people, full, primary completion 31 Mar 2028. A second trial in 11,000 people without a past event runs to October 2031.",
+   "designations": "None counted.",
+   "rights": "Licensed from Arrowhead. Royalty Pharma holds a royalty of up to low double digits; milestones are still owed.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "55%: a primary-care injection at 64% before royalty, less 9% to Royalty Pharma (the rate in that record).",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "$2,500M, launch in 2029.7 and an end in 2040, all as in the Royalty Pharma record: about 400,000 patients at $6,300 net. The Arrowhead record gives the drug no line, because it sold the royalty. No approved drug exists, but Lilly's lepodisiran follows in 2029.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.7,
+   "yearsToPeak": 6,
+   "loeYear": 2040.0,
+   "loeBasis": "US composition patent 2036 before any extension; 2040.0 allows for one and matches the Royalty Pharma record.",
+   "remainingDevCostUSDm": 650,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 32,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%. Cut to 32%, with 35% for the outcomes trial: the figures of the tracker's Royalty Pharma record, checked on 24 Dec 2026 with the full pelacarsen result in hand, and the 35% of the Arrowhead record, so that the three records agree. Pelacarsen, against the same target, cut Lp(a) by about 78% for a median 4.7 years in 8,322 patients and changed nothing: hazard ratio 1.02 (0.90 to 1.15), and 1.00 (0.87 to 1.15) in those with the highest levels, close to olpasiran's entry level. That is strong evidence against the target in people who already have heart disease. For olpasiran: it cuts Lp(a) by 97% to 101%, its patients start at 200 nmol/L or more, and 35% stopped pelacarsen. One bank cut its odds from 50% to 20%. The first draft of this record had 25%; no fact dated after the Royalty Pharma check supports a figure of its own. At 25%: $163.98 a share; certain: $169.99; failed: $161.98. Cost left $650M: the outcomes trial, part of the prevention trial (which would stop on a failure) and $110M or more of milestones at their odds.",
+   "keyTrial": "OCEAN(a)-Outcomes (NCT05581303): 7,297 people; coronary death, heart attack or urgent artery treatment.",
+   "efficacy": "Phase 2 (281 people): Lp(a) down 70.5% to 101.1% against placebo at week 36. No outcomes data.",
+   "safety": "Close to placebo in Phase 2; pain at the injection site. Pelacarsen had 19 cases of anaphylaxis; it is another type of molecule.",
+   "evidenceGaps": "Whether lower Lp(a) prevents events at all; Amgen's own view of the pelacarsen result was not found.",
+   "nextCatalyst": "OCEAN(a)-Outcomes result, about Q2 2028.",
+   "competition": "Lepodisiran and muvalaplin (Lilly); pelacarsen failed.",
+   "categoryName": "Lipoprotein(a)",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Lepodisiran (Lilly), muvalaplin (Lilly), pelacarsen (failed).",
+   "risks": [
+    "Lowering Lp(a) does not prevent heart events"
+   ],
+   "sources": [
+    {
+     "name": "Lp(a)HORIZON, pelacarsen outcomes trial (PubMed 43001734)",
+     "date": "2026.11",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43001734/"
+    },
+    {
+     "name": "BioSpace: read-through of the pelacarsen failure (secondary)",
+     "date": "2026.11",
+     "url": "https://biospace.com/drug-development/details-from-novartis-failed-cardiovascular-trial-offer-little-silver-lining-for-rivals"
+    },
+    {
+     "name": "Olpasiran Phase 2 (PubMed 36342163)",
+     "date": "2022.11",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36342163/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05581303: OCEAN(a)-Outcomes",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05581303"
+    },
+    {
+     "name": "Royalty Pharma: olpasiran royalty",
+     "date": "2022.11.09",
+     "url": "https://www.royaltypharma.com/?p=1661"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Amgen Q3 2026 results release",
+   "date": "2026.11.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Amgen Q4 and full-year 2025 results release",
+   "date": "2026.02.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "Amgen Form 10-K for 2025 (patents, products)",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+  },
+  {
+   "name": "Amgen 10-K for 2025, contingencies note",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/R29.htm"
+  },
+  {
+   "name": "Merck: Lipfendra approval release",
+   "date": "2026.07.16",
+   "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-is-the-first-and-only-once-daily-oral-pcsk9-inhibitor-approved-by-the-u-s-fda-to-reduce-ldl-c-in-adults-with-hypercholesterolemia/"
+  },
+  {
+   "name": "Q3 2026 call, third-party transcript (secondary)",
+   "date": "2026.11.03",
+   "url": "https://www.webull.com/news/15862253561158656"
+  },
+  {
+   "name": "Amgen 10-K for 2025, collaborations note",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/R18.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07384104: SAL023 against Evenity",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07384104"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05972551: children with osteogenesis imperfecta",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05972551"
+  },
+  {
+   "name": "Amgen Q3 2026 10-Q, contingencies note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R21.htm"
+  },
+  {
+   "name": "CMS: drugs with negotiated prices",
+   "date": "2026.12.25",
+   "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "name": "Amgen Q3 2026 10-Q, intangible assets note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R16.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05583227: CROSSING",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05583227"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06883305: COPD",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06883305"
+  },
+  {
+   "name": "Amgen Q1 2026 results release",
+   "date": "2026.04.30",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/04/amgen-reports-first-quarter-2026-financial-results"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06248619: subcutaneous teprotumumab",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06248619"
+  },
+  {
+   "name": "Amgen Q2 2026 results release",
+   "date": "2026.08.04",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/08/amgen-reports-second-quarter-2026-financial-results"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07388498: subcutaneous pegloticase",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07388498"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07598825: autoimmune hepatitis",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07598825"
+  },
+  {
+   "name": "DeLLphi-305 paper (PubMed 42929702)",
+   "date": "2026.10",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42929702/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06211036: DeLLphi-305",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06211036"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04994717: Golden Gate",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT04994717"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07223190: injected form",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07223190"
+  },
+  {
+   "name": "Amgen: ABP 206 settlement release",
+   "date": "2026.11.24",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
+  },
+  {
+   "name": "Goodwin: aflibercept biosimilars (secondary)",
+   "date": "2026.12",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/sandoz-launches-aflibercept-biosimilar-in-the-united-states-and-announces-private-label-agreement"
+  },
+  {
+   "name": "FDA: proposal to withdraw Tavneos",
+   "date": "2026.12.14",
+   "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/cder-proposes-withdraw-approval-tavneos-avacopan-used-treat-severe-active-anti-neutrophil"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05920356: CodeBreaK 202",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05920356"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07829588: QL1203 against Vectibix",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07829588"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05220878: GNR-069 against Nplate",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05220878"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03937154: PROCLAIM",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT03937154"
+  },
+  {
+   "name": "Amgen Form 10-Q for Q3 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm"
+  },
+  {
+   "name": "MariTide Phase 2 release",
+   "date": "2025.06.23",
+   "url": "https://www.amgen.com/newsroom/press-releases/2025/06/results-from-amgens-phase-2-obesity-study-of-monthly-maritide-presented-at-the-american-diabetes-association-85th-scientific-sessions"
+  },
+  {
+   "name": "BioSpace: MariTide estimates (secondary)",
+   "date": "2025.09.10",
+   "url": "https://www.biospace.com/business/beyond-maritide-amgen-makes-portfolio-play-amid-scrutiny-of-obesity-prospect"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06858839: MARITIME-1",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06858839"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06858878: MARITIME-2",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06858878"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07037433: MARITIME-CV",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07037433"
+  },
+  {
+   "name": "Dazodalibep Phase 3 release",
+   "date": "2026.11.11",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-announces-positive-phase-3-results-for-dazodalibep-in-sjgrens-disease"
+  },
+  {
+   "name": "AJMC: FDA approves ianalumab (Khondaya) (secondary)",
+   "date": "2026.12.15",
+   "url": "https://ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
+  },
+  {
+   "name": "Pharmaphorum: ianalumab sales estimate (secondary)",
+   "date": "2026.12.15",
+   "url": "https://pharmaphorum.com/news/novartis-nabs-first-approval-ianalumab-sjogrens"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06104124: OASIZ-301",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06104124"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06245408: OASIZ-303",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06245408"
+  },
+  {
+   "name": "Xaluritamig Phase 1, Cancer Discovery",
+   "date": "2024",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10784743"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06691984: XALute",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06691984"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07213674: XALience",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07213674"
+  },
+  {
+   "name": "Lp(a)HORIZON, pelacarsen outcomes trial (PubMed 43001734)",
+   "date": "2026.11",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43001734/"
+  },
+  {
+   "name": "BioSpace: read-through of the pelacarsen failure (secondary)",
+   "date": "2026.11",
+   "url": "https://biospace.com/drug-development/details-from-novartis-failed-cardiovascular-trial-offer-little-silver-lining-for-rivals"
+  },
+  {
+   "name": "Olpasiran Phase 2 (PubMed 36342163)",
+   "date": "2022.11",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36342163/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05581303: OCEAN(a)-Outcomes",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05581303"
+  },
+  {
+   "name": "Royalty Pharma: olpasiran royalty",
+   "date": "2022.11.09",
+   "url": "https://www.royaltypharma.com/?p=1661"
+  },
+  {
+   "name": "Amgen Q3 2026 10-Q, investments note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R14.htm"
+  },
+  {
+   "name": "Amgen Q3 2026 10-Q, borrowings note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R17.htm"
+  },
+  {
+   "name": "Amgen Q3 2026 10-Q, fair value note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R19.htm"
+  },
+  {
+   "name": "Amgen Q3 2026 10-Q, income tax note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R12.htm"
+  },
+  {
+   "name": "Amgen Q3 2026 10-Q, cost and expense note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/R10.htm"
+  },
+  {
+   "name": "Amgen 10-K for 2025, stock awards note",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/R14.htm"
+  },
+  {
+   "name": "Amgen 8-K: Souffle agreements",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-20261219.htm"
+  },
+  {
+   "name": "StockAnalysis: Amgen forecasts (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/amgn/forecast/"
+  },
+  {
+   "name": "StockAnalysis: BeOne price history (secondary, search extract)",
+   "date": "2026.12.25",
+   "url": "https://stockanalysis.com/stocks/onc/history/"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; the 10-Q's discussion section was read only in a third-party copy. I looked up analyst figures, the BeOne price of 30 Sep and copies on the trial registry myself. What the market pays: 548.91M diluted shares x $476.44 = $261,523M, plus $55,765M of debt, less $11,827M of cash and $6,680M of stakes net of accrued tax = $298,780M. The model gives the products on the market $119,313M (40% of that) and the four drugs in trials $8,262M. So the price leaves $179,467M for MariTide and everything else in the pipeline, before $34,910M of research and overhead that the lines do not charge, and $214,378M after it. MariTide is $3,999M of value here. The market seems to count on what this method does not. The method gives no value to products that are not yet in trials, and at a company this large none to drugs in early trials either, so all research before Phase 3 appears here only as a cost. The engine taxes every line's profit at 21% and takes the uncharged costs off before tax, where Amgen's own rate was 15.5% in the first nine months of 2026; at 15.5% on the lines the model value would be $181.44 a share. Sales may also last longer after patents end than the engine's curve allows. At the 2026 guidance the shares trade at about 20 times non-GAAP earnings. The 52-week range is $318.21 to $488.53. Model check (engine run on these inputs, valuation date 2026.9, 9%, tax 21%), rNPV and dollars a share: Repatha $15,856M, $28.89; Evenity $6,244M, $11.37; Prolia and Xgeva $4,564M, $8.31; Enbrel $4,170M, $7.60; Otezla $1,659M, $3.02; Tezspire $7,853M, $14.31; Tepezza $5,818M, $10.60; Krystexxa $5,588M, $10.18; Uplizna $12,226M, $22.27; Imdelltra $15,375M, $28.01; Blincyto $6,523M, $11.88; biosimilars $8,590M, $15.65; older products $18,733M, $34.13; other revenue $6,113M, $11.14; MariTide $3,999M, $7.29; dazodalibep $2,069M, $3.77; xaluritamig $1,363M, $2.48; olpasiran $831M, $1.51. Drugs $127,575M, net debt $43,938M, other assets $6,680M: $90,317M, $164.54 a share (-65.5%). After costs $100.94 (-78.8%); stress test $98.43 (-79.3%); both $34.83 (-92.7%). No line is before Phase 3, so the stress test drops none. Because debt is large, a quarter off the drug values takes far more than a quarter off the shares. Sales of the approved lines: $39.9B, $41.6B, $42.6B, $41.2B, $36.7B from 2027 to 2031. Analysts have $41.3B for 2027 (secondary). The model is lower that year, partly because the engine's curve starts slowly for fast-growing drugs; no peak here is set by that figure. Profile: profitable_commercial, 9%, because operating income was $9,890M in nine months of 2026. At 7.5%: $179.92 ($114.22 after costs); at 10.5%, the rate for a company that sells at a loss: $150.79 ($89.17). Sensitivities (model value, then after costs). MariTide certain: $168.42, $104.82; failed, with its trial cost still paid: $152.91, $89.31; peak halved: $158.72, $95.12; doubled: $176.17, $112.57. Olpasiran certain: $169.99, $106.39; failed: $161.98, $98.38. Dazodalibep certain: $166.34, $102.74; failed: $160.35, $96.75. Xaluritamig certain: $168.46, $104.86; failed: $161.33, $97.73. Tax claim paid in full on the filed figures: $156.04, $92.44; with estimated interest: $148.02, $84.42; nothing owed and the accrual released: $169.88, $106.28. Prolia and Xgeva falling 10 points a year faster: $162.49, $98.89. Tavneos withdrawn in the US at once: $163.59, $99.99. Repatha copies in August 2029: $162.32, $98.72; in May 2032: $172.25, $108.65. Margins three points lower on every approved line: $154.35, $90.75; higher: $174.73, $111.13. Every unapproved line dropped with its cost: $149.49, $85.89; every one certain: $179.58, $115.98. Yearly operating costs 5% higher ($1,114M a year): $92.69 after costs; 5% lower: $109.18. The uncharged spending 20% higher: $88.22; lower: $113.66. Break-even: the model value equals the price at MariTide peak sales of $166,897M (28 times my $6,000M); with approval certain, $125,173M; after costs, $199,705M. Or with every approved product peaking 2.8 times higher, or every unapproved drug 15 times. Drugs without a line. The test is about 1% of the value per share ($903M). Olpasiran, at $831M, is below it and has a line because its result could move the value by more and two other records carry the same drug. There are 18 lines, above the usual sixteen: eleven products that Amgen reports apart (Prolia and Xgeva as one), each with its own end date, margin or partner's share and each worth at least 1.8% of the value; three groups (biosimilars, older products, other revenue) that hold every other sale; and four drugs in Phase 3. Nplate, a line in the first draft, is now in the older products. Folding any other line would lose a date fixed by a patent, an exclusivity period, a court or Medicare, or a partner's share. Text only: sunakiment (inhaled, asthma, Phase 3 planned with AstraZeneca), daxdilimab (skin lupus, Phase 3 planned), AMG 732 (thyroid eye disease, Phase 2), anvumetostat (Phase 2), injected Blincyto. New uses of approved drugs are in those lines. Rocatinlimab was returned to Kyowa Kirin and bemarituzumab stopped: no value. Souffle brings early research only. No double counting: Tezspire and Evenity carry only Amgen's half of profit; the Tezspire royalty from AstraZeneca is left to other revenue; Horizon amortisation is in no cost; the accrued tax is only in other assets; Souffle's $500M is in nothing until the agreement takes effect; biosimilars inside 'other products' are only in the biosimilar line; Nplate is only in the older products. Against other records. Royalty Pharma: same Imdelltra path (its end date, 2036.9, is set for a royalty that stops; the patent date, 2036.6, is used here), and the same olpasiran peak, launch, end and odds (35% for the readout, 32% for approval). Arrowhead also puts the olpasiran readout at 35% and says up to $485M of milestones remain (the fact file found $375M, for 2024, in a search summary). Obesity, Kailera and Viking: Kailera's market ($131B: 30 million people in the US at $245 a month and as many elsewhere at $120; Viking uses $150B), the same 75% odds as their injections in Phase 3 and Viking's 40% margin; the share is 4.6% against their 2.3%, for monthly dosing and Amgen's size. Genmab: Tepezza $1.9B from 2028, against a slide to $1.8B by 2030 here. Sjogren's comparison: it was written before Khondaya's approval of 15 Dec 2026 and still calls ianalumab unapproved. LDL comparison: same Repatha sales. Regeneron: same Pavblu rivals. BeOne: its record gives the China sales of Amgen drugs, which are not in these lines beyond Amgen's supply sales. There is no first-pass row for Amgen. Not found or not confirmed: 2027 guidance; a Tax Court ruling; an OASIZ-303 result; a decision on ABP 206; profit by product; the split of other revenue; Medicare prices for Otezla and Enbrel in dollars (not quoted); a filing date for MariTide; the interest on the tax claim and the part of the tax liabilities that belongs to the years in court; Khondaya's label at the FDA; Xencor's terms on xaluritamig; the outcome of the Pavblu hearing of 1 Dec 2026; the BeOne share count held; its cost. The company dates its Tavneos hearing request 1 Jun 2026 and the FDA page dates it 23 Jul; nothing here depends on it. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files and the source check, the company's filed XBRL figures, the saved Q3 release, the engine's year-by-year sales and the tracker's Royalty Pharma, Arrowhead, Kailera, Viking, Regeneron and Vertex records). The first draft gave $164.29 a share, $101.07 after costs, $96.86 under the stress test and $33.64 with both; the record now gives $164.54, $100.94, $98.43 and $34.83. What changed. (1) Cash, $11,326.9M to $11,827M: the $500M for Souffle is not taken off, because the agreement has not taken effect. (2) Debt, $56,132M to $55,765M: the principal in the borrowings note only; the $367M of contingent payments is a fair value, not a fixed sum. (3) The tax case. The draft took off 40% of an estimated $12.0B ($4,800M), odds that no filing supports. The tracker counts what is accrued or final and describes the rest, so the $2,934M of long-term tax liabilities on the balance sheet is taken off and the claim is described with its value if paid in full. (4) Three peaks that the draft had raised towards analysts' 2027 forecasts go back: Repatha $6,000M to $5,800M, Tezspire $4,500M to $4,300M and Uplizna $3,800M to $3,600M. The earlier peak years of the same revision are kept, for these three and for Evenity, because reported sales support them: the model's 2027 figures ($5,070M, $2,486M, $1,912M and $3,389M) are still below a straight continuation of the last four quarters (about $5.4B, $2.7B, $2.2B with the unexplained Q3 jump abroad taken out, and $3.7B). (5) Evenity's end of exclusivity, 2032.7 to 2031.3: the draft's date leaned on method patents, which this record does not count for Repatha or Tezspire. (6) MariTide: odds 80% to 75% (90% to 88% for the readout), level with the Viking and Kailera records, and launch 2028.6 to 2028.9, because a filing late in 2027 cannot give a launch in mid-2028. The $6,000M peak is kept and is now set out by patients, share and price. (7) Olpasiran: 25% to 32% (27% to 35% for the readout), the odds of the Royalty Pharma and Arrowhead records. (8) Nplate is folded into the older products at a 2030 figure that leaves the value of its sales unchanged: 19 lines become 18. (9) The Medicare prices in dollars for Enbrel and Otezla are out of the text, because the source check could not confirm them. Kept after checking: the share count; the BeOne holding and the other stakes; every margin; the cost base and the five-year charge, rebuilt from the filed figures (see the note in the spending block); the Prolia and Xgeva path; the end dates of Repatha, Enbrel, Otezla, Tezspire, Uplizna, Imdelltra, Blincyto, Tepezza and Krystexxa; the Imdelltra path; dazodalibep and xaluritamig; Tavneos as the FDA's page has it on 14 Dec 2026; the catalyst dates (one moved by a day, to the Otezla patent's 16 Feb 2028). Not confirmed from a primary source: the interest on the tax claim, and how much of the tax liabilities belongs to the years in court; today's obesity prices and the date of the Kyprolis licence (search summaries); the 2026 operating margin and other revenue (call transcript); UCB's dates for Evenity; Xencor's terms; the BeOne share count and its cost.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $476.44 on 24 Dec 2026, near the top of a 52-week range of $318.21 to $488.53. The market pays $298.8B for the business. The model has the products on the market at $119.3B, MariTide at $4.0B, and the other three late drugs at $4.3B. With debt that is $164.54 a share (-65.5%), and $100.94 (-78.8%) after $34.9B of spending outside the lines. The price is 2.9 times the model value. Part of the gap comes from the method, which gives no value to products not yet in trials or to drugs in early trials, lets sales fade within six years of a patent's end, and taxes profit at 21% where Amgen's rate was 15.5% in the first nine months of 2026. But more than MariTide is needed to fill it: at double the peak the value is $176.17.",
+  "marketFears": [
+   "Copies of Prolia, Xgeva, Otezla, Enbrel and Repatha between now and 2030",
+   "MariTide loses less weight, or causes more vomiting, than weekly rivals",
+   "Loss of the tax case",
+   "Medicare prices on more products",
+   "Withdrawal of Tavneos"
+  ],
+  "closesGap": [
+   {
+    "event": "2027 guidance with Q4 results (my estimate of the date)",
+    "date": "2027-02-02"
+   },
+   {
+    "event": "MariTide Phase 3 results (first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Tax Court decision (no date set)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Olpasiran outcomes result (about Q2 2028)",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "MariTide fails: $152.91 a share, $89.31 after costs.",
+   "The tax claim is paid in full with interest (about $12.0B, my estimate): $148.02, $84.42 after costs.",
+   "Repatha peaks 20% lower: $159.27.",
+   "Prolia and Xgeva fall 10 points a year faster: $162.49.",
+   "Operating costs 5% higher: $92.69 after costs."
+  ],
+  "financing": "No need for new shares. Nine months of 2026 brought in $10,432M of operating cash against $1,812M of capital spending and $4,083M of dividends. $2,724M of notes fall due in 2027 and $4,984M in 2028. A $4.0B credit line is unused. No shares were bought back in 2025 or in nine months of 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $164.54 a share against $476.44 (-65.5%), $100.94 after costs (-78.8%), $98.43 under the stress test (-79.3%) and $34.83 with both (-92.7%). No single input closes the gap: MariTide would need $166.9B of peak sales, or every product on the market 2.8 times its modelled peak. MariTide certain gives $168.42, and a tax win that released the whole accrual $169.88."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "tarlatamab (Imdelltra), DLL3 T-cell engager, small cell lung cancer",
+  "reason": "No single product dominates. Imdelltra is protected to 2036, Tezspire and Uplizna to 2034 and Evenity to 2031, and MariTide would run to about 2040 if approved. But the products that earn most today, Repatha among them, lose protection between now and 2030. That mix is Solid, not Franchise.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "Repatha copies and PCSK9 pills",
+   "DLL3 and B7-H3 rivals to Imdelltra",
+   "Twice-yearly asthma antibodies",
+   "Medicare prices"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "_checkNote": "Checked on 25 Dec 2026 by a second model. The yearly figure is $8,594M to 2031.9, with no raise. Rebuilt from the filed figures. GAAP operating income was $9,890M in nine months of 2026 on revenue of $29,037M. The tracker's cost base leaves out the amortisation of acquired product rights ($2,700M in nine months, noncash and mostly in cost of sales: what was paid for those products is already in the debt) and $419M of other one-off items, and keeps stock pay ($368M) as a cost. That gives costs of $16,028M (5,384 + 5,667 + 4,977) and an operating result of $13,009M, which is the company's own non-GAAP operating income: $17,345M at a yearly rate, or $17,017M on the full-year guidance, since costs rise in Q4. The model's base is $39,724M of sales in the lines less $22,283M of costs, $17,441M: +0.6% and +2.5% against those two figures, so nothing needed fixing. On the same sales the lines credit $26,940M of profit and charge $4,014M of development in a year, and the gap of $5,485M is the rest: credits less both charges equal the operating result, so no cost is counted twice and none is missed. The lines' cost of sales adds to $7,230M against $7,293M on the guidance. The level figure is above today's gap because the development charged in the lines ends with the trials while the cost base stays. Had amortisation been counted as a cost, the yearly figure would be about $3.6B higher. The calculator was run again after the second check changed the lines; the method, the cost base and the end year are the writer's and are kept.",
+  "annualUSDm": 8594,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, on the middle of the 2026 guidance. Cost base $22,283M: revenue of $39,300M less an operating result of $17,017M, which is 45.5% of $37,400M of product sales (guidance of 3 Nov 2026; the margin of 45% to 46% and other revenue of $1.9B are from a call transcript). It leaves out amortisation of acquired drugs and one-off items and counts stock pay (about $512M). Check: these costs were $16,028M in nine months ($5,384M cost of sales, $5,667M research, $4,977M selling and administration), so Q4 would be $6,255M, in line with the company's remark that costs rise in Q4. Revenue base $39,724M, the lines at today's sales. Operating result $17,441M. The model credits $26,940M at today's sales and charges $4,014M of development in the next 12 months, so $5,485M is not charged. The gap from 2026 to 2031 is $3,315M, $6,114M, $7,831M, $9,054M, $9,498M, $10,085M with costs flat (present value $33,292M) and $3,315M, $6,311M, $8,365M, $9,936M, $10,738M, $11,674M with costs growing 3% a year ($36,525M). The midpoint is a level $8,594M a year, $34,910M in all, $63.60 a share. It pays for early research, late-stage drugs without a line, and head office ($1,619M of general and administrative cost in nine months). The lines' margins already carry cost of sales, partners' profit shares, royalties and selling cost; dividends, buybacks and interest are not costs here. Other bases: the Q3 rate ($5,689M x 4) $9,083M a year ($97.32 a share after costs); the second half at the guided Q4, doubled ($23,888M), $10,256M ($88.64); costs 5% higher from the start, run through the calculator, $9,748M ($92.40), lower $7,440M ($109.48); without stock pay $8,063M ($104.87).",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit, set by hand. The calculator would stop at 2031.0, the end date entered for the line that earns most today, which is the group of older products and not one drug ($8,192M a year, $113.00 a share after costs). No single drug is more than about a tenth of sales, other large lines are protected to 2034 and 2036, and the research goes on. The gap does not close in either case. After 2031.9 nothing is charged. Charged for ten years the value after costs would be $59.60.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Free cash flow was $8,620M in nine months of 2026, cash $13,190M, and a $4.0B credit line is unused.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set by hand (CAP). Cost of sales by line, partner profit shares and royalties included: Repatha 11%, Evenity 46%, Prolia and Xgeva 10%, Enbrel 10%, Otezla 9%, Tezspire 50%, Tepezza 16%, Krystexxa 12%, Uplizna 14%, Imdelltra 18%, Blincyto 11%, biosimilars 30%, older products 14%, other revenue 0%. At today's sales they add to $7,230M, against $7,293M on the guidance (19.5% of $37,400M, the nine-month rate)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "maritide-obesity",
+  "drug": "MariTide (maridebart cafraglutide)",
+  "indication": "Obesity and overweight",
+  "evidence": "Phase 2, placebo-controlled, 592 people, 52 weeks: 12.3% to 16.2% weight loss against 2.5% with everyone counted, and no plateau.",
+  "vsStandard": "Below Zepbound on paper: 13.7 points over placebo at best at 52 weeks against 17.8 at 72 weeks, in separate trials. Its edge is one injection a month or fewer.",
+  "mechanism": "It turns on GLP-1, a proven target, and blocks GIP, where Zepbound turns GIP on. The conjugate stays in the body for weeks.",
+  "path": "Two Phase 3 trials finish on 21 Jan 2027; filing late in 2027 and launch late in 2028 are my estimates.",
+  "risk": "Vomiting and early stops, falling prices, and Pfizer's monthly rival.",
+  "provesIt": {
+   "event": "MARITIME-1 and MARITIME-2 results (registry completion; data in the first half of 2027)",
+   "date": "2027-01-21"
+  }
+ }
+}

@@ -7886,7 +7886,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/coll/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 51,
     "picked": false,
@@ -8121,7 +8121,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/nvax/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 93,
     "picked": false,
@@ -12689,7 +12689,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/anab/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 125,
     "picked": false,
@@ -17615,7 +17615,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/trvi/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17762,7 +17762,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/rytm/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20236,7 +20236,7 @@ window.BT.value = {
      "url": "https://www.renaissancecapital.com/IPO-Center/News/122315/Allergy-and-autoimmune-biotech-Lycia-Therapeutics-sets-terms-for-$250-milli"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

@@ -1,0 +1,1828 @@
+{
+ "ticker": "GILD",
+ "name": "Gilead Sciences, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Foster City, California, USA",
+ "website": "https://www.gilead.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found. Gilead is a buyer: in 2026 it closed Arcellx (28 Apr), Tubulis (May) and Ouro (June) and agreed to buy PepStar's oral IL-23R programme for $1.275B. No notice that PepStar has closed was found.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Gilead sells HIV medicines ($6,249M of $8,289M of product sales in Q3 2026), led by Biktarvy and the twice-yearly prevention injection Yeztugo, with liver, cancer and cell therapy products beside them. Its myeloma cell therapy Zenddmya was approved on 21 Dec 2026.",
+ "whyOnList": "Added on request on 25 Dec 2026; there was no first-pass row. At $163.33 the market value is $206.4B on 1263.49M diluted shares, $226.7B with net debt and without listed stakes. The model values the products and drugs at $132.7B, 80% of it HIV, and the shares at $88.99 (-45.5%), or $61.84 after research and overhead that the drug lines do not charge.",
+ "therapeuticAreas": [
+  "HIV",
+  "Liver disease",
+  "Oncology",
+  "Cell therapy",
+  "Inflammation"
+ ],
+ "market": {
+  "price": 163.33,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 202584.5,
+  "sharesBasicM": 1240.339,
+  "sharesDilutedM": 1263.49,
+  "sharesNote": "Basic: 1,240,338,614 shares at 23 Oct 2026 (10-Q cover). Diluted at $163.33: 8.7M options at $76.08 add 4.65M; 17.8M stock units and 0.7M performance units count in full: 1263.49M. The award counts date from 31 Dec 2025, the latest found, so awards that vested in 2026 may be in both figures; Gilead's own diluted average for Q3 2026 was 1,251M. No warrants, convertibles or preferred shares were seen. Buybacks of $1,144M in nine months of 2026 are in the basic count; $5,659M of authority is left and is not counted.",
+  "cashUSDm": 4141,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $6,437M at 30 Sep 2026 (10-Q); no marketable debt securities are left. Less $1,275M for PepStar (agreed in October and due at closing; the company's 2026 guidance counts the charge in the fourth quarter, but no notice of closing was found on 25 Dec 2026; without taking it off: $90.00 a share), $90M for the Vir agreement ($65M cash and $25M of Vir shares) and $1,017M for the $0.82 dividend payable on 30 Dec 2026 (the share already trades without it); plus $86M from Arcus shares sold on 14 Dec 2026: $4,141M. Arcellx, Tubulis and Ouro had closed and were paid by 30 Sep. Cash earned since is not counted. Without taking off the dividend: $89.79 a share.",
+  "debtUSDm": 25350,
+  "debtNote": "Notes of $24,250M and a $1,100M term loan at face value: $25,350M (my arithmetic: $24,000M at the end of 2025, less $2,750M repaid, plus $3,000M of notes and the loan; carried at $25,173M). Left out: the $1,058M liability for the Trodelvy royalty, because the royalty is taken out of Trodelvy's margin; leases ($605M at the end of 2025); long-term income taxes payable ($974M); up to $500M for Ouro, half of it Lakefront's to bear (fair value $277M at the purchase); up to about $1.9B of Tubulis milestones; and the Arcellx right of about $300M. The last three depend on events that this model does not count. A $2.5B credit line is unused.",
+  "quarterlyOpexUSDm": 3249,
+  "runwayGuidance": "Profitable: $11,152M of operating cash flow in nine months of 2026 ($10,292M without the $860M Lakefront paid towards Ouro), so no runway. The 10-Q says funds should be enough for the next twelve months and the foreseeable future (third-party copy). 2026 guidance (29 Oct 2026): product sales $31.0B to $31.3B; adjusted loss per share $1.20 to $0.85 after about $9.88 of purchase charges. No 2027 guidance.",
+  "ltmRevenueUSDm": 30988,
+  "consensusPriceTargetUSD": 178.5,
+  "analystRatingSummary": "29 analysts (stockanalysis.com, updated 24 Dec 2026, secondary): mean target $178.50, median $182.50, range $131 to $200. Revenue estimates: $31.4B for 2026 and $33.58B for the next year. Trailing revenue is Q4 2025 ($7,925M) plus nine months of 2026 ($23,063M)."
+ },
+ "otherAssetsUSDm": 914,
+ "otherAssetsNote": "Listed stakes with a filed size: 25,528,534 Arcus shares left after the sale of 14 Dec 2026, at $15.54 on 24 Dec = $397M; the Lakefront holding at its 30 Sep 2026 value of $501M (10-Q; no share count was found, so it is not marked to 24 Dec); and the 1,765,486 Vir shares agreed in October for $25M, at $8.92 on 24 Dec = $16M (their cost is already out of cash). Not the $812M shown for Arcus at 30 Sep. Not counted: other holdings of about $936M at 30 Sep 2026 ($633M carried at fair value and $303M of private stakes at cost; the filing does not name them, so they cannot be marked to 24 Dec; they would add $0.74 a share) and net deferred tax assets of $1,952M, which the tracker does not value. Tax: the engine takes 21%. Gilead's reported rate was 20.7% in the third quarter of 2026 and 19.0% on its adjusted measure; at 20% the value is $90.33.",
+ "thesis": {
+  "bull": [
+   "Biktarvy has 53% of US HIV treatment, sales up 10% in Q3 2026, and no US generic is expected before 1 Apr 2036.",
+   "Yeztugo went from $39M to $305M a quarter in a year, and 85.6% of users in PURPOSE 5 were still on it at a year.",
+   "Two FDA decisions on weekly HIV pills in 2027: 2 February and 25 July.",
+   "Anito-cel, approved in December 2026, is wholly owned and its Phase 3 in earlier lines is fully enrolled.",
+   "$11,152M of operating cash flow in nine months of 2026."
+  ],
+  "bear": [
+   "HIV is 80% of the model value, and almost all of it loses protection between 2031 and 2037.",
+   "The Medicare price takes about $1.5B a year from Biktarvy from 2028.",
+   "Third-quarter sales were lifted by stocking, and Descovy's 49% growth was mostly price and stock.",
+   "Trodelvy failed in lung cancer and in ASCENT-07; cell therapy sales are falling.",
+   "Net debt is $21.2B after $11.3B of purchases paid in nine months of 2026, and research and overhead outside the drug lines are worth $27.15 a share."
+  ],
+  "keyDebate": "How much is lenacapavir worth? With every other line as it is here, its five lines would need yearly sales of $51.3B at the peak, 5.0 times this record's, for the model value to reach the price."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "\"Around the end of the year\" (call; secondary)",
+   "certainty": "guided",
+   "event": "ASCENT-GYN-01: Trodelvy in endometrial cancer",
+   "assetId": "trodelvy",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A clear gain in time without progression and a survival trend. No value is given to this use.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+  },
+  {
+   "date": "2027-02-02",
+   "windowEnd": "2027-02-02",
+   "dateLabel": "2 Feb 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on weekly oral lenacapavir for HIV prevention",
+   "assetId": "lenacapavir-weekly-prep",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Approval with the same broad label as the injection.",
+   "sourceUrl": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention"
+  },
+  {
+   "date": "2027-02-09",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (my estimate from last year's date)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "biktarvy-us",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "2027 revenue guided near the $33.58B analysts expect, after the third-quarter stocking.",
+   "sourceUrl": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "date": "2027-03-25",
+   "windowEnd": "2027-03-25",
+   "dateLabel": "25 Mar 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on Biktarvy from 4 weeks of age",
+   "assetId": "biktarvy-us",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 92,
+   "winLooksLike": "Approval of both filings.",
+   "sourceUrl": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion June 2027 (registry)",
+   "certainty": "estimated",
+   "event": "Trodelvy with Keytruda in early triple-negative breast cancer (NCT05633654)",
+   "assetId": "trodelvy",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 52,
+   "winLooksLike": "Fewer relapses than standard care. No value is given to this use.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05633654"
+  },
+  {
+   "date": "2027-07-25",
+   "windowEnd": "2027-07-25",
+   "dateLabel": "25 Jul 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on weekly islatravir/lenacapavir for HIV treatment",
+   "assetId": "islatravir-lenacapavir",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Approval for people under control, with no special blood-count checks.",
+   "sourceUrl": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion August 2027 (registry)",
+   "certainty": "estimated",
+   "event": "PULSAR 1: injected GS-3242 with lenacapavir",
+   "assetId": "lenacapavir-injectable-treatment",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Virus control as good as on pills.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07645287"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (call; secondary)",
+   "certainty": "guided",
+   "event": "iMMagine-3 early endpoint and possible filing: anito-cel in earlier lines",
+   "assetId": "anito-cel-earlier-lines",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "More complete responses with no residual disease, and a filing before the 2028 progression result.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (call; secondary)",
+   "certainty": "guided",
+   "event": "PURPOSE 365 update: once-yearly lenacapavir",
+   "assetId": "yeztugo",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Drug levels at a year above the target.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (call; secondary)",
+   "certainty": "guided",
+   "event": "Wider US label for Livdelzi from IDEAL",
+   "assetId": "livdelzi",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The label includes people with milder enzyme rises.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-01-01",
+   "dateLabel": "1 Jan 2028",
+   "certainty": "fixed",
+   "event": "The Medicare price for Biktarvy starts ($2,600 a month)",
+   "assetId": "biktarvy-us",
+   "type": "Policy",
+   "importance": "high",
+   "winLooksLike": "The yearly effect is no more than the $1.5B the company expects.",
+   "sourceUrl": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+  }
+ ],
+ "assets": [
+  {
+   "id": "biktarvy-us",
+   "drug": "bictegravir/emtricitabine/tenofovir alafenamide",
+   "brand": "Biktarvy",
+   "codes": "GS-9883 combination",
+   "indication": "HIV treatment, United States",
+   "modality": "oral small molecule",
+   "target": "HIV integrase and reverse transcriptase",
+   "mechanism": "Three HIV drugs in one daily pill; the integrase part stops the virus from entering the cell's DNA.",
+   "stage": "Approved",
+   "stageDetail": "On the market since February 2018; 53% of US treatment (call; secondary). FDA decision on use from 4 weeks of age: 25 Mar 2027.",
+   "designations": "Chosen for Medicare price negotiation; the price starts on 1 Jan 2028.",
+   "rights": "Gilead owns it. It owes ViiV 3% of US sales until 5 Oct 2027.",
+   "econType": "owned",
+   "netMarginPct": 86,
+   "econNote": "My estimate, 86%: 100 less making about 5, selling about 8.7 and the ViiV royalty, which is 3% for under a year of the nine years left, or about 0.3 a year on average. Gilead's gross margin before amortisation was 88.1% in Q3 2026 for all products. Research and head office are in the spending block.",
+   "peakSalesUSDm": 11800,
+   "peakSalesBasis": "Treatment was built as one total first. US Biktarvy sold $8,838M in nine months of 2026 and $3,284M in the third quarter, a rate of $13,136M a year, which is where the line starts. That quarter held a larger stock build than usual (call); the year should end near $12,150M. About 450,000 people at about $27,000 net each is my reading of that, from its 53% share (call) of about 850,000 people treated (my estimate). In 2027 I would expect about $12.7B. The Medicare price starts on 1 Jan 2028: $2,600 a month against $4,141 (CMS). Medicare spent $4,012M on Biktarvy for 102,000 people in 2025 (CMS), about 23% of its US users; 37% of that is $1.49B, before the Part D discounts that fall away (call). The company puts the effect at about $1.5B a year in all, with spill-over to other payers (call), and that is used here. Growth of about 2.5% a year after that would give about $13.1B in 2033. About $1.2B of that moves to Gilead's own long-acting medicines, which have their own lines: at their odds about 27,000 people to the weekly pill, 13,000 to the injections and 5,000 to Bixlenvo, at $27,000 each. So no person is in two lines, and I enter $11,800M from 2028 to the patent end. The engine draws a straight line from today's rate to that level, which gives $12,468M in 2027, below the $12.7B I expect, and $59.7B for 2027 to 2031. Path from 2027: $12,468M; $11,800M; $11,800M; $11,800M; $11,800M; $11,800M; $11,800M; $11,800M; $11,800M. With the Medicare effect at $1.0B a year: $90.64 a share; at $2.0B: $87.33.",
+   "currentAnnualSalesUSDm": 13136,
+   "launchYear": 2018.1,
+   "yearsToPeak": 9.9,
+   "loeYear": 2036.25,
+   "loeBasis": "2036.25: settlements with Lupin, Cipla and Laurus allow no generic before 1 Apr 2036, with the usual clauses for earlier entry (10-K). The company's earlier projection was December 2033; at that date the value is $82.23 a share.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $60M is the work in children, my estimate.",
+   "keyTrial": "Registration trials are complete; the children's filing is under review.",
+   "efficacy": "The standard single-pill treatment. Merck's Idvynso matched it in a head-to-head trial (search extract).",
+   "safety": "Not reopened for this record.",
+   "evidenceGaps": "Net price and number of people treated are not published.",
+   "nextCatalyst": "2027 guidance in February 2027.",
+   "competition": "Cabenuva (ViiV; £478M in Q3 2026, up 35%), Dovato, Idvynso (approved April 2026).",
+   "categoryName": "HIV treatment",
+   "categoryArea": "Virology",
+   "categoryComparators": "Cabenuva, Dovato, Idvynso.",
+   "risks": [
+    "A larger effect from the Medicare price",
+    "Long-acting rivals",
+    "Cuts to insurance subsidies and Medicaid"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead 2025 10-K, legal note (Biktarvy settlements)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/R21.htm"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "CMS release: negotiated prices for 2028",
+     "date": "2026.11.23",
+     "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+    },
+    {
+     "name": "CMS fact sheet of negotiated prices for 2028 (PDF; as read by the source check of 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf"
+    },
+    {
+     "name": "Gilead 8-K: ViiV settlement, 3% royalty to October 2027",
+     "date": "2022.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000110465922010300/tm224824d1_8k.htm"
+    },
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    },
+    {
+     "name": "GSK Q3 2026 results (Cabenuva, Apretude)",
+     "date": "2026.10.28",
+     "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/3rd-quarter-results/9844531"
+    },
+    {
+     "name": "Gilead release: Biktarvy priority review in children",
+     "date": "2026.12.01",
+     "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation"
+    }
+   ]
+  },
+  {
+   "id": "biktarvy-ex-us",
+   "drug": "bictegravir/emtricitabine/tenofovir alafenamide",
+   "brand": "Biktarvy",
+   "codes": "GS-9883 combination",
+   "indication": "HIV treatment, outside the United States",
+   "modality": "oral small molecule",
+   "target": "HIV integrase and reverse transcriptase",
+   "mechanism": "The same daily pill.",
+   "stage": "Approved",
+   "stageDetail": "On the market in Europe since 2018 and in many other countries.",
+   "designations": "None noted.",
+   "rights": "Gilead owns it.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "My estimate, 78%: making 8, selling and distribution 14. Prices are lower than in the US.",
+   "peakSalesUSDm": 3500,
+   "peakSalesBasis": "$2,355M in nine months of 2026 ($11,193M in all less $8,838M in the US); about $3,155M for the year. I take $3,500M by 2030, about 2.6% a year. No Medicare effect. Path from 2027: $3,209M; $3,328M; $3,446M; $3,500M; $3,500M; $3,500M; $2,450M; $1,050M; $525M.",
+   "currentAnnualSalesUSDm": 3155,
+   "launchYear": 2018.5,
+   "yearsToPeak": 11.5,
+   "loeYear": 2033.5,
+   "loeBasis": "2033.5: the 10-K gives 2033 for the EU and no month, so mid-year. A separate line because this is almost three years before the US.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "As in the US.",
+   "efficacy": "As in the US.",
+   "safety": "As in the US.",
+   "evidenceGaps": "Patent dates outside the EU were not found.",
+   "nextCatalyst": "Full-year results, February 2027.",
+   "competition": "Dovato, Cabenuva, generic dolutegravir combinations.",
+   "categoryName": "HIV treatment",
+   "categoryArea": "Virology",
+   "categoryComparators": "Dovato, Cabenuva.",
+   "risks": [
+    "Price cuts",
+    "Earlier generic entry outside the EU"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "Gilead Form 10-Q for Q3 2026 (balance sheet, share count)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "descovy",
+   "drug": "emtricitabine/tenofovir alafenamide",
+   "brand": "Descovy",
+   "codes": "F/TAF",
+   "indication": "HIV prevention (about 80% of sales) and treatment",
+   "modality": "oral small molecule",
+   "target": "HIV reverse transcriptase",
+   "mechanism": "Two drugs in one daily pill that stop the virus from copying itself.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2016.",
+   "designations": "None noted.",
+   "rights": "Gilead owns it. A royalty tied to this drug family ended in November 2025 (call; secondary).",
+   "econType": "owned",
+   "netMarginPct": 86,
+   "econNote": "My estimate, 86%: making 5 to 7, selling about 8. Selling effort is moving to Yeztugo.",
+   "peakSalesUSDm": 2800,
+   "peakSalesBasis": "The third quarter was $1,046M, up 49%, mostly from a higher price and stock timing (release): $4,184M a year at that rate, against $807M and $967M in the first two quarters and about $3,850M for the year. The line starts at the quarter's rate and falls in a straight line to $2,800M a year in 2031, just before generics, as people move to Yeztugo. That gives $3,907M in 2027, close to the 2026 year, so the stock build is not carried forward. \"Peak\" here is the level reached after the fall. A person who moves leaves this line and enters Yeztugo. Prevention in total (80% of Descovy, Yeztugo and the weekly pill): about $4.1B in 2026, then $4.8B, $5.6B, $6.6B, $7.3B, $7.1B from 2027 to 2031. Path from 2027: $3,907M; $3,630M; $3,354M; $3,077M; $2,514M; $1,025M; $512M; $256M; $130M.",
+   "currentAnnualSalesUSDm": 4184,
+   "launchYear": 2016.3,
+   "yearsToPeak": 14.7,
+   "loeYear": 2031.83,
+   "loeBasis": "2031.83: five generic makers hold licences from 31 Oct 2031. Cipla (two patents) and Zydus (all listed patents) challenged in 2026 and Gilead has sued; no trial dates. If a challenger won and generics came in 2029.0: $85.80 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Registration trials complete.",
+   "efficacy": "Not reopened; the drug has been in wide use since 2016.",
+   "safety": "Not reopened.",
+   "evidenceGaps": "The company has not split price, stocking and demand in figures.",
+   "nextCatalyst": "Fourth-quarter sales, February 2027, after the stock build.",
+   "competition": "Generic Truvada, Apretude, and Gilead's own Yeztugo.",
+   "categoryName": "HIV prevention",
+   "categoryArea": "Virology",
+   "categoryComparators": "Yeztugo, Apretude, generic Truvada.",
+   "risks": [
+    "Generic entry before October 2031",
+    "A fall when stocks unwind"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead 8-K: generic licences for Descovy, Vemlidy and Odefsey",
+     "date": "2022.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000110465922099101/tm2225634d1_8k.htm"
+    },
+    {
+     "name": "Gilead Q3 2026 10-Q, note on legal matters",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R18.htm"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "yeztugo",
+   "drug": "lenacapavir, twice-yearly injection",
+   "brand": "Yeztugo; Yeytuo in the EU",
+   "codes": "GS-6207",
+   "indication": "HIV prevention",
+   "modality": "injected small molecule",
+   "target": "HIV capsid",
+   "mechanism": "Blocks the shell of the virus at several steps; one injection under the skin lasts six months.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US in June 2025. A once-yearly injection is in Phase 3 (PURPOSE 365, 339 people, a drug-level trial; registry completion September 2028; the company speaks of an update in 2027 and a launch in 2028) and is counted in this line at 85% odds, not apart.",
+   "designations": "None noted.",
+   "rights": "Gilead owns it. Royalty-free licences cover 120 low-income countries and bring in nothing.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "My estimate, 78%: making 6 to 10, selling 14, a large field and clinic-support effort. Launch costs above that are in the spending block.",
+   "peakSalesUSDm": 4680,
+   "peakSalesBasis": "From the prevention total and the reported quarters. Sales by quarter from the end of 2025: $96M, $166M, $232M, $305M. The line starts at $1,220M a year (the third quarter x 4) and has been adding $66M to $73M a quarter; the company still guides to about $1B for 2026, which leaves about $298M for the fourth quarter, and speaks of modest growth (call). People: at about $17,000 a user a year (a net $20,000, list $28,218 at launch, paid for 85% of the year; my estimate) today's rate is about 72,000 users, and Descovy's prevention sales are about 197,000 more at the same figure. Gilead says the two hold about half of a US market that grew 14% in a year (call), so about 540,000 people are on prevention at a time (my arithmetic; no count was found). Peak: $4,000M from the twice-yearly form, about 218,000 US users ($3.7B) and $0.3B elsewhere, plus 85% of the $800M that the once-yearly form would add (about 47,000 users; it is still in a drug-level trial): $4,680M. With Descovy (about 145,000 by then) and the weekly pill that is about 420,000 people on a Gilead medicine in 2030, about 55% more than today: half of a market growing about 12% a year. Timing: at the slope of 2026 the yearly rate would pass $4.7B around the start of 2030, and at $50M a quarter in early 2031; I take mid-2030. Elsewhere stays small: the licences for 120 low-income countries bring nothing. Published peaks: about $4.5B (consensus, undated), $5.3B in 2031 (GlobalData), $6.4B in 2035 (Needham), $9.5B (Jefferies), all from search extracts. Together with Descovy and the weekly pill, prevention reaches $7.3B in 2031 before generics bite. Without the yearly form ($4,000M): $87.15 a share. Half the peak: $82.67; double: $101.62. The stress test treats the whole line as approved, the yearly form's part included. Path from 2027: $1,657M; $2,663M; $3,783M; $4,561M; $4,680M; $4,680M; $4,680M; $4,680M; $4,680M.",
+   "currentAnnualSalesUSDm": 1220,
+   "launchYear": 2025.46,
+   "yearsToPeak": 5.04,
+   "loeYear": 2037.5,
+   "loeBasis": "2037.5: the 10-K gives 2037 in the US and the EU, no month, so mid-year. No generic challenge was seen. If all lenacapavir lines except the injected treatment ended in 2035.5: $86.22; in 2040.5, if later patents on the forms held: $92.34. The drug could be chosen for Medicare negotiation in the 2030s; no cut is modelled, since few users are on Medicare.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% for the twice-yearly form. The once-yearly form is not approved; its 85% (a drug-level trial of a drug whose effect is already shown) is inside the peak. The $350M is the yearly form and follow-up trials, my estimate.",
+   "keyTrial": "PURPOSE 1 (n=5,368) and PURPOSE 2 (n=3,292).",
+   "efficacy": "In the open-label extension of PURPOSE 1, no new infections in 7,178 person-years. PURPOSE 5: 85.6% still on the injection at a year, against 46.3% on daily pills, with no infections on lenacapavir.",
+   "safety": "Not reopened; no new warning was seen in the 2026 releases.",
+   "evidenceGaps": "Users and net price are not published. More than 70% came back for a second injection (call), which means almost 30% may not have.",
+   "nextCatalyst": "FDA decision on the weekly pill, 2 Feb 2027.",
+   "competition": "Apretude (£143M in Q3 2026); ViiV's four-monthly injection, being prepared for filing; Merck's monthly pill MK-8527, Phase 3 results due from July 2027; generic Truvada.",
+   "categoryName": "HIV prevention",
+   "categoryArea": "Virology",
+   "categoryComparators": "Apretude, MK-8527, Descovy, generic Truvada.",
+   "risks": [
+    "People do not come back for the next injection",
+    "Merck's monthly pill",
+    "Public funding for prevention"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead release: PURPOSE 5, one-year persistence",
+     "date": "2026.11.06",
+     "url": "https://www.gilead.com/news/news-details/2026/new-data-show-twice-yearly-lenacapavir-achieved-nearly-twice-the-one-year-persistence-of-daily-oral-ftdf-in-hiv-prevention"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    },
+    {
+     "name": "GSK Q3 2026 results (Cabenuva, Apretude)",
+     "date": "2026.10.28",
+     "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/3rd-quarter-results/9844531"
+    },
+    {
+     "name": "Fierce Pharma: Yeztugo sales and durability questions (search extract; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.fiercepharma.com/pharma/gilead-hiv-prep-franchise-hits-1b-quarterly-sales-analyst-questions-yeztugo-durability"
+    },
+    {
+     "name": "BioSpace: Yeztugo peak sales estimates (search extract; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.biospace.com/business/gilead-eyes-hiv-market-domination-with-twice-yearly-yeztugo-as-gsk-trails"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07047716 (yearly injection; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07047716"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07044297 (Merck monthly pill; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07044297"
+    }
+   ]
+  },
+  {
+   "id": "lenacapavir-weekly-prep",
+   "drug": "lenacapavir, weekly 300 mg tablet",
+   "brand": "none yet (oral Yeztugo)",
+   "codes": "GS-6207",
+   "indication": "HIV prevention",
+   "modality": "oral small molecule",
+   "target": "HIV capsid",
+   "mechanism": "The same drug as Yeztugo, taken as a pill once a week.",
+   "stage": "Filed",
+   "stageDetail": "Filed. The FDA date is 2 Feb 2027. The filing rests on the two injection trials; the release names no separate trial of the weekly pill. The tablet is already approved for starting doses.",
+   "designations": "None noted; no priority review is mentioned.",
+   "rights": "Gilead owns it.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "As for Yeztugo: 78%, my estimate.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "$500M, my estimate, on top of Yeztugo and inside the prevention total: about 30,000 people who will not take an injection, at about $17,000 a year. Merck's monthly pill would be its direct rival about a year later, so it stays small. Path from 2027: $4M; $60M; $164M; $287M; $402M; $481M; $500M; $500M; $500M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.2,
+   "yearsToPeak": 6,
+   "loeYear": 2037.5,
+   "loeBasis": "2037.5, as for Yeztugo.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 92,
+   "posBaseRatePct": 90,
+   "posRationale": "92%, against a base rate of 90%: a known drug and tablet, but approval rests on drug levels, not on infections counted with this dose. Refused: $88.02; certain: $89.07.",
+   "keyTrial": "PURPOSE 1 and PURPOSE 2 (injection).",
+   "efficacy": "No infection trial of the weekly pill.",
+   "safety": "As for the injection.",
+   "evidenceGaps": "A missed weekly pill could matter more than a late injection; no trial result on this was found.",
+   "nextCatalyst": "FDA decision, 2 Feb 2027.",
+   "competition": "MK-8527 (Merck, monthly), Descovy, generic Truvada.",
+   "categoryName": "HIV prevention",
+   "categoryArea": "Virology",
+   "categoryComparators": "MK-8527, Descovy.",
+   "risks": [
+    "The FDA asks for a trial of the pill",
+    "It takes users from Yeztugo at a lower price"
+   ],
+   "sources": [
+    {
+     "name": "Gilead release: FDA accepts weekly oral Yeztugo",
+     "date": "2026.06.15",
+     "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention"
+    },
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07044297 (Merck monthly pill; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07044297"
+    }
+   ]
+  },
+  {
+   "id": "older-hiv",
+   "drug": "elvitegravir and rilpivirine combinations and others",
+   "brand": "Genvoya, Odefsey, Symtuza (share), Stribild, Complera, Truvada, Sunlenca",
+   "codes": "Several",
+   "indication": "HIV treatment, older medicines",
+   "modality": "oral small molecule",
+   "target": "HIV reverse transcriptase, integrase and protease",
+   "mechanism": "Older single-pill combinations.",
+   "stage": "Approved",
+   "stageDetail": "On the market. One declining line for four rows of the company's table: Genvoya, Odefsey, the Symtuza share and other HIV.",
+   "designations": "None noted.",
+   "rights": "Janssen takes a share of Odefsey and Complera ($369M in 2025); Shionogi a royalty on Genvoya and Stribild ($112M in 2025); Janssen sells Symtuza and Gilead books its part.",
+   "econType": "owned",
+   "netMarginPct": 74,
+   "econNote": "My estimate, 74%: partners' shares about 16 ($481M in 2025 on about $3B), making 5, selling 5.",
+   "peakSalesUSDm": 1700,
+   "peakSalesBasis": "$2,257M in nine months of 2026; about $3,070M for the year without Bixlenvo's first sales. People move to Biktarvy and to newer medicines: I take $1,700M in 2031. \"Peak\" is the level after the fall. Path from 2027: $2,796M; $2,522M; $2,248M; $1,974M; $1,700M; $680M; $340M; $170M; $85M.",
+   "currentAnnualSalesUSDm": 3070,
+   "launchYear": 2015.9,
+   "yearsToPeak": 15.1,
+   "loeYear": 2032,
+   "loeBasis": "2032.0: Odefsey licences start on 31 Jan 2032 and Genvoya's by 6 Aug 2032; Genvoya's patent year is 2029. Taken as one date near the start of 2032.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Complete.",
+   "efficacy": "Established medicines.",
+   "safety": "Not reopened.",
+   "evidenceGaps": "Sunlenca is not reported apart.",
+   "nextCatalyst": "None dated.",
+   "competition": "Biktarvy, Dovato.",
+   "categoryName": "HIV treatment",
+   "categoryArea": "Virology",
+   "categoryComparators": "Biktarvy, Dovato, Cabenuva.",
+   "risks": [
+    "A faster move to newer medicines"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead 2025 10-K, collaborations note (Merck, Janssen, Shionogi terms)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/R16.htm"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "Gilead 8-K: generic licences for Descovy, Vemlidy and Odefsey",
+     "date": "2022.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000110465922099101/tm2225634d1_8k.htm"
+    }
+   ]
+  },
+  {
+   "id": "bixlenvo",
+   "drug": "bictegravir/lenacapavir",
+   "brand": "Bixlenvo",
+   "codes": "BIC/LEN",
+   "indication": "HIV treatment in adults whose virus is under control, including those on many pills",
+   "modality": "oral small molecule",
+   "target": "HIV integrase and capsid",
+   "mechanism": "Two drugs in one daily pill for people who now take complex combinations.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US on 27 Aug 2026; not approved elsewhere.",
+   "designations": "None noted.",
+   "rights": "Gilead owns it.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "My estimate, 78%: making 7, selling 15.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "$850M, my estimate: about 25,000 US patients at about $30,000 net ($4,595 a month at list, press) = $750M, plus $100M elsewhere. The trial's patients had a median age of 60 and took 2 to 11 pills a day. Most come from other firms' multi-pill regimens. First sales, inside \"other HIV\", are put at $20M for 2026. Path from 2027: $59M; $161M; $303M; $463M; $620M; $751M; $833M; $850M; $850M.",
+   "currentAnnualSalesUSDm": 20,
+   "launchYear": 2026.65,
+   "yearsToPeak": 7,
+   "loeYear": 2037.5,
+   "loeBasis": "2037.5: lenacapavir's patent year. Bictegravir alone is free from 2036.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "ARTISTRY-1 (n=689) and ARTISTRY-2 (n=577).",
+   "efficacy": "Virus control no worse than on the previous treatment at week 48.",
+   "safety": "Headache 4%, nausea 3%, diarrhea 2%.",
+   "evidenceGaps": "The size of the group on complex regimens was not found.",
+   "nextCatalyst": "First full quarter of sales, February 2027.",
+   "competition": "Existing multi-pill regimens, Cabenuva, Idvynso.",
+   "categoryName": "HIV treatment",
+   "categoryArea": "Virology",
+   "categoryComparators": "Idvynso, Cabenuva, Biktarvy.",
+   "risks": [
+    "It draws from Biktarvy, not from rivals"
+   ],
+   "sources": [
+    {
+     "name": "Gilead release: Bixlenvo approved",
+     "date": "2026.08.27",
+     "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-approves-gileads-bixlenvo-a-new-once-daily-single-tablet-option-for-virologically-suppressed-adults-with-hiv-including-those-on-complex-regimens"
+    },
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "islatravir-lenacapavir",
+   "drug": "islatravir/lenacapavir, weekly tablet",
+   "brand": "none yet",
+   "codes": "ISL/LEN; MK-8591 with GS-6207",
+   "indication": "HIV treatment in adults whose virus is under control",
+   "modality": "oral small molecule",
+   "target": "HIV reverse transcriptase and capsid",
+   "mechanism": "Two long-lasting drugs in one pill, taken once a week in place of a daily pill.",
+   "stage": "Filed",
+   "stageDetail": "Filed. FDA date 25 Jul 2027; the EU accepted the filing on 4 Dec 2026. Shared with Merck.",
+   "designations": "None noted.",
+   "rights": "Revenue is shared equally up to $2.0B of yearly sales; above that Gilead takes 65%. Costs are mostly shared 60% Gilead, 40% Merck (10-K). Gilead leads in the US, Merck elsewhere.",
+   "econType": "profit_share",
+   "netMarginPct": 36,
+   "econNote": "36% of end-market sales. At $2,200M Gilead's revenue share is $1,000M + 65% of $200M = $1,130M, 51%. Making and selling are put at 25% of sales, of which Gilead bears 60%: 15%. 51 - 15 = 36.",
+   "peakSalesUSDm": 2200,
+   "peakSalesBasis": "$2,200M in all, my estimate: about 60,000 US patients (7% of those treated) at about $30,000 net = $1.8B, plus $0.4B elsewhere. Cabenuva, an injection every two months, already runs at about £1.9B a year, which shows demand for less frequent dosing. About half of the users come from Biktarvy, and the Biktarvy line is lowered for that. Path of end-market sales from 2027: $0M; $89M; $380M; $797M; $1,264M; $1,705M; $2,041M; $2,197M; $2,200M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.65,
+   "yearsToPeak": 7,
+   "loeYear": 2037.5,
+   "loeBasis": "2037.5: lenacapavir's patent year. Islatravir's patents are Merck's and were not looked up.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 90,
+   "posBaseRatePct": 90,
+   "posRationale": "90%, the base rate for a filed drug. For it: two Phase 3 trials met their goal, one of them blinded against Biktarvy. Against it: at higher doses islatravir lowered white blood cells and Merck stopped its monthly prevention trials; at this dose nobody stopped for that. Refused: $87.33 a share; certain: $89.17.",
+   "keyTrial": "ISLEND-1 (NCT06630286) and ISLEND-2 (NCT06630299).",
+   "efficacy": "Week 48, virus at 50 copies or more: 0% against 0.3% on Biktarvy; 0.3% against 1.3% on usual care.",
+   "safety": "Drug-related events 13.5% against 13.2% on Biktarvy; 18% against under 1% in the open-label trial.",
+   "evidenceGaps": "Only people already under control were studied. The price is not known.",
+   "nextCatalyst": "FDA decision, 25 Jul 2027.",
+   "competition": "Cabenuva; Merck's own islatravir with ulonivirine, weekly, in Phase 3 to 2029.",
+   "categoryName": "HIV treatment",
+   "categoryArea": "Virology",
+   "categoryComparators": "Cabenuva, Biktarvy, islatravir with ulonivirine.",
+   "risks": [
+    "A label with blood-count checks",
+    "Payers prefer daily pills once Biktarvy has a Medicare price",
+    "Merck backs its own weekly pair"
+   ],
+   "sources": [
+    {
+     "name": "Gilead release: FDA accepts islatravir/lenacapavir",
+     "date": "2026.12.14",
+     "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen"
+    },
+    {
+     "name": "Gilead release: ISLEND-1 and ISLEND-2, week 48",
+     "date": "2026.07.21",
+     "url": "https://www.gilead.com/news/news-details/2026/investigational-once-weekly-oral-hiv-treatment-regimen-of-islatravir-and-lenacapavir-maintained-virological-suppression-in-adults-with-hiv-who-switched-antiretroviral-therapy"
+    },
+    {
+     "name": "Gilead 2025 10-K, collaborations note (Merck, Janssen, Shionogi terms)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/R16.htm"
+    },
+    {
+     "name": "GSK Q3 2026 results (Cabenuva, Apretude)",
+     "date": "2026.10.28",
+     "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/3rd-quarter-results/9844531"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06630286 (ISLEND-1; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06630286"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06630299 (ISLEND-2; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06630299"
+    }
+   ]
+  },
+  {
+   "id": "lenacapavir-injectable-treatment",
+   "drug": "lenacapavir with teropavimab and zinlirvimab; lenacapavir with GS-3242 behind it",
+   "brand": "none yet",
+   "codes": "GS-6207, GS-5423, GS-2872; GS-3242",
+   "indication": "HIV treatment by injection two or three times a year",
+   "modality": "injected small molecule with two antibodies",
+   "target": "HIV capsid, with envelope antibodies or integrase",
+   "mechanism": "Lenacapavir with long-lasting partners, so that treatment becomes a clinic visit every four to six months.",
+   "stage": "Phase 3",
+   "stageDetail": "One line for one market. The antibody combination carries it: two Phase 3 trials (850 planned in each) began on 14 Jul 2026, primary completion March 2029. The GS-3242 pair is in Phase 2 (175) and Phase 2/3 (700).",
+   "designations": "None noted.",
+   "rights": "Gilead sells both. Licence terms for the antibodies were not found.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "My estimate, 70%: two antibodies make it dearer to produce (12), selling and clinic support 18.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "$2,000M, my estimate: about 50,000 US patients at about $35,000 net = $1.75B, plus $0.25B elsewhere. Cabenuva runs at about £1.9B a year. The antibody pair works only in people whose virus is sensitive to both. Path from 2027: $0M; $0M; $0M; $5M; $156M; $468M; $872M; $1,296M; $1,671M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.3,
+   "yearsToPeak": 7,
+   "loeYear": 2041,
+   "loeBasis": "2041.0, my estimate: lenacapavir alone is free from 2037, but antibodies approved in 2030 would have twelve years of US exclusivity, to 2042, and GS-3242's patent year was not found.",
+   "remainingDevCostUSDm": 700,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 53,
+   "posBaseRatePct": 60,
+   "posRationale": "53% against a base rate of 60%: 58% for the trials x about 92% for approval. In Phase 2, 3 of 53 lost control of the virus against 0 of 27 on pills. A second pair in trials is why it is not lower. Failure: $87.51; certain: $90.29. The $700M is the trials of both pairs and filing.",
+   "keyTrial": "NCT07682961 (against Cabenuva's two drugs) and NCT07683000.",
+   "efficacy": "Phase 2, week 52: 50 of 53 without virus at 50 copies or more.",
+   "safety": "No detail was found.",
+   "evidenceGaps": "No controlled Phase 3 result.",
+   "nextCatalyst": "GS-3242 Phase 2 primary completion, August 2027 (registry).",
+   "competition": "Cabenuva and ViiV's longer-acting follow-ups.",
+   "categoryName": "HIV treatment",
+   "categoryArea": "Virology",
+   "categoryComparators": "Cabenuva.",
+   "risks": [
+    "Loss of virus control",
+    "Screening for antibody sensitivity",
+    "ViiV's four-monthly treatment arrives first"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    },
+    {
+     "name": "EATG: lenacapavir with two antibodies, Phase 2, 2025 (search extract; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.eatg.org/hiv-news/eacs-2025-novel-hiv-combo-therapy-of-lenacapavir-and-2-bnabs-found-effective-well-tolerated-in-phase-2-trial/"
+    },
+    {
+     "name": "GSK Q3 2026 results (Cabenuva, Apretude)",
+     "date": "2026.10.28",
+     "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/3rd-quarter-results/9844531"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07682961 (Phase 3; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07682961"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07683000 (Phase 3; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07683000"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07645287 (GS-3242; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07645287"
+    }
+   ]
+  },
+  {
+   "id": "livdelzi",
+   "drug": "seladelpar",
+   "brand": "Livdelzi; Lyvdelzi in the EU",
+   "codes": "MBX-8025",
+   "indication": "Primary biliary cholangitis, second line",
+   "modality": "oral small molecule",
+   "target": "PPAR-delta",
+   "mechanism": "A daily capsule that lowers bile acid production and inflammation in the liver.",
+   "stage": "Approved",
+   "stageDetail": "US accelerated approval in August 2024; conditional approval in the EU. A wider US label is expected in 2027 (call). The outcome trial AFFIRM runs to August 2030.",
+   "designations": "Orphan drug.",
+   "rights": "Gilead owns it (CymaBay, 2024).",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "My estimate, 65%: making 8, selling and patient support 27.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "About 130,000 people in the US have the disease. $2,000M: about 15,000 US patients at about $113,000 net (list $12,606 a month at launch) = $1.7B, plus $0.3B elsewhere. Sales were $133M, $167M and $203M in the first three quarters of 2026. The line starts at $812M a year (the third quarter x 4), about 7,000 US patients on those figures, and has been adding about $35M a quarter; on that slope the yearly rate passes $2.0B at the end of 2028, and I enter the level from 2029. The IDEAL group, people with milder enzyme rises, is about half of those who could take a second-line drug (call). Path from 2027: $1,120M; $1,692M; $2,000M; $2,000M; $2,000M; $2,000M; $2,000M; $2,000M; $1,040M.",
+   "currentAnnualSalesUSDm": 812,
+   "launchYear": 2024.62,
+   "yearsToPeak": 4.38,
+   "loeYear": 2035.2,
+   "loeBasis": "2035.2. The FDA's Orange Book lists four patents on the use of seladelpar in this disease: three end on 19 Mar 2035 and one on 13 Mar 2038. The two on the substance end in 2027 (the 10-K table gives 2025). Orphan exclusivity runs to 14 Aug 2031, and the EU gives ten years from approval. I take the first of the use patents. They cover the only approved use, so a generic cannot leave it off its label; but patents on a use are challenged more often than patents on a substance, and a challenge can be filed from August 2028. If generics came as soon as orphan exclusivity allows, at 2032.0: $87.61 a share.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The accelerated approval still needs AFFIRM. The $200M is AFFIRM and the combination with cilofexor.",
+   "keyTrial": "RESPONSE (n=193) and IDEAL (n=96).",
+   "efficacy": "IDEAL: normal enzyme level in 75.4% (49/65) against 16.1% (5/31) at week 52.",
+   "safety": "Serious events 3.1% against 12.9% on placebo in IDEAL.",
+   "evidenceGaps": "No outcome data yet.",
+   "nextCatalyst": "US label update during 2027.",
+   "competition": "Iqirvo (Ipsen): €283M in nine months of 2026, up 170.8% (third-party summary).",
+   "categoryName": "Primary biliary cholangitis",
+   "categoryArea": "Liver disease",
+   "categoryComparators": "Iqirvo, ursodiol, volixibat (for itch).",
+   "risks": [
+    "A successful challenge to the patents on its use",
+    "Iqirvo"
+   ],
+   "sources": [
+    {
+     "name": "Gilead release: IDEAL, Livdelzi",
+     "date": "2026.11.05",
+     "url": "https://www.gilead.com/news/news-details/2026/positive-phase-3-ideal-study-results-further-support-livdelzis-seladelpar-impact-on-achieving-alp-normalization-goals-in-second-line-treatment-across-a-broad-population-of-people-living-with"
+    },
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: Livdelzi patents and exclusivity (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=217899&Appl_type=N"
+    },
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06051617 (AFFIRM; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06051617"
+    }
+   ]
+  },
+  {
+   "id": "vemlidy",
+   "drug": "tenofovir alafenamide",
+   "brand": "Vemlidy",
+   "codes": "GS-7340",
+   "indication": "Chronic hepatitis B",
+   "modality": "oral small molecule",
+   "target": "Hepatitis B polymerase",
+   "mechanism": "A daily pill that holds the virus down; it does not cure.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2016.",
+   "designations": "None noted.",
+   "rights": "Gilead owns it.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "My estimate, 78%: making 13, selling 9.",
+   "peakSalesUSDm": 1150,
+   "peakSalesBasis": "$860M in nine months of 2026, $333M in the third quarter; about $1,170M for the year. Held near $1,150M: US growth against EU generics from 2027. Path from 2027: $1,165M; $1,160M; $1,155M; $1,150M; $667M; $299M; $149M; $75M; $41M.",
+   "currentAnnualSalesUSDm": 1170,
+   "launchYear": 2016.9,
+   "yearsToPeak": 13.1,
+   "loeYear": 2031.3,
+   "loeBasis": "2031.3: US licences to generic makers start on 31 Oct 2031; the EU patent ends in 2027. Weighted. Zydus has challenged all listed patents.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Complete.",
+   "efficacy": "Standard of care.",
+   "safety": "Not reopened.",
+   "evidenceGaps": "Sales by region were not gathered.",
+   "nextCatalyst": "None dated.",
+   "competition": "Generic entecavir and tenofovir; GSK's bepirovirsen and others aim at a functional cure.",
+   "categoryName": "Hepatitis B",
+   "categoryArea": "Liver disease",
+   "categoryComparators": "Entecavir, tenofovir.",
+   "risks": [
+    "Generic entry before October 2031",
+    "Drugs that end treatment"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead 8-K: generic licences for Descovy, Vemlidy and Odefsey",
+     "date": "2022.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000110465922099101/tm2225634d1_8k.htm"
+    },
+    {
+     "name": "Gilead Q3 2026 10-Q, note on legal matters",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R18.htm"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-c-other-liver",
+   "drug": "sofosbuvir/velpatasvir and older liver medicines",
+   "brand": "Epclusa, Harvoni, Vosevi, Sovaldi, Viread",
+   "codes": "GS-7977 combinations",
+   "indication": "Hepatitis C (cure) and older hepatitis B medicines",
+   "modality": "oral small molecule",
+   "target": "Hepatitis C NS5B and NS5A",
+   "mechanism": "Twelve weeks of pills that cure hepatitis C.",
+   "stage": "Approved",
+   "stageDetail": "On the market. Epclusa and its authorised generic, plus the company's \"other liver\" row without Hepcludex.",
+   "designations": "None noted.",
+   "rights": "Gilead owns them.",
+   "econType": "owned",
+   "netMarginPct": 80,
+   "econNote": "My estimate, 80%: making 15, selling 5.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "Sofosbuvir/velpatasvir $860M and other liver $349M in nine months of 2026; about $1,454M for the year after taking out $150M for Hepcludex. Fewer people are left to cure: $900M by 2032. \"Peak\" is the level after the fall. Path from 2027: $1,362M; $1,269M; $1,177M; $1,085M; $992M; $900M; $360M; $180M; $90M.",
+   "currentAnnualSalesUSDm": 1454,
+   "launchYear": 2016.5,
+   "yearsToPeak": 15.5,
+   "loeYear": 2033,
+   "loeBasis": "2033.0: US patent 2033, EU 2032.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Complete.",
+   "efficacy": "Cures most patients.",
+   "safety": "Hepatitis B can flare during treatment (class warning; from general knowledge).",
+   "evidenceGaps": "The split of the \"other liver\" row is not published.",
+   "nextCatalyst": "None dated.",
+   "competition": "Mavyret (AbbVie): $265M in Q3 2026 (Atea record).",
+   "categoryName": "Hepatitis C",
+   "categoryArea": "Liver disease",
+   "categoryComparators": "Mavyret; bemnifosbuvir/ruzasvir (Atea).",
+   "risks": [
+    "A new rival from Atea",
+    "Medicaid prices"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "hepcludex",
+   "drug": "bulevirtide",
+   "brand": "Hepcludex",
+   "codes": "MYR301 trial drug",
+   "indication": "Chronic hepatitis delta",
+   "modality": "peptide",
+   "target": "NTCP, the entry gate of the virus",
+   "mechanism": "A daily injection that stops the virus from entering liver cells.",
+   "stage": "Approved",
+   "stageDetail": "US accelerated approval on 22 May 2026 (8.5 mg), the first drug for the disease in the US. 2 mg approved in Europe since 2020.",
+   "designations": "Orphan disease.",
+   "rights": "Gilead owns it (MYR, 2021); the last payment, $348M, was made in 2026.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "My estimate, 62%: making 12, selling 26 for a rare disease.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Not reported apart. I put it at $150M in 2026 (my estimate; inside \"other liver\", $349M in nine months). Built from patients. United States: 40,000 to 80,000 people have the virus (company); the tracker's Vir record takes about 61,000 with active virus, of whom about 15,250 are diagnosed and 7,625 on treatment by 2034. Hepcludex is given about 1,200 of those on treatment at the peak, 2% of the 61,000, at about $150,000 a year (my assumption; the Vir record quotes a US list price of about $283,000 from a call transcript and takes a net $180,000 for its own pair, at which this would be $216M): $180M. Elsewhere, mostly Europe, where it has been sold since 2020: about 4,400 people at about $50,000 (my estimate; sales there are not published): $220M. Peak $400M. The share is kept low because it is a daily injection, two rivals that may be easier to take are in late trials, one of them tested against Hepcludex itself, and Gilead wrote $590M off the drug in 2025 for a more competitive market. The Vir record gives its own pair 40% of the 7,625 on treatment and leaves about $741M of US sales for Hepcludex and brelovitug together; the $180M here is about a quarter of that. Half the peak: $88.64. Path from 2027: $169M; $215M; $275M; $335M; $381M; $400M; $400M; $352M; $277M.",
+   "currentAnnualSalesUSDm": 150,
+   "launchYear": 2020.6,
+   "yearsToPeak": 11.4,
+   "loeYear": 2034.4,
+   "loeBasis": "2034.4, between the EU patent year of 2029 and twelve years of US biologic exclusivity from May 2026, 2038.4. The US patent year is 2030.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The accelerated approval could be withdrawn if benefit is not confirmed; that is in the low peak.",
+   "keyTrial": "MYR301 (n=150).",
+   "efficacy": "Virus undetectable in 36% at week 96 and 50% at week 144 (trade press).",
+   "safety": "Boxed warning on flares after stopping (trade press).",
+   "evidenceGaps": "Sales and price are not published.",
+   "nextCatalyst": "Vir's head-to-head trials against this drug, first quarter of 2027 (Vir record).",
+   "competition": "Tobevibart with elebsiran (Vir), brelovitug (Mirum).",
+   "categoryName": "Hepatitis delta",
+   "categoryArea": "Liver disease",
+   "categoryComparators": "Tobevibart with elebsiran, brelovitug.",
+   "risks": [
+    "A loss in Vir's head-to-head trials",
+    "A daily injection against monthly ones"
+   ],
+   "sources": [
+    {
+     "name": "Gilead release: Hepcludex approved in the US",
+     "date": "2026.05.22",
+     "url": "https://www.gilead.com/news/news-details/2026/fda-grants-accelerated-approval-to-gileads-hepcludex-bulevirtide-gmod-the-first-and-only-approved-treatment-for-chronic-hepatitis-delta-virus-hdv"
+    },
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03852719 (MYR301; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT03852719"
+    }
+   ]
+  },
+  {
+   "id": "trodelvy",
+   "drug": "sacituzumab govitecan",
+   "brand": "Trodelvy",
+   "codes": "IMMU-132",
+   "indication": "Triple-negative and hormone-receptor-positive breast cancer",
+   "modality": "antibody-drug conjugate",
+   "target": "TROP2",
+   "mechanism": "An antibody that carries a chemotherapy drug into cancer cells.",
+   "stage": "Approved",
+   "stageDetail": "Approved in later-line breast cancer since 2020 and in first-line metastatic triple-negative disease since 24 Jun 2026. Lung cancer is over (EVOKE-03 stopped 8 Jun 2026; $1.75B written off). ASCENT-07 failed. Early breast, endometrial and small cell lung trials go on and are not in this line.",
+   "designations": "None noted.",
+   "rights": "Gilead owns it. Royalty Pharma receives 4.15% of sales up to $2B a year, falling to 1.75% above $6B (search extract).",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "My estimate, 58%: making 15, the royalty 4, selling 23. The royalty is charged here, so the $1,058M royalty liability on the balance sheet is left out of debt. Counting it as debt instead, with the margin at 62%: $88.51 a share.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "$402M, $457M and $506M in the first three quarters of 2026, the third up 42% on a year earlier. The line starts at $2,024M a year (the third quarter x 4); the year should end near $1,869M. $2,500M from 2027 as first-line use, approved in June 2026, adds longer treatment: at the 2026 slope of about $50M a quarter 2027 would be about $2.7B, and at half that slope about $2.4B. It is held there because Datroway has shown longer survival in the group that cannot take immunotherapy (23.7 against 18.7 months; search extract), while Trodelvy's survival data are immature, and because exclusivity ends in 2032. At $3,000M: $90.02 a share. Flat at today's sales: $88.01 a share; falling 10% a year to 2030: $86.91. Path from 2027: $2,500M; $2,500M; $2,500M; $2,500M; $2,500M; $2,150M; $1,685M; $1,305M; $1,025M.",
+   "currentAnnualSalesUSDm": 2024,
+   "launchYear": 2020.3,
+   "yearsToPeak": 6.7,
+   "loeYear": 2032.3,
+   "loeBasis": "2032.3: twelve years of US biologic exclusivity from April 2020 (10-K: 2032). Patents end in 2028 (US) and 2029 (EU).",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $60M is follow-up of the breast trials.",
+   "keyTrial": "ASCENT-03 (n=623) and ASCENT-04 (n=443).",
+   "efficacy": "First line: median time without progression 9.7 against 6.9 months alone, and 11.2 against 7.8 with Keytruda.",
+   "safety": "Low white cells and diarrhea (boxed warning; tracker comparison).",
+   "evidenceGaps": "First-line survival is not mature.",
+   "nextCatalyst": "ASCENT-GYN-01 in endometrial cancer, due \"around the end of the year\"; no result was found by 25 Dec 2026.",
+   "competition": "Datroway; sac-TMT (Merck), ahead in endometrial cancer with an FDA date of 15 Jun 2027.",
+   "categoryName": "TROP2 antibody-drug conjugates, breast cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Datroway, sac-TMT, Enhertu.",
+   "risks": [
+    "Datroway's survival gain",
+    "Exclusivity ends in 2032"
+   ],
+   "sources": [
+    {
+     "name": "Gilead release: Trodelvy approved in first-line triple-negative breast cancer",
+     "date": "2026.06.24",
+     "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-approves-trodelvy-for-first-line-treatment-of-metastatic-triple-negative-breast-cancer"
+    },
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Q3 2026 10-Q, note on intangibles (Trodelvy write-off)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R15.htm"
+    },
+    {
+     "name": "Gilead and Merck release: EVOKE-03 stopped",
+     "date": "2026.06.08",
+     "url": "https://www.gilead.com/news/news-details/2026/merck-and-gilead-provide-update-on-phase-3-keynote-d46-evoke-03-study"
+    },
+    {
+     "name": "AJMC: Datroway approved in first-line triple-negative breast cancer (search extract)",
+     "date": "2026.05.22",
+     "url": "https://www.ajmc.com/view/datroway-wins-first-line-fda-approval-for-immunotherapy-ineligible-triple-negative-breast-cancer"
+    },
+    {
+     "name": "Cancer Network: sac-TMT in endometrial cancer",
+     "date": "2026.10.26",
+     "url": "https://www.cancernetwork.com/view/sac-tmt-improves-survival-vs-chemotherapy-in-pretreated-endometrial-cancer"
+    },
+    {
+     "name": "Royalty Pharma: Trodelvy royalty terms (search extract; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-announces-acquisition-royalty-rights-global-0/"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "yescarta-tecartus",
+   "drug": "axicabtagene ciloleucel and brexucabtagene autoleucel",
+   "brand": "Yescarta, Tecartus",
+   "codes": "KTE-C19, KTE-X19",
+   "indication": "Large B-cell and follicular lymphoma; mantle cell lymphoma and adult leukemia",
+   "modality": "CAR-T cell therapy",
+   "target": "CD19",
+   "mechanism": "The patient's own T cells are changed to attack CD19 on cancer cells.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2017 and 2020.",
+   "designations": "None noted.",
+   "rights": "Gilead owns them (Kite).",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, 35%: making 45, selling 20.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "$1,179M in nine months of 2026, down (Yescarta $294M in the third quarter, down 16%; Tecartus $60M). About $1,545M for the year, in line with the guided mid-teens fall. Breyanzi and bispecific antibodies are taking patients; Aucatzyl is taking leukemia. $850M in 2031. \"Peak\" is the level after the fall. Path from 2027: $1,425M; $1,305M; $1,186M; $1,066M; $851M; $680M; $595M; $510M; $425M.",
+   "currentAnnualSalesUSDm": 1545,
+   "launchYear": 2017.8,
+   "yearsToPeak": 14,
+   "loeYear": 2031,
+   "loeBasis": "2031.0: Yescarta's US patent year is 2031.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "ZUMA-22 and ZUMA-23 continue, to 2030 and 2031.",
+   "efficacy": "Yescarta: complete response 51% in its own later-line trial (Lyell record).",
+   "safety": "Cytokine release and neurotoxicity (boxed warning, from general knowledge).",
+   "evidenceGaps": "Profit of the cell therapy unit is not published.",
+   "nextCatalyst": "None dated.",
+   "competition": "Breyanzi ($526M in Q3 2026, up 46%; one press source), Aucatzyl, bispecific antibodies.",
+   "categoryName": "CD19 cell therapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Breyanzi, Aucatzyl, ronde-cel.",
+   "risks": [
+    "A faster fall",
+    "KITE-753, its successor, is on partial FDA hold"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "zenddmya-late-line",
+   "drug": "anitocabtagene autoleucel (anito-cel)",
+   "brand": "Zenddmya",
+   "codes": "CART-ddBCMA",
+   "indication": "Multiple myeloma after three or more earlier treatments",
+   "modality": "CAR-T cell therapy",
+   "target": "BCMA",
+   "mechanism": "The patient's own T cells are changed to attack BCMA on myeloma cells.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval on 21 Dec 2026 (letter), announced on 22 Dec.",
+   "designations": "Accelerated approval; iMMagine-3 is the confirmatory trial the FDA requires.",
+   "rights": "Wholly owned since Arcellx was bought on 28 Apr 2026; the old profit share, milestones and royalties ended. A right worth about $300M is owed only if sales reach $6.0B in all by the end of 2029; this record has $0.6B by then, so nothing is charged.",
+   "econType": "owned",
+   "netMarginPct": 46,
+   "econNote": "My estimate, 46% at maturity: making 34, selling 20. Legend's profit on Carvykti works out at about 41% of sales after some overhead.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "$700M: about 1,400 patients a year at about $500,000 net (list $618,000). Carvykti sold about $710M in Q3 2026 ($472M in the US), and half of US cell collections were in second or third line, so late-line use is about $0.9B a year in the US. Path from 2027: $20M; $151M; $350M; $549M; $680M; $700M; $700M; $700M; $700M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027,
+   "yearsToPeak": 5,
+   "loeYear": 2038.97,
+   "loeBasis": "2038.97: twelve years of US biologic exclusivity from 21 Dec 2026. The 10-K gives a patent year of 2038.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. If iMMagine-3 failed, this approval would be at risk too.",
+   "keyTrial": "iMMagine-1.",
+   "efficacy": "Label (113 patients): response 95%, complete response 61%, median duration 25.6 months. The company's later set of 117: 96%, 76%, and 69% without progression at 18 months.",
+   "safety": "Label (124): cytokine release 86%, severe in 1%; neurotoxicity 14%; IEC-HS 4%, with two deaths while it was ongoing. No parkinsonism was seen in the set of 117.",
+   "evidenceGaps": "No head-to-head trial with Carvykti.",
+   "nextCatalyst": "First sales, reported about late April 2027.",
+   "competition": "Carvykti, Abecma, Tecvayli, Talvey, Elrexfio, Lynozyfic.",
+   "categoryName": "BCMA cell therapy, myeloma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Carvykti, Abecma, arlo-cel.",
+   "risks": [
+    "Late lines shrink as cell therapy moves earlier",
+    "Bispecific antibodies"
+   ],
+   "sources": [
+    {
+     "name": "Gilead release: Zenddmya approved",
+     "date": "2026.12.22",
+     "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+    },
+    {
+     "name": "FDA: Zenddmya page and approval letter of 21 Dec 2026",
+     "date": "2026.12.21",
+     "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya"
+    },
+    {
+     "name": "Gilead release: iMMagine-1 at ASH",
+     "date": "2026.12.12",
+     "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+    },
+    {
+     "name": "Gilead release: Arcellx purchase completed",
+     "date": "2026.04.28",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel"
+    },
+    {
+     "name": "STAT: Zenddmya list price (search extract)",
+     "date": "2026.12.22",
+     "url": "https://statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya"
+    },
+    {
+     "name": "Legend Biotech Q3 2026 results (Carvykti; search extract)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/legend-biotech-reports-third-quarter-2026-results-and-recent-highlights"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05396885 (iMMagine-1; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05396885"
+    }
+   ]
+  },
+  {
+   "id": "anito-cel-earlier-lines",
+   "drug": "anitocabtagene autoleucel (anito-cel)",
+   "brand": "Zenddmya (late line)",
+   "codes": "CART-ddBCMA",
+   "indication": "Multiple myeloma after one to three earlier treatments",
+   "modality": "CAR-T cell therapy",
+   "target": "BCMA",
+   "mechanism": "The same cell therapy, given earlier.",
+   "stage": "Phase 3",
+   "stageDetail": "iMMagine-3, Phase 3 against standard regimens, 452 patients, fully enrolled. Registry primary completion July 2028; an early endpoint (complete response with no residual disease at nine months) may allow a filing \"as early as 2027\" (call).",
+   "designations": "None noted.",
+   "rights": "Wholly owned.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "My estimate, 48%: slightly better than late line, on volume.",
+   "peakSalesUSDm": 2100,
+   "peakSalesBasis": "$2,100M on top of the late line: about 4,200 patients a year at $500,000 net. Class: the Legend record has Carvykti at $3,500M in relapsed disease. With $2,800M for anito-cel in all lines the class is $6.3B, about 13,000 infusions a year worldwide; anito-cel has 44%. The US has 36,000 new cases a year (SEER). S&P put anito-cel at about $3B in 2034 (search extract); other published figures run from $0.7B to $7B. Both anito-cel lines halved: $87.36 a share; doubled: $92.23. Path from 2027: $0M; $0M; $35M; $284M; $693M; $1,171M; $1,626M; $1,966M; $2,100M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 6.5,
+   "loeYear": 2038.97,
+   "loeBasis": "2038.97: the same twelve years from first approval.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 74,
+   "posBaseRatePct": 60,
+   "posRationale": "74% against a base rate of 60%: 80% that the trial wins x about 92% for approval. Up because both earlier cell therapies of this kind won the same comparison, and responses in iMMagine-1 were deep. Held back because the FDA letter wants benefit shown on progression and survival, so the early endpoint may not be enough. Launch 2029.0 lies between a filing on the early endpoint around the end of 2027 (launch about mid-2028) and one on the progression result due in July 2028 (launch about mid-2029). Failure: $86.98; certain: $89.69. The $250M is this trial and the filing.",
+   "keyTrial": "iMMagine-3 (NCT06413498).",
+   "efficacy": "None yet in this setting.",
+   "safety": "As in late line.",
+   "evidenceGaps": "No controlled result.",
+   "nextCatalyst": "iMMagine-3 early endpoint, 2027.",
+   "competition": "Carvykti, approved from second line since April 2024; Tecvayli with Darzalex.",
+   "categoryName": "BCMA cell therapy, myeloma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Carvykti, Abecma, Tecvayli with Darzalex.",
+   "risks": [
+    "The FDA waits for the 2028 result",
+    "Carvykti's lead of four years",
+    "Bispecific combinations"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+    },
+    {
+     "name": "FDA: Zenddmya page and approval letter of 21 Dec 2026",
+     "date": "2026.12.21",
+     "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya"
+    },
+    {
+     "name": "Gilead release: iMMagine-1 at ASH",
+     "date": "2026.12.12",
+     "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+    },
+    {
+     "name": "Legend Biotech Q3 2026 results (Carvykti; search extract)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/legend-biotech-reports-third-quarter-2026-results-and-recent-highlights"
+    },
+    {
+     "name": "SEER: myeloma statistics, 2026 (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://seer.cancer.gov/statfacts/html/mulmy.html"
+    },
+    {
+     "name": "S&P Global: anito-cel forecast, January 2026 (search extract; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/01/cleaner-safety-data-strengthens-gilead-s-cart-t-therapy-case"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06413498 (iMMagine-3; read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06413498"
+    }
+   ]
+  },
+  {
+   "id": "veklury-other-products",
+   "drug": "remdesivir, liposomal amphotericin B and others",
+   "brand": "Veklury, AmBisome, Letairis, Cayston and others",
+   "codes": "Several",
+   "indication": "COVID-19, fungal infection and other uses",
+   "modality": "mixed small molecules",
+   "target": "Several",
+   "mechanism": "Several.",
+   "stage": "Approved",
+   "stageDetail": "On the market: the company's rows Veklury, AmBisome and other.",
+   "designations": "None noted.",
+   "rights": "Gilead owns them or sells them in part of the world.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "My estimate, 65%: making 33 (AmBisome is dear to make), selling 2.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Nine months of 2026: Veklury $253M, AmBisome $347M, other $177M; about $980M for the year, with Veklury guided to about $300M. Falling to $350M in 2032. \"Peak\" is the level after the fall. Path from 2027: $875M; $770M; $665M; $560M; $455M; $350M; $350M; $350M; $140M.",
+   "currentAnnualSalesUSDm": 980,
+   "launchYear": 2020.8,
+   "yearsToPeak": 11.2,
+   "loeYear": 2035,
+   "loeBasis": "2035.0: Veklury's patents run to 2035 (EU) and 2036 (US); the others have no protection worth naming.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Complete.",
+   "efficacy": "Established medicines.",
+   "safety": "Not reopened.",
+   "evidenceGaps": "COVID-19 hospital cases cannot be forecast.",
+   "nextCatalyst": "None dated.",
+   "competition": "Generics.",
+   "categoryName": "Other medicines",
+   "categoryArea": "Virology",
+   "categoryComparators": "None.",
+   "risks": [
+    "A faster fall in COVID-19 use"
+   ],
+   "sources": [
+    {
+     "name": "Gilead Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Gilead Q3 2026 results release",
+   "date": "2026.10.29",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Gilead Form 10-Q for Q3 2026 (balance sheet, share count)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm"
+  },
+  {
+   "name": "Gilead Q3 2026 10-Q, note on acquisitions and collaborations",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
+  },
+  {
+   "name": "Gilead Q3 2026 10-Q, note on intangibles (Trodelvy write-off)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R15.htm"
+  },
+  {
+   "name": "Gilead Q3 2026 10-Q, note on debt",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R17.htm"
+  },
+  {
+   "name": "Gilead Q3 2026 10-Q, note on legal matters",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R18.htm"
+  },
+  {
+   "name": "Gilead Q3 2026 10-Q, note on securities and equity stakes",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R12.htm"
+  },
+  {
+   "name": "Gilead Q3 2026 10-Q (third-party copy: liquidity, buybacks)",
+   "date": "2026.10.30",
+   "url": "https://www.boardroomalpha.com/sec/gild-10-q-2026-10-30-0000882095-26-000039"
+  },
+  {
+   "name": "Gilead Form 10-K for 2025 (patent table; read in part)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+  },
+  {
+   "name": "Gilead 2025 10-K, collaborations note (Merck, Janssen, Shionogi terms)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/R16.htm"
+  },
+  {
+   "name": "Gilead 2025 10-K, legal note (Biktarvy settlements)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/R21.htm"
+  },
+  {
+   "name": "Gilead 2025 10-K, share awards note",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/R22.htm"
+  },
+  {
+   "name": "Gilead 2025 10-K, debt note (principal, Trodelvy royalty)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/R19.htm"
+  },
+  {
+   "name": "Gilead Q4 and full-year 2025 results release",
+   "date": "2026.02.10",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "Gilead Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.10.29",
+   "url": "https://www.tradingkey.com/news/transcripts/262256117-tradingkey"
+  },
+  {
+   "name": "Gilead Q2 2026 call transcript (third-party; secondary)",
+   "date": "2026.08.04",
+   "url": "https://bullfincher.io/companies/gilead-sciences/earnings-call/fy2026-q2"
+  },
+  {
+   "name": "Gilead 8-K: generic licences for Descovy, Vemlidy and Odefsey",
+   "date": "2022.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000110465922099101/tm2225634d1_8k.htm"
+  },
+  {
+   "name": "Gilead 8-K: ViiV settlement, 3% royalty to October 2027",
+   "date": "2022.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000110465922010300/tm224824d1_8k.htm"
+  },
+  {
+   "name": "CMS release: negotiated prices for 2028",
+   "date": "2026.11.23",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+  },
+  {
+   "name": "CMS fact sheet of negotiated prices for 2028 (PDF; as read by the source check of 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf"
+  },
+  {
+   "name": "Schedule 13D/A: sale of Arcus shares on 14 Dec 2026",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000112329226001697/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Vir release on the Gilead agreement (SEC exhibit)",
+   "date": "2026.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001706431/000162828026065826/a2026-10x14_8xkxplatinumxp.htm"
+  },
+  {
+   "name": "Gilead release: agreement to buy HCXT-2001 (PepStar)",
+   "date": "2026.10.22",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-to-acquire-investigational-oral-il-23r-inhibitor-hcxt-2001-strengthening-its-inflammation-pipeline-in-ibd"
+  },
+  {
+   "name": "Gilead release: FDA accepts weekly oral Yeztugo",
+   "date": "2026.06.15",
+   "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention"
+  },
+  {
+   "name": "Gilead release: PURPOSE 5, one-year persistence",
+   "date": "2026.11.06",
+   "url": "https://www.gilead.com/news/news-details/2026/new-data-show-twice-yearly-lenacapavir-achieved-nearly-twice-the-one-year-persistence-of-daily-oral-ftdf-in-hiv-prevention"
+  },
+  {
+   "name": "Gilead release: FDA accepts islatravir/lenacapavir",
+   "date": "2026.12.14",
+   "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen"
+  },
+  {
+   "name": "Gilead release: ISLEND-1 and ISLEND-2, week 48",
+   "date": "2026.07.21",
+   "url": "https://www.gilead.com/news/news-details/2026/investigational-once-weekly-oral-hiv-treatment-regimen-of-islatravir-and-lenacapavir-maintained-virological-suppression-in-adults-with-hiv-who-switched-antiretroviral-therapy"
+  },
+  {
+   "name": "Gilead release: Bixlenvo approved",
+   "date": "2026.08.27",
+   "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-approves-gileads-bixlenvo-a-new-once-daily-single-tablet-option-for-virologically-suppressed-adults-with-hiv-including-those-on-complex-regimens"
+  },
+  {
+   "name": "Gilead release: Biktarvy priority review in children",
+   "date": "2026.12.01",
+   "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation"
+  },
+  {
+   "name": "Gilead release: IDEAL, Livdelzi",
+   "date": "2026.11.05",
+   "url": "https://www.gilead.com/news/news-details/2026/positive-phase-3-ideal-study-results-further-support-livdelzis-seladelpar-impact-on-achieving-alp-normalization-goals-in-second-line-treatment-across-a-broad-population-of-people-living-with"
+  },
+  {
+   "name": "Gilead release: Hepcludex approved in the US",
+   "date": "2026.05.22",
+   "url": "https://www.gilead.com/news/news-details/2026/fda-grants-accelerated-approval-to-gileads-hepcludex-bulevirtide-gmod-the-first-and-only-approved-treatment-for-chronic-hepatitis-delta-virus-hdv"
+  },
+  {
+   "name": "Gilead release: Trodelvy approved in first-line triple-negative breast cancer",
+   "date": "2026.06.24",
+   "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-approves-trodelvy-for-first-line-treatment-of-metastatic-triple-negative-breast-cancer"
+  },
+  {
+   "name": "Gilead and Merck release: EVOKE-03 stopped",
+   "date": "2026.06.08",
+   "url": "https://www.gilead.com/news/news-details/2026/merck-and-gilead-provide-update-on-phase-3-keynote-d46-evoke-03-study"
+  },
+  {
+   "name": "Gilead release: Zenddmya approved",
+   "date": "2026.12.22",
+   "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+  },
+  {
+   "name": "FDA: Zenddmya page and approval letter of 21 Dec 2026",
+   "date": "2026.12.21",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya"
+  },
+  {
+   "name": "Gilead release: iMMagine-1 at ASH",
+   "date": "2026.12.12",
+   "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+  },
+  {
+   "name": "Gilead release: Arcellx purchase completed",
+   "date": "2026.04.28",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel"
+  },
+  {
+   "name": "Gilead statement: SWIFT, emvistegrast in ulcerative colitis",
+   "date": "2026.10.19",
+   "url": "https://www.gilead.com/company/company-statements/2026/phase-2-swift-study-of-emvistegrast-a-potential-differentiated-once-daily-oral-treatment-meets-primary-endpoint-in-ulcerative-colitis"
+  },
+  {
+   "name": "Lakefront release (repost): gamgertamig at ASH",
+   "date": "2026.12.13",
+   "url": "https://www.trivano.com/persbericht/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting-782197.html"
+  },
+  {
+   "name": "GSK Q3 2026 results (Cabenuva, Apretude)",
+   "date": "2026.10.28",
+   "url": "https://www.investegate.co.uk/announcement/rns/gsk--gsk/3rd-quarter-results/9844531"
+  },
+  {
+   "name": "Legend Biotech Q3 2026 results (Carvykti; search extract)",
+   "date": "2026.11.10",
+   "url": "https://biospace.com/press-releases/legend-biotech-reports-third-quarter-2026-results-and-recent-highlights"
+  },
+  {
+   "name": "AJMC: Datroway approved in first-line triple-negative breast cancer (search extract)",
+   "date": "2026.05.22",
+   "url": "https://www.ajmc.com/view/datroway-wins-first-line-fda-approval-for-immunotherapy-ineligible-triple-negative-breast-cancer"
+  },
+  {
+   "name": "Cancer Network: sac-TMT in endometrial cancer",
+   "date": "2026.10.26",
+   "url": "https://www.cancernetwork.com/view/sac-tmt-improves-survival-vs-chemotherapy-in-pretreated-endometrial-cancer"
+  },
+  {
+   "name": "STAT: Zenddmya list price (search extract)",
+   "date": "2026.12.22",
+   "url": "https://statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya"
+  },
+  {
+   "name": "SEER: myeloma statistics, 2026 (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://seer.cancer.gov/statfacts/html/mulmy.html"
+  },
+  {
+   "name": "EATG: lenacapavir with two antibodies, Phase 2, 2025 (search extract; read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.eatg.org/hiv-news/eacs-2025-novel-hiv-combo-therapy-of-lenacapavir-and-2-bnabs-found-effective-well-tolerated-in-phase-2-trial/"
+  },
+  {
+   "name": "Fierce Pharma: Yeztugo sales and durability questions (search extract; read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.fiercepharma.com/pharma/gilead-hiv-prep-franchise-hits-1b-quarterly-sales-analyst-questions-yeztugo-durability"
+  },
+  {
+   "name": "BioSpace: Yeztugo peak sales estimates (search extract; read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.biospace.com/business/gilead-eyes-hiv-market-domination-with-twice-yearly-yeztugo-as-gsk-trails"
+  },
+  {
+   "name": "S&P Global: anito-cel forecast, January 2026 (search extract; read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/01/cleaner-safety-data-strengthens-gilead-s-cart-t-therapy-case"
+  },
+  {
+   "name": "Royalty Pharma: Trodelvy royalty terms (search extract; read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-announces-acquisition-royalty-rights-global-0/"
+  },
+  {
+   "name": "FDA Orange Book: Livdelzi patents and exclusivity (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=217899&Appl_type=N"
+  },
+  {
+   "name": "stockanalysis.com: Gilead analyst targets and estimates (secondary)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/gild/forecast/"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; call remarks come from third-party transcripts and are marked. What the market pays: 1263.49M diluted shares x $163.33 = $206,366M, plus $21,209M of net debt, less $914M of listed stakes = $226,661M for the business. Against that the model has $132,728M: Biktarvy $65.8B, Descovy and older HIV medicines $16.3B, the five lenacapavir lines $23.4B, everything outside HIV $27.2B. It takes off $34,305M of spending outside the lines. So the market pays $128.2B more than the model finds. With all else as modelled, the price gives lenacapavir $151.7B after costs, or $117.4B before them, against $23.4B here. The close on 24 Dec was between a 52-week low of $116.88 and high of $179.68; what moved the shares was not looked into.\n\nModel check (valuation date 2026.9, 9%, tax 21%): Biktarvy in the US $54,428M ($43.08); Biktarvy elsewhere $11,396M ($9.02); Descovy $10,251M ($8.11); Yeztugo $16,717M ($13.23); weekly lenacapavir for prevention $1,204M ($0.95); older HIV medicines $6,035M ($4.78); Bixlenvo $2,248M ($1.78); islatravir/lenacapavir $2,009M ($1.59); injected lenacapavir treatment $1,258M ($1.00); Livdelzi $5,609M ($4.44); Vemlidy $2,952M ($2.34); hepatitis C and other liver $3,716M ($2.94); Hepcludex $1,004M ($0.79); Trodelvy $6,536M ($5.17); Yescarta and Tecartus $1,718M ($1.36); Zenddmya in late line $1,509M ($1.19); anito-cel in earlier lines $2,306M ($1.82); Veklury and other $1,832M ($1.45). Products and drugs $132,728M (approved $125,951M, not yet approved $6,777M), net debt $21,209M, stakes $914M: $112,433M, $88.99 a share (-45.5%). After costs $61.84 (-62.1%); stress test $60.85 (-62.7%); stress test after costs $33.70 (-79.4%). Modelled revenue, new drugs at their odds and the Merck pill at Gilead's share, is $32.7B, $33.3B, $34.6B, $35.5B, $34.9B from 2027 to 2031. Analysts expect $33.58B of revenue for 2027 (secondary), which includes about $0.2B of royalty and other revenue that has no line. Three lines account for the rest of the difference: US Biktarvy is drawn half-way to its 2028 level already in 2027 ($12,468M against the $12.7B I expect), and the engine's curve starts slowly for Yeztugo ($1,657M against $1.7B to $1.9B if it adds $50M to $70M a quarter from the fourth quarter that the guidance implies) and Livdelzi ($1,120M against $1.3B). Tax: the engine takes 21% of every line's profit; Gilead's own rate was 20.7% in the third quarter of 2026. Left out by the method: products not yet in trials, and whatever the laboratories find later, count for nothing, although five years of their cost is charged.\n\nToday's sales. Eight lines start from full-year 2026, not from the third quarter x 4, because that quarter was lifted by stocking: nine months as reported plus a fourth quarter of $8.29B, the middle of what the guidance implies, split by me. Five lines that grew through 2026 start from the third quarter x 4, because the year's average sits below where they now stand: US Biktarvy ($13,136M), Descovy ($4,184M), Yeztugo ($1,220M), Livdelzi ($812M) and Trodelvy ($2,024M). The lines add to $32,920M, between the guidance of $31.0B to $31.3B for 2026 and $33,156M at the third-quarter rate.\n\nHIV, each person once. Prevention total: $4.8B, $5.6B, $6.6B, $7.3B, $7.1B from 2027 to 2031 (80% of Descovy, Yeztugo and the weekly pill), from about $4.1B in 2026 and $4.6B at today's rate. Treatment total: $19.3B, $18.6B, $18.7B, $18.8B, $18.9B for the same years. HIV in all: $24.1B, $24.2B, $25.3B, $26.1B, $26.0B, from $23.2B in 2026. The company expects HIV to grow in 2028 despite the Medicare price; so does this path. A person who moves from Descovy to Yeztugo, or from Biktarvy to a long-acting medicine, leaves one line and enters the other.\n\nSensitivities, value a share (after costs in brackets). Yeztugo's peak halved $82.67 ($55.52), doubled $101.62 ($74.47). Biktarvy generics in the US from the end of 2033 $82.23 ($55.08). Medicare effect of $1.0B a year $90.64 ($63.49), $2.0B $87.33 ($60.18). Islatravir combination refused $87.33 ($60.18), certain $89.17 ($62.02). Both anito-cel lines halved $87.36 ($60.21), doubled $92.23 ($65.08). Trodelvy flat $88.01 ($60.86), falling 10% a year $86.91 ($59.76). Descovy generics in 2029 $85.80 ($58.65). Livdelzi generics from 2032.0 $87.61 ($60.46). Trodelvy at $3,000M $90.02 ($62.86). PepStar not taken off cash $90.00 ($62.84). Every approval certain $91.27 ($64.12); approved products only $83.62 ($56.47). A bad run (Yeztugo halved, Biktarvy generics from the end of 2033, the Merck pill refused, iMMagine-3 failing) $72.26 ($45.11). A generous set (all lenacapavir and anito-cel lines doubled, every approval certain) $115.31 ($88.15). Discount rate 10.5% $82.87 ($56.57), 7.5% $95.78 ($67.73). Yearly spending 20% higher $56.41, 20% lower $67.27 after costs.\n\nSales the price needs. The five lenacapavir lines, prevention and treatment together, would need $51.3B a year at the peak, 5.0 times the $10.2B here (end-market sales, at today's odds), for the model value to equal the price; after costs $66.3B, 6.5 times. In that case Yeztugo alone would sell $23.5B. If Yeztugo carried it alone: $32.2B. Biktarvy alone would need $40.1B a year against $15.3B. Or every line in the record would have to sell 1.8 times its figure. Longer patents, new drugs not counted here and a lower discount rate would all help; no single line can close the gap.\n\nNamed but not valued, with the value each would add on my rough inputs: anito-cel in newly diagnosed myeloma (Phase 3 starts in early 2027; $1.8B at 45%) $564M; wholly owned weekly HIV pills (Phase 2; $1.5B at 25%) $411M; emvistegrast in ulcerative colitis (Phase 3 in 2027; $2.0B at 22%) $397M; GS-8824, the Tubulis drug, in ovarian cancer (registrational work from 2027; $1.5B at 25%) $433M; gamgertamig (Lakefront record's sales and odds for two blood diseases, after a 20% to 23% royalty) $296M; Trodelvy in early breast cancer $477M and in endometrial cancer $205M, both short because exclusivity ends in 2032; the PepStar IL-23R pill (Phase 1; $2.5B at 9%) $177M; KITE-753 (partial FDA hold) $126M. All nine together: $3,086M, $91.43 a share ($64.28 after costs). Each is under 1% of the value, so none has a line. No value: domvanalimab (its Phase 3 trials stopped), edecesertib (trial ended at 20 patients), GS-3107 (FDA hold). Their cost is in the spending block.\n\nPurchases: a price paid is not a value. Gilead paid about $7.8B for Arcellx in all; this model has $3,815M for both anito-cel lines. It paid about $3.2B for Tubulis, $1.6B for Ouro (of which Lakefront returned $860M) and agreed $1.275B for PepStar, all without a line here.\n\nProfile: profitable_commercial (9%). The operating result for nine months of 2026 was -$4,346M, but only after $11,307M of acquired research and a $1,750M write-off; without them it was $8,711M.\n\nNo double counting. HIV people are counted once, as above. The Trodelvy royalty is in the margin and not in debt. PepStar and Vir are out of cash and not in debt. The Arcus shares sold are in cash and the rest in other assets. The Vir shares are in other assets and their cost is out of cash. The Arcellx right is not charged because modelled sales do not reach its test. The Merck pill is at Gilead's share of revenue and cost.\n\nAgainst other records. Legend: Carvykti at $3,500M in relapsed myeloma and $1,300M in first line there; anito-cel at $2,800M in relapsed disease here; the same patients, shared. Royalty Pharma: about $60M of Trodelvy royalty in 2026 and $93M in 2030, while 4.15% of this record's sales is about $78M in 2026; the difference was not explained. Lakefront: the same royalty, shared trial costs, sales and odds for gamgertamig; Ouro is under 1% of value here. Kymera: KT-200 is before the clinic and has no value in either record. Arcus: no value for domvanalimab in either. Vir: that record had a full review on the same day. It counts about 61,000 US people with active virus, 15,250 of them diagnosed and 7,625 on treatment by 2034, gives its own pair 40% of those (3,050 people at a net $180,000 a year) and a peak of $750M worldwide, and leaves about $741M of US sales for Hepcludex and brelovitug together. Hepcludex here has about 1,200 of the same 7,625 at $150,000 a year, $180M, about a quarter of what that record leaves. Mirum: no hepatitis delta patient count was found in the record as it stands, so none could be matched. Atea and Lyell quote the same third-quarter sales. Stale elsewhere, noted and not edited: the Arcus record still gives Gilead 31,424,760 shares (25,528,534 since 14 Dec 2026), and the Legend record dates the anito-cel approval 22 Dec (the FDA letter is dated 21 Dec).\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's cost calculator and its Legend, Vir, Regeneron and Vertex records; the reviewer also opened the legal note of the 10-K for 2025 and the FDA's Orange Book entry for Livdelzi, both through a tool that returns extracts, and searched for a notice that the PepStar purchase had closed). The value moved from $85.61 to $88.99 a share, from $57.70 to $61.84 after costs, from $58.28 to $60.85 under the stress test and from $30.37 to $33.70 with both. What changed. (1) Today's sales of five lines. The draft started every line from full-year 2026, which put modelled 2027 revenue at $30.9B against the $33.58B analysts expect. Taken line by line, five products stood well above their year's average by the third quarter. The draft's 2027 sales were below the rate already reported for US Biktarvy, Descovy and Trodelvy, and barely above it for Yeztugo and Livdelzi, which were adding 20% or more a quarter. They now start at the third quarter x 4, and the year each reaches its level moved: US Biktarvy 2031 to 2028 (when the Medicare price starts), Yeztugo 2032 to mid-2030, Livdelzi 2031 to 2029, Trodelvy 2030 to 2027. No peak was raised. Modelled 2027 revenue is now $32.7B; what is left of the difference is explained in the model check above. (2) Yeztugo's peak, $4,800M to $4,680M: $800M of it rests on the once-yearly form, which is still in a drug-level trial and now counts at 85%. (3) Livdelzi's exclusivity, 2032.0 to 2035.2: the Orange Book lists four patents on its use, three to 19 Mar 2035 and one to 2038; the draft had found none. (4) Anito-cel in earlier lines, launch 2028.6 to 2029.0: the draft assumed a filing on the early endpoint, but the FDA's letter asks for benefit on progression and survival, and that result is due in July 2028. (5) Other assets, $898M to $914M: the Vir shares, whose cost was already out of cash, at the 24 Dec price. (6) The cost block was rerun on the changed lines: $8,681M a year to $8,445M. What was kept. Cash, with PepStar's $1,275M taken off although no notice of closing was found: the company's own 2026 guidance counts it (without it $90.00). Debt at face, $25,350M, which is the sum of the 23 instruments in the 10-Q's table. The share count. US Biktarvy at $11,800M from 2028 to 1 Apr 2036: the date is in the 10-K's legal note, with the usual clauses for earlier entry, and the $1.5B Medicare effect agrees with CMS's figures (37% of $4,012M is $1.49B before the discounts that fall away). Every margin, and the odds on the five unapproved lines. Hepcludex at $400M, now built from patients. The anito-cel peaks, on one basis with the Legend record. Not confirmed from a primary source: whether PepStar has closed; the $1.5B Medicare effect, the stock build in the third quarter and the 2027 timings (call transcripts); Yeztugo users and net price (estimates); the Trodelvy royalty rates (search extract); award counts after 31 Dec 2025; Lakefront's share count.\n\nNot found or unsure: users and net prices of Yeztugo and Biktarvy; Hepcludex sales; the month of the 2037 and 2033 patent ends; whether PepStar has closed; the ASCENT-GYN-01 result; award counts after 31 Dec 2025; 2027 guidance. The $1.5B Medicare effect, the $1B for Yeztugo and most 2027 dates rest on call transcripts. Margins by product are my estimates; they matter less after costs, because the spending block is the gap between them and reported profit.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $226.7B for the business. The model has $132.7B: Biktarvy $65.8B, Descovy and older HIV medicines $16.3B, lenacapavir $23.4B, everything else $27.2B. That is $88.99 a share (-45.5%), and $61.84 (-62.1%) after $34.3B of spending outside the drug lines. The market pays for much larger lenacapavir sales, for products not counted here, or for a business that outlives its 2036 and 2037 patents.",
+  "marketFears": [
+   "The Medicare price cutting Biktarvy by more than $1.5B a year",
+   "Yeztugo users not coming back",
+   "Merck's monthly prevention pill",
+   "Generic Descovy before 2031",
+   "Returns on $11.3B of purchases"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision on weekly lenacapavir for prevention",
+    "date": "2027-02-02"
+   },
+   {
+    "event": "2027 guidance with full-year results (my estimate)",
+    "date": "2027-02-09"
+   },
+   {
+    "event": "FDA decision on islatravir/lenacapavir",
+    "date": "2027-07-25"
+   },
+   {
+    "event": "iMMagine-3 early endpoint (during 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Yeztugo at half the peak: $82.67 a share, $55.52 after costs.",
+   "Biktarvy generics from the end of 2033: $82.23.",
+   "Medicare effect of $2.0B a year: $87.33.",
+   "Descovy generics in 2029: $85.80.",
+   "Spending outside the drug lines running ten years, not five: $44.19 after costs."
+  ],
+  "financing": "No need for new shares. $6,437M of cash at 30 Sep 2026 and $11,152M of operating cash flow in nine months, against $25,350M of debt, of which $1,250M falls due in March 2027, $1,100M in April 2027 and about $750M in October 2027.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $88.99 a share against $163.33 (-45.5%), $61.84 after costs (-62.1%), $60.85 under the stress test (-62.7%) and $33.70 with both (-79.4%). With every approval certain the value is $91.27, and with lenacapavir and anito-cel doubled as well $115.31. The business is strong and growing, but the price counts far more than its patents and this view of the pipeline support."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Franchise",
+  "anchorAsset": "Biktarvy and lenacapavir, HIV",
+  "reason": "Gilead has 53% of US HIV treatment and about half of US prevention. It owns Biktarvy, protected in the US to 1 Apr 2036 by settlement, and lenacapavir, with patents to 2037, which gives it a second generation of long-acting medicines. Outside HIV, Livdelzi, Trodelvy and anito-cel are growing but small beside it.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "The Medicare price from 2028",
+   "Generic Descovy from 2031 or earlier",
+   "ViiV and Merck in long-acting medicines",
+   "No protection for the main HIV medicines after 2037"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 8445,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, with the middle of the 2026 guidance as the cost base, as in the tracker's other large records. Adjusted operating income is guided at $2.0B to $2.4B after about $12.9B of acquired research (call): $15,100M without it. Revenue is about $31,366M ($31,150M of product sales and about $216M of other revenue), and cost of sales about $4,050M (adjusted gross margin 87%). That leaves $12,216M of research and selling and administration, against $8,798M in nine months. Cost base for 2026: $16,266M. It counts stock pay (about $911M) and leaves out amortisation of bought rights, purchase and restructuring costs, write-offs and acquired research. Five lines start above their 2026 sales, by $1,774M in all; cost of sales on that, at the lines' own rates, adds $154M: cost base $16,420M, within $32M of the third quarter x 4 ($16,452M). Revenue base $32,920M: today's sales of the lines. Operating result $16,500M. Set beside what the company reports: on 2026's own product sales ($31,146M) the same costs leave $14,880M, 1.5% below the $15,100M the guidance implies (the difference is $216M of other revenue with no line); nine months of 2026 gave $11,414M on the same basis, and the third quarter $4,187M, or $16,748M a year. Today's figure lies between the year and the latest quarter, as today's sales do. The model credits $25,148M of profit at today's sales and charges $1,265M of development in the next 12 months. The gap from 2026 to 2031: $6,496M; $7,599M; $8,312M; $8,159M; $8,225M; $8,308M (present value $32,708M) with costs flat; $6,496M; $7,794M; $8,840M; $9,031M; $9,451M; $9,880M (present value $35,905M) with costs growing 3% a year. The midpoint equals $8,445M a year, $27.15 a share. It pays for early and mid-stage research, trials with no line here, launch teams ahead of sales, and head office; the lines' margins already carry cost of sales, royalties and each product's selling cost. The dividend and buybacks are not costs. Other bases, with the yearly figure and the value after costs: research, selling and administration at the rate the guidance implies for the fourth quarter ($3,418M x 4; the fourth quarter was high in 2025 too), cost base $17,876M, $9,953M and $56.99; with $1.0B a year of ordinary licence deals, as in 2025, $9,481M and $58.50. Without stock pay $7,502M ($64.87). 20% higher $56.41, 20% lower $67.27. The charge is before tax, as the rule has it.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit. The gap does not close in either case, and Biktarvy, the largest line, is protected in the US until 2036. In 2031 the gap is still $8,308M a year with costs flat and $9,880M with costs growing 3%, and nothing is charged after that. Charged at the same figure to 2036.9 the value after costs would be $44.19.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. A simple check, before tax and interest: modelled revenue less the cost base gives $16.4B, $16.9B, $18.2B, $19.0B, $18.5B from 2027 to 2031 with costs flat, $88.9B in all, and $16.0B, $16.2B, $17.0B, $17.4B, $16.6B with costs growing 3% a year, $83.2B in all. The dividend takes about $4.1B a year and interest about $1.0B. Debt due by the end of 2027 is about $3.1B. Further purchases and buybacks are left out.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line, partners' shares and royalties included: Biktarvy 8% in the US and 11% elsewhere, Descovy 7%, lenacapavir and Bixlenvo 10%, older HIV 21%, Livdelzi 8%, Vemlidy 13%, hepatitis C and Hepcludex 15%, Trodelvy 15%, Yescarta and Tecartus 45%, Zenddmya 35%, other 33%. At today's sales they add to $4,239M, against about $4,204M in the base. The Merck pill is booked at Gilead's 51.4% share. The Trodelvy royalty is booked by Gilead as interest on a liability, not in these costs, so the gap is slightly understated.",
+  "_checkNote": "Second check, 25 Dec 2026. The method, the five-year end and the absence of a raise are kept. Rebuilt by hand from the third-quarter release: the 2026 cost base ($15,100M of operating income before acquired research at the middle of the guidance, on $31,366M of revenue, leaves $16,266M of costs, $911M of it stock pay), the nine months on the same basis ($23,063M - $2,851M - $4,375M - $4,423M = $11,414M) and the third quarter ($8,300M - $983M - $1,591M - $1,539M = $4,187M). The draft ran every line from its 2026 sales. Five lines now start at the third-quarter rate, so the revenue base rose from $31,146M to $32,920M and the cost base from $16,266M to $16,420M, and the calculator was run again on the changed record: the yearly figure moved from $8,681M to $8,445M. The fourth-quarter sensitivity was recomputed ($17,876M; the draft's $17,722M could not be reproduced), and the one at the third-quarter rate was dropped because the base is now within $32M of it. Not changed: acquired research stays out, as in the tracker's other large records; with $1.0B a year of it the figure is $9,481M."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "islatravir-lenacapavir",
+  "drug": "islatravir/lenacapavir",
+  "indication": "HIV treatment, once a week",
+  "evidence": "ISLEND-1, blinded against Biktarvy, week 48: virus at 50 copies or more in 0% against 0.3%. ISLEND-2, open label, against usual care: 0.3% against 1.3%. About 1,200 people in the two trials.",
+  "vsStandard": "As good as Biktarvy on virus control, with one pill a week in place of seven. Cabenuva, the long-acting rival, needs an injection every two months.",
+  "mechanism": "Two long-lasting drugs that hit the virus at reverse transcription and at its capsid.",
+  "path": "FDA decision 25 Jul 2027; the EU accepted its filing on 4 Dec 2026.",
+  "risk": "Islatravir lowered white blood cells at higher doses; profit is shared with Merck.",
+  "provesIt": {
+   "event": "FDA decision",
+   "date": "2027-07-25"
+  },
+  "_note": "Chosen as the unapproved drug with the most value ($2,009M). Anito-cel in earlier lines has $2,306M, but the drug itself is already approved in late line."
+ }
+}
