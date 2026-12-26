@@ -16407,120 +16407,102 @@ window.BT.companies = [
   "factChecked": true,
   "list": "catalyst",
   "valueCase": {
-   "whyCheap": "I found no failed trial, FDA letter, partner exit or financing overhang: Rezdiffra sold $431.3M in Q3 2026 (up 50%), cash is $961.8M and the 10-Q (Note 3) says cash funds operations for more than a year. Q3 was the first profitable quarter (net income $55.4M, operating income $56.0M, a 13% margin), but the nine-month net loss is $96.9M and management says profit may come and go. The shares are about 30% below the $615 high; inducement option strikes fell from $538.71 (16 Sep) to $430.36 (18 Nov), the stock fell 8.08% on 3 Nov despite beating consensus and hit a 52-week low of $353.54 in November before recovering about 22% to $431.06 on 27 Nov. I could not find a documented trigger for the drop before the Q3 results, so the stated reasons (net-price step-down, binary cirrhosis trial now guided to late 2027, heavy selling and in-licensing spend) are inference.",
+   "whyCheap": "It is not cheap on this model. At $456.09 the market pays $13,506M for the business once debt is added and cash taken off. The model has Rezdiffra in F2-F3 at $8,306M, cirrhosis at $570M and the three early drugs at -$256M, $8,620M in all, less $929M of spending outside the lines. That leaves $5,815M unexplained. The shares are 25% below their 52-week high of $608.34. They fell 8.1% to $396.32 on 3 Nov 2026, the day of the third-quarter results and of the filing that disclosed the former executive's lawsuit; press reports name the lawsuit, and the talk of 2027 prices came the same day. They closed as low as $379.10 on 20 November and rose 7.5% on 9 December after a rival's trial ran into trouble.",
    "marketFears": [
-    "Net price erosion: gross-to-net rose from the 20-30% range in 2025 to the mid-to-high 30s in 2026 and is guided to the high end in 2027 as Medicare Part D contracts start in Q1 2027 (per the record; the 3 Nov transcript is garbled on the 2027 wording).",
-    "MAESTRO-NASH OUTCOMES in F4c cirrhosis is binary: 845 patients, about 211 on placebo, undisclosed event target, accrual described as 'choppy', guided to late 2027 (previously 2027) with no stop if events lag. Management said on 17 Nov that timing could move either way, so this is a timing risk, not a confirmed slip. A miss caps the label at F2-F3 and weakens the confirmatory package for accelerated approval.",
-    "Competition and patents: lanifibranor Phase 3 topline guided for Q4 2026, FGF21 analogue biopsy data in H1 2027 (estimated, from prior owners' 2025 guidance), and Paragraph IV filings possible from 14 Mar 2028 against the 2045 method-of-use dosing patents, with composition and crystal-form patents ending Sep 2027 and Sep 2033.",
-    "Spending discipline and earnings quality: Q3 SG&A was $265.7M (up from $209.1M, on an endocrinology field force and direct-to-consumer advertising) and the 10-Q says SG&A will keep rising; profit may be intermittent. Four in-licensing deals carry up to about $7.4B of milestones on Phase 1/2 and preclinical assets, and a whistleblower retaliation suit (9 Oct 2026) and law-firm investigation notices (Kaplan Fox, 17 Nov) add noise."
+    "Discounts rise again in 2027 as the first Medicare contracts start.",
+    "The cirrhosis trial is one all-or-nothing result in late 2027.",
+    "Generic makers can challenge the patents from March 2028.",
+    "Stronger injections and cheap GLP-1 pills arrive from 2027.",
+    "The lawsuit about liver-injury data leads to something worse. No regulator has acted, and nothing is proven."
    ],
    "trapRisks": [
-    "Patent: if challengers defeat the 2045 method-of-use dosing patents, exclusivity ends about 2033 and the record puts the F2-F3 line down by roughly a third, about $4.5B or $145 a share, which is twice the whole $73 gap to the model.",
-    "The model holds $4.5B of F2-F3 peak sales flat to 2045 with no price erosion; Medicare negotiation could apply from about 2033 (the record's inference), and net price is already falling toward the mid-to-high 30s of gross-to-net. The model's 52% steady-state net margin compares with a 13% Q3 operating margin today; if the model applies the steady-state margin before sales mature, near-term cash flow is overstated (I could not check how the model ramps margin).",
-    "Cash goes to new projects instead of shareholders: about $255M of licence upfronts since October 2025 (CSPC $120M Oct 2025, Pfizer $50M Dec 2025, Ribocure $60M Feb 2026, Arrowhead $25M Jun 2026) on assets the model values at about zero or below, up to $7.4B of milestones, about $306M of drug-substance purchase commitments through 2029, and a $150M undrawn delayed-draw loan that makes more deals easy to fund.",
-    "OUTCOMES fails or is ambiguous (about 211 placebo patients, undisclosed power), which would cap the label at F2-F3, put conversion of the accelerated approval at risk and remove the F4c line.",
-    "Stock-based compensation was $38.9M in Q3 (about $155M a year, about 1.2% of the diluted count a year at $430), a steady dilution that comes on top of any deal."
+    "No extension, or a generic in another crystal form: end of 2033, $213.10 ($183.09 after costs).",
+    "The cirrhosis trial fails and its costs are still paid: $269.45 ($239.44 after costs).",
+    "Approval is withdrawn after both trials fail: $112.64 ($82.63 after costs).",
+    "30% of patients leave each year, not 25%: $284.81 ($254.80 after costs).",
+    "Cash goes into more licences: $255.0M upfront for four deals since mid-2025, on drugs the model values below zero."
    ],
-   "financing": "No near-term need. Cash, equivalents and marketable securities were $961.8M at 30 Sep 2026 ($961.0M excluding $0.8M restricted cash) against a $350.0M Blue Owl term loan (SOFR plus 4.75%, 8.48%, about $30M a year of interest, matures 17 Jul 2030 with $367M of scheduled payments in 2030, $100M minimum unrestricted cash covenant, in compliance, 3% make-whole if prepaid within a year). Operating cash use was only $23.6M in nine months (about $8M a quarter) and cash fell $26.8M from $988.6M at year-end 2025, so runway at the current burn is not a constraint; even at ten times that burn ($80M a quarter) cash above the $100M floor would last about 10-11 quarters. Note 3 says cash is sufficient for more than a year; I saw no going-concern language in the roughly 100,000 characters of the 10-Q that I could read. Optional sources are a $150M delayed-draw loan (undrawn to 31 Dec 2027) and a $300M Cowen at-the-market facility (nothing sold in the first nine months of 2025 or 2026); a full ATM sale at about $430 would be about 0.7M shares, about 2% of 30.9M diluted shares. I could not read the 10-Q's MD&A liquidity text, shelf registration status or subsequent-events note, and EDGAR shows no S-3, 424B or financing 8-K after 3 Nov.",
+   "financing": "No need for new shares. Cash and securities were $961.0M at 30 Sep 2026 against a $350.0M loan due in July 2030, and the third quarter brought in about $120.6M. On the schedule in the spending note the lowest year-end balance is $1,048M. The company can still draw $150.0M and has an unused $300.0M share-sale programme. $300M sold at half the share price would give $266.58 after costs.",
    "closesGap": [
     {
-     "event": "Evercore (1 Dec) and Piper Sandler (2 Dec) fireside chats: any colour on Q4 patient adds and 2027 gross-to-net",
-     "date": "2026-12-01"
-    },
-    {
-     "event": "Inventiva NATiV3 lanifibranor Phase 3 topline in F2-F3 MASH (guided Q4 2026, repeated 23 Nov; not out as of 25 Nov 2026; date is a placeholder inside the quarter)",
-     "date": "2026-12-15"
-    },
-    {
-     "event": "Possible J.P. Morgan conference update or 8-K with preliminary Q4 2026 Rezdiffra sales (estimated; Madrigal pre-announced in Jan 2025 but not Jan 2026)",
-     "date": "2027-01-12"
-    },
-    {
-     "event": "Q4 and full-year 2026 results with 2027 gross-to-net, expense outlook and patient adds (estimated date)",
+     "event": "2026 results with the 2027 outlook for discounts (date estimated)",
      "date": "2027-02-18"
     },
     {
-     "event": "Q1 2027 results: first quarter with Medicare Part D contracts in force and seasonal dip (estimated date)",
-     "date": "2027-05-05"
-    },
-    {
-     "event": "FGF21 Phase 3 week-52 biopsy readouts: pegozafermin (Roche) and efruxifermin (Novo Nordisk/Akero), H1 2027 per the prior owners' 2025 guidance, not reconfirmed",
+     "event": "FDA decision on the Wegovy pill in MASH (end of the guided window)",
      "date": "2027-06-30"
     },
     {
-     "event": "MAESTRO-CSPH second outcomes trial start in more than 2,000 F4c patients, guided H1 2027 (subject to FDA discussions; adds several hundred million dollars of cost)",
+     "event": "Phase 3 biopsy results of pegozafermin and efruxifermin (old guidance, not repeated)",
      "date": "2027-06-30"
     },
     {
-     "event": "Q2 2027 results: sequential growth and whether OUTCOMES event accrual still supports late 2027 (estimated date)",
-     "date": "2027-07-29"
+     "event": "Cirrhosis outcomes result (end of the guided window; may slip)",
+     "date": "2027-12-31"
     },
     {
-     "event": "Q3 2027 results: quarterly sales near $600M needed and confirmation of OUTCOMES timing (estimated date)",
-     "date": "2027-11-02"
-    },
-    {
-     "event": "MAESTRO-NASH OUTCOMES topline in compensated cirrhosis, guided late 2027 and event-driven; slippage into 2028 is possible",
-     "date": "2027-11-15"
-    },
-    {
-     "event": "Q4 and full-year 2027 results with 2028 outlook and F4c filing plan (estimated date)",
-     "date": "2028-02-17"
-    },
-    {
-     "event": "First date generic applicants can file Paragraph IV challenges to Rezdiffra patents; notice letters follow within weeks to months",
+     "event": "First date for generic challenges",
      "date": "2028-03-14"
     },
     {
-     "event": "Possible supplemental NDA for F4c and full approval if OUTCOMES is positive (company has not guided a date)",
-     "date": "2028-04-15"
-    },
-    {
-     "event": "Q1 2028 results: year-on-year growth above 25% with stable gross-to-net (estimated date)",
-     "date": "2028-05-03"
-    },
-    {
-     "event": "MAESTRO-NASH 54-month outcomes in F2-F3 (10-K guides 2028; ClinicalTrials.gov lists primary completion Jan 2028), could land inside or just after the window",
-     "date": null
+     "event": "MAESTRO-NASH 54-month outcomes",
+     "date": "2028-12-31"
     }
    ],
    "verdict": "Not cheap on closer look",
-   "verdictReason": "The model's $502.51 is 17% above the $429.75 close, but charging unmodelled corporate overhead and early research (my estimate: $200-300M a year, about 13-20% of annual operating expenses of about $1,501M ($375.3M a quarter), for 5-8 years, $25-52 a share, central about $35) leaves the gap at roughly 5-11%, within the 10% band, before any haircut to the flat $4.5B peak or to the 13% current margin. Financing and dilution are not the problem; this reads as a fairly priced profitable launch whose upside rests on OUTCOMES and the 2045 patents."
+   "verdictReason": "The model gives $298.23 a share against $456.09 (-34.6%), $268.21 after costs (-41.2%), $225.01 under the stress test (-50.7%) and $184.96 with both (-59.4%). The price is above all four. The largest change from the old record is the year generics arrive, 2045 to early 2038. With 2045 kept in F2-F3 and 2042 in cirrhosis the value would be $371.90 ($341.89 after costs), still below the price. A certain win in cirrhosis, with approval then safe, gives $379.30 ($349.29 after costs)."
   },
   "longTermAssets": {
    "checked": true,
    "grade": "Solid",
-   "anchorAsset": "Rezdiffra (resmetirom) in noncirrhotic MASH with F2-F3 fibrosis",
-   "reason": "Rezdiffra is the first drug approved for MASH with F2-F3 fibrosis, with a positive Phase 3 biopsy trial, 55,850 patients on therapy, $431.3M of Q3 2026 sales, once-daily oral dosing and an economic share Madrigal mostly keeps (single-digit royalty to Roche). It does not reach Franchise because the single product is still on accelerated approval with no outcomes data, firm exclusivity runs only to the 2033 crystal-form and use patents (the 2045 dosing patents can be challenged from March 2028), and the second leg (cirrhosis expansion, Phase 1/2 combinations) has no controlled proof.",
-   "exclusivityThrough": "2045",
+   "anchorAsset": "Rezdiffra (resmetirom) in MASH with F2-F3 fibrosis",
+   "reason": "Solid, kept by the writer and by the second check. Rezdiffra is approved on a controlled Phase 3 trial, sells $1.7B a year and is still growing, and the model holds its sales level to the end of 2037. It is not a Franchise: approval is still conditional, the compound patent ends in 2027 and the crystal-form patent in 2033 unless extended, and the second use, cirrhosis, has no controlled data.",
+   "exclusivityThrough": "January 2038 on this model (the crystal-form patent of 2033 with the extension asked for; the compound patent ends in 2027; dosing patents to 2045 are not counted)",
    "threats": [
-    "Generic Paragraph IV challenges from 14 Mar 2028 could invalidate the 2045 dosing patents and pull exclusivity back to about 2033 (new chemical entity exclusivity ends 14 Mar 2029).",
-    "Higher-efficacy injectables (pegozafermin, efruxifermin, efimosfermin), oral lanifibranor and incretins can take share from 2027-2030, and Wegovy already carries a MASH label.",
-    "Net price erosion from Medicare Part D contracts in 2027 and possible Medicare price negotiation from about 2033, with accelerated approval at risk if confirmatory outcomes data disappoint."
+    "Patent challenges from March 2028",
+    "Stronger injections and cheaper GLP-1 pills",
+    "Loss of approval if both outcome trials fail"
    ]
   },
   "gapCase": null,
   "spending": {
-   "date": "2026-12-08",
+   "date": "2026-12-25",
    "checked": true,
-   "annualUSDm": 250,
-   "annualBasis": "The record's own estimate is used: $200M to $300M a year of corporate overhead and early research the model does not charge, for five to eight years, $25 to $52 a share and about $35 at the center. $250M a year to mid-2032 has a present value of about $1,087M, $35.13 a share. It counts stock compensation as a cost, as the reported cost lines do. Cross-check by the rule on Q3 2026 at an annual rate: revenue $1,725M and operating costs $1,501M including cost of sales, an operating profit of $224M ($380M before $156M a year of stock compensation). At today's sales the model credits $718M of pre-tax profit and charges $170M of development in the next twelve months at its own risk weights ($273M before the weights), so it has the company earning about $547M: about $323M a year is not charged today, $168M without stock compensation. Held flat or grown 3% a year against the model's fast-rising sales, that cost base is covered by 2030 at the latest, and the present value is about $589M ($19 a share), or $277M without stock compensation ($9). Costs at a company whose sales are growing this fast are unlikely to stay flat: selling cost grew 27% in the year to Q3 2026 and the company expects it to keep rising. On the record's own cost structure (SG&A rising with sales to 39% of peak sales, other costs flat) the gap is worth about $1,399M over five years ($45 a share), or $786M without stock compensation ($25), and about $862M ($28) if that 39% also has to cover research. The record's figure lies between the two readings and above the rule's, so it is kept. It is the same as SG&A growing about 9.5% a year, or about 15% a year if stock compensation is left out. Not in the figure: licence payments, $79M in nine months of 2026.",
-   "untilYear": 2032.6,
-   "untilBasis": "5.7 years from the valuation date, inside the record's five to eight years, chosen so that $250M a year gives the record's central $35 a share.",
+   "annualUSDm": 236,
+   "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator on the third quarter of 2026 at a yearly rate. Costs $1,501M: cost of sales $37.8M, research $71.8M, selling and head office $265.7M, x 4. Stock pay of $156M is counted. No licence upfront fell in the quarter; a $4.0M milestone paid in it is left in. Sales $1,725M. Operating result $224M. At today's sales the line credits $718M of profit before tax. The lines charge $219M of development in the next twelve months, but only $94M of that is in today's costs. The second check took the rest out inside the calculator, as the rule did for Tarsus (the quarter must contain what the model charges): $115M a year is the $265M the cirrhosis line holds for MAESTRO-CSPH, a trial that starts in 2027, and $9M a year stands for milestones owed, which are not running costs. So $399M a year is not charged. Along the model's sales: 2026 $399M, 2027 $438M, 2028 $176M, 2029 $69M, 2030 $77M, 2031 $77M with costs flat (present value $753M); 2026 $399M, 2027 $460M, 2028 $237M, 2029 $169M, 2030 $218M, 2031 $258M with costs growing 3% a year ($1,105M). The midpoint equals $236M a year, $30.02 a share. It pays for selling costs ahead of sales and for research outside the lines, MAESTRO-NASH among it. The gap narrows as sales rise. The draft set all of the lines' charges against today's costs and had $161M a year at 9%; the same run at 10.5% gives $162M and $277.58 after costs. The old record charged $250M a year to 2032.6 on its own estimate: $263.12 after costs. The rule's figure is used, with the two corrections, because the 52% margin already carries selling costs of about today's size at the level sales; the gap is a matter of the next few years. It is still light: the three Phase 2 trials planned for 2027 are not in today's costs either, and the company expects selling costs to rise again in the fourth quarter. If other costs grew about 9% a year instead of 3% in the second case: $331M a year and $256.07. Selling costs rose 27% in the year to the third quarter, so this case is not far-fetched. On nine months of 2026 without upfronts and the stock write-down: $214M and $271.06. Without stock pay: $378M in all and $286.01. 20% higher $262.21, 20% lower $274.22. Before tax, as the rule has it. Not in it: new licence deals ($79.3M of upfronts in nine months of 2026).",
+   "untilYear": 2031.9,
+   "untilBasis": "Five years, the rule's limit: the gap is still open then in both cases ($77M and $258M a year). Rezdiffra's modelled exclusivity runs longer. Charged at the same figure to 2036.9: $250.00 after costs.",
    "raiseUSDm": 0,
-   "raiseBasis": "Cash and securities were $961M at 30 Sep 2026 against a $350M term loan due 2030, and operating cash use was $23.6M in nine months; the record sees no near-term need."
+   "raiseBasis": "No raise. Cash schedule from $961.0M: the F2-F3 line's sales less 8.8% cost of sales, less today's other costs without stock pay ($1,194M a year, trials included), loan interest of about $30M a year, tax of 10% while old losses last (my allowance), and the $350M loan repaid in July 2030. Year-end cash with costs flat: 2026 $1,048M, 2027 $1,658M, 2028 $2,815M, 2029 $4,267M, 2030 $5,381M, 2031 $6,860M. With costs growing 3%: 2026 $1,048M, 2027 $1,650M, 2028 $2,767M, 2029 $4,145M, 2030 $5,151M, 2031 $6,485M. New deals are left out, and so are MAESTRO-CSPH and the three Phase 2 trials planned for 2027, perhaps $100M to $150M a year more (my estimate); cash still rises every year. This agrees with the company's statement that it can fund itself."
   },
-  "pipelinePromise": null,
+  "pipelinePromise": {
+   "date": "2026-12-25",
+   "checked": true,
+   "grade": "Early signal",
+   "assetId": "resmetirom-mash-cirrhosis-f4c",
+   "drug": "resmetirom (Rezdiffra)",
+   "indication": "Compensated MASH cirrhosis (F4c)",
+   "stage": "Phase 3",
+   "evidence": "Open-label only. Over two years liver stiffness fell by 6.7 kPa and 6 of 122 patients had liver failure events, about 2.5% a year. The Phase 3 trial of 845 patients is fully enrolled and has not reported.",
+   "vsStandard": "No drug is approved. Efruxifermin has a controlled signal on scarring at week 96 (29% against 11%); resmetirom has none in cirrhosis.",
+   "mechanism": "Proven in the stage before cirrhosis: the same drug improved scarring by 10 to 12 points over placebo.",
+   "path": "Result in late 2027, US filing in the first half of 2028, approval in early 2029 on my estimate.",
+   "risk": "The trial is sized for a halving of events. A smaller real benefit would probably miss.",
+   "provesIt": {
+    "event": "MAESTRO-NASH OUTCOMES result",
+    "date": "2027-12-31"
+   }
+  },
   "ticker": "MDGL",
   "name": "Madrigal Pharmaceuticals, Inc.",
   "exchange": "Nasdaq",
   "hq": "West Conshohocken, Pennsylvania",
   "website": "https://www.madrigalpharma.com",
   "status": "independent",
-  "statusNote": "Independent and listed on Nasdaq as MDGL. The EDGAR filing index through 25 Nov 2026 shows no merger, tender-offer or proxy filings; the latest 8-K (3 Nov 2026) covers Q3 results only. Baker Bros. Advisors filed a Schedule 13D/A on 6 Nov 2026 after buying common stock (2,330,144 shares, 9.99% of the class, held for investment). A 13 Jul 2026 headline carried retail takeover speculation only.",
+  "statusNote": "Independent and listed on Nasdaq as MDGL. The SEC filing index read on 25 Dec 2026 shows no merger, tender-offer or proxy filing; the latest 8-K (3 Nov 2026) covers third-quarter results. A holder reporting 9.99% of the common stock filed an amended Schedule 13D on 6 Nov 2026 after buying shares.",
   "profile": "commercial_stage",
   "oneLiner": "Madrigal sells Rezdiffra (resmetirom), the first drug approved for metabolic dysfunction-associated steatohepatitis (MASH) with F2-F3 liver fibrosis, and is building a combination pipeline around it.",
-  "whyOnList": "MAESTRO-NASH OUTCOMES in compensated MASH cirrhosis (F4c) is guided to read out in late 2027; a win would give Rezdiffra the first cirrhosis label (360,000 addressable US patients per management) and support full approval, while a miss caps the label at F2-F3. Before that, quarterly Rezdiffra sales ($431.3M in Q3 2026, up 50% year on year), the 2027 step-up in gross-to-net discounts as Medicare Part D contracts start, and competitor Phase 3 data (lanifibranor in Q4 2026, FGF21 analogues possibly in H1 2027) drive the stock. Shares set a 52-week low of $353.54 in November 2026 and trade 30% below the $615 high.",
+  "whyOnList": "The cirrhosis outcomes trial, MAESTRO-NASH OUTCOMES (845 patients), is guided to read out in late 2027. A win would give Rezdiffra the first label in compensated MASH cirrhosis (the company counts 360,000 US patients) and support full approval; a miss leaves full approval resting on a second trial in 2028. Before that: quarterly Rezdiffra sales ($431.3M in Q3 2026, up 50% on the year), the first Medicare contracts in Q1 2027, a US decision on the Wegovy pill in MASH in the first half of 2027, and a lawsuit by a former head of clinical development. The shares closed at $456.09 on 24 Dec 2026, 25% below the 52-week high of $608.34.",
   "therapeuticAreas": [
    "Hepatology (MASH)",
    "Cardiometabolic"
@@ -16528,147 +16510,135 @@ window.BT.companies = [
   "market": {
    "price": 456.09,
    "priceDate": "2026-12-24",
-   "marketCapUSDm": 11676,
-   "sharesBasicM": 25.6,
-   "sharesDilutedM": 30.93,
-   "sharesNote": "Basic = 23.230M common shares (10-Q cover, 29 Oct 2026) + 2.370M Series A and B preferred shares convertible 1:1 into common. Data vendors quote a $9.98B market cap on common shares only. Diluted adds 3.606M pre-funded warrants ($0.0001 exercise price; 2.048M from 2023 and 1.558M from 2024, consistent with the 29.25M basic weighted-average count in Q3), 0.500M net shares from 0.936M options (weighted-average exercise price $200.40, treasury method at $429.75), 0.921M restricted stock units, 0.136M performance units at target (up to 0.273M), 0.150M earned performance units held by the chief executive awaiting settlement, and 0.015M lender warrants. No convertible notes. No financing since quarter end (the $300M at-the-market facility was unused in the first nine months of 2026), so cash is the 30 Sep 2026 balance of cash, equivalents and marketable securities ($961.0M, excluding $0.8M restricted cash).",
-   "cashUSDm": 961,
+   "marketCapUSDm": 11675,
+   "sharesBasicM": 25.599,
+   "sharesDilutedM": 30.952,
+   "sharesNote": "Basic: 23,229,561 common shares at 29 Oct 2026 (10-Q cover) plus 2,369,797 preferred shares that convert one for one = 25.599M. Added: 3,605,790 pre-funded warrants at $0.0001; 150,000 shares the chief executive has earned but not received; 920,616 stock units; 136,258 performance units at target; 525,000 net shares from 936,458 options at an average of $200.40 (treasury method at $456.09); 15,103 net shares for the lender's 19,454 warrants, the figure in the 10-Q's own diluted count for the quarter (their exercise price was not confirmed; the draft had 17,000 on a price from a search extract). Sum 30.952M. The filing gives the pre-funded warrants as issued and shows no exercise; the weighted share count for the quarter fits all of them still being outstanding. If the performance units pay in full: $296.92 ($267.04 after costs). No share sale or buyback since the quarter was found. Awards announced since (13,198 stock units and 842 options, releases of 18 Nov and 17 Dec 2026) are not added; they would take about $0.13 off a share.",
+   "cashUSDm": 960.966,
    "cashDate": "2026-09-30",
    "debtUSDm": 350,
-   "debtNote": "$350.0M senior secured term loan from Blue Owl funds at face value (carried at $341.3M net of discount); interest at three-month SOFR plus 4.75% (8.48% at 30 Sep 2026), matures 17 Jul 2030, $100M minimum cash covenant. A further $150M delayed-draw tranche is available until 31 Dec 2027 and is undrawn; a $250M incremental facility is uncommitted.",
+   "debtNote": "$350.0M term loan from funds managed by Blue Owl at face value (carried at $341.3M): three-month SOFR plus 4.75%, 8.48% at 30 Sep 2026, due 17 Jul 2030, with at least $100.0M of free cash to be kept at all times. $150.0M more can be drawn to 31 Dec 2027. Left out: leases of $12.9M, and up to about $7.4B of milestones to four licensors, which fall due only on success (the part tied to the modelled drugs is in their costs).",
    "quarterlyOpexUSDm": 375.3,
-   "runwayGuidance": "The Q3 2026 10-Q (Note 3) says cash, cash equivalents and marketable securities at 30 Sep 2026 will be sufficient to fund operations past one year from issuance of the financial statements. Management said operating cash flow was positive in Q2 and Q3 2026 (nine-month operating cash use was $23.6M) and that the company may dip in and out of profitability in the near term.",
+   "runwayGuidance": "10-Q (3 Nov 2026): cash and securities will be sufficient to fund operations past one year from the issue of the accounts. Operations used $23.6M in nine months of 2026 but brought in about $120.6M in the third quarter (my subtraction). The company says it can fund its plans itself and may move in and out of profit in the near term (call transcript). No sales guidance.",
    "ltmRevenueUSDm": 1427.9,
-   "consensusPriceTargetUSD": 688.78,
-   "analystRatingSummary": "19 analysts: 15 Strong Buy, 3 Buy, 1 Hold; mean target $688.78, median $660, range $479 to $962 per stockanalysis.com, updated 20 Nov 2026",
+   "consensusPriceTargetUSD": 693,
+   "analystRatingSummary": "18 analysts (stockanalysis.com, updated 24 Dec 2026, secondary): 14 strong buy, 3 buy, 1 hold; mean target $693, median $650, range $504 to $962. Average revenue estimate for 2026: about $1.6B. For 2027: about $2.19B in the tracker's November reading; Citi $2.25B (press).",
    "week52High": 608.34,
    "week52Low": 353.54
   },
   "valuation": {
    "discountRatePct": 10.5,
    "otherAssetsUSDm": 0,
-   "otherAssetsNote": "None. No royalty interests, listed equity stakes or priority review vouchers appear in the filings reviewed."
+   "otherAssetsNote": "None. No royalties, stakes or vouchers appear in the filings read. Not valued: tax losses. At 31 Dec 2025 the annual report shows about $1,179.0M of federal and $979.5M of state losses, fully reserved, with limits after a 2017 ownership change and an 80% cap on use of the later ones. The model taxes profit at 21%; the company pays almost no tax today. At 21% the federal losses would be worth at most about $248M before any limit or discount, about $8 a share."
   },
   "thesis": {
    "bull": [
-    "Volume keeps compounding: net patient adds of about 6,000, 6,750 and 6,850 in Q1 to Q3 2026 (55,850 on therapy at 30 Sep 2026) carry 2027 revenue to or above the $2.19B consensus even with gross-to-net at the high end of the mid-to-high 30s.",
-    "MAESTRO-NASH OUTCOMES shows fewer liver events in late 2027, giving Rezdiffra the first compensated cirrhosis label (360,000 addressable US patients per management) and supporting conversion to full approval.",
-    "The Orange Book dosing patents expiring 4 Feb 2045 hold, so exclusivity runs about 11 years beyond the September 2033 crystal-form and use patents.",
-    "Wegovy and new entrants grow diagnosis more than they displace Rezdiffra: management reports about 25% GLP-1 co-use (up to 53% in one real-world dataset at the November 2026 liver meeting) and no slowdown after five quarters of Wegovy competition.",
-    "Operating leverage: Q3 2026 operating income was $56.0M on $431.3M of sales, and 2026 R&D is guided nominally lower than 2025."
+    "Patients keep coming at a steady pace: about 6,000, 6,750 and 6,850 more in the first three quarters of 2026, to more than 55,850. Held at that pace of new starts, with no loss to rivals from 2029, the value is $314.01 ($284.00 after costs).",
+    "The two 2045 dosing patents cover how the drug is used on its label. If generics stayed out until then (and to 2042 in cirrhosis): $371.90 ($341.89 after costs).",
+    "A win in cirrhosis in late 2027 would open a second use and settle full approval: $379.30 ($349.29 after costs).",
+    "The company made its first profit in the third quarter of 2026: $56.0M from operations on $431.3M of sales, with selling costs already in place.",
+    "The nearest pill rival, lanifibranor, was delayed on 8 Dec 2026 because its biopsy reads cannot be relied on."
    ],
    "bear": [
-    "OUTCOMES misses or is ambiguous: 845 patients with about 211 on placebo, a 5-10% annual placebo event rate, an undisclosed event target, accrual management calls choppy, and no stop if events lag past 31 Dec 2027.",
-    "Net price erodes: gross-to-net went from the low end of 20-30% in 2025 to the mid-to-high 30s in 2026 and is guided to the high end of that range in 2027 as Medicare Part D contracts start in Q1; Medicare price negotiation could apply from about 2033 (my inference from statute timing).",
-    "Competition arrives on efficacy: lanifibranor Phase 3 topline is due in Q4 2026, FGF21 analogue Phase 3 biopsy readouts were last guided for H1 2027, GSK's efimosfermin Phase 3 trials list March 2028 primary completion, and incretins follow.",
-    "Patent life is shorter than guided: the composition patent expires in Sep 2027 and crystal-form and use patents in Sep 2033; the 2042-2045 patents are method-of-use dosing patents that generic filers can challenge from 14 Mar 2028.",
-    "Costs and obligations: SG&A was $265.7M in Q3 2026 with Q4 guided higher, 12-month persistence is 60-72%, four licensing deals carry up to about $7.4B of milestones owed by Madrigal, and a former employee filed a whistleblower retaliation suit on 9 Oct 2026."
+    "The patent on the compound ends in 2027 and the patent on its crystal form in 2033. An extension of the second to January 2038 has been asked for, not granted, and a generic made in another crystal form might avoid it. Generics from late 2033 would leave $213.10 ($183.09 after costs).",
+    "The label rests on biopsies, not on fewer deaths or liver failures. If both outcome trials failed and the drug were withdrawn, the whole value would be $112.64 ($82.63 after costs).",
+    "The cirrhosis trial is sized for a halving of events, which no drug has shown in this disease.",
+    "Prices fall: discounts rise again in 2027 with the first Medicare contracts, and a Medicare-set price can apply from 2034.",
+    "Stronger injections (efruxifermin, pegozafermin, efimosfermin) are in Phase 3, and Wegovy, already approved in MASH, falls to $675 a month at list from January 2027.",
+    "A former head of clinical development sued on 9 Oct 2026. Press reports say the complaint alleges that liver-injury data were held back. The company disputes it; nothing is proven."
    ],
-   "keyDebate": "Will MAESTRO-NASH OUTCOMES show a clear reduction in liver events in late 2027, opening cirrhosis and securing full approval, before discounting and new entrants flatten F2-F3 growth?"
+   "keyDebate": "How long does Rezdiffra stay on its own, and how high does it go? The model has it level at about $3.1B from 2029 with generics in early 2038: $298.23 a share. The price needs about $5.1B on the same dates, or about $4.0B if the 2045 patents hold."
   },
   "catalysts": [
    {
-    "date": "2026-12-01",
-    "windowEnd": "2026-12-02",
-    "dateLabel": "1-2 Dec 2026",
+    "date": "2027-01-01",
+    "windowEnd": "2027-06-30",
+    "dateLabel": "First half of 2027",
+    "certainty": "guided",
+    "event": "FDA decision on the Wegovy pill (semaglutide 25 mg) in MASH. The timing is from a call transcript of 4 Nov 2026 that names the wrong molecule, so it is less than certain. Rival event: the odds shown are for a delay or rejection.",
+    "assetId": "resmetirom-mash-f2-f3",
+    "type": "FDA decision",
+    "importance": "medium",
+    "posPct": 10,
+    "winLooksLike": "A delay. Approval is the base case; it adds a cheaper pill, and also more diagnosed patients.",
+    "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/04/novo-nordisk-nvo-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "date": "2027-01-11",
+    "windowEnd": "2027-01-11",
+    "dateLabel": "11 Jan 2027",
     "certainty": "fixed",
-    "event": "Fireside chats at the Evercore Healthcare Conference (1 Dec, 8:20 a.m. ET) and Piper Sandler Healthcare Conference (2 Dec, 8:30 a.m. ET); possible colour on Q4 patient adds and 2027 gross-to-net",
+    "event": "J.P. Morgan Healthcare Conference presentation, 5:15 p.m. ET. Early fourth-quarter sales are possible, not promised.",
     "assetId": null,
     "type": "Other",
     "importance": "low",
     "posPct": 50,
-    "winLooksLike": "Management repeats comfort with 2027 consensus (about $2.19B revenue) and describes Q4 net patient adds at or above the Q3 pace of about 6,850.",
-    "sourceUrl": "https://www.stocktitan.net/news/MDGL/madrigal-pharmaceuticals-announces-participation-at-three-upcoming-v32awhrbrhnf.html"
+    "winLooksLike": "Fourth-quarter Rezdiffra sales above about $474M, 10% up on the third quarter, the pace the company called in line with estimates.",
+    "sourceUrl": "https://www.stocktitan.net/news/MDGL/madrigal-pharmaceuticals-to-present-at-the-j-p-morgan-2027-wr75h9ix8pmn.html"
    },
    {
-    "date": "2026-12-15",
-    "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026",
+    "date": "2027-02-15",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "Q1 2027",
     "certainty": "guided",
-    "event": "Competitor readout: Inventiva topline from NATiV3, the Phase 3 trial of oral lanifibranor in MASH with F2-F3 fibrosis (n=1,000). Inventiva repeated Q4 2026 timing on 23 Nov 2026; no result was out by 25 Nov.",
+    "event": "Inventiva update on lanifibranor, after it said on 8 Dec 2026 that the biopsy reads of its Phase 3 trial cannot be relied on. Rival event: the odds shown are for a long delay or a new trial.",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Other",
     "importance": "medium",
-    "posPct": 40,
-    "winLooksLike": "For Madrigal: lanifibranor misses a primary endpoint, or hits with weight gain and oedema that keep it behind Rezdiffra as the first-line oral. The 40% reflects a positive Phase 2b, so a hit is more likely than a miss.",
-    "sourceUrl": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-Q3-Financial-Results-EN-11.23.26-.pdf"
-   },
-   {
-    "date": "2027-01-12",
-    "windowEnd": "2027-01-14",
-    "dateLabel": "Jan 2027 (estimated)",
-    "certainty": "estimated",
-    "event": "J.P. Morgan Healthcare Conference presentation (2027 attendance not yet announced). Madrigal presented on 12 Jan 2026 without an 8-K sales pre-announcement; it did pre-announce by 8-K in January 2025.",
-    "assetId": null,
-    "type": "Other",
-    "importance": "low",
-    "posPct": 50,
-    "winLooksLike": "Any preliminary Q4 2026 Rezdiffra sales above Q3's $431.3M and more than 62,000 patients on therapy.",
-    "sourceUrl": "https://stockanalysis.com/stocks/mdgl/transcripts/"
+    "posPct": 60,
+    "winLooksLike": "The FDA does not accept a simple re-read, which keeps the nearest pill rival away for longer.",
+    "sourceUrl": "https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads"
    },
    {
     "date": "2027-02-18",
     "windowEnd": "2027-02-26",
     "dateLabel": "Feb 2027 (estimated)",
     "certainty": "estimated",
-    "event": "Q4 and full-year 2026 results with 2027 gross-to-net and expense outlook (prior-year release was 19 Feb 2026)",
+    "event": "2026 results with the 2027 outlook for discounts and costs (date not announced; 2025 results came on 19 Feb 2026)",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Commercial update",
     "importance": "medium",
     "posPct": 55,
-    "winLooksLike": "Q4 sales at or above about $473M (the amount implied by the $1.58B full-year consensus after $1,106.9M in nine months) and 2027 gross-to-net held within the mid-to-high 30s range.",
-    "sourceUrl": "https://finviz.com/news/315447/madrigal-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results"
+    "winLooksLike": "Fourth-quarter sales of $474M or more, about 62,000 patients, and 2027 discounts no higher than the high 30s.",
+    "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
    },
    {
     "date": "2027-04-01",
     "windowEnd": "2027-06-30",
-    "dateLabel": "H1 2027",
+    "dateLabel": "First half of 2027",
     "certainty": "guided",
-    "event": "Start of MAESTRO-CSPH, a second event-driven Phase 3 outcomes trial in more than 2,000 F4c patients enriched for clinically significant portal hypertension (subject to FDA discussions)",
+    "event": "Start of MAESTRO-CSPH, a second outcomes trial in more than 2,000 cirrhosis patients (subject to talks with regulators)",
     "assetId": "resmetirom-mash-cirrhosis-f4c",
     "type": "Other",
     "importance": "low",
     "posPct": 80,
-    "winLooksLike": "FDA agrees the protocol and the first patient is dosed by mid-2027, with noninvasive enrolment criteria accepted.",
+    "winLooksLike": "Protocol agreed and first patient treated by mid-2027.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
    },
    {
     "date": "2027-04-01",
     "windowEnd": "2027-06-30",
-    "dateLabel": "H1 2027 (89bio guidance, Aug 2025; not reconfirmed by Roche)",
+    "dateLabel": "First half of 2027 (old guidance)",
     "certainty": "estimated",
-    "event": "Competitor readout: week-52 biopsy data from ENLIGHTEN-Fibrosis, the Phase 3 trial of pegozafermin (Roche) in MASH with F2-F3 fibrosis (n=1,350), intended to support accelerated approval",
+    "event": "Week-52 biopsy results of the Phase 3 trials of pegozafermin (Roche) and efruxifermin (Novo Nordisk) in F2-F3. The timing is from the previous owners in 2025 and has not been repeated. Rival event: the odds shown are for a weak result.",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Other",
-    "importance": "medium",
+    "importance": "high",
     "posPct": 30,
-    "winLooksLike": "For Madrigal: fibrosis improvement that is no better than Phase 2b, or tolerability and injection burden that leave Rezdiffra as first-line therapy. A clean hit is the more likely outcome.",
+    "winLooksLike": "An effect on scarring no better than Rezdiffra's 10 to 12 points over placebo, or poor tolerability.",
     "sourceUrl": "https://www.stocktitan.net/news/ETNB/89bio-reports-second-quarter-2025-financial-results-and-corporate-uztn6hzanv0o.html"
-   },
-   {
-    "date": "2027-04-01",
-    "windowEnd": "2027-06-30",
-    "dateLabel": "H1 2027 (Akero guidance, Aug 2025; not reconfirmed by Novo Nordisk)",
-    "certainty": "estimated",
-    "event": "Competitor readout: week-52 biopsy data from SYNCHRONY Histology, the Phase 3 trial of efruxifermin (Novo Nordisk/Akero) in noncirrhotic MASH with fibrosis (n=1,650; cohort 1 about 750)",
-    "assetId": "resmetirom-mash-f2-f3",
-    "type": "Other",
-    "importance": "medium",
-    "posPct": 30,
-    "winLooksLike": "For Madrigal: a miss or a fibrosis effect below Phase 2b, or gastrointestinal tolerability that limits use to later-line patients. A clean hit is the more likely outcome.",
-    "sourceUrl": "https://www.stocktitan.net/news/AKRO/akero-therapeutics-reports-second-quarter-2025-financial-results-and-2u5e2x076hoy.html"
    },
    {
     "date": "2027-05-05",
     "windowEnd": "2027-05-12",
     "dateLabel": "May 2027 (estimated)",
     "certainty": "estimated",
-    "event": "Q1 2027 results: first quarter with Medicare Part D contracts in force and the usual first-quarter seasonal dip (prior-year release was 6 May 2026)",
+    "event": "Q1 2027 results: the first quarter with Medicare contracts (still being negotiated on 3 Nov 2026), and the usual slow start to the year",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Commercial update",
     "importance": "medium",
     "posPct": 50,
-    "winLooksLike": "Net sales flat to up on Q4 2026 despite higher discounts, with net patient adds of 6,500 or more.",
+    "winLooksLike": "Sales no lower than the fourth quarter (they fell 3% a year earlier) and 6,500 or more added patients.",
     "sourceUrl": "https://finviz.com/news/351162/madrigal-pharmaceuticals-reports-first-quarter-2026-financial-results-and-provides-corporate-updates"
    },
    {
@@ -16676,12 +16646,12 @@ window.BT.companies = [
     "windowEnd": "2027-12-31",
     "dateLabel": "2027",
     "certainty": "guided",
-    "event": "MGL-2086 (oral GLP-1) Phase 1 single and multiple ascending dose completion, then start of a Phase 2 combination trial with resmetirom; no data disclosure date guided",
+    "event": "Start of the Phase 2 trial of MGL-2086 (oral GLP-1) with resmetirom, after Phase 1; no date is given for Phase 1 data",
     "assetId": "mgl-2086-resmetirom-combination",
     "type": "Phase 1 readout",
     "importance": "low",
     "posPct": 60,
-    "winLooksLike": "Clean liver safety, once-daily exposure, tolerability in line with other oral GLP-1 drugs, and a Phase 2 combination start in 2027.",
+    "winLooksLike": "Clean liver tests and once-daily dosing in Phase 1, and a Phase 2 start in 2027.",
     "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
    },
    {
@@ -16689,12 +16659,12 @@ window.BT.companies = [
     "windowEnd": "2027-12-31",
     "dateLabel": "2027",
     "certainty": "guided",
-    "event": "Start of Phase 2 combination trial of ervogastat plus resmetirom, after the Phase 1 drug-drug interaction study that began in October 2026",
+    "event": "Start of the Phase 2 trial of ervogastat with resmetirom, after the interaction study that began in October 2026",
     "assetId": "ervogastat-resmetirom-combination",
     "type": "Other",
     "importance": "low",
     "posPct": 75,
-    "winLooksLike": "No interaction that forces a resmetirom dose change, and Phase 2 dosing starts in 2027.",
+    "winLooksLike": "No dose change needed for either drug, and Phase 2 starts in 2027.",
     "sourceUrl": "https://www.madrigalpharma.com/pipeline/"
    },
    {
@@ -16702,12 +16672,12 @@ window.BT.companies = [
     "windowEnd": "2027-12-31",
     "dateLabel": "2027",
     "certainty": "guided",
-    "event": "Start of Phase 2 combination trial of MGL-0795 (PNPLA3 small interfering RNA) plus resmetirom, following regulatory discussions",
+    "event": "Start of the Phase 2 trial of MGL-0795 (gene-silencing injection) with resmetirom",
     "assetId": "mgl-0795-pnpla3-sirna",
     "type": "Other",
     "importance": "low",
     "posPct": 70,
-    "winLooksLike": "FDA agrees a genotype-selected Phase 2 design and dosing starts in 2027.",
+    "winLooksLike": "Regulators accept patients chosen by gene, and dosing starts in 2027.",
     "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
    },
    {
@@ -16715,38 +16685,25 @@ window.BT.companies = [
     "windowEnd": "2027-08-05",
     "dateLabel": "Late Jul 2027 (estimated)",
     "certainty": "estimated",
-    "event": "Q2 2027 results (prior-year release was 30 Jul 2026)",
+    "event": "Q2 2027 results (Q2 2026 came on 30 Jul)",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Commercial update",
-    "importance": "medium",
+    "importance": "low",
     "posPct": 55,
-    "winLooksLike": "Sequential sales growth of 8% or more and an update that OUTCOMES event accrual still supports a late-2027 readout.",
+    "winLooksLike": "Sales of about $560M or more and no change to the timing of the cirrhosis result.",
     "sourceUrl": "https://finviz.com/news/374828/madrigal-pharmaceuticals-reports-second-quarter-2026-financial-results-and-provides-corporate-updates"
-   },
-   {
-    "date": "2027-11-02",
-    "windowEnd": "2027-11-09",
-    "dateLabel": "Early Nov 2027 (estimated)",
-    "certainty": "estimated",
-    "event": "Q3 2027 results (prior-year release was 3 Nov 2026)",
-    "assetId": "resmetirom-mash-f2-f3",
-    "type": "Commercial update",
-    "importance": "medium",
-    "posPct": 55,
-    "winLooksLike": "Quarterly sales near $600M and confirmation of the OUTCOMES readout timing.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
    },
    {
     "date": "2027-11-15",
     "windowEnd": "2027-12-31",
     "dateLabel": "Late 2027",
     "certainty": "guided",
-    "event": "MAESTRO-NASH OUTCOMES topline: event-driven Phase 3 of resmetirom 80 mg versus placebo in 845 patients with compensated MASH cirrhosis (F4c). Timing is management's best estimate and moves with event accrual; the trial will not stop if events are short at 31 Dec 2027, so slippage into 2028 is possible.",
+    "event": "MAESTRO-NASH OUTCOMES result: resmetirom 80 mg against placebo in 845 patients with compensated MASH cirrhosis. It runs until enough events occur and may slip into 2028.",
     "assetId": "resmetirom-mash-cirrhosis-f4c",
     "type": "Phase 3 readout",
     "importance": "high",
-    "posPct": 45,
-    "winLooksLike": "Statistically significant reduction in the composite of death, transplant, decompensation events and MELD rise to 15 or more (hazard ratio about 0.70 or lower), with hard decompensation events trending the same way and no new liver safety signal.",
+    "posPct": 38,
+    "winLooksLike": "A significant cut in deaths, transplants and liver failure, driven by hard events and not only by the MELD score, with no new liver safety finding.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
    },
    {
@@ -16754,65 +16711,52 @@ window.BT.companies = [
     "windowEnd": "2028-02-25",
     "dateLabel": "Feb 2028 (estimated)",
     "certainty": "estimated",
-    "event": "Q4 and full-year 2027 results with 2028 outlook and F4c filing plan",
+    "event": "2027 results and the filing plan for cirrhosis if the trial succeeds",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Commercial update",
-    "importance": "medium",
+    "importance": "low",
     "posPct": 55,
-    "winLooksLike": "Full-year 2027 sales at or above the $2.19B consensus and a dated supplemental filing plan for F4c.",
+    "winLooksLike": "2027 sales above $2,306M, this model's path.",
     "sourceUrl": "https://stockanalysis.com/stocks/mdgl/forecast/"
    },
    {
     "date": "2028-03-14",
-    "windowEnd": "2028-05-31",
+    "windowEnd": "2028-06-30",
     "dateLabel": "From 14 Mar 2028",
     "certainty": "estimated",
-    "event": "First date generic applicants can file abbreviated new drug applications with Paragraph IV patent challenges (one year before new chemical entity exclusivity ends on 14 Mar 2029); notice letters typically follow within weeks to months",
+    "event": "First date on which generic makers can file with a challenge to the patents, one year before new-drug protection ends (my derivation)",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Other",
     "importance": "medium",
     "posPct": 20,
-    "winLooksLike": "No Paragraph IV notice by mid-2028, or challenges that leave the 2045 dosing patents uncontested.",
+    "winLooksLike": "No challenge by mid-2028. One is the base case for a drug this size.",
     "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217785&Appl_type=N"
    },
    {
     "date": "2028-04-15",
     "windowEnd": "2028-06-30",
-    "dateLabel": "H1 2028 (estimated)",
+    "dateLabel": "First half of 2028 (estimated)",
     "certainty": "estimated",
-    "event": "Supplemental new drug application for compensated MASH cirrhosis and full approval, if OUTCOMES is positive (company has not guided a filing date)",
+    "event": "US filing for cirrhosis and full approval if OUTCOMES succeeds (no date guided)",
     "assetId": "resmetirom-mash-cirrhosis-f4c",
     "type": "Regulatory submission",
     "importance": "medium",
-    "posPct": 40,
-    "winLooksLike": "Filing within about six months of topline with a priority review request.",
+    "posPct": 35,
+    "winLooksLike": "Filing within about six months of the result, with priority review requested.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm"
-   },
-   {
-    "date": "2028-05-03",
-    "windowEnd": "2028-05-10",
-    "dateLabel": "May 2028 (estimated)",
-    "certainty": "estimated",
-    "event": "Q1 2028 results",
-    "assetId": "resmetirom-mash-f2-f3",
-    "type": "Commercial update",
-    "importance": "low",
-    "posPct": 55,
-    "winLooksLike": "Year-on-year sales growth above 25% with stable gross-to-net.",
-    "sourceUrl": "https://stockanalysis.com/stocks/mdgl/forecast/"
    },
    {
     "date": "2028-06-30",
     "windowEnd": "2028-12-31",
     "dateLabel": "2028",
     "certainty": "guided",
-    "event": "MAESTRO-NASH 54-month clinical outcomes data in noncirrhotic F2-F3 MASH, the post-marketing confirmatory readout for full approval. The 10-K guides 2028 and ClinicalTrials.gov lists primary completion in January 2028, so the readout could fall inside or just after the tracker window.",
+    "event": "MAESTRO-NASH 54-month outcomes in F2-F3, the trial that must confirm the accelerated approval if OUTCOMES does not",
     "assetId": "resmetirom-mash-f2-f3",
     "type": "Phase 3 readout",
     "importance": "high",
-    "posPct": 65,
-    "winLooksLike": "Significant reduction in the composite of progression to cirrhosis, decompensation, transplant and death versus placebo, supporting conversion to full approval.",
-    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT03900429"
+    "posPct": 70,
+    "winLooksLike": "Significantly fewer patients progressing to cirrhosis, liver failure or death than on placebo.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03900429"
    }
   ],
   "assets": [
@@ -16826,100 +16770,146 @@ window.BT.companies = [
     "target": "Thyroid hormone receptor beta (THR-beta)",
     "mechanism": "Oral, liver-directed THR-beta agonist that raises hepatic fat oxidation and lowers liver fat, inflammation and fibrosis.",
     "stage": "Approved",
-    "stageDetail": "FDA accelerated approval on 14 Mar 2024; the label revised July 2026 still carries accelerated-approval wording. European Commission conditional authorisation in August 2025, launched in Germany in September 2025. Q3 2026 net sales were $431.3M (up 50% year on year) with more than 55,850 patients on therapy.",
+    "stageDetail": "FDA accelerated approval on 14 Mar 2024; the condition is that an outcomes trial confirms the benefit. EU conditional approval on 18 Aug 2025, on sale in Germany since September 2025; UK licence on 3 Jun 2026. Net sales $311.3M, $364.3M and $431.3M in the first three quarters of 2026; more than 55,850 patients at 30 Sep 2026.",
     "designations": "FDA accelerated approval with Breakthrough Therapy, Fast Track and Priority Review designations (FDA press release, 14 Mar 2024); EU conditional marketing authorisation (August 2025).",
-    "rights": "Madrigal holds worldwide rights under a license from Roche, which receives a tiered single-digit royalty on net sales. Madrigal commercialises directly in the US and Germany and may use distributors in smaller markets.",
+    "rights": "Worldwide rights under a Roche licence. Madrigal owes a tiered single-digit royalty (tiers not disclosed) until the later of the last patent and ten years from first sale in each country. Since January 2026 Madrigal controls patent extensions; in return the royalty does not step down until certain extensions end. Madrigal sells the drug itself in the US and Germany.",
     "econ": {
      "type": "owned",
      "netMarginPct": 52,
-     "note": "Specialty drug with a large field force (hepatology, gastroenterology, endocrinology) and consumer advertising: 60% steady-state operating margin less about 8% Roche royalty (tiered single digit; Q3 2026 cost of sales including royalty was 8.8% of sales) = 52%."
+     "note": "52%, checked and kept. At the level sales of the model: cost of sales with the Roche royalty 10 (8.8% in Q3 2026), selling and head office 35, follow-up research 3. The 35 is about $1.1B a year on $3.1B of sales, against $1,063M a year at the Q3 2026 rate, so it assumes that selling costs grow little from here. Today the company earns 13% from operations; the yearly spending charge covers the difference. At 47%: $272.42 ($242.41 after costs); at 57%: $324.03 ($294.02 after costs)."
     },
-    "peakSalesUSDm": 4500,
-    "peakSalesBasis": "About 160,000 treated patients worldwide at a blended net price near $28,000 a year (Q3 2026 sales imply about $33,000 per US patient-year before the 2027 discount step-up). That is roughly 15% of a diagnosed US F2-F3 pool that stood above 530,000 at mid-2026 and is growing more than 30% a year, plus about $400M ex-US. Consensus revenue is $1.58B for 2026 and $2.19B for 2027; no published consensus peak was found.",
+    "peakSalesUSDm": 3110,
+    "peakSalesBasis": "$3,110M is a level with the same present value to the end of 2037 as the year-by-year path below. It is worldwide. Start: 55,850 patients at 30 Sep 2026 and about 6,500 more by year-end. Leaving: 25% of patients a year (my estimate; 62% to 72% of new patients are still on the drug after 12 months in company-linked claims studies). With 6,850 net additions in Q3 that means about 41,000 new starts a year. Starts are held at that pace to 2028, then cut 5% in 2029, 10% in 2030 and 15% from 2031 for the injections in Phase 3 and cheaper semaglutide. A diagnosed pool growing 30% a year (more than 530,000 at mid-2026) should add starts; I let the rivals take that growth. Result: about 74,000 patients on average in 2027, 117,000 in 2030 and 132,000 in 2035, about a quarter of today's diagnosed pool. Net price: Q3 sales x 4 over average patients is $32,900 a year; list is about $51,600 (search extract). I use $30,900 in 2027, 6% lower, for discounts at the high end of the company's mid-to-high 30s range, then 2% lower each year. At the old record's $28,000 from 2027: $273.76 ($243.75 after costs). Outside the US: $25M in 2027 rising to $150M in 2032, against $400M in the old record. Germany's assessors found no added benefit proven and England's draft advice was negative (both from search extracts), and sales there are negligible so far. That gives $2,306M in 2027 (analysts about $2.2B), $3,510M in 2030 and $3,665M in 2033 before two risks. (1) Medicare price: chosen in February 2032, in force from 2034; 90% odds x 35% of sales in Medicare x 25% lower, so 8% of US sales (the last two are my estimates). Without it: $303.75 ($273.74 after costs). (2) Loss of approval: 20% odds that both outcome trials fail; then half the time the drug is withdrawn and half the time it stays with 30% lower sales. That takes 13% off from 2030, half of it in 2029. If the drug is certain to be kept: $325.85 ($295.84 after costs); if it is withdrawn: $112.64 ($82.63 after costs). Weighted path: $2,306M in 2027, $2,877M, $3,060M, $3,054M in 2030, $3,189M in 2033 and $2,883M in 2036. The line in the model: $2,084M, $2,751M, $3,110M and level after. If 20% leave a year (so more are treated at once): $314.80 ($284.79 after costs); 30%: $284.81 ($254.80 after costs). Published peak estimates, all from press reports and mostly from 2024: $3.5B (Leerink, by 2030), more than $5B (Cantor), $5.5B (Evercore). At $5,500M: $486.88 ($456.87 after costs).",
     "currentAnnualSalesUSDm": 1725,
     "launchYear": 2024.3,
-    "yearsToPeak": 7,
-    "loeYear": 2045.1,
-    "loeBasis": "Orange Book method-of-use dosing patents 12,377,104 and 12,667,575 expire 4 Feb 2045 (rosuvastatin co-dosing patent 12,661,359 expires 28 Jan 2042). Composition patent 7,452,882 expires 12 Sep 2027 and crystal-form and use patents on 17 Sep 2033; new chemical entity exclusivity ends 14 Mar 2029. If generic filers defeat the dosing patents, exclusivity ends about 2033, which would cut this line's value by roughly a third.",
+    "yearsToPeak": 4.7,
+    "loeYear": 2038.1,
+    "loeBasis": "28 Jan 2038 (2038.1): the 2033 patent with the extension that has been asked for. Checked and kept by the second check, which restated what each patent covers. FDA's Orange Book (read 25 Dec 2026) lists eight patents. The compound patent (7,452,882) runs to 12 Sep 2027; the 10-K gave 12 Sep 2026, and a one-year interim extension would explain the difference (not confirmed). A patent on a way of making the compound and on its crystal form (9,266,861, titled \"Method of synthesizing thyroid hormone analogs and polymorphs thereof\") runs to 17 Sep 2033, with three related patents to the same date. Three later patents cover only ways of using the drug: with rosuvastatin (to 28 Jan 2042), dosing by body weight (12,377,104, to 4 Feb 2045) and dosing with certain other medicines (to 4 Feb 2045). An extension has been requested on the first two patents (FDA notice of 27 Jan 2026: five years or 1,594 days). Only one patent can be extended, and nothing is granted yet. Five years on the compound patent would end on 12 Sep 2031; 1,594 days on the 2033 patent end on 28 Jan 2038, inside the legal limit of 14 Mar 2038 (my arithmetic). The model counts the second, because the tracker counts an extension once a request is on record. That protection is weaker than a compound patent: a generic maker that made the compound in another crystal form by another route might not infringe it (my reading of the title and description; the claims were not read). The dosing patents are not counted. The weight-based one was first filed on 6 Feb 2024, five weeks before approval, when both doses were already public from the Phase 3 trial. It follows the label's own dosing, so a generic label could hardly leave it out, and the question is whether it is valid. The tracker's reviewed records give an untested patent of this kind one chance in three (UroGen) or none (Acadia, Agios, Celcuity). Timetable: protection of new drugs ends 14 Mar 2029, so a generic maker can file with a patent challenge from 14 Mar 2028, and a suit would then hold up approval until 14 Sep 2031 (my derivation). No filing was found. The ends, both resmetirom lines together: generics from September 2031 $162.01 ($131.99 after costs); from the end of 2033 $213.10 ($183.09 after costs); from mid-2042 $352.94 ($322.93 after costs); from 2045, with cirrhosis to 2042, $371.90 ($341.89 after costs). Weights of one in four on the end of 2033, 45% on early 2038 and 30% on about 2042 (the writer's, and close to the one chance in three above) average to early 2038 and give $293.36 a share. The old record used 2045. In Europe data protection should end about August 2035 (my derivation); those sales are small and not split out.",
     "remainingDevCostUSDm": 0,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 100,
      "approvalPct": 100,
      "baseRatePct": 100,
-     "rationale": "Approved, so approval probability is 100. The 65% is for the 54-month MAESTRO-NASH outcomes readout guided for 2028, which converts accelerated approval to full approval. Management expects about 90% of events to be biopsy-defined progression to cirrhosis, where the week-52 fibrosis benefit should carry over; against that, the fibrosis effect was 10-12 points over placebo and no outcomes data exist yet."
+     "rationale": "Approved, so 100%. The risk that approval is not confirmed is in the sales path, not here. Either outcomes trial is enough for full approval, management says. I put the 54-month MAESTRO-NASH result in 2028 at 70%: about 90% of its events should be progression to cirrhosis on biopsy, and the drug improved scarring by 10 to 12 points over placebo in a year; against that, patients may leave because the drug can now be bought. The cirrhosis trial is at 38%. If the two were independent both would fail 19% of the time; they share a drug, so I use 20%."
     },
     "clinical": {
      "keyTrial": "MAESTRO-NASH (NCT03900429): Phase 3, 1,759 enrolled (966 in the week-52 primary analysis), randomised 1:1:1 to resmetirom 80 mg, 100 mg or placebo once daily; dual biopsy endpoints at week 52 and a composite clinical outcome endpoint at month 54.",
-     "efficacy": "Week 52: MASH resolution without fibrosis worsening in 25.9% (80 mg) and 29.9% (100 mg) versus 9.7% placebo; fibrosis improvement of at least one stage in 24.2% and 25.9% versus 14.2% (p<0.001 for all). LDL cholesterol fell 13.6% and 16.3% at week 24 versus a 0.1% rise on placebo. Real-world datasets at the November 2026 liver meeting showed 37-55% of patients with a 25% or greater liver stiffness improvement at about 12 months (n=35 to 195 per dataset).",
+     "efficacy": "Week 52, 966 patients: MASH resolved without worse scarring in 25.9% (80 mg) and 29.9% (100 mg) against 9.7% on placebo; scarring better by a stage or more in 24.2% and 25.9% against 14.2% (p<0.001 for all). Uncontrolled data sets shown in November 2026: 37% to 55% of patients had at least 25% lower liver stiffness after about 12 months.",
      "safety": "Diarrhoea and nausea are the main adverse events (diarrhoea 23-33 versus 14 per 100 patient-years on placebo). Label warnings cover hepatotoxicity (one drug-induced autoimmune-like hepatitis case), gallbladder events and statin dose limits; no boxed warning and no contraindications. Serious adverse events were 10.9-12.7% versus 11.5% on placebo.",
-     "evidenceGaps": "No clinical outcomes data yet; 54-month outcomes are guided for 2028. Fibrosis benefit over placebo is 10-12 percentage points. Twelve-month persistence is up to 72% in pharmacy claims data (60-70% cited by management in February 2026), and benefit on top of GLP-1 drugs rests on observational data."
+     "evidenceGaps": "No proof yet of fewer deaths, transplants or liver failures; the result is due in 2028. The effect on scarring is 10 to 12 points over placebo. How long patients stay on the drug beyond a year is not published. In a study not paid for by the company, only 60.9% of 10,591 new prescriptions were ever filled. The company gives no split of sales by country."
     },
-    "nextCatalyst": "Competitor lanifibranor Phase 3 (NATiV3) topline, Q4 2026; then Q4 and full-year 2026 results with the 2027 gross-to-net outlook, about 18 Feb 2027 (estimated).",
-    "competition": "Wegovy (semaglutide, Novo Nordisk) carries a MASH indication; management says five quarters of overlap have not slowed Rezdiffra and about 25% of patients use a GLP-1 drug alongside it. Oral lanifibranor (Inventiva) reports Phase 3 in Q4 2026; the FGF21 analogues pegozafermin (Roche) and efruxifermin (Novo Nordisk/Akero) had Phase 3 week-52 biopsy readouts guided for H1 2027 by their prior owners, efimosfermin (GSK) Phase 3 trials list March 2028 primary completion and survodutide (Boehringer Ingelheim) lists June 2029. Rezdiffra's edge is oral once-daily dosing, tolerability and a three-year head start; the injectables' larger Phase 2 histology effects were not re-verified this session.",
+    "nextCatalyst": "2026 results and the 2027 outlook for discounts, about 18 Feb 2027 (date not announced).",
+    "competition": "Wegovy (semaglutide) is approved in MASH: scarring better in 37% against 22% on placebo at 72 weeks. Its pill is under FDA review for MASH, with a decision expected in the first half of 2027 (call transcript). GLP-1 drugs are partner and rival. I expect the partner side to dominate to 2028: about 25% of Rezdiffra patients take one, five quarters of overlap have not slowed new starts, and they bring more patients to diagnosis. After that I expect the rival side to weigh more, as price gaps widen ($8,100 a year at list for Wegovy from 2027 against about $51,600). Injections in Phase 3: efruxifermin (Novo Nordisk), pegozafermin (Roche), efimosfermin (GSK) and survodutide (Boehringer Ingelheim). Lanifibranor (Inventiva), a pill, was delayed on 8 Dec 2026 over unreliable biopsy reads.",
     "categoryId": "mash",
     "categoryName": "MASH: noncirrhotic F2-F3 fibrosis",
     "risks": [
-     "Gross-to-net discounts rise again in 2027 with Medicare Part D contracts; Medicare price negotiation could apply from about 2033 (inferred from statute timing for a 2024 small-molecule approval)",
-     "Accelerated approval could be withdrawn if confirmatory outcomes trials fail",
-     "Generic Paragraph IV challenges to the 2045 dosing patents can be filed from 14 Mar 2028",
-     "Higher-efficacy injectables and a second oral (lanifibranor) take share from 2028"
+     "Generic makers can challenge the patents from 14 Mar 2028; the extension to 2038 is not granted.",
+     "Approval could be withdrawn if both outcome trials fail.",
+     "Discounts rise in 2027; a Medicare-set price can apply from 2034.",
+     "Stronger injections take new patients from 2028 or 2029.",
+     "An unproven claim in court that liver-injury data were held back. If a regulator found it true, label and sales would suffer."
     ],
     "sources": [
      {
-      "name": "Madrigal Q3 2026 results press release (8-K exhibit 99.1)",
+      "name": "Madrigal 10-Q for Q3 2026",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm"
+     },
+     {
+      "name": "Madrigal Q3 2026 results release",
       "date": "2026.11.03",
       "url": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
      },
      {
-      "name": "FDA press release: first treatment for liver scarring due to fatty liver disease (Rezdiffra approval and designations)",
-      "date": "2024.03.14",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease"
-     },
-     {
-      "name": "FDA Orange Book patent and exclusivity listing, NDA 217785 (Rezdiffra 80 mg)",
-      "date": "2026.11.25",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217785&Appl_type=N"
-     },
-     {
-      "name": "Harrison et al., Phase 3 trial of resmetirom in NASH with liver fibrosis, NEJM (PubMed 38324483)",
-      "date": "2024.02.08",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38324483"
-     },
-     {
-      "name": "DailyMed Rezdiffra label (revised July 2026)",
-      "date": "2026.07.29",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e67ea09f-a840-439c-86c8-f98585f978b2"
-     },
-     {
-      "name": "ClinicalTrials.gov NCT03900429 (MAESTRO-NASH), last updated 1 Jun 2026",
-      "date": "2026.06.01",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03900429"
-     },
-     {
-      "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+      "name": "Madrigal Q3 2026 call transcript (patients, discounts, 2027)",
       "date": "2026.11.03",
       "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
      },
      {
-      "name": "Madrigal at Jefferies Global Healthcare Conference, transcript (stockanalysis.com)",
+      "name": "FDA Orange Book, Rezdiffra 80 mg",
+      "date": "2026.12.25",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217785&Appl_type=N"
+     },
+     {
+      "name": "Federal Register: review period for patent extension",
+      "date": "2026.01.27",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-27/html/2026-01585.htm"
+     },
+     {
+      "name": "Madrigal release on three new patents",
+      "date": "2026.07.13",
+      "url": "https://www.biospace.com/press-releases/madrigal-pharmaceuticals-announces-three-new-resmetirom-patents-strengthening-ip-portfolio"
+     },
+     {
+      "name": "Google Patents: US 9,266,861 (title, dates, description; claims not read)",
+      "date": "2026.12.25",
+      "url": "https://patents.google.com/patent/US9266861B2/en"
+     },
+     {
+      "name": "Google Patents: US 12,377,104 (dates, description; claims not read)",
+      "date": "2026.12.25",
+      "url": "https://patents.google.com/patent/US12377104B1/en"
+     },
+     {
+      "name": "MAESTRO-NASH Phase 3 results, NEJM 2024 (PubMed 38324483)",
+      "date": "2024.02.08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38324483/"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT03900429 (MAESTRO-NASH)",
+      "date": "2026.05",
+      "url": "https://clinicaltrials.gov/study/NCT03900429"
+     },
+     {
+      "name": "EMA: Rezdiffra",
+      "date": "2026.10.26",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra"
+     },
+     {
+      "name": "AJMC: claims data on staying on treatment",
+      "date": "2026.11.09",
+      "url": "https://www.ajmc.com/view/pharmacy-claims-data-show-high-resmetirom-persistence-in-mash"
+     },
+     {
+      "name": "G-BA assessment of resmetirom (Germany)",
+      "date": "2026.03.05",
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1260/"
+     },
+     {
+      "name": "Roche licence amendment (8-K)",
+      "date": "2026.01.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1157601/000110465926008698/tm264540d1_8k.htm"
+     },
+     {
+      "name": "HCPLive: lanifibranor result delayed",
+      "date": "2026.12.09",
+      "url": "https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads"
+     },
+     {
+      "name": "EMA: Kayshild (semaglutide in MASH)",
+      "date": "2026.12.25",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kayshild"
+     },
+     {
+      "name": "Novo Nordisk Q3 2026 call transcript (Wegovy pill in MASH)",
+      "date": "2026.11.04",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/novo-nordisk-nvo-q3-2026-earnings-call-transcript/"
+     },
+     {
+      "name": "Jefferies conference transcript (events by biopsy)",
       "date": "2026.11.17",
       "url": "https://stockanalysis.com/stocks/mdgl/transcripts/801888-jefferies-global-healthcare-conference/"
      },
      {
-      "name": "Madrigal real-world data at AASLD 2026 press release",
-      "date": "2026.11.05",
-      "url": "https://finviz.com/news/417142/madrigal-announces-new-real-world-data-at-aasld-2026-demonstrating-improvements-in-liver-stiffness-and-cardiometabolic-health-markers-with-rezdiffra"
+      "name": "Piper Sandler conference transcript (either trial is enough)",
+      "date": "2026.12.02",
+      "url": "https://stockanalysis.com/stocks/mdgl/transcripts/827467-piper-sandler-38th-annual-healthcare-conference/"
      },
      {
-      "name": "Inventiva Q3 2026 results press release (NATiV3 topline timing)",
-      "date": "2026.11.23",
-      "url": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-Q3-Financial-Results-EN-11.23.26-.pdf"
-     },
-     {
-      "name": "ClinicalTrials.gov efimosfermin trial listing (GSK Phase 3 timelines)",
-      "date": "2026.11.25",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=efimosfermin&pageSize=10&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,LeadSponsorName,LastUpdatePostDate"
+      "name": "Fierce Pharma: Citi 2027 forecast and patient pools (secondary)",
+      "date": "2026.11",
+      "url": "https://www.fiercepharma.com/pharma/madrigal-rezdiffra-storms-past-blockbuster-milestone-ceo-hails-accelerating-mash-market"
      }
     ]
    },
@@ -16933,90 +16923,100 @@ window.BT.companies = [
     "target": "Thyroid hormone receptor beta (THR-beta)",
     "mechanism": "Oral, liver-directed THR-beta agonist intended to slow progression from compensated cirrhosis to decompensation by lowering liver fat, stiffness and portal hypertension risk.",
     "stage": "Phase 3",
-    "stageDetail": "MAESTRO-NASH OUTCOMES is fully enrolled (845 patients) and active; topline is guided for late 2027 as of 3 Nov 2026 (previously 2027), and management said on 17 Nov 2026 that timing could move either way with event accrual. A second outcomes trial, MAESTRO-CSPH (more than 2,000 patients), is due to start in H1 2027 with results in the early 2030s.",
+    "stageDetail": "MAESTRO-NASH OUTCOMES: 845 patients, enrolment complete since October 2024, result guided for late 2027; it runs on past 31 Dec 2027 if there are too few events. The registry still shows December 2026. A second trial, MAESTRO-CSPH (more than 2,000 patients, enriched for portal hypertension), is due to start in the first half of 2027 with results in the early 2030s.",
     "designations": "None verified for this indication.",
     "rights": "Madrigal worldwide under the Roche license; tiered single-digit royalty to Roche.",
     "econ": {
      "type": "owned",
      "netMarginPct": 58,
-     "note": "Label expansion sold by the existing field force: 66% incremental operating margin less about 8% Roche royalty = 58%."
+     "note": "58%, checked and kept: 10 for cost of sales with the Roche royalty, 28 for added selling and medical cost (the field force already calls on these doctors) and 4 for follow-up work."
     },
-    "peakSalesUSDm": 2200,
-    "peakSalesBasis": "360,000 addressable US F4c patients (management estimate, raised from 245,000 on 3 Nov 2026) x 20% penetration x about $27,000 net price = about $1.95B US, plus about $250M ex-US. Incremental to the F2-F3 line; no consensus figure found.",
+    "peakSalesUSDm": 1800,
+    "peakSalesBasis": "$1,800M, on top of the F2-F3 line. The company counts 360,000 US patients with compensated cirrhosis in the care of the doctors it calls on (245,000 at the end of 2024). 18% of them, about 65,000, x about $28,000 net in the early 2030s = $1,815M; less 10% from 2034 for the Medicare price (an older group: 45% in Medicare, my estimate), about 6% over the line's life; plus $90M outside the US. 18% is above the 10% reached so far in F2-F3 because the drug would be the only one shown to prevent liver failure, but pegozafermin and others could follow from about 2030. No patient is in both lines: F2-F3 patients who progress to cirrhosis are already on the drug and stay in that line. No published forecast was found. The old record had $2,200M on 20% and $250M abroad. Halved: $283.84 ($253.83 after costs).",
     "currentAnnualSalesUSDm": null,
     "launchYear": 2029.2,
     "yearsToPeak": 5,
-    "loeYear": 2045.1,
-    "loeBasis": "Same Orange Book dosing patents as F2-F3 (4 Feb 2045); a separate F4c method patent (12,661,361) is described by the company as protecting to 2042. Exposed to the same 2033 downside if the dosing patents are invalidated.",
-    "remainingDevCostUSDm": 250,
+    "loeYear": 2038.1,
+    "loeBasis": "Early 2038, the same as F2-F3. The patent on treating cirrhosis (12,661,361) runs to September 2042, not 2045 as the old record had it, and is not known to be in the Orange Book. Once generic tablets are sold for F2-F3, pharmacies would fill cirrhosis prescriptions with them, so a use patent alone gives little cover. If this line held to 2042: $308.68 ($278.66 after costs).",
+    "remainingDevCostUSDm": 360,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 45,
-     "approvalPct": 40,
-     "baseRatePct": 55,
-     "rationale": "Base rate for Phase 3 is 50-58%, and a Phase 3 that follows only open-label data sits in a 35-50% range. Up: the drug is approved in the adjacent F2-F3 stage and two-year open-label F4c data show falling portal hypertension risk scores. Down: no controlled evidence in cirrhosis, about 211 placebo patients with a 5-10% annual event rate (so the trial probably needs a hazard ratio near 0.6 to be well powered; the event target is undisclosed), a composite that includes MELD rise, choppy accrual and no prior drug succeeding on outcomes in MASH cirrhosis. Readout 45%; approval given success about 90%, so 40%."
+     "nextCatalystPct": 38,
+     "approvalPct": 35,
+     "baseRatePct": 60,
+     "rationale": "Base rate for Phase 3 about 60%. Down, most of the way: the trial is sized for a hazard ratio of 0.5, a halving of events (medical chief, conference transcript of 10 Sep 2026). On my arithmetic that needs about 90 to 120 events; if the true cut were 40% such a trial would succeed about two times in three, at 30% about four in ten, at 15% about one in eight. My weights on those cases (10%, 20%, 25% and 25%, and 20% on no effect) give about 36%. No drug has cut liver events in this disease; selonsertib failed in Phase 3 and semaglutide missed on scarring. Only about 211 patients are on placebo. Up a little: the drug works at the stage before, and two-year open-label data show softer livers and lower portal pressure risk; 6 events in 122 patients over two years is about 2.5% a year, below the 5% to 10% planned for untreated patients, but there is no control group and 5 of the 6 were in the 30 patients with low platelets. A date that fits the plan says nothing about which arm the events are in. Result 38%; approval after a good result 92%, so 35%. The old record had 45% and 40%."
     },
     "clinical": {
-     "keyTrial": "MAESTRO-NASH OUTCOMES (NCT05500222): Phase 3, n=845, double-blind, randomised 3:1 to resmetirom 80 mg or placebo, event-driven; primary endpoint is a composite of all-cause death, liver transplant, ascites, hepatic encephalopathy, variceal bleeding or confirmed MELD rise from below 12 to 15 or more.",
-     "efficacy": "No controlled results yet. In the open-label F4c cohort of MAESTRO-NAFLD-1 (180 patients), the share of patients at high risk of clinically significant portal hypertension fell from 75% at baseline to 60.3% at year 1 and 54.5% at year 2, and mean ANTICIPATE-NASH risk scores fell by up to 37.6% (EASL 2026).",
-     "safety": "No new signal reported in the open-label cirrhosis cohort; liver-related events were infrequent. The label says safety and effectiveness are not established in MASH cirrhosis and to avoid use in decompensated cirrhosis; the trial uses the 80 mg dose only. About 25-30% of trial patients were on a stable GLP-1 drug at baseline.",
-     "evidenceGaps": "No randomised evidence in cirrhosis; the number of events required and statistical power are undisclosed; event accrual is described as choppy; open-label biomarker gains have not been linked to fewer events. ClinicalTrials.gov still lists primary completion as December 2026 (record last updated July 2026), which predates the late-2027 guidance."
+     "keyTrial": "MAESTRO-NASH OUTCOMES (NCT05500222): Phase 3, 845 patients, double-blind, 3 to 1, resmetirom 80 mg or placebo, until enough events occur. Main measure: death, transplant, ascites, encephalopathy, variceal bleeding, or MELD rising from below 12 to 15 or more.",
+     "efficacy": "No controlled results. Open-label, 180 patients for a year and 122 into a second: liver stiffness 6.7 kPa lower at two years from a base of 25; 51% had a fall of at least 25%; 65% of those with likely portal hypertension moved to a lower risk class (Hepatology, 21 Dec 2026, company release).",
+     "safety": "Open-label group: no serious event judged drug-related; diarrhoea 37.7%, nausea 31.1%. The label says safety and benefit are not established in cirrhosis and warns against use once the liver has failed. About 25% to 30% of trial patients were on a stable GLP-1 drug at entry.",
+     "evidenceGaps": "No randomised evidence in cirrhosis. The number of events needed and reached is not disclosed. A 30% cut in events would matter to patients, but this trial would probably miss it."
     },
-    "nextCatalyst": "MAESTRO-NASH OUTCOMES topline, late 2027 (guided, event-driven); MAESTRO-CSPH start in H1 2027 comes first but is not decisive.",
-    "competition": "No drug is approved for MASH cirrhosis. Phase 3 cirrhosis trials on ClinicalTrials.gov: pegozafermin (Roche; n=1,800, primary completion June 2028), survodutide (Boehringer Ingelheim; n=1,590, June 2029), efruxifermin (Novo Nordisk/Akero; n=2,150, February 2030) and efimosfermin (GSK; n=380, October 2030 and n=1,740, June 2033). Management expects no competitor before 2030; 89bio's last guidance (August 2025) was cirrhosis biopsy data in 2028 to support accelerated approval, which could bring pegozafermin earlier.",
+    "nextCatalyst": "MAESTRO-NASH OUTCOMES result, late 2027 (guided; depends on events).",
+    "competition": "No drug is approved for MASH cirrhosis. Phase 3 trials: pegozafermin (1,800 patients, June 2028), survodutide (1,590, June 2029), efruxifermin (2,150, February 2030), efimosfermin (380, October 2030; 1,740, June 2033). Efruxifermin improved scarring in 29% against 11% at week 96 in Phase 2b.",
     "categoryId": "mash",
     "categoryName": "MASH: compensated cirrhosis (F4c)",
     "risks": [
-     "Trial misses or delivers a result driven by MELD changes that the FDA discounts",
-     "Readout slips into 2028 because events accrue slowly",
-     "A miss also weakens the confirmatory package for the F2-F3 accelerated approval",
-     "Pegozafermin could seek accelerated approval in cirrhosis on 2028 biopsy data, ahead of management's 2030 competitor estimate"
+     "The trial misses because the effect is real but smaller than a halving of events.",
+     "The result slips into 2028.",
+     "A miss puts the whole weight of full approval on the 2028 result in F2-F3. It would not remove that approval by itself (my reading).",
+     "The MAESTRO-CSPH trial costs more than allowed here."
     ],
     "sources": [
      {
-      "name": "ClinicalTrials.gov NCT05500222 (MAESTRO-NASH OUTCOMES), last updated 8 Jul 2026",
-      "date": "2026.07.08",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05500222"
+      "name": "ClinicalTrials.gov NCT05500222",
+      "date": "2026.07",
+      "url": "https://clinicaltrials.gov/study/NCT05500222"
      },
      {
-      "name": "Madrigal Q3 2026 results press release (8-K exhibit 99.1)",
+      "name": "Madrigal 10-Q for Q3 2026 (360,000 patients, second trial)",
       "date": "2026.11.03",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm"
      },
      {
-      "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
+      "name": "Cantor conference transcript (hazard ratio 0.5, event rates)",
+      "date": "2026.09.10",
+      "url": "https://stockanalysis.com/stocks/mdgl/transcripts/744073-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
+     },
+     {
+      "name": "Madrigal Q3 2026 call transcript",
       "date": "2026.11.03",
       "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
      },
      {
-      "name": "Madrigal at Jefferies Global Healthcare Conference, transcript (stockanalysis.com)",
-      "date": "2026.11.17",
-      "url": "https://stockanalysis.com/stocks/mdgl/transcripts/801888-jefferies-global-healthcare-conference/"
+      "name": "Evercore conference transcript (events, GLP-1 use)",
+      "date": "2026.12.01",
+      "url": "https://stockanalysis.com/stocks/mdgl/transcripts/802429-9th-annual-evercore-isi-healthconx-conference/"
      },
      {
-      "name": "Madrigal EASL 2026 data press release",
-      "date": "2026.05.27",
-      "url": "https://finviz.com/news/357310/madrigal-presents-data-demonstrating-rezdiffra-reduced-markers-of-cardiovascular-and-liver-related-risk-in-patients-with-mash"
+      "name": "Two-year open-label data, company release",
+      "date": "2026.12.21",
+      "url": "https://www.stocktitan.net/news/MDGL/madrigal-announces-publication-of-positive-two-year-rezdiffra-data-y8hpwh9sb7fz.html"
      },
      {
-      "name": "Madrigal 10-K for fiscal 2025",
+      "name": "AASLD 2025 abstract: open-label cirrhosis group",
+      "date": "2025.11",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879063"
+     },
+     {
+      "name": "Selonsertib Phase 3, J Hepatol 2020",
+      "date": "2020.03",
+      "url": "https://doi.org/10.1016/j.jhep.2020.02.027"
+     },
+     {
+      "name": "Efruxifermin in cirrhosis, NEJM 2025",
+      "date": "2025.05",
+      "url": "https://doi.org/10.1056/NEJMoa2502242"
+     },
+     {
+      "name": "Madrigal annual report for 2025",
       "date": "2026.02.19",
       "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm"
      },
      {
-      "name": "Madrigal three new resmetirom patents press release",
+      "name": "Madrigal release on three new patents",
       "date": "2026.07.13",
-      "url": "https://finviz.com/news/367380/madrigal-pharmaceuticals-announces-three-new-resmetirom-patents-strengthening-ip-portfolio"
-     },
-     {
-      "name": "ClinicalTrials.gov competitor Phase 3 MASH trial listing (fibrosis and cirrhosis timelines)",
-      "date": "2026.11.25",
-      "url": "https://clinicaltrials.gov/api/v2/studies?filter.ids=NCT04849728,NCT06215716,NCT06318169,NCT06632444,NCT04822181,NCT06419374,NCT06528314,NCT06161571,NCT06632457,NCT05989711,NCT06374875&pageSize=20&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate,InterventionName,LeadSponsorName,Condition"
-     },
-     {
-      "name": "89bio Q2 2025 results press release (ENLIGHTEN timing before Roche acquisition)",
-      "date": "2025.08.07",
-      "url": "https://www.stocktitan.net/news/ETNB/89bio-reports-second-quarter-2025-financial-results-and-corporate-uztn6hzanv0o.html"
+      "url": "https://www.biospace.com/press-releases/madrigal-pharmaceuticals-announces-three-new-resmetirom-patents-strengthening-ip-portfolio"
      }
     ]
    },
@@ -17030,28 +17030,28 @@ window.BT.companies = [
     "target": "Diacylglycerol acyltransferase 2 (DGAT-2)",
     "mechanism": "Oral DGAT-2 inhibitor that blocks the final step of triglyceride synthesis, lowering liver fat through a pathway separate from resmetirom.",
     "stage": "Phase 2",
-    "stageDetail": "Pfizer's 48-week Phase 2b MIRNA trial (n=255) completed in January 2024; ervogastat alone missed the histology primary endpoint. Madrigal announced the license on 9 Jan 2026, began a Phase 1 drug-drug interaction study with resmetirom in October 2026 and plans a Phase 2 combination trial in 2027.",
+    "stageDetail": "Pfizer's 48-week Phase 2 trial (255 patients) ended in January 2024; ervogastat alone missed. Madrigal licensed it in December 2025 and began a study of how it mixes with resmetirom in October 2026. A Phase 2 combination trial is planned for 2027.",
     "designations": "None verified.",
     "rights": "Madrigal holds an exclusive global license from Pfizer ($50M upfront paid December 2025; up to $70M development and regulatory milestones; low-double-digit royalty to Pfizer).",
     "econ": {
      "type": "owned",
      "netMarginPct": 49,
-     "note": "60% specialty operating margin less about 11% Pfizer royalty (low double digit) = 49%. Counts only incremental sales from the combination, not the resmetirom base."
+     "note": "49%, kept: 60% before royalty for an added pill sold by the same team, less about 11 to Pfizer (low double digit). Cost: $300M of trials (my estimate), plus $20M that stands for milestones owed. Pfizer is owed up to $70.0M for development and approval; no split is given. I assume $10M at Phase 3 (35% odds) and $60M at approval (9%): $8.9M expected, entered at a figure that comes to that after the model's own Phase 2 weight."
     },
-    "peakSalesUSDm": 500,
-    "peakSalesBasis": "My estimate, no consensus available: about 25% of roughly 160,000 resmetirom patients move to a combination at about $12,500 incremental net price a year (a 40-50% premium to Rezdiffra's roughly $28,000) = $500M. The draft used $25,000 incremental, which is hard to defend for an add-on that missed its monotherapy histology endpoint. Low confidence.",
+    "peakSalesUSDm": 350,
+    "peakSalesBasis": "$350M, my estimate: 20% of about 140,000 Rezdiffra patients (28,000) x $12,500 net a year on top of Rezdiffra. The old record had 25% of 160,000 patients, $500M; the patient base is lower here and the drug failed on its own.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2033,
+    "launchYear": 2034,
     "yearsToPeak": 6,
     "loeYear": 2040,
-    "loeBasis": "Unverified estimate; ervogastat patent expiry was not found in the sources opened. Combination patents could extend this.",
-    "remainingDevCostUSDm": 300,
+    "loeBasis": "2040, kept and unverified: no patent date was found in the filings.",
+    "remainingDevCostUSDm": 320,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 40,
      "approvalPct": 9,
-     "baseRatePct": 15,
-     "rationale": "Phase 2 base rate is about 15%. Ervogastat cut liver fat, but in Pfizer's 48-week MIRNA trial no monotherapy dose beat placebo on the histology composite and fibrosis improvement did not separate in any arm. The resmetirom combination is untested in patients and MIRNA used twice-daily dosing, so I set 40% for a positive Phase 2 combination readout and 9% to approval, below base rate."
+     "baseRatePct": 25,
+     "rationale": "Base rate for Phase 2 about 25%. Cut to 9%: no dose of the drug alone beat placebo in Phase 2, scarring did not improve, and the pairing with resmetirom has not been tried in patients. 40% for a good Phase 2 result."
     },
     "clinical": {
      "keyTrial": "MIRNA (NCT04321031): Pfizer Phase 2b, n=255, double-blind, placebo-controlled, ervogastat 25-300 mg twice daily alone or 150-300 mg with clesacostat for 48 weeks in biopsy-confirmed MASH with F2-F3 fibrosis. Madrigal's Phase 2 combination trial with resmetirom is planned for 2027, design subject to FDA consultation.",
@@ -17066,7 +17066,7 @@ window.BT.companies = [
     "risks": [
      "No added histology benefit over resmetirom alone, as with ervogastat monotherapy versus placebo",
      "Payers resist paying for a second branded oral",
-     "Timeline to approval runs past 2032"
+     "Approval comes in 2034 at the earliest on this model"
     ],
     "sources": [
      {
@@ -17106,28 +17106,28 @@ window.BT.companies = [
     "target": "Glucagon-like peptide-1 (GLP-1) receptor",
     "mechanism": "Oral small-molecule GLP-1 receptor agonist (an orforglipron derivative) meant to add weight loss to resmetirom's liver-directed effect.",
     "stage": "Phase 1",
-    "stageDetail": "Phase 1 single ascending dose study in healthy volunteers began in June 2026 and the single and multiple ascending dose work is ongoing; a Phase 2 combination trial with resmetirom is planned for 2027.",
+    "stageDetail": "Single doses in healthy volunteers began in June 2026; the study was still running on 3 Nov 2026. A Phase 2 combination trial is planned for 2027. No human data and no registry entry were found.",
     "designations": "None.",
     "rights": "Madrigal holds an exclusive global license from CSPC Pharmaceutical ($120M upfront paid October 2025; up to $2.0B milestones; mid-single to low-double-digit royalty to CSPC).",
     "econ": {
      "type": "owned",
      "netMarginPct": 48,
-     "note": "57% operating margin (specialty launch with some primary-care competition) less about 9% CSPC royalty = 48%. Counts only incremental combination sales."
+     "note": "48%, kept: 57% before royalty, less about 9 to CSPC (mid-single to low double digit). Cost: $400M of trials (my estimate), plus $115M that stands for milestones owed. CSPC is owed up to $2.0B; the split is not disclosed. I take 15%, $300M, as development and approval money: a quarter at Phase 3 (25% odds), the rest at approval (8%), $36.8M expected, entered at a figure that comes to that after the model's Phase 1 weight. Sales milestones are not counted at these sales."
     },
-    "peakSalesUSDm": 500,
-    "peakSalesBasis": "My estimate, no consensus available: about 30% of roughly 160,000 resmetirom patients on a fixed-dose oral combination at about $10,000 incremental net price a year = about $480M, rounded to $500M. The draft assumed $30,000 incremental, more than Rezdiffra's own net price, which stand-alone oral GLP-1 drugs co-prescribed with Rezdiffra would undercut. Low confidence; current oral GLP-1 net prices were not verified.",
+    "peakSalesUSDm": 250,
+    "peakSalesBasis": "$250M, my estimate: 35% of about 140,000 Rezdiffra patients (49,000) x about $5,000 net a year for the added GLP-1. The old record used $10,000; rival GLP-1 pills sell for $149 to $299 a month in cash (press), about $3,600 a year at the top, which sets a low ceiling.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2033,
+    "launchYear": 2034,
     "yearsToPeak": 6,
     "loeYear": 2044,
-    "loeBasis": "Unverified estimate based on a recently discovered molecule; patent details were not found in the sources opened.",
-    "remainingDevCostUSDm": 400,
+    "loeBasis": "2044, kept and unverified: a recent molecule, no patent date found.",
+    "remainingDevCostUSDm": 515,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 60,
      "approvalPct": 8,
      "baseRatePct": 10,
-     "rationale": "Phase 1 base rate is 8-15%. The GLP-1 mechanism is validated and the scaffold derives from orforglipron, but no human data are disclosed, other oral small-molecule GLP-1 programs have stopped on liver safety (not re-verified this session), and by launch the drug would face low-cost semaglutide and branded oral incretins."
+     "rationale": "Base rate for Phase 1 about 10%. The target is proven, but there are no human data, patients can already add a cheap GLP-1 pill, and liver safety has stopped other drugs of this type (from memory, not re-checked). 8%, unchanged; the tracker's Septerna record refers to it."
     },
     "clinical": {
      "keyTrial": "Phase 1 single and multiple ascending dose study in healthy volunteers (started June 2026; size not disclosed, and no registry entry appears under Madrigal as sponsor on ClinicalTrials.gov).",
@@ -17140,9 +17140,9 @@ window.BT.companies = [
     "categoryId": "mash",
     "categoryName": "MASH: noncirrhotic F2-F3 fibrosis",
     "risks": [
-     "Liver or tolerability signal in Phase 1",
-     "Free combination of Rezdiffra with a low-cost GLP-1 makes a branded combination hard to price",
-     "Up to $2.0B of milestones owed to CSPC"
+     "A liver or stomach problem in Phase 1.",
+     "Cheap separate GLP-1 pills make a branded combination hard to price.",
+     "Up to $2.0B is owed to CSPC."
     ],
     "sources": [
      {
@@ -17177,31 +17177,31 @@ window.BT.companies = [
     "target": "PNPLA3 (patatin-like phospholipase domain-containing protein 3)",
     "mechanism": "Liver-targeted small interfering RNA (siRNA) that silences hepatic PNPLA3 expression, removing the variant protein that drives fat accumulation in carriers.",
     "stage": "Phase 1",
-    "stageDetail": "Arrowhead completed Phase 1 trials in the US (n=55) and Japan (n=9); Madrigal licensed the asset on 5 May 2026 and plans a Phase 2 combination trial with resmetirom in 2027 after FDA consultation.",
+    "stageDetail": "Two Phase 1 studies run by Janssen, which later gave back its rights: US, 55 patients, completed in March 2023; Japan, stopped at 9 patients. Madrigal licensed the drug from Arrowhead on 5 May 2026 and plans a Phase 2 combination trial in 2027.",
     "designations": "None verified.",
     "rights": "Madrigal holds an exclusive global license from Arrowhead Pharmaceuticals ($25M upfront paid June 2026; up to $975M milestones; high-single-digit to mid-teens royalty to Arrowhead).",
     "econ": {
      "type": "owned",
      "netMarginPct": 48,
-     "note": "60% specialty operating margin less about 12% Arrowhead royalty (high single digit to mid-teens) = 48%. Counts only incremental sales of the siRNA."
+     "note": "48%, kept: 60% before royalty, less about 12 to Arrowhead (high single digit to mid-teens). Cost: $300M of trials (my estimate), plus $55M that stands for milestones owed. Arrowhead is owed up to $975.0M; the split is not disclosed. Same method as for MGL-2086: 15%, $146M, with $20.1M expected. The tracker's Arrowhead record shows the same $25M, $975M and royalty range."
     },
-    "peakSalesUSDm": 500,
-    "peakSalesBasis": "My estimate, no consensus available: Madrigal says about 30% of F2-F3 patients are homozygous for PNPLA3 I148M, so about 48,000 of roughly 160,000 resmetirom patients are eligible; 40% uptake x about $25,000 net a year = about $480M, rounded to $500M. The draft's own inputs (20-25% uptake of 50,000 patients) gave under $300M, not the $1.0B entered. Low confidence.",
+    "peakSalesUSDm": 370,
+    "peakSalesBasis": "$370M, my estimate: about 30% of F2-F3 patients carry two copies of the gene variant (company), so 42,000 of about 140,000 Rezdiffra patients; 35% of them x $25,000 net a year. The old record had $500M on 160,000 patients and 40%.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2033,
+    "launchYear": 2034,
     "yearsToPeak": 6,
     "loeYear": 2042,
-    "loeBasis": "Unverified estimate; patent expiry was not found in the sources opened.",
-    "remainingDevCostUSDm": 300,
+    "loeBasis": "2042, kept and unverified: no patent date was found.",
+    "remainingDevCostUSDm": 355,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 45,
      "approvalPct": 10,
      "baseRatePct": 10,
-     "rationale": "Phase 1 base rate of 8-15%, with a genetically validated, genotype-selected target arguing for the upper half. Offsets: liver fat fell only in homozygous patients after a single dose, there is no fibrosis or histology data, and no PNPLA3-directed drug has shown a histology benefit in the sources opened."
+     "rationale": "Base rate for Phase 1 about 10%, kept. For: the gene is a proven driver of the disease and liver fat fell by up to 46% after one dose. Against: only in patients with two copies, no data on scarring, and resmetirom alone works about equally well whatever the gene (738 patients)."
     },
     "clinical": {
-     "keyTrial": "Arrowhead Phase 1 (US, n=55, double-blind, placebo-controlled, single dose, patients with fatty liver disease carrying PNPLA3 I148M; published in NEJM per Madrigal) plus a Japanese Phase 1 (n=9); Phase 2 combination with resmetirom planned for 2027.",
+     "keyTrial": "Phase 1 (NCT04844450, US, 55 patients, single dose, placebo-controlled) and NCT05039710 (Japan, stopped at 9). Phase 2 with resmetirom planned for 2027.",
      "efficacy": "Homozygous patients at the highest dose had liver fat reductions of up to 46% on MRI at 12 weeks after a single dose, visible by week 6 and sustained through at least week 24; heterozygous patients showed no effect.",
      "safety": "No clinically meaningful adverse events reported in Phase 1 (company statement).",
      "evidenceGaps": "No histology, fibrosis or combination data; small single-dose studies; requires genotyping in routine practice."
@@ -17235,6 +17235,16 @@ window.BT.companies = [
       "name": "ClinicalTrials.gov PNPLA3 trial listing (rival programs)",
       "date": "2026.11.25",
       "url": "https://clinicaltrials.gov/api/v2/studies?query.term=PNPLA3&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,COMPLETED&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,InterventionName,LeadSponsorName"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT05039710 (Japan, terminated)",
+      "date": "2025.08",
+      "url": "https://clinicaltrials.gov/study/NCT05039710"
+     },
+     {
+      "name": "Resmetirom by PNPLA3 genotype, J Hepatol 2027",
+      "date": "2026.12",
+      "url": "https://doi.org/10.1016/j.jhep.2026.08.037"
      }
     ]
    }
@@ -17246,87 +17256,82 @@ window.BT.companies = [
     "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm"
    },
    {
-    "name": "Madrigal Q3 2026 results press release (8-K exhibit 99.1)",
+    "name": "Madrigal Q3 2026 results release",
     "date": "2026.11.03",
     "url": "https://www.sec.gov/Archives/edgar/data/0001157601/000162828026069093/exhibit991-93026earningspr.htm"
    },
    {
-    "name": "Madrigal Q3 2026 results press release with financial tables (StockTitan copy)",
-    "date": "2026.11.03",
-    "url": "https://www.stocktitan.net/news/MDGL/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-dtl08mftso1m.html"
-   },
-   {
-    "name": "Madrigal Q3 2026 earnings call transcript (Motley Fool)",
-    "date": "2026.11.03",
-    "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
-   },
-   {
-    "name": "Madrigal at Jefferies Global Healthcare Conference, transcript (stockanalysis.com)",
-    "date": "2026.11.17",
-    "url": "https://stockanalysis.com/stocks/mdgl/transcripts/801888-jefferies-global-healthcare-conference/"
-   },
-   {
-    "name": "Madrigal pipeline page (corporate deck not reachable; investor site returned HTTP 403)",
-    "date": "2026.11.25",
-    "url": "https://www.madrigalpharma.com/pipeline/"
-   },
-   {
-    "name": "Madrigal 10-K for fiscal 2025",
+    "name": "Madrigal annual report for 2025",
     "date": "2026.02.19",
     "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm"
    },
    {
-    "name": "SEC EDGAR filing index for Madrigal (no deal filings through 25 Nov 2026)",
-    "date": "2026.11.25",
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=&dateb=&owner=exclude&count=40"
+    "name": "Madrigal Q3 2026 call transcript (Motley Fool)",
+    "date": "2026.11.03",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/madrigal-mdgl-q3-2026-earnings-call-transcript/"
    },
    {
-    "name": "Baker Bros. Advisors Schedule 13D/A (Amendment No. 5)",
-    "date": "2026.11.06",
-    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000110465926124003/primary_doc.xml"
+    "name": "Cantor conference transcript",
+    "date": "2026.09.10",
+    "url": "https://stockanalysis.com/stocks/mdgl/transcripts/744073-12th-annual-cantor-fitzgerald-global-healthcare-conference/"
    },
    {
-    "name": "stockanalysis.com MDGL forecast and analyst ratings",
-    "date": "2026.11.20",
+    "name": "Jefferies conference transcript",
+    "date": "2026.11.17",
+    "url": "https://stockanalysis.com/stocks/mdgl/transcripts/801888-jefferies-global-healthcare-conference/"
+   },
+   {
+    "name": "Evercore conference transcript",
+    "date": "2026.12.01",
+    "url": "https://stockanalysis.com/stocks/mdgl/transcripts/802429-9th-annual-evercore-isi-healthconx-conference/"
+   },
+   {
+    "name": "Piper Sandler conference transcript",
+    "date": "2026.12.02",
+    "url": "https://stockanalysis.com/stocks/mdgl/transcripts/827467-piper-sandler-38th-annual-healthcare-conference/"
+   },
+   {
+    "name": "Madrigal pipeline page",
+    "date": "2026.12.25",
+    "url": "https://www.madrigalpharma.com/pipeline/"
+   },
+   {
+    "name": "SEC filing index for Madrigal",
+    "date": "2026.12.25",
+    "url": "https://data.sec.gov/submissions/CIK0001157601.json"
+   },
+   {
+    "name": "FDA Orange Book, Rezdiffra",
+    "date": "2026.12.25",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217785&Appl_type=N"
+   },
+   {
+    "name": "STAT: lawsuit by a former executive (part behind a paywall)",
+    "date": "2026.11.04",
+    "url": "https://www.statnews.com/2026/11/04/former-madrigal-pharmaceuticals-executive-rezdiffra-lawsuit/"
+   },
+   {
+    "name": "stockanalysis.com: analyst figures (secondary)",
+    "date": "2026.12.24",
     "url": "https://stockanalysis.com/stocks/mdgl/forecast/"
    },
    {
-    "name": "stockanalysis.com MDGL statistics",
-    "date": "2026.11.25",
-    "url": "https://stockanalysis.com/stocks/mdgl/statistics/"
+    "name": "stockanalysis.com: daily closes (secondary)",
+    "date": "2026.12.24",
+    "url": "https://stockanalysis.com/stocks/mdgl/history/"
    },
    {
-    "name": "Finviz MDGL quote page (price, 52-week range, headline list)",
-    "date": "2026.11.25",
-    "url": "https://finviz.com/quote.ashx?t=MDGL"
+    "name": "Arrowhead licence release",
+    "date": "2026.05.05",
+    "url": "https://finviz.com/news/350666/madrigal-adds-clinical-stage-sirna-asset-targeting-pnpla3-to-its-mash-pipeline"
    },
    {
-    "name": "Madrigal investor conference participation press release",
-    "date": "2026.11.13",
-    "url": "https://www.stocktitan.net/news/MDGL/madrigal-pharmaceuticals-announces-participation-at-three-upcoming-v32awhrbrhnf.html"
-   },
-   {
-    "name": "Inventiva Q3 2026 results press release (NATiV3 timing)",
-    "date": "2026.11.23",
-    "url": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-Q3-Financial-Results-EN-11.23.26-.pdf"
-   },
-   {
-    "name": "StockTitan Madrigal news list (16 Sep to 19 Nov 2026 on the cached page: no financing, FDA letter, trial failure or partner termination; inducement option strikes $538.71 and $430.36)",
-    "date": "2026-11-28",
-    "url": "https://www.stocktitan.net/news/MDGL/"
-   },
-   {
-    "name": "SEC EDGAR filing index for Madrigal (after 3 Nov 2026 only a Schedule 13D/A on 6 Nov and a Schedule 13G/A on 16 Nov; no S-3, 424B or deal filings)",
-    "date": "2026-11-28",
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=&dateb=&owner=exclude&count=20"
-   },
-   {
-    "name": "stockanalysis.com MDGL overview (price $431.06 on 27 Nov 2026, 52-week range $353.54-$615.00, Kaplan Fox investigation notice 17 Nov)",
-    "date": "2026-11-27",
-    "url": "https://stockanalysis.com/stocks/mdgl/"
+    "name": "Roche licence amendment (8-K)",
+    "date": "2026.01.30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000110465926008698/tm264540d1_8k.htm"
    }
   ],
-  "researchNotes": "SHARE COUNT: Vendors (stockanalysis, Finviz) show a $9.98B market cap on 23.23M common shares. The record uses 25.60M (common plus 2.37M convertible preferred) so market cap is $11.0B; with 3.61M pre-funded warrants and equity awards the fully diluted count is 30.93M and fully diluted value about $13.3B. The 10-Q says basic weighted-average shares (29.25M in Q3) include common, preferred, pre-funded warrants and 150,000 earned chief-executive performance units awaiting settlement, which confirms the warrants remain outstanding; the 10-Q text read does not restate the warrant count outstanding, so 3.606M is the issued amount.\nPROFILE: Q3 2026 was the first GAAP-profitable quarter (net income $55.4M) but the nine-month net loss is $96.9M, the last-twelve-month net loss is about $155M and management says profit may come and go, so the record uses commercial_stage.\nCONFLICTS: (1) ClinicalTrials.gov lists MAESTRO-NASH OUTCOMES primary completion as December 2026 (record last updated 8 Jul 2026); the company's 3 Nov and 17 Nov 2026 guidance of late 2027 is newer and more credible. (2) GLP-1 co-use: management said about 25% on the 3 Nov 2026 call; the 'up to 53%' figure comes from one real-world dataset in the 5 Nov 2026 liver-meeting release. The management figure is the better population estimate. (3) The Q3 release reports $961.8M of cash including $0.8M restricted cash; the record uses $961.0M (cash, equivalents and marketable securities from the 10-Q balance sheet). (4) The 10-K lists composition patent 7,452,882 expiring 12 Sep 2026 while the Orange Book shows 12 Sep 2027, which fits an interim patent term extension; which patent carries the final extension and its end date are unverified. (5) FGF21 Phase 3 biopsy timing: the H1 2027 dates come from 89bio and Akero releases of August 2025, before Roche and Novo Nordisk took over; ClinicalTrials.gov primary completion dates (February 2029 and February 2033) cover the outcomes follow-up and do not settle the biopsy readout timing. Treat both catalysts as estimates.\nLOSS OF EXCLUSIVITY: loeYear 2045.1 follows the latest Orange Book patents, which are method-of-use dosing patents. Substance and crystal-form patents end by Sep 2033. If generic challengers (eligible to file from 14 Mar 2028) defeat the dosing patents, the F2-F3 line's value falls by roughly a third. Medicare price negotiation from about 2033 is my inference from statute timing for a small molecule approved in 2024, not a company statement.\nVALUATION: With the corrected inputs I estimate equity value near $15.5B to $15.7B, or roughly $500 to $510 per diluted share, about 17% above the $429.75 price and below the $689 mean analyst target. The gap is inside the 50% tolerance, so no input was moved toward the price. My changes removed about $0.4B versus the draft: F4c approval probability 45% to 40% and launch 2029.0 to 2029.2, and lower peak sales for the three combination programs. Those three lines now carry slightly negative risk-adjusted value because risk-weighted development cost exceeds risk-weighted profit; the model does not capture their defensive value in extending the franchise beyond the resmetirom patents. The F2-F3 line (about $13.5B) dominates and rests on $4.5B peak sales held flat to 2045.\nUNVERIFIED: number of events and power for OUTCOMES; list price and ex-US sales (not disclosed); patent expiries for ervogastat, MGL-2086 and MGL-0795; whether ervogastat can be dosed once daily; J.P. Morgan 2027 attendance and all future earnings dates (estimated from prior-year dates); current Roche and Novo Nordisk guidance for FGF21 Phase 3 biopsy readouts; closing of the Novo Nordisk/Akero deal (announcement of 9 Oct 2025 opened, closing not opened); Phase 2 effect sizes of competing injectables; NATiV3 result (Inventiva still guided Q4 2026 on 23 Nov 2026 and ClinicalTrials.gov shows primary completion on 29 Sep 2026); the liquidity section of the 10-Q beyond Note 3 (page text truncated). The investor site (ir.madrigalpharma.com) returned HTTP 403, so the latest corporate deck was not opened. No published consensus peak sales was found; peak figures are bottom-up.\nLEFT OUT: six preclinical siRNA programs licensed from Ribo/Ribocure (February 2026; $60M upfront, up to $4.4B milestones, $4.0M milestone paid in Q3 2026), two early Pfizer assets, three exploratory assets, and small resmetirom studies (paediatric Phase 2 NCT07763015, post-transplant Phase 2 NCT07335601, heart failure with preserved ejection fraction Phase 1 NCT07830758, Phase 4 concomitant therapy NCT07848191). Milestones Madrigal owes licensors (up to about $7.4B across CSPC, Arrowhead, Ribo and Pfizer) and about $306M of drug-substance purchase commitments through 2029 are not captured by the model fields. MAESTRO-CSPH will cost several hundred million dollars into the early 2030s; only about $250M is charged to the F4c line.\nLEGAL: A former employee filed a Sarbanes-Oxley whistleblower retaliation complaint on 9 Oct 2026 (Charlton v. Madrigal, N.D. Illinois); the company disputes it and the allegations' substance was not found in the sources opened. Several law firms issued investor-investigation notices in November 2026 after the post-earnings share drop; no securities class action filing was found."
+  "researchNotes": "Full review on 25 Dec 2026 of a record first written in November 2026, from three fact files gathered that day (finances; the product on sale; drugs in trials). A second model checked it the same day; what it changed is in the last paragraph. SEC pages were read through a tool that returns extracts. The 10-Q's cost explanations, liquidity section and risk factors could not be opened, so silence on them is not proof of no change.\n\nWhat the market pays: 30.952M diluted shares x $456.09 = $14,117M, plus $350.0M of debt less $961.0M of cash = $13,506M. The model has $8,306M for Rezdiffra in F2-F3, $570M for cirrhosis, -$91M for ervogastat, -$101M for MGL-2086 and -$63M for MGL-0795: $8,620M, less $929M of spending outside the lines.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): F2-F3 $268.34 a share, cirrhosis $18.41, early drugs -$8.26, net cash $19.74. Model value $298.23 (-34.6% against the price); after costs $268.21 (-41.2%); stress test $225.01 (-50.7%); stress test after costs $184.96 (-59.4%). The old record gave $502.51, $467.38, $369.18 and $325.06.\n\nFrom the old value to the new, one change at a time: start $502.51; generics in F2-F3 in 2038, not 2045 $410.96; level sales $4,500M to $3,110M $335.67; generics in cirrhosis in 2038 $315.70; cirrhosis odds 40% to 35% $310.67; cirrhosis sales and trial cost $301.10; the three early drugs $298.44; share count $298.23.\n\nSensitivities, model value and value after costs, with the yearly spending held. Rezdiffra in F2-F3, the lead drug: sales halved $175.47 ($145.46 after costs); it is on sale, so a later launch and base-rate odds do not apply. The model value equals the price at level sales of $5,110M, the value after costs at $5,490M; with patents holding to 2045 (cirrhosis to 2042) at $3,958M and $4,261M. No sales outside the US $289.54 ($259.53 after costs). No yearly price slip after 2027 $321.12 ($291.11 after costs). The old record's $4,500M with generics in 2038 $407.95 ($377.93 after costs). Cirrhosis: failed, cost paid $269.45 ($239.44 after costs); at the 60% base rate $318.78 ($288.77 after costs); certain $351.67 ($321.66 after costs); a year later $293.30 ($263.29 after costs); sales halved $283.84 ($253.83 after costs). Every approval certain $352.40 ($322.39 after costs). Without the three early drugs $306.49 ($276.48 after costs). Discount rate 9%, the rate for a profitable company, $321.07 ($290.09 after costs); 12% $277.93 ($248.83 after costs). Yearly spending 20% higher $262.21 after costs, 20% lower $274.22. No raise is modelled.\n\nProfile: commercial_stage (10.5%), set by the second check; the draft had 9%. The rule gives 9% to a company that earns an operating profit before one-off items on its 2026 figures. The 2026 figures reported so far are nine months: an operating loss of $93.0M, and still a loss, of $2.7M, without $79.3M of licence upfronts and an $11.1M stock write-down. Only the third quarter made a profit, $56.0M. Upfronts fell in four of the five quarters to September 2026, the company says it may move in and out of profit, and its loan costs 8.5%. The tracker's other records in this position stay at 10.5% until a full year shows the profit (UroGen, Amarin, Ultragenyx). If the 2026 accounts, due in February 2027, show an operating profit before one-off items, the rule moves the company to 9%: $321.07 ($290.09 after costs). The old record used 10.5%.\n\nWhy the drug can fill two lines without double counting. A cirrhosis patient is in the cirrhosis line only if treated because of a new label. The chance that approval is lost is in F2-F3 sales only; the cirrhosis odds are in the cirrhosis line only. The Roche royalty is in the margins, once. The trial that must confirm F2-F3, MAESTRO-NASH, is in the company's research costs and so in the yearly spending, not in a line. MAESTRO-CSPH is in the cirrhosis line.\n\nCirrhosis cost, $360M (all my estimates; the company gives none): about $80M to finish OUTCOMES, $15M to file, and $265M for MAESTRO-CSPH, a trial of more than 2,000 patients that may cost about $400M in all, reduced because most is spent after 2029 and some would not be spent if OUTCOMES failed.\n\nWhich trial confirms approval. Management says either one is enough. The 10-K says approval may be withdrawn if the trials fail. A miss in cirrhosis alone would lose that use and leave the F2-F3 label to the 2028 result. No company statement on a miss was found.\n\nMedicare. A pill can be chosen seven years after approval. Rezdiffra was approved on 14 Mar 2024, a few weeks too late for the list of February 2031, so the first possible list is February 2032 with prices from 2034. The old record had 2033. The rule is from a search summary; the year is my derivation, and the law may change.\n\nThe lawsuit. On 9 Oct 2026 a former head of clinical development sued under the Sarbanes-Oxley whistleblower rules in federal court in Illinois. The 10-Q says the plaintiff had raised concerns about data and reporting before resigning in January 2026, and that the company disputes the claims. Press and law-firm notices say the complaint alleges that liver-injury data were held back, that some results could not be matched to source data, and that the review of outcomes was not independent. These are unproven, and the complaint itself was not opened. No FDA action and no filed shareholder class action were found. No value is taken off for it: if a regulator found the claims true, the withdrawal case, $112.64 ($82.63 after costs), is the nearest guide.\n\nAgainst the rest of the tracker. Arrowhead's record shows the same terms for the PNPLA3 drug. Viking's record assumes a class of $4B to $5B for this kind of drug and Rezdiffra as leader; here Rezdiffra reaches about $3,665M in F2-F3 before risks and $1,800M in cirrhosis if approved. Regeneron's record compares its own liver drug with $4,500M of peak sales and a 52% margin for Rezdiffra; the first figure is now $3,110M. Regeneron's 125,000 patients at $20,000 net would compete for the same people. The tracker's MASH pages say Arrowhead ran the PNPLA3 studies; Janssen did, and one was stopped. They also still list lanifibranor's result as due. The company has no row in the first-pass screen and no separate valuation by the tracker's owner.\n\nText only, no value: six gene-silencing programmes from Ribo, not yet in people ($60.0M upfront, up to $4.4B of milestones, $4.0M paid in Q3 2026); two early Pfizer drugs; small resmetirom studies in children, after liver transplant and in heart failure. About $305.9M of drug-substance purchases are committed through 2029; they are ordinary cost of sales.\n\nCorrections to the old record. It said no trigger for the November fall could be found; the lawsuit was in the 10-Q. It gave the cirrhosis patent as 2045; it is September 2042. It said Arrowhead ran the PNPLA3 studies. It said the size of the cirrhosis trial's assumed effect was not known; it is a hazard ratio of 0.5. It did not mention the pending patent extension or that Germany found no added benefit.\n\nNot found or not confirmed at a primary source: the Roche royalty tiers; the number of events needed in the cirrhosis trial; the cost of MAESTRO-CSPH; the split of any milestone; patent dates for the licensed drugs; sales by country; the German price; the final advice in England; grant of the patent extension; which patent it would apply to; list price (PDF only); Medicare's share of sales; how many patients leave after the first year; whether the third quarter's costs held the $4.0M Ribo milestone; the claims of the patents (titles, dates and descriptions were read, the claims were not); Wegovy's 2027 list price (a press summary); the exercise price of the lender's warrants.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the cost calculator and two patent pages). Three inputs changed. First, the discount rate is 10.5%, not 9%. The rule gives 9% to a company that earns an operating profit before one-off items on its 2026 figures, and the nine months reported show a loss on both counts ($93.0M, and $2.7M without one-off items). One profitable quarter is not a year, and the UroGen record, in the same position, stays at 10.5% until the full-year accounts show the profit. Second, yearly spending is $236M, not $161M. The draft's calculator run set all of the lines' development against today's costs, but $265M of the cirrhosis line's $360M is for MAESTRO-CSPH, a trial of more than 2,000 patients that starts in 2027, and the stand-ins for milestones owed are not running costs. With both taken out of the model's side, more of today's costs is left uncharged. The result is close to the $250M a year the old record kept. Third, the share count is 30.952M, not 30.954M: the lender's warrants are counted at the 15,103 net shares of the 10-Q's own diluted count, because their exercise price could not be confirmed. With those changes: model value $321.05 to $298.23 a share; after costs $299.92 to $268.21; stress test $241.37 to $225.01; stress test after costs $209.70 to $184.96. The read, Not cheap on closer look, stands: the price is above all four. Of the draft's three largest moves from the old record the check keeps two and reverses one. Kept: generics in early 2038. That is the date of a real protection, the 2033 patent with the 1,594 days asked for, and the tracker counts an extension once a request is on record. The check read the patent pages and added three things: this patent covers a crystal form and a way of making the compound, so it is weaker than a compound patent; the 2045 dosing patent was first filed five weeks before approval; and September 2031 is the earliest a generic could be sold. Kept: level sales of $3,110M. The check rebuilt the path from reported patients (55,850 at 30 Sep 2026, about 6,850 added in the third quarter), 25% leaving a year and $30,900 a patient in 2027: $2,306M in 2027 against about $2.2B expected by analysts, and about $3,665M a year in the early 2030s before the two risks, at the low end of published peaks of $3.5B to $5.5B. Reversed: the rate, as above. Also checked and kept: cash of $960.966M and debt of $350M; the cirrhosis odds of 35% (the check redid the arithmetic: 87 to 117 events are needed to show a halving, and a true cut of 30% would succeed about four times in ten); its $1,800M of sales and $360M of cost; the 20% odds that both outcome trials fail (the check's own figure is about 21%); the three early drugs; no raise. Not confirmed from a primary source: the claims of the patents; which patent the extension will be applied to; the hazard ratio the cirrhosis trial is sized for, the 2027 discount range and the remark that either trial is enough for full approval (call transcripts); Germany's finding and England's draft advice (search summaries); the cost of MAESTRO-CSPH and the split of every milestone owed (estimates)."
  },
  {
   "rank": 23,
@@ -40831,70 +40836,53 @@ window.BT.companies = [
   "factChecked": true,
   "list": "value",
   "valueCase": {
-   "whyCheap": "Ardelyx cut 2026 IBSRELA guidance from $410-430M to $350-370M on 2026-08-06 and withdrew XPHOZAH long-term guidance; IBSRELA growth has slowed to 23% year over year, and 2026 operating expense of just under $500M roughly equals revenue, so nine-month operating income is about -$41M. Gross-to-net is rising (10-Q: $172.5M of provisions against $337.0M of nine-month net product sales; management reportedly said 31.7% in Q3, up from 30.6%, and declined to comment on 2027), and binders lose their add-on payment on 2027-01-01, which leaves XPHOZAH's outlook open. A securities class action (Broadwater v. Ardelyx, filed 2026-09-17) and a derivative suit (filed 2026-10-13) are now confirmed in the 10-Q, alongside $250M of secured term debt and the chief commercial officer's August departure.",
+   "whyCheap": "It is cheap only before costs. The price puts $815M on the drugs ($840M of market value on diluted shares, plus $260.8M of loans, less $285.3M of cash). The model gives them $997M, but $556M once the uncharged costs, worth $441M, are taken off. The shares fell in August 2026, when payers' controls cut the year's IBSRELA guidance by $60M, and growth has slowed each quarter since the start of the year.",
    "marketFears": [
-    "IBSRELA plateaus near $450M because payer prior authorization keeps limiting new starts; model value at a $450M peak is $4.08 before overhead and about $2.84 after it",
-    "Gross-to-net keeps rising (reportedly 31.7% in Q3 2026 from 30.6%; management reportedly expects low to mid 30s for 2026 and would not comment on 2027), so volume growth does not reach net sales",
-    "The cost base near $500M a year stays in place, so margin sits nearer 30% than 45%; model value with all margins at 30% is $3.49",
-    "XPHOZAH shrinks or stalls once binders move into the ESRD base rate on 2027-01-01; Q3 sales fell about 9% from Q2 (management reportedly blamed order timing) and long-term guidance is withdrawn",
-    "ACCEL fails in 2H 2027 or tenapanor's modest IBS-C effect caps the franchise (model value $4.99 if the CIC line is zero)",
-    "Management credibility: guidance cut by $60M about three months after it was reaffirmed, chief commercial officer gone, securities class action covering 2025-01-13 to 2026-08-06 now filed",
-    "First 2027 guidance in late February 2027 comes in below the roughly $608M consensus revenue, which looks stale"
+    "Payers keep blocking new IBSRELA patients, so sales stop near today's level",
+    "Bigger rebates eat the growth: 33.9% of gross sales went in nine months, 30.7% a year earlier",
+    "Cheap Linzess from 2027 and its copies from 2029",
+    "XPHOZAH shrinks inside the fixed dialysis payment",
+    "Fewer staff means fewer sales"
    ],
    "trapRisks": [
-    "The model credits a 45% margin from 2027 while actual operating profit is about breakeven; my estimate of the shortfall through 2032 is about $250-330M present value ($0.95-1.25 a share), which takes the base from $5.19 to $3.95-4.25. If costs grow 3% a year instead of staying flat the shortfall roughly doubles and the gap disappears (side calculation, not model output)",
-    "IBSRELA peak of $450M with IBSRELA margin of 30% gives exactly the share price ($3.08, 0% gap); with all margins at 30% it gives $2.75 (-11%). Neither needs an extreme assumption",
-    "Generic linaclotide (licensed from 2029-03-31, secondary source) and payer step edits cap IBSRELA and CIC before the 2033 composition patent expires",
-    "A patent challenge is possible at any time (the NCE-1 date passed in September 2023); loss of exclusivity two years early gives $4.08 and three years early for all products gives $3.10. No Paragraph IV filing was found, but FDA's list could not be read",
-    "Share count grows: stock compensation is $15.1M a quarter (about 7% to 8% of market value a year); 3% a year share growth for five years gives $4.47, and selling the full $100M ATM at $3.08 gives $4.96 (cash kept) or $4.62 (cash spent)",
-    "ACCEL fails and the CIC line is worth nothing ($4.99), or succeeds with only about four years of patent life after launch",
-    "Securities class action (Broadwater, D. Mass. 26-cv-14270) and derivative suit (Marti v. Raab): no loss estimate and no accrual in the 10-Q",
-    "$250M secured term loan ($260.8M due 2030-07-01) carries a revenue-plus-cash covenant and a subjective material-adverse-change clause; not close to binding today"
+    "IBSRELA stays at today's $385M a year: $3.34 ($1.09 after costs).",
+    "The savings do not come: $1.34 after costs.",
+    "Copies arrive two years early: $3.00 ($1.42 after costs).",
+    "Costs outside the drug lines run ten years, not five: $1.18 after costs.",
+    "The loans are secured on almost all assets except patents and let lenders call them on a material adverse change."
    ],
-   "financing": "Confirmed: cash and investments $285.3M at 2026-09-30 (Q3 release and 10-Q); nine-month operating cash use $36.5M and Q3 operating cash flow about +$2.2M; term loan principal $250.0M with $260.8M due 2030-07-01; $50M Term G option open to 2026-12-20; $100M at-the-market program unused at 2026-09-30; automatic shelf on file since November 2025. The EDGAR filing list shows no 424B5, S-3 or financing 8-K after the 2026-11-03 10-Q (latest filing is a Schedule 13G on 2026-11-17), so no financing since the quarter. The company gave no runway statement in the release; the 10-Q liquidity paragraph could not be read. Management reportedly said on the Q3 call that it still expects profitability in 2027 (third-party transcript). No near-term raise looks needed, but the cash is matched by debt, so net cash is about zero.",
+   "financing": "No new shares are assumed. My cash schedule from $285.3M at 30 Sep 2026 takes the modelled sales less 2.7% cost of sales, cash costs of $373M a year (before stock pay, after the savings) growing 3% a year, $20M of interest, $20M a year for stock and receivables (my allowance), and the $12M charge at the end of 2026. Interest earned and tax are left out. Cash at year end: 2026 $281M; 2027 $369M; 2028 $485M; 2029 $632M; 2030 $539M, after repaying $260.8M in July 2030. With costs flat it is $631M at the end of 2030. This fits the company's statements: at least one year of cash and a profit in 2027. The loan covenant asks for six months of sales plus cash of at least $250.0M; sales alone were $243.6M. $100.0M of shares could be sold under the at-the-market programme.",
    "closesGap": [
     {
-     "event": "Preliminary Q4 and full-year 2026 net product sales (date estimated)",
-     "date": "2027-01-11"
+     "event": "Preliminary 2026 sales, around the January conference",
+     "date": "2027-01-14"
     },
     {
-     "event": "Q4 2026 results and first 2027 guidance (date estimated)",
+     "event": "First 2027 guidance (my estimate of the date)",
      "date": "2027-02-22"
     },
     {
-     "event": "Q1 2027 results: IBSRELA growth off the $70.1M Q1 2026 base",
-     "date": "2027-04-30"
-    },
-    {
-     "event": "Q2 2027 results: operating profit and IBSRELA above $105M",
+     "event": "Second-quarter 2027 results (my estimate)",
      "date": "2027-08-05"
     },
     {
-     "event": "ACCEL Phase 3 topline in chronic idiopathic constipation (2H 2027 guided)",
+     "event": "ACCEL result (second half of 2027)",
      "date": "2027-10-01"
-    },
-    {
-     "event": "CIC sNDA submission (estimated)",
-     "date": "2028-02-15"
-    },
-    {
-     "event": "Q4 2027 results and 2028 guidance (date estimated)",
-     "date": "2028-02-22"
     }
    ],
-   "verdict": "Cheap for a reason",
-   "verdictReason": "The model gives $5.19 a share (+68%), but it applies a 45% margin from 2027 while the company is near breakeven; charging about $330M for the cost base it actually carries cuts this to $3.95 (+28%), and the $450M IBSRELA plateau the record itself names gives $4.08 before that charge and $2.84 (-8%) after it. Slowing IBSRELA growth, rising gross-to-net and a cost base near $500M are the stated reason for the price, and they account for most of the gap."
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "The model value is $3.85 a share, +22% against $3.16, but $2.19 (-31%) after costs. The stress test gives $2.85 (-10%), and $1.20 (-62%) with the costs as well. To match the price after costs IBSRELA would need a peak of about $600M, 56% above today's rate and 6.6% of prescriptions in its market. That is not out of reach, and if the tablet patents keep copies out to 2041 the value after costs is $4.35; they would need about a 45% chance of doing so for the value after costs to reach the price, and the record allows them one in four at most. Neither is what the evidence now points to."
   },
   "longTermAssets": {
    "checked": true,
    "grade": "Solid",
-   "anchorAsset": "IBSRELA (tenapanor) for IBS-C",
-   "reason": "IBSRELA is approved with two positive Phase 3 trials (placebo-adjusted responder gain of 8 to 13 points), Q3 2026 sales of $96.3M (up 23% year over year, $385M run-rate), and is wholly owned in the US with no royalties owed (modeled margin about 45%). The weaknesses are a modest effect in a crowded constipation market (Linzess, Trulance, generic lubiprostone, generic linaclotide licensed from 2029-03-31 per a secondary source), a composition patent that runs only to Aug 2033 (2041-42 formulation patents are untested), and a second leg that is not yet proven: XPHOZAH is the same molecule at about $117M run-rate under bundle pressure, and the CIC indication is still in Phase 3.",
-   "exclusivityThrough": "2033",
+   "anchorAsset": "IBSRELA (tenapanor)",
+   "reason": "An approved drug with two positive controlled trials, still growing, wholly owned with no royalty, and protected by a molecule patent to August 2033, past the 2032 line below which the grade would be Short-lived. The clear weakness is that everything rests on one molecule. It is a close call: the effect is modest (8 and 13 points over placebo), payers prefer cheaper rivals, and XPHOZAH is stuck in a fixed payment. A slide in IBSRELA sales would make it Short-lived.",
+   "exclusivityThrough": "August 2033 (April 2034 for XPHOZAH); 2041 to 2042 if the tablet patents hold",
    "threats": [
-    "Generic linaclotide entry from 2029-03-31 (secondary source) plus payor step edits, prior authorization and rising gross-to-net (reportedly 31.7% in Q3, up from 30.6%) could cap IBSRELA near $450M instead of the $700M modeled peak.",
-    "The composition-of-matter patent expires Aug 2033 and the 2041-42 formulation patents are untested (the 2041 patent's issuance is unconfirmed), so a Paragraph IV challenge or no extension would end exclusivity about seven years into the ten-year window; no challenge has been found, but the FDA list could not be read.",
-    "XPHOZAH faces the ESRD bundle (phosphate binders move into the base rate on 2027-01-01) and diarrhea-limited tolerance, and the ACCEL CIC Phase 3 (2H 2027, about 50% approval probability) could fail, leaving a single-molecule franchise carrying a cost base just under $500M a year and $250M of secured debt due 2030."
+    "Payers' controls and rebates",
+    "Linzess at a Medicare price of $136 a month, then its copies from March 2029",
+    "Copies of tenapanor from 2033 if the tablet patents fail or are avoided"
    ]
   },
   "gapCase": {
@@ -40965,7 +40953,7 @@ window.BT.companies = [
    "dilutionPct": 3,
    "resolved12Pct": 20,
    "resolved24Pct": 30,
-   "newsSince": "On 3 Dec 2026 Ardelyx announced a reorganization: about 20% of staff cut by 31 Dec 2026, a one-time charge of about $12M in Q4 2026, and operating savings of about $50M to $60M a year. The $3.20 value after costs in this case was worked out on 29 Nov 2026 and does not count it. One unreviewed estimate of 14 Dec 2026: $50M a year saved to mid-2033 is worth about $244M today at the model's 10.5% rate, which would cut the cost the model does not charge from about $495M to about $251M; less the $12M charge, that adds about $0.87 a share and would put the value after costs near $4.07. The events, odds and ranks of this case were not re-run, and fewer staff could also slow sales. Before that: none found as of 2026-11-29. EDGAR shows nothing after the 2026-11-03 10-Q and 8-K except a Schedule 13G dated 2026-11-17 and six Form 4 filings dated 2026-11-20. There is no 424B5, S-3 or financing 8-K, and no event date has moved. The Q3 release said U.S. Patent No. 12,788,750 (formulations expiring 2041-12-06) was scheduled to issue on 2026-11-10, but this is unconfirmed.",
+   "newsSince": "Full review, 25 Dec 2026: the model value moved from $5.19 to $3.85 a share and the value after costs from $3.20 to $2.19; the figures in this case predate the review. On 3 Dec 2026 Ardelyx announced a reorganization: about 20% of staff cut by 31 Dec 2026, a one-time charge of about $12M in Q4 2026, and operating savings of about $50M to $60M a year. The $3.20 value after costs in this case was worked out on 29 Nov 2026 and does not count it. One unreviewed estimate of 14 Dec 2026: $50M a year saved to mid-2033 is worth about $244M today at the model's 10.5% rate, which would cut the cost the model does not charge from about $495M to about $251M; less the $12M charge, that adds about $0.87 a share and would put the value after costs near $4.07. The events, odds and ranks of this case were not re-run, and fewer staff could also slow sales. Before that: none found as of 2026-11-29. EDGAR shows nothing after the 2026-11-03 10-Q and 8-K except a Schedule 13G dated 2026-11-17 and six Form 4 filings dated 2026-11-20. There is no 424B5, S-3 or financing 8-K, and no event date has moved. The Q3 release said U.S. Patent No. 12,788,750 (formulations expiring 2041-12-06) was scheduled to issue on 2026-11-10, but this is unconfirmed.",
    "objection": "A good outcome mostly confirms what the model already assumes (2027 sales of about $544M against a good bar near $545M), so it narrows the gap only if costs also stop growing, and costs rose 24% in 2025 and about 10% in 2026 while Q3 2026 revenue rose $17.4M with operating income slightly lower. The rest of the discount depends on a $700M IBSRELA peak after 2029 that no 2027 event tests, and a bad outcome (about $2.0 to $2.2 a share) costs more than a good one gains (about $3.75 to $4.0 against $3.08).",
    "sources": [
     {
@@ -41025,18 +41013,44 @@ window.BT.companies = [
     }
    ]
   },
-  "spending": null,
-  "pipelinePromise": null,
+  "spending": {
+   "date": "2026-12-25",
+   "checked": true,
+   "annualUSDm": 112,
+   "annualBasis": "$112M a year, from the tracker's cost calculator, by the README's rule for companies with drugs on the market. Costs $446.8M: research plus selling and overhead of $488.2M for 2026 ($369.1M in nine months plus the third quarter's $119.1M again, which fits the company's \"below $500 million\"), less $55M for the savings announced on 3 Dec 2026 ($50M to $60M a year), plus $13.6M of cost of product sales. Sales $501.8M: both products, third quarter x 4. Partner supply, its cost and licence income are left out. Operating result $55M. At today's sales the model credits $201M of profit before tax and charges $13M for ACCEL in the next twelve months, so $133M a year is not charged. Year by year: $133M in 2026, $123M in 2027, $99M in 2028, $83M in 2029, $73M in 2030, $72M in 2031 with costs flat (present value $369M); $133M in 2026, $130M in 2027, $119M in 2028, $116M in 2029, $120M in 2030, $133M in 2031 with costs growing 3% a year ($487M). The midpoint, plus the one-off charge of $12M, is $440M. Other bases: savings of $50M $117M a year and $2.11; of $60M $106M a year and $2.28; none $169M a year and $1.34; the third quarter x 4 with $55M saved $99M a year and $2.38. Without stock pay ($59.7M) $50M a year and $3.10. 20% more or less: $1.85 and $2.52. Loan interest is not in it.",
+   "untilYear": 2031.9,
+   "untilBasis": "The rule's five-year limit. The gap is still open then: $72M a year with costs flat and $133M with costs growing. Charged at the same rate to 2036.9 the value after costs would be $1.18.",
+   "raiseUSDm": 0,
+   "raiseBasis": "No raise. In the cash schedule in the value case cash is lowest at $281M and is $539M at the end of 2030 after the loans are repaid. The company says its cash covers at least a year and expects a profit in 2027."
+  },
+  "pipelinePromise": {
+   "date": "2026-12-25",
+   "checked": true,
+   "grade": "Early signal",
+   "assetId": "tenapanor-cic",
+   "drug": "tenapanor",
+   "indication": "Chronic idiopathic constipation in adults",
+   "stage": "Phase 3",
+   "evidence": "None in this condition. In two controlled trials in irritable bowel syndrome with constipation, the bowel-movement part of the response was 47% against 33% and 34% against 29% on placebo. The label says lasting responders were also more common on drug in both, without figures.",
+   "vsStandard": "Linzess, Trulance and Motegrity are approved here with gains of 4 to 18 points on the measure ACCEL uses. Nothing suggests tenapanor is better; it would be another option after they fail.",
+   "mechanism": "Proven in people: blocking NHE3 in the gut keeps water in the stool. FDA has approved the same tablet for a related condition.",
+   "path": "ACCEL result in the second half of 2027, filing in the first half of 2028, approval and launch about early 2029 (my estimates after the first).",
+   "risk": "One trial, a harder measure than before, and little more than four years on sale before the molecule patent ends. After its costs the line is worth $3M in the model.",
+   "provesIt": {
+    "event": "ACCEL Phase 3 result",
+    "date": "2027-10-01"
+   }
+  },
   "ticker": "ARDX",
   "name": "Ardelyx Inc.",
   "exchange": "Nasdaq",
   "hq": "Waltham, Massachusetts",
   "website": "https://ardelyx.com",
   "status": "independent",
-  "statusNote": "No acquisition, merger or tender offer found. Checked the 10-Q (filed 2026-11-03), the EDGAR 8-K list (latest 8-K 2026-11-03), and the stocktitan and finviz headline lists through 2026-11-25 (latest company item: Jefferies conference notice 2026-11-10). Law-firm securities-suit notices appear on finviz from Sep to Nov 2026; no filed case confirmed from a primary source. Ticker ARDX confirmed on the Nasdaq Global Market (10-Q cover).",
+  "statusNote": "No merger, takeover offer or strategic review was found. SEC filing list read on 25 Dec 2026: the only 8-Ks since 30 September are the third-quarter results (3 Nov) and the reorganization (3 Dec). A securities class action (filed 17 Sep 2026) and a derivative suit (13 Oct 2026) are pending and unproven.",
   "profile": "commercial_stage",
   "oneLiner": "Ardelyx sells two US drugs built on one molecule, tenapanor: IBSRELA for irritable bowel syndrome with constipation (IBS-C) and XPHOZAH for high phosphate in dialysis patients.",
-  "whyOnList": "The stock is down 44% in a year after the August 2026 cut to IBSRELA guidance ($410-430M to $350-370M) and the withdrawal of XPHOZAH long-term guidance, yet it trades at about 1.6x 2026 consensus revenue with near-zero net cash and a positive Q3 operating income of $4.0M. Q4 2026 results with first 2027 guidance (late Feb 2027) and the ACCEL Phase 3 readout in chronic idiopathic constipation (2H 2027) decide whether IBSRELA growth re-accelerates. The corrected model gives about $5.1 a share against $3.08.",
+  "whyOnList": "Full review on 25 Dec 2026. At $3.16 (the 24 Dec 2026 close) the market value is $794M, or $840M with stock units and options in the money. With $260.8M of loans and $285.3M of cash, that puts $815M on IBSRELA, XPHOZAH and one trial in chronic constipation. The model gives them $997M, or $3.85 a share (+22%), and $2.19 (-31%) after the costs that the drug lines leave out. The shares fell in August 2026, when payers' controls forced a cut in the IBSRELA sales guidance. The next tests are the first 2027 guidance, about late February, and the trial result in the second half of 2027.",
   "therapeuticAreas": [
    "Gastroenterology",
    "Nephrology"
@@ -41045,238 +41059,186 @@ window.BT.companies = [
    "price": 3.16,
    "priceDate": "2026-12-24",
    "marketCapUSDm": 794,
-   "sharesBasicM": 251.37,
+   "sharesBasicM": 251.373,
    "sharesDilutedM": 265.7,
-   "sharesNote": "Basic 251,372,553 shares at 2026-10-27 (10-Q cover); 3.08 x 251.37 = $774.2M, which matches stockanalysis.com. Diluted adds 13.29M unvested RSUs (10-Q Note 11) and about 1.0M net shares from in-the-money options (estimate: 26.88M options carry a $5.68 average strike, above the price, so only low-strike legacy grants such as the $0.99 grants count; the in-the-money count is not disclosed). No pre-funded warrants or convertible notes found in the 10-Q text read. The $100M ATM program with Jefferies had sold no shares at 2026-09-30, and no later financing appears in the 8-K list or headline lists, so no new shares are included.",
+   "sharesNote": "Basic: 251,372,553 shares at 27 Oct 2026 (10-Q cover); x $3.16 = $794.3M. Diluted 265.7M: basic, plus 13.29M unvested stock units, plus about 1.0M net shares from options. The options (26.88M at $5.68 on average) are mostly under water. The 1.0M is my estimate, because the filing does not say how many are in the money; every 1M more takes about $0.01 off the value per share. No warrants, preferred shares or convertible notes. The $100.0M at-the-market programme was unused at 30 Sep 2026.",
    "cashUSDm": 285.3,
    "cashDate": "2026-09-30",
-   "debtUSDm": 288,
-   "debtNote": "SLR Investment term loans: $250.0M principal (Terms A-F and H; SOFR plus 4.55% with a 3.50% SOFR floor; matures 2030-07-01) plus about $10.8M of final fees, $260.8M due at maturity per the 10-Q (consistent with $252.4M carrying value plus $5.6M unaccreted final fee and issuance costs), plus the $27.2M deferred royalty obligation to HCR (carrying value; repaid from Kyowa Kirin royalties). Term G ($50M, draw by 2026-12-20) is undrawn and excluded. Lease liabilities of about $4.0M excluded. No convertible notes. Stockanalysis shows $283.6M (carrying values plus leases).",
+   "debtUSDm": 260.8,
+   "debtNote": "$260.8M: what is due on the SLR term loans on 1 Jul 2030, which is $250.0M of principal and $10.8M of final fees (10-Q; carried at $252.4M). Interest is 4.55% plus the greater of one-month SOFR and 3.50%, so at least 8.05%, about $20M a year. It is not in the value. A further $50.0M could be drawn until 20 Dec 2026; no draw had been reported by 25 Dec 2026. One would add the same amount to cash and to debt. Left out: the $27.2M royalty obligation to HCR. It is repaid only from Kyowa Kirin's royalties and milestones in Japan, which this record counts for nothing. The earlier record deducted it without counting the royalties; doing so would take off $0.10 a share. Leases of $4.0M are also left out.",
    "quarterlyOpexUSDm": 123.6,
-   "runwayGuidance": "No runway statement in the release, but on the Q3 2026 call the CFO reportedly said profitability is still expected in 2027 and that cash and revenue fund operations and the pipeline (third-party transcript, secondary)",
+   "runwayGuidance": "The 10-Q says cash and investments at 30 Sep 2026 cover at least one year. The company expects profitability in 2027 (releases of 3 Nov and 3 Dec 2026) without saying on which measure. The third-quarter costs of $123.6M include $15.1M of stock pay; operations brought in about $2.2M in the quarter and used $36.5M over nine months.",
    "ltmRevenueUSDm": 468.2,
    "consensusPriceTargetUSD": 12.5,
-   "analystRatingSummary": "11 analysts: 10 Strong Buy, 1 Buy, 0 Hold, 0 Sell; mean target $12.50, median $12.00, range $8-$18 per stockanalysis.com, Nov 2026. Finviz shows 9 analysts (8 Buy, 1 Hold) with the same $12.50 mean; last rating action on finviz was Ladenburg Thalmann resuming at Buy, $16 target, on 2026-06-16.",
+   "analystRatingSummary": "11 analysts (StockAnalysis, read in November 2026, secondary, not refreshed): 10 Strong Buy, 1 Buy; average target $12.50, range $8 to $18.",
    "week52High": 8.4,
    "week52Low": 2.8
   },
   "valuation": {
    "discountRatePct": 10.5,
    "otherAssetsUSDm": 0,
-   "otherAssetsNote": "None counted. Kyowa Kirin (Japan) royalties are sold to HCR and sit in debt. Fosun China royalties (mid-teens to 20%, first sales March 2026) and supply revenue are small and are not valued separately. The $1.0B accumulated deficit implies tax-loss carryforwards that the model's flat 21% tax ignores (unvalued upside)."
+   "otherAssetsNote": "None counted. Japan: royalties are sold to HCR. China: Fosun began selling in March 2026; Ardelyx's licence income from it was $0.3M in nine months, and up to $100.0M of milestones have no dates or disclosed triggers. Canada ended on 31 Mar 2026. The TGR5 compounds licensed to METiS (up to $243.0M of milestones and a mid-single-digit royalty) have shown no news. Tax: the model taxes every line at 21%; Ardelyx makes losses and pays little tax. It calls its past tax losses \"substantial\" (10-K); their size was not found and the tracker does not value them."
   },
   "thesis": {
    "bull": [
-    "IBSRELA keeps growing: sales rose from $86.2M in Q2 to $96.3M in Q3 2026 (up 12% sequentially), and a path to $650-750M leaves room against the management goal of $1B in annual revenue, which management says remains.",
-    "Q3 2026 operating income was $4.0M on $127.7M of revenue; with 2026 operating expense capped below $500M, extra sales drop through at a high incremental margin (cost of goods is about 4% of revenue).",
-    "ACCEL (n about 692, three doses) succeeds in chronic idiopathic constipation, opening a second IBSRELA indication with an sNDA filing in early 2028.",
-    "Net debt is about zero ($285.3M cash vs $288.0M debt and royalty obligation), so enterprise value of about $777M is about 1.6x 2026 consensus revenue of $482M.",
-    "Formulation patents expiring Dec 2041 (US 12,788,750, issuance scheduled 2026-11-10, not confirmed) and Nov 2042 (US 12,539,299) could extend exclusivity well past the Aug 2033 composition-of-matter expiry if upheld."
+    "IBSRELA sales were $96.3M in the third quarter, up 23% on the year, and management keeps a $1 billion goal, though no longer with a date.",
+    "Operations earned $4.0M in the third quarter, before a cut of about 20% of staff that should save $50M to $60M a year.",
+    "Two patents on the tablet run to 2041 and 2042. If they keep copies out the model value is $6.01 ($4.35 after costs).",
+    "Cash of $285.3M is a little above the $260.8M due in 2030, and no new shares are needed on this model.",
+    "The chronic constipation trial is full, with 737 patients and three doses."
    ],
    "bear": [
-    "IBSRELA year-over-year growth slowed each quarter from Q4 2025 to Q3 2026 (61%, 58%, 33%, 23%) and could plateau near $450M if payors keep tightening step edits and prior authorization.",
-    "XPHOZAH fell sequentially to $29.2M in Q3, long-term guidance was withdrawn, the D.C. Circuit affirmed dismissal of the CMS suit on 2026-06-26, and from 2027-01-01 phosphate binders move into the ESRD base rate while a hyperphosphatemia quality measure starts in payment year 2029.",
-    "Operating expenses near $500M leave thin margins; $250M of secured term debt carries a six-month revenue-plus-cash covenant and a subjective material-adverse-change clause and matures 2030-07-01.",
-    "Tenapanor's IBS-C effect is modest (placebo-adjusted responder gain 8-13 points) and diarrhea leads to 7.6% discontinuation for any adverse reaction (6.5% for diarrhea), so ACCEL could miss.",
-    "Management credibility is damaged: guidance cut by $60M about three months after reaffirming, the chief commercial officer resigned effective 2026-08-28, officers sold shares at $3.86 on 2026-08-21, and law firms are soliciting securities-suit plaintiffs."
+    "IBSRELA growth has slowed each quarter of 2026: 58%, 33%, 23%. Payers demand more paperwork before new patients can start.",
+    "After the costs that the drug lines leave out the value is $2.19, below the price.",
+    "Rivals are getting cheaper. Linzess cut its list price by about half in January 2026, Medicare will pay $136 a month for it from January 2027, and copies are licensed from March 2029.",
+    "XPHOZAH lost Medicare Part D cover in 2025 and the lawsuit over it in June 2026. Its long-term sales target is withdrawn.",
+    "The molecule patent ends in August 2033. Both products and the trial rest on this one molecule."
    ],
-   "keyDebate": "Can IBSRELA keep growing toward $650-750M despite payor step edits, or does it stall near $450M?"
+   "keyDebate": "Can IBSRELA keep growing past today's $385M a year while payers tighten and rivals cut prices? The price needs about $600M once all costs are counted."
   },
   "catalysts": [
    {
-    "date": "2026-12-20",
-    "windowEnd": "2026-12-20",
-    "dateLabel": "20 Dec 2026",
+    "date": "2027-01-01",
+    "windowEnd": "2027-01-01",
+    "dateLabel": "1 Jan 2027",
     "certainty": "fixed",
-    "event": "Last date to draw the optional $50M Term G loan under the SLR facility.",
-    "assetId": null,
-    "type": "Other",
-    "importance": "low",
+    "event": "Medicare's price of $136 a month for Linzess, IBSRELA's main rival, takes effect",
+    "assetId": "ibsrela-ibs-c",
+    "type": "Policy",
+    "importance": "medium",
     "posPct": 50,
-    "winLooksLike": "Company lets the option lapse because operating cash flow covers needs, or draws it to extend runway; either shows no equity raise is needed.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
+    "winLooksLike": "IBSRELA keeps its coverage and new starts through the first half of 2027. The gap in price gives payers a reason to steer patients to Linzess (my inference).",
+    "sourceUrl": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
    },
    {
     "date": "2027-01-01",
     "windowEnd": "2027-01-01",
     "dateLabel": "1 Jan 2027",
     "certainty": "fixed",
-    "event": "CY2027 ESRD payment rule (final rule published 2026-10-30) takes effect: phosphate binders leave the separate add-on payment (TDAPA) and move into the ESRD base rate (+$12.85 per treatment); oral-only drugs such as XPHOZAH stay in the bundle with no separate payment.",
+    "event": "The 2027 dialysis payment rule starts: phosphate binders lose their separate add-on payment and move into the base rate ($12.85 of $297.52)",
     "assetId": "xphozah-hyperphosphatemia",
-    "type": "Other",
-    "importance": "medium",
+    "type": "Policy",
+    "importance": "low",
     "posPct": 50,
-    "winLooksLike": "XPHOZAH quarterly sales hold at or above the $29.2M Q3 2026 level through Q1 and Q2 2027 as binders lose their add-on payment.",
-    "sourceUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
+    "winLooksLike": "XPHOZAH holds at or above $29M a quarter. It never had the add-on, so the effect is indirect.",
+    "sourceUrl": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
    },
    {
-    "date": "2027-01-11",
-    "windowEnd": "2027-01-15",
-    "dateLabel": "Mid-Jan 2027",
-    "certainty": "estimated",
-    "event": "Preliminary unaudited Q4 and full-year 2026 net product sales and year-end cash, likely 8-K around the January healthcare conference (prior years: 2026-01-08 and 2025-01-13; not announced for 2027).",
+    "date": "2027-01-14",
+    "windowEnd": "2027-01-14",
+    "dateLabel": "14 Jan 2027",
+    "certainty": "fixed",
+    "event": "Presentation at a January healthcare conference. Preliminary yearly sales came by 8-K on 8 Jan 2026 and 13 Jan 2025 (the earlier record), so those for 2026 may come a few days before it; none is announced",
     "assetId": "ibsrela-ibs-c",
     "type": "Commercial update",
     "importance": "medium",
     "posPct": 55,
-    "winLooksLike": "Q4 IBSRELA sales at or above about $97M (the low end of the guide implies $97M and the midpoint $107M) and year-end cash above $270M.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000003/ardx-20260108.htm"
+    "winLooksLike": "Fourth-quarter IBSRELA sales of $97M or more, which the low end of guidance needs.",
+    "sourceUrl": "https://www.stocktitan.net/news/ARDX/ardelyx-to-present-at-the-45th-annual-j-p-morgan-healthcare-q9kacv2r7f2s.html"
    },
    {
     "date": "2027-02-22",
     "windowEnd": "2027-02-26",
-    "dateLabel": "Late Feb 2027",
+    "dateLabel": "Late February 2027 (my estimate, from last year)",
     "certainty": "estimated",
-    "event": "Q4 and full-year 2026 results with first 2027 guidance (date not announced; prior Q4 releases were 2026-02-19 and 2025-02-20, so the draft's 2027-02-24 is an unverified seed date).",
+    "event": "Fourth-quarter 2026 results and the first guidance for 2027",
     "assetId": "ibsrela-ibs-c",
-    "type": "Commercial update",
+    "type": "Financial results",
     "importance": "high",
-    "posPct": 55,
-    "winLooksLike": "2026 IBSRELA at or above the $350-370M guide, 2027 total revenue guidance near the roughly $608M consensus, XPHOZAH stable above $29M a quarter, and a restored timeline for the $1B IBSRELA goal.",
-    "sourceUrl": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+    "posPct": 50,
+    "winLooksLike": "IBSRELA guided to about $402M or more, the level in the model, with total costs near $450M.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
+   },
+   {
+    "date": "2027-03-25",
+    "windowEnd": "2027-03-25",
+    "dateLabel": "25 Mar 2027",
+    "certainty": "fixed",
+    "event": "FDA date for Unicycive's oxylanthanum carbonate, a rival phosphate drug refused twice before",
+    "assetId": "xphozah-hyperphosphatemia",
+    "type": "Competitor decision",
+    "importance": "low",
+    "posPct": 40,
+    "winLooksLike": "For Ardelyx: another refusal. The rival is a binder and would sit in the same dialysis payment.",
+    "sourceUrl": "https://finviz.com/news/405124/unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonate-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027"
    },
    {
     "date": "2027-04-30",
     "windowEnd": "2027-05-06",
-    "dateLabel": "Late Apr to early May 2027",
+    "dateLabel": "Late April to early May 2027 (my estimate)",
     "certainty": "estimated",
-    "event": "Q1 2027 results (Q1 2026 was released 2026-04-30; Q1 is seasonally weak: Q1 2026 operating loss was $32.8M on $94.5M revenue).",
+    "event": "First-quarter 2027 results, the seasonal low",
     "assetId": "ibsrela-ibs-c",
-    "type": "Commercial update",
+    "type": "Financial results",
     "importance": "medium",
-    "posPct": 55,
-    "winLooksLike": "IBSRELA year-over-year growth re-accelerates above 25% off the $70.1M Q1 2026 base and the Q1 operating loss narrows.",
-    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
-   },
-   {
-    "date": "2027-05-15",
-    "windowEnd": "2027-06-30",
-    "dateLabel": "H1 2027",
-    "certainty": "estimated",
-    "event": "Topline results of the completed Phase 3 trial of tenapanor in IBS-C ages 12 to under 18 (NCT05643534, n=180, primary completion 2026-08-20; no results posted as of the 2026-09-22 record update; no timing guided).",
-    "assetId": "ibsrela-ibs-c",
-    "type": "Phase 3 readout",
-    "importance": "low",
-    "posPct": 55,
-    "winLooksLike": "Placebo-controlled 6-of-12-week abdominal pain plus stool response is met with no dehydration signal; supports a pediatric label and possible six months of added exclusivity.",
-    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05643534"
-   },
-   {
-    "date": "2027-06-30",
-    "windowEnd": "2027-07-15",
-    "dateLabel": "Late Jun to mid Jul 2027",
-    "certainty": "estimated",
-    "event": "CMS proposed CY2028 ESRD payment rule (the CY2027 proposed rule was published 2026-06-26); sets payment policy for oral-only dialysis drugs such as XPHOZAH.",
-    "assetId": "xphozah-hyperphosphatemia",
-    "type": "Other",
-    "importance": "low",
     "posPct": 50,
-    "winLooksLike": "No further cut to payment for oral-only drugs and no adverse change to the phosphorus quality measure.",
-    "sourceUrl": "https://www.federalregister.gov/documents/2026/06/26/2026-12925/medicare-program-cy-2027-changes-to-the-end-stage-renal-disease-esrd-prospective-payment-system"
+    "winLooksLike": "IBSRELA above $80M against $70.1M a year earlier, and a far smaller operating loss than the $32.8M of the first quarter of 2026.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
    },
    {
     "date": "2027-08-05",
-    "windowEnd": "2027-08-08",
-    "dateLabel": "Early Aug 2027",
+    "windowEnd": "2027-08-10",
+    "dateLabel": "Early August 2027 (my estimate)",
     "certainty": "estimated",
-    "event": "Q2 2027 results (Q2 2026 was released 2026-08-06).",
+    "event": "Second-quarter 2027 results",
     "assetId": "ibsrela-ibs-c",
-    "type": "Commercial update",
+    "type": "Financial results",
     "importance": "medium",
-    "posPct": 55,
-    "winLooksLike": "IBSRELA above $105M for the quarter and positive operating income (Q2 2026 was a $12.4M operating loss).",
-    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
+    "posPct": 50,
+    "winLooksLike": "IBSRELA above $98M against $86.2M, with an operating profit.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
    },
    {
     "date": "2027-10-01",
     "windowEnd": "2027-12-31",
-    "dateLabel": "2H 2027",
+    "dateLabel": "Second half of 2027 (guided)",
     "certainty": "guided",
-    "event": "ACCEL Phase 3 topline (tenapanor 5, 25, 50 mg twice daily vs placebo, 26 weeks, adults with chronic idiopathic constipation, n about 692). Enrollment completed 2026-11-03; ClinicalTrials.gov lists study completion 2027-06-04 (estimated), so data could arrive early in the window.",
+    "event": "First results of ACCEL, the Phase 3 trial of tenapanor in chronic idiopathic constipation (737 patients)",
     "assetId": "tenapanor-cic",
     "type": "Phase 3 readout",
     "importance": "high",
-    "posPct": 55,
-    "winLooksLike": "At least one dose beats placebo on durable complete spontaneous bowel movement (CSBM) response (9 of first 12 weeks and 3 of last 4) with a placebo-adjusted gain of 8 points or more and diarrhea discontinuation under 8%.",
-    "sourceUrl": "https://www.stocktitan.net/news/ARDX/ardelyx-completes-enrollment-in-phase-3-accel-clinical-trial-of-40cv2stay49a.html"
+    "posPct": 56,
+    "winLooksLike": "At least one dose beats placebo on lasting bowel-movement response by 8 points or more. A success adds about $0.09 a share in the model; a failure takes off $0.11.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07382167"
    },
    {
-    "date": "2027-10-30",
-    "windowEnd": "2027-11-05",
-    "dateLabel": "Late Oct to early Nov 2027",
+    "date": "2027-11-03",
+    "windowEnd": "2027-11-08",
+    "dateLabel": "Early November 2027 (my estimate)",
     "certainty": "estimated",
-    "event": "CMS final CY2028 ESRD payment rule (the CY2027 final rule was published 2026-10-30).",
-    "assetId": "xphozah-hyperphosphatemia",
-    "type": "Other",
-    "importance": "low",
-    "posPct": 50,
-    "winLooksLike": "Oral-only drug policy unchanged and no new phosphate-lowering payment cut.",
-    "sourceUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
-   },
-   {
-    "date": "2027-11-02",
-    "windowEnd": "2027-11-05",
-    "dateLabel": "Late Oct to early Nov 2027",
-    "certainty": "estimated",
-    "event": "Q3 2027 results (Q3 2026 was released 2026-11-03).",
+    "event": "Third-quarter 2027 results",
     "assetId": "ibsrela-ibs-c",
-    "type": "Commercial update",
-    "importance": "medium",
-    "posPct": 55,
-    "winLooksLike": "IBSRELA above $115M and full-year 2027 operating profit on track.",
-    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
-   },
-   {
-    "date": "2028-02-15",
-    "windowEnd": "2028-03-31",
-    "dateLabel": "Q1 2028",
-    "certainty": "estimated",
-    "event": "sNDA submission for IBSRELA in chronic idiopathic constipation (inference: filing 4-6 months after a 2H 2027 topline if ACCEL is positive; the Q4 2025 release said an sNDA is planned pending the outcome). A December 2027 topline would push this into Q2 2028.",
-    "assetId": "tenapanor-cic",
-    "type": "Regulatory submission",
+    "type": "Financial results",
     "importance": "medium",
     "posPct": 50,
-    "winLooksLike": "sNDA submitted by end Q1 2028 on a positive ACCEL dataset.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
+    "winLooksLike": "IBSRELA above $106M, and the year on course for an operating profit.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
    },
    {
-    "date": "2028-02-22",
+    "date": "2028-02-24",
     "windowEnd": "2028-03-01",
-    "dateLabel": "Late Feb 2028",
+    "dateLabel": "Late February 2028 (my estimate)",
     "certainty": "estimated",
-    "event": "Q4 and full-year 2027 results with 2028 guidance.",
+    "event": "Fourth-quarter 2027 results, the first full year after the job cuts",
     "assetId": "ibsrela-ibs-c",
-    "type": "Commercial update",
+    "type": "Financial results",
     "importance": "medium",
-    "posPct": 55,
-    "winLooksLike": "2027 revenue at or above $600M with positive operating income and 2028 guidance implying 15% or more growth.",
-    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
+    "posPct": 50,
+    "winLooksLike": "2027 IBSRELA sales of $402M or more and a profit for the year, as the company expects.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
    },
    {
-    "date": "2028-04-20",
-    "windowEnd": "2028-05-31",
-    "dateLabel": "Q2 2028",
+    "date": "2028-04-15",
+    "windowEnd": "2028-06-30",
+    "dateLabel": "First half of 2028 (my estimate)",
     "certainty": "estimated",
-    "event": "FDA acceptance of the CIC sNDA (60-day filing review; a standard 10-month review would put the decision date in about Q1 2029, outside this window).",
+    "event": "Filing for tenapanor in chronic idiopathic constipation, if ACCEL succeeds",
     "assetId": "tenapanor-cic",
     "type": "Regulatory submission",
     "importance": "low",
-    "posPct": 45,
-    "winLooksLike": "sNDA accepted with a standard 10-month review and no advisory committee.",
+    "posPct": 56,
+    "winLooksLike": "A supplemental application filed by mid-2028, which would put a decision in early 2029.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
-   },
-   {
-    "date": "2028-04-30",
-    "windowEnd": "2028-05-05",
-    "dateLabel": "Late Apr to early May 2028",
-    "certainty": "estimated",
-    "event": "Q1 2028 results.",
-    "assetId": "ibsrela-ibs-c",
-    "type": "Commercial update",
-    "importance": "low",
-    "posPct": 55,
-    "winLooksLike": "Q1 seasonal dip smaller than in 2026 and positive operating profit for the quarter.",
-    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
    }
   ],
   "assets": [
@@ -41290,80 +41252,110 @@ window.BT.companies = [
     "target": "NHE3 (sodium/hydrogen exchanger 3)",
     "mechanism": "Locally acting, minimally absorbed NHE3 inhibitor that raises intestinal fluid and speeds transit.",
     "stage": "Approved",
-    "stageDetail": "FDA approved 2019 (label revised 5/2025); US launch March 2022; Q3 2026 net sales $96.3M, up 23% year over year and up 12% from Q2; 9-month sales $252.6M; 2026 guidance $350-370M, cut on 2026-08-06 from $410-430M and reiterated 2026-11-03.",
-    "designations": "None found",
-    "rights": "Ardelyx owns US rights. Fosun Pharma licensed for China (first sales March 2026; cost-plus supply plus tiered royalties of mid-teens to 20%). Canadian license with Knight Therapeutics terminated effective 2026-03-13 (sales ceased 2026-03-31). Ardelyx holds no partner for other ex-US territories.",
+    "stageDetail": "US sales, by Ardelyx itself. FDA approval in 2019, launch in March 2022. Net sales $274.2M in 2025 and $252.6M in nine months of 2026: $70.1M, $86.2M and $96.3M. Guidance for 2026 is $350M to $370M, cut on 6 Aug 2026 from $410M to $430M and repeated on 3 Dec.",
+    "designations": "None found.",
+    "rights": "Ardelyx owns all US rights and owes no royalty: AstraZeneca's was capped at $75.0M and fully paid in 2025. Fosun has China (royalty mid-teens to 20%). The Canadian licence ended on 13 Mar 2026 and sales there on 31 Mar 2026.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 45,
-     "note": "Wholly owned US large-salesforce GI drug: guide 40-55, set 45. Q3 2026 cost of goods was only about $4M on $127.7M revenue, but selling and administrative cost was $93.9M a quarter and 2026 opex is guided below $500M against about $482M consensus revenue. Cross-check: at about $900M combined peak sales, about 5% cost of goods, about $400M selling cost and about $60M maintenance R&D leave roughly 44% pre-tax. No licensor royalties owed (AstraZeneca $75M cap fully paid in 2025). 45% x (1 - 21% tax) = 35.6% after tax."
+     "netMarginPct": 40,
+     "note": "My estimate, 40% of sales at the plateau: 100 less cost of sales 3, selling and overhead 52, research and regulatory work 5. The 3: $3.4M of cost of product sales on $125.5M in the third quarter. The 52: selling, general and administrative cost of about $330M on $630M for both products, which is the third-quarter rate ($376M a year) less most of the announced savings, held flat to 2031. The earlier record had 45%, which at this lower peak would need that cost to fall to about $300M. Today the company earns far less: the third-quarter operating margin was 3%. The yearly spending charge covers the difference for five years. At 35% for both products $3.38 ($2.15 after costs); at 45% $4.31 ($2.22 after costs)."
     },
-    "peakSalesUSDm": 700,
-    "peakSalesBasis": "Growth-path analog, no consensus peak found. 2026 guide midpoint $360M, then growth fading from 23% (Q3 2026): about $450M in 2027 (consensus total revenue of about $608M implies IBSRELA near $480M), $520M in 2028, $575M in 2029 (generic linaclotide licensed from 2029-03-31), reaching about $700M by 2031-2032. The draft's $800M was a 20% haircut to the management $1B goal (originally targeted for 2029, now undated and under evaluation), not an independent estimate. CIC is a separate line and excluded.",
-    "currentAnnualSalesUSDm": 385,
+    "peakSalesUSDm": 500,
+    "peakSalesBasis": "US net sales in irritable bowel syndrome with constipation: about 385,000 monthly prescriptions a year at $1,300 net = $500M, 5.5% of the nearly 7 million written for this condition each year (Q1 call, secondary). Net price: pharmacies pay $1,953 for 60 tablets, less the 31.7% to 33.9% given up in 2026 on both products together. Today's $385M (third quarter x 4) is about 296,000 prescriptions, 4.2%. The path: gains on the year before were $25.7M, $21.2M and $18.1M in the three quarters of 2026. If the yearly gain halves each year sales level off near $450M; if it fades by a quarter each year they reach about $550M. I take the middle. The model has $402M in 2027, $438M in 2028 and $499M in 2030. 2026 itself should end near $355M, because the first quarter is weak. Why not more: management told investors not to expect a sharp turn in access, and rivals are getting cheaper (Linzess costs pharmacies $271 a month, Medicare pays $136 from January 2027, copies are licensed from March 2029, and a Trulance copy could come sooner). Better cover would probably cost bigger rebates; each 10% off the net price is worth the same as a peak of $450M. Why not less: prescribers and prescriptions were still growing in the third quarter. The company's $1 billion goal has no date and needs 11.0% of all prescriptions at this price; it is a goal, not a forecast. The earlier record's $700M needs 7.7%. No independent product forecast was found. At $385M $3.34 ($1.09 after costs); at $450M $3.62 ($1.71 after costs); at $600M $4.29 ($3.15 after costs); at $700M $4.73 ($4.00 after costs); at $1 billion $6.05 ($5.66 after costs).",
+    "currentAnnualSalesUSDm": 385.1,
     "launchYear": 2022.2,
-    "yearsToPeak": 9,
+    "yearsToPeak": 8,
     "loeYear": 2033.6,
-    "loeBasis": "US Patent 8,541,448 (composition of matter) extended to 2033-08-01 (10-K); NCE exclusivity already expired. Formulation patents (12,539,299 to 2042-11-26; 12,788,750 to 2041-12-06, issuance unconfirmed) are untested and excluded. Possible six months of pediatric exclusivity (to about Feb 2034) not counted. No Paragraph IV filing found in the 10-K excerpt or 10-Q text read; 10-Q legal note not readable.",
+    "loeBasis": "The molecule patent, 8,541,448, extended to 1 Aug 2033 (FDA Orange Book; 10-K). FDA exclusivity has run out. Two patents on the tablet run to 6 Dec 2041 (12,788,750, listed on 9 Dec 2026) and 26 Nov 2042 (12,539,299, listed in February 2026). They are not in the base case. Both come from one family of applications, first filed on 4 Dec 2020, about 15 months after FDA approved IBSRELA (Google Patents, read 25 Dec 2026). The '299 patent claims a way of making the tablet, and the tablet made that way. The '750 patent has one claim, to a recipe: more than 6% of amorphous tenapanor hydrochloride with propyl gallate, tartaric acid, hydroxypropyl cellulose and stearic acid, at a set chloride content. IBSRELA's label names the same four ingredients, so a challenger would say the recipe was public before the filing (my inference: the label read is the current one, and I assume the recipe has not changed since approval in 2019). A generic tablet may also use other inactive ingredients (my understanding of FDA's rules), and one swapped ingredient would fall outside the words of the claim, though the company could argue that the swap is equivalent. No court has tested either patent. FDA has issued draft guidance on how to show that a copy of XPHOZAH is equivalent (December 2025, from a search extract; the guidance is a PDF and was not opened). Against that, FDA lists both patents, so a copier would have to defeat or avoid them; the company cites their long life as a reason to look at new uses for tenapanor (release of 3 Dec 2026); and a settlement date after 2033 is possible. No suit, ruling or settlement gives a date between 2033 and 2041, so the record counts only the molecule patent, as the tracker's Acadia, Agios, Celcuity and BioCryst records do with later patents that no court has upheld. For a reader who weighs them: with one chance in four of holding to late 2041 for all three lines, the model value is $4.39 ($2.73 after costs), the same as a single date of about 2035.2. One in four stands for a court win and for a settlement part of the way together; on the claims alone a court win looks nearer one in five (my judgement). The odds would have to be about 45% for the value after costs to reach the price. If they hold, $6.01 ($4.35). If copies come two years early, $3.00 ($1.42). No challenge was found, but FDA's full list could not be read, and a filing has been legally possible since 2023. Six more months for the studies in children are not granted and not counted; they would add $0.19 a share.",
     "remainingDevCostUSDm": 0,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 100,
      "approvalPct": 100,
      "baseRatePct": 100,
-     "rationale": "Approved and selling; the risk is commercial and is captured in peak sales and the ramp. yearsToPeak 9 from the 2022.2 launch makes the model curve pass near today's $385M run-rate (the draft used 10 with an $800M peak) rather than the 5-6 year default, which would overstate near-term sales."
+     "rationale": "On the market, so the engine counts it as certain. Payers, rivals and price are in peak sales; copies are in the year exclusivity ends. No sign of a withdrawal risk was found."
     },
     "clinical": {
      "keyTrial": "T3MPO-1 (TEN-01-301, NCT02621892): Phase 3, 629 randomized, 606 intention-to-treat, 12 weeks plus 4-week randomized withdrawal, tenapanor 50 mg twice daily vs placebo. T3MPO-2 (TEN-01-302, NCT02686138; label Trial 1): Phase 3, 26 weeks, 620 patients per label (293 tenapanor, 300 placebo analysed).",
      "efficacy": "Composite responder (6 of first 12 weeks): T3MPO-1 27.0% vs 18.7% (p=0.020; label difference 8 points, 95% CI 2-15); T3MPO-2 37% vs 24% (difference 13 points, 95% CI 6-20).",
      "safety": "Diarrhea 15-16% vs 2-4% placebo; severe diarrhea 2.5% vs 0.2%; discontinuation for adverse reactions 7.6% vs 0.8% (diarrhea 6.5% vs 0.7%). Boxed warning: contraindicated under 6 years, avoid at 6 to under 12, risk of serious dehydration. Also contraindicated in mechanical GI obstruction; three serious hyperkalemia events (2 tenapanor, 1 placebo) in a kidney disease and diabetes population.",
-     "evidenceGaps": "Modest placebo-adjusted effect; pediatric Phase 3 (12 to under 18, n=180, completed 2026-08-20) not yet reported; real-world persistence and payor-driven abandonment not disclosed; the one cited post hoc subgroup of prior linaclotide or lubiprostone failures could not be re-verified."
+     "evidenceGaps": "No count of patients, prescribers or covered lives is published, and no net price. Two trials in children finished in July and August 2026 without posted results; the company said in November that it had nothing new to report."
     },
-    "nextCatalyst": "Q4 and full-year 2026 results with 2027 guidance, estimated late Feb 2027 (preliminary sales possibly mid-Jan 2027).",
-    "competition": "Linzess (linaclotide, AbbVie/Ironwood) and Trulance (plecanatide, Salix) are the branded leaders, and generic lubiprostone is available. Generic linaclotide 145 and 290 mcg is licensed to enter on 2029-03-31 under the 2020 Teva settlement (secondary source). IBSRELA's NHE3 mechanism is distinct but its overall effect is smaller than the guanylate cyclase-C class, and payors steer to cheaper options through step edits and prior authorization.",
+    "nextCatalyst": "Fourth-quarter 2026 results and the first 2027 guidance, about late February 2027; preliminary sales may come around 14 Jan.",
+    "competition": "Linzess (linaclotide) leads, with US sales of $324.9M in the third quarter of 2026 across all its uses. Trulance (plecanatide) and generic lubiprostone follow. Pharmacies pay about seven times as much for IBSRELA as for Linzess. Copies of linaclotide are licensed from March 2029; Trulance's maker has settled with two copiers on undisclosed dates. IBSRELA works differently and is used mostly after the others.",
     "categoryId": null,
     "categoryName": "IBS with constipation (IBS-C)",
     "risks": [
-     "Payor step edits and rebates lower volume or net price",
-     "Growth deceleration continues below 15%",
-     "Generic linaclotide entry from 2029-03-31 pulls branded pricing down",
-     "Untested patent estate if challenged before 2033"
+     "Payers tighten further or ask for bigger rebates",
+     "Growth stops near today's level",
+     "Cheap Linzess, then its copies from March 2029",
+     "A copy of tenapanor before or soon after August 2033"
     ],
     "sources": [
      {
-      "name": "Ardelyx Q3 2026 results release (stocktitan copy)",
+      "name": "Ardelyx 10-Q for Q3 2026 (balance sheet, loans, sales, share count)",
       "date": "2026.11.03",
-      "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
      },
      {
-      "name": "Ardelyx Q2 2026 results release (stocktitan copy)",
+      "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
+     },
+     {
+      "name": "Ardelyx Q2 2026 results release (guidance cut)",
       "date": "2026.08.06",
-      "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-second-quarter-2026-financial-results-and-provides-w9pnaunnezh2.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
      },
      {
-      "name": "Ardelyx Q4 and FY2025 results release (EX-99.1, SEC)",
-      "date": "2026.02.19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
+      "name": "Ardelyx release: strategic reorganization",
+      "date": "2026.12.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
      },
      {
-      "name": "IBSRELA prescribing information, DailyMed",
-      "date": "2025.05.28",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
-     },
-     {
-      "name": "T3MPO-1, Am J Gastroenterol (PubMed)",
-      "date": "2020.01.15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/31934897/"
-     },
-     {
-      "name": "Ardelyx 10-K FY2025 (patents, competition)",
+      "name": "Ardelyx Form 10-K for 2025 (patents, licences, market)",
       "date": "2026.02.19",
       "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000013/ardx-20251231.htm"
      },
      {
-      "name": "Ironwood/Allergan-Teva linaclotide settlement release (secondary; direct fetch returned 403, date from a search result)",
-      "date": "2020.01.22",
-      "url": "https://www.businesswire.com/news/home/20200122005460/en"
+      "name": "FDA Orange Book, IBSRELA patents",
+      "date": "2026.12.25",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211801&Appl_type=N"
+     },
+     {
+      "name": "Google Patents: US 12,788,750, the tablet recipe (claim, filing dates)",
+      "date": "2026.12.25",
+      "url": "https://patents.google.com/patent/US12788750B2/en"
+     },
+     {
+      "name": "Google Patents: US 12,539,299, the way of making the tablet (claims, filing dates)",
+      "date": "2026.12.25",
+      "url": "https://patents.google.com/patent/US12539299B2/en"
+     },
+     {
+      "name": "IBSRELA label, DailyMed",
+      "date": "2025.06.05",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
+     },
+     {
+      "name": "Medicaid pharmacy acquisition costs (NADAC), week of 23 Dec 2026",
+      "date": "2026.12.23",
+      "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+     },
+     {
+      "name": "Ironwood 10-K for 2025 (copy; Linzess Medicare price, generic dates)",
+      "date": "2026.02.26",
+      "url": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
+     },
+     {
+      "name": "Q1 2026 call (third-party transcript, secondary)",
+      "date": "2026.04.30",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/ardelyx-ardx-q1-2026-earnings-transcript/"
+     },
+     {
+      "name": "Q3 2026 call (third-party transcript, secondary)",
+      "date": "2026.11.03",
+      "url": "https://www.webull.com/news/15866107069242368"
      }
     ]
    },
@@ -41377,75 +41369,95 @@ window.BT.companies = [
     "target": "NHE3 (sodium/hydrogen exchanger 3)",
     "mechanism": "Blocks paracellular phosphate absorption in the gut by inhibiting NHE3, lowering serum phosphorus.",
     "stage": "Approved",
-    "stageDetail": "FDA approved October 2023 (label revised 5/2025); sales began November 2023; Q3 2026 net sales $29.2M, up 7% year over year and down from $31.9M in Q2; 9-month sales $84.4M; 2026 guidance $110-120M reiterated; long-term guidance withdrawn 2026-08-06.",
-    "designations": "None found",
-    "rights": "Ardelyx owns US rights. Kyowa Kirin has Japan (royalties and milestones sold to HCR for $15M). Fosun Pharma has China (hyperphosphatemia approved; first sales March 2026; tiered royalty mid-teens to 20%).",
+    "stageDetail": "US sales, by Ardelyx itself. FDA approval in October 2023, first sales in November 2023. Net sales $160.9M in 2024, $103.6M in 2025 after Medicare cover changed, and $84.4M in nine months of 2026: $23.3M, $31.9M and $29.2M. Guidance for 2026 is $110M to $120M. The long-term target was withdrawn on 6 Aug 2026.",
+    "designations": "None found.",
+    "rights": "Ardelyx owns all US rights and owes no royalty. Kyowa Kirin sells it in Japan; those royalties and sales milestones belong to HCR. Fosun has China (royalty mid-teens to 20%; first sales March 2026).",
     "econ": {
      "type": "owned",
      "netMarginPct": 40,
-     "note": "Wholly owned US nephrology drug; specialty guide is 60-70, set at 40 because it shares the selling cost base with IBSRELA and net price and volume were hit by the ESRD bundle (2025 sales down 36%). Blended with IBSRELA, the combined steady-state margin is about 44%. Ex-US royalties are small and mostly assigned to HCR. 40% x (1 - 21%) = 31.6% after tax."
+     "note": "My estimate, 40% of sales, the same as IBSRELA: one tablet, one supply chain, shared overhead. The parts are in IBSRELA's note. No split of selling cost between the two is published. The December reorganization is meant to make this product's operations cheaper \"to maintain its contribution\", so the margin could be higher; the effect on the total is small."
     },
-    "peakSalesUSDm": 160,
-    "peakSalesBasis": "Run-rate $117M (Q3 x 4); 2026 guide $110-120M (2026 midpoint $115M, up 11% on 2025's $103.6M). Assumes about 8% a year growth from $115M, which reaches about $156M in 2030, rounded to $160M; about 550,000 US dialysis patients (company release). The draft's $200M by 2030 needed 15% a year, not the 8-9% it stated. Management's long-term target was withdrawn in August 2026.",
-    "currentAnnualSalesUSDm": 117,
+    "peakSalesUSDm": 130,
+    "peakSalesBasis": "US net sales. Start: third quarter x 4, $116.7M; the last four quarters add to $112.2M. $130M is about 11% above today's rate, reached by 2030. Paid prescriptions rose 22% on the year in the third quarter but sales only 7% (call, secondary), so volume is growing and price is not. More than 550,000 US adults are on dialysis and about 80% need a phosphate drug. What holds it back: since 1 Jan 2025 the drug has had no Medicare Part D cover and sits in the fixed dialysis payment; Ardelyx chose not to seek the separate add-on; its lawsuit was lost on appeal on 26 Jun 2026; and in December it chose to run the product with fewer people. From 2027 the older binders also lose their add-on, which helps cheap generics. Medicare says clinics must supply the drug whatever the maker prefers; the company says that could cut its sales. The earlier record's $160M needed 8% growth a year. At today's $117M $3.78 ($2.05 after costs); at $160M $3.99 ($2.50 after costs); at $80M $3.60 ($1.67 after costs).",
+    "currentAnnualSalesUSDm": 116.7,
     "launchYear": 2023.9,
-    "yearsToPeak": 5,
+    "yearsToPeak": 6,
     "loeYear": 2034.3,
-    "loeBasis": "Phosphorus-control use patents expire April 2034 (10-K: predicted without extension or adjustment); composition patent to 2033-08-01 also covers the molecule, but the sole indication means no carve-out, so the use-patent date is taken. Formulation patents to 2041-2042 excluded.",
+    "loeBasis": "The two patents on lowering phosphorus run to 10 Apr 2034 (10-K; Orange Book). This is the product's only use, so a copier cannot leave it off the label. The molecule patent ends on 1 Aug 2033. The tablet patents to 2041 and 2042 are treated as for IBSRELA: not in the base case, with the value if they hold given there. The three-year FDA exclusivity ended on 17 Oct 2026.",
     "remainingDevCostUSDm": 0,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 100,
      "approvalPct": 100,
      "baseRatePct": 100,
-     "rationale": "Approved and marketed; the risk is reimbursement and uptake, handled through peak sales. yearsToPeak 5 makes the curve pass near the $117M run-rate."
+     "rationale": "On the market, so the engine counts it as certain. The payment risk is in peak sales."
     },
     "clinical": {
      "keyTrial": "TEN-02-301 (PHREEDOM): 26-week open-label active-controlled period (564 randomized) then 12-week randomized withdrawal (255 re-randomized). TEN-02-201: 8-week dose-comparison, n=219, then 4-week randomized withdrawal. TEN-02-202: 4-week placebo-controlled add-on to binders, n=236.",
      "efficacy": "Randomized withdrawal: serum phosphorus rose 0.7 mg/dL more on placebo in TEN-02-301 (p=0.002) and TEN-02-201 (p=0.003). Add-on trial TEN-02-202: 0.7 mg/dL greater fall vs placebo (p=0.0004). Real-world (n over 1,400, observational, post hoc): 0.80-1.55 mg/dL reduction at six months; 60-70% still on drug at 180 days.",
      "safety": "Diarrhea in 43-53%; severe diarrhea 5%; dehydration and hyponatremia under 1%; discontinue on severe diarrhea; contraindicated under 6 years and in mechanical GI obstruction; postmarketing hypersensitivity (pruritus, rash, urticaria).",
-     "evidenceGaps": "No outcomes data on cardiovascular events or mortality; label limited to add-on or binder-intolerant patients; real-world target attainment (serum phosphate below 5.5 mg/dL) only 16-41%."
+     "evidenceGaps": "No trial shows fewer deaths or heart events. The label is for patients whose binders fail or are not tolerated. The share of sales from Medicare patients is not published."
     },
-    "nextCatalyst": "CY2027 ESRD rule takes effect 2027-01-01; Q4 and full-year 2026 results, estimated late Feb 2027; the XPHOZAH quarterly trend is the signal.",
-    "competition": "Most binders are generic (sevelamer, lanthanum, calcium acetate); branded options are Velphoro (sucroferric oxyhydroxide) and Auryxia (ferric citrate). XPHOZAH is the only NHE3 inhibitor in the US; it competes on mechanism, but diarrhea limits tolerance and the bundle removed separate payment, while binders move into the base rate on 2027-01-01.",
+    "nextCatalyst": "Fourth-quarter 2026 results, about late February 2027. A rival phosphate drug has an FDA date of 25 Mar 2027.",
+    "competition": "Phosphate binders: sevelamer, lanthanum and calcium acetate as generics; Velphoro and Auryxia as brands. XPHOZAH is the only drug of its kind in the US. Unicycive's oxylanthanum carbonate has an FDA date of 25 Mar 2027 after two refusals; AP301 matched sevelamer in a Phase 3 trial of 474 patients.",
     "categoryId": null,
     "categoryName": "Hyperphosphatemia in dialysis: binders and NHE3 inhibitors",
     "risks": [
-     "Bundled payment keeps net price and volume under pressure; binders join the base rate from 2027-01-01",
-     "Sequential sales declines continue",
-     "Dialysis-provider formulary choices and the new hyperphosphatemia quality measure (payment year 2029)",
-     "Diarrhea limits persistence"
+     "Clinics avoid a costly drug inside a fixed payment",
+     "Medicare's supply guidance cuts paid sales",
+     "Fewer people behind the product after December 2026",
+     "Diarrhea: 43% to 53% of patients in trials"
     ],
     "sources": [
      {
-      "name": "Ardelyx Q3 2026 results release (stocktitan copy)",
+      "name": "Ardelyx 10-Q for Q3 2026 (balance sheet, loans, sales, share count)",
       "date": "2026.11.03",
-      "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
      },
      {
-      "name": "XPHOZAH prescribing information, DailyMed",
-      "date": "2025.06.27",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c57e279c-0f1b-4238-81b7-4e0dc0cc60c5"
+      "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
      },
      {
-      "name": "Ardelyx ASN Kidney Week 2026 real-world data release",
-      "date": "2026.10.23",
-      "url": "https://www.stocktitan.net/news/ARDX/ardelyx-presents-real-world-data-at-asn-kidney-week-2026-showing-butr2dd071i3.html"
+      "name": "Ardelyx Q2 2026 results release (guidance cut)",
+      "date": "2026.08.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
      },
      {
-      "name": "CMS CY2027 ESRD PPS final rule, Federal Register",
-      "date": "2026.10.30",
-      "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
+      "name": "Ardelyx release: strategic reorganization",
+      "date": "2026.12.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
      },
      {
-      "name": "Ardelyx 10-K FY2025 (2025 XPHOZAH sales, ESRD PPS)",
+      "name": "Ardelyx 10-Q for Q3 2026, full submission (discussion and risk factors)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/0001437402-26-000059.txt"
+     },
+     {
+      "name": "Ardelyx Form 10-K for 2025 (patents, licences, market)",
       "date": "2026.02.19",
       "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000013/ardx-20251231.htm"
      },
      {
-      "name": "Ardelyx 10-Q Q3 2026 (revenue by product, licensing)",
+      "name": "XPHOZAH label, DailyMed",
+      "date": "2025.06.27",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c57e279c-0f1b-4238-81b7-4e0dc0cc60c5"
+     },
+     {
+      "name": "CMS fact sheet: 2027 dialysis payment rule",
+      "date": "2026.10.28",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
+     },
+     {
+      "name": "Unicycive release: FDA date for oxylanthanum carbonate (copy)",
+      "date": "2026.10",
+      "url": "https://finviz.com/news/405124/unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonate-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027"
+     },
+     {
+      "name": "Q3 2026 call (third-party transcript, secondary)",
       "date": "2026.11.03",
-      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
+      "url": "https://www.webull.com/news/15866107069242368"
      }
     ]
    },
@@ -41459,162 +41471,252 @@ window.BT.companies = [
     "target": "NHE3 (sodium/hydrogen exchanger 3)",
     "mechanism": "Same NHE3 inhibition, increasing stool water and transit in patients without IBS pain criteria.",
     "stage": "Phase 3",
-    "stageDetail": "ACCEL Phase 3 started 2026-01-13; enrollment completed ahead of schedule, announced 2026-11-03; topline guided to 2H 2027.",
-    "designations": "None",
-    "rights": "Ardelyx owns US rights; ex-US as for IBSRELA (Fosun in China).",
+    "stageDetail": "ACCEL (NCT07382167): placebo-controlled, 26 weeks, started 13 Jan 2026, fully enrolled with 737 patients at 109 US sites. The registry lists the main measure complete on 26 Feb 2027 and the trial on 4 Jun 2027. The company guides to first results in the second half of 2027.",
+    "designations": "None found.",
+    "rights": "Ardelyx owns all US rights; no royalty is owed.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 50,
-     "note": "Incremental indication sold by the existing IBSRELA salesforce and call points: large-salesforce guide is 40-55, set at 50 because little new fixed cost is needed. 50% x (1 - 21% tax) = 39.5% after tax; no royalties owed."
+     "netMarginPct": 40,
+     "note": "40%, the same as IBSRELA (50% before). It is the same tablet, but these patients are mostly seen in primary care, where Ardelyx has little reach, and management has left the size of the sales force open."
     },
-    "peakSalesUSDm": 200,
-    "peakSalesBasis": "Incremental to IBS-C; no consensus figure found, so this is an analyst-free estimate. CIC is a larger population than IBS-C but is served by generic lubiprostone and prucalopride, linaclotide (generic from 2029-03-31) and plecanatide, and launch would coincide with generic linaclotide. Cut from the draft's $250M. Five-year ramp.",
+    "peakSalesUSDm": 120,
+    "peakSalesBasis": "My estimate: 6.0% of US adults meet today's definition, about 16 million (a 2020 survey; the company says more than 34 million with constipation). About 3% of people with constipation take a prescription drug, so about 490,000. A 3% share is 15,000 patients, each filling about six months a year at $1,300 net: about $120M. The share is low on purpose: most patients do well on over-the-counter products, guidelines put other drugs first, generic prucalopride and lubiprostone cost pharmacies $18 to $39 a month, Linzess is far cheaper, and copies of it arrive about when tenapanor would. Management does not expect first-line use. Some patients with this condition may already get IBSRELA; only added sales belong here. No outside forecast was found. At the earlier $200M $3.92 ($2.26 after costs).",
     "currentAnnualSalesUSDm": null,
     "launchYear": 2029.3,
-    "yearsToPeak": 5,
+    "yearsToPeak": 4,
     "loeYear": 2033.6,
-    "loeBasis": "Same composition-of-matter patent (to 2033-08-01); a new-indication three-year exclusivity would run to about 2032, so the patent date governs. Formulation patents (2041-2042) would extend this if upheld and are excluded.",
+    "loeBasis": "As for IBSRELA: the molecule patent, 1 Aug 2033. That leaves little more than four years on sale. The earlier record used a five-year climb, so its peak was never reached; the climb is now four years, and the peak is what can be reached by 2033. Three years of exclusivity for the new use would end about 2032, earlier than the patent. If the tablet patents hold to late 2041 this line is worth $54M, which is where most of its worth lies.",
     "remainingDevCostUSDm": 30,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 55,
+     "nextCatalystPct": 56,
      "approvalPct": 50,
-     "baseRatePct": 55,
-     "rationale": "Phase 3 base rate about 55% (gastroenterology Phase 1 to approval 8%; Phase 3 to approval 50-58%). Positives: mechanism proven in IBS-C, bowel-movement endpoints are accepted in CIC, and three doses give several chances. Negatives: the IBS-C effect was modest, the durable CSBM endpoint is stringent, and no Ardelyx CIC Phase 2 data were found. 55% on readout times about 90% filed-to-approval gives 50%. Remaining cost of $30M is an unsourced estimate (Phase 3 spend of 26 weeks in 692 patients plus filing)."
+     "baseRatePct": 60,
+     "rationale": "Base rate for Phase 3 about 60%. Down, because tenapanor has never been tested in this condition, and because the bowel-movement part of its two trials in irritable bowel syndrome gained 14 points in one and only 5 in the other, on an easier measure. The label does say that in both of those trials more patients on drug than on placebo responded in 9 of the first 12 weeks and 3 of the last 4, the time pattern ACCEL uses, but it gives no figures and its responder there includes pain. FDA has not been reported as accepting one trial. Up, because the mechanism works, 737 patients is large, and three doses give three chances. That comes to 56% for the result and about 90% for approval after it: 50%. Remaining cost of $30M is my estimate: research spending rose $22.8M in nine months, mostly for ACCEL, about $7.6M a quarter; three more quarters and a filing. At 60% $3.87 ($2.21 after costs)."
     },
     "clinical": {
-     "keyTrial": "ACCEL (NCT07382167): Phase 3, randomized, double-blind, n about 692 (estimated), tenapanor 5, 25, 50 mg twice daily vs matching placebo, 26-week treatment plus 4-week follow-up, adults aged 18-80 with Rome IV functional constipation.",
-     "efficacy": "No CIC data reported. Primary endpoint: durable CSBM response over 12 weeks (weekly response in at least 9 of the first 12 weeks and at least 3 of the last 4 of those weeks). IBS-C Phase 3 analogues (different endpoint): 27.0% vs 18.7% (p=0.020) and 37% vs 24%.",
-     "safety": "No ACCEL safety data. IBS-C program: diarrhea 15-16%, discontinuation for diarrhea about 6.5%; pediatric dehydration boxed warning.",
-     "evidenceGaps": "No verified CIC Phase 2 data. ClinicalTrials.gov lists primary completion 2027-02-26 and study completion 2027-06-04 (both estimated, last updated 2026-06-04); this fits a 12-week primary endpoint measured on the last patient, with the 26-week treatment and follow-up ending in mid-2027, so it does not conflict with the 2H 2027 company guidance."
+     "keyTrial": "ACCEL (NCT07382167): Phase 3, double-blind; 5, 25 or 50 mg twice daily or placebo for 26 weeks, then four weeks off drug; 737 adults aged 18 to 80 with functional constipation (Rome IV). Main measure: a weekly response in at least 9 of the first 12 weeks and 3 of the last 4.",
+     "efficacy": "No data in this condition. In irritable bowel syndrome with constipation (another measure, 6 of 12 weeks) the bowel-movement part was 47% against 33% and 34% against 29%. The label also reports more lasting responders (9 of 12 weeks and 3 of the last 4) on drug than on placebo in both trials, without figures. On the measure ACCEL uses, approved drugs have beaten placebo by 4 to 18 points.",
+     "safety": "No ACCEL data. In irritable bowel syndrome: diarrhea 15% to 16% against 2% to 4%, severe 2.5% against 0.2%; 7.6% stopped for side effects against 0.8%. Boxed warning on dehydration in children.",
+     "evidenceGaps": "No earlier trial in this condition is on the registry. The 5 and 25 mg doses are not sold as IBSRELA, so a win at those doses alone could need a new tablet (my inference)."
     },
-    "nextCatalyst": "ACCEL topline, 2H 2027 (midpoint 2027-10-01).",
-    "competition": "Chronic constipation is served by generic lubiprostone and prucalopride, branded Linzess and Trulance, and over-the-counter laxatives. Tenapanor would be the only NHE3 inhibitor, but a modest IBS-C effect size suggests a later-line oral choice.",
+    "nextCatalyst": "First results of ACCEL, second half of 2027.",
+    "competition": "Linzess, Trulance, Motegrity and its generics, generic lubiprostone, and over-the-counter laxatives, which most patients use. Label data on lasting response: Linzess 72 mcg 12% to 13% against 5%; Trulance 21% against 10% and 13%.",
     "categoryId": null,
     "categoryName": "Chronic idiopathic constipation (CIC)",
     "risks": [
-     "ACCEL misses on the durable CSBM endpoint",
-     "Diarrhea limits tolerability at higher doses",
-     "Late launch (about 2029) leaves about four years before the 2033 composition patent expires",
-     "Crowded, mostly generic market, with generic linaclotide arriving 2029-03-31"
+     "ACCEL misses its main measure",
+     "Little more than four years on sale before the molecule patent ends",
+     "Cheap rivals and copies of Linzess from March 2029",
+     "A sales force for primary care costs more than the added sales earn"
     ],
     "sources": [
      {
-      "name": "ClinicalTrials.gov NCT07382167 (ACCEL), record last updated",
-      "date": "2026.06.04",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07382167"
+      "name": "ClinicalTrials.gov NCT07382167 (ACCEL)",
+      "date": "2026.12",
+      "url": "https://clinicaltrials.gov/study/NCT07382167"
      },
      {
-      "name": "Ardelyx ACCEL enrollment completion release (stocktitan copy)",
+      "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
       "date": "2026.11.03",
-      "url": "https://www.stocktitan.net/news/ARDX/ardelyx-completes-enrollment-in-phase-3-accel-clinical-trial-of-40cv2stay49a.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
      },
      {
-      "name": "Ardelyx Q4 and FY2025 results release (EX-99.1; sNDA planned, ACCEL timing)",
+      "name": "Ardelyx Q4 and full-year 2025 results release",
       "date": "2026.02.19",
       "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
      },
      {
-      "name": "IBSRELA prescribing information, DailyMed (IBS-C analogue data)",
-      "date": "2025.05.28",
+      "name": "IBSRELA label, DailyMed",
+      "date": "2025.06.05",
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
+     },
+     {
+      "name": "Am J Gastroenterol 2023: how common chronic constipation is",
+      "date": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37335135/"
+     },
+     {
+      "name": "Am J Gastroenterol 2020: what people take for constipation",
+      "date": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32324606/"
+     },
+     {
+      "name": "Medicaid pharmacy acquisition costs (NADAC), week of 23 Dec 2026",
+      "date": "2026.12.23",
+      "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+     },
+     {
+      "name": "Ironwood 10-K for 2025 (copy; Linzess Medicare price, generic dates)",
+      "date": "2026.02.26",
+      "url": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
+     },
+     {
+      "name": "Q3 2026 call (third-party transcript, secondary)",
+      "date": "2026.11.03",
+      "url": "https://www.webull.com/news/15866107069242368"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "Ardelyx Form 10-Q, quarter ended 2026-09-30",
+    "name": "Ardelyx 10-Q for Q3 2026 (balance sheet, loans, sales, share count)",
     "date": "2026.11.03",
     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
    },
    {
-    "name": "Ardelyx Q3 2026 results release (stocktitan copy)",
+    "name": "Ardelyx 10-Q for Q3 2026, full submission (discussion and risk factors)",
     "date": "2026.11.03",
-    "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/0001437402-26-000059.txt"
    },
    {
-    "name": "Ardelyx Q2 2026 results release (stocktitan copy)",
+    "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
+   },
+   {
+    "name": "Ardelyx Q3 2026 results slides (8-K exhibit 99.2)",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit992.htm"
+   },
+   {
+    "name": "Ardelyx 10-Q for Q3 2026, options and stock units",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/R17.htm"
+   },
+   {
+    "name": "Ardelyx 10-Q for Q3 2026, costs by type",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/R18.htm"
+   },
+   {
+    "name": "Ardelyx 10-Q for Q3 2026, legal matters",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/R20.htm"
+   },
+   {
+    "name": "Ardelyx release: strategic reorganization",
+    "date": "2026.12.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
+   },
+   {
+    "name": "Ardelyx 8-K: job cuts and charge",
+    "date": "2026.12.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/ardx-20261201.htm"
+   },
+   {
+    "name": "Ardelyx Q2 2026 results release (guidance cut)",
     "date": "2026.08.06",
-    "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-second-quarter-2026-financial-results-and-provides-w9pnaunnezh2.html"
+    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
    },
    {
-    "name": "Ardelyx Q4 and FY2025 results release (EX-99.1)",
+    "name": "Ardelyx Q4 and full-year 2025 results release",
     "date": "2026.02.19",
     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
    },
    {
-    "name": "Ardelyx Form 10-K FY2025",
+    "name": "Ardelyx Form 10-K for 2025 (patents, licences, market)",
     "date": "2026.02.19",
     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000013/ardx-20251231.htm"
    },
    {
-    "name": "Ardelyx 8-K preliminary FY2025 sales",
-    "date": "2026.01.08",
-    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000003/ardx-20260108.htm"
-   },
-   {
-    "name": "Ardelyx 8-K, chief commercial officer resignation",
+    "name": "Ardelyx 8-K: chief commercial officer resigns",
     "date": "2026.08.17",
     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000119312526354026/d921015d8k.htm"
    },
    {
-    "name": "SEC EDGAR 8-K filing list for Ardelyx (earnings release dates)",
-    "date": "2026.11.26",
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
+    "name": "FDA Orange Book, IBSRELA patents",
+    "date": "2026.12.25",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211801&Appl_type=N"
    },
    {
-    "name": "StockAnalysis ARDX statistics",
-    "date": "2026.11.25",
-    "url": "https://stockanalysis.com/stocks/ardx/statistics/"
+    "name": "Google Patents: US 12,788,750, the tablet recipe (claim, filing dates)",
+    "date": "2026.12.25",
+    "url": "https://patents.google.com/patent/US12788750B2/en"
    },
    {
-    "name": "StockAnalysis ARDX forecast",
+    "name": "Google Patents: US 12,539,299, the way of making the tablet (claims, filing dates)",
+    "date": "2026.12.25",
+    "url": "https://patents.google.com/patent/US12539299B2/en"
+   },
+   {
+    "name": "IBSRELA label, DailyMed",
+    "date": "2025.06.05",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
+   },
+   {
+    "name": "XPHOZAH label, DailyMed",
+    "date": "2025.06.27",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c57e279c-0f1b-4238-81b7-4e0dc0cc60c5"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07382167 (ACCEL)",
+    "date": "2026.12",
+    "url": "https://clinicaltrials.gov/study/NCT07382167"
+   },
+   {
+    "name": "Medicaid pharmacy acquisition costs (NADAC), week of 23 Dec 2026",
+    "date": "2026.12.23",
+    "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+   },
+   {
+    "name": "CMS fact sheet: 2027 dialysis payment rule",
+    "date": "2026.10.28",
+    "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
+   },
+   {
+    "name": "Ironwood 10-K for 2025 (copy; Linzess Medicare price, generic dates)",
+    "date": "2026.02.26",
+    "url": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
+   },
+   {
+    "name": "Unicycive release: FDA date for oxylanthanum carbonate (copy)",
+    "date": "2026.10",
+    "url": "https://finviz.com/news/405124/unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonate-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027"
+   },
+   {
+    "name": "Am J Gastroenterol 2023: how common chronic constipation is",
+    "date": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37335135/"
+   },
+   {
+    "name": "Am J Gastroenterol 2020: what people take for constipation",
+    "date": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32324606/"
+   },
+   {
+    "name": "Q3 2026 call (third-party transcript, secondary)",
+    "date": "2026.11.03",
+    "url": "https://www.webull.com/news/15866107069242368"
+   },
+   {
+    "name": "Q1 2026 call (third-party transcript, secondary)",
+    "date": "2026.04.30",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/ardelyx-ardx-q1-2026-earnings-transcript/"
+   },
+   {
+    "name": "Law-firm notice (share price on 7 Aug 2026, secondary)",
+    "date": "2026",
+    "url": "https://www.webull.com/news/15866146675399680"
+   },
+   {
+    "name": "StockAnalysis ARDX forecast (analysts; November 2026)",
     "date": "2026.11.25",
     "url": "https://stockanalysis.com/stocks/ardx/forecast/"
    },
    {
-    "name": "StockAnalysis ARDX quarterly financials",
-    "date": "2026.11.25",
-    "url": "https://stockanalysis.com/stocks/ardx/financials/?p=quarterly"
+    "name": "SEC filing list for Ardelyx",
+    "date": "2026.12.25",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1437402&type=&dateb=&owner=include&count=100"
    },
    {
-    "name": "StockAnalysis ARDX quarterly balance sheet",
-    "date": "2026.11.25",
-    "url": "https://stockanalysis.com/stocks/ardx/financials/balance-sheet/?p=quarterly"
-   },
-   {
-    "name": "Finviz ARDX quote and news list",
-    "date": "2026.11.25",
-    "url": "https://finviz.com/quote.ashx?t=ARDX"
-   },
-   {
-    "name": "Stocktitan ARDX press-release list",
-    "date": "2026.11.26",
-    "url": "https://www.stocktitan.net/news/ARDX/"
-   },
-   {
-    "name": "CMS CY2027 ESRD PPS final rule, Federal Register",
-    "date": "2026.10.30",
-    "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
-   },
-   {
-    "name": "ClinicalTrials.gov tenapanor study list",
-    "date": "2026.11.26",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tenapanor&pageSize=30"
-   },
-   {
-    "name": "Earnings Whispers Q3 2026 recap via finviz (secondary)",
-    "date": "2026.11.03",
-    "url": "https://finviz.com/news/415008/ardelyx-hits-breakeven-and-holds-its-reset-guidance-but-decelerating-growth-keeps-the-stock-pinned-near-lows"
-   },
-   {
-    "name": "Ardelyx 8-K (item 2.05) and release, 3 Dec 2026: strategic reorganization",
-    "date": "2026.12.03",
-    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
+    "name": "January conference notice",
+    "date": "2026.12.22",
+    "url": "https://www.stocktitan.net/news/ARDX/ardelyx-to-present-at-the-45th-annual-j-p-morgan-healthcare-q9kacv2r7f2s.html"
    }
   ],
-  "researchNotes": "SEED CORRECTIONS. The seed's current sales (IBSRELA $300M, XPHOZAH $170M) were wrong; Q3 2026 run-rates are $385M and $117M. Its XPHOZAH peak of $800M was too generous after management withdrew the long-term target in Aug 2026. Its burn of $4M a quarter is not supported: nine-month operating cash use was $36.5M (about $12M a quarter). Debt of $288.0M is term loans with final fees ($260.8M, cross-checked this pass against $252.4M carrying value plus $5.6M unaccreted fee) plus $27.2M HCR obligation; stockanalysis shows $283.6M on a carrying-value basis with leases. The seed's $11.20 value per share is not reproduced.\n\nSECOND-PASS CHANGES TO VALUATION INPUTS. IBSRELA peak cut from $800M to $700M (the draft's figure was a 20% haircut to an undated management goal; the original $1B goal was tied to 2029) and yearsToPeak from 10 to 9 so the curve still matches the $385M run-rate. XPHOZAH peak cut from $200M to $160M (draft arithmetic of 8-9% growth did not reach $200M by 2030) with yearsToPeak 5. CIC peak cut from $250M to $200M because launch coincides with generic linaclotide. Margins, probabilities, LOE years and cash and debt unchanged.\n\nMODEL CHECK. Scaling the draft read-out for these inputs (a proxy S-curve, not the production model) gives IBSRELA about $1.07B, XPHOZAH about $0.27B, CIC about $0.03B, plus cash minus debt of about -$3M, so equity of about $1.36B or about $5.1 per diluted share (265.7M) against $3.08, roughly 65% above the price (draft read-out: $5.65, +83%). The gap survives and is stated, not forced: the price implies IBSRELA peaking near $350M, which is about today's run-rate with no growth. A $450M IBSRELA peak gives about $3.7 a share. Upside not modelled: tax losses on a $1.0B accumulated deficit, formulation patents to 2041-2042, pediatric exclusivity. Downside not modelled: payor rebates compressing net price, and unallocated R&D for RDX10531 and other programs beyond the $60M assumed in the margin cross-check. Consensus 2027 revenue of about $608M (stockanalysis; year label ambiguous on the page) looks high against the reset 2026 guide and may be stale.\n\nUNVERIFIED OR GAPS. (1) The 10-Q text available stopped at Note 12, so MD&A liquidity, subsequent events and the legal proceedings note were not read; no going-concern language appeared in the 10-K excerpt or 10-Q notes read, and no Paragraph IV filing was found in any text read. (2) Pre-funded warrants: none found, but the 10-Q equity note was only partly visible. In-the-money option count is an estimate. (3) The size of the one-day share fall after the 2026-08-06 release (draft said 17.9%) could not be confirmed; a secondary recap says shares opened at $4.05 after the release and closed $3.03 on 2026-11-03. (4) All earnings dates after Q3 2026 are estimated from prior-year dates (Q4: 2026-02-19 and 2025-02-20; Q1: 2026-04-30; Q2: 2026-08-06; Q3: 2026-11-03). (5) Generic linaclotide entry date of 2029-03-31 comes from the 2020 Ironwood release as summarised in a search result; the page itself returned 403 and later settlements or updates were not checked. (6) US 12,788,750 issuance (scheduled 2026-11-10) not confirmed. (7) The CY2027 ESRD final rule was read only in part (phosphate binder and quality-measure sections); the rule does not name XPHOZAH in the portion read, and its commercial effect is unquantified. (8) Q3 2026 call commentary and corporate presentation not retrieved; ir.ardelyx.com was not fetched this pass. (9) Remaining ACCEL cost of $30M and the Zelnorm status (removed from the IBS-C comparator list because its US availability could not be confirmed) are unsourced. (10) Securities-suit notices from DJS Law Group, Robbins and Kaplan Fox are law-firm press releases; no filed complaint was confirmed.\n\nCONFLICTS. ClinicalTrials.gov lists ACCEL primary completion 2027-02-26 (estimated), which is consistent with a 12-week primary endpoint on the last randomized patient; the company guides topline to 2H 2027, which is used. Analyst counts differ (stockanalysis 11 with 10 Strong Buy, 1 Buy; finviz 9 with 8 Buy, 1 Hold); both show a $12.50 mean target and stockanalysis is used. Stockanalysis 251.37M shares matches the 10-Q cover; finviz 251.03M is the balance-sheet-date count. Q2 2026 product revenue was $118.1M and total revenue $120.9M; both figures appear in sources.\n\nPROGRAMS LEFT OUT. Pediatric tenapanor trials (NCT05643534 completed 2026-08-20, n=180; NCT06553547 Phase 2 ages 6 to under 12, n=72, completed 2026-07-07; NCT05905926 long-term pediatric safety to 2031) may add six months of pediatric exclusivity and are not valued. RDX10531 (next-generation NHE3 inhibitor) is in IND-enabling work. Investigator-led studies (cystic fibrosis constipation NCT06810167, synucleinopathy constipation NCT06460038, hyperoxaluria) are not valued.\n\nOTHER NOTES. Officers' sales follow a repeating monthly pattern (for example 41,666 shares on the 15th of several months), consistent with pre-set plans, and the Aug 2026 sales were small ($226K for the CEO); director David Mott bought 333,333 shares at $5.84 on 2026-02-20. Chief commercial officer Eric Foster resigned effective 2026-08-28 (8-K 2026-08-17). The SLR covenant (six-month net product revenue plus unrestricted cash at least 100% of principal) is far from binding: roughly $244M plus $285M against $250M.\n\nSkeptical re-check of the read, 27 Nov 2026: the read was changed from \"Mispriced on the evidence\" to \"Cheap for a reason\". The facts mostly hold (cash $285.3M, $250M term loan due 2030, no financing since the quarter, composition patent to 2033-08-01 confirmed in the Orange Book), with one error: a securities class action was filed on 2026-09-17 and is disclosed in the 10-Q. The read does not survive the valuation test: the model's $5.19 assumes a 45% margin from 2027 while the company is at breakeven, so after about $330M of overhead the base is $3.95 (+28%), and the record's own $450M IBSRELA plateau gives $4.08 before overhead, $2.84 after, and exactly $3.08 with a 30% IBSRELA margin. The reasons for the low price (slowing growth, rising gross-to-net, heavy cost base) are the same variables that close the gap, so the read is downgraded to \"Cheap for a reason\". Corrections found: Filed and disclosed in the 10-Q: Broadwater v. Ardelyx, Inc., et al. (D. Mass., No. 26-cv-14270), filed 2026-09-17, Sections 10(b) and 20(a), class period 2025-01-13 to 2026-08-06, defendants include the CEO, CFO, former CFO and former chief commercial officer; lead-plaintiff deadline 2026-11-16. Derivative suit Marti v. Raab (D. Mass., No. 26-cv-14635) filed 2026-10-13. Company cannot estimate a loss; no accrual stated. (10-Q Note on commitments and contingencies (XBRL page R20) lists both cases) | 10-Q: gross-to-net provisions of $172.5M in the nine months to 2026-09-30 against $337.0M net product sales (about 34% of gross, both products); rebate and fee accrual rose from $34.5M to $54.3M. Call (secondary): blended gross-to-net 31.7% in Q3, up from 30.6%, low to mid 30s expected for 2026, no comment on 2027 (Gross-to-net is disclosed and rising; the record carried no number) | Engine: $5.19 (+68%); the price is matched near a $250M IBSRELA peak ($3.19); a $385M peak gives $3.79; a $450M peak gives $4.08; all margins at 30% gives $3.49; $450M peak with IBSRELA margin 30% gives $3.08 (The prose figures came from a proxy rescaling, not the production model; re-run with RNPV.valueCompany on the published inputs) | Management reportedly attributed the roughly 9% sequential fall to the timing of customer purchases at quarter end and said demand grew (third-party transcript, secondary) (Cause was given on the Q3 call) Still unresolved: Overhead is my own estimate, not model output: model pre-tax profit (45%/40%/50% of sales from 2027) minus sales less 4% cost of goods less about $480M of flat operating cost, 2027-2032, after 21% tax at 10.5%, comes to about $330M; about $250M if costs are cut to $450M; roughly double if costs grow 3% a year. In a $450M-peak world the shortfall is larger unless costs are cut to about $380M; Tax-loss carryforwards (accumulated deficit about $1.0B) would offset part of the overhead charge; their size and usability were not verified. A rough guess is $0.3-0.4 a share; 10-Q MD&A liquidity paragraph (twelve-month sufficiency wording), Part II legal proceedings and risk factors could not be read (page fetch truncates at Note 12; direct fetch blocked). The contingencies note was read through the XBRL page; Paragraph IV: FDA's certification list downloaded as an unreadable PDF; the Orange Book shows no generic and the 10-Q contingencies note lists no patent case, and one search found no ANDA suit. Not proven absent; US 12,788,750 (to 2041-12-06) is not in the Orange Book for either NDA as of this check; issuance on 2026-11-10 remains unconfirmed. Orange Book does confirm 8,541,448 to 2033-08-01, the phosphate use patents to 2034-04-10 and 12,539,299 to 2042-11-26; Q3 call statements (2027 profitability, gross-to-net 31.7%, XPHOZAH order timing) come from a third-party transcript page, not a company document; 2027 guidance, 2027 gross-to-net and the effect of the CY2027 ESRD rule on XPHOZAH are unknown until late February 2027; Whether the $50M Term G will be drawn by 2026-12-20 is not stated; Generic linaclotide entry on 2029-03-31 still rests on a secondary source; ClinicalTrials.gov still shows ACCEL as recruiting (record last updated 2026-06-04); enrollment completion rests on the 2026-11-03 company release; Outcome and cost of the Broadwater class action and the Marti derivative suit. Daily update 9 Dec 2026: Ardelyx's 8-K and release of 3 Dec 2026 announced a reorganization approved 1 Dec: about 20% of staff cut by 31 Dec 2026, a one-time charge of about $12M in Q4 2026, annualized operating savings of about $50M to $60M, full-year 2026 revenue guidance reaffirmed and profitability still expected in 2027, and development of the preclinical NHE3 inhibitor RDX10531 discontinued (so its IND catalyst is removed). The savings are not applied to the model's cost inputs, which this update does not change. Estimate of 14 Dec 2026 (one pass, not reviewed): counting $50M a year of savings to mid-2033 (about $244M today at 10.5%) and the $12M charge would lift the value after costs from about $3.20 to about $4.07 a share. The after-cost case and its events have not been re-run, so the record's figure stays $3.20."
+  "researchNotes": "Full review on 25 Dec 2026, from three fact files gathered that day (finances; products on the market; drugs in trials). It replaces a record written in late November 2026. SEC pages were read through a tool that returns extracts. Statements from calls rest on third-party transcripts. A second model then checked the draft (next paragraph).\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the table of figures a separate checker opened again at the source that day, the engine and the tracker's cost calculator; opened again for this check: Google Patents for the two tablet patents, the IBSRELA label and the 10-Q's note on options). No input changed. Model value $3.85 a share, after costs $2.19, stress test $2.85, stress test after costs $1.20, as in the draft; the read stays Not cheap on closer look. Three points were settled. (1) Exclusivity stays at the molecule patent, August 2033, with April 2034 for XPHOZAH's use patents. The two tablet patents are one family, first filed on 4 Dec 2020, about 15 months after FDA approved IBSRELA. One claims a way of making the tablet. The other has a single claim, to a recipe whose ingredients IBSRELA's label already names. A challenger would say the recipe was public first, and a copier could change one ingredient (both my reading; the detail is in IBSRELA's exclusivity note). No suit, ruling or settlement gives a date between 2033 and 2041, so the record counts only the earlier protection, as the tracker's Acadia, Agios, Celcuity and BioCryst records do with later patents that no court has upheld. The draft's one chance in four is kept as the weight for the figure quoted beside the base ($4.39, and $2.73 after costs). The odds would have to be about 45% for the value after costs to reach the price. (2) Spending. The calculator, run again on the built record, gives $112M a year to 2031.9. The cost base is the more cautious of two: 2026 as the company guides it, less the middle of the announced savings ($433.2M before cost of sales). The rule's letter, the third quarter x 4 less the same savings ($421.4M), gives $99M a year and $2.38. Nothing is charged twice: the calculator charges only what the company spends beyond the 60% of sales that the lines' margins take and beyond ACCEL's cost in its own line; the $12M charge is in the spending once and not in cash; loan interest is on neither side, because the loans are at face value. The cash schedule was rebuilt and shows no shortfall, so no raise. The tracker charges this spending before tax; taxed together with the lines, the value after costs would be $2.53, still below the price. (3) The gap case of 29 Nov 2026 keeps its own figures, with one dated sentence in front; the engine now takes the value after costs from the spending block and not from that case. Kept after testing: cash of $285.3M at 30 Sep 2026 and debt of $260.8M, with the HCR obligation and the Japan royalties both left out; 265.7M shares; IBSRELA's $500M, which sits between a path on which the yearly gain halves and one on which it fades by a quarter; XPHOZAH's $130M; the constipation trial's 50%, $120M, launch in 2029.3 and $30M; no other assets; the 10.5% rate; the long-term grade Solid, because the molecule patent runs past the tracker's 2032 line and the product is still growing; the pipeline grade Early signal. The 40% share kept is an all-in figure for the plateau. It needs selling and overhead to stay flat while sales grow by about a quarter: on the cost base after the cuts, with ACCEL's cost gone and nothing else changed, it would be about 33% (my arithmetic). At 35% the figures are $3.38 ($2.15 after costs), so the read does not rest on it. Not confirmed from a primary source: how many options are in the money (2.04M were exercised in nine months at $3.26 on average, so some are; the 1.0M net shares stays an estimate, and 3.0M would take $0.03 off the value per share); FDA's list of generic challenges and its draft guidance for copies (PDF only); the base from which the company counts its savings; Medicare's price for Linzess (a copy of its maker's 10-K); the rival phosphate drug's FDA date (a repost); everything from calls.\n\nWhat the market pays for. $3.16 x 265.7M diluted shares = $840M, plus $260.8M of loans less $285.3M of cash = $815M for the drugs. The model has $772M for IBSRELA, $222M for XPHOZAH and $3M for the constipation trial: $997M, or $182M more than the price asks. The costs that the lines leave out are worth $441M. With them the drugs are worth $556M, or $259M less than the market pays.\n\nWhat happened to the shares. On 6 Aug 2026 the company cut its 2026 IBSRELA guidance from $410M to $430M down to $350M to $370M and blamed payers' controls on new prescriptions. It also withdrew the XPHOZAH target. The shares went from $4.87 to $4.00 the next day (a law firm's notice, secondary). The chief commercial officer resigned that month; no successor has been named. The 52-week range is $2.80 to $8.40.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): drugs $997M, plus cash $285.3M less debt $260.8M = equity $1,022M, $3.85 a share (+22%). After costs $2.19 (-31%); stress test $2.85 (-10%); stress test after costs $1.20 (-62%). IBSRELA sales in the model: $402M in 2027, $438M in 2028, $477M in 2029, $499M in 2030. XPHOZAH: $119M in 2027 and $130M in 2030. The rate is the one for a company that sells products at a loss: operations lost $41.2M in nine months of 2026, in spite of a $4.0M profit in the third quarter.\n\nSensitivities (model value, then after costs with the yearly charge worked again, because sales change it). IBSRELA peak halved to $250M $2.74 (-$0.22 after costs); its peak a year later $3.79 ($2.04 after costs). The IBSRELA peak at which the value equals the price: $345M before costs, below today's rate, and $600M after them. Exclusivity: $3.85 at 2033, $4.39 weighted, $6.01 if the tablet patents hold, $3.00 two years early. Constipation trial: at the plain base rate of 60% $3.87 ($2.21 after costs); certain, which is every approval certain, $3.96 ($2.30 after costs); failing with its cost paid $3.73 ($2.07 after costs); never run, $3.83 ($2.07 after costs). The launch of that use a year later $3.81 ($2.15 after costs). With the yearly charge held: discount rate 12% $3.67 and $2.06; 9%, the rate for a profitable company, $4.04 and $2.33; yearly spending 20% higher $1.85, 20% lower $2.52. No raise is assumed; if the whole $100.0M programme were sold at today's price, $2.29, and at half of it $2.07.\n\nSpending. The earlier record had no spending estimate; its value after costs, $3.20, came from a case worked by hand on 29 Nov 2026, before the job cuts. This one uses the README's rule for companies with drugs on the market. The December cuts lower the costs; the lower sales path raises the gap, because fewer sales are there to cover the same costs. The company's guide of \"below $500 million\" for 2026 very probably means research plus selling and overhead, without cost of sales: its slides show $119.1M for the third quarter on that basis. The company does not define it. If cost of sales were inside, the fourth quarter would have to be under $115.8M in all, against $123.6M in the third, and the base used here would be a little high.\n\nPatents. The tracker's Celcuity record says that the Ardelyx record leaves later formulation patents out, as that one does; this review keeps that, and the second check read the claims of the two patents (see IBSRELA's exclusivity note). The weighted figure is given for a reader who takes another view.\n\nNo double counting. IBSRELA's peak is for irritable bowel syndrome only and the constipation line holds only added sales. Japan's royalties and the debt they repay are both left out. The cost of ACCEL is in its own line and the calculator takes it off the company's costs. The $12M charge is once in the yearly spending and not in cash. Payer risk is in peak sales, patent risk in the end year.\n\nNot counted, and could come on top: the class action and the derivative suit (unproven; no reserve and no estimate); loan interest of about $20M a year, partly met by interest earned on the cash; stock of $157.6M, more than ten years of product cost at today's rate, some of which could be written off. Not modelled: tariffs and proposed Medicare rebates named in the 10-Q, and a negotiated Medicare price for tenapanor, which I do not expect at these sales (my reading).\n\nAgainst the tracker's first-pass screen (late November, no second check): $700M of peak sales for IBSRELA and $800M for XPHOZAH at 50% kept. The first is above what growth now supports. The second is about seven times today's rate, and the company withdrew its own $750M target in August. The screen's analysts' revenue of $788M in 2028 needs far faster growth than 2026 shows. Until this review the Sales pace tab took Ardelyx's costs from the November case; it now takes them from this record's spending block.\n\nStopped or ended since the first record: RDX10531, a preclinical follow-on, dropped on 3 Dec 2026 (it never had a line); the Canadian licence. Dropped from the dated events: the last day for the optional loan (passed), results in children (no date given by the company), and the 2028 dialysis rule.\n\nStudies in children (180 and 72 patients) could bring six months of extra exclusivity. FDA needs to have asked for the studies in writing for that (my understanding), and no such request was found. At least part of the work is a duty from the 2019 approval.\n\nNot found: any generic filing or settlement (FDA's list is a PDF and was not opened); patients on drug, prescribers, covered lives and net price; the size of tax losses; when the $12M is paid; how the savings split between selling and research; the split of cost between the products; the number of options in the money. Trial sizes and older trial results in the two marketed lines come from the earlier record and were not read again.\n\nChecked at the source on 25 Dec 2026 by a separate checker: cash, loans, shares, options, sales, costs, guidance, the job cuts, licences, patents, trial dates and label figures. Not confirmed from a primary source: Medicare's $136 for Linzess (a copy of its maker's 10-K; CMS confirms only the date), the 25 Mar 2027 date for the rival phosphate drug (a repost), and everything from calls."
  },
  {
   "rank": null,
@@ -67782,316 +67884,663 @@ window.BT.companies = [
  },
  {
   "rank": null,
-  "factChecked": false,
+  "factChecked": true,
   "list": "value",
-  "valueCase": null,
-  "longTermAssets": null,
+  "valueCase": {
+   "whyCheap": "The shares trade below cash because the lead drug lost its clear path. They ended 2025 at $5.37. On 27 Apr 2026 they fell 64% in a day, from $5.03 to $1.79, when the trial showed no survival gain, and on 22 Sep 2026 another 32%, to $1.24, when the FDA's request became known. They closed at $0.807 on 24 Dec 2026, down 85% on the year (prices from a data site). The market value of $153.6M less $163.1M of cash is -$9.5M: the market gives all the drugs together slightly less than nothing. The model gives them -$44.4M (tovecimig -$34.6M, CTX-8371 -$5.8M, CTX-10726 -$4.0M), before the $234M present value of overhead and other research to 2034. So the price takes off less than the plans would cost.",
+   "marketFears": [
+    "The FDA holds to its request and years of cost follow",
+    "Cash is spent on a trial that is unlikely to succeed",
+    "A large share sale at a very low price",
+    "A reverse split or a Nasdaq delisting"
+   ],
+   "trapRisks": [
+    "Cash is $0.86 a share, but it is not all free. Less payables, accrued costs and the lease, all at 30 Sep 2026, it is $0.68, already below the price, before severance and the spending since September.",
+    "If tovecimig were dropped with no further cost, the model value would be $0.81, about the price, before any overhead.",
+    "The raise needs about 513M new shares at the model value; about 88M are free under today's authorisation.",
+    "With approval of all three drugs certain, and the survival trial and the payments on approval charged in full, the model value is $2.31 and the value after costs $0.89."
+   ],
+   "financing": "$163.1M at 30 Sep 2026 and no debt, said to last \"into 2028\". The last sale was in August 2025 at $3.00 a share ($129.3M net). A $100M at-the-market programme was unused to 30 Sep. On this record's schedule the overhead to mid-2034, the two early drugs and tovecimig's cost as the model charges it need about $320M more, and about $430M with the survival trial and the payments on approval in full. At $0.807 the free authorised shares would bring about $71M, so holders would first have to approve more shares or a reverse split that leaves the authorised number alone. A partner is the other way.",
+   "closesGap": [
+    {
+     "event": "CTX-8371 and CTX-10726 updates (early January 2027, said on 2 Dec)",
+     "date": "2027-01-15"
+    },
+    {
+     "event": "Company comment on the FDA talks (early 2027)",
+     "date": "2027-03-31"
+    },
+    {
+     "event": "CTX-8371 and CTX-471 data (guided second half of 2027)",
+     "date": "2027-12-31"
+    }
+   ],
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "The model's equity value is $118.7M, $0.62 a diluted share against $0.807 (-23%). After $46M a year of spending to mid-2034 and a $320M raise it is $0.29 (-64%). The stress test gives $0.62 (-23%), and $0.25 with the costs as well (-69%). The discount to cash is real, but the cash is committed to plans worth less than they cost on these inputs. What could change the read: written FDA agreement to a filing without a new survival trial, a partner that pays for one, or a decision to stop and return the cash."
+  },
+  "longTermAssets": {
+   "checked": true,
+   "grade": "Unproven",
+   "anchorAsset": "Tovecimig, second-line biliary tract cancer",
+   "reason": "No drug is approved, and the only one with a controlled trial did not lengthen survival. Its patents start to expire in 2033; twelve years of US biologic exclusivity would protect it only once approved. The other antibodies have few patients and no control groups. Graded Unproven.",
+   "exclusivityThrough": "2044",
+   "threats": [
+    "The FDA holds to its request and the trial fails",
+    "New first-line drugs that also block VEGF",
+    "Heavy share sales before any income"
+   ]
+  },
   "gapCase": null,
   "spending": {
-   "date": "2026-12-15",
-   "checked": false,
-   "annualUSDm": 17,
-   "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $16M per quarter.",
-   "untilYear": 2031.9,
-   "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-   "raiseUSDm": 157,
-   "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+   "date": "2026-12-25",
+   "checked": true,
+   "annualUSDm": 46,
+   "annualBasis": "The rule for companies with no product sales, at the September 2026 quarter's rate (10-Q): general and administrative cost $6.761M, CTX-471, which has no line, $1.603M, and research not allotted to a drug $3.160M, together $11.524M a quarter or $46M a year. The direct costs of the three modelled drugs ($17.3M in the quarter, $8.6M of it tovecimig manufacturing) are on their lines. Stock pay is included: about $10M a year, which is all of the administrative part ($2.147M in the quarter) and a share of the research part in line with cost ($0.40M of $1.860M). It is a cost but uses no cash. Launch preparation is inside the administrative cost ($1.5M more than a year earlier) and is kept, although a longer path would allow a cut. Interest earned, $1.6M in the quarter, is not counted. The old record had $17M, which is less than administration alone.",
+   "untilYear": 2034.5,
+   "untilBasis": "Two years after the modelled launch of tovecimig (2032.5), the lead drug: it is the nearest to the market, the one the company spends most on, and the one with the largest odds-weighted sales value ($20.7M against $10.1M for CTX-8371), though its cost makes the line negative. That is 7.6 years from the valuation date. The rule is applied as written, although a launch is far from sure. The charge assumes today's cost base is kept all that time. If the FDA talks fail the company would probably cut it. Charged only to the end of 2028, about when the cash runs out, with no raise, the value after costs is $0.19. The old record ended at 2031.9.",
+   "raiseUSDm": 320,
+   "raiseBasis": "A cash schedule from 30 Sep 2026 to mid-2034, 7.75 years. Spending in cash $36M a year ($46M less $10M of stock pay) = $279M. Development as the three lines enter it: tovecimig $76M, with the survival trial at its 40% share, and the two Phase 1 drugs to the end of Phase 2, $130M, not weighted by odds. Need $485M against $163.1M of cash: a shortfall of $322M, entered as $320M. No selling cost and no first sales are in it: at odds of 8% their balance is under $2M. With the survival trial and the payments on approval in full the shortfall would be $432M. The first draft had $405M: it charged those in full, added a launch, and took all $16M of stock pay out of the yearly cash cost, although part of that belongs to the modelled drugs. Against the company's \"into 2028\": this schedule spends $62.6M a year on average, $15.6M a quarter, close to the $16.1M a quarter used in 2026 and to the about $15M a quarter that management named on 2 Dec (transcript). At that pace the cash would last to the spring of 2029; at $19.4M a quarter, which is what 2026 would have used without the help of unpaid bills, to the autumn of 2028. Nothing in the filings says that \"into 2028\" pays for a survival trial. The new shares are counted at $0.62, the model value, because it is below the share price: 513M of them, 2.7 times today's count and far more than the 88M or so still authorised. This price is a convention and flatters the result: the spending charged is larger than the whole model value, so if today's shares bore it alone nothing would be left (-$0.61). At half the share price the value after costs is $0.21."
   },
-  "pipelinePromise": null,
+  "pipelinePromise": {
+   "date": "2026-12-25",
+   "checked": true,
+   "grade": "Contested",
+   "assetId": "tovecimig-second-line-biliary-1",
+   "drug": "Tovecimig",
+   "indication": "Second-line biliary tract cancer",
+   "stage": "Phase 3",
+   "evidence": "One randomised trial of 168 patients met its main goal, response (18.0% against 5.3%), and delayed progression (4.7 against 2.6 months). Survival was no better: 8.9 against 9.4 months, hazard ratio 1.05.",
+   "vsStandard": "Better than paclitaxel on tumour shrinkage. It has not been compared with FOLFOX, the usual choice, which lengthened survival by about a month against supportive care.",
+   "mechanism": "Blocking VEGF is proven in several cancers. No approved drug blocks DLL4.",
+   "path": "FDA comment in early 2027. If a new trial is run: start in 2028, survival result in early 2031, filing that year, launch in mid-2032 (my estimates). The company has committed to no trial.",
+   "risk": "The delay in progression does not turn into longer life, and the FDA has said that is what it wants to see.",
+   "provesIt": {
+    "event": "Company comment on the FDA talks",
+    "date": "2027-03-31"
+   }
+  },
   "ticker": "CMPX",
   "name": "Compass Therapeutics, Inc.",
   "exchange": "NasdaqCM",
-  "hq": "United States",
-  "website": "",
+  "hq": "Boston, Massachusetts",
+  "website": "https://www.compasstherapeutics.com",
   "status": "independent",
-  "statusNote": "",
+  "statusNote": "No merger, strategic review or wind-down was found in the filing list to 25 Dec 2026. Nasdaq gave notice on 19 Nov 2026 that the shares had closed below $1.00 for 30 business days; the company has until 18 May 2027 to cure this, may get a further 180 days, and says it may consider a reverse split. On 14 Dec 2026 the board cut the exercise price of current employees' options priced above $0.85, executives included, to that day's close of $0.74.",
   "profile": "clinical_stage",
-  "oneLiner": "A Boston antibody developer whose lead, tovecimig, met response and PFS goals in biliary tract cancer but not survival; the FDA wants a survival study before filing. Cash of $163M is above the market value.",
-  "whyOnList": "Tovecimig blocks both DLL4/Notch and VEGF-A blood-vessel signalling in one molecule, a combination no approved biliary tract cancer medicine covers.",
+  "oneLiner": "Compass develops antibody drugs for cancer. Its lead, tovecimig, shrank tumours and delayed progression in biliary tract cancer but did not lengthen survival, and the FDA wants a trial that shows it does before a filing. Two other antibodies are in Phase 1 and one is starting Phase 2.",
+  "whyOnList": "Reviewed in full on 25 Dec 2026, replacing a quick single-pass record. At $0.807 the diluted market value is $153.6M, $9.5M less than the $163.1M of cash and securities. The model does not agree that this is cheap: the work on tovecimig, with the survival trial the FDA asked for taken at a 40% chance that it is run, costs more than its odds-weighted sales bring, so tovecimig counts for -$34.6M and the shares for $0.62 (-23%). After overhead and other research with a present value of $234M and a raise of $320M the value is $0.29 (-64%).",
   "therapeuticAreas": [
-   "Second-line biliary tract cancer"
+   "Biliary tract cancer",
+   "Cancers after checkpoint inhibitors"
   ],
   "market": {
    "price": 0.807,
    "priceDate": "2026-12-24",
    "marketCapUSDm": 145,
    "sharesBasicM": 180.09,
-   "sharesDilutedM": 186.8,
-   "sharesNote": "Diluted estimate from the underlying research.",
+   "sharesDilutedM": 190.39,
+   "sharesNote": "180,087,915 shares on 5 Nov 2026 (10-Q cover), plus 6.71M pre-funded warrants at $0.0001, 1.606M unvested stock units and 1.98M net shares for options. The options: 23.883M were outstanding on 30 Sep 2026 at an average of $3.85, but on 14 Dec current employees' options above $0.85 were repriced to $0.74. The total repriced is not published (13.2M for six executives); I treat all of them as repriced, which is an upper bound: 23.883M x (1 - 0.74/0.807). Directors' options were excluded, and an option exercised before the retention period ends, twelve months at most, still costs its old price. Without any options the model value is $0.63. The company has 300M shares authorised, and about 88M are free after those issued or reserved (my estimate).",
    "cashUSDm": 163.1,
    "cashDate": "2026-09-30",
    "debtUSDm": 0,
-   "debtNote": "",
-   "quarterlyOpexUSDm": null,
-   "runwayGuidance": "Estimated net use of $16M per quarter before new funding. This is a scenario input.",
+   "debtNote": "No loans, notes, convertibles or royalty financing on the balance sheet. The office and laboratory lease, $10.5M of payments to May 2031, is paid through the yearly spending. Payments that depend on approval, to ABL Bio and to former TRIGR holders, are in the drug's cost.",
+   "quarterlyOpexUSDm": 28.8,
+   "runwayGuidance": "9 Nov 2026: cash is expected to fund operations \"into 2028\". The parts of the filings read do not say whether that includes a new survival trial. Operations used $48.3M in nine months, $16.1M a quarter, helped by $9.7M of bills not yet paid.",
    "ltmRevenueUSDm": 0,
-   "consensusPriceTargetUSD": null,
-   "analystRatingSummary": "",
+   "consensusPriceTargetUSD": 5.26,
+   "analystRatingSummary": "An average target of $5.26 is in the tracker's quick record of 11 Dec 2026 (StockAnalysis, a data site). It was not checked at a primary source.",
    "week52High": 6.88,
    "week52Low": 0.57
   },
   "valuation": {
    "discountRatePct": 12,
    "otherAssetsUSDm": 0,
-   "otherAssetsNote": "Not valued: CTX-471 (CD137 agonist, Phase 2 starting in CD56-positive neuroendocrine cancers)."
+   "otherAssetsNote": "Zero. Not valued: CTX-471, an antibody that switches on CD137, in a Phase 2 of 58 planned patients with neuroendocrine cancers (first results in the second half of 2027). It is a search for a signal and not a trial meant to support approval, so it has no line; its cost is in the yearly spending. Also not valued: tovecimig in first-line biliary, colorectal and brain cancer (trials run by hospitals), and possible milestones from Elpiscience in China, whose trial there was terminated. Tax losses are not valued: the accumulated deficit is $501.8M, but the tax note with the usable amounts was not read. The company pays no income tax on its losses, while the model taxes each drug's profit at 21%."
   },
   "thesis": {
    "bull": [
-    "Tovecimig blocks both DLL4/Notch and VEGF-A blood-vessel signalling in one molecule, a combination no approved biliary tract cancer medicine covers."
+    "Cash and securities of $163.1M are more than the diluted market value, and there is no debt.",
+    "Tovecimig met its main goal in a randomised trial and cut the risk of progression or death by 56%.",
+    "More than half of the control group later received the drug, which may have hidden a survival gain.",
+    "CTX-8371 brought 3 responses in 15 patients whose cancer had grown on earlier checkpoint drugs."
    ],
    "bear": [
-    "In September 2026 the FDA asked for an additional study showing a survival benefit before a tovecimig BLA, and the company disagrees.",
-    "A further survival study could cost more than the company has and take years."
+    "Survival was 8.9 months with tovecimig and 9.4 without.",
+    "The FDA recommended a trial that shows a survival benefit before a filing. On this record's timing that means a launch in 2032.",
+    "93.5% of patients on the drug had a severe side effect, against 64.2% of controls.",
+    "The new trial and seven more years of overhead need more shares than the company is authorised to issue.",
+    "A new first-line drug that also blocks VEGF may change treatment before tovecimig arrives."
    ],
-   "keyDebate": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer."
+   "keyDebate": "Will the FDA accept a filing on delayed progression alone? If it does, a launch before 2030 is possible at modest cost. If it does not, the company must decide whether a survival trial is worth its remaining cash."
   },
   "catalysts": [
    {
+    "date": "2027-01-15",
+    "windowEnd": "2027-01-31",
+    "dateLabel": "Early January 2027 (said on 2 Dec; moved from late 2026)",
+    "certainty": "guided",
+    "event": "CTX-8371 status update: enrolment in the expansion groups",
+    "assetId": "ctx-8371-cancers-after-checkp-2",
+    "type": "Clinical update",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "More confirmed responses in one cancer type, not scattered over three.",
+    "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+   },
+   {
+    "date": "2027-01-15",
+    "windowEnd": "2027-01-31",
+    "dateLabel": "Early January 2027 (said on 2 Dec; moved from late 2026)",
+    "certainty": "guided",
+    "event": "CTX-10726: enrolment and any first sign of activity in Phase 1",
+    "assetId": "ctx-10726-rcc-gastroesophageal-3",
+    "type": "Phase 1 readout",
+    "importance": "medium",
+    "posPct": 20,
+    "winLooksLike": "Confirmed responses at a dose that patients tolerate.",
+    "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+   },
+   {
     "date": "2027-03-31",
     "windowEnd": "2027-03-31",
-    "dateLabel": "2027-03 estimate",
-    "certainty": "estimated",
-    "event": "Further FDA engagement on the tovecimig BLA path; CTX-8371 and CTX-10726 updates",
+    "dateLabel": "Early 2027 (said on 2 Dec; no date given)",
+    "certainty": "guided",
+    "event": "Company comments on its FDA talks: whether tovecimig goes forward, by an accelerated filing or by a new survival trial",
     "assetId": "tovecimig-second-line-biliary-1",
-    "type": "Clinical update",
+    "type": "Regulatory update",
     "importance": "high",
     "posPct": 40,
-    "winLooksLike": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
-    "sourceUrl": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+    "winLooksLike": "Best: written FDA agreement that delayed progression can support an accelerated filing, with a confirming trial the company can afford (about 12% by itself). A new survival trial without such an agreement keeps the drug alive but costs more than it is worth on this record's figures: the move the model shows for this event counts the better odds and not the rest of the trial's cost.",
+    "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+   },
+   {
+    "date": "2027-05-18",
+    "windowEnd": "2027-05-18",
+    "dateLabel": "18 May 2027 (stated)",
+    "certainty": "fixed",
+    "event": "Nasdaq deadline to close at $1.00 or more for ten business days in a row; a second 180 days is possible",
+    "assetId": null,
+    "type": "Corporate",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "The price recovers without a reverse split. A split changes the share count and not the value.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/f8k_111926.htm"
+   },
+   {
+    "date": "2027-12-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "Second half of 2027 (guided)",
+    "certainty": "guided",
+    "event": "CTX-471: first-stage Phase 2 data in neuroendocrine cancers (36 patients)",
+    "assetId": null,
+    "type": "Phase 2 readout",
+    "importance": "medium",
+    "posPct": 20,
+    "winLooksLike": "Several confirmed responses at one of the two doses.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
+   },
+   {
+    "date": "2027-12-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "Second half of 2027 (said on 2 Dec)",
+    "certainty": "guided",
+    "event": "CTX-8371: data from the expansion groups at a scientific meeting",
+    "assetId": "ctx-8371-cancers-after-checkp-2",
+    "type": "Phase 1 readout",
+    "importance": "high",
+    "posPct": 25,
+    "winLooksLike": "A response rate of 20% or more in one cancer type with responses that last.",
+    "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+   },
+   {
+    "date": "2027-12-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "By the end of 2027 (management: could read out; registry primary completion 1 May 2027)",
+    "certainty": "estimated",
+    "event": "Tovecimig added to first-line treatment in biliary cancer: MD Anderson trial of 50 patients",
+    "assetId": "tovecimig-second-line-biliary-1",
+    "type": "Phase 1/2 readout",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "Responses and time to progression clearly above those of the standard three-drug treatment.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06548412"
    }
   ],
   "assets": [
    {
     "id": "tovecimig-second-line-biliary-1",
     "drug": "Tovecimig (CTX-009, DLL4 x VEGF-A)",
-    "brand": "",
-    "codes": "",
+    "brand": "none yet",
+    "codes": "CTX-009; ABL001",
     "indication": "Second-line biliary tract cancer",
     "modality": "biologic",
     "target": "DLL4 × VEGF",
-    "mechanism": "Tovecimig: DLL4 x VEGF-A bispecific antibody; CTX-8371: PD-1 x PD-L1 bispecific; CTX-10726: PD-1 x VEGF-A bispecific",
+    "mechanism": "One antibody that blocks two signals tumours use to grow blood vessels, DLL4 and VEGF-A. Given with paclitaxel.",
     "stage": "Phase 3",
-    "stageDetail": "",
-    "designations": "",
-    "rights": "Compass holds rights (licensed from ABL Bio; royalties owed not read today)",
+    "stageDetail": "COMPANION-002 (NCT05506943), a randomised Phase 2/3 trial of 168 patients, has reported all its main results; no other company trial in this disease is open. On 22 Sep 2026 the company said the FDA recommended a trial that shows a survival benefit before a filing. None has been designed or started, and the company has said that it does not think one is needed before a filing. The line stays at Phase 3 for the completed trial, as the Candel record does for a drug whose Phase 3 is done and whose filing the FDA discouraged. The engine charges a Phase 3 line its whole cost, so the new trial is entered at the chance that it is run, 40% (my estimate), in the odds and in the cost alike, as the Summit record does for a trial that Summit has not committed to.",
+    "designations": "Fast Track (with paclitaxel, April 2024; secondary source, repeated in company releases); orphan drug (April 2026).",
+    "rights": "Licensed from ABL Bio: worldwide except South Korea, where Handok holds the rights. Greater China is sublicensed to Elpiscience, whose colorectal trial there was terminated at 12 patients. Sales in both are left out.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 55,
-     "note": "Compass holds rights (licensed from ABL Bio; royalties owed not read today)"
+     "netMarginPct": 45,
+     "note": "My estimate at peak: making 12% of sales, selling 28% (a small specialist force on $300M of sales), medical and other 6%, royalty to ABL Bio 7%, and 2% for its sales milestones. That leaves 45%. The filings say only \"tiered single-digit\" royalties and up to $303M of commercial milestones; I assume about $40M of those would be reached at this size. No share of any payment from Elpiscience is counted. At 35% the model value is $0.60, at 55% $0.65. The old record had 55% and had not read the terms."
     },
-    "peakSalesUSDm": 500,
-    "peakSalesBasis": "My estimate: about 15,000 US, EU and Japan second-line BTC patients a year x 30% share x about 6 months x $25,000 a month = about $675M, cut to $500M for a modest benefit",
+    "peakSalesUSDm": 300,
+    "peakSalesBasis": "My estimate, for a drug that has shown a survival gain, because this line assumes the trial the FDA asked for. United States: 26,500 new cases a year (10-K). I take half as starting drug treatment for advanced disease (no source), 13,250; 46% of treated US patients went on to a second line in a claims study of 413, about 6,100 (a French series had 32%, which would give 4,200). Less about 15% who have a mutation or HER2 marker with its own drug: 5,200. A 30% share is 1,550 patients. Trial patients went a median 4.7 months before progression, so I assume 5.5 months of treatment on average, at $25,000 a month net: $213M. Europe and Japan: 1,700 patients at $9,000 a month, $84M (my estimate). Total $297M, entered as $300M. Side effects, a long wait and new first-line drugs hold the share down. The company speaks of more than 15,000 eligible US patients and a market above $3B, with no method shown. The Zymeworks and Jazz records give no patient pool to reuse: they build Ziihera from sales, and it treats only HER2-positive disease, a small part of this cancer, at about $37,000 a month. Tovecimig needs no marker, so its pool is larger and its share smaller. At half the peak the model value is $0.57, at twice $0.73. The old record had $500M.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2030,
+    "launchYear": 2032.5,
     "yearsToPeak": 6,
-    "loeYear": 2040,
-    "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-    "remainingDevCostUSDm": 150,
+    "loeYear": 2044.5,
+    "loeBasis": "Twelve years of US exclusivity for a biologic from an approval in mid-2032. The patents start to expire in 2033, before any extension (10-K), so protection rests on the law and not on them; orphan exclusivity lasts seven years. Europe's rules differ and are not modelled apart. Exclusivity stops copies, not other drugs. At 2041.5 the model value is $0.61. The old record had 2040 for a 2030 launch.",
+    "remainingDevCostUSDm": 76,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 40,
-     "approvalPct": 25,
-     "baseRatePct": 55,
-     "rationale": "Oncology Phase 3 base 45; -20 because overall survival was not significant (crossover-adjusted HR 0.85, p=0.53) and the FDA asked in Sept 2026 for a further survival study before a BLA; positive response rate and PFS (HR 0.44) kept it above Phase 2 levels"
+     "approvalPct": 8,
+     "baseRatePct": 60,
+     "rationale": "Base rate 60% for Phase 3 (the tracker's cancer records use about 48%). Down 52 points, in three steps. (1) A survival trial is run: 40%, my estimate. The FDA recommended one before a filing. The company has said that it does not think one is needed and has committed to none; on 2 Dec it named two possible designs, as the confirming trial of an accelerated approval that it had not yet raised with the FDA. For: this is the lead drug and the only one near the market. Against: on the figures below the trial costs more than it is worth, and the company's own view is that the data in hand are enough. (2) The trial shows longer survival: 22%. The one randomised trial showed no gain: 8.9 months against 9.4, hazard ratio 1.05, p=0.78. Some of the effect may have been hidden, because 54% of the control group later received the drug: one analysis that corrects for this gives 0.85 (0.59 to 1.26), another gives 1.13, and both were done after the fact. The build, all my own weights: a trial of 420 patients with about 350 deaths would succeed about 77% of the time if the true ratio is 0.75, 33% if it is 0.85, and almost never if there is no effect. At 11%, 40% and 49% for those three cases the trial wins 22% of the time. In favour: response 18.0% against 5.3%, and the risk of progression or death cut by 56%. (3) Approval after a win: 90%. Together 8%, and 20% once a trial is under way. The first draft entered 20% with the whole cost, as if the trial were certain: $0.57 a share. A filing without the trial is not in these odds. If the company filed now against the FDA's advice I would put approval at 10%: the FDA refused ivonescimab in lung cancer in November 2026 because its survival gain was not significant (reports say it also objected to how many of the patients were in China, which does not apply here), although ivosidenib was approved in 2021 in this disease on delayed progression with a non-significant survival result that leaned its way (0.79). Tovecimig's leans the other way. Next decisive event: the company's comment on its FDA talks, early 2027, which should show whether a trial follows: 40%. A survival result would then come in about early 2031. The move the model shows for that event counts the better odds and not the rest of the trial's cost; with the trial certain the line is worth -$45.7M, less than today. With the chance of a trial at 25% the model value is $0.64, at 60% $0.61; with the trial certain and odds at the plain 60%, $1.01."
     },
     "clinical": {
-     "keyTrial": "",
-     "efficacy": "COMPANION-002 in second-line biliary tract cancer: response 18.0% vs 5.3% with paclitaxel alone (p=0.023), median PFS 4.7 vs 2.6 months (HR 0.44), overall survival not significant (crossover-adjusted HR 0.85, p=0.53).",
-     "safety": "",
-     "evidenceGaps": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer."
+     "keyTrial": "COMPANION-002 (NCT05506943): 168 patients who had had one earlier treatment, 111 on tovecimig with paclitaxel and 57 on paclitaxel; main goal response rate by blinded central review. The control was paclitaxel, not FOLFOX, the usual second-line choice.",
+     "efficacy": "Response 18.0% against 5.3% (p=0.0228). Median time to progression or death 4.7 against 2.6 months (hazard ratio 0.44, p<0.0001). Survival 8.9 against 9.4 months (hazard ratio 1.05, p=0.78). Adjusted for the 31 of 57 controls who later received the drug: 0.85 (0.59 to 1.26, p=0.53) by one method and 1.13 (p=0.65) by another, which the company calls largely uninterpretable. Responses lasted a median 4.9 months. An earlier Korean trial with no control group had 37.5% responses and 12.5 months of survival; the randomised trial fell well short of both.",
+     "safety": "Grade 3 or worse events in 93.5% against 64.2%; events that ended treatment 27.8% against 11.3%; events leading to death 5.6% against 1.9%. High blood pressure in 69%.",
+     "evidenceGaps": "No survival gain. No comparison with FOLFOX. The FDA's own words are not public, and no design, size, cost or start date exists for a new trial."
     },
-    "nextCatalyst": "Further FDA engagement on the tovecimig BLA path; CTX-8371 and CTX-10726 updates",
-    "competition": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
+    "nextCatalyst": "The company's comment on its talks with the FDA, expected in early 2027. It should show whether a survival trial will be run.",
+    "competition": "FOLFOX is the usual second-line treatment (survival 6.2 against 5.3 months with supportive care, hazard ratio 0.69). Targeted drugs take patients with IDH1, FGFR2 or HER2 changes. Ivonescimab, which also blocks VEGF, beat durvalumab on survival in first-line disease in China (14.9 against 12.1 months, hazard ratio 0.75) and is in a US trial of 336; patients who have had it may gain less from tovecimig (my view). Nanvuranlat has a Phase 3 in treated patients with primary completion in October 2027.",
     "categoryId": null,
-    "categoryName": "",
+    "categoryName": "Second-line biliary tract cancer",
     "risks": [
-     "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer."
+     "The new trial shows no survival gain",
+     "The FDA refuses a filing made without it",
+     "The trial cannot be funded at this share price",
+     "Ivonescimab or another drug changes first-line treatment before a launch",
+     "Side effects limit use"
     ],
     "sources": [
      {
-      "name": "Compass Q3 2026 results release (Nov 2026)",
-      "date": "",
-      "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+      "name": "Journal of Clinical Oncology: COMPANION-002 (abstract, PubMed 42920414)",
+      "date": "2026.10.24",
+      "url": "https://doi.org/10.1200/JCO-26-02188"
      },
      {
-      "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/cmpx/history/"
+      "name": "Compass 8-K: COMPANION-002 survival results",
+      "date": "2026.04.27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326002720/f8k_042526.htm"
      },
      {
-      "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+      "name": "Compass release: journal paper and ESMO talk (repost)",
+      "date": "2026.10.24",
+      "url": "https://finviz.com/news/407444/compass-therapeutics-announces-publication-of-phase-23-companion-002-results-for-tovecimig-in-the-journal-of-clinical-oncology-and-oral-presentation-at-esmo-2026"
      },
      {
-      "name": "CMPX quote",
-      "date": "2026-12-11",
-      "url": "https://stockanalysis.com/stocks/cmpx/"
+      "name": "Compass release: FDA feedback on tovecimig (8-K exhibit)",
+      "date": "2026.09.22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326006162/exh_991.htm"
+     },
+     {
+      "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+      "date": "2026.12.02",
+      "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+     },
+     {
+      "name": "BioSpace: Compass and the FDA request (news)",
+      "date": "2026.09",
+      "url": "https://www.biospace.com/drug-development/compass-vows-to-press-on-with-fda-application-despite-new-trial-request"
+     },
+     {
+      "name": "Compass 10-K for 2025",
+      "date": "2026.03.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
+     },
+     {
+      "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+     },
+     {
+      "name": "TRIGR merger exhibit: contingent payments and licence terms",
+      "date": "2021.06.25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000095017021000831/cmpx-20210625ex99_2.htm"
+     },
+     {
+      "name": "Compass slides: market size (8-K exhibit)",
+      "date": "2026.07.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326004428/exh_991.htm"
+     },
+     {
+      "name": "Future Oncology: US treatment patterns in advanced biliary cancer, 413 patients (abstract, PubMed 39155836)",
+      "date": "2024.08.19",
+      "url": "https://doi.org/10.1080/14796694.2024.2379237"
+     },
+     {
+      "name": "US paper citing a French series: 196 of 603 patients had second-line treatment",
+      "date": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172082"
+     },
+     {
+      "name": "Lancet Oncology: ABC-06, FOLFOX in second line (PubMed 33798493)",
+      "date": "2021",
+      "url": "https://doi.org/10.1016/S1470-2045(21)00027-9"
+     },
+     {
+      "name": "Healio: FDA refuses ivonescimab in EGFR lung cancer (news)",
+      "date": "2026.11.16",
+      "url": "https://www.healio.com/news/hematology-oncology/20261116/fda-rejects-ivonescimab-for-egfrmutated-locally-advanced-or-metastatic-nsclc"
+     },
+     {
+      "name": "OncLive: ivonescimab in first-line biliary cancer (news)",
+      "date": "2026.10.25",
+      "url": "https://onclive.com/view/ivonescimab-plus-chemotherapy-improves-os-vs-durvalumab-plus-chemotherapy-in-first-line-biliary"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT05506943 (COMPANION-002; read on this date)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT05506943"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07265674 (nanvuranlat Phase 3; read on this date)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07265674"
      }
     ]
    },
    {
     "id": "ctx-8371-cancers-after-checkp-2",
     "drug": "CTX-8371 (PD-1 x PD-L1)",
-    "brand": "",
-    "codes": "",
+    "brand": "none yet",
+    "codes": "CTX-8371",
     "indication": "Cancers after checkpoint inhibitors (TNBC, NSCLC, Hodgkin)",
     "modality": "biologic",
     "target": "PD-1 × PD-L1",
-    "mechanism": "PD-1 × PD-L1",
+    "mechanism": "One antibody that blocks PD-1 and PD-L1, the two halves of the brake that existing checkpoint drugs block one at a time.",
     "stage": "Phase 1",
-    "stageDetail": "",
-    "designations": "",
-    "rights": "Wholly owned; likely to need a partner",
+    "stageDetail": "NCT06150664, recruiting: 85 planned, primary completion December 2026. Dose escalation is done. Expansion groups are enrolling in triple-negative breast cancer (28), lung cancer (28) and Hodgkin lymphoma (12), half at each of two doses. The registry calls it Phase 1.",
+    "designations": "None found.",
+    "rights": "Owned by Compass. No payment owed to a licensor was found in the parts of the filings read.",
     "econ": {
      "type": "mixed",
-     "netMarginPct": 30,
-     "note": "Wholly owned; likely to need a partner"
+     "netMarginPct": 20,
+     "note": "My assumption: Compass pays to the end of a Phase 2 and a partner then pays for the rest, for terms worth 20% of sales to Compass. No partner exists and no terms have been published. Kept whole at 50% with $200M of development, the model value is $0.55. The old record had 30%."
     },
-    "peakSalesUSDm": 1000,
-    "peakSalesBasis": "My estimate: post-checkpoint NSCLC and TNBC; 10,000 patients x $100,000 a year",
+    "peakSalesUSDm": 350,
+    "peakSalesBasis": "My estimate. Lung: the tracker's Candel record cites 47,920 US patients on second-line drugs; three quarters without a targeted-drug mutation is 36,000, and a 5% share is 1,800 at $90,000 a course: $162M. Triple-negative breast cancer after sacituzumab: about 5,000 (no source) x 12% x $90,000 = $54M. Hodgkin lymphoma after PD-1 drugs: about 1,500 (no source) x 15% x $150,000 = $34M. Add $100M elsewhere: $350M. The old record had $1,000M, 10,000 patients at $100,000, with no build. At twice the peak the model value is $0.68.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2032,
+    "launchYear": 2033,
     "yearsToPeak": 6,
     "loeYear": 2045,
-    "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-    "remainingDevCostUSDm": 150,
+    "loeBasis": "Twelve years of US biologic exclusivity from an approval at the start of 2033. The patents start to expire in 2039 (10-K).",
+    "remainingDevCostUSDm": 70,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 10,
-     "approvalPct": 10,
+     "nextCatalystPct": 25,
+     "approvalPct": 8,
      "baseRatePct": 10,
-     "rationale": "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read No separate interim event is priced. The next modeled decision is approval."
+     "rationale": "Base rate 10% for Phase 1. Up: 3 of 15 patients whose cancer had grown on earlier checkpoint drugs responded, 2 of 6 at the top two doses, two of them for more than 7 months, with one severe side effect. Down: three responses in three different cancers prove little, some patients respond to a second checkpoint drug anyway, and strong drugs already compete after PD-1 treatment. Result 8%. Next decisive event: the expansion data, second half of 2027, 25% that they support a Phase 2. At 15% the model value is $0.63. Launch in 2033 is my estimate: a Phase 2 in 2028 and 2029 and a pivotal trial after it."
     },
     "clinical": {
-     "keyTrial": "",
-     "efficacy": "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read",
-     "safety": "",
-     "evidenceGaps": ""
+     "keyTrial": "NCT06150664, one group, no control.",
+     "efficacy": "15 patients could be assessed (May 2026): one response each in triple-negative breast cancer (over 90% shrinkage), Hodgkin lymphoma and lung cancer, 20%. The breast and lymphoma responses were continuing at 10.5 and 7.5 months.",
+     "safety": "No dose-limiting side effect; one grade 3 event, a lab finding without symptoms.",
+     "evidenceGaps": "No result from the expansion groups. No sign yet that it does more than giving a PD-1 drug again."
     },
-    "nextCatalyst": "",
-    "competition": "",
+    "nextCatalyst": "A status update in early January 2027, moved from late 2026; scientific data in the second half of 2027.",
+    "competition": "Sacituzumab govitecan and datopotamab deruxtecan in breast cancer; docetaxel and antibody-drug conjugates in lung cancer; favezelimab with pembrolizumab in Hodgkin lymphoma.",
     "categoryId": null,
-    "categoryName": "",
+    "categoryName": "Cancers after checkpoint inhibitors",
     "risks": [
-     "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read"
+     "Early responses do not repeat in the larger groups",
+     "No partner is found",
+     "Money goes to tovecimig first"
     ],
     "sources": [
      {
-      "name": "Compass Q3 2026 results release (Nov 2026)",
-      "date": "",
-      "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+      "name": "Compass release: CTX-8371 at ASCO 2026",
+      "date": "2026.05.21",
+      "url": "https://www.biospace.com/press-releases/compass-therapeutics-to-present-promising-phase-1-clinical-data-for-ctx-8371-in-patients-with-advanced-malignancies-treated-in-the-post-checkpoint-inhibitor-setting-at-the-2026-asco-annual-meeting"
      },
      {
-      "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/cmpx/history/"
+      "name": "Compass release: third-quarter 2026 results (8-K exhibit)",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
      },
      {
-      "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+      "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+      "date": "2026.12.02",
+      "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
      },
      {
-      "name": "CMPX quote",
-      "date": "2026-12-11",
-      "url": "https://stockanalysis.com/stocks/cmpx/"
+      "name": "Compass 10-K for 2025",
+      "date": "2026.03.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
+     },
+     {
+      "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06150664 (CTX-8371 Phase 1; read on this date)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06150664"
      }
     ]
    },
    {
     "id": "ctx-10726-rcc-gastroesophageal-3",
     "drug": "CTX-10726 (PD-1 x VEGF-A)",
-    "brand": "",
-    "codes": "",
+    "brand": "none yet",
+    "codes": "CTX-10726",
     "indication": "RCC, gastroesophageal, HCC, endometrial",
     "modality": "biologic",
     "target": "PD-1 × VEGF",
-    "mechanism": "PD-1 × VEGF",
+    "mechanism": "One antibody that blocks the PD-1 immune brake and VEGF-A, the design ivonescimab and pumitamig made known.",
     "stage": "Phase 1",
-    "stageDetail": "",
-    "designations": "",
-    "rights": "Wholly owned; likely to need a partner",
+    "stageDetail": "NCT07419841, recruiting: 70 planned, started 28 May 2026, primary completion 1 Apr 2028. Dose escalation from 0.3 to 10 mg/kg.",
+    "designations": "None found.",
+    "rights": "Discovered by Compass and owned by it. No payment owed to a licensor was found in the parts of the filings read.",
     "econ": {
      "type": "mixed",
-     "netMarginPct": 30,
-     "note": "Wholly owned; likely to need a partner"
+     "netMarginPct": 20,
+     "note": "The same assumption as for CTX-8371: a partner takes over after Phase 2, and Compass keeps 20% of sales. The Summit record has 43% for a company that owns its drug outside China, and the BioNTech record 27% for half of a shared profit; both are in Phase 3. The old record had 30%."
     },
-    "peakSalesUSDm": 800,
-    "peakSalesBasis": "My estimate: a late entrant in a crowded PD-1 x VEGF class (ivonescimab and others); 8,000 patients x $100,000",
+    "peakSalesUSDm": 400,
+    "peakSalesBasis": "My estimate: about 110,000 patients a year start drug treatment in the four cancers in the US, Europe and Japan (no source), a 3% share for a drug that would arrive years after three larger companies, about 3,300 patients at $120,000 = $396M, entered as $400M. The old record had $800M. At twice the peak the model value is $0.65.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2032,
+    "launchYear": 2035,
     "yearsToPeak": 6,
-    "loeYear": 2045,
-    "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-    "remainingDevCostUSDm": 150,
+    "loeYear": 2047,
+    "loeBasis": "Twelve years of US biologic exclusivity from an approval at the start of 2035. No patent expiry year was found.",
+    "remainingDevCostUSDm": 60,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 8,
-     "approvalPct": 8,
+     "nextCatalystPct": 20,
+     "approvalPct": 5,
      "baseRatePct": 10,
-     "rationale": "Phase 1 base 10; -2 for a crowded class with larger companies ahead No separate interim event is priced. The next modeled decision is approval."
+     "rationale": "Base rate 10% for Phase 1, halved. The class works in some cancers: ivonescimab delayed progression against pembrolizumab in squamous lung cancer. But the FDA refused it in another lung cancer, chiefly for want of a significant survival gain, no human efficacy result exists for CTX-10726, and it is years behind Summit, BioNTech with Bristol Myers Squibb, and Pfizer. The company spent $1.2M on it in the third quarter, against $4.6M a year earlier. Next decisive event: first signs of activity, early January 2027 or later, 20%. At 10% the model value is $0.63. Launch in 2035 follows from Phase 1 ending in 2028, then a Phase 2 and a pivotal trial."
     },
     "clinical": {
-     "keyTrial": "",
-     "efficacy": "Phase 1 base 10; -2 for a crowded class with larger companies ahead",
-     "safety": "",
-     "evidenceGaps": ""
+     "keyTrial": "NCT07419841, one group, no control.",
+     "efficacy": "No human efficacy data. The November 2026 meeting data were from the laboratory.",
+     "safety": "No dose-limiting side effect up to 10 mg/kg, as management said on 2 Dec 2026 (news site transcript).",
+     "evidenceGaps": "No response data, no patent year and no stated reason why it would beat the leaders."
     },
-    "nextCatalyst": "",
-    "competition": "",
+    "nextCatalyst": "Enrolment and any first sign of activity, early January 2027, moved from late 2026.",
+    "competition": "Ivonescimab (Summit and Akeso), pumitamig (BioNTech and Bristol Myers Squibb) and PF-08634404 (Pfizer), all in Phase 3.",
     "categoryId": null,
-    "categoryName": "",
+    "categoryName": "PD-1 x VEGF antibodies",
     "risks": [
-     "Phase 1 base 10; -2 for a crowded class with larger companies ahead"
+     "A crowded class with larger companies years ahead",
+     "No partner is found",
+     "Spending on it has already been cut"
     ],
     "sources": [
      {
-      "name": "Compass Q3 2026 results release (Nov 2026)",
-      "date": "",
-      "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+      "name": "Compass release: third-quarter 2026 results (8-K exhibit)",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
      },
      {
-      "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/cmpx/history/"
+      "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+      "date": "2026.12.02",
+      "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
      },
      {
-      "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+      "name": "Compass 10-K for 2025",
+      "date": "2026.03.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
      },
      {
-      "name": "CMPX quote",
-      "date": "2026-12-11",
-      "url": "https://stockanalysis.com/stocks/cmpx/"
+      "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+     },
+     {
+      "name": "Healio: FDA refuses ivonescimab in EGFR lung cancer (news)",
+      "date": "2026.11.16",
+      "url": "https://www.healio.com/news/hematology-oncology/20261116/fda-rejects-ivonescimab-for-egfrmutated-locally-advanced-or-metastatic-nsclc"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07419841 (CTX-10726 Phase 1; read on this date)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07419841"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "Compass Q3 2026 results release (Nov 2026)",
-    "date": "",
-    "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+    "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+    "date": "2026.11.09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
    },
    {
-    "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-    "date": "",
-    "url": "https://stockanalysis.com/stocks/cmpx/history/"
+    "name": "Compass 10-K for 2025",
+    "date": "2026.03.05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
    },
    {
-    "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-    "date": "",
-    "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+    "name": "Compass release: third-quarter 2026 results (8-K exhibit)",
+    "date": "2026.11.09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
    },
    {
-    "name": "CMPX quote",
-    "date": "2026-12-11",
-    "url": "https://stockanalysis.com/stocks/cmpx/"
+    "name": "Compass release: FDA feedback on tovecimig (8-K exhibit)",
+    "date": "2026.09.22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326006162/exh_991.htm"
+   },
+   {
+    "name": "Compass 8-K: COMPANION-002 survival results",
+    "date": "2026.04.27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326002720/f8k_042526.htm"
+   },
+   {
+    "name": "Compass release: journal paper and ESMO talk (repost)",
+    "date": "2026.10.24",
+    "url": "https://finviz.com/news/407444/compass-therapeutics-announces-publication-of-phase-23-companion-002-results-for-tovecimig-in-the-journal-of-clinical-oncology-and-oral-presentation-at-esmo-2026"
+   },
+   {
+    "name": "Journal of Clinical Oncology: COMPANION-002 (abstract, PubMed 42920414)",
+    "date": "2026.10.24",
+    "url": "https://doi.org/10.1200/JCO-26-02188"
+   },
+   {
+    "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+    "date": "2026.12.02",
+    "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+   },
+   {
+    "name": "Compass 8-K: Nasdaq minimum-bid notice",
+    "date": "2026.11.20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/f8k_111926.htm"
+   },
+   {
+    "name": "Compass 8-K: option repricing",
+    "date": "2026.12.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326008111/f8k_121626.htm"
+   },
+   {
+    "name": "Compass Form S-3: $400M shelf with $100M at-the-market programme",
+    "date": "2025.12.30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000119312525337063/d26360ds3.htm"
+   },
+   {
+    "name": "TRIGR merger exhibit: contingent payments and licence terms",
+    "date": "2021.06.25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000095017021000831/cmpx-20210625ex99_2.htm"
+   },
+   {
+    "name": "Compass slides: market size (8-K exhibit)",
+    "date": "2026.07.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326004428/exh_991.htm"
+   },
+   {
+    "name": "Compass release: CTX-8371 at ASCO 2026",
+    "date": "2026.05.21",
+    "url": "https://www.biospace.com/press-releases/compass-therapeutics-to-present-promising-phase-1-clinical-data-for-ctx-8371-in-patients-with-advanced-malignancies-treated-in-the-post-checkpoint-inhibitor-setting-at-the-2026-asco-annual-meeting"
+   },
+   {
+    "name": "Future Oncology: US treatment patterns in advanced biliary cancer, 413 patients (abstract, PubMed 39155836)",
+    "date": "2024.08.19",
+    "url": "https://doi.org/10.1080/14796694.2024.2379237"
+   },
+   {
+    "name": "US paper citing a French series: 196 of 603 patients had second-line treatment",
+    "date": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172082"
+   },
+   {
+    "name": "Lancet Oncology: ABC-06, FOLFOX in second line (PubMed 33798493)",
+    "date": "2021",
+    "url": "https://doi.org/10.1016/S1470-2045(21)00027-9"
+   },
+   {
+    "name": "Healio: FDA refuses ivonescimab in EGFR lung cancer (news)",
+    "date": "2026.11.16",
+    "url": "https://www.healio.com/news/hematology-oncology/20261116/fda-rejects-ivonescimab-for-egfrmutated-locally-advanced-or-metastatic-nsclc"
+   },
+   {
+    "name": "OncLive: ivonescimab in first-line biliary cancer (news)",
+    "date": "2026.10.25",
+    "url": "https://onclive.com/view/ivonescimab-plus-chemotherapy-improves-os-vs-durvalumab-plus-chemotherapy-in-first-line-biliary"
+   },
+   {
+    "name": "BioSpace: Compass and the FDA request (news)",
+    "date": "2026.09",
+    "url": "https://www.biospace.com/drug-development/compass-vows-to-press-on-with-fda-application-despite-new-trial-request"
+   },
+   {
+    "name": "CMPX daily closing prices (Yahoo Finance)",
+    "date": "2026.12.24",
+    "url": "https://finance.yahoo.com/quote/CMPX/history/"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT05506943 (COMPANION-002; read on this date)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT05506943"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT06548412 (tovecimig in first line, MD Anderson; read on this date)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT06548412"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT06150664 (CTX-8371 Phase 1; read on this date)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT06150664"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07419841 (CTX-10726 Phase 1; read on this date)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07419841"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07684170 (CTX-471 Phase 2; read on this date)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07684170"
    }
   ],
-  "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Shares: quote page 180.09M; Q3 weighted average 186.8M (taken to include pre-funded warrants) used. ABL Bio royalty and milestone terms not read. Peak sales and costs are my estimates."
+  "researchNotes": "Researched on 25 Dec 2026 to replace a single-pass record of 15 Dec, from two fact files compiled that day (finances and deals; drugs, trials and markets). sec.gov documents and news pages were read through a page-reading tool, not as raw text; the company's own site refused automated reading. Share prices come from a data site. Model check (valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $0.807): tovecimig -$34.6M ($203.9M if approval were certain), CTX-8371 -$5.8M, CTX-10726 -$4.0M; lines -$44.4M, plus cash $163.1M = equity $118.7M, $0.62 a share (-23%). After costs $0.29 (-64%; spending with a present value of $234.4M and the $320M raise as 513M new shares at $0.62). Stress test $0.62 (-23%); stress test after costs $0.25 (-69%; it also takes off $25.6M of development on the two Phase 1 drugs). Sensitivities (model value a share, after costs in brackets; the raise is unchanged unless stated). Tovecimig: peak sales at half $0.57 ($0.26), at twice $0.73 ($0.36); launch and the end of the spending a year later, exclusivity unchanged, raise $356M, $0.62 ($0.29); the chance that the trial is run at 25% $0.64 ($0.30), at 60% $0.61 ($0.28), at 100%, which is odds of 20% and a cost of $134M, $0.57 ($0.26); odds once the trial runs at 48%, the tracker's usual start for a cancer Phase 3, and at 60%, the plain base rate, each with the trial certain and charged in full, $0.88 ($0.43) and $1.01 ($0.47); development $30M lower $0.74 ($0.36), $30M higher $0.51 ($0.22). Every approval certain, with the trial and the payments on approval charged in full, $2.31 ($0.89). Discount rate 10.5%, which is also the rate for a company with product sales, $0.65 ($0.29); 13.5% $0.61 ($0.30). Yearly spending 20% higher $0.22 after costs, 20% lower $0.36. The raise at half the share price $0.21. The tovecimig peak at which the model value equals the price is about $805M; the chance of approval once a trial runs that does the same is about 61%, against the 20% used; for the value after costs the peak is about $4,200M. The company's own plan as a separate case. It says a new trial is not warranted before a filing and wants to propose accelerated approval on delayed progression, which on 2 Dec it had not yet discussed with the FDA. If it filed in 2027 with nothing agreed, I would put approval at 10%, launch at 2028.7, exclusivity to 2040.7, peak sales at $180M because a drug with no proven survival gain takes a smaller share, and cost at $50M ($35M for manufacturing and filing, $7M for approval payments and $8M for a confirmatory trial, both weighted by the odds). The model value is then $0.69, and $0.37 after costs charged to 2030.7 with a raise of $175M. That is more than the base case, because little is spent, and still below the price. With an FDA agreement in hand I would use odds of 60% and a cost of $124M ($35M, $39M of approval payments weighted by the odds, and $50M towards a confirmatory trial); the model value would then be $0.97, and $0.57 after costs with a raise of $225M. This is the event that could lift the value before costs above the price, and I put its chance at about 12%. The figure assumes that the approval lasts: an accelerated approval can be withdrawn if the confirming trial fails, and on my build that trial wins 22% of the time, so this is an upper reading. If the company stopped. With tovecimig dropped at no further cost the model value is $0.81, about the price; with only cash left, less payables, accruals and the lease, all as at 30 Sep 2026, it is $0.68, before closing costs and the spending since September. Main judgment calls, in order. (1) The base case follows the FDA's stated position: approval needs a new survival trial. Nobody has committed to that trial, so it is entered at a 40% chance that it is run, in the odds and in the cost. Charged in full at odds of 20%, as in the first draft, the model value is $0.57 ($0.31 after costs with that draft's raise of $405M). (2) Odds of 20% once the trial runs, resting on the randomised survival result (1.05) and not on the corrected one (0.85) alone. (3) $46M a year of spending to mid-2034, not $17M to 2031.9. (4) Peak sales of $300M, for the drug with a survival gain. (5) A launch in mid-2032: a design agreed in 2027, start in early 2028, two years to enrol 420 patients (COMPANION-002 opened in January 2023 with 168), a result in early 2031, a filing that year and a priority review. An analyst firm spoke of about a three-year delay from the company's earlier view of 2027 or 2028; this is a little longer because no trial has been designed. Tovecimig's cost, my estimate, since no budget exists. Charged in full, because the company is paying for both now: manufacturing $25M, which I take to include the $12.2M accrued and unpaid at 30 Sep 2026, and filing and other work $12M; together that is about two and a half quarters of spending on tovecimig at the rate of the third quarter of 2026 ($14.4M; that quarter's research cost rose on $8.6M of tovecimig manufacturing). At the 40% chance that the trial is run: 420 patients at $200,000 = $84M, so $33.6M. At the 8% odds: the payments due on approval, $60M of ABL Bio's $96M (the filings read do not split it by trigger) and $5M to former TRIGR holders, so $5.2M. Total $76M. All $96M due on approval would add about $3M. With the trial certain and odds of 20% the cost is $134M, the first draft's figure. Counted once. The survival trial is in the tovecimig line, at its 40% share, and not in the yearly spending; the raise takes the line's cost as entered. ABL Bio's royalty and sales milestones are in the margin and its approval milestones in the cost. The manufacturing bill accrued at 30 Sep 2026 is in the line's cost and is not taken off the cash. CTX-471 is in the spending only. The three drugs' direct costs are on their lines and not in the spending. The lease is in the spending and not in debt. The need for money is in the raise and not in the odds: the 40% is about whether the company chooses to run the trial, which the cash in hand could pay for. South Korea and Greater China are left out of sales. The owner's separate valuation (data/src/independent/CMPX.json, 15 Dec 2026) has $0.41 a share, below the price, where the old record had $1.18 before costs and $0.82 after them, above it. This record has $0.62 and $0.29. On whether the shares are priced above or below their value, the evidence supports the owner's side. Where the old gap came from: the old record charged $17M a year of overhead against the owner's $62M to $76M of fixed cost, and put $26M of value on two Phase 1 drugs. Input by input. Peak sales: $320M there from 4,000 courses at $80,000, $300M here from about 3,250 patients at a blended $91,000: close. Odds: 27% there; 8% here, or 20% once a survival trial is under way. The owner's text says survival was not significant but does not give the ratio of 1.05, and no trial has been committed to; both support the lower figure. Launch: 2030 there, 2032.5 here; no trial has been designed, which supports the later date. Margin: 63% there, 45% here; the ABL Bio terms and a small product support the lower one. Cash: it takes off $16M for the fourth quarter, and this record takes nothing off by the tracker's rule. Failure: it stops spending after $115M of present value, where this record charges the full period; stopping is the more realistic path, and it is why its result is above this record's value after costs, although both are far below the price. With its peak sales, margin, odds, launch and exclusivity in this model, and this record's cost, the model value is $1.29. Consistency with the tracker. The quick record on the Candidates tab (11 Dec 2026) has the old record's inputs. With the old tovecimig inputs and everything else as here the model value is $0.97. The Zymeworks and Jazz records value Ziihera at $150M of peak sales in HER2-positive biliary cancer; its patients are taken out of the pool here. The Summit record is the nearest case: the FDA refused ivonescimab in one lung cancer and asked for a new trial that Summit has not committed to, and that line has odds of 8%, a launch in 2031.5 and 30% of the cost of an assumed $200M trial. This line is built the same way, with 40% where Summit has 30% because tovecimig is the company's lead drug. Weighting the cost at 30% and leaving the odds at 20%, which no reviewed record does, would give $0.79. The Candel record values a filing that the FDA discouraged, at 22%, and puts no value on a new trial; here the filing is the side case, at 10%, because the randomised survival result leans against the drug. The Candel record quotes 25% for tovecimig, the old figure here; it is now 8%. Not confirmed from a primary source: the FDA's own words; the split of ABL Bio's milestones and its royalty rates; the total of options repriced; share sales after 5 Nov 2026; whether the \"into 2028\" plan includes a new trial; the remarks of 2 Dec 2026, on which the early January and early 2027 dates rest (a news site's transcript); the reasons for the ivonescimab refusal (trade press); whether an update on CTX-8371 or CTX-10726 appeared in December without an 8-K (none was found); the share of US patients who start treatment, the chance that a survival trial is run and that trial's size and cost, which are my estimates; the meaning of a mention of arbitration in the 10-K, which names no party or amount; the ivosidenib figures, which came from search extracts; the analyst target. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's reviewed records). Two inputs changed, tovecimig's odds and its cost, and the raise with them. Nobody has committed to the survival trial, and the first draft charged it in full at odds of 20%, as if it were certain. The tracker's reviewed records do not do that: the Summit record carries 30% of the cost of a new trial that Summit has not committed to, with odds of 8%, and the Alto, Protara and Alumis records charge only the trials that are committed and let the odds carry the chance that the larger trial never follows. Here the chance that a survival trial is run is put at 40% (my estimate; no source gives one). The odds fall from 20% to 8% (40% x 22% x 90%), the chance of the next event moves from 22% to 40% (it is now the decision to run the trial, not its result), and the cost falls from $134M to $76M: manufacturing and filing work in full, because the company is paying for both now, 40% of the $84M trial and 8% of the $65M due on approval. The draft also gave a case with 30% of the trial's cost and the odds left at 20%, worth $0.79, about the price. That case weights the cost and not the odds; with both weighted at 30% the model value is $0.63. The raise, rebuilt on the same kind of cash schedule, fell from $405M to $320M: tovecimig's cost as the line now enters it, no launch at odds of 8%, and yearly cash spending of $36M in place of $30M, because only about $10M of the $16M of stock pay sits in the $46M and the rest belongs to the modelled drugs. The catalyst list lost the survival result of 2031: no such trial exists, so it is not a dated event. The comment on the FDA talks, the event the site ties to this line, now carries the line's 40% and says what counts as going forward; the draft gave it 12% for an FDA agreement while the line carried 22% for a survival result. With those changes: model value $0.57 to $0.62 a share; value after costs $0.31 to $0.29; stress test $0.48 to $0.62; stress test after costs $0.26 to $0.25. The read does not turn on the treatment of the trial: with its chance anywhere from 25% to 100% the model value runs from $0.64 to $0.57, always below the price, and the value after costs from $0.30 to $0.26 with the raise unchanged. The stress test is no harsher than the model here, because its cut to tovecimig is offset by dropping the two Phase 1 drugs, whose lines are worth less than nothing; the reading with costs, which charges their development, is the one to use. Kept: cash of $163.1M at 30 Sep 2026 with nothing added or taken off, no debt, and 190.39M shares; $46M a year to mid-2034, which is the rule (the lead drug's launch in 2032.5 plus two years) and not a forecast; tovecimig at Phase 3 for its completed trial, $300M of peak sales for a drug that has shown a survival gain, 45% kept, launch in 2032.5 and exclusivity to 2044.5; the two Phase 1 lines as drafted; other assets at zero; the read and both grades. Checked and left: the power figures behind the 22% (77% and 33% at 350 deaths); the cost lines of the third quarter, which add to the reported research cost; the share price moves of 27 Apr and 22 Sep 2026; the figures quoted from the Zymeworks, Jazz, Summit, BioNTech and Candel records. Corrected in the text: the Summit record's 8% is for approval after a new trial, not for a refiling on the refused data; the accelerated-approval case now says that such an approval can be withdrawn if the confirming trial fails; the share note now says that a repriced option still costs its old price if it is exercised within the retention period. Not confirmed from a primary source: the items in the paragraph before this one."
  },
  {
   "rank": null,
@@ -87155,48 +87604,109 @@ window.BT.companies = [
  },
  {
   "rank": null,
-  "factChecked": false,
+  "factChecked": true,
   "list": "value",
-  "valueCase": null,
-  "longTermAssets": null,
+  "valueCase": {
+   "whyCheap": "The shares are at $1.78, against $3.00 in the January 2026 share sale and about $2.00 net in the October and November sales. Insiders' tax sales show about $2.50 on 3 Dec. They fell about 37% on 8 Dec and rose about 25% the next day (secondary source); no filing explains either move. The cash lasts into the first quarter of 2027 and the Phase 3 result has not come. On the model the price is not low: it is 2.2 times the model value of $0.81.",
+   "marketFears": [
+    "No money past the first quarter of 2027",
+    "The Phase 3 result slips or fails",
+    "A large share sale at a low price",
+    "Better drugs reach the same patients first"
+   ],
+   "trapRisks": [
+    "At today's price $110M is 62M new shares against 52M now: today's holders would keep about 46% of the company.",
+    "If the trial fails there is little left: usable cash of $13.5M on the 30 Sep footing less $9.1M of bills is $4.5M, about $0.09 a share, and it is being spent.",
+    "The registration that the share sale programme runs under became effective on 13 Feb 2024 and would normally lapse about 13 Feb 2027 (my inference).",
+    "The 7.75M warrants and 6.9M options, at $5.22 and $4.42 on average, take part of any large gain."
+   ],
+   "financing": "Usable cash $13.5M: $8.445M at 30 Sep 2026 plus $5.1M raised since, with no borrowings. The third quarter used $8.6M including the plant, so on that rate this lasts to about late February 2027, which fits the company's \"into the first quarter of 2027\". A share sale programme of up to $100M is open. To early 2031 the plan needs about $122.2M, so about $110M more. A positive trial would make a sale at a better price or a partner possible; a sale before it would be at or below today's price.",
+   "closesGap": [
+    {
+     "event": "First results of the Phase 3 (guided for the second half of 2026; not reported)",
+     "date": "2026-12-31"
+    },
+    {
+     "event": "New money before the cash runs out",
+     "date": "2027-03-31"
+    },
+    {
+     "event": "FDA decision (my estimate)",
+     "date": "2029-01-31"
+    }
+   ],
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "The model gives $0.81 a share against $1.78 (-55%), $0.30 after costs and new shares, $0.22 under the stress test and $0.12 with both. To reach the price the model needs peak sales of about $323M or odds of about 54%. With the ovarian approval certain the value after costs is $1.79, about the price and no more. What could change the read is a clear Phase 3 win with a partner that pays for the filing and the launch."
+  },
+  "longTermAssets": {
+   "checked": true,
+   "grade": "Unproven",
+   "anchorAsset": "Olvi-Vec, ovarian cancer",
+   "reason": "One drug, with uncontrolled data in 27 patients and a Phase 3 that has not reported. The core patent ended in November 2026 unless extended, so protection would rest on 12 years of US exclusivity from approval. The lung uses are at the dose-finding stage and need a partner. Older projects in animal health and with cell therapy show no activity in the filings read. Graded Unproven.",
+   "exclusivityThrough": "2041",
+   "threats": [
+    "The Phase 3 fails",
+    "The money runs out",
+    "Antibody-drug conjugates such as Rina-S take the market"
+   ]
+  },
   "gapCase": null,
   "spending": {
-   "date": "2026-12-15",
-   "checked": false,
-   "annualUSDm": 7,
-   "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $6.1M per quarter.",
-   "untilYear": 2030.75,
-   "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-   "raiseUSDm": 79,
-   "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+   "date": "2026-12-25",
+   "checked": true,
+   "annualUSDm": 28,
+   "annualBasis": "From the Q3 2026 accounts, for a company with no sales. Overhead $3.488M a quarter = $14.0M a year. Research $6.909M less $3.9M of clinical and regulatory cost, which the 10-Q puts down mainly to the Phase 3 and which is in the drug's costs = $3.0M a quarter, $12.0M a year: own staff, laboratories and manufacturing. Selling before launch: $20M in the year or so before approval (my estimate), spent only if the trial is positive (38%), or $1.7M a year over 4.35 years. Total $27.7M, entered as $28M. Stock pay of $11.7M a year is in it; without it the value after costs is $0.51. Building work is not in it. The old record had $7M, half of overhead alone.",
+   "untilYear": 2031.25,
+   "untilBasis": "Two years after the modelled launch (2029.25) of Olvi-Vec in ovarian cancer, the lead drug and the only line with value above zero. If the trial fails the company would stop or shrink long before then; the tracker charges the plan as if it goes on.",
+   "raiseUSDm": 110,
+   "raiseBasis": "From 30 Sep 2026 to 2031.25 is 4.50 years. Spending in cash $16.3M a year ($28M less stock pay) = $73.2M; ovarian development $39M and lung $10M, not weighted by odds. Need $122.2M less $13.5M of cash = $108.6M, entered as $110M. Left out: unpaid bills, selling costs above the margin in the first two years, first profits and any Newsoara money. Against the company's statement (cash into the first quarter of 2027): the third quarter's $8.6M a quarter agrees. The new shares are counted at the model value of $0.81, below the share price, by the tracker's rule: 136M of them, 2.6 times today's count. At today's price it would be 62M. With no raise the value after costs is -$1.04, which means the plan cannot be paid for from present cash."
   },
-  "pipelinePromise": null,
+  "pipelinePromise": {
+   "date": "2026-12-25",
+   "checked": true,
+   "grade": "Early signal",
+   "assetId": "olvi-vec-platinum-resistant-o-1",
+   "drug": "Olvi-Vec",
+   "indication": "Platinum-resistant or refractory ovarian cancer after three or more treatments",
+   "stage": "Phase 3",
+   "evidence": "One single-arm trial of 27 patients: response in 13 of 24 assessed (54%), 11.0 months without progression, 15.7 months of survival, all with platinum chemotherapy afterwards.",
+   "vsStandard": "No comparison yet. The company quotes responses under 20% and under 4 months without progression for later chemotherapy, but the Phase 3 control also gets bevacizumab. Rina-S has shown a survival gain in a randomised trial.",
+   "mechanism": "Making resistant tumours respond to platinum again with a virus is unproven. A related virus given before a standard drug failed in liver cancer.",
+   "path": "Phase 3 result, a meeting with the FDA, a filing about early 2028 and a decision about early 2029 (my estimates).",
+   "risk": "No gain against an active control, or no money to finish.",
+   "provesIt": {
+    "event": "First results of OnPrime (guided for the second half of 2026; not reported by 25 Dec)",
+    "date": "2026-12-31"
+   }
+  },
   "ticker": "GNLX",
   "name": "Genelux Corporation",
   "exchange": "NasdaqCM",
-  "hq": "United States",
-  "website": "",
+  "hq": "Westlake Village, California",
+  "website": "https://genelux.com",
   "status": "independent",
-  "statusNote": "",
+  "statusNote": "No merger, strategic review, job cuts or Nasdaq notice was found in the EDGAR filing list read on 25 Dec 2026. The 10-Q of 16 Nov 2026 states substantial doubt about the company's ability to continue as a going concern and says its cash lasts into the first quarter of 2027. The chief medical officer changed on 2 Jan 2026; no senior change was found since June.",
   "profile": "clinical_stage",
-  "oneLiner": "A Californian company whose oncolytic virus Olvi-Vec, given into the abdomen before platinum chemotherapy, is in a 186-patient randomised Phase 3 in heavily pretreated platinum-resistant ovarian cancer with topline progression-free survival guided for the second half of 2026.",
-  "whyOnList": "Aims to make tumours that no longer respond to platinum chemotherapy respond to it again, using a single two-day course of a cancer-killing virus before chemotherapy; no oncolytic virus is approved for ovarian cancer.",
+  "oneLiner": "Genelux has one drug, Olvi-Vec, a cancer-killing virus put into the abdomen to make ovarian tumours respond to platinum chemotherapy again. A randomised Phase 3 was due to report in the second half of 2026; nothing had been reported by 25 Dec, and the cash lasts into the first quarter of 2027.",
+  "whyOnList": "A single-pass record of 15 Dec 2026, reviewed in full and checked by a second model on 25 Dec 2026. At $1.78 the market value is $92.5M on 51.96M shares, against $13.5M of usable cash and no debt, so the market pays $79.0M for the drug. The model gives the ovarian use $29.5M (sales worth $212.0M today if approved, at 30% odds, less $34.1M to finish) and the lung uses -$1.1M. With the cash that is $0.81 a share (-55%). Overhead and own staff cost $96.2M more in present value; after them, and a $110M raise, the value is $0.30 (-83%).",
   "therapeuticAreas": [
-   "Platinum-resistant or platinum-refractory ovarian cancer after at least three prior lines"
+   "Oncology",
+   "Ovarian cancer",
+   "Oncolytic viruses"
   ],
   "market": {
    "price": 1.78,
    "priceDate": "2026-12-24",
    "marketCapUSDm": 86,
-   "sharesBasicM": 48.06,
-   "sharesDilutedM": 51.96,
-   "sharesNote": "Diluted estimate from the underlying research.  September cash and equivalents use the consolidated SEC amount.",
-   "cashUSDm": 9.445,
+   "sharesBasicM": 48.064,
+   "sharesDilutedM": 51.956,
+   "sharesNote": "Market value: $85.6M on common shares, $92.5M with the stock units; the text uses the second. Basic: 48,064,184 shares at 11 Nov 2026 (10-Q cover), which include the 2,552,458 sold in October and November. Diluted: plus 3,891,830 restricted and performance stock units = 51.956M, counted in full because they cost the holder nothing (some may have vested since). Left out, because they are out of the money at $1.78: 7,753,390 warrants at $5.22 on average ($3.00 to $9.00; the main block is 7.5M at $5.25 to about May 2029) and 6,898,631 options at $4.42 on average. A few options may be in the money (their gain was $238K in all at 30 Sep 2026); the effect is negligible. No pre-funded warrants or convertibles were found. Sales of shares after about 11 Nov would not show until the next report.",
+   "cashUSDm": 13.545,
    "cashDate": "2026-09-30",
    "debtUSDm": 0,
-   "debtNote": "",
-   "quarterlyOpexUSDm": null,
-   "runwayGuidance": "Estimated net use of $6.1M per quarter before new funding. This is a scenario input.",
+   "debtNote": "No loans, notes or royalty financing at 30 Sep 2026. Left out: lease liabilities of $2.3M (the rent is in the yearly spending), payables and accruals of $9.1M (operating items, up from $5.8M at the end of 2025), and an equipment lease of up to $6.2M expected to start about the first quarter of 2027 (in the drug's costs).",
+   "quarterlyOpexUSDm": 10.4,
+   "runwayGuidance": "16 Nov 2026: cash funds operations \"into the first quarter of 2027\", with substantial doubt about continuing as a going concern. Operating cash use was $5.9M in the third quarter and plant and equipment $2.7M, $8.6M together; the nine-month figure was also helped by a $4.0M rise in unpaid bills. The company's presentation of 24 Nov 2026 gives for 2026 an average operating cash use of about $7M a quarter, building and equipment cost of up to about $6M, and cash into the first quarter of 2027.",
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
@@ -87205,319 +87715,544 @@ window.BT.companies = [
   },
   "valuation": {
    "discountRatePct": 12,
-   "otherAssetsUSDm": 5.1,
-   "otherAssetsNote": "Net $5.1M from at-the-market share sales in Oct-Nov 2026 (after the balance-sheet date; the 2.55M shares are in the share count). Not valued: Newsoara China royalties (mid-single-digit to mid-teens %) and up to $160.5M of China milestones; unbooked VIRO-25 cost reimbursements from Newsoara."
+   "otherAssetsUSDm": 0,
+   "otherAssetsNote": "Zero. The $5.1M raised after the balance sheet is now in cash. Not valued: (1) Newsoara, the licensee in mainland China, Taiwan, Hong Kong and Macau, could still pay up to $160.5M of milestones and royalties from mid-single-digit to mid-teens percent. The filing gives no split by trigger or date, no ovarian trial by Newsoara was found, and it is deferring money it already owes. If $20M came with the ovarian use the value would be $0.86 ($0.33) (after costs in brackets). (2) What Newsoara owes for the lung trial VIRO-25, which it may defer to the earlier of its next financing or 31 Dec 2026: the company books nothing because collection is uncertain and gives no amount. (3) The $2.0M lease deposit: with it $0.85 ($0.32). Tax: the company pays none; the engine taxes profits at 21%. Federal losses of about $192.2M and Californian ones of about $190.5M at 31 Dec 2025 are not valued, and changes of ownership may limit them."
   },
   "thesis": {
    "bull": [
-    "Aims to make tumours that no longer respond to platinum chemotherapy respond to it again, using a single two-day course of a cancer-killing virus before chemotherapy; no oncolytic virus is approved for ovarian cancer."
+    "In 27 women with a median of four earlier treatments, tumours shrank in 13 of the 24 who could be assessed (54%), and the median time without progression was 11.0 months, where the company's yardstick is under 4.",
+    "The FDA has said, on the company's account, that a clear gain in time without progression, with no harm to survival, could support full approval from this one trial.",
+    "The latest approvals in this cancer stop at two or three earlier regimens, so later-line patients still have few options."
    ],
    "bear": [
-    "Everything rests on one Phase 3 readout backed by a 27-patient single-arm trial, and cash of $15.5M pro forma lasts only into the first quarter of 2027, with the company stating substantial doubt about continuing as a going concern.",
-    "A binary Phase 3 readout: if progression-free survival is not clearly better, or overall survival trends worse, there is little else to fund the company, and it must raise money either way."
+    "The cash lasts into the first quarter of 2027, by the company's own statement, and the Phase 3 result has not been reported.",
+    "The Phase 2 had no comparison group and every patient also had platinum chemotherapy. Given alone, the virus shrank a tumour in 1 of 11.",
+    "A related vaccinia virus given before a standard drug failed in a 459-patient Phase 3 in liver cancer, and a virus-based gene therapy failed in a 409-patient Phase 3 in this same cancer.",
+    "Rina-S, given by drip without a catheter, cut the risk of progression by 71% and of death by 57% in its Phase 3 in October 2026.",
+    "The plan needs about $110M of new money, more than the $92.5M the market says the company is worth."
    ],
-   "keyDebate": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate."
+   "keyDebate": "Does the Phase 3 work, and who pays for what follows? A positive result would lift the model value to about $2.80 a share before costs. But even with approval in ovarian cancer treated as certain, the value after costs and new shares is $1.79, about today's price. The money is as large a question as the drug."
   },
   "catalysts": [
    {
     "date": "2026-12-31",
-    "windowEnd": "2026-12-31",
-    "dateLabel": "By year end 2026",
-    "certainty": "estimated",
-    "event": "Topline results of the Phase 3 OnPrime/GOG-3076 trial (guided for the second half of 2026; not out as of 15 Dec 2026)",
+    "windowEnd": "2027-06-30",
+    "dateLabel": "Guided for the second half of 2026, last on 24 Nov, when the company called the timing an estimate; not reported by 25 Dec. My window runs to mid-2027",
+    "certainty": "guided",
+    "event": "First results of the Phase 3 OnPrime/GOG-3076 trial (time without progression, with an early look at survival)",
     "assetId": "olvi-vec-platinum-resistant-o-1",
-    "type": "Clinical update",
+    "type": "Phase 3 readout",
     "importance": "high",
-    "posPct": 45,
-    "winLooksLike": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate.",
+    "posPct": 38,
+    "winLooksLike": "A clear gain in time without progression by blinded review against chemotherapy with bevacizumab, and no sign of harm to survival.",
+    "sourceUrl": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates"
+   },
+   {
+    "date": "2026-12-31",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "By the end of 2026 (guided); my window allows a slip",
+    "certainty": "guided",
+    "event": "Dose-finding updates from the two lung cancer trials",
+    "assetId": "olvi-vec-small-cell-and-non-s-2",
+    "type": "Clinical update",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "Tumour shrinkage in non-small cell patients, where none has been reported, and a chosen dose.",
+    "sourceUrl": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates"
+   },
+   {
+    "date": "2026-12-31",
+    "windowEnd": "2026-12-31",
+    "dateLabel": "31 Dec 2026",
+    "certainty": "fixed",
+    "event": "Latest date to which Newsoara may defer repaying US costs of the VIRO-25 lung trial",
+    "assetId": "olvi-vec-small-cell-and-non-s-2",
+    "type": "Partner payment",
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "A payment, which would be new cash: nothing is booked for it.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+   },
+   {
+    "date": "2027-03-19",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "March 2027 (my estimate; last year 19 March)",
+    "certainty": "estimated",
+    "event": "Full-year 2026 results: cash, trial enrolment and the timing of the result",
+    "assetId": null,
+    "type": "Financial results",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "Enrolment complete, a dated result and cash past the readout.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+   },
+   {
+    "date": "2027-03-31",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "By the first quarter of 2027 (when the stated cash runs out)",
+    "certainty": "estimated",
+    "event": "New money: a share sale, a partner or a sale of the company",
+    "assetId": null,
+    "type": "Financing",
+    "importance": "high",
+    "posPct": null,
+    "winLooksLike": "A partner that pays for the filing and the launch, or a share sale after a positive result.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+   },
+   {
+    "date": "2029-01-31",
+    "windowEnd": "2029-03-31",
+    "dateLabel": "About the first quarter of 2029 (my estimate; the company gives no filing date)",
+    "certainty": "estimated",
+    "event": "FDA decision on Olvi-Vec in platinum-resistant or refractory ovarian cancer",
+    "assetId": "olvi-vec-platinum-resistant-o-1",
+    "type": "Regulatory decision",
+    "importance": "high",
+    "posPct": 79,
+    "winLooksLike": "Full approval on one trial. The odds shown are for approval if the Phase 3 is positive.",
+    "sourceUrl": "https://finance.yahoo.com/news/genelux-announces-alignment-fda-key-123000034.html"
    }
   ],
   "assets": [
    {
     "id": "olvi-vec-platinum-resistant-o-1",
     "drug": "Olvi-Vec (ovarian cancer)",
-    "brand": "",
-    "codes": "",
+    "brand": "none yet",
+    "codes": "olvimulogene nanivacirepvec; GL-ONC1",
     "indication": "Platinum-resistant or platinum-refractory ovarian cancer after at least three prior lines",
     "modality": "biologic",
     "target": "Oncolytic vaccinia",
-    "mechanism": "Oncolytic vaccinia virus given into the abdomen to kill tumour cells and stimulate an immune response, followed by platinum chemotherapy and bevacizumab",
+    "mechanism": "A weakened vaccinia virus put into the abdomen through a catheter on two days running. It infects and kills tumour cells and draws in immune cells; platinum chemotherapy with bevacizumab follows from week 4 or 5. The idea is that tumours which had stopped responding to platinum respond again.",
     "stage": "Phase 3",
-    "stageDetail": "",
-    "designations": "",
-    "rights": "Wholly owned outside Greater China (Newsoara holds China, Taiwan, Hong Kong and Macau and pays royalties); with $15.5M pro forma cash Genelux will likely need a partner or heavy financing to launch, so profit-share level margin",
+    "stageDetail": "OnPrime/GOG-3076 (NCT05281471): randomised two to one, open label, 186 patients planned, 33 US sites. The registry still showed it recruiting when read on 25 Dec 2026 (record verified August 2026), with a primary completion estimate of December 2026. The company's presentation of 24 Nov 2026 still shows the trial as enrolling; it says that the final analysis waits for the events, that the company cannot see the results, and that the timing is an estimate. The main analysis needs 127 cases of progression or death, about 68% of the planned patients. The company has published neither how many patients have joined nor how many events have occurred. The result was first expected in 2025, then the first half of 2026, then the second half of 2026. No result and no new delay had been announced by 25 Dec.",
+    "designations": "FDA Fast Track (November 2023). No orphan or Breakthrough status was found.",
+    "rights": "Owned outside mainland China, Taiwan, Hong Kong and Macau, which Newsoara holds. The company says no royalties are due to third parties (presentation of 24 Nov 2026), and none was found in the parts of the filings that could be read. It plans to sell the drug itself in the United States and through partners elsewhere.",
     "econ": {
-     "type": "profit_share",
-     "netMarginPct": 30,
-     "note": "Wholly owned outside Greater China (Newsoara holds China, Taiwan, Hong Kong and Macau and pays royalties); with $15.5M pro forma cash Genelux will likely need a partner or heavy financing to launch, so profit-share level margin"
+     "type": "owned",
+     "netMarginPct": 40,
+     "note": "40% of end-market sales, my estimate; the company gives no cost figures and has no sales team. US, 90% of sales: 24% for making a live virus in one small plant, 6% for distribution, 28% for a specialist team (about $45M a year), leaving 42%. Elsewhere, 10%, through a partner at 22%. Together 40%, a little under the 45% to 46% of the tracker's enGene and Protara records, whose drugs also need a procedure. The old record had 30% as a profit share with a partner: $0.50 ($0.15). At 50%: $1.11 ($0.48)."
     },
-    "peakSalesUSDm": 600,
-    "peakSalesBasis": "My estimate: about 16,000 US and EU patients a year with platinum-resistant ovarian cancer at third line or later x 25% share = 4,000 x $150,000 = $600M (below the tracker's $1,200M for Corcept's relacorilant, which has a broader label)",
+    "peakSalesUSDm": 180,
+    "peakSalesBasis": "My estimate, from patients. US: about 10,000 women a year with platinum-resistant or refractory disease could be treated (the company, 10-K for 2022). I take 60% as having had three or more earlier treatments = 6,000; 60% of those as fit for an abdominal catheter and another course of platinum with bevacizumab = 3,600; and a 30% share = 1,080 patients. At $150,000 net a course that is $162M. The price is between the tracker's $133,000 for a course of Lifyorli and $220,000 for Rina-S. Elsewhere: 300 patients at $60,000 = $18M, held low because no European site or filing plan was found. Total $180M. The two 60% figures, the share and the price are my assumptions. The company's only published figure is about $250M in the US five years after approval (1,250 patients at $200,000), written in March 2023, before Keytruda, Lifyorli and Rina-S reached this cancer. Its presentation of 24 Nov 2026 sizes nothing for this use: no patient count and no price, only the claim that no rival is entrenched in the fourth line. The share allows for them: Rina-S was tested in patients with up to four earlier treatments and set a high bar, but patients who have had everything else still need something. The old record had $600M: 4,000 patients, with no source for its 16,000 late-line patients. Half: $0.20 ($0.04); the company's $250M: $1.28 ($0.58); $600M: $3.66 ($1.79).",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2028.75,
-    "yearsToPeak": 6,
-    "loeYear": 2041,
-    "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-    "remainingDevCostUSDm": 40,
+    "launchYear": 2029.25,
+    "yearsToPeak": 5,
+    "loeYear": 2041.2,
+    "loeBasis": "Twelve years of US biologic exclusivity from an approval in early 2029. This rests on the law, not on a patent. The core US patent (7,588,767) expired on 29 Nov 2026 unless it was extended; the company has said extension might reach 2031, but no extension was found and none is normal without an approval. Later patents on dosing with chemotherapy, on clones and on manufacturing end between 2027 and 2038 (10-K for 2022).",
+    "remainingDevCostUSDm": 39,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 45,
-     "approvalPct": 40,
-     "baseRatePct": 55,
-     "rationale": "Phase 3 base 45 (oncology); -10 for a single-arm 27-patient Phase 2 as the only efficacy evidence and an open-label trial; +5 for FDA's March 2025 statement that a meaningful PFS gain without an overall survival decrement could support traditional approval"
+     "nextCatalystPct": 38,
+     "approvalPct": 30,
+     "baseRatePct": 48,
+     "rationale": "Base 48%, the tracker's figure for a cancer drug in Phase 3 (all drugs, about 60%). Up 5: 11.0 months without progression in heavily treated patients is far above the usual. An independent committee is reported to have let the trial continue in November 2025 (search extract); that is routine and earns nothing here. Down 8: 27 patients, no comparison group, and all had platinum afterwards, so the virus's own part cannot be told apart; alone it shrank a tumour in 1 of 11. Down 9: making resistant tumours respond to platinum again has not been shown in a controlled trial, and the nearest tests failed. A related vaccinia virus given before sorafenib in liver cancer did worse than sorafenib alone (survival 12.7 against 14.0 months, 459 patients), and a virus-based gene therapy added nothing to paclitaxel in this cancer (hazard ratio 1.03, 409 patients), where the control group also did better than planned. Down 6: the control arm gets bevacizumab and may get platinum, so it should beat the historical figures; the trial is open label; survival must not look worse; and the drug is moving to a new manufacturing process that must be shown to match. Result 30%: 38% that the trial is positive, then about 79% that it leads to approval. The chance that the money runs out is not in these odds; it is in the raise. At the base rate of 48%: $1.54 ($0.76); at 20%: $0.40 ($0.11); at the old record's 40%: $1.22 ($0.54)."
     },
     "clinical": {
-     "keyTrial": "",
-     "efficacy": "In the single-arm Phase 2 VIRO-15 trial, 27 heavily pretreated patients with platinum-resistant (14) or platinum-refractory (13) ovarian cancer, a median of four prior lines, received Olvi-Vec then platinum chemotherapy with or without bevacizumab: the response rate was 54% (95% confidence interval 33-74%), median progression-free survival 11.0 months and median overall survival 15.7 months (data cut 31 Mar 2022). Treatment-related grade 3 side effects were fever in 3.7% and abdominal pain in 7.4%; there were no grade 4 events and no one stopped treatment because of side effects. There was no comparison group.",
-     "safety": "",
-     "evidenceGaps": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate."
+     "keyTrial": "OnPrime/GOG-3076: two daily infusions of Olvi-Vec into the abdomen, then a platinum pair with bevacizumab, against the doctor's choice of chemotherapy (platinum allowed) with bevacizumab. At least three earlier treatments, earlier bevacizumab required, no biomarker. Main measure: time without progression, by blinded central review. The protocol was changed after a letter from the FDA in February 2024 to make platinum optional in the control arm (presentation of 24 Nov 2026). The catheter is taken out after the two infusions (registry). The size of effect the trial was built to find was not found.",
+     "efficacy": "VIRO-15 (Phase 2, single arm, data to 31 Mar 2022): 27 patients, 14 resistant and 13 refractory, median four earlier treatments. Tumours shrank in 13 of 24 assessed (54%, range 33% to 74%); median time without progression 11.0 months (6.7 to 13.0); median survival 15.7 months. The authors call the results hypothesis-generating. Alone, in Phase 1b: 1 response in 11, median 15.7 weeks without progression.",
+     "safety": "VIRO-15: fever in 63.0% (severe in 3.7%) and abdominal pain in 51.9% (severe in 7.4%). No grade 4 treatment-related events, no related deaths and no one stopped because of side effects. It needs a catheter in the abdomen.",
+     "evidenceGaps": "Any controlled result; patients enrolled and events reached; the effect the trial assumed; how it does after Rina-S, Lifyorli or Elahere, most of which came to market during or after enrolment; price; cost of making it; a filing date."
     },
-    "nextCatalyst": "Topline results of the Phase 3 OnPrime/GOG-3076 trial (guided for the second half of 2026; not out as of 15 Dec 2026)",
-    "competition": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate.",
+    "nextCatalyst": "First results of OnPrime (guided for the second half of 2026; not reported by 25 Dec 2026).",
+    "competition": "Elahere (AbbVie; one to three earlier regimens, high folate receptor alpha; survival hazard ratio 0.67). Keytruda with paclitaxel (February 2026; one or two earlier regimens; 0.76). Lifyorli with nab-paclitaxel (Corcept, March 2026; one to three; 0.65). Rina-S (Genmab; Phase 3 positive in October 2026; one to four earlier lines; progression 0.29, survival 0.43). In Phase 3: drugs from Daiichi Sankyo with Merck, AstraZeneca, Lilly, GSK and Zentalis. These trials differ, so the figures are not comparable with each other or with VIRO-15.",
     "categoryId": null,
-    "categoryName": "",
+    "categoryName": "Platinum-resistant ovarian cancer: after three or more treatments",
     "risks": [
-     "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate."
+     "The Phase 3 shows no gain, or survival looks worse",
+     "The money runs out before the result, the filing or the launch",
+     "Rina-S and other new drugs take the patients first",
+     "The new manufacturing process needs a bridging study",
+     "The core patent has run out; protection rests on US biologic exclusivity"
     ],
     "sources": [
      {
-      "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
-      "date": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
-     },
-     {
-      "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
-      "date": "",
+      "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076, Phase 3)",
+      "date": "2026.12.25",
       "url": "https://clinicaltrials.gov/study/NCT05281471"
      },
      {
-      "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
-      "date": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+      "name": "OnPrime design paper, Int J Gynecol Cancer 2023",
+      "date": "2023.09.04",
+      "url": "https://doi.org/10.1136/ijgc-2023-004812"
      },
      {
       "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
-      "date": "",
+      "date": "2023.07.01",
       "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
      },
      {
-      "name": "Genelux 8-K: interim lung cancer data",
-      "date": "2026-01-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000270/ex99-1.htm"
+      "name": "Olvi-Vec alone in ovarian cancer, Phase 1b, Gynecologic Oncology 2021",
+      "date": "2021.12.01",
+      "url": "https://doi.org/10.1016/j.ygyno.2021.10.069"
      },
      {
-      "name": "Genelux Q3 2026 results release (finviz copy)",
-      "date": "2026-11-16",
+      "name": "PHOCUS: Phase 3 of another vaccinia virus before sorafenib in liver cancer, Liver Cancer 2024",
+      "date": "2023.09.30",
+      "url": "https://doi.org/10.1159/000533650"
+     },
+     {
+      "name": "OVAL/GOG-3018: Phase 3 of a virus-based gene therapy in platinum-resistant ovarian cancer, Journal of Clinical Oncology 2024",
+      "date": "2023.10.31",
+      "url": "https://doi.org/10.1200/JCO.22.02915"
+     },
+     {
+      "name": "Genelux 2025 Form 10-K (trial, FDA contact, patents, manufacturing, tax losses)",
+      "date": "2026.03.19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+     },
+     {
+      "name": "Genelux 2022 Form 10-K (company market estimate; patent table)",
+      "date": "2023.03.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000119312523083829/d484993d10k.htm"
+     },
+     {
+      "name": "Genelux Q3 2026 Form 10-Q (balance sheet, shares, cash runway, Newsoara terms)",
+      "date": "2026.11.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+     },
+     {
+      "name": "Genelux Q3 2026 results release (finviz copy; timing of the Phase 3 result and the lung updates)",
+      "date": "2026.11.16",
       "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates"
+     },
+     {
+      "name": "Genelux release: alignment with the FDA on the Phase 3 (Yahoo Finance copy)",
+      "date": "2025.03.25",
+      "url": "https://finance.yahoo.com/news/genelux-announces-alignment-fda-key-123000034.html"
+     },
+     {
+      "name": "Genmab: Rina-S Phase 3 result",
+      "date": "2026.10.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm"
+     },
+     {
+      "name": "FDA: pembrolizumab with paclitaxel approved in platinum-resistant ovarian cancer",
+      "date": "2026.02.10",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+     },
+     {
+      "name": "FDA: relacorilant with nab-paclitaxel approved in platinum-resistant ovarian cancer",
+      "date": "2026.03.25",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-relacorilant-nab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+     },
+     {
+      "name": "DailyMed: Elahere label",
+      "date": "2026.12.25",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c424b5-6ccd-48ab-9e88-1986451120e2"
+     },
+     {
+      "name": "SEER: ovarian cancer, 2026 figures",
+      "date": "2026.12.25",
+      "url": "https://seer.cancer.gov/statfacts/html/ovary.html"
+     },
+     {
+      "name": "Genelux 8-K Exhibit 99.1: corporate presentation of November 2026 (46 slide images; read by eye for the second check)",
+      "date": "2026.11.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226053915/ex99-1.htm"
      }
     ]
    },
    {
     "id": "olvi-vec-small-cell-and-non-s-2",
     "drug": "Olvi-Vec (lung cancer, systemic)",
-    "brand": "",
-    "codes": "",
+    "brand": "none yet",
+    "codes": "olvimulogene nanivacirepvec",
     "indication": "Small cell and non-small cell lung cancer after platinum",
     "modality": "biologic",
     "target": "Oncolytic vaccinia",
-    "mechanism": "Oncolytic vaccinia",
+    "mechanism": "The same virus given into a vein, followed by platinum chemotherapy (with a checkpoint inhibitor in non-small cell disease).",
     "stage": "Phase 2",
-    "stageDetail": "",
-    "designations": "",
-    "rights": "Wholly owned outside Greater China; Newsoara runs the small cell trial in China and pays for VIRO-25; would need a partner, so profit-share level margin",
+    "stageDetail": "Two early trials. VIRO-25 (NCT06463665, Phase 2, non-small cell, 142 planned, 15 US sites) is still choosing a dose in single-arm groups before a randomised part against docetaxel; its registry completion of February 2027 looks out of reach (my reading). The small cell trial (NCT07136285, Phase 1b/2, 27 planned, two sites in China) is run by Newsoara and measures safety first.",
+    "designations": "None found.",
+    "rights": "Owned outside Greater China. Newsoara must generally pay for VIRO-25 but may defer the US costs to the earlier of its next financing or 31 Dec 2026.",
     "econ": {
-     "type": "profit_share",
-     "netMarginPct": 30,
-     "note": "Wholly owned outside Greater China; Newsoara runs the small cell trial in China and pays for VIRO-25; would need a partner, so profit-share level margin"
+     "type": "royalty",
+     "netMarginPct": 15,
+     "note": "A 15% royalty from a partner that would pay for the Phase 3 and sell the drug. This is my assumption: no such partner has been signed. Newsoara holds Greater China only, and the company's presentation of 24 Nov 2026 names a registrational lung trial and new partnerships as later steps, without dates. The company cannot pay for a lung cancer Phase 3 itself. The old record had 30% with the company paying $200M."
     },
-    "peakSalesUSDm": 500,
-    "peakSalesBasis": "My estimate: about 10,000 US and EU platinum-relapsed small cell lung cancer patients x 25% share = 2,500 x $150,000 = $375M, plus a small non-small cell share = $500M",
+    "peakSalesUSDm": 200,
+    "peakSalesBasis": "My estimate, US only. Non-small cell: 8,800 suitable patients a year after immunotherapy (the tracker's Candel record) x 12% = about 1,050. Small cell: 300, held low because Imdelltra has full approval after platinum. 1,350 patients x $150,000, the ovarian price = about $200M. The company once put the US potential at $1.0 billion or more (10-K for 2022), without a build-up. The old record had $500M.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2032,
+    "launchYear": 2034.5,
     "yearsToPeak": 6,
-    "loeYear": 2044,
-    "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-    "remainingDevCostUSDm": 200,
+    "loeYear": 2041.2,
+    "loeBasis": "The same date as the ovarian use. The 12 years run from the first licence of the product, and a later use does not start them again. If the ovarian use failed and lung came first, protection would run to about 2046.5: $0.82 ($0.30). The old record's 2044 had no stated basis.",
+    "remainingDevCostUSDm": 10,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 10,
-     "approvalPct": 10,
-     "baseRatePct": 20,
-     "rationale": "Oncology Phase 2 base 15; -5 for 9 and 5 evaluable patients only, dose not yet set and no adverse-event figures published No separate interim event is priced. The next modeled decision is approval."
+     "nextCatalystPct": 30,
+     "approvalPct": 5,
+     "baseRatePct": 25,
+     "rationale": "Two steps, both my estimates. First, 30% that the early trials bring in a partner: 3 of 9 small cell patients responded, 2 of 3 at the top dose, but no response has been reported among 5 non-small cell patients. Second, about 17% that a partnered drug is approved, against a Phase 2 base rate of 25% for all drugs and about 11% in cancer. 30% of 17% is 5%. In the published small cell case the cancer had come back after 12 months off chemotherapy, when platinum works again anyway."
     },
     "clinical": {
-     "keyTrial": "",
-     "efficacy": "Oncology Phase 2 base 15; -5 for 9 and 5 evaluable patients only, dose not yet set and no adverse-event figures published",
-     "safety": "",
-     "evidenceGaps": ""
+     "keyTrial": "VIRO-25: after the dose is set, Olvi-Vec then platinum chemotherapy and a checkpoint inhibitor against docetaxel; main measure time without progression.",
+     "efficacy": "Small cell (to 23 Dec 2025): 3 of 9 responded, disease controlled in 6. Non-small cell (to 31 Dec 2025): 5 assessed, disease controlled in 3, no response reported.",
+     "safety": "Described as generally well tolerated; no rates of side effects published.",
+     "evidenceGaps": "The dose; side-effect rates; any controlled comparison; how much of the response is platinum's own."
     },
-    "nextCatalyst": "",
-    "competition": "",
+    "nextCatalyst": "Dose-finding updates (guided by the end of 2026; none found by 25 Dec).",
+    "competition": "Small cell: Imdelltra (Amgen; full US approval November 2025). Non-small cell: docetaxel, with several drugs in Phase 3, among them Candel's aglatimagene (tracker record CADL).",
     "categoryId": null,
-    "categoryName": "",
+    "categoryName": "Lung cancer after platinum",
     "risks": [
-     "Oncology Phase 2 base 15; -5 for 9 and 5 evaluable patients only, dose not yet set and no adverse-event figures published"
+     "No partner comes",
+     "Newsoara does not repay the trial's cost",
+     "No tumour shrinkage in non-small cell disease",
+     "If the ovarian trial fails the company may not be able to go on"
     ],
     "sources": [
      {
-      "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
-      "date": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+      "name": "ClinicalTrials.gov NCT06463665 (VIRO-25, non-small cell lung cancer)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06463665"
      },
      {
-      "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
-      "date": "",
-      "url": "https://clinicaltrials.gov/study/NCT05281471"
+      "name": "ClinicalTrials.gov NCT07136285 (small cell lung cancer, China, Newsoara)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07136285"
      },
      {
-      "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
-      "date": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
-     },
-     {
-      "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
-      "date": "",
-      "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
-     },
-     {
-      "name": "Genelux 8-K: interim lung cancer data",
-      "date": "2026-01-05",
+      "name": "Genelux 8-K Exhibit 99.1: interim lung cancer data",
+      "date": "2026.01.05",
       "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000270/ex99-1.htm"
      },
      {
-      "name": "Genelux Q3 2026 results release (finviz copy)",
-      "date": "2026-11-16",
-      "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates"
+      "name": "Case report of one small cell lung cancer patient, Frontiers in Oncology 2026",
+      "date": "2026.09.09",
+      "url": "https://doi.org/10.3389/fonc.2026.1923418"
+     },
+     {
+      "name": "Genelux Q3 2026 Form 10-Q (balance sheet, shares, cash runway, Newsoara terms)",
+      "date": "2026.11.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+     },
+     {
+      "name": "Genelux 2022 Form 10-K (company market estimate; patent table)",
+      "date": "2023.03.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000119312523083829/d484993d10k.htm"
+     },
+     {
+      "name": "Genelux 8-K Exhibit 99.1: corporate presentation of November 2026 (46 slide images; read by eye for the second check)",
+      "date": "2026.11.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226053915/ex99-1.htm"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "September balance sheet",
-    "date": "",
-    "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/0001493152-26-052359-index.htm"
-   },
-   {
-    "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
-    "date": "",
+    "name": "Genelux Q3 2026 Form 10-Q (balance sheet, shares, cash runway, Newsoara terms)",
+    "date": "2026.11.16",
     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
    },
    {
-    "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
-    "date": "",
-    "url": "https://clinicaltrials.gov/study/NCT05281471"
+    "name": "Genelux Q3 2026 Form 10-Q: cash flows",
+    "date": "2026.11.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/R6.htm"
    },
    {
-    "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
-    "date": "",
+    "name": "Genelux Q2 2026 Form 10-Q",
+    "date": "2026.08.13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226037667/form10-q.htm"
+   },
+   {
+    "name": "Genelux 2025 Form 10-K (trial, FDA contact, patents, manufacturing, tax losses)",
+    "date": "2026.03.19",
     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
    },
    {
-    "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
-    "date": "",
-    "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+    "name": "Genelux 2022 Form 10-K (company market estimate; patent table)",
+    "date": "2023.03.29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1231457/000119312523083829/d484993d10k.htm"
    },
    {
-    "name": "Genelux 8-K: interim lung cancer data",
-    "date": "2026-01-05",
+    "name": "Genelux Q3 2026 results release (finviz copy; timing of the Phase 3 result and the lung updates)",
+    "date": "2026.11.16",
+    "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates"
+   },
+   {
+    "name": "Genelux 8-K Exhibit 99.1: interim lung cancer data",
+    "date": "2026.01.05",
     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000270/ex99-1.htm"
    },
    {
-    "name": "Genelux Q3 2026 results release (finviz copy)",
-    "date": "2026-11-16",
-    "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates"
+    "name": "Genelux release: alignment with the FDA on the Phase 3 (Yahoo Finance copy)",
+    "date": "2025.03.25",
+    "url": "https://finance.yahoo.com/news/genelux-announces-alignment-fda-key-123000034.html"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076, Phase 3)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT05281471"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT06463665 (VIRO-25, non-small cell lung cancer)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT06463665"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07136285 (small cell lung cancer, China, Newsoara)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07136285"
+   },
+   {
+    "name": "OnPrime design paper, Int J Gynecol Cancer 2023",
+    "date": "2023.09.04",
+    "url": "https://doi.org/10.1136/ijgc-2023-004812"
+   },
+   {
+    "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
+    "date": "2023.07.01",
+    "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+   },
+   {
+    "name": "Olvi-Vec alone in ovarian cancer, Phase 1b, Gynecologic Oncology 2021",
+    "date": "2021.12.01",
+    "url": "https://doi.org/10.1016/j.ygyno.2021.10.069"
+   },
+   {
+    "name": "PHOCUS: Phase 3 of another vaccinia virus before sorafenib in liver cancer, Liver Cancer 2024",
+    "date": "2023.09.30",
+    "url": "https://doi.org/10.1159/000533650"
+   },
+   {
+    "name": "OVAL/GOG-3018: Phase 3 of a virus-based gene therapy in platinum-resistant ovarian cancer, Journal of Clinical Oncology 2024",
+    "date": "2023.10.31",
+    "url": "https://doi.org/10.1200/JCO.22.02915"
+   },
+   {
+    "name": "Case report of one small cell lung cancer patient, Frontiers in Oncology 2026",
+    "date": "2026.09.09",
+    "url": "https://doi.org/10.3389/fonc.2026.1923418"
+   },
+   {
+    "name": "Genmab: Rina-S Phase 3 result",
+    "date": "2026.10.23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm"
+   },
+   {
+    "name": "FDA: pembrolizumab with paclitaxel approved in platinum-resistant ovarian cancer",
+    "date": "2026.02.10",
+    "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+   },
+   {
+    "name": "FDA: relacorilant with nab-paclitaxel approved in platinum-resistant ovarian cancer",
+    "date": "2026.03.25",
+    "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-relacorilant-nab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+   },
+   {
+    "name": "DailyMed: Elahere label",
+    "date": "2026.12.25",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c424b5-6ccd-48ab-9e88-1986451120e2"
+   },
+   {
+    "name": "SEER: ovarian cancer, 2026 figures",
+    "date": "2026.12.25",
+    "url": "https://seer.cancer.gov/statfacts/html/ovary.html"
+   },
+   {
+    "name": "Genelux 8-K: share sale programme of up to $100M",
+    "date": "2026.03.19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011649/form8-k.htm"
+   },
+   {
+    "name": "Genelux 8-K Exhibit 99.2: January 2026 share sale at $3.00",
+    "date": "2026.01.08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000989/ex99-2.htm"
+   },
+   {
+    "name": "Genelux 8-K Exhibit 99.1: corporate presentation of November 2026 (46 slide images; read by eye for the second check)",
+    "date": "2026.11.24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226053915/ex99-1.htm"
+   },
+   {
+    "name": "SEC EDGAR filing list for Genelux (read 25 Dec 2026)",
+    "date": "2026.12.25",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1231457&type=&dateb=&owner=include&count=100"
+   },
+   {
+    "name": "Tickeron: share price moves of 8 and 9 Dec 2026 (automated commentary; search extract)",
+    "date": "2026.12.09",
+    "url": "https://tickeron.com/blogs/why-is-genelux-corporation-gnlx-stock-up-24-68-today-59064/"
    }
   ],
-  "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. No cause found for the 8 Dec 2026 fall. Phase 3 enrolment status and the 24 Nov 2026 presentation (images only) not read. Peak sales, margin, development cost and launch year are my estimates. Analyst target from a secondary site. Shares sold under the at-the-market agreement after 11 Nov 2026, if any, not found."
+  "researchNotes": "Full review on 25 Dec 2026 of a record written in one pass on 15 Dec. It rests on two fact files compiled that day (finances; drugs, trials and markets) from SEC filings, ClinicalTrials.gov, FDA pages, journals and news, and on two Phase 3 papers found on PubMed for this review. SEC pages were read through a tool that returns extracts. A second model checked it the same day; what it changed is in the last paragraph. What the market pays: 51.956M shares x $1.78 = $92.5M, no debt, less $13.5M of cash = $79.0M. Against that the model has $29.5M for the ovarian use and -$1.1M for the lung uses, and $96.2M of spending outside them. The shares in 2026: $3.00 in the January sale, about $2.00 net a share in October and November, about $2.50 on 3 Dec; down about 37% on 8 Dec and up about 25% on 9 Dec with no company filing that explains it; $1.78 on 24 Dec. The Phase 3 date. The company said on 16 Nov 2026 that first results were expected in the second half of 2026. Its presentation of 24 Nov repeats that, shows the trial as still enrolling, and adds that the final analysis waits for the events, that the company cannot see the results and that the timing is an estimate. By 25 Dec no result and no delay had been announced, and the registry still lists the trial as recruiting; 127 events are needed. I read a slip into 2027 as likely, but that is my inference; a forum claim of the first quarter of 2027 has no support in a filing. The record therefore dates the result at the end of the guided period, with a window to mid-2027. The launch year follows: result by mid-2027, filing about early 2028 after the manufacturing work, a decision about early 2029. Model check (engine, valuation date 2026.9, 12%, the rate for a company with no sales, tax 21%): ovarian $212.0M x 30% less $34.1M of development = $29.5M; lung -$1.1M; cash $13.5M; equity $41.9M, $0.81 a share (-55%). After costs $0.30; stress test $0.22; stress test after costs $0.12. Sensitivities (model value, then after costs in brackets). Peak sales halved $0.20 ($0.04). Launch a year later, with a year more of spending and a $125M raise, $0.72 ($0.22). Odds at the cancer base rate of 48% $1.54 ($0.76), at the general 60% $2.03 ($1.05). The raise priced at half the share price: $0.30 after costs, no change, because the new shares are already counted at the lower model value. Ovarian approval certain $3.66 ($1.79); every approval certain $4.19 ($2.03). Discount rate 13.5% $0.67 ($0.24), 10.5% $0.97 ($0.37). Yearly spending 20% higher $0.19 after costs, 20% lower $0.40. Without the lung line $0.83 ($0.31). The model value equals the price at peak sales of about $323M or odds of about 54%; the value after costs needs about $595M of peak sales. Development, $39M (my estimate, on run-rates): the Phase 3 to its result, three quarters at $3.9M = $11.7M; survival follow-up to the end of 2027 $4M; finishing the plant $1M (the company guides building and equipment cost for 2026 to about $6M at most, and $5.2M was spent by 30 Sep; the first draft had $5M); the equipment lease $6.2M; showing that the new process matches $10M; the filing $6M. The engine charges it in full. If the trial fails most of what follows would not be spent: weighting that part by the 38% odds gives about $22M and $1.09 ($0.46). Lung, $10M: half of a rough $21M for VIRO-25, because Newsoara owes that money but is late. Counted once: the $5.1M is in cash and its shares are in the count; clinical cost is on the drug's line and staff in the yearly spending; the restricted deposit is left out and the lease payments are in; the shortage of money is in the raise and not in the odds; a partner's part in lung cancer is in the odds and the royalty, not in the costs. The owner's separate valuation (15 Dec 2026) gives $1.20 a share at this price: 31% odds of a launch worth $3.88 a share, and nothing if it fails. Each difference, set against today's facts. Odds (31% against 30%) and launch (2029 against 2029.25): the two agree. Patients and price: it has $400M of peak sales from about 5,000 courses a year at $80,000; this record has $180M from about 1,080 US patients at $150,000 and 300 abroad at $60,000. The company's only sized estimate (1,250 US patients a year at $200,000, out of 10,000 who could be treated) supports this record's count and a price well above $80,000. No source was found for 5,000 courses, half of that whole group, and three rival drugs have been approved or have reported Phase 3 results since the company wrote. So the evidence supports the lower sales. At $400M this model gives $2.30 ($1.17): after costs the two methods agree once the sales agree. Margin: it keeps 55% before fixed costs of $31M rising to $62M a year, about 40% of sales at its peak, which this record splits between the 40% margin and the yearly spending. Money to be raised: its model sells $75.8M of shares at $1.42, and only on the path where the drug is launched; this record charges the whole plan, $110M at the model value of $0.81, whatever the result, by the tracker's rule. The cash runs out in the first quarter of 2027, before or about when the result comes, so money has to be found before the outcome is known; that supports charging it on both paths. Cash: it starts from $9.445M, which counts the restricted $2.0M and leaves out $1.0M of securities, adds the $5.1M and takes off $6M of spending to the year end ($8.5M); this record uses $13.5M on the reported footing. It gives no credit for lung cancer; here that line is slightly below zero. Both stand below the share price. Why the old record stood above the price: peak sales of $600M against $180M now is most of it. It also had 40% odds, a launch half a year earlier and $7M a year of outside spending, half of overhead alone. Working the other way, it charged $200M for lung trials that the company cannot pay for. Consistency. The Corcept and Genmab records count about 20,000 US treatment starts a year in platinum-resistant disease across all lines; this record uses the company's 10,000 patients and then only those with three or more earlier treatments. Those two records take 30% and 33% of all starts, which is why the share here is small in the whole market (about 5% of 20,000). The Candel record supplies the lung patient pool. The Candidates tab's quick record holds the old inputs. No first-pass row exists. Not found, and it matters: patients enrolled and events in the Phase 3; the effect it was built to find; shares sold after 16 Nov; what Newsoara owes; whether the core patent was extended; a filing date; the cause of the December fall. Search extracts or secondary sources only: the price moves of 8 and 9 Dec, the committee's advice to continue, and some rival data. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the owner's separate valuation run through its own model, ClinicalTrials.gov and PubMed; the company's presentation of 24 Nov 2026, which the fact-finders and the checker could not read because its 46 slides are images, was read by eye for this check). One input changed, and the raise with it. Ovarian development left fell from $43M to $39M: the draft allowed $5M to finish the plant, but the presentation guides building and equipment cost for 2026 to about $6M at most, of which $5.2M was spent by 30 Sep, and expects the upgrade to be complete in 2026, so about $1M is left; the equipment that follows is in the $6.2M lease. The raise, rebuilt on the same cash schedule (4.50 years x $16.3M = $73.2M, plus $39M and $10M, less $13.5M of cash = $108.6M), fell from $115M to $110M. Values per share, draft to now: model $0.74 to $0.81; after costs $0.28 to $0.30; stress test $0.15 to $0.22; stress test after costs $0.11 to $0.12. Why the value after costs is so far below the model value: the new shares are counted at the model value, the lower of that and the share price, which by itself leaves the value per share where it is; the $96.2M of spending is then spread over 188M shares and takes $0.51 off each. Kept: usable cash of $13.5M (the $2.0M deposit left out, as most of the tracker's checked records leave restricted cash out), no debt and 51.956M shares; odds of 30%; peak sales of $180M; 40% of sales kept; launch in 2029.25; exclusivity to 2041.2; $28M a year to 2031.25; the lung line; other assets at zero; the read and both grades. Odds: 48% is the base the tracker's records use for a cancer drug in Phase 3, the owner's valuation has 31%, and the two failed Phase 3 trials the draft cites were confirmed on PubMed (459 and 409 patients); the committee's reported advice to continue, a search extract, now earns nothing. Peak sales, rebuilt: 10,000 US patients a year on the company's count (US deaths are 12,450 a year), 50% to 60% of them reaching a fourth treatment, 50% to 70% of those fit for a catheter and more platinum, 30% to 35% treated at $150,000, plus $18M abroad: $130M to $240M, $0.47 ($0.13) to $1.22 ($0.54). The evidence supports the draft's $180M, in the middle of that range and below the company's $250M of 2023, which was written before three rivals arrived; it does not support the old record's $600M or the $400M of the owner's valuation. The date of the Phase 3 result: on 24 Nov the company still showed the trial as enrolling and called the timing an estimate, so the catalyst stays at the end of the guided period with a window to mid-2027, and the launch at 2029.25. Lung: no partner has been signed for a Phase 3 outside Greater China, so the royalty line is an assumption and the record now says so. Judged and left: the engine charges the $39M in full although most of the $27M that follows the result would not be spent if the trial failed (weighted, $1.09 ($0.46)); about $3.5M of the lease falls after launch, where the margin's cost of making the drug could be read to cover it; part of the $10M for the lung trial may already be inside the $3.9M a quarter of clinical cost, which the 10-Q does not split; the staff who make the drug are in the yearly spending while the $10M for showing that the new process matches is meant as outside cost only, so a small overlap is possible there as well; the $2.0M deposit is refundable and stays out of cash while the lease it secures is charged in full, which is cautious by about $0.04 a share; and the $9.1M of unpaid bills stays out of debt and out of the raise. Text corrected: the committee's advice, the source for no royalty being owed, the 2024 change to the control arm, and the presentation, which is now a source that was read. Not confirmed from a primary source: patients enrolled and events reached; the effect the trial was built to find; share sales after 16 Nov; what Newsoara owes; whether the core patent was extended; the committee's advice; the price moves of 8 and 9 Dec; rival prices and sales. Words quoted from SEC filings were read through a page-reading tool, not as raw text."
  },
  {
   "rank": null,
   "factChecked": true,
   "list": "value",
   "valueCase": {
-   "whyCheap": "The market values the company at about its cash: enterprise value is roughly $50M against $1.24bn of cash, so the Phase 3 program is priced near zero. Filings support these reasons: aleniglipron would be a late entrant behind Foundayo, the Wegovy pill and Ozempic pill; the pivotal readout is 2H 2028; and cash of $1.24bn funds operations only to about end-2028, excluding launch costs. The 48% fall since 18 Sep was not mirrored by peers and no company event explains most of it.",
+   "whyCheap": "It is not cheap on the model. The market value is close to net cash (88% of it is cash), but that cash is meant to be spent: about $1,000M on aleniglipron to launch and about $202M a year on overhead and early research. The shares fell from a 52-week high of $94.77 to $19.72 as pill prices settled at $149 to $299 a month and more rivals entered Phase 3; that reason is my reading, because no company announcement explains the fall.",
    "marketFears": [
-    "Cash of $1.24bn is spent on Phase 3 by end-2028 and a launch needs $1bn or more of new equity at a depressed price",
-    "Aleniglipron arrives around mid-2030 as a fourth-to-market oral at low net prices, with peak sales well under analyst models",
-    "Phase 3 weight loss under a treatment-regimen analysis is closer to Foundayo's 9% than the 16% seen in 85 Phase 2 patients",
-    "Oral amylin ACCG-2671 is too GI-intolerant to add value, and liver safety at Phase 3 scale is unproven"
+    "A large share sale before or around the 2028 result",
+    "A place around fifth to seventh among obesity pills, at falling prices",
+    "Nausea and vomiting, and weight loss closer to 10 points than 16 when everyone is counted",
+    "Early research spending that grows while the main drug is years from sales"
    ],
    "trapRisks": [
-    "Raising $1bn or more at $18-25 a share would add 40-55M ADSs (55-75% dilution) before the Phase 3 result is known",
-    "An ex-US or co-promotion partner could take 40-50% of aleniglipron economics for a modest upfront",
-    "Peak sales below $2bn or Phase 3 approval odds near 55% erase most of the Phase 3 value (model value goes to about net cash)",
-    "G&A, pre-commercial and amylin spending could use cash on projects with a 7% approval chance"
+    "If aleniglipron fails after the trials are paid for, about $4.61 a share is left, and $1.23 after overhead.",
+    "Cash close to the market value is not a floor, because the plan spends it by the end of 2028.",
+    "Even with certain approval aleniglipron gives $20.31 a share, and $12.19 after costs.",
+    "A partner could take much of the drug on poor terms if cash runs short."
    ],
-   "financing": "Runway is about 9 quarters from 30 Sep 2026 (through end-2028 per management): Q3 operating expense of $156.3M less $12.7M non-cash share compensation and $11.7M interest income is about $132M net cash burn a quarter, so $1.24bn lasts roughly 9 quarters, and rising Phase 3 spend leaves little margin. The next financing is needed before launch, in 2028-2029, for $1bn or more; the ATM has about $341.5M available (19M ADSs, about 26% dilution at $18), and a $1bn raise at $18 would be about 55M new ADSs.",
+   "financing": "Needed. Cash of $1,240.0M is guided to last through 2028, before pre-commercial costs. To 2032.8 the model needs about $2,317M and expects $46M from first sales, so the shortfall is about $1,030M: 67.6M new ADSs at the model value, or 52.2M at today's price, against 71.59M outstanding. A partner's payment could replace part of it. $341.5M was left on the programme to sell shares at market prices in November 2026.",
    "closesGap": [
     {
-     "event": "Body composition, type 2 diabetes and SWITCH toplines (Q4 2026)",
-     "date": "2026-12-15"
+     "event": "Body composition, diabetes and SWITCH results (guided for the fourth quarter of 2026)",
+     "date": "2026-12-31"
     },
     {
-     "event": "FY2026 results: year-end cash, 2027 spend and runway wording",
-     "date": "2027-02-25"
+     "event": "ACCG-2671 repeat-dose result (guided, first half of 2027)",
+     "date": "2027-06-30"
     },
     {
-     "event": "ACCOMPLISH enrollment completion (estimated)",
-     "date": "2027-04-15"
-    },
-    {
-     "event": "ACCG-2671 84-day multiple-ascending-dose topline (1H 2027)",
-     "date": "2027-04-15"
-    },
-    {
-     "event": "Equity raise or partnership to fund pre-commercial costs (estimated)",
-     "date": "2028-03-15"
-    },
-    {
-     "event": "ACCOMPLISH-1 and -2 topline (2H 2028, outside the 18-month window but the deciding event)",
+     "event": "ACCOMPLISH Phase 3 results (guided, second half of 2028)",
      "date": "2028-10-15"
     }
    ],
-   "verdict": "Value trap risk",
-   "verdictReason": "My model value is about $29-30 a share ($24-26 after pre-launch costs) against $18, but nearly all of it sits in a Phase 3 asset whose funding runs out around end-2028, so a raise or partnership could transfer much of the value to new holders. The gap is within the error of peak sales and probability inputs."
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "The model value is $15.25 a share against $19.72 (-23%), $8.21 after costs (-58%), $10.98 under the stress test and $4.54 with both. For the price to hold after costs, aleniglipron must sell about $4,000M a year at its peak, 2.7 times the figure used. The read would change with Phase 3 weight loss clearly better than the pills already sold, with a partner that pays for the launch, or with much lower spending on early research."
   },
   "longTermAssets": {
    "checked": true,
    "grade": "Unproven",
    "anchorAsset": "aleniglipron",
-   "reason": "Aleniglipron's proof is one 85-patient controlled Phase 2 (ACCESS II, 16.3% placebo-adjusted, efficacy estimand); the record itself expects Phase 3 to land lower at roughly 12-15%, the 72-week open-label extension was no better than the 44-week result, and no pivotal trial reads out until 2H 2028 (68% approval probability, 2044 exclusivity, $3.5bn peak-sales estimate). It also stacks several weaknesses instead of one: a launch around mid-2030 as at least the fourth oral incretin, only a 40% share of economics given an ex-US partner, no funding for launch (cash of $1.24bn lasts to about end-2028), and no real second leg, since the amylin ACCG-2671 is Phase 1 at 7% approval probability and the diabetes line is an unfunded Phase 2 at 12%.",
-   "exclusivityThrough": "2044",
+   "reason": "Aleniglipron has two good controlled Phase 2 trials but no Phase 3 result until the second half of 2028. It would launch around the end of 2030 into a market with two established pills and several others arriving at the same time, with no sales force and no partner. The amylin drug has data from single doses only, and no diabetes filing is planned.",
+   "exclusivityThrough": "about 2043 (my estimate; the filing gives 2041 to 2045 and does not name the compound patent)",
    "threats": [
-    "Late entry around mid-2030 behind Foundayo and the Wegovy and Ozempic pills, with Novo's oral zenagamtide and Viking's oral VK2735 also in Phase 3, compressing share and pricing for a fourth-to-market oral",
-    "Phase 3 ACCOMPLISH-1 and -2 (2H 2028) may show less than the Phase 2 result under a treatment-regimen analysis with higher dropouts, and the binary readout would leave a single-asset company without a fallback",
-    "Cash runs out near end-2028 and launch needs another $1bn or more, forcing dilution or a partnership that gives away value; the only other pipeline asset (oral amylin ACCG-2671) has just Phase 1 data from 6 patients with nausea in 4 of 5 at 5 mg"
+    "Six or more rival pills at falling prices",
+    "Medicare price setting, possible from about 2040",
+    "A launch that needs money the company does not have yet"
    ]
   },
   "gapCase": null,
   "spending": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
-   "annualUSDm": 165,
-   "annualBasis": "Opex is $156.3M a quarter (about $625M a year); the record puts pre-launch G&A at about $87M a year at the Q3 rate and does not split G&A from R&D otherwise (the research notes). The model charges about $459M a year of drug development, so the remaining about $79M (625 - 87 - 459) is research on no listed drug (ACCG-3535, LPA1R, preclinical, the combination study); the pre-commercial build is not quantified in the record, so none is added at today's run-rate and it goes into the raise, and Genentech royalties stay out because the record leaves them unsourced.",
-   "untilYear": 2032.6,
-   "untilBasis": "Modelled launch of aleniglipron is 2030.6 plus two years; the company has no partner or sales until then, and stepped margins (16%, 24%, 32% of sales on a 7-year ramp to $3.5bn) first exceed about $165M a year of overhead and research in the second launch year, which ends about 2032.6.",
-   "raiseUSDm": 1000,
-   "raiseBasis": "Cash of $1,240M funds about 9 quarters at about $132M net burn (matches guidance through end-2028, which excludes pre-commercial costs), leaving about nothing. 2029 to mid-2030 (1.6 years) needs about $700M (opex about $490M a year less about $50M non-cash share compensation) plus a pre-commercial build of about $100-150M the record does not quantify; the launch years to 2032.6 need about $180M after about $320M of stepped margins (about $300M a year of overhead, research and the other drugs, less share compensation); total about $1.0bn, with no debt falling due, no revenue or partner cash the record supports, and in line with the record's 'needed before launch, $1bn or more' (about 55M new ADSs at $18, against an ATM with $341.5M left)."
+   "annualUSDm": 235,
+   "annualBasis": "The rule for a company with no product sales, at the third-quarter 2026 rate in the 10-Q. General and administrative cost $21.8M a quarter, $87M a year; 'other' research on no modelled drug $27.2M, $109M a year; ACCG-3535 $1.5M, $6M a year: $202M. Spending on aleniglipron ($79.3M) and ACCG-2671 ($26.6M) is left to their lines. Plus preparing a launch in general practice (a selling organisation and launch stock), which the company leaves out of its cash statement: about $250M (my estimate; the Kailera record has $200M for a launch), 80% likely to be spent because most of it follows the Phase 3 result, $200M over 5.9 years or $34M a year. Total $236M, entered as $235M. Selling after launch is left to the drug's margin. It includes $51M a year of stock pay; without it the value after costs is $9.73. With no launch cost it is $9.20. With 'other' research at its nine-month pace ($223M a year in all) it is $8.57. 'Other' may include staff who work on the modelled drugs. Interest earned ($11.7M in the quarter) is not counted. The earlier record had $165M, with $79M of other research.",
+   "untilYear": 2032.8,
+   "untilBasis": "Aleniglipron in obesity carries all the positive value ($17.4M). Its modelled launch is 2030.8; plus two years is 2032.8, 5.9 years from the valuation date.",
+   "raiseUSDm": 1030,
+   "raiseBasis": "A cash schedule from 30 Sep 2026 to 2032.8, 6.05 years. Out: running costs without stock pay $914M ($151M a year); launch preparation at its odds $200M; aleniglipron $1,000M; ACCG-2671 $147M (each later trial at its odds); diabetes $45M (15% of $300M); the Schrodinger milestone $12.0M. Total $2,317M. In: $1,240.0M of cash and $46M of margin on first sales at 68% odds. Short by $1,032M, entered as $1,030M. Set against the company's 'through the end of 2028', which leaves out launch costs: by then the schedule uses $340M of running costs, $765M on aleniglipron, about $80M on ACCG-2671 and the $12.0M, $1,197M in all, which leaves about $43M before interest. The two agree. The engine counts the new shares at the lower of the price and the model value, here $15.25: 67.6M. Interest and any partner payment would lower the need."
   },
   "pipelinePromise": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
-   "grade": "Early signal",
+   "grade": "Strong signal",
    "assetId": "aleniglipron-obesity",
    "drug": "aleniglipron",
    "indication": "Chronic weight management (obesity, or overweight with at least one comorbidity)",
    "stage": "Phase 3",
-   "evidence": "ACCESS II (randomized, placebo-controlled Phase 2, n=85, 44 weeks, efficacy estimand) gave placebo-adjusted weight loss of -14.7%, -16.3% and -16.0% at 120, 180 and 240 mg (all p<0.0001; placebo +1.1%); the larger ACCESS Phase 2b (n=230, 36 weeks) gave -8.2%, -9.8% and -11.3% at 45, 90 and 120 mg (all p<0.0001). There is no Phase 3 data, no treatment-regimen result, and the 72-week extension (-16.2% at best) is open-label and not placebo-adjusted.",
-   "vsStandard": "Foundayo's label shows -9.0% placebo-adjusted at 72 weeks (n=730), against -16.3% for aleniglipron at 44 weeks in 85 patients, but the record warns the cross-trial comparison is weak, the efficacy estimand flatters Phase 2, and it expects Phase 3 nearer 12-15%. The Phase 2b result (-11.3% at 36 weeks) is only modestly above Foundayo, and there is no head-to-head.",
-   "mechanism": "Yes: the target is the GLP-1 receptor, validated in obesity by the approved oral drugs Foundayo (orforglipron, approved 1 Apr 2026) and the Wegovy pill.",
-   "path": "Phase 3 ACCOMPLISH-1 (n=3,600) and ACCOMPLISH-2 (n=1,100, type 2 diabetes) started in July 2026 on the same percent body-weight endpoint (week 76) after what the record calls positive FDA end-of-Phase 2 feedback; the record shows no documented FDA agreement on the design (no special protocol assessment), no Fast Track or Breakthrough designation, and filing is expected around mid-2029.",
-   "risk": "Phase 3 weight loss under a treatment-regimen analysis and with higher dropouts lands near Foundayo's roughly 9% rather than the 16% seen in 85 Phase 2 patients (with liver safety at 4,700-patient scale untested), leaving a fourth-to-market oral with little value.",
+   "evidence": "Two placebo-controlled Phase 2 trials on the weight measure that Phase 3 uses. ACCESS (230 people, 36 weeks): 7.9 to 10.5 points better than placebo counting everyone. ACCESS II (61 on the drug across three doses, 12 on placebo, 44 weeks): 16.3 points at 180 mg on treatment, with about 10 people on that dose at the end. Strong signal and not Proven because no Phase 3 has read out. The earlier record graded it Early signal, partly because it knew of no result counting everyone; that result was published in June 2026.",
+   "vsStandard": "No trial against another pill. Counting everyone, 10.5 points at 36 weeks against 9.0 for Foundayo at 72 weeks, in separate trials, with more nausea (65% against 35%) and vomiting (32% against 24%).",
+   "mechanism": "Proven: Foundayo is a small-molecule GLP-1 pill approved for weight loss on 1 Apr 2026.",
+   "path": "Two Phase 3 trials (4,700 people) are recruiting; results in the second half of 2028, filing around mid-2029, launch about the end of 2030. The company reports positive end-of-Phase 2 feedback and clear guidance from the FDA on the Phase 3 programme; no FDA document was found.",
+   "risk": "Phase 3 weight loss near that of the pills already sold, or too many people stopping at 180 mg, which would leave a late pill with little to set it apart.",
    "provesIt": {
-    "event": "ACCOMPLISH-1 and -2 topline (2H 2028; the nearer Q4 2026 toplines are body composition, type 2 diabetes and SWITCH studies, which would not change the grade)",
+    "event": "ACCOMPLISH-1 and -2 (guided, second half of 2028)",
     "date": "2028-10-15"
    }
   },
@@ -87527,10 +88262,10 @@ window.BT.companies = [
   "hq": "South San Francisco, California",
   "website": "https://www.structuretx.com",
   "status": "independent",
-  "statusNote": "No acquisition, merger or tender offer found. The SEC filing list through 16 Nov 2026 shows only the Q3 8-K (9 Nov), the 10-Q and Schedule 13G/A filings, and the press-release index shows nothing after 9 Nov 2026 (checked 28 Nov 2026).",
+  "statusNote": "No acquisition, merger or tender offer found. The SEC filing list, read on 25 Dec 2026, shows no 8-K or offering document after 9 Nov 2026. The chief technology officer resigned on 6 Nov 2026, effective 13 Nov; the 10-Q names no successor in the part that could be read. A chief commercial officer was hired in the summer of 2026.",
   "profile": "clinical_stage",
   "oneLiner": "Cayman Islands-incorporated, South San Francisco-based developer of oral small-molecule drugs for obesity and diabetes, led by the once-daily GLP-1 agonist aleniglipron, now in Phase 3.",
-  "whyOnList": "The stock trades near net cash: market cap $1.29bn against $1.24bn of cash, so the market values a Phase 3 oral GLP-1 (16.3% placebo-adjusted weight loss at 44 weeks in an 85-patient Phase 2) at about $50M. Catalysts in the next 18 months are three supplementary aleniglipron readouts in Dec 2026 and oral amylin multiple-dose data in 1H 2027; the pivotal ACCOMPLISH topline (2H 2028) falls outside the window. A clean amylin readout or a partnership could re-rate the stock, but cash only lasts to about end-2028 and launch funding is unsolved.",
+  "whyOnList": "At $19.72 the market value is $1,412M and net cash is $1,228M, so the market pays about $184M for the pipeline. The model gives aleniglipron, a once-daily pill in Phase 3, $17.4M after odds and trial costs, and the other two lines -$85.2M. That is $15.25 a share (-23%), and $8.21 (-58%) after overhead, early research and a share sale. Three smaller aleniglipron results were guided for the fourth quarter of 2026 and had not been seen by 25 Dec. The first repeat-dose data on the oral amylin drug are due in the first half of 2027; the Phase 3 result comes in the second half of 2028.",
   "therapeuticAreas": [
    "Obesity",
    "Type 2 diabetes"
@@ -87540,159 +88275,159 @@ window.BT.companies = [
    "priceDate": "2026-12-24",
    "marketCapUSDm": 1412,
    "sharesBasicM": 71.59,
-   "sharesDilutedM": 75.5,
-   "sharesNote": "Basic: 214,771,065 ordinary shares at 31 Oct 2026 (10-Q cover) divided by 3 ordinary shares per ADS = 71.59M ADS equivalents; 18 x 71.59 = $1,288.6M. Diluted adds 1.54M ADSs of pre-funded warrants (Dec 2025 offering; the 10-Q's Q3 net loss per share implies about 219M weighted ordinary shares, equal to the cover count plus these warrants, so they appear still outstanding) plus an estimated 2.4M ADS equivalents for in-the-money options and RSUs. Option data: 15.355M options at 31 Dec 2025 with a $6.65 average exercise price per ordinary share in SEC XBRL data (about $19.95 per ADS, so only older, cheaper grants are in the money); RSU counts and the 30 Sep option table were not readable, so the 2.4M is an unverified estimate. No ATM sales in the nine months to 30 Sep 2026 and no later financing found, so no new financing shares.",
+   "sharesDilutedM": 76.1,
+   "sharesNote": "All counts are in American depositary shares (ADS); one ADS is three ordinary shares. Basic: 214,771,065 ordinary shares at 31 Oct 2026 (10-Q cover) / 3 = 71.59M. Diluted 76.1M adds 1.54M of pre-funded warrants (4,615,386 ordinary shares, none exercised at 30 Sep 2026), 2.20M of unvested share units (6.611M ordinary), 0.09M from the purchase plan and 0.65M for options by the treasury-stock method at $6.57 an ordinary share. The options are 17.234M ordinary at 30 Sep 2026, but the latest price data are of 31 Dec 2025: 8.099M could be exercised at an average of $4.98, and those are the ones counted. The rest averaged about $8.51 (my arithmetic) and the 2026 grants were probably made at higher prices, so they are taken as out of the money, which leans low. With every option counted in full it would be 81.2M and the model value $14.29. The filing also mentions 837,309 performance units (0.28M ADS); whether they are inside the 6.611M was not checked.",
    "cashUSDm": 1240,
    "cashDate": "2026-09-30",
-   "debtUSDm": 0,
-   "debtNote": "No borrowings, convertible notes or royalty financing. Operating lease liabilities of $6.8M (stockanalysis.com counts them as debt) are excluded.",
+   "debtUSDm": 12,
+   "debtNote": "No loans, notes or royalty financing. The $12.0M is a milestone owed to Schrodinger: three milestones worth $21.0M had been achieved by 30 Sep 2026 and $9.0M paid. It is a liability at that date (the filing does not say on which line); it is counted here because it is a fixed licence payment. Left out: leases of $6.8M, whose rent is in the yearly spending.",
    "quarterlyOpexUSDm": 156.3,
-   "runwayGuidance": "Cash, equivalents and short-term investments expected to fund projected operations and key clinical milestones, including Phase 3 registrational costs, through the end of 2028; excludes pre-commercialization costs such as commercial manufacturing (Q3 2026 release).",
+   "runwayGuidance": "9 Nov 2026: cash is expected to fund projected operations and key clinical milestones 'through the end of 2028'. This leaves out pre-commercial costs, including commercial manufacturing. Operating cash use was $206.6M in nine months, or $306.6M without the Genentech receipt, and $101.7M in the third quarter, when unpaid bills and accruals rose by about $40.5M. Over the nine months that inflow was nearly cancelled by $41.7M paid into other non-current assets, so $306.6M is a fair pace.",
    "ltmRevenueUSDm": 0,
-   "consensusPriceTargetUSD": 104.86,
-   "analystRatingSummary": "15 Buy (11 Strong Buy, 4 Buy), 1 Hold, 0 Sell; mean target $104.86, median $100.50, range $70-$145 per stockanalysis.com, updated 13 Nov 2026. Targets are 4-6x the price; whether they have been cut since the Sep-Nov decline is unverified.",
+   "consensusPriceTargetUSD": 102.69,
+   "analystRatingSummary": "StockAnalysis (secondary source, updated 15 Dec 2026): 15 analysts, average target $102.69, median $101, range $70 to $140, about five times the share price. The tracker's first-pass row cites a 2032 revenue consensus of $2,740M, not confirmed at a source.",
    "week52High": 94.77,
    "week52Low": 16.06
   },
   "valuation": {
    "discountRatePct": 12,
    "otherAssetsUSDm": 0,
-   "otherAssetsNote": "Genentech (Roche) took a non-exclusive license in Dec 2025 for $100M upfront (booked as other license income in Q4 2025; cash appears collected in Q1 2026 and is in the $1.24bn) and pays low-single-digit royalties on its oral GLP-1 program, which the 10-K ties to CT-996 (Roche now calls its Phase 2 compound tifeglipron; the naming link is unverified). The royalty is worth perhaps $10-30M risk-adjusted by my rough estimate; left at 0 because it cannot be sourced."
+   "otherAssetsNote": "Nothing counted, because no filing gives a size and a date. Genentech (Roche) holds a non-exclusive licence for products that contain CT-996 and owes a low-single-digit royalty on sales, with no milestones; it can end the licence on 60 days' notice. The registry calls Roche's drug tifeglipron, in Phase 2. Exelixis bought early assets outside obesity in August 2025 and could owe up to $90.0M of milestones and low-single-digit royalties; the filing judges them not more likely than not to arrive. The lung fibrosis drug LTSE-2578 is for sale or licence with no deal found. Tax losses are not valued: the accumulated deficit was $797.2M at 30 Sep 2026, and the usable loss was not found. The company pays no US tax on profits today; the engine taxes profit at 21%."
   },
   "thesis": {
    "bull": [
-    "Phase 3 ACCOMPLISH repeats the Phase 2 effect: ACCESS II showed 16.3% placebo-adjusted weight loss at 180 mg at 44 weeks, against 9.0% placebo-adjusted at 72 weeks (17.2 mg, n=730) on the approved Foundayo label. Cross-trial comparison only.",
-    "The 2.5 mg starting dose cuts early dropouts: adverse-event discontinuations were under 5% in the 72-week extension, versus 10.4% in the ACCESS Phase 2b and 8% overall on the Foundayo label.",
-    "No drug-induced liver injury and no QTc signal in more than 625 participants (company statement, Mar 2026), the issue that led Pfizer to stop its oral GLP-1 danuglipron (background, not re-verified).",
-    "Low-cost small-molecule manufacturing and 24 patent families expiring 2041-2045 make a large-volume, low-price oral launch viable.",
-    "At $18 the market pays about net cash for the whole pipeline, so a clean 2027 amylin readout or any partnership could re-rate the stock."
+    "Two placebo-controlled Phase 2 trials showed clear weight loss: 10.5 points better than placebo at 36 weeks on 120 mg counting everyone (ACCESS, 230 people), and 16.3 points at 44 weeks on 180 mg (ACCESS II, a small trial: 61 people across three doses and 12 on placebo).",
+    "The mechanism is proven: Lilly's Foundayo, also a small-molecule GLP-1 pill, was approved for obesity on 1 Apr 2026.",
+    "Two Phase 3 trials (3,600 and 1,100 people) have been recruiting since the summer of 2026.",
+    "It is wholly owned with no royalty found, and a small molecule is cheaper to make than a peptide pill.",
+    "Cash of $1,240.0M is $16.29 a diluted share, and there are no borrowings."
    ],
    "bear": [
-    "Aleniglipron would launch around mid-2030 as at least the fourth oral incretin behind Lilly's Foundayo (approved 1 Apr 2026), Novo's Wegovy pill (DKK 5.4bn of Q3 2026 sales) and Ozempic pill, with Novo's oral zenagamtide and Viking's oral VK2735 also in Phase 3.",
-    "Cash falls to near zero around the end of 2028 on Phase 3 spending; launch preparation needs another $1bn or more, likely raised around a binary 2H 2028 readout.",
-    "ACCESS II had 85 patients and used an efficacy estimand; Phase 3 results under a treatment-regimen analysis will be lower, and the 72-week open-label extension (16.2% from baseline, not placebo-adjusted) is no better than ACCESS II at 44 weeks.",
-    "The oral amylin program ACCG-2671 caused nausea in 4 of 5 healthy volunteers at 5 mg and vomiting in 3 of 5, and the first obesity data are only 12 weeks long.",
-    "The stock fell 81% from its 52-week high of $94.90 and 49% from 18 Sep ($35.00) while Viking rose 8% and Lilly rose 21%; no company filing explains the fall."
+    "It would launch about the end of 2030, behind the Wegovy pill and Foundayo and level with or behind at least four other pills whose Phase 3 trials finish between June and October 2028.",
+    "Pills already sell for $149 to $299 a month to people who pay themselves.",
+    "In ACCESS 65% to 71% had nausea and 32% to 45% vomited. Foundayo's label shows 35% and 24% at its top dose, in a separate trial.",
+    "Cash is planned to last through 2028, before launch costs. The model has $1,030M still to raise.",
+    "Overhead and early research take about $202M a year, worth $1,011M to 2032.8 with launch preparation."
    ],
-   "keyDebate": "Will ACCOMPLISH-1 and -2 show roughly 12-15% placebo-adjusted weight loss with single-digit dropouts in 2H 2028, and can Structure fund and sell a fourth-to-market oral without giving most of the value away through dilution or a partnership?"
+   "keyDebate": "Can a late pill earn enough at falling prices to pay for the company around it? On my inputs aleniglipron reaches $1,500M of peak sales. The price needs about $2,100M at the record's odds, or about $4,000M once overhead is charged. The answer comes with ACCOMPLISH in the second half of 2028."
   },
   "catalysts": [
    {
-    "date": "2026-12-15",
+    "date": "2026-12-31",
     "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026",
+    "dateLabel": "Fourth quarter of 2026 (company guidance); not seen by 25 Dec",
     "certainty": "guided",
-    "event": "Topline from the 44-week Phase 2 body composition study of aleniglipron (n=71; primary endpoint percent change in fat mass by DXA)",
+    "event": "Aleniglipron: 44-week Phase 2 on body composition (71 people)",
     "assetId": "aleniglipron-obesity",
     "type": "Phase 2 readout",
     "importance": "medium",
     "posPct": 80,
-    "winLooksLike": "Weight loss is mostly fat, with lean mass a smaller share of weight lost than the range often cited for injectable incretins (not verified here), and tolerability in line with the 3.4% adverse-event discontinuation seen at interim (median 20 weeks).",
-    "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+    "winLooksLike": "Most of the weight lost is fat, and few people stop. At a median of 20 weeks 3.4% had stopped for side effects.",
+    "sourceUrl": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-31",
     "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026",
+    "dateLabel": "Fourth quarter of 2026 (company guidance); not seen by 25 Dec",
     "certainty": "guided",
-    "event": "Topline from the 30-week Phase 2 aleniglipron study in type 2 diabetes with overweight or obesity (NCT07400588, n=58, completed 18 Sep 2026; primary endpoints safety, HbA1c secondary)",
+    "event": "Aleniglipron: 30-week Phase 2 in type 2 diabetes (58 people; completed 18 Sep 2026)",
     "assetId": "aleniglipron-type-2-diabetes",
     "type": "Phase 2 readout",
     "importance": "medium",
     "posPct": 85,
-    "winLooksLike": "Clean safety with no liver signal, placebo-adjusted HbA1c fall of about 1.0 point or more and clinically meaningful weight loss at up to 180 mg, with adverse-event discontinuation under 10%; informs ACCOMPLISH-2 (already enrolling) and any glycemic-control filing.",
-    "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+    "winLooksLike": "No liver signal, a clear fall in blood sugar and weight at up to 180 mg, and fewer than 10% stopping for side effects.",
+    "sourceUrl": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-31",
     "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026",
+    "dateLabel": "Fourth quarter of 2026 (company guidance); not seen by 25 Dec",
     "certainty": "guided",
-    "event": "Topline from the Phase 1 SWITCH study moving patients from injectable GLP-1s to oral aleniglipron (12 weeks of maintenance)",
+    "event": "Aleniglipron: SWITCH, moving people from an injected GLP-1 to the pill (12 weeks)",
     "assetId": "aleniglipron-obesity",
     "type": "Phase 1 readout",
     "importance": "low",
     "posPct": 75,
-    "winLooksLike": "Patients keep most of their injectable weight loss after switching, with few GI dropouts, supporting a switch-from-injectable market.",
-    "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+    "winLooksLike": "People keep most of the weight they lost on the injection, and few stop.",
+    "sourceUrl": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-31",
     "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026",
+    "dateLabel": "Fourth quarter of 2026 (company guidance); not seen by 25 Dec",
     "certainty": "guided",
-    "event": "Phase 1 start of ACCG-3535, second oral amylin/calcitonin receptor agonist",
+    "event": "ACCG-3535, a second oral amylin drug: Phase 1 starts",
     "assetId": null,
     "type": "Other",
     "importance": "low",
-    "posPct": 90,
-    "winLooksLike": "First participant dosed on schedule; adds a back-up amylin candidate if ACCG-2671 tolerability disappoints.",
-    "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+    "posPct": 80,
+    "winLooksLike": "First person dosed.",
+    "sourceUrl": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
    },
    {
-    "date": "2027-02-25",
+    "date": "2027-02-26",
     "windowEnd": "2027-03-05",
-    "dateLabel": "Late Feb 2027 (estimated)",
+    "dateLabel": "Late February 2027 (my estimate from last year)",
     "certainty": "estimated",
-    "event": "FY2026 results and 10-K: year-end cash, 2027 spend and runway wording (the FY2025 results and 10-K came on 26 Feb 2026)",
+    "event": "Results and 10-K for 2026: cash at year-end, spending in 2027 and how long the cash lasts",
     "assetId": null,
     "type": "Commercial update",
     "importance": "low",
-    "posPct": 70,
-    "winLooksLike": "Cash near $1.1bn at year-end, runway still guided through 2028 and Phase 3 enrollment ahead of plan.",
+    "posPct": null,
+    "winLooksLike": "Cash still guided 'through the end of 2028', with Phase 3 enrolment on schedule.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm"
    },
    {
     "date": "2027-04-15",
     "windowEnd": "2027-06-30",
-    "dateLabel": "Q2 2027 (estimated)",
+    "dateLabel": "Spring 2027 (my estimate; not guided)",
     "certainty": "estimated",
-    "event": "Completion of enrollment in ACCOMPLISH-1 (n=3,600) and ACCOMPLISH-2 (n=1,100); a Sep 2028 primary completion date and 76-week treatment imply last patients in around April 2027 (company has not guided)",
+    "event": "ACCOMPLISH-1 and -2: last of 4,700 people enrolled (September 2028 completion less 76 weeks)",
     "assetId": "aleniglipron-obesity",
     "type": "Other",
     "importance": "low",
     "posPct": 80,
-    "winLooksLike": "Both trials fully enrolled by mid-2027, keeping the 2H 2028 topline on schedule.",
-    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07654361"
+    "winLooksLike": "Both trials full by mid-2027, which keeps the result in the second half of 2028.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07654361"
    },
    {
-    "date": "2027-04-15",
+    "date": "2027-06-30",
     "windowEnd": "2027-06-30",
-    "dateLabel": "1H 2027",
+    "dateLabel": "First half of 2027 (company guidance; registry completion March 2027)",
     "certainty": "guided",
-    "event": "Topline from the 84-day Phase 1/2a multiple-ascending-dose study of oral amylin agonist ACCG-2671 in adults with obesity, including a cohort on a stable injectable GLP-1",
+    "event": "ACCG-2671, oral amylin drug: 84-day repeat-dose result in people with obesity, one group also on an injected GLP-1",
     "assetId": "accg-2671-obesity",
     "type": "Phase 2 readout",
     "importance": "high",
     "posPct": 45,
-    "winLooksLike": "Placebo-adjusted weight loss of 8% or more at 12 weeks with weekly dosing and nausea or vomiting in under 40% of patients; the single-dose healthy-volunteer study had nausea in 4 of 5 at 5 mg.",
-    "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-clinical-data-across-oral-t093aig08adk.html"
+    "winLooksLike": "Weight loss about 8 points better than placebo at 12 weeks, with nausea in fewer than 40%.",
+    "sourceUrl": "https://finviz.com/news/389507/structure-therapeutics-reports-positive-clinical-data-across-oral-small-molecule-amylin-and-glp-1-programs-for-chronic-weight-management"
    },
    {
-    "date": "2027-07-01",
+    "date": "2027-12-31",
     "windowEnd": "2027-12-31",
-    "dateLabel": "2027",
+    "dateLabel": "2027 (company guidance)",
     "certainty": "guided",
-    "event": "Start of the clinical trial combining the oral amylin agonist with aleniglipron (moved from Q4 2026 to 2027 in the Q3 release)",
+    "event": "First trial of an oral amylin drug together with an oral GLP-1 (moved from the fourth quarter of 2026)",
     "assetId": null,
     "type": "Other",
     "importance": "low",
-    "posPct": 80,
-    "winLooksLike": "Trial starts in 2027, using ACCG-2671 MAD data to pick doses.",
-    "sourceUrl": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+    "posPct": 75,
+    "winLooksLike": "The trial starts in 2027 at doses chosen from the ACCG-2671 result.",
+    "sourceUrl": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
    },
    {
-    "date": "2028-03-15",
-    "windowEnd": "2028-05-31",
-    "dateLabel": "Dec 2027 to May 2028 (estimated)",
-    "certainty": "estimated",
-    "event": "Equity raise (ATM, with about $341.5M of capacity left) or an ex-US or co-commercialization partnership for aleniglipron to fund pre-commercial costs not covered by the end-2028 runway; timing is my inference and may fall after the 2H 2028 topline",
-    "assetId": null,
-    "type": "Other",
-    "importance": "medium",
-    "posPct": 40,
-    "winLooksLike": "A partnership with at least $300M upfront, or an equity raise at or above $25 a share, extending funding into 2030.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124503/gpcr-20260930x10q.htm"
+    "date": "2028-10-15",
+    "windowEnd": "2028-12-31",
+    "dateLabel": "Second half of 2028 (company guidance; registry completion September 2028)",
+    "certainty": "guided",
+    "event": "ACCOMPLISH-1 and -2: Phase 3 results for aleniglipron (4,700 people, 76 weeks)",
+    "assetId": "aleniglipron-obesity",
+    "type": "Phase 3 readout",
+    "importance": "high",
+    "posPct": 80,
+    "winLooksLike": "At 180 mg, 12 points or more better than placebo counting everyone, about 10% or fewer stopping for side effects, and no liver signal.",
+    "sourceUrl": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
    }
   ],
   "assets": [
@@ -87706,110 +88441,146 @@ window.BT.companies = [
     "target": "GLP-1 receptor",
     "mechanism": "Once-daily oral, biased small-molecule agonist of the GLP-1 receptor that selectively activates G-protein signaling.",
     "stage": "Phase 3",
-    "stageDetail": "ACCOMPLISH-1 (NCT07654361, n=3,600) started 13 Jul 2026 and ACCOMPLISH-2 (NCT07654374, n=1,100 with type 2 diabetes) started 17 Jul 2026, after positive FDA end-of-Phase 2 feedback; primary completion Sep 2028, topline 2H 2028.",
-    "designations": "None found (no Fast Track, Breakthrough or similar designation in the 10-K, company releases or trial records).",
-    "rights": "Wholly owned worldwide through subsidiary Gasherbrum Bio; no partner. Phase 3 sites listed so far are US only (71 sites).",
+    "stageDetail": "ACCOMPLISH-1 (NCT07654361, 3,600 people) and ACCOMPLISH-2 (NCT07654374, 1,100 people with type 2 diabetes) are recruiting. The registry gives starts of 13 and 17 July 2026; the company says August. Both compare 45, 90 or 180 mg with placebo, from a 2.5 mg start with steps every four weeks. Primary completion is September 2028, with results guided for the second half of 2028.",
+    "designations": "None found. No clinical hold found.",
+    "rights": "Wholly owned worldwide through Gasherbrum Bio. No partner. No royalty owed was found in the agreements read. The company says it has no marketing or sales organisation.",
     "econ": {
      "type": "owned",
      "netMarginPct": 40,
-     "note": "Wholly owned primary-care band is 40-55. I model a US launch by Structure (55% of sales) at 48% pre-tax margin and a partner ex-US (45% of sales) where Structure keeps about 30% via profit share or royalty: 0.55 x 48 + 0.45 x 30 = 39.9, rounded to 40. No third-party royalty on aleniglipron found; the Schrodinger royalties in the 10-K relate to the amylin (Aconcagua) and LPA1R (Lhotse) programs."
+     "note": "My estimate, checked and kept at 40%. It assumes that Structure sells alone in the US, two thirds of sales as in the market above, and keeps 45% before tax, and that a partner sells elsewhere and leaves it 30%: two thirds of 45 plus one third of 30 is 40%. It is the rate the tracker's Viking record gives its injection (its peptide tablet has 35%, because a tablet needs far more of the drug substance) and close to the 41% before royalties in its Kailera record. Why alone: no partner exists, the company hired a chief commercial officer in 2026, and its statement on cash leaves out the cost of preparing to sell. That cost is in the yearly spending, not here. On $1,000M of US sales, 45% leaves $550M a year for making, selling and supporting the drug, which is thin for a first launch in general practice at pill prices; at 35% the value is $13.86 a share. If a partner sold the drug everywhere, the share kept would be a royalty and the launch cost would fall away; no such deal exists, and a partner's upfront payment is not counted. The first draft split sales 55 to 45 and kept 48% in the US, which also gives 40%."
     },
-    "peakSalesUSDm": 3500,
-    "peakSalesBasis": "My estimate for a fourth-to-market oral GLP-1 launching about 2030: about 7% of an oral obesity market near $50bn. A first-pass consensus figure of $2.74bn for 2032 revenue (seed note) could not be checked because stockanalysis.com 2027-28 estimates are paywalled. Cut from the seed's $5.0bn because Foundayo and the Wegovy pill are already on the market.",
+    "peakSalesUSDm": 1500,
+    "peakSalesBasis": "My estimate, on the market basis of the tracker's Kailera record (reviewed 23 Dec 2026). In the mid-2030s about 30 million people treated all year in the US at $245 a month net, today's reported Medicare price, is $88 billion; about 30 million elsewhere at $120 a month is $43 billion; together $131 billion. Pills are taken at 25% to 30% of that, $33 billion to $39 billion. Aleniglipron gets 4% to 5% of the pill market, or 1.1% of the whole: $1,500M. Its place in the queue sets the share. Two pills are sold now, and four more have Phase 3 trials that end between June and October 2028, against September 2028 for aleniglipron's. It would be fifth only if two of those four fail or fall behind, and seventh if all arrive first. A published order-of-entry table (McKinsey, quoted in the Viking record) gives a fifth entrant 8% of its class and a sixth or later one 2%. If each of the four has the odds this record gives aleniglipron, two or more of them fail 38% of the time; weighting the two shares in that way gives 4.3%, or $1.4 billion to $1.7 billion. With odds of 60% for each rival the same sum gives 5.1%, and with 75%, 3.6%. No result yet shows aleniglipron to be better than the pills ahead of it: counting everyone it was 10.5 points better than placebo at 36 weeks (Foundayo's label has 9.0 at 72 weeks, the Wegovy pill about 11.4), the 16.3 points come from 73 people on the on-treatment measure, and nausea and vomiting in ACCESS were more frequent than on Foundayo's label. With two thirds of sales in the US, as in the market above, at $220 a month there and $110 elsewhere, it is about 380,000 people in the US (1.3% of those treated) and 380,000 elsewhere, on the drug all year. Today's US self-pay price is $149 to $299 a month, and Novo's US pill revenue is about $175 a prescription (a rough estimate). The Viking record has the same $1,500M for its tablet, which would launch at about the same time, and the Kailera record $1,200M for one a year later. People with both obesity and diabetes are counted here. The first draft of this review had $2,000M, 5% to 6% of the pill market, which leans on the fifth place: $18.83 a share. The earlier record had $3,500M, about 7% of a pill market put at $50 billion: $29.60 a share.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2030.6,
+    "launchYear": 2030.8,
     "yearsToPeak": 7,
-    "loeYear": 2044,
-    "loeBasis": "10-K: 24 patent families expected to expire 2041-2045 before term adjustment or extension; the composition-of-matter family is not identified. I assume the earliest family (2041) is composition of matter and that patent term extension reaches the 14-years-after-approval cap, about 2044 for approval around mid-2030. Unverified. NCE exclusivity alone would end about 2035.",
-    "remainingDevCostUSDm": 1200,
+    "loeYear": 2043,
+    "loeBasis": "An estimate. The 10-K lists 24 patent families that expire from 2041 to 2045 before any extension, and does not say which covers the compound. I take 2041 for the compound and add two years, between no extension and the US limit of 14 years after approval (about mid-2044). The tracker has no single rule: the Viking record takes the full limit, which gives it 2043 for an approval in 2029, and the Kailera record adds one year. Without an extension the value is $13.78 a share; at 2044 it is $15.86, and at the full limit, taken as 2044.5, $16.14. Data protection alone would end about 2035. Medicare can choose a small molecule about seven years after approval and set its price about two years later, so about 2040. The model takes no cut; ending exclusivity in 2040, a harsh bound, gives $12.91.",
+    "remainingDevCostUSDm": 1000,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 75,
+     "nextCatalystPct": 80,
      "approvalPct": 68,
-     "baseRatePct": 55,
-     "rationale": "Phase 3 base rate is 50-58%. Raised because the mechanism is validated (Foundayo and Wegovy pill approved), Phase 3 repeats the Phase 2 endpoint (percent body-weight change) after positive FDA end-of-Phase 2 feedback, and ACCESS II was strongly positive at 16.3% placebo-adjusted. Held below 80% because ACCOMPLISH-1 is about 42 times larger than ACCESS II (85 patients), the efficacy estimand flatters Phase 2, tolerability at the 2.5 mg start rests on small interim data, and rare liver injury has sunk earlier oral GLP-1 programs. Approval is set 7 points below the readout for FDA and manufacturing risk. The readout falls outside the 18-month window."
+     "baseRatePct": 60,
+     "rationale": "Phase 3 base rate about 60%. Up 8 points, to 68%, checked and kept. The mechanism is proven by Foundayo, another small-molecule GLP-1 pill. Two placebo-controlled Phase 2 trials showed a clear effect at every dose on the weight measure that Phase 3 uses (in ACCESS II the registered main measures were safety). Held back by: only 12 people on placebo in the stronger trial, and about 10 on 180 mg in its last 16 weeks; nausea in 65% to 71% and vomiting in 32% to 45% in ACCESS; three cases each of acute kidney injury and fainting at 120 mg against none on placebo; no data yet on 4,700 people for liver safety, which ended earlier pills of this kind at Pfizer (background, not checked again); and a lower starting dose supported mainly by interim data. A rough sum: 0.95 for the effect x 0.84 for safety and tolerability = 80% for the Phase 3 result, x 0.85 for approval = 68%. The Viking record gives its pill 60%, on 13 weeks of data. The risk of running out of money is in the raise, not here. At the plain 60% the value is $13.98 a share."
     },
     "clinical": {
-     "keyTrial": "ACCOMPLISH-1: Phase 3, n=3,600 (excludes diabetes), randomized double-blind placebo-controlled, 45, 90 or 180 mg or placebo after a 2.5 mg start with 4-week steps, at least 76 weeks, primary endpoint percent change in body weight at week 76. ACCOMPLISH-2: n=1,100 with obesity or overweight and type 2 diabetes, same design and endpoint.",
-     "efficacy": "ACCESS Phase 2b (n=230, 36 weeks): placebo-adjusted weight change -8.2%, -9.8%, -11.3% at 45, 90, 120 mg (all p<0.0001; Nature Medicine, June 2026). ACCESS II (n=85, 44 weeks, efficacy estimand): placebo-adjusted -14.7%, -16.3%, -16.0% at 120, 180, 240 mg (p<0.0001; placebo +1.1%). Open-label extension at 72 weeks, not placebo-adjusted: -11.6%, -14.4%, -16.2% for the original 45, 90, 120 mg arms titrated up to 180 mg, no plateau in the top two. Foundayo label for comparison: -9.0% placebo-adjusted at 17.2 mg, 72 weeks, n=730 (Trial 1).",
-     "safety": "Treatment-related discontinuations were 10.4% in ACCESS, 3.7% (1 of 27) in ACCESS II weeks 28-44, and under 5% in the 72-week extension with a 2.5 mg start (2.0% at interim). Mostly mild to moderate GI events, worst during titration. No drug-induced liver injury, no QTc prolongation and no persistent liver-enzyme elevation reported in more than 625 participants (Mar 2026); some enzyme elevations resolved without discontinuation. No clinical holds. Class labeling (Foundayo) carries a boxed thyroid C-cell tumor warning and pancreatitis warnings; assume the same for aleniglipron.",
-     "evidenceGaps": "No Phase 3 data. ACCESS II is small and uses an efficacy estimand, with no treatment-regimen result. The extension is open-label and not placebo-adjusted. No head-to-head against Foundayo or Wegovy pill. No cardiovascular outcomes data. Liver safety at Phase 3 scale and 76-week durability are untested."
+     "keyTrial": "ACCOMPLISH-1: 3,600 people with obesity or overweight and no diabetes. ACCOMPLISH-2: 1,100 with type 2 diabetes. Both randomised, blinded and placebo-controlled; the main measure is percent change in weight at week 76.",
+     "efficacy": "ACCESS (230 people, 36 weeks), counting everyone whether or not they stayed on the drug: 7.9, 9.2 and 10.5 points better than placebo at 45, 90 and 120 mg. The company's headline figures count effect on treatment: 8.2, 9.8 and 11.3. ACCESS II (44 weeks; 61 on the drug across all doses, 12 on placebo): 14.7, 16.3 and 16.0 points at 120, 180 and 240 mg. These come from a statistical model of everyone in the trial; only 8, 10 and 9 people were on those doses in weeks 28 to 44. The 95% range for 180 mg is 10.9 to 21.7, and no figure counting everyone was found. Extension at 72 weeks, with no placebo group and only people who went on: 11.6%, 14.4% and 16.2% weight loss by original dose group. Foundayo's label: 9.0 points at 72 weeks counting everyone. The Wegovy pill: about 11.4 points in its Phase 3 (press). These are separate trials.",
+     "safety": "ACCESS: 7.7% to 13.3% stopped for side effects against 5.4% on placebo. Nausea 65% to 71% against 21%; vomiting 32% to 45% against 5%. On Foundayo's label 10% stopped at the top dose against 3%, with nausea in 35% and vomiting in 24%. ACCESS started at 5 mg; from a 2.5 mg start 3.4% had stopped at a median of 20 weeks in the body composition study, with nausea in 51%. The 3.7% quoted for ACCESS II is one of 27 people in weeks 28 to 44, not the whole trial. Heart rate rose by 2 to 4 beats a minute. No liver injury caused by the drug was reported.",
+     "evidenceGaps": "No Phase 3 data. No whole-trial stopping rate and no result counting everyone for ACCESS II. No trial against Foundayo or the Wegovy pill, and no heart outcome data. The FDA's own words on the Phase 3 plan were not found; the company reports positive end-of-Phase 2 feedback."
     },
-    "nextCatalyst": "Q4 2026 (about 15 Dec): body composition, type 2 diabetes and SWITCH toplines. ACCOMPLISH topline is 2H 2028, outside the 18-month window.",
-    "competition": "Eli Lilly's Foundayo (orforglipron) was approved 1 Apr 2026; Novo Nordisk's Wegovy pill is on sale in eight markets with Q3 2026 sales of DKK 5.4bn, and its Ozempic pill launched in the US in May. Novo's oral zenagamtide began Phase 3 (AMAZE 9) in Sep 2026, Viking's oral VK2735 Phase 3 trials (SUNRISE-1 and -2) are listed to start Nov 2026, and Roche's tifeglipron completed a 352-patient obesity Phase 2 in Apr 2026. Aleniglipron's Phase 2 weight loss is higher than Foundayo's label results, but cross-trial comparisons are weak.",
+    "nextCatalyst": "Body composition and SWITCH results, guided for the fourth quarter of 2026 and not seen by 25 Dec. ACCOMPLISH, second half of 2028.",
+    "competition": "On the market: the Wegovy pill (Novo Nordisk; about $810M of sales in the third quarter of 2026) and Foundayo (Lilly; $184M), both figures from press reports. In Phase 3, with registry completion dates: zenagamtide tablets (Novo Nordisk, June 2028), elecoglipron (AstraZeneca, July 2028), ASC30 (Ascletis, July 2028) and the VK2735 tablet (Viking, July and October 2028). Kailera's ribupatide tablet is to start Phase 3 in 2027, and Roche's tifeglipron has finished a Phase 2.",
     "categoryId": null,
     "categoryName": "Obesity: oral GLP-1 receptor agonists",
     "risks": [
-     "Phase 3 weight loss or dropout rate falls short of Foundayo or Wegovy pill",
-     "Liver or other safety signal emerges in 4,700 patients",
-     "Launch in 2030 into a crowded, falling-price oral market",
-     "Pre-commercial funding gap forces dilutive financing or a partner on poor terms"
+     "A place around fifth to seventh among pills, at prices still falling",
+     "Weight loss counting everyone lands near Foundayo and the Wegovy pill",
+     "Nausea and vomiting at 180 mg",
+     "A liver, kidney or other safety signal in 4,700 people",
+     "Drug supply from one maker in China, with others being added"
     ],
     "sources": [
      {
-      "name": "Structure Therapeutics Q3 2026 results press release",
-      "date": "2026.11.09",
-      "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
-     },
-     {
-      "name": "Structure Therapeutics Q2 2026 results press release (Phase 3 design, doses)",
-      "date": "2026.08.06",
-      "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-second-quarter-2026-financial-results-f2cty5dm2cz9.html"
-     },
-     {
-      "name": "Structure press release: ACCESS 72-week extension and amylin Phase 1 data",
-      "date": "2026.09.08",
-      "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-clinical-data-across-oral-t093aig08adk.html"
-     },
-     {
-      "name": "Structure ACCESS II topline release",
-      "date": "2026.03.16",
-      "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-topline-data-from-phase-2-cevqxq23e3tq.html"
-     },
-     {
-      "name": "Nature Medicine, ACCESS Phase 2b abstract (PubMed 42249138)",
+      "name": "ACCESS Phase 2b in Nature Medicine",
       "date": "2026.06.05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42249138/"
+      "url": "https://doi.org/10.1038/s41591-026-04476-6"
+     },
+     {
+      "name": "ACCESS II topline release (Finviz copy)",
+      "date": "2026.03.16",
+      "url": "https://finviz.com/news/337377/structure-therapeutics-reports-positive-topline-data-from-phase-2-access-ii-trial-with-once-daily-oral-small-molecule-glp-1-receptor-agonist-aleniglipron"
+     },
+     {
+      "name": "Structure ACCESS II deck (8-K Exhibit 99.2)",
+      "date": "2026.03.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926028023/tm268880d1_ex99-2.htm"
+     },
+     {
+      "name": "72-week extension and ACCG-2671 single-dose release (Finviz copy)",
+      "date": "2026.09.08",
+      "url": "https://finviz.com/news/389507/structure-therapeutics-reports-positive-clinical-data-across-oral-small-molecule-amylin-and-glp-1-programs-for-chronic-weight-management"
      },
      {
       "name": "ClinicalTrials.gov NCT07654361 (ACCOMPLISH-1)",
-      "date": "2026.08.10",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07654361"
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07654361"
      },
      {
       "name": "ClinicalTrials.gov NCT07654374 (ACCOMPLISH-2)",
-      "date": "2026.10.20",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07654374"
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07654374"
      },
      {
-      "name": "ClinicalTrials.gov NCT07169942 (body composition study)",
-      "date": "2026.10.14",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07169942"
+      "name": "ClinicalTrials.gov NCT07169942 (body composition)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07169942"
      },
      {
-      "name": "Structure FY2025 Form 10-K (patent expiry, Genentech license)",
+      "name": "Structure Q3 2026 results release (BioSpace copy)",
+      "date": "2026.11.09",
+      "url": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
+     },
+     {
+      "name": "Structure Q1 2026 results release (Finviz copy): end-of-Phase 2 feedback",
+      "date": "2026.05.07",
+      "url": "https://finviz.com/news/352278/structure-therapeutics-reports-first-quarter-2026-financial-results-and-recent-highlights"
+     },
+     {
+      "name": "Structure Form 10-K for 2025 (patents, licences, manufacturing)",
       "date": "2026.02.26",
       "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm"
      },
      {
-      "name": "FOUNDAYO (orforglipron) label, DailyMed",
+      "name": "Structure Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, agreements)",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124503/gpcr-20260930x10q.htm"
+     },
+     {
+      "name": "Foundayo label (DailyMed)",
       "date": "2026.07.29",
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62"
      },
      {
-      "name": "FDA Novel Drug Approvals 2026 (Foundayo approved 4/1/2026)",
-      "date": "2026.11.24",
-      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+      "name": "Foundayo self-pay prices (LillyDirect)",
+      "date": "2026.12.25",
+      "url": "https://www.lilly.com/lillydirect/medicines/foundayo"
      },
      {
-      "name": "Novo Nordisk Q3 2026 release (Wegovy pill sales, zenagamtide)",
-      "date": "2026.11.04",
-      "url": "https://www.stocktitan.net/news/NVO/novo-raises-full-year-outlook-on-continued-glp-1-momentum-with-third-pkn6ybrl9otd.html"
+      "name": "Wegovy prices (NovoCare)",
+      "date": "2026.12.25",
+      "url": "https://www.novocare.com/obesity/products/wegovy.html"
      },
      {
-      "name": "ClinicalTrials.gov oral VK2735 Phase 3 (NCT07868835, NCT07868939)",
-      "date": "2026.11.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VK2735&pageSize=20"
+      "name": "CMS Medicare GLP-1 Bridge",
+      "date": "2026.12.25",
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge"
+     },
+     {
+      "name": "Viking starts oral VK2735 Phase 3 (BioPharm International)",
+      "date": "2026.10",
+      "url": "https://www.biopharminternational.com/view/viking-starts-phase-3-sunrise-program-for-oral-vk2735-in-obesity"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07667803 (elecoglipron Phase 3)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07667803"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07720271 (zenagamtide tablets Phase 3)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07720271"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07743463 (ASC30 Phase 3)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07743463"
+     },
+     {
+      "name": "Gallup survey of GLP-1 use (search summary)",
+      "date": "2026",
+      "url": "https://news.gallup.com/poll/712157/glp-usage-reaches-new-high"
      }
     ]
    },
@@ -87823,59 +88594,74 @@ window.BT.companies = [
     "target": "GLP-1 receptor",
     "mechanism": "Once-daily oral small-molecule GLP-1 receptor agonist that lowers blood glucose and body weight.",
     "stage": "Phase 2",
-    "stageDetail": "31-week Phase 2 (NCT07400588, n=58) completed 18 Sep 2026; topline guided for Q4 2026; no diabetes-specific Phase 3 announced (ACCOMPLISH-2 is a weight-management trial in people with diabetes).",
+    "stageDetail": "A 30-week Phase 2 (NCT07400588, 58 people) completed on 18 Sep 2026; the result was guided for the fourth quarter and had not been seen by 25 Dec. The company says the trial is to judge whether people with diabetes could join the Phase 3 obesity programme. No Phase 3 for blood sugar has been announced.",
     "designations": "None found.",
     "rights": "Wholly owned worldwide through Gasherbrum Bio.",
     "econ": {
      "type": "owned",
      "netMarginPct": 40,
-     "note": "Same primary-care band and US/ex-US blend as the obesity line: 0.55 x 48 + 0.45 x 30 = 40. No third-party royalty found."
+     "note": "The same as the obesity line: two thirds of sales in the US at 45% and one third elsewhere at 30%, so 40%. My estimate."
     },
-    "peakSalesUSDm": 600,
-    "peakSalesBasis": "My estimate of incremental glycemic-control sales beyond the diabetes patients already counted in the obesity line (ACCOMPLISH-2 covers obesity with diabetes); the diabetes market is crowded with Foundayo, Rybelsus and Ozempic pill, and generics.",
+    "peakSalesUSDm": 400,
+    "peakSalesBasis": "My estimate of sales for blood sugar alone, beyond the people with obesity and diabetes in the first line: $400M, 0.3% of the same $131 billion, or about 100,000 people in the US and 100,000 elsewhere. Foundayo was approved for type 2 diabetes on 11 Dec 2026, about six years before this could be, and Novo sells other semaglutide pills. The earlier record had $600M.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2032,
-    "yearsToPeak": 5,
-    "loeYear": 2044,
-    "loeBasis": "Same patent estate as the obesity line (24 families expiring 2041-2045 before extensions); see the obesity line for the extension assumption.",
-    "remainingDevCostUSDm": 300,
+    "launchYear": 2032.5,
+    "yearsToPeak": 6,
+    "loeYear": 2043,
+    "loeBasis": "As for the obesity line: the same patents, 2041 plus two years. An estimate.",
+    "remainingDevCostUSDm": 100,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 85,
-     "approvalPct": 12,
-     "baseRatePct": 15,
-     "rationale": "The next event is a Phase 2 with safety primary endpoints and a validated mechanism, so a clean readout is likely. Approval probability starts at the Phase 2 base rate (about 15%) and is cut to 12% because no glycemic Phase 3 is planned or funded and obesity is the priority."
+     "approvalPct": 10,
+     "baseRatePct": 25,
+     "rationale": "Phase 2 base rate about 25%. Down 15 points, to 10%: a 15% chance that a Phase 3 is ever started, then about 65% for success and approval, because the mechanism lowers blood sugar in every approved drug of its kind. The next event, the Phase 2 result, is 85% likely to be clean, because its main goals are safety. The earlier record had 12%."
     },
     "clinical": {
-     "keyTrial": "NCT07400588: Phase 2, n=58, randomized double-blind placebo-controlled, aleniglipron up to 180 mg once daily versus placebo in type 2 diabetes with BMI of 27 or more, 31 weeks; primary endpoints safety and tolerability; HbA1c, weight and fasting glucose are secondary.",
-     "efficacy": "No results yet. ACCESS and its extension show weight loss but in people without diabetes.",
-     "safety": "No diabetes-specific safety data yet; the program-wide record shows no drug-induced liver injury in more than 625 participants.",
-     "evidenceGaps": "No HbA1c data, no Phase 3 plan, and a small sample."
+     "keyTrial": "NCT07400588: 58 people with type 2 diabetes, up to 180 mg a day against placebo. The main measures are safety.",
+     "efficacy": "No result yet. In people without diabetes in ACCESS, blood sugar (HbA1c) fell by 0.27 to 0.36 points against a rise of 0.01 on placebo.",
+     "safety": "Nothing reported from this trial yet. See the obesity line.",
+     "evidenceGaps": "No blood sugar data in people with diabetes, and no plan for a Phase 3 on blood sugar."
     },
-    "nextCatalyst": "Q4 2026 (about 15 Dec): topline from the 30-week diabetes study.",
-    "competition": "Oral GLP-1 options are Foundayo (Lilly) and the Novo Nordisk pills, plus generics and injectables. Roche's tifeglipron is in a 330-patient Phase 2 in type 2 diabetes (NCT07112872, primary completion Feb 2028).",
+    "nextCatalyst": "The Phase 2 result, guided for the fourth quarter of 2026 and not seen by 25 Dec.",
+    "competition": "Foundayo (Lilly) was approved for type 2 diabetes on 11 Dec 2026. Novo Nordisk sells oral semaglutide for diabetes. Roche's tifeglipron is in a Phase 2 in diabetes.",
     "categoryId": null,
     "categoryName": "Type 2 diabetes: oral GLP-1 receptor agonists",
     "risks": [
-     "No Phase 3 funded or planned",
-     "Crowded market with generic and low-price competition",
-     "Small Phase 2 may not show an HbA1c reduction that supports registration"
+     "No Phase 3 planned",
+     "An approved pill of the same kind is years ahead",
+     "Its data may only serve the obesity programme"
     ],
     "sources": [
      {
-      "name": "ClinicalTrials.gov NCT07400588",
-      "date": "2026.10.21",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400588"
+      "name": "ClinicalTrials.gov NCT07400588 (type 2 diabetes)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07400588"
      },
      {
-      "name": "Structure Therapeutics Q3 2026 results press release",
+      "name": "Structure Q3 2026 results release (BioSpace copy)",
       "date": "2026.11.09",
-      "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+      "url": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
      },
      {
-      "name": "ClinicalTrials.gov: Roche tifeglipron studies (NCT07112872, NCT07081958)",
-      "date": "2026.11.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CT-996&pageSize=10"
+      "name": "Structure Q1 2026 results release (Finviz copy): end-of-Phase 2 feedback",
+      "date": "2026.05.07",
+      "url": "https://finviz.com/news/352278/structure-therapeutics-reports-first-quarter-2026-financial-results-and-recent-highlights"
+     },
+     {
+      "name": "ACCESS Phase 2b in Nature Medicine",
+      "date": "2026.06.05",
+      "url": "https://doi.org/10.1038/s41591-026-04476-6"
+     },
+     {
+      "name": "Foundayo approved for type 2 diabetes (Finviz copy of Lilly release)",
+      "date": "2026.12.11",
+      "url": "https://finviz.com/news/432839/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes"
+     },
+     {
+      "name": "Structure Form 10-K for 2025 (patents, licences, manufacturing)",
+      "date": "2026.02.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm"
      }
     ]
    },
@@ -87888,138 +88674,217 @@ window.BT.companies = [
     "modality": "small molecule",
     "target": "Amylin and calcitonin receptors (dual amylin/calcitonin receptor agonist, DACRA)",
     "mechanism": "Oral dual agonist of the amylin and calcitonin receptors with a half-life of about 6 days, intended for daily or weekly dosing.",
-    "stage": "Phase 1",
-    "stageDetail": "Phase 1/2a single-ascending-dose results reported 8 Sep 2026; 84-day multiple-ascending-dose study in adults with obesity is dosing, topline guided for 1H 2027.",
+    "stage": "Phase 2",
+    "stageDetail": "Phase 1/2a (NCT07815678, 164 people planned). The single-dose part reported on 8 Sep 2026. Dosing has begun in the 84-day, placebo-controlled part in people with obesity (five groups, one also on an injected GLP-1), so the line is entered as Phase 2 under the tracker's rule for repeated dosing in patients. Registry completion is March 2027.",
     "designations": "None found.",
-    "rights": "Wholly owned worldwide through subsidiary Aconcagua Bio; Schrodinger is owed milestones and low-single-digit royalties under the 2023 Aconcagua agreement.",
+    "rights": "Wholly owned worldwide through Aconcagua Bio. Schrodinger is owed up to $89.0M of milestones, of which $21.0M had been achieved by 30 Sep 2026, and tiered royalties in the low single digits.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 37,
-     "note": "Primary-care band with the same US/ex-US blend as aleniglipron (0.55 x 48 + 0.45 x 30 = 39.9) less an assumed 3% royalty to Schrodinger (10-K says low single digit; rate not disclosed in the text I could open): 39.9 - 3 = about 37."
+     "netMarginPct": 36,
+     "note": "40% as for aleniglipron, less 3 points for the Schrodinger royalty (the filing says low single digits) and about 0.6 of a point for half of the $68.0M of milestones still possible, taken as due around approval: 36%. The other half is in the development cost, and the $12.0M already earned is in debt. The split by event is not disclosed. My estimate."
     },
-    "peakSalesUSDm": 2000,
-    "peakSalesBasis": "My estimate: about 6-8% of a roughly $30bn oral amylin and combination market in the mid-2030s; no analyst estimate found. Not additive with aleniglipron monotherapy sales.",
+    "peakSalesUSDm": 1500,
+    "peakSalesBasis": "My estimate: 1.1% of the same $131 billion market, $1,500M, the figure the Viking and Kailera records give their early obesity drugs. At $220 a month in the US and $110 elsewhere it is about 380,000 people in the US and 380,000 elsewhere, alone or with a GLP-1. It would partly compete with aleniglipron, which is why it is no larger. Injected amylin drugs from Lilly, Roche and Novo Nordisk would be years ahead. The earlier record had $2,000M.",
     "currentAnnualSalesUSDm": null,
     "launchYear": 2033.5,
-    "yearsToPeak": 6,
+    "yearsToPeak": 7,
     "loeYear": 2045,
-    "loeBasis": "Assumed from patent filings around 2024-2025 (Aconcagua owns 13 patent families); the 10-K text I opened gives no expiry. Unverified.",
-    "remainingDevCostUSDm": 500,
+    "loeBasis": "The 10-K puts the 13 amylin patent families at 2044 to 2046 before any extension. 2045 is the middle, checked and kept.",
+    "remainingDevCostUSDm": 480,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 45,
-     "approvalPct": 7,
-     "baseRatePct": 15,
-     "rationale": "Phase 1 base rate for metabolic is about 15% (5-15 typical for Phase 1). Cut to 7% because efficacy is a single 10 mg dose (-3.3% at day 24, n=6), nausea hit 4 of 5 at 5 mg, and no oral amylin drug is approved. Remaining development cost of $500M includes about $50M of expected Schrodinger milestones (up to $89M in total, $12M paid through Jan 2026)."
+     "approvalPct": 12,
+     "baseRatePct": 25,
+     "rationale": "Phase 2 base rate about 25%. Down 13 points, to 12%. Amylin drugs work when injected (cagrilintide is in the approved Glemway). But there are no repeat-dose data here yet; the only weight result is a 3.3% fall by day 24 in six healthy people; and at 5 mg four of five had nausea and three vomited. Next event: the 84-day result, 45% to be good enough to go on, then about 27% from there to approval. As a Phase 1 drug at 10% the value would be $15.67 a share, little different."
     },
     "clinical": {
-     "keyTrial": "Phase 1/2a: SAD portion n=31 healthy adults (1, 2, 5, 10 mg or placebo); MAD portion is placebo-controlled, 84 days, five cohorts in adults with obesity, including daily and weekly dosing and one cohort on a stable injectable GLP-1.",
-     "efficacy": "Single 10 mg dose (n=6): 3.3% mean weight loss at day 24; CTX-1 (a bone resorption marker) fell about 60% by day 2 across active cohorts.",
-     "safety": "No serious adverse events, no drug-related discontinuations, no drug-induced liver injury. Nausea 4 of 5 and vomiting 3 of 5 at 5 mg; GI events in 6 of 6 at 10 mg; none at placebo, 1 or 2 mg. Calcitonin-receptor activity raises a bone-resorption question that needs long-term data.",
-     "evidenceGaps": "No data in people with obesity yet; tolerability at weight-loss doses is unknown; no long-term bone data."
+     "keyTrial": "NCT07815678: single doses in 31 healthy adults (1 to 10 mg or placebo), then 84 days in people with obesity, daily or weekly.",
+     "efficacy": "One 10 mg dose (6 people): 3.3% mean weight loss by day 24. Half-life about 6 days, which may allow weekly dosing.",
+     "safety": "No serious events. No gut events at 1 or 2 mg; at 5 mg nausea in 4 of 5 and vomiting in 3 of 5; at 10 mg gut events in 6 of 6.",
+     "evidenceGaps": "No result in people with obesity, no long-term bone data, and no proof that weight can be lost at a dose people tolerate."
     },
-    "nextCatalyst": "1H 2027 (about 15 Apr 2027): ACCG-2671 MAD topline.",
-    "competition": "Novo Nordisk's CagriSema (21% weight loss at 68 weeks in REDEFINE 9; Novo is preparing a US launch for early 2027, subject to approval) and injectable amylin analogs lead the class; no oral amylin agonist is approved. Structure's pitch is an oral, weekly-capable agent for use alone or with aleniglipron.",
+    "nextCatalyst": "The 84-day result, first half of 2027 (guided).",
+    "competition": "Injected amylin drugs lead: Glemway (Novo Nordisk, cagrilintide with semaglutide), approved on 17 Dec 2026 (per the tracker's Kailera record), eloralintide (Lilly) and petrelintide (Roche and Zealand), both in Phase 3. No other oral amylin drug in trials was found, though the registry search cannot rule one out.",
     "categoryId": null,
     "categoryName": "Obesity: amylin and calcitonin receptor agonists",
     "risks": [
-     "GI intolerance at weight-loss doses",
-     "Bone safety question from calcitonin receptor activity",
-     "Unproven oral amylin class",
-     "Early development funded without a partner"
+     "Nausea and vomiting at the doses that cut weight",
+     "No proof yet for an oral amylin drug",
+     "A Phase 3 programme costs more than the line is worth at these odds"
     ],
     "sources": [
      {
-      "name": "Structure press release: ACCG-2671 SAD data",
+      "name": "ClinicalTrials.gov NCT07815678 (ACCG-2671)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07815678"
+     },
+     {
+      "name": "72-week extension and ACCG-2671 single-dose release (Finviz copy)",
       "date": "2026.09.08",
-      "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-positive-clinical-data-across-oral-t093aig08adk.html"
+      "url": "https://finviz.com/news/389507/structure-therapeutics-reports-positive-clinical-data-across-oral-small-molecule-amylin-and-glp-1-programs-for-chronic-weight-management"
      },
      {
-      "name": "Structure Therapeutics Q3 2026 results press release",
+      "name": "Structure Q3 2026 results release (BioSpace copy)",
       "date": "2026.11.09",
-      "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
+      "url": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
      },
      {
-      "name": "Structure FY2025 Form 10-K (Aconcagua and Schrodinger terms)",
+      "name": "Structure Form 10-K for 2025 (patents, licences, manufacturing)",
       "date": "2026.02.26",
       "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm"
      },
      {
-      "name": "Novo Nordisk Q3 2026 release (CagriSema)",
-      "date": "2026.11.04",
-      "url": "https://www.stocktitan.net/news/NVO/novo-raises-full-year-outlook-on-continued-glp-1-momentum-with-third-pkn6ybrl9otd.html"
+      "name": "Structure Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, agreements)",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124503/gpcr-20260930x10q.htm"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "Structure Therapeutics Q3 2026 results press release",
-    "date": "2026.11.09",
-    "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-third-quarter-2026-financial-results-92w5079wvzks.html"
-   },
-   {
-    "name": "Form 10-Q for quarter ended 30 Sep 2026 (partial read: no equity or subsequent-events notes visible)",
+    "name": "Structure Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, agreements)",
     "date": "2026.11.09",
     "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124503/gpcr-20260930x10q.htm"
    },
    {
-    "name": "Q2 2026 results press release",
-    "date": "2026.08.06",
-    "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-second-quarter-2026-financial-results-f2cty5dm2cz9.html"
+    "name": "Structure Q3 2026 results release (8-K Exhibit 99.1)",
+    "date": "2026.11.09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926124494/tm2629207d1_ex99-1.htm"
    },
    {
-    "name": "Q4 and FY2025 results press release (other license income $100M)",
-    "date": "2026.02.26",
-    "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-reports-fourth-quarter-and-full-year-2025-np2t8p15i3oq.html"
+    "name": "Structure Q3 2026 results release (BioSpace copy)",
+    "date": "2026.11.09",
+    "url": "https://biospace.com/press-releases/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
    },
    {
-    "name": "Closing of upsized Dec 2025 offering (pre-funded warrants)",
-    "date": "2025.12.11",
-    "url": "https://www.stocktitan.net/news/GPCR/structure-therapeutics-announces-closing-of-upsized-747-5-million-7w8ffx2xpo68.html"
-   },
-   {
-    "name": "Corporate presentation filed as 8-K Exhibit 99.2 (March 2026; no newer deck found, ir site returned 403)",
-    "date": "2026.03.16",
-    "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926028023/tm268880d1_ex99-2.htm"
-   },
-   {
-    "name": "Form 10-K FY2025",
+    "name": "Structure Form 10-K for 2025 (patents, licences, manufacturing)",
     "date": "2026.02.26",
     "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926020562/gpcr-20251231x10k.htm"
    },
    {
-    "name": "SEC XBRL: options outstanding at 31 Dec 2025 (15.355M, $6.65 average exercise price)",
-    "date": "2026.02.26",
-    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001888886/us-gaap/ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber.json"
+    "name": "Genentech licence (8-K)",
+    "date": "2026.01.05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926000620/0001104659-26-000620.txt"
    },
    {
-    "name": "stockanalysis.com GPCR statistics",
-    "date": "2026.11.28",
-    "url": "https://stockanalysis.com/stocks/gpcr/statistics/"
+    "name": "ACCESS Phase 2b in Nature Medicine",
+    "date": "2026.06.05",
+    "url": "https://doi.org/10.1038/s41591-026-04476-6"
    },
    {
-    "name": "stockanalysis.com GPCR forecast (analyst targets)",
-    "date": "2026.11.13",
-    "url": "https://stockanalysis.com/stocks/gpcr/forecast/"
+    "name": "ACCESS II topline release (Finviz copy)",
+    "date": "2026.03.16",
+    "url": "https://finviz.com/news/337377/structure-therapeutics-reports-positive-topline-data-from-phase-2-access-ii-trial-with-once-daily-oral-small-molecule-glp-1-receptor-agonist-aleniglipron"
    },
    {
-    "name": "stockanalysis.com GPCR price history",
-    "date": "2026.11.27",
+    "name": "Structure ACCESS II deck (8-K Exhibit 99.2)",
+    "date": "2026.03.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1888886/000110465926028023/tm268880d1_ex99-2.htm"
+   },
+   {
+    "name": "72-week extension and ACCG-2671 single-dose release (Finviz copy)",
+    "date": "2026.09.08",
+    "url": "https://finviz.com/news/389507/structure-therapeutics-reports-positive-clinical-data-across-oral-small-molecule-amylin-and-glp-1-programs-for-chronic-weight-management"
+   },
+   {
+    "name": "Structure Q1 2026 results release (Finviz copy): end-of-Phase 2 feedback",
+    "date": "2026.05.07",
+    "url": "https://finviz.com/news/352278/structure-therapeutics-reports-first-quarter-2026-financial-results-and-recent-highlights"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07654361 (ACCOMPLISH-1)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07654361"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07654374 (ACCOMPLISH-2)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07654374"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07400588 (type 2 diabetes)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07400588"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07815678 (ACCG-2671)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07815678"
+   },
+   {
+    "name": "Foundayo label (DailyMed)",
+    "date": "2026.07.29",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62"
+   },
+   {
+    "name": "Foundayo self-pay prices (LillyDirect)",
+    "date": "2026.12.25",
+    "url": "https://www.lilly.com/lillydirect/medicines/foundayo"
+   },
+   {
+    "name": "Foundayo approved for type 2 diabetes (Finviz copy of Lilly release)",
+    "date": "2026.12.11",
+    "url": "https://finviz.com/news/432839/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes"
+   },
+   {
+    "name": "Wegovy prices (NovoCare)",
+    "date": "2026.12.25",
+    "url": "https://www.novocare.com/obesity/products/wegovy.html"
+   },
+   {
+    "name": "CMS Medicare GLP-1 Bridge",
+    "date": "2026.12.25",
+    "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge"
+   },
+   {
+    "name": "Viking starts oral VK2735 Phase 3 (BioPharm International)",
+    "date": "2026.10",
+    "url": "https://www.biopharminternational.com/view/viking-starts-phase-3-sunrise-program-for-oral-vk2735-in-obesity"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07667803 (elecoglipron Phase 3)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07667803"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07720271 (zenagamtide tablets Phase 3)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07720271"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07743463 (ASC30 Phase 3)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07743463"
+   },
+   {
+    "name": "Gallup survey of GLP-1 use (search summary)",
+    "date": "2026",
+    "url": "https://news.gallup.com/poll/712157/glp-usage-reaches-new-high"
+   },
+   {
+    "name": "SEC filing list for Structure (read 25 Dec 2026)",
+    "date": "2026.12.25",
+    "url": "https://data.sec.gov/submissions/CIK0001888886.json"
+   },
+   {
+    "name": "Yahoo Finance on the fall of obesity shares",
+    "date": "2026.12.24",
+    "url": "https://finance.yahoo.com/healthcare/articles/vktx-gpcr-mbx-stocks-drop-204450851.html"
+   },
+   {
+    "name": "StockAnalysis price history for GPCR (secondary source)",
+    "date": "2026.12.24",
     "url": "https://stockanalysis.com/stocks/gpcr/history/"
    },
    {
-    "name": "Finviz GPCR quote and headline list",
-    "date": "2026.11.27",
-    "url": "https://finviz.com/quote.ashx?t=GPCR"
-   },
-   {
-    "name": "SEC EDGAR submissions index for CIK 1888886",
-    "date": "2026.11.28",
-    "url": "https://data.sec.gov/submissions/CIK0001888886.json"
+    "name": "StockAnalysis analyst page for GPCR (secondary source)",
+    "date": "2026.12.15",
+    "url": "https://stockanalysis.com/stocks/gpcr/forecast/"
    }
   ],
-  "researchNotes": "CORRECTIONS TO THE DRAFT: (1) ltmRevenue changed from 100 to 0: the $100M Genentech payment was booked as other license income in Q4 2025 (not revenue), the 10-Q shows no revenue line, and stockanalysis.com shows revenue n/a; Q4 2025 operating income was $24.0M, not the $13.7M in the draft. (2) ACCG-2671 carries a low-single-digit Schrodinger royalty and up to $89M of milestones ($12M paid) under the Aconcagua agreement; the draft said no royalty. Margin cut 40 to 37 and development cost raised 450 to 500. (3) ACCOMPLISH-1 is about 42 times larger than ACCESS II, not 14 times. (4) Launch moved 2030.3 to 2030.6 (primary completion Sep 2028, filing about mid-2029, 12-month NME review); LOE moved 2043 to 2044 using the 14-year-from-approval extension cap (assumption). (5) Diabetes line approval probability cut 18 to 12 and development cost 400 to 300; HbA1c is a secondary endpoint, not primary. (6) Viking's oral Phase 3 start is Nov 2026 (listed), not Oct. (7) ACCESS II release date is 16 Mar 2026 (Stock Titan, 8-K deck same date); Finviz lists 5 Mar, conflict unresolved, Stock Titan treated as more credible. (8) Removed the unsourced Sep 2026 Novo M&A article claim. (9) Equity raise catalyst date moved to the window midpoint; FY2026 results importance cut to low; enrollment completion estimate moved to around Apr 2027. (10) Foundayo approval date (1 Apr 2026) and the stock's move since 18 Sep ($35.00 to $18.19, -48%; Viking +8%, Lilly +21%) are now verified. MODEL CHECK: with revised inputs the model value is about $29-30 per diluted share (obesity rNPV about $1.07bn, diabetes about -$0.05bn, amylin about -$0.03bn, plus $1.24bn cash; my approximation of the model), still about 65% above $18, outside the 50% band. I could not close the gap with input fixes. Not captured in the lines: pre-launch G&A (about $87M a year at the Q3 rate, roughly $300M to 2030, about $4 a share), launch-ramp losses and pre-commercial manufacturing, which push value to about $24-26 a share (35-45% above the price). Probabilities and peak sales are not tilted: at $2.0bn peak sales and 55% approval odds the obesity line is worth about zero and the equity about net cash. UNVERIFIED: option and RSU dilution (2.4M ADS estimate); whether the $100M Genentech payment was collected in Q1 2026 (inferred from prepaid assets falling from $124.1M to $35.2M); consensus revenue figures from the seed ($136M 2028, $820M 2030, $2.74bn 2032); ACCG-2671 patent expiry; aleniglipron composition-of-matter expiry; Foundayo's $149 monthly self-pay price (removed); Pfizer danuglipron liver history (background); petrelintide, eloralintide, HS-10535, HRS-7535 details; whether Roche's tifeglipron is the same compound as CT-996 (ClinicalTrials.gov lists CT-996 and RO7795081 separately). CONFLICTS: shares 71.59M (10-Q cover / 3) versus stockanalysis.com 71.59M and Finviz 71.36M (the balance-sheet figure at 30 Sep); I used the cover. Analysts: Finviz lists 15 (14 Buy, 1 Hold, mean $105.38), stockanalysis.com 16 (mean $104.86); used stockanalysis.com. The 10-Q Stock Titan and SEC text I opened was truncated before the equity, subsequent-events and liquidity notes; the going-concern statement I saw says cash funds operations for at least 12 months. EXCLUDED: ACCG-3535 (Phase 1 start Q4 2026), GLP-1/amylin combination (2027 start), LPA1R program LTSE-2578 with Schrodinger, renal and hepatic impairment Phase 1 studies, other preclinical programs. Phase 3 topline (2H 2028) and NDA filing (about 2029) fall outside the catalyst window. The unexplained 48% fall since 18 Sep (35.07 on 28 Sep to 22.88 on 20 Oct) coincides with insider Form 144 (21 Sep) and Form 4 (22 Sep) filings and three Schedule 13G/A filings (5 and 16 Nov), but the filings do not show who sold."
+  "researchNotes": "Rewritten on 25 Dec 2026 from two fact files gathered that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. A second model checked it input by input the same day; what that changed is in the last paragraph. SEC filings were read through a page-reading tool that returns extracts.\n\nMODEL CHECK (engine run on these inputs, valuation date 2026.9, discount rate 12% for a company with no sales of its own, tax 21%, price $19.72, the 24 Dec 2026 close). Aleniglipron in obesity $17.4M ($402.9M if approval were certain); in type 2 diabetes -$9.4M ($182.5M); ACCG-2671 -$75.8M ($430.5M). Drugs -$67.8M plus net cash $1,228M = equity $1,160M, or $15.25 per diluted share (-23%). After costs $8.21 (-58%; spending with a present value of $1,011M and a raise of $1,030M). Stress test $10.98 (-44%); stress test after costs $4.54 (-77%). The stress test puts aleniglipron at -$392M, because its trial cost does not shrink with its odds. The earlier record had $29.99, $20.37, $17.30 and $11.07.\n\nWHAT THE MARKET PAYS FOR. $1,412M on basic shares ($1,501M diluted) less $1,228M of net cash leaves $184M ($273M diluted) for three lines that the model puts at -$67.8M, before $1,011M of overhead, early research and launch preparation. So the market pays for more than the model finds in the drugs, and that is before the costs around them. With every approval certain the model value would be $29.49 a share, and $17.63 after costs. The shares were sold at $65.00 in December 2025 and have traded between $16.06 and $94.77 over the past year. They closed at $16.13 on 20 Nov 2026 and at $19.72 on 24 Dec. The earlier record noted $35.00 on 18 Sep 2026. No company announcement that explains the autumn fall was found. They fell about 6% on 21 Dec, which the press tied to AbbVie licensing a rival obesity drug from Raynovent.\n\nSENSITIVITIES (model value per share, then after costs). Aleniglipron: peak sales halved $9.86 and $4.26; $1,200M, the Kailera tablet's figure, $13.09 and $6.56; $2,000M, the first draft's figure, $18.83 and $11.07; $2,740M, the unconfirmed 2032 consensus, $24.14 and $14.46; $3,500M, the earlier figure, $29.60 and $17.70. Launch a year later, with spending a year longer, $14.08 and $6.54. Odds at the base rate of 60% $13.98 and $7.23; ten points higher $16.83 and $9.46; approval certain $20.31 and $12.19; failure in obesity with the trials paid for and the diabetes line dropped $4.61 and $1.23. Share kept 35% $13.86 and $7.14; 45% $16.63 and $9.31. Exclusivity to 2041 $13.78 and $7.07; to 2044 $15.86 and $8.69. Trial cost $1,200M $13.14 and $6.59. Aleniglipron in obesity alone $16.37 and $9.09. Every approval certain $29.49 and $17.63. Peak sales at which the model value equals the price: about $2,100M at the record's odds, about $4,000M after costs, and about $1,450M if approval were certain; at $1,500M the odds would have to be 96%. Discount rate 10.5% (the rate for a company with sales) $16.89 and $9.25; 13.5% $13.91 and $7.41. Yearly spending 20% higher $6.80 after costs, 20% lower $9.62. Raise priced at half the share price ($9.86) $6.53 after costs.\n\nHOW DOUBLE COUNTING IS AVOIDED. Genentech's $100M is in cash and nowhere else. Of Schrodinger's $89.0M, $9.0M is paid, $12.0M is in debt, and the last $68.0M is half in ACCG-2671's cost and half in its margin. The 10-Q splits research by programme: spending on aleniglipron and ACCG-2671 is in their lines, 'other' research and ACCG-3535 in the yearly spending. If the $12.0M milestone is already in ACCG-2671's third-quarter research cost, that does not matter here, because the line's cost is built from what is still to do. Supply for the trials and the application is in aleniglipron's cost; the selling organisation and launch stock are in the yearly spending. People with obesity and diabetes are in the obesity line only. Financing risk is in the raise, not in the odds. No fourth-quarter result is assumed.\n\nDATES. The Phase 3 trials complete in September 2028. Results in the fourth quarter, a filing around mid-2029 and a standard twelve-month review for a new compound give approval in mid to late 2030 and a launch at 2030.8. The Kailera record has 2030.3 for trials that end about seven months earlier; the Viking record has 2030.6 for a pill whose second trial ends in October 2028. The company gives no filing or launch date.\n\nCONSISTENCY WITH THE TRACKER. Kailera record (reviewed 23 Dec 2026): the same market and prices are used here. It still quotes this record's old figures ($3,500M on a pill market near $50 billion, and the earlier limit on patent extension) and says ACCESS II had 85 people; 73 were in the main part and 12 in an earlier safety group. Viking record (November 2026, not reviewed since): $1,500M for its tablet on a $150 billion market, the figure now used here, with 60% odds, 35% kept and exclusivity to 2043; aleniglipron has better odds because it has two longer Phase 2 trials, and keeps more because a small molecule is cheaper to make than a peptide tablet. The tracker's late pills now stand in order of arrival: the Viking tablet and aleniglipron $1,500M, Kailera's tablet $1,200M, safiglipron $800M. The Kailera record takes its US rate of 48% from this record's earlier text; the US rate here is now 45% on a smaller US sales figure, and the 40% kept is unchanged. First-pass row: $5,000M, 40% kept, 60% odds, launch in 2029, and two smaller lines. That row and the earlier record both sized the pill market before prices settled at $149 to $299 a month. The obesity comparison says that only on-treatment figures exist for aleniglipron; Nature Medicine has published figures counting everyone. None of these was edited.\n\nNOT FOUND AND MATERIAL. The fourth-quarter readouts; option prices at 30 Sep 2026; which patent covers the compound; the FDA's own view of the Phase 3 plan; the whole-trial stopping rate in ACCESS II; the cost of making the drug and the planned price; what set off the $12.0M milestone; the company's estimate of its pre-commercial costs; why other non-current assets rose by $41.7M in nine months. Sales of rival pills, the $245 Medicare price and several rival results rest on press reports or search summaries. People are referred to by role.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's Kailera and Viking records, ClinicalTrials.gov and the SEC copy of the third-quarter release). One input changed, and the raise with it. Aleniglipron's peak sales fell from $2,000M to $1,500M. The draft gave it 5% to 6% of the pill market, between the 8% and 2% that the order-of-entry table gives a fifth and a sixth or later entrant. But two pills are on sale and four more have Phase 3 trials that end between June and October 2028, against September 2028 for aleniglipron's, so it is fifth only if two of the four fail or fall behind. If each of the four has the odds this record gives aleniglipron, two or more of them fail 38% of the time; weighting the table's two shares in that way gives 4.3% of the pill market, $1.4 billion to $1.7 billion. The answer moves with the rivals' odds: 5.1% if each has 60%, 3.6% if each has 75%; the draft's $2,000M is the top of the range at 60%. The Viking record has $1,500M for a tablet that would launch at about the same time and the Kailera record $1,200M for one a year later; the draft gave no reason for a third more than the Viking tablet, and nothing published yet sets aleniglipron apart from the pills ahead of it. A rebuild from people and price lands in the same place: with pills for about 30% of the 30 million people treated in each region, and aleniglipron for a little over 4% of those, it is about 380,000 people in the US at $220 a month and 380,000 elsewhere at $110. The raise, re-run on the same cash schedule with smaller first sales, moved from $1,020M to $1,030M. Per share, first draft to now: model value $18.83 to $15.25; after costs $11.07 to $8.21; stress test $12.78 to $10.98; stress test after costs $5.98 to $4.54. Aleniglipron is now worth $17.4M after its odds and the $1,000M still to be spent on it ($290.5M in the draft), and the three lines together -$67.8M, so the model finds no value beyond net cash. The read does not change: the price is above all four readings. Kept, each rebuilt from the facts: cash of $1,240.0M at 30 Sep 2026, with Genentech's $100M inside it and nowhere else and no financing on file since; debt of $12.0M, the Schrodinger milestone achieved and unpaid at that date, a fixed licence payment that is in no line's cost; 76.1M diluted ADSs; $235M a year to 2032.8; aleniglipron at Phase 3, 68%, 40% kept, launch 2030.8, exclusivity to 2043 and $1,000M of cost; the diabetes line at 10% and $400M; ACCG-2671 at Phase 2, 12%, $1,500M and 36% kept; other assets at zero; every dated event; both grades. Judged and left. The $1,000M is $85M a quarter to the end of 2028 plus $235M to launch. With the other costs it uses $1,197M of the $1,240.0M by the end of 2028, which agrees with the company's statement that its cash lasts through 2028. It is larger than the cost of any Phase 3 obesity drug in the Viking and Kailera records, and none of it is in the yearly spending, which holds the selling organisation and launch stock. The 40% kept assumes that Structure sells alone in the US and through a partner elsewhere, which matches the launch preparation charged in the spending. The check set the split of sales to two thirds in the US, as in the market basis, where the draft had 55%, and the US rate to 45% where it had 48%; the result is the same 40%. On $1,000M of US sales that leaves $550M a year to make and sell the drug, which is thin (at 35%: $13.86 a share). ACCG-2671 stays in Phase 2 under the tracker's rule: the registry lists the study as Phase 1 and Phase 2, its third part gives the drug for 84 days to people with obesity, and the third-quarter release says that dosing in that part has begun; both were opened again in this check. Its 12% is 45% for the 84-day result times about 27% from there to approval; as a Phase 1 drug at 10% the model value would be $15.67. The diabetes line keeps an entered cost of $100M, which makes the engine charge about the expected cost of a Phase 3 that is not planned; with the full $300M entered the model value would be $14.33. Exclusivity stays at 2043, two years of extension on a 2041 patent; the full US limit would be about mid-2044 ($16.14 a share) and no extension 2041 ($13.78). The options are counted from the table of 31 Dec 2025, the latest with prices; with every option counted in full there would be 81.2M ADSs and $14.29 a share. The evidence grade stays Strong signal, up from Early signal in the earlier record: a controlled trial of 230 people showed a clear effect on the measure that Phase 3 uses, the mechanism is that of an approved pill, and both Phase 3 trials are recruiting; that the FDA agreed the design rests on the company's account. The long-term grade stays Unproven: strong Phase 2 data that await Phase 3, in a crowded class, are two weaknesses and not one. Text corrected: the basis of the peak sales; the split of sales between the US and elsewhere; what the market pays for; the split between trial supply, which is in the drug's cost, and launch stock, which is in the spending; the line of the balance sheet that holds the unpaid milestone, which the filing does not name; and the multiple of peak sales that the price needs. Not confirmed from a primary source: what set off the $12.0M milestone and when it is paid; option prices after 31 Dec 2025; whether the 837,309 performance units are inside the 6.611M share units; which patent covers the compound; the FDA's own words on the Phase 3 plan; share sales at market prices after 9 Nov 2026; and the $245 Medicare price, rival pills' sales and rivals' Phase 2 results, which rest on press reports or search summaries."
  },
  {
   "rank": null,
@@ -95193,83 +96058,79 @@ window.BT.companies = [
   "factChecked": true,
   "list": "value",
   "valueCase": {
-   "whyCheap": "Cash is $166M of a $263M market cap, so the market values atebimetinib at about $97M. The reason is competition: Revolution Medicines' daraxonrasib was approved second-line on 2026-08-26 ($197.6M of sales in its first five weeks) and in the EU on 2026-11-16, has Breakthrough designation first-line, and showed 61% response and 12.8-month median progression-free survival with chemotherapy in 61 first-line patients. Its 900-patient first-line Phase 3 has primary completion estimated April 2028, ahead of MAPKeeper 301. The stock is down 45% over a year with 22.5% of shares sold short, and the survival releases of January and June 2026 drew one-day falls of 43% and 22%.",
+   "whyCheap": "The shares are down 54% in 2026, from $6.58 to $3.02, and 83% of the diluted market value is cash. The market pays about $32.9M for the drug, and the model has $77.2M before $225M of the company's running costs. No filing explains the fall in December. What changed in the year is on record: a RAS inhibitor was approved in August, its first-line data in November were stronger, and in October the company cut its runway by some months.",
    "marketFears": [
-    "RAS(ON) plus chemotherapy becomes first-line standard in 2028-29 and makes a win over gemcitabine/nab-paclitaxel alone commercially small.",
-    "The single-arm 17.3-month median survival (n=55, wide interval) regresses in a randomized, open-label trial.",
-    "A dilutive raise before launch because cash lasts only into Q4 2028.",
-    "Single-asset risk: a failed Phase 3 leaves little besides cash."
+    "A RAS inhibitor with chemotherapy becomes the first-line standard before atebimetinib arrives",
+    "The 17.3-month survival does not hold against a control group",
+    "A large share sale before or around the mid-2028 result",
+    "One drug: a failed Phase 3 leaves little"
    ],
    "trapRisks": [
-    "A positive RASolute 303 makes daraxonrasib plus chemotherapy the control arm for any follow-on study and cuts atebimetinib's addressable share below the $600M peak used here.",
-    "Capital needs of about $150-200M for launch at $4 a share would add 55-75% to the share count, taking much of the value from today's holders.",
-    "Cash is spent on lung, thyroid and a second discovery program rather than the pancreatic trial, shortening runway.",
-    "A positive Phase 3 may be priced as a niche combination or a take-under by a larger holder of RAS-pathway assets."
+    "The cash is not free: the Phase 3 and overhead use nearly all of it by the time of the result. On a miss the model has $0.97 a share before overhead.",
+    "Even with approval certain the value after costs is $4.69, because so much has to be raised.",
+    "If the rival wins first, sales of $290M put the model value at $2.67.",
+    "New trials in thyroid and lung cancer spend money the pancreatic trial needs."
    ],
-   "financing": "Cash of $166.1M at 2026-09-30 is down $50.9M from $217.0M at year-end 2025 (about $17M a quarter), but Q3 operating expenses of $25.8M (less $1.2M interest income and some non-cash stock compensation) point to a rising burn. That gives about 8 quarters, matching guidance into Q4 2028. The next raise is probably after the 1H 2027 data or before the mid-2028 topline; a $150M raise at $4.06 would issue about 37M shares (57% of basic). Capacity exists: about $98.7M remaining on the 2025 ATM program (no sales in 2026; shelf size not verified), and 2.85M warrants at $5.50 would add $16M if exercised.",
+   "financing": "$166.1M at 30 Sep 2026, against $217.0M at the end of 2025; operations used $16.8M in Q3, with costs of $25.8M. The company says the cash lasts into the fourth quarter of 2028; my schedule, with the thyroid trial in it, reaches about Jun 2028. At $3.02 a raise of $230M is 76.2M new shares, 116% more; the charter's 200M Class A shares leave room for them. $98.7M is left under the at-the-market programme, and none was sold in the first nine months. The warrants at $5.50 would bring $15.7M.",
    "closesGap": [
     {
-     "event": "Updated 55-patient Phase 2a survival data",
+     "event": "Longer follow-up of the 55 Phase 2a patients",
      "date": "2027-04-01"
     },
     {
-     "event": "Revolution Medicines completes global enrollment in RASolute 303 (first-line)",
+     "event": "RASolute 303 enrolment complete (rival)",
      "date": "2027-04-01"
     },
     {
-     "event": "Q4 2026 and Q1 2027 earnings and any equity raise (ATM or follow-on)",
-     "date": "2027-03-15"
+     "event": "RASolute 303 result (rival; date estimated from the registry)",
+     "date": "2028-05-15"
     },
     {
-     "event": "RASolute 303 topline (estimated; primary completion April 2028)",
-     "date": "2028-07-15"
-    },
-    {
-     "event": "MAPKeeper 301 Phase 3 topline overall survival",
+     "event": "MAPKeeper 301 survival result",
      "date": "2028-06-30"
     }
    ],
    "verdict": "Not cheap on closer look",
-   "verdictReason": "On my inputs (peak $600M, 36% approval, 2029.7 launch) asset value plus cash is about $325M, or about $275M after corporate costs the model omits, against a $263M market cap. The low price reflects a real competitor with better first-line response and progression-free survival data and an earlier Phase 3 readout."
+   "verdictReason": "The model gives $3.69 a share against $3.02 (+22%), of which $2.52 is cash. After $59M a year of other spending to 2031.9 and a $230M raise it is $1.75 (-42%); the stress test gives $2.41, and $1.11 with costs. The model value is above the price only before the company's own costs: with the research staff counted on the drug it is $2.90. The old record had $4.87 and $3.11: it gave the drug more patients, higher odds and too little overhead. What could change the read: a failed first-line trial of daraxonrasib, or survival in the 55 patients that holds with longer follow-up."
   },
   "longTermAssets": {
    "checked": true,
    "grade": "Unproven",
-   "anchorAsset": "atebimetinib (IMM-1-104, oral pulsed MEK1/2 inhibitor) with gemcitabine/nab-paclitaxel in first-line metastatic pancreatic cancer",
-   "reason": "The value rests on a single-arm 55-patient Phase 2a (17.3-month median overall survival, 36% response, 8.3-month PFS, cross-trial against the 8.5-month MPACT control) and an open-label Phase 3 (MAPKeeper 301, about 570 patients, topline mid-2028, 36% estimated approval probability) in a pathway where MEK inhibitors have failed in pancreatic cancer, and the only other indication (anaplastic thyroid) is preclinical. The company keeps about 55% of an estimated $600M peak (wholly owned, no licensor), and exclusivity to about 2043 depends on an unverified patent term extension (new-chemical-entity exclusivity alone ends about 2034.7), while Revolution Medicines' approved RAS(ON) inhibitor daraxonrasib already shows a higher first-line response rate (60.7% vs 36%) and longer PFS (12.8 vs 8.3 months) with an earlier Phase 3 readout.",
-   "exclusivityThrough": "2043",
+   "anchorAsset": "atebimetinib, a pulsed oral MEK inhibitor, in first-line pancreatic cancer",
+   "reason": "One drug with no controlled data. Its kind has failed twice in this cancer. The company owns it outright and the US patent runs to August 2042, nearly 13 years after launch. But a stronger kind of drug is already approved and is due to reach first line earlier, so lasting value needs either a clear survival gain or patients whom RAS inhibitors do not serve.",
+   "exclusivityThrough": "2042",
    "threats": [
-    "A positive RASolute 303 first-line readout (daraxonrasib plus chemotherapy, 900 patients, primary completion about April 2028, ahead of MAPKeeper 301) would make RAS(ON) plus chemotherapy the first-line standard and shrink atebimetinib to a niche or combination role",
-    "The single-arm 17.3-month survival regresses in the randomized, open-label Phase 3 (modern control arms often beat the 8.5-month MPACT figure and MEK inhibitors have failed in pancreatic cancer before), leaving a single late-stage asset with only cash as fallback",
-    "Cash of $166M lasts only into Q4 2028, before any launch, so a dilutive raise of $150-200M (55-75% added to the share count at $4) would hand much of the long-term value to new holders, and the 2043 exclusivity date rests on an unverified patent term extension"
+    "RAS inhibitors as the first-line standard",
+    "No survival gain against a control group",
+    "A raise that gives much of any success to new holders"
    ]
   },
   "gapCase": null,
   "spending": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
-   "annualUSDm": 30,
-   "annualBasis": "G&A is $20.4M a year (Q3 G&A $5.1M x 4, the research notes), leaving R&D of about $83M a year out of $103M opex; the model's $83.2M a year of development charge (pancreatic $71.4M + thyroid $11.8M) already matches that R&D, so the uncharged research is only what sits outside both drug lines: the lung Phase 2 (n=100, first dosing Dec 2026), discovery/second deep cyclic inhibitor, and early NRAS work. The record does not split R&D by program, so I assume about $10M a year for these (up from $5M, because the lung trial starts now and Q3 opex points to a rising burn); no pre-launch selling is being spent yet and no revenue, royalty or partner income is supported.",
-   "untilYear": 2031.7,
-   "untilBasis": "Modelled launch of atebimetinib is 2029.7 plus two years; the stepped launch margins (about $26M in year 1, $79M in year 2 on a linear ramp to $600M) do not cover about $95M a year of R&D and G&A until after that, and the record gives no partner or other income sooner.",
-   "raiseUSDm": 200,
-   "raiseBasis": "Guidance of cash into Q4 2028 (about 2.05 years from $166.1M) implies about $81M a year net burn; at about $85M a year to the 2029.7 launch (2.95 years) that is about $251M, plus about $30M pre-launch commercial build, plus about $85M net of two launch years ($190M R&D and G&A less about $105M of stepped margins) = about $366M, less $166.1M cash = about $200M (about 49M shares, 76% of basic, at $4.06). Cross-check: no debt falls due, and the cash-out point at Q4 2028 followed by about $190M to 2031.7 matches the record's $150-200M raise estimate; no partner payments are supported."
+   "annualUSDm": 59,
+   "annualBasis": "The company sells nothing, so the rule for companies without sales applies. From the Q3 2026 accounts: research and development $20.72M and general and administrative $5.06M, $25.78M in all, less atebimetinib's outside cost of $13.55M, which the two lines charge as development = $12.23M a quarter, $48.9M a year. That covers administration ($20.2M a year), the company's own research staff and their overhead ($19.7M) and other programmes ($9.0M). The accounts give staff cost for the whole company, not by drug, so all of it is here and none is on the lines. Added, my estimates: $5M a year for the 100-patient lung trial and what follows it, and $5M a year, $26M in all, for getting ready to sell. Together $58.9M, entered as $59M. Stock pay is in it, $8.2M a year; without it $50.8M. Interest ($1.2M in Q3) is not counted, as elsewhere in the tracker. Not in it: the outside development of atebimetinib in pancreatic and thyroid cancer, which is on the lines, and selling after launch, which is left to the drug's margin. Q3 research was $20.7M against $14.0M in Q2; the rise is the Phase 3. The old record had $30M and put all research staff on the drug lines. The first draft had $42M, with $10M a year of research staff on the pancreatic line and $3M here, which left about $6.7M a year in neither place.",
+   "untilYear": 2031.9,
+   "untilBasis": "Pancreatic cancer carries all the positive value, so the charge runs to its launch at 2029.9 plus two years. The company is not self-funding before that: the model has $111M of sales in 2031.",
+   "raiseUSDm": 230,
+   "raiseBasis": "Cash schedule from 30 Sep 2026 to 2031.9 (5.15 years), on the path where the drug is approved. Out: $261M of the spending above without stock pay ($50.8M a year); $115M and $25M of development, not weighted by odds; and selling after launch, which the yearly figure leaves to the drug's margin: about $50M a year for two years, $100M (my estimate). In: gross profit on the first sales, 88% of the model's $118M to 2031.9 (12% taken for making the drug, my estimate), $104M. Need $397M, less $166.1M in hand: $231M, entered as $230M. Interest on the cash is left out, as elsewhere in the tracker. Against the company's words: \"into the fourth quarter of 2028\" means about $83M a year. Costs without stock pay ran at $95M a year in Q3 2026, before the thyroid and lung trials (the cash used was lower, $16.8M in the quarter, helped by interest and working capital). My schedule has $104M a year of costs to that date and, with interest counted, ends about Jun 2028, some months before the company's date: it holds the Q3 cost base, adds the lung trial and the preparation for selling, and adds the thyroid trial ($8M a year), which was announced after the guidance. Either the quarter held one-off costs of starting the Phase 3 or the company plans to spend less than this; it has not said. The money must be raised before approval, probably around the result. At $3.02 it is 76.2M new shares, 116% more: a convention, not a forecast. The convention is kind to the value after costs, because each new share is counted at $3.02 when a share is worth $0.27 after the spending: with the first draft's $130M the value after costs would be $1.36, and with the raise priced at half the share price $1.14."
   },
   "pipelinePromise": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
    "grade": "Early signal",
    "assetId": "atebimetinib-first-line-pancreatic",
    "drug": "atebimetinib",
    "indication": "First-line metastatic pancreatic ductal adenocarcinoma, with modified gemcitabine/nab-paclitaxel",
    "stage": "Phase 3",
-   "evidence": "There is no randomized evidence. The only efficacy data is the single-arm Phase 2a (n=55, cutoff 2026-04-24): median overall survival 17.3 months (95% CI 11.2 to not reached), median PFS 8.3 months (95% CI 5.9 to 9.6), confirmed response rate 36%, disease control 82%, median follow-up 11.6 months.",
-   "vsStandard": "The 17.3-month median survival compares with 8.5 months for gemcitabine/nab-paclitaxel in the older MPACT trial, but the comparison is cross-trial and the control is not matched. Daraxonrasib (approved second-line 2026-08-26) shows 60.7% response and 12.8-month PFS with chemotherapy first-line (n=61) against 36% and 8.3 months for atebimetinib.",
-   "mechanism": "Not validated for MEK inhibition in pancreatic cancer, where MEK inhibitors have failed before; the RAS pathway is validated only by the RAS(ON) inhibitor daraxonrasib, a different mechanism, and the record cites no human-genetics validation of pulsed MEK inhibition.",
-   "path": "Phase 3 MAPKeeper 301 (NCT07562152, n about 570, open-label, overall survival primary) is running with a design the record says FDA and EMA aligned on at end-of-Phase 2 (Dec 2025), with Fast Track and Orphan Drug designations; hazard ratio, power and interim analyses are not disclosed and nothing is filed.",
-   "risk": "The single-arm survival gain shrinks in the open-label randomized trial, or daraxonrasib plus chemotherapy (RASolute 303, primary completion about April 2028) becomes the first-line standard first and makes the gemcitabine/nab-paclitaxel comparator less relevant.",
+   "evidence": "One arm of 55 patients: median survival 17.3 months (95% CI 11.2 to not reached), 8.3 months without progression, response in 18 of 50, at 11.6 months of follow-up. No control group.",
+   "vsStandard": "Chemotherapy alone gave 8.5 months of survival in MPACT and 9.2 in NAPOLI 3, where its response rate was also 36%. Daraxonrasib with chemotherapy gave 61% response and 12.8 months without progression in 61 patients. All are separate trials.",
+   "mechanism": "Not proven here: two older MEK inhibitors failed in randomized trials with gemcitabine. RAS inhibitors, which act higher in the same pathway, do prolong life.",
+   "path": "One Phase 3 of about 570 patients, recruiting, with survival as the primary endpoint; the company says the FDA and the European agency accept the design. Filing about the end of 2028.",
+   "risk": "The survival gain shrinks against a control group that can take daraxonrasib later, or the rival becomes the standard first.",
    "provesIt": {
-    "event": "MAPKeeper 301 Phase 3 topline overall survival, guided mid-2028 and possibly sooner: a statistically significant result (the record's win case is a hazard ratio near 0.75 or better) would support a filing and move the grade toward proven once filed, while a miss would move it to contested. The 1H 2027 updated 55-patient Phase 2a survival data comes first but would not change the grade on its own.",
+    "event": "MAPKeeper 301 survival result",
     "date": "2028-06-30"
    }
   },
@@ -95279,10 +96140,10 @@ window.BT.companies = [
   "hq": "Cambridge, Massachusetts",
   "website": "https://www.immuneering.com",
   "status": "independent",
-  "statusNote": "No acquisition, merger or tender offer found. The only 8-K after the 10-Q (filed 2026-10-29) is an Item 5.02 board appointment on 2026-11-09 (SEC filing list checked 2026-11-26); the company news list runs through 2026-11-24 with no deal.",
+  "statusNote": "Independent. The SEC filing list, read on 25 Dec 2026, shows no merger, tender offer, financing or Nasdaq notice since the 10-Q of 29 Oct 2026: only an 8-K of 9 Nov on a new director, insider forms and a holder's report of 7 Dec (8.8%).",
   "profile": "clinical_stage",
-  "oneLiner": "Immuneering is a clinical-stage oncology company developing atebimetinib, an oral MEK inhibitor given in a pulsed (\"deep cyclic\") way, now in a 570-patient Phase 3 in first-line metastatic pancreatic cancer.",
-  "whyOnList": "The stock trades at $4.06 with $2.56 a share of cash, so the market values atebimetinib at about $97M of enterprise value ahead of a mid-2028 Phase 3 topline. The nearest events are an updated 55-patient Phase 2a survival readout in 1H 2027 (the last two survival releases were followed by one-day falls of 43% on 2026-01-08 and 22% on 2026-06-01) and Revolution Medicines' first-line RASolute 303 data, which could set the first-line bar before MAPKeeper 301 reads out. It screens cheap because 63% of the market cap is cash, but the competitor explains much of the gap.",
+  "oneLiner": "Immuneering is a clinical-stage cancer company developing atebimetinib, an oral MEK inhibitor given in pulses (\"deep cyclic\"), now in a Phase 3 of about 570 patients in first-line metastatic pancreatic cancer.",
+  "whyOnList": "At $3.02 (24 Dec 2026 close) the diluted market value is $199.0M, of which $166.1M is cash, so the market pays about $32.9M for the drug. The model gives the drug lines $77.2M, or $3.69 a share in all (+22%). Costs the lines leave out, the company's own staff among them, have a present value of $225M; after them and a raise of $230M the value is $1.75 (-42%). One Phase 3 result, guided for mid-2028, decides the company, and a rival RAS inhibitor is due to report first.",
   "therapeuticAreas": [
    "Oncology",
    "Pancreatic cancer",
@@ -95293,106 +96154,106 @@ window.BT.companies = [
    "priceDate": "2026-12-24",
    "marketCapUSDm": 196,
    "sharesBasicM": 64.763,
-   "sharesDilutedM": 66.8,
-   "sharesNote": "Basic = 64,763,155 Class A shares at 2026-10-23 (10-Q cover); no Class B. Diluted adds about 2.0M net shares from in-the-money options by the treasury method at $4.06 (estimate, unverified: 11,693,330 options outstanding at a weighted-average strike of $4.16, 6,982,192 vested at $4.23; the strike distribution is not disclosed, so only older low-strike grants are assumed in the money). 2,848,096 warrants at $5.50 (expire 2030-09-08) are out of the money and excluded; no pre-funded warrants remain (all 1,077,764 exercised by Oct 2025); no RSU disclosure found. Cash is the 2026-09-30 balance; no financing since (no ATM sales in 2026; no S-3 or 424B filings after 2026-10-29).",
+   "sharesDilutedM": 65.9,
+   "sharesNote": "Basic 64,763,155 Class A shares on 23 Oct 2026 (10-Q cover); no Class B. Diluted 65.9M: plus about 1.1M net shares for options by the treasury-stock method, my estimate. 11,693,330 options average $4.16 and no table of exercise prices was found, but the SEC data file gives their value in the money at each quarter end: $5.1M on 30 Jun 2025, when the shares closed at $3.37, and $9.0M on 30 Sep 2026 at $4.10. Options granted since June 2025 were nearly all above $3.02. Stepping the $5.1M down to $3.02 leaves about $3.4M, or 1.1M shares. The 2,848,096 warrants at $5.50 (to 8 Sep 2030) are above the price and left out. No pre-funded warrants or stock units were found. With 67.4M shares the model value would be $3.61.",
    "cashUSDm": 166.1,
    "cashDate": "2026-09-30",
    "debtUSDm": 0,
-   "debtNote": "No borrowings. Lease liabilities of $3.5M (stockanalysis.com shows these as total debt) are excluded. No convertible notes or royalty financing.",
+   "debtNote": "No loans, convertible notes or royalty financing on the balance sheet. Left out: leases of $3.5M.",
    "quarterlyOpexUSDm": 25.8,
-   "runwayGuidance": "Cash, equivalents and marketable securities expected to fund operations into the fourth quarter of 2028 (Q3 release and 10-Q, 2026-10-29); the previous guidance was into 2029. The 10-Q states no substantial doubt about going concern for at least 12 months.",
+   "runwayGuidance": "29 Oct 2026: cash funds operations \"into the fourth quarter of 2028\"; until then the guidance was into 2029. The reasons given are a longer Phase 2 follow-up, a larger and faster Phase 3 and preparing for sale. The thyroid trial was announced two weeks later, with no cost given.",
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 17,
-   "analystRatingSummary": "7 analysts: 5 Strong Buy, 2 Buy, 0 Hold; mean target $17, median $15.50, range $11-$30 (stockanalysis.com, updated 2026-11-18). Finviz shows 8 Buy, 2 Hold, 1 Sell across 11 analysts, same $17 mean (2026-11-25).",
+   "analystRatingSummary": "Data site, not a primary source (18 Nov 2026): seven analysts, all positive; average target $17, median $15.50, range $11 to $30. Not read again since the fall in December. Short interest is 13.5M shares, about 26% of the float (Finviz, 24 Dec 2026).",
    "week52High": 8.48,
    "week52Low": 2.78
   },
   "valuation": {
    "discountRatePct": 12,
    "otherAssetsUSDm": 0,
-   "otherAssetsNote": "None. No royalty interests, equity stakes or priority review vouchers. The 10-K FY2025 states Immuneering has not in-licensed external drugs, so no licensor royalties are expected (full licensing section not reviewed)."
+   "otherAssetsNote": "Zero. No royalty stake, listed holding, voucher or contracted payment was found; the Regeneron, Lilly and Astellas agreements disclose no payment to the company. Not valued: the lung cancer trial, the paused second MEK inhibitor envometinib and the next pulsed inhibitor. The company pays no income tax; the engine taxes profit at 21%. Tax losses are not valued: at 31 Dec 2025 deferred tax assets were $40.1M for operating losses and $13.4M for research credits, fully reserved."
   },
   "thesis": {
    "bull": [
-    "MAPKeeper 301 (570 patients, 1:1, overall survival primary) repeats the Phase 2a signal: 17.3-month median overall survival in 55 patients against 8.5 months for gemcitabine/nab-paclitaxel in the older MPACT trial.",
-    "Fast Track and Orphan designations plus end-of-Phase 2 alignment with FDA and EMA on the trial design (Dec 2025) support a quick filing and review after a mid-2028 topline, possibly sooner because enrollment is ahead of schedule.",
-    "Cash of $166M covers 63% of the market cap; enterprise value near $97M prices atebimetinib at a fraction of a first-line pancreatic launch.",
-    "Atebimetinib is tolerable (no atebimetinib-related Grade 4 or 5 events; one drug-only discontinuation) and can combine with other agents, including the Astellas CLDN18.2 studies announced 2026-11-12.",
-    "The 1H 2027 survival update with longer follow-up showing a stable or longer median would test the market's doubts before the Phase 3."
+    "In a single-arm trial 55 first-line patients lived a median of 17.3 months (95% CI 11.2 to not reached). Chemotherapy alone gave 8.5 and 9.2 months in two large older trials.",
+    "It is easy to add to chemotherapy: grade 3 or worse anaemia in 16% and neutropenia in 18%, no grade 4 event tied to the drug and no treatment-related death, and one patient who stopped it.",
+    "It does not need a RAS mutation, and RAS inhibitors cause rash in most patients.",
+    "The Phase 3 is recruiting ahead of schedule at 89 sites, and survival is the only primary goal.",
+    "The company owns all rights, owes no royalty that was found, and has no debt."
    ],
    "bear": [
-    "Daraxonrasib (RASONQUE, Revolution Medicines) was approved by FDA on 2026-08-26 second-line and by the European Commission on 2026-11-16, has FDA Breakthrough Therapy designation first-line (2026-09-14), and showed 60.7% response and 12.8-month median progression-free survival with chemotherapy in 61 first-line patients, against 36% and 8.3 months for atebimetinib. Its 900-patient first-line Phase 3 has primary completion estimated April 2028, ahead of MAPKeeper 301.",
-    "If RAS(ON) plus chemotherapy becomes first-line standard, a win over gemcitabine/nab-paclitaxel alone may not translate into use, and atebimetinib's market shrinks to niche or combination roles.",
-    "The Phase 2a is single-arm and cross-trial: modern gemcitabine/nab-paclitaxel control arms often exceed the 8.5-month MPACT figure, MEK inhibitors have a history of failure in pancreatic cancer, and MAPKeeper 301 is open-label.",
-    "Cash lasts only into Q4 2028, before any launch. A raise at $4 would be heavily dilutive, and short interest is 22.5% of shares.",
-    "Single late-stage asset: a Phase 3 miss leaves cash of about $2.56 a share minus what is spent by then."
+    "No controlled data. Response was 36% (18 of 50), the same as chemotherapy alone reached in NAPOLI 3. On its own, in later treatment, the drug shrank one tumour in 21 patients.",
+    "Two older MEK inhibitors added to gemcitabine did nothing for survival in randomized trials.",
+    "Daraxonrasib with the same chemotherapy gave 61% response and 12.8 months without progression, against 36% and 8.3. Its first-line Phase 3 is due at least two months earlier.",
+    "Patients in the Phase 3 control group can now get daraxonrasib later, which can narrow a survival gap.",
+    "Cash ends in the fourth quarter of 2028 by the company's count, before any launch, and $230M at $3.02 is 116% more shares."
    ],
-   "keyDebate": "Can atebimetinib plus chemotherapy still earn a place in first-line pancreatic cancer if a RAS(ON) inhibitor with a higher response rate and longer progression-free survival reaches first-line first?"
+   "keyDebate": "Will adding a MEK inhibitor to chemotherapy lengthen survival in a controlled trial, and if it does, who will still be treated without a RAS inhibitor by 2030?"
   },
   "catalysts": [
    {
-    "date": "2026-12-15",
+    "date": "2026-12-31",
     "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026",
+    "dateLabel": "By the end of 2026",
     "certainty": "guided",
-    "event": "First patient dosed in Phase 2 of atebimetinib plus cemiplimab (Libtayo) in advanced or metastatic non-small cell lung cancer (company guidance: 4Q 2026)",
-    "assetId": null,
-    "type": "Other",
+    "event": "Trial application (IND) to the FDA for atebimetinib with chemotherapy in anaplastic thyroid cancer; no filing confirmed by 25 Dec 2026",
+    "assetId": "atebimetinib-anaplastic-thyroid",
+    "type": "Regulatory submission",
     "importance": "low",
-    "posPct": 85,
-    "winLooksLike": "First patient dosed by year-end (ClinicalTrials.gov NCT07946848, n=100, lists a December 2026 start).",
-    "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+    "posPct": 75,
+    "winLooksLike": "Application filed and cleared after 30 days, with FDA comments that a 60-patient trial can support approval.",
+    "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-announces-new-potentially-registrational-phase-2-trial-a6v8xuohssu3.html"
    },
    {
     "date": "2026-12-31",
     "windowEnd": "2026-12-31",
-    "dateLabel": "Year-end 2026",
+    "dateLabel": "Q4 2026",
     "certainty": "guided",
-    "event": "IND submission to FDA for the potentially registrational Phase 2 of atebimetinib plus chemotherapy in anaplastic thyroid cancer",
-    "assetId": "atebimetinib-anaplastic-thyroid",
-    "type": "Regulatory submission",
+    "event": "First patient in the lung cancer Phase 2 of atebimetinib with cemiplimab (100 planned); the registry shows it recruiting, a first dose is not confirmed",
+    "assetId": null,
+    "type": "Other",
     "importance": "low",
-    "posPct": 90,
-    "winLooksLike": "IND submitted by year-end and cleared (30-day review) with no clinical hold; any FDA comment confirming a single-arm registrational path.",
-    "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-announces-new-potentially-registrational-phase-2-trial-a6v8xuohssu3.html"
+    "posPct": 75,
+    "winLooksLike": "First dose reported by year-end.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07946848"
    },
    {
     "date": "2027-04-01",
     "windowEnd": "2027-06-30",
     "dateLabel": "1H 2027",
     "certainty": "guided",
-    "event": "Updated Phase 2a survival data for atebimetinib plus modified gemcitabine/nab-paclitaxel in first-line pancreatic cancer (55 patients, longer follow-up)",
+    "event": "Longer follow-up of the 55 first-line pancreatic cancer patients in the Phase 2a",
     "assetId": "atebimetinib-first-line-pancreatic",
     "type": "Phase 2 readout",
     "importance": "high",
-    "posPct": 65,
-    "winLooksLike": "Median overall survival holds at 17 months or better with a lower confidence bound above 12 months (currently 11.2), progression-free survival near 8 months or better, and no new safety signal. A decline toward 14 months would hurt.",
-    "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+    "posPct": 50,
+    "winLooksLike": "Median survival of 16 months or more with the lower bound above 12 months (now 11.2). There is still no control group.",
+    "sourceUrl": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
    },
    {
     "date": "2027-04-01",
     "windowEnd": "2027-06-30",
     "dateLabel": "1H 2027",
     "certainty": "guided",
-    "event": "Revolution Medicines expects to complete global enrollment of RASolute 303 (daraxonrasib, alone or with chemotherapy, first-line pancreatic cancer, 900 patients); U.S. enrollment is already complete",
+    "event": "Rival: Revolution Medicines completes enrolment of RASolute 303 (daraxonrasib, first line, 900 patients)",
     "assetId": "atebimetinib-first-line-pancreatic",
     "type": "Other",
     "importance": "medium",
     "posPct": 90,
-    "winLooksLike": "Third-party event; posPct is the chance enrollment completes on schedule. On schedule keeps the RAS(ON) first-line readout ahead of or level with MAPKeeper 301; slower enrollment or a design change would delay it.",
-    "sourceUrl": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+    "winLooksLike": "A rival event; posPct is the chance it happens on time. On time keeps the rival result ahead of MAPKeeper 301.",
+    "sourceUrl": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
    },
    {
     "date": "2027-07-15",
     "windowEnd": "2027-08-31",
     "dateLabel": "Mid-2027",
     "certainty": "guided",
-    "event": "First patient dosed in the anaplastic thyroid cancer Phase 2 (subject to IND clearance)",
+    "event": "First patient in the anaplastic thyroid cancer Phase 2, if the FDA clears it",
     "assetId": "atebimetinib-anaplastic-thyroid",
     "type": "Other",
     "importance": "low",
-    "posPct": 80,
-    "winLooksLike": "Dosing starts by mid-2027, which keeps topline (12-18 months after first dosing) in 2H 2028 or early 2029.",
+    "posPct": 70,
+    "winLooksLike": "Dosing by mid-2027, for a result in the second half of 2028.",
     "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-announces-new-potentially-registrational-phase-2-trial-a6v8xuohssu3.html"
    },
    {
@@ -95400,39 +96261,39 @@ window.BT.companies = [
     "windowEnd": "2027-12-31",
     "dateLabel": "Late 2027",
     "certainty": "guided",
-    "event": "Preliminary Phase 2 data for atebimetinib plus cemiplimab in non-small cell lung cancer (company guidance: late 2027; primary endpoints are pharmacokinetics and response rate)",
+    "event": "First data from the lung cancer Phase 2 (drug levels and response rate)",
     "assetId": null,
     "type": "Phase 2 readout",
     "importance": "low",
     "posPct": 25,
-    "winLooksLike": "Response rate clearly above what a PD-1 inhibitor with or without chemotherapy delivers; no benchmark has been guided.",
-    "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+    "winLooksLike": "Response clearly above a PD-1 inhibitor with chemotherapy.",
+    "sourceUrl": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+   },
+   {
+    "date": "2028-05-15",
+    "windowEnd": "2028-09-30",
+    "dateLabel": "Around Q2 2028 (est.)",
+    "certainty": "estimated",
+    "event": "Rival: RASolute 303 result (daraxonrasib alone or with chemotherapy, first line); registry primary completion April 2028, no date guided",
+    "assetId": "atebimetinib-first-line-pancreatic",
+    "type": "Other",
+    "importance": "high",
+    "posPct": 78,
+    "winLooksLike": "posPct is the rival's chance of success and the window is an estimate from the registry date, both as in the tracker's Revolution Medicines record. Success there is bad for atebimetinib: it would set a new first-line standard.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07491445"
    },
    {
     "date": "2028-06-30",
     "windowEnd": "2028-08-31",
     "dateLabel": "Mid-2028",
     "certainty": "guided",
-    "event": "MAPKeeper 301 Phase 3 topline overall survival (atebimetinib plus modified gemcitabine/nab-paclitaxel versus gemcitabine/nab-paclitaxel); guided mid-2028, may be accelerated; ClinicalTrials.gov lists primary completion 2028-06; just beyond the 31 May 2028 window and listed because it is the stock's decisive event",
+    "event": "MAPKeeper 301 survival result: atebimetinib with modified gemcitabine and nab-paclitaxel against standard gemcitabine and nab-paclitaxel; registry primary completion June 2028",
     "assetId": "atebimetinib-first-line-pancreatic",
     "type": "Phase 3 readout",
     "importance": "high",
-    "posPct": 40,
-    "winLooksLike": "Statistically significant overall survival gain with a hazard ratio near 0.75 or better (about a 3-month median gain over a 10-12 month control), with manageable toxicity.",
-    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07562152"
-   },
-   {
-    "date": "2028-07-15",
-    "windowEnd": "2028-09-30",
-    "dateLabel": "Mid-2028 (est.)",
-    "certainty": "estimated",
-    "event": "Revolution Medicines RASolute 303 topline (daraxonrasib with or without chemotherapy versus gemcitabine/nab-paclitaxel, first-line metastatic pancreatic cancer; dual primary endpoints PFS and OS for chemotherapy combination versus control); ClinicalTrials.gov lists primary completion April 2028; company has not guided a readout date",
-    "assetId": "atebimetinib-first-line-pancreatic",
-    "type": "Other",
-    "importance": "high",
-    "posPct": 80,
-    "winLooksLike": "posPct is the chance RASolute 303 succeeds. A positive result is a negative for IMRX because it makes RAS(ON) plus chemotherapy the first-line comparator; a failed or marginal result would help atebimetinib.",
-    "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+    "posPct": 33,
+    "winLooksLike": "A significant survival gain, with a hazard ratio of about 0.75 or better. The model value would be about $9.22 a share on a win and $0.97 on a miss.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07562152"
    }
   ],
   "assets": [
@@ -95446,100 +96307,136 @@ window.BT.companies = [
     "target": "MEK1/2",
     "mechanism": "Oral once-daily MEK1/2 inhibitor dosed to pulse the MAPK pathway (deep cyclic inhibition), intended to keep tumor control while sparing healthy tissue.",
     "stage": "Phase 3",
-    "stageDetail": "MAPKeeper 301 (NCT07562152) began dosing 2026-06-05, is recruiting at 80 listed sites in 10 countries, target raised from 510 to about 570 patients in Oct 2026 with enrollment ahead of schedule; topline guided mid-2028 and possibly sooner (ClinicalTrials.gov primary completion 2028-06, estimated).",
-    "designations": "FDA Orphan Drug (Oct 2024, pancreatic cancer); FDA Fast Track (first-line pancreatic cancer, Jul 2024; previously treated pancreatic cancer, Feb 2024).",
-    "rights": "Wholly owned worldwide. The 10-K FY2025 states no external drugs were in-licensed. Clinical supply agreements with Regeneron (cemiplimab), Lilly (olomorasib) and Astellas (CLDN18.2 studies, no financial terms disclosed); Immuneering keeps all atebimetinib rights.",
+    "stageDetail": "MAPKeeper 301 (NCT07562152): recruiting since 5 Jun 2026, about 570 patients (raised from 510 in October), 89 sites in 12 countries, survival the only primary endpoint. Registry primary completion June 2028; the company guides to a result in mid-2028, possibly sooner. How many have enrolled is not disclosed. Launch 2029.9: a result in mid-2028, about six months to file, then eight to twelve months of review; 2029.7 is the earliest and gives $3.75 a share. Development left, $115M from 30 Sep 2026 (my estimate; no budget is published). It is outside cost only: the company's own staff are in the yearly spending. $84M for the Phase 3 (about 570 patients at $170,000 = $97M, less about $13M already spent) and $31M for the rest: following the Phase 2a patients to mid-2028, making the drug for registration, the smaller studies an application needs and the filing. Two cross-checks. Outside cost on atebimetinib was $13.55M in Q3 2026 ($54M a year), of which the Phase 3 added $8.5M on a year earlier; that rate, held to the result and halved after it, would cost about $135M. The company's runway statement leaves about $90M for all outside work on atebimetinib to late 2028 if its other costs stay at the Q3 rate, against $94M here by then for pancreatic cancer alone. So the estimate is at or above what the company's plan implies and below what the Q3 rate would cost. With $20M more the value is $3.44 a share. With the research staff to launch counted here as well ($177M), as the old record's $200M did, it is $2.90.",
+    "designations": "FDA Orphan Drug (October 2024, pancreatic cancer) and Fast Track (February and July 2024, later and first line). No Breakthrough designation was found.",
+    "rights": "Wholly owned worldwide; the 10-K says no outside drug was licensed in. Regeneron, Lilly and Astellas have supply or trial agreements with no payment disclosed, and Immuneering keeps its rights.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 55,
-     "note": "Wholly owned oncology benchmark is 55-65%. Used 55% because a first-time launcher needs a US sales force and likely partners or distributors ex-US. No licensor royalties. 55% of worldwide end-market sales."
+     "netMarginPct": 50,
+     "note": "50% of end-market sales, before tax. US, three quarters of sales: about 57%, after cost of goods and a sales force that is large for sales of this size. Elsewhere, a quarter: about 30%, because the 10-K says a partner may sell in some regions. No royalty is owed that was found. The company has no sales force today. My estimate; at the old 55% the value is $3.96 a share."
     },
-    "peakSalesUSDm": 600,
-    "peakSalesBasis": "Own estimate, cut from the draft's $800M: about 35k US first-line treated metastatic patients x 12% share x $100k net per course = $420M, plus about 55k in the EU, UK and Japan x 6% x $50k = $165M, about $585M. Shares blend an assumed 80% chance that RASolute 303 succeeds and makes daraxonrasib plus chemotherapy the standard before launch (about 8% US share) with a 20% chance it fails (about 25%). Consensus revenue is behind a stockanalysis.com paywall (first pass cited $645M for 2032, probability-weighted; unverified).",
+    "peakSalesUSDm": 460,
+    "peakSalesBasis": "My estimate: $460M worldwide. US: about 30,000 people start first-line treatment a year, the count in the tracker's Revolution Medicines and Erasca records, x 8% = 2,400 patients x 8 months (median time without progression was 8.3) x $18,000 net a month = $346M. Elsewhere a third of that, $115M, the same proportion as those records. Why 8%: the Revolution record gives daraxonrasib 73% odds in first line and, if approved, 60% of patients, with more for the G12D drugs. If that happens I leave 5% (1,500) for a MEK inhibitor with chemotherapy: people without a RAS mutation and those who cannot take a RAS inhibitor. If it fails I use 17%. 0.73 x 5% + 0.27 x 17% = 8%. At 5% throughout ($290M) the value is $2.67 a share; at 17% ($980M) $6.76. Price: $18,000 is 45% of Rasonque's $39,800 list price for 30 days and close to a retail quote for Mekinist, an older MEK inhibitor ($16,693). At the $29,000 net of the Revolution record, sales are $740M and the value $5.36. The first count here, 67,530 US cases x 51% metastatic x 74% treated = 25,600, leaves out patients who relapse after surgery. The old record had 35,000 patients, with no source, and 12%.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2029.7,
+    "launchYear": 2029.9,
     "yearsToPeak": 5,
-    "loeYear": 2043,
-    "loeBasis": "10-K FY2025: one issued US atebimetinib patent; patents from pending families expected to expire between Jan 2041 and Sep 2045 before extensions. Assumes approval in 2029 and patent term extension, capped at 14 years after approval (about 2043.7); not verified. New-chemical-entity exclusivity would end about 2034.7.",
-    "remainingDevCostUSDm": 200,
+    "loeYear": 2042.2,
+    "loeBasis": "2042.2, a blend. The US composition patent (12,351,566) runs to August 2042, counting patent-office delay; the 10-K says protection lasts into at least 2041 elsewhere, a quarter of sales. A patent extension could add about a year in the US (14-year limit from approval), but none can be asked for before approval, so none is counted. The old record's 2043 assumed one. A year more gives $3.82 a share.",
+    "remainingDevCostUSDm": 115,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 40,
-     "approvalPct": 36,
-     "baseRatePct": 45,
-     "rationale": "Oncology Phase 3 base rate is about 45%. Starting point 40-50% for an open-label randomized Phase 3 after a single-arm Phase 2. Kept at 40% for the readout because MEK inhibitors have failed in pancreatic cancer before, the 55-patient benchmark is cross-trial against an 8.5-month MPACT control, and FDA and EMA agreed on the design. Approval is 90% of a positive readout. Competition from RAS(ON) inhibitors is handled in peak sales, not in the probability."
+     "nextCatalystPct": 33,
+     "approvalPct": 30,
+     "baseRatePct": 48,
+     "rationale": "The written base rate for Phase 3 is about 60%; for cancer drugs about 48%, which many of the tracker's cancer records use. I take 18 points off. For: survival of 17.3 months has a lower bound (11.2) above what chemotherapy gave in MPACT (8.5) and NAPOLI 3 (9.2), and the company says the FDA and the European agency accept the design. Against: one arm, 55 patients, 11.6 months of follow-up, so the median is not settled. Response, 36%, is no better than the 36% of chemotherapy alone in NAPOLI 3, though time without progression is longer (8.3 against 5.6 months). Alone, atebimetinib gave one partial response in 21 second-line patients (10-K). Trametinib and pimasertib, both MEK inhibitors, added nothing to gemcitabine in randomized trials (survival hazard ratio 0.98 for the first, 7.3 against 7.6 months for the second); pulsed dosing is the answer to that and is untested in a controlled trial. The test arm gets chemotherapy every two weeks against three weeks in four, so the drug must also make up for less chemotherapy. And control patients can now take daraxonrasib later. 33% for the result x 90% for the filing = 30%. Competition is in the sales, not here. Next event: the 1H 2027 follow-up, then the result in mid-2028. At 48%: $5.33 a share; at 60%: $6.42; at 20%: $2.78."
     },
     "clinical": {
-     "keyTrial": "MAPKeeper 301, Phase 3, n about 570, global, randomized 1:1, open-label, stratified by geography, liver metastases, ECOG status and newly diagnosed versus recurrent disease; atebimetinib 320 mg daily plus modified gemcitabine 1,000 mg/m2 and nab-paclitaxel 125 mg/m2 (days 1 and 15 of 28-day cycles) versus standard gemcitabine/nab-paclitaxel (3 weeks on, 1 off); primary endpoint overall survival.",
-     "efficacy": "Phase 2a (single arm, n=55, cutoff 2026-04-24): median overall survival 17.3 months (95% CI 11.2 to not reached) versus 8.5 months for MPACT historical control (cross-trial); median progression-free survival 8.3 months (95% CI 5.9 to 9.6); confirmed response rate 36%; disease control 82%; median follow-up 11.6 months. In the first 34 patients (cutoff 2025-12-15), 12-month overall survival was 64% versus 35% historical.",
-     "safety": "Grade 3 or worse anemia 16% and neutropenia 18%, both chemotherapy-related and the only Grade 3 or worse treatment-related events in 10% or more of patients; no atebimetinib-related Grade 4 or 5 events; one patient stopped atebimetinib and continued chemotherapy (overall discontinuation rate not reported); 84% of patients with data kept or gained weight at three months. No clinical hold disclosed.",
-     "evidenceGaps": "No randomized data. Small single-arm cohort with a wide confidence interval and short follow-up. Control arm not matched to MPACT-era patients. Sample size rationale, hazard ratio, power and interim analyses not disclosed. No data in combination with RAS(ON) inhibitors."
+     "keyTrial": "MAPKeeper 301 (NCT07562152), Phase 3, randomized, open-label, about 570 patients: atebimetinib 320 mg daily with gemcitabine and nab-paclitaxel every two weeks, against the same chemotherapy in three weeks of four. Primary endpoint: overall survival. The assumed effect, power and any interim look are not disclosed.",
+     "efficacy": "Phase 2a, one arm, 55 patients, cutoff 24 Apr 2026: median survival 17.3 months (95% CI 11.2 to not reached), median time without progression 8.3 months (5.9 to 9.6), confirmed response 36% (18 of 50 who could be assessed; 33% of all 55), disease control 82% (41 of 50), median follow-up 11.6 months. In the first 34 patients, followed for 17.0 months, the median was also 17.3; 64% were alive at one year at an earlier cut. With the other standard chemotherapy, mFOLFIRINOX, 3 of 6 patients responded, one not confirmed. Alone, in second line, 1 of 21 responded and 11 of 21 had their disease held.",
+     "safety": "Grade 3 or worse anaemia 16%, neutropenia 18% and rash 5% (the 8-K counts all events during treatment; the releases call the first two treatment-related and put them down to chemotherapy). No grade 4 event tied to atebimetinib and no treatment-related death; one patient stopped it and stayed on chemotherapy. No clinical hold was found.",
+     "evidenceGaps": "No randomized data. Survival at one year for all 55 patients, the number enrolled in Phase 3 and its statistical plan are not published. No data with or after a RAS inhibitor."
     },
-    "nextCatalyst": "Updated 55-patient Phase 2a survival data, 1H 2027; Phase 3 topline mid-2028.",
-    "competition": "Daraxonrasib (Revolution Medicines) was approved by FDA on 2026-08-26 and by the European Commission on 2026-11-16 for previously treated disease (median overall survival 13.2 vs 6.7 months), and has FDA Breakthrough designation first-line, where it showed 60.7% response and 12.8-month median progression-free survival with gemcitabine/nab-paclitaxel in 61 patients. Revolution is running first-line Phase 3 trials RASolute 303, 305 and 309, and holds $3.7B in cash. Atebimetinib's cross-trial numbers are lower on response and progression-free survival, though its survival data are more mature in a smaller group.",
+    "nextCatalyst": "Longer follow-up of the 55 patients, 1H 2027; Phase 3 result, mid-2028.",
+    "competition": "Daraxonrasib (Rasonque, Revolution Medicines) was approved in the US on 26 Aug 2026 after one treatment, or for patients who cannot have combination chemotherapy, so it already reaches some first-line patients. It sold $197.6M in its first five weeks or so. With gemcitabine and nab-paclitaxel in 61 first-line patients it gave 60.7% response and 12.8 months without progression, with grade 3 or worse side effects in about 75% (search extract). Its Phase 3 lists April 2028 and has two primary endpoints, time without progression and survival, so a first result could come sooner. At least four more first-line Phase 3 trials test drugs for the G12D mutation. Atebimetinib has the lowest response of the reported combinations; its case is that it is easier to take and needs no particular mutation.",
     "categoryId": null,
     "categoryName": "First-line metastatic pancreatic cancer",
     "risks": [
-     "RAS(ON) inhibitor plus chemotherapy reaches first-line standard first, making a gemcitabine/nab-paclitaxel comparator less relevant.",
-     "Randomized survival gain smaller than the single-arm Phase 2a implies.",
-     "Cash runs out in Q4 2028, near filing, forcing a dilutive raise.",
-     "Open-label design and a modified chemotherapy schedule in the experimental arm invite regulatory scrutiny."
+     "The survival seen in one arm shrinks against a control group",
+     "A RAS inhibitor with chemotherapy becomes the first-line standard before launch",
+     "Control patients live longer on daraxonrasib, hiding a benefit",
+     "The Phase 3 is open-label and uses less chemotherapy in the test arm",
+     "The company must raise money near the result"
     ],
     "sources": [
      {
-      "name": "Immuneering Q3 2026 results and business update (Stock Titan)",
-      "date": "2026.10.29",
-      "url": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+      "name": "ClinicalTrials.gov NCT07562152, MAPKeeper 301 (read 25 Dec 2026)",
+      "date": "2026.12",
+      "url": "https://clinicaltrials.gov/study/NCT07562152"
      },
      {
-      "name": "ClinicalTrials.gov NCT07562152 (MAPKeeper 301), last update posted",
-      "date": "2026.11.23",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07562152"
+      "name": "ClinicalTrials.gov NCT05585320, Phase 1/2a (read 25 Dec 2026)",
+      "date": "2026.10",
+      "url": "https://clinicaltrials.gov/study/NCT05585320"
      },
      {
-      "name": "Immuneering ESMO 2026 MAPKeeper 301 design release (Stock Titan)",
-      "date": "2026.10.26",
-      "url": "https://www.stocktitan.net/news/IMRX/immuneering-presents-design-and-methodology-of-ongoing-phase-3-map-gypuzeb0ttp3.html"
-     },
-     {
-      "name": "Immuneering ASCO 2026 17.3-month survival release (Stock Titan)",
+      "name": "Immuneering 8-K with the 55-patient data",
       "date": "2026.06.01",
-      "url": "https://www.stocktitan.net/news/IMRX/immuneering-presents-compelling-17-3-month-median-overall-survival-1uyxu09yvms9.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000059/imrx-20260601.htm"
      },
      {
-      "name": "Immuneering 64% 12-month survival release (SEC 8-K)",
-      "date": "2026.01.07",
-      "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000006/imrx-20260107.htm"
+      "name": "Immuneering ASCO 2026 release, 55-patient survival data (BioSpace copy)",
+      "date": "2026.06.01",
+      "url": "https://www.biospace.com/press-releases/immuneering-presents-compelling-17-3-month-median-overall-survival-and-favorable-tolerability-with-atebimetinib-chemotherapy-in-first-line-pancreatic-cancer-patients-at-asco"
      },
      {
-      "name": "Immuneering FDA/EMA alignment on Phase 3 release (Stock Titan)",
-      "date": "2025.12.17",
-      "url": "https://www.stocktitan.net/news/IMRX/immuneering-advances-towards-dosing-first-patient-in-phase-3-nxeqq127p6qx.html"
+      "name": "Immuneering Q3 2026 results release (BioSpace copy)",
+      "date": "2026.10.29",
+      "url": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
      },
      {
-      "name": "Immuneering Form 10-K FY2025 (designations, patents, no in-licensed drugs)",
+      "name": "Immuneering Form 10-Q for 30 Sep 2026 (balance sheet, shares, options, costs, runway)",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000097/imrx-20260930.htm"
+     },
+     {
+      "name": "Immuneering Form 10-K for 2025 (patents, rights, designations)",
       "date": "2026.03.06",
       "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000042/imrx-20251231.htm"
      },
      {
-      "name": "Revolution Medicines ENA 2026 first-line daraxonrasib data (Stock Titan)",
-      "date": "2026.11.19",
-      "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-e3r3gax7hr6x.html"
+      "name": "Immuneering release on US patent 12,351,566 (Finviz copy)",
+      "date": "2025.07.09",
+      "url": "https://finviz.com/news/98948/immuneering-granted-us-composition-of-matter-patent-for-highly-differentiated-cancer-drug-candidate-atebimetinib"
      },
      {
-      "name": "Revolution Medicines Q3 2026 results (RASolute 303 enrollment, launch, cash)",
+      "name": "PubMed: trametinib plus gemcitabine, randomized Phase 2, Eur J Cancer 2014",
+      "date": "2014.08",
+      "url": "https://doi.org/10.1016/j.ejca.2014.04.024"
+     },
+     {
+      "name": "PubMed: pimasertib plus gemcitabine, Phase 1/2, Int J Cancer 2018",
+      "date": "2018.10",
+      "url": "https://doi.org/10.1002/ijc.31603"
+     },
+     {
+      "name": "PubMed: NAPOLI 3, Lancet 2023",
+      "date": "2023.10",
+      "url": "https://doi.org/10.1016/S0140-6736(23)01366-1"
+     },
+     {
+      "name": "FDA approval of daraxonrasib",
+      "date": "2026.08.26",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+     },
+     {
+      "name": "OncLive: daraxonrasib plus chemotherapy, first line",
+      "date": "2026.11.20",
+      "url": "https://onclive.com/view/daraxonrasib-plus-gemcitabine-nab-paclitaxel-generates-durable-responses-in-first-line-metastatic-pdac"
+     },
+     {
+      "name": "Revolution Medicines Q3 2026 results (Finviz copy)",
       "date": "2026.11.04",
-      "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+      "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
      },
      {
-      "name": "Revolution Medicines headline list (EC approval 2026-11-16, Breakthrough designation 2026-09-14, RASolute 302 survival)",
-      "date": "2026.11.19",
-      "url": "https://www.stocktitan.net/news/RVMD/"
+      "name": "ClinicalTrials.gov NCT07491445, RASolute 303 (read 25 Dec 2026)",
+      "date": "2026.12",
+      "url": "https://clinicaltrials.gov/study/NCT07491445"
      },
      {
-      "name": "ClinicalTrials.gov NCT07491445 (RASolute 303), last update posted",
-      "date": "2026.11.16",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+      "name": "SEER pancreatic cancer facts, 2026 estimates",
+      "date": "2026",
+      "url": "https://www.seer.cancer.gov/statfacts/html/pancreas.html"
+     },
+     {
+      "name": "Share of US metastatic patients treated, Cancer Medicine 2020",
+      "date": "2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666752"
+     },
+     {
+      "name": "Newsweek on the Rasonque list price (press)",
+      "date": "2026.08",
+      "url": "https://www.newsweek.com/rasonque-fda-approval-pancreatic-cancer-cost-availability-12371530"
      }
     ]
    },
@@ -95553,111 +96450,126 @@ window.BT.companies = [
     "target": "MEK1/2",
     "mechanism": "Oral MEK1/2 inhibitor dosed in pulses, added to carboplatin/pemetrexed-type chemotherapy to block the MAPK pathway that drives most anaplastic thyroid tumors.",
     "stage": "Preclinical",
-    "stageDetail": "Potentially registrational Phase 2 (about 60 patients, preliminary plan) announced 2026-11-12; IND planned by year-end 2026, first patient mid-2027, topline 12-18 months after first dosing; only preclinical data in this indication.",
-    "designations": "None in this indication (Orphan and Fast Track are for pancreatic cancer; a separate Fast Track covers NRAS-mutant melanoma).",
+    "stageDetail": "A Phase 2 of about 60 patients that could support approval, \"pending discussion with regulators\", was announced on 12 Nov 2026. The trial application was due by the end of 2026, the first patient in mid-2027 and a result 12 to 18 months later. By 25 Dec 2026 no filing and no registry entry were found. The stage stays Preclinical because nothing has been tested in patients with this cancer. Launch 2030.5: a result by early 2029, filing late that year. Development left, $25M (my estimate): 60 patients at about $300,000 in a very rare cancer, and a share of the filing.",
+    "designations": "None in this use.",
     "rights": "Wholly owned worldwide.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 60,
-     "note": "Wholly owned orphan oncology, within the 55-65% oncology guide; 60% of worldwide end-market sales; no licensor royalties."
+     "netMarginPct": 50,
+     "note": "50%, as for pancreatic cancer: the same pill and the same sales force."
     },
-    "peakSalesUSDm": 75,
-    "peakSalesBasis": "Own estimate, cut from the draft's $150M: 1-2 cases per million a year (company, citing NCI) across about 900M people in the US, EU, UK and Japan gives about 900-1,800 cases; assume 1,300, of which 50% reach a post-progression line = 650 patients x 40% share x about $250k net per course = $65M, rounded to $75M. Company gives no market figure; first pass used $250M.",
+    "peakSalesUSDm": 12,
+    "peakSalesBasis": "My estimate: $12M. The company counts one to two cases per million a year, 340 to 680 in the US; the US cancer registry's rate gives about 260. I take 400 x 50% who live to a second treatment x 40% share = 80 patients x 6 months x $18,000 net a month (one pill has one price) = $9M, and a third more elsewhere. Half of patients in the registry study were followed for four months or less. The old $75M rested on 650 patients worldwide at $250,000 each. The line is worth less than nothing because the trial costs more than such sales return; its possible use is a faster first approval, which I do not count.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2030.3,
-    "yearsToPeak": 4.5,
-    "loeYear": 2043,
-    "loeBasis": "Same patent family as the pancreatic line; pending families expire Jan 2041 to Sep 2045 before extensions; assumed 2043 with extension; not verified.",
-    "remainingDevCostUSDm": 40,
+    "launchYear": 2030.5,
+    "yearsToPeak": 4,
+    "loeYear": 2042.2,
+    "loeBasis": "2042.2, as for pancreatic cancer: the same patents.",
+    "remainingDevCostUSDm": 25,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 25,
-     "approvalPct": 10,
-     "baseRatePct": 10,
-     "rationale": "Oncology Phase 1 base rate is about 5%, doubled to about 10% for a rare, biomarker-enriched setting. No human efficacy data in this indication and no IND yet; support is nine cell lines (six sensitive) and one ongoing xenograft. MAPK pathway alteration in about 78% of tumors (GENIE, n=379) offsets the lack of data. FDA acceptance of a 60-patient single-arm study as registrational is unconfirmed."
+     "nextCatalystPct": 20,
+     "approvalPct": 8,
+     "baseRatePct": 5,
+     "rationale": "Base rate before the clinic about 5%. Raised to 8% because the dose and safety are known from other patients and because blocking this pathway works in part of the disease: dabrafenib with trametinib, a MEK inhibitor, gave 56% response in 36 patients with BRAF V600E. Held there because those patients will already have had that pair, the rest have no such proof, the support is nine cell lines and one mouse study still running, and the FDA has not agreed that the trial can support approval. Next event: trial clearance, then a first look at response, 20%."
     },
     "clinical": {
-     "keyTrial": "Planned Phase 2, about 60 patients with disease that progressed on standard of care, all-comers plus BRAF V600E cohort, atebimetinib plus chemotherapy; not yet started.",
-     "efficacy": "No clinical results. Preclinical: six of nine anaplastic thyroid cell lines sensitive below clinical free drug levels; in a BRAF V600E xenograft (study ongoing), better tumor control than chemotherapy alone or dabrafenib plus trametinib, including after prior dabrafenib plus trametinib.",
-     "safety": "No data in this indication. In pancreatic cancer, Grade 3 or worse anemia 16% and neutropenia 18% (chemotherapy-related), no atebimetinib-related Grade 4 or 5 events.",
-     "evidenceGaps": "No human efficacy data; control arm and endpoint not set; FDA agreement on a registrational single-arm path not yet obtained; xenograft still ongoing."
+     "keyTrial": "Planned Phase 2, about 60 patients whose cancer grew on standard treatment: one group of all comers, one with BRAF V600E, each on atebimetinib with chemotherapy. Not started.",
+     "efficacy": "No results in patients. All nine cell lines were inhibited, six at drug levels reached in people. In one BRAF V600E mouse model, still running, it did better than chemotherapy or dabrafenib with trametinib.",
+     "safety": "No data in this cancer; see pancreatic cancer.",
+     "evidenceGaps": "No patient data, no agreed path with the FDA, no confirmed trial application."
     },
-    "nextCatalyst": "IND submission by year-end 2026; first patient mid-2027.",
-    "competition": "BRAF V600E disease already has an approved BRAF/MEK combination (dabrafenib plus trametinib, Novartis); non-BRAF patients rely on chemotherapy such as carboplatin and paclitaxel. Five-year survival is under 10%, so unmet need is high but the market is small.",
+    "nextCatalyst": "Trial application, due by the end of 2026; first patient in mid-2027.",
+    "competition": "Dabrafenib with trametinib (Novartis) is the standard for BRAF V600E: response 56%, median survival 14.5 months. In Phase 2: zanzalintinib with cemiplimab, sacituzumab govitecan, lenvatinib with pembrolizumab, and avutometinib with defactinib, which also blocks MEK.",
     "categoryId": null,
     "categoryName": "Anaplastic thyroid cancer",
     "risks": [
-     "No human data; Phase 2 may not show activity.",
-     "FDA may not accept a single-arm 60-patient trial for approval.",
-     "Small market limits value even if approved."
+     "No response in patients",
+     "The FDA asks for a controlled trial",
+     "So few patients that the trial fills slowly"
     ],
     "sources": [
      {
-      "name": "Immuneering announces potentially registrational Phase 2 in anaplastic thyroid cancer (Stock Titan)",
+      "name": "Immuneering thyroid cancer trial release (Stock Titan copy)",
       "date": "2026.11.12",
       "url": "https://www.stocktitan.net/news/IMRX/immuneering-announces-new-potentially-registrational-phase-2-trial-a6v8xuohssu3.html"
      },
      {
-      "name": "Immuneering ATC preclinical data at EORTC-NCI-AACR (Stock Titan)",
+      "name": "Immuneering thyroid cancer laboratory data (Stock Titan copy)",
       "date": "2026.11.18",
       "url": "https://www.stocktitan.net/news/IMRX/immuneering-presents-data-that-supports-expanding-the-clinical-6b8uatp4bvq4.html"
+     },
+     {
+      "name": "Anaplastic thyroid cancer in SEER, Frontiers in Endocrinology 2025",
+      "date": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12173906/"
+     },
+     {
+      "name": "PubMed: dabrafenib plus trametinib in anaplastic thyroid cancer, Annals of Oncology 2022",
+      "date": "2022",
+      "url": "https://doi.org/10.1016/j.annonc.2021.12.014"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "Immuneering Form 10-Q for the quarter ended 2026-09-30",
+    "name": "Immuneering Form 10-Q for 30 Sep 2026 (balance sheet, shares, options, costs, runway)",
     "date": "2026.10.29",
     "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000097/imrx-20260930.htm"
    },
    {
-    "name": "Immuneering Q3 2026 results and business update (Stock Titan)",
+    "name": "Same 10-Q, discussion section (Stock Titan copy)",
     "date": "2026.10.29",
-    "url": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+    "url": "https://www.stocktitan.net/sec-filings/IMRX/10-q-immuneering-corp-quarterly-earnings-report-aa17c7116af2.html"
    },
    {
-    "name": "Immuneering Form 10-K FY2025",
+    "name": "Immuneering Q3 2026 results release (BioSpace copy)",
+    "date": "2026.10.29",
+    "url": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+   },
+   {
+    "name": "Immuneering Form 10-K for 2025 (patents, rights, designations)",
     "date": "2026.03.06",
     "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000042/imrx-20251231.htm"
    },
    {
-    "name": "SEC filing list for Immuneering (CIK 1790340)",
-    "date": "2026.11.26",
+    "name": "SEC data file for Immuneering (option values by quarter, tax assets)",
+    "date": "2026.12.25",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001790340.json"
+   },
+   {
+    "name": "SEC filing list for Immuneering",
+    "date": "2026.12.25",
     "url": "https://data.sec.gov/submissions/CIK0001790340.json"
    },
    {
-    "name": "StockAnalysis IMRX statistics",
-    "date": "2026.11.25",
-    "url": "https://stockanalysis.com/stocks/imrx/statistics/"
-   },
-   {
-    "name": "StockAnalysis IMRX forecast (analyst targets)",
-    "date": "2026.11.18",
-    "url": "https://stockanalysis.com/stocks/imrx/forecast/"
-   },
-   {
-    "name": "Finviz IMRX quote and headline list",
-    "date": "2026.11.25",
-    "url": "https://finviz.com/quote.ashx?t=IMRX"
-   },
-   {
-    "name": "Immuneering and Astellas CLDN18.2 collaboration (Stock Titan)",
+    "name": "Astellas collaboration release (Stock Titan copy)",
     "date": "2026.11.12",
     "url": "https://www.stocktitan.net/news/IMRX/immuneering-to-collaborate-with-astellas-on-clinical-studies-of-gym6oqwfdo95.html"
    },
    {
-    "name": "Immuneering comment on FDA second-line pancreatic approval (Stock Titan)",
-    "date": "2026.08.26",
-    "url": "https://www.stocktitan.net/news/IMRX/immuneering-comments-on-today-s-fda-approval-in-second-line-7dybnljpx2pv.html"
+    "name": "ClinicalTrials.gov NCT07946848, lung Phase 2 (read 25 Dec 2026)",
+    "date": "2026.12",
+    "url": "https://clinicaltrials.gov/study/NCT07946848"
    },
    {
-    "name": "Immuneering 64% 12-month survival release with 2026-01-08 price reaction (Stock Titan)",
-    "date": "2026.01.07",
-    "url": "https://www.stocktitan.net/news/IMRX/immuneering-announces-exceptional-64-overall-survival-at-12-months-1ge04eoub2qb.html"
+    "name": "Yahoo Finance daily closes for IMRX (data site)",
+    "date": "2026.12.24",
+    "url": "https://finance.yahoo.com/quote/IMRX/history"
+   },
+   {
+    "name": "Finviz quote page (short interest; data site)",
+    "date": "2026.12.24",
+    "url": "https://finviz.com/quote.ashx?t=IMRX"
+   },
+   {
+    "name": "StockAnalysis analyst targets (data site)",
+    "date": "2026.11.18",
+    "url": "https://stockanalysis.com/stocks/imrx/forecast/"
    }
   ],
-  "researchNotes": "Model check after my changes (scaling the draft read-out; I did not rerun the model): pancreatic value if approved falls from about $1,051M to about $790M with peak sales $600M; x 36% = about $284M, less about $109M risk-weighted development cost = about $175M. Anaplastic thyroid line at $75M peak is worth about $1M. Pipeline about $176M + cash $166M = about $342M, or about $5.1 per diluted share (66.8M), 26% above the $4.06 price; analyst mean target is $17. The model charges only asset-line development cost; corporate G&A (about $20M a year, Q3 G&A $5.1M), the lung program and discovery work are not in the asset lines. Net of about $50M for those, value is about $290M, or about $4.3 a share, close to the price. The draft's own notes quoted $320M and $4.80 per share, which did not match its model read-out of $450M and $6.74; that mismatch is fixed. The draft's peak sales ($800M) did not reflect the first-line competitive risk its own bear case describes, so I cut it to $600M. First-pass numbers ($12.26 per share, $1.5B peak, 40% approval) were too generous.\nUnverified or estimated: option treasury-method share count (strike distribution not disclosed); patent expiry and LOE (extension assumed; the date of the issued US patent and its expiry are not stated in the part of the 10-K I read); consensus revenue (paywalled; first-pass $645M for 2032 not confirmed); MAPKeeper 301 hazard ratio, power and interim analyses (not disclosed); 10-K shelf size (draft's $300M not confirmed; ATM capacity of $98.7M remaining is from the 10-Q); RASolute 303 readout date (not guided; ClinicalTrials.gov primary completion April 2028, enrollment 900, global enrollment completion guided 1H 2027); my 80% estimate that RASolute 303 succeeds.\nConflicts: runway guidance moved from into 2029 (Dec 2025 release and Q2 2026) to into Q4 2028 (Q3 2026); the more recent 10-Q statement is used. Enterprise value differs by source (stockanalysis $100.4M including leases, Finviz higher); I use cash $166.1M and no debt. Analyst counts differ (stockanalysis 7 Buy; Finviz 8 Buy, 2 Hold, 1 Sell); same $17 mean. Price reaction on 2026-01-08: Stock Titan shows a 43.22% lower close; press and RTTNews reports of about 23% to 27% describe overnight or premarket moves, so I use the Stock Titan close. The 2026-06-01 close was 22.10% lower (Stock Titan). The investor site ir.immuneering.com returns 403, so no corporate deck is cited.\nLeft out: lung cancer program as an asset line (Phase 2, n=100, first dosing Dec 2026, primary completion May 2029, no data; kept as catalysts), NRAS melanoma (Fast Track Dec 2024, no active trial found), Astellas CLDN18.2 combination studies (no start dates or financial terms), second deep cyclic inhibitor (IND-enabling work mid-2027), the 2026-11-09 board appointment, and the Piper Sandler presentation on 2026-12-02. The MAPKeeper 301 topline (mid-2028) and RASolute 303 topline (est. mid-2028) fall after the 31 May 2028 window but are listed as the decisive events."
+  "researchNotes": "Full review of 25 Dec 2026, replacing a record written in November 2026, from two fact files compiled that day. SEC filings were read through a page-fetch tool as extracts, not raw text; the end of the 10-Q and of the 10-K were not read. Company releases were read as copies on other sites. A separate check opened the main figures again at the source the same day; cash, shares, costs, runway and the trial entries matched, and its corrections are in this text (response to the drug alone, the rival trial's two endpoints, the wording on side effects).\n\nModel check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $3.02): pancreatic cancer $82.5M, thyroid cancer -$5.3M, cash $166.1M, no debt = $243.3M; $3.69 a share (+22%). After costs $1.75 (-42%). Stress test $2.41 (-20%); stress test after costs $1.11 (-63%), which also takes off $6.5M of thyroid development.\n\nWhat the market is paying for: $199.0M of diluted market value less $166.1M of cash is $32.9M for the drug ($29.5M on basic shares). The model has $77.2M for the two lines and $225M (present value) of spending they leave out, so the drugs less those costs come to -$148M. The price is above the value after costs and below the model value.\n\nSensitivities (model value, then after costs). Pancreatic sales halved $2.33 and $0.96, doubled $6.42 and $3.01; launch a year later, with spending a year longer and $280M raised, $3.35 and $1.54; odds at the cancer base rate of 48% $5.33 and $2.50, at the plain 60% $6.42 and $3.01, at the old 36% $4.24 and $2.00, at 20% $2.78 and $1.27. Every approval certain $10.05 and $4.69. Discount rate 10.5% (a company selling at a loss) $4.04 and $1.86; 13.5% $3.39 and $1.65. Development $20M higher $3.44 and $1.63, $20M lower $3.95 and $1.86; with the research staff to launch on the line as well ($177M) the model value is $2.90. Thyroid line left out $3.77 and $1.78. Yearly spending 20% higher $1.43 after costs, 20% lower $2.06, with the raise unchanged. Raise at half the share price $1.14 after costs. The model value equals the price with pancreatic sales of about $350M or odds of 23%; the value after costs does at about $920M or 60%.\n\nSales path if approved: $18M in 2030, $111M in 2031, $244M in 2032, $460M in 2035. The first-pass row quotes a consensus of $645M for 2032, weighted for risk and not confirmed; nothing in the facts supports it against a RAS inhibitor in first line.\n\nCounted once. The rival is in the sales and not in the odds; its use by control patients after progression is in the odds only. The money shortage is in the raise only. The outside costs of the pancreatic and thyroid trials are on the two lines; the company's own staff, the lung trial, other research and overhead are in the yearly spending, and nothing is in both. Selling after launch is left to the drug's margin and is counted in cash only in the raise. No patent extension is counted.\n\nThe share price in 2026: $6.58 at the end of 2025; $8.33 on 7 Jan after a 24% rise, then $4.73 on 8 Jan (-43%) after one-year survival of 64% was released; $4.50 on 1 Jun (-22%) on the 55-patient data; $4.10 at the end of September; $3.75 on 30 Oct, the day after the runway was cut; $3.39 on 11 Dec (-12%), cause not found; $3.02 on 24 Dec. That is down 54% in the year (closes from a data site).\n\nDifferences from the tracker's other records. Revolution Medicines and Erasca: the same 30,000 US first-line patients; the old 35,000 is dropped. With 18,000 on daraxonrasib, 6,600 on zoldonrasib and 2,400 on INCB161734 in those records and Incyte's, about 3,000 of the 30,000 are left before Verastem's and Erasca's drugs, so 2,400 here is a blend across outcomes and not a count to add to theirs. Net price is $18,000 a month against $29,000 and $25,000, because a MEK inhibitor has shown less. Odds of 30% compare with 48% for INCB161734 (Phase 3, a proven kind of drug) and 30% for VS-7375. The first-pass row had $1,500M, $250M and 40%; today's facts do not support them.\n\nNo line: atebimetinib with cemiplimab in RAS-mutant lung cancer (100 patients planned, registry completion May 2029, mouse data only); two Astellas studies in CLDN18.2-positive pancreatic cancer (Astellas pays for them, no start date); atebimetinib with olomorasib (no trial found, not in the last two milestone lists); envometinib (paused in April 2025, partner sought); the next inhibitor (studies for a trial application from mid-2027).\n\nNot found: patients enrolled in MAPKeeper 301, its assumed effect and any interim look; the cost of the thyroid and lung trials; exercise prices of the options; use of the at-the-market programme since September ($98.7M left); the reason for the December fall.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's records of the same cancer; the SEC's tagged data were read again for the third-quarter costs, stock pay and option values, and they match). Three inputs changed, all on the cost side. First, development left on the pancreatic line went from $140M to $115M. The draft's $140M was $109M of outside cost and $31M for the company's own research staff, $10M a year. With the $3M a year it put in the yearly spending, that covered $13M of the $19.7M a year that research staff and their overhead cost at the third-quarter rate, so about $6.7M a year was in neither place. The accounts give staff cost for the whole company, not by drug, so the line now holds outside cost only and all the staff are in the yearly spending, as in the tracker's other reviewed records of companies without sales (Voyager, enGene, Erasca). The outside cost itself went from $109M to $115M: the draft allowed $25M for everything but the Phase 3, and that work ran at about $4M a quarter in early 2026, before the Phase 3 began enrolling (the split of cost by drug in the first two quarters is from the fact file and was not opened again). Second, the yearly spending went from $42M to $59M: the third-quarter costs less atebimetinib's outside cost, $48.9M a year, plus the draft's two estimates. Third, the raise went from $130M to $230M: more spending in cash, no credit for interest, and the first sales set against the cost of selling after launch, where the draft took the model's $46M of early profit as cash. With those changes: model value $3.37 to $3.69 a share; after costs $1.76 to $1.75; stress test $2.09 to $2.41; stress test after costs $0.93 to $1.11. The model value and the stress test rose only because staff cost moved off the drug's line into the spending, which those two readings do not charge. The two readings with costs are the like-for-like ones. The value after costs hardly moved although more cost is charged, and the stress test after costs rose, because the larger raise is counted at the share price, above what a share is worth after the spending ($0.27): with the draft's $130M raise and the new spending the value after costs would be $1.36. With the research staff kept on the line to launch ($177M) the model value would be $2.90, below the price; the old record's $200M stood on that footing. The read is unchanged. Kept after a rebuild: cash of $166.1M at 30 Sep 2026 and no debt, with no financing filed since; 64.763M shares and 65.9M diluted (the option estimate may be 0.1M to 0.4M shares light, $0.02 a share at most); Phase 3 as the stage; odds of 30%, 18 points under the cancer base rate, level with VS-7375 (30%, Phase 2) and under ERAS-0015 (35%) and INCB161734 (48%); all three block RAS itself, the kind of drug that has won a Phase 3 in this cancer, while MEK inhibitors have failed in it twice; peak sales of $460M, tested against the Revolution Medicines and Erasca records: if RAS inhibitors take first line, those records and Incyte's leave about 3,000 of the 30,000 US patients, and the 1,500 used for that case is half of them, while $18,000 a month is at the cautious end for price; launch at 2029.9; exclusivity to 2042.2 with no extension; 50% kept; the thyroid line, which is worth less than nothing (-$5.3M); other assets at zero; spending to 2031.9; both grades. Corrected in the text: the rival's Phase 3 result now carries the date of the Revolution Medicines record (around the second quarter of 2028, estimated from the registry, with a window to the end of September), which puts it before MAPKeeper 301's, as the text already said; and 48% is the base rate of many of the tracker's cancer records, not all (others start from 60%). Not confirmed from a primary source: how many patients MAPKeeper 301 has enrolled, its assumed effect and any interim look; any budget for the trial or split of staff by drug, so the development left and the selling costs are estimates; shares sold under the at-the-market programme since 30 Sep 2026; the thyroid trial application and the first lung dose; the results of the earlier arms, the rival's first-line data and the prices (search extracts and press); the price history, short interest and analyst targets (data sites). SEC filings were read through a page tool as extracts, and Part II of the 10-Q and most of the 10-K were not read."
  },
  {
   "rank": null,
@@ -122447,92 +123359,81 @@ window.BT.companies = [
   "factChecked": true,
   "list": "value",
   "valueCase": {
-   "whyCheap": "The stock is down from the $20.00 June 2026 offering price (52-week high $23.29, and about 80% below its pre-September 2025 level after VELA-2 missed its primary analysis) because the HS filing is a contested package: the FDA has not said how much weight VELA-2 carries, so approval leans on a Phase 2. The HS market is crowded with Bimzelx entrenched and povorcitinib approved in the EU on 16 Nov 2026, PsA data show only absolute response rates until 2027, and a $300M ATM plus launch spending point to a raise. The stock fell about 15% in the week to 11 Sep 2026 ahead of the filing and rose about 17% in the week to 11 Nov.",
+   "whyCheap": "It is not cheap on these inputs. The market pays $848.3M for the drug and the model gives $697.7M, before $358.4M of costs it leaves out. The shares fell 90% on 29 Sep 2025, when VELA-2 missed, from $61.99 to $6.24. They rose to $22.16 in June 2026 on the FDA's stance and one-year data, fell to $9.55 in October and are at $14.45.",
    "marketFears": [
-    "FDA refuses to file or issues a complete response because VELA-2 missed and the package leans on a Phase 2 trial",
-    "Standard review pushes approval to late Sep 2027 and launch to Q4 2027 instead of mid-2027",
-    "Late entry into HS and PsA against Bimzelx, Cosentyx and a new oral (povorcitinib) caps share and price",
-    "Dilution: launch spending of $65-80M a quarter against $498.5M of cash and a $300M ATM"
+    "The FDA rejects a filing in which one of two Phase 3 trials missed",
+    "A second IL-17A/F drug wins few patients from Bimzelx",
+    "The psoriatic arthritis effect looks ordinary once the placebo figure is shown",
+    "New shares are sold to pay for the launch"
    ],
    "trapRisks": [
-    "Approval comes with a narrow or restrictive label, or a complete response letter requires a new HS trial, cutting HS value by half or more",
-    "A raise of $250M at about $13 adds about 19M shares (22%), shifting about a fifth of the value to new holders",
-    "Launch spend and G&A (new Miami lease of about $16.5M and UK lease of about $8.9M) consume cash before sales ramp, so profits arrive later than the model assumes",
-    "Merck KGaA royalties (low to mid teens) and milestones of up to EUR 299.6M take a larger share if sales beat the base case"
+    "If the FDA refuses, the model value is $3.91 a share and $1.60 after costs.",
+    "At half the hidradenitis sales the value after costs is $5.20.",
+    "A sale of about $270M adds 21.6M shares (25%); at half today's price the value after costs is $8.01.",
+    "The $100M loan falls due on 1 Apr 2030, months after the period the raise covers."
    ],
-   "financing": "Cash of $498.5M against about $62M of quarterly operating cash outflow is about 8 quarters; management guides to mid-2028 (about 7 quarters) and spend will rise at launch. The next financing is likely in H2 2027 after approval, using Hercules Tranche 3 (up to $50M, needs positive IZAR-1 and IZAR-2, expires 15 Mar 2027), Tranche 5 (up to $100M on HS approval, expires 15 Dec 2027), Tranche 6 (up to $250M, lender approval) and the $300M ATM. A $250M raise at $13.22 would be about 22% dilution on 86.3M diluted shares.",
+   "financing": "Cash $498.5M at 30 Sep 2026 against $117.0M owed. The company says it lasts to mid-2028 with the launch paid for. My schedule leaves about $173M at the FDA decision and runs out in about March 2028, a quarter before that date. To late 2029, with a launch, it is about $272M short. Sources: a $300.0M at-the-market programme, unused at 30 Sep, and $100M of loan if the drug is approved and drawn by 15 Dec 2027. If the FDA refuses, the launch costs fall away and the cash lasts longer.",
    "closesGap": [
     {
-     "event": "FDA filing acceptance (60-day date 29 Nov 2026)",
-     "date": "2026-11-30"
+     "event": "IZAR-2 Week 16 result",
+     "date": "2027-03-31"
     },
     {
-     "event": "PDUFA date and Priority Review decision (day 74)",
-     "date": "2026-12-14"
+     "event": "FDA mid-cycle review",
+     "date": "2027-06-30"
     },
     {
-     "event": "IZAR-2 Week 16 topline in PsA",
-     "date": "2027-02-15"
+     "event": "FDA decision in hidradenitis",
+     "date": "2027-09-30"
     },
     {
-     "event": "IZAR-1 Week 52 topline in PsA",
-     "date": "2027-05-15"
-    },
-    {
-     "event": "FDA approval decision on HS BLA (about 29 Sep 2027 if standard review, about 29 May 2027 if Priority Review)",
-     "date": "2027-09-29"
-    },
-    {
-     "event": "Next equity raise or ATM use (estimated, after approval or IZAR data)",
-     "date": "2027-10-31"
-    },
-    {
-     "event": "First reported HS sales (Q4 2027 results)",
-     "date": "2028-02-25"
+     "event": "First quarters of US sales against Bimzelx's start",
+     "date": "2028-05-15"
     }
    ],
-   "verdict": "Cheap for a reason",
-   "verdictReason": "My rNPV of about $18.8 per share is 42% above the price, and the price implies roughly 34% HS approval against my 65%; the gap rests on one contested FDA judgement (VELA-2 plus a Phase 2) and excludes launch losses of about $200-300M. A crowded market and a likely post-approval raise explain most of the discount."
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "The model gives $12.50 a share against $14.45 (-13%), before about $145M a year of overhead, other research and launch cost that the drug's margin does not cover, and a share sale of about $270M. After them it is $9.18 (-36%), and with the stress test as well $4.59. The old record's $18.41 rested on a 10% share of a $10B to $15B market. The price fits odds of about 86% before costs; after costs even a certain approval gives $12.47. The net price is the least certain large input: the evidence puts it between about $32,000 and $72,000 a year, and at $70,000 the value is $15.34 and $11.77 after costs. Launch sales that take patients from Bimzelx would change the read."
   },
   "longTermAssets": {
    "checked": true,
    "grade": "Unproven",
-   "anchorAsset": "sonelokimab (IL-17A/F nanobody), hidradenitis suppurativa BLA (filed 30 Sep 2026, not yet approved)",
-   "reason": "The HS BLA rests on one clean Phase 3 win (VELA-1, +17 points HiSCR75, p<0.001) and a Phase 2 (MIRA, +29 points), while the second pivotal trial missed its primary analysis (VELA-2, +9 points, p=0.053) and the FDA has not said how much weight it carries, so the record puts approval at about 65% and the market price implies roughly 34%; the second leg, PsA (about $500M assumed peak), has only an undisclosed-placebo Phase 3 Week 16 result (IZAR-1 ACR50 42.1%, in line with approved IL-17s) and IZAR-2 is unread. Sonelokimab is a late entrant in crowded HS and PsA classes behind Bimzelx, Cosentyx and Humira, with an assumed $1.2bn HS peak (about 10% share of a $10-15bn market), assumed 12-year biologic exclusivity to about 2039 that exists only if approved (composition patents end May 2032), and MoonLake keeps about 42% of sales as a wholly owned asset after a low-to-mid-teens Merck KGaA royalty.",
+   "anchorAsset": "sonelokimab",
+   "reason": "One drug, filed but not approved, on a proven target. If approved in September 2027 it would have US exclusivity to September 2039, but the patents end in 2032 (2037 at best with an extension) and the drug has no shown advantage over Bimzelx. One of its two hidradenitis Phase 3 trials missed. Beyond the three modelled uses there is axial spondyloarthritis, where 21 of 26 patients (81%) responded in a small Phase 2 and no Phase 3 has been announced. No second molecule was found in the filings read.",
    "exclusivityThrough": "2039",
    "threats": [
-    "Regulatory contest over the HS package: a refusal or complete response because VELA-2 missed and the case leans on a Phase 2 would cut HS value by half or more, and the 2039 exclusivity date only exists if the drug is approved (patents end May 2032).",
-    "Late entry against Bimzelx, which already earned about EUR 504M in HS in H1 2026, plus Cosentyx, Humira, oral povorcitinib (EU-approved 16 Nov 2026, US expected Q1 2027) and AbbVie and Novartis Phase 3 programs, capping HS share and price; PsA is even more crowded and IZAR-2 may look no better than risankizumab.",
-    "One molecule carries the whole company, funded by about $62-80M of quarterly burn against $498.5M cash, so a post-approval raise of 20% or more is likely, and Merck KGaA royalties plus up to EUR 299.6M of milestones take a further share of the economics."
+    "The FDA asks for another hidradenitis trial",
+    "Bimzelx, with the same targets, is first in every use",
+    "Pills from Incyte, AbbVie and J&J",
+    "All the value rests on one licensed molecule, with royalties and milestones owed on it"
    ]
   },
   "gapCase": null,
   "spending": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
-   "annualUSDm": 115,
-   "annualBasis": "The record does not split G&A from research, so I used a residual method: underlying opex about $63M a quarter ($79.9M less about $17M accrued Merck KGaA milestone, matching $62M cash outflow), about $252M a year, less the $205M a year the model charges for sonelokimab development, leaves about $47M for G&A and non-drug research (PPP Phase 3 NOVA, axSpA, P-OLARIS). The $38M selling add was too low: the record says spend rises at launch and puts the launch losses the model ignores at $200-300M, so I took launch-period spend at the top of the record's $65-80M a quarter ($320M a year), which adds about $68M a year (about $197M over 2.9 years, the low end of that $200-300M).",
+   "annualUSDm": 145,
+   "annualBasis": "The rule for a company with no product sales. General and administrative cost was $10.981M in Q3 2026, $43.9M a year with its stock pay. Add about $7M a year of stock pay in research, which the lines leave out (my share of the $2.849M a quarter total). Add $15M a year of research on no modelled use: axial arthritis, the imaging study and general staff. Add launch preparation of $70M before October 2027 (my estimate; no budget is published), $24M a year when spread over 2.9 years. That is $90M. Add the selling after launch that the drug's margin does not cover (added by the second check): a US team of about 150 with marketing and patient support at $150M a year (my estimate) is $300M in the two years to October 2029; on the model's first sales ($32M in 2028 and $166M in 2029) the margin, as the engine phases it in, leaves room for about $73M of that after the cost of goods, royalties and medical work; the other $227M is spent only if the drug is approved, so it counts at the 70% odds: $159M, or $55M a year over the 2.9 years. Total $144.9M, entered as $145M. Research is counted once: Q3's $68.9M less the $17.0M milestone and stock pay is about $50M a quarter, $200M a year, which I split $85M hidradenitis with launch stock, $80M psoriatic arthritis, $20M pustulosis and $15M the rest; the first three are in the lines. The company does not give this split. From October 2029 all selling is left to the margins. The old record charged $115M, with $68M a year for the launch. With all selling after launch left to the margin, the narrower reading of the rule, it is $90M and the value after costs $10.44.",
    "untilYear": 2029.8,
-   "untilBasis": "Kept: modelled HS launch 2027.8 plus two years, with no partner, no sales and cash guided only to mid-2028, and the model's stepped launch margins (40%, 60%, 80%) not covering the build until about then.",
-   "raiseUSDm": 200,
-   "raiseBasis": "Cash need from 30 Sep 2026 to 2029.8 is about $300M to launch (1.05 years averaging about $286M a year) plus $640M over two launch years at $320M a year plus about $17M accrued Merck KGaA milestone, about $957M; less about $250M of HS gross profit (a haircut to the model's own ramp of about $308M; the record supports only $18.9M of 2027 consensus sales), less $499M cash, gives about $208M, rounded to $200M. Hercules $100M falls due 1 Apr 2030, after 2029.8, so no repayment is counted (though $107M with end-of-term charge falls due 6 months later); the path runs out of cash about mid-2028, matching guidance, and $200M is about 15M shares (17.5%) at $13.22, inside the $300M ATM and Hercules tranches."
+   "untilBasis": "Hidradenitis carries the most value. Its modelled launch in October 2027 (2027.8) plus two years. The model has about $166M of its sales in 2029.",
+   "raiseUSDm": 270,
+   "raiseBasis": "A cash schedule from 30 Sep 2026 to October 2029, 3.05 years, with hidradenitis approved. Overhead without stock pay $119M; other research $46M; launch preparation $70M; development: hidradenitis $120M, psoriatic arthritis $150M, pustulosis $55M; Merck KGaA $40M (the $17.0M owed and an assumed EUR 20M on the first US sale); selling after launch $300M ($150M a year). Total $899M, less $128M of gross profit after royalties (77% of modelled sales: $32M in 2028 and $166M in 2029) and $498.5M of cash: short by $272M, entered as $270M. Interest paid and earned are taken to cancel out. Against the company's \"mid-2028\", which includes launch costs: the schedule has spent about $576M by the end of June 2028, more than the cash, and runs out in about March 2028, a quarter earlier. The $100M loan tranche that opens on approval is not counted; with it the raise would be about $170M ($8.92 after costs). The engine sells the shares at $12.50: 21.6M new shares."
   },
   "pipelinePromise": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
    "grade": "Contested",
    "assetId": "sonelokimab-hidradenitis-suppurativa",
    "drug": "sonelokimab",
    "indication": "Moderate-to-severe hidradenitis suppurativa (adults and adolescents 12+)",
    "stage": "Filed",
-   "evidence": "VELA-1 (n=418, randomized, double-blind, placebo-controlled, Phase 3) met its primary endpoint, HiSCR75 at Week 16: 35% on drug, +17 points over placebo, p<0.001. The identical VELA-2 (n=422) missed its composite primary analysis (+9 points, p=0.053) and reached +10 points (p=0.033) only on the treatment-policy analysis; the Phase 2 MIRA (n=234) showed 43% HiSCR75 at Week 12, +29 points over placebo.",
-   "vsStandard": "No head-to-head trial exists; the company's cross-trial claim of about 10% more responders names no comparator, and the Week 52 pooled HiSCR75 of 67.2% is as observed (n=396), not placebo-controlled. Bimzelx already earned about EUR 504M in HS in H1 2026 and Incyte's oral povorcitinib was EU-approved on 16 Nov 2026 with US approval expected Q1 2027.",
-   "mechanism": "Yes: IL-17 blockade is validated in HS by approved Cosentyx (secukinumab) and Bimzelx (bimekizumab), so the target is not in question; the open question is the evidence package, not the mechanism.",
-   "path": "The HS BLA was submitted 30 Sep 2026 with filing acceptance due by end of November 2026 (not announced as of 26 Nov); Priority Review is requested but not granted, and there is no HS Fast Track. The FDA said in Jan 2026 that no new trials are needed and on 1 Apr 2026 that MIRA can support substantial evidence, but did not commit on how much weight VELA-2 efficacy carries.",
-   "risk": "The FDA treats VELA-2 as a failed second pivotal trial and refuses to file or issues a complete response because the package leans on a Phase 2, which the record says would cut HS value by half or more.",
+   "evidence": "VELA-1 met its main goal (17 points over placebo at Week 16, p<0.001). The identical VELA-2 missed its planned analysis (9 points, p=0.053) and reached 10 points (p=0.033) on a second one. MIRA, a Phase 2 of 234 patients, showed 29 points at Week 12 (p<0.001).",
+   "vsStandard": "No head-to-head trial. Across trials the response, about 35%, is close to Bimzelx's 33% and 36%.",
+   "mechanism": "Blocking IL-17A and IL-17F is proven in this disease by Bimzelx, which is approved. The open question is the package.",
+   "path": "Filed and accepted; FDA goal date 30 Sep 2027 on a standard review; no advisory committee planned.",
+   "risk": "The FDA does not accept a Phase 2 as the second proof and asks for another trial.",
    "provesIt": {
-    "event": "FDA approval decision on the HS BLA (about 29 Sep 2027 on standard review, about 29 May 2027 if Priority Review is granted); filing acceptance (2026-11-30) and the day-74 Priority Review notice (2026-12-14) come first.",
-    "date": "2027-09-29"
+    "event": "FDA decision in hidradenitis suppurativa",
+    "date": "2027-09-30"
    }
   },
   "ticker": "MLTX",
@@ -122541,10 +123442,10 @@ window.BT.companies = [
   "hq": "Zug, Switzerland",
   "website": "https://www.moonlaketx.com",
   "status": "independent",
-  "statusNote": "No acquisition, merger or tender offer found in the Q3 2026 10-Q, the EDGAR filing list (latest filing 2026.11.04), the stocktitan feed (latest item 2026.11.04), Finviz or stockanalysis.com. A 12 Jul 2026 Stocktwits piece on retail buyout speculation is not a deal signal. Listed on the Nasdaq Capital Market.",
+  "statusNote": "Independent. No merger, tender offer or strategic review was found in the EDGAR filing list to 25 Dec 2026. The latest 8-Ks are of 30 Nov (FDA acceptance), 8 Dec (a new director) and 15 Dec 2026 (FDA goal date).",
   "profile": "clinical_stage",
-  "oneLiner": "MoonLake is a clinical-stage, Cayman Islands-incorporated biotech developing sonelokimab, a trivalent IL-17A/IL-17F nanobody, for hidradenitis suppurativa, psoriatic arthritis and other IL-17 diseases.",
-  "whyOnList": "MoonLake submitted a US BLA for sonelokimab in hidradenitis suppurativa on 30 Sep 2026: filing acceptance is due by end of November 2026 and the PDUFA date and Priority Review decision by mid-December, followed by psoriatic arthritis data from IZAR-2 (Q1 2027) and IZAR-1 Week 52 (Q2 2027). At $13.22 the $1,125M market cap is 2.8x net cash of $398.5M and 43% below the 52-week high of $23.29, because the HS package includes a second Phase 3 trial (VELA-2) that missed its primary analysis.",
+  "oneLiner": "MoonLake is a clinical-stage company with one drug, sonelokimab, which blocks IL-17A and IL-17F. It is under FDA review in hidradenitis suppurativa and in Phase 3 in psoriatic arthritis and palmoplantar pustulosis.",
+  "whyOnList": "At $14.45 (24 Dec 2026 close) the market value is $1,229.8M. With $117.0M owed and $498.5M of cash the market pays $848.3M ($865.5M on diluted shares) for one drug. The model gives it $627.9M in hidradenitis suppurativa, $62.7M in psoriatic arthritis and $7.1M in palmoplantar pustulosis, for $12.50 a share (-13%). After overhead, other research, the cost of the launch and a likely share sale it is $9.18 (-36%). The FDA decides on hidradenitis by 30 Sep 2027.",
   "therapeuticAreas": [
    "Immunology",
    "Dermatology",
@@ -122556,223 +123457,171 @@ window.BT.companies = [
    "marketCapUSDm": 1230,
    "sharesBasicM": 85.107,
    "sharesDilutedM": 86.3,
-   "sharesNote": "Basic = 85,106,685 Class A shares on the 10-Q cover (1 Nov 2026); no Class B, Class C or preference shares are outstanding; 13.22 x 85.107 = $1,125.1M (Finviz and stockanalysis show 85.11M). Diluted adds 1.0M pre-funded warrants from the June 2026 offering ($0.0001 exercise price, no expiry; the 30 Sep share count equals the 30 Jun count plus the 1.5M over-allotment shares, so none were exercised) and about 0.2M net shares from in-the-money options by the treasury method (2.61M options at a weighted-average strike of $14.75, 0.48M exercisable at $14.89; the in-the-money slice is my estimate because the strike distribution was not read). 0.50M unvested restricted stock awards are assumed to be inside the basic count. No convertibles. Cash is the 30 Sep 2026 balance: the cover count on 1 Nov equals the 30 Sep count and no ATM shares were sold in Q3, so no post-quarter proceeds are added.",
+   "sharesNote": "Basic: 85,106,685 Class A shares on 1 Nov 2026 (10-Q cover), the same as at 30 Sep. The 497,942 unvested restricted shares are already in it: the year's share movements add up exactly only if they are counted when granted. Diluted 86.3M: plus 1.000M pre-funded warrants ($0.0001 strike) and 0.2M net for options. Options: 2,606,664 at an average $14.75. The 1,301,162 granted in 2026 at an average $12.50 give 0.18M by the treasury method at $14.45; the rest average about $17.0, and a few may be in the money, so 0.2M is used. The list of strike prices was not found. There are no convertible notes.",
    "cashUSDm": 498.5,
    "cashDate": "2026-09-30",
-   "debtUSDm": 100,
-   "debtNote": "Hercules Capital senior secured term loan: $75M Tranche 1 (March 2025) plus $25M Tranche 2 (February 2026), drawn at face $100.0M, matures 1 Apr 2030, interest the greater of prime + 1.45% or 8.45% (less 0.25% on BLA approval). A 6.95% end-of-term charge (about $7M) applies to Tranches 1 and 2 and is not included. Leases of $1.6M are excluded (stockanalysis total debt $101.6M). No convertible notes. In covenant compliance at 30 Sep 2026.",
-   "quarterlyOpexUSDm": 79.9,
-   "runwayGuidance": "Management expects cash runway to mid-2028 (Q3 2026 release, 4 Nov 2026); up to $400M more non-dilutive Hercules capital is available, subject to milestones and lender approval.",
+   "debtUSDm": 117,
+   "debtNote": "$117.0M: the Hercules loan at face value, $100.0M, due 1 Apr 2030 at 8.45% or more; and the $17.0M (EUR 15.0M) milestone owed to Merck KGaA for the FDA's acceptance, booked but not invoiced or paid at 30 Sep 2026, and counted here only. Left out: the loan's end charge of 6.95%, about $7M ($12.42 a share with it), and leases of $1.6M. A further $400M of loan is not cash: $50M needs both psoriatic arthritis trials to win and lapses by 15 Mar 2027, $100M needs FDA approval in hidradenitis and lapses by 15 Dec 2027, and $250M is at the lenders' discretion.",
+   "quarterlyOpexUSDm": 62.9,
+   "runwayGuidance": "4 Nov 2026: the company \"expects to have a cash runway to mid-2028\"; its June prospectus says the plan includes the costs of a 2027 US launch in hidradenitis. Q3 operating costs were $79.9M, or $62.9M without the $17.0M milestone. On my schedule, with a launch, the cash runs out in about March 2028.",
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 30.29,
-   "analystRatingSummary": "12 Buy (11 Strong Buy, 1 Buy), 2 Hold, 2 Strong Sell; mean target $30.29, median $30, range $6 to $57 per stockanalysis.com (S&P Global), 16 analysts, updated 16 Nov 2026. Finviz shows a $32 mean from 11 analysts.",
+   "analystRatingSummary": "Data site, not a primary source (updated 16 Nov 2026): mean target $30.29, median $30, range $6 to $57, sixteen analysts.",
    "week52High": 23.29,
    "week52Low": 9.46
   },
   "valuation": {
    "discountRatePct": 12,
    "otherAssetsUSDm": 0,
-   "otherAssetsNote": "None. No royalty interests, listed stakes or priority review vouchers."
+   "otherAssetsNote": "None. No royalty interests, stakes or vouchers. Tax losses are not valued: the filings carry a full allowance against them, and Swiss losses lapse after seven years. With losses in every year an effective tax rate means nothing yet; the engine taxes profit at 21%."
   },
   "thesis": {
    "bull": [
-    "The FDA accepts the HS BLA, then grants Priority Review (PDUFA near 29 May 2027 instead of near 29 Sep 2027) and approves on VELA-1, MIRA and the adolescent trial, as the FDA said in January and April 2026 that MIRA can help establish substantial evidence.",
-    "The label cites MIRA (about 43% HiSCR75, 29 points over placebo at Week 12) and VELA Week 52 response rates (67.2% HiSCR75, as observed), and sonelokimab takes share in a market where UCB's Bimzelx earned about EUR 504M from HS in H1 2026 (about EUR 1bn annualised).",
-    "IZAR-2 (Q1 2027) and IZAR-1 Week 52 (Q2 2027) confirm psoriatic arthritis efficacy against placebo, opening a second indication of about $500M peak sales.",
-    "Cash of $498.5M plus Hercules tranches funds the company to mid-2028, so a raise can follow approval at a higher price.",
-    "At $13.22 the market pays about $727M of enterprise value for one filed indication and one Phase 3 indication on a validated mechanism."
+    "The FDA has accepted the application, plans no advisory committee and, by the company's account, needs no further hidradenitis trial.",
+    "VELA-1 and MIRA were both clearly positive, and in VELA-2 the drug did as well as in VELA-1; it was the placebo group that did better.",
+    "The target is proven: Bimzelx, which blocks the same two proteins, sold about EUR 504M in hidradenitis in the first half of 2026.",
+    "IZAR-2, due in Q1 2027, could open a second large disease.",
+    "Cash of $498.5M reaches past the FDA decision."
    ],
    "bear": [
-    "The BLA rests on one clean pivotal win (VELA-1) plus a Phase 2 trial (MIRA): VELA-2 missed its composite primary analysis (+9 points, p=0.053) and passed only under the treatment-policy analysis (+10 points, p=0.033), and the FDA has not said how much weight VELA-2 carries.",
-    "HS is crowded: Humira, Cosentyx and Bimzelx are approved, Incyte's oral povorcitinib won EU approval on 16 Nov 2026 with US approval expected Q1 2027, and AbbVie and Novartis have Phase 3 programs; Bimzelx has a multi-year real-world lead.",
-    "Placebo-controlled PsA comparisons for IZAR-1 stay blinded until the Phase 3 program completes, so the market cannot size the PsA effect, and PsA is a very crowded class.",
-    "The company burns $62-80M a quarter, will spend more at launch, and has a $300M ATM against a $1.1bn market cap, so approval may be followed by a raise of 20% or more.",
-    "Merck KGaA royalties (low to mid teens of net sales) and up to EUR 299.6M of milestones cut the share of sales that reaches shareholders."
+    "One of the two Phase 3 trials missed its planned analysis, so the filing leans on a Phase 2.",
+    "Bimzelx has the same targets, similar results across trials and three years' start.",
+    "Four other drugs from Incyte, AbbVie and Novartis have reported Phase 3 results in the same disease.",
+    "The company says its first psoriatic arthritis trial met all its goals, but has published no placebo figure.",
+    "The launch probably needs about $270M of new shares, and Merck KGaA takes a royalty and up to EUR 299.6M of milestones."
    ],
-   "keyDebate": "Will the FDA approve sonelokimab for HS on a package that includes one trial that missed its primary analysis, and if so, can a late, smaller company win share against Bimzelx?"
+   "keyDebate": "Will the FDA accept one Phase 3 and one Phase 2 as proof, and, if it does, how many patients will take a second IL-17A/F blocker? The price fits odds of about 86% before costs, against the 70% used here; after costs even a certain approval gives $12.47."
   },
   "catalysts": [
    {
-    "date": "2026-11-30",
-    "windowEnd": "2026-11-30",
-    "dateLabel": "Nov 2026",
-    "certainty": "guided",
-    "event": "Enrolment start in the Phase 3 NOVA trial of sonelokimab in palmoplantar pustulosis (n=372, Fast Track; ClinicalTrials.gov shows not yet recruiting).",
-    "assetId": null,
-    "type": "Other",
-    "importance": "low",
-    "posPct": 90,
-    "winLooksLike": "First patients enrolled on schedule; the program sits outside the 2028 valuation window (primary completion Apr 2029).",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
-   },
-   {
     "date": "2027-02-15",
     "windowEnd": "2027-03-31",
-    "dateLabel": "Q1 2027",
+    "dateLabel": "Q1 2027 (guided)",
     "certainty": "guided",
-    "event": "IZAR-2 Week 16 topline in anti-TNF-inadequate-responder psoriatic arthritis (n=600, placebo-controlled, risankizumab reference arm; ClinicalTrials.gov primary completion 4 Jan 2027). Unblinding follows a predefined protocol, and the company has not said how much placebo-adjusted detail it will release.",
+    "event": "IZAR-2 Week 16 result in psoriatic arthritis after anti-TNF drugs (600 patients, placebo and risankizumab arms). How much of the comparison will be shown has not been said.",
     "assetId": "sonelokimab-psoriatic-arthritis",
     "type": "Phase 3 readout",
     "importance": "high",
-    "posPct": 80,
-    "winLooksLike": "ACR50 at Week 16 beats placebo by a clinically meaningful margin (about 20 points or more) with a rate at or near the risankizumab arm. A result after 15 Mar 2027 would miss the Hercules Tranche 3 deadline ($50M, also needs positive IZAR-1).",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    "posPct": 82,
+    "winLooksLike": "A clear gap over placebo in ACR50, with the figures published, and a rate near the risankizumab arm. A result after 15 Mar 2027 comes too late for the $50M loan tranche tied to it.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    },
    {
     "date": "2027-02-15",
     "windowEnd": "2027-03-31",
-    "dateLabel": "Early 2027",
+    "dateLabel": "Q1 2027 (expected by Incyte)",
+    "certainty": "estimated",
+    "event": "Rival: US decision on Incyte's povorcitinib pill in hidradenitis",
+    "assetId": "sonelokimab-hidradenitis-suppurativa",
+    "type": "Competitor",
+    "importance": "medium",
+    "posPct": 90,
+    "winLooksLike": "For MoonLake, a label that keeps the pill for use after other drugs, as in Europe.",
+    "sourceUrl": "https://finviz.com/news/423577/povofortay-povorcitinib-approved-in-europe-as-the-first-once-daily-oral-treatment-for-adults-with-moderate-to-severe-hidradenitis-suppurativa"
+   },
+   {
+    "date": "2027-02-15",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "Early 2027 (guided)",
     "certainty": "guided",
-    "event": "P-OLARIS Phase 2 results in psoriatic arthritis (company also lists axial spondyloarthritis; design and size not disclosed).",
+    "event": "P-OLARIS imaging study in about 20 psoriatic and 10 axial arthritis patients",
     "assetId": "sonelokimab-psoriatic-arthritis",
     "type": "Phase 2 readout",
     "importance": "low",
     "posPct": 80,
-    "winLooksLike": "Clinical and imaging response consistent with the S-OLARIS axSpA study (81% ASAS40 at Week 12 in 26 patients, no control arm reported).",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    "winLooksLike": "Less inflammation on scans at Week 12.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000013/moonlake-pressreleasexq320.htm"
    },
    {
     "date": "2027-03-15",
     "windowEnd": "2027-03-31",
-    "dateLabel": "Q1 2027",
+    "dateLabel": "Q1 2027 (guided)",
     "certainty": "guided",
-    "event": "VELA-TEEN (adolescent HS, n=35) final results presented at a scientific meeting. The company expects trial completion in Q4 2026; ClinicalTrials.gov already lists it completed on 28 Sep 2026.",
+    "event": "VELA-TEEN final results at a scientific meeting (35 patients aged 12 to 17)",
     "assetId": "sonelokimab-hidradenitis-suppurativa",
     "type": "Phase 3 readout",
     "importance": "low",
     "posPct": 90,
-    "winLooksLike": "Adolescent HiSCR75 and pharmacokinetics consistent with the interim (about 68% HiSCR75 at Week 24, n=22) and no new safety signal.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    "winLooksLike": "Drug levels like those in adults, response like the interim (about 68% at Week 24, 22 patients) and no new safety finding. No control group.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    },
    {
     "date": "2027-03-31",
     "windowEnd": "2027-06-30",
-    "dateLabel": "H1 2027",
+    "dateLabel": "First half of 2027 (guided)",
     "certainty": "guided",
-    "event": "FDA mid-cycle review communication for the HS BLA.",
+    "event": "FDA mid-cycle review of the hidradenitis application",
     "assetId": "sonelokimab-hidradenitis-suppurativa",
     "type": "Regulatory submission",
-    "importance": "low",
-    "posPct": 85,
-    "winLooksLike": "No major deficiencies raised and no advisory committee planned.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    "importance": "medium",
+    "posPct": 80,
+    "winLooksLike": "No major gap raised and still no advisory committee.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    },
    {
     "date": "2027-05-15",
     "windowEnd": "2027-06-30",
-    "dateLabel": "Q2 2027",
+    "dateLabel": "Q2 2027 (guided)",
     "certainty": "guided",
-    "event": "IZAR-1 Week 52 topline (n=960, biologic-naive PsA), including radiographic progression. In August the company said placebo comparisons stay blinded until the Phase 3 program completes, so how much placebo-controlled detail appears is unclear.",
+    "event": "IZAR-1 Week 52 result",
     "assetId": "sonelokimab-psoriatic-arthritis",
     "type": "Phase 3 readout",
     "importance": "high",
     "posPct": 85,
-    "winLooksLike": "Durable response at Week 52, a placebo-adjusted ACR50 of about 20 points or more if disclosed, and no radiographic progression signal against the class.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    "winLooksLike": "Response holds, and the Week 16 placebo comparison is shown at last.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    },
    {
     "date": "2027-09-30",
     "windowEnd": "2027-09-30",
-    "dateLabel": "30 Sep 2027 (PDUFA goal date, set 15 Dec 2026)",
+    "dateLabel": "30 Sep 2027 (FDA goal date)",
     "certainty": "fixed",
-    "event": "FDA approval decision on the sonelokimab HS BLA (adults and adolescents 12 and older); PDUFA goal date 30 Sep 2027, a standard-review timeline.",
+    "event": "FDA decision on sonelokimab in hidradenitis suppurativa, age 12 and over",
     "assetId": "sonelokimab-hidradenitis-suppurativa",
     "type": "FDA decision",
     "importance": "high",
-    "posPct": 65,
-    "winLooksLike": "Approval for moderate-to-severe HS in patients 12 and older with a label citing MIRA and VELA response rates and no restrictive warnings.",
+    "posPct": 70,
+    "winLooksLike": "Approval as a first-line option with no boxed warning and MIRA's results on the label.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonlake.htm"
    },
    {
     "date": "2027-10-01",
     "windowEnd": "2027-12-31",
-    "dateLabel": "H2 2027",
+    "dateLabel": "Second half of 2027 (guided)",
     "certainty": "guided",
-    "event": "US commercial launch of sonelokimab in HS, if approved; also triggers a first-commercial-sale milestone to Merck KGaA.",
+    "event": "US launch in hidradenitis, if approved; a milestone to Merck KGaA falls due on the first sale",
     "assetId": "sonelokimab-hidradenitis-suppurativa",
     "type": "Launch",
     "importance": "medium",
-    "posPct": 65,
-    "winLooksLike": "Launch within a quarter of approval with broad payer coverage and a Hercules Tranche 5 draw (up to $100M, available for 60 days after approval, no later than 15 Dec 2027).",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    "posPct": 70,
+    "winLooksLike": "On sale within weeks, and the $100M loan tranche drawn before it lapses on 15 Dec 2027.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    },
    {
     "date": "2027-10-01",
     "windowEnd": "2027-12-31",
-    "dateLabel": "H2 2027",
+    "dateLabel": "Second half of 2027 (guided)",
     "certainty": "guided",
-    "event": "VELA open-label extension Year 1 data in HS.",
+    "event": "One-year data from the VELA extension study",
     "assetId": "sonelokimab-hidradenitis-suppurativa",
     "type": "Phase 3 readout",
     "importance": "low",
     "posPct": 85,
-    "winLooksLike": "Response maintained through two years with no new safety signal.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+    "winLooksLike": "Response holds with no new safety finding.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    },
    {
     "date": "2027-11-15",
     "windowEnd": "2027-12-31",
-    "dateLabel": "Q4 2027",
+    "dateLabel": "Q4 2027 (guided)",
     "certainty": "guided",
-    "event": "IZAR-2 Week 52 results in anti-TNF-inadequate-responder PsA (ClinicalTrials.gov completion 13 Sep 2027).",
+    "event": "IZAR-2 Week 52 result",
     "assetId": "sonelokimab-psoriatic-arthritis",
     "type": "Phase 3 readout",
     "importance": "medium",
-    "posPct": 85,
-    "winLooksLike": "Response durable through Week 52 and at least comparable to the risankizumab reference arm.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
-   },
-   {
-    "date": "2028-02-15",
-    "windowEnd": "2028-03-31",
-    "dateLabel": "Q1 2028",
-    "certainty": "estimated",
-    "event": "Submission of the PsA application (supplement to the HS BLA if approved) after both IZAR Week 52 datasets. The company has not guided a filing date; this is my inference.",
-    "assetId": "sonelokimab-psoriatic-arthritis",
-    "type": "Regulatory submission",
-    "importance": "medium",
-    "posPct": 85,
-    "winLooksLike": "Filing completed on IZAR-1 and IZAR-2 with an adequate safety database, pointing to approval around early 2029.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
-   },
-   {
-    "date": "2028-02-25",
-    "windowEnd": "2028-03-10",
-    "dateLabel": "Late Feb to early Mar 2028 (Q4 2027 results)",
-    "certainty": "estimated",
-    "event": "First reported US HS product sales (Q4 2027 results, assuming launch in Q4 2027). My inference from launch guidance and the 2025 results date (22 Feb 2026).",
-    "assetId": "sonelokimab-hidradenitis-suppurativa",
-    "type": "Commercial update",
-    "importance": "medium",
-    "posPct": 60,
-    "winLooksLike": "Q4 2027 net sales at or above the pace implied by stockanalysis consensus of $18.9M for full-year 2027, with early payer coverage and prescriber uptake versus the Bimzelx HS launch.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-its-phase-2-eaxsttgwf928.html"
-   },
-   {
-    "date": "2028-05-01",
-    "windowEnd": "2028-05-31",
-    "dateLabel": "Q2 2028",
-    "certainty": "estimated",
-    "event": "FDA filing acceptance of the PsA application, about 60 days after the estimated Q1 2028 submission. My inference.",
-    "assetId": "sonelokimab-psoriatic-arthritis",
-    "type": "Regulatory submission",
-    "importance": "low",
-    "posPct": 90,
-    "winLooksLike": "Application accepted with a standard review clock and no refuse-to-file letter.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
-   },
-   {
-    "date": "2028-05-12",
-    "windowEnd": "2028-05-31",
-    "dateLabel": "Q1 2028 results, May 2028",
-    "certainty": "estimated",
-    "event": "Second reported quarter of US HS sales (Q1 2028 results; Q1 2026 results came out 10 May 2026). My inference.",
-    "assetId": "sonelokimab-hidradenitis-suppurativa",
-    "type": "Commercial update",
-    "importance": "low",
-    "posPct": 60,
-    "winLooksLike": "Sequential sales growth and a prescriber ramp at or above the early Bimzelx HS curve.",
-    "sourceUrl": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-positive-outcome-from-its-1ivg111lr8us.html"
+    "posPct": 80,
+    "winLooksLike": "Response holds and is no worse than the risankizumab arm.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    }
   ],
   "assets": [
@@ -122784,117 +123633,163 @@ window.BT.companies = [
     "indication": "Moderate-to-severe hidradenitis suppurativa (adults and adolescents 12+)",
     "modality": "antibody",
     "target": "IL-17A and IL-17F (also binds albumin)",
-    "mechanism": "Trivalent nanobody that blocks IL-17A and IL-17F and binds albumin for tissue penetration and a longer half-life.",
+    "mechanism": "A small three-part antibody fragment (Nanobody) that blocks IL-17A and IL-17F, the same pair as Bimzelx, and binds albumin so that it lasts longer in the body.",
     "stage": "Filed",
-    "stageDetail": "BLA submitted 30 Sep 2026 and accepted for substantive review after the 60-day period (8-K, 30 Nov 2026); PDUFA goal date 30 Sep 2027 (8-K, 15 Dec 2026), twelve months from submission, which is the standard-review timeline; mid-cycle review H1 2027, US launch H2 2027 if approved.",
-    "designations": "Priority Review was requested; the goal date set (30 Sep 2027) follows the standard timeline. Fast Track granted for palmoplantar pustulosis only (2 Feb 2026), not HS.",
-    "rights": "MoonLake holds worldwide rights under a sublicense from Merck KGaA (MHKDG), whose license comes from Ablynx; it owes Merck KGaA low-to-mid-teen percent royalties on net sales and up to EUR 299.6M of milestones (EUR 15.0M for BLA acceptance already accrued).",
+    "stageDetail": "US application submitted 30 Sep 2026 and accepted (8-K of 30 Nov 2026). FDA goal date 30 Sep 2027 for adults and patients aged 12 and over; standard review, no advisory committee planned, mid-cycle review in the first half of 2027. Priority review had been asked for and was not given. No European application or filing date was found.",
+    "designations": "None found for this use. Fast Track is for palmoplantar pustulosis only.",
+    "rights": "MoonLake holds worldwide rights under a licence from Merck KGaA (29 Apr 2021), itself partly under a licence from Ablynx (Sanofi), and a non-exclusive manufacturing licence from RCT. It owes a low to mid-teens percent royalty on net sales, both licences combined, and up to EUR 299.6M ($339.4M) of further milestones. EUR 15.0M ($17.0M) of that was booked for the FDA's acceptance and unpaid at 30 Sep 2026.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 42,
-     "note": "Wholly owned but royalty-burdened. Per 100 of worldwide sales: COGS 10, Merck KGaA royalty about 13 (low to mid teens), SG&A 25, R&D and medical 7, sales-threshold milestone amortisation about 3 = 58 of cost, so 42% pre-tax operating margin. The 40-55 benchmark for a large-salesforce specialty biologic applies before the royalty; the draft's 45% sat above that range once royalty is deducted."
+     "netMarginPct": 38,
+     "note": "My estimate: 38, set by the second check (the first draft kept 42 on all sales, as the old record did). In the US, per 100 of sales: making the drug 10; royalties 11; selling 28, which from late 2029 must also carry the overhead (about $196M a year on $700M; a US team of about 150 is planned for launch); medical work and long-term studies 6; milestones 3. That is 58 of cost, so 42 is kept. Outside the US, 18% of sales, about 20 is kept: no filing, partner or sales force has been announced there, a partner or distributors would keep most of the selling margin, and the royalty and milestones are owed on those sales too (on such sales the tracker's Avalo record keeps about 30 and its Spyre record 20, as a royalty from a licensee). 0.82 x 42 + 0.18 x 20 = 38. Royalties: I take 13% while the Merck KGaA royalty runs. It ends in each country at the later of ten years from first sale or the last licensed patent, so about late 2037 in the US; after that I keep 3% for RCT and for later countries, whose terms are not disclosed. Weighted by the present value of sales that is 10.6%, entered as 11. Milestones: the amounts by trigger are not disclosed. After the EUR 15.0M already booked, about EUR 284.6M is left (my reading). I assume EUR 20M on the first US sale, EUR 30M on European and Japanese filings and first sales, and EUR 100M of the sales milestones by about 2033: present value $99M against $3,566M of sales, 2.8%, entered as 3. They sit in the margin so that they are owed only if the drug is approved. At a margin of 34%: $11.60 and $8.33 after costs; at the first draft's 42%: $13.41 and $10.04."
     },
-    "peakSalesUSDm": 1200,
-    "peakSalesBasis": "Third-party summary of the 22 Jun 2026 Investor Day (Quartr, AI-generated) cites an HS market of $10-15bn by 2035 and net price above $100,000 a year; I assume about 10% share including adolescents. Cross-check: Bimzelx HS was 33% of UCB's EUR 1,528M H1 2026 Bimzelx sales, about EUR 504M or EUR 1bn annualised. A Visible Alpha consensus of $1.3bn HS peak (S&P Global, Oct 2025) appeared only in a search snippet and the page returned 403, so it is unverified. stockanalysis shows 2027 consensus revenue of $18.9M.",
+    "peakSalesUSDm": 850,
+    "peakSalesBasis": "My estimate, worldwide, $850M; the second check kept it. US $700M: 100,000 patient-years on advanced drugs in the mid-2030s x 14% x $50,000 net = 14,000 patients. Pool: the tracker's Incyte record takes 150,000 Americans with moderate to severe disease, 50,000 to 75,000 on advanced drugs now and 90,000 by 2033; I carry that on by one to two years, level with the Spyre and Avalo records. The company's June 2026 slides count about 2.9 million US patients diagnosed and treated, 3% of them on a biologic today (about 87,000 people in a year, which is fewer patient-years because many stop) and more than 200,000 in 2035; I take half the company's 2035 figure. Share: Bimzelx blocks the same two proteins, has been sold in this disease since late 2024, has a reported 45% of patients starting or switching (worldwide, press) and has not been beaten head to head. Across trials the two look alike (about 35% reaching the main goal here, 33% and 36% there), so nothing measured pulls patients away from it. Cosentyx, Humira and its copies are sold; povorcitinib is due in 2027 and Rinvoq and lutikizumab after it. I give sonelokimab 14%, more than Incyte's pill (9%) and Oruka's later IL-17 drug (12%), because its response is stronger than the pill's and it arrives years before Oruka's. Price: $50,000 net for a patient-year, the Spyre and Avalo figure. No net price is published for any drug in this disease, so the second check set it against four pieces of evidence. (1) List price: Bimzelx at the hidradenitis dose costs $217,000 a year, twice its psoriasis dose (the company's slides). (2) What Medicare will pay for an older IL-17 drug: the negotiated price of Cosentyx from 2028 is $2,600 against a list price of $7,835, 67% less, which I read as the price of a 30-day supply (CMS, November 2026, read in a press list). That is about $32,000 a year at the usual monthly dose and up to twice that when it is given every two weeks, as it can be in this disease; the same 67% off Bimzelx's hidradenitis list price would be about $72,000 for a year with no dose missed. (3) What UCB collects: EUR 1,528M of Bimzelx sales in the first half of 2026 over more than 135,000 patients treated is about EUR 22,600 a patient a year, all uses and countries together, and hidradenitis patients take twice the dose. (4) The company's own slides: a US market of $10B or more in 2035 on more than 200,000 patients, about $50,000 each ($75,000 at $15B). So the evidence runs from about $32,000 to about $72,000, and $50,000 lies inside it; it is the least certain large input, good to perhaps $15,000 either way. The \"above $100,000\" in a machine-written summary of the investor day was not found in the slides, and the company's larger market comes from twice the patients, not from a higher price. With the other inputs unchanged the model value reaches the share price at a net price of about $64,000 and the value after costs at about $93,000. 100,000 patient-years at $50,000 is $5B, in line with UCB's view that the market could reach $5B by 2030 (press). Outside the US $150M, because no filing date or partner was found. Yardstick: Bimzelx sold about EUR 504M in hidradenitis in the first half of 2026 (33% of EUR 1,528M). The old record had $1,200M, 10% of a $10B to $15B market. At $1,200M, which is also what 150,000 patient-years would give: $16.04 and $12.35 after costs. At $40,000 net $11.09 and $7.85; $60,000 $13.92 and $10.53; $70,000 $15.34 and $11.77. At a 9% US share $9.98 and $6.81; at 18% $14.53 and $11.10.",
     "currentAnnualSalesUSDm": null,
     "launchYear": 2027.8,
     "yearsToPeak": 6,
-    "loeYear": 2039.6,
-    "loeBasis": "12 years of US biologic exclusivity from first licensure (assumed approval May-Sep 2027). Composition patents (US 10,017,568; 10,829,552; 11,773,159) run to May 2032 before any extension; pending families would expire 2043-44 if issued. Regulatory exclusivity is the later date.",
+    "loeYear": 2039.75,
+    "loeBasis": "Twelve years of US biologic exclusivity from an approval on 30 Sep 2027 end on 30 Sep 2039 (2039.75). The company says the drug should qualify; that is its belief, not a grant. The three listed US patents run to May 2032 and one could be extended to May 2037 at most, so they end first. The company's own later applications would last to 2043 or 2044 if granted and are not counted. Medicare price negotiation can set a price for a biologic about thirteen years after licensing at the earliest, which is after this date (my reading of the law).",
     "remainingDevCostUSDm": 120,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 93,
-     "approvalPct": 65,
+     "nextCatalystPct": 70,
+     "approvalPct": 70,
      "baseRatePct": 90,
-     "rationale": "Filed-to-approval base rate is about 90%; a filed package with a contested dataset runs 40-70%. I use 65% because the BLA relies on one clean pivotal trial (VELA-1, +17 points HiSCR75, p<0.001), a second that missed its composite primary (VELA-2, +9 points, p=0.053; +10 points, p=0.033 on treatment policy) and a Phase 2 (MIRA, +29 points). The FDA said in Jan 2026 that no new trials are needed and confirmed at the 1 Apr 2026 pre-BLA meeting that MIRA can support substantial evidence, but did not commit on VELA-2 efficacy. Analyst views span 53% (Visible Alpha, Oct 2025, unverified) to 70% (H.C. Wainwright, Sep 2026). 93% is the probability of filing acceptance, the next event."
+     "rationale": "Base rate for a filed drug about 90%. I take off 20 points. Fifteen are for the package. Two identical Phase 3 trials were run and only VELA-1 met its planned main analysis (17 points over placebo, p<0.001). VELA-2 gave 9 points, p=0.053, a miss. A second analysis, which counts patients whatever other treatment they took, gave 10 points and p=0.033, but it was not the one the trial was to be judged on. It also shows why VELA-2 fell short: the drug did as well as in VELA-1 (35.9% and 34.8%), but more placebo patients improved (25.6% against 17.5%). So the second leg is MIRA, a Phase 2 of 234 patients (29 points, p<0.001). Five are for what cannot be seen: the FDA's view is known only from the company, priority review was not given, and it is a first product made by contract plants. For: by the company's account the FDA said in January 2026 that no new trial is needed, confirmed in April that MIRA can be a key part of the proof, and plans no advisory committee; the target is proven in this disease; no bowel disease, suicidal thoughts or major heart events were seen to Week 16. The FDA also refused laboratory evidence as the second leg and wants VELA-2 for safety in any case. The old record's 65% was set before acceptance, which it put at 93%; passing that step alone makes it 70%. Analyst odds found: 53% (October 2025, not confirmed) and 70% (September 2026, press). The second check kept 70%: it lies between two of the tracker's other filed drugs, Monopar's with a question over its data (55%) and Incyte's pill in this disease with two winning trials (90%). At 60%: $11.28 and $8.03 after costs; 80%: $13.73 and $10.35; 90%: $14.96 and $11.46; certain: $16.19 and $12.47; refused: $3.91 and $1.60."
     },
     "clinical": {
-     "keyTrial": "VELA-1 (NCT06411379, n=418) and VELA-2 (NCT06411899, n=422): identical Phase 3, global, randomized, double-blind, placebo-controlled, sonelokimab 120 mg SC vs placebo, primary endpoint HiSCR75 at Week 16; supported by MIRA (NCT05322473, Phase 2, n=234, adalimumab reference arm) and VELA-TEEN (NCT06768671, open-label adolescents, n=35).",
-     "efficacy": "Week 16: VELA-1 HiSCR75 35% vs placebo +17 points (p<0.001); VELA-2 +9 points on the composite primary analysis (p=0.053, missed) and +10 points under the treatment-policy analysis (36% on drug, p=0.033). MIRA Week 12: HiSCR75 43%, 29 points over placebo (p<0.001). Week 52 pooled, as observed (n=396): HiSCR75 67.2%, HiSCR100 33.1%, IHS4-100 26.0%. Adolescents (interim Week 24, n=22): about 68% HiSCR75.",
-     "safety": "Company reports no new safety signals through Week 52 and discontinuation at the low end of other pivotal HS trials, but its releases give no adverse event or discontinuation percentages. IL-17 class risks to watch: candidiasis, infections and inflammatory bowel disease. No clinical hold found.",
-     "evidenceGaps": "VELA-2 missed its primary analysis; Week 52 data are as-observed and not placebo-controlled; no head-to-head against Bimzelx (the company's cross-trial claim of about 10% more responders names no comparator); full adverse event rates not public; the FDA has not said how much weight VELA-2 efficacy carries."
+     "keyTrial": "VELA-1 (NCT06411379, 418 patients) and VELA-2 (NCT06411899, 422): identical, placebo-controlled, 120 mg under the skin, main goal HiSCR75 (three quarters fewer inflamed lumps) at Week 16. MIRA (NCT05322473, Phase 2, 234). VELA-TEEN (NCT06768671, 35 patients aged 12 to 17, open-label with no control group; its main goals are drug levels and safety, not response).",
+     "efficacy": "Week 16, treatment-policy analysis, drug v placebo: VELA-1 34.8% v 17.5% (p<0.001); VELA-2 35.9% v 25.6% (p=0.033); together 35.4% v 21.6% (p<0.001). On the planned main analysis: +17 points (p<0.001) and +9 points (p=0.053, missed). MIRA, Week 12: 43%, 29 points over placebo (p<0.001). Week 52, 396 patients, no placebo group and dropouts left out: 67.2%. Adolescents, Week 24, 22 patients: about 68%.",
+     "safety": "To Week 16, drug (559) v placebo (279): oral thrush 7.3% v 0.4%; serious events 2.5% v 1.8%; stopping for side effects 2.9% v 1.4%; no inflammatory bowel disease, suicidal thoughts or major heart events in either group.",
+     "evidenceGaps": "FDA minutes; how the FDA will weigh VELA-2; any trial against Bimzelx; a placebo comparison beyond Week 16; price; cost of goods; a European filing plan; milestone amounts by trigger."
     },
-    "nextCatalyst": "Mid-cycle review H1 2027, then the FDA approval decision by the PDUFA goal date of 30 Sep 2027.",
-    "competition": "Humira, Cosentyx (label covers ages 12+) and Bimzelx are approved in HS; Bimzelx took about EUR 504M in HS in H1 2026. Incyte's oral povorcitinib won EU approval on 16 Nov 2026 with US approval expected Q1 2027. AbbVie's lutikizumab Phase 3 (primary completion Dec 2026) and Novartis's remibrutinib Phase 3 (mid-2027) are next; upadacitinib Phase 3 completes 2028. Sonelokimab's cross-trial Week 52 response rates look competitive, but placebo response and the VELA-2 miss weaken the comparison.",
+    "nextCatalyst": "Mid-cycle review in the first half of 2027, then the FDA decision, goal date 30 Sep 2027.",
+    "competition": "Bimzelx (HiSCR75 33% v 18% and 36% v 16%, search summary), Cosentyx and Humira with its copies are approved. Povorcitinib (Incyte, pill): approved in the EU in November 2026 for use after an anti-TNF drug, US decision expected in Q1 2027. Rinvoq (AbbVie, pill): Phase 3 met on 14 Dec 2026 in patients who had failed biologics, 32.8% v 16.5%. Lutikizumab (AbbVie): Phase 3 met on 22 Oct 2026, 31.4% v 23.4%, filings planned for the second half of 2027. Remibrutinib (Novartis): one trial met and one missed. All comparisons are across separate trials.",
     "categoryId": null,
     "categoryName": "Hidradenitis suppurativa: biologics and oral systemics",
     "risks": [
-     "FDA refuses to file or issues a complete response because VELA-2 missed and the package leans on a Phase 2",
-     "Standard review (base case about 29 Sep 2027) pushes launch to Q4 2027",
-     "Crowded HS market with Bimzelx entrenched and povorcitinib launching in the US in 2027",
-     "Royalty and milestone burden to Merck KGaA limits margin"
+     "The FDA does not accept a Phase 2 trial as the second proof and asks for another Phase 3",
+     "Bimzelx, with the same targets and three years' start, keeps the patients",
+     "Health plans prefer one IL-17 drug and force the net price down",
+     "Pills and AbbVie's two drugs arrive at about the same time",
+     "Royalties and milestones owed to Merck KGaA"
     ],
     "sources": [
      {
-      "name": "MoonLake Q3 2026 results and business update (stocktitan copy of press release)",
-      "date": "2026.11.04",
-      "url": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+      "name": "MoonLake 8-K: FDA goal date 30 Sep 2027",
+      "date": "2026.12.15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonlake.htm"
      },
      {
-      "name": "MoonLake Week 52 VELA results (stocktitan; Finviz lists a 17 Jun headline)",
-      "date": "2026.06.21",
-      "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-week-52-results-of-sonelokimab-from-its-phase-3-920c4wwo2p9h.html"
+      "name": "MoonLake release of 15 Dec 2026 (standard review, basis of the application, NOVA, calendar)",
+      "date": "2026.12.15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
      },
      {
-      "name": "MoonLake final pre-BLA FDA meeting and Q1 2026 results",
+      "name": "MoonLake 8-K: FDA accepts the application",
+      "date": "2026.11.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026124907/ea0313962-8k_moonlake.htm"
+     },
+     {
+      "name": "MoonLake release: VELA Week 16 results (BioSpace copy)",
+      "date": "2025.09.28",
+      "url": "https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab"
+     },
+     {
+      "name": "MoonLake release: FDA Type B meeting (Finviz copy)",
+      "date": "2026.01",
+      "url": "https://finviz.com/news/270543/moonlake-immunotherapeutics-announces-positive-outcome-from-type-b-meeting-with-us-fda-and-announces-investor-day"
+     },
+     {
+      "name": "MoonLake release: pre-BLA meeting and Q1 2026 results (StockTitan copy)",
       "date": "2026.05.10",
       "url": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-positive-outcome-from-its-1ivg111lr8us.html"
      },
      {
-      "name": "MoonLake Type B FDA meeting outcome (VELA-2 treatment-policy result)",
-      "date": "2026.01.08",
-      "url": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-positive-outcome-from-type-b-rs5fp7nl4eqi.html"
+      "name": "MoonLake release: VELA Week 52 results (StockTitan copy)",
+      "date": "2026.06.21",
+      "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-week-52-results-of-sonelokimab-from-its-phase-3-920c4wwo2p9h.html"
      },
      {
-      "name": "MoonLake Week 40 VELA results (AAD 2026)",
-      "date": "2026.03.28",
-      "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-week-40-results-from-its-phase-3-clinical-trials-wnp0kyzz40o7.html"
+      "name": "MoonLake 10-Q for the quarter to 30 Sep 2026 (cash, shares, loan, costs, licence)",
+      "date": "2026.11.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000015/mnlk-20260930.htm"
      },
      {
-      "name": "Form 10-K for 2025 (patents, Merck KGaA license terms)",
+      "name": "MoonLake 10-K for 2025 (patents, licence, suppliers)",
       "date": "2026.02.25",
       "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm"
      },
      {
-      "name": "ClinicalTrials.gov sonelokimab studies",
-      "date": "2026.11.26",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sonelokimab&pageSize=30"
+      "name": "MoonLake 10-K for 2022 (milestone triggers)",
+      "date": "2023",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158623000007/mnlk-20221231.htm"
      },
      {
-      "name": "ClinicalTrials.gov Phase 3 HS programs (competitors)",
-      "date": "2026.11.26",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hidradenitis+suppurativa&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION&query.term=AREA[Phase]PHASE3&pageSize=50"
+      "name": "MoonLake investor day slides (US market size in 2035)",
+      "date": "2026.06.22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026070362/ea029539901ex99-2.htm"
      },
      {
-      "name": "UCB half-year 2026 report (Bimzelx sales, HS share)",
+      "name": "UCB half-year 2026 results (Bimzelx sales by use)",
       "date": "2026.07.30",
       "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
      },
      {
-      "name": "Incyte news feed (povorcitinib EU approval, US expected Q1 2027)",
+      "name": "Fierce Pharma: Bimzelx share and UCB's view of the hidradenitis market (read as a search summary)",
+      "date": "2026",
+      "url": "https://www.fiercepharma.com/pharma/ucbs-fast-growing-powerhouse-bimzelx-crosses-blockbuster-sales-threshold-back-heavy-hitting"
+     },
+     {
+      "name": "CMS release: negotiated Medicare prices for 13 drugs from 2028 (the price list itself is a PDF and was not opened)",
+      "date": "2026.11.23",
+      "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+     },
+     {
+      "name": "Newsweek: list of the negotiated Medicare prices, Cosentyx among them (press)",
+      "date": "2026.11",
+      "url": "https://newsweek.com/medicare-price-cuts-costly-drugs-full-list-12760984"
+     },
+     {
+      "name": "Yahoo Finance/Stocktwits: analyst approval odds before the filing",
+      "date": "2026.09.11",
+      "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-track-worst-week-174803005.html"
+     },
+     {
+      "name": "AbbVie release: upadacitinib Phase 3 in hidradenitis",
+      "date": "2026.12.14",
+      "url": "https://news.abbvie.com/2026-12-14-AbbVies-Upadacitinib-RINVOQ-R-Succeeds-at-Week-16-in-Phase-3-Study-of-Patients-with-Moderate-to-Severe-Hidradenitis-Suppurativa-Where-Limited-Treatment-Options-Exist"
+     },
+     {
+      "name": "AbbVie release: lutikizumab Phase 3 in hidradenitis (Finviz copy)",
+      "date": "2026.10.22",
+      "url": "https://www.finviz.com/news/406559/abbvie-announces-topline-results-from-the-phase-3-intrepid-trial-showing-lutikizumab-significantly-improved-signs-and-symptoms-of-disease-in-patients-with-hidradenitis-suppurativa"
+     },
+     {
+      "name": "Incyte release: povorcitinib approved in Europe (Finviz copy)",
       "date": "2026.11.16",
-      "url": "https://www.stocktitan.net/news/INCY/"
+      "url": "https://finviz.com/news/423577/povofortay-povorcitinib-approved-in-europe-as-the-first-once-daily-oral-treatment-for-adults-with-moderate-to-severe-hidradenitis-suppurativa"
      },
      {
-      "name": "DailyMed Cosentyx label (HS, ages 12+)",
-      "date": "2026.11.16",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cosentyx"
-     },
-     {
-      "name": "Yahoo Finance/Stocktwits: ahead of FDA acceptance deadline (6 vs 10 month review clocks)",
-      "date": "2026.11.11",
-      "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-climbs-optimism-ahead-225045750.html"
-     },
-     {
-      "name": "Quartr Investor Day 2026 summary (AI-generated; market size, price)",
+      "name": "Quartr summary of the June 2026 investor day (machine-written; market size and price)",
       "date": "2026.06.22",
       "url": "https://quartr.com/events/moonlake-immunotherapeutics-mltx-investor-day-2026_FGSuzKeP"
      },
      {
-      "name": "MoonLake Form 8-K: FDA accepts sonelokimab BLA in hidradenitis suppurativa",
-      "date": "2026.11.30",
-      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026124907/ea0313962-8k_moonlake.htm"
+      "name": "ClinicalTrials.gov NCT06411379 (VELA-1)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06411379"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06411899 (VELA-2)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06411899"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT05322473 (MIRA)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT05322473"
      }
     ]
    },
@@ -122906,164 +123801,290 @@ window.BT.companies = [
     "indication": "Active psoriatic arthritis (biologic-naive and TNF-inadequate responders)",
     "modality": "antibody",
     "target": "IL-17A and IL-17F (also binds albumin)",
-    "mechanism": "Trivalent nanobody that blocks IL-17A and IL-17F and binds albumin for tissue penetration and a longer half-life.",
+    "mechanism": "A small three-part antibody fragment (Nanobody) that blocks IL-17A and IL-17F, the same pair as Bimzelx, and binds albumin so that it lasts longer in the body.",
     "stage": "Phase 3",
-    "stageDetail": "IZAR-1 Week 16 primary endpoint met (10 Aug 2026), Week 52 topline Q2 2027; IZAR-2 fully enrolled Sep 2026, Week 16 topline Q1 2027, Week 52 Q4 2027; no filing date guided.",
-    "designations": "None for PsA.",
-    "rights": "Same Merck KGaA sublicense as HS: worldwide rights, low-to-mid-teen percent royalties on net sales; milestones are shared across indications.",
+    "stageDetail": "IZAR-1 (no earlier biologic, registered for 960): Week 16 reported 10 Aug 2026, Week 52 due Q2 2027. IZAR-2 (after anti-TNF drugs, 600, with a risankizumab arm): Week 16 due Q1 2027, Week 52 due Q4 2027. No filing date has been given.",
+    "designations": "None found.",
+    "rights": "MoonLake holds worldwide rights under a licence from Merck KGaA (29 Apr 2021), itself partly under a licence from Ablynx (Sanofi), and a non-exclusive manufacturing licence from RCT. It owes a low to mid-teens percent royalty on net sales, both licences combined, and up to EUR 299.6M ($339.4M) of further milestones. EUR 15.0M ($17.0M) of that was booked for the FDA's acceptance and unpaid at 30 Sep 2026.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 40,
-     "note": "Wholly owned with the same royalty burden. Per 100 of sales: COGS 10, Merck KGaA royalty about 13, SG&A 27 (late entrant in a crowded class, rheumatology salesforce only partly shared with HS), R&D and medical 7, milestones about 3 = 60 of cost, so 40%."
+     "netMarginPct": 33,
+     "note": "My estimate: 33, set by the second check (the first draft kept 38 on all sales; the old record had 40). In the US, per 100 of sales: making the drug 10; royalties 11; selling 34, because joint doctors are a second sales force in a crowded field; medical 5; milestones 2. That is 62, so 38 is kept. Outside the US, 29% of sales, about 20 is kept, as in the hidradenitis line. 0.71 x 38 + 0.29 x 20 = 33."
     },
-    "peakSalesUSDm": 500,
-    "peakSalesBasis": "Assumption, not found in a published estimate: a late entrant (launch 2029) after Bimzelx, Cosentyx, Taltz and IL-23 drugs, taking about 3% of an assumed $15bn PsA advanced-therapy market (market size unverified). Analog: Bimzelx PsA plus axial disease was 22% of EUR 1,528M in H1 2026, about EUR 670M annualised for the incumbent IL-17A/F. Draft used $600M and the first-pass seed $800M. Axial spondyloarthritis and palmoplantar pustulosis are excluded to avoid double counting.",
+    "peakSalesUSDm": 350,
+    "peakSalesBasis": "My estimate, worldwide, $350M. US $250M: about 0.41% of adults have the disease (NHANES abstract, a search summary), about 1.1 million; I assume 30% on an advanced drug, 330,000, x 2.5% x $30,000 net, the price the tracker's Protagonist record uses; Medicare's negotiated price for Cosentyx from 2028, about $32,000 a year (CMS, November 2026, read in a press list), is close to it. That is about 8,300 patients. Outside the US $100M. Check: Protagonist's 10-K puts this market at about $7.1B in 2024 and over $10.0B in 2034, so $350M is about 3.5%, against 8% for J&J's pill in that record. The share is low because this would be at least the fourth IL-17 drug here after Cosentyx, Taltz and Bimzelx, beside the IL-23 drugs, pills and Humira copies, and because Bimzelx has just beaten Skyrizi head to head (ACR50 49.1% v 38%, BE BOLD, December 2026) while 42.1% for sonelokimab is not above the class. Bimzelx itself sells about EUR 670M a year in this disease and spinal arthritis together. The old record had $500M on a $15B market with no source. At $500M: $13.47 and $10.10 after costs; at half: $11.38 and $8.12.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2029,
+    "launchYear": 2029.2,
     "yearsToPeak": 6,
-    "loeYear": 2039.6,
-    "loeBasis": "Same product as HS, so US exclusivity runs 12 years from first licensure (HS approval assumed 2027); composition patents expire May 2032 before extension.",
+    "loeYear": 2039.75,
+    "loeBasis": "The clock starts with the first US approval of the drug, for hidradenitis. Twelve years of US biologic exclusivity from an approval on 30 Sep 2027 end on 30 Sep 2039 (2039.75). The company says the drug should qualify; that is its belief, not a grant. The three listed US patents run to May 2032 and one could be extended to May 2037 at most, so they end first. The company's own later applications would last to 2043 or 2044 if granted and are not counted. Medicare price negotiation can set a price for a biologic about thirteen years after licensing at the earliest, which is after this date (my reading of the law).",
     "remainingDevCostUSDm": 150,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 80,
-     "approvalPct": 70,
-     "baseRatePct": 55,
-     "rationale": "Phase 3 to approval base rate is about 55% for autoimmune. Raised to 70% because IZAR-1 met its Week 16 primary endpoint (ACR50 42.1% on 60 mg with induction, in line with approved IL-17s), the mechanism is validated in PsA by Cosentyx, Taltz and Bimzelx, and Phase 2 ARGO was positive. Held below 75% because placebo-adjusted numbers are still blinded and IZAR-2 is a harder TNF-inadequate population. H.C. Wainwright uses 60% (Sep 2026)."
+     "nextCatalystPct": 82,
+     "approvalPct": 65,
+     "baseRatePct": 60,
+     "rationale": "Base rate for Phase 3 about 60%; I use 65%, built in three steps. IZAR-1 holds up once unblinded: 88%. The company says it \"met all clinical endpoints\" at Week 16, but no placebo rate, p-value, size of the groups or result without starter doses has been published, and the comparison stays blinded until the programme ends, so this rests on the company's statement. IZAR-2 wins: 82%; the patients are harder to treat, but IL-17 drugs already work in this disease. Filing and approval after two wins: 90%. Together 65%. That is five points above the base rate, and the second check kept it: the base rate is for a drug with no Phase 3 result, while here one trial has, by the company's account in a filed release, met its main goal, the dose won in Phase 2, and Bimzelx, which blocks the same two proteins, is approved in this disease. The registry shows three groups in IZAR-1 (60 mg with starter doses, 60 mg without them, placebo) and lists joint damage on X-ray at Week 16 as a secondary goal; the release speaks of clinical endpoints and gives no result for the group without starter doses or for the X-rays. For: in the ARGO Phase 2, 46.3% reached ACR50 on this dose against 20.0% on placebo. Against: the same dose without starter doses missed its main goal there (36.6% v 20.0%, search summary). The old record had 70% and leaned more on the IZAR-1 statement. At 60%: $12.33 and $9.02 after costs; 70%: $12.68 and $9.35; no chance but the costs paid: $10.25 and $7.07."
     },
     "clinical": {
-     "keyTrial": "IZAR-1 (NCT06641076, Phase 3, n=960, biologic-naive, randomized double-blind placebo-controlled, primary ACR50 at Week 16) and IZAR-2 (NCT06641089, Phase 3, n=600, TNF-inadequate responders, placebo-controlled with risankizumab reference arm).",
-     "efficacy": "IZAR-1 Week 16, 60 mg with induction: ACR50 42.1% (primary, company says met), ACR20 66.5%, MDA 41.2%, PASI90 61% in patients with skin involvement, HAQ-DI -0.427. Placebo rates, p-values and the 120 mg arm were not disclosed (blinded until the program completes).",
-     "safety": "Blinded safety consistent with earlier sonelokimab trials, no new signals; low dropout through Week 16. Candidiasis and IBD are class risks.",
-     "evidenceGaps": "Placebo-adjusted effect and p-values undisclosed; radiographic progression pending; IZAR-2 not read out; no head-to-head against Bimzelx; absolute ACR50 of 42.1% is similar to, not above, approved IL-17 inhibitors."
+     "keyTrial": "IZAR-1 (NCT06641076; 60 mg with and without starter doses, against placebo) and IZAR-2 (NCT06641089), both Phase 3 and placebo-controlled; main goal ACR50 (half the joint symptoms gone) at Week 16.",
+     "efficacy": "IZAR-1, Week 16, 60 mg with starter doses: ACR50 42.1%, ACR20 66.5%, minimal disease activity 41.2%, PASI90 61% in patients with skin disease. No placebo figures. ARGO, Week 12: ACR50 46.3% (19 of 41) v 20.0% (8 of 40).",
+     "safety": "IZAR-1: no counts published. ARGO: four mild to moderate cases of oral thrush.",
+     "evidenceGaps": "IZAR-1's placebo rate, p-value and safety counts; IZAR-2; X-ray progression; the filing date."
     },
-    "nextCatalyst": "IZAR-2 Week 16 topline, Q1 2027 (company guidance).",
-    "competition": "PsA is the most crowded IL-17 indication: Cosentyx, Taltz, Bimzelx, Skyrizi, Tremfya and Humira are approved. IZAR-2 is the first PsA trial with a risankizumab reference arm, which allows a direct comparison but risks looking no better than IL-23.",
+    "nextCatalyst": "IZAR-2 Week 16 result, Q1 2027 (guided; it was first guided to the second half of 2026).",
+    "competition": "Cosentyx, Taltz, Bimzelx, Skyrizi, Tremfya, Rinvoq, Humira and its copies are approved. J&J's pill Icotyde reached ACR50 29% v 16% on placebo in Phase 3 (search summary).",
     "categoryId": null,
     "categoryName": "Psoriatic arthritis: IL-17 and IL-23 biologics",
     "risks": [
-     "Placebo-adjusted IZAR-1 effect proves modest once unblinded",
-     "IZAR-2 in TNF-inadequate responders fails or trails risankizumab",
-     "Late entry into a crowded class limits share and pricing",
-     "Filing slips to 2028 and launch beyond 2029"
+     "The gap over placebo in IZAR-1 proves modest once shown",
+     "IZAR-2 misses or looks worse than Skyrizi",
+     "Late entry into a crowded class limits share and price",
+     "The filing comes later than early 2028, which the modelled launch assumes"
     ],
     "sources": [
      {
-      "name": "MoonLake IZAR-1 topline and Q2 2026 results",
+      "name": "MoonLake release: IZAR-1 Week 16 results (StockTitan copy)",
       "date": "2026.08.10",
       "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-the-phase-3-izar-1-nis4yxxx5z9r.html"
      },
      {
-      "name": "MoonLake Q3 2026 results and business update",
+      "name": "MoonLake Q3 2026 results release",
       "date": "2026.11.04",
-      "url": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000013/moonlake-pressreleasexq320.htm"
      },
      {
-      "name": "ClinicalTrials.gov sonelokimab studies (IZAR-1 NCT06641076, IZAR-2 NCT06641089)",
-      "date": "2026.11.26",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=sonelokimab&pageSize=30"
+      "name": "MoonLake release of 15 Dec 2026 (standard review, basis of the application, NOVA, calendar)",
+      "date": "2026.12.15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
      },
      {
-      "name": "Yahoo Finance/Stocktwits on IZAR-1 reaction (placebo comparisons blinded)",
-      "date": "2026.08.10",
-      "url": "https://finance.yahoo.com/healthcare/articles/moonlake-psoriatic-arthritis-drug-shows-132429067.html"
+      "name": "ARGO Phase 2 in psoriatic arthritis (Nature Medicine; Oxford record)",
+      "date": "2025",
+      "url": "https://ora.ox.ac.uk/objects/uuid:546f2890-0ada-454c-ad7d-94e95782bc27"
      },
      {
-      "name": "Yahoo Finance/Stocktwits: worst week since last fall (H.C. Wainwright approval odds)",
-      "date": "2026.09.11",
-      "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-track-worst-week-174803005.html"
+      "name": "Healio: bimekizumab against risankizumab in psoriatic arthritis (BE BOLD)",
+      "date": "2026.12.07",
+      "url": "https://www.healio.com/news/rheumatology/20261207/bimekizumab-bests-risankizumab-in-first-headtohead-trial-in-psoriatic-arthritis"
      },
      {
-      "name": "UCB half-year 2026 report (Bimzelx indication split)",
+      "name": "UCB half-year 2026 results (Bimzelx sales by use)",
       "date": "2026.07.30",
       "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+     },
+     {
+      "name": "Newsweek: list of the negotiated Medicare prices, Cosentyx among them (press)",
+      "date": "2026.11",
+      "url": "https://newsweek.com/medicare-price-cuts-costly-drugs-full-list-12760984"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06641076 (IZAR-1)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06641076"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06641089 (IZAR-2)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06641089"
+     }
+    ]
+   },
+   {
+    "id": "sonelokimab-palmoplantar-pustulosis",
+    "drug": "sonelokimab",
+    "brand": "none announced",
+    "codes": "SLK; M1095; ALX-0761",
+    "indication": "Palmoplantar pustulosis (adults)",
+    "modality": "antibody",
+    "target": "IL-17A and IL-17F (also binds albumin)",
+    "mechanism": "A small three-part antibody fragment (Nanobody) that blocks IL-17A and IL-17F, the same pair as Bimzelx, and binds albumin so that it lasts longer in the body.",
+    "stage": "Phase 3",
+    "stageDetail": "NOVA, one placebo-controlled Phase 3: about 370 patients, about 250 on 120 mg and 120 on placebo then the drug, main goal clear or almost clear skin at Week 12, 52 weeks in all. First patient dosed December 2026; ends Q2 2029 (registry main completion 2 Apr 2029).",
+    "designations": "FDA Fast Track (announced 2 Feb 2026).",
+    "rights": "MoonLake holds worldwide rights under a licence from Merck KGaA (29 Apr 2021), itself partly under a licence from Ablynx (Sanofi), and a non-exclusive manufacturing licence from RCT. It owes a low to mid-teens percent royalty on net sales, both licences combined, and up to EUR 299.6M ($339.4M) of further milestones. EUR 15.0M ($17.0M) of that was booked for the FDA's acceptance and unpaid at 30 Sep 2026.",
+    "econ": {
+     "type": "owned",
+     "netMarginPct": 38,
+     "note": "My estimate. In the US, per 100 of sales: making the drug 10; royalties 10; selling 32, sharing the skin sales force; medical 6; milestones 2. That is 60, so 40 is kept. On the little sold abroad, about 12% of sales, about 20 is kept, as in the other two lines: 38 overall (the first draft had 40)."
+    },
+    "peakSalesUSDm": 150,
+    "peakSalesBasis": "My estimate, $150M. US claims data give 6.4 to 8.7 patients per 100,000 (2020; search summary), about 22,000 people; the company says 0.3% worldwide, far more. I take 40% on an advanced drug, 8,800, x 30% x $50,000 = $132M, plus a little abroad. There is no approved treatment, by the company's account, but Bimzelx is in Phase 3 too and completes in December 2027, about 15 months sooner.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2030.8,
+    "yearsToPeak": 5,
+    "loeYear": 2039.75,
+    "loeBasis": "The clock starts with the first US approval of the drug, for hidradenitis. Twelve years of US biologic exclusivity from an approval on 30 Sep 2027 end on 30 Sep 2039 (2039.75). The company says the drug should qualify; that is its belief, not a grant. The three listed US patents run to May 2032 and one could be extended to May 2037 at most, so they end first. The company's own later applications would last to 2043 or 2044 if granted and are not counted. Medicare price negotiation can set a price for a biologic about thirteen years after licensing at the earliest, which is after this date (my reading of the law).",
+    "remainingDevCostUSDm": 60,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 50,
+     "approvalPct": 45,
+     "baseRatePct": 60,
+     "rationale": "Base rate for Phase 3 about 60%, less 15. The only data are from LEDA, a Phase 2 of 32 patients for which no placebo group is mentioned, and approval would rest on one trial with a stricter goal than LEDA measured. At 60%: $12.72 and $9.38 after costs."
+    },
+    "clinical": {
+     "keyTrial": "NOVA (NCT07951983), Phase 3, registered for 372.",
+     "efficacy": "LEDA, 32 patients, Week 16: average skin score down 64%; 39% improved by three quarters or more.",
+     "safety": "No separate figures found in the release read.",
+     "evidenceGaps": "Any placebo comparison; the cost of NOVA; the true number of patients."
+    },
+    "nextCatalyst": "Bimzelx's Phase 3 in this disease completes in December 2027; NOVA ends in Q2 2029.",
+    "competition": "Bimekizumab (UCB), Phase 3, NCT07219420, 320 patients, main completion 27 Dec 2027.",
+    "categoryId": null,
+    "categoryName": "Palmoplantar pustulosis",
+    "risks": [
+     "A small uncontrolled Phase 2 does not repeat",
+     "Bimzelx is approved first",
+     "There are far fewer patients than the company says"
+    ],
+    "sources": [
+     {
+      "name": "MoonLake release: Fast Track in palmoplantar pustulosis, LEDA results (StockTitan copy)",
+      "date": "2026.02.02",
+      "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-fda-fast-track-designation-for-sonelokimab-gisvun7nv9ni.html"
+     },
+     {
+      "name": "MoonLake release of 15 Dec 2026 (standard review, basis of the application, NOVA, calendar)",
+      "date": "2026.12.15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
+     },
+     {
+      "name": "MoonLake 10-K for 2025 (patents, licence, suppliers)",
+      "date": "2026.02.25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07951983 (NOVA)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07951983"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07219420 (bimekizumab Phase 3 in palmoplantar pustulosis)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07219420"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "MoonLake Form 10-Q for quarter ended 30 Sep 2026 (cover shares, Hercules loan, options, ATM, Merck KGaA terms)",
+    "name": "MoonLake 10-Q for the quarter to 30 Sep 2026 (cash, shares, loan, costs, licence)",
     "date": "2026.11.04",
     "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000015/mnlk-20260930.htm"
    },
    {
-    "name": "MoonLake Q3 2026 results press release (SEC 8-K exhibit)",
+    "name": "MoonLake Q3 2026 results release",
     "date": "2026.11.04",
     "url": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000013/moonlake-pressreleasexq320.htm"
    },
    {
-    "name": "MoonLake Q3 2026 results press release (stocktitan copy)",
-    "date": "2026.11.04",
-    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-reports-third-quarter-2026-financial-results-and-provides-yt6dchcapgkg.html"
-   },
-   {
-    "name": "Form 10-K for 2025",
+    "name": "MoonLake 10-K for 2025 (patents, licence, suppliers)",
     "date": "2026.02.25",
     "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm"
    },
    {
-    "name": "MoonLake $200M public offering pricing ($20.00 per share)",
-    "date": "2026.06.23",
-    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-pricing-of-upsized-200-p76858wi6hqx.html"
+    "name": "MoonLake 10-K for 2022 (milestone triggers)",
+    "date": "2023",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158623000007/mnlk-20221231.htm"
    },
    {
-    "name": "stockanalysis.com MLTX statistics and balance sheet",
-    "date": "2026.11.26",
-    "url": "https://stockanalysis.com/stocks/mltx/statistics/"
+    "name": "MoonLake 8-K: FDA goal date 30 Sep 2027",
+    "date": "2026.12.15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonlake.htm"
    },
    {
-    "name": "stockanalysis.com MLTX analyst forecast",
-    "date": "2026.11.16",
-    "url": "https://stockanalysis.com/stocks/mltx/forecast/"
+    "name": "MoonLake release of 15 Dec 2026 (standard review, basis of the application, NOVA, calendar)",
+    "date": "2026.12.15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm"
    },
    {
-    "name": "Finviz MLTX quote and news list",
-    "date": "2026.11.25",
-    "url": "https://finviz.com/quote.ashx?t=MLTX"
-   },
-   {
-    "name": "stocktitan MLTX news feed (latest item 4 Nov 2026)",
-    "date": "2026.11.26",
-    "url": "https://www.stocktitan.net/news/MLTX/"
-   },
-   {
-    "name": "Yahoo Finance/Stocktwits: ahead of FDA acceptance deadline",
-    "date": "2026.11.11",
-    "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-climbs-optimism-ahead-225045750.html"
-   },
-   {
-    "name": "Yahoo Finance/Stocktwits: worst week since last fall",
-    "date": "2026.09.11",
-    "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-track-worst-week-174803005.html"
-   },
-   {
-    "name": "SEC EDGAR submissions feed for CIK 0001821586",
-    "date": "2026.11.26",
-    "url": "https://data.sec.gov/submissions/CIK0001821586.json"
-   },
-   {
-    "name": "MoonLake Phase 2 S-OLARIS axSpA results and 2025 results",
-    "date": "2026.02.22",
-    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-its-phase-2-eaxsttgwf928.html"
-   },
-   {
-    "name": "MoonLake Fast Track designation in PPP (LEDA results)",
-    "date": "2026.02.02",
-    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-fda-fast-track-designation-for-sonelokimab-gisvun7nv9ni.html"
-   },
-   {
-    "name": "MoonLake Form 8-K: FDA accepts sonelokimab BLA in hidradenitis suppurativa",
+    "name": "MoonLake 8-K: FDA accepts the application",
     "date": "2026.11.30",
     "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026124907/ea0313962-8k_moonlake.htm"
    },
    {
-    "name": "MoonLake 8-K: BLA filed, PDUFA 30 Sep 2027",
-    "date": "2026.12.15",
-    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonlake.htm"
+    "name": "MoonLake prospectus supplement, June 2026 (use of cash, launch costs in the runway)",
+    "date": "2026.06.24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026071586/ea0295767-424b5_moonlake.htm"
+   },
+   {
+    "name": "MoonLake 8-K of 23 Feb 2026 (loan amendment, covenants)",
+    "date": "2026.02.23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026018967/0001213900-26-018967.txt"
+   },
+   {
+    "name": "MoonLake release: VELA Week 16 results (BioSpace copy)",
+    "date": "2025.09.28",
+    "url": "https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab"
+   },
+   {
+    "name": "MoonLake release: FDA Type B meeting (Finviz copy)",
+    "date": "2026.01",
+    "url": "https://finviz.com/news/270543/moonlake-immunotherapeutics-announces-positive-outcome-from-type-b-meeting-with-us-fda-and-announces-investor-day"
+   },
+   {
+    "name": "MoonLake release: pre-BLA meeting and Q1 2026 results (StockTitan copy)",
+    "date": "2026.05.10",
+    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-immunotherapeutics-announces-positive-outcome-from-its-1ivg111lr8us.html"
+   },
+   {
+    "name": "MoonLake release: VELA Week 52 results (StockTitan copy)",
+    "date": "2026.06.21",
+    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-week-52-results-of-sonelokimab-from-its-phase-3-920c4wwo2p9h.html"
+   },
+   {
+    "name": "MoonLake release: IZAR-1 Week 16 results (StockTitan copy)",
+    "date": "2026.08.10",
+    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-the-phase-3-izar-1-nis4yxxx5z9r.html"
+   },
+   {
+    "name": "MoonLake release: S-OLARIS Phase 2 in axial spondyloarthritis (StockTitan copy)",
+    "date": "2026.02.22",
+    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-positive-topline-results-from-its-phase-2-eaxsttgwf928.html"
+   },
+   {
+    "name": "MoonLake release: Fast Track in palmoplantar pustulosis, LEDA results (StockTitan copy)",
+    "date": "2026.02.02",
+    "url": "https://www.stocktitan.net/news/MLTX/moon-lake-announces-fda-fast-track-designation-for-sonelokimab-gisvun7nv9ni.html"
+   },
+   {
+    "name": "MoonLake investor day slides (US market size in 2035)",
+    "date": "2026.06.22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026070362/ea029539901ex99-2.htm"
+   },
+   {
+    "name": "UCB half-year 2026 results (Bimzelx sales by use)",
+    "date": "2026.07.30",
+    "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+   },
+   {
+    "name": "Fierce Pharma: Bimzelx share and UCB's view of the hidradenitis market (read as a search summary)",
+    "date": "2026",
+    "url": "https://www.fiercepharma.com/pharma/ucbs-fast-growing-powerhouse-bimzelx-crosses-blockbuster-sales-threshold-back-heavy-hitting"
+   },
+   {
+    "name": "CMS release: negotiated Medicare prices for 13 drugs from 2028 (the price list itself is a PDF and was not opened)",
+    "date": "2026.11.23",
+    "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+   },
+   {
+    "name": "Newsweek: list of the negotiated Medicare prices, Cosentyx among them (press)",
+    "date": "2026.11",
+    "url": "https://newsweek.com/medicare-price-cuts-costly-drugs-full-list-12760984"
+   },
+   {
+    "name": "stockanalysis.com analyst forecast (data site)",
+    "date": "2026.11.16",
+    "url": "https://stockanalysis.com/stocks/mltx/forecast/"
+   },
+   {
+    "name": "Yahoo Finance chart data (daily closes)",
+    "date": "2026.12.24",
+    "url": "https://finance.yahoo.com/quote/MLTX/history/"
    }
   ],
-  "researchNotes": "MODEL CHECK (my scaling of the harness read-out; I did not rerun the model). With HS margin 42% and 65% approval and PsA peak $500M, margin 40% and 70% approval: HS rNPV about $0.96bn, PsA about $0.26bn, total about $1.22bn; plus cash $498.5M less debt $100M gives about $1.62bn equity, about $18.8 per diluted share (86.3M) versus $13.22 (+42%), inside the 50% band. The draft inputs gave $20.96 (+59%). Gap drivers I could not close: the model ignores pre-sales launch losses (about $200-300M of commercial build-out, about $1.5-2.3 per share after risk-weighting, which would narrow the gap to about +25-30%) and ignores PPP, axSpA and preclinical options. At the share price the market implies about 34% HS approval if PsA keeps its modelled value. A $250M raise at $13.22 (+19M shares) would cut value to about $17.8 per share. DRAFT ERRORS CORRECTED: Priority Review decision timing (latest guidance is mid-December, not end of November); mid-cycle date (2027-05-15 sat inside an H1 2027 window and after the likely March date); FDA decision date (the 29 Jul 2027 midpoint matched neither scenario); PsA stageDetail asserted a filing after both Week 52 readouts although the company gave no filing date; HS margin 45% was above the benchmark net of royalty; HS market size was cited as $15bn but the only source I opened says $10-15bn; the 9.93% effective rate and 'from 1 Apr 2027' end-of-term wording in debtNote were not in the sources I read; the 'about EUR 1bn a year' Bimzelx HS figure is an annualisation of EUR 504M in H1 2026; the closing valueCase claim that a 10-point cut in approval odds closes the gap was arithmetically wrong. SEED GENEROSITY (draft notes, kept): the first-pass seed used 80% HS approval, 55% margin, $1.4bn and $800M peaks, 75% PsA approval and no debt. VERIFIED THIS SESSION: shares, cash, debt, Hercules terms, options, pre-funded warrants, ATM ($300M available, 2.76M shares sold in 2026 at $18.52 for about $50.3M net, none in Q3), BLA submission date, Q3 financials, Merck KGaA royalty and milestone terms, patents to May 2032, trial IDs and sizes, HQ (Zug, from the 10-Q cover), Cosentyx HS label, povorcitinib EU approval, Bimzelx HS share, no filing after 2026.11.04. CONFLICTS: stockanalysis shows a $30.29 mean target (16 analysts) and Finviz $32 (11 analysts); I use stockanalysis (broader, dated 16 Nov). VELA-TEEN: the company says trial completion in Q4 2026, ClinicalTrials.gov lists it completed 28 Sep 2026; I use the company's results timing (Q1 2027). Week 52 release is dated 21 Jun by stocktitan and 17 Jun by Finviz; I use stocktitan. The 10-K says up to EUR 299.6M of milestones with EUR 7.5M recognised, the 10-Q says up to EUR 299.6M additional with EUR 15.0M accrued for acceptance; whether the accrued amount sits inside the EUR 299.6M is unclear. Hercules Tranche 3 expires 15 Mar 2027, which may fall before IZAR-2 reads out if data arrive late in Q1. UNVERIFIED: consensus HS peak sales (a $1.3bn Visible Alpha figure from Oct 2025 appeared only in a search snippet; S&P page returned 403); the 2026 Capital Markets Day peak-sales target of $8bn+ (search snippet only); PsA market size and share; number of in-the-money options (0.2M is an estimate); the corporate deck and Investor Day content (ir.moonlaketx.com returned 403; only a third-party AI summary was read); the competition and risk factor sections of the 10-K; the PsA competitor list (standard knowledge). Whether IZAR-1 and IZAR-2 releases will include placebo-adjusted numbers is not stated: in August the company said comparisons stay blinded until the Phase 3 program completes. PROGRAMS LEFT OUT: palmoplantar pustulosis (Phase 3 NOVA NCT07951983, n=372, Fast Track, not yet recruiting, primary completion 2 Apr 2029, outside the window; Phase 2 LEDA n=32, 64% mean PPPASI reduction at Week 16, PPPASI75 39%); axial spondyloarthritis (Phase 2 S-OLARIS, 26 patients, 81% ASAS40 at Week 12, primary endpoint PET uptake, no Phase 3 announced); P-OLARIS Phase 2; psoriasis and other IL-17 indications. Q3 operating expense of $79.9M includes about $17M of accrued Merck KGaA acceptance milestone, so the underlying run-rate is about $63M, in line with the $62M quarterly operating cash outflow over nine months (net loss $211.1M for nine months). Daily update 9 Dec 2026: MoonLake's 8-K of 30 Nov 2026 says the FDA accepted the sonelokimab HS BLA (adults and adolescents 12+) for substantive review after the 60-day period, with no refuse-to-file; the PDUFA date and review type are expected in mid-December 2026. The acceptance catalyst was removed; posApprovalPct and posNextCatalystPct are unchanged because the rules give no probability change for a filing acceptance (the day-74 catalyst's 25% is the chance of Priority Review, not of approval). No confirmation of NOVA (palmoplantar pustulosis) enrolment start was found. Daily update 15 Dec 2026: FDA filed the sonelokimab HS BLA with a PDUFA goal date of 30 Sep 2027, the standard-review date (Priority Review, the bar on the day-74 catalyst, did not happen); also announced the US commercial leadership team and the start of the NOVA Phase 3 in palmoplantar pustulosis. No input changed: launch year 2027.8 already assumed standard review (MoonLake 8-K, 15 Dec 2026)."
+  "researchNotes": "Full review of 25 Dec 2026, replacing a record written in November, from two fact files compiled that day and a separate check of the main figures at the source. SEC filings were read through a page-fetch tool as extracts, not as raw text. Model check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $14.45): hidradenitis $627.9M ($945.9M if approval were certain), psoriatic arthritis $62.7M ($167.3M), palmoplantar pustulosis $7.1M ($74.5M), cash $498.5M, debt $117.0M = equity $1,079.2M; $12.50 a share (-13%). After costs $9.18 (-36%). Stress test $6.76 (-53%); stress test after costs $4.59 (-68%). What the market is paying for: $1,229.8M of market value plus $117.0M of debt less $498.5M of cash is $848.3M ($865.5M on diluted shares), against $697.7M for the three lines, before $358.4M of spending (present value) that the lines leave out. Sensitivities (model value and value after costs). Hidradenitis: peak sales halved $8.21 and $5.20; the old record's $1,200M $16.04 and $12.35; US sales only $10.99 and $7.76; launch a year later, with exclusivity and spending a year longer, $11.66 and $7.48; launch at the start of 2028 $12.12 and $8.82; odds at the base rate of 90% $14.96 and $11.46, 60% $11.28 and $8.03, 50% $10.05 and $6.88; approval certain $16.19 and $12.47; refused $3.91 and $1.60. Psoriatic arthritis: certain $13.72 and $10.34; none $10.25 and $7.07. No pustulosis line, with its trial charged in the yearly spending instead, $12.42 and $8.65. Every approval certain $18.18 and $14.11; none $1.02 and -$0.00. Discount rate 10.5% $13.90 and $10.45, 13.5% $11.31 and $8.11. Yearly spending 20% higher $8.52 after costs, 20% lower $9.85; with all selling after launch left to the margin ($90M a year) $10.44. Raise priced at half the share price $8.01; no raise $8.35; $170M of shares, if the $100M loan tranche is drawn on approval, $8.92. The model value equals the price at hidradenitis peak sales of about $1,040M or odds of about 86%; the value after costs does at about $1,450M, and at no odds: with approval certain it is $12.47. Why the value fell from the old record ($18.41, and $15.03 after costs, on 24 Dec 2026): hidradenitis sales from $1,200M to $850M, psoriatic arthritis from $500M and 70% to $350M and 65%, the share of sales kept from 42% to 38% and from 40% to 33%, the unpaid $17.0M milestone, which the old record named but did not deduct, and, after costs, yearly spending of $145M where the old record had $115M. The rise in the hidradenitis odds, from 65% to 70%, works the other way. Milestones owed to Merck KGaA: the 10-Q gives up to EUR 299.6M ($339.4M) of further payments. The same figure stood before the EUR 15.0M was booked, and 299.6 plus the 7.5 already paid is the original 307.1, so it seems to include the 15.0. The triggers are filings accepted and first sales in the US, EU and Japan, and yearly sales levels; the amounts by trigger are not public. Counted once: the $17.0M is in debt and not in development or the margin; later milestones and the royalty are in the margins; each trial is in its own line; axial arthritis and general research are in the yearly spending; selling before launch is in the spending; selling after launch is in the margins, except the part of the first two years for which the hidradenitis margin has no room, which is in the spending at the odds; the money gap is in the raise and not in the odds; each patient group is in one line. Stock made before launch is booked as research and is in the hidradenitis line, so the first years' cost of sales may be a little lower than modelled. Palmoplantar pustulosis has a line although it is worth only 0.7% of the equity, because its Phase 3 is dosing and the line is small only as a difference: it sets a trial that costs $48.1M at present value (4.5% of the equity) against $55.2M of risk-weighted sales value (5.1%). Without a line the cost alone, about $20M a year, would sit in the yearly spending with nothing set against it ($12.42 and $8.65). Axial spondyloarthritis has none: Phase 2 only (S-OLARIS, 26 patients, 81% reached ASAS40 at Week 12 on 60 mg), and no Phase 3 has been announced. The share price: $61.99 on 26 Sep 2025, then $6.24 on 29 Sep, down 90%, on the VELA results; $13.18 at the end of 2025; up 27% on 8 Jan and 29% on 9 Jan 2026, to $18.49, around the FDA meeting news; a high close of $22.16 on 22 Jun after the Week 52 data; 10,500,000 shares and 1,000,000 pre-funded warrants sold at about $20.00 in June and July; a low close of $9.55 on 16 Oct; $14.45 on 24 Dec, up 10% in 2026. No cause was found for the autumn fall beyond a fall on the day of the IZAR-1 release (a headline). Closes are from a price service. Consistency with the tracker. The Incyte record's patient pool is used and carried on by a year or two; its price of $40,000 is for a pill. The Spyre and Avalo records use $50,000 and about 100,000 US patient-years, as here; Oruka's uses 60,000 patient-years and $45,000, a smaller pool that starts from a lower count of patients. The Oruka, Spyre, Avalo, Incyte, Apimeds, Kymera and Monopar records still quote this record's old $1,200M, its old odds of 65% or 70%, its old 42% kept, or a price above $100,000 that was not found in the company's slides. The first-pass row (26 Nov 2026) had $1,400M at 80% and $800M at 75%, kept 55% before any royalty and showed no debt; its consensus revenue of $1,442M for 2032 is well above the sales here. Not found and material: IZAR-1's placebo rate and p-value; the FDA's minutes; milestone amounts by trigger; exact royalty tiers; a published net price for any drug in this disease; the launch budget; the cost of NOVA; a European filing plan; whether the $17.0M has been paid; share sales after 1 Nov 2026. Several market figures (Bimzelx's response rates and share, US patient counts) come from search summaries; Bimzelx's list price is from the company's slides. A class action over the VELA results is pending in New York; no loss can be estimated, by the 10-Q, and none is counted. People are referred to by role. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's other records of this disease; read again for it: the company's slides of 22 Jun 2026, UCB's half-year release, the IZAR-1 registry entry, and CMS's release of 23 Nov 2026 with a press list of the prices). Two sets of inputs changed. First, the share of sales the company keeps: hidradenitis 42% to 38%, psoriatic arthritis 38% to 33%, pustulosis 40% to 38%. The draft kept the US margin on the sales outside the US ($150M, $100M and a little), where no filing, partner or sales force has been announced; the tracker's Avalo and Spyre records keep about 30 and 20 on such sales, and 20 gives these figures. Second, the yearly spending, $90M to $145M. The draft left all selling after launch to the drug's margin, but the engine's stepped margin never shows a loss: on the model's first sales it has room for about $73M of selling to October 2029, against about $300M for the US team. The other $227M is now charged at the 70% odds, $55M a year, as the tracker's Apimeds, Disc Medicine, Belite and Mineralys records charge it; its Zenas, Larimar and uniQure records leave it to the margin, and on that narrower reading the value after costs would be $10.44. The company's own statement supports the charge: $498.5M lasting to mid-2028 with the launch is about $71M a quarter, more than the $63.4M used in Q3 2026 although the cost of the finished trials is falling. One catalyst was taken out: a US filing in psoriatic arthritis in the first half of 2028 was the writer's estimate, and the company has given no date. With these changes: model value $13.78 to $12.50 a share; value after costs $11.68 to $9.18; stress test $7.40 to $6.76; stress test after costs $6.48 to $4.59. The read, not cheap on closer look, is unchanged. Settled and kept. The net price of $50,000, which the draft could not source: it now rests on the four pieces of evidence set out in the hidradenitis line, which run from about $32,000 to about $72,000; the figure above $100,000 was not found in the company's slides, whose own market ($10B or more on more than 200,000 patients) comes to about $50,000 a patient; at $70,000 the model value passes the share price but the value after costs does not ($15.34 and $11.77), and the value after costs reaches the price only at about $93,000, so the read holds across the range. Hidradenitis odds of 70%, 20 points below the base rate for a filed drug: the FDA has, by the company's account, twice accepted the Phase 2 trial as part of the proof, has accepted the application for review and plans no advisory committee, but one of two identical Phase 3 trials missed its planned analysis, the FDA's own words are not public and this is a first product from contract plants. Psoriatic arthritis at 65%, five points above the Phase 3 base rate: the base rate is for a drug with no Phase 3 result, and the three steps already take 12 points off for the unpublished placebo figure; at 60% the value is $12.33 and $9.02 after costs. The pustulosis line stays: a Phase 3 trial is dosing, and the line is under 1% of the equity only as the difference between a trial cost and a sales value of about 5% each; without it the cost would be charged against nothing. Also kept: cash $498.5M, debt $117.0M with the unpaid milestone counted once, 86.3M shares; peak sales of $850M, $350M and $150M, with the 14% US share in hidradenitis judged to be at the upper end for a second drug of the same kind arriving three years later (at 9%: $9.98 and $6.81 after costs); launches in 2027.8, 2029.2 and 2030.8; exclusivity to 2039.75; development costs; the end year 2029.8; the raise of $270M (my own schedule, starting from the company's statement that the cash lasts to mid-2028, needs about $200M to $300M); other assets at zero; both grades. Text corrected: the cash schedule now uses $150M a year of selling throughout (the draft's comparison with the company's runway used $130M); the company's market figure is explained by its count of patients; the psoriatic arthritis trial is described from the registry. Not confirmed from a primary source: Cosentyx's negotiated price (a press list; the CMS fact sheet is a PDF and was not opened); Bimzelx's share of new patients, its response rates and UCB's market view (search summaries); the US patient counts behind the pool (the Incyte record's come from a call transcript; the company's own are in its slides); the class action and the company's sentence on twelve-year exclusivity (the fact file cites the filings; the checker did not find them in the parts it opened); whether the $17.0M has been paid; share sales since 1 Nov 2026; the FDA's own words. Rivals' trial results were not checked again. Words quoted from SEC filings and slides were read through a page-reading tool, not as raw text."
  },
  {
   "rank": null,
@@ -134824,83 +135845,96 @@ window.BT.companies = [
   "factChecked": true,
   "list": "value",
   "valueCase": {
-   "whyCheap": "The stock is not clearly cheap: model value is about 16% above the price before unmodeled early-pipeline costs, within estimation error. It fell about 17% at the 17 Nov close (21% intraday) after Q3 results, when sequential net sales growth slowed to 26% from 190%, gross-to-net rose to 14.0% from about 11% on 340B purchases, and management declined to guide Q4 or 2027. The 16 Oct EU re-examination rejection (-13.8%), 20% short interest and officer share sales in Aug-Sep at about $18-21 add pressure.",
+   "whyCheap": "It is not cheap on these inputs. The price puts $1,264M on the drugs: $1,340M of market value on diluted shares, plus $4.7M, less $71.75M of cash and $9M of Omidria royalties. The model gives them $1,147M, and $1,045M after costs the lines do not carry. The shares fell 13.8% on 16 Oct 2026 on the European refusal and 16.5% on 17 Nov, when Q3 showed growth slowing to 26%, discounts rising to 14.0%, and no guidance. They have since moved between $13.21 and $15.45.",
    "marketFears": [
-    "Single-product launch plateauing near $150M-$250M a year as 340B discounting rises",
-    "AstraZeneca's pediatric TA-TMA filing taking pediatric share",
-    "Single-arm evidence (n=28) rejected twice in the EU spreading to payers",
-    "Cash going to early-stage pipeline (OMS527, OncotoX, T-CAT) instead of buybacks"
+    "Yartemlea levels off well short of half the severe cases",
+    "Discounts climb as outpatient use grows",
+    "Ultomiris is approved for children",
+    "Cash goes into early drugs with no chosen use or no human data"
    ],
    "trapRisks": [
-    "Net sales stall near $150M, putting YARTEMLEA value near $500M and the stock below $10",
-    "Zaltenibart Phase 3 delayed or dropped by Novo, removing the near-term $100M and most of the milestone value",
-    "Cash used on new programs (ARDS, OMS1029, OncotoX) instead of returns; the $90.1M buyback authorization is not used",
-    "Dilution from about 14M net new shares (6.5M notes, 7.8M options) and a possible equity raise through the $150M at-the-market program if sales stall"
+    "Sales stay at the Q3 rate: $7.54 a share ($6.38 after costs).",
+    "The peak is $250M: $10.99 ($9.83).",
+    "Costs grow about 10% a year as early drugs enter trials: $12.08 after costs.",
+    "Novo drops zaltenibart: $12.54 ($11.38)."
    ],
-   "financing": "Cash of $95.3M against about $31M of quarterly costs; operating cash flow was +$13.3M in Q3 and +$2.9M over nine months (about -$12M after $14.5M of principal passed to DRI), so runway is not a binding constraint at current sales. Interest on the remaining $40.3M of 2029 Notes is about $3.8M a year. The $150M ATM went unused in 2026; a $50M raise at $14.66 would add about 3.4M shares (about 4.6% of basic shares). Notes redeemable from 2027-06-20 would convert 6.5M shares already counted in the diluted total.",
+   "financing": "No raise is assumed. My schedule from $71.75M takes the modelled sales, costs at the Q3 rate without stock pay growing 3% a year, selling costs rising further to the level the margin assumes, and interest on the notes; Omidria royalties and their payment to DRI cancel out. last quarter of 2026: gross profit $39M, costs $28M, note interest $0.8M, added receivables $2M, cash $80M; 2027: gross profit $169M, costs $117M, note interest $3.1M, added receivables $5M, cash $125M; 2028: gross profit $243M, costs $127M, note interest $3.1M, added receivables $9M, cash $228M; 2029: gross profit $305M, costs $136M, note interest $3.1M, added receivables $8M, cash $385M; 2030: gross profit $316M, costs $141M, note interest $3.1M, added receivables $1M, cash $556M. Milestones and tax are not in it. The lowest year-end balance is $80M. It fits the company's statement of more than 12 months. If sales stalled at the Q3 rate operations would still pay for themselves at today's costs. The $150.0M at-the-market programme is unused, and $90.1M of share buyback authority is left.",
    "closesGap": [
     {
-     "event": "Medicare outpatient reimbursement for 340B-acquired YARTEMLEA starts",
-     "date": "2027-01-01"
+     "event": "Q4 2026 results (my date)",
+     "date": "2027-03-31"
     },
     {
-     "event": "Q4 and FY2026 results: fourth quarter YARTEMLEA net sales and gross-to-net",
-     "date": "2027-03-16"
+     "event": "Novo starts zaltenibart Phase 3 (registry estimate)",
+     "date": "2027-05-11"
     },
     {
-     "event": "Q1 2027 results",
-     "date": "2027-05-14"
+     "event": "Q1 2027 results (my date)",
+     "date": "2027-05-13"
     },
     {
-     "event": "Novo starts zaltenibart Phase 3 and pays part of up to $100M milestones",
-     "date": "2027-06-30"
+     "event": "First Yartemlea guidance (some time in 2027)",
+     "date": "2027-12-31"
     },
     {
-     "event": "First 2027 revenue guidance",
-     "date": "2027-07-01"
-    },
-    {
-     "event": "Q2 2027 results",
-     "date": "2027-08-12"
+     "event": "First zaltenibart Phase 3 main results due (registry)",
+     "date": "2028-08-11"
     }
    ],
    "verdict": "Not cheap on closer look",
-   "verdictReason": "On 88.77M diluted shares my inputs give about $17 per share, 16% above the price, but that premium disappears after about $1 to $2 per share of early-pipeline and corporate costs the model does not deduct. The stock is a fair-value launch story that moves with quarterly YARTEMLEA sales, not a clear mispricing."
+   "verdictReason": "The model value is $13.92 a share, -9% against $15.24, and $12.75 (-16%) after costs. The stress test gives $9.62 (-37%), and $8.46 (-44%) with the costs as well. To match the price after costs Yartemlea would need a peak of $417M, 63% of the severe cases I count, against $340M modelled. The launch is real and the company now covers its costs, so the result turns on how many patients are treated."
   },
   "longTermAssets": {
    "checked": true,
    "grade": "Unproven",
-   "anchorAsset": "narsoplimab-wuug (YARTEMLEA)",
-   "reason": "YARTEMLEA is the first FDA-approved TA-TMA drug with no approved U.S. competitor, exclusivity to about 2037, and economics Omeros mostly keeps (about 60%), but it was approved on single-arm data (n=28) with 7% fatal adverse reactions on the label, and Q3 growth slowed to +26% from +190% as gross-to-net rose to 14%. The second leg, zaltenibart, is a 12-patient uncontrolled Phase 2 asset on an unproven MASP-3 target that Novo Nordisk owns, leaving Omeros only a roughly 12% royalty at 25% approval odds.",
-   "exclusivityThrough": "2037",
+   "anchorAsset": "Yartemlea (narsoplimab)",
+   "reason": "Yartemlea is approved, owned outright, first in its disease and protected to 2037. But it was approved on 28 patients without a control group, the European regulator refused it twice because benefit was not shown, and it is $1,027M of the $1,147M of drug value. The second leg, zaltenibart, belongs to Novo Nordisk and rests on 13 uncontrolled patients. It would be Solid with controlled proof in either drug or two more years of steady sales.",
+   "exclusivityThrough": "December 2037 (12-year biologic exclusivity); patents to 2037, 2042 if pending ones are granted",
    "threats": [
-    "Growth plateau near $150M to $250M a year as 340B discounting lifts gross-to-net above 14%, with management declining to guide Q4 or 2027",
-    "AstraZeneca's Ultomiris pediatric TA-TMA filing, plus off-label eculizumab and ravulizumab use, eroding the first-mover position",
-    "Safety and evidence risk from single-arm approval data (n=28, 7% fatal adverse reactions), two EU CHMP rejections, and zaltenibart failing to beat C5 inhibitors in PNH"
+    "Use levels off below half of severe cases",
+    "Ultomiris approved for children, and off-label C5 drugs",
+    "Doubts about the uncontrolled evidence spread from Europe to US payers"
    ]
   },
   "gapCase": null,
   "spending": {
-   "date": "2026-12-08",
+   "date": "2026-12-25",
    "checked": true,
-   "annualUSDm": 50,
-   "annualBasis": "The record's own figure is used: about $50M a year of research and corporate cost outside the Yartemlea margin (all R&D is $16.1M a quarter, part of it Yartemlea studies the margin allows for), which the record's draft valued at $100M to $200M and its verdict carries as $1 to $2 a share. $50M a year to mid-2030 has a present value of about $151M, $1.70 a share, the middle of that range. It counts stock compensation as a cost, as the reported cost lines do. Cross-check by the rule on Q3 2026 at an annual rate: revenue $143.7M and operating costs $125.7M, an operating profit of $18M ($30M before $12M a year of stock compensation). The model credits only $34.5M at today's sales because it gives a launch-year drug 40% of its full margin, so the gap today is about $16M a year, $4.5M without stock compensation, and with the cost base flat or growing 3% a year it closes between 2028 and 2030 (present value about $19M, or $4M without stock compensation). That low figure needs selling cost to stay near today's level while sales triple. If R&D and SG&A instead rise in line with sales to the cost structure the record's margin note assumes at peak, the gap is $16M now, $24M in 2027, $29M in 2028 and $43M to $52M a year from 2029, worth about $145M over five years, or $98M without stock compensation ($4.5M now, $12M in 2027, $17M in 2028, $31M to $40M a year from 2029), so the record's larger figure is kept. $50M a year from today overstates 2027 and 2028, when the stepped launch margin leaves room for most of it, and stopping in mid-2030 leaves out later years; the two roughly offset. With costs growing 10% a year the figure would be about $81M, or $23M without stock compensation, so this is the upper half of the range.",
-   "untilYear": 2030.5,
-   "untilBasis": "Mid-2030 is where $50M a year reaches the middle of the record's $100M to $200M range. On the record's own cost structure the gap is still about $43M a year in 2031 ($31M without stock compensation), so the same value can be stated as $37M a year to the five-year limit.",
+   "annualUSDm": 26,
+   "annualBasis": "$26M a year, from the tracker's cost calculator: the README's rule for companies with drugs on the market, plus one step added by the second check. Q3 2026 at a yearly rate: sales $143.7M, costs $125.7M (research $16.060M, selling and overhead $14.547M and cost of sales $0.826M a quarter), with $12.0M of stock pay counted. Operating result $18.0M. At today's sales the model credits $34.5M of profit, so $16M a year is not charged. The rule follows the model's sales with the other costs flat, or growing 3% a year. By its letter it gives $9M a year ($13.51 after costs); the gap with costs flat is $16M in 2026, $12M in 2027, -$2M in 2028, $8M in 2029, $3M in 2030, $3M in 2031 (a minus sign means the model already charges more than the company spends). That is low for a reason. Yartemlea's margin leaves room at the peak for $75M of selling and overhead and for cost of sales of 7%, but the run holds selling and overhead at today's $58M and cost of sales on today's sales at 2.3%, so the spare room pays for research the margin note says it does not carry. The added step lets both costs grow into their room as sales rise from $143.7M to $340M ($16.6M and $6.8M a year at the peak). The gap is then $16M in 2026, $17M in 2027, $12M in 2028, $29M in 2029, $27M in 2030, $27M in 2031 with the other costs flat (present value $84M) and $16M in 2026, $19M in 2027, $18M in 2028, $39M in 2029, $40M in 2030, $43M in 2031 with them growing 3% a year ($117M). The midpoint is $101M, entered as $26M a year ($102M, $1.16 a share, after rounding). It stands for about $27M a year of research the margin does not carry: $64M spent now, less the $37M in the margin. That is the work on drugs with no line here and their share of laboratories and staff. Other readings: selling costs rising but cost of sales left alone $21M a year ($12.98 after costs); stock pay left out $9M ($13.51); all costs growing about 10% a year $41M for five years ($12.08); the earlier record's $50M a year to mid-2030 $12.20. 20% more or less: $12.52 and $12.99.",
+   "untilYear": 2031.9,
+   "untilBasis": "The rule's five-year limit. The gap is still open then in both cases, because no line carries this research.",
    "raiseUSDm": 0,
-   "raiseBasis": "Cash was $95.3M, operating cash flow was +$13.3M in Q3 (+$2.9M over nine months, and about -$12M after $14.5M of OMIDRIA principal passed to DRI), and the $150M at-the-market program went unused in 2026; the record treats runway as no constraint at current sales."
+   "raiseBasis": "None. On the cash schedule in the value case the lowest year-end balance is $80M, after the January note buyback. Operating cash flow was $13.3M in Q3 2026, and management expects it to stay positive in Q4."
   },
-  "pipelinePromise": null,
+  "pipelinePromise": {
+   "date": "2026-12-25",
+   "checked": true,
+   "grade": "Early signal",
+   "assetId": "zaltenibart-pnh",
+   "drug": "Zaltenibart",
+   "indication": "Paroxysmal nocturnal hemoglobinuria",
+   "stage": "Phase 2",
+   "evidence": "Phase 2, 13 patients still anaemic on ravulizumab, no control: haemoglobin up 3.27 g/dL at day 169; on the drug alone 5 of 6 were above 12 g/dL at day 309.",
+   "vsStandard": "Similar in kind to oral iptacopan, which had 67.7% above 12 g/dL against 0% on C5 drugs in a controlled trial. No direct comparison is planned.",
+   "mechanism": "Blocks MASP-3, which switches on the alternative complement pathway. The pathway is proven in PNH; no drug on this target is approved.",
+   "path": "Two Phase 3 trials of 90 patients each, starting May 2027 by the registry; results in 2028, launch about mid-2030 (my estimate).",
+   "risk": "Tiny uncontrolled data and a crowded market. Omeros has no say in the programme and earns a royalty I put at about 7%, plus milestones.",
+   "provesIt": {
+    "event": "ZETA-PNH-2 main results due (registry)",
+    "date": "2028-08-11"
+   }
+  },
   "ticker": "OMER",
   "name": "Omeros Corporation",
   "exchange": "Nasdaq",
   "hq": "Seattle, Washington",
   "website": "https://www.omeros.com",
   "status": "independent",
-  "statusNote": "No acquisition, merger or tender offer found. The SEC submissions feed (data.sec.gov, fetched 2026-11-28) shows the latest filings as the Q3 10-Q and results 8-K on 2026-11-16, a Form 4 and the CEO option-grant 8-K (Item 5.02) on 2026-10-30, and Form 144 sale notices in Aug-Sep 2026. Stock Titan's press-release list through 2026-11-16 shows no deal news. The 2026-10-30 option grant (500,000 options, $17.88 strike, $25-$40 price hurdles) is compensation, not a deal.",
+  "statusNote": "No takeover offer, merger or strategic review was found in the SEC filing list to 25 Dec 2026. The last 8-K, of 22 Dec 2026, reports an agreement to buy back convertible notes.",
   "profile": "commercial_stage",
   "oneLiner": "Omeros is a Seattle biopharma company that sells YARTEMLEA, the first FDA-approved treatment for stem cell transplant-associated thrombotic microangiopathy (TA-TMA), and holds milestone and royalty rights on Novo Nordisk's zaltenibart plus OMIDRIA royalties from 2032.",
-  "whyOnList": "The stock fell about 17% at the 17 Nov 2026 close (21% intraday) after Q3 results and sits 47% below the $27.50 analyst mean target. The model puts YARTEMLEA plus Novo royalties and milestones at about $17 per diluted share, about 16% above the $14.66 price. Quarterly YARTEMLEA sales, first 2027 guidance and Novo's Phase 3 start (up to $100M of near-term milestones) could move the stock over the next 18 months.",
+  "whyOnList": "Full review on 25 Dec 2026, with a second check the same day. At $15.24 the market value is $1,135M on 74.46M shares, or $1,340M with options and convertible notes counted. With cash and other claims counted the price puts $1,264M on the drugs. The model gives them $1,147M, or $13.92 a share (-9%), and $12.75 (-16%) after costs the drug lines do not carry. Yartemlea sold $35.9M in Q3 2026, up 26% on the quarter after 188%. The shares closed at $18.79 on 15 Oct, fell 13.8% the next day on the European refusal and 16.5% on 17 Nov after Q3 results. The next tests are Q4 sales in March 2027 and the start of Novo Nordisk's Phase 3 trials, planned for May 2027.",
   "therapeuticAreas": [
    "Hematology",
    "Transplant complications",
@@ -134911,41 +135945,41 @@ window.BT.companies = [
    "priceDate": "2026-12-24",
    "marketCapUSDm": 1135,
    "sharesBasicM": 74.46,
-   "sharesDilutedM": 88.77,
-   "sharesNote": "Basic: 74,463,571 common shares at 2026-11-11 per the Q3 2026 10-Q cover (74,225,198 at 2026-09-30 on the balance sheet). Diluted adds 6.53M shares from the 2029 convertible notes ($40.322M principal x 161.81 shares per $1,000; conversion price about $6.18, deep in the money) and 7.78M net option shares by the plain treasury method at $14.66 (16,846,215 options outstanding at 2026-09-30, weighted average strike $7.89, so 16.846M x (1 - 7.89/14.66)). The GAAP method that also counts $30.7M of unrecognized compensation as proceeds would give about 5.7M; the draft's 6.7M matched neither and was replaced. No pre-funded warrants appear in the 10-Q; RSU count not found (unverified). The 500,000 CEO performance options (strike $17.88, hurdles $25-$40) are out of the money and excluded. No financing since quarter end; the $150M at-the-market program is unused (zero shares issued in 2026).",
-   "cashUSDm": 95.25,
+   "sharesDilutedM": 87.9,
+   "sharesNote": "Basic: 74,463,571 shares at 11 Nov 2026 (10-Q cover). Diluted 87.90M = basic + 8.12M for options + 5.31M for the 2029 convertible notes. Options: 16,846,215 at an average of $7.89 at 30 Sep 2026, by the treasury method: 16.846M x (1 - 7.89 / 15.24). Their filed intrinsic value ($188.4M, about $11.18 each) shows that nearly all were in the money at that day's price near $19, so few strikes lie far above today's price. Notes: the $32.8M of principal left after the January buyback x 161.81 shares per $1,000 (conversion price about $6.18, far below the share price). They are counted as shares and not as debt. Left out: 500,000 options granted on 28 Oct 2026 at $17.88, above the price. Options exercised since September are in the 16.8M, so up to about 0.1M shares may be in twice. If Omeros calls the notes for redemption, holders who then convert may get more shares per $1,000 (10-Q, debt note; the amount was not read), so the note shares could be a little above 5.31M. No warrants, share units or preferred shares were found.",
+   "cashUSDm": 71.75,
    "cashDate": "2026-09-30",
-   "debtUSDm": 0,
-   "debtNote": "The 2029 Notes ($40.322M principal, 9.5%, due 2029-06-15) are deep in the money and their 6.53M shares are in sharesDilutedM, so they are left out of debt. Also excluded: the $153.0M OMIDRIA royalty obligation to DRI Healthcare, which has no recourse to Omeros's other assets and is repaid only from U.S. OMIDRIA royalties through 2031-12-31 (offset by a $113.6M contract royalty asset on the same cash flows; the two net to no equity claim in this model). The 2026 Notes were repaid at maturity on 2026-02-15 and the term loan on 2025-11-25. Lease liabilities of $8.9M ignored. Contingent termination fees under service contracts total $45.7M (payable only if Omeros cancels work) and are not counted.",
+   "debtUSDm": 4.7,
+   "debtNote": "$4.7M: the interest that comes on top of the shares if the notes convert. A holder who converts before June 2029 is also owed up to 18 months of interest: $32.8M x 9.5% x 1.5 (10-Q, debt note). The notes themselves ($40.322M at 30 Sep 2026, about $32.8M after January) are in the share count. Left out: the $153.0M Omidria royalty obligation, which is the accounting for royalties already sold; DRI is paid only from those royalties and has no claim on other assets, and the $113.6M royalty asset beside it is left out too. Also left out: leases of $8.9M, and $45.7M of cancellation fees in supply and service contracts (up from $2.6M at the end of 2025 and $25.8M in March 2026). Those fees fall due only if Omeros cancels contracted work, so they are not a debt; the 10-Q note does not say why they rose.",
    "quarterlyOpexUSDm": 31.4,
-   "runwayGuidance": "No numeric runway or financial guidance. Q3 2026 operating cash flow was +$13.3M (second positive quarter); the CEO said guidance would likely start 'at some point in 2027'. The Q4 2025 release targeted positive cash flow in 2027, already reached on an operating basis. No going-concern note appears in the 10-Q's financial statement notes; the MD&A liquidity section was not read in full (unverified).",
+   "runwayGuidance": "The 10-K of 31 Mar 2026 says its cash and expected Yartemlea sales will fund more than 12 months. The Q3 10-Q's own wording could not be opened (a third-party summary repeats 12 months). Management expects positive operating cash flow in Q4 2026, costs slightly above $31.4M, and first sales guidance at some point in 2027 (call transcript). No going-concern note was found in the parts read.",
    "ltmRevenueUSDm": 74.4,
    "consensusPriceTargetUSD": 27.5,
-   "analystRatingSummary": "Stockanalysis.com (2026-11-27): 3 analysts (2 Strong Buy, 1 Hold), mean target $27.50, range $22 to $33. Finviz (2026-11-27): 11 analysts (5 Buy, 3 Hold, 3 Sell), same $27.50 mean target. The sources conflict on analyst count; a $22 low target is hard to square with 3 Sell ratings, so the stockanalysis count looks more internally consistent.",
+   "analystRatingSummary": "Three analysts, mean target $27.50, range $22 to $33; revenue $124.3M for 2026 and $206.4M for 2027 (StockAnalysis, 17 Nov 2026, a data site).",
    "week52High": 21.24,
    "week52Low": 6.7
   },
   "valuation": {
    "discountRatePct": 10.5,
-   "otherAssetsUSDm": 25,
-   "otherAssetsNote": "Estimate of OMIDRIA royalties after DRI is paid off. Omeros receives all global OMIDRIA royalties from 2032-01-01 (10-Q Note 8). Q4 2025 U.S. royalties were $9.2M on $30.7M of U.S. net sales (about 30% rate) and 2026 U.S. royalties run near $35M a year. I assume about 2 years of tail royalties after 2031, after tax and discounted at 9%, about $25M. OMIDRIA patent expiry and the tail length are unverified. The $8.0M to $27.5M DRI-related milestone (U.S. net sales of $181M or more over four consecutive quarters before 2028) is excluded because management does not expect it."
+   "otherAssetsUSDm": 9,
+   "otherAssetsNote": "$9M: Omidria royalties after 2031. DRI owns the US royalties to 31 Dec 2031; from 1 Jan 2032 all of them return to Omeros (10-Q). The rate is 30% of US net sales and falls to 10% if a generic arrives or separate Medicare payment ends. Rayner pays while patents last, into 2035 (10-K), but older settlements let Par sell a generic from 1 Apr 2032 and Lupin later that year (10-K for 2020). Three cases, each on $117M of US sales a year (the last four quarters, worked back from royalties), after 21% tax at 10.5%: generics take the sales on the model's usual curve $7M; sales hold and the rate drops $19M; separate Medicare payment, expected only to 1 Jan 2028 at least, ends first and sales are 60% lower $2M. Equal weights give $9M (my estimate). With no generic and no cut it would be $49M. The $8.0M to $27.5M milestone counts for nothing: the company does not expect it. Any share of generic makers' sales was not found and is not counted. Tax: the model taxes every line at 21%. Omeros had federal tax losses of $386.5M and research credits of $111.8M at 31 Dec 2025, fully reserved. The tracker does not value them."
   },
   "thesis": {
    "bull": [
-    "YARTEMLEA net sales rose from $9.9M (Q1) to $28.5M (Q2) to $35.9M (Q3 2026), Q3 operating income was +$4.5M, and Medicare NTAP of up to $287,079 per eligible inpatient case started 2026-10-01 (many transplant centers were not yet aware of it, per the CEO).",
-    "AstraZeneca's ravulizumab failed its adult and adolescent TA-TMA Phase 3 (event-free survival at week 26 of 55.7% vs 47.5% on placebo, p=0.64; day-100 overall survival 58.9% vs 63.2%), so no C5 inhibitor adult label is likely and YARTEMLEA stays the only approved option.",
-    "Novo Nordisk owns zaltenibart development; Omeros can receive up to $100M of near-term milestones, up to $410M more in development and approval milestones, up to $1.3B of sales milestones and tiered royalties of high single digits to high teens.",
-    "Management repurchased $30.5M of 2029 Notes (convertible shares down from 11.4M to 6.5M) and about 843,000 shares, with $90.1M of the $100M buyback authorization left and no equity raise in 2026.",
-    "OMIDRIA royalties revert to Omeros from 2032, and ARDS and pediatric-prevention YARTEMLEA studies, OMS527 and OMS1029 add optionality."
+    "Yartemlea is the only drug approved for TA-TMA and sold $9.9M, $28.5M and $35.9M in its first three quarters. At a peak of $450M, the earlier record's figure, the value is $17.49 ($16.33 after costs).",
+    "The main rival missed: AstraZeneca's Ultomiris failed its placebo-controlled Phase 3 in adults and adolescents in July 2026.",
+    "Operations made $4.5M in Q3 2026, and operating cash flow was $13.3M.",
+    "Novo Nordisk has registered two Phase 3 trials of zaltenibart and pays for them. Omeros can still receive up to $510.0M on development and approval, up to $1.3B on sales, and royalties.",
+    "Hospitals get a Medicare add-on of up to $287,079 a case since 1 Oct 2026, and better outpatient payment is due from 1 Jan 2027."
    ],
    "bear": [
-    "Single-product concentration: all product revenue is one hospital-administered drug approved on single-arm data (n=28), with 7% fatal adverse reactions and 36% serious infections on the label.",
-    "Growth is slowing (Q3 +26% quarter on quarter versus +190% in Q2) and gross-to-net rose from about 11% to 14.0% on 340B purchases; management declined to guide Q4 or 2027.",
-    "The European Medicines Agency's committee (CHMP) rejected the EU application twice (June and 16 Oct 2026) and Omeros is ending EU compassionate use; AstraZeneca plans a pediatric TA-TMA filing for Ultomiris.",
-    "Dilution and overhang: about 14M net new shares exist from notes and options (6.5M from notes, 7.8M net options), short interest is about 20% of float, and Omeros still spends about $16M a quarter on R&D for early programs.",
-    "Reported positive operating cash flow is flattered by OMIDRIA royalty cash that passes through to DRI; after $14.5M of principal paid to DRI, nine-month cash flow was about -$12M."
+    "The price needs a Yartemlea peak of $417M after costs, about 1,420 patients a year. That is 63% of the severe cases I count.",
+    "Price per patient is lower than the earlier record had: management puts use at 8 to 10 vials a course, about $293,000 net on my estimate, not $380,000.",
+    "Approval rests on 28 patients with no control group. The European regulator refused it twice in 2026 because benefit was not shown.",
+    "Discounts rose from 11.0% to 14.0% of gross sales in two quarters and may reach the high teens (management).",
+    "Reported cash flow flatters: it includes Omidria royalties that go to DRI. After the $14.5M of principal passed on to DRI, nine months of 2026 used about $11.6M (my arithmetic)."
    ],
-   "keyDebate": "Can YARTEMLEA keep growing past about $200M a year in the U.S. against 340B discounting and a pediatric C5 competitor, or is the Q3 slowdown the start of a plateau near $150M to $250M?"
+   "keyDebate": "How many transplant patients will get Yartemlea each year? The model has about 1,160 at the peak. Q3 sales equal about 470 a year at 9.7 vials each."
   },
   "catalysts": [
    {
@@ -134953,182 +135987,156 @@ window.BT.companies = [
     "windowEnd": "2027-01-01",
     "dateLabel": "1 Jan 2027",
     "certainty": "fixed",
-    "event": "Medicare outpatient reimbursement for 340B-acquired YARTEMLEA takes effect",
+    "event": "Medicare outpatient payment for Yartemlea bought through the 340B discount programme improves (management; its place on the Medicare list was not confirmed)",
     "assetId": "yartemlea-ta-tma",
     "type": "Commercial update",
-    "importance": "medium",
-    "posPct": 90,
-    "winLooksLike": "Gross-to-net stays near or below 14% in Q1 2027 as 340B hospitals reorder at the higher outpatient rate.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "Outpatient use rises in Q1 2027 with discounts still below 18% of gross sales.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/ex_1011405.htm"
    },
    {
-    "date": "2027-01-30",
+    "date": "2027-01-11",
+    "windowEnd": "2027-01-25",
+    "dateLabel": "11 to 25 Jan 2027",
+    "certainty": "guided",
+    "event": "Buyback of up to about $7.5M of 2029 Notes closes, for up to about $23.5M in cash",
+    "assetId": null,
+    "type": "Other",
+    "importance": "low",
+    "posPct": 95,
+    "winLooksLike": "The final price is nearer $19.6M than the $23.5M ceiling.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000582/e26475_omer-8k.htm"
+   },
+   {
+    "date": "2027-01-31",
     "windowEnd": "2027-03-31",
     "dateLabel": "Late 2026 or early 2027",
     "certainty": "guided",
-    "event": "Start of YARTEMLEA studies in hyperinflammatory ARDS and pediatric TA-TMA prevention (open-label, single-arm, about 50-60 patients each, pending ethics approval)",
+    "event": "Two Yartemlea studies start: severe inflammatory lung injury (ARDS), and prevention of TA-TMA in children (about 50 to 60 patients each, no control group)",
     "assetId": "yartemlea-ta-tma",
     "type": "Other",
     "importance": "low",
-    "posPct": 80,
-    "winLooksLike": "Both studies open and enrolling by end of Q1 2027 (the Q2 release had guided enrollment by year-end 2026, so this is already a slip); no label expansion is modeled.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+    "posPct": 75,
+    "winLooksLike": "Both appear on ClinicalTrials.gov as recruiting by March 2027. The August release had said by the end of 2026.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/ex_1011405.htm"
    },
    {
     "date": "2027-02-15",
     "windowEnd": "2027-03-31",
     "dateLabel": "Q1 2027",
     "certainty": "guided",
-    "event": "OMS527 (cocaine use disorder, NIDA-funded) enrollment begins after an FDA-requested nonclinical study; slipped from year-end 2026",
+    "event": "OMS527 trial in cocaine use disorder begins to enrol (paid by a US government grant)",
     "assetId": null,
     "type": "Other",
     "importance": "low",
-    "posPct": 70,
-    "winLooksLike": "First patient enrolled in Q1 2027 without another slip.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+    "posPct": 65,
+    "winLooksLike": "First patient enrolled by the end of March 2027, without a further slip.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/ex_1011405.htm"
    },
    {
-    "date": "2027-03-16",
+    "date": "2027-03-31",
     "windowEnd": "2027-03-31",
     "dateLabel": "March 2027 (estimated)",
     "certainty": "estimated",
-    "event": "Q4 and full-year 2026 results: fourth quarter YARTEMLEA net sales and gross-to-net (FY2025 results came on 2026-03-31; filer status may bring the date forward)",
+    "event": "Q4 2026 results: Yartemlea sales and discounts (last year's came on 31 March)",
     "assetId": "yartemlea-ta-tma",
     "type": "Commercial update",
     "importance": "high",
     "posPct": 55,
-    "winLooksLike": "Net sales of $42M or more (up 17%+ on Q3's $35.9M), gross-to-net at or below 15%, positive operating cash flow. The stockanalysis 2026 mean of $124.3M implies about $50M for Q4, a high bar.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-fourth-quarter-and-year-end-2025-g36vleg49vms.html"
+    "winLooksLike": "Net sales of $41M or more. The model's $182M for 2027 needs about that as a starting point.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/ex_1011405.htm"
    },
    {
-    "date": "2027-05-14",
-    "windowEnd": "2027-05-14",
-    "dateLabel": "Mid May 2027",
+    "date": "2027-05-11",
+    "windowEnd": "2027-08-31",
+    "dateLabel": "From 11 May 2027 (registry estimate)",
     "certainty": "estimated",
-    "event": "Q1 2027 results (date inferred from the 2026-05-13 pattern)",
+    "event": "Novo Nordisk starts two Phase 3 trials of zaltenibart in PNH; part of up to $100.0M of near-term milestones may follow (triggers redacted)",
+    "assetId": "zaltenibart-pnh",
+    "type": "Other",
+    "importance": "medium",
+    "posPct": 85,
+    "winLooksLike": "The registry shows patients enrolling by August 2027 and Omeros reports a first milestone.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07973537"
+   },
+   {
+    "date": "2027-05-13",
+    "windowEnd": "2027-05-15",
+    "dateLabel": "Mid-May 2027 (estimated)",
+    "certainty": "estimated",
+    "event": "Q1 2027 results",
     "assetId": "yartemlea-ta-tma",
     "type": "Commercial update",
     "importance": "medium",
     "posPct": 55,
-    "winLooksLike": "Net sales of $50M or more as NTAP and outpatient reimbursement start to flow.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-first-quarter-2026-financial-cff1mh034o44.html"
+    "winLooksLike": "Net sales of $44M or more, with the add-on payment in use for a second quarter.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926016718/ex_941648.htm"
    },
    {
     "date": "2027-06-20",
     "windowEnd": "2027-06-20",
     "dateLabel": "20 Jun 2027",
     "certainty": "fixed",
-    "event": "2029 Notes first become redeemable at par by Omeros if the stock closes above 130% of the $6.18 conversion price (about $8.03) on 20 of 30 trading days; holders would convert, removing the 9.5% interest cost",
+    "event": "Omeros may redeem the 2029 Notes from this date if the shares trade above about $8.03; holders would then convert",
     "assetId": null,
     "type": "Other",
     "importance": "low",
-    "posPct": 50,
-    "winLooksLike": "Omeros calls the notes and holders convert into the 6.5M shares already counted in diluted shares.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/omer20260930_10q.htm"
-   },
-   {
-    "date": "2027-06-30",
-    "windowEnd": "2027-12-31",
-    "dateLabel": "2027 (estimated)",
-    "certainty": "estimated",
-    "event": "Novo Nordisk starts the zaltenibart Phase 3 in PNH (Novo says it is on track, no date given); Omeros may receive part of up to $100M near-term milestones (trigger not disclosed). No Novo trial is registered on ClinicalTrials.gov as of 2026-11-28",
-    "assetId": "zaltenibart-pnh",
-    "type": "Other",
-    "importance": "medium",
-    "posPct": 80,
-    "winLooksLike": "Phase 3 registered and first patient dosed by mid-2027 and a milestone payment booked in the same or next quarter.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R7.htm"
-   },
-   {
-    "date": "2027-06-30",
-    "windowEnd": "2027-12-31",
-    "dateLabel": "2027 (estimated)",
-    "certainty": "estimated",
-    "event": "AstraZeneca files Ultomiris for pediatric TA-TMA (AstraZeneca said it plans to file after a pediatric Phase 3; submission date not found)",
-    "assetId": "yartemlea-ta-tma",
-    "type": "Regulatory submission",
-    "importance": "medium",
-    "posPct": 50,
-    "winLooksLike": "Filing limited to children with no adult indication sought, so YARTEMLEA keeps adult use and part of pediatric use. The pediatric Phase 3 (NCT04557735) was single-arm, n=41, TMA response 7/41 by week 26.",
-    "sourceUrl": "https://finance.yahoo.com/m/ad531222-db1e-30a5-8abd-2d3a0da59e5f/astrazeneca%27s-rare-disease.html"
-   },
-   {
-    "date": "2027-07-01",
-    "windowEnd": "2027-12-31",
-    "dateLabel": "2027",
-    "certainty": "guided",
-    "event": "First YARTEMLEA revenue guidance (CEO said guidance would likely come 'at some point in 2027')",
-    "assetId": "yartemlea-ta-tma",
-    "type": "Commercial update",
-    "importance": "medium",
-    "posPct": 60,
-    "winLooksLike": "Full-year 2027 net sales guidance at or above $200M, in line with the stockanalysis 2027 revenue mean of $206M.",
-    "sourceUrl": "https://finance.yahoo.com/healthcare/articles/omer-stock-eyes-worst-day-171223749.html"
+    "posPct": null,
+    "winLooksLike": "The notes turn into the 5.31M shares already counted, and the 9.5% interest stops.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R12.htm"
    },
    {
     "date": "2027-08-12",
-    "windowEnd": "2027-08-12",
-    "dateLabel": "Mid Aug 2027",
+    "windowEnd": "2027-08-15",
+    "dateLabel": "Mid-August 2027 (estimated)",
     "certainty": "estimated",
-    "event": "Q2 2027 results (date inferred from the 2026-08-12 pattern)",
+    "event": "Q2 2027 results",
+    "assetId": "yartemlea-ta-tma",
+    "type": "Commercial update",
+    "importance": "medium",
+    "posPct": 50,
+    "winLooksLike": "Net sales near $48M.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926027313/ex_966798.htm"
+   },
+   {
+    "date": "2027-10-01",
+    "windowEnd": "2027-10-01",
+    "dateLabel": "1 Oct 2027",
+    "certainty": "fixed",
+    "event": "Medicare decides whether the inpatient add-on for Yartemlea continues for fiscal 2028 (the rule read covers fiscal 2027 only)",
+    "assetId": "yartemlea-ta-tma",
+    "type": "Commercial update",
+    "importance": "low",
+    "posPct": 85,
+    "winLooksLike": "The add-on is renewed in the rule due about August 2027.",
+    "sourceUrl": "https://www.federalregister.gov/documents/full_text/text/2026/08/04/2026-15833.txt"
+   },
+   {
+    "date": "2027-12-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "2027",
+    "certainty": "guided",
+    "event": "First company guidance for Yartemlea sales, \"at some point in 2027\" (call transcript)",
     "assetId": "yartemlea-ta-tma",
     "type": "Commercial update",
     "importance": "medium",
     "posPct": 55,
-    "winLooksLike": "Net sales of $55M or more and positive operating cash flow.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-second-quarter-2026-financial-234ooq94o9gq.html"
+    "winLooksLike": "Guidance above the $182M modelled for 2027.",
+    "sourceUrl": "https://www.webull.com/news/15939894055715840"
    },
    {
-    "date": "2027-11-15",
-    "windowEnd": "2027-11-15",
-    "dateLabel": "Mid Nov 2027",
-    "certainty": "estimated",
-    "event": "Q3 2027 results (date inferred from the 2026-11-16 pattern)",
-    "assetId": "yartemlea-ta-tma",
-    "type": "Commercial update",
-    "importance": "medium",
-    "posPct": 55,
-    "winLooksLike": "Net sales of $60M or more, showing growth continues past the first full year.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
-   },
-   {
-    "date": "2027-11-15",
+    "date": "2027-12-31",
     "windowEnd": "2027-12-31",
     "dateLabel": "Late 2027",
     "certainty": "guided",
-    "event": "OncotoX-AML (OMS805) first-in-human Phase 1b targeted to start",
+    "event": "First patient in the Phase 1b trial of OMS805 in acute myeloid leukaemia",
     "assetId": null,
     "type": "Other",
     "importance": "low",
-    "posPct": 60,
-    "winLooksLike": "First patient dosed by year-end 2027.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
-   },
-   {
-    "date": "2028-03-16",
-    "windowEnd": "2028-03-31",
-    "dateLabel": "March 2028 (estimated)",
-    "certainty": "estimated",
-    "event": "Q4 and full-year 2027 results: 2027 net sales versus the $206M stockanalysis revenue mean",
-    "assetId": "yartemlea-ta-tma",
-    "type": "Commercial update",
-    "importance": "high",
     "posPct": 50,
-    "winLooksLike": "2027 net sales of $206M or more and 2028 guidance showing continued growth.",
-    "sourceUrl": "https://stockanalysis.com/stocks/omer/forecast/"
-   },
-   {
-    "date": "2028-05-15",
-    "windowEnd": "2028-05-15",
-    "dateLabel": "Mid May 2028",
-    "certainty": "estimated",
-    "event": "Q1 2028 results",
-    "assetId": "yartemlea-ta-tma",
-    "type": "Commercial update",
-    "importance": "low",
-    "posPct": 55,
-    "winLooksLike": "Net sales above Q4 2027 with stable gross-to-net.",
-    "sourceUrl": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-first-quarter-2026-financial-cff1mh034o44.html"
+    "winLooksLike": "A trial opens by the end of 2027.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/ex_1011405.htm"
    }
   ],
   "assets": [
@@ -135142,95 +136150,100 @@ window.BT.companies = [
     "target": "MASP-2 (lectin pathway)",
     "mechanism": "Fully human monoclonal antibody that blocks MASP-2 and the lectin pathway of complement, leaving the classical pathway intact.",
     "stage": "Approved",
-    "stageDetail": "FDA approved 2025-12-23; U.S. sales began January 2026; Q3 2026 net sales $35.9M (+26% on Q2). EU application received a negative CHMP opinion in June 2026, upheld on re-examination 2026-10-16; Omeros will end EU compassionate use and pursue named-patient access.",
-    "designations": "FDA Breakthrough Therapy and Orphan Drug designations; EMA Orphan Drug designation; no Boxed Warning or REMS; CMS permanent J-code from 2026-07-01; Medicare NTAP from 2026-10-01",
-    "rights": "Wholly owned by Omeros worldwide; sold by Omeros's own U.S. field force. Omeros owes very low single-digit royalties to licensors ($0.4M in Q3 2026). Omeros plans to license EU rights to a third party if EU approval is later granted.",
+    "stageDetail": "FDA approval 23 Dec 2025, adults and children from age 2; on sale since January 2026. Net sales $9.9M, $28.5M and $35.9M in the first three quarters. 109 hospitals had ordered by Q3 and 80% of the top 40 centres had it on their formulary (call). Patients treated are not disclosed. The European regulator refused approval on 25 Jun 2026 and again on 15 Oct 2026: no European sales are modelled.",
+    "designations": "FDA breakthrough therapy and orphan drug. US billing code since 1 Jul 2026; Medicare inpatient add-on since 1 Oct 2026.",
+    "rights": "Owned by Omeros, which sells it in the US. It owes very low single-digit royalties ($0.4M in Q3 2026). Named-patient sales abroad are planned and not modelled.",
     "econ": {
      "type": "owned",
      "netMarginPct": 60,
-     "note": "Wholly owned rare disease drug (guide 60-70, bottom of range). Q3 cost of product sales was $0.8M on $35.9M net (2.3%, includes licensor royalties of $0.4M). At $450M peak I assume about $95M SG&A (21%) and about 15% for medical affairs, post-marketing and lifecycle studies, leaving about 60% pre-tax. Unallocated early-pipeline R&D and corporate cost (about $50M a year) is not in this margin."
+     "note": "My estimate, 60% at the peak: 100 less cost of sales 7, selling and overhead 22, research and safety work for this drug 11. Cost of sales was 2.3% in Q3, but part of the stock sold was made and expensed before approval, so I take 7% later, royalties owed included. Selling and overhead at 22% is $75M a year, against $58M at the Q3 rate; 11% is $37M, of $64M a year spent on all research at the Q3 rate. In Q1, the only quarter with a split, outside spending on this drug was $2.6M and general research overhead $8.6M of $13.4M (10-Q), so most of the $37M is overhead. The other $27M of today's research is in the yearly spending, which also lets selling costs and cost of sales grow into the room given to them here. The 60% is unchanged from the earlier record after checking. At 55% $12.94 ($11.78 after costs), at 65% $14.89 ($13.73)."
     },
-    "peakSalesUSDm": 450,
-    "peakSalesBasis": "My estimate, U.S. only (no EU value): about 1,200 treated U.S. patients a year (about 9,000 U.S. allogeneic transplants, around 13% treated; both unverified) x about $380K net per course. Cross-checks: Q3 annualized run-rate $144M; stockanalysis revenue means of $124.3M for 2026 and $206.4M for 2027 (company-wide, which is all YARTEMLEA); no verified consensus beyond 2027.",
+    "peakSalesUSDm": 340,
+    "peakSalesBasis": "US only. Patients: 10,402 transplants from donors in 2024 (HRSA: 6,646 unrelated and 3,756 related; a search summary) x 21.8% with severe TA-TMA by day 100 (239 adults at three centres, Blood 2025) = about 2,270 a year. I treat 51% of them at the peak, about 1,160 (my estimate). Price: $36,805 a vial at list (Medicare rule) x 9.7 vials x 82% kept = about $293,000 a course. The 9.7 mixes management's 8 to 10 vials (9) with the 11.4 per hospital stay in the Medicare filing for the 30% of patients on Medicare. The 82% follows management's view that discounts settle in the high teens (14.0% in Q3). 1,160 x $293,000 = $340M. Why not more: the company's \"up to 56%\" counts mild cases that need no drug; AstraZeneca puts the disease at under 6,000 Americans and its filing for children, who were 30% of use in Q3, is accepted in the US; growth slowed to 26% in Q3. Why not less: Q3 gross sales equal about 1,136 vials, some 470 courses a year, after nine months; no other drug is approved and adults have no rival close. Path: $182M in 2027, $261M in 2028, $328M in 2029, $340M in 2030. That is below analysts' $206.4M for 2027 (data site). The first-pass screen quotes $295M for 2028, $499M for 2030 and $403M for 2032 (not confirmed); no low published case was found. The earlier record had $450M: 1,200 patients at $380,000, a price that needs 12 vials. At $250M $10.99 ($9.83 after costs), $400M $15.87 ($14.70), $500M $19.12 ($17.95).",
     "currentAnnualSalesUSDm": 143.7,
     "launchYear": 2026.04,
-    "yearsToPeak": 5,
+    "yearsToPeak": 3.5,
     "loeYear": 2037.98,
-    "loeBasis": "12 years of biologic reference-product exclusivity from the 2025-12-23 approval. Patent expiry not verified.",
+    "loeBasis": "12 years of US exclusivity for a new biologic from 23 Dec 2025. Issued patents run as late as 2037, and to 2042 if pending ones are granted (10-K). Orphan exclusivity ends in December 2032 but does not shorten the 12 years. To 2042 $15.46 ($14.30 after costs). Medicare price talks: a biologic can be picked only 11 years after approval, so a set price would come near the end of this period, and drugs with only rare-disease uses are exempt.",
     "remainingDevCostUSDm": 0,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 100,
      "approvalPct": 100,
      "baseRatePct": 100,
-     "rationale": "Approved by the FDA for this indication. Commercial risk (growth, gross-to-net, competition) sits in the peak sales input, not in the approval probability."
+     "rationale": "Approved, so the engine counts it as certain. I set no separate odds of withdrawal: no confirming trial is among the duties the 10-K lists, which are a safety registry, a study in children and manufacturing work. The European refusal shows the risk is not zero. With the drug gone the model value is $2.24 a share."
     },
     "clinical": {
-     "keyTrial": "Pivotal TA-TMA study (HSCT-TMA cohort of ClinicalTrials.gov NCT02222545): Phase 2, single-arm, open-label, n=28 adults (24 at 4 mg/kg weekly, 4 at 370 mg weekly), plus an expanded access program (n=221; 19 evaluable for response); no randomized comparator",
-     "efficacy": "TMA response 17/28 (61%; 95% CI 40.6-78.5); 100-day survival 73.4% (95% CI 52.2-86.4). Expanded access: response 13/19 (68%), 100-day survival 74% (48-88). The registry shows median overall survival of 274 days and 16 of 28 deaths on follow-up. Versus a registry external control (Blood Advances 2026), mortality hazard ratio 0.25 (0.19-0.34; n=28 vs 111) in the trial and 0.38 (0.28-0.51) in the expanded access program.",
-     "safety": "Serious infections in 36% (10/28); serious adverse reactions 61%; fatal adverse reactions 7%. Most common reactions: hemorrhage 43%; diarrhea, viral infection, neutropenia and fever 36% each; vomiting 32%; sepsis 25%. No Boxed Warning, REMS or contraindications.",
-     "evidenceGaps": "No randomized trial; efficacy rests on a 28-patient single-arm study and registry external controls. The CHMP twice declined to approve and asked for external expert review of patient-level data. Real-world durability and repeat-dosing data are not published."
+     "keyTrial": "TMA-001, the TA-TMA group of NCT02222545: single arm, 28 adults, no control. Expanded access supplied further patients (19 could be judged for response). NCT05855083 in children is listed as recruiting, but the entry is old (March 2025).",
+     "efficacy": "Response in 17 of 28 (61%, 95% CI 40.6 to 78.5). Expanded access: 9 of 13 adults and 4 of 6 children. Alive 100 days after diagnosis: 73% in the trial, 74% in expanded access. Against an outside registry group the risk of death was 75% lower in the trial (hazard ratio 0.25, 28 against 111 patients) and 62% lower in expanded access (0.38). Neither comparison was randomised.",
+     "safety": "Serious reactions in 61% and fatal ones in 7% (FDA snapshot). Severe neutropenia 36%, severe sepsis 21%. These patients are very ill after transplant, and there was no control group.",
+     "evidenceGaps": "No controlled trial. The European regulator called the outside survival comparison unreliable and the data in children too few. Patients treated since launch, repeat use and the split between hospital and outpatient use are not disclosed."
     },
-    "nextCatalyst": "Medicare outpatient reimbursement for 340B-acquired YARTEMLEA on 2027-01-01; Q4 and full-year 2026 results around March 2027",
-    "competition": "No other approved TA-TMA drug in the U.S. Eculizumab, ravulizumab and defibrotide are used off label. Ravulizumab failed its adult and adolescent Phase 3 (NCT04543591, n=148; event-free survival 55.7% vs 47.5%, p=0.64); its single-arm pediatric Phase 3 (NCT04557735, n=41) had TMA response 7/41 and 52-week survival 73.4%, and AstraZeneca says it showed a significant survival benefit and plans to file for children. Pegcetacoplan (12-patient pilot, completed Dec 2024) and iptacopan (investigator-run Phase 2, recruiting) are early; nomacopan's Phase 3 was terminated for business reasons.",
+    "nextCatalyst": "Q4 2026 results, about March 2027. AstraZeneca's filing of Ultomiris for children is under FDA review; no decision date was found.",
+    "competition": "No other drug is approved for TA-TMA. Eculizumab and ravulizumab are used off label. Ultomiris (ravulizumab) missed its adult Phase 3 (NCT04543591; 146 patients in the release, 148 on the registry). In children (NCT04557735, 41 patients, single arm) 17% had a complete response and 87.2% were alive at 26 weeks; that filing is accepted in the US. Pegcetacoplan, iptacopan and eculizumab are in small early studies. Nomacopan's Phase 3 was stopped.",
     "categoryId": null,
     "categoryName": "Transplant-associated thrombotic microangiopathy (TA-TMA)",
     "risks": [
-     "Growth plateau: Q3 net sales growth slowed to +26% and gross-to-net rose to 14.0% on 340B purchases",
-     "AstraZeneca pediatric filing could take pediatric share",
-     "Single-arm label evidence invites payer pushback and EU-style scrutiny",
-     "Serious infection risk (36% serious infections, 7% fatal reactions) could prompt label changes"
+     "Sales level off near today's $144M a year: $7.54 a share",
+     "Ultomiris is approved for children and takes part of 30% of use",
+     "Discounts go beyond the high teens as outpatient use grows",
+     "Payers or the FDA take up the European doubts about 28 uncontrolled patients"
     ],
     "sources": [
      {
-      "name": "Omeros Q3 2026 results press release (Stock Titan copy)",
+      "name": "Omeros Q3 2026 results release",
       "date": "2026.11.16",
-      "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/ex_1011405.htm"
      },
      {
-      "name": "FDA approval press release for YARTEMLEA",
-      "date": "2025.12.24",
-      "url": "https://www.stocktitan.net/news/OMER/fda-approves-omeros-yartemlea-first-and-only-therapy-indicated-for-j4utpkgq2hfw.html"
+      "name": "FDA Drug Trials Snapshot: Yartemlea (read 25 Dec 2026)",
+      "date": "2026.12.25",
+      "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-yartemlea"
      },
      {
-      "name": "DailyMed YARTEMLEA label (BLA761152; accessed 2026-11-28)",
-      "date": "2026.11.28",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8ff990a-0d2e-433f-9615-b9b097448991"
+      "name": "Medicare inpatient payment rule for fiscal 2027 (list price, vials per stay, add-on)",
+      "date": "2026.08.04",
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/08/04/2026-15833.txt"
      },
      {
-      "name": "ClinicalTrials.gov NCT02222545 (OMS721 TMA Phase 2, results posted)",
-      "date": "2024.08.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02222545"
+      "name": "Blood: prospective study of TA-TMA in 239 adults",
+      "date": "2025.07.31",
+      "url": "https://doi.org/10.1182/blood.2025028390"
      },
      {
-      "name": "Matsui et al., Blood Advances: narsoplimab vs external control (PubMed 41071950)",
+      "name": "Blood Advances: narsoplimab against an external control",
       "date": "2026.01.13",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41071950"
+      "url": "https://doi.org/10.1182/bloodadvances.2025017540"
      },
      {
-      "name": "CMS NTAP press release",
-      "date": "2026.08.03",
-      "url": "https://www.stocktitan.net/news/OMER/cms-grants-new-technology-add-on-payment-ntap-status-to-7zyitxkex4y0.html"
+      "name": "HRSA transplant statistics for 2024 (search summary; page refused the reader)",
+      "date": "2026.12.25",
+      "url": "https://bloodstemcell.hrsa.gov/data/donation-and-transplantation-statistics"
      },
      {
-      "name": "CHMP negative opinion after re-examination",
+      "name": "EMA page on Yartemlea (refusal confirmed 15 Oct 2026)",
       "date": "2026.10.16",
-      "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-receives-chmp-negative-opinion-following-re-8ibwm0mg961h.html"
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yartemlea"
      },
      {
-      "name": "ClinicalTrials.gov NCT04543591 ravulizumab TMA after HSCT, adults (results posted)",
-      "date": "2026.11.04",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04543591"
-     },
-     {
-      "name": "ClinicalTrials.gov NCT04557735 ravulizumab pediatric HSCT-TMA (results posted)",
-      "date": "2026.01.12",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ravulizumab&query.cond=transplant+thrombotic+microangiopathy&pageSize=10"
-     },
-     {
-      "name": "Stocktwits via Yahoo: AstraZeneca rare disease setback and pediatric plans",
+      "name": "AstraZeneca: Ultomiris Phase 3 in adults with HSCT-TMA missed",
       "date": "2026.07.27",
-      "url": "https://finance.yahoo.com/m/ad531222-db1e-30a5-8abd-2d3a0da59e5f/astrazeneca%27s-rare-disease.html"
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-on-ultomiris-phase-iii-trial-in-hsct-tma.html"
+     },
+     {
+      "name": "AstraZeneca Q3 2026 results: paediatric filing listed as accepted in the US",
+      "date": "2026.10.30",
+      "url": "https://www.biospace.com/press-releases/astrazeneca-results-9m-and-q3-2026"
+     },
+     {
+      "name": "Omeros Form 10-K for 2025 (patents, rights, research cost by programme)",
+      "date": "2026.03.31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926010636/omer20251231_10k.htm"
+     },
+     {
+      "name": "Q3 2026 call transcript (third party; secondary)",
+      "date": "2026.11.16",
+      "url": "https://www.webull.com/news/15939894055715840"
      }
     ]
    },
@@ -135244,142 +136257,187 @@ window.BT.companies = [
     "target": "MASP-3 (alternative complement pathway)",
     "mechanism": "Antibody that blocks MASP-3 to prevent activation of the alternative complement pathway, aimed at both intravascular and extravascular hemolysis.",
     "stage": "Phase 2",
-    "stageDetail": "Phase 2 switch-over study completed (NCT05972967, n=12) with a long-term extension (NCT06298955, active, 25 estimated). Novo Nordisk, which closed the purchase on 2025-11-25, says it is on track to start Phase 3; no Novo Phase 3 is registered on ClinicalTrials.gov as of 2026-11-28. The C3 glomerulopathy Phase 2 (NCT06209736) was terminated in April 2026 after 3 patients.",
-    "designations": "FDA Rare Pediatric Disease designation for C3 glomerulopathy (October 2024); PNH designations not verified",
-    "rights": "Novo Nordisk owns exclusive global rights in all indications. Omeros receives milestones and tiered royalties on net sales and keeps its unrelated MASP-3 small-molecule program; the Q4 2025 release also mentions milestones tied to certain related antibodies (terms unverified).",
+    "stageDetail": "Novo Nordisk owns the drug. It registered two Phase 3 trials in December 2026: ZETA-PNH-1 (NCT07973537, untreated patients, against ravulizumab) and ZETA-PNH-2 (NCT07978633, poor response to a C5 drug). Each plans 90 patients, starts on 11 May 2027 by the registry and is not yet recruiting; main results are due in November and August 2028. The stage stays Phase 2 until patients enrol. The study in C3 glomerulopathy stopped after 3 patients.",
+    "designations": "FDA orphan drug for PNH (July 2022); rare paediatric disease designation for C3 glomerulopathy (October 2024).",
+    "rights": "Novo Nordisk bought worldwide rights for $240.0M (closed 25 Nov 2025) and pays for all development. Omeros keeps milestones and royalties. The redacted contract gives Omeros no right to end the deal after closing, and no clause returning the drug to Omeros was found; one section of its termination article is wholly redacted.",
     "econ": {
      "type": "royalty",
-     "netMarginPct": 12,
-     "note": "Royalty only: tiered from high single digits to high teens on annual global net sales, subject to reductions. I use a 12% blend at about $1.0B of sales: $1,000M x 12% = $120M royalty. No licensor royalties owed by Omeros found. Milestones: up to $100M near-term plus $410M development and approval (both counted in milestonesUSDm); $1.3B of sales-based milestones are excluded because thresholds are undisclosed."
+     "netMarginPct": 7,
+     "note": "Royalty of 7% of Novo's sales, my assumption. The filed range is high single digits to high teens, in four tiers on yearly worldwide sales; every rate and threshold is redacted. Sales that peak at $450M probably stay in the lowest tier, so I start from 8% and take off a point for the cuts the contract allows: no valid patent (the issued ones end in 2037), copies, payments to other patent holders, payments under four earlier licences that came with the drug, and Medicare price setting. Every size is redacted, and the floor under the royalty does not cover the last two. One of the four may be the licence for Xencor's half-life technology, with royalties in the mid single digits (10-K for 2024); the contract's list is redacted, so that is not confirmed. If such a royalty came off in full the rate would be near 3%: $13.69 ($12.53 after costs). At 9%, the first draft's figure, $14.03 ($12.87); at 12%, the earlier record's, $14.20 ($13.03). Milestones: $510.0M for development and approval, which includes $100.0M the company calls achievable in the near term. All of it is entered at the approval odds and paid half at launch, half at peak, worth $86M. Some of it is probably for uses other than PNH, which makes that too high; the $100.0M should come sooner and at better odds, which makes it too low. A split by hand ($100M at 60% in 2027, two thirds of the other $410M at 40%) gives $90M. Half the milestones: $13.43 ($12.26). The $1.3B on sales is left out, because its thresholds are redacted and peak sales here are modest."
     },
-    "peakSalesUSDm": 1000,
-    "peakSalesBasis": "My estimate, no consensus found: about 2,900 treated PNH patients worldwide (about 20% of roughly 14,000 treated; both unverified) x about $350K net a year. Novo sells; PNH only (the C3G option is not counted). The first-pass seed used $2,000M, which I judged too high for a late IV entrant against oral and subcutaneous competitors; $1.0B is still at the generous end.",
+    "peakSalesUSDm": 450,
+    "peakSalesBasis": "My estimate, Novo's worldwide sales in PNH. US: about 6,000 patients (reviews give 5,000 to 6,000; the tracker's Regeneron record uses 6,000) x 12% x $300,000 net a year (the same record) = $216M, 720 patients. Elsewhere: about 1,100 patients at about $210,000 = $231M (no source for either). Total about $450M, some 1,800 patients. The market is crowded: ravulizumab, eculizumab and its copies, crovalimab, pegcetacoplan, danicopan as an add-on, and iptacopan, a pill (list price $550,377 a year). Regeneron's pozelimab with cemdisiran met its Phase 3 goals on 22 Dec 2026 and will be filed in 2027. Zaltenibart is an infusion every eight weeks. The earlier record had $1,000M, about 2,900 patients, and the first-pass screen $2,000M; neither had a source for the patients. At $1,000M $14.40 ($13.23 after costs).",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2031.6,
+    "launchYear": 2030.6,
     "yearsToPeak": 6,
-    "loeYear": 2043.6,
-    "loeBasis": "12 years of biologic exclusivity from an assumed mid-2031 approval; compound patent expiry not verified.",
+    "loeYear": 2042,
+    "loeBasis": "I use 2042: 12 years of US exclusivity for a new biologic approved in 2030 run to about then (Europe protects for 10 or 11 years). Issued patents end as late as 2037, and in 2043 if pending ones are granted (10-K for 2024). No patent extension is counted, because none can be requested before approval. After 2037 the royalty may be cut for lack of a valid patent (size redacted); the 7% rate allows for that. Ending in 2037 the model value is $13.79.",
     "remainingDevCostUSDm": 0,
     "milestonesUSDm": 510,
     "pos": {
-     "nextCatalystPct": 80,
-     "approvalPct": 25,
-     "baseRatePct": 30,
-     "rationale": "Base rate about 30% from Phase 2 (hematology likelihood of approval from Phase 1 is 24%). I cut it to 25% for a 12-patient uncontrolled Phase 2, an unproven MASP-3 target, a head-to-head superiority design versus C5 inhibitors and a Phase 3 that has not started. Up for a validated complement setting, a Novo-funded program and regulator-agreed design (per Omeros in March 2025). The next catalyst is Novo starting Phase 3 (80%)."
+     "nextCatalystPct": 85,
+     "approvalPct": 40,
+     "baseRatePct": 25,
+     "rationale": "Phase 2 base rate 25%. Up 20 points: haemoglobin rose by about 3.3 to 3.9 g/dL in patients already on ravulizumab, and 5 of the 6 followed longest were above 12 g/dL; blocking this part of complement is proven in PNH by iptacopan, and by danicopan as an add-on to a C5 drug; Novo pays, two Phase 3 trials are registered, and regulators agreed the designs in 2024 (with Omeros). The bar, haemoglobin of 12 g/dL or more, is one C5 drugs rarely meet in these patients (0% in iptacopan's switch trial). Down 5: 13 patients, no control group, no approved drug on MASP-3, one patient stopped for liver enzymes, and signs of breakdown at the end of a dosing period in untreated patients on another regimen. Result 40%. The earlier record had 25%, before the trials were registered. At 25% $13.40 ($12.24 after costs). Next step: first patients in Phase 3, 85%."
     },
     "clinical": {
-     "keyTrial": "Phase 2 switch-over study NCT05972967: n=12 PNH patients with sub-optimal response to ravulizumab, adjunctive then monotherapy; Phase 1 NCT05889299 n=15; Phase 3 PNH program (two trials, zaltenibart 8 mg/kg IV every 8 weeks vs eculizumab or ravulizumab, designs agreed with FDA and EU regulators per Omeros in March 2025) not registered under Novo",
-     "efficacy": "Company reported 'sustained clinically meaningful improvements' in hemoglobin and absolute reticulocyte count in patients with extravascular hemolysis on ravulizumab, with more than 98% alternative pathway suppression at 8 mg/kg. The December 2024 press release gives no numeric hemoglobin, n or p-value data; the ASH abstracts were not opened.",
-     "safety": "Company says monotherapy was well tolerated with no safety signals of concern; no numeric adverse event data found.",
-     "evidenceGaps": "Twelve-patient uncontrolled Phase 2; no numeric efficacy in sources opened; superiority over C5 inhibitors unproven; Novo's Phase 3 design, size and timing not disclosed. Omeros's own pre-deal timeline (Phase 3 data for filing in Q4 2026) is superseded and has not been met."
+     "keyTrial": "NCT05972967, Phase 2: patients who still had anaemia on ravulizumab (12 on the registry, 13 in the abstract), zaltenibart added, then alone. NCT05889299, Phase 1b, 15 patients. Phase 3: haemoglobin of 12 g/dL or more with a rise of 2 or more on at least 3 of 4 visits between days 127 and 169, without transfusion.",
+     "efficacy": "Added to ravulizumab: haemoglobin up 3.27 g/dL at day 169 from 9.26 (13 patients). Alone, every eight weeks: 12.77 g/dL at day 309, a reported rise of 3.85 (6 patients, p=0.003; the abstract does not explain why this is more than 12.77 less 9.26); 5 of 6 above 12 g/dL and all but one free of transfusion. Untreated patients on an injection every four weeks: up 3.1 g/dL at four weeks (11 patients) and 9.5 at 24 weeks (3 patients).",
+     "safety": "One patient stopped for a serious rise in liver enzymes and bilirubin. One serious breakthrough haemolysis after an infection, judged unrelated. No meningococcal infections or deaths (interim, December 2024).",
+     "evidenceGaps": "No control group and very few patients. No final report of either study was found. Oral iptacopan gave 12 g/dL or more in 67.7% of switched patients in a controlled trial; zaltenibart will be compared with C5 drugs, not with iptacopan."
     },
-    "nextCatalyst": "Novo Phase 3 start and possible milestone, estimated 2027 (window to 2027-12-31)",
-    "competition": "PNH is served by C5 inhibitors (eculizumab and biosimilars, ravulizumab, crovalimab) and proximal inhibitors (iptacopan, pegcetacoplan, danicopan). Zaltenibart's pitch is control of both intravascular and extravascular hemolysis with dosing every 8 weeks. The competitor list is from background knowledge, not fetched this session.",
+    "nextCatalyst": "Start of both Phase 3 trials, 11 May 2027 by the registry",
+    "competition": "Ravulizumab and eculizumab (AstraZeneca), copies of eculizumab, crovalimab (Roche), iptacopan (Novartis; $237M in Q3 2026 over all uses, search summary), pegcetacoplan, danicopan, and pozelimab with cemdisiran (Regeneron, filing in 2027). Oral factor B drugs and silencing drugs such as agazisiran (ADARx) follow.",
     "categoryId": null,
     "categoryName": "PNH: complement inhibitors",
     "risks": [
-     "Phase 3 start slips or Novo deprioritizes the program",
-     "Phase 3 fails to show superiority over C5 inhibitors",
-     "Royalty tiers and milestone triggers are undisclosed, so value could be below the 12% blend",
-     "Late entry (launch about 2031) into a crowded, genericizing PNH market"
+     "Novo starts late or drops the drug; it owes only commercially reasonable efforts",
+     "The Phase 3 trials do not repeat a result seen in 13 patients",
+     "Royalty rates, cuts and milestone triggers are redacted",
+     "Oral drugs and long-acting injections hold the market by 2030"
     ],
     "sources": [
      {
-      "name": "Omeros 10-Q Q3 2026, Note 1 (Novo agreement terms)",
+      "name": "ClinicalTrials.gov NCT07973537, ZETA-PNH-1 (read 25 Dec 2026)",
+      "date": "2026.12.03",
+      "url": "https://clinicaltrials.gov/study/NCT07973537"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07978633, ZETA-PNH-2 (read 25 Dec 2026)",
+      "date": "2026.12.07",
+      "url": "https://clinicaltrials.gov/study/NCT07978633"
+     },
+     {
+      "name": "ASH 2024 abstract: zaltenibart in PNH patients on ravulizumab",
+      "date": "2024.12.07",
+      "url": "https://ash.confex.com/ash/2024/webprogram/Paper205866.html"
+     },
+     {
+      "name": "ASH 2023 abstract: zaltenibart in untreated PNH",
+      "date": "2023.12.09",
+      "url": "https://ash.confex.com/ash/2023/webprogram/Paper177921.html"
+     },
+     {
+      "name": "Omeros Form 10-Q for 30 Sep 2026 (balance sheet, notes, shares)",
       "date": "2026.11.16",
-      "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R7.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/omer20260930_10q.htm"
      },
      {
-      "name": "Omeros Q4 2025 results (Novo milestone and royalty terms)",
+      "name": "Agreement with Novo Nordisk, exhibit 10.33 (redacted)",
       "date": "2026.03.31",
-      "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-fourth-quarter-and-year-end-2025-g36vleg49vms.html"
+      "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926010636/ex_939614.htm"
      },
      {
-      "name": "Omeros closing of Novo asset purchase and license agreement",
-      "date": "2025.12.01",
-      "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-announces-closing-of-asset-purchase-and-license-ef7dj802m4js.html"
+      "name": "Omeros Form 10-K for 2025 (patents, rights, research cost by programme)",
+      "date": "2026.03.31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926010636/omer20251231_10k.htm"
      },
      {
-      "name": "Omeros ASH 2024 zaltenibart Phase 2 press release",
-      "date": "2024.12.10",
-      "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-announces-presentation-of-positive-zaltenibart-g60zftv2yfby.html"
+      "name": "ClinicalTrials.gov NCT06209736, C3G study, terminated",
+      "date": "2026.10",
+      "url": "https://clinicaltrials.gov/study/NCT06209736"
      },
      {
-      "name": "Omeros Phase 3 PNH program update (pre-Novo)",
-      "date": "2025.03.21",
-      "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-provides-update-of-ongoing-zaltenibart-phase-3-as5j9frcbru5.html"
+      "name": "FDA Drug Trials Snapshot: Fabhalta",
+      "date": "2023.12.05",
+      "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-fabhlata"
      },
      {
-      "name": "ClinicalTrials.gov zaltenibart / OMS906 studies",
-      "date": "2026.11.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=OMS906&pageSize=20"
+      "name": "ICER final report on PNH (Fabhalta list price)",
+      "date": "2024.03.13",
+      "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-treatment-for-paroxysmal-nocturnal-hemoglobinuria/"
+     },
+     {
+      "name": "Regeneron: pozelimab with cemdisiran in PNH (copy)",
+      "date": "2026.12.22",
+      "url": "https://www.hcplive.com/view/cemdi-poze-noninferior-eculizumab-transfusion-avoidance-hemolysis-pnh"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "Omeros Form 10-Q for quarter ended 2026-09-30 (cover, balance sheet, notes)",
+    "name": "Omeros Form 10-Q for 30 Sep 2026 (balance sheet, notes, shares)",
     "date": "2026.11.16",
     "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/omer20260930_10q.htm"
    },
    {
-    "name": "Omeros 10-Q XBRL balance sheet (R2) and option activity (R64)",
+    "name": "Omeros Q3 2026 results release",
+    "date": "2026.11.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/ex_1011405.htm"
+   },
+   {
+    "name": "Omeros Q2 2026 results release",
+    "date": "2026.08.12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926027313/ex_966798.htm"
+   },
+   {
+    "name": "Omeros Q1 2026 results release",
+    "date": "2026.05.13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926016718/ex_941648.htm"
+   },
+   {
+    "name": "Same 10-Q, debt note (2029 Notes: conversion, interest on conversion, July buybacks)",
+    "date": "2026.11.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R12.htm"
+   },
+   {
+    "name": "Same 10-Q, option table",
     "date": "2026.11.16",
     "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R64.htm"
    },
    {
-    "name": "Omeros Q3 2026 financial results press release",
+    "name": "Same 10-Q, Omidria royalties",
     "date": "2026.11.16",
-    "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-third-quarter-2026-financial-murzowu3igpl.html"
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R13.htm"
    },
    {
-    "name": "Omeros Q2 2026 financial results press release",
-    "date": "2026.08.12",
-    "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-second-quarter-2026-financial-234ooq94o9gq.html"
+    "name": "Same 10-Q, sale of Omidria royalties to DRI",
+    "date": "2026.11.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R14.htm"
    },
    {
-    "name": "Omeros Q1 2026 financial results press release",
-    "date": "2026.05.13",
-    "url": "https://www.stocktitan.net/news/OMER/omeros-corporation-reports-first-quarter-2026-financial-cff1mh034o44.html"
+    "name": "Same 10-Q, commitments (cancellation fees, royalties owed)",
+    "date": "2026.11.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037168/R16.htm"
    },
    {
-    "name": "Omeros Form 8-K, CEO performance option grant",
-    "date": "2026.10.30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000531/e26432_omer-8k.htm"
+    "name": "Omeros Form 8-K: agreement to buy back 2029 Notes",
+    "date": "2026.12.22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000582/e26475_omer-8k.htm"
    },
    {
-    "name": "SEC submissions feed for Omeros (CIK 1285819)",
-    "date": "2026.11.28",
-    "url": "https://data.sec.gov/submissions/CIK0001285819.json"
+    "name": "Omeros Form 10-K for 2025 (patents, rights, research cost by programme)",
+    "date": "2026.03.31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926010636/omer20251231_10k.htm"
    },
    {
-    "name": "Omeros investor relations site (no corporate presentation listed)",
-    "date": "2026.11.28",
-    "url": "https://investor.omeros.com/"
+    "name": "Agreement with Novo Nordisk, exhibit 10.33 (redacted)",
+    "date": "2026.03.31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926010636/ex_939614.htm"
    },
    {
-    "name": "Stockanalysis.com statistics page",
-    "date": "2026.11.27",
-    "url": "https://stockanalysis.com/stocks/omer/statistics/"
+    "name": "Omeros Form 10-K for 2020 (Omidria generic settlements)",
+    "date": "2021.03.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155837021002177/omer-20201231x10k.htm"
    },
    {
-    "name": "Stockanalysis.com forecast page",
-    "date": "2026.11.27",
-    "url": "https://stockanalysis.com/stocks/omer/forecast/"
+    "name": "Q3 2026 call transcript (third party; secondary)",
+    "date": "2026.11.16",
+    "url": "https://www.webull.com/news/15939894055715840"
    },
    {
-    "name": "Finviz OMER quote page (short interest, analysts, news list)",
-    "date": "2026.11.27",
-    "url": "https://finviz.com/quote.ashx?t=OMER"
+    "name": "StockAnalysis daily closes for OMER (data site)",
+    "date": "2026.12.24",
+    "url": "https://stockanalysis.com/stocks/omer/history/"
    },
    {
-    "name": "Stocktwits via Yahoo: OMER worst day in nearly 18 months (CEO guidance comments)",
+    "name": "StockAnalysis analyst figures (data site)",
     "date": "2026.11.17",
-    "url": "https://finance.yahoo.com/healthcare/articles/omer-stock-eyes-worst-day-171223749.html"
+    "url": "https://stockanalysis.com/stocks/omer/forecast/"
    }
   ],
-  "researchNotes": "VERIFIED THIS SESSION: basic shares (74,463,571 at 2026-11-11), cash and short-term investments $95.25M, 2029 Notes $40.322M principal (9.5%, redeemable from 2027-06-20 with a 130% price condition), OMIDRIA obligation $153.0M and asset $113.6M, option table (16,846,215 at $7.89; 10,509,597 exercisable at $8.57), Q1-Q3 2026 net sales ($9.9M, $28.5M, $35.9M), cash flow statement, Novo terms, label content and trial numbers, ravulizumab adult and pediatric results on ClinicalTrials.gov, SEC filing list (no deal). The pivotal TA-TMA NCT number is NCT02222545 (HSCT-TMA cohort n=28).\n\nCORRECTIONS TO THE DRAFT: (1) Net option dilution at $14.66 is 7.78M by the plain treasury method, not 6.7M, so diluted shares are 88.77M (was 87.7M). (2) The 21% fall on 2026-11-17 was intraday after the Q3 print (about 17% at the close per Finviz), not a reaction to the 16 Oct EU rejection, which cost 13.8%. (3) ARDS and pediatric-prevention study starts are guided late 2026 or early 2027 and the draft's window omitted December 2026; the Q2 release had guided year-end 2026, so this slipped. (4) Q4 results date widened to March 2027 because Omeros's filer status may bring it earlier than the 2026-03-31 precedent. (5) Zaltenibart probability cut from 30% to 25%. (6) Removed the unverified '1-year survival 50% vs under 20%' claim and the unverified 2028-2032 consensus figures ($295M, $499M, $403M); the stockanalysis 2027 and 2028 detail is paywalled, and only $124.3M (2026) and $206.4M (2027 'next year') are visible. (7) 'Grandfathered MASP-3 antibodies' was not supported; the closing release says Omeros keeps small-molecule MASP-3 rights and the Q4 release mentions milestones on certain related antibodies. (8) Pegcetacoplan, iptacopan and nomacopan competitor status now sourced to ClinicalTrials.gov. (9) Interest on the notes and the 4% dilution figure: a $50M raise at $14.66 is 3.4M shares, 4.6% of basic shares.\n\nMODEL CHECK: the draft's note estimated YARTEMLEA at $0.95B to $1.05B and $14.3 to $15.4 per share from a rule of thumb, but the tracker's model gave YARTEMLEA $1,264M and $17.49 per share, so the note did not match the model. With 88.77M diluted shares and the zaltenibart cut to 25% (rNPV scaled from $150M to about $125M; I did not rerun the model), equity value is about $1,509M, or about $17.0 per share, 16% above $14.66 and well inside the 0.5x-2x band. The model deducts no unallocated early-pipeline R&D (about $16M a quarter) or corporate cost; the draft's estimate of $100M to $200M of present value ($1.1 to $2.3 per share) would bring value to about $15 to $16, near the price. Analyst mean target of $27.50 is above my value because analysts likely assume faster growth and higher peak sales; I did not move inputs toward it.\n\nCASH FLOW QUALITY: positive operating cash flow (+$13.3M in Q3, +$2.9M over nine months) includes $26.0M of OMIDRIA royalty cash that is passed to DRI (principal payments to DRI of $14.5M sit in financing; $11.7M of interest was also remitted). Cash fell from $171.8M at 2025-12-31 to $95.3M mainly from $77.2M of note repayments and $9.9M of buybacks, partly offset by $26.8M of option proceeds. Receivables rose $12.2M in nine months.\n\nCONFLICTS: analyst count (stockanalysis 3 vs Finviz 11; stockanalysis is more consistent with its $22-$33 target range); stockanalysis total debt $193.8M is a balance-sheet figure (note carrying value, embedded derivative and royalty items), not face debt; the Q3 release gives the Q2 non-cash gain as $11.5M in highlights and $11.4M in the table (immaterial); Finviz shares outstanding 74.23M is the 2026-09-30 count, the 10-Q cover (74.46M) is later and used. Q3 GAAP net loss of $57.4M was a $62.0M non-cash derivative loss on the 2029 Notes embedded derivative; nine-month GAAP net income of $11.9M is not operating profit (operating loss $12.8M).\n\nUNVERIFIED: peak-sales patient inputs (9,000 U.S. allogeneic transplants, 13% treated, 14,000 PNH patients, 20% share); narsoplimab and OMIDRIA patent expiry and the OMIDRIA tail length; the near-term $100M milestone trigger and royalty tier thresholds; zaltenibart Phase 2 numbers; PNH competitor list (background knowledge); timing of AstraZeneca's pediatric TA-TMA filing (and whether AstraZeneca's 'significant survival benefit' in the single-arm pediatric trial rests on an external control); RSU count; the 10-Q MD&A liquidity and going-concern text (the main document read was truncated, but no going-concern note appears in the filing's note list); insider sale details (Form 144 filers not identified); Q4 2026 results date; no corporate presentation found on the IR site. No catalysts are guided for December 2026.\n\nLEFT OUT: OMS1029 (long-acting MASP-2 antibody, Phase 2 indication not yet chosen), oral MASP-2 and MASP-3 small molecules, OMS527 (cocaine use disorder, NIDA-funded), OncotoX-AML/OMS805 (Phase 1b late 2027), T-CAT (IND-enabling), narsoplimab in ARDS and pediatric prevention (about 50-60 patients each), pediatric high-risk HSCT-TMA Phase 2 (NCT05855083, 18 estimated) and C3 glomerulopathy for zaltenibart (Phase 2 terminated). None has a credible near-term value path in the model. Contingent service-contract termination fees of $45.7M (10-Q Note 10) are not in debt. The tracker's EDGAR company-search URL returned HTTP 400; filings were read through data.sec.gov and the Archives folder."
+  "researchNotes": "Full review on 25 Dec 2026, from three fact files gathered that day. It replaces a record written in late November 2026. A second model checked the draft input by input the same day; what it changed is in the last paragraph. SEC pages were read through a tool that returns extracts. Call remarks, share prices and analyst figures are secondary, and the Q3 10-Q's management discussion could not be opened.\n\nWhat the market pays for. $15.24 x 87.90M diluted shares = $1,340M, plus $4.7M of interest owed on conversion, less $71.75M of cash and $9M of Omidria royalties = $1,264M for the drugs, net of costs they do not carry. The model has $1,027M for Yartemlea and $121M for zaltenibart, $1,147M in all, less $102M of costs: $1,045M, $219M less than the price asks. The shares closed at $18.79 on 15 Oct, $16.20 on 16 Oct (-13.8%) after the European refusal, $16.68 on 16 Nov and $13.92 on 17 Nov (-16.5%) after Q3 results. The 52-week range is $6.70 to $21.24.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): Yartemlea $1,027M ($11.68 a share), zaltenibart $121M ($1.37: royalties $34M, milestones $86M), plus cash $71.75M and $9M, less $4.7M = $1,223M, $13.92 a share (-9%). After costs $12.75 (-16%); stress test $9.62 (-37%); stress test after costs $8.46 (-44%). Zaltenibart sales in the model: $27M in 2031, $214M in 2033, $450M in 2036. The stress test counts nothing for zaltenibart because it is still entered as Phase 2; entered as Phase 3 on the same inputs, as it should be once patients enrol, the stress test would give $10.31 ($9.15 after costs).\n\nSensitivities (model value, then after costs with the yearly spending unchanged). Yartemlea's peak halved to $170M $8.40 and $7.23; $250M $10.99 and $9.83; $290M (the low end of 1,200 patients at 8 vials) $12.29 and $11.13; $400M $15.87 and $14.70; $450M $17.49 and $16.33; $500M $19.12 and $17.95; sales held at the Q3 rate $7.54 and $6.38. Its peak a year later $13.55 and $12.38; a year earlier $14.26 and $13.10. The peak at which the value equals the price: $381M before costs, $417M after. Exclusivity to 2032 only $10.88 and $9.71. Yartemlea is approved, so its odds stay at 100%. Zaltenibart at the plain base rate of 25% $13.40 and $12.24; at 60% $14.60 and $13.44; certain, which is also every approval certain, $15.98 and $14.81; dropped $12.54 and $11.38; a year later $13.77 and $12.60; peak halved $13.72 and $12.56. Discount rate 12% $12.87 and $11.74; 9%, the rate for a profitable company, $15.11 and $13.91. Yearly spending 20% higher $12.52 after costs, 20% lower $12.99. No raise is assumed; $50M raised at half the share price would give $12.40.\n\nProfile and rate. Commercial stage, 10.5%: operations lost $12.8M in nine months of 2026. Q3 made $4.5M, so a full year of operating profit would move the company to 9%, at which the model value is $15.11 ($13.91 after costs).\n\nConvertible notes. About $7.5M of principal goes in January for up to $23.5M in cash, and the $32.8M left is worth far more as shares than its face value. So the shares are counted, the face value is not, and only the interest owed on conversion is debt. The cash paid in January and the 1.2M shares it retires are both in.\n\nNo double counting. Omidria royalties to 2031 belong to DRI: neither they, the obligation nor the asset is counted. The $100.0M of near-term Novo milestones is inside the $510.0M. Selling, overhead and $37M a year of research are charged once, in Yartemlea's margin; the yearly spending holds only research the margin does not carry. Novo pays zaltenibart's costs.\n\nDifferences inside the tracker. The first-pass screen has Yartemlea at $450M, zaltenibart at $2,000M of sales with $100M of milestones, and debt of $71M; the notes have since been cut to $40.3M and are counted here as shares. Zaltenibart's US patients and price follow the Regeneron record. The Etra record uses this drug as a price marker at about $380,000 net a course, from the earlier Omeros record; the figure here is about $293,000. The README names Omeros among the companies whose own larger cost figure is kept, and describes a test at $50M a year that belongs to the earlier record. This record still charges more than the rule by its letter: $26M a year against $9M (see the spending block).\n\nLeft out of the lines, with today's cost in the margin or the yearly spending: OMS1029 (Phase 1 done, no use chosen for Phase 2), OMS527 (cocaine use disorder, grant-funded; up to $33.5M of milestones owed to Daiichi Sankyo), OMS805 (leukaemia, first patient late 2027), T-CAT, the oral MASP-2 and MASP-3 drugs, and Yartemlea in ARDS and in prevention. In ARDS an earlier trial (91 patients on the drug, 116 controls) gave a hazard ratio for death of 0.81 and was stopped early, weak evidence. Older trials in IgA nephropathy and atypical HUS were stopped.\n\nNot confirmed from a primary source: the 2024 transplant count (search summary); vials per course, hospital counts and discount outlook (call transcript); that Medicare's improved outpatient payment covers Yartemlea; the PNH patient counts and all net PNH prices. Not found: patients treated since launch; Novo's milestone triggers and royalty tiers; the FDA date for Ultomiris in children; why cancellation fees rose to $45.7M; the final price of the January buyback; who receives payments on generic Omidria. Redacted in the Novo contract: the four earlier licences whose payments can come off the royalty, and how much; one section of the termination article. Not found: how research spending splits between Yartemlea and the early drugs after Q1 2026.\n\nSecond check, 25 Dec 2026 (a review by a second model of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's cost calculator and the redacted Novo contract). Two inputs changed. First, the yearly spending rose from $9M to $26M a year, still to 2031.9 and still with no raise. The first draft applied the README's rule by its letter, and the calculator returns its figure. But that run holds selling and overhead at today's $58M and cost of sales on today's sales at 2.3% for five years, while Yartemlea's margin leaves room for $75M and for 7% at the peak. The spare room then pays for research that the margin note says it does not carry. With both costs growing into their room as sales rise, about $27M a year of research on drugs with no line is carried by nothing, and the charge comes to $26M a year. Second, zaltenibart's royalty fell from 9% to 7%. The draft read the redacted tiers as a straight line, but sales that peak at $450M probably stay in the lowest tier, about 8%, and the contract also lets Novo take payments under four earlier licences off the royalty, outside the floor. Spending alone moves the value after costs from $13.63 to $12.87; the royalty alone moves the model value from $14.03 to $13.92. Together: model value $14.03 to $13.92 a share; after costs $13.63 to $12.75; stress test unchanged at $9.62, because it counts nothing for zaltenibart; stress test after costs $9.22 to $8.46. Wording was corrected in four places: danicopan is approved only as an add-on; zaltenibart's 2042 rests on biologic exclusivity, not on a patent extension; the Yartemlea approval is described by the duties the 10-K lists; and the contract's termination article was read. Kept after checking: cash, debt and shares, rebuilt by hand (the notes are counted once, as shares, with the cash for the January buyback out and the shares it retires out); Yartemlea's peak, margin, time to peak and exclusivity; zaltenibart's stage, odds, launch, peak and milestones; the Omidria tail; the catalyst dates; both grades. The weakest inputs that were kept: the 51% of severe cases treated at the peak (no patient count is disclosed); zaltenibart's sales outside the US (no source, and larger than the US figure); a mid-2030 launch that leaves no room for slow enrolment; and $510.0M of milestones entered at the approval odds although every trigger is redacted. Not confirmed by the check from a primary source: the 10-Q's management discussion, which the reader cuts off, so the research split after Q1 and the reason for $45.7M of cancellation fees stay unknown; and whether Xencor's licence is one of the four."
  },
  {
   "rank": null,
@@ -166195,247 +167253,532 @@ window.BT.companies = [
  },
  {
   "rank": null,
-  "factChecked": false,
+  "factChecked": true,
   "list": "value",
-  "valueCase": null,
-  "longTermAssets": null,
+  "valueCase": {
+   "whyCheap": "It is not cheap on this model. The shares rose from $5.29 in early January 2026 to a high of $11.45 in July and stood at $10.25 on 4 September. They fell to $7.29 by 25 September and $5.53 by 16 October, and closed at $6.86 on 24 Dec 2026. No source found gives a cause for the autumn fall, or for a rise of 11% on 17 December. In March the company sold shares and warrants at $5.61. At $6.86 the market value is $1,040.7M with the pre-funded warrants. Take off $348.9M of cash and the market is paying $691.8M for the drugs. The model gives them -$19.7M: SGT-003 -$4.4M and SGT-212 -$15.3M. It leaves out $559.3M of spending (present value).",
+   "marketFears": [
+    "The FDA asks for the placebo trial first, which puts sales after 2029",
+    "Function data disappoint after strong protein levels",
+    "A liver, heart or muscle reaction like those that hit Elevidys",
+    "RGX-202 takes the untreated boys first",
+    "New shares: up to $200.0M can be sold at the market under the August 2026 programme"
+   ],
+   "trapRisks": [
+    "The price already leans on a yes from the FDA. Even then the model value is $3.72 a share, and $2.25 after costs.",
+    "If the Phase 3 fails the model value is $1.01 a share before costs, and the cash will have been spent by then.",
+    "The share count grew from 79.0M to 111.6M common shares in ten months, plus 27.8M new pre-funded warrants.",
+    "Each boy treated with a rival is lost for good."
+   ],
+   "financing": "Cash $348.9M at 30 Sep 2026, no debt. Operations used $45.5M in the third quarter and $145.4M in nine months. In 2026 the company raised $226.3M net in a March placement and $76.5M net at the market. A programme for up to $200.0M more has been open since 6 Aug 2026. To 2032.8 the model needs $1,013M against that cash, a shortfall of about $665M.",
+   "closesGap": [
+    {
+     "event": "Outcome of the FDA meeting on accelerated approval",
+     "date": "2027-01-31"
+    },
+    {
+     "event": "First SGT-212 data",
+     "date": "2027-03-31"
+    },
+    {
+     "event": "IMPACT DUCHENNE Phase 3 data",
+     "date": "2029-01-31"
+    }
+   ],
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "The model's equity value is $329.2M, $2.06 per diluted share against $6.86 (-70%). After costs it is $0.90 (-87%), under the stress test $1.63 (-76%) and with both $0.67 (-90%). With both approvals certain it is $5.06, still below the price. With a favourable FDA answer it is $3.72, and weighing that at 30% gives $2.56. The price would need SGT-003 to reach $2,565M of sales a year."
+  },
+  "longTermAssets": {
+   "checked": true,
+   "grade": "Unproven",
+   "anchorAsset": "SGT-003, gene therapy for Duchenne muscular dystrophy",
+   "reason": "No drug here has met the goal of a controlled trial. SGT-003 has strong protein data and no published function. Approval would bring twelve years of US exclusivity against copies, but a one-time treatment uses up its patients and two rivals are ahead. The POLARIS-101 capsid, licensed to more than 50 groups, is a real asset with up to $97.1M of milestones, none judged probable. Two programmes have no line. SGT-501, for an inherited heart rhythm disease (CPVT, about 33,000 US patients by the 10-K), has an open Phase 1b of 18 people, but no first dosing was found and the company has slowed it (press account); at 7% odds, $300M of sales and $110M of cost it would be worth -$6.6M, about -$0.04 a share. SGT-601, for a genetic heart muscle disease, is before the clinic with its application held back. Their cost is in the yearly spending.",
+   "exclusivityThrough": "2042",
+   "threats": [
+    "The Phase 3 misses",
+    "RGX-202 and Elevidys treat most new boys first",
+    "A safety finding shared by the whole class"
+   ]
+  },
   "gapCase": null,
   "spending": {
-   "date": "2026-12-15",
-   "checked": false,
-   "annualUSDm": 41,
-   "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $48M per quarter.",
-   "untilYear": 2030,
-   "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-   "raiseUSDm": 246,
-   "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+   "date": "2026-12-25",
+   "checked": true,
+   "annualUSDm": 130,
+   "annualBasis": "The rule for companies with no product sales. Operating costs in Q3 2026 were $57.7M. Take off outside spending on SGT-003 ($20.2M) and SGT-212 ($4.4M), which the model charges as development, and $33.0M a quarter is left, $132M a year. Nine months on the same basis give $126M a year. Midpoint $129M. Less depreciation, about $1.6M. Plus preparation for selling SGT-003: $50M over two years (my estimate) x 35% odds, spread over the period, about $3.0M a year. Total about $131M, entered as $130M. It holds overhead, the company's own scientists ($38M a year), the slowed heart programmes, other outside research, rent and stock pay. The scientists work largely on the two modelled drugs, whose development here is outside cost only, so nothing is counted twice; the tracker's Dyne and Atrium records do the same. Stock pay is $24.6M a year; without it the value after costs is $1.12. A separate check of the filing found $102M a year of cash costs outside the four named programmes; adding SGT-501 and SGT-601 ($5M) gives $107M, against $105M here without stock pay. The old record charged $41M, about the cash overhead alone.",
+   "untilYear": 2032.8,
+   "untilBasis": "Two years after the modelled launch of SGT-003 (2030.8), the lead drug: to 2032.8, 5.9 years from the valuation date. SGT-003 is the lead because it is worth the most: -$4.4M on the odds against -$15.3M for SGT-212, and $307.5M against $152.8M if both approvals were certain.",
+   "raiseUSDm": 665,
+   "raiseBasis": "From 30 Sep 2026 to 2032.8 is 6.05 years. Cash spending of $105.4M a year (without stock pay) = $638M; development of the two drugs, not weighted by odds, $375M; total $1,013M against $348.9M of cash. Shortfall $664M, entered as $665M. Not counted: capsid milestones, a voucher and first sales. Against the company's statement: about $215M a year in 2027 empties the cash in about 2028.4, which fits \"into the first half of 2028\". At the model value of $2.06, which is below the price, the raise is 323M new shares. That is already below half the share price ($3.43), so the usual test of selling at half the price changes nothing."
   },
-  "pipelinePromise": null,
+  "pipelinePromise": {
+   "date": "2026-12-25",
+   "checked": true,
+   "grade": "Early signal",
+   "assetId": "sgt-003-duchenne-muscular-dy-1",
+   "drug": "SGT-003",
+   "indication": "Duchenne muscular dystrophy",
+   "stage": "Phase 3",
+   "evidence": "Open-label Phase 1/2, 53 boys dosed: microdystrophin 60% of normal at Day 90 (19 boys) and 91% at Day 360 (three boys), with lower markers of muscle damage. No function results published.",
+   "vsStandard": "Higher expression than the 34% on the Elevidys label, but tests differ, and Elevidys missed its main function score against placebo.",
+   "mechanism": "Replacing the missing protein is direct. How much a short dystrophin helps boys walk is still argued after the Elevidys and Pfizer trials.",
+   "path": "A placebo-controlled Phase 3 of 80 boys, registry primary completion January 2029; an early filing on the Phase 1/2 data is under discussion with the FDA.",
+   "risk": "The protein rises but rising speed does not improve on placebo, or a serious reaction appears in more boys.",
+   "provesIt": {
+    "event": "IMPACT DUCHENNE Phase 3 data (registry primary completion)",
+    "date": "2029-01-31"
+   }
+  },
   "ticker": "SLDB",
   "name": "Solid Biosciences Inc.",
   "exchange": "NasdaqGS",
-  "hq": "United States",
-  "website": "",
+  "hq": "Charlestown, Massachusetts",
+  "website": "https://www.solidbio.com",
   "status": "independent",
-  "statusNote": "",
+  "statusNote": "No merger, strategic review, job cuts or listing notice was found in the SEC filing list to 25 Dec 2026, whose newest 8-K is of 6 Aug 2026.",
   "profile": "clinical_stage",
-  "oneLiner": "A single-asset-led DMD gene-therapy story with cash of $349m covering roughly seven quarters of burn; value rests on whether FDA agrees to accelerated approval on INSPIRE data. The market cap sits near risk-adjusted value of a favourable outcome.",
-  "whyOnList": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+  "oneLiner": "Solid Biosciences makes one-time gene therapies. SGT-003 for Duchenne muscular dystrophy is in a placebo-controlled Phase 3, with an FDA answer on a faster approval still to be published. SGT-212 for Friedreich ataxia has treated five people.",
+  "whyOnList": "Full review on request on 25 Dec 2026, replacing the single-pass record of 15 Dec 2026. At $6.86 (24 Dec 2026 close) the market value is $1,040.7M, counting the pre-funded warrants the old record left out. Take off $348.9M of cash and securities (there is no debt) and the market is paying $691.8M for the drugs. The model gives them -$19.7M: SGT-003 -$4.4M and SGT-212 -$15.3M. With the cash, the shares come to $2.06 (-70%). The staff, overhead and other research the drug lines leave out have a present value of $559.3M; after them, and a $665M raise, the value is $0.90 (-87%).",
   "therapeuticAreas": [
-   "Duchenne muscular dystrophy"
+   "Neuromuscular disease",
+   "Gene therapy",
+   "Rare disease"
   ],
   "market": {
    "price": 6.86,
    "priceDate": "2026-12-24",
-   "marketCapUSDm": 766,
-   "sharesBasicM": 111.6,
-   "sharesDilutedM": 111.6,
-   "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
-   "cashUSDm": 349,
+   "marketCapUSDm": 1041,
+   "sharesBasicM": 151.707,
+   "sharesDilutedM": 160.053,
+   "sharesNote": "Basic 151.707M: 111,610,531 common shares at 30 Oct 2026 (10-Q cover) plus 40,096,793 pre-funded warrants at 30 Sep 2026 ($0.001 strike on those sold in March 2026, no expiry), counted as shares; the company counts them the same way in its loss per share. Holders' ownership caps limit when they can be exercised, not what they are worth. Common shares alone are worth $765.6M. Diluted 160.053M at $6.86: plus 5,895,392 restricted units and 1,689,025 performance units, all counted, and about 0.76M net from options. The 6,841,926 options average $10.08, above the price, but many are below it: the filing gives them $5.859M of intrinsic value at 30 Sep 2026. I fit that with 4.5M options at about $5.70 and a share price near $7.00, which lies inside that week's range of $6.78 to $7.54; the exact strikes are not published. Performance awards that began on 1 Oct 2026 are not counted: the filing gives no number. The old record used the 111.6M common shares alone.",
+   "cashUSDm": 348.928,
    "cashDate": "2026-09-30",
-   "debtUSDm": 20,
-   "debtNote": "",
-   "quarterlyOpexUSDm": null,
-   "runwayGuidance": "Estimated net use of $48M per quarter before new funding. This is a scenario input.",
+   "debtUSDm": 0,
+   "debtNote": "None. No loan, note, royalty financing or convertible is on the balance sheet, and interest expense for 2026 is nil. The old record's $20M matches the operating lease liabilities of $19.6M, whose rent is already in the yearly spending. Also left out: the $4.05M liability for a last contingent payment on SGT-212, which is in that drug's development cost.",
+   "quarterlyOpexUSDm": 57.7,
+   "runwayGuidance": "4 Nov 2026 release: cash lasts into the first half of 2028 (in August the wording was mid-2028). My schedule: about $105M a year in cash outside the two drugs plus about $110M on them in 2027 runs the $348.9M down in about 2028.4 on the decimal calendar, in the first half of 2028, in line with the company.",
    "ltmRevenueUSDm": 0,
-   "consensusPriceTargetUSD": null,
-   "analystRatingSummary": "",
+   "consensusPriceTargetUSD": 18.71,
+   "analystRatingSummary": "StockAnalysis (secondary source; targets last updated 20 Nov 2026): 15 analysts, average $18.71, range $11 to $26. The company has never had product sales and booked no revenue in 2025 or 2026.",
    "week52High": 11.45,
    "week52Low": 4.92
   },
   "valuation": {
    "discountRatePct": 12,
    "otherAssetsUSDm": 0,
-   "otherAssetsNote": ""
+   "otherAssetsNote": "Zero, by the rule that only items with a filed size and date count. Left out: (1) up to $97.1M of milestones, and royalties, from more than 50 licences of the POLARIS-101 capsid. The filing judges none of the milestones probable at 30 Sep 2026 and gives no dates. (2) A priority review voucher. All three clinical drugs hold the rare pediatric disease designation, but no voucher has been granted, and on this record's timing SGT-003 would be approved after the programme's reported end on 30 Sep 2029 (search extract; not confirmed from the FDA page). (3) Any payment under the 2020 Ultragenyx agreement, whose present status was not found. Tax losses at 31 Dec 2025 are not valued: $262.7M federal, about $261.4M state, and credits of $27.8M federal and $5.1M state. The company pays no income tax today; the engine taxes each line's profit at 21%."
   },
   "thesis": {
    "bull": [
-    "Analog to Elevidys peak sales, haircut for safety class concerns; consensus 2032 revenue $1.1bn"
+    "SGT-003 raised microdystrophin to 60% of normal at Day 90 by western blot (19 boys) and 91% at Day 360 in the three boys biopsied then.",
+    "If the FDA accepts an early filing on those data, the model value is $3.72 a share, or $2.25 after costs.",
+    "The Phase 3 tests rise time against placebo in older boys, a kind of measure on which Elevidys did better than on its main score.",
+    "Cash of $348.9M, no debt, and a stated life into the first half of 2028."
    ],
    "bear": [
-    "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
-    "FDA requires Phase 3 data (or safety issues emerge in DMD gene therapies), delaying approval and forcing more equity raises."
+    "Both earlier placebo-controlled Phase 3 trials of this kind of gene therapy, on Elevidys and on a Pfizer drug, missed their main goal.",
+    "The Phase 3 shuts out boys with deletions in the parts of the gene the therapy carries and boys with AAV9 antibodies: about 36% of boys on my estimate.",
+    "No walking, rising or strength results have been published for SGT-003, although boys have passed one year.",
+    "The placebo-controlled trial's primary completion is January 2029, so without a faster route sales start in about 2030.",
+    "Elevidys is on the market and RGX-202 plans to file in the first quarter of 2027; a boy who has had one AAV gene therapy cannot take another.",
+    "The number dosed in the first trial stood at 53 from August to November 2026, with no reason given.",
+    "Getting to a self-funding company takes about $665M of new money on this schedule."
    ],
-   "keyDebate": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy."
+   "keyDebate": "Will the FDA let SGT-003 be filed on microdystrophin and open-label function, or must it wait for the placebo trial? The answer moves the model value from $2.06 to $3.72 a share. The price is above both."
   },
   "catalysts": [
    {
-    "date": "2026-12-31",
-    "windowEnd": "2026-12-31",
-    "dateLabel": "By year end 2026",
+    "date": "2027-01-31",
+    "windowEnd": "2027-02-28",
+    "dateLabel": "About January to February 2027 (my estimate: the meeting was due in late Q4 2026 and minutes usually follow within about 30 days)",
     "certainty": "estimated",
-    "event": "FDA meeting on accelerated-approval pathway for SGT-003",
+    "event": "Outcome of the FDA meeting on accelerated approval of SGT-003",
     "assetId": "sgt-003-duchenne-muscular-dy-1",
-    "type": "Clinical update",
+    "type": "Regulatory update",
+    "importance": "high",
+    "posPct": 30,
+    "winLooksLike": "Written minutes that let the company file on microdystrophin and one-year function without waiting for the Phase 3.",
+    "sourceUrl": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+   },
+   {
+    "date": "2027-03-31",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "Q1 2027 (guided, subject to enrolment)",
+    "certainty": "guided",
+    "event": "First data on SGT-212 in Friedreich ataxia",
+    "assetId": "sgt-212-friedreich-ataxia-2",
+    "type": "Phase 1 readout",
+    "importance": "medium",
+    "posPct": 40,
+    "winLooksLike": "No serious treatment-related event, and early signs of more frataxin or a steadier mFARS score.",
+    "sourceUrl": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+   },
+   {
+    "date": "2027-06-30",
+    "windowEnd": "2027-06-30",
+    "dateLabel": "By mid-2027, only if the FDA is favourable (press account of a company talk)",
+    "certainty": "guided",
+    "event": "US application for SGT-003",
+    "assetId": "sgt-003-duchenne-muscular-dy-1",
+    "type": "Regulatory submission",
+    "importance": "high",
+    "posPct": null,
+    "winLooksLike": "An application filed on the Phase 1/2 data with the Phase 3 as the confirming trial.",
+    "sourceUrl": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
+   },
+   {
+    "date": "2027-06-30",
+    "windowEnd": "2027-06-30",
+    "dateLabel": "First half of 2027 (press account of a company talk)",
+    "certainty": "guided",
+    "event": "FDA meeting on a placebo-controlled trial of SGT-212 meant to support approval",
+    "assetId": "sgt-212-friedreich-ataxia-2",
+    "type": "Regulatory update",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "An agreed endpoint and size for one trial.",
+    "sourceUrl": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+   },
+   {
+    "date": "2029-01-31",
+    "windowEnd": "2029-12-31",
+    "dateLabel": "January 2029 (registry primary completion) to late 2029 (my estimate)",
+    "certainty": "estimated",
+    "event": "IMPACT DUCHENNE Phase 3 data for SGT-003",
+    "assetId": "sgt-003-duchenne-muscular-dy-1",
+    "type": "Phase 3 readout",
     "importance": "high",
     "posPct": 45,
-    "winLooksLike": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
-    "sourceUrl": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    "winLooksLike": "Faster rising from the floor than on placebo at 18 months, with no new serious liver or heart events.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07160634"
    }
   ],
   "assets": [
    {
     "id": "sgt-003-duchenne-muscular-dy-1",
     "drug": "SGT-003",
-    "brand": "",
-    "codes": "",
+    "brand": "none yet",
+    "codes": "SGT-003 (AAV-SLB101 / POLARIS-101 capsid)",
     "indication": "Duchenne muscular dystrophy",
-    "modality": "cell or gene therapy",
+    "modality": "AAV gene therapy (one infusion into a vein)",
     "target": "Microdystrophin",
-    "mechanism": "Microdystrophin",
-    "stage": "Phase 2",
-    "stageDetail": "",
-    "designations": "",
-    "rights": "Wholly owned AAV gene therapy; Solid would sell",
+    "mechanism": "Boys with Duchenne make no working dystrophin, so their muscle breaks down. The virus carries a short but working version, microdystrophin, into muscle and heart. This version keeps a part that holds the enzyme nNOS in place, which the marketed rival lacks; whether that helps function is unproven.",
+    "stage": "Phase 3",
+    "stageDetail": "IMPACT DUCHENNE (NCT07160634), 1:1 double-blind against placebo in 80 boys aged 7 to 11 who can walk, is recruiting; first dosing was announced on 7 May 2026. INSPIRE DUCHENNE (NCT06138639), an open-label Phase 1/2, had dosed 53 of 70 planned. The old record had Phase 2. An early filing would rest on the Phase 1/2 trial, so the stage label alone does not settle the odds.",
+    "designations": "FDA Fast Track, orphan and rare pediatric disease; EU orphan (search extract); UK Innovation Passport.",
+    "rights": "Owned. Low single digit royalties and small milestones are owed to the University of Washington (about $3.4M) and the University of Missouri (about $1.9M). Missouri also takes a share of sublicence income.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 60,
-     "note": "Wholly owned AAV gene therapy; Solid would sell"
+     "netMarginPct": 40,
+     "note": "My estimate on end-market sales: 100, less about 22 for making it (by outside manufacturers), 18 for selling and support of treatment centres, 7 for distribution, access and medical staff, 8 for safety follow-up and a share of head office, and 5 for the two university royalties (both low single digit; assumed 2.5 points each) = 40%. That is the figure in the tracker's REGENXBIO record for RGX-202. No company figure exists. The tracker's Sarepta record puts Elevidys at 28% today, with cost of sales at 42% because its plant is underused: at 28% the model value here is $1.74 a share. The old record kept 60% and took off no royalty."
     },
-    "peakSalesUSDm": 1500,
-    "peakSalesBasis": "Analog to Elevidys peak sales, haircut for safety class concerns; consensus 2032 revenue $1.1bn",
+    "peakSalesUSDm": 460,
+    "peakSalesBasis": "My estimate of a yearly average, because a one-time treatment uses up its patients. US: about 130 boys a year at $2.4M net = $312M. Elsewhere: about 125 at $1.2M = $150M. Together $462M, entered as $460M. US patients: about 365 boys a year are born with Duchenne (the Sarepta record's figure), and not all of them could take SGT-003. The Phase 3 trial excludes boys with any deletion that removes exons 1 to 11, 42 to 45 or 57 to 69, the parts of the gene the therapy carries (registry, read on 25 Dec 2026). Deletions that start at exon 45 or remove exon 44 are among the most common in Duchenne, so I take this as about 25% of boys (my estimate from published tables of mutations, not checked at a source; the company gives no share). The Elevidys label rules out only deletions in exons 8 and 9. The trial also excludes boys with antibodies to AAV9, taken as about 15% (my estimate), and boys over 50 kg. That leaves about 235 newly diagnosed boys a year. I give SGT-003 about 110 of them, a little under half: if the Phase 3 succeeds it will have beaten placebo on its main goal, which no drug of its class has done so far, but Elevidys and probably RGX-202 will have been offered to the same boys for years, and some families take no gene therapy. To that I add about 20 a year, averaged over the period, from older boys who can still walk and are untreated at launch; by 2031 most of that pool will have been treated or be past walking. A boy who has had Elevidys or RGX-202 cannot take SGT-003. The first draft had 165 US boys a year, 45% of all births and about 70% of those who could take it; the second check cut it to 130. Outside the US: about 30% of the 425 or so boys born each year in the EU and UK (my arithmetic from about 4.25M births), a little under half of those who could take it, as in the US. No gene therapy for Duchenne is approved there today, so more untreated boys are left, but the company has no organisation or partner outside the US, sales there would start later, the price is my assumption, and other countries are not counted. Price: $2.4M is the Sarepta record's net price for Elevidys (an analyst figure; list $3.2M). Yardsticks: Elevidys, the only drug of its class on the market, sold $83.5M in Q3 2026, about $334M a year or roughly 140 US boys. The tracker gives it $300M a year from 2029 (about 120 boys) and gives RGX-202 $700M, about 200 US boys a year, half or more of them from the untreated pool in its first five years. With SGT-003 at 130 the three come to about 450 US boys a year if all reach their peaks, more than are born, so they cannot all be right at once; each figure is conditional on that drug doing well, and RGX-202 stands at 50% odds. Half: $1.53 a share. At the first draft's $550M: $2.26. At RGX-202's $700M: $2.60. At the owner's $1,085M: $3.48. At the old record's $1,500M: $4.43.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2028,
-    "yearsToPeak": 6,
-    "loeYear": 2040,
-    "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-    "remainingDevCostUSDm": 350,
+    "launchYear": 2030.8,
+    "yearsToPeak": 5,
+    "loeYear": 2042.8,
+    "loeBasis": "Twelve years of US biologic exclusivity from an approval in late 2030. Issued US patents end between 2028 and 2036 and pending ones, if granted, between 2036 and 2042 (10-K), so exclusivity sets the date. A copy of a gene therapy is unlikely; better rivals are the real limit. If sales faded from 2038: $1.84 a share.",
+    "remainingDevCostUSDm": 215,
     "milestonesUSDm": 0,
     "pos": {
      "nextCatalystPct": 45,
-     "approvalPct": 30,
-     "baseRatePct": 20,
-     "rationale": "Phase 1/2 INSPIRE with Phase 3 IMPACT dosing since Q2 2026; rare-disease Phase 2 base 25, +5 for strong biomarker data, accelerated-approval path not yet agreed with FDA"
+     "approvalPct": 35,
+     "baseRatePct": 60,
+     "rationale": "Base rate for Phase 3 about 60%. I use 35% = about 45% that IMPACT meets its endpoint x about 78% that approval follows. Down: no function result has been published; the trial is small (80 boys); both earlier placebo-controlled Phase 3 trials of this kind of gene therapy missed their main score at one year, in younger boys: Elevidys (difference 0.65 points, p=0.24; US label) and Pfizer's fordadistrogene movaparvovec, in boys aged 4 to 7 (0.09 points, p=0.91), which was also no better than placebo on the speed of rising from the floor (p=0.88), a measure close to the one IMPACT uses (results posted on ClinicalTrials.gov under NCT04281485 and in Lancet Neurology, March 2026; both read on 25 Dec 2026); regulators have become stricter on safety since fatal liver failure put a boxed warning on Elevidys; and the one-year biopsies of SGT-003 come from three boys. Up: in the Elevidys trial boys rose from the floor 0.64 seconds faster than on placebo (95% interval 0.23 to 1.06; US label), a measure close to IMPACT's main goal; expression is higher (60% of normal by western blot against 34% on the Elevidys label, though tests differ between companies); IMPACT takes boys aged 7 to 11, who are losing function, and measures at 18 months, so a difference has more room to show than in the two earlier trials; and the FDA called the design reasonable. The FDA meeting on accelerated approval is a separate question: I put the chance of a favourable answer at 30% (see the catalyst list), and a no would leave this line as it is. So the figure called the next event's odds here is the Phase 3's 45%, not the meeting's. REGENXBIO's RGX-202, with a completed pivotal cohort and nine boys' function results, is at 50% in the tracker. At 30%: $1.91 a share; at 45%: $2.36; at the base rate of 60%: $2.81. The second check kept 35%."
     },
     "clinical": {
-     "keyTrial": "",
-     "efficacy": "Phase 1/2 INSPIRE with Phase 3 IMPACT dosing since Q2 2026; rare-disease Phase 2 base 25, +5 for strong biomarker data, accelerated-approval path not yet agreed with FDA",
-     "safety": "",
-     "evidenceGaps": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy."
+     "keyTrial": "IMPACT DUCHENNE, NCT07160634: 80 boys aged 7 to 11 who can walk, 1:1 against placebo, who cross over later. Main goal: speed of rising from the floor at Day 540. It excludes boys with AAV9 antibodies, boys over 50 kg, boys who have had another gene therapy, and any deletion that removes exons 1 to 11, 42 to 45 or 57 to 69. 13 sites, of which the three US ones were not yet recruiting in November 2026. The company will not give enrolment until it is full.",
+     "efficacy": "INSPIRE, cut-off 23 Feb 2026. Day 90: microdystrophin 60% of normal by western blot (n=19) and 52% by mass spectrometry (n=17); 63% of fibres positive (n=20). Day 360, three boys: 91%, 86% and 69%. Creatine kinase, a sign of muscle damage, fell 38% at Day 90 (n=24) and 37% at Day 360 (n=7). Heart function was called stable to improved, without figures. No function results.",
+     "safety": "One treatment-related serious event as of 18 Mar 2026, when 41 had been dosed: Grade 3 immune-mediated myositis in a boy with a large deletion in the part of the gene the therapy replaces; it resolved with steroids and the safety board let the trial go on. The March data release gave no count of serious events. In November the company called the drug generally well tolerated in 53 and, by a press account, reported no liver injury, myocarditis or clotting of small vessels. A count of serious events after March was not found. An earlier drug, SGT-001, on another capsid, was put on hold in 2019 after serious reactions.",
+     "evidenceGaps": "Function at one year; the FDA's answer on accelerated approval; why the count dosed stayed at 53; enrolment in the Phase 3; the share of boys ruled out by antibodies or gene type; cost of making it; price."
     },
-    "nextCatalyst": "FDA meeting on accelerated-approval pathway for SGT-003",
-    "competition": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+    "nextCatalyst": "The FDA's answer on accelerated approval, which the company will give after formal minutes: about January to February 2027 (my estimate).",
+    "competition": "Elevidys (Sarepta), approved for boys aged 4 and over who can walk, with a boxed warning for liver failure. RGX-202 (REGENXBIO), filing planned for Q1 2027. GNT0004 (Genethon), Phase 2/3, primary completion October 2028. Exon skippers, givinostat and steroids are taken long term.",
     "categoryId": null,
-    "categoryName": "",
+    "categoryName": "Duchenne muscular dystrophy: microdystrophin gene therapy",
     "risks": [
-     "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy."
+     "The FDA wants the placebo trial finished before any filing",
+     "The trial misses, as the Elevidys and Pfizer trials did",
+     "The trial's gene and antibody rules, if they reach the label, shut out about a third of boys",
+     "A serious liver, heart or muscle reaction in more boys",
+     "Rivals treat most boys first, and those boys cannot be treated again",
+     "No long-term supply arrangement at commercial scale was in place at the last annual report"
     ],
     "sources": [
      {
-      "name": "2026 product or financial update · solidbio.gcs-web.com",
-      "date": "",
-      "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+      "name": "ClinicalTrials.gov NCT07160634 (IMPACT DUCHENNE, Phase 3)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07160634"
      },
      {
-      "name": "Q3 2026 results · investors.solidbio.com",
-      "date": "",
-      "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+      "name": "ClinicalTrials.gov NCT06138639 (INSPIRE DUCHENNE)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06138639"
      },
      {
-      "name": "Solid Biosciences Q3 2026 results (Finviz)",
-      "date": "",
-      "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+      "name": "8-K: INSPIRE DUCHENNE interim data (cut-off 23 Feb 2026)",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm"
      },
      {
-      "name": "StockAnalysis SLDB statistics",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+      "name": "Solid Biosciences 2025 Form 10-K (trials, safety, patents, licences, patients)",
+      "date": "2026.03.19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/sldb-20251231.htm"
+     },
+     {
+      "name": "Solid Biosciences Q3 2026 results release (BioSpace copy)",
+      "date": "2026.11.04",
+      "url": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+     },
+     {
+      "name": "Release: FDA feedback on the Phase 3 design (Finviz copy)",
+      "date": "2026.02.09",
+      "url": "https://finviz.com/news/304102/solid-biosciences-announces-positive-feedback-from-type-c-meeting-with-fda-for-sgt-003-gene-therapy-for-duchenne-muscular-dystrophy"
+     },
+     {
+      "name": "Press account of a November 2026 conference talk (secondary source: filing scenarios, enrolment, programmes slowed)",
+      "date": "2026.11.17",
+      "url": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
+     },
+     {
+      "name": "Press account of a September 2026 conference talk (secondary source: FDA wording, SGT-212 plans)",
+      "date": "2026.09.14",
+      "url": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+     },
+     {
+      "name": "Elevidys US label (DailyMed, revised August 2026): indication, boxed warning, placebo-controlled study",
+      "date": "2026.12.25",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3525abcd-fbd2-46c5-9706-cffdf2e8a361"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT04281485 (CIFFREO, Pfizer Phase 3 of fordadistrogene movaparvovec): posted results",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT04281485"
+     },
+     {
+      "name": "Lancet Neurology, March 2026: CIFFREO, a Phase 3 study of fordadistrogene movaparvovec (PubMed 41722591; doi 10.1016/S1474-4422(26)00036-0)",
+      "date": "2026.03",
+      "url": "https://doi.org/10.1016/S1474-4422(26)00036-0"
+     },
+     {
+      "name": "Sarepta Q3 2026 results (Elevidys $83.5M)",
+      "date": "2026.11.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+     },
+     {
+      "name": "REGENXBIO Q3 2026 results (Finviz copy): RGX-202 filing planned for Q1 2027",
+      "date": "2026.11.05",
+      "url": "https://finviz.com/news/416751/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights"
+     },
+     {
+      "name": "NeurologyLive: RGX-202 pivotal results (secondary source)",
+      "date": "2026.10.16",
+      "url": "https://www.neurologylive.com/view/rgx-202-meets-primary-end-point-phase-3-duchenne-trial"
+     },
+     {
+      "name": "Q3 2026 Form 10-Q: costs by programme",
+      "date": "2026.11.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R22.htm"
      }
     ]
    },
    {
     "id": "sgt-212-friedreich-ataxia-2",
     "drug": "SGT-212",
-    "brand": "",
-    "codes": "",
+    "brand": "none yet",
+    "codes": "SGT-212",
     "indication": "Friedreich ataxia",
-    "modality": "cell or gene therapy",
-    "target": "Frataxin gene therapy",
-    "mechanism": "Frataxin gene therapy",
+    "modality": "AAV gene therapy (into the dentate nuclei of the brain, then into a vein)",
+    "target": "Frataxin",
+    "mechanism": "People with Friedreich ataxia make too little frataxin, a protein that cells need to produce energy. The virus carries the gene to the part of the brain that steers movement and, through a vein, to the heart. The aim is to treat both the nerve and the heart disease.",
     "stage": "Phase 1",
-    "stageDetail": "",
-    "designations": "",
-    "rights": "Wholly owned",
+    "stageDetail": "FALCON (NCT07180355), open-label Phase 1b in ten adults aged 18 to 40, is recruiting at three US sites; primary completion 21 Mar 2028. Two people had been treated by 4 Aug and five by 3 Nov 2026.",
+    "designations": "FDA Fast Track, orphan and rare pediatric disease; EU orphan (26 Oct 2026).",
+    "rights": "Controlled by Solid, but not free of claims. FA212 LLC is owed up to about $21.5M more in development milestones ($34.0M less $5.0M and $7.5M already paid in shares, if both count), up to $21.0M on sales and a low single digit royalty. The University of Pennsylvania is owed up to $4.2M in development, $13.0M in regulatory and $27.5M in sales milestones and a mid single digit royalty.",
     "econ": {
      "type": "owned",
-     "netMarginPct": 65,
-     "note": "Wholly owned"
+     "netMarginPct": 36,
+     "note": "My estimate: 100, less about 22 for making it, 20 for selling to a few centres, 12 for surgery support, distribution and follow-up, 8 for the two royalties and 2 for the $48.5M of sales milestones spread over the drug's life = 36%. The old record kept 65% and counted none of these payments."
     },
-    "peakSalesUSDm": 500,
-    "peakSalesBasis": "Rare-disease patients times gene-therapy price, no guidance",
+    "peakSalesUSDm": 350,
+    "peakSalesBasis": "My estimate of a yearly average: about 130 US patients a year at $2.2M net ($286M) and about 60 elsewhere at $1.0M ($60M) = $346M, entered as $350M. The US has about 5,000 patients, the pool used in the tracker's Larimar record, so over ten years this treats about a quarter of them. The prices are those of the tracker's Lexeo and Voyager records. Lexeo's heart-only LX2006 is ahead, at $550M there, and Neurocrine's drug, given into a vein alone, is at $400M: SGT-212 is lower because it needs brain surgery, which few centres do, and a patient is unlikely to have two AAV treatments. The old record had $500M with no patient count. Half: $1.97 a share; $500M: $2.13.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2031,
-    "yearsToPeak": 6,
-    "loeYear": 2043,
-    "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-    "remainingDevCostUSDm": 120,
+    "launchYear": 2032.5,
+    "yearsToPeak": 5,
+    "loeYear": 2044.5,
+    "loeBasis": "Twelve years of US biologic exclusivity from an approval in mid-2032. Issued licensed patents run to 2036 to 2038 and pending ones, if granted, to 2044 (10-K).",
+    "remainingDevCostUSDm": 160,
     "milestonesUSDm": 0,
     "pos": {
-     "nextCatalystPct": 10,
+     "nextCatalystPct": 40,
      "approvalPct": 10,
      "baseRatePct": 10,
-     "rationale": "Phase 1 base rate No separate interim event is priced. The next modeled decision is approval."
+     "rationale": "Base rate for Phase 1 about 10%, kept, as for the similar Neurocrine drug in the Voyager record. Up: one known missing protein, two routes that reach both brain and heart, five treated with no treatment-related serious event. Down: no efficacy data; first data have slipped from late 2026 to Q1 2027; three candidates were turned away for severe heart disease (press account); and a placebo-controlled trial of a brain operation is hard to run and is not agreed. Next event: first data in Q1 2027, 40% (my estimate) that they are clean and show a sign of effect. At 5%: $2.05 a share; at 20%: $2.07."
     },
     "clinical": {
-     "keyTrial": "",
-     "efficacy": "Phase 1 base rate",
-     "safety": "",
-     "evidenceGaps": ""
+     "keyTrial": "FALCON, NCT07180355: open-label, ten adults, primary completion March 2028. A placebo-controlled trial meant to support approval is to be proposed to the FDA in the first half of 2027.",
+     "efficacy": "None published.",
+     "safety": "No treatment-related serious event in five treated by 3 Nov 2026 (company release).",
+     "evidenceGaps": "Any efficacy; frataxin made in the brain or heart; the design and size of the next trial; what triggers the last FA212 payment."
     },
-    "nextCatalyst": "",
-    "competition": "",
+    "nextCatalyst": "First data, guided for the first quarter of 2027.",
+    "competition": "Skyclarys (Biogen), a pill, $178.2M in Q3 2026 (search extract). Nomlabofusp (Larimar), application completed on 9 Nov 2026. LX2006 (Lexeo), heart disease only, in a pivotal trial with data in the second half of 2027.",
     "categoryId": null,
-    "categoryName": "",
+    "categoryName": "Friedreich's ataxia",
     "risks": [
-     "Phase 1 base rate"
+     "The brain procedure limits patients and centres",
+     "A reaction to a high AAV dose in people with weak hearts",
+     "Lexeo reaches the heart patients first",
+     "The line is worth less than nothing on these odds, so it could be stopped or partnered"
     ],
     "sources": [
      {
-      "name": "2026 product or financial update · solidbio.gcs-web.com",
-      "date": "",
-      "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+      "name": "ClinicalTrials.gov NCT07180355 (FALCON, SGT-212)",
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07180355"
      },
      {
-      "name": "Q3 2026 results · investors.solidbio.com",
-      "date": "",
-      "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+      "name": "Solid Biosciences Q3 2026 results release (BioSpace copy)",
+      "date": "2026.11.04",
+      "url": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
      },
      {
-      "name": "Solid Biosciences Q3 2026 results (Finviz)",
-      "date": "",
-      "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+      "name": "Solid Biosciences 2025 Form 10-K (trials, safety, patents, licences, patients)",
+      "date": "2026.03.19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/sldb-20251231.htm"
      },
      {
-      "name": "StockAnalysis SLDB statistics",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+      "name": "Q3 2026 Form 10-Q: licence agreements for SGT-212 (FA212, University of Pennsylvania)",
+      "date": "2026.11.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R12.htm"
+     },
+     {
+      "name": "Release: EU orphan status for SGT-212, patient numbers (Finviz copy)",
+      "date": "2026.10.26",
+      "url": "https://finviz.com/news/407651/solid-biosciences-announces-european-commission-orphan-designation-for-sgt-212-and-continued-progress-in-the-falcon-trial-in-friedreichs-ataxia"
+     },
+     {
+      "name": "Press account of a September 2026 conference talk (secondary source: FDA wording, SGT-212 plans)",
+      "date": "2026.09.14",
+      "url": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+     },
+     {
+      "name": "Press account of a November 2026 conference talk (secondary source: filing scenarios, enrolment, programmes slowed)",
+      "date": "2026.11.17",
+      "url": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "2026 product or financial update · solidbio.gcs-web.com",
-    "date": "",
-    "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    "name": "Solid Biosciences Q3 2026 Form 10-Q (balance sheet; 111,610,531 common shares at 30 Oct 2026)",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm"
    },
    {
-    "name": "Q3 2026 results · investors.solidbio.com",
-    "date": "",
-    "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    "name": "Q3 2026 Form 10-Q: pre-funded warrants and loss per share",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R21.htm"
    },
    {
-    "name": "Solid Biosciences Q3 2026 results (Finviz)",
-    "date": "",
-    "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    "name": "Q3 2026 Form 10-Q: equity note (placement, at-the-market sales)",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R18.htm"
    },
    {
-    "name": "StockAnalysis SLDB statistics",
-    "date": "",
-    "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+    "name": "Q3 2026 Form 10-Q: options, restricted and performance units",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R19.htm"
+   },
+   {
+    "name": "Q3 2026 Form 10-Q: costs by programme",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R22.htm"
+   },
+   {
+    "name": "Q3 2026 Form 10-Q: cash flow statement",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R8.htm"
+   },
+   {
+    "name": "Q3 2026 Form 10-Q: licence agreements for SGT-212 (FA212, University of Pennsylvania)",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R12.htm"
+   },
+   {
+    "name": "Q3 2026 Form 10-Q: capsid licences to others",
+    "date": "2026.11.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R13.htm"
+   },
+   {
+    "name": "Solid Biosciences 2025 Form 10-K (trials, safety, patents, licences, patients)",
+    "date": "2026.03.19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/sldb-20251231.htm"
+   },
+   {
+    "name": "2025 Form 10-K: income tax note",
+    "date": "2026.03.19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/R25.htm"
+   },
+   {
+    "name": "8-K: March 2026 private placement",
+    "date": "2026.03.06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526096709/d81855d8k.htm"
+   },
+   {
+    "name": "8-K: at-the-market programme of up to $200.0M",
+    "date": "2026.08.06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526338438/d177624d8k.htm"
+   },
+   {
+    "name": "Solid Biosciences Q3 2026 results release (BioSpace copy)",
+    "date": "2026.11.04",
+    "url": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+   },
+   {
+    "name": "Solid Biosciences Q2 2026 results release (Finviz copy)",
+    "date": "2026.08.06",
+    "url": "https://finviz.com/news/379028/solid-biosciences-reports-second-quarter-2026-financial-results-and-provides-business-updates"
+   },
+   {
+    "name": "8-K: INSPIRE DUCHENNE interim data (cut-off 23 Feb 2026)",
+    "date": "2026.03.11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm"
+   },
+   {
+    "name": "Release: FDA feedback on the Phase 3 design (Finviz copy)",
+    "date": "2026.02.09",
+    "url": "https://finviz.com/news/304102/solid-biosciences-announces-positive-feedback-from-type-c-meeting-with-fda-for-sgt-003-gene-therapy-for-duchenne-muscular-dystrophy"
+   },
+   {
+    "name": "Press account of a November 2026 conference talk (secondary source: filing scenarios, enrolment, programmes slowed)",
+    "date": "2026.11.17",
+    "url": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
+   },
+   {
+    "name": "Press account of a September 2026 conference talk (secondary source: FDA wording, SGT-212 plans)",
+    "date": "2026.09.14",
+    "url": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07148089 (ARTEMIS, SGT-501)",
+    "date": "2026.12.25",
+    "url": "https://clinicaltrials.gov/study/NCT07148089"
+   },
+   {
+    "name": "Yahoo Finance: SLDB weekly price history (secondary source)",
+    "date": "2026.12.24",
+    "url": "https://finance.yahoo.com/quote/SLDB/history/"
+   },
+   {
+    "name": "StockAnalysis: SLDB analyst forecasts (secondary source)",
+    "date": "2026.12.24",
+    "url": "https://stockanalysis.com/stocks/sldb/forecast/"
    }
   ],
-  "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model."
+  "researchNotes": "Researched on request on 25 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC filings were read through a page-reading tool, not as raw text; the management discussion and risk factors of the third-quarter 10-Q could not be opened, and company releases were read as reposts because the investor site refuses automated reading. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the figures the company tagged in its SEC filings, the engine's code, ClinicalTrials.gov, PubMed and the Elevidys label). One input changed. SGT-003's peak sales fell from $550M to $460M, because the draft's 165 US boys a year were about 70% of the boys who could take the drug. The registry record of the Phase 3, opened for the check, excludes any deletion that removes exons 1 to 11, 42 to 45 or 57 to 69, boys with AAV9 antibodies and boys over 50 kg; the draft named these limits without sizing them. On my estimates (about 25% and 15% of boys; the company gives no share) about 235 of the 365 boys born each year in the US could take it, and the record now counts 110 of them a year plus 20 from the older untreated pool. The count outside the US (125) and both prices are kept. With that change: model value $2.26 to $2.06 a share; value after costs $1.03 to $0.90; stress test $1.73 to $1.63; stress test after costs $0.75 to $0.67. SGT-003 is now worth -$4.4M, about what its remaining trials cost, where the draft had $28.5M. The accelerated-approval case moved with it: peak sales $650M to $560M, $4.18 to $3.72 a share, and $2.65 to $2.25 after costs. Confirmed at a primary source during the check: the Pfizer trial that the odds lean on, which was not in the fact files. Its results are posted on ClinicalTrials.gov under NCT04281485: the difference in the main score was 0.09 points (95% interval -1.46 to 1.64, p=0.91), and the speed of rising from the floor was no better than on placebo (p=0.88). According to PubMed, the Lancet Neurology paper of March 2026 (doi 10.1016/S1474-4422(26)00036-0) says the study missed its primary endpoint and that development was stopped. Pfizer's own release could not be opened, because its site refuses automated reading, and is no longer cited. Also confirmed, on the US label of Elevidys: 0.65 points (p=0.24), rising from the floor 0.64 seconds faster (95% interval 0.23 to 1.06), expression of 34.3%, a boxed warning for liver failure, and only deletions in exons 8 and 9 ruled out. Kept: cash of $348.9M at 30 Sep 2026 with nothing added or taken off; no debt (the rent and the $4.05M contingent payment are each counted once, in the yearly spending and in SGT-212's cost); 160.053M diluted shares (151.707M common and pre-funded, 7.584M stock units and 0.76M from options; the number of options, their average strike and the $5.859M of intrinsic value agree with the company's tagged figures, and another fit to them would move the count by a few hundred thousand shares at most); $130M a year of spending to 2032.8 and the $665M raise. The checker's $102M a year is the same block of costs without stock pay ($24.6M) and without the outside costs of SGT-501 and SGT-601 ($5.3M); the three add up to $132M, the third-quarter rate, so no trial cost sits both in the yearly figure and in a drug line. Also kept: SGT-003 as Phase 3 at 35%, launch 2030.8, 40% of sales kept and $215M of cost; every input of SGT-212; other assets at zero, with no voucher counted; the read and both grades. Judged and left: the record stays on the longer road, because the Phase 3 is the trial that is running and a favourable FDA answer is put at 30%. That 30% is a judgement: each ten points of it are worth about $0.17 a share on the weighted figure. The launch of 2030.8 lies between the registry's date and the later one that the company's talk implies; a year later is shown below. Not confirmed from a primary source: the outcome of the FDA meeting; the shares of boys ruled out by gene type and by antibodies, which are my estimates; share sales after 30 Sep 2026; serious events after 18 March 2026. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $6.86): SGT-003 -$4.4M ($307.5M if approval were certain), SGT-212 -$15.3M ($152.8M), drugs -$19.7M, plus cash $348.9M, no debt = equity $329.2M; $2.06 per diluted share (-70%), of which cash is $2.18. After costs $0.90 (-87%; spending with a present value of $559.3M and 323M new shares). Stress test $1.63 (-76%), which drops SGT-212 because it is in Phase 1; stress test after costs $0.67 (-90%). Two roads for SGT-003. This record uses the longer one, which I think more likely: the FDA waits for the placebo-controlled trial. Reasons: the trial is already running, so waiting costs the agency little; the company has published no function data; REGENXBIO says the FDA tied the use of microdystrophin as a surrogate to its correlation with function (search extract) and, by the tracker's REGENXBIO record, recommended a randomised trial and refused another of that company's surrogates in February 2026; and the talks slipped from the first half of 2026 to the end of it. For the shorter road: the running Phase 3 is just what the FDA asks of a drug given accelerated approval, and Elevidys was first approved in 2023 on microdystrophin. I put it at 30%. The dates: the registry gives January 2029 for the last main measurement, while the company says full enrolment takes about 18 months from the opening of European sites, which points to data late in 2029. An approval in the autumn of 2030 (launch 2030.8) sits between the two. The shorter road as a case: application by mid-2027, launch 2028.3, exclusivity to 2040.3, odds 60%, peak sales $560M because more untreated boys are left, the same development cost, spending to 2030.3 and a raise of $335M. It gives $3.72 a share before costs and $2.25 after them; with approval certain $5.63. A voucher would add about $0.38 at those odds, on $150M before tax (one sold for $200M in January 2026; search extract). The two roads weighed 30 to 70 give $2.56 and $1.31. All of these are below the price. Sensitivities (model value per share, then after costs, with the raise unchanged unless said). SGT-003, the lead drug: peak sales at half $1.53 and $0.59; launch and exclusivity a year later $2.00 and $0.87; odds at the plain base rate of 60% $2.81 and $1.40; Phase 3 succeeds $3.34, and after costs $1.32 if the new shares are sold before the result at today's model value, or $1.78 by the engine's rule, which sells them at the value after the result; Phase 3 fails $1.01 before costs. SGT-212 stopped today at no cost $2.15 before costs; its odds at 20% $2.07 and $0.91. Every approval certain $5.06 and $3.14. Discount rate 10.5% (also the rate for a company that sells products at a loss) $2.23 and $0.96; 13.5% $1.92 and $0.85. Yearly spending a fifth higher $0.86 after costs, with a raise of $820M; a fifth lower $0.95, with $505M. The raise priced at half the share price changes nothing, because the engine already prices it at the lower model value. The model value equals the price at SGT-003 peak sales of $2,565M; no odds reach it, because even with both approvals certain the value is $5.06. On these odds SGT-003 is worth more than nothing only above $472M of peak sales, and the two drugs together only above $514M; the record has $460M. Development costs, my estimates of outside spending from today: SGT-003 $215M = about $80M in 2027, $70M in 2028, $40M in 2029 and $20M in 2030, plus $5M of university milestones; outside spending ran at $67.6M in nine months of 2026 and $20.2M in the third quarter. SGT-212 $160M = about $35M for FALCON and preparation, $60M for a placebo-controlled trial, $26M for manufacturing and filing and $38.7M of development and regulatory milestones owed. The engine charges SGT-003's cost in full, since a Phase 3 is committed, and 36% of SGT-212's. Nothing is counted twice: pre-funded warrants are in the shares and not in debt; rent is in the yearly spending and not in debt; the $4.05M liability to FA212 is in SGT-212's cost and not in debt; the two drugs' outside costs are out of the yearly figure; royalties are in the margins and development milestones in the costs. The old record was worth $9.13 a share and $7.85 after costs. Spreading its $1,018.6M of equity over today's diluted count alone gives $6.36. The rest of the fall comes from peak sales ($1,500M to $460M), the launch (2028 to 2030.8) and the share of sales kept (60% to 40%), against higher odds (30% to 35%, because the drug is now in Phase 3) and no debt; after costs also from the yearly spending ($41M to $130M). Against the owner's separate valuation (mid-December 2026, base case $1.33 a share). Shares: 111.6M there, 160.1M here. The filings support the higher count: the owner's file leaves out the pre-funded warrants and the stock units. Spread over it, the owner's $1.33 would be about $0.93 (my arithmetic, leaving the owner's own financing steps aside). Launch: 2030 there, 2030.8 here, on the same view that a full trial comes first; the registry and the company's talk support late 2030 or later. Odds: 26% there, 35% here; a running placebo-controlled Phase 3 supports more than 26%, but there is no function result and two trials of the class missed, so the owner's lower figure cannot be ruled out (at 26% here: $1.79). Sales: $1,085M there, from about 700 children a year at $1.55M; $460M here, from about 255 at $1.8M on average. On patients the evidence supports the lower count: Elevidys, alone on the market, treats about 140 US boys a year, and the trial's own rules shut out about a third of boys. On price it supports the higher figure: Elevidys nets about $2.4M in the US. Share kept: 53% there before fixed costs, 40% here after selling costs; no company figure exists. Costs: fixed costs of $190M in 2027 falling to $152M there; $130M a year plus development here, about $240M in 2027. The company's operating costs ran at $57.7M in the third quarter, $231M a year, which supports the higher figure. Cash: the same $348.9M; the owner takes off $47M for spending to the year end, where the tracker's records keep the reported balance. Money to be raised: the owner's file gives no dollar figure; the cash schedule here gives $665M. SGT-212 is left out there and is a small negative here. Rate: 13% there, 12% here, the tracker's rate for a company with no sales. The result after costs here, $0.90, is level with the owner's figure on today's share count. The gap between the old record's $7.85 and the owner's $1.33 was therefore mostly the old record's own: its missing warrants, early launch, high sales and light spending. Against other records. Sarepta's record uses the same US births and net price and gives Elevidys $300M from 2029; it quotes this record's old $1.5B at 30% odds, now out of date. REGENXBIO's uses $3M a treatment for RGX-202 and 4,000 treatable boys, and stages an earlier launch. Dyne, PepGen, Atrium and Entrada count 12,000 or so US patients for drugs taken for life; a one-time gene therapy is sized on new cases instead. Friedreich ataxia: the 5,000 US patients of the Larimar record. The company's own texts give 25,000 patients both for the EU (10-K) and for the world (October 2026 release); the later one is used only as background. The first-pass row holds the old record's figures ($20M of debt, 111.6M shares, $1,500M, launch 2028), and the same reasons apply; its published revenue estimates ($536M in 2030, $1,098M in 2032; not verified) assume an early approval. Not confirmed from a primary source: the outcome of the FDA meeting; why the count in INSPIRE stood still; serious events after 18 March 2026; the filing by mid-2027, the plans for SGT-212 and the slowing of SGT-501 (press accounts of conference talks); the voucher programme's end date; Elevidys's net price; births outside the US; the strikes of the options; any at-the-market sales after 30 Sep 2026; the shares of boys that the trial's gene and antibody rules exclude; Ultragenyx's present rights; the price history and analyst figures, which come from data sites."
  },
  {
   "rank": null,
@@ -184085,79 +185428,79 @@ window.BT.companies = [
   "factChecked": true,
   "list": "value",
   "valueCase": {
-   "whyCheap": "The stock rose 11.8% to $13.65 on 2026-11-09 after ECLIPSE 1, slipped to $12.12 by 11-12, then fell 17.8% to $9.96 on 11-13 after the $150M offering priced at $10.00. It touched $8.39 on 11-20 and closed $9.81 on 11-25, 28% below the post-data high. The market is discounting a crowded hepatitis delta field (Hepcludex approved in May 2026, brelovitug filing in H1 2027), a 44% composite response that looks modest next to competitors' composite figures, and share issuance. Cash of about $1.13B is 62% of the $1.83B market cap, so the price is not an oversold asset story.",
+   "whyCheap": "The shares ended 2025 at $6.03 and closed at $13.65 on 9 Nov 2026, the day after ECLIPSE 1 was reported. They slipped to $12.12 by 12 Nov, fell 17.8% to $9.96 on 13 Nov after 15,000,000 shares were priced at $10.00, and touched $8.39 on 20 Nov. They were back at $10.79 on 9 Dec and closed at $8.92 on 24 Dec: 35% below the November high and 48% above the start of the year. Market value is $1,724M diluted, of which cash is 66%.",
    "marketFears": [
-    "Two competitors reach the US market before Vir, one already approved",
-    "Another equity raise around launch at a price near $10",
-    "Finite-treatment regimens shrink the treated population and sales",
-    "ECLIPSE 2 and 3 fail to repeat ECLIPSE 1 or show no edge over bulevirtide"
+    "Two rivals reach US patients first, one of them already on sale",
+    "Few patients are diagnosed, and no sales figure for Hepcludex has been given",
+    "Spending above $400M a year, and another share sale around launch",
+    "ECLIPSE 3 shows no edge that payers will pay for"
    ],
    "trapRisks": [
-    "Peak sales fall below $1.2B if Hepcludex or brelovitug lock in payers first or finite therapy shrinks the pool",
-    "A raise of $300M to $400M at about $10 would add 30M to 40M shares (16% to 21%) around launch",
-    "Royalties to Alnylam, Norgine and Brii take a large share of worldwide sales, so the 32% margin could fall further, and Alnylam milestones of up to $395M are payable on approval and sales",
-    "Cash spent on new oncology programs and preclinical Gilead work rather than the hepatitis delta launch"
+    "At $340M a year the costs outside the two drugs take about $1.76 a share each year.",
+    "A trial win may already be in the price: the shares fell after the last one because the company sold stock.",
+    "Royalties to four licensors, and partners in Europe and China, leave Vir about a third of sales.",
+    "Money may go to early cancer drugs whose data dates keep slipping."
    ],
-   "financing": "Pro forma cash of about $1,131.7M against Q3 operating expenses of $104.5M and about $95M net burn after interest is about 12 quarters at the Q3 pace, or 9 to 10 quarters if spend rises to the pace implied by the earlier guidance of $901M lasting into H2 2028. Management has not updated its runway guidance since the offering. The next raise is likely around approval or launch in 2028, probably $300M to $400M, or 16% to 21% dilution at $9.81. No debt; the $300M TD Cowen at-the-market agreement expired in November 2026 with no shares sold, and a new automatic shelf (S-3ASR) was filed 2026-11-12, so a new at-the-market program can start at any time.",
+   "financing": "Cash $1,131.7M with the October and November money, no debt. The company said its $901.3M lasts into the second half of 2028; with the new money my schedule runs to about the first half of 2029. It has sold shares twice in 2026 ($172.5M in February at $8.50, $150.0M in November at $10.00). The $300.0M at-the-market programme expired unused in November 2026 and a new shelf was filed on 12 Nov. Insiders and the company are locked up for 60 days, to about 11 Jan 2027. The model assumes $500M more by 2030.5.",
    "closesGap": [
     {
-     "event": "ECLIPSE 2 and 3 topline data (Q1 2027 window)",
+     "event": "ECLIPSE 2 and 3 first results (guided)",
      "date": "2027-02-15"
     },
     {
-     "event": "US FDA submission for tobevibart plus elebsiran (mid-2027)",
+     "event": "Full-year results and the 2027 spending plan (my estimate)",
+     "date": "2027-02-24"
+    },
+    {
+     "event": "US filing (guided)",
      "date": "2027-07-15"
     },
     {
-     "event": "FDA filing acceptance and priority-review decision",
-     "date": "2027-09-15"
-    },
-    {
-     "event": "FDA approval decision (estimated, if priority review)",
-     "date": "2028-03-15"
+     "event": "FDA decision (my estimate)",
+     "date": "2028-03-31"
     }
    ],
    "verdict": "Not cheap on closer look",
-   "verdictReason": "The model value of about $11 to $12 per diluted share is only about 20% above the $9.81 price and does not deduct roughly $100M a year of SG&A and platform R&D, so it sits at or near the price. The 15M-share raise explains the recent drop, but the stock is not discounted against the evidence."
+   "verdictReason": "The model value is $7.89 a share against $8.92 (-12%), and $5.85 of it is cash. After $340M a year of costs to 2030.5 it is $3.98 (-55%). The stress test gives $6.39, and $2.47 with the costs as well. The old record had $11.65 and $9.01, just above the price, on $1,200M of peak sales, all of the possible partner milestones and $175M a year of costs. Even with $1,200M of sales the value after costs is $5.62. The drug looks real; the price already pays for it."
   },
   "longTermAssets": {
    "checked": true,
    "grade": "Solid",
    "anchorAsset": "Tobevibart plus elebsiran (chronic hepatitis delta)",
-   "reason": "ECLIPSE 1 gave a strong controlled registrational result (44% vs 0% response, p<0.0001) with Breakthrough designation, exclusivity to 2042 and a 78% modeled approval probability, so the asset is real and long-lived. The weaknesses are a small hepatitis delta market where Vir would be third behind Hepcludex (approved May 2026) and brelovitug (BLA H1 2027), and Alnylam and Norgine royalties plus Brii's China rights that leave Vir about 32% of sales (roughly half the 62% operating margin), with the only second leg (VIR-5500) still single-arm Phase 1.",
+   "reason": "One of three registration trials has won with a large effect, the FDA has given Breakthrough status, US patents run to 2042 and Vir keeps the US. It is not a franchise: Vir would be third of three drugs in a disease where few patients are diagnosed, and royalties and partners leave it about 34% of sales. The other shared drug, VIR-5500, has no controlled data.",
    "exclusivityThrough": "2042",
    "threats": [
-    "Hepcludex is already approved and Mirum's weekly or every-4-week brelovitug won two Phase 3 trials, so Vir may be third to market with a modest 44% composite response",
-    "Finite treatment shrinks the treated pool over time in an already small diagnosed population, and royalties and partner rights cut Vir's share to about a third of sales",
-    "Opex of $104.5M a quarter means more equity dilution around launch, and the oncology T-cell engagers (CRS in 50% of patients) are unproven and shared with partners"
+    "Hepcludex and brelovitug reach the diagnosed patients first",
+    "Finite treatment and low diagnosis keep the pool small",
+    "Elebsiran's US patent ends in 2039, before tobevibart's"
    ]
   },
   "gapCase": null,
   "spending": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
-   "annualUSDm": 175,
-   "annualBasis": "Opex is $104.5M a quarter ($418M a year) and the model charges about $223M of that for the two drugs' development, so at most about $195M is left; the record's research note puts SG&A plus platform R&D at about $100M a year, and the record says the unmodelled programs (VIR-5818, VIR-5525, three Gilead preclinical engagers, HBV) 'sit in the cash burn' and the 10-Q says R&D will rise. The record does not split G&A from R&D, so I took about $100M plus about $50M for those programs plus about $25M of pre-launch selling build; the $150M estimate was too low against the $195M ceiling. LTM revenue of $303M is one-off collaboration income, so nothing is netted off.",
-   "untilYear": 2030.4,
-   "untilBasis": "Modelled launch 2028.4 plus two years; the record gives no self-funding date, and the stepped margin (32% of a five-year ramp to $1.2B, at 40%/60%/80%) is only about $85M cumulative by 2030.4 and reaches the overhead around 2030.7, so nothing supports sooner and nothing in the record supports later.",
-   "raiseUSDm": 550,
-   "raiseBasis": "An opex path of $430M, $470M and $490M a year runs about 11 quarters, longer than the record's 9 to 10 quarters implied by guidance ($901M into H2 2028, now $1,132M); I used $450M a year to 2027.5 and $520M after, which reproduces about 9.6 quarters of runway, starts at the 2026-09-30 cash date (not 2026.9) and totals about $1,850M to 2030.4. Less cash $1,132M, about $60M interest, about $85M launch margin and about $25M of Gilead near-term milestones leaves about $550M (about 56M shares, about 30% of basic shares at $9.81, above the record's $300M to $400M); no debt falls due."
+   "annualUSDm": 340,
+   "annualBasis": "The rule for companies with no product sales, from the third-quarter 2026 accounts at an annual rate. Three filed lines belong to no drug line: general costs $98M, research staff $103M and buildings and other research $70M, $271M together. Outside trial and manufacturing costs were $147M a year after partners' refunds (Astellas $8.6M and Norgine $3.4M in the quarter, booked against research): about $70M of that is left to the hepatitis delta line and about $35M to VIR-5500 (both my estimates; the filings give no cost by programme), and about $42M stays here for VIR-5818, VIR-5525 and early work. That is $313M a year at the third quarter's pace. Add $27M a year, about $100M over the period, for selling costs before launch beyond what general costs hold today (my estimate; the November 2026 prospectus names pre-commercial work as a use of the money, and the tracker's Annexon, Zenas and Disc Medicine records add such a sum) = $340M. The third quarter is the base although it was the lowest of 2026 ($104.5M, against $132.3M in the first quarter and $117.5M in the second without the one-off $48.0M to Sanofi): the first half was dearer because of costs that belong to the two drug lines (validation batches, and VIR-5500 before Astellas began to refund 60% of it on 15 Apr 2026), one-off deal fees and staff since cut, so the nine-month pace of $472M a year is not today's rate. All research staff is here and none in a drug line, and the outside costs of the two drugs are in their lines only, so no trial cost is counted twice. Stock pay is in, about $42M a year; without it the value after costs is $4.46. Partner upfronts and interest are not counted. The old record had $175M, because it set $223M a year of model development against the total, far more than the lines carry now. On the third quarter's pace alone ($313M): $4.29.",
+   "untilYear": 2030.5,
+   "untilBasis": "Two years after the modelled launch of tobevibart plus elebsiran (2028.5), the lead drug because it carries all of the drug value. On the model's sales Vir would keep about $53M before tax in 2030, so the rule is kind: the drug would not cover $340M a year at its peak either (34% of $750M is $255M). Part of this spending would have to be cut or carried by other drugs. The last two years overlap a little with the launch costs inside the drug's margin. Charged a year longer, with the raise unchanged: $3.14.",
+   "raiseUSDm": 500,
+   "raiseBasis": "A cash schedule from 30 Sep 2026 to 2030.5, 3.75 years. Out: $298M a year in cash ($340M less $42M of stock pay) = $1,118M; hepatitis delta trials and filing $110M; payments to Alnylam, Xencor and Humabs' former owners on approval $196M; VIR-5500 to that date $206M. Total $1,629M. In: cash $1,131.7M. Shortfall $497M, entered as $500M. Left out, as in the tracker's other records: interest, unearned milestones and sales of a drug not yet approved. Against the company's statement: this schedule spends about $418M a year in cash before any payment on approval. On the $901.3M alone it lasts to about the end of 2028, the latest date allowed by \"into the second half of 2028\"; that statement implies $401M to $515M a year, so the company expects to spend at least as fast as this schedule. With the new money the schedule runs to about the middle of 2029, or to about the start of 2029 once the payments on approval fall due. A sale after ECLIPSE 2 and 3 or approval is the likely time. The new shares are counted at $7.89, the model value, by the tracker's rule."
   },
   "pipelinePromise": {
-   "date": "2026-11-29",
+   "date": "2026-12-25",
    "checked": true,
-   "grade": "Strong signal",
+   "grade": "Proven in a controlled trial",
    "assetId": "tobevibart-elebsiran-hepatitis-delta",
    "drug": "Tobevibart plus elebsiran",
    "indication": "Chronic hepatitis delta (CHD)",
    "stage": "Phase 3",
-   "evidence": "ECLIPSE 1 (NCT06903338) is a randomized, open-label Phase 3 (n=124, 2:1 tobevibart plus elebsiran every 4 weeks vs delayed treatment from week 12). It met its primary endpoint (undetectable HDV RNA plus ALT normalization at week 48 vs week 12 in the control arm) at 44% vs 0%, p<0.0001, and undetectable HDV RNA was 79% vs 0% (85% in cirrhotic patients, n=46); it is the only controlled trial read out so far.",
-   "vsStandard": "No head-to-head result exists and the control arm was untreated for 12 weeks. Cross-trial, Vir's 44% composite at week 48 only equals Mirum's brelovitug every-4-week 44% at week 24 (59% weekly; AZURE-4, n=113), and Hepcludex was approved in May 2026 on a delayed-treatment-controlled design with daily dosing; Vir's 79% undetectable HDV RNA with monthly dosing looks favorable, but the record calls such comparisons weak.",
-   "mechanism": "The record treats the mechanism as validated because Hepcludex is approved in hepatitis delta (on a delayed-treatment-controlled design) and Mirum's anti-HBsAg antibody brelovitug won two Phase 3 trials, but brelovitug is not yet approved, no approved drug is recorded as sharing this HBsAg antibody plus siRNA mechanism, and no human genetics is cited.",
-   "path": "FDA Breakthrough Therapy and Fast Track, EMA PRIME and orphan; a US filing is planned for mid-2027 on all three ECLIPSE trials, with no FDA agreement on the package recorded (so not graded as proven).",
-   "risk": "The FDA asks for more data or issues a complete response letter over the open-label, untreated-control design, one controlled trial read out, or biologic-plus-siRNA manufacturing, while Hepcludex and brelovitug reach the market first.",
+   "evidence": "ECLIPSE 1, a randomised Phase 3 trial in 124 patients, met its primary endpoint: undetectable virus plus normal liver enzymes in 44% at week 48 v 0% at week 12 in the group whose treatment was delayed (p<0.0001); undetectable virus 79% v 0%. It is open label, but both measures are laboratory tests, and the US filing rests on it with two more trials. The old record graded it Strong signal.",
+   "vsStandard": "No direct comparison with bulevirtide yet; ECLIPSE 3 gives it in the first quarter of 2027. Across trials Vir leads on undetectable virus (79% v 20% for Hepcludex at week 48 and 11% to 40% for brelovitug) and not on liver enzymes (53% v 44% to 60%).",
+   "mechanism": "The virus needs the hepatitis B surface protein, which both drugs attack. Another antibody to that protein, brelovitug, has won two Phase 3 trials. No drug of this exact kind is approved.",
+   "path": "Breakthrough Therapy, Fast Track, EMA PRIME. US filing planned for mid-2027; management says the FDA accepted its endpoints (transcript).",
+   "risk": "ECLIPSE 3 shows little edge over bulevirtide, or the review of two new drugs from outside makers is delayed.",
    "provesIt": {
-    "event": "ECLIPSE 2 and ECLIPSE 3 topline data (both open-label vs bulevirtide; ECLIPSE 3 is the head-to-head), guided for Q1 2027",
+    "event": "ECLIPSE 2 and ECLIPSE 3 first results, both against bulevirtide (guided, first quarter of 2027)",
     "date": "2027-02-15"
    }
   },
@@ -184167,10 +185510,10 @@ window.BT.companies = [
   "hq": "San Francisco, California",
   "website": "https://www.vir.bio",
   "status": "independent",
-  "statusNote": "No acquisition, merger or tender offer found. The Q3 10-Q, the SEC filing index fetched 2026-11-28 (latest filing 2026-11-16) and the stocktitan headline list (latest item 2026-11-12) show none. Astellas (VIR-5500) and Gilead (PRO-XTEN T-cell engagers) are licensing partners and small shareholders (Astellas bought 7.24M shares, Gilead 1.77M), not acquirers.",
+  "statusNote": "Independent. No merger, tender offer or strategic review was found in the SEC filing list read on 25 Dec 2026, whose newest 8-K is dated 16 Nov 2026. Astellas (7.24M shares bought in April 2026) and Gilead (1.77M in October 2026) are licensing partners with small holdings, not acquirers; Gilead's shares carry a one-year standstill.",
   "profile": "clinical_stage",
-  "oneLiner": "Vir is a San Francisco biotech with a Phase 3 hepatitis delta combination (tobevibart plus elebsiran) and a masked T-cell engager oncology platform partnered with Astellas and Gilead.",
-  "whyOnList": "ECLIPSE 1, the first Phase 3 of tobevibart plus elebsiran in hepatitis delta, met its primary endpoint on 2026-11-08. ECLIPSE 2 and 3 read out in Q1 2027 and a US filing is planned for mid-2027, so the next 18 months cover the path to a first FDA decision around H1 2028. The stock screens only mildly cheap: the model value is about $11 to $12 per diluted share against $9.81, and cash is 62% of the $1.83B market cap.",
+  "oneLiner": "Vir is a San Francisco biotech with a Phase 3 hepatitis delta combination (tobevibart plus elebsiran) and masked T-cell engagers for cancer, one shared with Astellas and three early ones licensed to Gilead.",
+  "whyOnList": "The first Phase 3 of tobevibart plus elebsiran in hepatitis delta met its goal on 8 Nov 2026; two more trials report in the first quarter of 2027. At $8.92 the diluted market value is $1,724M. Take off $1,131.7M of cash and the market pays $593M for the drugs less all future overhead. The model gives the drugs $384M and the overhead a cost of $1,005M. The shares come to $7.89 (-12%) before those costs and $3.98 (-55%) after them.",
   "therapeuticAreas": [
    "Hepatitis delta",
    "Solid tumor oncology",
@@ -184182,157 +185525,170 @@ window.BT.companies = [
    "marketCapUSDm": 1662,
    "sharesBasicM": 186.27,
    "sharesDilutedM": 193.3,
-   "sharesNote": "Basic: 171,270,773 shares on the 10-Q cover (2026-10-28, includes 1,765,486 shares issued to Gilead in October) plus 15,000,000 shares sold at $10.00 in the offering priced 2026-11-12 = 186.27M. The 8-K and final prospectus supplement (both filed 2026-11-16) say closing was expected on 2026-11-16; no later filing confirms the closing or the underwriters' option, so closing is treated as done but unverified. The 30-day option for 2.25M more shares (expires about 2026-12-12) is excluded; the stock has traded at or below $10.09 since, so exercise is unlikely (if exercised: about $21M net cash). No pre-funded warrants. Diluted adds 6.55M RSUs (6.42M at 2026-09-30 plus 0.13M granted Oct 1 to Nov 11) and about 0.5M for in-the-money options (estimate; 9.49M options at 2026-09-30 carry a $17.30 weighted-average strike, so most are out of the money at $9.81). No convertible notes. Cash = $901.3M at 2026-09-30 (cash $218.9M, short-term investments $235.8M, long-term investments $442.9M) plus $90.0M received from Gilead on 2026-10-09 ($65.0M upfront, $25.0M equity) plus $140.4M estimated net offering proceeds per the 8-K. Restricted cash of $8.8M is excluded. Without the offering, cash would be $991.3M.",
+   "sharesNote": "Basic 186.27M: 171,270,773 shares on the 10-Q cover (28 Oct 2026, with the 1,765,486 issued to Gilead) plus the 15,000,000 sold at $10.00 in the offering priced on 12 Nov 2026. Closing was expected on 16 Nov. No filing found confirms it, so it is treated as done but unconfirmed. The underwriters' 30-day option on 2.25M more shares is left out: no filing says whether it was used, and the shares traded both above and below $10.00 while it was open. If it was used in full, cash is about $21.1M higher and the model value $7.91. If the sale had not closed at all: $7.77. Diluted 193.3M: plus 6.62M stock units (6,417,276 at 30 Sep, 128,731 granted since and 75,000 planned for the new finance chief) and about 0.4M net shares for cheap options, my estimate: the 9,487,422 options have an average price of $17.30 and their spread is not disclosed. No warrants, pre-funded warrants or convertible notes were found.",
    "cashUSDm": 1131.7,
    "cashDate": "2026-09-30",
    "debtUSDm": 0,
-   "debtNote": "No borrowings at 2026-09-30 (10-Q). The $90.8M that stockanalysis.com shows as debt is operating lease liabilities (about $110.4M of payments through 2035) and is excluded. A $33.0M noncurrent contingent consideration obligation (Humabs acquisition milestones) is also excluded as a contingent liability, not debt.",
+   "debtNote": "No loan, note or royalty financing at 30 Sep 2026 (10-Q). Left out: operating leases of $90.8M, which data sites show as debt and whose rent is in the yearly spending; and $33.0M of contingent payments to the former owners of Humabs, which are in the costs of the hepatitis delta line.",
    "quarterlyOpexUSDm": 104.5,
-   "runwayGuidance": "Before the Gilead payment and the offering, management said its $901.3M would fund operations into the second half of 2028 (Q3 release and 2026-11-12 prospectus). No updated runway guidance was found after the offering. The 10-Q says R&D will increase substantially in absolute dollars over time.",
+   "runwayGuidance": "4 Nov 2026: cash is expected to fund operations \"into the second half of 2028\". That is on the $901.3M at 30 Sep and leaves out the $90.0M from Gilead and the November share sale. No later statement was found.",
    "ltmRevenueUSDm": 302.8,
    "consensusPriceTargetUSD": 23.13,
-   "analystRatingSummary": "8 analysts: 5 Strong Buy, 3 Buy, 0 Hold; mean target $23.13 (range $17-30) per stockanalysis.com, Nov 2026. Finviz shows 9 analysts (6 Buy, 3 Hold) and a $23.12 mean.",
+   "analystRatingSummary": "StockAnalysis (secondary, November 2026, not re-checked): 8 analysts, mean target $23.13, range $17 to $30. Revenue is the last four quarters; $303.6M of partner upfronts (Norgine $64.3M, Astellas $239.3M) explains all of it.",
    "week52High": 14.38,
    "week52Low": 5.55
   },
   "valuation": {
    "discountRatePct": 12,
-   "otherAssetsUSDm": 3.7,
-   "otherAssetsNote": "Brii Bio Parent ordinary shares at fair value $3.7M at 2026-09-30 (10-Q). No priority review voucher or royalty stream is in hand. Gilead milestones (up to $45M near term and $1.74B later) are not valued here."
+   "otherAssetsUSDm": 10,
+   "otherAssetsNote": "$10M: the $20.0M Astellas owes when manufacturing know-how has been handed over, expected in the second or third quarter of 2027. Less Sanofi's 20% share ($4.0M), at 85% odds (my estimate), after 21% tax and a short discount. It is not in the milestones of the VIR-5500 line. Not valued: up to $45.0M of near-term preclinical milestones from Gilead, which have a size but no date, and up to $1.74B later; VIR-5818 (HER2, Phase 1/2) and VIR-5525 (EGFR, Phase 1), both wholly owned, whose cost is in the yearly spending; Brii's rights in Greater China beyond the small royalty in the hepatitis delta line; and any royalty from GSK's respiratory virus programme. Brii shares ($3.7M) are in cash. Tax: the engine takes 21% of each line's profit. Past tax losses are not valued, and the size of its loss carryforwards was not reached in the 10-K parts read."
   },
   "thesis": {
    "bull": [
-    "ECLIPSE 2 and 3 repeat ECLIPSE 1 (79% undetectable HDV RNA at week 48, no discontinuations), the FDA accepts a mid-2027 filing with priority review, and approval comes in H1 2028.",
-    "Cash of about $1.13B covers the launch and the oncology build, and on the Q3 burn it lasts into 2029 without another raise.",
-    "A head-to-head win against Gilead's Hepcludex in ECLIPSE 3 makes tobevibart plus elebsiran a front-line option, and finite-treatment data from SOLSTICE point to a differentiated label.",
-    "VIR-5500 pivotal trials start in 2027 with Astellas funding 60% of global clinical costs and owing up to $1.39B of milestones, and the Gilead and Astellas deals validate the PRO-XTEN platform."
+    "ECLIPSE 1 left virus undetectable in 79% of patients at week 48, against 20% for Hepcludex at week 48 and 11% to 40% for rival brelovitug at 24 or 48 weeks, all in separate trials; ECLIPSE 3 tests the edge over bulevirtide directly.",
+    "Cash of $1,131.7M is $5.85 a share, with no debt, and lasts past a first FDA decision.",
+    "US bulevirtide is said to cost about $283,000 a year. At the old record's $1,200M of peak sales the model value would be $9.87.",
+    "Astellas pays 60% of VIR-5500's global costs and could owe up to $1.39B in milestones; Gilead paid $90.0M for three preclinical engagers."
    ],
    "bear": [
-    "Hepcludex is already approved in the US (2026-05-22) and Mirum plans a brelovitug BLA in H1 2027, so Vir would be third to market.",
-    "Finite treatment would shrink the treated patient pool over time, and diagnosed hepatitis delta is a small population.",
-    "Royalties to Alnylam (low double digits to mid-teens), a Norgine royalty-only structure in Europe and Brii's Greater China rights cut the margin to roughly a third of worldwide sales.",
-    "Opex of $104.5M a quarter and rising means another equity raise around launch; the November raise was priced at $10.00, 17.5% below the prior close.",
-    "The oncology assets are Phase 1 and shared with partners, so they add little value in the model."
+    "Costs that no drug line carries run at about $340M a year. To 2030.5 their present value is $1,005M, against $384M for the drugs.",
+    "Vir would be third to market: Hepcludex is on sale in the US and Mirum aims to launch brelovitug in the fourth quarter of 2027.",
+    "Only 10% to 15% of about 61,000 US patients with active virus are diagnosed.",
+    "Liver enzymes became normal in 53% of patients, no better than brelovitug showed.",
+    "VIR-5500 rests on 17 patients with a measured PSA response, and no newer data have been shown since January 2026."
    ],
-   "keyDebate": "Will ECLIPSE 2 and 3 and the FDA review make tobevibart plus elebsiran a preferred hepatitis delta regimen against Hepcludex and brelovitug, and is that worth more than the roughly $0.7B enterprise value the market assigns today?"
+   "keyDebate": "Is the best virus clearance in hepatitis delta worth enough to carry a company that spends more than $400M a year? The market pays $593M above cash; the model finds $384M of drugs and $1,005M of costs."
   },
   "catalysts": [
    {
-    "date": "2027-02-15",
-    "windowEnd": "2027-03-31",
-    "dateLabel": "Q1 2027",
-    "certainty": "guided",
-    "event": "ECLIPSE 2 Phase 3 topline data: tobevibart plus elebsiran versus continued bulevirtide (then switch at week 24) in patients not virally suppressed on bulevirtide (open label, n about 150)",
-    "assetId": "tobevibart-elebsiran-hepatitis-delta",
-    "type": "Phase 3 readout",
-    "importance": "high",
-    "posPct": 88,
-    "winLooksLike": "Week-24 undetectable HDV RNA clearly above the bulevirtide-continuation arm, with no new safety signal. ECLIPSE 1 reached 79% undetectable at week 48 (a longer time point).",
-    "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
-   },
-   {
-    "date": "2027-02-15",
-    "windowEnd": "2027-03-31",
-    "dateLabel": "Q1 2027",
-    "certainty": "guided",
-    "event": "ECLIPSE 3 Phase 2b/3 topline data: head-to-head versus bulevirtide in bulevirtide-naive patients (open label, n about 100, primary endpoint undetectable HDV RNA at week 48)",
-    "assetId": "tobevibart-elebsiran-hepatitis-delta",
-    "type": "Phase 3 readout",
-    "importance": "high",
-    "posPct": 80,
-    "winLooksLike": "Undetectable HDV RNA at week 48 well above the bulevirtide arm with no new safety signal, which supports payer access in Europe and against Hepcludex.",
-    "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
-   },
-   {
-    "date": "2027-02-15",
-    "windowEnd": "2027-03-31",
-    "dateLabel": "Q1 2027",
-    "certainty": "guided",
-    "event": "Virtual research investor event on the oncology strategy and new preclinical T-cell engager candidates",
+    "date": "2027-01-06",
+    "windowEnd": "2027-01-06",
+    "dateLabel": "6 January 2027",
+    "certainty": "fixed",
+    "event": "Virtual research event on the preclinical pipeline of tumour-selective drugs",
     "assetId": null,
     "type": "Other",
     "importance": "low",
+    "posPct": null,
+    "winLooksLike": "New candidates with a clear difference from rivals. It does not change the model.",
+    "sourceUrl": "https://finviz.com/news/430843/vir-biotechnology-to-host-research-investor-event-highlighting-cancer-immunotherapy-strategy-and-innovative-preclinical-pipeline"
+   },
+   {
+    "date": "2027-02-15",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "First quarter of 2027 (guided)",
+    "certainty": "guided",
+    "event": "ECLIPSE 2 (Phase 3) first results: a switch to tobevibart plus elebsiran against staying on bulevirtide, in patients whose virus bulevirtide has not suppressed (open label, about 150)",
+    "assetId": "tobevibart-elebsiran-hepatitis-delta",
+    "type": "Phase 3 readout",
+    "importance": "high",
     "posPct": 90,
-    "winLooksLike": "New candidates with clear differentiation and partner interest; the event does not change the model value on its own.",
-    "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+    "winLooksLike": "Undetectable virus at week 24 in far more patients than on bulevirtide, with no new safety signal.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461407/d178815d424b5.htm"
+   },
+   {
+    "date": "2027-02-15",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "First quarter of 2027 (guided)",
+    "certainty": "guided",
+    "event": "ECLIPSE 3 (Phase 2b) first results: head to head with bulevirtide (open label, about 100; undetectable virus at week 48)",
+    "assetId": "tobevibart-elebsiran-hepatitis-delta",
+    "type": "Phase 2 readout",
+    "importance": "high",
+    "posPct": 90,
+    "winLooksLike": "Undetectable virus near ECLIPSE 1's 79% and well above bulevirtide, and liver enzymes no worse.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461407/d178815d424b5.htm"
    },
    {
     "date": "2027-02-24",
     "windowEnd": "2027-03-05",
-    "dateLabel": "Late Feb to early Mar 2027",
+    "dateLabel": "Late February to early March 2027 (estimated; the last 10-K came on 23 Feb 2026)",
     "certainty": "estimated",
-    "event": "Q4 and full-year 2026 results with cash, spend and 2027 guidance (date not announced; Vir filed its 10-K on 2026-02-23, 2025-02-27 and 2024-02-26)",
+    "event": "Full-year 2026 results: spending plan for 2027, cash runway with the new money, and launch plans",
     "assetId": null,
-    "type": "Commercial update",
-    "importance": "low",
-    "posPct": 85,
-    "winLooksLike": "Cash near $1.0B at year end and 2027 spend in line with a runway into 2029.",
+    "type": "Financial results",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "Costs held near the third quarter's $104.5M and cash said to last into 2029.",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
    },
    {
-    "date": "2027-04-01",
+    "date": "2027-06-30",
     "windowEnd": "2027-06-30",
-    "dateLabel": "H1 2027",
+    "dateLabel": "First half of 2027 (guided by Mirum)",
     "certainty": "guided",
-    "event": "Competitor: Mirum plans to submit its US BLA for brelovitug in hepatitis delta (company guidance after the AZURE-4 win)",
+    "event": "Rival: Mirum files brelovitug for hepatitis delta with the FDA",
     "assetId": "tobevibart-elebsiran-hepatitis-delta",
-    "type": "Other",
-    "importance": "low",
-    "posPct": 85,
-    "winLooksLike": "Mirum files on schedule; the later its filing and review, the longer Vir's window as second new regimen behind Hepcludex.",
-    "sourceUrl": "https://www.stocktitan.net/news/MIRM/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-s633skv6yxvo.html"
+    "type": "Competitor event",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "A delay, which would shorten brelovitug's lead over Vir.",
+    "sourceUrl": "https://biospace.com/press-releases/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-phase-3-study-and-highlights-long-term-brelovitug-data-presented-at-aasld"
    },
    {
-    "date": "2027-07-01",
-    "windowEnd": "2027-12-31",
-    "dateLabel": "2027",
+    "date": "2027-06-30",
+    "windowEnd": "2027-06-30",
+    "dateLabel": "First half of 2027 (guided by Janux)",
     "certainty": "guided",
-    "event": "First pivotal trials of VIR-5500 in prostate cancer begin with Astellas",
+    "event": "Rival: more data on JANX007, a masked PSMA engager of the same kind",
     "assetId": "vir-5500-mcrpc",
-    "type": "Other",
-    "importance": "medium",
-    "posPct": 80,
-    "winLooksLike": "At least one registrational trial dosing in 2027 and a possible Astellas development milestone.",
-    "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+    "type": "Competitor readout",
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "Longer control of disease, which would support the class.",
+    "sourceUrl": "https://finviz.com/news/417618/janux-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights"
    },
    {
     "date": "2027-07-15",
     "windowEnd": "2027-08-31",
-    "dateLabel": "Mid-2027",
+    "dateLabel": "Mid-2027 (guided)",
     "certainty": "guided",
-    "event": "US FDA submission (BLA expected) for tobevibart plus elebsiran in chronic hepatitis delta; the company calls it a comprehensive global filing package using all three ECLIPSE trials",
+    "event": "US filing of tobevibart plus elebsiran, with all three ECLIPSE trials",
     "assetId": "tobevibart-elebsiran-hepatitis-delta",
     "type": "Regulatory submission",
     "importance": "medium",
-    "posPct": 90,
-    "winLooksLike": "Submission on schedule with all three ECLIPSE trials in the package and a request for priority review.",
-    "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+    "posPct": null,
+    "winLooksLike": "Filed on time with a request for priority review.",
+    "sourceUrl": "https://finviz.com/news/418755/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-eclipse-1-trial-for-elebsiran-and-tobevibart-in-chronic-hepatitis-delta"
    },
    {
-    "date": "2027-09-15",
-    "windowEnd": "2027-11-15",
-    "dateLabel": "Q3 to early Q4 2027",
-    "certainty": "estimated",
-    "event": "FDA filing acceptance and review-priority decision for the tobevibart plus elebsiran submission (60-day filing review after a mid-2027 submission)",
-    "assetId": "tobevibart-elebsiran-hepatitis-delta",
-    "type": "Regulatory submission",
+    "date": "2027-09-30",
+    "windowEnd": "2027-09-30",
+    "dateLabel": "Second or third quarter of 2027 (guided)",
+    "certainty": "guided",
+    "event": "$20.0M from Astellas on finishing the transfer of manufacturing know-how for VIR-5500",
+    "assetId": "vir-5500-mcrpc",
+    "type": "Partner milestone",
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "Paid on time; Sanofi would take up to $4M.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
+   },
+   {
+    "date": "2027-12-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "2027 (guided, no quarter)",
+    "certainty": "guided",
+    "event": "First pivotal trials of VIR-5500 begin with Astellas",
+    "assetId": "vir-5500-mcrpc",
+    "type": "Trial start",
     "importance": "medium",
-    "posPct": 92,
-    "winLooksLike": "Filing accepted without a refuse-to-file and granted priority review, which sets a decision date in H1 2028.",
-    "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+    "posPct": null,
+    "winLooksLike": "A Phase 3 trial treating patients in 2027, with data in more than 17 patients behind it.",
+    "sourceUrl": "https://biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
    },
    {
-    "date": "2028-03-15",
-    "windowEnd": "2028-05-31",
-    "dateLabel": "H1 2028 (if priority review)",
+    "date": "2028-03-31",
+    "windowEnd": "2028-08-31",
+    "dateLabel": "About March to August 2028 (my estimate; priority or standard review)",
     "certainty": "estimated",
-    "event": "FDA approval decision on tobevibart plus elebsiran for chronic hepatitis delta (about 8 months after a mid-2027 submission; standard review would push it to H2 2028)",
+    "event": "FDA decision on tobevibart plus elebsiran in hepatitis delta",
     "assetId": "tobevibart-elebsiran-hepatitis-delta",
     "type": "FDA decision",
     "importance": "high",
-    "posPct": 78,
-    "winLooksLike": "Approval for adults with and without cirrhosis, with a label that does not require prior bulevirtide failure and no boxed warning.",
-    "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+    "posPct": 89,
+    "winLooksLike": "Approval with and without cirrhosis, with no need to fail bulevirtide first.",
+    "sourceUrl": "https://finviz.com/news/418755/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-eclipse-1-trial-for-elebsiran-and-tobevibart-in-chronic-hepatitis-delta"
    }
   ],
   "assets": [
@@ -184344,92 +185700,123 @@ window.BT.companies = [
     "indication": "Chronic hepatitis delta (CHD)",
     "modality": "other",
     "target": "Hepatitis B surface antigen (HBsAg)",
-    "mechanism": "Tobevibart is a monoclonal antibody that binds HBsAg and clears virions, and elebsiran is a small interfering RNA that cuts HBV transcripts, so the pair suppresses hepatitis delta virus, which depends on HBsAg.",
+    "mechanism": "Tobevibart is an antibody that binds the hepatitis B surface protein and clears virus. Elebsiran is a small interfering RNA that stops the liver making that protein. Hepatitis delta virus needs it to spread.",
     "stage": "Phase 3",
-    "stageDetail": "ECLIPSE 1 met its primary and key secondary endpoints on 2026-11-08; ECLIPSE 2 and 3 read out in Q1 2027 and a US FDA submission is planned for mid-2027.",
-    "designations": "FDA Breakthrough Therapy and Fast Track; EMA PRIME and orphan",
-    "rights": "Vir keeps the US and all markets except Norgine's (Europe, Australia, New Zealand: tiered mid-teens to high-twenties royalties to Vir, up to EUR 495M milestones, Norgine pays about 25% of external ECLIPSE costs from 2026) and Brii's (Greater China: PRC, Hong Kong, Taiwan, Macau; Brii pays Vir tiered mid-teens to high-twenties royalties per the FY2025 10-K). Vir owes Alnylam low-double-digit to mid-teens royalties on elebsiran, up to $145M of remaining development and regulatory milestones and up to $250M of sales milestones.",
+    "stageDetail": "Three registration trials, all open label and fully enrolled. ECLIPSE 1 (NCT06903338, Phase 3, 124 patients, against delayed treatment) met its goal on 8 Nov 2026. ECLIPSE 2 (NCT07128550, Phase 3, about 150, switch from bulevirtide) and ECLIPSE 3 (NCT07142811, registered as Phase 2b, about 100, head to head with bulevirtide) report in the first quarter of 2027. US filing planned for mid-2027. No application has been filed.",
+    "designations": "FDA Breakthrough Therapy and Fast Track; EMA PRIME and EU orphan. No US orphan designation was found.",
+    "rights": "Vir keeps the US and all markets outside its partners' territories. Norgine (Europe, Australia, New Zealand) paid EUR 55M, may pay up to EUR 495M more plus royalties from the mid-teens to the high twenties, and bears about 25% of outside ECLIPSE costs from 2026. Brii holds Greater China and pays royalties from the mid-teens to the high twenties. Vir owes Alnylam, for elebsiran, a royalty from the low double digits to the mid-teens, up to $145.0M of development and regulatory milestones and up to $250.0M of sales milestones; for tobevibart it owes low single digits to IRB, low to mid single digits to Xencor, and contingent payments to the former owners of Humabs.",
     "econ": {
      "type": "mixed",
-     "netMarginPct": 32,
-     "note": "Sales mix of $1,200M peak: US 58%, Norgine territory 33%, other 8%. US and Vir-booked sales: 62% operating margin less about 13% Alnylam royalty and about 2% other royalties (Xencor, assumption) = 47%. Norgine sales: Vir keeps a royalty of about 22% less about 13% Alnylam = 9%. Other 8% assumed half Vir-booked (47%) and half Brii royalty in Greater China (about 21% less 13% = 8%) = 27%. Blend: 0.58x47 + 0.33x9 + 0.08x27 = 32%. The Alnylam royalty is applied to full combination sales, which is conservative because the contract applies it to siRNA product net sales. Milestones are in milestonesUSDm, not the margin."
+     "netMarginPct": 34,
+     "note": "34% of worldwide sales, my estimate. US (two thirds of sales): a 62% operating margin for a rare-disease drug sold by a small specialist force, carried over from the old record as an assumption, less about 10 points for Alnylam (about 13% on elebsiran's part, taken as three quarters of the pair's sales; how the sales are split is not disclosed) and about 4 points for IRB and Xencor on tobevibart = 48%. Norgine's territory (just over a quarter): an average royalty of about 20% less about 12 points passed on to licensors = 8%. Elsewhere: about 20%. Blend 35%, less one point for Alnylam's sales milestones, up to $250.0M on thresholds that are not disclosed = 34%. If Alnylam's full royalty falls on all sales the figure is about 32%: $7.70 a share. Milestones to come, $110M: Norgine may pay up to EUR 495M (about $579M at 1.169, the rate implied by the first payment), but the split is not disclosed. I count a quarter, about $145M, because Norgine's modelled sales peak near $200M and most of such a sum usually depends on larger sales, and take off about a quarter of that for the shares owed to Alnylam (percentage not disclosed) and IRB. The old record counted all $579M. With none: $7.67. Costs, $270M: about $110M to finish the trials, make the launch batches and file (my estimate, from about $70M a year at the third quarter's pace, net of Norgine's share), plus about $160M owed on success: Alnylam's $145.0M and Xencor's $17.8M at the 78% odds, and the Humabs payments at the company's own fair value of $33.0M, which already allows for the odds."
     },
-    "peakSalesUSDm": 1200,
-    "peakSalesBasis": "Own estimate, unverified: US about 4,500 treated x $150k = $700M; Norgine territory about 6,500 x $60k = $400M; rest of world $100M. Patient counts and prices are assumptions. Consensus peak sales were not found (stockanalysis.com shows 2027 and later revenue behind a paywall).",
+    "peakSalesUSDm": 750,
+    "peakSalesBasis": "My estimate, worldwide sales; no company figure was found. US: about 61,000 people have active virus (company), of whom 10% to 15% are diagnosed today, 6,100 to 9,150. I take 25% by the peak in 2034, 15,250, the level management thinks can be reached and close to the 15,000 Mirum counts as diagnosed and in care now. Half on treatment at any time (my assumption: many are not in specialist care, and Vir hopes patients can stop after about two years) = 7,625. Vir's share 40% (my assumption): third of three drugs to arrive, but with the highest rate of undetectable virus = 3,050 patients. Net price $180,000 a year: bulevirtide is quoted at about $283,000 (a transcript of Vir's second-quarter call; a retail site shows about $277,000), less about 35% for Medicaid, other rebates and three-way competition (my assumption). With 90% of doses taken: $494M. Norgine's territory: about 119,000 with active virus in the EU and UK, 25% diagnosed, 35% of those treated, 35% of those on Vir's pair = 3,644 patients at $55,000 net (European list prices run from $60,000 to $165,000) = $200M. Elsewhere about $50M. Total $745M, entered as $750M, on about 6,694 patients in the US and Europe. The US market for all drugs would be about $1,235M, which leaves about $741M for Hepcludex and brelovitug. Yardstick: Mirum puts brelovitug's worldwide chance at $750M, and says the US alone could come near that (a news summary; the page was not opened). The old record had $1,200M: $700M in the US from 4,500 patients at $150,000, about half or more of everyone diagnosed today, and $400M from Norgine's territory. Higher price, fewer patients. At half: $6.25 a share; at $1,200M: $9.87, and $5.62 after costs.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2028.4,
-    "yearsToPeak": 5,
+    "launchYear": 2028.5,
+    "yearsToPeak": 6,
     "loeYear": 2042,
-    "loeBasis": "FY2025 10-K lists US patent expiry of 2042 for tobevibart and 2039 for elebsiran, before any term extension. Twelve years of biologic exclusivity from a March 2028 approval ends 2040.2, so the later date (2042) is used; the 2039 elebsiran patent is a risk to the regimen.",
-    "remainingDevCostUSDm": 250,
-    "milestonesUSDm": 579,
+    "loeBasis": "The 10-K lists US patents to 2042 on tobevibart and 2039 on elebsiran, before any extension, and to 2039 for both in Europe. US biologic exclusivity on tobevibart, 12 years, would end about 2040. A copy of the regimen needs both drugs, so the later US date is used. If protection ended with the elebsiran patent in 2039: $7.50 a share. Medicare can set a biologic's price from about 13 years after approval, close to the same date.",
+    "remainingDevCostUSDm": 270,
+    "milestonesUSDm": 110,
     "pos": {
      "nextCatalystPct": 88,
      "approvalPct": 78,
-     "baseRatePct": 58,
-     "rationale": "Start from 58% for Phase 3 to approval. Adjust up for a strong controlled ECLIPSE 1 result on the registrational endpoint (44% vs 0%, p<0.0001), Breakthrough designation, a validated mechanism (Hepcludex approved on a delayed-treatment-controlled design) and clean safety. Adjust down for an open-label delayed-treatment control, one controlled trial read out so far, a composite endpoint, and a first-in-class siRNA plus antibody combination with manufacturing and inspection risk. ECLIPSE 2 and 3 are the next test."
+     "baseRatePct": 60,
+     "rationale": "Phase 3 base rate about 60%, raised to 78% because one of the three registration trials has already won. ECLIPSE 1: 44% at week 48 against 0% at week 12 of no treatment on undetectable virus plus normal liver enzymes, p<0.0001, and 79% against 0% on undetectable virus. Next: 88% that both ECLIPSE 2 and ECLIPSE 3 succeed. They ask for undetectable virus against bulevirtide, the pair's strongest measure, and a Phase 2 trial had 66% undetectable at week 48. Then 89% for approval after that. Bulevirtide won approval on a trial against delayed treatment, so the design has a precedent. Held back by: open-label trials, two new drugs approved together from outside makers, no public FDA view on the endpoint beyond acceptance of the design, and commercial supply contracts not confirmed as signed. The company's own accounts used 85.5% for the tobevibart payments, set before ECLIPSE 1 read out. At the plain base rate of 60%: $7.08 a share. Next decisive event: ECLIPSE 2 and 3, first quarter of 2027."
     },
     "clinical": {
-     "keyTrial": "ECLIPSE 1 (NCT06903338): Phase 3, open label, n=124, 2:1 randomization to tobevibart plus elebsiran every 4 weeks (n=83) versus delayed treatment starting at week 12 (n=41). ECLIPSE 2 (NCT07128550, n about 150) and ECLIPSE 3 (NCT07142811, n about 100) are open-label comparisons with bulevirtide.",
-     "efficacy": "Primary endpoint (undetectable HDV RNA plus ALT normalization at week 48 versus week 12 in the control arm): 44% vs 0%, p<0.0001. Key secondary (undetectable HDV RNA at week 48): 79% vs 0%, p<0.0001; 85% in cirrhotic (n=46) and 73% in non-cirrhotic (n=37) patients. ALT normalization 53% vs 5%. SOLSTICE Phase 2 at week 96: 28 of 28 completers undetectable; 10 patients stopped treatment and all 10 held SVR12 (7 reached SVR24, 1 SVR48).",
-     "safety": "One grade 3 treatment-related event (neutrophil decrease, resolved in 15 days). Flu-like symptoms after the first dose were the most common event. No treatment interruptions or discontinuations through week 48 in ECLIPSE 1; no study-drug-related discontinuations or serious adverse events in SOLSTICE. No clinical hold or boxed warning found.",
-     "evidenceGaps": "Only one controlled trial has read out and its control arm was untreated for 12 weeks. Durability off treatment (10 patients, follow-up 12 to 48 weeks, interim and exploratory), long-term safety and the head-to-head result against bulevirtide are not yet known."
+     "keyTrial": "ECLIPSE 1: undetectable virus plus normal liver enzymes at week 48, against week 12 of delayed treatment (83 against 41 patients), doses every four weeks. ECLIPSE 2: undetectable virus at week 24. ECLIPSE 3: undetectable virus at week 48 against bulevirtide.",
+     "efficacy": "ECLIPSE 1, week 48: undetectable virus plus normal liver enzymes 44% v 0% (the untreated group was measured at week 12); undetectable virus 79% v 0% (85% with cirrhosis, 73% without); normal liver enzymes 53% v 5%. SOLSTICE, Phase 2: at week 96 all 28 patients who completed had undetectable virus, 88% when every patient is counted (management). Ten who stopped treatment were all undetectable 12 weeks later and 7 had reached 24 weeks; the company calls this preliminary. The published trial (N Engl J Med 2026;394:343-353) had its main measure, the combined response, at week 24: 47% on the pair v 70% on tobevibart alone. At week 48: undetectable in 66% on the pair and 48% on tobevibart alone, but the combined response was 56% v 61%, so in that small trial elebsiran added virus clearance and not liver-enzyme benefit.",
+     "safety": "ECLIPSE 1: one grade 3 treatment-related event (a fall in neutrophils, resolved in 15 days); flu-like symptoms, mostly at the first dose; no treatment stopped or interrupted. No clinical hold was found in the filings read.",
+     "evidenceGaps": "No result yet against bulevirtide. The ECLIPSE 1 comparison is with 12 weeks of no treatment. Only ten patients have stopped treatment. The rate of normal liver enzymes, 53%, is no better than rivals report. No price has been given."
     },
-    "nextCatalyst": "ECLIPSE 2 and ECLIPSE 3 topline data, Q1 2027 (guided); US FDA submission mid-2027",
-    "competition": "Gilead's Hepcludex (bulevirtide) was approved by the FDA on 2026-05-22 for adults without cirrhosis or with compensated cirrhosis (daily injection). Mirum's brelovitug (weekly or every-4-week subcutaneous antibody) won two Phase 3 trials (AZURE-4 combined endpoint 59% weekly and 44% every 4 weeks at week 24, n=113) with a BLA planned in H1 2027 and a Q4 2027 launch if approved. Vir's 79% undetectable HDV RNA at week 48 with monthly dosing looks favorable, but cross-trial comparisons are weak and Vir would reach market third.",
+    "nextCatalyst": "ECLIPSE 2 and ECLIPSE 3 first results, first quarter of 2027 (guided); US filing mid-2027",
+    "competition": "Hepcludex (bulevirtide 8.5 mg, Gilead): a daily injection, FDA accelerated approval on 22 May 2026, boxed warning on hepatitis flares after stopping; undetectable virus in 20% at week 48, 36% at week 96 and 50% at week 144 (FDA); Gilead's third-quarter report gives no sales line for it. Brelovitug (Mirum), one antibody weekly or monthly: two Phase 3 wins, filing in the first half of 2027, possible US launch in the fourth quarter of 2027. Its undetectable rates were 14% and 11% at week 24 (AZURE-4) and 40% and 25% at week 48 (AZURE-1); normal liver enzymes 60% and 44%, then 55% and 55%. The combined responses cannot be compared: Vir's needs undetectable virus, Mirum's only a 100-fold fall. On the looser measure Vir's could be at most 53%. A head-to-head trial of brelovitug against bulevirtide completes in June 2027. Earlier: libevitug (Huahui, Phase 3), GS-4321 (Gilead) and ABI-6250 (Assembly).",
     "categoryId": null,
     "categoryName": "Chronic hepatitis delta",
     "risks": [
-     "Hepcludex and brelovitug reach the market first and set price and standard of care",
-     "FDA asks for more data or issues a complete response letter over the open-label delayed-treatment design or manufacturing of a biologic plus siRNA combination",
-     "Finite treatment shortens duration of therapy and caps sales",
-     "Royalty burden (Alnylam, Norgine split, Brii territory) lowers the margin"
+     "Hepcludex and brelovitug take the diagnosed patients and set the price before Vir arrives",
+     "Diagnosis stays near 10% to 15%",
+     "ECLIPSE 3 shows little edge over bulevirtide on liver enzymes",
+     "The FDA questions the open-label design or the making of two new drugs",
+     "Patients who can stop treatment shrink the pool"
     ],
     "sources": [
      {
-      "name": "Vir press release: ECLIPSE 1 primary endpoint met",
-      "date": "2026.11.08",
-      "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+      "name": "Vir Form 8-K: ECLIPSE 1 and SOLSTICE data",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026071908/vir-20261108.htm"
      },
      {
-      "name": "Vir press release: expanded SOLSTICE data",
+      "name": "Vir release: ECLIPSE 1 met its primary endpoint (repost)",
       "date": "2026.11.08",
-      "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-expanded-phase-2-solstice-data-for-xznktpnox599.html"
+      "url": "https://finviz.com/news/418755/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-eclipse-1-trial-for-elebsiran-and-tobevibart-in-chronic-hepatitis-delta"
      },
      {
-      "name": "Vir Form 10-Q (Alnylam, Norgine, Sanofi terms)",
+      "name": "Vir Form 10-Q, quarter to 30 Sep 2026 (partner terms)",
       "date": "2026.11.04",
       "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm"
      },
      {
-      "name": "Vir FY2025 Form 10-K (Brii rights, patent expiry, competition)",
+      "name": "Vir Form 10-K for 2025 (patents, Brii, Xencor, IRB)",
       "date": "2026.02.23",
       "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
      },
      {
+      "name": "Second-quarter call, third-party transcript (price, diagnosis)",
+      "date": "2026.08.12",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/vir-biotechnology-vir-q2-2026-earnings-call-transcript/"
+     },
+     {
+      "name": "First-quarter call, third-party transcript (patients, European prices)",
+      "date": "2026.05.06",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/vir-vir-q1-2026-earnings-call-transcript/"
+     },
+     {
       "name": "ClinicalTrials.gov NCT06903338 (ECLIPSE 1)",
-      "date": "2026.11.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06903338"
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT06903338"
      },
      {
       "name": "ClinicalTrials.gov NCT07128550 (ECLIPSE 2)",
-      "date": "2026.11.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07128550"
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07128550"
      },
      {
       "name": "ClinicalTrials.gov NCT07142811 (ECLIPSE 3)",
-      "date": "2026.11.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07142811"
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT07142811"
      },
      {
-      "name": "FDA novel drug approvals 2026 (Hepcludex, 2026-05-22)",
+      "name": "N Engl J Med: A Phase 2 Trial of Tobevibart plus Elebsiran in Hepatitis D",
+      "date": "2025.11.09",
+      "url": "https://doi.org/10.1056/NEJMoa2508827"
+     },
+     {
+      "name": "Gilead: FDA accelerated approval of Hepcludex",
       "date": "2026.05.22",
-      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+      "url": "https://www.gilead.com/news/news-details/2026/fda-grants-accelerated-approval-to-gileads-hepcludex-bulevirtide-gmod-the-first-and-only-approved-treatment-for-chronic-hepatitis-delta-virus-hdv"
      },
      {
-      "name": "Mirum press release: AZURE-4 met primary endpoint",
+      "name": "FDA announcement: Hepcludex approval and trial results",
+      "date": "2026.05.22",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-chronic-hepatitis-delta-virus-hdv-infection"
+     },
+     {
+      "name": "Mirum: AZURE-4 met its primary endpoint",
       "date": "2026.11.10",
-      "url": "https://www.stocktitan.net/news/MIRM/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-s633skv6yxvo.html"
+      "url": "https://biospace.com/press-releases/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-phase-3-study-and-highlights-long-term-brelovitug-data-presented-at-aasld"
+     },
+     {
+      "name": "Fierce Biotech on Mirum's market estimate (search summary, page not opened)",
+      "date": "2026.09.28",
+      "url": "https://www.fiercebiotech.com/biotech/mirum-posts-phase-3-hepatitis-win-commercially-differentiated-challenger-gilead-and-vir"
+     },
+     {
+      "name": "Drugs.com Hepcludex retail price (search summary)",
+      "date": "2026.12.25",
+      "url": "https://www.drugs.com/price-guide/hepcludex"
      }
     ]
    },
@@ -184443,142 +185830,157 @@ window.BT.companies = [
     "target": "PSMA x CD3",
     "mechanism": "A masked (PRO-XTEN) T-cell engager that binds PSMA on prostate tumor cells and CD3 on T cells, and is activated by tumor proteases to limit toxicity in healthy tissue.",
     "stage": "Phase 1",
-    "stageDetail": "Phase 1 monotherapy dose escalation in late-line mCRPC is complete and combination and expansion cohorts are enrolling (NCT05997615, recruiting); management reports proof of concept and plans multiple pivotal trials in 2027 with Astellas.",
-    "designations": "FDA Fast Track (late-line mCRPC, granted 2026-10-08)",
-    "rights": "Astellas collaboration (announced 2026-02-23, upfront received Q2 2026): US profits and losses split 50/50 with a Vir co-promote option; global clinical costs 40% Vir and 60% Astellas; Astellas commercializes ex-US and pays Vir tiered double-digit royalties; Vir can opt out of cost sharing and US profit sharing for milestones of up to $1.39B ($1.62B if a funding threshold is met) and royalties on global sales. Vir pays Sanofi low-single to low-double-digit tiered royalties on PRO-XTEN products and paid Sanofi $48M in June 2026 (20% of the Astellas upfront).",
+    "stageDetail": "NCT05997615, registered as Phase 1, recruiting, 347 planned; Astellas is now the lead sponsor. Six expansion groups are planned: alone in three settings, and with enzalutamide, docetaxel or darolutamide; four were enrolling in August 2026. Primary completion 30 Sep 2027 (registry, read 25 Dec 2026). Several pivotal trials are expected to begin in 2027 (company, 4 Nov 2026); none has been announced as started.",
+    "designations": "FDA Fast Track for late-line disease (announced 8 Oct 2026)",
+    "rights": "Shared with Astellas since 15 Apr 2026. Received: $240.0M upfront and $75.0M of equity. To come: $20.0M for technology transfer and up to $1.37B more. US profit and loss split equally; global development 40% Vir and 60% Astellas, US-only studies equally; outside the US Astellas sells and pays tiered double-digit royalties. Vir may opt out of sharing costs and profit in return for milestones (up to $1.39B, or $1.62B if a funding threshold is met) and royalties worldwide. Sanofi, which owned the platform, is owed royalties and milestones and takes 20% of certain Astellas money; it was paid $48.0M in June 2026.",
     "econ": {
      "type": "profit_share",
-     "netMarginPct": 20,
-     "note": "Sales mix of $1,500M peak: US 65%, ex-US 35%. US: 60% operating margin less about 5% Sanofi royalty = 55%, Vir takes half = 27.5% of US sales. Ex-US: assumed 12% royalty less 5% Sanofi = 7%. Blend: 0.65x27.5 + 0.35x7 = 20%. Milestones are in milestonesUSDm."
+     "netMarginPct": 15,
+     "note": "15%, my estimate, after Sanofi. Sanofi keeps what it was owed before the Astellas deal (a royalty from low single digits to low double digits on sales, taken here as about 5%, my assumption, and its own milestones) and also takes 20% of what Vir receives from Astellas above that. US, two thirds of sales: a 55% operating margin, as in the tracker's Janux record, half of it Vir's = 27.5% of sales; less 5 points, then less 20% of the rest = 18%. Outside the US: a royalty of about 15% (the filing says tiered double digits), less 5 points, then less 20% of the rest = 8%. Blend 14.7%, entered as 15%. The first draft had 18%: it took Sanofi's 20% but not its own royalty in the US. Whether Astellas bears part of Sanofi's royalty is not disclosed; if it bore half in the US the figure would be about 16%. Milestones, $240M: of the $1.37B still possible after the $20.0M (in other assets), the split is not disclosed; I count about 30%, $411M, as development, approval and early sales steps at these sales, less about $108M that Sanofi is owed itself (a third of the up to $323.0M of development and approval payments across the platform), less 20% of the remaining $303M = $242M. The first draft had $300M: it left out the 20%. The old record counted all of it after Sanofi's 20%, $1,112M. The engine weights these by the 14% odds of approval, although some would fall due earlier, on trial starts; no filing sizes those. Costs, $280M: 40% of about $700M (my estimate: $100M for the expansion groups, two Phase 3 trials at $250M each, $100M for supply and filing). The split is filed: Vir pays 40% and Astellas 60% of global development, and each pays half of studies for the US only."
     },
-    "peakSalesUSDm": 1500,
-    "peakSalesBasis": "Own estimate by analogy to late-line prostate cancer launches ($1B to $2B); no published analyst estimate found. Speculative.",
+    "peakSalesUSDm": 800,
+    "peakSalesBasis": "My estimate, built on the patient pool of the tracker's Janux record: about 22,000 US men a year reach a line where an engager could be used, 85% have the target, and about 40% of those get some engager = about 7,500. VIR-5500's share 30% (my assumption; Janux's drug has 25% there): behind two engagers already in Phase 3, but with mild cytokine release so far and Astellas, which sells Xtandi, behind it = 2,250 men at $240,000 a course = $540M. Outside the US, where Astellas sells, half as much again, $270M. Total $810M, entered as $800M. Yardsticks: the tracker gives pasritamig $1.0B and JANX007 $600M; Pluvicto sold $674M in the third quarter of 2026. The old record had $1,500M by analogy, with no patient count. Use before hormone drugs fail is being tested and is not in the figure. At $1,500M: $8.05 a share.",
     "currentAnnualSalesUSDm": null,
-    "launchYear": 2031.3,
+    "launchYear": 2031.8,
     "yearsToPeak": 6,
     "loeYear": 2044,
-    "loeBasis": "FY2025 10-K lists a US patent expiry of 2044 for VIR-5500 before any extension; 12 years of biologic exclusivity from an early-2031 approval would end 2043.",
-    "remainingDevCostUSDm": 250,
-    "milestonesUSDm": 1112,
+    "loeBasis": "The 10-K lists a US patent to 2044 before any extension. Twelve years of biologic exclusivity from a launch in 2031.8 would end late in 2043.",
+    "remainingDevCostUSDm": 280,
+    "milestonesUSDm": 240,
     "pos": {
-     "nextCatalystPct": 80,
-     "approvalPct": 16,
+     "nextCatalystPct": 75,
+     "approvalPct": 14,
      "baseRatePct": 5,
-     "rationale": "Start from the 5% oncology Phase 1 base rate. Adjust up for human proof of concept (PSA50 in 82% of 17 evaluable patients at the highest doses), Fast Track and a known target. Adjust down because the dataset is 17 evaluable patients, single arm and late-line only, CRS occurred in 50% of patients, and the T-cell engager class has little approved precedent in prostate cancer. The next event is the pivotal start, not a readout."
+     "rationale": "Base rate 5%, the figure the tracker uses for a cancer drug in Phase 1 (its written rule for all diseases is about 10%). Raised to 14%: PSA fell by half or more in 14 of 17 patients at the top doses after a median of four earlier treatments, cytokine release was mostly mild, the target is proven by Pluvicto, and Astellas has committed money and plans pivotal trials. Not more: 17 patients with a PSA result and 11 with measurable tumours, no figure for how long disease was held, and no new data since the cut of 9 Jan 2026. JANX007 is the warning: its first cut had this PSA response in all 16 patients, a later one in 73% of 85. The tracker gives JANX007 12%; the gap is for the partner and the milder side effects. The old record had 16%. Next: 75% that a pivotal trial starts in 2027. At 10%: $7.92 a share; at 25%: $7.83. Higher odds lower the value here, because the engine then charges more of the trial cost. The line is worth -$48.0M, because the model charges 45% of Vir's trial costs against 14% of the profit; on these sales and terms it stays below zero at any odds under about 63%. Vir may opt out of sharing costs and profit and take milestones and a tiered double-digit royalty worldwide instead (10-Q: up to $1.39B of milestones, or $1.62B if it has funded up to a set threshold). At a royalty of about 15%, 8% after Sanofi, with the same milestones and nothing more spent, the line would be worth $30.6M and the shares $8.30. The record stays on the terms in force, because the company plans the pivotal trials with Astellas; the right to opt out limits the loss."
     },
     "clinical": {
-     "keyTrial": "NCT05997615: Phase 1, eight experimental arms in four parts (monotherapy including Japanese and Chinese cohorts; combinations with an androgen receptor signaling inhibitor with or without docetaxel), n about 347, primary completion September 2027; Astellas is lead sponsor.",
-     "efficacy": "Monotherapy Phase 1 (data cut 2026-01-09, presented at ASCO GU February 2026): at the highest dose cohorts (3,000 ug/kg every 3 weeks or more; 22 of 58 patients), PSA50 declines in 82% (14/17 PSA-evaluable), PSA90 in 53% (9/17), and objective responses in 45% (5/11 RECIST-evaluable; 4 confirmed). Patients were heavily pretreated (median 4 prior lines); 45% had visceral metastases.",
-     "safety": "Across all 58 monotherapy patients: no dose-limiting toxicities, grade 3 or higher treatment-related events in 12% (7/58), cytokine release syndrome in 50% (29/58) and generally grade 1 (fever only); prophylactic steroids not required. No clinical hold found.",
-     "evidenceGaps": "No controlled data, small evaluable numbers, no durability or survival data, and no pivotal design disclosed. The efficacy data are from a January 2026 cut and no newer update was found."
+     "keyTrial": "NCT05997615: Phase 1, open label, 347 planned, alone and in combinations, including groups in Japan and China and men with hormone-sensitive disease.",
+     "efficacy": "Data cut 9 Jan 2026, 58 patients. At 3,000 ug/kg or more every three weeks: PSA down by half or more in 82% (14 of 17), by 90% or more in 53% (9 of 17); tumours shrank in 45% (5 of 11), four confirmed. Responses lasted up to 27 weeks at the cut. No median time without progression was found.",
+     "safety": "58 patients: cytokine release in 50%, mostly grade 1; grade 3 or worse related events in 12% (7); no dose-limiting toxicity; two stopped for side effects.",
+     "evidenceGaps": "No control group, 17 patients with a PSA result, no time-to-progression or survival figure, no pivotal design disclosed."
     },
-    "nextCatalyst": "Pivotal trial start with Astellas, 2027 (guided)",
-    "competition": "Novartis's Pluvicto is the only approved PSMA-targeted therapy in prostate cancer. Other PSMA agents in development include Janux's JANX007 (T-cell engager) and Johnson & Johnson's JNJ-8177 (antibody-drug conjugate); T-cell engagers against other prostate targets (STEAP1, KLK2) are also in the clinic, per the FY2025 10-K. Vir's masked design aims for a better safety window, but no head-to-head data exist.",
+    "nextCatalyst": "First pivotal trials with Astellas, 2027 (guided, no quarter)",
+    "competition": "Ahead: pasritamig (Johnson & Johnson, KLK2), two Phase 3 trials, one of them with a primary completion date of November 2027; xaluritamig (Amgen, STEAP1), two Phase 3 trials, the first fully enrolled and due in January 2029. Alongside: JANX007 (Janux), the same target and a similar mask, Phase 1b, more data in the first half of 2027. On sale: Pluvicto (Novartis), $674M in the third quarter of 2026.",
     "categoryId": null,
     "categoryName": "Metastatic castration-resistant prostate cancer: T-cell engagers",
     "risks": [
-     "Phase 1 data may not hold in controlled trials",
-     "Cytokine release and neutropenia limit dosing",
-     "Crowded late-line prostate market with an approved PSMA radioligand",
-     "Vir funds 40% of global costs and half of US losses"
+     "The response rate falls as more patients are treated",
+     "Two rivals reach the market first with Phase 3 data",
+     "Vir pays 40% of global trial costs and half of US losses",
+     "Astellas controls the timing"
     ],
     "sources": [
      {
-      "name": "Vir FY2025 Form 10-K (VIR-5500 Phase 1 data, patents, competition)",
+      "name": "Vir Form 10-K for 2025 (Phase 1 data, patents, terms)",
       "date": "2026.02.23",
       "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
      },
      {
-      "name": "Vir Form 10-Q (Astellas and Sanofi terms)",
+      "name": "Vir Form 10-Q, quarter to 30 Sep 2026 (Astellas and Sanofi terms)",
       "date": "2026.11.04",
       "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm"
      },
      {
-      "name": "Vir Form 8-K (Fast Track designation)",
+      "name": "Vir Form 8-K (Fast Track)",
       "date": "2026.10.08",
       "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026065408/vir-20261008.htm"
      },
      {
-      "name": "Vir Q3 2026 results press release",
+      "name": "Vir third-quarter release",
       "date": "2026.11.04",
-      "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+      "url": "https://biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
      },
      {
       "name": "ClinicalTrials.gov NCT05997615",
-      "date": "2026.11.28",
-      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VIR-5500&pageSize=10"
+      "date": "2026.12.25",
+      "url": "https://clinicaltrials.gov/study/NCT05997615"
+     },
+     {
+      "name": "CancerNetwork on Fast Track and trial groups (trade press)",
+      "date": "2026.10.09",
+      "url": "https://www.cancernetwork.com/view/vir-5500-receives-fda-fast-track-designation-for-late-line-metastatic-crpc"
+     },
+     {
+      "name": "Second-quarter call, third-party transcript",
+      "date": "2026.08.12",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/vir-biotechnology-vir-q2-2026-earnings-call-transcript/"
      }
     ]
    }
   ],
   "sources": [
    {
-    "name": "Vir Form 10-Q for the quarter ended 2026-09-30",
+    "name": "Vir Form 10-Q for the quarter ended 30 Sep 2026",
     "date": "2026.11.04",
     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm"
    },
    {
-    "name": "Vir Q3 2026 corporate update and financial results",
+    "name": "Vir third-quarter release (repost)",
     "date": "2026.11.04",
-    "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+    "url": "https://biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
    },
    {
-    "name": "Vir FY2025 Form 10-K",
+    "name": "Vir Form 10-K for 2025",
     "date": "2026.02.23",
     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
    },
    {
-    "name": "Vir Form 8-K (Reg FD and ECLIPSE 1 data, AASLD)",
+    "name": "Vir Form 10-Q, second quarter 2026",
+    "date": "2026.08.05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026053549/vir-20260630.htm"
+   },
+   {
+    "name": "Vir Form 10-Q, first quarter 2026",
+    "date": "2026.05.07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026031471/vir-20260331.htm"
+   },
+   {
+    "name": "Vir Form 8-K (ECLIPSE 1 data)",
     "date": "2026.11.09",
     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026071908/vir-20261108.htm"
    },
    {
-    "name": "Vir offering pricing release (15M shares at $10.00)",
-    "date": "2026.11.12",
-    "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-pricing-of-public-offering-of-common-qmu2b9rdr79t.html"
-   },
-   {
-    "name": "Vir Form 8-K (underwriting agreement; closing expected 2026-11-16)",
-    "date": "2026.11.16",
-    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461412/d156106d8k.htm"
-   },
-   {
-    "name": "Vir final prospectus supplement 424B5 (share counts, runway, use of proceeds)",
+    "name": "Vir final prospectus supplement (shares, options, runway)",
     "date": "2026.11.16",
     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461407/d178815d424b5.htm"
    },
    {
-    "name": "Vir and Gilead PRO-XTEN collaboration release",
+    "name": "Vir Form 8-K (underwriting agreement; closing expected 16 Nov)",
+    "date": "2026.11.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461412/d156106d8k.htm"
+   },
+   {
+    "name": "Vir Form 8-K (February 2026 share sale closed)",
+    "date": "2026.03.02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526084367/d50465d8k.htm"
+   },
+   {
+    "name": "Vir Form 8-K (Gilead agreement)",
     "date": "2026.10.14",
-    "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-enters-multi-program-collaboration-and-license-cyph5ejmh31w.html"
+    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026065826/vir-20261009.htm"
    },
    {
-    "name": "Vir Form 8-K (interim CFO appointed after resignation)",
-    "date": "2026.07.24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026049499/vir-20260720.htm"
+    "name": "Vir Form 8-K (new chief financial officer)",
+    "date": "2026.10.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026064117/vir-20261001.htm"
    },
    {
-    "name": "stockanalysis.com VIR price history (Nov 2026 closes)",
-    "date": "2026.11.28",
-    "url": "https://stockanalysis.com/stocks/vir/history/"
+    "name": "Vir research event notice (repost)",
+    "date": "2026.12.07",
+    "url": "https://finviz.com/news/430843/vir-biotechnology-to-host-research-investor-event-highlighting-cancer-immunotherapy-strategy-and-innovative-preclinical-pipeline"
    },
    {
-    "name": "stockanalysis.com VIR forecast (analyst targets)",
+    "name": "Yahoo Finance VIR daily closes",
+    "date": "2026.12.24",
+    "url": "https://finance.yahoo.com/quote/VIR/history/"
+   },
+   {
+    "name": "StockAnalysis VIR forecast (analyst targets, not re-checked)",
     "date": "2026.11.23",
     "url": "https://stockanalysis.com/stocks/vir/forecast/"
-   },
-   {
-    "name": "finviz VIR quote (key statistics, headlines)",
-    "date": "2026.11.27",
-    "url": "https://finviz.com/quote.ashx?t=VIR"
-   },
-   {
-    "name": "SEC submissions index for CIK 0001706431",
-    "date": "2026.11.28",
-    "url": "https://data.sec.gov/submissions/CIK0001706431.json"
    }
   ],
-  "researchNotes": "Verified this session against primary pages: Q3 10-Q and results release, FY2025 10-K, 8-Ks (2026-11-09, 2026-11-16, 2026-10-08, 2026-10-01, 2026-07-24, 2026-06-09), the 8-K and both 424B5 filings for the November offering, ECLIPSE 1 and SOLSTICE releases, ClinicalTrials.gov records, the FDA 2026 approvals page, Mirum's AZURE-4 release, stockanalysis.com price history and forecast, finviz and the EDGAR index. Not verified: (1) a corporate presentation (no investor site page loaded; investors.vir.bio and ir.vir.bio were not reachable); (2) the offering closing and underwriter option status, since no filing after 2026-11-16 confirms them; (3) the company's filing route (it says 'comprehensive global filing package', not BLA); (4) how much of the $145M Alnylam development and regulatory milestones falls due before approval (about $100M assumed in remainingDevCostUSDm); (5) the Q4 results date (inferred from prior 10-K dates 2024-02-26, 2025-02-27, 2026-02-23); (6) consensus peak sales and revenue by year (paywalled); (7) xaluritamig's target and status (general knowledge); (8) any VIR-5500 data newer than the January 2026 cut. Conflicts: stockanalysis.com shows cash $458M (cash plus short-term investments only; the 10-Q total is $901.3M), debt $90.8M (lease liabilities) and shares 171.27M (pre-offering); finviz shows 169.41M shares (30 Sep count). The 10-Q is the more credible. Analyst counts differ (8 all Buy vs 9 with 3 Hold); both give a $23.1 mean target. ClinicalTrials.gov lists ECLIPSE 3 primary completion as March 2029 and ECLIPSE 2 as December 2026; those are registry dates that include post-treatment follow-up, and company guidance (topline Q1 2027 for both) governs. Draft corrections: the draft said ECLIPSE 1 data lifted the stock about 22% before the offering; the price history shows +11.8% on 2026-11-09, -7.7% on 11-12 and -17.8% on 11-13 (close $9.96). The draft said the 8-K confirmed closing and an unexercised option; it did not. The draft treated Japan as royalty-only and Brii's rights as unverified; the 10-K shows Brii holds Greater China and pays Vir royalties, and Japan is Vir's. The Sanofi 20% sublicense-income clause covers deals within two years of 2024-09-09, so it applies to the Astellas deal (a $48M payment was made) but most likely not to the Gilead deal signed in October 2026. Programs left out: VIR-5818 (HER2 T-cell engager, Phase 1/2, wholly owned), VIR-5525 (EGFR, Phase 1), the three Gilead-partnered preclinical engagers (up to $45M near-term and $1.74B later milestones, plus tiered royalties) and HBV programs. At Phase 1 base rates these carry about zero rNPV after development cost, and their spend sits in the cash burn. Model gap: the draft inputs gave rNPV of $1,154M and $11.84 per diluted share (+21% versus $9.81). My edits (later patent expiry, higher Alnylam milestone cost, lower VIR-5500 probability) roughly offset, so the value stays near $11 to $12 per share; the model was not re-run here. That figure does not deduct about $100M a year of SG&A and platform R&D, which at any reasonable capitalization removes most of the 20% margin over the price. The gap to the $23.13 analyst target (about $4.5B of equity value versus the model's $2.2B to $2.3B) is not closed: analysts likely use higher hepatitis delta peak sales and probability and credit milestones and the wider oncology pipeline. Inputs were not bent toward either number. Milestones (Norgine EUR 495M at 1.169 = $579M; Astellas up to $1.39B less 20% to Sanofi = $1,112M) are listed as inputs and are mostly sales-based and uncertain."
+  "researchNotes": "Full review, 25 Dec 2026, of a record from the tracker's first build. It rests on two fact files compiled that day from SEC filings, company and rival releases, call transcripts and ClinicalTrials.gov, and on an independent check of the main figures at the source. The US price, the diagnosis rate and the FDA's view of the endpoints come only from third-party call transcripts. SEC filings were read through a page tool that returns extracts, not raw text. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $8.92, the 24 Dec 2026 close): tobevibart plus elebsiran $432.1M, VIR-5500 -$48.0M, drug lines $384.1M, plus cash $1,131.7M and $10M of other assets = equity $1,525.8M, $7.89 per diluted share (-12%). After costs $3.98 (-55%; spending with a present value of $1,005.1M, and the $500M raise as 63.3M new shares at $7.89, the model value, which is below the share price). Stress test $6.39 (-28%); stress test after costs $2.47 (-72%). What the market pays: diluted value $1,724M less cash $1,131.7M = $593M. In the model the drugs are $384M and the costs left out -$1,005M, -$621M together, so the model is more pessimistic than the price. Sensitivities (model value per share, then after costs, with the spending and raise unchanged unless said): hepatitis delta peak sales halved $6.25 and $2.57; at the old record's $1,200M $9.87 and $5.62; launch a year later $7.48 and $3.62; odds at the base rate of 60% $7.08 and $3.27; approved for certain $8.88 and $4.86; failing $4.38 and $1.11; margin 40% $8.47 and $4.49; exclusivity to 2039 $7.50 and $3.63; VIR-5500 dropped with nothing more spent $8.14 and $4.20; VIR-5500 opted out for royalties $8.30 and $4.34; every approval certain $9.77 and $5.55. Discount rate 10.5% $8.37 and $4.31, 13.5% $7.49 and $3.71. Yearly spending a fifth higher $3.19 after costs, a fifth lower $4.76. Raise at half the share price $3.34; no raise $2.69. Where the values meet the price: hepatitis delta peak sales of about $984M for the model value, about $2,169M after costs. No yearly spending figure, not even zero, brings the value after costs up to the price while the raise is kept, because the model value is itself below it. Judgment calls. Profile: clinical_stage, 12%, because Vir sells nothing of its own. The November sale's cash and shares are assumed together or not at all. Counted once: Gilead's $90.0M and the November sale are in cash with their shares; the Brii shares are in cash only; the $20.0M from Astellas is in other assets only; Alnylam's and Xencor's payments, and those to the former owners of Humabs, are in the drug's costs; Sanofi's own royalty and milestones, and its 20% of the rest, are out of the VIR-5500 margin and milestones. Launch: a filing in mid-2027, then about eight months under priority review or twelve under standard review; 2028.5 leans to standard, because priority is less sure when Hepcludex, and perhaps brelovitug, is already on the market. Sanofi's 20% covers deals made within two years of its own agreement, which closed on 9 Sep 2024; the Gilead deal is dated 9 Oct 2026, so by date it falls outside, and the 10-Q links none of Gilead's money to Sanofi (an inference: the signing date of the Sanofi agreement was not found, but it cannot be later than its closing). Consistency with the tracker. The Mirum record has no line for brelovitug, so there is no patient pool in it to share; the pool here ends at the figure Mirum itself gives for US patients in care (15,000). The pool is set out so that the tracker's Gilead and Mirum records can use the same one: in the US 61,000 people with active virus, 15,250 diagnosed by 2034 and 7,625 on treatment, worth $1,235M a year for all drugs at a net $180,000 with 90% of doses taken; this record gives Vir's pair 40% and leaves $741M for Hepcludex and brelovitug. In Norgine's territory about 10,400 on treatment and $573M for all drugs at $55,000, of which Vir's pair has 35%. The Janux record's patient pool and margin are used for VIR-5500; it quotes this record's old $1,500M and 16%, now $800M and 14%. The Zymeworks record gives pasritamig $1.0B. The Alnylam record values its royalty and milestones on elebsiran at $100M from a $400M peak, below the $750M here, and expects the trials in the first half of 2027; ECLIPSE 1 has since won. The first-pass row (November 2026) had $1,000M at 55% kept and 75% odds, $458M of cash (short-term money only) and a burn of $35M a quarter, about a third of the real rate. Not found: confirmation that the November sale closed or that the option was used; Hepcludex's US net price, patients or sales; the split of the Norgine, Astellas and Gilead milestones; Alnylam's share of money from partners; the face amount still owed for Humabs; research cost by programme; a transcript of the third-quarter call or the ECLIPSE 1 call; VIR-5500 data after 9 Jan 2026; signed commercial supply contracts. VIR-5818's data, once guided for the second half of 2026, now has no date: the company is adding patients after FDA feedback. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and ClinicalTrials.gov). Two inputs changed, both on VIR-5500 and for one reason. Sanofi keeps the royalty and milestones it was owed before the Astellas deal and also takes 20% of what Vir receives from Astellas above them (10-Q, note 5, read again for this check: 20% of certain proceeds, among them the upfront payment and the part of milestones, profit share and royalties that exceeds what Sanofi is already owed); the draft applied only one of the two each time. What Vir keeps fell from 18% to 15% of sales and the milestones counted from $300M to $240M. The line moved from -$38.1M to -$48.0M, and the values per share: model $7.94 to $7.89; after costs $4.02 to $3.98; stress test $6.39, unchanged (it leaves out drugs before Phase 3); stress test after costs $2.48 to $2.47. A line below zero with a partner paying part of the cost was checked. The cost share is as filed: Vir pays 40% of global development and half of US-only studies, here $280M of about $700M, and the engine charges 45% of it against a 14% chance of the profit, by its rule for a Phase 1 drug. Astellas's further milestones (up to $1.37B) belong on the line, at its odds; the $20.0M for the technology transfer does not depend on trial results, has a filed size and a guided date, and stays in other assets, once. The record stays on the terms in force and does not assume that Vir opts out; if it did, the line would be worth $30.6M and the shares $8.30. Kept, cash and shares: $1,131.7M, no debt and 193.3M diluted shares, with the November 2026 sale counted as closed, cash and shares together. No filing confirms the closing. Without it cash would be $991.3M and the diluted count 178.3M: $7.77 a share, and $3.91 after costs with the raise $140M larger. Kept, spending: $340M a year to 2030.5 and a $500M raise, with the reason rewritten. The draft took the middle of the third-quarter and nine-month paces; the nine-month pace is inflated by costs of the two modelled drugs, one-off fees and staff since cut, so the figure now rests on the third-quarter lines ($313M) plus $27M a year for selling costs before launch. It is not above the company's own plan: the schedule spends about $418M a year in cash, and the statement that $901.3M lasts into the second half of 2028 implies $401M to $515M. Partner refunds are already in the third-quarter research line, the outside costs of the two drugs are in their lines only, and all research staff is in the yearly figure only. Kept, hepatitis delta: Phase 3, 78% (base 60%, one of three registration trials won), $750M, 34% kept, launch 2028.5, exclusivity to 2042, costs $270M, milestones $110M (a quarter of Norgine's total; the split is not disclosed). The price of $283,000 rests on a call transcript and the net price of $180,000 on an assumed 35% discount. Kept: other assets $10M; Gilead's up to $45.0M of near-term milestones stays out because no filing dates it; both grades; the read. Text corrected: two yardsticks for peak sales that had no source (a blog and a screener's 2032 revenue figure) were removed; the stage note no longer says that dose escalation is finished or that no pivotal trial is registered, which the facts do not show; the opt-out case now takes Sanofi's share off the royalty. Read again for this check on 25 Dec 2026: NCT05997615 (registered as Phase 1, recruiting, 347 planned, Astellas the sponsor, primary completion 30 Sep 2027) and NCT07128550 (ECLIPSE 2: Phase 3, randomised, open label, 150 planned, patients whose virus bulevirtide has not suppressed, undetectable virus at week 24); and the 10-Q's notes on Sanofi, Astellas and Gilead, through a page-reading tool, which give the equal split of US profit and loss, the 40% and 60% shares of development cost and the right to opt out, and name no payment to Sanofi out of Gilead's money. Not confirmed from a primary source: the closing of the November sale and any use of the underwriters' option; the mid-2027 filing date and the 6 January event (reposts of company releases); the $283,000 price, the 10% to 15% diagnosis rate and the FDA's acceptance of the endpoints (third-party call transcripts); the signing date of the Sanofi agreement; Mirum's $750M (a news summary); how long VIR-5500's responses last (a transcript and trade press); the share-price history and analyst figures (data sites). Words taken from SEC filings were read through a page-reading tool, not as raw text."
  },
  {
   "rank": null,

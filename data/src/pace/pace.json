@@ -892,34 +892,18 @@
   },
   {
    "ticker": "ARDX",
-   "read": "Rests on the cost cut",
+   "read": "On pace, but past the model's peaks",
    "tone": "mid",
-   "readDate": "2026-12-13",
-   "why": "IBSRELA's quarterly gains halved in a year, to about $4.5M from $9.4M, and XPHOZAH is flat. On the record's costs the price needs nearly all of the modelled growth. With the December 2026 cost cut counted it needs far less.",
+   "readDate": "2026-12-25",
+   "why": "IBSRELA has added about $4.5M a quarter over the last year, half the pace of the year before, and XPHOZAH about $0.5M. At that pace both would pass the model's peak sales before the model's own dates. But since the record's full review of 25 Dec 2026, whose spending estimate counts the December 2026 cost cut, the price needs about $695M a year from IBSRELA and about $153M from XPHOZAH, above the model's peaks of $500M and $130M. At the recent pace those levels come in 2031, two to three years before the model ends each drug's protection.",
    "watch": [
-    "On 3 December 2026 the company announced a cut of about 20% of staff, saving $50M to $60M a year, with a one-time charge of about $12M. The record's value after costs was worked out on 29 November and does not count it.",
-    "Fewer staff could slow sales, which neither sum counts.",
-    "2026 IBSRELA guidance was cut in August from $410M to $430M down to $350M to $370M."
+    "On 3 December 2026 the company announced a cut of about 20% of staff, saving $50M to $60M a year, with a one-time charge of about $12M. The record's spending estimate of 25 Dec 2026 ($112M a year for five years) takes $55M of savings and counts the charge.",
+    "Fewer staff could slow sales, which the sum does not count.",
+    "2026 IBSRELA guidance was cut in August from $410M to $430M down to $350M to $370M.",
+    "The record ends IBSRELA's protection in August 2033, at the molecule patent. Two later patents on the tablet, to 2041 and 2042, are untested and are left out; if they held, the price would need less."
    ],
-   "fixedCosts": {
-    "offUSDm": 529.5,
-    "raiseUSDm": 0,
-    "newSharesM": 0,
-    "modelPerShare": 5.19,
-    "sharesM": 265.7,
-    "date": "2026-11-29",
-    "basis": "The record's own figures: about $495M of cost the model does not charge and $34.5M for dilution and loan interest. They predate the December 2026 cost cut."
-   },
-   "alt": {
-    "label": "With the December 2026 cost cut counted",
-    "fixedCosts": {
-     "offUSDm": 297.5,
-     "raiseUSDm": 0,
-     "newSharesM": 0,
-     "date": "2026-12-14",
-     "basis": "An unreviewed estimate of 14 December 2026: savings of $50M a year to mid-2033, the low end of what the company announced, are worth about $244M today, which cuts the cost the model does not charge to about $251M. Add $34.5M for dilution and loan interest and the one-time charge of about $12M."
-    }
-   },
+   "fixedCosts": null,
+   "alt": null,
    "lines": [
     {
      "assetId": "ibsrela-ibs-c",

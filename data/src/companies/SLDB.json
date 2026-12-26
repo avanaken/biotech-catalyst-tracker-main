@@ -2,193 +2,509 @@
  "ticker": "SLDB",
  "name": "Solid Biosciences Inc.",
  "exchange": "NasdaqGS",
- "hq": "United States",
+ "hq": "Charlestown, Massachusetts",
+ "website": "https://www.solidbio.com",
  "status": "independent",
+ "statusNote": "No merger, strategic review, job cuts or listing notice was found in the SEC filing list to 25 Dec 2026, whose newest 8-K is of 6 Aug 2026.",
  "profile": "clinical_stage",
- "oneLiner": "A single-asset-led DMD gene-therapy story with cash of $349m covering roughly seven quarters of burn; value rests on whether FDA agrees to accelerated approval on INSPIRE data. The market cap sits near risk-adjusted value of a favourable outcome.",
- "whyOnList": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+ "oneLiner": "Solid Biosciences makes one-time gene therapies. SGT-003 for Duchenne muscular dystrophy is in a placebo-controlled Phase 3, with an FDA answer on a faster approval still to be published. SGT-212 for Friedreich ataxia has treated five people.",
+ "whyOnList": "Full review on request on 25 Dec 2026, replacing the single-pass record of 15 Dec 2026. At $6.86 (24 Dec 2026 close) the market value is $1,040.7M, counting the pre-funded warrants the old record left out. Take off $348.9M of cash and securities (there is no debt) and the market is paying $691.8M for the drugs. The model gives them -$19.7M: SGT-003 -$4.4M and SGT-212 -$15.3M. With the cash, the shares come to $2.06 (-70%). The staff, overhead and other research the drug lines leave out have a present value of $559.3M; after them, and a $665M raise, the value is $0.90 (-87%).",
  "therapeuticAreas": [
-  "Duchenne muscular dystrophy"
+  "Neuromuscular disease",
+  "Gene therapy",
+  "Rare disease"
  ],
  "market": {
-  "price": 6.62,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 738.79,
-  "sharesBasicM": 111.6,
-  "sharesDilutedM": 111.6,
-  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
-  "cashUSDm": 349,
+  "price": 6.86,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1040.7,
+  "sharesBasicM": 151.707,
+  "sharesDilutedM": 160.053,
+  "sharesNote": "Basic 151.707M: 111,610,531 common shares at 30 Oct 2026 (10-Q cover) plus 40,096,793 pre-funded warrants at 30 Sep 2026 ($0.001 strike on those sold in March 2026, no expiry), counted as shares; the company counts them the same way in its loss per share. Holders' ownership caps limit when they can be exercised, not what they are worth. Common shares alone are worth $765.6M. Diluted 160.053M at $6.86: plus 5,895,392 restricted units and 1,689,025 performance units, all counted, and about 0.76M net from options. The 6,841,926 options average $10.08, above the price, but many are below it: the filing gives them $5.859M of intrinsic value at 30 Sep 2026. I fit that with 4.5M options at about $5.70 and a share price near $7.00, which lies inside that week's range of $6.78 to $7.54; the exact strikes are not published. Performance awards that began on 1 Oct 2026 are not counted: the filing gives no number. The old record used the 111.6M common shares alone.",
+  "cashUSDm": 348.928,
   "cashDate": "2026-09-30",
-  "debtUSDm": 20,
-  "debtNote": "",
+  "cashNote": "As reported: $125.971M of cash and equivalents plus $222.957M of securities, all due within a year. Restricted cash of $1.3M is left out. The $15.7M of at-the-market sales in the third quarter is already inside it. No financing since 30 Sep 2026 was found, though at-the-market sales after that date would not show until the next report. Nothing is taken off for cash used since, as in the tracker's other records.",
+  "debtUSDm": 0,
+  "debtNote": "None. No loan, note, royalty financing or convertible is on the balance sheet, and interest expense for 2026 is nil. The old record's $20M matches the operating lease liabilities of $19.6M, whose rent is already in the yearly spending. Also left out: the $4.05M liability for a last contingent payment on SGT-212, which is in that drug's development cost.",
+  "quarterlyOpexUSDm": 57.7,
+  "runwayGuidance": "4 Nov 2026 release: cash lasts into the first half of 2028 (in August the wording was mid-2028). My schedule: about $105M a year in cash outside the two drugs plus about $110M on them in 2027 runs the $348.9M down in about 2028.4 on the decimal calendar, in the first half of 2028, in line with the company.",
   "ltmRevenueUSDm": 0,
-  "runwayGuidance": "Estimated net use of $48M per quarter before new funding. This is a scenario input."
+  "consensusPriceTargetUSD": 18.71,
+  "analystRatingSummary": "StockAnalysis (secondary source; targets last updated 20 Nov 2026): 15 analysts, average $18.71, range $11 to $26. The company has never had product sales and booked no revenue in 2025 or 2026."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "",
+ "otherAssetsNote": "Zero, by the rule that only items with a filed size and date count. Left out: (1) up to $97.1M of milestones, and royalties, from more than 50 licences of the POLARIS-101 capsid. The filing judges none of the milestones probable at 30 Sep 2026 and gives no dates. (2) A priority review voucher. All three clinical drugs hold the rare pediatric disease designation, but no voucher has been granted, and on this record's timing SGT-003 would be approved after the programme's reported end on 30 Sep 2029 (search extract; not confirmed from the FDA page). (3) Any payment under the 2020 Ultragenyx agreement, whose present status was not found. Tax losses at 31 Dec 2025 are not valued: $262.7M federal, about $261.4M state, and credits of $27.8M federal and $5.1M state. The company pays no income tax today; the engine taxes each line's profit at 21%.",
  "thesis": {
   "bull": [
-   "Analog to Elevidys peak sales, haircut for safety class concerns; consensus 2032 revenue $1.1bn"
+   "SGT-003 raised microdystrophin to 60% of normal at Day 90 by western blot (19 boys) and 91% at Day 360 in the three boys biopsied then.",
+   "If the FDA accepts an early filing on those data, the model value is $3.72 a share, or $2.25 after costs.",
+   "The Phase 3 tests rise time against placebo in older boys, a kind of measure on which Elevidys did better than on its main score.",
+   "Cash of $348.9M, no debt, and a stated life into the first half of 2028."
   ],
   "bear": [
-   "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
-   "FDA requires Phase 3 data (or safety issues emerge in DMD gene therapies), delaying approval and forcing more equity raises."
+   "Both earlier placebo-controlled Phase 3 trials of this kind of gene therapy, on Elevidys and on a Pfizer drug, missed their main goal.",
+   "The Phase 3 shuts out boys with deletions in the parts of the gene the therapy carries and boys with AAV9 antibodies: about 36% of boys on my estimate.",
+   "No walking, rising or strength results have been published for SGT-003, although boys have passed one year.",
+   "The placebo-controlled trial's primary completion is January 2029, so without a faster route sales start in about 2030.",
+   "Elevidys is on the market and RGX-202 plans to file in the first quarter of 2027; a boy who has had one AAV gene therapy cannot take another.",
+   "The number dosed in the first trial stood at 53 from August to November 2026, with no reason given.",
+   "Getting to a self-funding company takes about $665M of new money on this schedule."
   ],
-  "keyDebate": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy."
+  "keyDebate": "Will the FDA let SGT-003 be filed on microdystrophin and open-label function, or must it wait for the placebo trial? The answer moves the model value from $2.06 to $3.72 a share. The price is above both."
  },
+ "catalysts": [
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "About January to February 2027 (my estimate: the meeting was due in late Q4 2026 and minutes usually follow within about 30 days)",
+   "certainty": "estimated",
+   "event": "Outcome of the FDA meeting on accelerated approval of SGT-003",
+   "assetId": "sgt-003-duchenne-muscular-dy-1",
+   "type": "Regulatory update",
+   "importance": "high",
+   "posPct": 30,
+   "winLooksLike": "Written minutes that let the company file on microdystrophin and one-year function without waiting for the Phase 3.",
+   "sourceUrl": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided, subject to enrolment)",
+   "certainty": "guided",
+   "event": "First data on SGT-212 in Friedreich ataxia",
+   "assetId": "sgt-212-friedreich-ataxia-2",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "No serious treatment-related event, and early signs of more frataxin or a steadier mFARS score.",
+   "sourceUrl": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027, only if the FDA is favourable (press account of a company talk)",
+   "certainty": "guided",
+   "event": "US application for SGT-003",
+   "assetId": "sgt-003-duchenne-muscular-dy-1",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "winLooksLike": "An application filed on the Phase 1/2 data with the Phase 3 as the confirming trial.",
+   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (press account of a company talk)",
+   "certainty": "guided",
+   "event": "FDA meeting on a placebo-controlled trial of SGT-212 meant to support approval",
+   "assetId": "sgt-212-friedreich-ataxia-2",
+   "type": "Regulatory update",
+   "importance": "medium",
+   "winLooksLike": "An agreed endpoint and size for one trial.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+  },
+  {
+   "date": "2029-01-31",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "January 2029 (registry primary completion) to late 2029 (my estimate)",
+   "certainty": "estimated",
+   "event": "IMPACT DUCHENNE Phase 3 data for SGT-003",
+   "assetId": "sgt-003-duchenne-muscular-dy-1",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Faster rising from the floor than on placebo at 18 months, with no new serious liver or heart events.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07160634"
+  }
+ ],
  "assets": [
   {
    "id": "sgt-003-duchenne-muscular-dy-1",
    "drug": "SGT-003",
+   "brand": "none yet",
+   "codes": "SGT-003 (AAV-SLB101 / POLARIS-101 capsid)",
    "indication": "Duchenne muscular dystrophy",
-   "modality": "cell or gene therapy",
+   "modality": "AAV gene therapy (one infusion into a vein)",
    "target": "Microdystrophin",
-   "mechanism": "Microdystrophin",
-   "stage": "Phase 2",
-   "stageDetail": "",
-   "rights": "Wholly owned AAV gene therapy; Solid would sell",
+   "mechanism": "Boys with Duchenne make no working dystrophin, so their muscle breaks down. The virus carries a short but working version, microdystrophin, into muscle and heart. This version keeps a part that holds the enzyme nNOS in place, which the marketed rival lacks; whether that helps function is unproven.",
+   "stage": "Phase 3",
+   "stageDetail": "IMPACT DUCHENNE (NCT07160634), 1:1 double-blind against placebo in 80 boys aged 7 to 11 who can walk, is recruiting; first dosing was announced on 7 May 2026. INSPIRE DUCHENNE (NCT06138639), an open-label Phase 1/2, had dosed 53 of 70 planned. The old record had Phase 2. An early filing would rest on the Phase 1/2 trial, so the stage label alone does not settle the odds.",
+   "designations": "FDA Fast Track, orphan and rare pediatric disease; EU orphan (search extract); UK Innovation Passport.",
+   "rights": "Owned. Low single digit royalties and small milestones are owed to the University of Washington (about $3.4M) and the University of Missouri (about $1.9M). Missouri also takes a share of sublicence income.",
    "econType": "owned",
-   "econNote": "Wholly owned AAV gene therapy; Solid would sell",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 1500,
-   "peakSalesBasis": "Analog to Elevidys peak sales, haircut for safety class concerns; consensus 2032 revenue $1.1bn",
+   "netMarginPct": 40,
+   "econNote": "My estimate on end-market sales: 100, less about 22 for making it (by outside manufacturers), 18 for selling and support of treatment centres, 7 for distribution, access and medical staff, 8 for safety follow-up and a share of head office, and 5 for the two university royalties (both low single digit; assumed 2.5 points each) = 40%. That is the figure in the tracker's REGENXBIO record for RGX-202. No company figure exists. The tracker's Sarepta record puts Elevidys at 28% today, with cost of sales at 42% because its plant is underused: at 28% the model value here is $1.74 a share. The old record kept 60% and took off no royalty.",
+   "peakSalesUSDm": 460,
+   "peakSalesBasis": "My estimate of a yearly average, because a one-time treatment uses up its patients. US: about 130 boys a year at $2.4M net = $312M. Elsewhere: about 125 at $1.2M = $150M. Together $462M, entered as $460M. US patients: about 365 boys a year are born with Duchenne (the Sarepta record's figure), and not all of them could take SGT-003. The Phase 3 trial excludes boys with any deletion that removes exons 1 to 11, 42 to 45 or 57 to 69, the parts of the gene the therapy carries (registry, read on 25 Dec 2026). Deletions that start at exon 45 or remove exon 44 are among the most common in Duchenne, so I take this as about 25% of boys (my estimate from published tables of mutations, not checked at a source; the company gives no share). The Elevidys label rules out only deletions in exons 8 and 9. The trial also excludes boys with antibodies to AAV9, taken as about 15% (my estimate), and boys over 50 kg. That leaves about 235 newly diagnosed boys a year. I give SGT-003 about 110 of them, a little under half: if the Phase 3 succeeds it will have beaten placebo on its main goal, which no drug of its class has done so far, but Elevidys and probably RGX-202 will have been offered to the same boys for years, and some families take no gene therapy. To that I add about 20 a year, averaged over the period, from older boys who can still walk and are untreated at launch; by 2031 most of that pool will have been treated or be past walking. A boy who has had Elevidys or RGX-202 cannot take SGT-003. The first draft had 165 US boys a year, 45% of all births and about 70% of those who could take it; the second check cut it to 130. Outside the US: about 30% of the 425 or so boys born each year in the EU and UK (my arithmetic from about 4.25M births), a little under half of those who could take it, as in the US. No gene therapy for Duchenne is approved there today, so more untreated boys are left, but the company has no organisation or partner outside the US, sales there would start later, the price is my assumption, and other countries are not counted. Price: $2.4M is the Sarepta record's net price for Elevidys (an analyst figure; list $3.2M). Yardsticks: Elevidys, the only drug of its class on the market, sold $83.5M in Q3 2026, about $334M a year or roughly 140 US boys. The tracker gives it $300M a year from 2029 (about 120 boys) and gives RGX-202 $700M, about 200 US boys a year, half or more of them from the untreated pool in its first five years. With SGT-003 at 130 the three come to about 450 US boys a year if all reach their peaks, more than are born, so they cannot all be right at once; each figure is conditional on that drug doing well, and RGX-202 stands at 50% odds. Half: $1.53 a share. At the first draft's $550M: $2.26. At RGX-202's $700M: $2.60. At the owner's $1,085M: $3.48. At the old record's $1,500M: $4.43.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
-   "yearsToPeak": 6,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 350,
+   "launchYear": 2030.8,
+   "yearsToPeak": 5,
+   "loeYear": 2042.8,
+   "remainingDevCostUSDm": 215,
    "milestonesUSDm": 0,
-   "posApprovalPct": 30,
-   "posBaseRatePct": 20,
    "posNextCatalystPct": 45,
-   "posRationale": "Phase 1/2 INSPIRE with Phase 3 IMPACT dosing since Q2 2026; rare-disease Phase 2 base 25, +5 for strong biomarker data, accelerated-approval path not yet agreed with FDA",
-   "keyTrial": "",
-   "efficacy": "Phase 1/2 INSPIRE with Phase 3 IMPACT dosing since Q2 2026; rare-disease Phase 2 base 25, +5 for strong biomarker data, accelerated-approval path not yet agreed with FDA",
-   "safety": "",
-   "evidenceGaps": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
-   "nextCatalyst": "FDA meeting on accelerated-approval pathway for SGT-003",
-   "competition": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in late 2030. Issued US patents end between 2028 and 2036 and pending ones, if granted, between 2036 and 2042 (10-K), so exclusivity sets the date. A copy of a gene therapy is unlikely; better rivals are the real limit. If sales faded from 2038: $1.84 a share.",
+   "posRationale": "Base rate for Phase 3 about 60%. I use 35% = about 45% that IMPACT meets its endpoint x about 78% that approval follows. Down: no function result has been published; the trial is small (80 boys); both earlier placebo-controlled Phase 3 trials of this kind of gene therapy missed their main score at one year, in younger boys: Elevidys (difference 0.65 points, p=0.24; US label) and Pfizer's fordadistrogene movaparvovec, in boys aged 4 to 7 (0.09 points, p=0.91), which was also no better than placebo on the speed of rising from the floor (p=0.88), a measure close to the one IMPACT uses (results posted on ClinicalTrials.gov under NCT04281485 and in Lancet Neurology, March 2026; both read on 25 Dec 2026); regulators have become stricter on safety since fatal liver failure put a boxed warning on Elevidys; and the one-year biopsies of SGT-003 come from three boys. Up: in the Elevidys trial boys rose from the floor 0.64 seconds faster than on placebo (95% interval 0.23 to 1.06; US label), a measure close to IMPACT's main goal; expression is higher (60% of normal by western blot against 34% on the Elevidys label, though tests differ between companies); IMPACT takes boys aged 7 to 11, who are losing function, and measures at 18 months, so a difference has more room to show than in the two earlier trials; and the FDA called the design reasonable. The FDA meeting on accelerated approval is a separate question: I put the chance of a favourable answer at 30% (see the catalyst list), and a no would leave this line as it is. So the figure called the next event's odds here is the Phase 3's 45%, not the meeting's. REGENXBIO's RGX-202, with a completed pivotal cohort and nine boys' function results, is at 50% in the tracker. At 30%: $1.91 a share; at 45%: $2.36; at the base rate of 60%: $2.81. The second check kept 35%.",
+   "keyTrial": "IMPACT DUCHENNE, NCT07160634: 80 boys aged 7 to 11 who can walk, 1:1 against placebo, who cross over later. Main goal: speed of rising from the floor at Day 540. It excludes boys with AAV9 antibodies, boys over 50 kg, boys who have had another gene therapy, and any deletion that removes exons 1 to 11, 42 to 45 or 57 to 69. 13 sites, of which the three US ones were not yet recruiting in November 2026. The company will not give enrolment until it is full.",
+   "efficacy": "INSPIRE, cut-off 23 Feb 2026. Day 90: microdystrophin 60% of normal by western blot (n=19) and 52% by mass spectrometry (n=17); 63% of fibres positive (n=20). Day 360, three boys: 91%, 86% and 69%. Creatine kinase, a sign of muscle damage, fell 38% at Day 90 (n=24) and 37% at Day 360 (n=7). Heart function was called stable to improved, without figures. No function results.",
+   "safety": "One treatment-related serious event as of 18 Mar 2026, when 41 had been dosed: Grade 3 immune-mediated myositis in a boy with a large deletion in the part of the gene the therapy replaces; it resolved with steroids and the safety board let the trial go on. The March data release gave no count of serious events. In November the company called the drug generally well tolerated in 53 and, by a press account, reported no liver injury, myocarditis or clotting of small vessels. A count of serious events after March was not found. An earlier drug, SGT-001, on another capsid, was put on hold in 2019 after serious reactions.",
+   "evidenceGaps": "Function at one year; the FDA's answer on accelerated approval; why the count dosed stayed at 53; enrolment in the Phase 3; the share of boys ruled out by antibodies or gene type; cost of making it; price.",
+   "nextCatalyst": "The FDA's answer on accelerated approval, which the company will give after formal minutes: about January to February 2027 (my estimate).",
+   "competition": "Elevidys (Sarepta), approved for boys aged 4 and over who can walk, with a boxed warning for liver failure. RGX-202 (REGENXBIO), filing planned for Q1 2027. GNT0004 (Genethon), Phase 2/3, primary completion October 2028. Exon skippers, givinostat and steroids are taken long term.",
+   "categoryName": "Duchenne muscular dystrophy: microdystrophin gene therapy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Elevidys (Sarepta), RGX-202 (REGENXBIO), GNT0004 (Genethon).",
    "risks": [
-    "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy."
+    "The FDA wants the placebo trial finished before any filing",
+    "The trial misses, as the Elevidys and Pfizer trials did",
+    "The trial's gene and antibody rules, if they reach the label, shut out about a third of boys",
+    "A serious liver, heart or muscle reaction in more boys",
+    "Rivals treat most boys first, and those boys cannot be treated again",
+    "No long-term supply arrangement at commercial scale was in place at the last annual report"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · solidbio.gcs-web.com",
-     "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+     "name": "ClinicalTrials.gov NCT07160634 (IMPACT DUCHENNE, Phase 3)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07160634"
     },
     {
-     "name": "Q3 2026 results · investors.solidbio.com",
-     "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+     "name": "ClinicalTrials.gov NCT06138639 (INSPIRE DUCHENNE)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06138639"
     },
     {
-     "name": "Solid Biosciences Q3 2026 results (Finviz)",
-     "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+     "name": "8-K: INSPIRE DUCHENNE interim data (cut-off 23 Feb 2026)",
+     "date": "2026.03.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm"
     },
     {
-     "name": "StockAnalysis SLDB statistics",
-     "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+     "name": "Solid Biosciences 2025 Form 10-K (trials, safety, patents, licences, patients)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/sldb-20251231.htm"
+    },
+    {
+     "name": "Solid Biosciences Q3 2026 results release (BioSpace copy)",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "Release: FDA feedback on the Phase 3 design (Finviz copy)",
+     "date": "2026.02.09",
+     "url": "https://finviz.com/news/304102/solid-biosciences-announces-positive-feedback-from-type-c-meeting-with-fda-for-sgt-003-gene-therapy-for-duchenne-muscular-dystrophy"
+    },
+    {
+     "name": "Press account of a November 2026 conference talk (secondary source: filing scenarios, enrolment, programmes slowed)",
+     "date": "2026.11.17",
+     "url": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
+    },
+    {
+     "name": "Press account of a September 2026 conference talk (secondary source: FDA wording, SGT-212 plans)",
+     "date": "2026.09.14",
+     "url": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+    },
+    {
+     "name": "Elevidys US label (DailyMed, revised August 2026): indication, boxed warning, placebo-controlled study",
+     "date": "2026.12.25",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3525abcd-fbd2-46c5-9706-cffdf2e8a361"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04281485 (CIFFREO, Pfizer Phase 3 of fordadistrogene movaparvovec): posted results",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT04281485"
+    },
+    {
+     "name": "Lancet Neurology, March 2026: CIFFREO, a Phase 3 study of fordadistrogene movaparvovec (PubMed 41722591; doi 10.1016/S1474-4422(26)00036-0)",
+     "date": "2026.03",
+     "url": "https://doi.org/10.1016/S1474-4422(26)00036-0"
+    },
+    {
+     "name": "Sarepta Q3 2026 results (Elevidys $83.5M)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+    },
+    {
+     "name": "REGENXBIO Q3 2026 results (Finviz copy): RGX-202 filing planned for Q1 2027",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416751/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights"
+    },
+    {
+     "name": "NeurologyLive: RGX-202 pivotal results (secondary source)",
+     "date": "2026.10.16",
+     "url": "https://www.neurologylive.com/view/rgx-202-meets-primary-end-point-phase-3-duchenne-trial"
+    },
+    {
+     "name": "Q3 2026 Form 10-Q: costs by programme",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R22.htm"
     }
    ]
   },
   {
    "id": "sgt-212-friedreich-ataxia-2",
    "drug": "SGT-212",
+   "brand": "none yet",
+   "codes": "SGT-212",
    "indication": "Friedreich ataxia",
-   "modality": "cell or gene therapy",
-   "target": "Frataxin gene therapy",
-   "mechanism": "Frataxin gene therapy",
+   "modality": "AAV gene therapy (into the dentate nuclei of the brain, then into a vein)",
+   "target": "Frataxin",
+   "mechanism": "People with Friedreich ataxia make too little frataxin, a protein that cells need to produce energy. The virus carries the gene to the part of the brain that steers movement and, through a vein, to the heart. The aim is to treat both the nerve and the heart disease.",
    "stage": "Phase 1",
-   "stageDetail": "",
-   "rights": "Wholly owned",
+   "stageDetail": "FALCON (NCT07180355), open-label Phase 1b in ten adults aged 18 to 40, is recruiting at three US sites; primary completion 21 Mar 2028. Two people had been treated by 4 Aug and five by 3 Nov 2026.",
+   "designations": "FDA Fast Track, orphan and rare pediatric disease; EU orphan (26 Oct 2026).",
+   "rights": "Controlled by Solid, but not free of claims. FA212 LLC is owed up to about $21.5M more in development milestones ($34.0M less $5.0M and $7.5M already paid in shares, if both count), up to $21.0M on sales and a low single digit royalty. The University of Pennsylvania is owed up to $4.2M in development, $13.0M in regulatory and $27.5M in sales milestones and a mid single digit royalty.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 65,
-   "peakSalesUSDm": 500,
-   "peakSalesBasis": "Rare-disease patients times gene-therapy price, no guidance",
+   "netMarginPct": 36,
+   "econNote": "My estimate: 100, less about 22 for making it, 20 for selling to a few centres, 12 for surgery support, distribution and follow-up, 8 for the two royalties and 2 for the $48.5M of sales milestones spread over the drug's life = 36%. The old record kept 65% and counted none of these payments.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate of a yearly average: about 130 US patients a year at $2.2M net ($286M) and about 60 elsewhere at $1.0M ($60M) = $346M, entered as $350M. The US has about 5,000 patients, the pool used in the tracker's Larimar record, so over ten years this treats about a quarter of them. The prices are those of the tracker's Lexeo and Voyager records. Lexeo's heart-only LX2006 is ahead, at $550M there, and Neurocrine's drug, given into a vein alone, is at $400M: SGT-212 is lower because it needs brain surgery, which few centres do, and a patient is unlikely to have two AAV treatments. The old record had $500M with no patient count. Half: $1.97 a share; $500M: $2.13.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031,
-   "yearsToPeak": 6,
-   "loeYear": 2043,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 120,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2044.5,
+   "remainingDevCostUSDm": 160,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
    "posApprovalPct": 10,
    "posBaseRatePct": 10,
-   "posNextCatalystPct": 10,
-   "posRationale": "Phase 1 base rate No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 1 base rate",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in mid-2032. Issued licensed patents run to 2036 to 2038 and pending ones, if granted, to 2044 (10-K).",
+   "posRationale": "Base rate for Phase 1 about 10%, kept, as for the similar Neurocrine drug in the Voyager record. Up: one known missing protein, two routes that reach both brain and heart, five treated with no treatment-related serious event. Down: no efficacy data; first data have slipped from late 2026 to Q1 2027; three candidates were turned away for severe heart disease (press account); and a placebo-controlled trial of a brain operation is hard to run and is not agreed. Next event: first data in Q1 2027, 40% (my estimate) that they are clean and show a sign of effect. At 5%: $2.05 a share; at 20%: $2.07.",
+   "keyTrial": "FALCON, NCT07180355: open-label, ten adults, primary completion March 2028. A placebo-controlled trial meant to support approval is to be proposed to the FDA in the first half of 2027.",
+   "efficacy": "None published.",
+   "safety": "No treatment-related serious event in five treated by 3 Nov 2026 (company release).",
+   "evidenceGaps": "Any efficacy; frataxin made in the brain or heart; the design and size of the next trial; what triggers the last FA212 payment.",
+   "nextCatalyst": "First data, guided for the first quarter of 2027.",
+   "competition": "Skyclarys (Biogen), a pill, $178.2M in Q3 2026 (search extract). Nomlabofusp (Larimar), application completed on 9 Nov 2026. LX2006 (Lexeo), heart disease only, in a pivotal trial with data in the second half of 2027.",
+   "categoryName": "Friedreich's ataxia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Skyclarys (Biogen), nomlabofusp (Larimar), LX2006 (Lexeo), NBIB-'223 (Neurocrine, Voyager).",
    "risks": [
-    "Phase 1 base rate"
+    "The brain procedure limits patients and centres",
+    "A reaction to a high AAV dose in people with weak hearts",
+    "Lexeo reaches the heart patients first",
+    "The line is worth less than nothing on these odds, so it could be stopped or partnered"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · solidbio.gcs-web.com",
-     "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+     "name": "ClinicalTrials.gov NCT07180355 (FALCON, SGT-212)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07180355"
     },
     {
-     "name": "Q3 2026 results · investors.solidbio.com",
-     "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+     "name": "Solid Biosciences Q3 2026 results release (BioSpace copy)",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
     },
     {
-     "name": "Solid Biosciences Q3 2026 results (Finviz)",
-     "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+     "name": "Solid Biosciences 2025 Form 10-K (trials, safety, patents, licences, patients)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/sldb-20251231.htm"
     },
     {
-     "name": "StockAnalysis SLDB statistics",
-     "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+     "name": "Q3 2026 Form 10-Q: licence agreements for SGT-212 (FA212, University of Pennsylvania)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R12.htm"
+    },
+    {
+     "name": "Release: EU orphan status for SGT-212, patient numbers (Finviz copy)",
+     "date": "2026.10.26",
+     "url": "https://finviz.com/news/407651/solid-biosciences-announces-european-commission-orphan-designation-for-sgt-212-and-continued-progress-in-the-falcon-trial-in-friedreichs-ataxia"
+    },
+    {
+     "name": "Press account of a September 2026 conference talk (secondary source: FDA wording, SGT-212 plans)",
+     "date": "2026.09.14",
+     "url": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+    },
+    {
+     "name": "Press account of a November 2026 conference talk (secondary source: filing scenarios, enrolment, programmes slowed)",
+     "date": "2026.11.17",
+     "url": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2026-12-31",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "By year end 2026",
-   "certainty": "estimated",
-   "event": "FDA meeting on accelerated-approval pathway for SGT-003",
-   "assetId": "sgt-003-duchenne-muscular-dy-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 45,
-   "winLooksLike": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
-   "sourceUrl": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 41,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $48M per quarter.",
-  "untilYear": 2030,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 246,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "2026 product or financial update · solidbio.gcs-web.com",
-   "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+   "name": "Solid Biosciences Q3 2026 Form 10-Q (balance sheet; 111,610,531 common shares at 30 Oct 2026)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm"
   },
   {
-   "name": "Q3 2026 results · investors.solidbio.com",
-   "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+   "name": "Q3 2026 Form 10-Q: pre-funded warrants and loss per share",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R21.htm"
   },
   {
-   "name": "Solid Biosciences Q3 2026 results (Finviz)",
-   "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+   "name": "Q3 2026 Form 10-Q: equity note (placement, at-the-market sales)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R18.htm"
   },
   {
-   "name": "StockAnalysis SLDB statistics",
-   "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+   "name": "Q3 2026 Form 10-Q: options, restricted and performance units",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R19.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q: costs by programme",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R22.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q: cash flow statement",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R8.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q: licence agreements for SGT-212 (FA212, University of Pennsylvania)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R12.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q: capsid licences to others",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/R13.htm"
+  },
+  {
+   "name": "Solid Biosciences 2025 Form 10-K (trials, safety, patents, licences, patients)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/sldb-20251231.htm"
+  },
+  {
+   "name": "2025 Form 10-K: income tax note",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526115928/R25.htm"
+  },
+  {
+   "name": "8-K: March 2026 private placement",
+   "date": "2026.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526096709/d81855d8k.htm"
+  },
+  {
+   "name": "8-K: at-the-market programme of up to $200.0M",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526338438/d177624d8k.htm"
+  },
+  {
+   "name": "Solid Biosciences Q3 2026 results release (BioSpace copy)",
+   "date": "2026.11.04",
+   "url": "https://biospace.com/press-releases/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Solid Biosciences Q2 2026 results release (Finviz copy)",
+   "date": "2026.08.06",
+   "url": "https://finviz.com/news/379028/solid-biosciences-reports-second-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "8-K: INSPIRE DUCHENNE interim data (cut-off 23 Feb 2026)",
+   "date": "2026.03.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm"
+  },
+  {
+   "name": "Release: FDA feedback on the Phase 3 design (Finviz copy)",
+   "date": "2026.02.09",
+   "url": "https://finviz.com/news/304102/solid-biosciences-announces-positive-feedback-from-type-c-meeting-with-fda-for-sgt-003-gene-therapy-for-duchenne-muscular-dystrophy"
+  },
+  {
+   "name": "Press account of a November 2026 conference talk (secondary source: filing scenarios, enrolment, programmes slowed)",
+   "date": "2026.11.17",
+   "url": "https://finance.yahoo.com/healthcare/articles/solid-biosciences-eyes-fda-fast-061207941.html"
+  },
+  {
+   "name": "Press account of a September 2026 conference talk (secondary source: FDA wording, SGT-212 plans)",
+   "date": "2026.09.14",
+   "url": "https://www.investing.com/news/transcripts/solid-biosciences-at-hc-wainwright-conference-fda-milestones-loom-93CH-4900246"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07148089 (ARTEMIS, SGT-501)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07148089"
+  },
+  {
+   "name": "Yahoo Finance: SLDB weekly price history (secondary source)",
+   "date": "2026.12.24",
+   "url": "https://finance.yahoo.com/quote/SLDB/history/"
+  },
+  {
+   "name": "StockAnalysis: SLDB analyst forecasts (secondary source)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/sldb/forecast/"
   }
  ],
- "_verified": false
+ "researchNotes": "Researched on request on 25 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC filings were read through a page-reading tool, not as raw text; the management discussion and risk factors of the third-quarter 10-Q could not be opened, and company releases were read as reposts because the investor site refuses automated reading. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the figures the company tagged in its SEC filings, the engine's code, ClinicalTrials.gov, PubMed and the Elevidys label). One input changed. SGT-003's peak sales fell from $550M to $460M, because the draft's 165 US boys a year were about 70% of the boys who could take the drug. The registry record of the Phase 3, opened for the check, excludes any deletion that removes exons 1 to 11, 42 to 45 or 57 to 69, boys with AAV9 antibodies and boys over 50 kg; the draft named these limits without sizing them. On my estimates (about 25% and 15% of boys; the company gives no share) about 235 of the 365 boys born each year in the US could take it, and the record now counts 110 of them a year plus 20 from the older untreated pool. The count outside the US (125) and both prices are kept. With that change: model value $2.26 to $2.06 a share; value after costs $1.03 to $0.90; stress test $1.73 to $1.63; stress test after costs $0.75 to $0.67. SGT-003 is now worth -$4.4M, about what its remaining trials cost, where the draft had $28.5M. The accelerated-approval case moved with it: peak sales $650M to $560M, $4.18 to $3.72 a share, and $2.65 to $2.25 after costs. Confirmed at a primary source during the check: the Pfizer trial that the odds lean on, which was not in the fact files. Its results are posted on ClinicalTrials.gov under NCT04281485: the difference in the main score was 0.09 points (95% interval -1.46 to 1.64, p=0.91), and the speed of rising from the floor was no better than on placebo (p=0.88). According to PubMed, the Lancet Neurology paper of March 2026 (doi 10.1016/S1474-4422(26)00036-0) says the study missed its primary endpoint and that development was stopped. Pfizer's own release could not be opened, because its site refuses automated reading, and is no longer cited. Also confirmed, on the US label of Elevidys: 0.65 points (p=0.24), rising from the floor 0.64 seconds faster (95% interval 0.23 to 1.06), expression of 34.3%, a boxed warning for liver failure, and only deletions in exons 8 and 9 ruled out. Kept: cash of $348.9M at 30 Sep 2026 with nothing added or taken off; no debt (the rent and the $4.05M contingent payment are each counted once, in the yearly spending and in SGT-212's cost); 160.053M diluted shares (151.707M common and pre-funded, 7.584M stock units and 0.76M from options; the number of options, their average strike and the $5.859M of intrinsic value agree with the company's tagged figures, and another fit to them would move the count by a few hundred thousand shares at most); $130M a year of spending to 2032.8 and the $665M raise. The checker's $102M a year is the same block of costs without stock pay ($24.6M) and without the outside costs of SGT-501 and SGT-601 ($5.3M); the three add up to $132M, the third-quarter rate, so no trial cost sits both in the yearly figure and in a drug line. Also kept: SGT-003 as Phase 3 at 35%, launch 2030.8, 40% of sales kept and $215M of cost; every input of SGT-212; other assets at zero, with no voucher counted; the read and both grades. Judged and left: the record stays on the longer road, because the Phase 3 is the trial that is running and a favourable FDA answer is put at 30%. That 30% is a judgement: each ten points of it are worth about $0.17 a share on the weighted figure. The launch of 2030.8 lies between the registry's date and the later one that the company's talk implies; a year later is shown below. Not confirmed from a primary source: the outcome of the FDA meeting; the shares of boys ruled out by gene type and by antibodies, which are my estimates; share sales after 30 Sep 2026; serious events after 18 March 2026. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $6.86): SGT-003 -$4.4M ($307.5M if approval were certain), SGT-212 -$15.3M ($152.8M), drugs -$19.7M, plus cash $348.9M, no debt = equity $329.2M; $2.06 per diluted share (-70%), of which cash is $2.18. After costs $0.90 (-87%; spending with a present value of $559.3M and 323M new shares). Stress test $1.63 (-76%), which drops SGT-212 because it is in Phase 1; stress test after costs $0.67 (-90%). Two roads for SGT-003. This record uses the longer one, which I think more likely: the FDA waits for the placebo-controlled trial. Reasons: the trial is already running, so waiting costs the agency little; the company has published no function data; REGENXBIO says the FDA tied the use of microdystrophin as a surrogate to its correlation with function (search extract) and, by the tracker's REGENXBIO record, recommended a randomised trial and refused another of that company's surrogates in February 2026; and the talks slipped from the first half of 2026 to the end of it. For the shorter road: the running Phase 3 is just what the FDA asks of a drug given accelerated approval, and Elevidys was first approved in 2023 on microdystrophin. I put it at 30%. The dates: the registry gives January 2029 for the last main measurement, while the company says full enrolment takes about 18 months from the opening of European sites, which points to data late in 2029. An approval in the autumn of 2030 (launch 2030.8) sits between the two. The shorter road as a case: application by mid-2027, launch 2028.3, exclusivity to 2040.3, odds 60%, peak sales $560M because more untreated boys are left, the same development cost, spending to 2030.3 and a raise of $335M. It gives $3.72 a share before costs and $2.25 after them; with approval certain $5.63. A voucher would add about $0.38 at those odds, on $150M before tax (one sold for $200M in January 2026; search extract). The two roads weighed 30 to 70 give $2.56 and $1.31. All of these are below the price. Sensitivities (model value per share, then after costs, with the raise unchanged unless said). SGT-003, the lead drug: peak sales at half $1.53 and $0.59; launch and exclusivity a year later $2.00 and $0.87; odds at the plain base rate of 60% $2.81 and $1.40; Phase 3 succeeds $3.34, and after costs $1.32 if the new shares are sold before the result at today's model value, or $1.78 by the engine's rule, which sells them at the value after the result; Phase 3 fails $1.01 before costs. SGT-212 stopped today at no cost $2.15 before costs; its odds at 20% $2.07 and $0.91. Every approval certain $5.06 and $3.14. Discount rate 10.5% (also the rate for a company that sells products at a loss) $2.23 and $0.96; 13.5% $1.92 and $0.85. Yearly spending a fifth higher $0.86 after costs, with a raise of $820M; a fifth lower $0.95, with $505M. The raise priced at half the share price changes nothing, because the engine already prices it at the lower model value. The model value equals the price at SGT-003 peak sales of $2,565M; no odds reach it, because even with both approvals certain the value is $5.06. On these odds SGT-003 is worth more than nothing only above $472M of peak sales, and the two drugs together only above $514M; the record has $460M. Development costs, my estimates of outside spending from today: SGT-003 $215M = about $80M in 2027, $70M in 2028, $40M in 2029 and $20M in 2030, plus $5M of university milestones; outside spending ran at $67.6M in nine months of 2026 and $20.2M in the third quarter. SGT-212 $160M = about $35M for FALCON and preparation, $60M for a placebo-controlled trial, $26M for manufacturing and filing and $38.7M of development and regulatory milestones owed. The engine charges SGT-003's cost in full, since a Phase 3 is committed, and 36% of SGT-212's. Nothing is counted twice: pre-funded warrants are in the shares and not in debt; rent is in the yearly spending and not in debt; the $4.05M liability to FA212 is in SGT-212's cost and not in debt; the two drugs' outside costs are out of the yearly figure; royalties are in the margins and development milestones in the costs. The old record was worth $9.13 a share and $7.85 after costs. Spreading its $1,018.6M of equity over today's diluted count alone gives $6.36. The rest of the fall comes from peak sales ($1,500M to $460M), the launch (2028 to 2030.8) and the share of sales kept (60% to 40%), against higher odds (30% to 35%, because the drug is now in Phase 3) and no debt; after costs also from the yearly spending ($41M to $130M). Against the owner's separate valuation (mid-December 2026, base case $1.33 a share). Shares: 111.6M there, 160.1M here. The filings support the higher count: the owner's file leaves out the pre-funded warrants and the stock units. Spread over it, the owner's $1.33 would be about $0.93 (my arithmetic, leaving the owner's own financing steps aside). Launch: 2030 there, 2030.8 here, on the same view that a full trial comes first; the registry and the company's talk support late 2030 or later. Odds: 26% there, 35% here; a running placebo-controlled Phase 3 supports more than 26%, but there is no function result and two trials of the class missed, so the owner's lower figure cannot be ruled out (at 26% here: $1.79). Sales: $1,085M there, from about 700 children a year at $1.55M; $460M here, from about 255 at $1.8M on average. On patients the evidence supports the lower count: Elevidys, alone on the market, treats about 140 US boys a year, and the trial's own rules shut out about a third of boys. On price it supports the higher figure: Elevidys nets about $2.4M in the US. Share kept: 53% there before fixed costs, 40% here after selling costs; no company figure exists. Costs: fixed costs of $190M in 2027 falling to $152M there; $130M a year plus development here, about $240M in 2027. The company's operating costs ran at $57.7M in the third quarter, $231M a year, which supports the higher figure. Cash: the same $348.9M; the owner takes off $47M for spending to the year end, where the tracker's records keep the reported balance. Money to be raised: the owner's file gives no dollar figure; the cash schedule here gives $665M. SGT-212 is left out there and is a small negative here. Rate: 13% there, 12% here, the tracker's rate for a company with no sales. The result after costs here, $0.90, is level with the owner's figure on today's share count. The gap between the old record's $7.85 and the owner's $1.33 was therefore mostly the old record's own: its missing warrants, early launch, high sales and light spending. Against other records. Sarepta's record uses the same US births and net price and gives Elevidys $300M from 2029; it quotes this record's old $1.5B at 30% odds, now out of date. REGENXBIO's uses $3M a treatment for RGX-202 and 4,000 treatable boys, and stages an earlier launch. Dyne, PepGen, Atrium and Entrada count 12,000 or so US patients for drugs taken for life; a one-time gene therapy is sized on new cases instead. Friedreich ataxia: the 5,000 US patients of the Larimar record. The company's own texts give 25,000 patients both for the EU (10-K) and for the world (October 2026 release); the later one is used only as background. The first-pass row holds the old record's figures ($20M of debt, 111.6M shares, $1,500M, launch 2028), and the same reasons apply; its published revenue estimates ($536M in 2030, $1,098M in 2032; not verified) assume an early approval. Not confirmed from a primary source: the outcome of the FDA meeting; why the count in INSPIRE stood still; serious events after 18 March 2026; the filing by mid-2027, the plans for SGT-212 and the slowing of SGT-501 (press accounts of conference talks); the voucher programme's end date; Elevidys's net price; births outside the US; the strikes of the options; any at-the-market sales after 30 Sep 2026; the shares of boys that the trial's gene and antibody rules exclude; Ultragenyx's present rights; the price history and analyst figures, which come from data sites.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares rose from $5.29 in early January 2026 to a high of $11.45 in July and stood at $10.25 on 4 September. They fell to $7.29 by 25 September and $5.53 by 16 October, and closed at $6.86 on 24 Dec 2026. No source found gives a cause for the autumn fall, or for a rise of 11% on 17 December. In March the company sold shares and warrants at $5.61. At $6.86 the market value is $1,040.7M with the pre-funded warrants. Take off $348.9M of cash and the market is paying $691.8M for the drugs. The model gives them -$19.7M: SGT-003 -$4.4M and SGT-212 -$15.3M. It leaves out $559.3M of spending (present value).",
+  "marketFears": [
+   "The FDA asks for the placebo trial first, which puts sales after 2029",
+   "Function data disappoint after strong protein levels",
+   "A liver, heart or muscle reaction like those that hit Elevidys",
+   "RGX-202 takes the untreated boys first",
+   "New shares: up to $200.0M can be sold at the market under the August 2026 programme"
+  ],
+  "closesGap": [
+   {
+    "event": "Outcome of the FDA meeting on accelerated approval",
+    "date": "2027-01-31"
+   },
+   {
+    "event": "First SGT-212 data",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "IMPACT DUCHENNE Phase 3 data",
+    "date": "2029-01-31"
+   }
+  ],
+  "trapRisks": [
+   "The price already leans on a yes from the FDA. Even then the model value is $3.72 a share, and $2.25 after costs.",
+   "If the Phase 3 fails the model value is $1.01 a share before costs, and the cash will have been spent by then.",
+   "The share count grew from 79.0M to 111.6M common shares in ten months, plus 27.8M new pre-funded warrants.",
+   "Each boy treated with a rival is lost for good."
+  ],
+  "financing": "Cash $348.9M at 30 Sep 2026, no debt. Operations used $45.5M in the third quarter and $145.4M in nine months. In 2026 the company raised $226.3M net in a March placement and $76.5M net at the market. A programme for up to $200.0M more has been open since 6 Aug 2026. To 2032.8 the model needs $1,013M against that cash, a shortfall of about $665M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $329.2M, $2.06 per diluted share against $6.86 (-70%). After costs it is $0.90 (-87%), under the stress test $1.63 (-76%) and with both $0.67 (-90%). With both approvals certain it is $5.06, still below the price. With a favourable FDA answer it is $3.72, and weighing that at 30% gives $2.56. The price would need SGT-003 to reach $2,565M of sales a year."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "SGT-003, gene therapy for Duchenne muscular dystrophy",
+  "reason": "No drug here has met the goal of a controlled trial. SGT-003 has strong protein data and no published function. Approval would bring twelve years of US exclusivity against copies, but a one-time treatment uses up its patients and two rivals are ahead. The POLARIS-101 capsid, licensed to more than 50 groups, is a real asset with up to $97.1M of milestones, none judged probable. Two programmes have no line. SGT-501, for an inherited heart rhythm disease (CPVT, about 33,000 US patients by the 10-K), has an open Phase 1b of 18 people, but no first dosing was found and the company has slowed it (press account); at 7% odds, $300M of sales and $110M of cost it would be worth -$6.6M, about -$0.04 a share. SGT-601, for a genetic heart muscle disease, is before the clinic with its application held back. Their cost is in the yearly spending.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "The Phase 3 misses",
+   "RGX-202 and Elevidys treat most new boys first",
+   "A safety finding shared by the whole class"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 130,
+  "annualBasis": "The rule for companies with no product sales. Operating costs in Q3 2026 were $57.7M. Take off outside spending on SGT-003 ($20.2M) and SGT-212 ($4.4M), which the model charges as development, and $33.0M a quarter is left, $132M a year. Nine months on the same basis give $126M a year. Midpoint $129M. Less depreciation, about $1.6M. Plus preparation for selling SGT-003: $50M over two years (my estimate) x 35% odds, spread over the period, about $3.0M a year. Total about $131M, entered as $130M. It holds overhead, the company's own scientists ($38M a year), the slowed heart programmes, other outside research, rent and stock pay. The scientists work largely on the two modelled drugs, whose development here is outside cost only, so nothing is counted twice; the tracker's Dyne and Atrium records do the same. Stock pay is $24.6M a year; without it the value after costs is $1.12. A separate check of the filing found $102M a year of cash costs outside the four named programmes; adding SGT-501 and SGT-601 ($5M) gives $107M, against $105M here without stock pay. The old record charged $41M, about the cash overhead alone.",
+  "untilYear": 2032.8,
+  "untilBasis": "Two years after the modelled launch of SGT-003 (2030.8), the lead drug: to 2032.8, 5.9 years from the valuation date. SGT-003 is the lead because it is worth the most: -$4.4M on the odds against -$15.3M for SGT-212, and $307.5M against $152.8M if both approvals were certain.",
+  "raiseUSDm": 665,
+  "raiseBasis": "From 30 Sep 2026 to 2032.8 is 6.05 years. Cash spending of $105.4M a year (without stock pay) = $638M; development of the two drugs, not weighted by odds, $375M; total $1,013M against $348.9M of cash. Shortfall $664M, entered as $665M. Not counted: capsid milestones, a voucher and first sales. Against the company's statement: about $215M a year in 2027 empties the cash in about 2028.4, which fits \"into the first half of 2028\". At the model value of $2.06, which is below the price, the raise is 323M new shares. That is already below half the share price ($3.43), so the usual test of selling at half the price changes nothing.",
+  "_checkNote": "Checked on 25 Dec 2026 and kept: $130M a year to 2032.8 and a raise of $665M. The yearly figure was rebuilt from the third-quarter costs by programme, which an independent checker confirmed at the source the same day: 57.655 of operating costs less the outside costs of SGT-003 (20.164) and SGT-212 (4.447) leaves 33.044 a quarter, $132M a year. Nine months on the same basis give $126M, and the record uses the midpoint, less $1.6M of depreciation (the company's tagged figure is $1.2M for nine months) and plus $3M for launch preparation. The checker's $102M a year is the same block of costs without stock pay ($24.6M) and without the outside costs of SGT-501 and SGT-601 ($5.3M); the three add up to $132M. So the yearly figure holds every cost except the outside costs of the two modelled drugs, and the drug lines hold only those ($215M and $160M). No trial cost is counted twice, and the company's own scientists are counted once, here. Stock pay is in the yearly figure and out of the raise, as the README says. The end year follows the rule: SGT-003, the lead drug, launches in 2030.8 on the model, plus two years. The cash schedule was rebuilt: $105.4M a year x 6.05 years = $638M, plus $375M of development, less $348.9M of cash = $664M. It leaves out about $15M of outside costs between the balance sheet and the valuation date, and any first sales; the two pull in opposite directions. On the same schedule the cash runs out in about 2028.4, which agrees with the company's statement that it lasts into the first half of 2028. Not counted, because not disclosed: any cut in spending if the Phase 3 fails. On the third-quarter rate alone the yearly figure would be about $134M, and the value after costs about a cent lower."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "sgt-003-duchenne-muscular-dy-1",
+  "drug": "SGT-003",
+  "indication": "Duchenne muscular dystrophy",
+  "evidence": "Open-label Phase 1/2, 53 boys dosed: microdystrophin 60% of normal at Day 90 (19 boys) and 91% at Day 360 (three boys), with lower markers of muscle damage. No function results published.",
+  "vsStandard": "Higher expression than the 34% on the Elevidys label, but tests differ, and Elevidys missed its main function score against placebo.",
+  "mechanism": "Replacing the missing protein is direct. How much a short dystrophin helps boys walk is still argued after the Elevidys and Pfizer trials.",
+  "path": "A placebo-controlled Phase 3 of 80 boys, registry primary completion January 2029; an early filing on the Phase 1/2 data is under discussion with the FDA.",
+  "risk": "The protein rises but rising speed does not improve on placebo, or a serious reaction appears in more boys.",
+  "provesIt": {
+   "event": "IMPACT DUCHENNE Phase 3 data (registry primary completion)",
+   "date": "2029-01-31"
+  }
+ }
 }
