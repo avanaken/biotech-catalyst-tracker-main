@@ -5,309 +5,271 @@
  "hq": "New York, New York",
  "website": "https://axsome.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. The latest 8-K on EDGAR is dated 2 Nov 2026 (items 2.02, 8.01, 9.01) and the StockTitan release list through 19 Nov 2026 shows only results and conference notices. CEO and Chairman Herriot Tabuteau controls Antecip, which receives a 3.0% royalty on Auvelity net sales.",
+ "statusNote": "Independent, listed on Nasdaq. The SEC filing list read on 26 Dec 2026 shows no merger or tender-offer filing; the latest 8-K, of 15 Dec 2026, reports that the chief commercial officer is leaving. The chief executive, who is also chairman, owns Antecip, which receives a 3.0% royalty on Auvelity net sales.",
  "profile": "commercial_stage",
  "oneLiner": "Axsome sells Auvelity (depression and Alzheimer's agitation), Sunosi (daytime sleepiness) and Symbravo (migraine) in the US and runs a Phase 3 central nervous system pipeline.",
- "whyOnList": "The stock sits 43% below its 52-week high of $260.19 after investors judged the Alzheimer's agitation launch too slow, even though Q3 revenue grew 52% and the loss narrowed to $12.9M. The next 18 months bring the binge eating readout (Q1 2027), the AXS-12 FDA decision (1 May 2027) and quarterly Auvelity sales prints that test whether the launch doubts were overdone. After corrections, my model value is about $147 per diluted share, level with the $148.31 price, so the screen's cheapness rests on the $264 analyst mean rather than on my inputs.",
+ "whyOnList": "Axsome sells one large growing drug, Auvelity ($207.6M in Q3 2026, up 53%), approved for Alzheimer's agitation on 30 Apr 2026. The shares closed at $143.33 on 24 Dec 2026, 45% below their 52-week high of $260.19. The next events are the binge eating result (Q1 2027), the FDA decision on AXS-12 (1 May 2027) and quarterly Auvelity sales. The model gives $117.23 a share, and $106.13 after the costs it leaves out.",
  "therapeuticAreas": [
   "Psychiatry",
   "Neurology",
   "Sleep medicine"
  ],
  "market": {
-  "price": 148.31,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 7801.1,
-  "sharesBasicM": 52.6,
-  "sharesDilutedM": 58.3,
-  "sharesNote": "Basic: 52,599,985 common shares at 26 Oct 2026 (10-Q cover); 148.31 x 52.6 = 7,801.1. Diluted 58.3M = 52.6 + 3.57 (5,605,144 options, average strike $53.75, treasury method at $148.31) + 1.96 (RSUs; 1,961,038 in the 10-Q dilutive-securities table, 2.0M on the company deck) + 0.12 (119,667 performance units at target) + 0.01 (28,424 warrants at $74.75). RSUs and performance units are counted in full with no treasury offset for unrecognized cost. No convertible notes or pre-funded warrants. Cash is the 30 Sep 2026 balance of $313.9M less the $70M revolver repaid in Oct 2026 (10-Q loan note) = $243.9M pro forma. No equity financing since quarter end (EDGAR 8-K list shows none); the at-the-market program raised $19.8M gross in the first nine months and was unused in Q3.",
-  "cashUSDm": 243.9,
+  "price": 143.33,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 7539.2,
+  "sharesBasicM": 52.599985,
+  "sharesDilutedM": 58.197,
+  "sharesNote": "Basic: 52,599,985 common shares at 26 Oct 2026 (10-Q cover). Added by the treasury method at $143.33: 3.503M net shares from 5,605,144 options at an average of $53.75; 1.961M stock units; 0.120M performance units at target; 0.014M from 28,424 warrants at $73.43 and $77.31. Sum 58.197M. The 10-Q gives two counts of stock units, 1,961,038 and 1,319,268, and the notes read do not explain the gap; the larger is used. With the smaller: $118.53 ($107.31 after costs). Left out: 65,384 potential shares of the employee purchase plan. There are no pre-funded warrants and no convertible notes. No share sale since the quarter was found.",
+  "cashUSDm": 243.859,
   "cashDate": "2026-09-30",
   "debtUSDm": 120,
-  "debtNote": "Face value: $120.0M Term Loan A from Blackstone (funded 8 May 2025; SOFR + 4.75%, effective rate 9.58%; matures 8 May 2030; $30M minimum liquidity covenant). The $70M revolver drawn at 30 Sep (SOFR + 4.00%) was repaid in full in Oct 2026; the revolver commitment is now $90M, undrawn. A further $90M Term Loan B tranche is available until 31 May 2027. At 30 Sep face debt was $190M ($118.1M net of discount plus $70M revolver), the figure on the company deck. Excludes about $14.7M of finance leases, $21.4M of operating leases and $74.8M of contingent consideration (stockanalysis.com total debt of $224.2M includes leases). No convertible notes.",
-  "quarterlyOpexUSDm": 270.8,
-  "runwayGuidance": "Management: current cash is \"sufficient to fund anticipated operations into cash flow positivity\" under the current operating plan. The 10-Q adds that existing cash covers operating needs for at least twelve months from filing. No dated breakeven target.",
+  "debtNote": "$120.0M term loan at face value: SOFR plus 4.75%, effective rate 9.58%, due 8 May 2030, with at least $30.0M of cash to be kept. $90.0M more can be borrowed to 31 May 2027, and the $90.0M revolver was undrawn after the October repayment. Left out: leases ($21.4M operating, $14.7M vehicles) and the $74.8M liability for contingent consideration. That liability is the royalty owed to Jazz on US Sunosi sales, which the Sunosi margin already takes off; counting it as debt too would charge it twice.",
+  "quarterlyOpexUSDm": 271.5,
+  "runwayGuidance": "Release of 2 Nov 2026: current cash is \"sufficient to fund anticipated operations into cash flow positivity\". The 10-Q says cash covers at least twelve months. No break-even date and no sales guidance were given. Operations used $63.1M in nine months of 2026 and $9.5M in the third quarter.",
   "ltmRevenueUSDm": 865.3,
-  "consensusPriceTargetUSD": 264.14,
-  "analystRatingSummary": "18 Strong Buy, 3 Buy, 1 Hold, 0 Sell of 22 analysts; mean target $264.14, median $268, range $220 to $305 (S&P Global via stockanalysis.com, updated 23 Nov 2026). Finviz shows 16 analysts with the same $264.14 mean."
+  "consensusPriceTargetUSD": 263.48,
+  "analystRatingSummary": "21 analysts (stockanalysis.com, updated 18 Dec 2026, secondary): 18 strong buy, 2 buy, 1 hold; mean target $263.48, median $268, range $220 to $305. Average revenue estimate for 2026: $946.6M. For 2027: about $1.46B in the tracker's November reading.",
+  "cashNote": "$313.859M at 30 Sep 2026 (10-Q) less the $70.0M revolver, repaid in full in October 2026 = $243.859M. The revolver looks to be drawn before each quarter-end and repaid after it, an inference from the cash flow statement, so quarter-end cash overstates usual cash by about $70M. Ordinary spending since then is not deducted."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "No royalty interests, listed stakes or priority review vouchers. Pharmanovia royalties on Sunosi ($4.0M in the first nine months of 2026) and up to EUR 94.5M of Pharmanovia sales milestones sit in the Sunosi line. Unmodelled pipeline (AXS-14, AXS-20, AXS-17, DeuteRx deuterated bupropion) is excluded, see researchNotes.",
+ "otherAssetsNote": "Zero. Tax losses are not valued by the tracker: $577.9M US federal and $281.3M foreign at 31 Dec 2025 (10-K), nearly all written down to nil in the accounts. At 21% the federal losses could save up to about $121M, about $2 a share before discounting and limits. The company pays almost no income tax today. Pharmanovia's royalty is in the Sunosi line.",
  "thesis": {
   "bull": [
-   "Auvelity depression sales keep growing 40% or more a year on payer coverage of about 89% of lives, and Alzheimer's agitation adds about $0.8B as new prescriptions in patients 65 and older (up 211% year over year in Q3) convert to paid scripts.",
-   "Operating leverage: SG&A was flat at $203.1M against $208.1M in Q2 while revenue rose 19%, so each extra $100M of revenue adds most of its gross profit to operating income and the Q3 operating loss of $11.1M turns positive in 2027.",
-   "AXS-12 is approved on or near 1 May 2027, and the binge eating (Q1 2027) and ADHD (2H 2027) readouts extend the solriamfetol franchise beyond Sunosi's $154M run-rate.",
-   "Patent settlements push generic Auvelity entry to 30 Sep 2038 or 31 Mar 2039 and Sunosi to 2040, leaving 12 or more years of exclusivity on both."
+   "Auvelity prescriptions rose 14% on the quarter and new starts 21%, with the enlarged sales force of about 630 in place only since the second quarter.",
+   "Selling and office costs were flat between the second and third quarters ($208.1M and $203.1M) while product sales rose 16%, so extra sales mostly fall through.",
+   "Generic makers are kept out until 30 Sep 2038 for Auvelity and 1 Mar 2040 for Sunosi by settlements.",
+   "Six late-stage uses report or face the FDA between early 2027 and 2028."
   ],
   "bear": [
-   "The Alzheimer's agitation launch is slower than the Street expected and Medicare prescriptions are abandoned more often than commercial ones, so the $0.8B peak I model may take far longer or never arrive; one of the two controlled efficacy trials (ADVANCE-2) missed its primary endpoint.",
-   "Gross-to-net improved to the mid-to-high 40% range in Q3 from about 50%, but management expects slightly higher discounts in Q4, so reported growth may lag prescription growth of 14% quarter over quarter.",
-   "Symbravo (about $16M annualised, 57% payer coverage, 2.5 points better than rizatriptan alone on 2-hour pain freedom) and Sunosi growth are slowing (Sunosi prescriptions up 6% quarter over quarter).",
-   "Orzeyful (Takeda oveporexton), approved in Aug 2026 and launched 12 Nov 2026 for adult narcolepsy type 1, competes for the AXS-12 patient, and SG&A of about $810M a year plus $120M of term-loan debt leave little room if growth stalls."
+   "The price needs combined Auvelity sales of about $3,484M a year at peak once costs are counted; the model has $2,440M.",
+   "The agitation launch is small so far: about 6,500 more prescriptions a month in patients 65 and older, about $54M a year.",
+   "Medicare can negotiate Auvelity's price from 2032 on the tracker's reading (the finance chief says 2031 at the earliest).",
+   "Selling and office costs take 78% of revenue, and the chief commercial officer leaves by 10 Jan 2027 with no successor named."
   ],
-  "keyDebate": "Can Auvelity keep growing about 40% a year as the Alzheimer's agitation launch matures, so that 2027 revenue reaches the $1.46B consensus that management declined to endorse?"
+  "keyDebate": "Does Auvelity settle near $2,440M a year, as the pace of new prescriptions suggests, or reach the $4B to $5B of the more hopeful analysts and the $8B the company claims?"
  },
  "catalysts": [
   {
+   "date": "2027-01-10",
+   "windowEnd": "2027-01-10",
+   "dateLabel": "By 10 Jan 2027",
+   "certainty": "fixed",
+   "event": "Last day of the chief commercial officer, who gave notice on 10 Dec 2026. The filing reports no disagreement and names no successor. The odds shown are for a successor being named by then.",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "A successor is named and the sales force keeps its pace.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/axsm-20261210.htm"
+  },
+  {
    "date": "2027-01-12",
    "windowEnd": "2027-01-15",
-   "dateLabel": "Jan 2027 (estimated)",
+   "dateLabel": "Mid-January 2027 (estimated)",
    "certainty": "estimated",
-   "event": "Preliminary Q4 and full-year 2026 net product revenue (the company issued preliminary figures on 12 Jan 2026 and 13 Jan 2025)",
+   "event": "Early fourth-quarter and 2026 sales, on the pattern of 12 Jan 2026; no date has been announced",
    "assetId": "",
    "type": "Commercial update",
    "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "Q4 net revenue of about $285M or more (consensus full year $954M less $669M reported for nine months) with Auvelity above $225M.",
-   "sourceUrl": "https://axsome.com/news/axsome-therapeutics-provides-preliminary-fourth-quarter-and-12636"
+   "posPct": 55,
+   "winLooksLike": "Fourth-quarter revenue above about $277M, the amount the average 2026 estimate implies, with Auvelity above $230M.",
+   "sourceUrl": "https://stockanalysis.com/stocks/axsm/forecast/"
   },
   {
    "date": "2027-02-14",
    "windowEnd": "2027-03-31",
    "dateLabel": "Q1 2027",
    "certainty": "guided",
-   "event": "ENGAGE Phase 3 topline results for solriamfetol in binge eating disorder (450 patients; guidance slipped from 2H 2026 to Q4 2026 to Q1 2027)",
+   "event": "ENGAGE Phase 3 result: solriamfetol in binge eating disorder (450 patients planned; enrolment complete; guidance has slipped twice)",
    "assetId": "solriamfetol-binge-eating",
    "type": "Phase 3 readout",
    "importance": "medium",
-   "posPct": 45,
-   "winLooksLike": "Statistically significant drop in days with binge eating episodes versus placebo at 150 mg or 300 mg, with a clinically meaningful gap and no new safety signal.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+   "posPct": 50,
+   "winLooksLike": "Fewer binge eating episodes than on placebo at week 12 on at least one dose, with no new safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-02-23",
    "windowEnd": "2027-02-26",
-   "dateLabel": "Late Feb 2027 (estimated)",
+   "dateLabel": "Late February 2027 (estimated)",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results with first 2027 commentary (Q4 2025 results came on 23 Feb 2026); management declined on 2 Nov to endorse 2027 consensus",
-   "assetId": "",
+   "event": "Fourth-quarter and 2026 results, on the pattern of 23 Feb 2026, with the first comments on 2027",
+   "assetId": "auvelity-mdd",
    "type": "Commercial update",
    "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "Auvelity sales of $225M or more, Alzheimer's agitation prescriptions accelerating, SG&A flat, and a statement that supports 2027 consensus revenue of about $1.46B.",
-   "sourceUrl": "https://axsome.com/news/axsome-therapeutics-reports-fourth-quarter-and-full-year-202-12721"
+   "posPct": 50,
+   "winLooksLike": "An operating profit before one-off items, flat selling costs and more than 36,000 added Auvelity prescriptions in the quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
-   "dateLabel": "1H 2027",
+   "dateLabel": "First half of 2027",
    "certainty": "guided",
-   "event": "Start of the pivotal Phase 3 trial of AXS-20 (balipodect, PDE10A inhibitor) in schizophrenia",
-   "assetId": "",
+   "event": "Start of the pivotal Phase 3 trial of AXS-20 (balipodect) in schizophrenia",
+   "assetId": "axs-20-schizophrenia",
    "type": "Other",
    "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "Trial starts on schedule with an FDA-agreed design.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+   "posPct": 80,
+   "winLooksLike": "The trial starts with a design agreed with the FDA.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
-   "dateLabel": "1H 2027",
+   "dateLabel": "First half of 2027",
    "certainty": "guided",
-   "event": "Enrollment completion of the CLARITY Phase 3 trial of solriamfetol in major depression with sleepiness symptoms (508 patients per ClinicalTrials.gov; primary completion 2028-12)",
+   "event": "Enrolment complete in CLARITY, solriamfetol in depression with sleepiness (508 planned; registry completion December 2028)",
    "assetId": "",
    "type": "Other",
    "importance": "low",
-   "posPct": 75,
-   "winLooksLike": "Enrollment completes on schedule, keeping a 2028 readout on track.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.spons=Axsome&query.term=solriamfetol&pageSize=30&fields=NCTId,BriefTitle,Phase,EnrollmentInfo,OverallStatus,PrimaryCompletionDate,CompletionDate,StartDate,Condition"
+   "posPct": 70,
+   "winLooksLike": "Enrolment finishes on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
-   "dateLabel": "1H 2027",
+   "dateLabel": "First half of 2027",
    "certainty": "guided",
-   "event": "Start of the Phase 1b trial of AXS-17 in epilepsy",
+   "event": "Start of a Phase 1b trial of AXS-17 in epilepsy",
    "assetId": "",
    "type": "Other",
    "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "First patient dosed on schedule.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+   "posPct": 80,
+   "winLooksLike": "First patient dosed on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-05-01",
    "windowEnd": "2027-05-01",
    "dateLabel": "1 May 2027",
    "certainty": "fixed",
-   "event": "FDA PDUFA target action date for AXS-12 (reboxetine) NDA in cataplexy in narcolepsy; no advisory committee planned (1 May 2027 is a Saturday, so action may come on 30 Apr)",
+   "event": "FDA decision on AXS-12 (reboxetine) for cataplexy in narcolepsy. No advisory committee is planned. The date is a Saturday, so action may come a day earlier.",
    "assetId": "axs-12-cataplexy",
    "type": "FDA decision",
    "importance": "medium",
    "posPct": 80,
-   "winLooksLike": "Approval with a cataplexy indication and no boxed warning beyond any antidepressant-class suicidality language, and no REMS or scheduling surprise.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-announces-fda-acceptance-of-new-drug-application-7yny9f7oeq4k.html"
+   "winLooksLike": "Approval for cataplexy with no scheduling and no restricted distribution.",
+   "sourceUrl": "https://axsome.com/news/axsome-therapeutics-announces-fda-acceptance-of-new-drug-app-13191"
   },
   {
    "date": "2027-05-03",
    "windowEnd": "2027-05-07",
    "dateLabel": "Early May 2027 (estimated)",
    "certainty": "estimated",
-   "event": "Q1 2027 results: first print with a full quarter of Alzheimer's agitation momentum after the Q4 seasonal discount step-up (Q1 2026 results were on 4 May 2026)",
+   "event": "First-quarter 2027 results, on the pattern of 4 May 2026: agitation through the season of higher discounts",
    "assetId": "auvelity-ad-agitation",
    "type": "Commercial update",
    "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "Auvelity net sales above $235M and total prescriptions up 10% or more quarter over quarter despite seasonal gross-to-net pressure; operating loss near zero.",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AXSM&type=8-K&dateb=&owner=include&count=10"
+   "posPct": 50,
+   "winLooksLike": "Prescriptions in patients 65 and older keep adding 10,000 or more a quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-08-09",
    "windowEnd": "2027-08-12",
-   "dateLabel": "Early Aug 2027 (estimated)",
+   "dateLabel": "Early August 2027 (estimated)",
    "certainty": "estimated",
-   "event": "Q2 2027 results (Q2 2026 results were on 10 Aug 2026)",
+   "event": "Second-quarter 2027 results, on the pattern of 10 Aug 2026",
    "assetId": "auvelity-mdd",
    "type": "Commercial update",
-   "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "Auvelity net sales above $250M, positive operating income or within $5M of it, and Alzheimer's agitation Medicare abandonment easing.",
-   "sourceUrl": "https://axsome.com/news/axsome-therapeutics-reports-second-quarter-2026-financial-re-13231"
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Auvelity on course for more than $1.1B in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-08-15",
    "windowEnd": "2027-09-30",
    "dateLabel": "Q3 2027",
    "certainty": "guided",
-   "event": "Enrollment completion of the FORWARD Phase 3 trial of AXS-14 (esreboxetine) in fibromyalgia (620 patients; 12-week open-label run-in then up to 12 weeks of randomized withdrawal; primary completion 2028-03 per ClinicalTrials.gov)",
-   "assetId": "",
+   "event": "Enrolment complete in FORWARD, AXS-14 in fibromyalgia (620 planned)",
+   "assetId": "axs-14-fibromyalgia",
    "type": "Other",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "Enrollment completes on schedule, keeping topline results in 1H 2028.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
-  },
-  {
-   "date": "2027-08-15",
-   "windowEnd": "2027-09-30",
-   "dateLabel": "Q3 2027 (estimated)",
-   "certainty": "estimated",
-   "event": "US launch of AXS-12 if approved (PDUFA date plus one quarter)",
-   "assetId": "axs-12-cataplexy",
-   "type": "Launch",
-   "importance": "low",
    "posPct": 75,
-   "winLooksLike": "Commercial availability within a quarter of approval with orphan-level pricing and payer access.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-announces-fda-acceptance-of-new-drug-application-7yny9f7oeq4k.html"
-  },
-  {
-   "date": "2027-09-30",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "2H 2027 (estimated)",
-   "certainty": "estimated",
-   "event": "Supplemental NDA submission for solriamfetol in binge eating disorder, if ENGAGE is positive",
-   "assetId": "solriamfetol-binge-eating",
-   "type": "Regulatory submission",
-   "importance": "low",
-   "posPct": 40,
-   "winLooksLike": "sNDA filed in 2H 2027, supporting approval and launch in late 2028.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+   "winLooksLike": "Enrolment finishes on time, which keeps a 2028 result possible.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-10-01",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2H 2027",
+   "dateLabel": "Second half of 2027",
    "certainty": "guided",
-   "event": "SUSTAIN Phase 3 topline results for solriamfetol in shift work disorder (450 patients per the Nov 2026 deck; ClinicalTrials.gov lists 520 and primary completion 2026-12, which conflicts with the 2H 2027 guidance)",
-   "assetId": "sunosi-eds",
+   "event": "SUSTAIN Phase 3 result: solriamfetol in shift work disorder. The registry shows 361 patients (updated 21 Dec 2026), the November deck 450.",
+   "assetId": "solriamfetol-shift-work",
    "type": "Phase 3 readout",
-   "importance": "low",
-   "posPct": 55,
-   "winLooksLike": "Significant gain in Maintenance of Wakefulness Test sleep latency versus placebo, supporting a Sunosi label expansion.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
-  },
-  {
-   "date": "2027-11-01",
-   "windowEnd": "2027-11-05",
-   "dateLabel": "Early Nov 2027 (estimated)",
-   "certainty": "estimated",
-   "event": "Q3 2027 results (Q3 2026 results were on 2 Nov 2026)",
-   "assetId": "",
-   "type": "Commercial update",
    "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Total revenue of $370M or more (2027 consensus of $1.46B averages $365M a quarter) with positive operating income.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+   "posPct": 75,
+   "winLooksLike": "Longer wakefulness and better clinician ratings than placebo; the company says one positive trial can support a filing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-11-15",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2H 2027",
+   "dateLabel": "Second half of 2027",
    "certainty": "guided",
-   "event": "FOCUS-2 (children) and FOCUS-3 (adolescents) Phase 3 topline results for solriamfetol in ADHD (468 patients each; ClinicalTrials.gov lists primary completion 2028-06-30, so timing may slip into 2028; date set late in the guided window for that reason)",
+   "event": "FOCUS-2 (children) and FOCUS-3 (adolescents) Phase 3 results: solriamfetol in ADHD. The registry shows June 2028 for both, so a slip into 2028 is likely.",
    "assetId": "solriamfetol-adhd",
    "type": "Phase 3 readout",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "Both trials beat placebo on the ADHD Rating Scale-5 with an effect at or above the adult trial (17.7 vs 14.3 points) and a clean cardiovascular profile.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07717879"
+   "winLooksLike": "Both trials beat placebo on the ADHD rating scale with a clean heart safety record.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
    "date": "2027-11-15",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2H 2027",
+   "dateLabel": "Second half of 2027",
    "certainty": "guided",
-   "event": "SUMMIT Phase 3 topline results for AXS-05 (Auvelity) in smoking cessation (705 patients; three arms: AXS-05, bupropion, placebo; primary completion 2027-12 per ClinicalTrials.gov)",
+   "event": "SUMMIT Phase 3 result: AXS-05 against bupropion and placebo in smoking cessation (705 planned; registry completion December 2027)",
    "assetId": "auvelity-smoking-cessation",
    "type": "Phase 3 readout",
    "importance": "medium",
    "posPct": 35,
-   "winLooksLike": "Higher abstinence than placebo and a visible margin over bupropion alone, competitive with varenicline.",
-   "sourceUrl": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+   "winLooksLike": "More people quit than on placebo and on bupropion alone.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
   },
   {
-   "date": "2028-01-12",
-   "windowEnd": "2028-01-15",
-   "dateLabel": "Jan 2028 (estimated)",
+   "date": "2027-12-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "December 2027 (registry)",
    "certainty": "estimated",
-   "event": "Preliminary Q4 and full-year 2027 net product revenue, on the pattern of 12 Jan 2026",
-   "assetId": "",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Full-year 2027 revenue at or above the $1.46B consensus and Q4 revenue above Q3 2027.",
-   "sourceUrl": "https://axsome.com/news/axsome-therapeutics-provides-preliminary-fourth-quarter-and-12636"
+   "event": "Completion of the 236-patient follow-on study in binge eating, which has a placebo-controlled withdrawal part with relapse as its main measure",
+   "assetId": "solriamfetol-binge-eating",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "It finishes on time and can serve as a second controlled trial.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06878976"
   },
   {
-   "date": "2028-02-22",
-   "windowEnd": "2028-02-28",
-   "dateLabel": "Late Feb 2028 (estimated)",
-   "certainty": "estimated",
-   "event": "Q4 and full-year 2027 results, including the first AXS-12 sales if approved",
-   "assetId": "",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Full-year 2027 revenue at or above the $1.46B consensus with 2028 commentary supporting continued growth and operating profit.",
-   "sourceUrl": "https://axsome.com/news/axsome-therapeutics-reports-fourth-quarter-and-full-year-202-12721"
+   "date": "2028-01-01",
+   "windowEnd": "2028-01-01",
+   "dateLabel": "1 Jan 2028",
+   "certainty": "fixed",
+   "event": "Medicare's negotiated price for Rexulti, the only other drug approved for Alzheimer's agitation, takes effect: $780 against a list price of $1,320 (press report). A rival event; the odds are for no visible loss of Auvelity share.",
+   "assetId": "auvelity-ad-agitation",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Auvelity's share of new agitation prescriptions holds.",
+   "sourceUrl": "https://newsweek.com/medicare-price-cuts-costly-drugs-full-list-12760984"
   },
   {
-   "date": "2028-05-04",
-   "windowEnd": "2028-05-08",
-   "dateLabel": "Early May 2028 (estimated)",
-   "certainty": "estimated",
-   "event": "Q1 2028 results",
-   "assetId": "",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Revenue up sequentially from Q4 2027 with sustained operating profit.",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AXSM&type=8-K&dateb=&owner=include&count=10"
-  },
-  {
-   "date": "2028-05-15",
+   "date": "2028-03-31",
    "windowEnd": "2028-06-30",
-   "dateLabel": "1H 2028 (estimated; may fall after 31 May)",
+   "dateLabel": "First half of 2028 (registry)",
    "certainty": "estimated",
-   "event": "FORWARD Phase 3 topline results for AXS-14 (esreboxetine) in fibromyalgia; the FDA refused to file the first NDA in 2025 because the second trial used an 8-week endpoint and flexible dosing, and FORWARD is a fixed-dose (8 mg) randomized withdrawal design",
-   "assetId": "",
+   "event": "FORWARD Phase 3: registry completion in March 2028. The company says timing is hard to predict because the trial waits for a set number of relapses.",
+   "assetId": "axs-14-fibromyalgia",
    "type": "Phase 3 readout",
    "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Longer time to loss of therapeutic response on AXS-14 than placebo in the 620-patient randomized withdrawal trial, enabling an NDA resubmission in 2028.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07398417"
+   "posPct": 62,
+   "winLooksLike": "Patients keep their response longer on AXS-14 than on placebo; a filing within six months.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07398417"
   }
  ],
  "assets": [
@@ -322,62 +284,88 @@
    "mechanism": "Oral NMDA receptor antagonist and sigma-1 agonist combined with bupropion, which blocks dextromethorphan metabolism.",
    "categoryArea": "Psychiatry",
    "stage": "Approved",
-   "stageDetail": "Approved for adult MDD in 2022 (first sales 4Q 2022; label revised Aug 2026); Q3 2026 net sales of $207.6M across both indications, about 302,000 total prescriptions (up 40% year over year).",
+   "stageDetail": "Approved for depression in adults in August 2022, on sale since the fourth quarter of 2022. Q3 2026 net sales of $207.6M cover both approved uses; about 302,000 prescriptions, up 40% on the year by the company's figure.",
    "designations": "None for MDD (Breakthrough Therapy and Priority Review applied to the Alzheimer's agitation indication).",
-   "rights": "Axsome owns worldwide rights; pays a 3.0% royalty on net sales to Antecip (owned by the CEO), reducible by up to 50% of required third-party payments (10-Q).",
+   "rights": "Axsome owns the drug worldwide and pays 3.0% of net sales to Antecip, a company owned by the chief executive. A $0.5M milestone booked in Q1 2026 points to some rights deal outside the US; the payer was not identified.",
    "econType": "owned",
-   "netMarginPct": 47,
-   "econNote": "Wholly owned psychiatry drug with a large salesforce: about 50% operating margin at scale (gross margin about 93% on Q3 cost of revenue of 6.9% of sales, SG&A about 30%, R&D about 10 to 13%) less the 3.0% Antecip royalty = 47%.",
-   "peakSalesUSDm": 2300,
-   "peakSalesBasis": "Patients x penetration x net price: Q3 net sales of $207.6M x 4 = $830M, less an estimated $60M for Alzheimer's agitation, leaves about $770M, or about 100,000 patient-equivalents (302,000 quarterly prescriptions x 4 / 12) at about $8,200 net a year. Peak of about 3% of an estimated 9M drug-treated US MDD patients (about 280,000 patient-equivalents) gives $2.3B. Jefferies models $4-5B combined Auvelity peak (Yahoo Finance, 2026.11.02) and the company deck says $8B+ in approved indications; I take $2.3B here plus $0.8B on the agitation line.",
-   "currentAnnualSalesUSDm": 770,
+   "netMarginPct": 50,
+   "econNote": "50% of net sales at the level sales of the model, from 47%. Cost of sales with the Antecip royalty 7; selling and head office 35, about $854M a year on both uses against $812M for the whole company today; follow-up research and safety work 8. The old record took the Antecip royalty twice: cost of revenue, 6.9% of revenue in Q3, already includes it (10-Q accounting note). Today selling and office costs are 78% of revenue; the yearly spending charge covers the difference. At 45% on both uses: $107.51 ($96.41 after costs); at 55%: $126.94 ($115.84 after costs).",
+   "peakSalesUSDm": 1850,
+   "peakSalesBasis": "$1,850M is the level with the same present value to 2038 as the path below, before generics. Axsome reports one Auvelity figure. The split is an estimate: $830M a year (Q3 x 4) less $54M for agitation = $776M here. Prescriptions: 302,000 in Q3 2026, 14% more than in Q2 (about 36,000), after 12% in Q2 (about 28,500) and a flat first quarter, by the company's like-for-like percentages. The first-quarter release gave 223,000, counted differently: the 12% puts that quarter at about 238,000 on the count used since. The path has 1.61 million prescriptions in 2027 for the two uses together, 41% more than 2026 (1.14 million with 36,000 more in Q4), against rises on the year of 35%, 34% and 40% in the first three quarters of 2026. That is 36,000 more in each quarter but the first, which adds about 10,000. It keeps about 34,000 more a quarter in 2028 (2.17 million, 35% more) and fewer after that: about 29,000 a quarter in 2029 and 21,000 in 2031. If the slowing began a year sooner in this use (the gain of 2029 in 2028, and so on), the level would be $1,710M: $112.18 ($101.08 after costs). In this use: 1.41 million prescriptions in 2027, 2.38 million in 2030 and 3.29 million from 2035, or about 274,000 people on it all year, 1.3% of the 21 million Americans with depression (10-K). Net price: $687 a prescription in Q3 2026, against $631 a year before, and $672 over the first nine months of 2026 on the like-for-like counts (about $645 in Q1, when discounts are heaviest, and $678 in Q2). It is taken as $680 in 2027 and 1% lower each year. At $672 in 2027: $116.14 ($105.04 after costs). Sales: $957M in 2027, $1,568M in 2030, $1,944M in 2033 before Medicare. Medicare: price talks can apply from 2032 (see the exclusivity note); 80% odds x 20% of sales x 25% lower = 4% off. The last two are estimates. The model's own curve starts lower and gets to its level sooner: $888M in 2027, $1,472M in 2029, $1,850M from 2031. If new prescriptions kept coming at the 2027 pace to 2032, the level would be $2,050M: $124.44 ($113.34 after costs). With 36,000 more in every quarter of 2027, the first included (1.71 million), and the same gains after it, the level would be $1,940M: $120.47 ($109.37 after costs). Published peaks for both uses together: $4B to $5B (Jefferies, press) and at least $8B (the company). At $4,500M together: $190.62 ($179.52 after costs). At the old record's $2,300M and $800M: $140.65 ($129.55 after costs). Half the sales in both uses: $73.76 ($62.66 after costs).",
+   "currentAnnualSalesUSDm": 776,
    "launchYear": 2022.8,
-   "yearsToPeak": 8,
+   "yearsToPeak": 8.2,
    "loeYear": 2038.75,
-   "loeBasis": "Teva settlement (Feb 2025) allows generic entry on 30 Sep 2038, or 31 Mar 2039 if pediatric exclusivity is granted (10-K); company deck says patents extend to at least 2043.",
+   "loeBasis": "30 Sep 2038, when Teva may sell a generic under the February 2025 settlement; 31 Mar 2039 if Axsome earns the extra six months for studies in children (10-K). With the later date: $119.53 ($108.43 after costs). Patents run to 2043. The notes read list no other open suit on Auvelity. Medicare: a pill can be chosen once seven years have passed since approval when the list is published. The drug was approved in August 2022, so the first possible list is that of February 2030, with prices from 1 Jan 2032. The finance chief said 2031 at the earliest (call transcript). 2032 is used because 2031 prices need approval by 1 Feb 2022. The agitation approval does not restart the clock. Whether Auvelity is chosen depends on its Medicare spending; 80% is an estimate. With no Medicare cut: $120.72 ($109.62 after costs); with a certain cut from 2031: $115.48 ($104.38 after costs).",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved and marketed. Launch year 2022.8 matches first sales in 4Q 2022 (company deck chart). Years to peak is 8 (top of the 6 to 8 guide, was 9) because sales are still growing 53% a year after four years.",
+   "posRationale": "Approved, so 100%. The risk is in the sales path.",
    "keyTrial": "GEMINI, Phase 3 (NCT04019704), n=327 (163 drug, 164 placebo), randomized, double-blind versus placebo in adult MDD, primary endpoint MADRS change at week 6.",
-   "efficacy": "GEMINI: MADRS fell 15.9 points versus 12.0 on placebo at week 6 (least-squares mean difference 3.87, p=0.002); remission 39.5% vs 17.3% (p<0.001); response 54.0% vs 34.0% (p<0.001); separation from placebo at week 1 (p=0.007). Real-world: Q3 2026 prescriptions up 40% year over year and 14% quarter over quarter; payer coverage about 89% of lives (82% commercial, 100% government).",
+   "efficacy": "Label, six weeks: depression score (MADRS) down 15.9 points on Auvelity (156 patients) against 12.1 on placebo (162), a difference of 3.9 (95% CI 1.4 to 6.4). The published GEMINI trial also shows remission in 39.5% against 17.3%.",
    "safety": "Boxed warning for suicidal thoughts and behaviors. Warnings include seizures, hypertension, mania, angle-closure glaucoma, dizziness and falls, serotonin syndrome and hyponatremia; contraindicated with eating disorders and MAO inhibitors. In GEMINI the most common adverse events were dizziness, nausea, headache, somnolence and dry mouth, with no weight gain or added sexual dysfunction reported.",
-   "evidenceGaps": "One pivotal trial in uncomplicated MDD plus a treatment-resistant trial; no head-to-head trial against modern adjunct treatments; long-term persistence and gross-to-net after Q4 seasonality are not disclosed; no ex-US approval or partner.",
-   "nextCatalyst": "Q4 and FY2026 preliminary revenue, about 12 Jan 2027 (estimated)",
-   "competition": "Auvelity competes with generic SSRIs, SNRIs and bupropion, and in refractory depression with Spravato (J&J), Trintellix (Takeda and Lundbeck), Rexulti (Otsuka and Lundbeck) and Caplyta (J&J) as add-ons. Its edge is fast onset and no sexual dysfunction or weight gain in trials; its weakness is a single-brand price versus generics, which drives prior authorization.",
+   "evidenceGaps": "One placebo-controlled trial in ordinary depression. A 312-patient trial in resistant depression is complete and was not rechecked. A relapse trial against bupropion (NCT06223880, 350 planned) runs to June 2028. No published figure for how long patients stay on the drug.",
+   "nextCatalyst": "Early Q4 2026 sales, mid-January 2027 (estimated)",
+   "competition": "Generic antidepressants, which cost a few dollars a month. Brands: Rexulti and Caplyta as add-ons, Spravato for resistant depression, and Trintellix, due to face generics from December 2026 (press). In late development: COMP360 (under FDA review), DT120 and seltorexant. Management puts Auvelity at about 0.2% of the antidepressant market.",
    "categoryName": "Major depressive disorder: branded oral antidepressants and add-ons",
    "categoryComparators": "Spravato (Johnson & Johnson), Trintellix (Takeda and Lundbeck), Rexulti (Otsuka and Lundbeck), Caplyta (Johnson & Johnson), Exxua gepirone (Fabre-Kramer), Zurzuvae (Biogen, postpartum only)",
    "risks": [
-    "Gross-to-net discounts rise after the Q3 improvement to the mid-to-high 40% range",
-    "Growth slows below 40% as the base passes $1B annualised",
-    "Payers tighten prior authorization against generic alternatives"
+    "New prescriptions slow once the larger sales force has reached its doctors",
+    "Discounts rise: about 50% off list in the first half of 2026, mid-to-high 40s in Q3",
+    "Medicare sets the price from 2032",
+    "The commercial chief leaves by 10 Jan 2027"
    ],
    "sources": [
     {
-     "name": "Axsome Q3 2026 results press release (via StockTitan)",
+     "name": "Axsome Q3 2026 results release",
      "date": "2026.11.02",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
     },
     {
-     "name": "Axsome 10-K FY2025 (Teva settlement, ADVANCE and ACCORD results)",
+     "name": "Q3 2026 earnings call (third-party transcript)",
+     "date": "2026.11.02",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/axsome-axsm-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Q1 2026 call: sales force, Medicare timing, peak claims (third-party transcript)",
+     "date": "2026.05.04",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/04/axsome-axsm-q1-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Axsome 10-K for 2025",
      "date": "2026.02.23",
      "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526064267/axsm-20251231.htm"
     },
     {
+     "name": "Auvelity US label (DailyMed)",
+     "date": "2026.08.17",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79"
+    },
+    {
+     "name": "Axsome 10-Q, revenue by product",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R21.htm"
+    },
+    {
+     "name": "Axsome 10-Q, accounting policies (cost of revenue)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R28.htm"
+    },
+    {
+     "name": "KFF: Medicare drug price negotiation",
+     "date": "2026.03",
+     "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+    },
+    {
+     "name": "ClinicalTrials.gov: relapse trial NCT06223880",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06223880"
+    },
+    {
      "name": "GEMINI Phase 3 publication, J Clin Psychiatry 2022 (PubMed 35649167)",
      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=35649167"
-    },
-    {
-     "name": "Axsome corporate presentation, November 2026 (quarterly sales chart, deck financial snapshot)",
-     "date": "2026.11.02",
-     "url": "https://cdn.prod.website-files.com/6ad8e2b1618b0d1a7a0d1c8a/6aebe806206869b8056eb42a_axsome-corporate-presentation-november-2026.pdf"
-    },
-    {
-     "name": "DailyMed Auvelity label (revised 8/2026)",
-     "date": "2026.08.17",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=auvelity"
     },
     {
      "name": "Stocktwits via Yahoo Finance: AXSM hits fresh 52-week low (Jefferies $4-5B peak)",
@@ -397,68 +385,89 @@
    "mechanism": "Oral NMDA receptor antagonist and sigma-1 agonist (dextromethorphan) boosted by bupropion, reducing agitation in Alzheimer's dementia.",
    "categoryArea": "Psychiatry",
    "stage": "Approved",
-   "stageDetail": "FDA approved 30 Apr 2026 (Breakthrough Therapy, Priority Review); launched June 2026; Q3 2026 was the first full quarter, with new-to-brand prescriptions in patients 65 and older up 99% quarter over quarter and 211% year over year.",
+   "stageDetail": "FDA approved 30 Apr 2026; launched in June 2026. Q3 was the first full quarter. Prescriptions in patients 65 and older rose 43% on the quarter and 101% on the year; new starts 99% and 211%.",
    "designations": "Breakthrough Therapy; Priority Review (used for the supplemental NDA)",
-   "rights": "Axsome owns worldwide rights; 3.0% Antecip royalty applies.",
+   "rights": "Axsome owns the drug worldwide; the 3.0% Antecip royalty applies.",
    "econType": "owned",
-   "netMarginPct": 47,
-   "econNote": "Same as the depression line: about 50% operating margin at scale less the 3.0% Antecip royalty = 47%. The geriatric launch uses the existing psychiatry salesforce; I assume no higher incremental margin.",
-   "peakSalesUSDm": 800,
-   "peakSalesBasis": "Patients x penetration x net price: about 7M Americans have Alzheimer's and agitation affects up to 76% (10-K); I assume about 1.5M have treated or treatable agitation, 6% penetration (about 90,000 patient-years) at about $9,000 net a year (after heavy Medicare discounts) = $0.8B (cut from $1.0B because ADVANCE-2 failed and the effect versus placebo is modest). Run-rate today is an estimated $60M (65-plus monthly prescriptions of about 14,800 versus 8,300 before launch, a rise of about 6,500 of roughly 103,000 total monthly Auvelity prescriptions); the split from depression is my estimate.",
-   "currentAnnualSalesUSDm": 60,
+   "netMarginPct": 50,
+   "econNote": "50% of net sales, as in depression: the same tablet, the same sales force of about 630 and the same royalty, taken once. The first years earn less in the model (40%, then 60% and 80% of that margin), because selling costs run ahead.",
+   "peakSalesUSDm": 590,
+   "peakSalesBasis": "$590M is the level with the same present value as the path below. Start: monthly prescriptions in patients 65 and older went from about 8,300 before launch to about 14,800 in September 2026 (call). The 6,500 added x 12 x $687 = about $54M a year. It is a high estimate for today: some of the growth is depression. The path: 200,000 prescriptions in 2027, 722,000 in 2030 and 932,000 from 2033. That is about 78,000 people on it all year, 12 times today's added volume, and 4.7% of the more than 20 million prescriptions a year that management counts for agitation. Rexulti, with much larger sellers, held 4.6% of this market in 2025, two to three years after its approval (Lundbeck, by press; the two bases may differ). Net price: $740 a prescription in 2027, about 41% off the $1,248 list, because management says Medicare discounts are lighter and more than 70% of use is Medicare; then 1% lower each year. Sales: $148M in 2027, $518M in 2030, $649M in 2033 before Medicare's price. From 2032: 80% odds x 75% of sales x 25% lower = 15% off. For comparison, Rexulti's negotiated price is 59% of list, near the net price used here, so the cut could be smaller. The model's curve: $101M in 2027, $492M in 2030. No growth from here: $98.89 ($87.79 after costs). Half: $107.13 ($96.03 after costs). At William Blair's $2.1B (press): $168.89 ($157.79 after costs).",
+   "currentAnnualSalesUSDm": 54,
    "launchYear": 2026.5,
-   "yearsToPeak": 7,
+   "yearsToPeak": 5,
    "loeYear": 2038.75,
-   "loeBasis": "Same compound and patents as depression: Teva generic entry 30 Sep 2038 or 31 Mar 2039 with pediatric exclusivity.",
+   "loeBasis": "30 Sep 2038, the same tablet and the same Teva settlement as in depression. A three-year exclusivity from the April 2026 approval is possible but would end long before. Medicare can set the price from 2032; it is in the sales path.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved 30 Apr 2026. The risk is commercial uptake, which sits in the peak sales estimate, not in approval probability.",
+   "posRationale": "Approved on 30 Apr 2026, so 100%. The risk is how many patients use it, and it is in the sales path.",
    "keyTrial": "ADVANCE-1, Phase 2/3 (NCT03226522), n=366 randomized, 5-week double-blind versus placebo and bupropion (bupropion arm stopped early for futility); ADVANCE-2, Phase 3 (NCT05557409), n=408; ACCORD-1 (NCT04797715, n=178) and ACCORD-2 (NCT04947553), randomized withdrawal in responders for up to 24 weeks.",
-   "efficacy": "ADVANCE-1: Cohen-Mansfield Agitation Inventory (CMAI) total score fell 15.4 points versus 11.5 on placebo at week 5 (p=0.010; difference 3.9 points) and beat bupropion (p<0.001). ADVANCE-2 missed its primary endpoint: CMAI fell 13.85 versus 12.77 on placebo (n=204 per arm, p=0.407 on ClinicalTrials.gov; the 10-K gives 13.8 vs 12.6). ACCORD-1: relapse hazard ratio 0.275 (p=0.014). ACCORD-2: relapse hazard ratio 0.276 (p=0.001), about 3.6 times lower risk with Auvelity.",
+   "efficacy": "Label: agitation score (CMAI) down 14.9 points on Auvelity (152 patients) against 11.6 on placebo (156) in five weeks, a difference of 3.3 (95% CI 0.8 to 5.8). The company's own analysis of the same trial, ADVANCE-1, gives 15.4 against 11.5 (p=0.010). ADVANCE-2 failed: 13.85 against 12.77 (p=0.407, registry results updated 13 Aug 2026; the company's slides of December 2024 gave p=0.380 on 13.8 against 12.6). In the two withdrawal trials fewer patients relapsed: hazard ratios 0.275 (p=0.014) and 0.276 (95% CI 0.119 to 0.641, p=0.001).",
    "safety": "Boxed warning for suicidal thoughts and behaviors (antidepressant class); warnings for seizures, hypertension, mania, angle-closure glaucoma, falls, serotonin syndrome and hyponatremia. ADVANCE-1: discontinuation due to adverse events 1.3%, same as placebo; any adverse event 20.8% vs 15.2% on placebo; dizziness and dyspepsia most common. ADVANCE-2: dizziness 5.9% vs 1.5%, serious adverse events 2 vs 0.",
-   "evidenceGaps": "One of two placebo-controlled 5-week trials failed (ADVANCE-2); the 3.9-point CMAI gain in the positive trial is modest and approval leaned on the randomized withdrawal data; Medicare persistence and abandonment data are not published.",
-   "nextCatalyst": "Q1 2027 results, about 3 May 2027 (estimated): first test of the ramp through the seasonal Q4",
-   "competition": "Rexulti (Otsuka and Lundbeck) is the only other FDA-approved drug for Alzheimer's agitation, an atypical antipsychotic with a boxed warning for increased mortality in dementia; Auvelity carries no such warning, which is the clinical argument for share gain. Antipsychotics and off-label antidepressants dominate current use.",
+   "evidenceGaps": "One of two five-week placebo trials failed and the effect in the other is modest. How many Medicare patients stay on the drug is not published. Axsome gives no sales or patients for this use.",
+   "nextCatalyst": "Early Q4 2026 sales in January and first-quarter results in early May 2027 (both estimated)",
+   "competition": "Rexulti (Otsuka and Lundbeck) is the only other approved drug; it is an antipsychotic with a boxed warning on deaths in dementia, which Auvelity does not carry. Most use is off-label antipsychotics and antidepressants. In Phase 3: Cobenfy (Bristol Myers Squibb) and masupirdine (Suven).",
    "categoryName": "Alzheimer's disease agitation",
    "categoryComparators": "Rexulti brexpiprazole (Otsuka and Lundbeck), Cobenfy xanomeline-trospium (Bristol Myers Squibb, Alzheimer's psychosis Phase 3), masupirdine (Suven Life Sciences, Phase 3), off-label risperidone and quetiapine (generic)",
    "risks": [
-    "Medicare prescription abandonment higher than commercial",
-    "Slow ramp keeps shares near the lows and pressures SG&A efficiency",
-    "Safety event in frail elderly patients (falls, hyponatremia)"
+    "Doctors see a modest effect and one failed trial",
+    "Medicare patients give up prescriptions more often than others",
+    "Medicare sets the price from 2032, and Rexulti's falls in 2028",
+    "Falls and dizziness in frail patients"
    ],
    "sources": [
     {
-     "name": "Axsome press release: FDA approval of Auvelity for Alzheimer's agitation",
+     "name": "Axsome Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call (third-party transcript)",
+     "date": "2026.11.02",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/axsome-axsm-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Axsome release: approval in Alzheimer's agitation",
      "date": "2026.04.30",
-     "url": "https://axsome.com/news/axsome-therapeutics-announces-fda-approval-of-auvelity-dextr-12901"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526197857/axsm-ex99_1.htm"
     },
     {
-     "name": "ClinicalTrials.gov ADVANCE-2 results NCT05557409",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05557409?fields=ResultsSection"
+     "name": "Auvelity US label (DailyMed)",
+     "date": "2026.08.17",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79"
     },
     {
-     "name": "ClinicalTrials.gov ADVANCE-1 results NCT03226522",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT03226522?fields=ResultsSection"
+     "name": "ClinicalTrials.gov: ADVANCE-2 NCT05557409, posted results",
+     "date": "2026.08.13",
+     "url": "https://clinicaltrials.gov/study/NCT05557409"
     },
     {
-     "name": "Axsome 10-K FY2025 (ADVANCE-2, ACCORD-1 and ACCORD-2 results)",
+     "name": "Company slides: ACCORD-2 and ADVANCE-2",
+     "date": "2024.12.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000095017024140949/axsm-ex99_2.htm"
+    },
+    {
+     "name": "MedCity News: approval, Rexulti share, William Blair estimate",
+     "date": "2026.05.01",
+     "url": "https://medcitynews.com/2026/05/axsome-alzheimers-disease-agitation-auvelity-fda-approval-axsm/"
+    },
+    {
+     "name": "Newsweek: negotiated Medicare prices for 2028",
+     "date": "2026.11",
+     "url": "https://newsweek.com/medicare-price-cuts-costly-drugs-full-list-12760984"
+    },
+    {
+     "name": "Q4 2025 call (third-party transcript)",
+     "date": "2026.02.23",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/23/axsome-axsm-q4-2025-earnings-call-transcript/"
+    },
+    {
+     "name": "Axsome 10-K for 2025",
      "date": "2026.02.23",
      "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526064267/axsm-20251231.htm"
-    },
-    {
-     "name": "Axsome Q3 2026 results press release (via StockTitan)",
-     "date": "2026.11.02",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
-    },
-    {
-     "name": "Earnings Whispers via Finviz: Axsome beats handily as Auvelity growth accelerates",
-     "date": "2026.11.02",
-     "url": "https://finviz.com/news/413326/axsome-beats-handily-as-auvelity-growth-accelerates-but-a-battered-stock-shows-investors-still-doubt-the-ramp"
     }
    ]
   },
@@ -473,30 +482,30 @@
    "mechanism": "Oral dopamine and norepinephrine reuptake inhibitor that promotes wakefulness.",
    "categoryArea": "Neurology",
    "stage": "Approved",
-   "stageDetail": "Marketed in the US since 2019 (Jazz launch; Axsome bought US rights in 2022); Q3 2026 net product sales $38.5M (up 22%), plus $1.2M royalties and an $8.5M Pharmanovia milestone; about 64,400 prescriptions, up 15% year over year and 6% quarter over quarter.",
+   "stageDetail": "On sale in the US since 2019; bought from Jazz in 2022. Q3 2026 product sales $38.5M (up 22%), royalty $1.2M and a one-time $8.5M milestone; about 64,400 US prescriptions, up 15% on the year and 6% on the quarter.",
    "designations": "None",
    "rights": "Axsome owns US rights. Pharmanovia holds Europe and certain Middle East and North Africa rights (mid-twenties percent royalty to Axsome, up to EUR 94.5M of sales milestones); SK keeps 12 Asian markets. Axsome owes Jazz a high single-digit royalty on US net sales for current indications (mid single-digit for future indications) and single-digit tiered royalties to SK and Aerial, plus up to $162.5M of revenue milestones and $1.0M of development milestones (10-Q).",
    "econType": "owned",
-   "netMarginPct": 51,
-   "econNote": "Wholly owned specialty drug (guide 60 to 70%): 62% operating margin at scale, less about 8% Jazz royalty (high single-digit), less about 3% SK and Aerial tiered royalties (single-digit, tiers not disclosed) = 51%. The $74.8M contingent consideration liability is carried as a liability, not in the margin.",
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "Run-rate of about $154M (Q3 product sales $38.5M x 4); growth is slowing (product sales up 22%, prescriptions up 15% year over year, 6% sequential), and about 12% a year from here reaches about $300M by the early 2030s. The company deck cites $0.3B to $0.5B. The draft's claim that 9% a year reaches $350M was an arithmetic error (9% a year gives about $240M by 2032). New indications sit on their own lines.",
-   "currentAnnualSalesUSDm": 154,
+   "netMarginPct": 49,
+   "econNote": "49% of sales, from 51%. Jazz's royalty 9 (a high single-digit rate; $9.4M paid in nine months fits about 9%), SK and Aerial's tiered royalty about 3 to 4 (single-digit, tiers not disclosed), making 4, selling and head office 30, research 3, and 1 for the revenue milestones Axsome may owe SK and Aerial. The $74.8M contingent consideration on the balance sheet is Jazz's royalty and is not taken again as debt.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "$250M, from $300M. Today: product sales $38.5M x 4 = $154M plus $5M of royalties from Pharmanovia, $159M; the $8.5M milestone is left out. Prescriptions grow 15% a year and sales 22%; the path slows to $180M in 2028 and $220M in 2030. At about $600 net a prescription the peak is about 34,000 people on it all year. The company's range is $300M to $500M. The cut allows for Orzeyful, on sale in narcolepsy type 1 since November 2026, and other orexin drugs behind it, coverage of only 59% of government lives, and cheap modafinil. New uses have their own lines. At $300M: $118.93 ($107.83 after costs); at $200M: $115.52 ($104.42 after costs).",
+   "currentAnnualSalesUSDm": 159,
    "launchYear": 2019.5,
-   "yearsToPeak": 12,
-   "loeYear": 2040.2,
-   "loeBasis": "Settlements with all generic filers: entry 1 Mar 2040, or 1 Sep 2040 with pediatric exclusivity (3 Jun 2026 release); Hetero and Hikma 1 Sep 2040; earlier Unichem settlement 30 Jun 2042; Orange Book patents to 2042 (10-K).",
+   "yearsToPeak": 13,
+   "loeYear": 2040.17,
+   "loeBasis": "1 Mar 2040 (2040.17), when five generic companies may enter; 1 Sep 2040 with six months for studies in children (release of 3 Jun 2026). All suits are closed. The tablets are the same in every use, so the date also ends the new uses. Medicare price talks look unlikely: its Medicare sales are small (a judgement).",
    "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 90,
+   "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved for sleepiness in narcolepsy and OSA. Launch year is the original US launch (mid 2019, Jazz; from memory, unverified) with 12 years to peak, which puts today's $154M run-rate at about half of the $300M peak. Remaining milestones are Pharmanovia sales milestones of up to EUR 94.5M less the $8.5M recognized in Q3 2026, contingent on sales thresholds.",
-   "keyTrial": "Label studies: Study 1 in narcolepsy (n=239 randomized, 12 weeks) and Study 2 in OSA (n=476, 12 weeks), placebo-controlled; SUSTAIN Phase 3 in shift work disorder (NCT06568367; n=450 per the Nov 2026 deck, 520 on ClinicalTrials.gov) reads out 2H 2027.",
+   "posRationale": "Approved, so 100%. Milestones are zero, from $90M. Pharmanovia may still pay up to EUR 94.5M in all, tied to sales outside the US, but its royalty of $1.2M a quarter implies sales there of only about $5M a quarter. Against that Axsome may owe SK and Aerial up to $162.5M on revenue. No threshold is disclosed for either, so neither ceiling is counted as money. With the old $90M: $118.19 ($107.09 after costs).",
+   "keyTrial": "Label studies: narcolepsy (239 patients, 12 weeks) and sleep apnea (476 patients, 12 weeks), both against placebo.",
    "efficacy": "Narcolepsy: Maintenance of Wakefulness Test (MWT) +7.7 minutes versus placebo at 150 mg (95% CI 4.0 to 11.3) and Epworth Sleepiness Scale -3.8 points. OSA: MWT +10.7 minutes at 150 mg (95% CI 8.1 to 13.4) and Epworth -4.5 points; all OSA doses significant after multiplicity adjustment. The 75 mg narcolepsy dose was not significant. The label gives confidence intervals, not p-values.",
    "safety": "No boxed warning. Dose-dependent blood pressure and heart rate increases (control hypertension first and monitor); anxiety, insomnia and irritability; not studied in psychosis or bipolar disorder. Most common adverse reactions in narcolepsy at 12 weeks: headache 16% (placebo 7%), nausea 7%, decreased appetite 9%, insomnia 5%, anxiety 6%.",
-   "evidenceGaps": "Real-world blood pressure effects in OSA patients; shift work disorder efficacy untested in Phase 3; ex-US partner sales not disclosed beyond royalties.",
-   "nextCatalyst": "SUSTAIN topline (shift work disorder), 2H 2027",
+   "evidenceGaps": "How sales split between narcolepsy and sleep apnea is not disclosed.",
+   "nextCatalyst": "Q4 2026 results, late February 2027 (estimated)",
    "competition": "Wakix pitolisant (Harmony), Xywav and Xyrem (Jazz), Lumryz (Alkermes, via Avadel) and generic modafinil and armodafinil compete for sleepiness; in narcolepsy type 1 the orexin agonist Orzeyful (Takeda, launched Nov 2026) is a new competitor. Sunosi differs as a dopamine and norepinephrine reuptake inhibitor with OSA as its largest use.",
    "categoryName": "Excessive daytime sleepiness: narcolepsy and OSA",
    "categoryComparators": "Wakix pitolisant (Harmony Biosciences), Xywav (Jazz), Lumryz (Alkermes), Orzeyful oveporexton (Takeda, narcolepsy type 1), modafinil and armodafinil (generic)",
@@ -507,24 +516,24 @@
    ],
    "sources": [
     {
-     "name": "Axsome Q3 2026 results press release (via StockTitan)",
+     "name": "Axsome Q3 2026 results release",
      "date": "2026.11.02",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
     },
     {
-     "name": "Axsome 10-Q Q3 2026, royalty agreements note (Jazz, SK, Aerial)",
+     "name": "Axsome 10-Q, royalty agreements note",
      "date": "2026.11.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R24.htm"
     },
     {
-     "name": "Axsome 10-Q Q3 2026, license agreements note (Pharmanovia)",
+     "name": "Axsome 10-Q, licence agreements note",
      "date": "2026.11.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R22.htm"
     },
     {
-     "name": "Axsome press release: settlement resolving all Sunosi patent litigation",
+     "name": "Axsome release: last Sunosi patent suit settled",
      "date": "2026.06.03",
-     "url": "https://axsome.com/news/axsome-therapeutics-announces-settlement-resolving-all-sunos-13036"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526254708/axsm-ex99_1.htm"
     },
     {
      "name": "DailyMed Sunosi label (revised 5/2026)",
@@ -532,9 +541,9 @@
      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab&type=display"
     },
     {
-     "name": "ClinicalTrials.gov solriamfetol study list",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Axsome&query.term=solriamfetol&pageSize=30&fields=NCTId,BriefTitle,Phase,EnrollmentInfo,OverallStatus,PrimaryCompletionDate,CompletionDate,StartDate,Condition"
+     "name": "Takeda launches Orzeyful (Managed Healthcare Executive)",
+     "date": "2026.11.17",
+     "url": "https://www.managedhealthcareexecutive.com/view/takeda-launches-orzeyful-first-orexin-agonist-narcolepsy-type-1"
     }
    ]
   },
@@ -549,19 +558,19 @@
    "mechanism": "Oral fixed-dose combination of an NSAID and a triptan with a rapid-absorption formulation.",
    "categoryArea": "Neurology",
    "stage": "Approved",
-   "stageDetail": "FDA approved Jan 2025, launched June 2025; Q3 2026 net sales $3.9M (up 88%), about 25,000 prescriptions (up 382% year over year, 7% quarter over quarter), payer coverage about 57% of lives.",
+   "stageDetail": "FDA approved 30 Jan 2025, on sale since June 2025. Q3 2026 net sales $3.9M, about 25,000 prescriptions (up 7% on the quarter), coverage 57% of lives.",
    "designations": "None",
    "rights": "Axsome owns worldwide rights; no licensor royalty found in the 10-Q royalty and license notes (unverified).",
    "econType": "owned",
-   "netMarginPct": 40,
-   "econNote": "Wholly owned primary-care-type drug in a crowded market: guide 40 to 55%, set at the bottom (40%) because net price per script is only about $156 (Q3 sales $3.9M / 25,000 scripts), discounts are heavy and the salesforce is shared.",
-   "peakSalesUSDm": 200,
-   "peakSalesBasis": "Patients x penetration x net price: about 60,000 prescriptions a month (about 7 times today's roughly 8,300) at a net $280 per prescription (gross-to-net improving from today's $156) = $0.2B. Cut from $0.3B because growth slowed to 7% sequential in Q3 from about 30% in Q2, coverage is 57% and the label showed only 2.5 points more 2-hour pain freedom than rizatriptan alone. The company deck cites $0.5B to $1B. Piper Sandler cut Symbravo estimates after Q3.",
+   "netMarginPct": 20,
+   "econNote": "20% of net sales, from 40%. The old record said the sales force is shared; it is not. About 150 people sell Symbravo alone, which costs perhaps $45M a year (an estimate). At $75M of sales: making 15, selling 58, research 7. It loses money today; that loss is in the yearly spending.",
+   "peakSalesUSDm": 75,
+   "peakSalesBasis": "$75M, from $200M: about 30,000 prescriptions a month, 3.6 times today's, at $205 net. Net revenue was $156 a prescription in Q3 2026, against $315 in Q4 2025, and discounts have risen from the mid-70s to the mid-80s percent in a year. The old record assumed $280. Growth has slowed to 7% a quarter. The company claims $500M to $1B. At the old record's sales, margin and patent date: $122.53 ($111.43 after costs); at nothing: $116.31 ($105.21 after costs).",
    "currentAnnualSalesUSDm": 16,
    "launchYear": 2025.45,
-   "yearsToPeak": 8,
-   "loeYear": 2042,
-   "loeBasis": "Patent claims extend to 2045 (10-K, deck), but Apotex filed a Paragraph IV challenge (suit 26 Sep 2025, a second suit 31 Aug 2026 on the same ANDA; a motion on the pleadings is pending); I assume 2042 as a litigation-adjusted date (assumption).",
+   "yearsToPeak": 7,
+   "loeYear": 2036.5,
+   "loeBasis": "2036.5, a midpoint of two outcomes at even odds: Apotex wins and sells from about 2028, or the patents hold to 2045. Two suits are open in New Jersey (26 Sep 2025 and 31 Aug 2026), a motion that could end part of the first was undecided on 2 Nov 2026, and there is no settlement. The old record had 2042.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
@@ -571,21 +580,26 @@
    "keyTrial": "Label Study 1 (MOMENTUM, NCT03896009): n=1,594 randomized, single-dose versus rizatriptan, meloxicam and placebo; Study 2 (NCT04163185) in mild pain, n=302.",
    "efficacy": "Study 1: pain free at 2 hours 19.9% versus 17.4% rizatriptan, 11.6% meloxicam and 6.7% placebo (p<0.01 versus placebo); most bothersome symptom free 36.9% vs 24.4% placebo. Study 2 (mild pain): pain free 32.6% vs 16.3% (p=0.002). The EMERGE trial results were not verified.",
    "safety": "Boxed warning for serious cardiovascular thrombotic events and gastrointestinal bleeding, ulceration and perforation (NSAID class); contraindicated in coronary bypass surgery, ischemic heart disease, uncontrolled hypertension and stroke history. Warnings include serotonin syndrome, medication overuse headache, hepatotoxicity and renal toxicity. Most common adverse reactions were dizziness and somnolence at 2% each versus 1% placebo.",
-   "evidenceGaps": "No head-to-head trial against Nurtec or Ubrelvy; small gain over rizatriptan alone; sequential prescription growth slowed to 7% in Q3 from about 30% in Q2.",
+   "evidenceGaps": "No trial against Nurtec or Ubrelvy. The gain over rizatriptan alone at two hours was 2.5 points on the label.",
    "nextCatalyst": "Quarterly prescription and sales prints; Q4 and FY2026 results about 23 Feb 2027 (estimated)",
    "competition": "Generic triptans and sumatriptan-naproxen are cheap and entrenched; Nurtec ODT and Zavzpret (Pfizer) and Ubrelvy (AbbVie) dominate branded share. Symbravo targets patients with inadequate response to triptans but has only 57% payer coverage.",
    "categoryName": "Acute migraine treatment",
    "categoryComparators": "Nurtec ODT (Pfizer), Zavzpret (Pfizer), Ubrelvy (AbbVie), Reyvow (Eli Lilly), Treximet sumatriptan-naproxen (Currax), generic triptans",
    "risks": [
-    "Gross-to-net stays in the high 80% range",
-    "Payer coverage stalls near 57% of lives",
-    "Apotex patent challenge succeeds"
+    "Discounts stay in the mid-80s percent",
+    "Apotex wins its patent challenge",
+    "Axsome stops promoting it"
    ],
    "sources": [
     {
-     "name": "Axsome Q3 2026 results press release (via StockTitan)",
+     "name": "Axsome Q3 2026 results release",
      "date": "2026.11.02",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call (third-party transcript)",
+     "date": "2026.11.02",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/axsome-axsm-q3-2026-earnings-call-transcript/"
     },
     {
      "name": "DailyMed Symbravo label (revised 10/2026)",
@@ -596,11 +610,6 @@
      "name": "Axsome 10-Q Q3 2026, commitments note (Apotex suits)",
      "date": "2026.11.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R17.htm"
-    },
-    {
-     "name": "Stocktwits via Yahoo Finance: Piper Sandler Symbravo estimate cut",
-     "date": "2026.11.02",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/axsm-stock-hits-fresh-52-233224070.html"
     }
    ]
   },
@@ -615,33 +624,33 @@
    "mechanism": "Selective norepinephrine reuptake inhibitor with cortical dopamine modulation that reduces cataplexy attacks.",
    "categoryArea": "Neurology",
    "stage": "Filed",
-   "stageDetail": "NDA accepted 15 Jul 2026 with PDUFA target action date of 1 May 2027; the FDA does not plan an advisory committee.",
+   "stageDetail": "Application accepted by the FDA on 15 Jul 2026; decision due 1 May 2027. No advisory committee is planned. On 2 Nov the company said the review was going as expected.",
    "designations": "Orphan Drug (narcolepsy)",
    "rights": "Axsome has worldwide rights under a Jan 2020 Pfizer license; Pfizer is eligible for up to $323M of regulatory and sales milestones (shared with esreboxetine; none paid) and tiered mid-single to low double-digit royalties (10-Q).",
    "econType": "owned",
-   "netMarginPct": 54,
-   "econNote": "Wholly owned orphan specialty drug sold by an existing sleep salesforce: 62% operating margin less an assumed 8% blended Pfizer royalty (mid-single to low double digits) = 54%.",
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "Patients x penetration x net price: about 185,000 US narcolepsy patients with up to 70% suffering cataplexy (company deck); I assume 6,500 treated patients (about 5% of cataplexy patients) at about $46,000 net a year = $0.3B. Cut from the first-pass $0.5B because Orzeyful (approved Aug 2026, launched 12 Nov 2026) targets the same narcolepsy type 1 patients; the company deck cites $0.5B to $1B.",
+   "netMarginPct": 52,
+   "econNote": "52% of net sales, from 54%: making 5, Pfizer's royalty 8 (tiered, mid single-digit to low double-digit), Pfizer's sales milestones 2, selling through the Sunosi sleep team 28, head office and research 5.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "$200M, from $300M: about 3,400 US patients at $60,000 net a year. The pool is the tracker's own: about 34,000 treated US patients with narcolepsy type 1, the kind with cataplexy (Alkermes record). One in ten takes AXS-12, mostly those who cannot take or do not do well on oxybates, Wakix or an orexin drug. The old record had 6,500 patients at $46,000. Wakix, the leader, has 9,350 patients at about $115,000 net after seven years; Lumryz about 4,100. The price is set at about half of Wakix's because two older drugs of the same kind, atomoxetine and venlafaxine, are cheap and used off-label (general knowledge, not checked), and because Orzeyful cut attacks further against placebo in its own trials. No price has been announced. The company's range is $500M to $1B. At $300M: $119.22 ($108.12 after costs); at half: $115.23 ($104.13 after costs).",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2027.6,
-   "yearsToPeak": 5,
-   "loeYear": 2039,
-   "loeBasis": "Patent claims to at least 2039 (deck); orphan exclusivity would run seven years from approval (about 2034) and reboxetine has never been US-approved, so five-year new chemical entity exclusivity also applies.",
+   "yearsToPeak": 6,
+   "loeYear": 2037,
+   "loeBasis": "2037, even odds of two dates. The patents run to at least 2039 (company site) and are untested. Without them, five years for a drug new to the US plus a stay on a generic application gives about late 2034, and seven years of orphan status about May 2034. The deck's text seems to give 2042, but its labels look swapped with Sunosi's; the site's date is used. At 2039: $117.92 ($106.82 after costs); at 2034.8: $116.28 ($105.18 after costs).",
    "remainingDevCostUSDm": 40,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 80,
    "posApprovalPct": 80,
    "posBaseRatePct": 90,
-   "posRationale": "Base rate for filed products is about 90%. I cut it to 80% because SYMPHONY's primary endpoint p-value was 0.018 in 90 patients (positive but narrow), the FDA refused to file the AXS-14 NDA in 2025 over trial adequacy, reboxetine is new to the US and the NDA slipped from the 1Q 2026 guidance to a May 2027 action date. In favor: two positive controlled trials, FDA pre-NDA minutes said the package was sufficient, and no advisory committee.",
+   "posRationale": "80%, against a base rate of 90% for a filed drug; checked and kept. For: two controlled Phase 3 trials met their main goals, the FDA said before filing that the data were sufficient, and no advisory committee is planned. Against: the trials are small (90 and 42 randomised patients), the main result was p=0.018, and the FDA refused to accept this company's last filing, for a related drug, over trial design. At 90%: $117.72 ($106.62 after costs). Approved: $118.22 ($107.12 after costs); refused: $113.24 ($102.14 after costs). Costs: about $15M to finish the review and prepare the launch, and $25M standing for a payment to Pfizer on approval. Pfizer may receive up to $323M on this drug and AXS-14; how it is split is not disclosed.",
    "keyTrial": "SYMPHONY, Phase 3 (NCT05059223), n=90, randomized 1:1, double-blind versus placebo for 5 weeks; ENCORE, Phase 3 (NCT05113745), n=68, randomized withdrawal; CONCERT Phase 2 (NCT03881852, n=21).",
-   "efficacy": "SYMPHONY: significant reduction in weekly cataplexy attacks versus placebo at week 5 (p=0.018; rate ratio 0.49 on the company slide), significant from week 1 (p=0.007). ENCORE: after withdrawal, weekly attacks rose by 10.29 on placebo versus 1.32 on AXS-12 at 3 weeks (p=0.017).",
-   "safety": "Company states AXS-12 was well tolerated with a consistent safety profile; adverse event rates were not retrieved (unverified). As a norepinephrine reuptake inhibitor, increases in heart rate and blood pressure, insomnia, dry mouth and urinary effects are class risks (class knowledge, not verified), and an antidepressant-type suicidality warning is possible.",
-   "evidenceGaps": "Small trials (n=90 and 68); no head-to-head against oxybates or pitolisant; no data alongside orexin agonist therapy; cataplexy attack counts rely on patient diaries.",
-   "nextCatalyst": "FDA decision, 1 May 2027 (fixed PDUFA date)",
-   "competition": "Orzeyful (oveporexton, Takeda) is a first-in-class orexin 2 agonist approved Aug 2026 for adults with narcolepsy type 1 (Schedule IV) and launched 12 Nov 2026; it may become first line for type 1 patients. Xywav, Xyrem, Lumryz and Wakix (pitolisant) are the established cataplexy treatments; AXS-12 offers an oral non-scheduled option for patients who fail or cannot take those.",
+   "efficacy": "SYMPHONY (90 patients, five weeks): weekly attacks down 83% against 66% on placebo (p=0.018); no attacks in 33% against 9.5% (p=0.008). ENCORE (68 patients open-label, 42 then randomised for three weeks): attacks rose by 1.32 a week on the drug against 10.29 after a switch to placebo (p=0.017).",
+   "safety": "SYMPHONY: dry mouth 6, nausea 6, constipation 4 patients; one stopped in each arm; no serious events. In the open-label part of ENCORE 17.6% stopped for side effects; nausea 5.9%, fast heartbeat 5.9%.",
+   "evidenceGaps": "Small trials; no comparison with oxybates, Wakix or Orzeyful. The gain in sleepiness was not statistically shown on the Epworth scale. Whether it will be a controlled substance was not found.",
+   "nextCatalyst": "FDA decision, 1 May 2027",
+   "competition": "Orzeyful (Takeda), on sale since November 2026 at $16,500 a month, cut weekly attacks by about two thirds or more against placebo and also treats sleepiness. Xywav, Xyrem and Lumryz (oxybates) and Wakix are established. Alkermes and Lilly have orexin drugs in late trials.",
    "categoryName": "Narcolepsy: cataplexy",
-   "categoryComparators": "Orzeyful oveporexton (Takeda), Xywav (Jazz), Xyrem (Jazz), Lumryz (Alkermes, via Avadel), Wakix pitolisant (Harmony Biosciences), alixorexton (Alkermes, Phase 2 data reported Oct 2026; later-stage status unverified)",
+   "categoryComparators": "Orzeyful oveporexton (Takeda), Xywav and Xyrem (Jazz), Lumryz (Alkermes), Wakix pitolisant (Harmony Biosciences), alixorexton (Alkermes, Phase 3), cleminorexton (Lilly, Phase 2/3)",
    "risks": [
     "Orzeyful uptake in narcolepsy type 1 limits share",
     "Complete response letter on trial size or manufacturing",
@@ -649,34 +658,44 @@
    ],
    "sources": [
     {
-     "name": "Axsome press release: FDA acceptance of NDA for AXS-12 (via StockTitan)",
+     "name": "Axsome release: FDA accepts the AXS-12 application",
      "date": "2026.07.15",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-announces-fda-acceptance-of-new-drug-application-7yny9f7oeq4k.html"
+     "url": "https://axsome.com/news/axsome-therapeutics-announces-fda-acceptance-of-new-drug-app-13191"
     },
     {
-     "name": "Axsome press release: FDA pre-NDA meeting minutes for AXS-12",
+     "name": "Axsome release: FDA minutes before filing",
      "date": "2025.12.31",
      "url": "https://axsome.com/news/axsome-therapeutics-announces-fda-pre-nda-meeting-minutes-fo-12591"
     },
     {
-     "name": "Axsome 10-K FY2025 (SYMPHONY and ENCORE results)",
-     "date": "2026.02.23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526064267/axsm-20251231.htm"
+     "name": "Axsome release: SYMPHONY (reposted)",
+     "date": "2024.03.25",
+     "url": "https://www.biospace.com/axsome-therapeutics-announces-axs-12-achieves-primary-endpoint-in-the-symphony-phase-3-trial-in-narcolepsy"
     },
     {
-     "name": "Axsome 10-Q Q3 2026, license agreements note (Pfizer)",
+     "name": "Axsome release: ENCORE",
+     "date": "2024.11.26",
+     "url": "https://axsome.com/news/axsome-therapeutics-announces-axs-12-achieves-primary-endpoi-11721"
+    },
+    {
+     "name": "Axsome patents page",
+     "date": "2026.12.26",
+     "url": "https://axsome.com/innovation/intellectual-property"
+    },
+    {
+     "name": "Axsome 10-Q, licence agreements note",
      "date": "2026.11.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R22.htm"
     },
     {
-     "name": "ClinicalTrials.gov SYMPHONY NCT05059223",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05059223"
+     "name": "Takeda launches Orzeyful (Managed Healthcare Executive)",
+     "date": "2026.11.17",
+     "url": "https://www.managedhealthcareexecutive.com/view/takeda-launches-orzeyful-first-orexin-agonist-narcolepsy-type-1"
     },
     {
-     "name": "Takeda launches Orzeyful in the US (via StockTitan)",
-     "date": "2026.11.12",
-     "url": "https://www.stocktitan.net/news/TAK/takeda-launches-orzeyfultm-oveporexton-the-first-and-only-medicine-cn48mh9cooiq.html"
+     "name": "Axsome Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
     }
    ]
   },
@@ -691,30 +710,30 @@
    "mechanism": "Dopamine and norepinephrine reuptake inhibitor with TAAR1 agonism that may reduce binge episodes and impulsive eating.",
    "categoryArea": "Psychiatry",
    "stage": "Phase 3",
-   "stageDetail": "ENGAGE (NCT06413433, 450 patients, 150 mg, 300 mg or placebo for 12 weeks) reached target enrollment; topline guided for Q1 2027 after slipping from 2H 2026 and Q4 2026; a 236-patient long-term safety study (NCT06878976) is ongoing.",
+   "stageDetail": "ENGAGE (NCT06413433): 450 patients planned, 150 mg, 300 mg or placebo for 12 weeks. Enrolment is complete and the result is due in Q1 2027. A 236-patient follow-on study (NCT06878976) has a placebo-controlled withdrawal part and runs to December 2027.",
    "designations": "None",
-   "rights": "Axsome owns US rights; the Jazz asset purchase agreement carries a mid single-digit royalty on US net sales for future indications.",
+   "rights": "Axsome owns the drug (Pharmanovia holds Europe and parts of the Middle East and North Africa; SK keeps 12 Asian markets). On new uses Axsome owes Jazz a mid single-digit royalty on US sales, and SK and Aerial a tiered single-digit royalty.",
    "econType": "owned",
    "netMarginPct": 45,
-   "econNote": "Wholly owned psychiatry drug on the existing salesforce: 50% (guide 40 to 55%) less an assumed 5% Jazz royalty for future indications (mid single-digit per the 10-Q) = 45%; SK and Aerial tiered royalties are not quantified.",
-   "peakSalesUSDm": 450,
-   "peakSalesBasis": "Patients x penetration x net price: more than 7M US adults have binge eating disorder (company deck); I assume 50,000 treated patients (under 1% of prevalence, with one approved option) at about $9,000 net a year = $0.45B. The company deck cites $0.5B to $1B.",
+   "econNote": "45% of net sales, checked: making 5, Jazz 5, SK and Aerial 4, selling 33 through the psychiatry sales force, research and head office 8.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "$250M, from $450M: about 35,000 US patients on it all year at $7,200 net, today's net price of Sunosi (about $600 a prescription). More than 7 million Americans have the disorder (10-K), but few are diagnosed. The only approved drug, lisdexamfetamine, is generic at about $1,000 a year, so insurers will ask for it first. The old record had 50,000 patients at $9,000. The company's range is $500M to $1B.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028.9,
+   "launchYear": 2029.4,
    "yearsToPeak": 6,
-   "loeYear": 2040.2,
-   "loeBasis": "Same compound as Sunosi: generic entry 1 Mar 2040, or 1 Sep 2040 with pediatric exclusivity.",
+   "loeYear": 2040.17,
+   "loeBasis": "1 Mar 2040, with Sunosi: the same tablets become generic in every use, so a use launched in 2029 has about eleven years. A new form of the drug could last longer; none has been announced.",
    "remainingDevCostUSDm": 60,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 45,
-   "posApprovalPct": 35,
-   "posBaseRatePct": 52,
-   "posRationale": "Phase 3 to approval is about 50 to 58% across areas (psychiatry Phase 1 to approval is 7%, which the draft wrongly used as the base). I use 45% for a positive ENGAGE because there is no published Phase 2 proof of concept for this design, and the only adult ADHD trial of the same drug was narrow (p=0.039); 35% for approval because a second adequate trial or the long-term study may be needed.",
-   "keyTrial": "ENGAGE, Phase 3 (NCT06413433), n=450, randomized 1:1:1, double-blind, placebo-controlled, 12 weeks, ages 18 to 55; primary endpoint change in days with binge eating episodes; primary completion 2026-12.",
-   "efficacy": "No results yet. The adult ADHD trial (FOCUS) of the same drug reached p=0.039 on the primary endpoint, which signals the effect size to expect in psychiatry.",
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 33,
+   "posBaseRatePct": 60,
+   "posRationale": "33%, against a base rate of 60%. 50% that ENGAGE wins: a stimulant works in this disorder and dasotraline, a drug of the same kind, had positive trials (the tracker's understanding; not rechecked), but Axsome has no earlier data here and the ADHD effect was small. Then 65% for approval: dasotraline was dropped in 2020 after its maker said more trials would be needed. The withdrawal study could be the second trial, but it ends in December 2027, so filing is put in mid-2028 and launch in mid-2029. Success: $120.60 ($109.50 after costs); failure: $115.57 ($104.47 after costs). Cost left, $60M: the end of ENGAGE, the follow-on study, part of a possible second trial and the filing (an estimate).",
+   "keyTrial": "ENGAGE, Phase 3 (NCT06413433), 450 planned, randomised 1:1:1, placebo-controlled, 12 weeks; main measure: change in binge eating episodes at week 12.",
+   "efficacy": "No results in this disorder yet.",
    "safety": "Based on the Sunosi label: blood pressure and heart rate increases, insomnia, anxiety and decreased appetite (9% in narcolepsy trials); weight and appetite monitoring would matter in eating disorder patients.",
    "evidenceGaps": "No controlled binge eating data published; dose response and effect size unknown.",
-   "nextCatalyst": "ENGAGE topline results, Q1 2027 (guided)",
+   "nextCatalyst": "ENGAGE result, Q1 2027 (guided)",
    "competition": "Vyvanse (lisdexamfetamine, Takeda) is the only approved binge eating drug and has gone generic; stimulants carry abuse risk. Solriamfetol would be a non-stimulant alternative, but Sunosi is schedule IV and payer coverage in psychiatric uses is untested.",
    "categoryName": "Binge eating disorder",
    "categoryComparators": "Vyvanse lisdexamfetamine (Takeda; generic available), generic topiramate and SSRIs (off label), solriamfetol (Axsome)",
@@ -725,22 +744,27 @@
    ],
    "sources": [
     {
-     "name": "Axsome corporate presentation, November 2026 (ENGAGE design)",
+     "name": "Axsome Q3 2026 results release",
      "date": "2026.11.02",
-     "url": "https://cdn.prod.website-files.com/6ad8e2b1618b0d1a7a0d1c8a/6aebe806206869b8056eb42a_axsome-corporate-presentation-november-2026.pdf"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
     },
     {
-     "name": "Axsome Q3 2026 results press release (via StockTitan)",
+     "name": "Q3 2026 earnings call (third-party transcript)",
      "date": "2026.11.02",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/axsome-axsm-q3-2026-earnings-call-transcript/"
     },
     {
-     "name": "ClinicalTrials.gov solriamfetol study list (ENGAGE, long-term study)",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Axsome&query.term=solriamfetol&pageSize=30&fields=NCTId,BriefTitle,Phase,EnrollmentInfo,OverallStatus,PrimaryCompletionDate,CompletionDate,StartDate,Condition"
+     "name": "ClinicalTrials.gov: ENGAGE NCT06413433",
+     "date": "2026.07.28",
+     "url": "https://clinicaltrials.gov/study/NCT06413433"
     },
     {
-     "name": "Axsome 10-Q Q3 2026, royalty agreements note (Jazz future-indication royalty)",
+     "name": "ClinicalTrials.gov: follow-on study NCT06878976",
+     "date": "2026.11.06",
+     "url": "https://clinicaltrials.gov/study/NCT06878976"
+    },
+    {
+     "name": "Axsome 10-Q, royalty agreements note",
      "date": "2026.11.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R24.htm"
     }
@@ -757,58 +781,68 @@
    "mechanism": "Dopamine and norepinephrine reuptake inhibitor with TAAR1 agonism that improves attention and hyperactivity.",
    "categoryArea": "Psychiatry",
    "stage": "Phase 3",
-   "stageDetail": "Adult FOCUS trial (n=516) met its primary endpoint in Mar 2025; FOCUS-2 (children) and FOCUS-3 (adolescents), 468 patients each, started June and July 2026 with topline guided for 2H 2027.",
+   "stageDetail": "One adult Phase 3 (FOCUS, 516 patients) was positive in March 2025. FOCUS-2 (ages 6 to 11) and FOCUS-3 (ages 12 to 17), 468 patients planned in each, are recruiting. The company guides to results in the second half of 2027; the registry says June 2028.",
    "designations": "None",
-   "rights": "Axsome owns US rights; the Jazz asset purchase agreement carries a mid single-digit royalty on US net sales for future indications.",
+   "rights": "Axsome owns the drug (Pharmanovia holds Europe and parts of the Middle East and North Africa; SK keeps 12 Asian markets). On new uses Axsome owes Jazz a mid single-digit royalty on US sales, and SK and Aerial a tiered single-digit royalty.",
    "econType": "owned",
    "netMarginPct": 45,
-   "econNote": "Wholly owned psychiatry drug on the existing salesforce: 50% (guide 40 to 55%) less an assumed 5% Jazz royalty for future indications (mid single-digit per the 10-Q) = 45%; SK and Aerial tiered royalties are not quantified.",
-   "peakSalesUSDm": 400,
-   "peakSalesBasis": "Patients x penetration x net price: more than 22M US ADHD patients (about 7M children); non-stimulants hold a small share (Qelbree is the benchmark); I assume 50,000 patients at about $8,000 net a year = $0.4B across adult and pediatric labels. Cut from $0.6B, which sat above the company's own $0.3B to $0.5B range on its deck.",
+   "econNote": "45% of net sales, checked: as for binge eating.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "$200M, from $400M: about 31,000 patients on it all year at $6,500 net, all ages. Otsuka's Simtriyo, a drug of the same family, was approved on 24 Jul 2026 for ages 6 and up and is on sale, a lead of three years. Qelbree, the leading branded non-stimulant, sells at about $363M a year five years after launch. The old record did not know Simtriyo was approved. The company's range is $300M to $500M.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029,
-   "yearsToPeak": 7,
-   "loeYear": 2040.2,
-   "loeBasis": "Same compound as Sunosi: generic entry 1 Mar 2040, or 1 Sep 2040 with pediatric exclusivity.",
-   "remainingDevCostUSDm": 120,
+   "launchYear": 2029.9,
+   "yearsToPeak": 6,
+   "loeYear": 2040.17,
+   "loeBasis": "1 Mar 2040, with Sunosi: the same tablets become generic in every use, so a use launched in 2029 has about eleven years. A new form of the drug could last longer; none has been announced.",
+   "remainingDevCostUSDm": 110,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 50,
-   "posApprovalPct": 38,
-   "posBaseRatePct": 52,
-   "posRationale": "Phase 3 to approval is about 50 to 58% (psychiatry Phase 1 to approval of 7% was the wrong base). One adult trial was positive but narrow (p=0.039, 3.4 points over placebo; the company slide marks the 150 mg p-values as nominal), the two pediatric trials are new designs, and an adult filing needs a second adult trial; so 50% for the pediatric readouts and 38% cumulative approval.",
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "40%, against a base rate of 60%. 50% that both children's trials win: the adult effect was 3.4 points on the 150 mg dose (p=0.039), 300 mg missed, but Simtriyo's adult effect was in the same range and it was approved for children. Then 80% for approval. The company plans one filing on the adult trial and the two children's trials, and no second adult trial; no FDA statement that this is enough for adults was found. The old record assumed a second adult trial. Success: $119.46 ($108.36 after costs); failure: $115.74 ($104.64 after costs). The line is worth about zero because late sales barely pay for the trials. Cost left, $110M: 936 children at about $85,000, a 300-patient safety study and the filing (estimates). Results in mid-2028 and a launch at the end of 2029 follow the registry, not the guidance.",
    "keyTrial": "FOCUS (NCT05972044), Phase 3, n=516, adults, 6-week double-blind; FOCUS-2 (NCT07717879, ages 6 to under 12) and FOCUS-3 (NCT07717892, ages 12 to under 18), Phase 3, n=468 each, three arms, primary endpoint ADHD Rating Scale-5.",
-   "efficacy": "FOCUS: Adult ADHD Investigator Symptom Rating Scale (AISRS) score fell 17.7 points at 150 mg versus 14.3 on placebo at week 6 (p=0.039, nominal); clinical response p=0.024 and Clinical Global Impression-Severity p=0.017 at 150 mg.",
-   "safety": "Company says the profile was consistent with Sunosi; label risks are hypertension and heart rate increase, insomnia and anxiety; pediatric growth and cardiovascular effects will be a focus.",
-   "evidenceGaps": "Effect size of about 3 points is small; no pediatric data yet; ClinicalTrials.gov lists FOCUS-2 and FOCUS-3 primary completion as 2028-06-30, later than the guided 2H 2027 topline.",
-   "nextCatalyst": "FOCUS-2 and FOCUS-3 topline, 2H 2027 (guided; registry date suggests mid-2028)",
-   "competition": "ADHD is dominated by generic stimulants (methylphenidate, amphetamine); non-stimulants are Qelbree (Supernus), generic atomoxetine and guanfacine. Solriamfetol competes for the small non-stimulant segment with an added wakefulness benefit.",
+   "efficacy": "FOCUS, six weeks: ADHD score (AISRS) down 17.7 points on 150 mg against 14.3 on placebo (p=0.039); response in 53.5% against 41.3% (p=0.024). 300 mg was not significantly better than placebo.",
+   "safety": "No serious adverse events in FOCUS. Known effects: higher blood pressure and heart rate, insomnia, anxiety. Effects on growth will be watched in children.",
+   "evidenceGaps": "Small effect, no clear gain with dose, no data in children yet.",
+   "nextCatalyst": "FOCUS-2 and FOCUS-3 results, second half of 2027 (guided; the registry says June 2028)",
+   "competition": "Generic stimulants dominate. Non-stimulants: Simtriyo (Otsuka, on sale since December 2026, Schedule III), Qelbree (Supernus), and generic atomoxetine and guanfacine.",
    "categoryName": "ADHD: non-stimulant treatments",
-   "categoryComparators": "Qelbree viloxazine (Supernus), Strattera atomoxetine (generic), Intuniv guanfacine (generic), centanafadine (Otsuka, late-stage; unverified), Concerta and Vyvanse (stimulants, generic)",
+   "categoryComparators": "Simtriyo centanafadine (Otsuka), Qelbree viloxazine (Supernus), atomoxetine and guanfacine (generic), stimulants (generic)",
    "risks": [
-    "Pediatric trials miss on a modest adult effect size",
-    "Registry date shows readout may slip to mid-2028",
-    "Non-stimulant share stays below 5%"
+    "One of the two children's trials misses",
+    "Results slip to mid-2028",
+    "Simtriyo takes the place for this kind of drug"
    ],
    "sources": [
     {
-     "name": "Axsome corporate presentation, November 2026 (FOCUS and pediatric design)",
+     "name": "Axsome release: FOCUS results",
+     "date": "2025.03.25",
+     "url": "https://axsome.com/news/axsome-therapeutics-announces-focus-phase-3-trial-of-solriam-11946"
+    },
+    {
+     "name": "Axsome release: FOCUS-2 starts",
+     "date": "2026.07.07",
+     "url": "https://axsome.com/news/axsome-therapeutics-initiates-focus-2-phase-3-trial-of-solri-13176"
+    },
+    {
+     "name": "Q3 2026 earnings call (third-party transcript)",
      "date": "2026.11.02",
-     "url": "https://cdn.prod.website-files.com/6ad8e2b1618b0d1a7a0d1c8a/6aebe806206869b8056eb42a_axsome-corporate-presentation-november-2026.pdf"
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/axsome-axsm-q3-2026-earnings-call-transcript/"
     },
     {
-     "name": "Axsome 10-K FY2025 (FOCUS results)",
-     "date": "2026.02.23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526064267/axsm-20251231.htm"
+     "name": "ClinicalTrials.gov: FOCUS-2 NCT07717879",
+     "date": "2026.12.07",
+     "url": "https://clinicaltrials.gov/study/NCT07717879"
     },
     {
-     "name": "Axsome Q3 2026 results press release (via StockTitan)",
-     "date": "2026.11.02",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+     "name": "ClinicalTrials.gov: FOCUS-3 NCT07717892",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07717892"
     },
     {
-     "name": "ClinicalTrials.gov solriamfetol study list (FOCUS, FOCUS-2, FOCUS-3)",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Axsome&query.term=solriamfetol&pageSize=30&fields=NCTId,BriefTitle,Phase,EnrollmentInfo,OverallStatus,PrimaryCompletionDate,CompletionDate,StartDate,Condition"
+     "name": "Psychiatric Times: centanafadine approved",
+     "date": "2026.07.24",
+     "url": "https://www.psychiatrictimes.com/view/fda-approves-centanafadine-for-adhd-in-children-adolescents-and-adults"
     }
    ]
   },
@@ -823,27 +857,27 @@
    "mechanism": "Oral NMDA antagonist and sigma-1 agonist combined with bupropion, a known smoking cessation drug, aiming at higher abstinence rates.",
    "categoryArea": "Psychiatry",
    "stage": "Phase 3",
-   "stageDetail": "SUMMIT (NCT07766655, 705 patients, three arms) started Aug 2026; topline guided 2H 2027; registry primary completion Dec 2027.",
+   "stageDetail": "SUMMIT (NCT07766655), 705 patients planned, AXS-05 against bupropion and placebo for about 12 weeks. First patient announced 31 Aug 2026; result guided for the second half of 2027, registry completion December 2027.",
    "designations": "None",
    "rights": "Axsome owns worldwide rights; 3.0% Antecip royalty applies.",
    "econType": "owned",
-   "netMarginPct": 45,
-   "econNote": "Wholly owned mass-market drug: 48% less the 3.0% Antecip royalty = 45%; mass-market pricing and payer pressure keep this below the Auvelity psychiatry lines.",
-   "peakSalesUSDm": 500,
-   "peakSalesBasis": "Patients x penetration x net price: more than 34M US adult smokers (company deck); 55,000 patients using it each year at about $9,000 net = $0.5B. The company deck cites $1B to $1.5B; I take a lower number because generic varenicline and bupropion set the price.",
+   "netMarginPct": 40,
+   "econNote": "40% of net sales, from 45%: making and the Antecip royalty 8, selling 42 because most quit attempts start in primary care, research and head office 10.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "$150M, from $500M: about 100,000 courses a year at $1,500 net. A 12-week course costs about $3,300 at Auvelity's pharmacy price; about half goes in discounts, and many stop early. The old record used $9,000 a patient, a full year of treatment, which does not fit a 12-week course. The pool follows the tracker's AchieveRx record: about 1.45 million Americans a year use a prescription drug to quit, so this is a 7% share. Generic varenicline costs under $1 a day.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029.5,
-   "yearsToPeak": 7,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5,
    "loeYear": 2038.75,
    "loeBasis": "Same compound and Teva settlement: generic Auvelity entry 30 Sep 2038, or 31 Mar 2039 with pediatric exclusivity.",
-   "remainingDevCostUSDm": 100,
+   "remainingDevCostUSDm": 65,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 35,
-   "posApprovalPct": 28,
-   "posBaseRatePct": 52,
-   "posRationale": "Phase 3 to approval is about 50 to 58% (psychiatry Phase 1 to approval of 7% was the wrong base). The only human data is a 58-patient Phase 2 from 2019, and SUMMIT includes a bupropion arm (bupropion already works in this indication), so a clear incremental effect is harder to show; 35% for SUMMIT and 28% for approval allowing for a possible second trial.",
-   "keyTrial": "SUMMIT (NCT07766655), Phase 3, n=705, randomized 1:1:1 to AXS-05, bupropion or placebo, ages 18 to 65, 12-week double-blind phase; primary endpoint change from baseline in smoking abstinence; Phase 2 (NCT03471767) n=58.",
-   "efficacy": "No Phase 3 results yet.",
+   "posApprovalPct": 25,
+   "posBaseRatePct": 60,
+   "posRationale": "25%, against a base rate of 60%. 35% that SUMMIT wins in a way that counts: beating placebo is likely, because bupropion already works here, but the combination must add to bupropion, and the only earlier trial had 58 smokers for three weeks and measured smoking less, not stopping. Then about 70% for approval, because a second trial may be asked for. Success: $118.79 ($107.69 after costs); failure: $116.71 ($105.61 after costs). On these inputs the trial costs more than it is likely to return. Cost left, $65M: about $45M for SUMMIT and $20M for safety work, filing and a share of a second trial (estimates).",
+   "keyTrial": "SUMMIT, Phase 3 (NCT07766655), 705 planned, randomised 1:1:1; main measure: continuous abstinence in weeks 9 to 12.",
+   "efficacy": "Earlier trial against bupropion (58 smokers, three weeks): 8.49 fewer cigarettes a day against 6.79 (p=0.0016; company release of 2019, from a search extract).",
    "safety": "Auvelity label (boxed suicidality warning, seizures, hypertension); neuropsychiatric safety would need documenting in smokers.",
    "evidenceGaps": "Phase 2 evidence is thin and old; the bupropion arm sets a high bar; no varenicline comparator.",
    "nextCatalyst": "SUMMIT topline, 2H 2027 (guided)",
@@ -857,160 +891,431 @@
    ],
    "sources": [
     {
-     "name": "Axsome corporate presentation, November 2026 (SUMMIT design)",
+     "name": "Axsome release: SUMMIT starts",
+     "date": "2026.08.31",
+     "url": "https://axsome.com/news/axsome-therapeutics-initiates-summit-phase-3-trial-of-axs-05-13246"
+    },
+    {
+     "name": "ClinicalTrials.gov: SUMMIT NCT07766655",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07766655"
+    },
+    {
+     "name": "Axsome Q3 2026 results release",
      "date": "2026.11.02",
-     "url": "https://cdn.prod.website-files.com/6ad8e2b1618b0d1a7a0d1c8a/6aebe806206869b8056eb42a_axsome-corporate-presentation-november-2026.pdf"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
     },
     {
-     "name": "Axsome Q3 2026 results press release (via StockTitan)",
+     "name": "AJMC: cytisinicline complete response",
+     "date": "2026.06",
+     "url": "https://www.ajmc.com/view/fda-issues-complete-response-letter-for-cytisinicline-nda-citing-manufacturing-deficiencies"
+    }
+   ]
+  },
+  {
+   "id": "solriamfetol-shift-work",
+   "drug": "solriamfetol",
+   "brand": "Sunosi",
+   "codes": "SUSTAIN program (solriamfetol)",
+   "indication": "Shift work disorder (excessive sleepiness)",
+   "modality": "small molecule",
+   "target": "Dopamine and norepinephrine reuptake transporters; TAAR1 agonist",
+   "mechanism": "Blocks the reuptake of dopamine and norepinephrine and promotes wakefulness.",
+   "categoryArea": "Sleep medicine",
+   "stage": "Phase 3",
+   "stageDetail": "SUSTAIN (NCT06568367), 150 mg against placebo for 12 weeks, is recruiting: 361 patients on the registry (21 Dec 2026), 450 in the November deck. Result guided for the second half of 2027.",
+   "designations": "None",
+   "rights": "Axsome owns the drug (Pharmanovia holds Europe and parts of the Middle East and North Africa; SK keeps 12 Asian markets). On new uses Axsome owes Jazz a mid single-digit royalty on US sales, and SK and Aerial a tiered single-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "48% of net sales: making 5, Jazz 5, SK and Aerial 4, selling through the Sunosi team 30, research and head office 8.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "$150M: about 21,000 patients on it all year at $7,200 net. The 10-K says about 15 million working Americans may have the disorder and that 10% to 43% of them are diagnosed; the share is about 1.4% of the 1.5 million at the low end. Generic modafinil and armodafinil, approved for the same use, cost $130 to $290 a year, so insurers will ask for them first.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2040.17,
+   "loeBasis": "1 Mar 2040, with Sunosi: the same tablets become generic in every use, so a use launched in 2029 has about eleven years. A new form of the drug could last longer; none has been announced.",
+   "remainingDevCostUSDm": 35,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 68,
+   "posBaseRatePct": 60,
+   "posRationale": "68%, above the base rate of 60%. 75% that SUSTAIN wins: drugs that keep people awake work in this disorder, and an independent trial of this drug in early-morning workers was clearly positive (sleep delayed by 12.6 against 3.2 minutes, p<0.001). Then 90%: management says the FDA agrees that one positive trial can support a filing (call transcript; not confirmed in an FDA document). Success: $118.40 ($107.30 after costs); failure: $114.73 ($103.63 after costs). Cost left, $35M: the trial and the filing (an estimate). This line is new. The rule applied: a use with its own trial meant to support approval, with patients dosed, and not in the Sunosi line.",
+   "keyTrial": "SUSTAIN, Phase 3 (NCT06568367), 361 on the registry, 12 weeks, two main measures: staying awake in a test and clinician rating.",
+   "efficacy": "No company result yet. Independent trial (NCT04788953, 84 enrolled, stopped early for lack of funding): time to fall asleep up 12.6 minutes against 3.2 on placebo (p<0.001).",
+   "safety": "As for Sunosi: higher blood pressure and heart rate, insomnia, anxiety. Schedule IV.",
+   "evidenceGaps": "The registry count and the company count differ, and no reason was found. Registry completion is December 2026, which does not fit a result in the second half of 2027.",
+   "nextCatalyst": "SUSTAIN result, second half of 2027 (guided)",
+   "competition": "Generic modafinil and armodafinil. No other company trial in this disorder was found recruiting.",
+   "categoryName": "Shift work disorder",
+   "categoryComparators": "Modafinil and armodafinil (generic)",
+   "risks": [
+    "SUSTAIN misses one of its two main measures",
+    "Insurers insist on generic modafinil first",
+    "Generics from March 2040"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov: SUSTAIN NCT06568367",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06568367"
+    },
+    {
+     "name": "ClinicalTrials.gov: independent trial NCT04788953",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT04788953"
+    },
+    {
+     "name": "Q4 2025 call (third-party transcript)",
+     "date": "2026.02.23",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/23/axsome-axsm-q4-2025-earnings-call-transcript/"
+    },
+    {
+     "name": "Axsome Q3 2026 results release",
      "date": "2026.11.02",
-     "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
     },
     {
-     "name": "ClinicalTrials.gov Axsome AXS-05 and other study list (SUMMIT)",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Axsome&query.term=AXS-05+OR+AXS-14+OR+AXS-12+OR+AXS-20+OR+AXS-17&pageSize=40&fields=NCTId,BriefTitle,Phase,EnrollmentInfo,OverallStatus,PrimaryCompletionDate,CompletionDate,StartDate,Condition"
+     "name": "Axsome 10-K for 2025",
+     "date": "2026.02.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526064267/axsm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "axs-14-fibromyalgia",
+   "drug": "esreboxetine",
+   "brand": "",
+   "codes": "AXS-14",
+   "indication": "Fibromyalgia",
+   "modality": "small molecule",
+   "target": "Norepinephrine transporter",
+   "mechanism": "Selective norepinephrine reuptake inhibitor, the more active mirror form of reboxetine, which may dampen pain signals.",
+   "categoryArea": "Neurology",
+   "stage": "Phase 3",
+   "stageDetail": "FORWARD (NCT07398417), 620 patients planned, is recruiting: 12 weeks open-label, then responders are randomised to 8 mg or placebo. Enrolment is due to finish in Q3 2027; registry completion March 2028. The FDA refused to accept a first application in 2025.",
+   "designations": "None found",
+   "rights": "Licensed from Pfizer with AXS-12: up to $323M of milestones for the two drugs together, a tiered mid single-digit to low double-digit royalty, and a right of first negotiation for Pfizer.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "42% of net sales: making 5, Pfizer's royalty 8 and milestones 3, selling 35 (many of these patients are seen in primary care), research and head office 7.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "$350M: about 47,000 US patients on it all year at $7,500 net. About 17 million Americans have fibromyalgia and more than half stop treatment within a year (release of 15 Jan 2026). Generic duloxetine and pregabalin come first. Tonmya, the first new drug in years, sold about $15M in Q3 2026, early in its launch; pharmacies pay about $10,800 a year for it.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "2040, a weighted date. One US patent is issued, to at least 2045 (company site); it is untested and gets one chance in three. Without it, new-drug protection and a stay would end about 2037.5, and that protection is not certain because AXS-12 contains the same compound in a mixed form. At 2045: $118.17 ($107.07 after costs).",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 62,
+   "posApprovalPct": 48,
+   "posBaseRatePct": 60,
+   "posRationale": "48%, against a base rate of 60%. 62% that FORWARD wins: an earlier 1,122-patient Phase 3 beat placebo on pain and function at all doses and the FDA accepts that trial, but higher doses did no better and up to 39% dropped out. Then 78% for approval: the FDA asked for a 12-week fixed-dose trial, FORWARD is a withdrawal trial, and no FDA agreement to that design was found. Success: $120.22 ($109.12 after costs); failure: $114.46 ($103.36 after costs). Launch at the start of 2030: result in the first half of 2028, filing within six months, a full review. Cost left, $80M: FORWARD, a 300-patient safety study and the filing $55M, and $25M standing for a Pfizer payment (estimates). This line is new: an unapproved drug in a trial meant to support approval.",
+   "keyTrial": "FORWARD, Phase 3 (NCT07398417), 620 planned; main measure: time to loss of response, up to 12 weeks after randomisation.",
+   "efficacy": "Earlier Phase 3 (1,122 patients; 4, 8 or 10 mg): all doses beat placebo on pain, p<0.001, p<0.001 and p=0.025 (10-K). Phase 2 (268 patients): p=0.006.",
+   "safety": "In the earlier Phase 3, 37% to 39% left the trial on the drug against 27% on placebo (search extract of the paper). Class effects: faster heartbeat, dry mouth, insomnia.",
+   "evidenceGaps": "No dose response, many dropouts, and a design the FDA has not been seen to endorse.",
+   "nextCatalyst": "Enrolment complete in Q3 2027 (guided); result about the first half of 2028",
+   "competition": "Generic duloxetine and pregabalin, Savella, and Tonmya (Tonix, on sale since late 2025).",
+   "categoryName": "Fibromyalgia",
+   "categoryComparators": "Duloxetine and pregabalin (generic), Savella milnacipran (AbbVie), Tonmya cyclobenzaprine (Tonix)",
+   "risks": [
+    "The FDA does not accept a withdrawal trial as the second trial",
+    "Dropouts",
+    "Generics first in every insurer's list"
+   ],
+   "sources": [
+    {
+     "name": "Axsome release: refusal to file",
+     "date": "2025.06.09",
+     "url": "https://axsome.com/news/axsome-therapeutics-provides-update-on-the-new-drug-applicat-12141"
     },
     {
-     "name": "AchieveRx (formerly Achieve Life Sciences) release list on StockTitan",
-     "date": "2026.11.10",
-     "url": "https://www.stocktitan.net/news/ACHV/"
+     "name": "Axsome release: FORWARD starts",
+     "date": "2026.01.15",
+     "url": "https://axsome.com/news/axsome-therapeutics-initiates-forward-phase-3-trial-of-axs-1-12646"
+    },
+    {
+     "name": "ClinicalTrials.gov: FORWARD NCT07398417",
+     "date": "2026.12.07",
+     "url": "https://clinicaltrials.gov/study/NCT07398417"
+    },
+    {
+     "name": "Axsome 10-K for 2025",
+     "date": "2026.02.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526064267/axsm-20251231.htm"
+    },
+    {
+     "name": "Axsome 10-Q, licence agreements note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R22.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call (third-party transcript)",
+     "date": "2026.11.02",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/axsome-axsm-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Cochrane review of drugs for fibromyalgia",
+     "date": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10169288/"
+    }
+   ]
+  },
+  {
+   "id": "axs-20-schizophrenia",
+   "drug": "balipodect",
+   "brand": "",
+   "codes": "AXS-20, TAK-063",
+   "indication": "Schizophrenia",
+   "modality": "small molecule",
+   "target": "PDE10A",
+   "mechanism": "Blocks PDE10A, an enzyme in the brain region that antipsychotics act on, without blocking dopamine receptors directly.",
+   "categoryArea": "Psychiatry",
+   "stage": "Phase 2",
+   "stageDetail": "One Phase 2 (NCT02477020, 164 patients, six weeks) is complete and missed its main measure. A pivotal Phase 3 is due to start in the first half of 2027, so the stage stays Phase 2.",
+   "designations": "None found",
+   "rights": "Bought from Takeda in Q1 2026 for $10.4M with costs; up to $260.0M of milestones and a mid single-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "42% of net sales: making 5, Takeda's royalty 5 and sales milestones 3, selling 37, research and head office 8.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "$600M: about 55,000 US patients on it all year at $11,000 net, 1.5% of the 3.7 million with schizophrenia and related disorders (company release). Generic antipsychotics dominate; Cobenfy, the first new kind of drug, costs pharmacies about $22,000 a year.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "2040: five years of new-drug protection from a 2032 launch plus a stay on generic applications (an estimate). No patent date was found.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 25,
+   "posRationale": "12%, against a base rate of 25% for Phase 2. The Phase 2 missed: symptom score (PANSS) down 19.54 against 14.08 on placebo, p=0.115. The company's release on the purchase does not say so. The direction was right and placebo did well, so a larger trial could win. 20% for the first Phase 3, then 60%. Success: $120.62 ($109.52 after costs); without the programme: $118.36 ($107.26 after costs). Cost left, $280M: two Phase 3 trials, a safety study and about $40M for payments to Takeda (estimates), charged by the model at 51% because later trials run only if the first works. This line is new: the drug has been given to patients and a trial meant to support approval is about to start.",
+   "keyTrial": "Phase 2 (NCT02477020), 164 patients, 20 mg against placebo, six weeks.",
+   "efficacy": "PANSS total down 19.54 points against 14.08 on placebo; difference 5.46 (95% CI 12.26 better to 1.35 worse), p=0.115: missed.",
+   "safety": "Restlessness and muscle spasms were more frequent on the drug than on placebo (search extract).",
+   "evidenceGaps": "No positive controlled trial. The Phase 3 design is not published.",
+   "nextCatalyst": "Start of the pivotal Phase 3, first half of 2027 (guided)",
+   "competition": "Generic antipsychotics, long-acting injections, Caplyta, Rexulti and Cobenfy; several drugs of Cobenfy's kind are in late trials.",
+   "categoryName": "Schizophrenia",
+   "categoryComparators": "Cobenfy xanomeline-trospium (Bristol Myers Squibb), Caplyta (Johnson & Johnson), Rexulti (Otsuka and Lundbeck), generic antipsychotics",
+   "risks": [
+    "The Phase 3 repeats the Phase 2 miss",
+    "High placebo response",
+    "Up to $260.0M of milestones"
+   ],
+   "sources": [
+    {
+     "name": "Axsome 10-Q, asset purchases note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R23.htm"
+    },
+    {
+     "name": "Axsome release: AXS-20 bought",
+     "date": "2026.04.01",
+     "url": "https://axsome.com/news/axsome-therapeutics-acquires-selective-pde10a-inhibitor-bali-12831"
+    },
+    {
+     "name": "ClinicalTrials.gov: Phase 2 NCT02477020, posted results",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT02477020"
+    },
+    {
+     "name": "Axsome Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Axsome Form 10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet)",
+   "name": "Axsome 10-Q for 30 Sep 2026 (cover, statements)",
    "date": "2026.11.02",
    "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/axsm-20260930.htm"
   },
   {
-   "name": "Axsome 10-Q, loan and security agreement note (revolver repaid Oct 2026)",
+   "name": "10-Q, loan note",
    "date": "2026.11.02",
    "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R16.htm"
   },
   {
-   "name": "Axsome 10-Q, option activity and dilutive securities tables",
+   "name": "10-Q, stock awards note",
    "date": "2026.11.02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R69.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R18.htm"
   },
   {
-   "name": "Axsome Q3 2026 results press release (via StockTitan)",
+   "name": "10-Q, warrants note",
    "date": "2026.11.02",
-   "url": "https://www.stocktitan.net/news/AXSM/axsome-therapeutics-reports-third-quarter-2026-financial-results-and-9cjpq97qtfvy.html"
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R19.htm"
   },
   {
-   "name": "Axsome corporate presentation, November 2026",
+   "name": "10-Q, fair value note (Jazz royalty)",
    "date": "2026.11.02",
-   "url": "https://cdn.prod.website-files.com/6ad8e2b1618b0d1a7a0d1c8a/6aebe806206869b8056eb42a_axsome-corporate-presentation-november-2026.pdf"
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R14.htm"
   },
   {
-   "name": "Axsome Form 10-K FY2025 (patents, Teva settlement, trial results)",
+   "name": "10-Q, segment note (costs by programme)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R27.htm"
+  },
+  {
+   "name": "Axsome Q3 2026 results release",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
+  },
+  {
+   "name": "Axsome deck, November 2026",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526442628/axsm-ex99_2.htm"
+  },
+  {
+   "name": "Axsome 10-Q, licence agreements note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R22.htm"
+  },
+  {
+   "name": "10-Q, asset purchases note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R23.htm"
+  },
+  {
+   "name": "Axsome 10-Q, royalty agreements note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R24.htm"
+  },
+  {
+   "name": "10-Q, legal note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/R17.htm"
+  },
+  {
+   "name": "Axsome 10-K for 2025",
    "date": "2026.02.23",
    "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526064267/axsm-20251231.htm"
   },
   {
-   "name": "Axsome Q2 2026 results press release",
-   "date": "2026.08.10",
-   "url": "https://axsome.com/news/axsome-therapeutics-reports-second-quarter-2026-financial-re-13231"
+   "name": "8-K: chief commercial officer leaves",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/axsm-20261210.htm"
   },
   {
-   "name": "Axsome Q4 and full-year 2025 results press release",
+   "name": "Q3 2026 earnings call (third-party transcript)",
+   "date": "2026.11.02",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/axsome-axsm-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Q1 2026 call (third-party transcript)",
+   "date": "2026.05.04",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/04/axsome-axsm-q1-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Q4 2025 call (third-party transcript)",
    "date": "2026.02.23",
-   "url": "https://axsome.com/news/axsome-therapeutics-reports-fourth-quarter-and-full-year-202-12721"
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/02/23/axsome-axsm-q4-2025-earnings-call-transcript/"
   },
   {
-   "name": "Axsome investor events page (Piper Sandler conference 1 Dec 2026; links to Nov 2026 deck)",
-   "date": "2026.11.28",
-   "url": "https://axsome.com/investors/events-and-presentations"
+   "name": "stockanalysis.com: daily closes",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/axsm/history/"
   },
   {
-   "name": "StockTitan: AXSM press release list",
-   "date": "2026.11.28",
-   "url": "https://www.stocktitan.net/news/AXSM/"
-  },
-  {
-   "name": "StockAnalysis.com: AXSM statistics",
-   "date": "2026.11.28",
-   "url": "https://stockanalysis.com/stocks/axsm/statistics/"
-  },
-  {
-   "name": "StockAnalysis.com: AXSM analyst forecast",
-   "date": "2026.11.23",
+   "name": "stockanalysis.com: analyst estimates",
+   "date": "2026.12.18",
    "url": "https://stockanalysis.com/stocks/axsm/forecast/"
   },
   {
-   "name": "Finviz: AXSM quote and headlines",
-   "date": "2026.11.28",
-   "url": "https://finviz.com/quote.ashx?t=AXSM"
-  },
-  {
-   "name": "SEC EDGAR: AXSM 8-K filing list",
-   "date": "2026.11.28",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AXSM&type=8-K&dateb=&owner=include&count=10"
+   "name": "SEC filing list",
+   "date": "2026.12.26",
+   "url": "https://data.sec.gov/submissions/CIK0001579428.json"
   }
  ],
- "researchNotes": "Model check: I rebuilt the draft read-out with a curve fitted to it (within about 10% on each line) and re-ran it with the corrected inputs. Pipeline rNPV comes to about $8.4B (Auvelity depression about $5.2B, agitation about $1.3B, Sunosi about $0.8B, Symbravo about $0.3B, AXS-12 about $0.4B, binge eating about $0.15B, ADHD about $0.09B, smoking cessation about $0.05B); plus cash $243.9M less debt $120M = about $8.55B, or about $147 per diluted share (58.3M) versus the $148.31 price. The error band is roughly plus or minus 10%, so the model value sits at the price. The draft read-out showed $159.70 and the draft text claimed about $176; both used 56.5M diluted shares and $190M of debt. The gap to the $264 analyst mean is not closed: Jefferies models $4-5B combined Auvelity peak (Yahoo Finance, 2 Nov 2026) against my $3.1B, and the company deck cites $8B+.\n\nCorrections to the draft: (1) The $70M revolver was repaid in Oct 2026, so face debt is $120M and pro forma cash $243.9M (net cash is unchanged at $123.9M). (2) Diluted shares were understated: option, RSU, performance unit and warrant tables are in the 10-Q (R63, R69) and give 58.3M. (3) ADVANCE-2 failed (p=0.407); the draft said its results were not found. (4) Sunosi royalties exist (Jazz high single-digit, SK and Aerial single-digit tiers) and cut the margin to 51%; the draft said none were found. Jazz also holds a mid single-digit royalty on future indications, applied to binge eating and ADHD. (5) The Sunosi growth arithmetic was wrong and the peak is $300M. (6) ADHD peak of $600M exceeded the company's own $300-500M range and is now $400M. (7) Symbravo peak cut to $200M (10x volume and a doubling of net price were needed for $300M) and the boxed warning added. (8) SUMMIT has a bupropion arm. (9) Base rates for Phase 3 lines were taken from Phase 1; now about 52%. (10) SG&A is about $810M a year, not $600M (that was nine months). (11) Lumryz belongs to Alkermes after the Avadel deal; cytisinicline got a complete response and plans resubmission.\n\nUnverified or estimated: (a) The Auvelity depression versus agitation split ($770M and $60M) is my estimate; Axsome does not disclose it. (b) RSUs are counted at 1.96M from the 10-Q dilutive-securities table, while the nonvested RSU roll-forward shows 1.32M; the difference is probably vested but unsettled units, and the 2.0M figure matches the deck. (c) SK and Aerial royalty tiers, and any Symbravo royalty, were not found. (d) Sunosi original launch year 2019.5 is from memory. (e) Remaining Pharmanovia milestones of about $90M are the EUR 94.5M ceiling less $8.5M, converted at about $1.00 to $1.06 per euro; earlier recognitions were not checked. (f) Symbravo EMERGE results, AXS-12 adverse event rates and the exact Symbravo approval day were not retrieved. (g) Full 10-Q MD&A and subsequent events text were not retrievable; I read the XBRL note pages instead. No going-concern language appeared in the pages I read. (h) Consensus revenue beyond 2026 ($954.3M) and 2027 ($1.46B) is paywalled on stockanalysis.com; the draft's $2.0B (2028) and $4.6B (2032) figures came from seed notes and are dropped. (i) Gross-to-net and the statement that management declined to endorse consensus come from the Earnings Whispers recap of the call, not from the press release. (j) The 52-week high of $260.19 comes from stockanalysis.com; Earnings Whispers cites a 11 Sep 2026 high of $229.62, so the $260 high was earlier.\n\nSource conflicts: stockanalysis.com shows 22 analysts and Finviz 16, with the same $264.14 mean; I use S&P Global's 22. Stocktwits via Yahoo lists TD Cowen at $135 while stockanalysis.com headlines TD Cowen at $305 (lowered from $315); I trust stockanalysis.com. ClinicalTrials.gov lists SUSTAIN primary completion 2026-12 and 520 patients while the Nov 2026 deck says 450 patients and 2H 2027 topline; I use the company. FOCUS-2 and FOCUS-3 registry completion (2028-06-30) is later than the guided 2H 2027; the catalyst date sits late in the guided window.\n\nPrograms left out: AXS-14 (esreboxetine, fibromyalgia; FORWARD Phase 3, 620 patients, enrollment completion 3Q 2027, topline about 1H 2028; the 2025 NDA was refused for filing; risked value roughly $100-200M, not included; its catalysts are listed without an asset line); AXS-20 (balipodect, schizophrenia, in-licensed from Takeda in 2026 for $10.4M with up to $260M of milestones, Phase 3 start 1H 2027); AXS-17 (epilepsy, Phase 1b start 1H 2027); DeuteRx deuterated bupropion; solriamfetol in major depression with sleepiness (CLARITY, enrollment completion 1H 2027) and shift work disorder (SUSTAIN, folded into Sunosi catalysts). Dropped lines to stay at 8: none. Corporate: no events are guided for December 2026 beyond the Piper Sandler conference on 1 Dec. Short interest is 7.4% of shares (stockanalysis.com); 52-week range $123.00 to $260.19.",
+ "researchNotes": "Full review on 26 Dec 2026 of a record first written in November 2026, from three fact files gathered that day (finances; products on sale; drugs in trials) and a separate check of the main figures at the source. A second model reviewed it the same day (see the last paragraph). SEC pages were read through a tool that returns extracts; the 10-Q's management discussion and risk factors could not be opened. Statements from earnings calls rest on third-party transcripts.\n\nWhat the market pays: 58.197M diluted shares x $143.33 = $8,341M, plus $120.0M of debt less $243.9M of cash = $8,218M. The model has $4,448M for Auvelity in depression, $1,207M in Alzheimer's agitation, $645M for Sunosi, $53M for Symbravo, $193M for AXS-12, $114M for shift work disorder, $92M for AXS-14, $44M for binge eating, -$8M for ADHD, -$24M for smoking and -$66M for AXS-20: $6,698M, less $646M of costs outside the lines.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): Auvelity $97.17 a share, Sunosi $11.08, Symbravo $0.92, the seven others $5.93, net cash $2.13. Model value $117.23 (-18.2% against the price); after costs $106.13 (-26.0%); stress test $84.61 (-41.0%); stress test after costs $71.67 (-50.0%). The old record gave $144.90 and $103.82 under the stress test, and had no costs test.\n\nFrom the old value to the new, one change at a time: old record $144.90; Antecip royalty taken once and Auvelity share kept 47% to 50% $151.96; Auvelity in depression, sales path $135.04; Auvelity in agitation, sales path $131.19; Sunosi $127.67; Symbravo $122.72; AXS-12 $118.86; binge eating, ADHD and smoking $114.62; three new lines $117.02; share count $117.23.\n\nThe first costs test. Selling and office costs were $203.1M in the third quarter, 78% of revenue. The lines assume about 35% for Auvelity. The company grows into that only as sales grow: on this path the gap closes in 2030. Until then $446M a year, falling to nothing, is charged as $192M a year to the end of 2030: present value $646M, $11.10 a share. $117.23 less $11.10 is $106.13.\n\nSensitivities, model value and value after costs, with the yearly spending held. Auvelity, the lead drug, both uses: sales halved $73.76 ($62.66 after costs); it is on sale, so a later launch and base-rate odds do not apply. Depression alone halved $83.85 ($72.75 after costs). The model value equals the price at $3,173M a year for the two uses, the value after costs at $3,484M. Net price held flat, not falling 1% a year: $122.22 ($111.12 after costs). AXS-12, the lead unapproved drug: sales halved $115.23 ($104.13 after costs); a year later $116.51 ($105.41 after costs); at the 90% base rate $117.72 ($106.62 after costs). Every approval certain: $132.95 ($121.85 after costs). Without the three new lines: $114.82 ($103.72 after costs). Discount rate 9%, the rate for a profitable company: $127.98 ($116.58 after costs); 12%: $107.74 ($96.92 after costs). Yearly spending 20% higher $103.91 after costs, 20% lower $108.35. No raise is modelled; $200M at half the share price $104.55 after costs.\n\nProfile: commercial_stage (10.5%). The rule gives 9% to a company with an operating profit before one-off items on its 2026 figures. Nine months of 2026 show an operating loss of $124.1M, and still a loss of more than $100M without the $10.4M paid for AXS-20 and the milestone income. If 2027 shows a full-year profit, the 9% figures above apply.\n\nHow nothing is counted twice. The two Auvelity lines add up to reported sales. Sunosi's new uses are on their own lines and end with Sunosi's generics. Jazz's royalty is in the margin, not also in debt. Antecip's royalty is in cost of sales, once. A Pfizer payment on approval is in the cost of AXS-12 and of AXS-14; later sales milestones are in their margins. Trials in the lines are taken out of the yearly spending. Pharmanovia's and SK and Aerial's milestones are both left out as ceilings with no disclosed threshold, apart from one point of Sunosi's margin.\n\nText only, no value. CLARITY, solriamfetol in depression with sleepiness (508 planned, completion December 2028): the first trial in depression failed (PARADIGM, 346 patients, April 2025), and no statement that one trial could support a filing was found; its cost is in the yearly spending. At 20% odds and $250M of peak sales it would give $117.19 ($106.09 after costs). AXS-17 in epilepsy (Phase 1b in the first half of 2027) and a modified form of bupropion are early.\n\nAgainst the rest of the tracker. The narcolepsy pool for AXS-12 is the Alkermes record's 34,000 treated type 1 patients; Harmony's record counts about 31,000 patients on Xywav, Lumryz or Wakix. Axsome's own 185,000 is everyone with narcolepsy, diagnosed or not. The AchieveRx record had noted that $9,000 a patient in smoking did not fit generic prices; it is now $1,500 a course. The Jazz record takes Sunosi's old figures (peak $300M). The Neurocrine, Apnimed and Alto records quote the old 47% margin for Auvelity, now 50% because a royalty had been taken twice. The first-pass row has one Auvelity line at $3,500M with 55% kept, debt of $224M (leases included) and basic shares; this review has $2,440M, 50% and $120M. The tracker's owner has no separate valuation of the company.\n\nCorrections to the old record. The Antecip royalty was deducted twice. Medicare's price was missing. The $90M of milestones from Pharmanovia was a ceiling. Symbravo has its own sales force. The company plans no second adult ADHD trial, and Simtriyo was already approved. The follow-on study in binge eating is a controlled trial, not only a safety study. Smoking was priced as a year of treatment. AXS-14, shift work disorder and AXS-20 had no value. The p=0.407 for ADVANCE-2 was right: it is the registry's figure.\n\nNot found or not confirmed at a primary source: sales by use; Medicare's share of depression sales (20% is an estimate); the exact royalty rates and milestone triggers of Jazz, SK and Aerial, Pfizer and Takeda; whether Auvelity will be chosen for Medicare price talks; the effect of the proposed Medicare rebate model; FDA agreement on one trial in shift work disorder, on FORWARD's design and on adults with ADHD; the reason for SUSTAIN's lower patient count; patents on AXS-20; the Jefferies and William Blair estimates (press); the analysts' average for 2027 ($1.46B, November reading), which is above the model's $1,173M and above the $1,105M of Auvelity in the prescription path plus the other products. A web search for further published peak estimates could not be run on the day.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the company's releases saved with the fact files, the engine and the cost calculator). No input changed, so the values per share are the draft's: model $117.23, after costs $106.13, stress test $84.61, stress test after costs $71.67, against $143.33. What the check corrected is the evidence written beside Auvelity's sales path, which carries the record. The draft said the brand had added 43,000 prescriptions in the second quarter and 36,000 in the third, that the path kept 36,000 more each quarter through 2027 with the yearly gain shrinking after it, and that net sales per prescription had been flat for four quarters. The company's releases say otherwise. The count changed between the first and second quarters: 223,000 prescriptions for Q1, then 266,000 \"total prescriptions\" for Q2, which the company called a rise of 12%; that puts Q1 at about 238,000 on the later count. Like for like the gains were about 28,500 and 36,000, and net sales per prescription were about $645 in Q1, $678 in Q2 and $687 in Q3 ($672 over nine months), so the third quarter is the best of the year and not a level. The path itself is kept. Its 1.61 million prescriptions in 2027 are 36,000 more in each quarter but the first, and 41% more than 2026, against rises on the year of 35%, 34% and 40% in the first three quarters of 2026; it then keeps about 34,000 more a quarter through 2028 and slows from 2029. That is a full reading of the trend, not a cautious one, which a full year of the agitation use can support. The $680 a prescription in 2027 is kept too: it is 1% above the nine-month figure, and the figure for Q3 was 9% above a year before. With the nine-month price the values are $116.14 ($105.04 after costs); with 36,000 more in every quarter of 2027, $120.47 ($109.37 after costs); with the slowing a year sooner, $112.18 ($101.08 after costs). The analysts' average for 2027 remains well above the model's first year. Two smaller corrections: product sales rose 16% between the second and third quarters (the draft's 19% included the one-time milestone), and the revolver is described as undrawn after the October repayment. Kept after checking: cash of $243.859M, debt of $120.0M and 58.197M shares, on the larger of the filing's two counts of stock units; the 50% of Auvelity sales kept, with Antecip's royalty once and 35% for selling and head office, as in the tracker's Madrigal record; Medicare's price from 2032, since a pill must be seven years from approval when the list is published and the price applies two years later; the agitation line as approved on 30 Apr 2026 and built from the launch; the yearly spending and no raise (the note in the spending block sets the model's profit beside the accounts); AXS-12 at 80%; the odds, sales and dates of the uses in trials; and the three new lines. Each of the three meets the rule for a line: SUSTAIN and FORWARD are recruiting trials meant to support approval, AXS-20 stays Phase 2 until its pivotal trial starts, and each pool and price has a source (the 10-K and Sunosi's own net price; the company's release and Tonmya's pharmacy price; the company's release and Cobenfy's pharmacy price), with the share of patients an estimate. Not confirmed from a primary source: what was said on earnings calls (monthly prescriptions by age, discounts, the FDA's agreement that one shift-work trial can support a filing, the finance chief's 2031 for Medicare), which rests on third-party transcripts; the 10-Q's management discussion; Rexulti's negotiated price and the analysts' estimates (press and a data site); the closing prices quoted for October and November (a data site; the tracker's own price file confirms $150.33 on 15 Dec and $135.61 on 16 Dec); and why the filing gives two counts of stock units.",
  "valueCase": {
-  "whyCheap": "The stock fell from a 52-week high of $260.19 to about $148 because the Auvelity Alzheimer's agitation launch (June 2026) is slower than the Street expected and management declined on 2 Nov to endorse Q4 or 2027 consensus, even though Q3 revenue beat by 5%. Shares fell as much as 19.6% intraday on the print. The balance sheet is not the reason: the company holds net cash and has no going-concern language in the pages I read.",
+  "whyCheap": "It is not cheap on this model. At $143.33 the market pays $8,218M for the business once debt is added and cash taken off. The model has Auvelity at $5,655M, Sunosi and Symbravo at $698M and the seven uses in trials or under review at $345M, less $646M of costs outside the lines. That leaves $2,165M unexplained. The shares are 45% below their high. They closed 7.1% lower on 23 Oct, 5.8% lower at $136.01 on 2 Nov, the day of the third-quarter results, and as low as $129.36 on 20 Nov. On 16 Dec 2026, the day after the filing on the commercial chief's departure, they fell 9.8% to $135.61; they have since regained part of it.",
   "marketFears": [
-   "Alzheimer's agitation reaches well under $0.8B because Medicare patients abandon prescriptions at a higher rate and one of two controlled trials failed",
-   "Gross-to-net discounts rise slightly in Q4 and stay high in 2027, so net revenue lags prescription growth of 14% a quarter",
-   "Prescription data quality is falling (IQVIA capture about 90%), hiding the true trend",
-   "Orzeyful, launched 12 Nov 2026, shrinks the AXS-12 opportunity and sleep franchise growth slows (Sunosi prescriptions up 6% sequentially, Symbravo up 7%)"
+   "The agitation launch stays small.",
+   "Discounts rise again in early 2027 and sales growth lags prescriptions.",
+   "The commercial chief leaves in the first year of the launch.",
+   "Medicare sets the price from 2032, or a rebate rule comes sooner.",
+   "Selling costs keep rising with each new use."
   ],
   "closesGap": [
    {
-    "event": "Preliminary Q4 and FY2026 net product revenue",
+    "event": "Early Q4 2026 sales (date estimated)",
     "date": "2027-01-12"
    },
    {
-    "event": "ENGAGE Phase 3 binge eating readout (Q1 2027)",
+    "event": "Binge eating Phase 3 result (Q1 2027)",
     "date": "2027-02-14"
    },
    {
-    "event": "Q4 and FY2026 results with 2027 commentary",
+    "event": "2026 results with comments on 2027 (date estimated)",
     "date": "2027-02-23"
    },
    {
-    "event": "FDA decision on AXS-12 (PDUFA)",
+    "event": "FDA decision on AXS-12",
     "date": "2027-05-01"
    },
    {
-    "event": "Q1 2027 results: Alzheimer's agitation ramp",
-    "date": "2027-05-03"
-   },
-   {
-    "event": "Q2 2027 results: positive operating income test",
-    "date": "2027-08-09"
-   },
-   {
-    "event": "SUMMIT and FOCUS-2/3 Phase 3 readouts (2H 2027)",
+    "event": "Shift work, ADHD and smoking results (second half of 2027)",
     "date": "2027-11-15"
    }
   ],
   "trapRisks": [
-   "Auvelity combined peak lands at $2B instead of $3.1B, cutting model value by about 25% to below the price",
-   "Gross-to-net erodes to 55% or more as payers push back on the geriatric launch",
-   "SG&A keeps rising for Alzheimer's agitation and new launches (already about $810M a year), delaying cash flow positivity",
-   "Cash goes to new programs (AXS-17, AXS-20 with up to $260M of milestones, DeuteRx deal milestones) instead of reaching shareholders"
+   "Auvelity reaches half the modelled sales: $73.76 ($62.66 after costs).",
+   "Agitation stops growing: $98.89 ($87.79 after costs).",
+   "Auvelity keeps 45% of sales, not 50%: $107.51 ($96.41 after costs).",
+   "Costs grow 9% a year, not 3%: $101.74 after costs.",
+   "Money goes into more early drugs: the four bought or licensed carry up to $1.27B of milestones in all, Pfizer's included."
   ],
-  "financing": "Pro forma cash of $243.9M (after the October revolver repayment) against operating cash burn of about $21M a quarter (nine months: $63.1M; Q3 net cash fell $6M) is about 12 quarters, with the $90M revolver undrawn and a $90M Term Loan B tranche available to 31 May 2027. Debt is $120M (SOFR + 4.75%, maturity May 2030, $30M minimum liquidity covenant). The at-the-market program raised $19.8M in nine months and an automatic shelf from Nov 2025 is unused; a $200M raise at $148 would add about 1.35M shares (2.6%), but no raise is needed on current plans.",
+  "financing": "No need for new shares on the schedule. Cash after the October repayment is $243.9M against a $120.0M loan due in May 2030; $90.0M can still be borrowed to 31 May 2027 and the $90.0M revolver was undrawn after the October repayment. Operations used $9.5M in the third quarter. An open-ended share-sale registration is in place and was not used in Q3. $200M sold at half the share price would give $104.55 after costs.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "After correcting debt, share count, Sunosi royalties and the peaks for Symbravo and ADHD, my inputs put model value at about $147 per diluted share, level with the $148.31 price. The distance to the $264 analyst mean comes from Street Auvelity peaks of $4-5B versus my $3.1B, not from a mispricing I can show on the evidence."
+  "verdictReason": "The model gives $117.23 a share against $143.33 (-18.2%), $106.13 after costs (-26.0%), $84.61 under the stress test (-41.0%) and $71.67 with both (-50.0%). The price is above all four. It needs combined Auvelity sales of about $3,173M a year before costs and $3,484M after them, against $2,440M here. That is below the $4B to $5B of the more hopeful analysts, so the price sits inside the range of published views; but it asks for more than today's pace of new prescriptions shows."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",
   "anchorAsset": "Auvelity (dextromethorphan-bupropion)",
-  "reason": "Auvelity is approved in depression (about $770M sales now, 53% growth) and Alzheimer's agitation (approved Apr 2026), wholly owned with about 47% pre-tax margin kept and exclusivity to about 2038. The weakness is concentration: it is effectively one product, with the agitation launch running slower than expected, one of two controlled agitation trials (ADVANCE-2) missed, and the other legs (Sunosi $154M, Symbravo $16M, reboxetine and solriamfetol expansions) are smaller or less proven.",
-  "exclusivityThrough": "2038",
+  "reason": "Auvelity is approved in depression and Alzheimer's agitation, sells at $830M a year and grew 53% in the year to Q3 2026, and a settlement keeps generics out until 30 Sep 2038. It is 84% of the model's drug value, so this is close to a one-drug company. Sunosi is protected to March 2040 but small.",
+  "exclusivityThrough": "September 2038 (Auvelity); March 2040 (Sunosi)",
   "threats": [
-   "Slow Alzheimer's agitation uptake and high Medicare abandonment keep the $0.8B peak from arriving, leaving growth reliant on a single drug",
-   "Crowded depression and agitation markets (generic SSRIs, SNRIs and bupropion; Spravato, Rexulti, Caplyta) plus gross-to-net and payer pressure erode net price",
-   "Pipeline expansions rest on thin evidence (narrow solriamfetol ADHD p=0.039, 58-patient smoking Phase 2, reboxetine filing with a narrow p=0.018 and past FDA refusal) and new competitors like Orzeyful in narcolepsy"
+   "A Medicare price from 2032",
+   "Slow use in Alzheimer's agitation, where one of two placebo trials failed",
+   "Cheap generic rivals in every market it sells in"
   ],
   "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 192,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator on the third quarter of 2026 at a yearly rate. Costs $1,099.9M: cost of revenue $17.8M, research $50.6M and selling and office costs $203.1M, x 4 = $1,086.1M, plus $13.8M for Jazz's royalty on Sunosi, which the accounts book as a payment of a liability and not as a cost. Stock pay of $105.4M is counted; amortisation of $6.4M and the gain on the contingent payment are left out. Revenue $1,004.7M, without the one-time $8.5M milestone. Operating result -$95.2M. At today's sales the lines credit $479M of profit before tax, because their margins assume selling costs of about 35% of sales while the company spends 78%. They charge $128M of development in the next twelve months. So $446M a year is not charged today. As sales grow along the model's path the gap closes: 2026 $439M, 2027 $372M, 2028 $203M, 2029 $33M, 2030 -$95M, 2031 -$197M with costs flat (present value $592M; it closes in 2030); 2026 $439M, 2027 $387M, 2028 $246M, 2029 $104M, 2030 $5M, 2031 -$69M with costs growing 3% a year ($702M; it closes at the end of 2030). The midpoint, $647M, equals $192M a year, $11.12 a share. It pays for selling ahead of sales, head office, Symbravo's losses and research on what has no line (CLARITY, AXS-17, the other bupropion project). The trials of AXS-20 have not started, so their cost is in that line only and is kept out of this sum; so are the sums standing for payments to Pfizer. The 3% case is mild: selling and office costs rose 35% in the year to the third quarter, though they fell slightly from the second. With 9% growth in place of 3%: $101.74 after costs. Without stock pay: $110.53. 20% higher $103.91, 20% lower $108.35. Before tax, as the rule has it.",
+  "untilYear": 2031,
+  "untilBasis": "The end of 2030, when the gap closes in the later of the two cases. It is inside the rule's five-year limit. The close depends on Auvelity's sales path. The same yearly charge to 2031.9: $104.24 after costs.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash schedule from $243.9M: the lines' sales less cost of sales and royalties, less today's other costs without stock pay (about $909M a year, today's trials included), $50M a year for AXS-20 from 2027, $7M of interest and the $120M loan repaid in 2030. Working capital and tax are left out. Year-end cash with costs flat: 2026 $245M, 2027 $354M, 2028 $847M, 2029 $1,821M, 2030 $3,115M, 2031 $4,771M. With costs growing 3%: 2026 $247M, 2027 $340M, 2028 $789M, 2029 $1,690M, 2030 $2,883M, 2031 $4,406M. Growing 9%: 2026 $252M, 2027 $313M, 2028 $672M, 2029 $1,417M, 2030 $2,381M, 2031 $3,595M. This agrees with the company's statement that its cash lasts until it funds itself. The schedule is tight only in the first year, when $180M of undrawn borrowing stands behind it.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record at 10.5%: revenue 1,004.7; costs 1,099.9; stock pay 105.4; share booked 1 on every line; cost of sales with royalties: Auvelity 6.5%, Sunosi 16.5%, Symbravo 30%, AXS-12 13% (they add to $85M a year against $71.2M of reported cost of revenue plus $13.8M for Jazz). Development inside the calculator: AXS-12 15 of 40, AXS-14 55 of 80, AXS-20 left out. Inputs in cost.json.",
+  "_checkNote": "Checked on 26 Dec 2026 by a second model and kept: $192M a year to 2031, no raise. The calculator was run again on the built record and gave the same figures: a gap of $446M today, present values of $592M with costs flat and $702M with 3% growth, midpoint $647M. Its inputs match the 10-Q figures that the independent checker confirmed at the source. Costs: (17.804 + 50.617 + 203.111) x 4 = $1,086.1M, plus $13.8M for Jazz's royalty (9% of US Sunosi sales of $153.8M a year), which the accounts book as the payment of a liability and the Sunosi margin takes off. Revenue: (259.691 - 8.514) x 4 = $1,004.7M, equal to the lines' starting sales (776 + 54 + 159 + 16). Where the gap comes from, at today's sales: the margins carry about $347M of selling and office costs (35% of Auvelity's $830M, 30% of Sunosi's $159M, 58% of Symbravo's $16M) against $812M reported, $465M less. They carry $200M of research (8%, 3% and 7% of sales, plus $128M of trials in the next twelve months) against $202M reported, and $89M of cost of sales and royalties against $85M; the lower margin the model gives a launch year takes off $17M more. That makes $446M: nearly all of it is selling ahead of sales, and nothing is counted twice or left out. Beside the accounts: the lines credit $479M and charge $128M of trials; after the level charge the model shows $158M of profit at today's sales, where the company reports a loss of $95M on the same footing. The $253M between them is timing, not an omission: the gap is $446M today and nothing from 2030, and the level charge has the same present value. The gap closes only if costs hold. At the model's 2030 sales the margins of the four lines on sale carry $879M of selling and office costs, and AXS-12 would carry $27M more if it is approved; today's $812M growing 3% a year would be about $910M. Selling and office costs rose 35% in the year to the third quarter and were flat from the second; with 9% growth the value after costs is $101.74. Left as the rule has it: stock pay of $105.4M is in the costs; amortisation of the Sunosi rights and the fair-value gain on Jazz's royalty are out; the trials of AXS-20, not yet started, and the sums standing for payments to Pfizer are out of the calculator; the charge is before tax. The calculator follows the model's own sales curve, which runs below the prescription path in 2027 and 2028 and above it in 2030 and 2031; on the path the present value would be somewhat lower (about $1 a share, a rough estimate), so the charge is not understated. The cash schedule was rebuilt and agrees: cash rises in every year, which fits the company's statement that its cash lasts until it funds itself, so no raise."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "axs-12-cataplexy",
+  "drug": "AXS-12 (reboxetine)",
+  "indication": "Cataplexy in narcolepsy",
+  "evidence": "SYMPHONY, 90 patients against placebo for five weeks: weekly attacks down 83% against 66% (p=0.018), no attacks in 33% against 9.5%. ENCORE, a withdrawal trial in 42 randomised patients, agreed (p=0.017).",
+  "vsStandard": "No direct comparison. Orzeyful cut weekly attacks to about a third of the placebo rate or less in its own trials and treats sleepiness too. AXS-12 is older and simpler, and is not an orexin drug or an oxybate.",
+  "mechanism": "Raises norepinephrine, as older antidepressants used off-label for cataplexy do. The drug has long been sold in Europe for depression (general knowledge).",
+  "path": "FDA decision on 1 May 2027; no advisory committee planned.",
+  "risk": "Less whether it works than how many patients need it now that orexin drugs have arrived.",
+  "provesIt": {
+   "event": "FDA decision on AXS-12",
+   "date": "2027-05-01"
+  }
  }
 }

@@ -5,48 +5,51 @@
  "hq": "Cambridge, Massachusetts",
  "website": "https://cullinantherapeutics.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. The SEC filing list (checked 2026-12-07) shows the Q3 10-Q and results 8-K (2026-11-10), 8-Ks of 2026-11-04 and 2026-11-09 and ownership schedules; the news feed runs to 13 Nov 2026 with nothing later. Zipalertinib is partnered with Taiho (US profit share), not sold.",
+ "statusNote": "Independent. The SEC filing list, read on 26 Dec 2026, shows no merger, tender offer, share sale or listing notice since the 10-Q of 10 Nov 2026. Zipalertinib is sold and owned by Taiho; Cullinan has half of US profit.",
  "profile": "clinical_stage",
- "oneLiner": "Cullinan co-develops zipalertinib with Taiho for EGFR exon 20 insertion lung cancer (two NDAs filed) and is building wholly owned T cell engagers for autoimmune disease (CLN-978, velinotamig) and acute myeloid leukemia (CLN-049).",
- "whyOnList": "Zipalertinib faces an FDA action date on 27 Feb 2027 (previously treated) and a first-line decision that could follow in mid-2027, releasing Taiho milestones of $30M and up to $100M. December 2026 brings CLN-978 autoimmune data and CLN-049 data at ASH. The stock is not cheap on the model, which values it at $7.65 per diluted share against $10.07.",
+ "oneLiner": "Cullinan shares US profit with Taiho on zipalertinib, a lung cancer pill with two FDA applications in, and owns or licenses three T-cell engagers for autoimmune disease (CLN-978, velinotamig) and acute myeloid leukemia (CLN-049).",
+ "whyOnList": "At $7.58 (24 Dec 2026 close) the diluted market value is $523M, of which $311.5M is cash, so the market pays about $212M for the drugs. The model gives them $49.8M, or $5.24 a share in all (-31%). Costs the drug lines leave out have a present value of $441M; after them and a raise of $580M the value is $2.79 (-63%). The FDA decides on zipalertinib in previously treated lung cancer by 27 Feb 2027, worth $30M from Taiho; the larger first-line decision, worth up to $100M, has no date yet.",
  "therapeuticAreas": [
   "Oncology",
   "Lung cancer",
   "Autoimmune disease"
  ],
  "market": {
-  "price": 10.07,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 653.8,
+  "price": 7.58,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 492.1,
   "sharesBasicM": 64.921,
-  "sharesDilutedM": 69.4,
-  "sharesNote": "Basic = 64,920,924 common shares (10-Q cover, as of 4 Nov 2026); price x basic shares = 10.07 x 64.921 = $653.8M. Convertible preferred: 161,094 shares at 30 Sep 2026 (10-Q balance sheet; 555,935 at 31 Dec 2025, converted to common during 2026), each convertible into 10 common shares (holder cap 9.99% to 19.99%) = 1.611M common-equivalent shares, counted as shares. Pre-funded warrants: none outstanding (315,748 exercised in 2025; none in the 10-Q equity statements or share count). Options: 13.81M at $15.13 at 31 Dec 2025 with aggregate intrinsic value $10.27M (10-K note), about 17.3M at $14.51 at 18 Feb 2026 (10-K risk factor; the 2026 grants of about 3.5M are priced near $12 and are out of the money). The 10-Q has no table by strike, so the in-the-money count is an estimate: about 3.0M options at an average strike near $6 (consistent with the $10.27M intrinsic value at a year-end price of about $9.4) give 3.0 x (1 - 6/10.07) = 1.2M net shares at $10.07. RSUs: 1.645M unvested at 31 Dec 2025, about 2.0M at Feb 2026; 1.7M added in full. Diluted = 64.921 + 1.611 + 1.2 + 1.7 = 69.4M. No financing since quarter end; the $200M TD Cowen ATM (April 2026) had no sales through 30 Sep 2026. Cash: cash $88.26M + short-term investments $201.31M + long-term investments $21.90M = $311.5M (10-Q balance sheet); the company's $313.8M also includes $2.3M of interest receivable.",
-  "cashUSDm": 311.5,
+  "sharesDilutedM": 69,
+  "sharesNote": "Basic 64,920,924 common shares on 4 Nov 2026 (10-Q cover). Diluted 69M: plus 1.611M for 161,094 preferred shares, each convertible into 10 common; about 2.0M unvested stock units (18 Feb 2026, 10-K, the latest count found); and about 0.5M net shares for options by the treasury-stock method, my estimate. About 17.3M options average $14.51, most far above the price, and no table of exercise prices was found. All options together were $10.3M in the money at 31 Dec 2025, when the shares closed at $10.35; about $3M of that was on 2.7M options granted in 2025 at an average of $9.18, now above the price, and stepping the rest down to $7.58 leaves about $3M to $4M. No warrants. One million more shares would give $5.16 a share. Some of the 2.0M units have vested since February and are already in the basic count (employee plans added 0.7M common shares in the nine months to 30 Sep 2026), so the diluted count may be up to 0.5M high; with 0.5M fewer shares the model value would be $5.27.",
+  "cashUSDm": 311.476,
   "cashDate": "2026-09-30",
+  "cashNote": "Cash $88.260M, short-term investments $201.313M and long-term investments $21.903M at 30 Sep 2026 (10-Q). The company's own figure, $313.8M, adds interest receivable. No share sale since was found; use of the $200.0M at-the-market programme after September would first show in the 10-K. Cash used since September is not deducted, as in every record.",
   "debtUSDm": 0,
-  "debtNote": "No debt (10-Q balance sheet); only operating lease liabilities of $2.0M, not counted.",
+  "debtNote": "No loans, convertible notes or royalty financing on the balance sheet. Left out: leases of $2.0M, and $8.1M due to Taiho for the third quarter's shared costs, an ordinary payable.",
   "quarterlyOpexUSDm": 52.6,
-  "runwayGuidance": "Q3 release (10 Nov 2026): cash resources should provide runway \"into 2029\" under the current operating plan (wording per summary of the release). 10-Q: cash, equivalents and investments of $289.6M plus long-term investments and interest receivable of $24.2M are sufficient to fund operations for at least twelve months from issuance; no going-concern doubt. At Q3 operating expenses of $52.6M (R&D $40.2M incl. $4.2M stock compensation; G&A $12.4M incl. $4.2M stock compensation) cash lasts about 6 quarters on gross expense, about 7-8 quarters on cash burn of about $42M a quarter (9M operating cash use $127.3M).",
+  "runwayGuidance": "10 Nov 2026: cash provides \"runway into 2029 under its current operating plan\". The same date was given in March, May and August. No page read says whether that counts Taiho's milestones. At the 2026 pace of cash use, $42.4M a quarter, the cash alone would fall about $68M short of the start of 2029.",
   "ltmRevenueUSDm": 0,
   "consensusPriceTargetUSD": 34.7,
-  "analystRatingSummary": "12 analysts (S&P Global via stockanalysis.com, Dec 2026): 11 Strong Buy, 1 Buy, 0 Hold, 0 Sell; mean target $34.70, median $35, range $27 to $44. Recent: JonesTrading Buy $36 (1 Dec), Morgan Stanley Buy $30 (18 Nov), H.C. Wainwright Buy $35 (16 Nov), Guggenheim Buy $35 (12 Nov), UBS Buy $27 (10 Nov)."
+  "analystRatingSummary": "Data site, not a primary source (7 Dec 2026, before the update of 22 Dec): 12 analysts, all positive; average target $34.70, median $35, range $27 to $44. Not read again since."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None valued. Cullinan's right to up to $130M of Taiho US approval milestones ($30M previously treated, up to $100M first line) is carried in the two zipalertinib lines. CLN-619 is not an asset: Cullinan discontinued it in November 2025 (10-Q for 30 Sep 2026: 'we discontinued further development of CLN-619'; gynecologic cancer work stopped May 2025), and its Q3 2026 program expense was a credit of $0.4M. CLN-617 (IL-2/IL-12 fusion) was discontinued the same month. Preclinical programs are not valued.",
+ "otherAssetsNote": "Zero. Taiho's milestones, up to $130.0M, are on the two zipalertinib lines. CLN-619 and CLN-617 were stopped in November 2025 and are worth nothing here. Early research ($1.0M in Q3) is not valued. The company pays no income tax; the engine taxes profit and milestones at 21%. Tax losses are not valued: at 31 Dec 2025 federal losses were $312.6M, state losses $317.7M and federal research credits $8.7M, fully reserved and open to limits after an ownership change.",
  "thesis": {
   "bull": [
-   "Zipalertinib has two US filings: previously treated (PDUFA 27 Feb 2027, ORR 35%, Breakthrough) and first line, where Phase 3 REZILIENT3 beat chemotherapy with PFS 14.5 vs 8.5 months (HR 0.50).",
-   "Taiho milestones of $30M and $100M are due on US approvals, and Cullinan keeps 50% of US pre-tax profit with Taiho bearing commercialization.",
-   "CLN-978 showed SLE responses in 10 of 14 evaluable patients and 5 DORIS remissions, with a subcutaneous off-the-shelf format; December data add Sjogren's and multi-dose regimens.",
-   "Cash of $311.5M ($313.8M with interest receivable), no debt and runway guided into 2029 cover the plan; CLN-049 started a potentially registrational AML Phase 2 in Oct 2026."
+   "Two FDA applications rest on real data: a first-line Phase 3 that halved the risk of progression or death (14.5 against 8.5 months), and a 176-patient trial in later disease with a decision due by 27 Feb 2027.",
+   "Up to $130.0M from Taiho on the two US approvals, and half of US profit without a sales force.",
+   "One target dose of CLN-978 put 8 of 22 lupus patients and 6 of 10 arthritis patients in remission, by injection under the skin.",
+   "$311.5M of cash and no debt: 60% of the diluted market value.",
+   "CLN-049 has begun a trial that could support approval, in a leukaemia with few options after relapse."
   ],
   "bear": [
-   "Cullinan gets only half of US profit and, as far as filings show, nothing ex-US, and the exon 20 population is small and has approved options (Rybrevant, Zegfrovy), so zipalertinib is worth a few hundred million at most.",
-   "Autoimmune T cell engagers are early (29 patients), with one grade 3 CRS at the 45 ug dose and a crowded CD19 and BCMA field; most of the pipeline value rests on Phase 1 data.",
-   "First-line data have toxicity (grade 3 or worse 87% vs 54%) and immature survival (HR 0.72, wide CI), and the comparator was chemotherapy alone.",
-   "Cullinan spends about $42M a quarter, so it will likely raise equity ($200M ATM in place) before any autoimmune Phase 3 pays off."
+   "Zipalertinib is third into a very small market. AstraZeneca paid $600M upfront for the rival pill, launched it in the US in October and has a first-line application in without chemotherapy.",
+   "In the first-line trial 9.3% of patients on zipalertinib had an adverse event leading to death against 2.9% on chemotherapy (trade press).",
+   "CLN-049's remission rate fell as patients were added: 5 of 19 at the higher dose and 3 of 22 at the lower one.",
+   "The three drugs the company controls cost more, at their odds, than the model gives them back.",
+   "Overhead, staff and stock pay run at $103M a year, more than zipalertinib can return."
   ],
-  "keyDebate": "Is zipalertinib's roughly 20% share of worldwide sales plus $130M of milestones (the model puts the two lines at $204M) and a small early-stage T cell engager pipeline worth the $343M the market pays above cash, or is a $10.07 price already ahead of the evidence?"
+  "keyDebate": "Is the market right to pay $212M above cash for half of a small lung cancer drug and three unproven T-cell engagers, when the model has $49.8M for them before $441M of overhead?"
  },
  "assets": [
   {
@@ -59,72 +62,77 @@
    "target": "EGFR exon 20 insertion mutants (irreversible inhibitor)",
    "mechanism": "Oral irreversible EGFR tyrosine kinase inhibitor, small molecule",
    "stage": "Filed",
-   "stageDetail": "NDA seeking accelerated approval, rolling submission completed Feb 2026 on REZILIENT1 Phase 2b data, accepted Apr 2026; PDUFA target action date 27 Feb 2027 (10-Q, Cullinan Q3 release).",
-   "designations": "Breakthrough Therapy (2022) for ex20ins NSCLC after platinum chemotherapy.",
-   "rights": "Taiho commercializes and books US sales. Cullinan gets 50% of US pre-tax profits and shares development costs 50/50 for the agreed indication (Taiho's independent-indication costs are half deducted from the profit pool later); $30M from Taiho on US approval for the previously treated indication (up to $130M total in the separate milestone agreement, with $100M on first-line approval). Taiho holds the IP; no ex-US royalty or profit share to Cullinan appears in the 10-K or 10-Q (Cullinan sold its equity in the former zipalertinib subsidiary to Taiho for $275M in 2022).",
+   "stageDetail": "Application accepted in April 2026 on the single-arm REZILIENT1 trial; the FDA must act by 27 Feb 2027. Neither company has said whether the review is standard or priority; the timing fits a standard one. Launch 2027.25, soon after. Development left, $10M: Cullinan's share of closing REZILIENT1 and of the brain-metastasis cohorts in REZILIENT2 (registry completion August 2028).",
+   "designations": "Breakthrough Therapy in this use (2021 per Taiho, January 2022 per the 10-K).",
+   "rights": "Taiho owns the patents and sells the drug. Cullinan and Taiho share the cost of the agreed use equally and each gets 50% of US pre-tax profit. Taiho pays $30.0M on US approval in previously treated patients and up to $100.0M on US first-line approval; nothing had been received at 30 Sep 2026. Half of what Taiho spends on uses it develops alone comes off the US profit later. No right to profit outside the US was found.",
    "econType": "profit_share",
-   "netMarginPct": 20,
-   "econNote": "50% of US pre-tax profit only. Assume US is about 70% of worldwide sales and steady-state product pre-tax margin about 55%, so company share = 0.70 x 0.55 x 0.50 = about 19%, rounded to 20% of worldwide sales. No royalty owed to licensors was found. Ex-US value to Cullinan treated as zero.",
-   "peakSalesUSDm": 120,
-   "peakSalesBasis": "Own estimate, no consensus found. About 1,000-1,500 US previously treated patients, share 30-35% for about 9 months of therapy at $20-25k a month net gives US about $85M; ex-US via Taiho about $35M. Cut from a first estimate of $150M because the only approved comparator with disclosed sales, Zegfrovy, sold about $85M worldwide in 2025, mostly in China. First-line use is a separate line and takes patients from this one.",
+   "netMarginPct": 27,
+   "econNote": "27% of US sales. A small lung cancer drug sold by a partner that already has an oncology sales force: I take about 54% of US sales as profit after making the drug, selling and medical costs, my estimate, since no price, cost or launch budget is published. Cullinan's half is 27%. The old record had 20% of worldwide sales, which is 28.6% of its US sales. Half of Taiho's own trial spending also comes off the shared profit: that is entered once, as cost on the first-line line. At 20% on both lines the value is $4.82 a share.",
+   "peakSalesUSDm": 45,
+   "peakSalesBasis": "US sales only, because nothing outside the US reaches Cullinan. My estimate, no published figure found: 1,500 US patients a year start first-line treatment, 60% of them (900) reach a second, a quarter take zipalertinib = 225 patients x 9 months x $22,000 net a month = $45M. Patients: company figures (16% of lung cancers have an EGFR mutation, up to 12% of those this one) give about 2,540 advanced cases a year; a US records study gives 795 to 1,325, seen only in a search summary. 1,500 lies between and is the count in the tracker's ORIC record. Share: Zegfrovy, on sale since October, has a higher response rate (46% against 35%), and Rybrevant is the older choice. Price: about two thirds of Zegfrovy's US cash price of $32,242 for 30 tablets (search summary); the ORIC record uses $15,000 a month for its pill. The old record's $120M was worldwide, $85M of it in the US.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2027.3,
-   "yearsToPeak": 4,
+   "launchYear": 2027.25,
+   "yearsToPeak": 3,
    "loeYear": 2038,
-   "loeBasis": "10-K: the first in-licensed family (composition of matter) expires in 2034 before any extension; later families run to about 2046 for methods of use if issued. Patent term extension of about 4 years from a 2027 approval gives about 2038; new-chemical-entity exclusivity ends about 2032. Estimate, not a company figure.",
+   "loeBasis": "2038, an estimate that leans on a patent extension. The first patent family on the compound ends in 2034 before any extension (10-K). An extension can be asked for only after approval; US law gives up to five years, and I take about four, from a trial that began in October 2019 and an approval in 2027. New-chemical exclusivity alone would end in 2032. Method patents (2037 to 2046) are not counted. The tracker has no single rule: its Cogent and Belite records count an extension for a filed drug, its Ideaya record does not. With none (mid-2034) the model value is $4.79 a share.",
    "remainingDevCostUSDm": 10,
    "milestonesUSDm": 30,
-   "posNextCatalystPct": 90,
-   "posApprovalPct": 90,
+   "posNextCatalystPct": 86,
+   "posApprovalPct": 86,
    "posBaseRatePct": 90,
-   "posRationale": "Filed-to-approval base 90. Positives: Breakthrough designation, single-arm ORR 35.2% (95% CI 28.2-42.8) (n=176) with mDOR 8.8 months in a population with few options, and the randomized first-line REZILIENT3 trial is positive (PFS HR 0.50), which supports the confirmatory requirement for accelerated approval. Negatives: ORR 27-32% after prior amivantamab, review runs on a single-arm dataset in a field with approved alternatives, and the FDA has been stricter on single-arm accelerated filings. 90.",
-   "keyTrial": "REZILIENT1 pivotal Phase 2b (NCT04036682, sponsor Cullinan), single-arm, zipalertinib 100 mg twice daily, previously treated exon 20 insertion NSCLC; primary efficacy population n=176 (51 with prior amivantamab).",
-   "efficacy": "Primary efficacy population (n=176): confirmed ORR 35.2% (95% CI 28.2-42.8) by blinded central review, median duration of response 8.8 months (95% CI 8.3-12.7) (OncLive, 28 Apr 2026). Exploratory: only prior exon 20 therapy amivantamab (n=30) ORR 30% (95% CI 14.7-49.4), mDOR 14.7 months; platinum-only (n=125) ORR 40%. Common events were grade 1-2: paronychia 38.5%, rash 30.3%, dermatitis acneiform 24.6%, dry skin 24.6%, diarrhea 21.7%, stomatitis 20.1%, anemia 19.7%, nausea 14.3%. Median PFS and discontinuation rates not in the sources opened.",
-   "safety": "Mostly grade 1-2 events (paronychia 38.5%, rash 30.3%, diarrhea 21.7%, stomatitis 20.1%); discontinuation rates not reported in sources opened.",
-   "evidenceGaps": "No randomized data in the previously treated setting; PFS and OS for monotherapy not in the sources opened; the FDA's view on accelerated approval versus Rybrevant and Zegfrovy not known; Taiho's launch plan and price not disclosed.",
-   "nextCatalyst": "FDA action on the monotherapy NDA, PDUFA 27 Feb 2027 (fixed).",
-   "competition": "Rybrevant (amivantamab, J&J) is approved with chemotherapy in first-line exon 20 insertion disease; J&J does not report exon 20 sales separately. Dizal's Zegfrovy (sunvozertinib) won US accelerated approval for pretreated disease in July 2025, was licensed to AstraZeneca in July 2026 for $600M upfront with up to $900M in milestones, became available in the US in Oct 2026, and sold about $85M worldwide in 2025 (72% of Dizal's RMB 801M revenue, mostly China); its first-line Phase 3 WU-KONG28 gave median PFS 10.3 vs 7.5 months. ArriVent's firmonertinib missed its first-line primary endpoint (HR 0.61 at 240 mg, 0.86 at 160 mg). Exon 20 insertions are up to 4% of NSCLC cases worldwide, so even a leading share is a sub-$500M worldwide drug.",
+   "posRationale": "Base rate for a filed drug about 90%. Down 4 points. Against: one arm; 35% response is below the 46% that won Zegfrovy its accelerated approval, and Rybrevant is already approved with chemotherapy, so the FDA can ask what the drug adds; 14% response after both rivals' kind of drug. For: 40% response in patients who had chemotherapy only, Breakthrough status, a pill, and a positive randomized trial in the same cancer that can serve as confirmation. If refused, the model value falls to $4.44 a share.",
+   "keyTrial": "REZILIENT1 (NCT04036682), Phase 1/2, one arm, 100 mg twice daily; 176 patients in the main analysis.",
+   "efficacy": "Confirmed response 35.2% (95% CI 28.2 to 42.8), lasting a median 8.8 months (8.3 to 12.7), in 176 patients. After chemotherapy only (125): 40%. After Rybrevant (30): 30%. After Rybrevant and another drug of the kind (21): 14%. With brain metastases (68): 30.9%.",
+   "safety": "Of 244 patients treated, severe treatment-related events: anaemia 7%, lung inflammation 2.5%, rash 2.5%, diarrhoea 2%.",
+   "evidenceGaps": "No control group in this setting. The type of approval the FDA is considering, the price and Taiho's launch plan are not disclosed.",
+   "nextCatalyst": "FDA decision by 27 Feb 2027.",
+   "competition": "Rybrevant (Johnson & Johnson), approved first line with chemotherapy and alone after it. Zegfrovy (AstraZeneca, from Dizal): accelerated approval July 2025, US launch 22 Oct 2026, 46% response lasting 11.1 months. Different trials.",
    "risks": [
-    "FDA delay or complete response on a single-arm dataset",
-    "Small population and approved rivals cap sales",
-    "Cullinan keeps only half of US profit and nothing ex-US",
-    "Profit pool can be reduced by half of Taiho's independent development costs"
+    "Refusal or delay on single-arm data",
+    "A rival pill with a higher response rate already on sale",
+    "First-line use of these drugs shrinks the later-line group",
+    "Only half of US profit"
    ],
    "sources": [
     {
-     "name": "Cullinan Q3 2026 results release",
-     "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html",
-     "date": "2026.11.10"
+     "name": "Taiho release: application accepted, FDA date",
+     "date": "2026.04.28",
+     "url": "https://www.taiho.co.jp/en/release/2026/20260428_1.html"
     },
     {
-     "name": "Form 10-Q for 2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm",
-     "date": "2026.11.10"
+     "name": "PubMed: REZILIENT1, J Clin Oncol 2025",
+     "date": "2025.07.20",
+     "url": "https://doi.org/10.1200/JCO-25-00763"
     },
     {
-     "name": "Taiho/Cullinan release: first-line NDA submission completed",
-     "url": "https://www.stocktitan.net/news/CGEM/new-drug-application-submission-completed-for-zipalertinib-plus-gqomqlsc2p1p.html",
-     "date": "2026.11.12"
+     "name": "Same 10-Q, licence note (Taiho, Genrix)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/R12.htm"
     },
     {
-     "name": "OncLive: FDA accepts zipalertinib NDA (REZILIENT1)",
-     "url": "https://www.onclive.com/view/fda-accepts-nda-for-zipalertinib-in-locally-advanced-or-metastatic-egfr-exon-20-nsclc",
-     "date": "2026.04.28"
+     "name": "Cullinan Form 10-K for 2025",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/cgem-20251231.htm"
     },
     {
-     "name": "OncLive: FDA accepts zipalertinib NDA (REZILIENT1 data)",
-     "url": "https://www.onclive.com/view/fda-accepts-nda-for-zipalertinib-in-locally-advanced-or-metastatic-egfr-exon-20-nsclc",
-     "date": "2026.04.28"
+     "name": "ClinicalTrials.gov NCT04036682, REZILIENT1 (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT04036682"
     },
     {
-     "name": "Targeted Oncology: first-line NDA completed (REZILIENT3 data)",
-     "url": "https://www.targetedonc.com/view/zipalertinib-chemotherapy-nda-first-line-egfr-exon-20-nsclc",
-     "date": "2026.11.13"
+     "name": "Cancer Network: Zegfrovy available in the US",
+     "date": "2026.10.22",
+     "url": "https://www.cancernetwork.com/view/sunvozertinib-now-available-in-us-for-egfr-exon-20-nsclc"
+    },
+    {
+     "name": "American Cancer Society: lung cancer statistics",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
     }
    ],
    "categoryName": "EGFR exon 20 insertion NSCLC",
    "categoryArea": "Oncology",
-   "categoryComparators": "Amivantamab/Rybrevant (Johnson & Johnson); sunvozertinib/Zegfrovy (Dizal); firmonertinib (ArriVent; first-line Phase 3 FURVENT missed its primary endpoint); mobocertinib (Takeda, withdrawn 2023, not re-checked)"
+   "categoryComparators": "Rybrevant/amivantamab (Johnson & Johnson); Zegfrovy/sunvozertinib (AstraZeneca, Dizal); firmonertinib (ArriVent, first-line Phase 3 missed)"
   },
   {
    "id": "zipalertinib-1l-ex20ins-nsclc-chemo",
@@ -136,72 +144,97 @@
    "target": "EGFR exon 20 insertion mutants (irreversible inhibitor)",
    "mechanism": "Oral irreversible EGFR tyrosine kinase inhibitor, small molecule",
    "stage": "Filed",
-   "stageDetail": "Phase 3 REZILIENT3 met its primary endpoint at interim analysis (WCLC, Sep 2026). NDA under Real-Time Oncology Review started 1 Oct 2026 and completed 12 Nov 2026 (Taiho release); FDA acceptance and PDUFA date not yet announced as of 7 Dec 2026.",
-   "designations": "Real-Time Oncology Review for this filing; Breakthrough Therapy applies to the previously treated indication.",
-   "rights": "Same Taiho agreement: Taiho books US sales; Cullinan 50% of US pre-tax profit; up to $100M from Taiho on US first-line approval; Taiho started this Phase 3 itself and bears its costs, with half deductible from the profit pool. Taiho sponsors REZILIENT3 and a separate Phase 3 in an additional indication started Nov 2025 (adjuvant uncommon-EGFR NSCLC, NCT07128199); half of Taiho's independent-indication costs will be deducted from the profit pool, which is why first-line remaining cost is set at $50M.",
+   "stageDetail": "Application completed on 12 Nov 2026 under the FDA's real-time review. No acceptance, review class or decision date had been announced by 26 Dec 2026. The release speaks of the \"standard review period\", which puts a decision about September to November 2027 (my estimate), so launch 2027.9; a priority review would bring May to July. Development left, $47M: $35M for Cullinan's half of following REZILIENT3 to its survival result and the remaining shared trials (its zipalertinib cost was $9.0M in Q3 2026, falling as trials end), and $12M for the profit deduction. That deduction: Taiho alone runs REZILIENT4, 360 patients after surgery. At $200,000 a patient (my estimate) it costs $72M. The 10-Q says that half of such costs, $36M here, will be deducted from future US pre-tax profits once the data can support a filing or commercial use. It does not say whether that is before the profit is split, which leaves $18M with Cullinan, or from Cullinan's half, which leaves all $36M. The $12M entered is what $18M paid around 2030 is worth today; it is also what $36M would be worth at even odds that the trial gets that far. If the $36M fell on Cullinan for certain the value would be $5.07. The after-surgery use itself is not counted as an asset: results are due in late 2029.",
+   "designations": "Real-Time Oncology Review. The Breakthrough status covers the later-line use.",
+   "rights": "Taiho owns the patents and sells the drug. Cullinan and Taiho share the cost of the agreed use equally and each gets 50% of US pre-tax profit. Taiho pays $30.0M on US approval in previously treated patients and up to $100.0M on US first-line approval; nothing had been received at 30 Sep 2026. Half of what Taiho spends on uses it develops alone comes off the US profit later. No right to profit outside the US was found. REZILIENT3 is a shared-cost trial; REZILIENT4 is Taiho's own (the filings do not name it; it matches the start date and use).",
    "econType": "profit_share",
-   "netMarginPct": 20,
-   "econNote": "Same as the previously treated line: 0.70 US share x 0.55 margin x 0.50 profit share = about 19%, rounded to 20% of worldwide sales; ex-US zero to Cullinan.",
-   "peakSalesUSDm": 250,
-   "peakSalesBasis": "Own estimate, incremental to the second-line line. First-line pool of about 2,000-2,500 US patients; zipalertinib plus chemotherapy share about 30-35% against amivantamab plus chemotherapy and others, about 1.2 years on drug at $20-25k a month net gives US about $170M; ex-US via Taiho adds about $80M. Cut from $300M because the approved exon 20 drugs sell little (Zegfrovy about $85M worldwide in 2025) and the comparator in REZILIENT3 was chemotherapy alone, not amivantamab plus chemotherapy.",
+   "netMarginPct": 27,
+   "econNote": "27% of US sales. A small lung cancer drug sold by a partner that already has an oncology sales force: I take about 54% of US sales as profit after making the drug, selling and medical costs, my estimate, since no price, cost or launch budget is published. Cullinan's half is 27%. The old record had 20% of worldwide sales, which is 28.6% of its US sales. Half of Taiho's own trial spending also comes off the shared profit: that is entered once, as cost on the first-line line. At 20% on both lines the value is $4.82 a share.",
+   "peakSalesUSDm": 107,
+   "peakSalesBasis": "US sales only. My estimate: 1,500 US patients a year x 25% = 375 x 13 months on drug x $22,000 net a month = $107M. On top of the later-line line: these are first treatments, and no patient is counted in both. Share: a quarter. Three regimens will share these patients. Rybrevant with chemotherapy is the standard, has final survival data (34.3 against 27.9 months, not significant) and an under-the-skin form, and ranks first for time without progression across five trials. Zegfrovy is a pill taken without chemotherapy, sold by AstraZeneca, and its first-line application was accepted first. Zipalertinib with chemotherapy comes third, with severe events in 87% of patients, the deaths in its trial and the smallest seller of the three; its case is 14.5 months without progression and patients with brain metastases, where it ranks first. The first draft took 30% ($130M), an even split less three points. The second check took a quarter: the share of the later line, and the share the tracker's ORIC record gives its own pill in this market. 13 months: median time without progression was 14.5, and 17% stopped early. The two lines at peak are $152M in the US. The old record had $250M worldwide, about $170M of it in the US. With 2,540 patients a year on both lines the value is $6.36 a share, with 800 $4.48; this line halved $4.70, doubled $6.30, at the draft's $130M $5.47.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2027.8,
-   "yearsToPeak": 5,
+   "launchYear": 2027.9,
+   "yearsToPeak": 4,
    "loeYear": 2038,
-   "loeBasis": "10-K: the first in-licensed family (composition of matter) expires in 2034 before any extension; later families run to about 2046 for methods of use if issued. Patent term extension of about 4 years from a 2027 approval gives about 2038; new-chemical-entity exclusivity ends about 2032. Estimate, not a company figure.",
-   "remainingDevCostUSDm": 50,
+   "loeBasis": "2038, an estimate that leans on a patent extension. The first patent family on the compound ends in 2034 before any extension (10-K). An extension can be asked for only after approval; US law gives up to five years, and I take about four, from a trial that began in October 2019 and an approval in 2027. New-chemical exclusivity alone would end in 2032. Method patents (2037 to 2046) are not counted. The tracker has no single rule: its Cogent and Belite records count an extension for a filed drug, its Ideaya record does not. With none (mid-2034) the model value is $4.79 a share.",
+   "remainingDevCostUSDm": 47,
    "milestonesUSDm": 100,
-   "posNextCatalystPct": 90,
-   "posApprovalPct": 85,
+   "posNextCatalystPct": 93,
+   "posApprovalPct": 82,
    "posBaseRatePct": 90,
-   "posRationale": "Filed-to-approval base 90, set a little lower because the NDA is not yet accepted, there is no PDUFA date, overall survival is immature (HR 0.72, 30% maturity, CI 0.42-1.23) and grade 3 or worse events are high (87.1% vs 54.4%). Positives: randomized, PFS HR 0.50 by blinded review (p=0.00015), ORR 65.0% vs 40.3%, brain-metastasis subgroup HR 0.38, rolling review. Next catalyst probability is that of FDA acceptance.",
-   "keyTrial": "REZILIENT3 (NCT05973773, sponsor Taiho Oncology; 285 enrolled), global Phase 3, open-label, zipalertinib 100 mg twice daily plus platinum-pemetrexed vs chemotherapy alone, crossover allowed.",
-   "efficacy": "Median PFS by blinded central review 14.5 vs 8.5 months, HR 0.50 (95% CI 0.34-0.73; p=0.00015, interim). ORR 65.0% vs 40.3%. Overall survival interim HR 0.72 at 30% maturity (CI 0.42-1.23 per the earlier coverage). Source: WCLC 2026 presentation as reported by Targeted Oncology, 13 Nov 2026; the Cullinan and Taiho releases give no numbers.",
-   "safety": "Grade 3 or worse adverse events 87.1% vs 54.4%; hematologic grade 3 or worse 58.6% vs 28.7%; grade 3 or worse rash 10.7% and diarrhea 1.4% (combination arm).",
-   "evidenceGaps": "Overall survival immature; no PDUFA date; comparator is chemotherapy alone, not amivantamab plus chemotherapy, so share against Rybrevant is untested; per-arm patient numbers not found.",
-   "nextCatalyst": "FDA acceptance of the first-line NDA and PDUFA date (expected about Jan 2027, estimated); approval decision about Q3 2027 (estimated).",
-   "competition": "Rybrevant (amivantamab, J&J) is approved with chemotherapy in first-line exon 20 insertion disease; J&J does not report exon 20 sales separately. Dizal's Zegfrovy (sunvozertinib) won US accelerated approval for pretreated disease in July 2025, was licensed to AstraZeneca in July 2026 for $600M upfront with up to $900M in milestones, became available in the US in Oct 2026, and sold about $85M worldwide in 2025 (72% of Dizal's RMB 801M revenue, mostly China); its first-line Phase 3 WU-KONG28 gave median PFS 10.3 vs 7.5 months. ArriVent's firmonertinib missed its first-line primary endpoint (HR 0.61 at 240 mg, 0.86 at 160 mg). Exon 20 insertions are up to 4% of NSCLC cases worldwide, so even a leading share is a sub-$500M worldwide drug.",
+   "posRationale": "Base rate for a filed drug about 90%. Down 8 points. For: a randomized Phase 3, 279 patients, hazard ratio 0.50 (0.34 to 0.73) by blinded review. Against: adverse events leading to death in 13 patients (9.3%) against 4 (2.9%), three of them sepsis deaths tied to treatment against none (trade press; the company release does not give deaths); severe events 87% against 54%; survival data only 30% complete (hazard ratio 0.72, 0.42 to 1.23); a control group on chemotherapy alone when Rybrevant with chemotherapy is the approved standard; and the application is not yet accepted. 82%. The next event is acceptance, 93%. At 90%: $5.41.",
+   "keyTrial": "REZILIENT3 (NCT05973773), Phase 3, open-label, 279 randomized (140 and 139): zipalertinib with platinum and pemetrexed against the chemotherapy alone. Crossover allowed; 24.5% crossed over.",
+   "efficacy": "Planned interim analysis, blinded review: median time without progression 14.5 against 8.5 months, hazard ratio 0.50 (95% CI 0.34 to 0.73), p=0.00015. Response 65.0% against 40.3%, lasting 14.2 against 9.9 months. With brain metastases, hazard ratio 0.38. Survival hazard ratio 0.72 (0.42 to 1.23), not yet established.",
+   "safety": "Severe events 87.1% against 54.4%; severe blood events 58.6% against 28.7%. From trade press: adverse events leading to death 9.3% (13) against 2.9% (4), treatment-related sepsis deaths 3 against none, lung inflammation 5.7% against 2.2%, dose cut in 43.6%, stopped in 17.1%. For context, fatal reactions with Rybrevant and chemotherapy were 4.6% in its own trial, with different definitions.",
+   "evidenceGaps": "No comparison with Rybrevant and chemotherapy. Survival is immature. What killed the 13 patients is not broken down in the sources read.",
+   "nextCatalyst": "FDA filing decision, about 11 Jan 2027 (estimate); approval decision about September to November 2027 (estimate).",
+   "competition": "Rybrevant with chemotherapy: 11.4 against 6.7 months without progression, survival 34.3 against 27.9 months (hazard ratio 0.87, not significant). Zegfrovy alone: 10.3 against 7.5 months, hazard ratio 0.65 (search summary); US first-line application accepted by 1 Sep 2026. Firmonertinib missed its Phase 3 on 6 Oct 2026, one rival fewer. AstraZeneca paid $600M upfront for Zegfrovy, with up to $900M more, for worldwide rights: it expects more from this market than the model does.",
    "risks": [
-    "Open-label design and toxicity profile versus chemotherapy alone",
-    "Amivantamab plus chemotherapy is the established first-line comparator",
-    "Immature overall survival",
-    "Cullinan receives only half of US profit"
+    "The FDA weighs the deaths, or puts a strong warning on the label",
+    "Zegfrovy arrives first line without chemotherapy",
+    "Fewer patients found than assumed",
+    "Taiho's own trials cut the shared profit"
    ],
    "sources": [
     {
-     "name": "Cullinan Q3 2026 results release",
-     "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html",
-     "date": "2026.11.10"
+     "name": "Cullinan release: REZILIENT3 results (8-K exhibit)",
+     "date": "2026.09.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526389844/cgem-ex99_1.htm"
     },
     {
-     "name": "Form 10-Q for 2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm",
-     "date": "2026.11.10"
+     "name": "OncLive on REZILIENT3 safety, including deaths (trade press)",
+     "date": "2026.09.19",
+     "url": "https://www.onclive.com/view/zipalertinib-chemotherapy-extends-pfs-6-months-frontline-egfr-exon-20-insertion-nsclc-rezilient3"
     },
     {
-     "name": "Taiho/Cullinan release: first-line NDA submission completed",
-     "url": "https://www.stocktitan.net/news/CGEM/new-drug-application-submission-completed-for-zipalertinib-plus-gqomqlsc2p1p.html",
-     "date": "2026.11.12"
+     "name": "First-line application completed (Stock Titan copy of the release)",
+     "date": "2026.11.12",
+     "url": "https://www.stocktitan.net/news/CGEM/new-drug-application-submission-completed-for-zipalertinib-plus-gqomqlsc2p1p.html"
     },
     {
-     "name": "OncLive: FDA accepts zipalertinib NDA (REZILIENT1)",
-     "url": "https://www.onclive.com/view/fda-accepts-nda-for-zipalertinib-in-locally-advanced-or-metastatic-egfr-exon-20-nsclc",
-     "date": "2026.04.28"
+     "name": "Same 10-Q, licence note (Taiho, Genrix)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/R12.htm"
     },
     {
-     "name": "OncLive: FDA accepts zipalertinib NDA (REZILIENT1 data)",
-     "url": "https://www.onclive.com/view/fda-accepts-nda-for-zipalertinib-in-locally-advanced-or-metastatic-egfr-exon-20-nsclc",
-     "date": "2026.04.28"
+     "name": "PubMed: first-line exon 20 treatments compared across trials, Lung Cancer 2026",
+     "date": "2026.12.18",
+     "url": "https://doi.org/10.1016/j.lungcan.2026.109740"
     },
     {
-     "name": "Targeted Oncology: first-line NDA completed (REZILIENT3 data)",
-     "url": "https://www.targetedonc.com/view/zipalertinib-chemotherapy-nda-first-line-egfr-exon-20-nsclc",
-     "date": "2026.11.13"
+     "name": "AstraZeneca completes the Zegfrovy agreement",
+     "date": "2026.09.01",
+     "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-completes-agreement-for-zegfrovy.html"
+    },
+    {
+     "name": "Johnson & Johnson: final survival, Rybrevant with chemotherapy",
+     "date": "2026.09.13",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnsons-rybrevant-amivantamab-vmjw-plus-chemotherapy-delivers-longest-reported-median-overall-survival-in-egfr-exon-20-insertion-mutation-positive-lung-cancer"
+    },
+    {
+     "name": "ArriVent: firmonertinib Phase 3 missed (Finviz copy)",
+     "date": "2026.10.06",
+     "url": "https://finviz.com/news/399193/arrivent-announces-program-update-from-the-phase-3-furvent-trial-of-firmonertinib-in-first-line-egfr-exon-20-insertion-mutant-nsclc"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05973773, REZILIENT3 (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT05973773"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07128199, REZILIENT4 (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07128199"
+    },
+    {
+     "name": "American Cancer Society: lung cancer statistics",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
     }
    ],
    "categoryName": "EGFR exon 20 insertion NSCLC",
    "categoryArea": "Oncology",
-   "categoryComparators": "Amivantamab/Rybrevant (Johnson & Johnson); sunvozertinib/Zegfrovy (Dizal); firmonertinib (ArriVent; first-line Phase 3 FURVENT missed its primary endpoint); mobocertinib (Takeda, withdrawn 2023, not re-checked)"
+   "categoryComparators": "Rybrevant/amivantamab with chemotherapy (Johnson & Johnson); Zegfrovy/sunvozertinib (AstraZeneca, Dizal); firmonertinib (ArriVent, Phase 3 missed); platinum with pemetrexed (generic)"
   },
   {
    "id": "cln-978-autoimmune-sle-ra-sjd",
@@ -213,67 +246,82 @@
    "target": "CD19 x CD3 (bispecific T cell engager)",
    "mechanism": "CD19xCD3 bispecific T cell engager, subcutaneous biologic",
    "stage": "Phase 1",
-   "stageDetail": "Phase 1 OUTRACE (not Phase 2): SLE (NCT06613360), RA, Sjogren's. EULAR 2026 data (cutoff 15 May 2026, 29 patients). Company guides a December 2026 webcast with multi-dose data (about 20 patients) and initial Sjogren's data; no release found as of 7 Dec 2026 on the company site or news feed. Phase 2a studies reported as planned for early 2027 (secondary source).",
+   "stageDetail": "Phase 1 in lupus (NCT06613360), rheumatoid arthritis (NCT06994143) and Sjogren's disease (NCT07041099), all recruiting. Phase 2a groups, lupus nephritis among them, are guided for 2027; in June the company said early 2027. Launch 2033: Phase 2 through 2029, two Phase 3 trials to 2032, then a year of filing and review. Development left, $350M from today to launch: the direct cost was $9.8M in Q3 2026; about $130M for Phase 2 in three diseases and $220M for the Phase 3 trials of the first one or two, my estimate. The model charges 41% of it, the rest only if earlier trials work. The line is below zero (-$24.5M): the $100M of trial cost the model charges is more than the $76M of profit it expects at these odds. Without the line the model value would be $5.59 a share.",
    "designations": "None found.",
-   "rights": "Wholly owned worldwide (10-Q). Low-single-digit royalty to Adimab on worldwide net sales and $0.5M of milestones paid to date (10-K).",
+   "rights": "Owned worldwide. Adimab is owed a low-single-digit royalty and up to $15.8M of milestones for each product, $0.5M of it paid.",
    "econType": "owned",
    "netMarginPct": 48,
-   "econNote": "Wholly owned biologic for large autoimmune indications: 50% (between specialty and primary-care benchmarks, with large-salesforce rheumatology promotion) less about 2% for the Adimab low-single-digit royalty = 48.",
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "Own estimate, no consensus found. Refractory SLE, RA and Sjogren's across several lines; subcutaneous off-the-shelf CD19 engager competing with CD19 CAR-T and other engagers; modest penetration of refractory patients at about $60-80k a year net. Analog assumptions, highly uncertain. Cut from $1,200M because only Phase 1 data in 29 patients exist.",
+   "econNote": "48% of sales: 50% for a biologic with a specialist sales force, less about 2% for Adimab. My estimate.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate, no published figure found: 6,000 courses a year in the US x $100,000 net = $600M, and a quarter more abroad = $750M. The 6,000: 3,000 lupus patients (1.3% of the 160,000 to 320,000 US cases at the midpoint, those who have failed several drugs), 2,000 with rheumatoid arthritis and 1,000 with Sjogren's. $100,000 a course is the price in the tracker's Lakefront record for a drug of the same kind. The old $1,000M gave no patient count. Why lower: AstraZeneca and GSK have drugs with the same two targets in Phase 1, cell therapies are further on, and since December Gazyva is approved in lupus and Khondaya in Sjogren's (search summaries). Doubled: $6.33 a share.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2032,
+   "launchYear": 2033,
    "yearsToPeak": 6,
-   "loeYear": 2043.5,
-   "loeBasis": "Composition patent applications expected to expire 2039-2040 (10-K); biologic 12-year exclusivity from a 2031-32 approval runs to about 2043-44.",
+   "loeYear": 2044.5,
+   "loeBasis": "2044.5. US, four fifths of sales: 12 years of biologic exclusivity from a 2033 approval, to 2045; the US composition patent runs to at least 2042. Elsewhere ten years, to about 2043.",
    "remainingDevCostUSDm": 350,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 75,
-   "posApprovalPct": 15,
-   "posBaseRatePct": 11,
-   "posRationale": "Autoimmune Phase 1 to approval base 11%. Up: human proof of concept in a small group (SLE: 10 of 14 evaluable with hSLEDAI fall of 4 or more, 5 DORIS remissions; RA DAS28 remission in 1 of 7), deep B cell depletion. Down: tiny n, interim data, one grade 3 CRS at 45 ug, durability unknown, crowded CD19 field, three indications each needing Phase 2 and 3. 10%. Next catalyst probability is that the December update shows consistent responses with no new safety problem.",
-   "keyTrial": "OUTRACE Phase 1 SLE and RA studies, dose escalation with step-up and multi-dose regimens (10 ug day 1 then 20-45 ug target doses; RA cohort 3 x 20 ug).",
-   "efficacy": "EULAR 2026 (company release 6 Jun 2026; cutoff 15 May 2026; 18 SLE and 11 RA patients treated): SLE n=14 evaluable at 4 weeks or more, 10 (71%) hSLEDAI fall of 4 or more, 5 DORIS remission; B cells fell more than 80% in 14 of 17 (82%), below the limit of quantification in 7 of 14 at target doses of 20 ug or more. RA n=7 evaluable, 5 of 7 (71%) improved, 1 DAS28-ESR remission after a single 30 ug target dose. First RA multi-dose cohort: DAS28-ESR remission in 1 of 2 (search summary of the June 2026 event; release not opened).",
-   "safety": "Well tolerated at 10, 20 and 30 ug target doses including three 20 ug doses; most CRS grade 1 after the first 10 ug dose; one grade 3 CRS after the 45 ug target dose, that cohort was stopped; no ICANS.",
-   "evidenceGaps": "No Sjogren's data yet; no controlled data; durability and best multi-dose regimen unknown; the December 2026 data had not been released as of 7 Dec 2026.",
-   "nextCatalyst": "December 2026 webcast: single-target-dose data in SLE, RA and Sjogren's and multi-dose data, about 20 patients in multi-dose cohorts (exact date not given).",
-   "competition": "CD19-directed T cell engagers and CAR-T (for example from Amgen, Candid, Kyverna, Cabaletta and large pharma) are in refractory lupus and rheumatoid disease; approved standard care includes belimumab, anifrolumab and rituximab for lupus and many biologics for RA. CLN-978's edge is subcutaneous, off-the-shelf dosing; no head-to-head data. Rival detail not re-verified for this record.",
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1 about 10%. Up 5 for remissions in three diseases after one target dose, some lasting over 30 weeks, and because cell therapies against the same target have shown the idea works. Down 3: no control group in any disease, a first Grade 3 neurotoxicity case, a Grade 3 cytokine reaction that closed the top dose, a different arthritis scale from the June data (1 of 7 in remission then on another scale), and lupus remission no higher than June's 5 of 14. 12%. The nightly job had raised this to 15%; at 15% the value is $5.28 a share, at 25% $5.43. The model value equals the share price only at about 61%. Next event: the repeat-dose data hold and Phase 2a starts, 65%.",
+   "keyTrial": "OUTRACE, three open-label Phase 1 studies under the skin: single target doses after a first small dose, and repeat doses of 20 ug and now 30 ug. 63 patients dosed by 15 Dec 2026.",
+   "efficacy": "Cutoff 15 Dec 2026, 54 patients. Lupus, one target dose: 8 of 22 in remission (DORIS), 16 of 22 at low disease activity, 8 of 22 off steroids. Lupus, repeat 20 ug: 3 of 6 in remission, and all 3 kidney patients had a complete response. Arthritis: 6 of 10 after one dose and 4 of 5 on repeat doses in remission (DAS28-CRP). Sjogren's: 8 of 11 reached a meaningful improvement.",
+   "safety": "25 cytokine reactions: 23 Grade 1, one Grade 2, one Grade 3 (at 45 ug, a dose since dropped). One Grade 3 neurotoxicity case, in an arthritis patient dosed during a severe flare, gone within 48 hours; the protocol was changed. The release gives no figures for infections, serious events or deaths.",
+   "evidenceGaps": "No controlled data; infections not reported; few patients followed beyond 30 weeks; whether repeat dosing beats one dose. The lupus registry entry plans 24 patients, fewer than the 28 reported.",
+   "nextCatalyst": "Phase 2a start and repeat 30 ug data, 2027 (no date).",
+   "competition": "Same two targets in autoimmune disease: AstraZeneca's surovatamig, GSK5926371, YK012 and others in Phase 1. Cell therapies: Kyverna's and Cabaletta's, nearer to approval in rarer diseases. Approved: Benlysta, Saphnelo and Gazyva in lupus, Khondaya in Sjogren's, many in arthritis. CLN-978's case is a short course under the skin with no chemotherapy.",
    "risks": [
-    "Early data in few patients",
-    "Cytokine release at higher target doses",
-    "Crowded CD19 and BCMA T cell engager and CAR-T field",
-    "Cullinan must fund Phase 2 and 3 alone or find a partner"
+    "Neurotoxicity or infections in patients who are not dying of their disease",
+    "Large rivals with the same targets",
+    "Remissions fade once B cells return",
+    "Phase 3 trials the company cannot pay for today"
    ],
    "sources": [
     {
-     "name": "EULAR 2026 CLN-978 release (BioSpace)",
-     "url": "https://www.biospace.com/press-releases/cullinan-therapeutics-presents-initial-clinical-data-for-cln-978-a-cd19xcd3-t-cell-engager-at-the-eular-2026-congress",
-     "date": "2026.06.06"
+     "name": "Cullinan release: CLN-978 update (8-K exhibit)",
+     "date": "2026.12.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
     },
     {
-     "name": "Cullinan Q3 2026 results release",
-     "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html",
-     "date": "2026.11.10"
+     "name": "Cullinan release: CLN-978 at EULAR (8-K exhibit)",
+     "date": "2026.06.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526260640/cgem-ex99_1.htm"
     },
     {
-     "name": "Form 10-Q for 2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm",
-     "date": "2026.11.10"
+     "name": "Cullinan release: lupus and arthritis patient numbers (8-K exhibit)",
+     "date": "2026.05.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526229173/cgem-ex99_1.htm"
     },
     {
-     "name": "Form 10-K for 2025",
-     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/cgem-20251231.htm",
-     "date": "2026.03.10"
+     "name": "Cullinan Form 10-K for 2025",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/cgem-20251231.htm"
     },
     {
-     "name": "Cullinan Q4 2026 milestones release",
-     "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-highlights-fourth-quarter-2026-milestones-s07t9if5v4j5.html",
-     "date": "2026.09.24"
+     "name": "Same 10-Q, spending by programme",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/R18.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06613360, lupus (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT06613360"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06994143, rheumatoid arthritis (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT06994143"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07041099, Sjogren's (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07041099"
     }
    ],
    "categoryName": "Autoimmune disease: CD19-directed T cell engagers and CAR-T",
    "categoryArea": "Immunology",
-   "categoryComparators": "Candid Therapeutics CD19xCD3; Cabaletta rese-cel (CD19 CAR-T); Kyverna KYV-101 (CD19 CAR-T); Amgen blinatumomab (investigational in autoimmune); belimumab/Benlysta (GSK); anifrolumab/Saphnelo (AstraZeneca); rituximab"
+   "categoryComparators": "surovatamig (AstraZeneca); GSK5926371 (GSK); rese-cel (Cabaletta); miv-cel (Kyverna); Benlysta (GSK); Saphnelo (AstraZeneca); Gazyva (Roche); Khondaya (Novartis)"
   },
   {
    "id": "cln-049-flt3-aml",
@@ -284,58 +332,78 @@
    "modality": "biologic (bispecific T cell engager)",
    "target": "FLT3 x CD3 (bispecific T cell engager)",
    "mechanism": "FLT3xCD3 bispecific T cell engager, biologic",
-   "stage": "Phase 2",
-   "stageDetail": "Potentially registrational Phase 2 in R/R AML started Oct 2026 (dose optimization of two target doses, then single-arm expansion at the recommended dose; FDA aligned after a positive End-of-Phase 1 meeting in July 2026); Phase 1/2 with venetoclax and azacitidine in newly diagnosed AML started Nov 2026 (NCT07722767); Phase 1 dose escalation (NCT05143996) updated at ASH on 13 Dec 2026 (poster 3385: 87 patients; at 12 ug/kg CR/CRh 26.3%, 5/19).",
-   "designations": "FDA Fast Track in relapsed/refractory AML (company release 1 Dec 2025, via search result).",
-   "rights": "Wholly owned worldwide through a development subsidiary (98% owned at 30 Sep 2026); two charitable foundations hold low-single-digit royalties on global net sales.",
+   "stage": "Phase 3",
+   "stageDetail": "Entered as Phase 3 because the trial is meant to support approval and has begun: the company calls it a potentially registrational Phase 2, says it began in October 2026, and the registry entry that holds it (NCT05143996) is recruiting. Design: patients with up to two earlier treatments, randomized 1:1 to two dose schedules, then one group at the chosen dose with no control. The company says this design was agreed with the FDA after a positive End-of-Phase 1 meeting in July 2026 (release of 10 Nov 2026); what result would support approval is not disclosed. Launch 2030.75: registry completion December 2029, then filing and review. Development left, $100M: the Q3 rate, $5.3M a quarter, held to launch is about $90M, plus $10M of the up to $28.0M owed to its inventors' institutes. As Phase 2 the line would be worth $10.6M and the company $5.66 a share, because the model would charge only part of the cost. The line is below zero (-$18.7M): the $80M of trial cost the model charges is more than the $62M of profit it expects at these odds. Without the line the model value would be $5.51 a share.",
+   "designations": "FDA Orphan Drug and Fast Track.",
+   "rights": "Held through a subsidiary, 98% owned. Owed: a low to mid-single-digit royalty and up to $28.0M to the German Cancer Research Center and the University of Tubingen, and a low-single-digit royalty to two foundations.",
    "econType": "owned",
-   "netMarginPct": 55,
-   "econNote": "Wholly owned oncology benchmark 55-65, set at 55 after a low-single-digit royalty to the foundations and 2% minority interest in the subsidiary.",
-   "peakSalesUSDm": 400,
-   "peakSalesBasis": "Own estimate, no consensus found. R/R AML and MDS in the US and Europe; about 10% of roughly 10,000 relapsed US patients at about $100k per course, plus ex-US; menin inhibitors and venetoclax regimens compete for the same patients. Cut from $500M.",
+   "netMarginPct": 45,
+   "econNote": "45% of sales: about 52% for a hospital cancer drug with a small sales force and modest sales, less about 6% for the two royalties and 1% for the minority holders. The old 55% left out the institutes' royalty.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate, no published figure found: about 10,000 US patients a year have relapsed or resistant disease (22,720 new cases in 2026) x 10% = 1,000 patients x $200,000 each = $200M, and a quarter more abroad = $250M. $200,000 is today's revenue for each new patient on Revuforj, a leukaemia pill, in the tracker's Syndax record; the Kura record uses it too. The 10% leaves room for those drugs, which take about half of the 6,500 patients with their two mutations. The old $400M does not follow from its own inputs, which give $100M in the US. At $400M: $5.77.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029.5,
+   "launchYear": 2030.75,
    "yearsToPeak": 5,
-   "loeYear": 2041.5,
-   "loeBasis": "Biologic 12-year exclusivity from a 2029-30 approval; patent terms not found.",
-   "remainingDevCostUSDm": 150,
+   "loeYear": 2042.5,
+   "loeBasis": "2042.5: 12 years of US biologic exclusivity from late 2030, to late 2042. The US composition patent runs to 2041 after adjustment (10-K). The old record said patent terms were not found.",
+   "remainingDevCostUSDm": 100,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 55,
-   "posApprovalPct": 18,
-   "posBaseRatePct": 24,
-   "posRationale": "Hematology Phase 1 to approval base 24%; past Phase 1 with an FDA-aligned single-arm path (accelerated approval possible). Company ASH 2025 data (45 patients): at 6 ug/kg or higher (n=32) CR/CRh 25% and CRc 28%; at 12 ug/kg (n=16) CR/CRh and CRc 31%; 4 of 8 TP53-mutated patients at 12 ug/kg reached CR/CRh; CRS 35.6% with no grade 3 CRS on the double step-up. Remission rates near 30% in a small set, T cell engagers in AML have a poor record, and menin inhibitors are approved. 18%. Next catalyst probability is that ASH and dose selection support the pivotal expansion.",
-   "keyTrial": "NCT05143996 Phase 1/2 dose escalation and expansion (n=275 planned, recruiting, primary completion 2029-12-30 per registry); new registrational Phase 2 started Oct 2026.",
-   "efficacy": "ASH 2025 oral (company release 8 Dec 2025, read through a search summary because the release page returned 403): 45 patients enrolled; at target doses 6 ug/kg or higher (n=32) CR/CRh 25% and composite CR 28%; at 12 ug/kg (n=16) CR/CRh and composite CR both 31%; 4 of 8 (50%) TP53-mutated AML at 12 ug/kg achieved CR/CRh. An earlier June 2025 cut (n=23 at 6 ug/kg or higher) gave composite CR 30% and ORR 57%. ASH 2026 abstract numbers were not released by the company (release of 4 Nov 2026 gives none).",
-   "safety": "CRS 35.6% (all grade 1-2) and no grade 3 CRS with two step-up doses (company ASH 2025 release via search summary); one grade 1 ICANS in the earlier cut; cytopenias are the usual risk.",
-   "evidenceGaps": "Abstract itself not read; no randomized data; durability and transplant bridging unknown.",
-   "nextCatalyst": "Phase 2 dose optimization (12 ug/kg chosen, 6 ug/kg as comparator), then single-arm expansion; no dated milestone given (13 Dec 2026).",
-   "competition": "R/R AML options include venetoclax-azacitidine combinations, FLT3 inhibitors (gilteritinib/Xospata, Astellas) for FLT3-mutated disease, and menin inhibitors (revumenib/Revuforj, Syndax; ziftomenib/Komzifti, Kura). Other CD3 engagers are early. Not re-verified for this record.",
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%, cut to 22%. The label is generous: the evidence is that of an early Phase 2, whose base is about 25%. At the higher dose, 12 ug/kg, 5 of 19 reached remission (26%; with so few patients the true rate could be 9% to 51%), against 5 of 16 a year earlier; at the lower dose 3 of 22. Two approved pills got about 22% to 23% in patients picked by mutation, so a rate near 26% in all comers could be enough if it holds; that, a design the FDA has agreed, and remissions in TP53-altered disease, keep it above 15%. Against: the rate fell as patients were added, 3 of the 5 were remissions with partial blood recovery, how long they last has no median, and no engager of this kind has been approved in this leukaemia, to my knowledge. At 30%: $5.56; at 60%: $6.78. Next event: a dose is chosen with the rate intact, 45%.",
+   "keyTrial": "NCT05143996, Phase 1/2, 275 planned, recruiting, primary completion December 2029. A second study adds CLN-049 to venetoclax and azacitidine in new patients (NCT07722767, 90 planned): the company says it started in November; the registry had a December start.",
+   "efficacy": "Cutoff 1 Sep 2026, 87 enrolled (76 with leukaemia). Complete remission with full or partial blood recovery: 5 of 19 at 12 ug/kg (26.3%), 3 of 22 at 6 ug/kg (13.6%). Any response at 12 ug/kg: 10 of 19. Of 7 responders who stayed on study, 5 were free of relapse for 24 weeks or more. A year earlier: 5 of 16 at 12 ug/kg (search summary).",
+   "safety": "Cytokine reactions 34.5%, or 26% with two step-up doses, all Grade 1 or 2. Severe: neutropenia with fever 20.7%, pneumonia 14.9%, liver enzyme rises 14.9%, sepsis 10.3%.",
+   "evidenceGaps": "No median duration of remission, no denominators for TP53 patients, no control group, no published FDA terms.",
+   "nextCatalyst": "Choice of dose in the Phase 2 (no company date).",
+   "competition": "Revuforj (Syndax) and Komzifti (Kura) for NPM1 or KMT2A mutations; Xospata (Astellas) for FLT3 mutations; venetoclax combinations. CLN-049 binds FLT3 whether mutated or not, on more than 80% of patients' leukaemia cells. The 10-K knows of no other FLT3 engager in trials.",
    "risks": [
-    "Single-arm path may not be accepted",
-    "Cytokine release and prolonged cytopenias",
-    "Competition from menin inhibitors and venetoclax regimens",
-    "Funding a registrational study alone"
+    "The remission rate settles below 20%",
+    "The FDA wants a controlled trial",
+    "Infections and low blood counts",
+    "Funding"
    ],
    "sources": [
     {
-     "name": "Cullinan ASH 2026 presentations release",
-     "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-announces-presentations-for-cln-049-a-flt3-t-2d2pc4nssm6m.html",
-     "date": "2026.11.04"
+     "name": "Cullinan release: CLN-049 at ASH (8-K exhibit)",
+     "date": "2026.12.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526495209/cgem-ex99_1.htm"
     },
     {
-     "name": "Form 10-Q for 2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm",
-     "date": "2026.11.10"
+     "name": "Cullinan release: fourth-quarter plans, FDA meeting (8-K exhibit)",
+     "date": "2026.09.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526400144/cgem-ex99_1.htm"
     },
     {
-     "name": "Cullinan Q3 2026 results release",
-     "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html",
-     "date": "2026.11.10"
+     "name": "Cullinan Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454408/cgem-ex99_1.htm"
     },
     {
-     "name": "ClinicalTrials.gov NCT05143996",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05143996",
-     "date": "2026.12.07"
+     "name": "Cullinan Form 10-K for 2025",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/cgem-20251231.htm"
+    },
+    {
+     "name": "Same 10-Q, spending by programme",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/R18.htm"
+    },
+    {
+     "name": "PubMed: ziftomenib in NPM1-mutant leukaemia, J Clin Oncol 2025",
+     "date": "2025.11",
+     "url": "https://doi.org/10.1200/JCO-25-01694"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05143996, CLN-049 (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT05143996"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07722767, CLN-049 with venetoclax and azacitidine (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07722767"
     }
    ],
    "categoryName": "Relapsed or refractory AML: T cell engagers and targeted agents",
@@ -346,95 +414,97 @@
    "id": "velinotamig-itp-waiha",
    "drug": "velinotamig",
    "brand": "",
-   "codes": "velinotamig; Genrix product code not stated",
+   "codes": "velinotamig",
    "indication": "Autoimmune cytopenias (immune thrombocytopenia and warm autoimmune hemolytic anemia), with lupus and other autoantibody diseases as later options",
    "modality": "biologic (bispecific T cell engager)",
    "target": "BCMA x CD3 (bispecific T cell engager)",
    "mechanism": "BCMAxCD3 bispecific T cell engager, biologic",
    "stage": "Phase 1",
-   "stageDetail": "Global Phase 1b/2a basket in R/R ITP and wAIHA (NCT07738822; n=72 planned; registry shows not yet recruiting, Cullinan says initiated Oct 2026 after US IND clearance). Genrix is running a Phase 1b/2a SLE study in China; lupus data at ACR 8 Nov 2026. ASH posters 12-13 Dec 2026 (preclinical and trial in progress).",
+   "stageDetail": "The company says its Phase 1/2 in immune thrombocytopenia (ITP) and warm autoimmune haemolytic anaemia (wAIHA) began in October 2026; on 8 Dec the registry (NCT07738822, 72 planned) still said not yet recruiting, so it stays at Phase 1 until patients are dosed. Launch 2033: registry completion January 2029, then a Phase 3 in each disease. Development left, $220M: about $170M of trials and filing and $50M of the up to $292.0M of milestones owed to Genrix before sales, both my estimates. The model charges 30% of it. Entered as Phase 2, as the registry's Phase 1b/2a label would allow once patients are dosed, the model would charge 44% of the cost and the line would be -$50.6M. The line is below zero (-$28.4M): the $47M of trial cost the model charges is more than the $18M of profit it expects at these odds. Without the line the model value would be $5.65 a share.",
    "designations": "None found.",
-   "rights": "Cullinan holds an exclusive licence from Chongqing Genrix (June 2025) outside mainland China, Hong Kong, Macau and Taiwan, all fields. Paid $20.0M upfront; Genrix may receive up to $292.0M in development and regulatory milestones, up to $400.0M in sales milestones and tiered royalties from mid-single digits to mid-teens; none incurred yet (10-Q Note 5). Cullinan may terminate for convenience.",
+   "rights": "Licensed from Chongqing Genrix in June 2025 outside mainland China, Hong Kong, Macau and Taiwan. $20.0M paid. Owed: up to $292.0M on development and approvals, up to $400.0M on sales, and royalties from mid-single digits to mid-teens. None incurred by 30 Sep 2026.",
    "econType": "owned",
    "netMarginPct": 45,
-   "econNote": "Wholly owned specialty biologic at 55% less a mid-single-digit to mid-teens royalty (use about 10%) = 45; sales milestones to Genrix not subtracted.",
-   "peakSalesUSDm": 500,
-   "peakSalesBasis": "Own estimate, no consensus found. Refractory ITP and wAIHA (a few thousand eligible US patients each, high-priced biologic) plus option value in other plasma-cell-driven autoimmune disease; analog assumption. Cut from $600M.",
+   "econNote": "45%: 55% for a specialist biologic less about 10% of royalties. Sales milestones to Genrix are not taken off.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate: 3,000 courses a year x $100,000 net = $300M, about a fifth of the $1,550M the tracker's Lakefront record gives gamgertamig in the same two diseases. That rival hits the same target, reported 96% complete responses in ITP this month and is years ahead. The company counts about 62,000 US adults with ITP and 33,300 with wAIHA. The old $500M gave no patient count and leaned on other diseases, which have no trial here.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2032.5,
+   "launchYear": 2033,
    "yearsToPeak": 5,
-   "loeYear": 2044.5,
-   "loeBasis": "Biologic 12-year exclusivity from a 2032 approval; patent terms not found.",
-   "remainingDevCostUSDm": 250,
+   "loeYear": 2045,
+   "loeBasis": "2045: 12 years of US biologic exclusivity from 2033. The US composition patent issued in December 2025 runs to 2042. The old record said patent terms were not found.",
+   "remainingDevCostUSDm": 220,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 60,
+   "posNextCatalystPct": 55,
    "posApprovalPct": 7,
-   "posBaseRatePct": 11,
-   "posRationale": "Autoimmune Phase 1 base 11%. Down because there is no data in ITP or wAIHA and the lupus data are from 12 patients in an open-label Chinese dose-escalation study. Up slightly because lupus renal responses are encouraging. 7%.",
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1 about 10%. Up 2 because gamgertamig shows the target works in both diseases, and 8 of 9 lupus patients improved in China. Down 5: no patient with either disease has been treated, the China data are by infusion and this trial is under the skin, and a second drug must match a strong first. 7%. Next event: first responses at a safe dose, 55%.",
    "keyTrial": "Genrix Phase 1b/2a SLE (China): four IV doses on days 1, 4, 8 and 29; Cullinan global Phase 1b/2a ITP and wAIHA (NCT07738822).",
-   "efficacy": "Genrix SLE study (ACR 2026 release, cutoff 8 Sep 2026; 12 treated, first 9 evaluable at 4 weeks or more): 8 of 9 SLEDAI-2K fall of 4 or more; 5 of 7 with baseline proteinuria above 500 mg/24h had rapid marked reductions and 4 reached complete renal response (below 500 mg/24h within 24 weeks); anti-dsDNA and IgG fell, C3 improved.",
-   "safety": "No dose-limiting toxicities, no ICANS, no CRS above grade 2; CRS in 2 patients, all grade 1 or 2.",
-   "evidenceGaps": "No ITP or wAIHA data; small open-label lupus set; no Western patients.",
-   "nextCatalyst": "ASH posters 12-13 Dec 2026 (no efficacy data); first patients dosed in the global ITP and wAIHA study in H1 2027 (estimated).",
-   "competition": "Other BCMA-directed or plasma-cell therapies are in autoimmune disease, and ITP has approved options (TPO agonists, rilzabrutinib/Wayrilz, efgartigimod outside US) and wAIHA has off-label rituximab and steroids. Not re-verified for this record.",
+   "efficacy": "None in ITP or wAIHA. Genrix lupus study in China, cutoff 8 Sep 2026: disease score down 4 points or more in 8 of 9; complete kidney response in 4 of 7.",
+   "safety": "In 12 lupus patients: no neurotoxicity and no Grade 3 cytokine reaction.",
+   "evidenceGaps": "No data in the diseases valued, none by this route, none outside China.",
+   "nextCatalyst": "First patients dosed, then first data (no company date).",
+   "competition": "Gamgertamig (Lakefront, with Gilead), the same target: 96% complete response in ITP and 55% in autoimmune haemolytic anaemia, with severe infections in 11% (press, 14 Dec 2026). Also CM336 (Keymed), Phase 2, and Wayrilz (Sanofi) in ITP.",
    "risks": [
-    "No data yet in the lead indications",
-    "Dependence on Chinese partner data",
-    "Milestones and royalties owed to Genrix",
-    "Cullinan has to fund development"
+    "A rival with the same target years ahead",
+    "No data yet in either disease",
+    "Large payments to Genrix",
+    "Severe infections with this kind of drug"
    ],
    "sources": [
     {
-     "name": "Velinotamig ACR 2026 release",
-     "url": "https://www.stocktitan.net/news/CGEM/velinotamig-a-bcm-ax-cd3-t-cell-engager-achieves-complete-renal-rl6yvqesg9wm.html",
-     "date": "2026.11.08"
+     "name": "Cullinan release: velinotamig in lupus (8-K exhibit)",
+     "date": "2026.11.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526452644/cgem-ex99_1.htm"
     },
     {
-     "name": "Form 10-Q for 2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm",
-     "date": "2026.11.10"
+     "name": "Cullinan release: ITP and wAIHA patient numbers (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526446348/cgem-ex99_1.htm"
     },
     {
-     "name": "Cullinan ASH 2026 presentations release",
-     "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-announces-presentations-for-cln-049-a-flt3-t-2d2pc4nssm6m.html",
-     "date": "2026.11.04"
+     "name": "Same 10-Q, licence note (Taiho, Genrix)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/R12.htm"
     },
     {
-     "name": "ClinicalTrials.gov NCT07738822",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07738822",
-     "date": "2026.12.07"
+     "name": "Cullinan Form 10-K for 2025",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/cgem-20251231.htm"
+    },
+    {
+     "name": "RTTNews on gamgertamig in ITP and AIHA (press)",
+     "date": "2026.12.14",
+     "url": "https://www.rttnews.com/3722958/lakefront-lkft-presents-phase-1-2-data-showing-good-response-for-gamgertamig-in-itp-and-aiha.aspx"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07738822, ITP and wAIHA (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07738822"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07348055, lupus, China (read 26 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07348055"
     }
    ],
    "categoryName": "Immune thrombocytopenia and warm autoimmune hemolytic anemia",
    "categoryArea": "Immunology",
-   "categoryComparators": "Rilzabrutinib/Wayrilz (Sanofi); romiplostim/Nplate (Amgen); eltrombopag/Promacta (Novartis); rituximab; BCMA-directed engagers from other developers"
+   "categoryComparators": "gamgertamig (Lakefront, Gilead); CM336 (Keymed); Wayrilz/rilzabrutinib (Sanofi); Nplate/romiplostim (Amgen); Promacta/eltrombopag (Novartis); rituximab"
   }
  ],
  "catalysts": [
   {
-   "date": "2026-12-12",
-   "windowEnd": "2026-12-12",
-   "dateLabel": "12-13 Dec 2026 (ASH)",
-   "certainty": "fixed",
-   "event": "ASH 2026: velinotamig preclinical poster and ITP/wAIHA trial-in-progress poster; CLN-049 plus venetoclax/azacitidine trial-in-progress poster",
-   "assetId": "velinotamig-itp-waiha",
-   "type": "Conference presentation",
-   "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "Study designs shown; no efficacy data expected.",
-   "sourceUrl": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-announces-presentations-for-cln-049-a-flt3-t-2d2pc4nssm6m.html"
-  },
-  {
    "date": "2027-01-11",
-   "windowEnd": "2027-02-28",
-   "dateLabel": "Jan 2027 (about 60 days after submission)",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Jan 2027 (60 days after filing)",
    "certainty": "estimated",
-   "event": "FDA acceptance of the first-line zipalertinib plus chemotherapy NDA and assignment of a PDUFA date; priority review would imply a decision about mid-2027",
+   "event": "FDA decision to accept the first-line zipalertinib application, with a review class and a decision date",
    "assetId": "zipalertinib-1l-ex20ins-nsclc-chemo",
    "type": "Regulatory acceptance",
    "importance": "medium",
-   "posPct": 90,
-   "winLooksLike": "Acceptance with priority review and a PDUFA date no later than Q3 2027.",
+   "posPct": 93,
+   "winLooksLike": "Accepted, with a date in the third quarter of 2027 or sooner.",
    "sourceUrl": "https://www.stocktitan.net/news/CGEM/new-drug-application-submission-completed-for-zipalertinib-plus-gqomqlsc2p1p.html"
   },
   {
@@ -442,246 +512,201 @@
    "windowEnd": "2027-02-27",
    "dateLabel": "27 Feb 2027",
    "certainty": "fixed",
-   "event": "FDA action date (PDUFA) for zipalertinib monotherapy in previously treated EGFR exon 20 insertion NSCLC; triggers $30M milestone from Taiho",
+   "event": "FDA decision on zipalertinib alone in previously treated EGFR exon 20 lung cancer; $30.0M from Taiho on approval",
    "assetId": "zipalertinib-2l-ex20ins-nsclc",
    "type": "FDA decision",
    "importance": "high",
-   "posPct": 90,
-   "winLooksLike": "Accelerated approval on or before the date, with a label covering pretreated patients including after amivantamab.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm"
+   "posPct": 86,
+   "winLooksLike": "Approval on or before the date, including after Rybrevant. The model value would be $5.36 a share if approved and $4.44 if refused.",
+   "sourceUrl": "https://www.taiho.co.jp/en/release/2026/20260428_1.html"
   },
   {
-   "date": "2027-03-31",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "Q1 2027",
-   "certainty": "estimated",
-   "event": "CLN-978 Phase 2a expansion start (lupus nephritis and other cohorts), reported as planned for early 2027 in a secondary source",
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company: 2027)",
+   "certainty": "guided",
+   "event": "CLN-978 Phase 2a groups start, lupus nephritis among them",
    "assetId": "cln-978-autoimmune-sle-ra-sjd",
    "type": "Trial start",
    "importance": "medium",
-   "posPct": 75,
-   "winLooksLike": "First patients dosed in a controlled or expansion Phase 2a with a defined regimen.",
-   "sourceUrl": "https://www.biospace.com/press-releases/cullinan-therapeutics-presents-initial-clinical-data-for-cln-978-a-cd19xcd3-t-cell-engager-at-the-eular-2026-congress"
+   "posPct": 65,
+   "winLooksLike": "First patients dosed on a fixed schedule, with no further Grade 3 neurotoxicity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
   },
   {
-   "date": "2027-06-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "Q2 2027 (EULAR, June)",
+   "date": "2027-10-15",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Sep to Nov 2027 (est.)",
    "certainty": "estimated",
-   "event": "CLN-978 longer follow-up data in SLE, RA and Sjogren's (typical congress timing; not company-guided)",
-   "assetId": "cln-978-autoimmune-sle-ra-sjd",
-   "type": "Phase 1 readout",
-   "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "Durable remissions after B cell recovery.",
-   "sourceUrl": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html"
-  },
-  {
-   "date": "2027-08-15",
-   "windowEnd": "2027-09-12",
-   "dateLabel": "Q3 2027 (mid-2027 to Sep 2027)",
-   "certainty": "estimated",
-   "event": "FDA decision on first-line zipalertinib plus chemotherapy (date depends on acceptance; priority review about 6 months after the 60-day filing, standard about 10 months); triggers up to $100M milestone",
+   "event": "FDA decision on zipalertinib with chemotherapy, first line; up to $100.0M from Taiho on approval. A priority review would bring it to May to July",
    "assetId": "zipalertinib-1l-ex20ins-nsclc-chemo",
    "type": "FDA decision",
    "importance": "high",
-   "posPct": 85,
-   "winLooksLike": "Approval with a label in first-line ex20ins NSCLC with chemotherapy.",
+   "posPct": 82,
+   "winLooksLike": "Approval without a boxed warning on fatal events. No decision date has been announced.",
    "sourceUrl": "https://www.stocktitan.net/news/CGEM/new-drug-application-submission-completed-for-zipalertinib-plus-gqomqlsc2p1p.html"
-  },
-  {
-   "date": "2027-05-15",
-   "windowEnd": "2027-09-30",
-   "dateLabel": "Q2 2027",
-   "certainty": "estimated",
-   "event": "First launch of zipalertinib in the US by Taiho (about one quarter after 27 Feb 2027 approval) and first sales reported by Taiho",
-   "assetId": "zipalertinib-2l-ex20ins-nsclc",
-   "type": "Launch",
-   "importance": "medium",
-   "posPct": 90,
-   "winLooksLike": "Launch within a quarter of approval with early uptake after amivantamab.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm"
-  },
-  {
-   "date": "2027-09-30",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "H2 2027",
-   "certainty": "estimated",
-   "event": "CLN-049 dose-optimization selection in the registrational Phase 2 in R/R AML and first combination data with venetoclax and azacitidine",
-   "assetId": "cln-049-flt3-aml",
-   "type": "Phase 2 readout",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Recommended Phase 2 dose chosen and CR/CRh at or above Phase 1 levels.",
-   "sourceUrl": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html"
-  },
-  {
-   "date": "2028-03-31",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "H1 2028",
-   "certainty": "estimated",
-   "event": "CLN-049 registrational Phase 2 efficacy readout and possible filing plan, and first CLN-978 Phase 2a data (both company timing not given)",
-   "assetId": "cln-049-flt3-aml",
-   "type": "Phase 2 readout",
-   "importance": "low",
-   "posPct": 40,
-   "winLooksLike": "Single-arm CR/CRh rate that supports an accelerated approval filing.",
-   "sourceUrl": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html"
   }
  ],
  "sources": [
   {
-   "name": "Form 10-Q for the quarter ended 2026-09-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm",
-   "date": "2026.11.10"
+   "name": "Cullinan Form 10-Q for 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/cgem-20260930.htm"
   },
   {
-   "name": "Cullinan Q3 2026 results release",
-   "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-provides-corporate-update-and-reports-third-ntzm3pniklbp.html",
-   "date": "2026.11.10"
+   "name": "Same 10-Q, licence note (Taiho, Genrix)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/R12.htm"
   },
   {
-   "name": "Form 10-K for 2025",
-   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/cgem-20251231.htm",
-   "date": "2026.03.10"
+   "name": "Same 10-Q, spending by programme",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454417/R18.htm"
   },
   {
-   "name": "Taiho/Cullinan first-line NDA completion release",
-   "url": "https://www.stocktitan.net/news/CGEM/new-drug-application-submission-completed-for-zipalertinib-plus-gqomqlsc2p1p.html",
-   "date": "2026.11.12"
+   "name": "Cullinan Form 10-K for 2025",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/cgem-20251231.htm"
   },
   {
-   "name": "Cullinan Q4 2026 milestones release",
-   "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-highlights-fourth-quarter-2026-milestones-s07t9if5v4j5.html",
-   "date": "2026.09.24"
+   "name": "Same 10-K, share-based pay note",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526099362/R18.htm"
   },
   {
-   "name": "EDGAR submissions index for CIK 1789972",
-   "url": "https://data.sec.gov/submissions/CIK0001789972.json",
-   "date": "2026.12.07"
+   "name": "Cullinan Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454408/cgem-ex99_1.htm"
   },
   {
-   "name": "stockanalysis.com CGEM price history (25 Nov 2026 close $10.07)",
-   "url": "https://stockanalysis.com/stocks/cgem/history/",
-   "date": "2026.12.07"
+   "name": "SEC filing list for Cullinan",
+   "date": "2026.12.26",
+   "url": "https://data.sec.gov/submissions/CIK0001789972.json"
   },
   {
-   "name": "stockanalysis.com CGEM forecast",
-   "url": "https://stockanalysis.com/stocks/cgem/forecast/",
-   "date": "2026.12.07"
+   "name": "Cullinan release: REZILIENT3 results (8-K exhibit)",
+   "date": "2026.09.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526389844/cgem-ex99_1.htm"
   },
   {
-   "name": "Finviz CGEM quote (52-week range)",
-   "url": "https://finviz.com/quote.ashx?t=CGEM",
-   "date": "2026.12.04"
+   "name": "OncLive on REZILIENT3 safety, including deaths (trade press)",
+   "date": "2026.09.19",
+   "url": "https://www.onclive.com/view/zipalertinib-chemotherapy-extends-pfs-6-months-frontline-egfr-exon-20-insertion-nsclc-rezilient3"
   },
   {
-   "name": "ArriVent FURVENT program update",
-   "url": "https://finviz.com/news/399193/arrivent-announces-program-update-from-the-phase-3-furvent-trial-of-firmonertinib-in-first-line-egfr-exon-20-insertion-mutant-nsclc",
-   "date": "2026.10.01"
+   "name": "First-line application completed (Stock Titan copy of the release)",
+   "date": "2026.11.12",
+   "url": "https://www.stocktitan.net/news/CGEM/new-drug-application-submission-completed-for-zipalertinib-plus-gqomqlsc2p1p.html"
   },
   {
-   "name": "J&J Q3 2026 results",
-   "url": "https://finviz.com/news/401522/johnson-johnson-reports-q3-2026-results-raises-2026-guidance",
-   "date": "2026.10.14"
+   "name": "Cullinan release: CLN-978 update (8-K exhibit)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
   },
   {
-   "name": "ClinicalTrials.gov, Cullinan sponsor list",
-   "url": "https://clinicaltrials.gov/api/v2/studies?query.spons=Cullinan",
-   "date": "2026.12.07"
-  },
-  {
-   "name": "Cullinan release: CLN-049 data at ASH 2026 (8-K exhibit)",
+   "name": "Cullinan release: CLN-049 at ASH (8-K exhibit)",
    "date": "2026.12.13",
    "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526495209/cgem-ex99_1.htm"
   },
   {
-   "name": "Cullinan release: CLN-978 OUTRACE update (8-K exhibit 99.1)",
-   "date": "2026.12.22",
-   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
+   "name": "Cullinan release: velinotamig in lupus (8-K exhibit)",
+   "date": "2026.11.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526452644/cgem-ex99_1.htm"
+  },
+  {
+   "name": "AstraZeneca completes the Zegfrovy agreement",
+   "date": "2026.09.01",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-completes-agreement-for-zegfrovy.html"
+  },
+  {
+   "name": "Yahoo Finance daily closes for CGEM (data site)",
+   "date": "2026.12.24",
+   "url": "https://finance.yahoo.com/quote/CGEM/history"
+  },
+  {
+   "name": "StockAnalysis analyst targets (data site)",
+   "date": "2026.12.07",
+   "url": "https://stockanalysis.com/stocks/cgem/forecast/"
   }
  ],
- "researchNotes": "VERIFIED THIS SESSION: 10-Q for 30 Sep 2026 (cover shares, balance sheet, income statement, notes 5-6, MD&A, liquidity, Taiho terms, preferred stock); 10-K for 2025 (options, RSUs, patents, ORR history, royalties); Q3 release (via StockTitan summary; runway 'into 2029' relayed by the summary, not read in the original); Taiho NDA completion release (12 Nov 2026); EULAR CLN-978 release; velinotamig ACR release; ASH release; ClinicalTrials.gov sponsor list; stockanalysis price history (25 Nov 2026 close $10.07, so the seed price held) and forecast page; Finviz 52-week range $23.19 high, $8.47 low (checked 4 Dec). REZILIENT3 numbers (PFS 14.5 vs 8.5, HR 0.50) and REZILIENT1 numbers (ORR 35%, n=176) come from search summaries of coverage, not the company release or abstract. NOT VERIFIED: (1) patent expiry and ex-US rights for zipalertinib (Taiho holds the IP; LOE 2040 assumed; ex-US value to Cullinan set to zero because none is disclosed); (2) in-the-money option count (estimated 3M at about $6 from the weighted-average strike $14.51; no strike table in the 10-Q); (3) peak sales, which are my estimates: no consensus for zipalertinib sales, and Rybrevant sales in exon 20 are not reported separately (the $324M Q3 figure for Rybrevant plus Lazcluze is search-tool arithmetic, mostly common EGFR mutations); (4) CLN-978 December 2026 data and the Phase 2a lupus nephritis plan, which are not yet released or are from a secondary source; (5) CLN-049 ASH numbers (two secondary reports disagree on dose level); (6) REZILIENT3 NCT number; (7) competitor details for Zegfrovy and AML or lupus rivals, partly from memory. WHERE THE SEED WAS WRONG: (a) CLN-978 is Phase 1 (OUTRACE), not Phase 2, and data exist for 29 patients (EULAR June 2026). (b) First line is no longer only rolling: REZILIENT3 hit (HR 0.50) and the NDA was completed 12 Nov 2026 under Real-Time Oncology Review, with no PDUFA date yet; the seed's 27 Feb 2027 date is confirmed by the 10-Q for the previously treated NDA only. (c) The $130M Taiho milestone is confirmed: $30M on previously treated approval, up to $100M on first-line approval. (d) The seed's 32% net margin and $350M and $600M peak sales were too generous for a 50% US-only profit share; I used 20% margin and $150M and $300M peaks. (e) CLN-619 and CLN-617 were discontinued in Nov 2025; the registry still lists CLN-619 as active (stale). [Superseded in SECOND CHECK: CLN-619 is removed from assets.] (f) Seed price 10.07 is correct for 25 Nov 2026; the stock closed $11.03 on 4 Dec 2026. (g) Seed cash $313.8M is correct (289.6 plus 24.2 including interest receivable); the balance sheet shows $311.5M of cash and investments before interest receivable. PART B DRUGS: CLN-619 is Cullinan's own and discontinued, so it is carried as an asset with a 1% probability; no other registry drug in part B belongs to another company. Other programs left out: CLN-617 (IL-2/IL-12 fusion, discontinued), preclinical programs. ZIPALERTINIB ECONOMICS: Cullinan receives 50% of US pre-tax profits, funds half of shared development costs, and may have half of Taiho's independent-indication costs deducted from its profit pool; Taiho books sales and commercializes. Taiho independently started an additional Phase 3 in Nov 2025 (indication not named in the sources opened). MODEL CHECK: model value $721M equity = $10.39 per diluted share (69.4M shares) vs price $10.07, gap +3%; market pays about $340M above cash for the pipeline. rNPV by drug: zipalertinib first line $191M ($2.75/sh), zipalertinib previously treated $108M ($1.56), CLN-049 $92M ($1.33), CLN-978 $30M ($0.43), CLN-619 $2M, velinotamig -$16M (development cost exceeds risk-weighted value). Build clean, no CGEM warnings.\n\nSECOND CHECK. CONFIRMED from pages opened 7 Dec 2026: 10-Q cover shares 64,920,924 (4 Nov 2026), preferred 161,094 shares at 10 shares each, no pre-funded warrants, no debt, no going-concern language, ATM unused, Q3 opex $52.6M; Taiho terms in 10-Q Note (50% of US pre-tax profit, equal development cost sharing for the agreed indication, half of Taiho's independent-indication costs deducted from profits, up to $130M of US milestones: $30M second line, $100M first line, none received; Taiho release 12 Nov 2026 repeats $100M/$30M); PDUFA 27 Feb 2027 for the previously treated NDA (Q3 release); first-line NDA completed 12 Nov 2026 under RTOR with no PDUFA date; runway 'into 2029' (Q3 release text read directly); REZILIENT1 (n=176, ORR 35.2%, mDOR 8.8 months, CI) from OncLive and REZILIENT3 (PFS 14.5 vs 8.5, HR 0.50, ORR 65.0% vs 40.3%, grade 3+ 87.1% vs 54.4%) from Targeted Oncology (trade press reporting the abstracts; company releases give no numbers); CLN-978 is Phase 1 and no December data are on the company site or the StockTitan feed as of 7 Dec 2026; 25 Nov close $10.07 and Nov 17 low $8.47 (stockanalysis); 52-week high $23.19 and low $8.47 (Finviz, 4 Dec; date of the high not shown). CHANGED: (1) CLN-619 removed from assets: the 10-Q states 'In November 2025 ... we discontinued further development of CLN-619' (gynecologic work stopped May 2025); it is a stopped drug, so no asset; it is described in otherAssetsNote. (2) zipalertinib loeYear 2040 to 2038: the 10-K gives the composition patent expiry as 2034 before extension, not 2040. (3) Zipalertinib peak sales second line 150 to 120 and first line 300 to 250: Zegfrovy sold about $85M worldwide in 2025 and the comparator in REZILIENT3 was chemotherapy alone. (4) First-line remainingDevCostUSDm 25 to 50: half of Taiho's costs for REZILIENT3 and the further Phase 3 come off Cullinan's profits. (5) REZILIENT3 NCT number NCT05973097 to NCT05973773 (ClinicalTrials.gov); per-arm n removed (only 285 total found). (6) CLN-978 peak 1200 to 1000, approval 12% to 10% (Phase 1, 29 patients). (7) CLN-049 peak 500 to 400, approval 22% to 18%, and efficacy rewritten from the company's ASH 2025 numbers (n=45; 12 ug/kg n=16 CR/CRh 31%; 6 ug/kg or higher n=32 CRc 28%; TP53 4 of 8): the 57% ORR belonged to an earlier June 2025 cut. (8) Velinotamig peak 600 to 500. (9) cashUSDm 313.8 to 311.5 (excludes $2.3M interest receivable; balance sheet lines 88.26 + 201.31 + 21.90). (10) Competition text: unverified Rybrevant $324M arithmetic removed; Zegfrovy facts added (AstraZeneca licence $600M upfront, US availability Oct 2026, 2025 sales). (11) Added valueCase. Model read-out moved from $10.39 per diluted share (+3%) to $7.65 (-24%); rNPVs: zipalertinib first line $124M, previously treated $80M, CLN-049 $39M, CLN-978 -$1M, velinotamig -$22M. STILL UNVERIFIED: in-the-money option count (1.2M net shares is an estimate; no strike table); zipalertinib patent extension and ex-US economics (Taiho holds the IP; the 2038 expiry is an estimate); all peak sales (own estimates; Rybrevant exon 20 sales are not reported separately and Zegfrovy's figure comes from a search summary of Dizal's results); CLN-049 ASH 2025 numbers (read through a search summary of the company release; the release page returned 403) and the CLN-049 ASH 2026 abstract; REZILIENT3 per-arm numbers; Phase 2a plans for CLN-978 (secondary source); date of the 52-week high; the exact December date of the CLN-978 webcast. Daily update 15 Dec 2026: CLN-049 ASH update (13 Dec 2026, cut-off 1 Sep 2026, 87 patients): CR/CRh 26.3% (5/19) at 12 ug/kg and 13.6% (3/22) at 6 ug/kg after step-up; CRS 26% and all Grade 1-2 on two-step-up dosing; 12 ug/kg chosen for Phase 2 dose optimization. Judged met the endpoint but short of the bar (CR/CRh near or above 30%): 26% is below the 31% of ASH 2025 at the same dose, so approval odds left at 18% (mixed result, rule allows no change). The CLN-978 webcast catalyst has not happened (Cullinan 8-K exhibit 99.1, 13 Dec 2026). 22 Dec 2026 (daily update): CLN-978 OUTRACE Phase 1 update (cutoff 15 Dec 2026; 54 patients for response, 63 for safety): SLE single dose 36% DORIS remission and 73% LLDAS or better (n=22), SLE multi-dose 50% DORIS (n=6) with all 3 lupus nephritis patients in complete renal response, RA 60% (n=10) and 80% (n=5, multi-dose) DAS28-CRP remission, Sjogren 73% clinically meaningful ESSDAI improvement (n=11); 23 of 25 CRS events grade 1, one grade 2 and one grade 3 CRS previously reported, and one grade 3 ICANS in an RA patient dosed during a severe flare (resolved in 48 hours; screening and premedication changed). Judged partly positive: the responses held and Sjogren responses came, clearing the efficacy part of the bar, but the grade 3 neurotoxicity event falls short of the clean-safety part, so approval odds raised 5 points (10% to 15%, the mixed-result rule) and the webcast catalyst removed as it has happened; Phase 2a cohorts including lupus nephritis are guided for 2027 (Cullinan 8-K exhibit 99.1, 22 Dec 2026).",
+ "researchNotes": "Full review of 26 Dec 2026, replacing a record from the tracker's first build, from two fact files compiled that day. SEC filings were read through a page-fetch tool as extracts; the 10-Q's discussion section and parts of the 10-K were not read. A separate check opened 40 main figures again the same day and two of its three corrections are in this text (the first-line timing, the source of the death rates); the third, on the FDA meeting for CLN-049, was settled by the second check below.\n\nModel check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $7.58): zipalertinib later line $45.0M, first line $76.4M, CLN-978 -$24.5M, CLN-049 -$18.7M, velinotamig -$28.4M: $49.8M. Cash $311.5M, no debt: $361.3M, $5.24 a share (-31%). After costs: $361.3M less $441M of spending is -$79.2M, or -$1.15 a share, so the cash and the drugs do not pay for the plan. The tracker then counts $580M raised at $5.24, the model value (110.8M new shares): $500.8M over 179.8M shares, $2.79 (-63%). Stress test $4.28 (-43%); stress test after costs $1.60 (-79%), which also takes off $146.8M of development on the two Phase 1 drugs.\n\nWhat the market is paying for: $523M of diluted market value less $311.5M of cash is $212M. The model has $121.4M for zipalertinib and -$71.6M for the three engagers, $49.8M together, and $441M of spending they leave out: -$391M net. So the price needs the engagers to be worth far more than their odds and costs allow. With the three left out the model value is $6.27, still below the price.\n\nLines below zero. Three lines have a value below zero: CLN-978 -$24.5M, CLN-049 -$18.7M and velinotamig -$28.4M. This is not a debt. It means that, at the odds in this record, the trial cost the model charges is more than the profit it expects: $100M against $76M for CLN-978, $80M against $62M for CLN-049 and $47M against $18M for velinotamig, all at today's value. A company can stop a trial, so a drug cannot truly be worth less than nothing; the model keeps the cost because the company's plan keeps the trials. Each drug's outside trial cost is in its line and nowhere else: the yearly spending holds staff, overhead and stock pay only, after the four drugs' direct costs ($26.055M in the third quarter) are taken out. Without CLN-978 the model value would be $5.59 a share, without CLN-049 $5.51, without velinotamig $5.65, and without all three $6.27: each is below the price.\n\nSensitivities (model value, then after costs). First-line sales halved $4.70 and $2.41, doubled $6.30 and $3.57, at the draft's $130M $5.47 and $2.95; its launch a year later $5.02 and $2.63; its odds at the plain 90% $5.41 and $2.91. Every approval certain, with all development paid, $16.74 and $8.90. Both zipalertinib decisions won $5.75 and $3.16; both lost $2.69 and $1.14. Discount rate 10.5% $5.71 and $3.03; 13.5% $4.85 and $2.59. CLN-978 at twice the sales $6.33 and $3.59. CLN-049 as Phase 2 $5.66 and $3.09, with a stress test of $5.00 and $1.67 after costs; its launch and the end of the spending a year later, same raise, $5.20 and $2.48. Yearly spending 20% higher $2.30 after costs, 20% lower $3.28. Raise at half the share price ($3.79) $2.26 after costs; the raise held at the draft's $130M $0.54; nothing raised -$1.15. The model value equals the price with first-line US sales of about $340M, about 1,200 patients a year at the same price and time on drug, or 80% of those assumed to exist; the value after costs does at about $980M, or 3,450 patients a year, more than are assumed to exist.\n\nMilestones. The engine taxes them and pays half at launch and half at peak sales. Taiho pays on approval, and tax losses would shelter the income. Paid that way at the same odds they are worth $98M against the $64M counted, $0.49 a share more. That does not change the read. If the first-line payment were $75M, since the filings say \"up to\" $100.0M: $5.06.\n\nUS sales in the model if approved. Later line: 2027 $1M, 2028 $17M, 2029 $38M, 2030 $45M, 2031 $45M, 2032 $45M, 2033 $45M. First line: 2027 $0M, 2028 $7M, 2029 $38M, 2030 $77M, 2031 $104M, 2032 $107M, 2033 $107M.\n\nCounted once. Later-line patients are those who have finished a first treatment, first-line patients are new; the first-line drugs' effect on the later line is in its 25% share. Deaths in the trial lower both the odds and the share, for different reasons: whether the FDA approves, and whether doctors choose it. Half of Taiho's own trial cost is on the first-line line and not in the margin. Milestones owed are in development cost, royalties in the margins. Staff, overhead and stock pay are only in the yearly spending; the money shortage only in the raise.\n\nThe share price in 2026: $10.35 at the end of 2025; a high close of $22.95 on 25 Aug; $16.87 on 23 Sep (-22% in a day, cause not found; the first-line data had been out for ten days); $12.49 on 4 Nov (-21%), the day the ASH abstracts came out, and $10.80 on 5 Nov (-14%); $10.19 on 12 Nov (-10%); $7.47 on 22 Dec (-16%), the day of the CLN-978 update; $7.58 on 24 Dec. Down 27% in the year (closes from a data site). No source read says why the shares fell on 22 Dec. What the release held that could disappoint: the first Grade 3 neurotoxicity case, a lupus remission rate no better than in June (8 of 22 against 5 of 14), no figures for infections, and Phase 2a moved from \"early 2027\" to \"2027\".\n\nDifferences from the tracker's other records. ORIC: the same 1,500 US first-line patients and the same 25% share for its own pill; its $180,000 a year is below the $22,000 a month here, which leans on Zegfrovy's US cash price. Black Diamond: uncommon mutations other than exon 20, so no patients shared. Lakefront: the same $100,000 a course; 3,000 courses here are not taken off its 15,500. Syndax and Kura: the same $200,000 a patient. Kyverna and Zenas treat other diseases; no patient is shared. The first-pass row had $350M and $600M of peak sales at 32%, royalties outside the US that no filing shows, CLN-978 at Phase 2 with $1,500M, and quotes a consensus of $1,122.8M of revenue in 2032: nothing in today's facts supports that for half of a US profit.\n\nNo line: zipalertinib after surgery in uncommon EGFR mutations (Taiho's REZILIENT4; its cost is counted, its value is not, results late 2029); zipalertinib in brain metastases and other cohorts (REZILIENT2); CLN-049 with venetoclax and azacitidine (first patients only); velinotamig in lupus (Genrix, China). Stopped: CLN-619 and CLN-617.\n\nNot found: a review class or date for the first-line application; the number of US exon 20 patients from the company; US list prices; Taiho's cost for REZILIENT4; whether \"into 2029\" counts Taiho's milestones; options by exercise price; share sales since September; infections with CLN-978. Web search was not available while this draft was written, so nothing was looked up beyond the fact files, the licence note, two PubMed abstracts and the price history.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the registry entries saved that day and the tracker's ORIC, Lakefront, Voyager, Arvinas and Keros records; opened again for this check: the licence note of the 10-Q and the company's releases of 24 Sep and 10 Nov 2026). Three inputs changed, and the odds shown on one dated event. First-line zipalertinib's US peak sales fell from $130M to $107M. The draft gave it 30% of 1,500 patients, an even three-way split less three points. It will be the third regimen to arrive, behind Rybrevant with chemotherapy, the standard, and Zegfrovy, a pill taken without chemotherapy that AstraZeneca sells and whose application was accepted first; its trial had severe events in 87% of patients and, by the trade press, more deaths than chemotherapy alone, and Taiho is the smallest seller of the three. A quarter is the share the later line uses and the share the ORIC record gives its own pill in this market. The yearly spending is now charged to 2032.75, not 2029.9. The tracker's rule is two years after the launch of the company's own lead drug, and zipalertinib is Taiho's: Cullinan's half of US profit peaks at about $41M a year against $103M of spending and holds none of Cullinan's staff. The Voyager, Arvinas and Keros records settle the same question by the drug the company owns; here that is CLN-049, launch 2030.75. The raise, rebuilt on the cash schedule to that date, rose from $130M to $580M. The odds shown on the dated event for the CLN-978 Phase 2a start went from 75% to 65%, the line's own odds for that event; the draft had kept the old record's figure there, and it does not enter the value. With those changes: model value $5.47 to $5.24 a share; value after costs $2.64 to $2.79; stress test $4.40 to $4.28; stress test after costs $0.27 to $1.60. The two readings after costs rose although more spending is charged, because the tracker counts the new shares at the model value ($5.24), which is above what a share is worth after the spending. With the raise held at $130M they would be $0.54 and -$1.72; on the draft's date and raise, $2.44 and $0.18. Every version is far below the price, and the read stays Not cheap on closer look. Text corrected. CLN-049: the company's release of 10 Nov 2026 says the trial's design (a dose-optimization phase, then a single-arm expansion group) was agreed with the FDA after a positive End-of-Phase 1 meeting in July; the checker had read only the September release and could not confirm it, and the draft said that nothing was disclosed. What result would support approval is still not disclosed. The 12 ug/kg dose is the higher of two under test, not a chosen dose. Taiho's own trials: the 10-Q says half of their cost will be deducted from future US pre-tax profits and does not say whether before or after the profit is split, so the $12M entered is $18M around 2030 on the first reading, or $36M at even odds on the second ($5.07 a share if all of it fell on Cullinan for certain). The three lines below zero now have a paragraph of their own. Kept: cash of $311.5M at 30 Sep 2026 with nothing added or taken off, no debt, 69M shares (the 2.0M stock units are a February count and some have vested into the basic count since; with 0.5M fewer shares the model value would be $5.27); $103M a year of spending, rebuilt from the third-quarter cost table (52.600 - 26.055 + 0.230 = 26.775 a quarter, less about $4M a year of Taiho's launch cost), with the four drugs' outside costs on their lines only; both zipalertinib lines as Filed at 86% and 82%, US sales only, 27% kept, launches at 2027.25 and an estimated 2027.9, and exclusivity to 2038 (the dates fit a patent extension of about four years, which can be asked for only after approval; without it $4.79); Taiho's $30.0M and up to $100.0M; CLN-049 as Phase 3 under the tracker's rule, because the company announced the trial as started in October and the registry shows it recruiting, at 22%, $250M and $100M of cost (as Phase 2 the model value would be $5.66); CLN-978 at Phase 1, 12%, $750M and a launch in 2033; velinotamig at Phase 1, 7% and $300M (the registry still said not yet recruiting on 8 Dec 2026; as Phase 2 the model value would be $4.91); other assets at zero; the four dated events and their dates; the read and both grades. Not confirmed from a primary source: the deaths, stops and dose cuts in the first-line trial (trade press only); the release of 12 Nov 2026 on a company or SEC page (a repost was read); whether the company's \"into 2029\" counts Taiho's payments; which partner's share bears the cost of Taiho's own trials; share sales since September; how many options are in the money; why the shares fell on 23 Sep and 22 Dec.",
  "valueCase": {
-  "whyCheap": "It is not cheap on the model. The stock closed at $10.07 on 25 Nov 2026, near the bottom of a range of $8.47 to $23.19, after a fall from a $17.70 high on 6 Oct 2026, and the model values it at $7.65 per diluted share, a gap of -24% (price above value). Cash of $311.5M is less than half the $654M market cap, and the market pays $343M above cash for a pipeline that the model values at $220M: zipalertinib's two US lines at $204M, CLN-049 at $39M, and CLN-978 and velinotamig at about -$1M and -$22M. Cullinan keeps only half of US profit on zipalertinib and, per its filings, nothing outside the US, and the first approved exon 20 drugs sell little (Zegfrovy about $85M worldwide in 2025). The extra price is paying for the autoimmune T cell engagers and for a larger zipalertinib market than the model assumes.",
+  "whyCheap": "It is not cheap on the model. The shares are down 67% from August's high of $22.95, and cash is 60% of the diluted market value, which can look like a floor. But the market still pays $212M above the cash. The model has $121.4M for half of zipalertinib's US profit and Taiho's milestones, and -$71.6M for the three engagers, whose trials cost more than their odds return.",
   "marketFears": [
-   "Zipalertinib is third to market in a small exon 20 population (Rybrevant, Zegfrovy now sold by AstraZeneca) and Cullinan gets half of US profit only",
-   "First-line REZILIENT3 had grade 3 or worse events in 87.1% vs 54.4%, an open-label design, immature survival (HR 0.72) and a chemotherapy-only comparator",
-   "FDA acceptance of the first-line NDA and a single-arm accelerated approval for the previously treated NDA are not yet certain",
-   "CLN-978 and velinotamig rest on Phase 1 data in 29 patients and 12 patients, in a crowded CD19 and BCMA field",
-   "Cash burn of about $42M a quarter will need equity before an autoimmune Phase 3 pays off"
+   "Zipalertinib comes third, behind Rybrevant and a pill that AstraZeneca is already selling",
+   "More deaths with zipalertinib and chemotherapy than with chemotherapy alone",
+   "CLN-049's remission rate keeps falling as patients are added",
+   "CLN-978's first severe neurotoxicity case, in a field with large rivals",
+   "Another share sale before any drug the company owns is approved"
   ],
   "closesGap": [
    {
-    "event": "CLN-049 ASH poster 3385: updated Phase 1 data in R/R AML and MDS",
-    "date": "2026-12-13"
-   },
-   {
-    "event": "CLN-978 December webcast: multi-dose and Sjogren's data (guided December; no date given)",
-    "date": "2026-12-15"
-   },
-   {
-    "event": "FDA filing decision on first-line zipalertinib NDA: acceptance and PDUFA date (estimated)",
+    "event": "FDA decision on accepting the first-line application (estimated)",
     "date": "2027-01-11"
    },
    {
-    "event": "FDA action on zipalertinib previously treated NDA (PDUFA); triggers $30M from Taiho",
+    "event": "FDA decision on zipalertinib in previously treated patients",
     "date": "2027-02-27"
    },
    {
-    "event": "FDA decision on first-line zipalertinib plus chemotherapy (estimated); up to $100M from Taiho",
-    "date": "2027-08-15"
+    "event": "CLN-978 Phase 2a start and repeat-dose data (company: 2027)",
+    "date": "2027-07-01"
    },
    {
-    "event": "CLN-049 dose selection in the registrational Phase 2 (estimated)",
-    "date": "2027-10-01"
-   },
-   {
-    "event": "Possible registrational CLN-049 data and first CLN-978 Phase 2a data (estimated)",
-    "date": "2028-03-31"
+    "event": "FDA decision on zipalertinib first line (estimated)",
+    "date": "2027-10-15"
    }
   ],
   "trapRisks": [
-   "Zipalertinib peak sales of $120M and $250M may still be too high if the exon 20 market stays near the size of Zegfrovy's $85M, or too low if first-line use displaces Rybrevant",
-   "Half of Taiho's independent-indication Phase 3 costs (including REZILIENT3 and an adjuvant study) will be deducted from Cullinan's US profit pool, lowering the 20% share",
-   "An equity raise of $200M at $10.07 would add about 20M shares, about 29% of 69.4M diluted shares, before any pivotal autoimmune trial",
-   "Corporate G&A (about $12M a quarter) and a CLN-978 Phase 2 and 3 programme of about $350M are mostly outside the asset values",
-   "A zipalertinib complete response letter would remove the $30M milestone and about half of the pipeline value"
+   "The cash is not free: $103M a year of overhead, staff and stock pay goes out beside the trials.",
+   "Even with both zipalertinib decisions won the value after costs is $3.16.",
+   "With no patent extension on zipalertinib the model value is $4.79.",
+   "Success with CLN-978 would bring Phase 3 trials the company cannot pay for without many new shares or a partner."
   ],
-  "financing": "Cash, equivalents and investments were $311.5M at 2026-09-30 ($313.8M with interest receivable) with no debt. Q3 operating expenses were $52.6M (R&D $40.2M, G&A $12.4M) and nine-month operating cash use was $127.3M, about $42M a quarter, so cash covers about 7 quarters at cash burn and about 6 on reported expense. The company guides runway 'into 2029' and the 10-Q reports no going-concern doubt. Taiho milestones of $30M and up to $100M arrive only on US approvals. A $200M TD Cowen at-the-market program is in place with no sales through 30 Sep 2026; $200M at $10.07 would be about 20M shares, about 29% of diluted shares. Preferred stock of 161,094 shares converts into 1.6M common shares and is in the counts.",
+  "financing": "$311.5M at 30 Sep 2026, against $436.2M at the end of 2025, and no debt. Operations used $127.3M in nine months. The company says \"into 2029\". My schedule uses $384M to the end of 2028: with Taiho's milestones at their odds that leaves $35M, which agrees with the company; without them it is $73M short. To 2032.75, two years after CLN-049's modelled launch and with every trial paid for, the shortfall is $581M, more than today's market value of $523M. A $200.0M at-the-market programme is open and was unused at 30 Sep. $580M at $7.58 would be 76.5M shares.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "The model's equity value is $531M, or $7.65 per diluted share (69.4M shares), against a $10.07 price, a gap of -24% (price above value). The market pays $343M for the pipeline above cash against $220M in the model: zipalertinib first line $124M, previously treated $80M, CLN-049 $39M, CLN-978 -$1M and velinotamig -$22M. Closing the gap needs first-line zipalertinib sales well above $250M or autoimmune data strong enough to lift CLN-978's 10% approval chance, and the model does not charge corporate overhead or the dilution from a raise."
+  "verdictReason": "The model gives $5.24 a share against $7.58 (-31%), of which $4.51 is cash. After $103M a year of other spending to 2032.75 and a $580M raise it is $2.79 (-63%); the stress test gives $4.28, and $1.60 with costs. The price is above the value on all four readings. The two readings after costs count $580M of new shares at the model value; with a $130M raise they would be $0.54 and -$1.72. The old record had $7.93, with about $170M of US first-line sales against $107M here, only part of CLN-049's trial cost charged, and no overhead. What could change the read: first-line US sales near $340M, or controlled data for CLN-978."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Short-lived",
-  "anchorAsset": "zipalertinib (CLN-081), partnered with Taiho",
-  "reason": "Zipalertinib has a positive randomized Phase 3 in first-line EGFR exon 20 insertion lung cancer (PFS 14.5 vs 8.5 months, HR 0.50) and two US filings, but most of its economics belong to Taiho: Cullinan keeps 50% of US pre-tax profit and nothing ex-US, about 20% of worldwide sales, and Taiho holds the IP. The drug is third to market in a small population, the 2038 exclusivity date is an estimate that depends on a patent term extension, and the wholly owned autoimmune and leukemia assets are still Phase 1 or early Phase 2.",
-  "exclusivityThrough": "2038",
+  "anchorAsset": "zipalertinib, half of US profit; Taiho owns and sells it",
+  "reason": "The only drug near approval belongs to a partner. Cullinan has half of US profit in a small cancer with two rivals on sale, and the compound patent ends in 2034 unless extended. The drugs it controls have no controlled data. CLN-978 is the one that could last, and it is in Phase 1.",
+  "exclusivityThrough": "2038, if the patent is extended; 2034 without",
   "threats": [
-   "Approved rivals (Rybrevant, Zegfrovy) cap share in a population of up to 4% of lung cancer cases worldwide, so sales may stay under $500M worldwide",
-   "Half of Taiho's independent development costs are deducted from the profit pool, and Taiho controls the IP and commercialization",
-   "The composition patent expires in 2034 before extension and new-chemical-entity exclusivity ends about 2032, so the 2038 date is an estimate that depends on a patent term extension",
-   "Cullinan burns about $42M a quarter and will likely need new equity before any of the Phase 1 pipeline reaches Phase 3"
+   "Zegfrovy, sold by AstraZeneca, first line without chemotherapy",
+   "No extension of the 2034 compound patent",
+   "Taiho controls price, selling and further trials",
+   "New shares before an owned drug is approved"
   ],
   "checked": true
  },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 103,
+  "annualBasis": "The company sells nothing, so the rule for companies without sales applies. Q3 2026 operating expenses were $52.600M. Take off the direct cost of the four modelled drugs, which their lines carry: CLN-978 $9.847M, zipalertinib $8.980M, CLN-049 $5.254M and velinotamig $1.974M, $26.055M together. Leave out the two stopped drugs, a net credit of $0.230M. That leaves $26.775M a quarter, $107.1M a year: research staff and operations $36.8M, administration staff $13.9M, other overhead $19.1M, early research $3.8M and stock pay $33.5M. Less about $4M a year for Cullinan's half of Taiho's launch and administration cost ($1.278M in Q3), which moves into the shared profit once zipalertinib is on sale: $103M. The accounts do not split staff by drug, so all staff are here and none on the lines. Without stock pay the value after costs is $3.58. Interest earned ($3.3M in Q3) is not counted, as elsewhere in the tracker. The old record charged nothing.",
+  "untilYear": 2032.75,
+  "untilBasis": "Two years after the modelled launch of CLN-049 (2030.75), the lead drug among those Cullinan owns: 2032.75, 5.85 years from the valuation date. The first draft charged to 2029.9, two years after first-line zipalertinib, the line with the most value ($76.4M); the second check moved it. The tracker's rule asks when the company can pay its own way and, for a company with no sales, takes that as two years after the launch of its own lead drug. The Voyager, Arvinas and Keros records, where a partner's drug also carries more value than anything the company owns, set the date by the owned drug. Zipalertinib is Taiho's. Cullinan's half of US profit is about $41M a year at the peak if both uses are approved, against $103M of spending, so it never pays for the company, and that half holds none of Cullinan's staff or overhead. The staff in the yearly figure are there for the three engagers, whose lines run to 2030.75 and 2033 and hold outside costs only. CLN-049 sets the date although its line is below zero: it is the first owned drug to launch, the only one in a trial meant to support approval, and has the highest model value of the three. If it and zipalertinib are both approved, the model's profit first covers the spending in 2033 ($106M against $103M; $66M in 2032). CLN-978 has the larger profit at its odds ($76M against $62M, at today's value) and takes more of the spending; with it as the lead, to 2035.0 and a raise of $700M, the value after costs would be $2.54. On the draft's date and $130M raise it would be $2.44. The charge assumes today's cost base for all that time. If the yearly spending were charged only to the end of 2028, about as far as the company says its cash reaches, with nothing raised and the drugs kept at the model's value, the value would be $2.45.",
+  "raiseUSDm": 580,
+  "raiseBasis": "A cash schedule from 30 Sep 2026, the date of the balance sheet, to 2032.75, 6.00 years. Out: $417M of the spending above without stock pay ($69.5M a year), and $687M on the drugs, not weighted by odds: CLN-978 $335M, velinotamig $195M, CLN-049 $100M, zipalertinib $57M (everything in the lines except the last filing costs and approval payments of the two Phase 1 drugs). Need $1,104M. In: $311.5M of cash, Taiho's milestones at their odds $108M, and zipalertinib profit shares at their odds $104M. Short by $581M, entered as $580M; with no milestones and no profit share it would be $793M. Left out: interest, and CLN-049's first sales and selling costs, which fall in the last two years. The first draft's schedule to 2029.9 gave $130M. $580M is more than today's market value ($523M): a convention, not a forecast. The schedule pays for every trial in full, and a drug that fails stops costing; in practice the company would cut, find partners or raise after data. The new shares are counted at $5.24, the model value, because it is below the price: 110.8M, 161% more. That is above what a share is worth after the spending, so a smaller raise lowers the figure: with $130M it is $0.54, and with nothing raised -$1.15, which means the plan cannot be paid for from the cash and the drugs in the model. At half the share price ($3.79): $2.26. Against the company's \"into 2029\": to the end of 2028 the schedule uses $156M of running costs and $228M on the drugs, $384M. The cash with the milestones at their odds covers that with $35M to spare; the cash alone is $73M short, close to the $68M gap at the 2026 pace. So the company's date holds only if it counts Taiho's payments or plans to spend less; it has not said.",
+  "_checkNote": "Changed by the review of 26 Dec 2026: the yearly figure is kept at $103M, the end year moved from 2029.9 to 2032.75 and the raise from $130M to $580M. The yearly figure was rebuilt from the third-quarter cost table, which an independent checker confirmed at the source the same day: operating expenses 52.600, less the four modelled drugs (9.847 + 8.980 + 5.254 + 1.974 = 26.055), plus the 0.230 net credit on the two stopped drugs = 26.775 a quarter; early research 0.956, research staff 9.197, administration staff 3.472, other overhead 4.776 and stock pay 8.374 add to the same figure. The four drugs' outside costs are out because their lines charge them; staff, overhead and stock pay are in once; Cullinan's share of Taiho's launch cost comes out because the profit share carries it after launch (it ran at $5.1M a year in the third quarter, so the $4M taken out is light by about $1M a year). The end year follows the rule as the tracker's Voyager, Arvinas and Keros records read it: two years after the launch of the lead drug the company owns, here CLN-049; untilBasis gives the values on the draft's date and with CLN-978 as the lead. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: $69.5M x 6.00 years = $417M, plus $687M on the drugs, less cash of $311.5M, $108M of Taiho's milestones at their odds and $104M of profit shares at their odds = $581M. The engine charges the yearly spending from the valuation date, so the weeks between the balance sheet and that date are counted in the raise but taken off neither the cash nor the value, as in the tracker's other records."
+ },
  "pipelinePromise": {
-  "date": "2026-12-07",
+  "date": "2026-12-26",
   "checked": true,
   "grade": "Proven in a controlled trial",
   "assetId": "zipalertinib-1l-ex20ins-nsclc-chemo",
   "drug": "zipalertinib",
   "indication": "EGFR exon 20 insertion lung cancer, first line with chemotherapy",
-  "evidence": "REZILIENT3 is a global, open-label, randomized Phase 3 (285 patients enrolled) of zipalertinib plus platinum-pemetrexed against chemotherapy alone, and it met its primary endpoint at interim analysis: median PFS by blinded central review 14.5 vs 8.5 months, HR 0.50 (95% CI 0.34-0.73, p=0.00015). Response rate was 65.0% vs 40.3%; overall survival is immature (HR 0.72 at 30% maturity, CI 0.42-1.23). The figures come from trade-press coverage of the WCLC 2026 presentation; the company releases give no numbers.",
-  "vsStandard": "The comparator was chemotherapy alone, not amivantamab plus chemotherapy, the approved first-line standard, so the comparison against it is untested. Sunvozertinib's first-line Phase 3 gave median PFS 10.3 vs 7.5 months, and firmonertinib missed its first-line primary endpoint (HR 0.61 at 240 mg).",
-  "mechanism": "Sunvozertinib (Zegfrovy), an EGFR inhibitor for exon 20 insertions, has US accelerated approval in pretreated disease, and amivantamab (Rybrevant) is approved with chemotherapy first line, so the approach is validated in this disease.",
-  "path": "The first-line NDA was completed on 12 Nov 2026 under Real-Time Oncology Review; FDA acceptance and a PDUFA date have not been announced. A separate NDA for previously treated disease (accelerated approval, Breakthrough designation) has a PDUFA date of 27 Feb 2027.",
-  "risk": "Grade 3 or worse adverse events were far higher with the combination (87.1% vs 54.4%), the trial was open-label and survival data are immature, so the label could be narrowed if overall survival does not follow progression-free survival.",
+  "evidence": "A randomized, open-label Phase 3 of 279 patients met its main goal at a planned interim look: 14.5 against 8.5 months without progression, hazard ratio 0.50 (95% CI 0.34 to 0.73), by blinded review.",
+  "vsStandard": "The control was chemotherapy alone. Rybrevant with chemotherapy, the approved standard, was not tested against it and ranks first in a comparison across five trials; zipalertinib ranks first in patients with brain metastases.",
+  "mechanism": "Proven: two drugs that block the same mutant protein are approved in this cancer.",
+  "path": "First-line application completed 12 Nov 2026, not yet accepted by 26 Dec. Later-line decision due by 27 Feb 2027.",
+  "risk": "More patients died of adverse events than on chemotherapy (9.3% against 2.9%, trade press), and survival data are immature.",
   "provesIt": {
-   "event": "FDA decision on the first-line NDA (estimated; acceptance and a PDUFA date are expected about January 2027); the nearer fixed event is the previously treated PDUFA on 2027-02-27",
-   "date": "2027-08-15"
-  },
-  "_checkNote": "Long-term assets lowered from Solid to Short-lived because Cullinan keeps about 20% of worldwide sales and Taiho holds the IP (mostly a partner's drug); clarified the 2038 estimate and the source of the trial figures, and set provesIt to the first-line decision. Promise grade kept."
+   "event": "FDA decision on the first-line application (estimated)",
+   "date": "2027-10-15"
+  }
  }
 }
