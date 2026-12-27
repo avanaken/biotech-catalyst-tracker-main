@@ -13882,5 +13882,110 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "builtAt": "2026-12-27T19:07:57.075Z",
+  "checked": [
+   "BIIB"
+  ],
+  "summary": "On request, a line for felzartamab in primary membranous nephropathy, a kidney disease, was added to the Biogen record, and the end of exclusivity of the same drug's IgA nephropathy line was corrected from 2042.7 to 2040.2. Biogen's model value moves from $190.20 to $189.63 a share and its value after costs from $97.95 to $97.76; the read is unchanged. The work was done and checked on 26 Dec 2026 and merged on 27 Dec.",
+  "totals": {
+   "companies": 1,
+   "assets": 2,
+   "up": 0,
+   "down": 1
+  },
+  "companies": [
+   {
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "perShareOld": 190.2,
+    "perShareNew": 189.63,
+    "deltaPerShare": -0.57,
+    "deltaPct": -0.3,
+    "pipelineOldM": 35149.6,
+    "pipelineNewM": 35063.1,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "felzartamab-igan",
+      "drug": "felzartamab",
+      "indication": "IgA nephropathy",
+      "rNPVOldM": 275.4,
+      "rNPVNewM": 209.7,
+      "deltaM": -65.7,
+      "added": false,
+      "inputs": [
+       {
+        "field": "loss of exclusivity",
+        "old": 2042.7,
+        "new": 2040.2
+       }
+      ],
+      "why": "End of exclusivity corrected from 2042.7 to 2040.2: the twelve years for a biological medicine run from the molecule's first approval, modelled for 2028.2 in antibody-mediated rejection, and a later use starts no new period.",
+      "sources": [
+       {
+        "title": "42 U.S. Code 262(k)(7): twelve years from first licensure; a new use adds none",
+        "url": "https://www.law.cornell.edu/uscode/text/42/262"
+       },
+       {
+        "title": "FDA: background on reference product exclusivity (Purple Book)",
+        "url": "https://www.fda.gov/drugs/biosimilars/background-information-list-licensed-biological-products-reference-product-exclusivity-and"
+       }
+      ]
+     },
+     {
+      "id": "felzartamab-pmn",
+      "drug": "felzartamab",
+      "indication": "Primary membranous nephropathy",
+      "rNPVOldM": null,
+      "rNPVNewM": -20.8,
+      "deltaM": -20.8,
+      "added": true,
+      "inputs": [],
+      "why": "New line. A Phase 3 trial against tacrolimus with complete remission at week 104 as its main goal; 38% odds, $90M of peak sales (about 320 treatment courses a year in the US at $187,500 net, plus $30M abroad), launch in mid 2031, protection to 2040.2 and $80M of costs still to come.",
+      "sources": [
+       {
+        "title": "ClinicalTrials.gov NCT06962800: PROMINENT",
+        "url": "https://clinicaltrials.gov/study/NCT06962800"
+       },
+       {
+        "title": "M-PLACE: felzartamab in membranous nephropathy, Kidney Int Rep",
+        "url": "https://doi.org/10.1016/j.ekir.2024.06.018"
+       },
+       {
+        "title": "Roche: Gazyva approved in the US for primary membranous nephropathy",
+        "url": "https://www.roche.com/media/releases/med-cor-2026-11-16"
+       }
+      ]
+     }
+    ],
+    "why": "A line was added for felzartamab in primary membranous nephropathy, a kidney disease in which Biogen runs a Phase 3 trial against tacrolimus (180 patients planned, main result due in early 2030). The model gives it 38% odds, $90M of peak sales and a launch in mid 2031; after $80M of costs still to come the line is worth -$21M, about -$0.14 a share. The line was written by one model and checked by a second, which cut the peak from $175M to $90M: the draft's 625 treatment courses a year would have been about 15% of new US cases, in a disease where Roche's Gazyva was approved in November 2026 after a trial in which 37% of patients reached complete remission, a result felzartamab has not yet shown. The work also found that the drug's IgA nephropathy line ran its protection to 2042.7. The twelve years that US law gives a biological medicine run from its first approval, modelled for 2028.2, and a later use starts no new period, so that line now ends in 2040.2 and is worth $210M, down from $275M (-$0.44 a share). The model value moves from $190.20 to $189.63 a share and the value after costs from $97.95 to $97.76, against a price of $304.43 at the 24 Dec 2026 close. The read is unchanged.",
+    "sources": [
+     {
+      "title": "ClinicalTrials.gov NCT06962800: PROMINENT",
+      "url": "https://clinicaltrials.gov/study/NCT06962800"
+     },
+     {
+      "title": "M-PLACE: felzartamab in membranous nephropathy, Kidney Int Rep",
+      "url": "https://doi.org/10.1016/j.ekir.2024.06.018"
+     },
+     {
+      "title": "Roche: Gazyva approved in the US for primary membranous nephropathy",
+      "url": "https://www.roche.com/media/releases/med-cor-2026-11-16"
+     },
+     {
+      "title": "MAJESTY: Gazyva against tacrolimus in membranous nephropathy, N Engl J Med",
+      "url": "https://doi.org/10.1056/NEJMoa2602678"
+     },
+     {
+      "title": "42 U.S. Code 262(k)(7): twelve years from first licensure; a new use adds none",
+      "url": "https://www.law.cornell.edu/uscode/text/42/262"
+     }
+    ]
+   }
+  ]
  }
 ];

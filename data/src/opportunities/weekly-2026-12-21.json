@@ -137,15 +137,15 @@
     "disease": "Relapsed or refractory multiple myeloma after at least three prior lines",
     "area": "delivery",
     "modality": "Autologous BCMA CAR-T",
-    "stage": "US application under review",
-    "assetId": null,
+    "stage": "Approved in the US · accelerated approval",
+    "assetId": "zenddmya-late-line",
     "quickDrug": null,
     "idea": "This cell therapy uses a different BCMA-binding domain. Its potential advantage is durable disease control with fewer delayed neurologic complications. Only nine of 117 patients received outpatient treatment, so broad access beyond specialist hospitals remains unproven.",
     "evidence": "The single-arm Phase 2 iMMagine-1 paper appeared December 12 and entered the weekly PubMed feed December 15. Among 117 evaluable treated patients, 112 responded and 89 had complete or stringent complete responses. Median follow-up was 23.5 months. At ASH, investigators estimated 69% progression-free survival at 18 months. The registry lists 136 enrolled.",
     "risk": "Grade 3 or worse events occurred in 100 of 117, mostly low blood counts. One case of cytokine release syndrome was fatal. Nine patients developed immune effector cell-associated neurotoxicity. No parkinsonism was reported, but rare late events or similar outcomes with established alternatives would undermine differentiation.",
-    "next": "Gilead reported a December 23 FDA action target. Watch for a decision, any restrictions on treatment settings and updated follow-up for late neurologic events.",
-    "window": "Dec 23, 2026 · FDA target",
-    "until": "2026-12-23",
+    "next": "The FDA granted accelerated approval on December 21, announced December 22. Watch first reported sales, expected with first-quarter results in late April 2027, the required confirmatory trial iMMagine-3 and updated follow-up for late neurologic events.",
+    "window": "Late Apr 2027 · first reported sales",
+    "until": "2027-04-30",
     "impact": "Gilead’s acquisition of Arcellx ended the former partner profit split and gave Gilead control through Kite. A contingent payment depends on at least $6B in cumulative global net sales through 2029. A valuation needs eligible later-line volume, production capacity, net receipts and the cost of follow-up.",
     "dose": "The study tested a single administration without a randomized dose or product comparison. Outpatient use in a selected minority cannot establish equivalent safety across treatment settings.",
     "ai": 0,
@@ -177,9 +177,17 @@
       {
         "label": "Gilead · Q3 cash and earnings · Oct 29, 2026",
         "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+      },
+      {
+        "label": "FDA · Zenddmya page and approval letter · Dec 21, 2026",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya"
+      },
+      {
+        "label": "Gilead · FDA approval of Zenddmya · Dec 22, 2026",
+        "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
       }
     ],
-    "scope": "No matching later-line anito-cel valuation exists in the tracker. The delivery question concerns feasibility outside hospitals. Newly diagnosed myeloma data are excluded."
+    "scope": "Only the later-line line is linked (Zenddmya after at least three prior lines). The delivery question concerns feasibility outside hospitals. Newly diagnosed and earlier-line myeloma sit on a separate line of the Gilead model and are excluded."
   },
   {
     "reviewed": "2026-12-21",
@@ -337,7 +345,7 @@
     "area": "delivery",
     "modality": "Intratumoral nanoparticle radioenhancer",
     "stage": "Phase 3",
-    "assetId": null,
+    "assetId": "jnj-1900-head-neck",
     "quickDrug": null,
     "company": "Nanobiotix",
     "exchange": "Nasdaq · Euronext Paris (NANO)",
@@ -403,7 +411,7 @@
     "area": "immune",
     "modality": "CD38-directed antibody",
     "stage": "Phase 2 results · Phase 3 ongoing",
-    "assetId": null,
+    "assetId": "felzartamab-pmn",
     "quickDrug": null,
     "company": "Biogen",
     "exchange": "Nasdaq",
