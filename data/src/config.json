@@ -491,7 +491,7 @@
    "exchange": "NasdaqGM"
   },
   "HCM": {
-   "price": 13.91,
+   "price": 13.975,
    "date": "2026-12-24",
    "week52High": 16.33,
    "week52Low": 9.77,
@@ -1883,7 +1883,7 @@
    "exchange": "NasdaqGS"
   },
   "AAPG": {
-   "price": 15.87,
+   "price": 15.89,
    "date": "2026-12-24",
    "week52High": 28.81,
    "week52Low": 11.87,

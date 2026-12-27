@@ -13885,11 +13885,12 @@ window.BT.changes = [
  },
  {
   "date": "2026-12-27",
-  "builtAt": "2026-12-27T19:07:57.075Z",
+  "builtAt": "2026-12-27T23:39:54.486Z",
   "checked": [
-   "BIIB"
+   "BIIB",
+   "ETON"
   ],
-  "summary": "On request, a line for felzartamab in primary membranous nephropathy, a kidney disease, was added to the Biogen record, and the end of exclusivity of the same drug's IgA nephropathy line was corrected from 2042.7 to 2040.2. Biogen's model value moves from $190.20 to $189.63 a share and its value after costs from $97.95 to $97.76; the read is unchanged. The work was done and checked on 26 Dec 2026 and merged on 27 Dec.",
+  "summary": "On request, a line for felzartamab in primary membranous nephropathy, a kidney disease, was added to the Biogen record, and the end of exclusivity of the same drug's IgA nephropathy line was corrected from 2042.7 to 2040.2. Biogen's model value moves from $190.20 to $189.63 a share and its value after costs from $97.95 to $97.76; the read is unchanged. The work was done and checked on 26 Dec 2026 and merged on 27 Dec. Later the same day: No rNPV moved. A Sunday with markets closed: the scan found only Eton's glyburide filing coming into its guided window (end of 2026 to March 2027), with no filing found yet, and web searches turned up no trial, FDA or deal news for tracked companies.",
   "totals": {
    "companies": 1,
    "assets": 2,

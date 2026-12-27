@@ -22559,9 +22559,9 @@ window.BT.companies = [
    "Hematology"
   ],
   "market": {
-   "price": 15.87,
+   "price": 15.89,
    "priceDate": "2026-12-24",
-   "marketCapUSDm": 1488,
+   "marketCapUSDm": 1490,
    "sharesBasicM": 93.741,
    "sharesDilutedM": 95.11,
    "sharesNote": "All counts are ADS equivalents: ordinary shares divided by four. Basic: 374,962,086 / 4 = 93.741M (30 Nov 2026 return). Diluted 95.11M: plus 2,064,584 options at HK$0.01 and 3,414,048 new shares due for staff awards, / 4 = 1.37M. Left out: 1,916,206 options at HK$33.62 to HK$63.35, all above today's price (about HK$30.75 per ordinary share at HK$7.8 per US$). No warrants, convertibles or reverse split. A check of the unit: the staff-share trustee paid HK$23.62 to HK$30.16 an ordinary share between 17 September and 24 November 2026, which is US$12.11 to US$15.47 per ADS, so the Nasdaq price and the count are on the same footing. A US$200M at-the-market share programme was announced in July 2026; the returns show none used through 30 November, and December is not known.",
@@ -102386,9 +102386,9 @@ window.BT.companies = [
    "Hematology"
   ],
   "market": {
-   "price": 13.91,
+   "price": 13.975,
    "priceDate": "2026-12-24",
-   "marketCapUSDm": 2427,
+   "marketCapUSDm": 2438,
    "sharesBasicM": 174.47,
    "sharesDilutedM": 175.9,
    "sharesNote": "ADS equivalents (1 ADS = 5 ordinary shares). 872,335,120 ordinary shares issued at 2026-06-30 (H1 2026 6-K balance sheet) / 5 = 174.47M ADS; finviz shows 174.47M. The count includes roughly 6.5M ordinary shares (about 1.3M ADS) held in trust (weighted basic was 865.8M ordinary shares). HUTCHMED is a foreign private issuer and files 6-K and 20-F, not 10-Q. Diluted adds 1.42M ADS (7.1M ordinary), the gap between H1 2026 weighted diluted (872.9M) and basic (865.8M) ordinary shares; this may overlap slightly with trust shares. No convertibles or pre-funded warrants. Cash is the 2026-06-30 balance of $1,374.8M (cash $106.6M plus short-term investments $1,268.3M) plus the $110M GSK upfront (license closed per 6-K of 2026-10-21; the release says payment is expected shortly, receipt not confirmed). H2 2026 operating cash flow, Chinese withholding tax and any cash held in the 51%-owned distribution joint venture are not adjusted.",
