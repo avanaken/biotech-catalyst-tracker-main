@@ -1,0 +1,510 @@
+{
+  "ticker": "CTY",
+  "name": "City Therapeutics, Inc.",
+  "exchange": "Nasdaq",
+  "hq": "Cambridge, Massachusetts",
+  "website": "https://citytx.com",
+  "status": "independent",
+  "statusNote": "Independent; listed on Nasdaq since 16 Oct 2026. SEC's filing list, read on 26 Dec 2026, ends with the 8-K of 14 Dec 2026: no takeover filing, later offering, listing notice or strategic review. The company's own news page refused access, so a release not filed with the SEC could be missing.",
+  "profile": "clinical_stage",
+  "oneLiner": "City Therapeutics makes RNAi drugs, injections that silence a gene in the liver for months. Its lead, CITY-FXI, lowers the clotting protein Factor XI and is in Phase 1; drugs for Stargardt disease and anemia follow, and Biogen and Bausch + Lomb pay for work on others.",
+  "whyOnList": "Added on request on 26 Dec 2026. At $22.08 the market value is $1,184.3M. Less $353.9M of cash, the market pays about $830M for drugs that have been in people for less than a year. The model gives CITY-FXI $6.1M after its odds and costs, so the shares come to $6.14 (-72%), about the $5.99 of cash per share, and $2.47 (-89%) after the research and overhead the drug line leaves out. Even with approval certain the value would be $9.70, below the price.",
+  "therapeuticAreas": [
+    "Cardiovascular",
+    "Blood clots",
+    "Ophthalmology",
+    "Hematology"
+  ],
+  "market": {
+    "price": 22.08,
+    "priceDate": "2026-12-24",
+    "marketCapUSDm": 1184.3,
+    "sharesBasicM": 53.635,
+    "sharesDilutedM": 59.12,
+    "sharesNote": "Basic: 53,634,670 common shares at 13 Nov 2026 (10-Q cover), after the offering, the conversion of all preferred stock and the conversion of both partners' notes; unvested restricted stock is already inside it. Diluted 59.12M by the treasury-stock method at $22.08: 3,627,260 time-based options at $2.78 add 3.17M, 2,639,123 performance-based options at $3.38 add 2.24M (30 Sep 2026), and 424,060 granted at the $18.00 offering price add 0.08M. The performance options are counted, which is cautious; without them the value is $6.38 before costs and $2.56 after. No warrants or stock units were found. With every option counted in full (60.3M shares) it is $6.02 before costs and $2.42 after.",
+    "cashUSDm": 353.9,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash and equivalents $142.0M at 30 Sep 2026, plus $209.4M net from the October 2026 offering (12,777,777 shares at $18.00, $230.0M gross), plus $2.5M of the offering's costs that had been paid before 30 September (10-Q cash flow statement) = $353.9M. The $2.5M is added back because it was already out of the September balance and the net figure takes it off again. A sum, not a reported balance. Restricted cash of $2.5M is left out. Spending since 30 September is not deducted, as in the other records; operating cash use was $67.1M in nine months, and cash fell by $27.6M in the third quarter.",
+    "debtUSDm": 0,
+    "debtNote": "No borrowings. The $33.8M convertible note on the 30 September balance sheet was Biogen's and became 2,181,681 shares at $15.30 at the offering; the Bausch + Lomb note had already become stock in May 2026. Both are in the share count and so not in debt. Left out: lease liabilities of $23.2M, whose rent is in the yearly spending.",
+    "quarterlyOpexUSDm": 31.3,
+    "runwayGuidance": "23 Nov 2026: cash at 30 September plus the offering funds planned operations into 2029. The prospectus (16 Oct 2026) said into late 2028, before the underwriters' option was exercised. Neither pays for a Phase 3 of CITY-FXI.",
+    "ltmRevenueUSDm": 15.4,
+    "consensusPriceTargetUSD": 37.33,
+    "analystRatingSummary": "Average target $37.33 (MarketBeat, 24 Dec 2026, a data site). It names Oppenheimer at $46 and Stifel at $34, both of 10 Nov 2026, and positive ratings from three firms. The underlying models were not seen."
+  },
+  "otherAssetsUSDm": 3,
+  "otherAssetsNote": "$3.0M: a further $4.0M that became due from Biogen in November 2026 when its conditions were met, less the $1.0M City then owes Ohio State (10-Q). Receipt was not confirmed. Not valued: up to about $1.0B of Biogen milestones and up to $485.0M from Bausch + Lomb, with royalties, because no filing says what the next payment is or when, and neither partner has chosen a drug. If 5% of the two headline sums were earned today and untaxed it would add $1.26 a share. Tax losses, $47.1M federal at the end of 2025, are not valued, as elsewhere in the tracker. The company pays no income tax now; the model taxes future profit at 21%.",
+  "thesis": {
+    "bull": [
+      "One 300 mg dose of CITY-FXI cut Factor XI by 95% in a first group of people at risk, and lower doses worked for about six months: two injections a year may be possible.",
+      "The class now has an approval: asundexian cut ischemic stroke by 26%.",
+      "Cash of $353.9M, no debt and a runway the company puts into 2029 cover the Phase 2 knee result and first data for two more drugs.",
+      "Two large partners have paid for the technology, and both hold shares from converted notes."
+    ],
+    "bear": [
+      "There is no result on clots or bleeding, and the class has also failed: asundexian in atrial fibrillation, milvexian in stroke, abelacimab in cancer clots.",
+      "CTX611, the same kind of drug, is more than a year ahead in the same knee setting; pills and antibodies are further on.",
+      "Cheap apixaban sets the price from 2028.",
+      "Research and overhead run at about $111M a year, before any large trial.",
+      "Every product patent is still an application."
+    ],
+    "keyDebate": "Is a young RNAi platform worth the $830M the market pays beyond cash? The model finds $6.1M in the lead drug. The price would need CITY-FXI to sell about $60,500M a year at 8% odds, more than the whole blood-thinner market of about $37B, or about $5,000M if approval were certain. So the price rests on drugs that have no human data yet, on the partners, or on far larger sales than the $1,325M used here; at that figure no odds reach the price."
+  },
+  "catalysts": [
+    {
+      "date": "2026-12-31",
+      "windowEnd": "2026-12-31",
+      "dateLabel": "By the end of 2026 (guided by CRISPR; no result found on 26 Dec)",
+      "certainty": "guided",
+      "event": "CTX611 (CRISPR and Sirius) Phase 2 update in knee replacement: the first clotting result for a Factor XI RNAi drug",
+      "assetId": "",
+      "type": "Competitor readout",
+      "importance": "medium",
+      "winLooksLike": "Fewer clots than on enoxaparin with no more bleeding, which would show that this kind of drug works in patients.",
+      "sourceUrl": "https://biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "Q1 2027 (guided by Bristol Myers Squibb)",
+      "certainty": "guided",
+      "event": "Milvexian Phase 3 against apixaban in atrial fibrillation: the largest test of the class so far",
+      "assetId": "",
+      "type": "Competitor readout",
+      "importance": "medium",
+      "winLooksLike": "Strokes no more frequent than on apixaban, with less bleeding. Asundexian failed the first half of that test.",
+      "sourceUrl": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "Early 2027 (guided; was late 2026)",
+      "certainty": "guided",
+      "event": "CITY-TFR2: first patient dosed in the China trial and start of the Phase 1/2 trial",
+      "assetId": "",
+      "type": "Trial start",
+      "importance": "low",
+      "winLooksLike": "Both trials open on the new date, with the application to regulators confirmed.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926136757/tm2631755d1_ex99-1.htm"
+    },
+    {
+      "date": "2027-03-31",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "By about 31 Mar 2027 (my estimate)",
+      "certainty": "estimated",
+      "event": "First annual report and full-year 2026 results: cash, runway and cost growth",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "low",
+      "winLooksLike": "Cash use in the fourth quarter no faster than in the third (cash fell by $27.6M then), runway still into 2029 and receipt of the $4.0M from Biogen confirmed.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm"
+    },
+    {
+      "date": "2027-04-13",
+      "windowEnd": "2027-04-13",
+      "dateLabel": "About 13 Apr 2027 (180 days from the offering)",
+      "certainty": "estimated",
+      "event": "The limit on sales by early holders ends; 40.6M shares were restricted after the offering",
+      "assetId": "",
+      "type": "Share supply",
+      "importance": "medium",
+      "winLooksLike": "The shares absorb the added supply. The largest holder has 13.7M shares, 25.6%.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1906837/000119312526432028/xslSCHEDULE_13D_X02/primary_doc.xml"
+    },
+    {
+      "date": "2027-04-01",
+      "windowEnd": "2027-09-30",
+      "dateLabel": "Mid-2027 (guided; the company means Q2 or Q3)",
+      "certainty": "guided",
+      "event": "CITY-FXI: further single-dose data at 300 mg and above, and start of the Phase 2 trial in knee replacement",
+      "assetId": "city-fxi-thrombosis-prevention",
+      "type": "Phase 1 readout",
+      "importance": "high",
+      "posPct": 80,
+      "winLooksLike": "Factor XI still down by about 95% six months after one 300 mg dose, measured and not projected, with no bleeding or liver signal once the data are unblinded.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926136757/tm2631755d1_ex99-1.htm"
+    },
+    {
+      "date": "2027-04-01",
+      "windowEnd": "2027-09-30",
+      "dateLabel": "Mid-2027 (guided)",
+      "certainty": "guided",
+      "event": "CITY-RBP4: first human data, healthy volunteers",
+      "assetId": "",
+      "type": "Phase 1 readout",
+      "importance": "medium",
+      "posPct": 65,
+      "winLooksLike": "RBP4 in blood down by 80% or more for three months or longer after one dose, with no effect on night vision.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm"
+    },
+    {
+      "date": "2027-05-12",
+      "windowEnd": "2027-05-12",
+      "dateLabel": "12 May 2027 (FDA date)",
+      "certainty": "fixed",
+      "event": "FDA decision on tinlarebant (Belite), a daily pill against the same target as CITY-RBP4",
+      "assetId": "",
+      "type": "Competitor decision",
+      "importance": "medium",
+      "winLooksLike": "An approval would prove the target and set the first price, but would put a pill on the market years before CITY-RBP4.",
+      "sourceUrl": "https://finviz.com/news/425729/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda"
+    },
+    {
+      "date": "2027-07-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "Late 2027 (guided; the company means Q3 or Q4)",
+      "certainty": "guided",
+      "event": "CITY-FXI: repeat-dose data in people at risk of clots; CITY-TFR2 Phase 1/2 data; Biogen's choice of a candidate",
+      "assetId": "city-fxi-thrombosis-prevention",
+      "type": "Phase 1 readout",
+      "importance": "medium",
+      "posPct": 80,
+      "winLooksLike": "A second dose holds Factor XI low with no build-up of side effects.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926136757/tm2631755d1_ex99-1.htm"
+    },
+    {
+      "date": "2028-01-01",
+      "windowEnd": "2028-06-30",
+      "dateLabel": "Early 2028 (guided)",
+      "certainty": "guided",
+      "event": "CITY-FXI Phase 2 result in knee replacement: the first test against clots",
+      "assetId": "city-fxi-thrombosis-prevention",
+      "type": "Phase 2 readout",
+      "importance": "high",
+      "posPct": 55,
+      "winLooksLike": "About half as many clots as on enoxaparin, as with Regeneron's antibody, with no more bleeding. This is what a partner would need to see.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "city-fxi-thrombosis-prevention",
+      "drug": "CITY-FXI",
+      "brand": "none yet",
+      "codes": "CITY-FXI",
+      "indication": "Preventing blood clots: long-term use in people who do poorly on today's blood thinners (the first test is in knee replacement)",
+      "modality": "siRNA",
+      "target": "Coagulation Factor XI",
+      "mechanism": "An injection under the skin that enters liver cells and silences the gene for Factor XI. Factor XI helps an unwanted clot grow but matters less for sealing a wound, so lowering it might prevent clots with less bleeding than today's pills. People born without it have fewer clots.",
+      "stage": "Phase 1",
+      "stageDetail": "Phase 1 (NCT07430397): randomised, double-blind, placebo-controlled, 182 people planned, one site in London, started 22 Jan 2026, primary completion March 2028. Part A gave 15, 50 and 150 mg once to healthy adults; Part B gives 300 mg, and perhaps 600 and 900 mg, to adults with an inherited clotting tendency (Factor V Leiden or prothrombin G20210A); Part C repeats doses. A Phase 2 in knee replacement is guided to start in mid-2027 and report in early 2028.",
+      "designations": "None found in the filings and releases read; absence only, not proof.",
+      "rights": "Owned by City; no partner has rights. The company expects to seek a partner before Phase 3 because of the size of the trials (prospectus). It may owe the Ohio State Innovation Foundation a low-single-digit royalty, up to $4.2M of milestones and a share of the non-royalty income from a partner (low-20s to mid-20s percent for an early deal, low-teens to mid-teens for a later one). Whether CITY-FXI is a product under that licence was not confirmed.",
+      "econType": "royalty",
+      "netMarginPct": 13,
+      "econNote": "My estimate; no deal exists. The model assumes a partner takes the drug after the Phase 2 knee result, pays for Phase 3 and sells it. I chose this because the company says it expects to seek a partner before Phase 3 and because its cash ($353.9M) could not pay for outcome trials. City's share is a royalty of 15% of worldwide sales, less 2 points for Ohio State = 13%. Royalties that partners pay on RNAi drugs in the tracker's Alnylam and Arrowhead records run from about 9% to 12% (Sarepta; Novartis; Regeneron; Roche outside the US) to about 22% on fazirsiran outside the US (Takeda); City's own deals, made before any drug was chosen, pay from the mid or high single digits to the low teens. 15% is a judgement between those figures for a drug with a Phase 2 result. No payment at signing and no milestone is counted, because the tracker counts only payments that a filing sizes and there is none. That is cautious: a deal after a good knee result would pay at signing with better odds than the 8% applied to sales. For scale, each $100M at signing in 2029 would be worth about $0.50 a share today (at the 55% odds of the knee result, after about 14% for Ohio State, the middle of its range for a later deal, and tax at 21%). The first draft used 18%: 20% with signing and milestone money spread into it, as the tracker's Arrowhead record does for drugs it expects to license out, less 2 points. At 18% the value is $6.28 before costs and $2.55 after; at 10%, $6.06 before costs and $2.42 after; at 25%, $6.47 before costs and $2.67 after. The other choice: City keeps the drug at a 45% margin and pays about $1,070M for development (about 25,000 patients at $40,000, plus the $70M). The line is then worth -$157.5M and the shares $3.37 before costs and $2.25 after, with a raise of $1,690M.",
+      "peakSalesUSDm": 1325,
+      "peakSalesBasis": "My estimate, built from patients; no forecast for this drug was found. US long-term use, 177,000 patient-years: atrial fibrillation in people unsuited to or underserved by pills, 3.5% of 3.2 million = 112,000; lasting risk after a clot in a vein, 15% of about 300,000 = 45,000; cancer, 10% of 200,000 = 20,000 (group sizes from the prospectus, shares mine). At $5,000 net a year = $885M. Outside the US 200,000 patient-years at $2,200 = $440M. Total $1,325M, or about 377,000 patient-years. For scale, the tracker's Regeneron record gives two antibodies that are in Phase 3 now 800,000 patient-years in atrial fibrillation, stroke and artery disease and 150,000 in cancer clots; 377,000 for a drug that would arrive years later is not a low figure. Knee replacement is counted at nothing. The first draft gave it 175,000 US operations at $1,000 ($175M), the count the Regeneron record gives its antibodies. Neither figure was confirmed, the company calls its knee trial a proof of concept, and a drug that acts for six months has no advantage in the few weeks after an operation. With it the value is $6.19 before costs and $2.49 after. The price: asundexian lists at $748.50 for 30 days, about $9,100 a year; the Medicare price of Eliquis in 2026 is $231 for 30 days, about $2,800 a year; the tracker's Alnylam record uses about $3,300 for a twice-yearly RNAi heart drug, zilebesiran. $5,000 is the figure in the Regeneron record. Cheap copies of Eliquis, expected from April 2028, limit it. For scale, the company puts the world market for blood thinners at about $37B in 2025.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2034,
+      "yearsToPeak": 7,
+      "loeYear": 2046,
+      "loeBasis": "The middle of the company's range. The patents on CITY-FXI are applications only (one US provisional, one international); if granted they would end in 2045 to 2047 (prospectus). No granted patent was found. US law gives five years to a new chemical entity, so nearly all of the protection here rests on patents not yet granted. No extension is counted. Exclusivity to 2044 gives $6.10 before costs and $2.44 after; to 2048, $6.17 before costs and $2.48 after.",
+      "remainingDevCostUSDm": 70,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 55,
+      "posApprovalPct": 8,
+      "posBaseRatePct": 10,
+      "posRationale": "Base rate for Phase 1 about 10%; for heart and clotting drugs it is lower, about 5% in the tracker's ADARx record. A fall in a blood protein is a marker, not an outcome, so the odds rest on the record of the class. For: one dose cut Factor XI by 88% at 150 mg and 95% at 300 mg; asundexian cut ischemic stroke by 26% and was approved on 9 Nov 2026; Regeneron's antibody had clots in 7% of knee patients against 17% on enoxaparin in Phase 2 (search extract). Against: asundexian lost to apixaban in atrial fibrillation (3.79 times the rate of stroke); milvexian missed in stroke on 14 Dec 2026; abelacimab's trial against apixaban in cancer clots was stopped because it was less effective; City needs a partner and very large trials, and starts them years after its rivals. An effect that lasts six months also cannot be switched off quickly before surgery or in a bleed. 8% sits just above the 7% the ADARx record gives a similar drug, because City counts several uses. It is for the sales figure as a whole; approval for knee surgery alone would be likelier, and no sales are counted for it. The next decisive event is the Phase 2 knee result in early 2028, 55% (my estimate): the mechanism has worked in that setting, but the trial must first start and enrol.",
+      "keyTrial": "NCT07430397, Phase 1: single and repeated doses against placebo; primary endpoint side effects. Factor XI level is what it can show; it is not built to show fewer clots.",
+      "efficacy": "Mean cut in Factor XI after one dose (cutoff 20 Nov 2026): 61% at 15 mg, 79% at 50 mg and 88% at 150 mg, six people on drug at each dose, healthy adults; 95% at 300 mg in a first group with an inherited clotting tendency (7 of 8 dosed, still blinded). At 15 and 50 mg the effect lasted about six months. Dosing twice a year is a projection: the company's model has 300 mg every six months holding at least 95%.",
+      "safety": "Still blinded, drug and placebo together: no serious or severe side effects, no one stopped because of one, most were mild. About 30 people had been dosed. Too few and too short to judge bleeding.",
+      "evidenceGaps": "No clotting or bleeding result; six-month data at 150 and 300 mg; repeat dosing; how to reverse the effect in an emergency; any FDA view; whether the Ohio State licence covers it; partner terms.",
+      "nextCatalyst": "More single-dose data and the start of the Phase 2 knee trial, mid-2027 (guided); the knee result, early 2028, is the first that can prove anything about clots.",
+      "competition": "Asundexian (Bayer, daily pill) was approved on 9 Nov 2026 for prevention after a recent mild-to-moderate stroke not caused by a heart clot, or a high-risk warning stroke. Major bleeding was similar to placebo overall but higher in people over 75 and in the first 90 days (FDA). Milvexian (Bristol Myers Squibb, Johnson & Johnson) reports in atrial fibrillation in Q1 2027. Abelacimab (Novartis, monthly) and two Regeneron antibodies are in Phase 3. The nearest rivals are other RNAi drugs: CTX611 (CRISPR, Sirius), whose Phase 2 in knee replacement, 450 people, is fully enrolled, and ADX-626 (ADARx), in Phase 1. City is more than a year behind CTX611 and further behind the pills and antibodies.",
+      "categoryName": "Factor XI inhibitors",
+      "categoryArea": "Cardiovascular",
+      "categoryComparators": "Sunharbo (asundexian), milvexian, abelacimab, cenvacibart (REGN7508), CTX611 (CRISPR, Phase 2), ADX-626 (ADARx, Phase 1), apixaban",
+      "risks": [
+        "Less Factor XI does not mean fewer clots than on apixaban, as asundexian and abelacimab found",
+        "No partner, or one on poor terms, after milvexian's miss",
+        "CTX611 and the antibodies arrive first",
+        "Bleeding that cannot be switched off for months",
+        "Patents are not granted"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07430397 (CITY-FXI Phase 1)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07430397"
+        },
+        {
+          "name": "City Therapeutics release: CITY-FXI Phase 1 data at the ASH meeting (8-K Exhibit 99.1)",
+          "date": "2026.12.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926136757/tm2631755d1_ex99-1.htm"
+        },
+        {
+          "name": "City Therapeutics IPO prospectus, full text (business, patents, partnering plan)",
+          "date": "2026.10.16",
+          "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926116636/0001104659-26-116636.txt"
+        },
+        {
+          "name": "City Therapeutics 10-Q, collaboration and licence note (Ohio State, Biogen, Bausch + Lomb)",
+          "date": "2026.11.23",
+          "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/R17.htm"
+        },
+        {
+          "name": "FDA: approval of asundexian, the first Factor XIa inhibitor",
+          "date": "2026.11.09",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk"
+        },
+        {
+          "name": "TCTMD: asundexian approval and list price (trade press)",
+          "date": "2026.11.10",
+          "url": "https://www.tctmd.com/news/asundexian-first-factor-xia-inhibitor-gain-fda-approval"
+        },
+        {
+          "name": "Bristol Myers Squibb: update on the LIBREXIA-STROKE trial of milvexian",
+          "date": "2026.12.14",
+          "url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx"
+        },
+        {
+          "name": "European Heart Journal 2026: Factor XI trials (atrial fibrillation and cancer results)",
+          "date": "2026.12.26",
+          "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag969/9185444"
+        },
+        {
+          "name": "Regeneron: Phase 2 knee replacement results of two Factor XI antibodies (search extract)",
+          "date": "2026.12.26",
+          "url": "https://investor.regeneron.com/news-releases/news-release-details/phase-2-trials-demonstrating-antithrombotic-effect-two-novel"
+        },
+        {
+          "name": "CRISPR Therapeutics Q3 2026 results (CTX611 knee trial enrolled; search extract)",
+          "date": "2026.12.26",
+          "url": "https://biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07140523 (CTX611 against enoxaparin in knee replacement, Phase 2)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07140523"
+        },
+        {
+          "name": "KFF: Eliquis list and Medicare negotiated prices (search extract)",
+          "date": "2026.12.26",
+          "url": "https://www.kff.org/quick-take/eliquiss-new-lower-direct-to-consumer-price-is-still-higher-than-medicares-negotiated-price/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "City Therapeutics Q3 2026 Form 10-Q (balance sheet, costs, shares at 13 Nov 2026)",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/tmb-20260930x10q.htm"
+    },
+    {
+      "name": "City Therapeutics 10-Q, cash flow statement (offering costs paid before 30 Sep 2026)",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/R8.htm"
+    },
+    {
+      "name": "City Therapeutics 10-Q, convertible notes note",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/R13.htm"
+    },
+    {
+      "name": "City Therapeutics 10-Q, collaboration and licence note (Ohio State, Biogen, Bausch + Lomb)",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/R17.htm"
+    },
+    {
+      "name": "City Therapeutics 10-Q, share award note (options, restricted stock)",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/R20.htm"
+    },
+    {
+      "name": "City Therapeutics 10-Q, research cost by programme",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/R23.htm"
+    },
+    {
+      "name": "City Therapeutics 10-Q, events after 30 Sep 2026 (offering, note conversion, Biogen payment)",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/R26.htm"
+    },
+    {
+      "name": "City Therapeutics Q3 2026 results release (8-K Exhibit 99.1)",
+      "date": "2026.11.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm"
+    },
+    {
+      "name": "City Therapeutics release: CITY-FXI Phase 1 data at the ASH meeting (8-K Exhibit 99.1)",
+      "date": "2026.12.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926136757/tm2631755d1_ex99-1.htm"
+    },
+    {
+      "name": "City Therapeutics IPO prospectus (424B4; use of proceeds, options granted at the offering)",
+      "date": "2026.10.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926116636/tm2619715-10_424b4.htm"
+    },
+    {
+      "name": "City Therapeutics IPO prospectus, full text (business, patents, partnering plan)",
+      "date": "2026.10.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926116636/0001104659-26-116636.txt"
+    },
+    {
+      "name": "City Therapeutics release: first participant dosed with CITY-RBP4",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926124775/tm2629408d1_ex99-1.htm"
+    },
+    {
+      "name": "Licence with the Ohio State Innovation Foundation (S-1 Exhibit 10.12)",
+      "date": "2026.09.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926110430/tm2619715d6_ex10-12.htm"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07430397 (CITY-FXI Phase 1)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07430397"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07836452 (CITY-RBP4 Phase 1)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07836452"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07140523 (CTX611 against enoxaparin in knee replacement, Phase 2)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07140523"
+    },
+    {
+      "name": "FDA: approval of asundexian, the first Factor XIa inhibitor",
+      "date": "2026.11.09",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk"
+    },
+    {
+      "name": "TCTMD: asundexian approval and list price (trade press)",
+      "date": "2026.11.10",
+      "url": "https://www.tctmd.com/news/asundexian-first-factor-xia-inhibitor-gain-fda-approval"
+    },
+    {
+      "name": "Bristol Myers Squibb: update on the LIBREXIA-STROKE trial of milvexian",
+      "date": "2026.12.14",
+      "url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx"
+    },
+    {
+      "name": "European Heart Journal 2026: Factor XI trials (atrial fibrillation and cancer results)",
+      "date": "2026.12.26",
+      "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag969/9185444"
+    },
+    {
+      "name": "Regeneron: Phase 2 knee replacement results of two Factor XI antibodies (search extract)",
+      "date": "2026.12.26",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/phase-2-trials-demonstrating-antithrombotic-effect-two-novel"
+    },
+    {
+      "name": "CRISPR Therapeutics Q3 2026 results (CTX611 knee trial enrolled; search extract)",
+      "date": "2026.12.26",
+      "url": "https://biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "name": "Belite Bio: tinlarebant FDA date moved to 12 May 2027 (repost of the release)",
+      "date": "2026.11.20",
+      "url": "https://finviz.com/news/425729/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda"
+    },
+    {
+      "name": "MarketBeat: share price and analyst targets (data site)",
+      "date": "2026.12.24",
+      "url": "https://www.marketbeat.com/instant-alerts/price-city-therapeutics-nasdaq-cty-shares-climb-6-heres-why-2026-12-24/"
+    },
+    {
+      "name": "Schedule 13D of the largest holder (stake, 180-day lock-up)",
+      "date": "2026.10.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1906837/000119312526432028/xslSCHEDULE_13D_X02/primary_doc.xml"
+    },
+    {
+      "name": "OncLive: selcodebart Phase 3 plans in myelofibrosis anemia (trade press)",
+      "date": "2026.12.17",
+      "url": "https://www.onclive.com/view/fda-feedback-clears-path-for-phase-3-trials-of-selcodebart-in-myelofibrosis"
+    },
+    {
+      "name": "KFF: Eliquis list and Medicare negotiated prices (search extract)",
+      "date": "2026.12.26",
+      "url": "https://www.kff.org/quick-take/eliquiss-new-lower-direct-to-consumer-price-is-still-higher-than-medicares-negotiated-price/"
+    }
+  ],
+  "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC pages were read through a page tool that cuts long documents and returns extracts. The 10-Q's management discussion was not read. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $22.08, the 24 Dec 2026 close): CITY-FXI $6.1M ($216.8M if approval were certain), plus cash $353.9M and other assets $3.0M = equity $363.0M, $6.14 per diluted share (-72%). After costs $2.47 (-89%). Stress test $6.04 (-73%): it drops the Phase 1 drug, so what is left is cash and the Biogen payment. Stress test after costs $2.34 (-89%). What the market pays for. Market value $1,184.3M on basic shares, plus no debt, less $353.9M of cash = $830.4M ($951.5M on diluted shares). Against that the model has $6.1M for CITY-FXI: $21.1M of profit weighted by the odds, less $15.0M of weighted cost. The spending the line leaves out has a present value of $630.2M. What gets no value, and what that hides. CITY-RBP4 (Stargardt disease) had its first person dosed in November 2026, a healthy volunteer, and CITY-TFR2 (anemia) has not been in people. By the tracker's rule they are text, and their cost is in the yearly spending. The market is surely paying something for them. As a rough test only: CITY-RBP4 at $500M peak sales, a 60% margin, 10% odds, launch in 2033 and $200M of cost, with CITY-TFR2 at $800M, 50%, 5%, 2034 and $250M, would be worth $4.7M and -$10.8M, and the model value would be $6.04. So leaving them out does not explain the gap to the price. CITY-RBP4. NCT07836452, 48 people planned, one site in Melbourne, primary completion February 2028. In monkeys one dose cut RBP4 by about 90%. It targets the same protein as tinlarebant (Belite), a daily pill that slowed lesion growth by 35.7% in 104 young patients and has an FDA date of 12 May 2027. An approval would prove the target and leave City to argue for fewer doses. A Phase 2 in geographic atrophy is planned for late 2027. CITY-TFR2. About 90% of liver TFR2 was removed in monkeys, with iron raised for about three months. The China trial slipped: late 2026 on 23 Nov 2026, early 2027 on 12 Dec. No proof was found that the application to regulators, planned for late 2026, was filed. Selcodebart (Disc Medicine), an antibody on the same iron pathway, had a major response in 19 of 35 patients in Phase 2 and starts two Phase 3 trials by mid-2027. Partners. Biogen (May 2025, one brain target and an option on another): $16.0M upfront, a $30.0M note now 2.2M shares, a $4.0M milestone received, $4.0M more due, and royalties from high single digits to the low teens; its choice of a drug is expected by late 2027. Bausch + Lomb (July 2024, one eye target): $5.0M upfront, a $10.0M note now 1.0M shares, research costs repaid, and royalties from the mid single digits to the low teens; its choice was expected by late 2026 and no announcement was found. Q3 2026 revenue of $7.7M included $5.8M for work done in earlier periods, so it is not a run rate. Sensitivities. Odds at the plain Phase 1 rate of 10%: $6.20 before costs and $2.50 after; at 16%, twice mine: $6.36 before costs and $2.60 after; at 20%, twice the base rate: $6.47 before costs and $2.67 after; at 5%: $6.06 before costs and $2.41 after. Peak sales at half ($663M): $5.96 before costs and $2.36 after; at twice ($2,650M): $6.50 before costs and $2.68 after; with the knee use the first draft counted ($1,500M): $6.19 before costs and $2.49 after. City's share at 10% of sales: $6.06 before costs and $2.42 after; at 18%, the first draft's: $6.28 before costs and $2.55 after; at 25%: $6.47 before costs and $2.67 after. City keeps the drug and pays for everything: $3.37 before costs and $2.25 after. Launch a year later (2035, same patent end, spending to 2037, raise $800M): $6.10 before costs and $2.59 after; the second figure is above today's only because a larger raise is counted at the model value. Exclusivity to 2044: $6.10 before costs and $2.44 after; to 2048: $6.17 before costs and $2.48 after. Development at $100M, the first draft's: $6.03 before costs and $2.40 after; at $200M: $5.67 before costs and $2.18 after. CITY-FXI at zero: $6.04 before costs and $2.40 after. Approval certain: $9.70 before costs and $4.86 after; approval certain and the drug kept: $9.04 before costs and $6.48 after. Discount rate 10.5%, the rate for a company with sales: $6.21 before costs and $2.31 after; 13.5%: $6.09 before costs and $2.61 after. Yearly spending 20% higher ($133M): $1.74 after costs; 20% lower ($89M): $3.19. Peak sales at which the model value equals the price: about $60,500M at 8% odds, $5,000M if approval were certain. No odds reach the price at $1,325M of sales: approval certain gives $9.70. The raise. New shares are counted at the model value of $6.14, because the price is above it. Half the share price ($11.04) is also above the model value, so the engine would not use it; at that price the value after costs would be $3.48. The share price. The offering was at $18.00. The first close was $22.40 on 16 Oct 2026. The shares fell 14% to $16.41 on 4 Nov, the day the ASH abstract appeared, and that is the lowest close. They rose to $29.91 on 4 Dec, before the data. They closed at $24.13 on 11 Dec and $26.68 on 14 Dec, the first trading day after the data, and peaked at $29.99 on 17 Dec. They then fell 18% on 21 Dec and 16% on 23 Dec, to $21.41, and closed at $22.08 on 24 Dec. The cause of the falls of 21 and 23 December is not known: searches on 26 Dec 2026 found no company release or filing on or around those days and no report that gives a reason. Closes are from the price feed. Launch year, my estimate. Phase 2 knee result early 2028; a partner by about the start of 2029; outcome trials of about three to four years; filing in 2033 and approval about the start of 2034. That is the fast end of the range, and the same year as the tracker's ADARx record gives a drug at the same stage. A knee approval could come about 2032; no sales are counted for it. The company gives no launch date. Development cost still to pay, $70M, my estimate: about $12M to finish Phase 1 (outside costs were $2.8M in Q3 2026), $45M for a knee trial of about 450 people (the size of CTX611's) and $13M for manufacturing and any milestones to Ohio State. That is more than twice the $30M or so the prospectus set aside for CITY-FXI, before the underwriters' option. The partner pays the rest. The first draft added $30M for a second Phase 2 in a long-term use. It is taken out: the company has announced no such trial, it could not report before the partner date that the launch year assumes, and in this model the partner pays for what follows the knee result. The engine charges 32% of the cost, because later trials follow only good earlier ones. If the knee trial succeeds the value is about $6.32 before costs; if it fails, $5.92. The model sees little in either because the odds after a win are still about 15% and the profit is far off. Nothing is counted twice: outside costs of CITY-FXI are in its development figure and not in the yearly spending; staff, the platform, the other drugs and overhead are only in the yearly spending; no payment at signing and no milestone from a partner is counted anywhere; both notes are shares and not debt; the need for money is in the raise, not in the odds. Against the tracker's first-pass row ($5.09 a share on 53.6M basic shares). It counted $57M of debt, which was Biogen's note plus leases; the note is now shares. It called both drugs small molecules; they are RNAi. It kept 30% of CITY-FXI's sales with $500M of cost and a 2032 launch; here 13%, $70M and 2034, with $1,325M of peak sales against its $1,500M. It valued CITY-RBP4 at $29M; here it is text. It did not count options. Against other records. ADARx: ADX-626 is given $800M of peak sales in stroke at $8,000 a year, 7% odds, a 35% share and a 2034 launch. Here the price is the Regeneron record's $5,000, three long-term uses are counted, and the share is a royalty alone, because the partner is assumed to pay for the outcome trials in full. CRISPR: CTX611 is valued on knee and hip surgery, with 22% odds at Phase 2 and $450 a course; here that use is counted at nothing. Regeneron: $4,900M on two lines at a 50% to 55% margin, with 800,000 patient-years at $5,000 a year in its larger line; that price is used here. Belite's record puts tinlarebant at $1,150M in Stargardt disease. Not found and material: whether the Ohio State licence covers CITY-FXI; any FDA view; people enrolled so far; the next partner milestones; a result for CTX611; the cause of the late December falls. People are referred to by role. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code and the tracker's Regeneron, ADARx, CRISPR, Alnylam and Arrowhead records; opened again in this review: the 10-Q's cash flow statement, the Bristol Myers Squibb release on milvexian and news searches for December 2026). Four inputs changed, and the raise with them. Cash: $351.4M to $353.9M. Offering costs of $2.5M were paid before 30 September, so they were already out of the balance, and the draft took them off again inside the net proceeds. City's share of sales: 18% to 13%. The draft's 20% carried payments at signing and milestones that no filing sizes; the share is now a royalty alone, 15% less 2 points for Ohio State, and no other partner payment is counted. Peak sales: $1,500M to $1,325M. The knee use ($175M) is taken out: it rested on two unconfirmed figures from the Regeneron record and gave a drug that would arrive years later the same number of operations. Development left: $100M to $70M. A second Phase 2 that the company has not announced, and that could not report before the assumed partner date, is taken out. The raise, rebuilt on the same cash schedule, went from $725M to $690M. Per share, draft to checked: model value $6.19 to $6.14; after costs $2.62 to $2.47; stress test $5.99 to $6.04; stress test after costs $2.43 to $2.34; with approval certain $11.85 to $9.70. The value after costs fell mostly because a smaller raise sells fewer new shares at the model value, which is more than a share is worth after the spending: with the draft's raise it would be $2.58. Kept: 59.12M diluted shares, rebuilt by the treasury-stock method; no debt; other assets of $3.0M; Phase 1; odds of 8%, between the 7% of the ADARx record and the plain 10% (one of the four Phase 3 results of the class in long-term uses was a win); launch at 2034.0, the fast end; exclusivity to 2046, on applications alone; yearly spending of $111M, rebuilt from the third-quarter lines; the end year of 2036.0, which is the rule as written; every catalyst date; both grades and the read. Read again at the source: milvexian missed its main goal in stroke (release of 14 Dec 2026) and reports in atrial fibrillation in the first quarter of 2027. The searches found no company news after the 8-K of 14 Dec 2026, no result for CTX611 and no cause for the falls of 21 and 23 December. Not confirmed from a primary source: receipt of Biogen's $4.0M; whether the Ohio State licence covers CITY-FXI; the size and cost of the knee trial; the prospectus's use-of-proceeds wording and the 10-Q's management discussion, which were not read; the analysts' targets (a data site); and rivals' prices and trial results taken from trade press or search extracts.",
+  "valueCase": {
+    "whyCheap": "It is not cheap on this model. The shares are 23% above the $18.00 offering price and 26% below the 17 December high close of $29.99. The market pays $830M beyond the cash; the model finds $6.1M in the only drug far enough along to value.",
+    "marketFears": [
+      "Milvexian's miss in stroke on 14 December shows that the class can still fail",
+      "CTX611 reports in the same knee setting before City starts there",
+      "Early holders can sell from about mid-April 2027",
+      "No partner for CITY-FXI, or one on thin terms",
+      "Costs that rise with three drugs in trials"
+    ],
+    "closesGap": [
+      {
+        "event": "CTX611 (CRISPR and Sirius) Phase 2 update in knee replacement: the first clotting result for a Factor XI RNAi drug (By the end of 2026 (guided by CRISPR; no result found on 26 Dec))",
+        "date": "2026-12-31"
+      },
+      {
+        "event": "Milvexian Phase 3 against apixaban in atrial fibrillation: the largest test of the class so far (Q1 2027 (guided by Bristol Myers Squibb))",
+        "date": "2027-01-01"
+      },
+      {
+        "event": "CITY-FXI: further single-dose data at 300 mg and above, and start of the Phase 2 trial in knee replacement (Mid-2027 (guided; the company means Q2 or Q3))",
+        "date": "2027-04-01"
+      },
+      {
+        "event": "CITY-RBP4: first human data, healthy volunteers (Mid-2027 (guided))",
+        "date": "2027-04-01"
+      },
+      {
+        "event": "CITY-FXI Phase 2 result in knee replacement: the first test against clots (Early 2028 (guided))",
+        "date": "2028-01-01"
+      }
+    ],
+    "trapRisks": [
+      "Even with approval of CITY-FXI certain the value is $9.70 before costs and $4.86 after.",
+      "The 2027 data will be blood levels, not clots; good numbers can lift the shares without proving the drug works.",
+      "Cash per share is $5.99; if the other drugs disappoint there is a long way down to it.",
+      "Keeping CITY-FXI without a partner lowers the value in this model, because the outcome trials cost more than the weighted profit."
+    ],
+    "financing": "Cash of $353.9M (30 September plus the offering) and no debt. On the model's spending it lasts to about the second quarter of 2029, in line with the company's \"into 2029\". To 2036 the need is about $1,049M, a shortfall of about $692M. A partner's upfront payment or cuts to the platform would reduce it. The last raise was the October 2026 offering at $18.00.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model value is $6.14 a share against $22.08 (-72%), $2.47 after costs (-89%), $6.04 under the stress test (-73%) and $2.34 with both (-89%). No reading reaches the price, and none of the changes tested does. Most of the model value is cash. The read would change with a clear win on clots, a partner deal with a large upfront payment, or human data that let the other drugs be valued."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Unproven",
+    "anchorAsset": "CITY-FXI, RNAi against Factor XI, prevention of blood clots",
+    "reason": "If it works, two injections a year against a common cause of death would be a long-lived product, with patents that could run to 2045 to 2047. But no patent is granted, there is no result on clots, a partner would keep most of the profit, and several rivals are ahead. The platform has two partners and no drug past Phase 1. Graded Unproven.",
+    "exclusivityThrough": "2046",
+    "threats": [
+      "The class fails against apixaban",
+      "CTX611 and the antibodies take the market first",
+      "Patent applications narrowed or refused"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-26",
+    "checked": true,
+    "annualUSDm": 111,
+    "annualBasis": "From the Q3 2026 accounts. Research and development $25.5M, less the outside cost of CITY-FXI ($2.8M, charged in its line), plus general and administrative $5.8M, less about $0.9M of research that Bausch + Lomb repays (the amount it owed at 30 September, taken as one quarter's bill) = $27.7M a quarter, $110.6M a year, entered as $111M. It includes CITY-RBP4 ($2.0M) and CITY-TFR2 ($3.4M), which are not valued, staff ($5.4M), and the platform and shared work ($9.4M). Both drugs' trials will cost more than this as they grow; the prospectus set aside $60M for the two. No selling cost: a partner sells CITY-FXI. Stock compensation was $1.3M in Q3, about $5.1M a year, and will probably rise after the listing; without it the value after costs is $2.63. Interest income ($1.1M in Q3) is not credited.",
+    "untilYear": 2036,
+    "untilBasis": "CITY-FXI is the only modelled drug and is assumed to launch at 2034.0; the tracker charges these costs to two years after that: 2036.0, 9.1 years from the valuation date. That is long, and it is harsh here, because about nine years of platform and other-drug spending is charged while nothing it produces is valued. If spending stopped in the second quarter of 2029, about when the cash runs out, with no raise, the value after costs would be $1.91.",
+    "raiseUSDm": 690,
+    "raiseBasis": "From 30 Sep 2026 to 2036.0 is 9.25 years. Spending in cash: $105.9M a year ($111M less stock compensation) = $979M. CITY-FXI development, not weighted by odds: $70M. Need $1,049M against $356.9M of cash and the Biogen payment: short by about $692M, entered as $690M. The new shares are counted at the model value, $6.14: about 112M of them. With development weighted as the engine weights it the raise would be $645M and the value after costs $2.30; with no raise it would be -$4.52. No payment from a partner is credited, because no filing sizes one. If a partner took CITY-FXI at about 2029.0 and the part of staff and platform cost that matches the drug's share of programme spending (26%, about $16M a year) ended then, the need would fall by about $109M, the raise would be about $585M and the value after costs $2.44. A larger raise lifts the figure, because buyers at the model value pay more than a share is worth after the spending; at twice the raise it would be $3.92.",
+    "_checkNote": "Checked on 26 Dec 2026 against the Q3 2026 cost lines, which an independent checker had confirmed at the source. Kept: $111M a year. Research and development 25.500, less CITY-FXI's outside cost 2.803, plus general and administrative 5.819, less 0.854 repaid by Bausch + Lomb = 27.662 a quarter, $110.6M a year. CITY-FXI's outside cost is in its line and not here; staff and platform are here and in no line; so nothing is charged twice. Stock compensation, about $5.1M a year, is in the yearly figure and out of the raise, as the README rules. Kept: 2036.0, two years after CITY-FXI's modelled launch, the rule as written; City's royalty at the modelled sales would be about $50M in 2036, still below the spending. Changed: the raise, from $725M to $690M, rebuilt from the balance sheet date: $105.9M a year in cash for 9.25 years = $979M, plus $70M of development not weighted by odds, less $356.9M of cash and the Biogen payment = $692M. It fell because the check took $30M out of the development figure and added $2.5M to cash. The partner assumption and the spending agree: the partner pays for Phase 3, so no outcome trial is in the raise; City's own cost of the drug before a partner is in its line; and no partner payment is credited, because no filing sizes one. Limit: about nine years of platform and other-drug spending is charged while nothing it produces is valued. That is the rule's effect on a company whose one valued drug is partnered; the run-out case in the end-year sentence shows the other reading."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-26",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "city-fxi-thrombosis-prevention",
+    "drug": "CITY-FXI",
+    "indication": "Prevention of blood clots",
+    "evidence": "Placebo-controlled Phase 1, still blinded: Factor XI down 61%, 79% and 88% after one dose of 15, 50 and 150 mg (six people on drug each) and 95% at 300 mg in a partial group. A marker in blood; no result on clots or bleeding.",
+    "vsStandard": "Not compared with any treatment. Apixaban, enoxaparin and aspirin are cheap and proven. The hope is less bleeding and two injections a year.",
+    "mechanism": "Proven in part: a Factor XIa pill is approved after stroke and an antibody cut clots after knee surgery, but two drugs of the class were less effective than apixaban elsewhere and one missed in stroke.",
+    "path": "Phase 2 in knee replacement from mid-2027, then a partner and large outcome trials. No FDA view was found.",
+    "risk": "Lower Factor XI does not prevent enough clots, or rivals settle the market before City's large trials begin.",
+    "provesIt": {
+      "event": "CITY-FXI Phase 2 result in knee replacement (guided for early 2028)",
+      "date": "2028-01-01"
+    }
+  }
+}

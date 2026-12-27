@@ -1,0 +1,470 @@
+{
+ "ticker": "SLGL",
+ "name": "Sol-Gel Therapeutics Ltd (formerly Sol-Gel Technologies)",
+ "exchange": "NasdaqCM",
+ "hq": "Ness Ziona, Israel",
+ "website": "https://www.sol-gel.com",
+ "status": "independent",
+ "statusNote": "Independent. No takeover offer or sale of the company was found to 26 Dec 2026. A company of the chief executive holds about half of the shares, so a sale is unlikely without that holder. Holders approved a new name on 17 Nov 2026, and the SEC's list now shows Sol-Gel Therapeutics Ltd; the ticker is the same. The company files as a foreign issuer: a yearly 20-F and 6-Ks, with no cash flow statement for the third quarter.",
+ "profile": "clinical_stage",
+ "oneLiner": "Sol-Gel owns a skin gel, patidegib (SGT-610), that halved new facial skin cancers in a small Phase 3 in Gorlin syndrome, a rare inherited disease; an earlier and larger Phase 3 of the same gel failed.",
+ "whyOnList": "Added on request on 26 Dec 2026. The shares rose 254% on 30 Nov 2026, the day of the Phase 3 result. At $254.98 the 3.854M diluted shares are worth $982.7M. Take off $61.1M of cash and add $1.2M owed, and the market pays $922.8M for one gel that is not yet filed. The model values it at $204.7M (65% odds, $255M of peak sales, 53% kept), so the shares come to $68.66 (-73%). After $33M a year of other spending and a raise of $90M the value is $50.85 (-80%). At these odds the price needs $1,060M of yearly sales; the company's own estimate is above $600M.",
+ "therapeuticAreas": [
+  "Dermatology",
+  "Rare disease",
+  "Oncology"
+ ],
+ "market": {
+  "price": 254.98,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 910.5,
+  "sharesBasicM": 3.571,
+  "sharesDilutedM": 3.854,
+  "sharesNote": "After the 1-for-10 split of May 2025. Basic: 3,532,353 shares at 30 Nov 2026 (a holder's filing: 3,276,353 at 30 Sep plus the 256,000 warrants) plus 38,581 options that officers and directors exercised from 1 to 22 Dec 2026 = 3,570,934. This is my sum; no company count after 30 Sep was found. Diluted, by the treasury-stock method at $254.98: 200,000 warrants of the controlling holder at $58.50, to 27 Jan 2028, add 154,114; about 177,666 options at about $70.10 add about 128,800; total 3,853,900. That the 200,000 warrants are still unexercised is not confirmed: no filing of an exercise was seen. The options are an estimate rolled forward from 31 Dec 2025. The 20-F prints an average price of $24.70 for staff options, which does not follow from its own table; about $61.72 does. With $24.70 the model value would be $68.16.",
+  "cashUSDm": 61.1,
+  "cashDate": "2026-09-30",
+  "cashNote": "$45.7M of cash, deposits and securities at 30 Sep 2026, plus $14.976M from the 256,000 warrants on 30 Nov and $1.918M from the option exercises of 1 to 22 Dec = $62.6M, less $1.5M for the second instalment on equipment at the maker of the drug substance, which the 20-F dates to December 2026 = $61.1M. A sum, not a reported figure. The instalment is a fixed, filed amount due since the balance sheet, so the second check took it off, as the tracker's rule asks; that it was paid is not confirmed. Other cash used since September is not taken off. The $45.7M includes $1.3M of restricted deposits; without them the model value is $68.32. That the options were exercised for cash is assumed, because the forms do not say how they were paid.",
+  "debtUSDm": 1.2,
+  "debtNote": "No loans, notes or royalty financing. The $1.2M is the \"APA payable\" in the last annual accounts: $0.7M of the price of patidegib that is overdue and the first $0.5M milestone (that split is my reading). Payment since is not confirmed. Left out: leases of $0.8M and ordinary payables. The $1.5M equipment instalment due in December 2026 is taken off cash, not counted here.",
+  "quarterlyOpexUSDm": 6.1,
+  "runwayGuidance": "12 Nov 2026: cash \"into the first quarter of 2028\". That is before the $16.9M received since, and it does not say whether a launch is covered. The 20-F of March 2026 stated substantial doubt about continuing; after the March share sale the half-year accounts no longer did.",
+  "ltmRevenueUSDm": 1.4,
+  "consensusPriceTargetUSD": 353,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 26 Dec 2026): average target $353, from two targets restated after the Phase 3 result: $436 (LifeSci Capital, 20 Dec) and $270 (H.C. Wainwright, 7 Dec). A third, $200 (Cantor Fitzgerald, 14 Oct), is from before it. What they assume was not found. In this model, sales of $600M with 90% odds give $202.15, still below both."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing is counted. Twyneo (acne) and Epsolay (rosacea) belong to partners: the US rights were sold to Mayne in 2025 for $16M, already received, with no US royalty. Elsewhere the company says royalties could reach about $10M a year by 2031, on partners' forecasts, but it booked none in the first half of 2026. No partner sales are published, so this stays text; at 50% odds the forecast would add about $4.40 a share. Partners outside China and Canada could also pay up to $4.5M. The roflumilast sale to Padagis is $4.25M in all, $3.188M of it received by the end of 2025; the last $1.06M was due in 2026. The company says it plans to sell this business. Tax losses are not valued: $232.2M in Israel at 31 Dec 2025, against a 23% rate there.",
+ "thesis": {
+  "bull": [
+   "The Phase 3 met its main goal: 0.76 new facial basal cell cancers per patient in a year against 1.61 on the plain gel, 53% fewer (p=0.0135).",
+   "The gel was well tolerated: no serious events tied to it, and hair loss and muscle spasms were few and mild. The pills of this class are hard to stay on.",
+   "No drug is approved to prevent these cancers in Gorlin syndrome. The FDA has given breakthrough and orphan status.",
+   "The company owns the gel worldwide. A patent on its use was granted in October 2026 and runs to January 2044.",
+   "Insider ownership is high and there are no loans."
+  ],
+  "bear": [
+   "The only listed secondary goal missed: new cancers large enough for surgery fell 30%, p=0.1542. Those are what surgery is needed for.",
+   "An earlier Phase 3 of the same gel, in 174 patients, failed. The FDA will see both.",
+   "The gain is under one small cancer a year per patient, and the hoped-for price is about $270,000 a year.",
+   "The company cites 11,000 US patients. No independent count of those diagnosed or treated was found.",
+   "A first US launch needs more than the $61.1M in hand on this record's schedule.",
+   "If the FDA refuses, the model leaves $9.53 a share before running costs."
+  ],
+  "keyDebate": "Is one small positive trial, after a larger failed one, enough for the FDA, and will insurers pay a rare-disease price for a gel that prevents small skin cancers? At 65% odds the shares are worth $68.66; at 90%, $91.40. With the company's $600M of sales as well, $202.15. The market pays for more than that."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-19",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "March to April 2027 (my estimate: the last annual report was filed on 19 Mar 2026)",
+   "certainty": "estimated",
+   "event": "Annual report: year-end cash, launch plan and any word on what the FDA has said",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "A stated FDA view that one trial with supporting evidence can be filed, and a funded launch budget.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/zk2634571.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided)",
+   "certainty": "guided",
+   "event": "SGT-610 filed with the FDA for Gorlin syndrome",
+   "assetId": "sgt610-gorlin",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "winLooksLike": "Filed on time with a request for priority review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/exhibit_99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "About 60 days after filing (my estimate)",
+   "certainty": "estimated",
+   "event": "FDA accepts the filing and says whether the review is priority or standard; a milestone falls due to PellePharm",
+   "assetId": "sgt610-gorlin",
+   "type": "Regulatory decision",
+   "importance": "high",
+   "winLooksLike": "Priority review, which sets a decision about eight months after filing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/R15.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Q4 2027 at the earliest (guided as \"potential\"); to Q2 2028 on a standard review (my estimate)",
+   "certainty": "estimated",
+   "event": "FDA decision on SGT-610 in Gorlin syndrome",
+   "assetId": "sgt610-gorlin",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Approval for adults with Gorlin syndrome, without a limit to patients with ten or more facial cancers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/exhibit_99-1.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 or first half of 2028 (guided)",
+   "certainty": "guided",
+   "event": "Start of a pivotal trial in frequent basal cell cancer without Gorlin syndrome, if the small study supports it",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "winLooksLike": "Clear results in about 20 patients, then a funded controlled trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326004205/exhibit_99-1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "sgt610-gorlin",
+   "drug": "patidegib gel 2%",
+   "brand": "none yet",
+   "codes": "SGT-610",
+   "indication": "Prevention of new facial basal cell cancers in Gorlin syndrome",
+   "modality": "topical small molecule",
+   "target": "Smoothened (hedgehog pathway)",
+   "mechanism": "Gorlin syndrome is mostly caused by a fault in the PTCH1 gene, which leaves a growth signal called hedgehog switched on, so skin cancers keep forming. The gel, spread on the face twice a day, blocks that signal in the skin. Pills that do the same are approved for advanced basal cell cancer.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 complete, not yet filed. SGT-610-01 (NCT06050122) compared the gel with the plain gel in 113 patients for 12 months; results on 30 Nov 2026. Filing is planned for the second quarter of 2027.",
+   "designations": "Breakthrough therapy and orphan status in the US; orphan status in the EU. Priority review has not been granted.",
+   "rights": "Worldwide, bought from PellePharm in January 2023. Owed: up to about $5.5M more to the FDA's acceptance of the filing; up to $64M on sales, or $89M if sales pass $500M; and royalties in single digits, in double digits when sales pass $500M. The rates and triggers are blacked out in the filed agreement, so the exact royalty is not confirmed. Some patents are licensed from Royalty Security LLC, whose terms were not found.",
+   "econType": "owned",
+   "netMarginPct": 53,
+   "econNote": "My estimate. The tracker's owned rare-disease drugs keep about 62% to 66% before royalties; I take 65. Less 7 for PellePharm's royalty (my reading of \"single-digit\") and 2 for sales milestones (about half of the $64M, spread over sales) = 56 in the US. Europe, about 14% of sales, I take at 35 because a partner would probably sell there. Together 53. The company plans to use a contract sales firm with a small field team. At 43%: $57.50 ($40.53); at 63%: $79.81 ($61.35) (after costs in brackets).",
+   "peakSalesUSDm": 255,
+   "peakSalesBasis": "My estimate, built from patients. US: about 11,000 people have the syndrome (the company's figure); the 20-F says fewer may be diagnosed, and no independent count was found. I assume about 6,600 are diagnosed (60%) and 3,600 of them are adults with enough facial cancers to want a daily gel; the company says 4,000 can be treated at peak. Added by the second check: only carriers of the PTCH1 fault are counted, 85% of them (87% of those screened for the trial, 82% in the earlier one). The trial took no one else, the earlier trial without that rule failed, and the company's own patent claims testing for the fault first. That leaves 3,060. 40% of them use it at any time, because it is a gel for the face, twice a day, for years, and it does not help the rest of the body. 90% of their year is paid for. That is 1,102 patients at $200,000 net = $220M. Europe: 544 of the company's 3,200 treatable patients (640 less the same 15%) at about $65,000 = $35M. Nothing for the rest of the world. Total $255M, about 43% of the company's figure (above $600M, raised from above $300M in August 2025). Why so much lower: the price ($200,000 against $270,000, a quarter less); the patients (1,102 paid for in the US, where $600M at the company's price needs about 2,200); and nothing outside the US and Europe. The trial points lower still. It took only patients with ten or more facial cancers at entry; in the earlier trial 55 of about 143 carriers (38%) had more than ten; and it took 41 sites from November 2023 to August 2025 to enrol 113. If insurers paid only for such patients, about 1,160 in the US, and 60% of them used the gel, sales would peak near $146M: $43.28 ($27.77). Price: the company's $270,000 net comes from a third party it does not name; the 2023 list price of Erivedge, a pill of this class, was about $203,000 a year (secondary, not confirmed: PDF only); Vyjuvek, a gene therapy gel for a rarer and worse skin disease, was about $485,000 after discounts at its 2023 launch (secondary; the tracker's Krystal record gives no price per patient). The Palvella record takes $100,000 net for a gel with 15,000 treated patients. Insurers will weigh 0.85 fewer small facial cancers a year. At $100,000 net in the US ($145M of sales): $43.19 ($27.70); at $270,000 ($332M): $86.61 ($67.81); at $300,000 ($365M): $94.27 ($75.14).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.25,
+   "yearsToPeak": 6,
+   "loeYear": 2038.9,
+   "loeBasis": "Changed by the second check, from 2041.0. The bought US patents, on the gel's formula and its use, run to 2036 by the 20-F; mid-2036 (2036.4) is my reading of the family's 2016 filing, from a search extract. The company says an extension could take one of them to 2041. An extension can only be asked for after approval, and the tracker counts one only where a request is on record, so none is counted. A second patent, on use, was granted on 13 Oct 2026 (US 12,758,534, read on a patent database) and runs to 11 Jan 2044. Its one independent claim covers testing a Gorlin patient for the PTCH1 fault and treating carriers with a product holding 2% to 4% of patidegib. It would bind a copy only if the label asks for the test, and the earlier trials, in which most patients were carriers, were public before it was filed. It is untested, so it gets one-third odds, as untested later patents do in the UroGen and Eton records: 2036.4 + (2044.0 - 2036.4) / 3 = 2038.9. Later applications could reach 2046. Orphan status alone gives seven years, to about early 2035 (ten in the EU). To 2035.2: $49.03 ($32.87); to 2036.4: $56.29 ($39.42); with even odds on the use patent (2040.2): $73.80 ($55.67); with the extension granted (2041.4): $77.91 ($59.55); to 2044: $85.18 ($66.45). Medicare: a drug approved only for rare diseases is left out of price-setting, so no cut is assumed. A second approved use could end that shelter unless it also counts as rare; the 20-F's rate of 51 per 100,000 is about 170,000 people in the US (my arithmetic), under the limit of 200,000.",
+   "remainingDevCostUSDm": 25.0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for a Phase 3 drug about 60%; a filed one about 90%. This one sits between: the trial is done but not filed. Up 20 points: the main goal was met in a blinded, controlled trial (p=0.0135; p=0.0019 in those who followed the plan), with breakthrough status, a clean safety record, a known mechanism and no approved rival. Breakthrough status means early signs of a large gain and closer FDA contact; it does not lower the bar for approval. Down 15 points. First, 5 for the missed secondary goal: 30% fewer cancers large enough for surgery, p=0.1542. Second, 7 for the earlier Phase 3 of 174 patients, which failed its main goal: 2.84 against 4.03 new cancers, 30% fewer. No p-value is posted; from the posted figures I get about 0.11. The new trial was built around a group picked out afterwards from the failed one (48% fewer in 55 patients). Third, 3 because one trial of 113 patients with p=0.0135 is not overwhelming, and the file is not in. In favour of the pair: both trials point the same way, and the second chose patients with the PTCH1 fault and ten or more facial cancers. Added by the second check, from the registry records: both trials used the same gel, dose, schedule, length and main goal. The first took adults with ten cancers in two years, three of them on the face, with or without the PTCH1 fault; the second took only carriers with ten or more on the face at entry, and a central board confirmed new cancers from photographs. So the second trial tested in advance the group in which the first had seemed to work, which is a better pair than two trials that simply disagree. A precedent the other way: Filsuvez, a gel for a rare skin disease, went to the FDA on one Phase 3 of 223 patients (41.3% against 28.9%), was refused in February 2022 with a request for more evidence that it works, and was approved in December 2023 (secondary; the approval date from a search extract). My reading: about even odds of approval on the first review and about three in four in the end. A refusal reversed two years later is worth about 67% of an approval on time, so 50% + 25% x 67% is about 67%, close to the 65% kept. The FDA's view of a filing on one trial is not confirmed: no FDA statement or meeting result was found, and the 20-F warns that more trials may be asked for. FDA draft guidance of June 2026 would accept one trial plus supporting evidence more widely, but looks for supportive secondary goals and weighs conflicting trials (read in a law firm's note). In the tracker, sonelokimab has 70% with one of two Phase 3 trials passed. The first-pass row has 78%. At 50%: $55.01 ($38.26); 60%: $64.11 ($46.61); 75%: $77.75 ($59.40); 90%: $91.40 ($72.39).",
+   "keyTrial": "SGT-610-01 (NCT06050122): 113 adults with a PTCH1 fault and at least ten facial basal cell cancers, gel or plain gel twice a day for 12 months, at 40 or 41 sites in the US, UK and Europe. Completed September 2026.",
+   "efficacy": "New facial basal cell cancers per patient at month 12: 0.76 against 1.61, 53% fewer, p=0.0135. Among the 87 who followed the plan: 0.55 against 1.64, 66% fewer, p=0.0019. New cancers eligible for surgery: 30% fewer, p=0.1542, missed; 39% fewer, p=0.0840, in those who followed the plan. Significant from month 6. Change in lesion size -0.61 mm against -0.09 mm (exploratory). Earlier Phase 3: 2.84 against 4.03 new cancers; 0.71 against 0.91 eligible for surgery; main goal missed.",
+   "safety": "No serious events tied to the gel, no deaths. Related events in 11 against 6 patients; hair loss 4 against 0; muscle spasms 3 against 0, all mild. One patient in each arm stopped for a side effect; 102 of 113 finished the year. Longer use: an extension of the earlier trial (108 patients) was ended early for a low event rate, not for safety.",
+   "evidenceGaps": "Not found: any FDA view on a single trial; the average number of surgery-eligible cancers in each arm of the new trial; results beyond a year; a full paper; the royalty rates; cost of goods; a launch budget; an independent count of diagnosed patients.",
+   "nextCatalyst": "FDA filing, planned for the second quarter of 2027.",
+   "competition": "No drug is approved to prevent these cancers in Gorlin syndrome. Vismodegib (Erivedge), a pill, is far stronger: 2 against 34 new surgery-eligible cancers per patient a year in a 41-patient trial. But only 3 of 18 patients (17%) stayed on it for 36 months. Sonidegib (Odomzo) is in a 15-patient Phase 2. SkinJect (Medicus), a patch of tiny needles that treats existing tumours, has clearance for a Phase 2b of up to 50 Gorlin patients (secondary). Surgery and cheap creams remain the usual care. Trials differ, so these comparisons are rough.",
+   "categoryName": "Gorlin syndrome (basal cell cancer prevention)",
+   "categoryArea": "Dermatology and rare disease",
+   "categoryComparators": "Erivedge (Roche; oral, off label); Odomzo (Sun; oral, off label); SkinJect (Medicus; Phase 2b); surgery and generic creams",
+   "risks": [
+    "The FDA asks for another trial",
+    "Insurers refuse a rare-disease price or limit it to the worst cases",
+    "Few patients are diagnosed, or few keep using a twice-daily gel",
+    "The 2044 use patent is struck down or worked around",
+    "The company has never sold a drug itself in the US"
+   ],
+   "sources": [
+    {
+     "name": "Sol-Gel release (6-K Exhibit 99.1): Phase 3 results of SGT-610, filing and approval timing",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/exhibit_99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06050122 (Phase 3 of SGT-610, completed)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06050122"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03703310 (earlier Phase 3 by PellePharm, with results)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT03703310"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04308395 (open-label extension, ended early)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT04308395"
+    },
+    {
+     "name": "Sol-Gel Form 20-F for 2025 (patents, licences, market estimates, risks)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/zk2634571.htm"
+    },
+    {
+     "name": "Sol-Gel Form 20-F for 2025, note 9 (PellePharm, Mayne, Searchlight, Beimei terms)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/R15.htm"
+    },
+    {
+     "name": "PellePharm purchase agreement, Exhibit 4.23 (amounts and rates redacted)",
+     "date": "2023.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891323000913/exhibit_4-23.htm"
+    },
+    {
+     "name": "Sol-Gel first-quarter 2026 release (patent allowance to 2044, partner royalty forecast)",
+     "date": "2026.05.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326002963/exhibit_99-1.htm"
+    },
+    {
+     "name": "Google Patents record of US 12,758,534 B2, Sol-Gel patent on use (a patent database): granted 13 Oct 2026, expected to run to 11 Jan 2044",
+     "date": "2026.10.13",
+     "url": "https://patents.google.com/patent/US12758534B2/en"
+    },
+    {
+     "name": "EMA orphan designation EU/3/18/1998 (patidegib, Gorlin syndrome)",
+     "date": "2018.03.21",
+     "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu3181998"
+    },
+    {
+     "name": "King & Spalding note on the FDA draft guidance of 22 Jun 2026 on single-trial approvals (secondary)",
+     "date": "2026.06.30",
+     "url": "https://www.kslaw.com/news-and-insights/fda-signals-greater-flexibility-for-single-trial-drug-approvals"
+    },
+    {
+     "name": "Epidermolysis Bullosa News on the FDA refusal of Filsuvez, a gel for a rare skin disease (secondary)",
+     "date": "2022.02.28",
+     "url": "https://epidermolysisbullosanews.com/news/fda-rejects-filsuvez-gel-eb-skin-wounds/"
+    },
+    {
+     "name": "Lancet Oncology 2016, vismodegib in Gorlin syndrome (PubMed record)",
+     "date": "2016",
+     "url": "https://doi.org/10.1016/S1470-2045(16)30566-6"
+    },
+    {
+     "name": "Dermatology Times on SkinJect in Gorlin syndrome (secondary)",
+     "date": "2026.06.03",
+     "url": "https://www.dermatologytimes.com/view/skinject-advances-into-registrable-development-as-potential-first-in-class-therapy-for-gorlin-syndrome"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sol-Gel third-quarter 2026 release (6-K Exhibit 99.1): balance sheet, costs, cash guidance",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005177/exhibit_99-1.htm"
+  },
+  {
+   "name": "Sol-Gel release (6-K Exhibit 99.1): Phase 3 results of SGT-610, filing and approval timing",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/exhibit_99-1.htm"
+  },
+  {
+   "name": "Sol-Gel release (6-K Exhibit 99.1): 256,000 warrants exercised at $58.50",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005444/exhibit_99-1.htm"
+  },
+  {
+   "name": "Schedule 13G: 3,532,353 shares outstanding after the warrant exercise",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000121390026126016/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Controlling holder's Form 3: 200,000 warrants at $58.50",
+   "date": "2026.03.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001218/xslF345X06/zk2634740.xml"
+  },
+  {
+   "name": "Form 4, a director: options exercised and shares sold (one of 13 counted)",
+   "date": "2026.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005520/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "Form 4, a vice president: options exercised and shares sold (one of 13 counted)",
+   "date": "2026.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005496/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "Sol-Gel Form 20-F for 2025 (patents, licences, market estimates, risks)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/zk2634571.htm"
+  },
+  {
+   "name": "Sol-Gel Form 20-F for 2025, note 9 (PellePharm, Mayne, Searchlight, Beimei terms)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/R15.htm"
+  },
+  {
+   "name": "Sol-Gel Form 20-F for 2025, note 8 (roflumilast sale to Padagis)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/R14.htm"
+  },
+  {
+   "name": "Sol-Gel Form 20-F for 2025, share capital note (options)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/R16.htm"
+  },
+  {
+   "name": "Sol-Gel Form 20-F for 2025, tax details (loss carryforwards)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/R55.htm"
+  },
+  {
+   "name": "Sol-Gel Form 20-F for 2025, other payables (\"APA payable\")",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/R59.htm"
+  },
+  {
+   "name": "PellePharm purchase agreement, Exhibit 4.23 (amounts and rates redacted)",
+   "date": "2023.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891323000913/exhibit_4-23.htm"
+  },
+  {
+   "name": "Sol-Gel half-year 2026 statements (6-K Exhibit 99.2)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326004205/exhibit_99-2.htm"
+  },
+  {
+   "name": "Sol-Gel second-quarter 2026 release (second-use and Mohs studies)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326004205/exhibit_99-1.htm"
+  },
+  {
+   "name": "Sol-Gel first-quarter 2026 release (patent allowance to 2044, partner royalty forecast)",
+   "date": "2026.05.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326002963/exhibit_99-1.htm"
+  },
+  {
+   "name": "Sol-Gel prospectus supplement: 459,112 shares at $72.00",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001626/zk2634907.htm"
+  },
+  {
+   "name": "Sol-Gel 6-K: votes of 17 Nov 2026 (name, registered capital, chief executive)",
+   "date": "2026.11.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005263/zk2636435.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06050122 (Phase 3 of SGT-610, completed)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06050122"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03703310 (earlier Phase 3 by PellePharm, with results)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT03703310"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04308395 (open-label extension, ended early)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT04308395"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04155190 (Phase 2 in frequent basal cell cancer, ended early)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT04155190"
+  },
+  {
+   "name": "Google Patents record of US 12,758,534 B2, Sol-Gel patent on use (a patent database): granted 13 Oct 2026, expected to run to 11 Jan 2044",
+   "date": "2026.10.13",
+   "url": "https://patents.google.com/patent/US12758534B2/en"
+  },
+  {
+   "name": "EMA orphan designation EU/3/18/1998 (patidegib, Gorlin syndrome)",
+   "date": "2018.03.21",
+   "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu3181998"
+  },
+  {
+   "name": "King & Spalding note on the FDA draft guidance of 22 Jun 2026 on single-trial approvals (secondary)",
+   "date": "2026.06.30",
+   "url": "https://www.kslaw.com/news-and-insights/fda-signals-greater-flexibility-for-single-trial-drug-approvals"
+  },
+  {
+   "name": "Epidermolysis Bullosa News on the FDA refusal of Filsuvez, a gel for a rare skin disease (secondary)",
+   "date": "2022.02.28",
+   "url": "https://epidermolysisbullosanews.com/news/fda-rejects-filsuvez-gel-eb-skin-wounds/"
+  },
+  {
+   "name": "Lancet Oncology 2016, vismodegib in Gorlin syndrome (PubMed record)",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/S1470-2045(16)30566-6"
+  },
+  {
+   "name": "Dermatology Times on SkinJect in Gorlin syndrome (secondary)",
+   "date": "2026.06.03",
+   "url": "https://www.dermatologytimes.com/view/skinject-advances-into-registrable-development-as-potential-first-in-class-therapy-for-gorlin-syndrome"
+  },
+  {
+   "name": "StockAnalysis forecast page (secondary; analyst targets)",
+   "date": "2026.12.26",
+   "url": "https://stockanalysis.com/stocks/slgl/forecast/"
+  },
+  {
+   "name": "StockAnalysis price history (secondary; daily closes)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/slgl/history/"
+  },
+  {
+   "name": "SEC EDGAR filing list, CIK 1684693",
+   "date": "2026.12.26",
+   "url": "https://data.sec.gov/submissions/CIK0001684693.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets), a separate source check whose corrections are taken in, and a few pages opened by the writer (the Phase 3 release, the first-quarter release, the older trial's posted results, analyst targets and daily prices). Model check (valuation date 2026.9, 12% because the company sells no product itself, tax 21%, price $254.98): patidegib gel $204.7M = 65% of $350.6M of profits ($227.9M) less $23.2M of development, plus cash $61.1M less $1.2M owed = equity $264.6M; on 3.854M diluted shares $68.66 (-73%). After costs $50.85 (-80%): spending with a present value of $92.0M ($23.87 a share) and the $90M raise, 1.31M new shares at $68.66. Stress test $39.09 (-85%): odds of 43.3% and a quarter off the commercial value leave the gel at $90.8M and equity of $150.7M. After costs as well $28.79 (-89%). The raise. The share price is above the model value, so the tracker's rule sells the new shares at $68.66, the model value, 1.31M of them. At today's price it would take only 0.35M. The buyers then pay $68.66 for shares worth $50.85 afterwards, so they carry part of the spending. With the new shares at today's price the value after costs is $62.42; at half the price ($127.49), $57.59; with nothing raised, $44.79. The stress test after costs uses the same number of new shares; sold at the stressed value it would be $24.15. A sale near today's price would be far kinder to holders than the rule. What the market pays for: $982.7M of diluted shares plus $1.2M less $61.1M = $922.8M for the gel, 4.5 times the model's $204.7M. A holder also pays for the spending outside the model, so the gel would have to be worth about $1,014.8M to support the price. What the price needs. At 65% odds: $1,060M of peak sales, 4.2 times the figure used, which is about 5,120 US patients at $200,000 net (128% of the 4,000 the company says can be treated), or 3,790 at $270,000. At 90% odds: $760M, or 3,650 patients at $200,000 and 2,700 at $270,000. With approval certain: $690M. With the 1,102 US patients assumed here, the net price would have to be about $930,000 a year. At $255M of peak sales no odds reach the price: certain approval gives $100.49. For the value after costs to match the price, peak sales of $1,160M. Sensitivities (value per share, after costs in brackets). Odds: 45% $50.46 ($34.15), 50% $55.01 ($38.26), 60% $64.11 ($46.61), 75% $77.75 ($59.40), 90% $91.40 ($72.39), certain $100.49 ($81.12), refused $9.53 ($2.61). Peak sales halved ($128M) $39.09 ($24.15), doubled ($510M) $127.78 ($107.60); the first draft's $300M $79.09 ($60.66); the company's $600M $148.65 ($128.02); $600M with 48% kept, because royalties turn double-digit and the $89M applies above $500M, $135.52 ($115.16); $600M at 90% odds $202.15 ($180.75); paid only for patients like the trial's ($146M) $43.28 ($27.77). US net price $100,000 $43.19 ($27.70), $270,000 $86.61 ($67.81), $300,000 $94.27 ($75.14). Launch a year later $58.62 ($37.59); on the company's own timing (Q4 2027) $73.32 ($56.81). A new Phase 3 asked for, 2.5 years and $30M more at the same odds, $39.85 ($16.76). Share kept 43% $57.50 ($40.53), 63% $79.81 ($61.35). Exclusivity to 2036 $54.05 ($37.38), to 2041 $76.64 ($58.35), to 2044 $85.18 ($66.45). Development $15M higher $65.05 ($47.49). Discount rate 10.5% (the commercial-stage rate) $75.21 ($56.61), 13.5% $62.91 ($45.86). Yearly spending 20% higher $47.28, 20% lower $54.41 after costs. By outcome. Approved (65%): $100.49 a share, $77.74 after costs ($39M a year, the $90M raise). Refused (35%): $9.53, and $4.39 after costs ($7M a year, half of the other research cut, no raise). Weighted, $52.06 after costs. Cash schedule, my estimates. To the modelled launch in April 2028: overhead and other research, $25M of development and milestones, $25M of launch preparation and $1.2M already owed come to $72.4M, against $61.1M in hand, about $11M short just before the launch. The company's own guidance, into the first quarter of 2028, is from before the warrant cash and does not say whether launch preparation is in it. What the shares did (daily closes, secondary): $72.00 was the price of the March 2026 share sale; $54.78 on 27 Nov 2026; up 254% to $193.84 on 30 Nov, the day of the result; $265.00 on 1 Dec; down to $200.10 on 10 Dec; $254.98 on 24 Dec. The 52-week low is $40.10. SEC forms confirm that officers and directors exercised 38,581 options in December and sold nearly all of the shares, at $205 to $267. The controlling holder is not among the sellers in the forms read. No double counting: the warrant and option cash is in cash once and the shares in the count once; the overdue $1.2M is in debt and not in the milestones; the December equipment instalment is off cash once and not in the cash schedule; PellePharm's filing milestone is in development and its sales milestones and royalties are in the share kept; the controlling holder's warrants are in the count net, so their $11.7M is not in cash; financing risk is in the raise, not the odds. Text only, not valued. Frequent basal cell cancer without Gorlin syndrome: an open-label study of about 20 patients was due to start in October 2026, which is not confirmed, and no registry entry was found. A pivotal trial may follow in late 2027 or 2028; it is not funded. An earlier controlled Phase 2 in this use (50 patients, by PellePharm) was ended early for a low event rate. On the first-pass row's rough inputs it would add about $2.25 a share. Use before Mohs surgery, an injection for jaw cysts, and SGT-210, a topical erlotinib that did not beat the plain gel in Darier disease in December 2025: no trial meant to support approval. Against the tracker. No other record or comparison mentions the company. The first-pass row gives $159.24 a share: $400M of peak sales, 57% kept, 78% odds, a 2028 launch and five years to peak, plus the second use at 15% odds. With its inputs for the first use this record would give $156.15. This record is lower because it counts patients one step at a time, takes $200,000 net and not $270,000, counts only carriers of the PTCH1 fault, weighs the failed Phase 3 and the missed secondary goal more, ends protection in 2038.9 and not 2041, and gives the second use no value. Its note that the second study began enrolling in October is not confirmed, and it leaves out the $89M. The Palvella record puts a net price of $100,000 on another rare-disease gel, for a much larger group (15,000 treated patients); Gorlin patients are fewer, so a higher price is assumed. Corrections taken from the source check: the roflumilast deal is $4.25M in all (the 20-F contradicts itself); the Indian partner is Sun Pharmaceutical; the unpaid $0.7M to PellePharm comes on top of the $4.0M paid. The commercial milestones are $64M, or $89M above $500M of sales (note 9 of the 20-F); the \"up to $95M\" sometimes quoted adds the $6M of earlier ones. Not confirmed from a primary source: the share count after 30 Nov 2026; whether the 200,000 warrants are still unexercised; the royalty rates; the FDA's view of a filing on one trial; whether the $1.2M and the December equipment payment have been made; the start of the two October studies; rival prices; analyst targets and daily closes. SEC pages were read as extracts, so quotations should be checked before reuse. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the source check, the registry records of both Phase 3 trials, the granted use patent and a news search for December 2026). Three inputs changed, and the spending estimate with them. First, exclusivity, 2041.0 to 2038.9. The draft reached 2041 through a patent extension or the 2044 use patent. The tracker counts an extension only where a request is on record, and none can be made before approval, so the bought patents count to mid-2036. The use patent was granted on 13 Oct 2026; its claim, read on a patent database, is to testing for the PTCH1 fault and treating carriers. It is untested and gets one-third odds. Second, peak sales, $300M to $255M: only carriers of the PTCH1 fault are counted (85%), because the trial took no one else and the earlier trial without that rule failed. Third, cash, $62.6M to $61.1M: the $1.5M equipment instalment that the 20-F dates to December 2026 comes off, as fixed, filed payments since the balance sheet do, and leaves the cash schedule. With lower sales in the first years the yearly spending is $33M (draft $32M) and the raise $90M (draft $85M). Per share, draft to now: model $88.87 to $68.66; after costs $70.33 to $50.85; stress test $49.40 to $39.09; stress test after costs $38.70 to $28.79. Step by step on the model value: exclusivity alone $79.48, then peak sales $69.05, then cash $68.66. Kept: the odds of 65% (both trials had the same main goal, new cancers at month 12, and the second tested in advance the group picked out of the first; against that, the FDA first refused a comparable rare-disease gel filed on one trial); $200,000 net a year; 53% kept, with the 7% royalty an estimate because the rates are blacked out; the launch in 2028.25; development of $25M; the share count and the $1.2M owed, both rebuilt; spending to 2030.25; and the grade Contested, because the first pivotal trial missed its main goal and the second missed its only secondary goal, as in the MoonLake record. The grade changes no figure: the stress test cuts the odds and the value by fixed shares whatever the grade. What is owed is settled at note 9 of the 20-F: up to $6M to the filing's acceptance, then $64M on sales, or $89M if sales pass $500M; \"$95M\" adds the first and the last. Text corrected: the use patent has issued, and the comparison with the first-pass row now holds that row's 2041. Not confirmed from a primary source: the use patent was read on Google Patents, not at the patent office; the month in which the bought patents end; what the label will require; the royalty rates; the FDA's view of one trial; the share count after 30 Nov 2026; payment of the equipment instalment and of the $1.2M. The news search found nothing after the warrant release of 1 Dec 2026: no share sale, no filing and no FDA statement.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares went from $54.78 to $254.98 in four weeks after the Phase 3 result. The market now pays $922.8M for a gel the model values at $204.7M. To reach the price at 65% odds, sales have to peak at $1,060M, more than the company's own estimate; at 90% odds, at $760M.",
+  "marketFears": [
+   "The FDA wants more than one small trial after an earlier failure",
+   "Insurers balk at about $270,000 a year for a preventive gel",
+   "Fewer diagnosed patients than the 11,000 the company cites",
+   "A share sale to pay for the launch"
+  ],
+  "closesGap": [
+   {
+    "event": "The FDA accepts the filing and grants priority review",
+    "date": "2027-08-31"
+   },
+   {
+    "event": "FDA decision on SGT-610",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Refusal leaves $9.53 a share, before running costs.",
+   "Even certain approval is worth $100.49 on $255M of sales.",
+   "The secondary goal, cancers that need surgery, missed; insurers may use that.",
+   "Few shares trade: about 3.6M exist and one holder has about half, so the price can move a long way on little news."
+  ],
+  "financing": "About $61.1M of cash and no loans. That covers the filing and most of the wait for the FDA. On this record's schedule it runs about $11M short by the launch in April 2028, once launch preparation is paid for, and about $90M in all is needed to early 2030. At today's price that is about 0.35M shares, 9% more. Holders raised the share limit to 8,000,000 in November 2026, so there is room. The controlling holder's warrants could bring $11.7M. No share sale since the result was found.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $68.66 a share against $254.98 (-73%), $50.85 after costs (-80%), $39.09 under the stress test and $28.79 with both. Approval alone does not close the gap: with approval certain the price still needs $690M of peak sales, against this record's $255M and the company's own estimate of above $600M."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "patidegib gel (SGT-610), Gorlin syndrome",
+  "reason": "One drug, not yet filed, with one positive and one failed Phase 3. If approved it would be the first of its kind in a small rare disease, owned worldwide. Protection is firm only to the mid-2030s: seven years of orphan exclusivity and patents to 2036, then an untested use patent to 2044. Nothing else has passed a controlled trial that supports approval.",
+  "exclusivityThrough": "2038.9 (my estimate: patents to 2036 and one-third odds on the 2044 use patent; 2041 if an extension is granted)",
+  "threats": [
+   "FDA refusal or a request for another trial",
+   "Price limits by insurers",
+   "A better-tolerated pill, or treatments that clear existing tumours"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 33,
+  "annualBasis": "The rule for a company with no product sales. General and administrative cost at the third-quarter rate, $1.024M x 4 = $4.1M a year; that is very low, and the chief executive is unpaid, so I add $4M a year for the staff a company selling a drug in the US needs. Research at the third-quarter rate is $20.5M a year; the model charges $14.4M a year of it to the gel until launch, which leaves $6.0M for the second use, SGT-210 and fixed staff. Launch preparation of $25M (my estimate; no budget is published) is $7.5M a year over 3.35 years. Selling after launch: $40M a year for two years through a contract sales firm (my estimate) is $80M; the margin, as the engine phases it in, leaves room for about $22M, and the other $58M at 65% odds is $11.2M a year. Total $32.8M, entered as $33M. Stock pay is small ($0.35M in the first half of 2026) and is inside the cost lines. The pivotal trial in the second use is not included. With selling after launch left wholly to the margin: $22M a year, $56.78 after costs.",
+  "untilYear": 2030.25,
+  "untilBasis": "Two years after the modelled launch of patidegib gel, the only drug (2028.25): 2030.25, 3.35 years from the valuation date. The launch is my estimate: filing in the second quarter of 2027, then about eight months on a priority review or twelve on a standard one, which has not been settled. Modelled sales if approved are $1M in 2028, $29M in 2029 and $81M in 2030.",
+  "raiseUSDm": 90,
+  "raiseBasis": "A cash schedule on the approval path, 30 Sep 2026 to 2030.25 (3.5 years). Out: overhead $28.3M; other research $21.2M; development and the filing milestone $25M; launch preparation $25M; selling after launch $80M; the $1.2M owed; $10M of sales milestones (my assumption; the triggers are blacked out) = $190.7M. In: $39.2M of gross profit after royalties (87%) on about $45M of sales, and $61.1M of cash. Short by about $90M, entered as $90M. The price is above the model value, so the engine sells the new shares at $68.66: 1.31M of them, against 0.35M at today's price. If the FDA refuses there is no launch to fund.",
+  "_checkNote": "Second check, 26 Dec 2026: rebuilt line by line. Kept: overhead at the third-quarter rate plus $4M a year; other research of $6.0M a year; $25M of launch preparation; selling after launch only beyond what the margin covers, weighted by the odds, as the Palvella record counts it; and the end in 2030.25, two years after the modelled launch. Changed: sales in the first years are lower on the new peak, so the margin covers less of the selling cost and gross profit pays for less of the launch: $32M to $33M a year, and $85M to $90M for the raise. The $1.5M equipment instalment left the schedule because it is now off cash. The warrants' $11.7M is not in the schedule, because the share count holds them net; counted as exercised for cash, with the raise lower by the same sum, the value after costs would be $52.47. No company budget is published to test this against."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "sgt610-gorlin",
+  "drug": "patidegib gel 2%",
+  "indication": "Gorlin syndrome",
+  "evidence": "Two controlled Phase 3 trials disagree. The newer (113 patients) met its main goal, 53% fewer new facial cancers, p=0.0135, but missed its secondary goal, p=0.1542. The older (174 patients, wider entry rules, the same main goal) missed it with 30% fewer.",
+  "vsStandard": "Nothing is approved for prevention in this disease. A pill of the same class, vismodegib, cuts new cancers far more, but few patients stay on it.",
+  "mechanism": "Well grounded: the disease comes from a fault in the pathway the drug blocks, and pills on the same target work.",
+  "path": "Filing in the second quarter of 2027; decision between late 2027 and mid-2028.",
+  "risk": "The FDA gives weight to the failed trial and the missed secondary goal and asks for another trial.",
+  "provesIt": {
+   "event": "FDA decision on SGT-610",
+   "date": "2028-03-31"
+  }
+ }
+}

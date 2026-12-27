@@ -1,0 +1,931 @@
+{
+  "ticker": "KMDA",
+  "name": "Kamada Ltd.",
+  "exchange": "NasdaqGS",
+  "hq": "Rehovot, Israel",
+  "website": "https://www.kamada.com",
+  "status": "independent",
+  "statusNote": "No offer for the company was found. An Israeli private equity group holds about 38% and is the controlling shareholder under Israeli law. Kamada is looking for more products to buy. The chief financial officer leaves on 31 Dec 2026; no successor was found.",
+  "profile": "profitable_commercial",
+  "oneLiner": "Kamada makes and sells medicines from human plasma: KEDRAB against rabies, GLASSIA for an inherited lung disease, CYTOGAM and three other antibody products, and it distributes medicines in Israel. It is profitable and guides to $205M to $208M of revenue in 2026. No drug of its own is in trials.",
+  "whyOnList": "Added on request on 26 Dec 2026. At $9.01 the market value is $531M on 58.99M diluted shares, or $488M after net cash of $43.3M. The model values the products at $441M, or $8.22 a share (-8.8%); after $142M of costs the lines do not carry it is $5.81 (-35.6%).",
+  "therapeuticAreas": [
+    "Infectious disease",
+    "Rare disease",
+    "Transplant"
+  ],
+  "market": {
+    "price": 9.01,
+    "priceDate": "2026-12-24",
+    "marketCapUSDm": 520,
+    "sharesBasicM": 57.710305,
+    "sharesDilutedM": 58.99,
+    "sharesNote": "Basic: 57,710,305 shares at 8 Sep 2026 (Form F-3, the latest count found). Diluted at $9.01 by the treasury-stock method: 3,078,995 options at NIS 21.53 and 481,433 at $6.44 (31 Dec 2025), and about 270,000 granted to directors in August 2026 at NIS 22.795, each price cut by the dividends declared since, as the September ownership filings show, at NIS 3.30 to the dollar (25 Dec 2026, data site). They add 1.041M, 0.167M and 0.072M: 58.99M. Option counts after 2025 were not found. No warrants or convertibles were found.",
+    "cashUSDm": 65.2,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash $75.3M at 30 Sep 2026, less the $0.14 dividend ($0.14 x 57.710M = $8.1M; record date 19 Nov, payable 9 Dec, so the shares at $9.01 no longer carry it; payment itself was not confirmed) and $2.0M paid for Myhibbin on 3 Dec = $65.2M. Fourth-quarter cash flow is not counted.",
+    "debtUSDm": 21.9,
+    "debtNote": "No bank loan. $21.9M is the balance-sheet value of the payments still tied to sales of the four products bought in 2021: at most $38.0M more is due by 2034 ($50.0M less four payments of $3.0M). At $38.0M: $7.94 ($5.53). Left out: $34.5M of other liabilities from that purchase, which are CYTOGAM royalties; they are taken off CYTOGAM's margin instead, so they count once. Carried as debt and not in the margin: $7.80 ($5.39). Also left out: leases of $11.7M, whose cost is in the running costs; as debt they would give $8.02 ($5.61). The company's own net cash after all of these was $7.2M at 30 Sep 2026, before the dividend and Myhibbin.",
+    "quarterlyOpexUSDm": 41.7,
+    "runwayGuidance": "The company earns cash: $37.6M from operations in nine months of 2026. The 20-F (11 Mar 2026) says cash and operating cash flow cover at least 12 months. 2026 guidance: revenue $205M to $208M and adjusted EBITDA $52M to $54M (raised 9 Nov 2026). For 2027 it projects double-digit growth in both; figures are due in January.",
+    "ltmRevenueUSDm": 196.9,
+    "consensusPriceTargetUSD": 13.75,
+    "analystRatingSummary": "4 analysts (stockanalysis.com, updated 10 Nov 2026, secondary): mean target $13.75, median $14, range $12 to $15. Revenue estimate for 2026: $209.9M.",
+    "week52High": 9.35,
+    "week52Low": 6.77
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is added. The dispute with the former distributor for Russia and Ukraine is not in the figures: Kamada claims about $2.2M, and the distributor counterclaims $15.5M (raised from $6.7M in October 2026). The company says its lawyers see weak merits in the counterclaim and that the outcome cannot be assessed. A final hearing was set for mid-December 2026; no result was found. The whole $15.5M would take the value to $7.95 ($5.54). Tax: the reported charge was 15.4% of pre-tax profit in nine months of 2026 (13.9% in 2025) and cash tax was close to nil; the Israeli rate is 23%, and a 2025 ruling may allow lower rates for 2024 to 2028. The engine takes 21%; at 15% $8.79 ($6.38), at 23% $8.02 ($5.61). Losses carried forward ($12.1M in Israel at the end of 2025) are not valued.",
+  "thesis": {
+    "bull": [
+      "Revenue rose 12% and adjusted EBITDA 20% in nine months of 2026, and guidance was raised.",
+      "Several products have only one or no rival, because plasma supply and a licensed plant are hard to copy.",
+      "Kedrion is tied to buying KEDRAB to the end of 2031 and orders more than the minimum (the last point from a call transcript).",
+      "No bank debt, and $0.56 a share of dividends declared in 2026."
+    ],
+    "bear": [
+      "On this model the products are worth $441M, less than the $488M the market pays, before $142M of overhead and research.",
+      "KEDRAB is about a third of sales, and 2026 was lifted by a rabies scare that may pass.",
+      "The contract for VARIZIG, HEPAGAM B and WINRHO SDF ends in September 2027, years before Kamada can make them itself.",
+      "The Takeda royalty rate has halved, and CYTOGAM is shrinking.",
+      "The one late-stage drug, inhaled alpha-1 protein, was stopped in December 2025. Nothing is left in trials."
+    ],
+    "keyDebate": "How long do sales without patents last? With every product's end date four years later the model gives $9.60 ($7.19), four years earlier $6.26 ($3.85) (after costs in brackets)."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-01-31",
+      "dateLabel": "January 2027",
+      "certainty": "guided",
+      "event": "Detailed 2027 guidance",
+      "assetId": "kedrab",
+      "type": "Financial results",
+      "importance": "high",
+      "winLooksLike": "Double-digit growth in profit, with KEDRAB orders holding after the 2026 surge.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001567529/000121390026117189/ea031017901ex99-2.htm"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "Beginning of 2027",
+      "certainty": "guided",
+      "event": "Myhibbin launch by Kamada",
+      "assetId": "myhibbin",
+      "type": "Launch",
+      "importance": "low",
+      "winLooksLike": "First orders from the large transplant centres.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026126186/ea031406701ex99-1.htm"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "During 2027",
+      "certainty": "guided",
+      "event": "At least two more biosimilars in Israel",
+      "assetId": "distribution",
+      "type": "Launch",
+      "importance": "low",
+      "winLooksLike": "Both on sale by the end of the year.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026106968/ea030767601ex99-1.htm"
+    },
+    {
+      "date": "2027-03-08",
+      "windowEnd": "2027-03-19",
+      "dateLabel": "Mid-March 2027 (my estimate from last year's date, 11 March)",
+      "certainty": "estimated",
+      "event": "Full-year 2026 results, product sales and the annual report",
+      "assetId": "varizig-hepagam-winrho",
+      "type": "Financial results",
+      "importance": "high",
+      "winLooksLike": "KEDRAB sales above $66M, and a signed extension with Emergent.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+    },
+    {
+      "date": "2027-09-27",
+      "windowEnd": "2027-09-27",
+      "dateLabel": "27 Sep 2027",
+      "certainty": "fixed",
+      "event": "The Emergent contract for three products ends",
+      "assetId": "varizig-hepagam-winrho",
+      "type": "Other",
+      "importance": "high",
+      "winLooksLike": "An extension that covers the move to Kamada's own plant.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+    },
+    {
+      "date": "2027-12-30",
+      "windowEnd": "2027-12-30",
+      "dateLabel": "30 Dec 2027 (registry estimate)",
+      "certainty": "estimated",
+      "event": "Main data of SHIELD, CYTOGAM in transplant",
+      "assetId": "cytogam",
+      "type": "Clinical update",
+      "importance": "low",
+      "winLooksLike": "Fewer late infections than in matched patients on antivirals alone.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06958796"
+    }
+  ],
+  "assets": [
+    {
+      "id": "kedrab",
+      "drug": "human rabies immune globulin (sold to Kedrion for the US)",
+      "brand": "KEDRAB",
+      "codes": "",
+      "indication": "Prevention of rabies after exposure (US)",
+      "modality": "plasma-derived biologic (human rabies antibodies)",
+      "target": "Rabies virus",
+      "mechanism": "Antibodies from vaccinated donors, given once with the vaccine, block the virus until the vaccine works.",
+      "stage": "Approved",
+      "stageDetail": "Approved by the FDA in August 2017, on sale since April 2018.",
+      "designations": "No patent is tied to it in the filing. Twelve-year US exclusivity for biologics would end in August 2029 (my arithmetic).",
+      "rights": "Kamada makes it; Kedrion has the US rights to 31 Dec 2031 and may extend to 31 Dec 2033 by notice before the end of 2030. Minimum purchases are about $180M for 2024 to 2027, about $90M of it in 2026 and 2027.",
+      "econType": "owned",
+      "netMarginPct": 44,
+      "econNote": "My estimate, 44%: 100 less cost of sales 55 and direct selling cost 1. The company gives margins for its two segments only (nine months of 2026: own products 47.8%, distribution 15.5%), so the split by product is mine; it is set so that all lines add to the group's costs. Kedrion bears the US selling cost.",
+      "peakSalesUSDm": 72,
+      "peakSalesBasis": "What Kedrion pays Kamada, not US end sales: end sales are not published, and half of a US market of $180M (November 2026 slides) to $200M (September release) would be $90M to $100M. Reported: $32.8M in 2023, $50.0M in 2024, $53.6M in 2025. I put 2026 at $66M. No product sales are published for 2026; the split of the year is my estimate and adds to the middle of revenue guidance. The CDC estimated US use of this antibody class up 76% on the year to early September 2026, and Kamada itself warns that this may not last. Guidance for 2026 revenue was $200M to $205M in January, before the advisory, and $205M to $208M in November: most of the year's growth was planned before the surge, though the January release named US sales in general and not KEDRAB. Peak $72M in 2031, about 9% above 2026: I assume price and a slowly growing market offset the end of the surge. Held flat at $66M: $8.02 ($5.61) a share (after costs in brackets). A third lower, $44M, from 2028: $7.14 ($4.73). At $90M: $8.80 ($6.39). Path: 2027 $67M, 2028 $68M, 2029 $70M, 2030 $71M, 2031 $72M, 2032 $72M, 2033 $72M, 2034 $72M, 2035 $72M, 2036 $58M, 2037 $45M, 2038 $35M, 2039 $27M, 2040 $22M, 2041 $17M.",
+      "currentAnnualSalesUSDm": 66,
+      "launchYear": 2018.3,
+      "yearsToPeak": 12.7,
+      "loeYear": 2036,
+      "loeBasis": "2036, from contract terms and competition, not patents. The contract runs to the end of 2031, or 2033 if Kedrion extends. After that Kamada still owns the product and could sell it another way. Only two such products are sold in the US, and plasma supply and a licensed plant keep others out. Antibodies made without plasma are sold or in late trials in China and may reach the US in the 2030s. From 2036 the engine lets sales fall as a biologic's do, to 24% of the level in 2041 and nothing after. All sales ending with the contract on 31 Dec 2031: $6.84 ($4.43). Kept to 2040: $8.74 ($6.33).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "NCT02912845, a Phase 4 study in 30 children (completed); NCT02040090 in 118 people (completed 2014).",
+      "efficacy": "Not read for this record.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "The price Kedrion pays, minimums from 2028, sales in 2026.",
+      "nextCatalyst": "2027 guidance in January 2027.",
+      "competition": "HyperRAB (Grifols). The annual report counts two such products on the US market.",
+      "categoryName": "Rabies prevention after exposure",
+      "categoryArea": "Infectious disease",
+      "categoryComparators": "HyperRAB; antibodies made without plasma (China).",
+      "risks": [
+        "The 2026 surge in use fades",
+        "Kedrion does not renew after 2031",
+        "A plasma-free antibody reaches the US",
+        "One plant makes it all"
+      ],
+      "sources": [
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada 20-F, agreements note",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R23.htm"
+        },
+        {
+          "name": "Kamada Q3 2026 results release",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001567529/000121390026117189/ea031017901ex99-2.htm"
+        },
+        {
+          "name": "Kamada release: 2026 guidance",
+          "date": "2026.01.07",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026001958/ea027204101ex99-1_kamada.htm"
+        },
+        {
+          "name": "Kamada investor slides",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-3.htm"
+        },
+        {
+          "name": "Kamada release: KEDRAB supply",
+          "date": "2026.09.17",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026100741/ea030573601ex99-1.htm"
+        },
+        {
+          "name": "CDC health advisory on rabies exposures",
+          "date": "2026.09.10",
+          "url": "https://www.cdc.gov/han/php/notices/han00533.html"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT02912845: KEDRAB in children",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT02912845"
+        },
+        {
+          "name": "Kamada Q3 2026 call, transcript (third party; secondary)",
+          "date": "2026.11.09",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/kamada-kmda-q3-2026-earnings-call-transcript/"
+        }
+      ]
+    },
+    {
+      "id": "kamrab",
+      "drug": "human rabies immune globulin outside the US",
+      "brand": "KAMRAB",
+      "codes": "",
+      "indication": "Prevention of rabies after exposure (Canada, Latin America, Israel, Australia and others)",
+      "modality": "plasma-derived biologic (human rabies antibodies)",
+      "target": "Rabies virus",
+      "mechanism": "The same product as KEDRAB under another name.",
+      "stage": "Approved",
+      "stageDetail": "On sale outside the US for many years; the start year in this record (2003) is approximate and does not affect the value.",
+      "designations": "None found.",
+      "rights": "Owned; sold through local distributors and tenders. A Latin American supply award covers 2025 to 2027.",
+      "econType": "owned",
+      "netMarginPct": 33,
+      "econNote": "My estimate, 33%: 100 less cost of sales 62 and direct selling cost 5. The company gives margins for its two segments only (nine months of 2026: own products 47.8%, distribution 15.5%), so the split by product is mine; it is set so that all lines add to the group's costs.",
+      "peakSalesUSDm": 21,
+      "peakSalesBasis": "Kamada's own sales. $12.5M in 2023, $11.7M in 2024, $17.2M in 2025; I put 2026 at $18M. No product sales are published for 2026; the split of the year is my estimate and adds to the middle of revenue guidance. Peak $21M in 2030, my estimate; tenders make the years uneven. Path: 2027 $18M, 2028 $20M, 2029 $21M, 2030 $21M, 2031 $21M, 2032 $21M, 2033 $21M, 2034 $21M, 2035 $21M, 2036 $17M, 2037 $13M, 2038 $10M, 2039 $8M, 2040 $6M, 2041 $5M.",
+      "currentAnnualSalesUSDm": 18,
+      "launchYear": 2003,
+      "yearsToPeak": 27,
+      "loeYear": 2036,
+      "loeBasis": "2036, my judgement: no patent, few plasma makers, but plasma-free rabies antibodies are arriving first in the poorer markets where KAMRAB sells.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "See KEDRAB.",
+      "efficacy": "Not read for this record.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "Sales by country; renewal of the Latin American award.",
+      "nextCatalyst": "End of the Latin American award, 2027.",
+      "competition": "CSL and local makers; plasma-free antibodies.",
+      "categoryName": "Rabies prevention after exposure",
+      "categoryArea": "Infectious disease",
+      "categoryComparators": "CSL Behring, Grifols, plasma-free antibodies.",
+      "risks": [
+        "Tender lost after 2027",
+        "Plasma-free antibodies"
+      ],
+      "sources": [
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada 20-F, cost and revenue detail",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R28.htm"
+        },
+        {
+          "name": "Kamada interim accounts, 30 Sep 2026",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-4.htm"
+        }
+      ]
+    },
+    {
+      "id": "glassia-own",
+      "drug": "alpha-1 antitrypsin by vein, sold by Kamada",
+      "brand": "GLASSIA",
+      "codes": "",
+      "indication": "Emphysema from alpha-1 antitrypsin deficiency (Argentina, Russia, Israel, Switzerland and others)",
+      "modality": "plasma-derived biologic (alpha-1 protein)",
+      "target": "Neutrophil elastase",
+      "mechanism": "Weekly replacement of the missing lung-protecting protein.",
+      "stage": "Approved",
+      "stageDetail": "Approved by the FDA in 2010 (the year was not checked at a primary source for this record). This line is only the product Kamada sells outside the US, Canada, Australia and New Zealand.",
+      "designations": "No patent is tied to it in the filing.",
+      "rights": "Owned outside the Takeda countries.",
+      "econType": "owned",
+      "netMarginPct": 31,
+      "econNote": "My estimate, 31%: 100 less cost of sales 64 and direct selling cost 5. The company gives margins for its two segments only (nine months of 2026: own products 47.8%, distribution 15.5%), so the split by product is mine; it is set so that all lines add to the group's costs.",
+      "peakSalesUSDm": 22,
+      "peakSalesBasis": "Kamada's own sales. $7.4M in 2023, $15.2M in 2024, $19.4M in 2025, of which $1.2M was a one-time payment from the Russian distributor. I put 2026 at $20M. No product sales are published for 2026; the split of the year is my estimate and adds to the middle of revenue guidance. Peak $22M in 2030, my estimate. Path: 2027 $20M, 2028 $21M, 2029 $22M, 2030 $22M, 2031 $22M, 2032 $22M, 2033 $22M, 2034 $22M, 2035 $22M, 2036 $18M, 2037 $14M, 2038 $11M, 2039 $8M, 2040 $7M, 2041 $5M.",
+      "currentAnnualSalesUSDm": 20,
+      "launchYear": 2010.5,
+      "yearsToPeak": 19.5,
+      "loeYear": 2036,
+      "loeBasis": "2036, my judgement: replacement protein made without plasma and gene or RNA editing should take patients by then, later in these countries than in the US.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "Not read for this record.",
+      "efficacy": "Not read for this record.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "Sales by country, above all Russia.",
+      "nextCatalyst": "None dated.",
+      "competition": "Prolastin (Grifols), Zemaira (CSL), Aralast (Takeda), LFB.",
+      "categoryName": "Alpha-1 antitrypsin deficiency, lung",
+      "categoryArea": "Rare disease",
+      "categoryComparators": "Prolastin-C, Zemaira, Aralast NP; efdoralprin alfa, BEAM-302, WVE-006 in trials.",
+      "risks": [
+        "Russia: payment, sanctions, disputes",
+        "New treatments that need fewer doses"
+      ],
+      "sources": [
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada investor slides",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-3.htm"
+        },
+        {
+          "name": "AJMC: Phase 2 results of recombinant alpha-1 protein (secondary)",
+          "date": "2026.11.11",
+          "url": "https://www.ajmc.com/view/phase-2-trial-results-for-recombinant-aat-fc-therapy-in-aatd"
+        }
+      ]
+    },
+    {
+      "id": "glassia-royalty",
+      "drug": "alpha-1 antitrypsin by vein, sold by Takeda",
+      "brand": "GLASSIA (royalty)",
+      "codes": "",
+      "indication": "Emphysema from alpha-1 antitrypsin deficiency (US, Canada, Australia, New Zealand)",
+      "modality": "plasma-derived biologic (alpha-1 protein)",
+      "target": "Neutrophil elastase",
+      "mechanism": "The same protein; Takeda makes and sells it.",
+      "stage": "Approved",
+      "stageDetail": "Takeda has made it itself since 2021.",
+      "designations": "The technology licence ends in 2040.",
+      "rights": "Kamada receives 6% of Takeda's net sales to 2040 (12% until August 2025), at least $5M a year. All $45M of upfront and milestone payments have been received.",
+      "econType": "royalty",
+      "netMarginPct": 6,
+      "econNote": "6%: the royalty rate. There is no cost against it.",
+      "peakSalesUSDm": 200,
+      "peakSalesBasis": "Takeda's sales, which it does not publish. The company expects about $10M of royalty in 2026, which at 6% means about $167M of sales. It was $15.8M in 2025, mostly at 12%. Kamada expects $10M to $20M a year for 2027 to 2040; I stay near the bottom of that range: $200M of sales, a $12M royalty, in 2031, then a fall from 2035. The top of the range, $20M, held to 2035: $8.76 ($6.35). Path: 2027 $170M, 2028 $179M, 2029 $188M, 2030 $197M, 2031 $200M, 2032 $200M, 2033 $200M, 2034 $200M, 2035 $160M, 2036 $124M, 2037 $96M, 2038 $76M, 2039 $60M, 2040 $48M.",
+      "currentAnnualSalesUSDm": 167,
+      "launchYear": 2010.5,
+      "yearsToPeak": 20.5,
+      "loeYear": 2035,
+      "loeBasis": "2035, five years before the royalty ends. Sanofi's efdoralprin alfa, given every three or four weeks, beat weekly plasma protein on blood levels in Phase 2, and editing drugs from Beam and Wave are in trials. The $5M yearly floor would add a little from 2038 to 2040, under $0.05 a share, and is not counted. A fall five years earlier, from 2030: $7.82 ($5.41). No royalty at all after 2035: $8.09 ($5.68).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "Not read for this record.",
+      "efficacy": "Not read for this record.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "Takeda's sales.",
+      "nextCatalyst": "None dated.",
+      "competition": "Prolastin-C (at least half the US market), Zemaira, Aralast NP.",
+      "categoryName": "Alpha-1 antitrypsin deficiency, lung",
+      "categoryArea": "Rare disease",
+      "categoryComparators": "Prolastin-C, Zemaira, Aralast NP; efdoralprin alfa, BEAM-302, WVE-006 in trials.",
+      "risks": [
+        "Sanofi's longer-acting product",
+        "Editing drugs that need no plasma"
+      ],
+      "sources": [
+        {
+          "name": "Kamada 20-F, agreements note",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R23.htm"
+        },
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada investor slides",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-3.htm"
+        },
+        {
+          "name": "AJMC: Phase 2 results of recombinant alpha-1 protein (secondary)",
+          "date": "2026.11.11",
+          "url": "https://www.ajmc.com/view/phase-2-trial-results-for-recombinant-aat-fc-therapy-in-aatd"
+        }
+      ]
+    },
+    {
+      "id": "cytogam",
+      "drug": "cytomegalovirus immune globulin",
+      "brand": "CYTOGAM",
+      "codes": "",
+      "indication": "Prevention of cytomegalovirus disease after organ transplant (US, Canada)",
+      "modality": "plasma-derived biologic (cytomegalovirus antibodies)",
+      "target": "Cytomegalovirus",
+      "mechanism": "Donor antibodies against the virus, added to antiviral drugs.",
+      "stage": "Approved",
+      "stageDetail": "Bought in November 2021. Two investigator-run trials are enrolling: SHIELD (80 planned) and NCT07009548 (45 planned).",
+      "designations": "None left that was found.",
+      "rights": "Owned. Sales carry royalties to earlier owners: 10% to $25M and 5% above, plus 2%, both for ever, and 8% for six years from October 2023: 20% now, 12% from about October 2029. CSL supplies the plasma under a deal for 2024 to 2026; a new one for 2027 to 2030 was being negotiated in March 2026 and no signing was found.",
+      "econType": "owned",
+      "netMarginPct": 13,
+      "econNote": "My estimate, 13%: 100 less making cost 47, royalties 15 (the average of 20% to 2029 and 12% after, weighted by value) and selling cost 25. The royalties are taken here and so not again as debt. On these sales they are worth $13M before tax, against the $34.5M on the balance sheet, which rests on the company's own, higher sales path.",
+      "peakSalesUSDm": 10,
+      "peakSalesBasis": "Kamada's sales. $17.2M in 2023, $22.5M in 2024, $17.1M in 2025. The company blames newer antivirals (letermovir, maribavir). I put 2026 at $16M: the nine-month change in the liability implies $2.4M of royalties paid, or about $12M of sales at 20% (my inference). I let it fall to $10M by 2031. Halved throughout: $8.14 ($5.73). No plasma after 2026 and stock gone by the end of 2027: $8.10 ($5.69). Path: 2027 $15M, 2028 $14M, 2029 $12M, 2030 $11M, 2031 $10M, 2032 $10M, 2033 $10M, 2034 $10M, 2035 $10M, 2036 $8M, 2037 $6M, 2038 $5M, 2039 $4M, 2040 $3M, 2041 $2M.",
+      "currentAnnualSalesUSDm": 16,
+      "launchYear": 2021.9,
+      "yearsToPeak": 9.1,
+      "loeYear": 2036,
+      "loeBasis": "2036, my judgement: it is the only plasma product for this use in the US and Canada, and the antivirals are already in the falling path.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "SHIELD (NCT06958796), Phase 4, 80 planned, no control group, main results due 30 Dec 2027.",
+      "efficacy": "No new controlled data. Retrospective lung transplant posters of 2026 gave no figures in what was read.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "2026 sales; the CSL plasma deal; controlled data beside modern antivirals.",
+      "nextCatalyst": "Main data of both trials, December 2027.",
+      "competition": "Letermovir (Merck), maribavir (Takeda), valganciclovir.",
+      "categoryName": "Cytomegalovirus after transplant",
+      "categoryArea": "Transplant",
+      "categoryComparators": "Letermovir, maribavir, valganciclovir.",
+      "risks": [
+        "Antivirals keep replacing it",
+        "CSL plasma deal not renewed"
+      ],
+      "sources": [
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada 20-F, note on the 2021 purchase",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R19.htm"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT06958796: CYTOGAM (SHIELD)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT06958796"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07009548: CYTOGAM",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07009548"
+        },
+        {
+          "name": "Kamada Q3 2026 results release",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001567529/000121390026117189/ea031017901ex99-2.htm"
+        }
+      ]
+    },
+    {
+      "id": "varizig-hepagam-winrho",
+      "drug": "chickenpox, hepatitis B and anti-D immune globulins",
+      "brand": "VARIZIG, HEPAGAM B, WINRHO SDF",
+      "codes": "",
+      "indication": "Chickenpox after exposure; hepatitis B after liver transplant; immune thrombocytopenia and Rh disease",
+      "modality": "plasma-derived biologics (three human antibody products)",
+      "target": "Varicella-zoster virus; hepatitis B virus; Rh D antigen",
+      "mechanism": "Three donor-antibody products.",
+      "stage": "Approved",
+      "stageDetail": "Bought in November 2021 with CYTOGAM. The company reports the three together.",
+      "designations": "None left that was found.",
+      "rights": "Owned. Emergent makes all three under a contract that ends on 27 Sep 2027, while the move to Kamada's own plant should take four to five years (20-F of March 2026). No extension was found. The Canadian tender, $5M to $7M a year for the purchased products, runs to the first quarter of 2028.",
+      "econType": "owned",
+      "netMarginPct": 35,
+      "econNote": "My estimate, 35%: 100 less cost of sales 45 and direct selling cost 20. The company gives margins for its two segments only (nine months of 2026: own products 47.8%, distribution 15.5%), so the split by product is mine; it is set so that all lines add to the group's costs. The first draft had cost of sales at 48. The second check took out $1.4M a year of amortisation of the manufacturing contract taken on with the 2021 purchase: the accounts carry it in cost of sales, and it is not a running cost. But that write-off also says what the contract's terms are worth, and the contract ends on 27 Sep 2027. So $4M is set against this line as a cost. That is about $1.4M a year more for supply from October 2027 to the end of 2031, by when Kamada should make the products itself (the annual report of March 2026 gives the move four to five years), after tax and in today's money: $3.7M, rounded up. It is my estimate; no new terms are known. Without it: $8.28 ($5.87).",
+      "peakSalesUSDm": 34,
+      "peakSalesBasis": "Kamada's sales. $26.7M in 2023, $22.3M in 2024, $31.4M in 2025, of which VARIZIG $11.1M. I put 2026 at $40M, since VARIZIG and HEPAGAM B are named as growth drivers. No product sales are published for 2026; the split of the year is my estimate and adds to the middle of revenue guidance. I hold $40M a year and take off 15%, my odds that supply is lost when the Emergent contract ends: $34M. With no such loss: $8.38 ($5.97). No supply from October 2027 to the end of 2030, then full recovery: $7.77 ($5.36). No sales ever again after September 2027: $7.15 ($4.74). The Canadian tender lost in 2028: $8.04 ($5.63). Path: 2027 $39M, 2028 $37M, 2029 $36M, 2030 $34M, 2031 $34M, 2032 $34M, 2033 $34M, 2034 $34M, 2035 $34M, 2036 $27M, 2037 $21M, 2038 $16M, 2039 $13M, 2040 $10M, 2041 $8M.",
+      "currentAnnualSalesUSDm": 40,
+      "launchYear": 2021.9,
+      "yearsToPeak": 8.1,
+      "loeYear": 2036,
+      "loeBasis": "2036, my judgement: small markets with one or two makers. VARIZIG is the only such product in the US and Canada; HEPAGAM B is the only one with a US liver transplant label; WINRHO SDF faces several drugs.",
+      "remainingDevCostUSDm": 4,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "Not read for this record.",
+      "efficacy": "Not read for this record.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "The split between HEPAGAM B and WINRHO SDF; the state of talks with Emergent; the cost of the move.",
+      "nextCatalyst": "The Emergent contract ends on 27 Sep 2027.",
+      "competition": "Nabi-HB (ADMA), HyperHEP and HyperRHO (Grifols), Rhophylac (CSL), RhoGAM (Kedrion), Varitect (Biotest).",
+      "categoryName": "Specialty immune globulins",
+      "categoryArea": "Infectious disease",
+      "categoryComparators": "Nabi-HB, HyperHEP B, Rhophylac, RhoGAM, Varitect.",
+      "risks": [
+        "Emergent contract ends before the move is done",
+        "A new contract with Emergent costs more",
+        "Uneven tenders in the Middle East",
+        "Chickenpox outbreaks fade"
+      ],
+      "sources": [
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada Q3 2026 results release",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001567529/000121390026117189/ea031017901ex99-2.htm"
+        },
+        {
+          "name": "Kamada interim accounts, 30 Sep 2026",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-4.htm"
+        },
+        {
+          "name": "Kamada Q3 2026 call, transcript (third party; secondary)",
+          "date": "2026.11.09",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/kamada-kmda-q3-2026-earnings-call-transcript/"
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "drug": "medicines of other makers sold in Israel, with biosimilars",
+      "brand": "Distribution segment",
+      "codes": "",
+      "indication": "More than 25 licensed products in Israel, four of them biosimilars",
+      "modality": "licensed medicines and biosimilars (mostly biologics)",
+      "target": "Various",
+      "mechanism": "Kamada buys finished medicines and sells them.",
+      "stage": "Approved",
+      "stageDetail": "Biosimilars of bevacizumab, pegfilgrastim, ustekinumab and enoxaparin are on sale; at least two more are due in 2027.",
+      "designations": "None.",
+      "rights": "Distribution rights only. Suppliers have no duty to supply for a minimum time. One health fund was about half of the segment's 2025 sales.",
+      "econType": "owned",
+      "netMarginPct": 11,
+      "econNote": "11%, my estimate: 100 less cost of sales 84 (reported gross margin 15.5% in nine months of 2026) and selling cost 5.",
+      "peakSalesUSDm": 44,
+      "peakSalesBasis": "Reported: $27.1M in 2023, $19.5M in 2024, $24.3M in 2025, $24.1M in nine months of 2026, so about $32M this year. Peak $44M in 2031: $30M of older products and $14M of biosimilars. The company says $20M to $25M of biosimilars by 2030; I take less because its 2019 and 2022 biosimilar plans slipped by years. At its midpoint: $8.29 ($5.88). With biosimilars stuck at about $4M: $8.14 ($5.73). Path: 2027 $33M, 2028 $36M, 2029 $40M, 2030 $43M, 2031 $44M, 2032 $44M, 2033 $44M, 2034 $44M, 2035 $44M, 2036 $35M, 2037 $27M, 2038 $21M, 2039 $17M, 2040 $13M, 2041 $11M.",
+      "currentAnnualSalesUSDm": 32,
+      "launchYear": 2005,
+      "yearsToPeak": 26,
+      "loeYear": 2036,
+      "loeBasis": "2036, my judgement: contracts are renewed one by one and margins are thin.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "None: distribution.",
+      "efficacy": "Not applicable.",
+      "safety": "Not applicable.",
+      "evidenceGaps": "Contract dates and margins by product; licence milestones owed to makers.",
+      "nextCatalyst": "At least two more biosimilars during 2027.",
+      "competition": "Other Israeli distributors and the original brands.",
+      "categoryName": "Distribution in Israel",
+      "categoryArea": "Other",
+      "categoryComparators": "Original brands and other biosimilars.",
+      "risks": [
+        "A supplier leaves",
+        "The largest health fund buys elsewhere"
+      ],
+      "sources": [
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada interim accounts, 30 Sep 2026",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-4.htm"
+        },
+        {
+          "name": "Kamada release: two more biosimilars in Israel",
+          "date": "2026.10.06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026106968/ea030767601ex99-1.htm"
+        },
+        {
+          "name": "Kamada investor slides",
+          "date": "2026.11.09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-3.htm"
+        }
+      ]
+    },
+    {
+      "id": "plasma",
+      "drug": "normal source plasma sold to other makers",
+      "brand": "Plasma centres (Texas)",
+      "codes": "",
+      "indication": "Raw material for plasma medicines",
+      "modality": "human plasma, a raw material (biologic)",
+      "target": "Not applicable",
+      "mechanism": "Donor plasma collected in Houston and San Antonio.",
+      "stage": "Approved",
+      "stageDetail": "FDA approval of Houston in August 2025 and San Antonio in March 2026. The older Beaumont centre serves Kamada's own products and is not in this line.",
+      "designations": "None.",
+      "rights": "A three-year supply contract of about $50M in all with an unnamed company; first sales in the fourth quarter of 2026.",
+      "econType": "owned",
+      "netMarginPct": 15,
+      "econNote": "15%, my estimate. No margin is published, and management said in November that the centres were not yet a material part of the accounts (transcript; secondary).",
+      "peakSalesUSDm": 17,
+      "peakSalesBasis": "About $17M a year, the contract spread over three years. It is the output of the same two centres, which the company sizes at $8M to $10M a year each when full, not an addition to it. I count $2.5M in 2026, my estimate. Without the line: $8.06 ($5.65). Path: 2027 $8M, 2028 $16M, 2029 $17M, 2030 $17M, 2031 $16M, 2032 $13M, 2033 $10M, 2034 $8M, 2035 $6M, 2036 $5M, 2037 $3M.",
+      "currentAnnualSalesUSDm": 2.5,
+      "launchYear": 2026.8,
+      "yearsToPeak": 1.5,
+      "loeYear": 2031.8,
+      "loeBasis": "2031.8: the contract would end in about September 2029, and I allow about two more years at full sales for the chance of a renewal. Not renewed, with nothing sold after it: $8.12 ($5.71).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "None.",
+      "efficacy": "Not applicable.",
+      "safety": "Not applicable.",
+      "evidenceGaps": "Margin, buyer, volumes.",
+      "nextCatalyst": "First full quarter of sales, early 2027.",
+      "competition": "Large collectors: Grifols, CSL, Takeda, Octapharma, ADMA.",
+      "categoryName": "Source plasma",
+      "categoryArea": "Other",
+      "categoryComparators": "Large plasma collectors.",
+      "risks": [
+        "Contract not renewed in 2029",
+        "Plasma price falls"
+      ],
+      "sources": [
+        {
+          "name": "Kamada release: plasma supply contract",
+          "date": "2026.07.20",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001567529/000121390026079393/ea029849801ex99-1.htm"
+        },
+        {
+          "name": "Kamada Form 20-F for 2025 (read in part)",
+          "date": "2026.03.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+        },
+        {
+          "name": "Kamada Q3 2026 call, transcript (third party; secondary)",
+          "date": "2026.11.09",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/kamada-kmda-q3-2026-earnings-call-transcript/"
+        }
+      ]
+    },
+    {
+      "id": "myhibbin",
+      "drug": "mycophenolate mofetil oral liquid, 200 mg/mL",
+      "brand": "Myhibbin",
+      "codes": "",
+      "indication": "Prevention of rejection after kidney, heart or liver transplant (US)",
+      "modality": "small molecule (oral liquid)",
+      "target": "Inosine monophosphate dehydrogenase",
+      "mechanism": "An old transplant drug as a ready-made liquid that needs no mixing.",
+      "stage": "Approved",
+      "stageDetail": "Approved in 2024; US rights bought from Azurity on 3 Dec 2026. Kamada plans to launch at the start of 2027.",
+      "designations": "Five listed patents, all to 16 Aug 2039; no exclusivity (FDA Orange Book, 26 Dec 2026).",
+      "rights": "US rights. $2M paid at signing; up to $8M in three sales milestones (levels not disclosed); a double-digit royalty to Zydus, the maker, to July 2034 (rate not disclosed).",
+      "econType": "owned",
+      "netMarginPct": 40,
+      "econNote": "40%, my estimate: gross margin 70 (the company says above 70%, and it is not clear whether royalties are in it, so I take 12 more off), selling cost 18 with the existing transplant team.",
+      "peakSalesUSDm": 8,
+      "peakSalesBasis": "US sales. $8M, the company's \"high single-digit\" millions, about a quarter of a US liquid market it puts at $30M. I allow five years to get there. Past sales are not disclosed. Without it: $8.09 ($5.68). The cost of $3M is my estimate of the milestones such sales would trigger, out of a possible $8M. Path: 2028 $2M, 2029 $4M, 2030 $6M, 2031 $8M, 2032 $8M, 2033 $8M, 2034 $8M, 2035 $8M, 2036 $3M, 2037 $2M.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2027.1,
+      "yearsToPeak": 5,
+      "loeYear": 2036,
+      "loeBasis": "2036, three years before the listed patents end: five late patents on a liquid form of an old drug may be challenged, and the pharmacy can mix a generic powder.",
+      "remainingDevCostUSDm": 3,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved or already on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "None read; approved on older mycophenolate data.",
+      "efficacy": "Not read for this record.",
+      "safety": "Class warnings: harm to the unborn, infection, cancer.",
+      "evidenceGaps": "Past sales, royalty rate, milestone levels, net price.",
+      "nextCatalyst": "Launch at the start of 2027.",
+      "competition": "CellCept liquid and generic powders for mixing.",
+      "categoryName": "Transplant rejection",
+      "categoryArea": "Transplant",
+      "categoryComparators": "CellCept oral suspension and generics.",
+      "risks": [
+        "Pharmacies stay with cheap generics",
+        "Slow start"
+      ],
+      "sources": [
+        {
+          "name": "Kamada release: Myhibbin purchase",
+          "date": "2026.12.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026126186/ea031406701ex99-1.htm"
+        },
+        {
+          "name": "FDA Orange Book: Myhibbin patents",
+          "date": "2026.12.26",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216482&Appl_type=N"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kamada Q3 2026 results release",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001567529/000121390026117189/ea031017901ex99-2.htm"
+    },
+    {
+      "name": "Kamada interim accounts, 30 Sep 2026",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-4.htm"
+    },
+    {
+      "name": "Kamada investor slides",
+      "date": "2026.11.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026117189/ea031017901ex99-3.htm"
+    },
+    {
+      "name": "Kamada Form 20-F for 2025 (read in part)",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm"
+    },
+    {
+      "name": "Kamada 20-F, intangible assets note",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R16.htm"
+    },
+    {
+      "name": "Kamada 20-F, note on the 2021 purchase",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R19.htm"
+    },
+    {
+      "name": "Kamada 20-F, agreements note",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R23.htm"
+    },
+    {
+      "name": "Kamada 20-F, share option note",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R26.htm"
+    },
+    {
+      "name": "Kamada 20-F, tax note",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R27.htm"
+    },
+    {
+      "name": "Kamada 20-F, cost and revenue detail",
+      "date": "2026.03.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/R28.htm"
+    },
+    {
+      "name": "Kamada Form F-3 (shelf; share count)",
+      "date": "2026.09.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026098203/ea0304794-f3_kamadaltd.htm"
+    },
+    {
+      "name": "Kamada dividend: withholding tax release",
+      "date": "2026.11.19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026122231/ea031290101ex99-1.htm"
+    },
+    {
+      "name": "Kamada release: Myhibbin purchase",
+      "date": "2026.12.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026126186/ea031406701ex99-1.htm"
+    },
+    {
+      "name": "Kamada release: two more biosimilars in Israel",
+      "date": "2026.10.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026106968/ea030767601ex99-1.htm"
+    },
+    {
+      "name": "Kamada release: KEDRAB supply",
+      "date": "2026.09.17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026100741/ea030573601ex99-1.htm"
+    },
+    {
+      "name": "Kamada release: plasma supply contract",
+      "date": "2026.07.20",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001567529/000121390026079393/ea029849801ex99-1.htm"
+    },
+    {
+      "name": "Kamada release: inhaled trial stopped",
+      "date": "2025.12.08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390025118940/ea026878601ex99-1_kamada.htm"
+    },
+    {
+      "name": "CDC health advisory on rabies exposures",
+      "date": "2026.09.10",
+      "url": "https://www.cdc.gov/han/php/notices/han00533.html"
+    },
+    {
+      "name": "FDA Orange Book: Myhibbin patents",
+      "date": "2026.12.26",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216482&Appl_type=N"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT04204252: inhaled trial (terminated)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT04204252"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06958796: CYTOGAM (SHIELD)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT06958796"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07009548: CYTOGAM",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07009548"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT02912845: KEDRAB in children",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT02912845"
+    },
+    {
+      "name": "AJMC: Phase 2 results of recombinant alpha-1 protein (secondary)",
+      "date": "2026.11.11",
+      "url": "https://www.ajmc.com/view/phase-2-trial-results-for-recombinant-aat-fc-therapy-in-aatd"
+    },
+    {
+      "name": "Kamada Q3 2026 call, transcript (third party; secondary)",
+      "date": "2026.11.09",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/kamada-kmda-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "name": "Kamada release: 2026 guidance",
+      "date": "2026.01.07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026001958/ea027204101ex99-1_kamada.htm"
+    },
+    {
+      "name": "Kamada price history (data site; secondary)",
+      "date": "2026.12.24",
+      "url": "https://stockanalysis.com/stocks/kmda/history/"
+    },
+    {
+      "name": "Kamada analyst page (data site; secondary)",
+      "date": "2026.12.26",
+      "url": "https://stockanalysis.com/stocks/kmda/forecast/"
+    },
+    {
+      "name": "US dollar to shekel rate (data site; secondary)",
+      "date": "2026.12.25",
+      "url": "https://tradingeconomics.com/israel/currency"
+    }
+  ],
+  "researchNotes": "Researched on request on 26 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. What the market pays: 58.99M diluted shares x $9.01 = $531M, less net cash of $43.3M = $488M. Against that the model has KEDRAB $181M, KAMRAB $39M, GLASSIA sold by Kamada $39M, the Takeda royalty $63M, CYTOGAM $9M, VARIZIG with HEPAGAM B and WINRHO SDF $68M, distribution $26M, plasma $9M and Myhibbin $7M: $441M in all, and $142M of costs outside the lines. No drug in trials is being paid for. The shares ranged from $6.77 to $9.35 in a year. They closed at $6.87 on 5 Nov 2026, rose 6.6% and 5.1% on 9 and 10 Nov with the third-quarter results, and stood 31% above that low at $9.01 (data site; secondary).\n\nModel check (valuation date 2026.9, 9%, tax 21%): kedrab $180.5M ($3.06); kamrab $39.2M ($0.66); glassia-own $39.0M ($0.66); glassia-royalty $63.3M ($1.07); cytogam $8.7M ($0.15); varizig-hepagam-winrho $67.8M ($1.15); distribution $26.2M ($0.44); plasma $9.2M ($0.16); myhibbin $7.5M ($0.13). Sum $441.4M, plus net cash $43.3M = $484.7M, $8.22 a share. After costs $5.81, stress test $6.32, both $3.91. Every product is approved, so the value with every approval certain is the same $8.22.\n\nReconciliation of 2026, all on the middle of guidance. Adjusted EBITDA $53M, less depreciation and amortisation $15.6M and stock pay $3.2M (nine months at a yearly rate), is an operating profit of $34.2M. Add back $7.1M of amortisation that the annual report ties to the 2021 purchase (product rights $4.0M, customer relationships $1.7M and the manufacturing contract taken on with it $1.4M) and take off about $3.2M of CYTOGAM royalties, which the accounts book against a liability and not as a cost: $38.1M. From the other side, the lines credit $71.2M on 2026 sales, before the lower margins of a first year. Less research $9M, administration $22.7M and about $1.5M of selling cost no line carries, plus small items, this leaves the same $38.1M: the $33.1M between the two is what the lines leave out.\n\nSensitivities, value a share with the value after costs in brackets (the cost figure is held the same). KEDRAB flat at $66M: $8.02 ($5.61); a third lower from 2028: $7.14 ($4.73); ending with the Kedrion contract: $6.84 ($4.43). Takeda royalty falling five years earlier: $7.82 ($5.41). CYTOGAM halved: $8.14 ($5.73). Plasma contract not renewed: $8.12 ($5.71). Emergent contract ending with no supply until 2031: $7.77 ($5.36); for good: $7.15 ($4.74). The share kept five points lower on every line but the royalty: $7.16 ($4.74). All end dates four years later: $9.60 ($7.19); earlier: $6.26 ($3.85). Discount rate 10.5%: $7.72 ($5.38); 7.5%: $8.77 ($6.28). Yearly spending 20% higher: $5.32; 20% lower: $6.29 after costs. The same spending charged to 2036 and not 2031.9: $4.47. Moving three products to Kamada's plant has no published cost; each $10M spent beyond today's rate takes off about $0.17: $8.05 ($5.64).\n\nWhat the price needs. The model value equals $9.01 if every product sells 10% more than modelled, an operating profit of about $46M a year on the 2026 footing against $38M, or if KEDRAB alone peaks at $96M. After costs it takes 42% more sales, about $68M a year, or KEDRAB at $171M.\n\nGrowth. The lines add to $213M of revenue in 2027, $226M in 2028 and $241M in 2031 against $206.5M in 2026. The company projects double-digit growth in 2027, and the first-pass row carries analysts' $254.5M for 2028 and $289.4M for 2030 (unverified). I stay below both because the plasma contract and biosimilars bring thin margins, KEDRAB stands on an unusual year, and I count no purchases. Any purchase would also use cash. This is the point on which the model could be too low.\n\nCounted once. CYTOGAM's royalties are in its margin and not in debt; the payments tied to 2021 product sales are in debt and not in any margin; the dividend and the Myhibbin payment are off cash; the plasma contract is the output of the two centres; own sales of GLASSIA and Takeda's sales are in different countries. KEDRAB is at the price Kedrion pays. No line: snake antivenoms and other small products ($1.7M in 2025; the antivenom contract ran to mid-November 2026 and no renewal was found).\n\nText only: the inhaled alpha-1 protein trial (NCT04204252, 98 enrolled) was stopped in December 2025 because an interim look showed it was unlikely to work on lung function; there is no plan to restart it. Early work on tuberculosis antibodies, a recombinant alpha-1 protein and plasma eye drops cost $0.2M in 2025. Research spending is in the yearly costs.\n\nNot confirmed: payment of the 9 Dec dividend; the outcome of the arbitration; renewal of the Emergent, CSL plasma and antivenom contracts; sales by product in 2026; margins by product; the Myhibbin royalty rate; the sales levels that trigger the remaining 2021 payments; options after 2025. A $50M shelf for new shares took effect on 15 Sep 2026; no use of it was found. From call transcripts only: orders above Kedrion's minimum and the timing of full plasma centres.\n\nAgainst the tracker. The first-pass row had $12.15 a share. It counted inhaled alpha-1 protein as a live Phase 3 drug with a $300M peak at 55% odds (stopped), debt of $12M (the leases, without the 2021 purchase payments), 57.1M shares, a 25% margin on all sales with a $260M peak, and no costs outside the lines. Here the lines keep about 34% of 2026 revenue before overhead. ADMA's rough record keeps its plasma products to 2040 at 40% to 45%; here the dates are 2036 and the margins lower, because ADMA sells its own immune globulin in the US and Kamada sells mostly through partners. The Beam and Wave records and the alpha-1 liver comparison name GLASSIA only as a rival; nothing in them conflicts.\n\nSecond check, 26 Dec 2026 (a review by a second model of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source, the annual report's note on intangible assets, the January guidance release, the engine's code and the tracker's cost calculator). Three inputs changed. First, the cost base. The draft took $5.7M a year of amortisation out of the costs as belonging to the 2021 purchase. The annual report's note ties $7.1M a year to it: product rights $4.0M, customer relationships $1.7M and the manufacturing contract taken on with the purchase $1.4M. The cost base is $168.4M, not $169.8M. Second, that $1.4M sits in the cost of sales of VARIZIG, HEPAGAM B and WINRHO SDF, so on the 2026 accounts their cost of sales is 45% of sales, not 48%, and the line keeps 35%; the lines then add to the accounts again. Third, the same write-off shows what the terms of the Emergent contract are worth, and that contract ends in September 2027. The line now carries a cost of $4M for dearer supply until Kamada makes the products itself: about $1.4M a year from October 2027 to the end of 2031, after tax and in today's money ($3.7M, rounded up). It is an estimate; no new terms are known. The second and third changes nearly cancel: on the draft's line the model value would be $8.18. The cost calculator was run again on the new figures: $35M a year to 2031.9, the same as in the draft, because the lower cost base and the higher profit on the line offset each other. Values a share, draft to checked: model $8.18 to $8.22, after costs $5.77 to $5.81, stress test $6.31 to $6.32, both $3.89 to $3.91. The read stays. Kept: cash, debt and shares. The dividend and the Myhibbin payment are off cash once. CYTOGAM's royalties stay in its margin and out of debt: they are a share of sales, and the $34.5M in the accounts rests on higher sales than this model has. Kept: KEDRAB at $66M rising to $72M. Guidance for 2026 revenue was already $200M to $205M in January, before the rabies advisory, so most of the year's growth was planned; sales by product are not published. Kept: the end years. No patent dates them. Reviewed records in the tracker hold products with no patent date for five to eleven years and then let them fade: BioMarin's Naglazyme and Aldurazyme to 2031, Valneva's Dukoral to 2034, Axogen's devices to 2036, Eton's Increlex to 2037. 2036 is at the late end of that range; ADMA's 2040 is from a rough record. After each end year the engine lets sales fall as a biologic's do, to 24% in the sixth year and nothing after. That tail is how the model carries what lasts beyond the date, and it is worth $1.16 a share here. Kept: the 15% odds of losing the Emergent supply, the Takeda royalty path, tax at the engine's 21%, and the grade Solid: KEDRAB has no patent to lose and its sales are held to 2036, and the weak point is that it and the three antibody products hang on two partners' contracts (Kedrion to 2031, Emergent to 2027). The charge for costs is before tax, as the rule has it; after 21% tax the value after costs would be $6.31. There is no pipeline grade because no drug is in trials. News: the SEC's list of filings and the company's news page show nothing after 3 Dec 2026. Not confirmed from a primary source: sales and margins by product for 2026, which stay estimates until the annual report; the price Kedrion pays and its minimum purchases from 2028; what a new contract with Emergent will cost; payment of the 9 Dec dividend; the result of the arbitration; renewal of the Emergent and CSL contracts; the sales levels behind the remaining 2021 payments; option counts after 2025.",
+  "valueCase": {
+    "whyCheap": "They are not cheap on this model. The market pays $488M net of cash, about 9.2 times the middle of 2026 adjusted EBITDA guidance. That looks modest, but the measure leaves out stock pay, equipment and the CYTOGAM royalties: on $38.1M of adjusted operating profit it is 13 times, before tax.",
+    "marketFears": [
+      "KEDRAB orders falling back after the 2026 surge",
+      "The Emergent contract ending in September 2027",
+      "Newer treatments eating the GLASSIA royalty",
+      "A large purchase, or new shares from the $50M shelf",
+      "The 38% holder selling (no statement of intent was found)"
+    ],
+    "closesGap": [
+      {
+        "event": "Detailed 2027 guidance",
+        "date": "2027-01-31"
+      },
+      {
+        "event": "2026 product sales in the annual report (my estimate of the date)",
+        "date": "2027-03-19"
+      },
+      {
+        "event": "Extension or end of the Emergent contract",
+        "date": "2027-09-27"
+      }
+    ],
+    "trapRisks": [
+      "KEDRAB a third lower from 2028: $7.14 ($4.73), after costs in brackets.",
+      "No supply of three products from October 2027 to 2031: $7.77 ($5.36).",
+      "All KEDRAB sales ending with the contract in 2031: $6.84 ($4.43).",
+      "The $15.5M counterclaim lost in full: $7.95 ($5.54)."
+    ],
+    "financing": "No new shares are needed for the business as it stands: operations brought in $37.6M in nine months of 2026, against $6.6M of equipment and $5.4M paid on the 2021 purchase. Dividends are set at half of net income or more; $32.2M was declared for 2026, more than nine months of net income. A purchase of any size would need borrowing or the $50M share shelf.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model gives $8.22 a share against $9.01 (-8.8%), $5.81 after costs (-35.6%), $6.32 under the stress test (-29.9%) and $3.91 with both (-56.6%). The read is taken after costs and under the stress test, and the price is above all four. The answer rests on how long unpatented products last: with every end date four years later the value is $9.60, above the price, but $7.19 after costs, still below it."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Solid",
+    "anchorAsset": "KEDRAB (rabies immune globulin), US",
+    "reason": "KEDRAB is one of two such products in the US and is under contract to 2031, and the other antibody products have few or no rivals. But none has a patent that matters, the largest depends on one partner, three depend on an outside plant whose contract ends in 2027, and nothing is in trials to follow them. I grade it Solid, at the low end, and not Franchise.",
+    "exclusivityThrough": "No patents that matter; KEDRAB contract to 2031 (2033 if extended); Takeda royalty to 2040; Myhibbin patents to 2039",
+    "threats": [
+      "Plasma-free rabies antibodies in the 2030s",
+      "Longer-acting and editing drugs for alpha-1 deficiency",
+      "Loss of outside supply in 2027"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-26",
+    "checked": true,
+    "annualUSDm": 35,
+    "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $168.4M, on 2026 guidance: revenue $206.5M less the adjusted operating profit of $38.1M (adjusted EBITDA $53M less depreciation $15.6M and stock pay $3.2M, plus $7.1M of amortisation tied to the 2021 purchase, less $3.2M of CYTOGAM royalties). It holds research of about $9M, administration $22.7M and stock pay. The model credits $71.0M at today's sales, so the gap today is $33M. By year with costs flat: 2026 $33M, 2027 $33M, 2028 $33M, 2029 $33M, 2030 $34M, 2031 $33M; with costs growing 3% a year: 2026 $33M, 2027 $34M, 2028 $35M, 2029 $37M, 2030 $39M, 2031 $41M. The level amount with the middle present value is $35M a year, worth $142M. Without stock pay: $32M a year, $6.01 after costs. On the third quarter at a yearly rate (operating profit $10.4M in the quarter, the best of the year) in place of guidance: $28M a year, $6.29.",
+    "untilYear": 2031.9,
+    "untilBasis": "2031.9: the rule charges the gap until it closes, or to the end of the largest product's sales life (KEDRAB, 2036), and for five years at most. It has not closed by then, so the later years are left out, which flatters the figure; charged to 2036 the value after costs is $4.47.",
+    "raiseUSDm": 0,
+    "raiseBasis": "No raise. Cash is $65.2M after the dividend and Myhibbin, there is no bank debt, and operations brought in $37.6M in nine months of 2026. After equipment (about $9M a year) and the 2021 payments (about $7M) that leaves room for a dividend of half of net income. The $50M shelf is not assumed to be used.",
+    "_checkNote": "Second check, 26 Dec 2026: the rule was run again on a corrected cost base and gives $35M a year to 2031.9, with no raise (the draft had the same yearly figure). The cost base is $168.4M, not $169.8M: revenue $206.5M less an adjusted operating profit of $38.1M. It was rebuilt from figures an independent checker confirmed at the source: the middle of adjusted EBITDA guidance, $53M, less depreciation and amortisation (11.668 in nine months) and stock pay (2.437) at a yearly rate, is $34.2M. To that the check adds $7.1M of amortisation that the annual report's note on intangible assets ties to the 2021 purchase (product rights 4.021, customer relationships 1.676, the manufacturing contract taken on with it 1.420; the draft had $5.7M, without the contract) and takes off $3.2M of CYTOGAM royalties (20% of $16M), which the accounts set against a liability. Left in the costs: $0.1M of amortisation of licensed distribution rights and $0.5M a year on a CYTOGAM contract asset. The cost of sales of the three antibody products moved from 48% to 45% with it, so the profit the model credits rose by about as much as the cost base fell. The $4M set against that line for a dearer contract after 2027 is a cost of the line and is left out of the calculator, as Myhibbin's milestones are. What the charge holds: research $9M, administration $22.7M and about $1.5M of selling cost on no line. Stock pay is counted. The end year is the rule's five-year limit, and the gap is still open then. No raise: the business earns cash.",
+    "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line as a share of booked revenue: kedrab 55%, kamrab 62%, glassia-own 64%, glassia-royalty 0%, cytogam 62%, varizig-hepagam-winrho 45%, distribution 84%, plasma 85%, myhibbin 42%; on 2026 sales they add to $117M, and with the small products about $118M, against about $119M in the cost base, which counts CYTOGAM's royalty at this year's 20%. $2.0M of small-product revenue has no line and is held flat. Myhibbin's milestones are not in the cost base and are left out of the calculator; so is the cost set against the three antibody products for a dearer contract."
+  }
+}

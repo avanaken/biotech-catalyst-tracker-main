@@ -1,0 +1,527 @@
+{
+ "ticker": "NBTX",
+ "name": "Nanobiotix S.A.",
+ "exchange": "NasdaqGS",
+ "hq": "Paris, France",
+ "website": "https://www.nanobiotix.com",
+ "status": "independent",
+ "statusNote": "Also listed in Paris (NANO). On 25 Mar 2026 the company denied press reports of a takeover: \"there is no such intention to acquire control of the Company\". No offer, strategic review or listing notice was found. A new chief financial officer started on 1 Oct 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Nanobiotix has licensed its one clinical product, JNJ-1900 (NBTXR3), an injected particle meant to strengthen radiotherapy, to Johnson & Johnson, which runs and pays for nearly all of a Phase 3 trial in head and neck cancer now due in late 2028.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $21.58 the diluted market value is $1,214M. Adding $52.2M of debt and taking off $139.6M of cash, the market pays $1,127M for the drug and the platforms. The model values the head and neck use at $23M. That is $1.96 a share (-91%), and $0.56 after costs and new shares. The price must rest on lung cancer, wider use and a much larger product than modelled here.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 21.58,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1100,
+  "sharesBasicM": 50.970893,
+  "sharesDilutedM": 56.27,
+  "sharesNote": "One American depositary share is one ordinary share, so all counts are in both. Basic: 50,970,893 at 30 Nov 2026. Diluted 56.27M: plus 345,099 pre-funded warrants at EUR 0.03 (counted as shares), 1,663,202 free shares (they need performance goals; I count them all), and, by the treasury-stock method at EUR 20.18 ($21.58 / 1.0695), 4,554,989 options at an average EUR 5.81 (3.24M net), 104,700 founders' warrants at EUR 15.93 that end on 7 Jan 2027 (0.02M) and 56,251 warrants at EUR 10.96 (0.03M). Awards are at 30 Jun 2026; the few used since are in both counts. The 54.7M often quoted is votes.",
+  "cashUSDm": 139.6,
+  "cashDate": "2026-06-30",
+  "cashNote": "EUR 110.9M at 30 Jun 2026 x 1.0695 (European Central Bank, 24 Dec 2026) = $118.6M, plus the $21.0M second instalment from HealthCare Royalty = $139.6M. The release of 21 Dec 2026 says the conditions are met; it gives no payment date, so receipt is not confirmed. About 2% of it goes to the European Investment Bank, which lowers cash and debt alike and is left out of both. The May 2026 offering (EUR 80.1M net) is already in. The company reports its balance sheet twice a year and no later figure was found. Cash used since June is not deducted; it counts in the raise. All euro figures here use the same rate. At the June rate of about 1.139 cash less debt would be higher by about $0.08 a share.",
+  "debtUSDm": 52.2,
+  "debtNote": "What must be paid whatever the trial shows. To the European Investment Bank by 30 Jun 2029: EUR 33.2M of principal and fixed interest and EUR 14.6M still due on a fixed \"milestone\", EUR 47.8M in all ($51.1M). Plus EUR 1.0M of small French loans. Interest to 2029 is inside the figure, so it is a little high for today. Left out: the bank's royalty on sales, and all of the HealthCare Royalty financing (carried at EUR 52.4M). Both are paid only from Johnson & Johnson's money, and are taken out of the drug line instead. HealthCare Royalty has no claim on other assets beyond $2.5M. Carrying it as debt and leaving its share in the line gives $1.53 a share. Also left out: leases (EUR 2.5M) and EUR 36.2M of deferred revenue. EUR 4.0M owed to Janssen is in the drug's cost.",
+  "quarterlyOpexUSDm": 12.6,
+  "runwayGuidance": "\"Based on its current operating plan, the Company expects its cash and cash equivalents to fund operations into 2029\" (21 Dec 2026), before any Johnson & Johnson milestone. Operations used EUR 18.2M in the first half of 2026. Total cash use was about EUR 9.9M a quarter once EUR 3.5M is set aside that looks like a one-off early payment to the bank (an inference). Quarterly costs shown are half of first-half research and administration.",
+  "ltmRevenueUSDm": 8.9,
+  "consensusPriceTargetUSD": 51.35,
+  "analystRatingSummary": "5 analysts, average target $51.35, median $55.10, from $28.82 to $70.13 (stockanalysis.com; secondary). Targets were last updated on 25 Sep 2026, before the delay; a search on 26 Dec 2026 found no dated target from after it. Trailing revenue is EUR 8.4M (derived), mostly supply sold to Janssen."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No contracted payment outside the drug line has a filed size and date. The Nanoprimer and nervous-system platforms are before the clinic and get no value. Tax: French losses carried forward were EUR 429.4M at the end of 2025, with no time limit, against a 25% rate; the tracker does not value them and taxes profit at 21%. With no tax at all the value would be $2.09.",
+ "thesis": {
+  "bull": [
+   "Johnson & Johnson holds world rights, runs the trials and pays nearly all of their cost.",
+   "In 44 patients who could be assessed, 82% of injected tumours responded.",
+   "The same particle doubled complete tumour response before surgery in a randomized sarcoma trial (16% against 8%).",
+   "A lung cancer trial has a first analysis due in the first half of 2027, and lung is a larger market than the Phase 3 use.",
+   "Cash is guided into 2029 before any milestone."
+  ],
+  "bear": [
+   "No controlled result exists in head and neck cancer; the evidence is one arm of 56 patients.",
+   "The Phase 3 result moved to late 2028, and the interim look was dropped.",
+   "HealthCare Royalty takes 60% of royalties until it has had up to $177.5M.",
+   "About EUR 48M falls due to the European Investment Bank by June 2029, close to the result.",
+   "Milestone sizes and royalty steps are redacted, and Johnson & Johnson can leave without cause."
+  ],
+  "keyDebate": "Is this one drug for about 22,000 patients, or a new layer of radiotherapy for many cancers? The model values the first at $1.96 a share. Even certain approval gives $2.84. At 35% odds the price needs peak sales of about $11,600M a year in this use alone."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Early 2027 (2027 ASCO GI symposium; no day given)",
+   "certainty": "guided",
+   "event": "Updated Phase 1 data in pancreatic cancer, capecitabine group",
+   "assetId": "",
+   "type": "Data readout",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Survival still near the 23 months seen in 22 patients, with no new safety problem.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008149/exh_991.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "CONVERGE: first data analysis in stage 3 lung cancer (randomized Phase 2, run by Johnson & Johnson)",
+   "assetId": "",
+   "type": "Data readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A clearly higher response rate than chemoradiation alone if the randomized part is shown, and a plan for a Phase 3. The company has not said what the analysis will hold.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008149/exh_991.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "Around end of March 2027 (my estimate from last year)",
+   "certainty": "estimated",
+   "event": "2026 results: cash at year-end and any new timing for milestones",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Cash still guided into 2029, and a new date for the first milestone.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008180/exh_991.htm"
+  },
+  {
+   "date": "2028-10-01",
+   "windowEnd": "2029-03-31",
+   "dateLabel": "Primary completion Q4 2028 (guided); result by early 2029 (my estimate)",
+   "certainty": "guided",
+   "event": "NANORAY-312: final analysis at 335 events",
+   "assetId": "jnj-1900-head-neck",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 41,
+   "winLooksLike": "Longer time without progression by blinded review (hazard ratio about 0.81 or lower), with survival leaning the same way.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008149/exh_991.htm"
+  },
+  {
+   "date": "2029-06-30",
+   "windowEnd": "2029-06-30",
+   "dateLabel": "By 30 Jun 2029",
+   "certainty": "fixed",
+   "event": "Last date to repay the European Investment Bank (EUR 47.8M in all)",
+   "assetId": "",
+   "type": "Financial",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Paid from a milestone and not from a share sale.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000006/R20.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "jnj-1900-head-neck",
+   "drug": "JNJ-1900 (NBTXR3)",
+   "brand": "",
+   "codes": "NBTXR3, JNJ-90301900, PEP503",
+   "indication": "Locally advanced head and neck squamous cell cancer in patients aged 60 or over who cannot have platinum chemotherapy, with radiotherapy",
+   "modality": "hafnium oxide nanoparticle radioenhancer",
+   "target": "None: a physical effect inside the tumour",
+   "mechanism": "Particles of hafnium oxide are injected once into the tumour. They absorb more radiation than tissue does, so the same dose should do more damage where they sit.",
+   "stage": "Phase 3",
+   "stageDetail": "NANORAY-312 (NCT04892173): open label, randomized 1:1, 500 planned, injection (33% of tumour volume) plus radiotherapy with or without cetuximab against the same without the injection. Recruiting since December 2021. Final analysis at 335 events. Company date for primary completion: Q4 2028 (17 Dec 2026); the registry says 30 Jun 2028.",
+   "designations": "FDA Fast Track (February 2020, head and neck; December 2026, lung)",
+   "rights": "Johnson & Johnson (Janssen) has worldwide rights and pays \"nearly all\" remaining trial cost. Nanobiotix gets royalties from \"low 10s to low 20s\" percent, a low double-digit rate in Asia, and milestones: $1.77B for the first head and neck and lung programmes, $650M for five more uses at the partner's choice, and $165M (March 2025 release) or up to $205M (May 2026 prospectus) for Asia. About $200M of it was expected \"in the next few years\", as said before the delay. Single amounts and triggers are redacted. Janssen may end the licence without cause on notice.",
+   "econType": "royalty",
+   "netMarginPct": 5.1,
+   "econNote": "5.1% of Johnson & Johnson's sales, averaged over the life of the product and weighted by present value. It is built in steps. (1) Gross royalty: the filings give the range (from the low 10s to the low 20s of percent, in seven steps) but not the sales levels, so I assume 12% to $500M (the low end one bank gives, search summary), 15% to $1,000M, 18% to $2,000M and 21% above. That is 12.5% at the $600M peak. I halve it once exclusivity ends, because the contract cuts it by a redacted amount; the average is 10.6%. (2) HealthCare Royalty takes 60% until its fixed return is paid, then 30% on the first $750M of sales, at most $14.9M a year, until ten years after first US sale or, if later, the date the fixed return is paid. While the 60% runs it applies to the first $1B of yearly sales. (3) The European Investment Bank takes a low single-digit share for six years; I use 2.5%, which comes to $45M in all (the company's own estimate, on its own sales forecast, is EUR 58.9M). (4) PharmaEngine gets about 2% of Asia-Pacific sales, which I take as 8% of the total. In 2034 the royalty is $53M and $10M reaches Nanobiotix; from 2030 to 2034 it keeps 18% of royalties; in 2037 it keeps $59M of $75M. So the rate is not level: low until HealthCare Royalty has its fixed return, higher after. MILESTONES. The only near-term total the company has sized is about $200M of development, regulatory and sales milestones that the first two programmes could bring within a few years (prospectus, May 2026). That was written after the 2025 amendment and before the delay, it covers lung cancer as well, and no filing splits it or sizes a single payment. The second check counts three quarters of it, $150M, for head and neck cancer. The split is mine: in October 2025 the company expected development milestones from both trials, so part is lung's, while in June 2026 management expected to pay HealthCare Royalty $124.5M by December 2028, before any sales to speak of, which only payments on a head and neck filing, approval and launch could cover. Left out: the lung share ($50M), the other $1.57B of the $1.77B for these two programmes, $650M for five more uses and the Asian milestones. Three quarters is taken at approval and a quarter a year later. HealthCare Royalty's share of milestones is redacted: the company says only that it gets a part of some regulatory and commercial ones. I use 60%, its share of royalties, because 60% of about $200M is close to the $124.5M that management expected to pay it. That is an inference, and the low end of what fits: if less than $200M was expected by 2028, the share is higher. It takes $90M. Payments due on approval take $22M: MD Anderson $16.4M (if approved in 2030), PharmaEngine $5M, an adviser $0.75M. That leaves $38M, or 25%. The engine pays half at launch and half at peak, so I enter $49M, which has the same present value. If HealthCare Royalty shared in no milestone the value would be $2.15; at 80% it is $1.90; if it took them all, $1.84. THE CAP. It is $124.25M if paid by 31 Dec 2030 and $177.5M after. With approval in mid-2030 it has had $68M by then, so the higher cap applies and is reached in 2035. At the lower cap the value is $2.03. Royalty 11% flat: $1.90; 22% flat: $2.48. No milestones: $1.68; all $200M counted here: $2.06; $400M: $2.74.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "$600M, my estimate. No forecast from either company was found and no price has been stated. PATIENTS. The company counts about 22,000 patients a year who cannot have cisplatin: 15% of some 150,000 head and neck cancers found each year in the US and five large European countries, or about 10,000 in North America and 12,000 in Europe (prospectus; it gives no source). A rough count from the US cancer registry is lower: 60,480 new mouth and throat cancers in 2026, about 55% of them found at the regional stage; if half of those are treated with radiotherapy and not surgery, and a third of those cannot have cisplatin, that is about 5,500 a year, perhaps 7,000 with larynx cancers and Canada (the last three steps are my estimates). The trial is narrower still: age 60 or over, good general condition, and one primary tumour of the mouth, throat or upper larynx that can be injected. SHARE AND PRICE. North America: 3,000 patients a year, 30% of the company's count and over 40% of mine, x $130,000 net = $390M. Europe: 3,000, 25% of the company's count, x $40,000 = $120M. Japan, China and the rest: $90M. So the figure needs about 6,000 treated patients a year in the two counted regions, 27% of the company's 22,000. The first draft had 7,600 patients and $800M. The second check cut it for three reasons: the company's count has no source and is wider than the trial; the trial opened in December 2021, lists 197 sites and is still recruiting toward 500 patients; and the same particle, cleared in Europe for sarcoma in 2019, has no sales on record. The price is my assumption: it is one injection, so I set it below the $170,000 a course the tracker uses for ficerafusp alfa, a repeated infusion. One bank had $1.0B for this use (March 2026, before the delay; search summary only). At $300M the value is $1.73, at $800M $2.17, at $1,000M $2.40, at $1,200M $2.66.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "2038, my estimate; the first draft had 2040. DRUG OR DEVICE. The product is handled as a drug on both sides of the Atlantic: the FDA gave it Fast Track, a programme for drugs, and major European countries agreed in 2025 to move it from device to drug. As a drug with a new active substance it should get five years of data exclusivity in the US and ten years of protection in Europe (my reading of the general rules; the 20-F's section on this could not be reached). As a device in Europe it would have had none. It is not a biologic, so twelve years does not apply. PATENTS add little that can be counted. The first patents specific to NBTXR3 end in 2031 in the US and 2029 elsewhere (company letter, 2020), about when it would launch. One US patent could gain up to five years, but an extension cannot be requested before approval, and the tracker counts one only when a request is on record. A composition patent filed in 2025 could run to about 2045, but it is an application. THE YEAR. US: mid-2035, plus about a year and a half for a copy to be filed and reviewed, so 2037. Europe: about 2041. Elsewhere: about 2039. Weighted by the modelled sales (65%, 20%, 15%) that is 2038. A copy of an injected particle would probably need trials, so the engine's slow decline after that year is kept. Royalties run country by country for a redacted number of years from first sale, with a redacted cut when exclusivity is lost: I halve them from 2038. If the cut applied from the first sale, because the granted patents end at about the launch, the value would be $1.73. End in 2036: $1.79; in 2040: $2.10; in 2045, if the new patent is granted and holds: $2.38. Medicare negotiation could not bite before the late 2030s, so it is not modelled.",
+   "remainingDevCostUSDm": 4.3,
+   "milestonesUSDm": 49,
+   "posNextCatalystPct": 41,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "35%, against 60% for a plain Phase 3 and about 48% for cancer drugs in Phase 3, the base the tracker's Bicara record starts from. That record gives 45% to a drug in a blinded trial, in a class that a rival has already proven on survival; nothing of the kind exists here. There is no controlled result in this disease: the case rests on 56 patients in one arm, and radiotherapy alone also shrinks these tumours, so a response rate cannot show what the injection adds. In all 56 the median time without progression was 11.4 months; the trial assumes about 9 for control and 13 for the injection. In another trial 63.7% of patients on radiotherapy with cetuximab were free of progression at two years, so control may do better than planned. Other additions to radiotherapy in this cancer have failed: xevinapant, whose two Phase 3 trials were stopped in 2024 (trade press), and durvalumab, which did no better than cetuximab in patients who cannot have cisplatin. The trial is open label, and regulators may want survival, where power is 80%. Up: blinded central review; 92% power at a hazard ratio of 0.69 and, by my arithmetic, a win at about 0.81; a higher dose than in Phase 1 (33% of tumour volume against 22%); a randomized sarcoma trial that doubled complete response; and a large partner that took over the cost. THE DELAY says that patients and events come more slowly. Slower events could mean patients do better than planned, but nobody has said in which arm, and the trial ends at a fixed number of events, so its power is unchanged: I give the delay no weight either way. THE DROPPED INTERIM means one look, at 335 events and not 283; it says nothing on the drug, and removes both an early win and an early stop. I put a positive result at 41% and approval after it at 85%. The first draft had 47% and 40%; the second check lowered both, for the reasons in the first lines. At 25% the value is $1.83, at 40% $2.03, at 60% $2.30.",
+   "keyTrial": "NANORAY-312 (NCT04892173), Phase 3, 500 planned, 197 sites listed. Main measure: time without progression by blinded central review; survival is second. How many patients or events there are so far was not found.",
+   "efficacy": "Study 102 expansion, one arm, 56 treated, median age 72. Of 44 who could be assessed, 82% responded in the injected tumour (95% interval 67 to 92) and 80% across all lesions. All 56: median 11.4 months without progression, 18.1 months survival. The 44 did better (16.9 and 23.1), but they are the patients who got through radiotherapy.",
+   "safety": "Study 102: related events in 9 of 56 (16%), grade 3 or higher in 6 (11%).",
+   "evidenceGaps": "Any controlled result in this disease, patients and events so far, the share of tumours that can be injected, price, royalty steps, milestone amounts and new milestone dates.",
+   "nextCatalyst": "NANORAY-312 final analysis; primary completion in Q4 2028.",
+   "competition": "Radiotherapy with or without cetuximab is the present choice. Pembrolizumab around surgery may move some patients to surgery. Xevinapant was dropped in 2024. Avelumab with cetuximab (REACH) is in Phase 3. AGuIX, a gadolinium particle, is in Phase 2 elsewhere; no Phase 3 of a rival particle was found.",
+   "categoryName": "Head and neck cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Radiotherapy with cetuximab; pembrolizumab around surgery; AGuIX",
+   "risks": [
+    "The Phase 3 trial fails",
+    "A further delay",
+    "Johnson & Johnson hands the drug back",
+    "Few centres take up the injection",
+    "Early patents end before or soon after launch"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT04892173: NANORAY-312, Phase 3",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT04892173"
+    },
+    {
+     "name": "Nanobiotix operational update: NANORAY-312 moves to Q4 2028",
+     "date": "2026.12.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008149/exh_991.htm"
+    },
+    {
+     "name": "Nanobiotix: interim analysis removed from NANORAY-312",
+     "date": "2026.05.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326002985/exh_991.htm"
+    },
+    {
+     "name": "Nanobiotix final prospectus supplement",
+     "date": "2026.05.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036126022604/ny20063216x3_424b5.htm"
+    },
+    {
+     "name": "JAMA Otolaryngology: Study 102 expansion",
+     "date": "2026.03",
+     "url": "https://doi.org/10.1001/jamaoto.2025.4939"
+    },
+    {
+     "name": "Lancet Oncology: randomized sarcoma trial of NBTXR3",
+     "date": "2019.08",
+     "url": "https://doi.org/10.1016/S1470-2045(19)30326-2"
+    },
+    {
+     "name": "Lancet Oncology: NRG-HN004",
+     "date": "2024.12",
+     "url": "https://doi.org/10.1016/S1470-2045(24)00507-2"
+    },
+    {
+     "name": "Fierce Biotech: xevinapant Phase 3 failure (trade press)",
+     "date": "2024.06",
+     "url": "https://www.fiercebiotech.com/biotech/merck-kgaa-drops-xevinapant-after-phase-3-head-and-neck-cancer-trial-course-failure"
+    },
+    {
+     "name": "Form 20-F for 2025: significant transactions note (Janssen, HealthCare Royalty, bank loan)",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000003/R11.htm"
+    },
+    {
+     "name": "Nanobiotix: licence amendment with Janssen",
+     "date": "2025.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184325001496/exh_991.htm"
+    },
+    {
+     "name": "HealthCare Royalty bond terms (20-F exhibit 4.27)",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000003/ex427-bondstermsandconditi.htm"
+    },
+    {
+     "name": "Half-year 2026: financial liabilities note (HealthCare Royalty, European Investment Bank)",
+     "date": "2026.09.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000006/R20.htm"
+    },
+    {
+     "name": "Form 20-F for 2025: commitments note",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000003/R30.htm"
+    },
+    {
+     "name": "Janssen licence of July 2023 (exhibit; amounts redacted)",
+     "date": "2024.04.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085424000004/exhibit46-nanobiotixjansse.htm"
+    },
+    {
+     "name": "Nanobiotix: reclassified from device to drug in Europe; new patent filing",
+     "date": "2025.07.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184325004438/exh_991.htm"
+    },
+    {
+     "name": "Company letter to SEC staff on NBTXR3 patent expiry",
+     "date": "2020",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036120023615/filename1.htm"
+    },
+    {
+     "name": "MarketScreener: bank estimates for JNJ-1900 (search summary only; the page came back empty)",
+     "date": "2026.03",
+     "url": "https://www.marketscreener.com/news/nanobiotix-in-the-red-despite-positive-phase-2-trial-data-ce7e51d9da8ef522"
+    },
+    {
+     "name": "Nanobiotix: royalty financing with HealthCare Royalty",
+     "date": "2025.10.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184325006848/exh_991.htm"
+    },
+    {
+     "name": "SEER: oral cavity and pharynx cancer, US statistics",
+     "date": "2026",
+     "url": "https://seer.cancer.gov/statfacts/html/oralcav.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Nanobiotix half-year 2026 financial statements (Form 6-K)",
+   "date": "2026.09.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000006/nbx-20260630.htm"
+  },
+  {
+   "name": "Half-year 2026: balance sheet",
+   "date": "2026.09.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000006/R2.htm"
+  },
+  {
+   "name": "Half-year 2026: financial liabilities note (HealthCare Royalty, European Investment Bank)",
+   "date": "2026.09.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000006/R20.htm"
+  },
+  {
+   "name": "Half-year 2026: share-based payments note",
+   "date": "2026.09.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000006/R25.htm"
+  },
+  {
+   "name": "Half-year 2026: share capital note (May 2026 offering)",
+   "date": "2026.09.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000006/R17.htm"
+  },
+  {
+   "name": "Nanobiotix half-year 2026 release",
+   "date": "2026.09.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326006217/exh_991.htm"
+  },
+  {
+   "name": "Form 20-F for 2025: significant transactions note (Janssen, HealthCare Royalty, bank loan)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000003/R11.htm"
+  },
+  {
+   "name": "Form 20-F for 2025: commitments note",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000003/R30.htm"
+  },
+  {
+   "name": "Form 20-F for 2025: income tax note",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000003/R27.htm"
+  },
+  {
+   "name": "HealthCare Royalty bond terms (20-F exhibit 4.27)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085426000003/ex427-bondstermsandconditi.htm"
+  },
+  {
+   "name": "Nanobiotix: royalty financing with HealthCare Royalty",
+   "date": "2025.10.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184325006848/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix final prospectus supplement",
+   "date": "2026.05.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036126022604/ny20063216x3_424b5.htm"
+  },
+  {
+   "name": "Nanobiotix operational update: NANORAY-312 moves to Q4 2028",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008149/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: $21M second instalment triggered",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008180/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: interim analysis removed from NANORAY-312",
+   "date": "2026.05.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326002985/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: CONVERGE data at ESTRO",
+   "date": "2026.05.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326003496/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: FDA Fast Track in stage 3 lung cancer",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326007856/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: voting rights and shares at 30 Nov 2026",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326007975/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: licence amendment with Janssen",
+   "date": "2025.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184325001496/exh_991.htm"
+  },
+  {
+   "name": "Licence amendment (exhibit; amounts redacted)",
+   "date": "2025.03.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085425000005/exhibit461-amendmentofthel.htm"
+  },
+  {
+   "name": "Janssen licence of July 2023 (exhibit; amounts redacted)",
+   "date": "2024.04.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000176085424000004/exhibit46-nanobiotixjansse.htm"
+  },
+  {
+   "name": "Nanobiotix denies takeover reports",
+   "date": "2026.03.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326001898/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: reclassified from device to drug in Europe; new patent filing",
+   "date": "2025.07.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184325004438/exh_991.htm"
+  },
+  {
+   "name": "Company letter to SEC staff on NBTXR3 patent expiry",
+   "date": "2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036120023615/filename1.htm"
+  },
+  {
+   "name": "Nanobiotix: Phase 1 melanoma results",
+   "date": "2026.10.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326006796/exh_991.htm"
+  },
+  {
+   "name": "Nanobiotix: Phase 1 lung re-irradiation results",
+   "date": "2026.09.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326006011/exh_991.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04892173: NANORAY-312, Phase 3",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT04892173"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06667908: CONVERGE, Phase 2",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06667908"
+  },
+  {
+   "name": "JAMA Otolaryngology: Study 102 expansion",
+   "date": "2026.03",
+   "url": "https://doi.org/10.1001/jamaoto.2025.4939"
+  },
+  {
+   "name": "Lancet Oncology: randomized sarcoma trial of NBTXR3",
+   "date": "2019.08",
+   "url": "https://doi.org/10.1016/S1470-2045(19)30326-2"
+  },
+  {
+   "name": "Lancet Oncology: NRG-HN004",
+   "date": "2024.12",
+   "url": "https://doi.org/10.1016/S1470-2045(24)00507-2"
+  },
+  {
+   "name": "Fierce Biotech: xevinapant Phase 3 failure (trade press)",
+   "date": "2024.06",
+   "url": "https://www.fiercebiotech.com/biotech/merck-kgaa-drops-xevinapant-after-phase-3-head-and-neck-cancer-trial-course-failure"
+  },
+  {
+   "name": "MarketScreener: bank estimates for JNJ-1900 (search summary only; the page came back empty)",
+   "date": "2026.03",
+   "url": "https://www.marketscreener.com/news/nanobiotix-in-the-red-despite-positive-phase-2-trial-data-ce7e51d9da8ef522"
+  },
+  {
+   "name": "StockAnalysis: NBTX price history (secondary)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/nbtx/history/"
+  },
+  {
+   "name": "StockAnalysis: analyst targets (secondary)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/nbtx/forecast/"
+  },
+  {
+   "name": "TIKR: shares fall as Phase 3 slips (secondary)",
+   "date": "2026.12.18",
+   "url": "https://www.tikr.com/blog/nanobiotix-sinks-38-as-jj-run-phase-3-slips-to-2028-pushing-back-a-key-validation"
+  },
+  {
+   "name": "European Central Bank: euro reference rates",
+   "date": "2026.12.24",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  },
+  {
+   "name": "SEER: oral cavity and pharynx cancer, US statistics",
+   "date": "2026",
+   "url": "https://seer.cancer.gov/statfacts/html/oralcav.html"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files and a separate source check. SEC pages were read through a tool that returns extracts, and parts of the 20-F (patents, competition, regulation) could not be reached. Euros are converted at 1.0695, the European Central Bank rate of 24 Dec 2026.\n\nWhat the market pays: 56.27M diluted shares x $21.58 = $1,214M, plus $52.2M of debt, less $139.6M of cash = $1,127M. The model has $23M for head and neck cancer: $20M of royalties and $7M of milestones, less $4M still owed for the trial. The spending the line leaves out has a present value of $158M. So more than nine tenths of what the market pays is for things outside the one Phase 3 use, or for a far larger product.\n\nThe share price. The shares were at $21.82 on 5 Dec 2025 (search summary). New shares were sold at $38.98 in May 2026. The 52-week high is $57.14; its date was not found. The price was $35.48 on 15 Sep 2026 and $21.08 on 19 Oct, a fall no document read explains, then $33.98 on 28 Oct and $32.36 on 17 Dec. After that close the company moved the Phase 3 date to Q4 2028; in May it had pointed to the first half of 2027. On 18 Dec the shares fell 39.1% to $19.70. They closed at $21.58 on 24 Dec. On the present share count the fall took off about $645M of market value, about 28 times the model's value for the drug. Before it, the market paid for a result within months, milestones to follow and a run of larger uses. The sum paid now is smaller but the same in kind. All prices are from data sites (secondary).\n\nModel check (valuation date 2026.9, 12%, tax 21%): drug $23M, cash less debt $87M: $111M, $1.96 a share (-91%). After costs $0.56 (-97%); stress test $1.73 (-92%); stress test after costs $0.44 (-98%).\n\nSensitivities, value a share (after costs in brackets, the yearly spending and the raise held). Odds 25% $1.83 ($0.48), 50% $2.17 ($0.69), 60% $2.30 ($0.79), certain, which is also every approval certain, $2.84 ($1.18), failed $1.49 ($0.28). Peak sales halved $1.73 ($0.42), doubled $2.66 ($1.05). Launch a year later $1.84 ($0.32). Royalty at the bottom of the range, 11% $1.90 ($0.52); at the top, 22% $2.48 ($0.92). No milestones $1.68 ($0.38); all $1.77B of the first two programmes entered here $7.10 ($4.90). No cut in the royalty after exclusivity $2.05 ($0.62). Discount rate 10.5%, also the rate for a company with products, $2.02 ($0.55); 13.5% $1.91 ($0.57). Yearly spending 20% higher $0.28 after costs, 20% lower $0.84. The raise priced at half the share price ($10.79) changes nothing, because the model already counts new shares at its own lower value; at half that value ($0.98) it is $0.37.\n\nWhat the price needs. In this use alone, at 35% odds, the model equals $21.58 at peak sales of about $11,600M a year; with approval certain, about $4,600M. No odds are enough at $600M.\n\nLung cancer, outside the value. CONVERGE is a Phase 2 with response as its main measure, so by the tracker's rule it gets no line. Only 7 patients are reported: 6 responded, all in one group. No Phase 3 is registered. A rough line shows the scale: $1,700M of peak sales (one bank's figure, search summary), launch in 2034, 15% kept, no milestones, and protection ending in 2038 as for head and neck, since a second use does not restart it. At 15% odds it is worth $29M and the shares $2.49; at 50%, $3.70. That is little, because a 2034 launch would have about four protected years: the lung case needs the patent filed in 2025 to be granted. With both uses protected to 2045, 15% odds give $3.45 and 50% $5.94. The same bank's odds and sales for both uses (65% and $1.0B, 50% and $1.7B, all from before the delay), also to 2045, give $8.20. Both uses certain, to 2045: $11.15. Both certain, head and neck sales doubled, protection to 2045 and all $1.77B of milestones paid by 2031: $29.59. So the price needs nearly everything on file to work, or uses beyond these two.\n\nOther work, no line. LUMIRAY (Phase 1b, head and neck patients who can have cisplatin, about 60,000 a year by the company's count) has no data. Phase 1 results: melanoma after immunotherapy, 10 of 24 responded; repeat lung radiotherapy, 79% local control at one year, with two deaths tied to radiotherapy; pancreas, median survival of 23 months in 22 patients. All are single arm. Hensify, the same particle for sarcoma, got a European device mark in 2019; no sales were found. Nanoprimer, the company's own platform, is before the clinic, and half or more of the May money is meant for it and other platforms.\n\nNo double counting. HealthCare Royalty is paid only out of the drug line and is not in debt; its $21M is in cash and in the cap. The bank's fixed EUR 47.8M is only in debt and its royalty only in the line. Janssen's EUR 4.0M is only in the drug's cost. Payments due on approval are only in the milestones. Supply sold to Janssen is set against research cost in the yearly spending and is in no line. Trial risk is in the odds; the need for money is in the raise.\n\nWhat the delay does to the financing. In June management expected to finish the $124M by December 2028. A one-year slip still met the 2030 deadline in its own test at the end of 2025. The new slip is about 18 months or more, and no newer test was found. On my dates the deadline is missed, which costs $53M more if the drug is approved, but only $0.06 a share today.\n\nAgainst other records. The Bicara record counts about 9,000 US patients at $170,000 a course with a 28% share, and the Pyxis record has $1,500M of sales. Both are for disease that has come back or spread, treated with repeated infusions. This is an earlier group, with one injection beside radiotherapy, so I use a lower price and a similar share (30% in North America). Bicara's odds are 45%, on a class that a rival has proven on survival; the odds here are 35%. No tracker record or comparison names this drug.\n\nAgainst the first-pass row ($4.22 a share). It had $1,200M of sales at 45%, launch in 2029, exclusivity to 2040, 12% kept and $400M of milestones, plus a second line for other tumours at $1,000M and 12% odds. Here sales are $600M at 35%, launch is 2030.5 after the delay and exclusivity ends in 2038. HealthCare Royalty and the bank come out of the royalty and the milestones, which the row did not do: that leaves 5.1% of sales and $49M of milestones. The other tumours have no line, because none is in a trial meant to support approval. The row had $127M of cash and $122M of debt; here cash is $139.6M with the December instalment and debt is $52.2M, because HealthCare Royalty is paid only out of the drug. It counted 50.8M shares; with warrants, options and free shares there are 56.27M. Its $60M of trial cost is the partner's. Its next event (June 2027) is out of date, and its \"small molecule\" is a particle. $1,200M of sales here gives $2.66.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code, ClinicalTrials.gov, and six company documents read again at sec.gov: the releases of 31 Oct 2025, 17 Dec and 21 Dec 2026, the 20-F note on the financings, the half-year note on financial liabilities and the May 2026 prospectus). Four inputs changed. Odds of approval 40% to 35%, with a positive result at 41% and not 47%: the Bicara record gives 45% to a drug whose class a rival has proven on survival, while this drug has no controlled result in the disease and other additions to radiotherapy have failed; the delay and the dropped interim analysis count neither for nor against. Peak sales $800M to $600M: 6,000 treated patients a year in place of 7,600, because the company's count of 22,000 has no source, is wider than the trial's entry rules and is above a rough count from the US registry. End of exclusivity 2040 to 2038: the granted product patents end by 2031, an extension cannot yet be requested and the 2025 filing is not yet a patent, so the year rests on the exclusivity a new drug gets (five years in the US, ten in Europe), weighted by sales. Milestones before HealthCare Royalty's share $200M to $150M: the $200M in the prospectus covers lung cancer too. With these the share of sales kept went from 7.6% to 5.1% and the milestones entered from $75M to $49M. Model value $2.63 to $1.96 a share; after costs $1.03 to $0.56; stress test $2.06 to $1.73; stress test after costs $0.70 to $0.44. Kept: cash ($139.6M, with the $21M that the release of 21 Dec 2026 says is triggered and still to be received); debt (the bank's fixed EUR 47.8M and small loans; HealthCare Royalty stays out of debt and in the line, so it is counted once); the 56.27M diluted shares; the mid-2030 launch; the royalty steps; HealthCare Royalty's 60% of milestones (an inference from redacted terms; the value without any share is in the drug's notes); the bank's 2.5%; the yearly spending, its end year and the $110M raise. The rough lung line in these notes now ends protection in the same year as head and neck. Also checked: the registry (age 60 or over, 33% of tumour volume, open label, 500 planned, recruiting since December 2021, primary completion still shown as 30 Jun 2028); the October and December share prices on the data site; and the SEC's filing list, which shows nothing after the release of 21 Dec 2026. A news search found nothing newer. What could not be confirmed is in the next paragraph; the redacted royalty steps and cut, HealthCare Royalty's share of milestones and the patent years matter most to the value.\n\nNot confirmed from a primary source: receipt of the $21M; cash at 30 Sep 2026; patients and events so far in the trial; milestone amounts, royalty steps, the year and size of the royalty cut and HealthCare Royalty's share of milestones (all redacted); how the $200M divides between head and neck and lung cancer; new milestone dates; the 20-F's patent table and its section on regulation, which the page tool did not reach, so the patent years rest on a company letter of 2020; any price for the product; Johnson & Johnson's holding (its venture arm bought about 5.6M shares in 2023); the bank estimates, the analyst targets and the share prices, the price of December 2025 among them (data sites and search summaries).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $1,127M for the drug and the platforms; the model has $23M for the only use in Phase 3. The shares fell 39% on 18 Dec 2026, when the result moved to late 2028. The value is $1.96 a share, and $0.56 after costs and new shares.",
+  "marketFears": [
+   "The result slips again",
+   "Events come slowly and nobody knows why",
+   "Johnson & Johnson loses interest",
+   "Cash runs out near the result"
+  ],
+  "closesGap": [
+   {
+    "event": "CONVERGE first analysis in lung cancer",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "NANORAY-312 result (my estimate)",
+    "date": "2029-03-31"
+   }
+  ],
+  "trapRisks": [
+   "The trial fails: $1.49 a share before costs, $0.28 after.",
+   "Sales half my figure: $1.73.",
+   "Launch a year later: $1.84 ($0.32 after costs).",
+   "Exclusivity ends in 2036: $1.79."
+  ],
+  "financing": "The company says cash lasts into 2029 before milestones. On my schedule cash is $86M at the end of 2027 and $54M at the end of 2028. The $51.1M due to the bank by 30 Jun 2029 cannot then be paid in full from cash: the schedule shows -$13M after it. That fits the guidance, and it puts the need for new money within months of the result. Without income from the drug, $109M is missing by mid-2032, and the model counts $110M of new money. A milestone would shrink that, but HealthCare Royalty may take more than half of it. With no new money the spending leaves -$0.84 a share; after a raise at the model value today's holders keep 50%.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $1.96 a share against $21.58 (-91%), $0.56 after costs (-97%), $1.73 under the stress test and $0.44 with both. Certain approval gives $2.84. Adding a certain lung approval, with both uses protected to 2045, gives $11.15, still below the price."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Royalty on JNJ-1900 (NBTXR3)",
+  "reason": "One product, no controlled result in its lead use, and a partner that decides timing, price and effort. If it works, it could be added to radiotherapy in many cancers, and a royalty into the 2040s is possible if the patent filed in 2025 is granted. But the granted patents specific to the product end from 2029 to 2031, about when it would launch, so protection rests on the exclusivity given to a new drug, and others are paid first.",
+  "exclusivityThrough": "about 2038 (estimate)",
+  "threats": [
+   "Phase 3 failure",
+   "The partner leaves",
+   "Early patent expiry",
+   "Prior claims on royalties"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 38,
+  "annualBasis": "First half of 2026, EUR: administration 10.753M, plus research 12.721M less a one-off write-down of 0.55M, less supply paid for by Janssen (3.068M) and the research tax credit (1.903M) = 18.0M. Twice that x 1.0695 = $38.4M, entered as $38M a year. Share-based pay of $5.9M is inside. All research stays here, because the partner pays for the modelled trial. Bank interest is left out: it is in the debt. It is more likely too low than too high, since the May offering is meant to speed up Nanoprimer. At $50M a year the value after costs is $0.12. No selling cost: Johnson & Johnson would sell the drug.",
+  "untilYear": 2032.5,
+  "untilBasis": "Modelled launch of 2030.5 plus two years, the tracker's rule. It is early for a company paid by royalty: in 2032 only $3M of royalty reaches Nanobiotix, and the royalty passes the yearly spending only in 2036. Charged to mid-2034 the shortfall would be $173M, not $109M, and the value after costs $0.24 with the raise held at $110M. With $175M raised it would be $0.63; that is higher only because the rule has new shares bought at the model value.",
+  "raiseUSDm": 110,
+  "raiseBasis": "From 30 Jun 2026 to mid-2032, 6 years x $32.1M (yearly spending less share-based pay) = $192M, plus $4.3M owed to Janssen and $52.2M of debt, = $249M, less $139.6M of cash = $109M short, entered as $110M. Cash: $120M at the end of 2026, $86M at the end of 2027, $54M at the end of 2028, -$13M at 30 Jun 2029, -$109M at mid-2032. No milestone or royalty is credited: none has a date since the delay. At the model's odds the milestones left after HealthCare Royalty and other payments would add only about $13M. New shares are counted at $1.96, the model value, because the price is above it: 56.0M of them. At the share price the same money would take 5.1M. With no new money the figure is -$0.84, so the $0.56 exists only because the rule has buyers pay the model value.",
+  "_checkNote": "Checked on 26 Dec 2026; all three inputs are kept. The yearly figure was rebuilt from the half-year income statement, whose lines an independent checker confirmed at the source: 10.753 + 12.721 - 0.55 - 3.068 - 1.903 = EUR 17.953M a half. Supply paid for by Janssen and the research tax credit are taken off because both are cash received against these costs. No cost of the modelled trial is inside: Johnson & Johnson has paid its own study costs since 1 Jan 2025, and the EUR 4.0M still owed to Janssen is in the drug's cost. Cash actually used was higher, about EUR 9.9M a quarter in the first half of 2026 (the checker's figure, without a one-off early payment to the bank), or about $42M a year. That half-year carries lease payments and working capital and no tax-credit receipt, so the income-statement figure is kept; on the cash figure the shortfall would be up to about $170M, not $109M. The end year follows the rule, although the royalty does not pay for the company until 2036. The raise was rebuilt: $32.1M a year x 6 years, plus $4.3M owed to Janssen and $52.2M of debt, less $139.6M of cash = $109M. The cash includes the $21M instalment, which the release of 21 Dec 2026 says is triggered and still to be received. New shares are counted at the model value ($1.96) by the engine's rule, far below the share price: the raise adds 56.0M shares to 56.27M."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "jnj-1900-head-neck",
+  "drug": "JNJ-1900 (NBTXR3)",
+  "indication": "Head and neck cancer, patients who cannot have platinum chemotherapy",
+  "evidence": "One arm: 82% of injected tumours responded in 44 patients who could be assessed, out of 56 treated. Median 11.4 months without progression in all 56. No control group.",
+  "vsStandard": "Radiotherapy with or without cetuximab. No comparison exists yet; other trials enrolled different patients.",
+  "mechanism": "A physical effect: more radiation absorbed inside the tumour. A randomized sarcoma trial showed 16% complete response against 8%.",
+  "path": "NANORAY-312, 500 patients, one final analysis at 335 events; then filing by Johnson & Johnson.",
+  "risk": "Response after radiotherapy may not become longer control or survival, and the date has already slipped.",
+  "provesIt": {
+   "event": "NANORAY-312 result (my estimate)",
+   "date": "2029-03-31"
+  }
+ }
+}

@@ -853,11 +853,13 @@ window.BT.events = [
    {
     "company": "City Therapeutics",
     "ticker": "CTY",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "Medium",
     "drug": "CITY-FXI",
     "setting": "Prevention of blood clots (Factor XI siRNA)",
-    "assetIds": [],
+    "assetIds": [
+     "city-fxi-thrombosis-prevention"
+    ],
     "place": "Its first drug in the clinic",
     "newData": "First clinical results",
     "headline": "First human data, two months after the IPO: does the effect reach the level twice-yearly dosing needs?",

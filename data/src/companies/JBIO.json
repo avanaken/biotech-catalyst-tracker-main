@@ -1,0 +1,541 @@
+{
+ "ticker": "JBIO",
+ "name": "Jade Biosciences, Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://jadebiosciences.com",
+ "status": "independent",
+ "statusNote": "Independent. It came to the market on 28 Apr 2025 by merging with Aerovate Therapeutics, whose own drug had failed. The SEC filing list to 26 Dec 2026 shows only ownership filings after the 10-Q of 13 Nov 2026, and no offer or merger was found. A Fairmount fund holds the preferred shares, has two board representatives and owns more than 5% of Paragon, which licenses every drug to Jade. Bellevue Group reported 10.9% of the common shares at 30 Nov 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Jade is testing JADE101, an antibody that blocks APRIL, in IgA nephropathy: a Phase 3 trial has just dosed its first patient, two rivals of the class are already sold, and no result in patients exists yet.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $16.78 the 92.61M diluted shares are worth $1,554M. Less $475.7M of cash, the market pays about $1,078M for the drugs. The model puts JADE101 in IgA nephropathy at $106.6M and gives no value to two antibodies in Phase 1. That is $6.29 a share (-63%). After the spending the drug line leaves out (present value $589.9M) and a $460M share sale it is $2.73 (-84%). The price needs JADE101 to sell about $2,070M a year at its peak, 4.1 times the figure used.",
+ "therapeuticAreas": [
+  "Nephrology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 16.78,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1445.3,
+  "sharesBasicM": 86.13,
+  "sharesDilutedM": 92.61,
+  "sharesNote": "Basic: 86,131,153 common equivalents at 30 Sep 2026 = 67,080,327 common shares, 6,428,826 pre-funded warrants ($0.0001) and 12,622,000 shares from the Series A preferred, which converts at no cost and ranks with the common (Q3 10-Q). Diluted 92.61M by the treasury-stock method at $16.78: plus 5.926M for 13,384,393 options at an average $9.35, 0.490M stock units and 0.065M for Parade's 804,519 warrants at $15.43. The cover shows 69,189,448 common shares at 6 Nov 2026, 2,109,121 more than at 30 Sep. The cause was not found: the equity note, opened again at the second check, gives nothing after 30 Sep. If pre-funded warrants were exercised or preferred shares converted, the count here already holds them; if shares were sold, they would add 2.1M and the cash would be higher too. Exercises look the likelier cause (my reading): between the cover dates of 3 Aug and 30 Sep 2026 the common count rose by 3,482,940, more than the 2,179,564 shares sold at the market in the whole quarter. With the shares and no extra cash the value is $6.15. Not counted: a second Parade warrant over 1.00% of diluted stock, about 1.0M shares, due on 31 Dec 2026 at the market price, which adds nothing by this method today; and $124.7M left on the at-the-market programme (from a search extract, not confirmed).",
+  "cashUSDm": 475.706,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $80.386M and investments $395.320M at 30 Sep 2026 = $475.706M (Q3 10-Q). It includes the June 2026 share sale (11.5M shares at $15.00, $161.583M net) and $73.8M net of at-the-market sales to 30 Sep. No financing since was found, but at-the-market sales would not need an announcement. Cash used since is not deducted.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note or royalty financing. Left out: an office lease ($0.733M), the $9.636M Parade warrant liability, which is settled in warrants and not cash, and Paragon milestones. A $2.5M milestone on JADE301 was probably triggered on 23 Dec 2026; payment is not confirmed, and it would change the value by about $0.03 a share.",
+  "quarterlyOpexUSDm": 39.6,
+  "runwayGuidance": "13 Nov 2026: cash is expected to last \"into the fourth quarter of 2028\". Operating cash use was $96.647M in nine months and $28.9M in Q3 (by subtraction). On this record's schedule it lasts to about 2029.7: the company plans to spend faster than the model does. Either way it runs out near or before the Phase 3 result.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 48,
+  "analystRatingSummary": "Two averages seen on the same data site: $48 and $55, with a range of $41 to $77 beside the second (search extracts, unchecked; the lower average is entered). The first-pass screen's data service showed company revenue of $54M in 2030 and $571M in 2032 (unchecked)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No partner owes the company money. Two antibodies are not valued because neither is in or near a trial meant to support approval: JADE201 (blocks the BAFF receptor; Phase 1 in rheumatoid arthritis, disease not yet chosen, data in 2027) and JADE301 (blocks interferon beta; Phase 1 in volunteers, meant for dermatomyositis, data in the second half of 2027). Their cost is in the yearly spending. As a rough guide, the first-pass screen's inputs for its second drug gave about $24M, $0.25 a share. A January 2026 option on a two-target antibody is not valued either. Tax losses are not valued; the fact files give no figure for them. The company pays no tax on losses today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "The target is proven. Two drugs that block APRIL are approved in IgA nephropathy, and both slowed the loss of kidney function over two years.",
+   "One 700 mg dose cut IgA, the protein behind the disease, by about 70% in volunteers and held it there for 12 weeks.",
+   "Doses every 8 or 12 weeks would compare with every four weeks for Voyxact and every week for Trutakna.",
+   "The Phase 3 began in December 2026, earlier than the first half of 2027 first planned.",
+   "Cash of $475.7M and no debt."
+  ],
+  "bear": [
+   "No patient has shown a result. All the evidence is single doses in 32 healthy volunteers.",
+   "It would arrive about five years after Voyxact, with povetacicept, zigakibart, felzartamab and others in between.",
+   "Climb Bio's CLYM116 aims at the same 8 or 12 week dosing and is about one stage behind.",
+   "The company says its cash lasts into the fourth quarter of 2028; the Phase 3 registry date is June 2029.",
+   "Even with approval certain the model gives $9.38 a share, below the price.",
+   "Paragon is owed royalties and milestones on every drug."
+  ],
+  "keyDebate": "Is a dose every three months enough to take a large part of a market that others reached first? The model gives JADE101 1,990 US patients, 8% of those on an injected B-cell drug. The price needs about 8,230, 33% of them, at the same odds and prices."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "By 28 February 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on povetacicept (Vertex), a rival in IgA nephropathy",
+   "assetId": "",
+   "type": "Competitor decision",
+   "importance": "low",
+   "winLooksLike": "For Jade: a refusal or a restrictive label. Approval is expected and is in the model.",
+   "sourceUrl": "https://finviz.com/news/427447/"
+  },
+  {
+   "date": "2027-04-06",
+   "windowEnd": "2027-05-03",
+   "dateLabel": "6 April and 3 May 2027",
+   "certainty": "fixed",
+   "event": "FDA decisions on full approval of Voyxact (6 April) and Trutakna (3 May), the two rivals already sold",
+   "assetId": "",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "winLooksLike": "For Jade: wording that keeps urine protein as a route to early approval for later drugs.",
+   "sourceUrl": "https://www.otsuka-us.com/news/voyxact-sbla-filing-acceptance-update"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Second quarter of 2027 (guided)",
+   "certainty": "guided",
+   "event": "JUNIPER Phase 2: first interim data for JADE101 in patients with IgA nephropathy",
+   "assetId": "jade101-igan",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "IgA down by 60% or more and urine protein falling toward the 40% to 50% seen with rivals, with doses 8 or 12 weeks apart and few antibodies against the drug. Whether the 12-week gap holds matters most for sales.",
+   "sourceUrl": "https://biospace.com/press-releases/jade-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided by Climb Bio)",
+   "certainty": "guided",
+   "event": "First Phase 2 data for CLYM116, the rival with the same dosing aim",
+   "assetId": "",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "winLooksLike": "For Jade: a smaller or shorter effect than JADE101 shows.",
+   "sourceUrl": "https://biospace.com/press-releases/climb-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (guided)",
+   "certainty": "guided",
+   "event": "JADE201 Phase 1 interim data in rheumatoid arthritis",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "winLooksLike": "Deep, lasting loss of B cells and a named disease to pursue.",
+   "sourceUrl": "https://biospace.com/press-releases/jade-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "JADE301 Phase 1 interim data in healthy volunteers",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "winLooksLike": "A half-life long enough for infrequent doses in dermatomyositis.",
+   "sourceUrl": "https://www.stocktitan.net/news/JBIO/jade-biosciences-announces-first-participants-dosed-in-phase-1-9aabpgovye54.html"
+  },
+  {
+   "date": "2029-09-30",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "Second half of 2029 (my estimate; registry primary completion June 2029)",
+   "certainty": "estimated",
+   "event": "EVERGREEN Phase 3 results: urine protein and kidney function at week 52",
+   "assetId": "jade101-igan",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 78,
+   "winLooksLike": "Urine protein at least 40% better than placebo and a clear difference in kidney function at one year.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07902817"
+  }
+ ],
+ "assets": [
+  {
+   "id": "jade101-igan",
+   "drug": "JADE101",
+   "brand": "none yet",
+   "codes": "JADE101",
+   "indication": "IgA nephropathy",
+   "modality": "antibody",
+   "target": "APRIL",
+   "mechanism": "In IgA nephropathy the body makes a faulty form of the antibody IgA, which settles in the kidneys and scars them. APRIL is the signal that keeps the cells making it alive. JADE101 soaks up APRIL, so IgA falls. It is injected under the skin and built to stay in the blood for a long time.",
+   "stage": "Phase 3",
+   "stageDetail": "EVERGREEN (NCT07902817), called registrational by the company: about 420 adults with biopsy-proven disease, two on JADE101 for each one on placebo, for 52 weeks, then 48 weeks on JADE101 for all. 700 mg first, then 350 mg every 8 or 12 weeks. Main measure: urine protein at week 52; kidney function at week 52 is a key secondary measure. Up to 60 more people may join two exploratory groups, which explains the registry's 480. First patient dosed by 23 Dec 2026; registry primary completion June 2029, end September 2030. People already treated with an APRIL blocker cannot enter. JUNIPER (NCT07541287), an open-label Phase 2 in about 30 patients, runs beside it.",
+   "designations": "None found in the filings and releases read. The disease is under the US orphan limit of 200,000 people on the FDA's 169,000, so orphan status is possible.",
+   "rights": "Exclusive worldwide licence from Paragon Therapeutics (October 2024). Owed: up to $22.0M of development and regulatory milestones, of which $7.0M is paid; further sublicensing fees of up to about $20.1M, mainly on commercial milestones; and a royalty in the low to middle single digits, cut by 30% where no patent covers the drug, for the later of 12 years from first sale or the last patent. The exact rate is not disclosed. WuXi Biologics is owed under 1% of sales if others make the commercial supply; that can be bought out.",
+   "econType": "owned",
+   "netMarginPct": 54,
+   "econNote": "My estimate; the company gives no price, cost of goods or sales budget. US: 65%, the middle of the tracker's range for an owned specialty drug, less 4 points for Paragon's royalty, and about 1 point for the sublicensing fees and WuXi together = 60%. Elsewhere (15% of sales): about 20%, at lower prices and after the same payments. Blended: 54%, the figure the Biogen record uses for felzartamab in this disease. At 48%: $5.92 and $2.45 a share before and after costs; at 60%: $6.66 and $3.01.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, worldwide, about 2037, on the market in the tracker's Vera record; the second check cut the share from 12% to 8%. US: 24,900 patients on an injected B-cell drug of any maker at the peak (from about 160,000 diagnosed, 90,000 of them at high risk). JADE101 gets 8%, 1,990 patients. Paid for 85% of the year at $250,000 net: $423M. Europe 136,000 patients x 1.0% x 85% x $45,000 = $52M; Japan 130,000 x 0.35% x 85% x $60,000 = $23M. Total $499M, entered as $500M. Why 8%: the Vera record leaves a fifth of the class to later drugs, and the Biogen record gives felzartamab 8 points of it. The first draft gave JADE101 the other 12. With Voyxact and povetacicept at 29.6% each (the Vertex record) and Trutakna at 21%, that filled the class (100.2%) and left no patient for zigakibart (Novartis; its Phase 3 reaches primary completion in August 2027, about two years before this one), mezagitamab, telitacicept, CLYM116 or BHV-1400, to which the Biohaven record gives 2,700 patients. JADE101 would be about the seventh injected drug of this kind to arrive and has no result in a patient, so it is set level with felzartamab, the one other late entrant the tracker sizes this way. The five then make 96.2%, which still leaves under 4 points for all the rest: the class as sized is nearly full. For a larger share: the longer gap between doses, if 12 weeks holds in patients. Against: the interval is untested in patients and the Phase 3 also tests 8 weeks; CLYM116 aims at the same interval; Voyxact and Trutakna will have years of kidney data; and patients who do well on them have little cause to switch, which the Phase 3 will not test. Felzartamab's $600M on the same share is higher because that record counts a full year of payment and $100M abroad. At the first draft's 12% ($750M): $7.96 and $4.04. Price: list prices are $390,000 (Voyxact) and $425,000 (Trutakna); ICER put Voyxact's net at $292,500 and a fair price at $61,000 to $81,000. The Vera record uses $275,000; $250,000 is what the Biogen record uses for a later entrant. Published estimates are far higher: UBS $3 billion to $4 billion at peak; Jefferies $915M after a 30% chance of success, which is about $3 billion before it; H.C. Wainwright $926M, also after risk (all secondary). At $3,000M the value is $23.05 and $16.70. That needs about 11,950 US patients, 48% of the class as sized here. The company calls the US market about $20 billion, which treats every eligible patient. Halved ($250M, 4% of the class): $4.61 and $1.55. Doubled ($1,000M, 16%): $9.64 and $5.44. Net price 20% lower: $5.62 and $2.24.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.2,
+   "yearsToPeak": 6,
+   "loeYear": 2043.2,
+   "loeBasis": "Launch at 2031.2, my estimate. The registry gives June 2029 for the last week-52 visit. Results about three months later, a first licence application by about early 2030, and a standard review of twelve months from filing give approval early in 2031. The company gives no result or filing date and has not said that an interim look could support an earlier filing. The approved drugs of the class were filed on early readings (Trutakna at week 36, Voyxact on its first 320 patients). EVERGREEN's main measure is at week 52, and neither its registry record nor the release of 23 Dec 2026, both read again at the second check, names an interim analysis, so the model waits for the full result. A search extract had one broker expecting late 2029; nothing in the company's documents supports that. A year later, with spending and the raise to match: $6.05 and $2.54. Exclusivity: a new US biologic has 12 years from approval, to 2043.2. Patents, if granted, are expected to run to 2045; the company says it licenses applications and owns no issued patent. To 2045: $6.52 and $2.90. Medicare price talks can reach a biologic only about 11 years after approval, with a price some two years later, so they fall after this date (my reading of the law).",
+   "remainingDevCostUSDm": 260,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 52,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3: 60%, cut to 52%. Three steps. (1) JUNIPER shows the effect in patients: 85%. Up, because blocking APRIL works in this disease in every late trial reported, and the fall in IgA in volunteers (about 70% at 12 weeks) is of the size that rivals turned into 40% to 55% less urine protein. Not higher, because no patient has shown a result: repeat doses, the 350 mg upkeep dose (its 12-week effect is a simulation) and antibodies against the drug are untested. (2) EVERGREEN then meets its goal: 78%. It is placebo-controlled, 420 people, on a measure where the class has not failed; the risk is that the trial began before any patient data, so the doses were chosen from volunteers. (3) Regulators approve on it: 79%. One trial, one year, urine protein first. No FDA agreement has been published, and in June 2026 the company said the start was pending FDA requirements. If Voyxact and Trutakna win full approval in April and May 2027 on two-year kidney function, the FDA may want the same from a later drug, or may no longer treat urine protein alone as enough. 85% x 78% x 79% = 52%. Beside the tracker's other records: felzartamab 45% in this disease, with patient data but a weaker effect (urine protein down 29.5%), a less proven target and kidney function as the goal; mezagitamab 55% (Ligand's royalty line for two uses; the kidney use rests on 17 patients); povetacicept 90%, filed; Trutakna approved. Two drugs at a similar point in the evidence stand lower, mainly because their registrational trials have not begun: BHV-1400 at 20% (Biohaven; its target fell about 70% in patients) and Oruka's second antibody in psoriasis at 24% (same licensor, proven target, volunteers only, Phase 2). JADE101's Phase 3 is already running, which was the company's choice and is not evidence; that is why the first step carries a cut. Jefferies used 30% before the Phase 1 data (secondary). At 40%: $5.51 and $2.16. At the plain 60%: $6.80 and $3.12. After good JUNIPER data (61%): $6.88 and $3.18. Certain: $9.38 and $5.22. If JUNIPER fails, the line is worth nothing and the Phase 3 would probably stop: about $356M of cash, $3.84 a share, would be left in mid-2027 on this record's spending, before closing costs (the engine's own figure for failure, $2.94 and $0.57, still pays for the whole trial). A weak result, such as an effect that does not last 12 weeks, would cut the odds and the share together: at 35% and half the sales the value is $4.06 and $1.20.",
+   "keyTrial": "EVERGREEN: about 420 adults, 2:1 against placebo, 52 weeks. Main measure urine protein at week 52. Primary completion June 2029.",
+   "efficacy": "Healthy volunteers only (32 people, 24 on the drug, single doses of 175 to 1,400 mg; data to 14 Apr 2026). At 700 mg, six people on the drug, IgA fell about 70% and stayed down at 12 weeks; free APRIL was fully suppressed by the company's account. The effect of 350 mg every 12 weeks after a first 700 mg is a simulation. No urine protein or kidney result exists.",
+   "safety": "No serious side effects and nobody stopped treatment. Headache 25%, respiratory infection 21.9%, and injection-site redness, throat pain and fever 9.4% each. No one's IgG fell to 3 g/L or lower. Single doses in healthy people say little about infections over years of treatment.",
+   "evidenceGaps": "Any result in patients; repeat doses; the IgA fall at doses other than 700 mg (shown only in an image); how many people made antibodies against the drug; the absolute half-life; what the FDA needs for early or full approval; how patients fare on switching from Voyxact.",
+   "nextCatalyst": "JUNIPER interim data, second quarter of 2027 (guided): the first results in patients.",
+   "competition": "Sold: Voyxact (Otsuka, APRIL, every four weeks; urine protein 51% better than placebo; kidney function +0.3 against -4.2 a year) and Trutakna (Vera, APRIL and BAFF, weekly; 42%; -0.6 against -5.6). Under review: povetacicept (Vertex, every four weeks; 49.8%), decision by 28 Feb 2027. In Phase 3: zigakibart (Novartis, APRIL, every two weeks, primary completion August 2027), felzartamab (Biogen), mezagitamab (Takeda), sefaxersen (Roche), telitacicept (RemeGen). CLYM116 (Climb Bio, APRIL, every 8 or 12 weeks): IgA down about 60% in volunteers, Phase 2 data in the first half of 2027, Phase 3 planned for 2027. Tablets: Filspari, Vanrafia, Fabhalta. The trials had different patients, so the figures do not rank the drugs.",
+   "categoryName": "IgA nephropathy",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Voyxact, Trutakna, povetacicept, zigakibart, CLYM116",
+   "risks": [
+    "The effect fades before 12 weeks in patients",
+    "The FDA asks for two-year kidney function data",
+    "The leaders keep their patients",
+    "CLYM116 matches the interval",
+    "Net prices fall as the class fills up"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07902817 (EVERGREEN, JADE101 Phase 3)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07902817"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07541287 (JUNIPER, JADE101 Phase 2)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07541287"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07059312 (JADE101 Phase 1)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07059312"
+    },
+    {
+     "name": "Jade release: first patient dosed in EVERGREEN (repost on StockTitan)",
+     "date": "2026.12.23",
+     "url": "https://www.stocktitan.net/news/JBIO/jade-biosciences-announces-first-patient-dosed-in-evergreen-phase-3-85ghib6idx0h.html"
+    },
+    {
+     "name": "Jade 8-K: Phase 1 results of JADE101",
+     "date": "2026.06.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526249763/d124589d8k.htm"
+    },
+    {
+     "name": "Jade Q3 2026 results release (repost on BioSpace)",
+     "date": "2026.11.13",
+     "url": "https://biospace.com/press-releases/jade-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "Jade Form 10-Q, 30 Sep 2026: Paragon and WuXi agreements",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/R21.htm"
+    },
+    {
+     "name": "Jade Form 10-K for 2025 (patents, market, manufacturing)",
+     "date": "2026.03.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526096550/ck0001798749-20251231.htm"
+    },
+    {
+     "name": "Otsuka: Voyxact full-approval filing accepted, decision date 6 Apr 2027",
+     "date": "2026.12.04",
+     "url": "https://www.otsuka-us.com/news/voyxact-sbla-filing-acceptance-update"
+    },
+    {
+     "name": "DailyMed: Voyxact label",
+     "date": "2026.03.17",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8a93b32-0676-4704-86dc-cb65f425c6e5"
+    },
+    {
+     "name": "Otsuka: two-year kidney function results for Voyxact",
+     "date": "2026.08.03",
+     "url": "https://otsuka-us.com/news/otsuka-unveils-unprecedented-phase-3-visionary-two-year-egfr-results-demonstrating-voyxactr"
+    },
+    {
+     "name": "Vera release: Trutakna priority review, decision date 3 May 2027 (repost on Finviz)",
+     "date": "2026.12.23",
+     "url": "https://finviz.com/news/436202/"
+    },
+    {
+     "name": "Vertex release: povetacicept review extended to 28 Feb 2027 (repost on Finviz)",
+     "date": "2026.11.25",
+     "url": "https://finviz.com/news/427447/"
+    },
+    {
+     "name": "Climb Bio Q3 2026 release: CLYM116 (repost on BioSpace)",
+     "date": "2026.11.05",
+     "url": "https://biospace.com/press-releases/climb-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05852938 (BEYOND, zigakibart Phase 3)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05852938"
+    },
+    {
+     "name": "BioPharma Dive: list prices of Trutakna and Voyxact (press)",
+     "date": "2026.07.07",
+     "url": "https://www.biopharmadive.com/news/vera-fda-approve-trutakna-IgAN-kidney-disease-atacicept/824620/"
+    },
+    {
+     "name": "ICER: final evidence report on drugs for IgA nephropathy",
+     "date": "2026.03.31",
+     "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-therapies-for-iga-nephropathy/"
+    },
+    {
+     "name": "Insider Monkey on Finviz: H.C. Wainwright, $926M of risk-adjusted revenue by 2037 (secondary)",
+     "date": "2026.01.19",
+     "url": "https://finviz.com/news/280128/hc-wainwright-initiates-jade-biosciences-jbio-at-buy-with-25-pt-as-jade101-eyes-926m-peak-revenue"
+    },
+    {
+     "name": "Insider Monkey: UBS peak sales view of $3 billion to $4 billion (secondary; search extract)",
+     "date": "2026.06.15",
+     "url": "https://www.insidermonkey.com/blog/is-jade-biosciences-inc-jbio-stock-a-rising-biotech-opportunity-in-the-20b-iga-nephropathy-market-1792005/?amp=1"
+    },
+    {
+     "name": "Investing.com: Jefferies, $915M of risk-adjusted peak sales at 30% odds (secondary; search extract)",
+     "date": "2026.12.26",
+     "url": "https://ng.investing.com/news/analyst-ratings/jefferies-initiates-jade-biosciences-stock-with-buy-rating-on-igan-treatment-93CH-2005142"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Jade Form 10-Q, 30 Sep 2026 (balance sheet, costs, cover share count)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/ck0001798749-20260930.htm"
+  },
+  {
+   "name": "Jade Form 10-Q, 30 Sep 2026: liquidity note",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/R12.htm"
+  },
+  {
+   "name": "Jade Form 10-Q, 30 Sep 2026: cash flow",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/R8.htm"
+  },
+  {
+   "name": "Jade Form 10-Q, 30 Sep 2026: shares, pre-funded warrants and preferred",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/R18.htm"
+  },
+  {
+   "name": "Jade Form 10-Q, 30 Sep 2026: options, stock units and Parade warrants",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/R19.htm"
+  },
+  {
+   "name": "Jade Form 10-Q, 30 Sep 2026: Paragon and WuXi agreements",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/R21.htm"
+  },
+  {
+   "name": "Jade Form 10-Q, 30 Sep 2026: research cost by programme",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526459293/R26.htm"
+  },
+  {
+   "name": "Jade Form 10-K for 2025 (patents, market, manufacturing)",
+   "date": "2026.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526096550/ck0001798749-20251231.htm"
+  },
+  {
+   "name": "Jade 8-K: Phase 1 results of JADE101",
+   "date": "2026.06.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526249763/d124589d8k.htm"
+  },
+  {
+   "name": "Jade 8-K: JADE301 licence from Paragon",
+   "date": "2026.07.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526292704/d145208d8k.htm"
+  },
+  {
+   "name": "Jade prospectus for the June 2026 share sale",
+   "date": "2026.06.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798749/000119312526257722/d144482d424b5.htm"
+  },
+  {
+   "name": "Jade Q3 2026 results release (repost on BioSpace)",
+   "date": "2026.11.13",
+   "url": "https://biospace.com/press-releases/jade-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "Jade release: first patient dosed in EVERGREEN (repost on StockTitan)",
+   "date": "2026.12.23",
+   "url": "https://www.stocktitan.net/news/JBIO/jade-biosciences-announces-first-patient-dosed-in-evergreen-phase-3-85ghib6idx0h.html"
+  },
+  {
+   "name": "Jade release: first participants dosed with JADE301 (repost on StockTitan)",
+   "date": "2026.12.23",
+   "url": "https://www.stocktitan.net/news/JBIO/jade-biosciences-announces-first-participants-dosed-in-phase-1-9aabpgovye54.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07902817 (EVERGREEN, JADE101 Phase 3)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07902817"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07541287 (JUNIPER, JADE101 Phase 2)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07541287"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07059312 (JADE101 Phase 1)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07059312"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07533955 (JADE201 Phase 1)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07533955"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07978139 (JADE301 Phase 1)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07978139"
+  },
+  {
+   "name": "Otsuka: Voyxact full-approval filing accepted, decision date 6 Apr 2027",
+   "date": "2026.12.04",
+   "url": "https://www.otsuka-us.com/news/voyxact-sbla-filing-acceptance-update"
+  },
+  {
+   "name": "DailyMed: Voyxact label",
+   "date": "2026.03.17",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8a93b32-0676-4704-86dc-cb65f425c6e5"
+  },
+  {
+   "name": "Otsuka: two-year kidney function results for Voyxact",
+   "date": "2026.08.03",
+   "url": "https://otsuka-us.com/news/otsuka-unveils-unprecedented-phase-3-visionary-two-year-egfr-results-demonstrating-voyxactr"
+  },
+  {
+   "name": "Vera release: Trutakna priority review, decision date 3 May 2027 (repost on Finviz)",
+   "date": "2026.12.23",
+   "url": "https://finviz.com/news/436202/"
+  },
+  {
+   "name": "Vertex release: povetacicept review extended to 28 Feb 2027 (repost on Finviz)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/news/427447/"
+  },
+  {
+   "name": "Climb Bio Q3 2026 release: CLYM116 (repost on BioSpace)",
+   "date": "2026.11.05",
+   "url": "https://biospace.com/press-releases/climb-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05852938 (BEYOND, zigakibart Phase 3)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05852938"
+  },
+  {
+   "name": "BioPharma Dive: list prices of Trutakna and Voyxact (press)",
+   "date": "2026.07.07",
+   "url": "https://www.biopharmadive.com/news/vera-fda-approve-trutakna-IgAN-kidney-disease-atacicept/824620/"
+  },
+  {
+   "name": "ICER: final evidence report on drugs for IgA nephropathy",
+   "date": "2026.03.31",
+   "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-therapies-for-iga-nephropathy/"
+  },
+  {
+   "name": "Insider Monkey on Finviz: H.C. Wainwright, $926M of risk-adjusted revenue by 2037 (secondary)",
+   "date": "2026.01.19",
+   "url": "https://finviz.com/news/280128/hc-wainwright-initiates-jade-biosciences-jbio-at-buy-with-25-pt-as-jade101-eyes-926m-peak-revenue"
+  },
+  {
+   "name": "Insider Monkey: UBS peak sales view of $3 billion to $4 billion (secondary; search extract)",
+   "date": "2026.06.15",
+   "url": "https://www.insidermonkey.com/blog/is-jade-biosciences-inc-jbio-stock-a-rising-biotech-opportunity-in-the-20b-iga-nephropathy-market-1792005/?amp=1"
+  },
+  {
+   "name": "Investing.com: Jefferies, $915M of risk-adjusted peak sales at 30% odds (secondary; search extract)",
+   "date": "2026.12.26",
+   "url": "https://ng.investing.com/news/analyst-ratings/jefferies-initiates-jade-biosciences-stock-with-buy-rating-on-igan-treatment-93CH-2005142"
+  },
+  {
+   "name": "Benzinga: analyst targets for JBIO (secondary; search extract)",
+   "date": "2026.12.26",
+   "url": "https://kr.benzinga.com/quote/JBIO/report"
+  },
+  {
+   "name": "Yahoo Finance daily closes for JBIO (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/JBIO?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC EDGAR filing list for Jade, CIK 0001798749",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001798749&type=&dateb=&owner=exclude&count=40"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances; drugs, trials and markets) and a separate source check that opened the main figures again; its corrections are taken in. A second check followed the same day (last paragraph). Filings were read through a page tool that returns extracts, so check wording before quoting it. The Q3 10-Q's management discussion, risk factors and Part II could not be read. Several company releases were read as reposts.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $16.78): JADE101 $106.6M (present value of profits $597.0M, of development $203.8M), plus cash $475.7M = equity $582.3M; $6.29 per diluted share (-63%). After costs $2.73 (-84%; spending with a present value of $589.9M and a $460M raise). Stress test $4.61 (-73%); stress test after costs $1.79 (-89%). Modelled sales before odds: $60M in 2032, $164M in 2033, $402M in 2035.\n\nWhat the market pays for. $1,554M on diluted shares ($1,445M on basic) less $475.7M of cash = $1,078M for the drugs, 10.1 times the model's $106.6M, and the model leaves out spending worth $589.9M on top. At these odds the model value equals the price when JADE101 sells about $2,070M a year at its peak: about 8,230 US patients, 33% of the class as sized here. After costs it takes about $3,020M. With approval certain it takes about $1,070M. So the price needs a drug that becomes one of the leaders, which is what the brokers' figures of about $3 billion assume, or real value in JADE201 and JADE301, for which no human data exist.\n\nSensitivities (value per share before and after costs). Odds 40% $5.51 and $2.16; plain base rate 60% $6.80 and $3.12; two thirds of the odds $5.17 and $1.92; approval certain $9.38 and $5.22; failure $2.94 and $0.57 (spending unchanged, though it would be cut). Peak sales halved to $250M (4% of the class) $4.61 and $1.55; doubled to $1,000M (16%) $9.64 and $5.44; $3,000M $23.05 and $16.70; doubled with approval certain $15.83 and $10.98. Launch a year later (exclusivity, spending and raise moved with it) $6.05 and $2.54. Net price 20% lower $5.62 and $2.24. Exclusivity a year shorter $6.14 and $2.62, to 2045 $6.52 and $2.90. Development doubled $4.09 and $1.21. Discount rate 10.5% (also the commercial-stage rate) $6.81 and $2.98, 13.5% $5.86 and $2.54. Yearly spending 20% higher ($157M, raise $630M) $2.62 after costs, 20% lower ($105M, raise $290M) $2.88. The raise priced at half the share price: $8.39 is above the model value of $6.29, so the model already counts the shares lower than that and the figure stays $2.73; priced at the full share price $3.77; no raise -$0.08. The first draft's 12% share ($750M) $7.96 and $4.04. A weak first result in patients (odds 35%, half the sales) $4.06 and $1.20. The company's own pace of spending ($194M a year here, raise $870M) $2.51 after costs.\n\nProfile: clinical stage, because the company sells nothing. What drives the result: the cash ($5.14 of the $6.29), then the share of patients times price, then the odds, then the yearly spending.\n\nDevelopment cost, my estimate because no budget is given: $260M from the start of 2027 (the second check raised it from $225M). EVERGREEN about $115M (up to 480 people for 100 weeks, about $240,000 each); supply for the trials and proving the commercial process $80M; JUNIPER and the Asian Phase 1 $15M; pharmacology, the licence application and other work $35M; Paragon's remaining milestones $15M, the most still payable. By year: about $73M in 2027, $70M in 2028, $58M in 2029, $39M in 2030 and $5M in early 2031, plus the milestones. The yardstick is the accounts: outside cost of JADE101 was $12.056M in Q3 2026 and $39.5M in nine months without a $3.0M milestone, $53M a year, before the Phase 3 had treated a patient. The draft's $225M was $52M a year to launch, no more than that. The rebuild adds the Phase 3's patients in 2027 to 2029 to a base that falls as the start-up work ends. The engine spreads the $260M evenly, $60M a year. At $225M, with the raise to match: $6.58 and $2.81.\n\nHow double counting was avoided: Paragon's royalty and sublicensing fees are in the margin only and its milestones in development only; outside trial cost of JADE101 is in development and staff in the yearly spending; the need for money is in the raise and not in the odds; rivals are in the share of patients and not in the odds, while what their approvals do to the FDA's bar is in the odds; the Parade warrant is in the share count and its non-cash charge is out of the yearly spending.\n\nDifferences from the tracker. Patients, class size and share left for later drugs are the Vera record's. The fact file has other counts (169,000 US patients by the FDA, 205,000 in Europe, 103,000 in Japan); the Vera figures are used so that the records add up. The Vera record nets $275,000 a year for a drug on the market; this one $250,000 for a later entrant, as in the Biogen record. The shares of the US class add up as follows: Voyxact 29.6% (implied by the Vertex record), povetacicept 29.6%, Trutakna 21%, felzartamab 8% and JADE101 8% make 96.2%; on the draft's 12% they made 100.2%. Outside that sum, Biohaven's record gives BHV-1400 2,700 patients (10.8% of the class) and $700M from a different patient count, and Ligand's values a royalty on $700M of mezagitamab sales in two uses; zigakibart, telitacicept and CLYM116 are in no record. So the later drugs' peaks cannot all be reached together: each is what that drug sells if it is approved, and the odds on each do part of the sharing. The Vera record already lists JADE101 as in Phase 3. The first-pass row gives $12.36 a share; that is on its 71.8M diluted shares, not the 69.2M basic. On the right count it is $9.59. The row has $1,500M of peak sales at a 65% margin and 25% odds, launch 2030, exclusivity 2042 and $400M of development, plus a second drug at $700M and 10%. This record has a third of the sales (a late entrant in a full class), a lower margin (royalties, sales abroad), higher odds (Phase 3, proven target), a later launch and no second drug. The row omits the preferred shares, calls the drugs wholly owned and misnames them.\n\nShares in 2026: $15.43 at the end of 2025; a low close of $13.12 on 5 Jan; up to $26.85 on 27 Apr (no single company event found); down 12% to $18.59 on 1 Jun, the day of the Phase 1 results; 11.5M shares sold at $15.00 that week, and $14.98 on 8 Jun; up 31% over two days to $21.97 on 23 Jun (no cause found); $24.71 on 14 Aug; down 12% to $14.71 on 23 Sep (no cause found); $13.41 on 6 Oct; $19.47 on 3 Dec; $16.89 on 23 Dec, the day of the Phase 3 news; $16.78 on 24 Dec. The link between news and moves is my reading of the dates.\n\nCould not be confirmed from a primary source: broker estimates and targets, rivals' list prices and some of their urine protein figures, the cause of the 2.1M new common shares, what is left on the at-the-market programme, whether the $2.5M on JADE301 has been paid. Not found: an EVERGREEN result date, any FDA agreement on the design, a milestone for the first Phase 3 dose, the exact Paragon royalty. Left out on the source check's advice: an absolute half-life seen only on a data site, and a claim about all dose levels that the filing's text does not carry. People are referred to by role.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code and the tracker's Vera, Vertex, Biogen, Biohaven, Ligand and Oruka records; opened again for it: the 10-Q's equity note, the SEC's filing list, the EVERGREEN registry record and the company's release of 23 Dec 2026; a news search for December 2026 found nothing later than the two releases of 23 Dec). Three inputs changed. One: JADE101's share of the US class, 12% to 8%, with the shares abroad cut in step, so peak sales went from $750M to $500M. The draft's share was all that the tracker's class had left: with Voyxact, povetacicept, Trutakna and felzartamab it made 100.2%, and nothing remained for zigakibart, whose Phase 3 completes about two years earlier, or for mezagitamab, telitacicept, CLYM116 and BHV-1400. A seventh entrant with no result in a patient is now level with felzartamab. Two: development left on JADE101, $225M to $260M. Spread to launch, the draft's figure was no more than JADE101 cost in 2026, before the Phase 3 had treated a patient. Three: the raise, $410M to $460M, on the same cash schedule with the higher development cost and $12M of JADE101 cost in the fourth quarter of 2026, which neither the cash nor the line held. Values per share, draft to now: model $8.26 to $6.29; after costs $4.11 to $2.73; stress test $5.75 to $4.61; stress test after costs $2.48 to $1.79. The read, Not cheap on closer look, and both grades stay. The stress test now puts JADE101 below nothing (-$48.6M): at two thirds of the odds and three quarters of the sales it does not repay the cost left. Kept, each rebuilt from the facts. Shares: the three classes in the equity note add to 86,131,153, and options, stock units and the Parade warrant add 6.48M by the treasury-stock method (the options at their average price, because no table by price was read). Cash of $475.7M and no debt. The odds, 52%: the first patient data count for 85% and the rest, 62%, is about the plain rate for a Phase 3 drug; beside felzartamab's 45% the difference is a proven target and an easier goal. Launch at 2031.2: the trial's main measure is at week 52 and no interim analysis is named, so nothing can be filed on an early reading as the approved drugs were. Exclusivity to 2043.2, the 54% kept, and the yearly spending of $131M to 2033.2, which is today's rate, as the tracker's rule asks, rebuilt line by line from the Q3 accounts. The company's guided cash life implies about $227M a year all told against about $163M here; the difference is growth that today's rate does not hold (Phase 2 trials of JADE201 and JADE301, more staff), and at that pace the value after costs is $2.51. Not confirmed from a primary source: why the common count rose by 2,109,121 between 30 Sep and 6 Nov 2026; any share sales at the market since 30 Sep, and the $124.7M said to be left on that programme, which the equity note does not state; whether the $2.5M on JADE301 is owed or paid; any FDA agreement on EVERGREEN's design, or on the kind of approval that urine protein at week 52 can support; any budget for the trial; broker estimates and targets; rivals' net prices. The 10-Q's management discussion could not be read at the second check either: the page tool returns only the cover and the statements.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are 2.7 times it. They closed at $16.78, against $15.00 in the June 2026 share sale and a high close of $26.85 in April. The market pays about $1,078M for the drugs; the model finds $106.6M. What supports the price is a proven target, a dose that may be needed only every three months, and brokers who see about $3 billion of sales.",
+  "marketFears": [
+   "The effect does not last 12 weeks in patients",
+   "The leaders have the market before JADE101 arrives",
+   "CLYM116 offers the same interval",
+   "More shares are sold before the Phase 3 result",
+   "The FDA wants two-year kidney data"
+  ],
+  "closesGap": [
+   {
+    "event": "JUNIPER interim data, the first in patients (guided)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "JADE201 and JADE301 Phase 1 data (guided)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "EVERGREEN results (my estimate)",
+    "date": "2029-12-31"
+   }
+  ],
+  "trapRisks": [
+   "With approval certain the model still gives only $9.38 a share, and $5.22 after costs.",
+   "If the first patient data fail in mid-2027, about $3.84 a share of cash is left on this record's spending, before closing costs.",
+   "Good JUNIPER data lift the model only to $6.88.",
+   "Cash is guided to run out before the Phase 3 result.",
+   "Every drug comes from one licensor that shares an owner with the company."
+  ],
+  "financing": "Cash $475.7M, no debt, guided \"into the fourth quarter of 2028\", before EVERGREEN's June 2029 registry date. On this record's schedule the company is short by about $459M to 2033.2, entered as $460M. The model counts the new shares at its own value, $6.29, which makes 73.2M; at the share price the same raise would take 27.4M. At the pace of spending that the company's own cash guidance implies, the raise would be about $870M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $6.29 a share against $16.78 (-63%), of which $5.14 is cash. After $131M a year of other spending and a $460M raise it is $2.73 (-84%); the stress test gives $4.61 (-73%), and $1.79 (-89%) with the costs as well. The target is proven, but the drug has not been shown to work in a patient and would be a late arrival. The price needs about $2,070M of yearly sales, 33% of the class as the tracker sizes it."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "JADE101, APRIL antibody, IgA nephropathy",
+  "reason": "No approved drug and no result in patients. If approved, JADE101 would have a proven target, long gaps between doses and protection to about 2043, but in a crowded class where others have years of kidney data. The other two antibodies have no human results.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Voyxact, Trutakna and povetacicept",
+   "CLYM116 with the same dosing interval",
+   "Patents are applications, not grants",
+   "US limits on work with WuXi Biologics, which makes the trial supply"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 131,
+  "annualBasis": "From the 2026 accounts. General and administrative cost $8.817M in Q3, $35.3M a year. Research staff $10.012M, $40.0M. Other research $2.601M, $10.4M. JADE201 and JADE301, which have no line: $12.497M and $18.665M of outside cost in nine months, less the $2.5M milestone on JADE201's first dose, at a yearly rate $38.2M. I use nine months for these two because their cost swings with manufacturing runs; at the Q3 rate they would be $24.6M and the value after costs $2.81. Preparing to sell: about $70M before an early 2031 launch, spent only if both JADE101 trials work (66%), spread over 6.45 years: $7.2M a year (my estimate; no budget is published). Total $131.1M, entered as $131M. Stock pay of $7.069M a quarter ($28.3M a year) is in it; without it the value after costs is $3.50. Not in it: outside cost of JADE101, which its line charges; selling after launch, which the margin covers; interest ($4.629M in Q3), which is not credited; and Phase 2 trials of JADE201 and JADE301. The company's own guidance implies faster spending: cash that lasts only \"into the fourth quarter of 2028\" is about $227M a year all told, against about $163M here (this spending in cash plus the JADE101 line). The difference is growth that today's rate does not hold: Phase 2 trials of JADE201 and JADE301 and more staff. If that pace held to 2033.2, this figure would be $194M a year and the raise $870M, and the value after costs $2.51.",
+  "untilYear": 2033.2,
+  "untilBasis": "JADE101 is modelled to launch at 2031.2; the tracker charges these costs to two years after the lead drug's launch: 2033.2, 6.3 years from the valuation date.",
+  "raiseUSDm": 460,
+  "raiseBasis": "From 30 Sep 2026 to 2033.2 is 6.45 years. Yearly spending in cash $102.7M ($131M less $28.3M of stock pay) x 6.45 = $663M, plus $260M of JADE101 development from the start of 2027, not weighted by odds, plus $12M of JADE101 outside cost in the fourth quarter of 2026 at the third-quarter rate, which neither the cash nor the line holds = $935M, against $475.7M of cash: short by $459M, entered as $460M. Checked against the accounts: cash costs ran at about $143M a year in the first nine months of 2026 ($142.0M of costs less $28.1M of stock pay and warrant cost and $6.5M of one-off payments). This schedule spends about $169M in 2027: $96M outside JADE101, as in 2026, and $73M on JADE101 against $53M a year in 2026, the difference being the patients in the Phase 3. On an even spread the cash lasts to about 2029.7, later than the company's \"into the fourth quarter of 2028\". Lasting only to then would mean about $227M a year: the company plans work on the other two drugs, and hiring, that today's rate does not hold. Not credited: interest, sales in the first two years, a partner's money. The new shares are counted at $6.29, the model value, because the price is above it: 73.2M of them.",
+  "_checkNote": "Changed at the second check of 26 Dec 2026: the yearly figure stays at $131M and the end year at 2033.2; the raise moved from $410M to $460M. The yearly figure was rebuilt from the Q3 2026 accounts, which an independent checker confirmed at the source: general and administrative cost $8.817M a quarter, research staff $10.012M and other research $2.601M, the outside cost of JADE201 and JADE301 at the nine-month rate less one milestone, and $7.2M a year of launch preparation. Stock pay of $28.3M a year is in it and out of the raise. The outside cost of JADE101 is left to the drug's line, so it is charged once. The raise follows the cash schedule from the balance sheet of 30 Sep 2026: $102.7M x 6.45 = $663M, plus $260M of JADE101 development from 2027 (raised from $225M, which spread to launch was no more than the 2026 rate before the Phase 3 had a patient) and $12M for the fourth quarter of 2026, less $475.7M = $459M. The engine charges the yearly spending from 25 Nov 2026, so the weeks between the balance sheet and that date are counted in the raise but taken off neither the cash nor the value, as in the tracker's other records. Not in it: the faster spending that the company's own cash guidance implies (about $227M a year all told against about $163M here), because the rule charges today's rate; at that pace the raise would be $870M and the value after costs $2.51."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "jade101-igan",
+  "drug": "JADE101",
+  "indication": "IgA nephropathy",
+  "evidence": "One blinded, placebo-controlled Phase 1 in 32 healthy volunteers: a single 700 mg dose cut IgA by about 70% for 12 weeks, with no serious side effects. A blood marker in healthy people; no patient has shown a result.",
+  "vsStandard": "Voyxact and Trutakna cut urine protein by 51% and 42% against placebo and slowed kidney decline over two years. JADE101 has no comparable figure. Its case is fewer injections.",
+  "mechanism": "Proven: blocking APRIL works in IgA nephropathy, with two drugs approved.",
+  "path": "JUNIPER data in patients in the second quarter of 2027; EVERGREEN, about 420 patients against placebo, primary completion June 2029; launch modelled early in 2031.",
+  "risk": "The effect may not last 8 or 12 weeks in patients, and rivals with long kidney data may hold the market by 2031.",
+  "provesIt": {
+   "event": "EVERGREEN results (my estimate)",
+   "date": "2029-12-31"
+  }
+ }
+}

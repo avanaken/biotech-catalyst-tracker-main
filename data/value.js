@@ -7331,7 +7331,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/kmda/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 89,
     "picked": false,
@@ -7506,7 +7506,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ocs/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 91,
     "picked": false,
@@ -14274,7 +14274,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/irla/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15119,7 +15119,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/zk2634571.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -15408,7 +15408,7 @@ window.BT.value = {
      "url": "https://app.artemisanalytics.com"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18063,7 +18063,7 @@ window.BT.value = {
      "url": "https://clinicaltrials.gov/study/NCT07218783"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -20527,7 +20527,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/cty/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20811,7 +20811,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/cbio/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -21286,7 +21286,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/nbtx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

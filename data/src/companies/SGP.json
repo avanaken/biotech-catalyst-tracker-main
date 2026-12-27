@@ -1,0 +1,441 @@
+{
+  "ticker": "SGP",
+  "name": "SpyGlass Pharma, Inc.",
+  "exchange": "NasdaqGS",
+  "hq": "Irvine, California",
+  "website": "https://www.spyglasspharma.com",
+  "status": "independent",
+  "statusNote": "Independent; listed on Nasdaq since 6 Feb 2026. The SEC index, searched on 26 Dec 2026, shows only 8-Ks of 1 Oct, 19 Oct and 12 Nov, the 10-Q and ownership filings after 30 Sep: no share sale, takeover filing or strategic review. The largest holder group reported 21.0% on 16 Dec 2026 (copy of a Schedule 13D/A). Glaukos is suing the company over trade secrets, with trial set for 26 Jan 2027.",
+  "profile": "clinical_stage",
+  "oneLiner": "SpyGlass fixes slow-release pads of bimatoprost, a long-approved glaucoma drug, to the lens placed in cataract surgery, so that one operation could replace about three years of eye drops. Two Phase 3 trials are enrolling.",
+  "whyOnList": "Added on request on 26 Dec 2026. At $26.27 the market value is $879.0M. Less $202.8M of cash, the market pays about $676M for one product in Phase 3. The model gives it $299.6M after its odds and costs, so the shares come to $13.70 (-48%), and $9.12 (-65%) after the overhead the drug line leaves out. Even with approval certain the value would be $20.31, below the price.",
+  "therapeuticAreas": [
+    "Ophthalmology",
+    "Glaucoma",
+    "Cataract surgery"
+  ],
+  "market": {
+    "price": 26.27,
+    "priceDate": "2026-12-24",
+    "marketCapUSDm": 879,
+    "sharesBasicM": 33.461,
+    "sharesDilutedM": 36.68,
+    "sharesNote": "Basic: 33,461,450 shares at 2 Nov 2026 (10-Q cover). Diluted 36.68M by the treasury-stock method at $26.27: 4,813,879 options at an average $8.70 (30 Sep 2026) x (1 - 8.70 / 26.27) = 3.22M net. All options are counted, vested or not. No warrants, pre-funded warrants or stock units were seen in the parts of the filings read. A reverse split of 1 for 5.7329 took effect on 28 Jan 2026, before the listing.",
+    "cashUSDm": 202.8,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash and equivalents $208.687M and short-term investments $7.072M at 30 Sep 2026 = $215.759M (10-Q), less the $13.0M paid on 1 Oct 2026 for Advanced Vision Science = $202.8M. That price is open to adjustment after closing, and any cash held by the lens maker is not known. No share sale has been found since. Ordinary spending since 30 Sep is not deducted, as in the other records; operations used about $16.0M in Q3 2026 and $44.4M in nine months. The February 2026 IPO sold 10,781,250 shares at $16.00, about $156.1M net.",
+    "debtUSDm": 0,
+    "debtNote": "No loans, notes or royalty financing. Left out: leases ($1.6M non-current) and any damages in the Glaukos case. The company books nothing for the case and calls a loss more than remote but less than probable. Milestones owed to the University of Colorado, up to $1.05M for each of the first two products, are in the development cost.",
+    "quarterlyOpexUSDm": 26.2,
+    "runwayGuidance": "12 Nov 2026: cash funds operating costs and capital spending through 2028, the same horizon as in March, May and August. The company names the cost of the lawsuit, and damages if it loses, among the things that could change that.",
+    "ltmRevenueUSDm": 0,
+    "consensusPriceTargetUSD": 50.14,
+    "analystRatingSummary": "Average target $50.14 from seven analysts, median $45, range $42 to $64 (stockanalysis.com, read 26 Dec 2026). The latest change shown was on 14 Dec 2026, when one broker raised its target from $43 to $50. One broker was reported in March 2026 to forecast peak sales above $2 billion (secondary report)."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is counted. No partner owes SpyGlass a payment. Not valued: Advanced Vision Science as a business. It makes Eternity lenses for Santen in Japan, licenses its lens material to Bausch + Lomb for enVista and supplies other lens companies, but its sales and profit were not found; its value to SpyGlass here is the supply and cost of the lens. BIM-DRS, the replaceable drug ring, and laboratory work in macular degeneration, uveitis and care after surgery are not valued either; their cost is in the yearly spending. Tax losses ($76.5M federal, without expiry, and $5.0M state at the end of 2025) are not valued, because the tracker does not value tax losses. The company pays no income tax now; the model taxes future profit at 21%.",
+  "thesis": {
+    "bull": [
+      "The drug is proven: bimatoprost has lowered eye pressure in patients for two decades, and one planned operation would deliver it for about three years without a second procedure.",
+      "In the Phase 1/2, eye pressure fell 34% at 12 months, about the same as a standard lens plus twice-daily timolol (35%), and 48 of 49 patients were off added drops.",
+      "About one million US cataract operations a year are in patients with glaucoma or raised eye pressure, and iDose TR, an implant listed at $13,950, reached about $76M of sales in a quarter."
+    ],
+    "bear": [
+      "The product matched timolol and did not beat it, and the higher dose did no better than the lower one.",
+      "Five Medicare contractors will pay for implants like iDose TR only after two drops and laser have failed; if a drug-carrying lens is treated the same way, most cataract patients would not qualify.",
+      "Glaukos seeks damages, a permanent injunction and possibly royalties at a trial set for 26 Jan 2027, at least a year before the Phase 3 results."
+    ],
+    "keyDebate": "How many of the million or so eyes a year will get this lens, and what will Medicare pay for it? The model assumes 65,000 eyes a year at about $9,000 each. The price needs about 142,000 eyes at that price and 62% odds, or about 88,000 if approval were certain. iDose TR, the closest implant, reaches about 20,000 eyes in 2026."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-24",
+      "windowEnd": "2027-01-24",
+      "dateLabel": "24 Jan 2027",
+      "certainty": "fixed",
+      "event": "Medicare limits on non-biodegradable drug-eluting eye implants take effect at five contractors",
+      "assetId": "bim-iol-glaucoma-cataract",
+      "type": "Reimbursement",
+      "importance": "medium",
+      "winLooksLike": "The limits are withdrawn or eased, or a contractor says that a drug-carrying lens placed at cataract surgery is outside them. The policy does not name the BIM-IOL System.",
+      "sourceUrl": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdId=40359"
+    },
+    {
+      "date": "2027-01-26",
+      "windowEnd": "2027-01-26",
+      "dateLabel": "26 Jan 2027 (trial date set)",
+      "certainty": "fixed",
+      "event": "Glaukos trade-secret trial against SpyGlass, federal court, Central District of California",
+      "assetId": "bim-iol-glaucoma-cataract",
+      "type": "Legal",
+      "importance": "high",
+      "winLooksLike": "A verdict for SpyGlass, or a settlement without a royalty or a limit on the product. The outcome is unknown and no odds are given here.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000056/sgp-20260930.htm"
+    },
+    {
+      "date": "2027-03-31",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "By about 31 Mar 2027 (my estimate)",
+      "certainty": "estimated",
+      "event": "Full-year 2026 results and annual report: cash, legal costs, the first sales of the lens maker",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "medium",
+      "winLooksLike": "Cash still said to last through 2028, falling legal costs, and sales at Advanced Vision Science that cover its costs.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000056/sgp-20260930.htm"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2027 (guided, no quarter)",
+      "certainty": "guided",
+      "event": "BIM-DRS, the replaceable drug ring: first safety and eye pressure data",
+      "assetId": "",
+      "type": "Phase 1 readout",
+      "importance": "medium",
+      "winLooksLike": "Pressure falls by about a third with no serious eye event, in patients who already have a lens.",
+      "sourceUrl": "https://biospace.com/press-releases/spyglass-pharma-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2027 (guided, no quarter)",
+      "certainty": "guided",
+      "event": "Both Phase 3 trials of the BIM-IOL System finish enrolling (about 400 patients each)",
+      "assetId": "bim-iol-glaucoma-cataract",
+      "type": "Enrolment",
+      "importance": "medium",
+      "winLooksLike": "Both full by the end of 2027, which 12-month data in 2028 need.",
+      "sourceUrl": "https://biospace.com/press-releases/spyglass-pharma-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+    },
+    {
+      "date": "2028-01-01",
+      "windowEnd": "2028-12-31",
+      "dateLabel": "2028 (guided, no quarter)",
+      "certainty": "guided",
+      "event": "BIM-IOL System Phase 3 results at 12 months, against a standard lens plus timolol drops",
+      "assetId": "bim-iol-glaucoma-cataract",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 74,
+      "winLooksLike": "Both trials show pressure no worse than timolol at every time point to month 3, at least as many eyes seeing 20/40, and corneal cell loss close to the control.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000020/sgp-20251231.htm"
+    },
+    {
+      "date": "2028-07-01",
+      "windowEnd": "2028-12-31",
+      "dateLabel": "2028 (guided); late in the year or early 2029 on my reading",
+      "certainty": "guided",
+      "event": "Application to the FDA for the BIM-IOL System (505(b)(2) route)",
+      "assetId": "bim-iol-glaucoma-cataract",
+      "type": "Regulatory filing",
+      "importance": "medium",
+      "winLooksLike": "Filed on both trials and accepted, with no patent suit that delays the decision.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000056/sgp-20260930.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "bim-iol-glaucoma-cataract",
+      "drug": "BIM-IOL System (bimatoprost drug pads on an intraocular lens)",
+      "brand": "none yet",
+      "codes": "BIM-IOL System, 78 mcg; trials SGP-005 and SGP-006",
+      "indication": "Lowering eye pressure in open-angle glaucoma or ocular hypertension, in patients having cataract surgery",
+      "modality": "small molecule",
+      "target": "Prostaglandin F2-alpha pathway (prostamide)",
+      "mechanism": "Two pads that do not dissolve are fixed where the lens joins its arms. After routine cataract surgery they release bimatoprost inside the eye, designed for three years, which helps fluid drain and lowers pressure. The patient needs no separate procedure and, if it works, no daily drops.",
+      "stage": "Phase 3",
+      "stageDetail": "Two identical randomised trials, NCT07218783 and NCT07218796, about 400 patients each at 45 sites, 1:1 against a commercial single-focus lens plus timolol 0.5% twice a day. The aim is to be no worse than timolol; the margin was not found. First patients were randomised in January 2026. Enrolment is guided to finish in 2027, 12-month data are guided for 2028 and 24-month data for 2029; follow-up runs to 36 months. The number enrolled so far was not found. The registry gives primary completion in March and May 2029, later than the company; its record was last verified in October 2025, before the company's guidance of March and November 2026, and it states no margin.",
+      "designations": "None found.",
+      "rights": "Patents are co-owned with the University of Colorado, whose share is licensed worldwide. Owed: a low single-digit royalty on sales, up to $1.05M of milestones for each of the first two products, and a mid-twenties percentage of any sublicence income. The lens maker had held, through an affiliate, a first right to negotiate distribution in Asia, Europe, the Middle East and Africa; it ends when the supply agreement ends, and whether it survived the October 2026 purchase was not found. No commercial partner was found.",
+      "econType": "owned",
+      "netMarginPct": 50,
+      "econNote": "My estimate, 50%: 100 less about 12 for making the lens, pads and injector, less 3 for the University of Colorado royalty (a low single-digit rate; the exact rate was not found), less 35 for the sales force, support for surgeons and billing, and overhead at the peak. It is the figure the tracker uses for Ocular Therapeutix's eye implant, sold to eye surgeons in the same way. One product at this size carries a whole sales force. Owning the lens maker since October 2026 should hold down the cost of the lens, but no cost of goods, price or sales force plan has been published. At 40%: $11.54 before costs and $7.17 after. At 60%: $15.86 before costs and $11.12 after.",
+      "peakSalesUSDm": 590,
+      "peakSalesBasis": "My estimate, from eyes. US cataract operations in patients with glaucoma or raised pressure: about one million in 2025 (company figure: 20% of five million), growing to 1.35 million by 2036, a little slower than the company's 3 to 4% a year. Of these, 90% get a single-focus lens, the only kind offered (company estimate); 85% have the open-angle form or raised pressure (my estimate); 55% would be covered (my estimate: 75% if the new Medicare limits do not reach this product, 35% if they do, at even odds); and surgeons use it in 11.5% of those. That is 65,000 eyes a year, 4.8% of all such operations in 2036 (6.5% of today's one million) and about three times the eyes iDose TR reaches in 2026. About a third of cataract surgeons now do small glaucoma operations routinely, and the top 5% do over a quarter of all cataract surgery, so use would start with them. Net price about $9,000 an eye: $11,500 if Medicare still pays for the drug separately (65%), $4,400 if payment is folded into the price of the operation once early separate payment ends (35%). iDose TR lists at $13,950, and Medicare's limit of about $14,760 implies an average selling price near $13,925; Durysta lists near $2,000 (data sites). 65,000 x $9,000 = about $590M. Checks: iDose TR sold about $136M in 2025, about $74M in the second quarter of 2026 (Glaukos's own quarterly summary) and about $76M in the third (a call summary), and is expected to sell a little over $280M in 2026. That is about 20,000 eyes at its average price; Glaukos publishes no unit count, and no sales figure for Durysta was found. The company's $13 billion market is every such operation at the iDose TR list price. A broker's forecast above $2 billion is the highest found (secondary report); at $2,000M the value is $39.50 before costs and $32.31 after. Nothing is counted outside the US, where about 5.4 million such patients have cataract surgery each year, because no filing plan or partner was found.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2030,
+      "yearsToPeak": 6,
+      "loeYear": 2041,
+      "loeBasis": "The start of 2041, my estimate. The company has 15 issued US patents that expire from 2039 to 2043 (10-K); its table of what each covers could not be read (two attempts on 26 Dec 2026: the page tool returns the text without the table), so the year is not confirmed. A patent database gives July 2039 for US 11,298,262, on a drug device held in place by a lens (filed 19 Jul 2019, co-owned with the University of Colorado), and March 2043 for US 12,496,187, on a method of attaching such a device to a lens; their claims were not checked against the product. 2041 is between the two. The drug itself is old and its crystal form cannot be patented. No patent extension is counted, because bimatoprost was approved long ago. What else protects it: an approval on the 505(b)(2) route that rests on new clinical studies earns three years of exclusivity, not the five of a new drug, which would run to about the end of 2032, long before the patents; after that the protection is the patents and the difficulty of copying a lens, pads and injector together. At July 2039: $12.48 before costs and $8.02 after. At March 2043: $15.12 before costs and $10.43 after. The model then cuts sales as for a pill (60% in the first year), which may be harsh for a drug-carrying lens that is hard to copy.",
+      "remainingDevCostUSDm": 115,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 74,
+      "posApprovalPct": 62,
+      "posBaseRatePct": 60,
+      "posRationale": "Base rate for Phase 3 about 60%. 62% here: 74% that both trials meet their goals, times 84% for approval after that. For: the drug has long been approved for this use; the randomised Phase 1/2 against timolol showed about the same fall in pressure; two implants with drugs of this class, Durysta and iDose TR, have been approved; and the pressure goal is read early, at weeks 2 and 6 and month 3. Against: the Phase 3 dose did not beat timolol but fell 0.3 mmHg short at 8 a.m. and 0.7 at 10 a.m. at 12 months (trade press figures, no confidence interval), so a trial with a tight margin could miss; the lower dose did better than the higher one, unexplained; both trials must succeed, on vision as well as pressure; corneal cell loss was a little above the control; and the FDA has not reviewed a lens that carries a drug, with no written feedback on the design found. The iDose TR label shows the bar: no worse than timolol for three months, not shown for the nine months after. The two points above the base rate rest on the drug's approval for this use and on the two approved implants; the margin, which was not found, counts against and not for. At the plain base rate the value is $13.35 before costs and $8.80 after. The lawsuit is not in these odds. Decisive event: the 12-month results in 2028.",
+      "keyTrial": "SGP-005 (NCT07218783) and SGP-006 (NCT07218796). Joint main goals by the 10-K: average eye pressure change at 8 and 10 a.m. at weeks 2 and 6 and month 3, and best corrected distance vision of 20/40 or better at 12 months. The registry gives the vision goal at month 6; the 10-K is the later document.",
+      "efficacy": "Phase 1/2 (NCT06120842), 104 randomised by the company count (the registry shows 201 enrolled, not explained), 12 months: pressure at 8 a.m. fell 34% with the 78 mcg Phase 3 dose (51 patients), 42% with 39 mcg (23) and 35% with a standard lens plus timolol (30); 48 of 49 and 22 of 23 patients were off added drops (company release). Trade press gives -8.85, -11.36 and -9.14 mmHg. Cataract surgery itself lowers pressure, so these falls overstate the drug: in the Glaukos Phase 4 trial surgery alone gave -7.4 mmHg at month 3. First-in-human study, 23 patients, no control, a version meant to last up to seven years: at four years pressure had fallen from 25.1 to 15.9 mmHg, 37%, in 21 patients, and 18 of 21 were off all drops, against 20 of 21 at three years.",
+      "safety": "Phase 1/2 at 12 months: any adverse event in 41.2% (78 mcg), 43.5% (39 mcg) and 36.7% (control); no serious eye events. Trade press adds no explants or second operations, and corneal cell counts that fell about 12%, 18% and 10% (my arithmetic). Cell loss matters because it limited Durysta to one implant per eye. At four years the first study had no product-related adverse events, but cells were not counted after month 12.",
+      "evidenceGaps": "The margin for being no worse than timolol, and FDA views on it; a confidence interval for the Phase 1/2; pressure control in year three for the Phase 3 version; corneal cells beyond a year; why the lower dose did better; how many patients are enrolled; the planned price; whether the Medicare limits apply.",
+      "nextCatalyst": "Phase 3 12-month results in 2028 (guided); before them the Glaukos trial on 26 Jan 2027.",
+      "competition": "Drops, mostly cheap generics, and laser come first. iDose TR (Glaukos, travoprost, approved December 2023) is the main rival: it can go in at cataract surgery or alone, cut pressure 3.6 mmHg more than surgery alone in a Phase 4 trial (search extract), and since January 2026 can be repeated. Glaukos has a second-generation implant in Phase 3 (NCT07495852, primary completion June 2028). Durysta (AbbVie, bimatoprost) is approved but limited to one per eye because of corneal cell loss. PolyActiva has a dissolving latanoprost implant in Phase 2. No other lens that releases a glaucoma drug was found in human trials.",
+      "categoryName": "Glaucoma: long-acting drug implants",
+      "categoryArea": "Ophthalmology",
+      "categoryComparators": "iDose TR (Glaukos, approved); Durysta (AbbVie, approved); second-generation travoprost implant (Glaukos, Phase 3); PA5108 (PolyActiva, Phase 2)",
+      "risks": [
+        "One of the two Phase 3 trials misses the margin against timolol, or corneal cell loss is worse than the control",
+        "Medicare applies the limits written for iDose TR, or stops paying for the drug separately after the first years",
+        "The Glaukos case ends in an injunction, a royalty or large damages",
+        "Surgeons keep the lens they know and add iDose TR"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07218783 (Phase 3, first trial)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07218783"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07218796 (Phase 3, second trial)",
+          "date": "2026.12.26",
+          "url": "https://clinicaltrials.gov/study/NCT07218796"
+        },
+        {
+          "name": "SpyGlass 12-month Phase 1/2 release (copy on BioSpace)",
+          "date": "2026.03.09",
+          "url": "https://www.biospace.com/press-releases/spyglass-pharma-announces-positive-topline-12-month-phase-1-2-trial-results-for-its-innovative-bim-iol-system"
+        },
+        {
+          "name": "Glance: detailed 12-month Phase 1/2 figures (trade press)",
+          "date": "2026.10.12",
+          "url": "https://glance.eyesoneyecare.com/stories/2026-10-12/spyglass-pharma-unveils-positive-12-month-data-on-bim-iol-system/"
+        },
+        {
+          "name": "SpyGlass four-year first-in-human data release",
+          "date": "2026.10.19",
+          "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000052/exhibit991-8kprx101926.htm"
+        },
+        {
+          "name": "Three-year first-in-human results, Ophthalmology and Therapy 2026",
+          "date": "2026",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12901787/"
+        },
+        {
+          "name": "SpyGlass 2025 Form 10-K (trials, market size, patents, payment plan, tax losses)",
+          "date": "2026.03.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000020/sgp-20251231.htm"
+        },
+        {
+          "name": "Medicare policy on drug-eluting eye implants (Noridian, LCD 40359; from 24 Jan 2027)",
+          "date": "2026.12.10",
+          "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdId=40359"
+        },
+        {
+          "name": "Google Patents: US 11,298,262 (drug device held by a lens)",
+          "date": "2026.12.26",
+          "url": "https://patents.google.com/patent/US11298262B2/en"
+        },
+        {
+          "name": "Google Patents: US 12,496,187 (attaching a device to a lens)",
+          "date": "2026.12.26",
+          "url": "https://patents.google.com/patent/US12496187B2/en"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "SpyGlass Q3 2026 Form 10-Q (balance sheet, shares at 2 Nov 2026, costs, lawsuit)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000056/sgp-20260930.htm"
+    },
+    {
+      "name": "SpyGlass Q3 2026 results release (copy on BioSpace)",
+      "date": "2026.11.11",
+      "url": "https://biospace.com/press-releases/spyglass-pharma-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+    },
+    {
+      "name": "SpyGlass 2025 Form 10-K (trials, market size, patents, payment plan, tax losses)",
+      "date": "2026.03.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000020/sgp-20251231.htm"
+    },
+    {
+      "name": "SpyGlass Q2 2026 results release (billing code +1090T)",
+      "date": "2026.08.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000044/exhibit991-8kprx080626.htm"
+    },
+    {
+      "name": "SpyGlass Form 8-K: purchase of Advanced Vision Science",
+      "date": "2026.10.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000049/sgp-20261001.htm"
+    },
+    {
+      "name": "SpyGlass release on Advanced Vision Science",
+      "date": "2026.10.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000049/exhibit991-8kprx100126.htm"
+    },
+    {
+      "name": "SpyGlass IPO prospectus (424B4)",
+      "date": "2026.02.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000162828026006068/spyglass-424b4.htm"
+    },
+    {
+      "name": "Glaukos 2025 Form 10-K (its account of the lawsuit and the injunction)",
+      "date": "2026.02.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001192448/000119312526061944/gkos-20251231.htm"
+    },
+    {
+      "name": "Glaukos Form 8-K on the final Medicare policies",
+      "date": "2026.12.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001192448/000119312526492970/gkos-20261210.htm"
+    },
+    {
+      "name": "Bloomberg Law: the suit survives the motions to dismiss",
+      "date": "2026.07.15",
+      "url": "https://news.bloomberglaw.com/ip-law/glaukos-glaucoma-tech-trade-secrets-suit-survives-dismissal-bids"
+    },
+    {
+      "name": "PacerMonitor copy of the court docket, 8:25-cv-02105 (third party; entries to 22 Dec 2026)",
+      "date": "2026.12.22",
+      "url": "https://www.pacermonitor.com/public/case/60193602/"
+    },
+    {
+      "name": "Medicare policy on drug-eluting eye implants (Noridian, LCD 40359; from 24 Jan 2027)",
+      "date": "2026.12.10",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdId=40359"
+    },
+    {
+      "name": "American Academy of Ophthalmology on the final Medicare policies",
+      "date": "2026.12.17",
+      "url": "https://www.aao.org/advocacy/news/medicare-administrative-contractors-release-final-intraocular-drug-eluting-system"
+    },
+    {
+      "name": "SpyGlass release on the add-on billing code (copy on BioSpace; the number was later changed to +1090T)",
+      "date": "2026.05.18",
+      "url": "https://www.biospace.com/press-releases/spyglass-pharma-announces-new-add-on-category-iii-cpt-code-for-its-innovative-bim-iol-system"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07641296 (BIM-DRS first-in-human)",
+      "date": "2026.12.26",
+      "url": "https://clinicaltrials.gov/study/NCT07641296"
+    },
+    {
+      "name": "iDose TR prescribing information (Glaukos)",
+      "date": "2026.01",
+      "url": "https://www.glaukos.com/prescribing-information/idosetr/"
+    },
+    {
+      "name": "MedTech Dive: iDose TR approval and $13,950 list price (search extract)",
+      "date": "2023.12",
+      "url": "https://www.medtechdive.com/news/glaukos-fda-approval-glaucoma-drug-releasing-implant/702638/"
+    },
+    {
+      "name": "HCPCS.codes: Medicare payment limits, October 2026 (data site)",
+      "date": "2026.10",
+      "url": "https://hcpcs.codes/drugs/10-2026/?page=23"
+    },
+    {
+      "name": "Quartr: Glaukos Q3 2026 call summary, iDose TR sales (secondary)",
+      "date": "2026.10.28",
+      "url": "https://quartr.com/events/glaukos-corporation-gkos-q3-2026_ofdonUNa"
+    },
+    {
+      "name": "Glaukos Form 8-K exhibit: second quarter 2026 in review (iDose TR sales of about $74M)",
+      "date": "2026.07.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001192448/000119312526323729/gkos-ex99_2.htm"
+    },
+    {
+      "name": "Healio: extension sought for Dexycu, whose separate Medicare payment was temporary",
+      "date": "2021.07.21",
+      "url": "https://cm.healio.com/news/ophthalmology/20210721/dexycu-may-receive-extension-of-passthrough-payment-status"
+    },
+    {
+      "name": "ASCRS: summary of the final 2027 Medicare payment rule for surgery centres",
+      "date": "2026.11.05",
+      "url": "https://www.ascrs.org/news/ascrs-news/2027-asc-final-rule-released"
+    },
+    {
+      "name": "Briefglance: report of a broker forecast of peak sales above $2 billion (secondary)",
+      "date": "2026.03.04",
+      "url": "https://briefglance.com/articles/spyglass-pharma-a-931m-vision-for-a-world-beyond-eye-drops"
+    },
+    {
+      "name": "Yahoo Finance daily closes, SGP",
+      "date": "2026.12.24",
+      "url": "https://finance.yahoo.com/quote/SGP/"
+    },
+    {
+      "name": "StockAnalysis: daily closes, SGP (data site; the closes quoted from 9 Nov 2026 on were checked against it)",
+      "date": "2026.12.26",
+      "url": "https://stockanalysis.com/stocks/sgp/history/"
+    },
+    {
+      "name": "StockAnalysis: analyst price targets, SGP (data site)",
+      "date": "2026.12.26",
+      "url": "https://stockanalysis.com/stocks/sgp/forecast/"
+    }
+  ],
+  "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC pages were read through a page tool that cuts long documents, so the patent table, the legal section of the 10-K and part of the 10-Q were not read. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $26.27, the 24 Dec 2026 close): BIM-IOL System $299.6M ($542.3M if approval were certain; present value of profits $638.8M, of development $96.5M), plus cash $202.8M = equity $502.4M, $13.70 per diluted share (-48%). After costs $9.12 (-65%). Stress test $8.30 (-68%). Stress test after costs $5.09 (-81%). What the market pays for. Market value $879.0M on basic shares, plus no debt, less $202.8M of cash = $676.2M ($760.8M on diluted shares). Against that the model has $299.6M for the one product in Phase 3, and a further $224.7M of spending that the drug line leaves out. The rest of the price is for wider use or a higher price than the model assumes, for BIM-DRS, and for the lens business, none of which the evidence so far can size. Sensitivities. Odds at 40%: $9.86 before costs and $5.70 after; at the plain Phase 3 rate of 60%: $13.35 before costs and $8.80 after. Approval certain: $20.31 before costs and $15.33 after. Peak sales at half ($295M): $8.30 before costs and $4.37 after; at twice ($1,180M): $24.49 before costs and $19.34 after. Net price per eye at $5,000 (peak about $330M): $8.94 before costs and $4.90 after; at $14,000 (about $910M): $19.55 before costs and $14.60 after. Launch a year later (2031, spending to 2033, raise $220M): $11.99 before costs and $7.35 after. A rough picture of a lost lawsuit: launch two years later and a royalty of 10% of sales paid away (spending to 2034, raise $270M), with no damages counted: $9.01 before costs and $4.77 after. The product at zero value and zero cost: $5.53 before costs and $2.20 after. Discount rate 10.5%, the rate for a company with sales: $15.16 before costs and $10.32 after; 13.5%: $12.45 before costs and $8.12 after. Yearly spending 20% higher: $8.20 after costs; 20% lower: $10.03. If the Phase 3 trials succeed the value is about $17.49 before costs; if they fail, about $2.90. Where the model value equals the price: peak sales of about $1,277M, which is about 142,000 eyes a year at $9,000, more than twice the model's 65,000 and about one in ten of all such operations in 2036. After costs it takes about $1,612M (179,000 eyes). With approval certain, about $792M (88,000 eyes). The raise. New shares are counted at the model value of $13.70, because the price is above it. At half the share price ($13.13) the value after costs would be $9.02; at today's price, $10.38; with no raise, $7.57. The share price. The IPO was at $16.00; the first close, on 6 Feb 2026, was $26.40. The shares fell to a low close of $17.56 on 16 June, after the Medicare limits were proposed on 21 May, rose to a high close of $38.37 on 9 November, and lost 11% on 10 November, the day before the Q3 results. They closed at $35.30 on 4 December and $26.27 on 24 December, down 26% in under three weeks. In that time the Medicare limits became final (10 December), the defendants asked the court on 15 December to call off the trial date (the shares fell 12% that day), and the court refused on 22 December (the shares fell 7% that day). No report that names the cause was found, so this is timing, not proof. The closes quoted from 9 November on were checked against a second data site on 26 Dec 2026. The lawsuit. Glaukos sued SpyGlass and one of its employees on 17 Sep 2025 (C.D. Cal., 8:25-cv-02105). It claims misappropriation of trade secrets and, since March 2026, that SpyGlass induced a breach of contract; it alleges that the employee uploaded more than 13,000 of its documents. It asks for a finding of misappropriation, seizure of computers, injunctions up to a permanent one, damages (treble, by its own filing), legal fees and other relief that could include future royalties. No dollar demand was found. On 11 Dec 2025 the court granted a preliminary injunction. By Glaukos's account it found Glaukos likely to prevail and barred the defendants from using any downloaded Glaukos materials, which must be returned; by SpyGlass's account (search extract) it refused limits on employment and ordered a forensic review. The order itself was not read. Nothing read says that it stops the product or its trials. Motions to dismiss were denied on 14 Jul 2026 (date worked out from press). SpyGlass has counterclaims; the result of a hearing on them set for 30 Nov 2026 was not found. A third-party copy of the docket shows that on 22 Dec 2026 the court denied a request to postpone the trial; that order was not opened. The company books nothing, calls a loss more than remote but less than probable, gives no range, and says that a loss could mean significant damages. The outcome is unknown. It is in neither the odds nor the value; the scenario above only shows the scale of one bad outcome. Medicare. From 24 Jan 2027 five contractors will pay for non-biodegradable drug-eluting implants in the front of the eye only after at least two drops and laser have failed, or laser is documented as unsuitable, and not again within two years, with the old implant taken out. Placement during cataract surgery is allowed if all of this is met. The policy is built on iDose TR's drug and does not name SpyGlass or a drug-carrying lens; no company statement on it was found, so whether it applies here is not known. In the Phase 1/2, 74% of patients were on no drop or one drop at screening (trade press), which shows how many the limits could exclude. Payment after the first years. The company plans to bill Medicare Part B at the average selling price plus 6%, under a temporary code and then a permanent one. New drugs used in surgery can be paid separately for about three years; after that Medicare may fold a drug that works as part of an operation into the price of the operation. That happened to Dexycu, another drug placed at cataract surgery (search summaries of trade press; CMS's own table was not opened). For iDose TR, a comment letter asked Medicare to keep paying separately after June 2027 (search summary; the letter is a PDF and was not opened). The answer was not found: the final 2027 payment rule of 4 Nov 2026 was searched for it on 26 Dec 2026, and a surgeons' society summary of that rule does not mention iDose TR. If payment stays separate ($11,500 an eye) the value is $16.62 before costs and $11.83 after; if it is folded in ($4,400) it is $8.21 before costs and $4.29 after. The $4,400 is an estimate with no published basis; at half of it the net price would be about $8,200 and the value $12.78 before costs and $8.29 after. The add-on code for the implant step, +1090T, records the work and sets no payment. Development cost still to pay, $115M, my estimate: about $75M for two trials of 400 patients followed for up to three years, about $25M for making the product at commercial scale and proving the process, and about $15M for the filing, its fee and the Colorado milestones. Research cost was $10.0M in Q3 2026, about $40M a year; I put about $33M of that on this product, which over 3.25 years gives $107M, plus the filing. SpyGlass does not split research cost by product. Launch at the start of 2030, my estimate: enrolment complete late in 2027, 12-month data late in 2028, filing around the turn of the year, and a standard ten-month review. A press report gives a company target of 2029. A filing on this route can also draw a patent suit that delays approval by up to 30 months; the year-later case shows part of that. Medicare price negotiation is not modelled: by my reading a drug can be chosen about seven years after approval with the price in force two years later, close to the end of patent life used here. Neighbouring records. The 50% margin matches the tracker's Ocular Therapeutix record. No company record or comparison in the tracker describes SpyGlass, iDose TR sales or this market. The first-pass row had $16.28 a share against a price of $34.69 on 7 Dec: peak sales of $800M (80,000 eyes at $10,000), a 52% margin, exclusivity to 2040, 60% odds, $120M of development and 37.07M shares. This record is lower mainly on eyes and price, because the Medicare limits are now final and separate payment may end; it uses 36.68M shares (the treasury method at today's price) and a slightly later end of exclusivity. The row says that the company gave no date for Phase 3 data; the 10-K gives 2028. Counted once: the royalty is in the margin, the Colorado milestones are in the development cost, the $13.0M purchase is out of the cash, legal costs are in the yearly spending, the coverage and payment risks are in peak sales, and the need for money is in the raise. None of them is in the odds. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code and ClinicalTrials.gov; the 10-K was opened again by sections, with a patent database, Glaukos's own quarterly summary, a surgeons' society summary of the 2027 Medicare payment rule and a second price data site, for points the fact files left open). No valuation input changed, so the four values are those in the model check above. A news search that day found no company release after 11 Nov 2026 and no report of a ruling or settlement in the lawsuit after the order of 22 Dec. What the check changed: the average analyst target, now $50.14 as read on 26 Dec (the draft carried the first-pass row's $49.14, unconfirmed; one broker raised its target on 14 Dec); the exclusivity text, which now says that the 505(b)(2) route gives three years and not five; the trial text, which now says that the registry record dates from October 2025; and the iDose TR sales check, now sourced to Glaukos's own summary for the second quarter. What it kept, with its own rebuild. Shares 36.68M and cash $202.8M: the arithmetic in the notes was repeated and holds, and nothing is taken off or added twice. Odds 62%: the reasons given for going above the base rate are true, and the margin is not among them. Eyes, 65,000 a year: 6.5% of today's one million such operations and 4.8% of the 1.35 million modelled for 2036. It is the mean of two cases, about 89,000 eyes if the Medicare limits do not reach a drug-carrying lens and about 42,000 if they do; the lower case allows for the two contractors of seven that have no such policy and for the quarter of Phase 1/2 patients who were on two or more drops. iDose TR, in its third year and with sales about level over the last two quarters, reaches about 20,000. The price needs about 142,000 eyes, 14% of today's operations. Net price $9,000: the 35% chance that Medicare stops paying separately is a stated weight on the price, inside peak sales only, and not a second set of odds on the line. The nearest precedent would be what Medicare pays for iDose TR once its early payment status ends in 2027, and that was not found. Launch at the start of 2030 is the early edge of what the guided dates allow: at mid-2030 (spending to mid-2032, raise $190M) the value is $12.95 before costs and $8.27 after. Exclusivity to 2041 stays an estimate between the two patents read. Spending was rebuilt from the reported quarters and kept; the note beside it gives the arithmetic. The evidence grade stays Early signal by the tracker's definition, because the Phase 1/2 gave no confidence interval and no FDA agreement on the Phase 3 design or margin was found; the long-term grade stays Unproven. Not confirmed from a primary source: the 10-K's patent table, and so which patents cover the product; the Phase 3 margin and any FDA feedback (the 10-K's section on the trials and the registry state neither); the court's order of 22 Dec 2026 and the text of the injunction, which are reported and were not read; iDose TR's sales in the third quarter and for the year (call summaries) and its unit count (not published); the tax losses; and what Medicare pays for an implant of this kind once early separate payment ends.",
+  "valueCase": {
+    "whyCheap": "It is not cheap on this model. The shares have fallen 26% since 4 December but are still 64% above the $16.00 IPO price. The market pays $676M beyond the cash for a product that the model puts at $300M.",
+    "marketFears": [
+      "The Glaukos trial on 26 Jan 2027 ends in damages, a royalty or a permanent injunction",
+      "The new Medicare limits, final since 10 December, are applied to a drug-carrying lens",
+      "Phase 3 results are not due until 2028, and the product only matched timolol so far"
+    ],
+    "closesGap": [
+      {
+        "event": "Glaukos trade-secret trial against SpyGlass, federal court, Central District of California (26 Jan 2027 (trial date set))",
+        "date": "2027-01-26"
+      },
+      {
+        "event": "BIM-IOL System Phase 3 results at 12 months, against a standard lens plus timolol drops (2028 (guided, no quarter))",
+        "date": "2028-01-01"
+      },
+      {
+        "event": "Medicare limits on non-biodegradable drug-eluting eye implants take effect at five contractors (24 Jan 2027)",
+        "date": "2027-01-24"
+      }
+    ],
+    "trapRisks": [
+      "If the Phase 3 trials fail, about $2.90 a share is left before costs.",
+      "Even with approval certain the value is $20.31 before costs and $15.33 after, below the price.",
+      "If Medicare folds the drug into the price of the operation, the value is $8.21 before costs and $4.29 after.",
+      "A rough picture of a lost lawsuit, two years late and 10% of sales paid away: $9.01 before costs and $4.77 after, before any damages."
+    ],
+    "financing": "Cash of $202.8M after the lens maker purchase, and no debt. On this record's spending, about $84M a year in cash, it lasts to about the start of 2029, in line with the company's \"through 2028\". To the start of 2032 the need is about $371M, a shortfall of about $168M. The company would most likely raise the money after the 2028 results. Damages would come on top.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model value is $13.70 a share against $26.27 (-48%), $9.12 after costs (-65%), $8.30 under the stress test (-68%) and $5.09 with both (-81%). No reading reaches the price, and approval alone would not close the gap. It would take about 142,000 eyes a year, more than twice the model's figure. The read would change with a clear statement that Medicare will pay for the drug separately for the long run and without the iDose TR limits, together with good Phase 3 results and an end to the lawsuit that leaves the product free."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Unproven",
+    "anchorAsset": "BIM-IOL System, bimatoprost pads on an intraocular lens, glaucoma with cataract surgery",
+    "reason": "It would be the first lens that also treats glaucoma, in an operation that is done anyway, with patents to between 2039 and 2043 and its own lens factory. But it has only matched cheap drops, a rival implant is well ahead, payment by Medicare after the first years is open, and a trade-secret case is undecided. Graded Unproven until Phase 3 results.",
+    "exclusivityThrough": "2041",
+    "threats": [
+      "Medicare limits and the end of separate payment",
+      "iDose TR and the next Glaukos implant",
+      "The Glaukos lawsuit"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-26",
+    "checked": true,
+    "annualUSDm": 58,
+    "annualBasis": "General and administrative cost was $16.2M in Q3 2026, but legal and other professional services rose by $11.1M on the year before, and the part due to the lawsuit is not split out. In: ordinary overhead of about $8M a quarter, $32M a year; research on no modelled drug (BIM-DRS and laboratory work), about $7M a year; launch preparation, about $45M in all before 2030, $9M a year when spread; the extra legal cost, about $35M in all through the trial and an appeal, $7M a year when spread; and about $3M a year for the lens maker beyond its own sales. Total about $58M. The last four are my estimates, and so is the split of overhead. This is below today's rate, which I treat as swollen by the case: with overhead held at the Q3 level of $65M a year the figure would be $84M, the raise $300M and the value after costs $8.14. Stock compensation is included, about $9.2M a year; without it the value after costs is $9.85. Interest income ($2.0M in Q3) is not credited.",
+    "untilYear": 2032,
+    "untilBasis": "The BIM-IOL System is the only modelled drug and is modelled to launch at the start of 2030; the tracker charges these costs to two years after that: 2032.0, 5.1 years from the valuation date.",
+    "raiseUSDm": 170,
+    "raiseBasis": "From 30 Sep 2026 to 2032.0 is 5.25 years. Spending in cash: $48.8M a year ($58M less stock compensation) = $256.2M. Development, not weighted by odds: $115M. Need $371.2M against $202.8M of cash: short by about $168M, entered as $170M. Check: the same schedule leaves about $13M at the end of 2028, in line with the company's guidance. Early sales are not credited, and neither are damages. The new shares are counted at the model value, $13.70: about 12.4M of them.",
+    "_checkNote": "Checked by the review of 26 Dec 2026 and kept: $58M a year to 2032.0, raise $170M. The yearly figure was rebuilt from the reported quarters. General and administrative cost was $16.211M in Q3 2026 and $34.103M in nine months; legal and other professional services added $11.1M and $21.7M against 2025, so the cost less that whole rise was $5.1M in the quarter and $12.4M in nine months, about $17M to $20M a year. The $32M a year for ordinary overhead is above that, because a listed company has professional fees of its own and overhead grows before a launch. The lawsuit's cost is shown apart, $35M in all, and is an estimate: the company does not publish it, and it books legal costs net of insurance payments whose size was not found. Research on no modelled drug ($7M) and the development of the BIM-IOL System ($115M over 3.25 years, about $35M a year) together match the reported research cost, $42.0M a year at the rate of the last two quarters, so no research cost is counted twice or left out. Launch preparation ($45M in all) and the lens maker's net cost ($3M a year) are estimates that no filing supports. The end year follows the tracker's rule: the modelled launch of the only modelled drug, the start of 2030, plus two years. The cash schedule from 30 Sep 2026 was repeated: $48.8M a year for 5.25 years is $256.2M, plus $115M of development, less $202.8M of cash, a shortfall of $168.4M; it leaves about $13M at the end of 2028, which agrees with the company's guidance of cash through 2028. If the launch were half a year later, spending would run to mid-2032 and the raise would be $190M."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-26",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "bim-iol-glaucoma-cataract",
+    "drug": "BIM-IOL System",
+    "indication": "Glaucoma or ocular hypertension, at cataract surgery",
+    "evidence": "Randomised Phase 1/2 against a standard lens plus timolol, 104 patients: pressure down 34% at 12 months with the Phase 3 dose against 35%, and 48 of 49 patients off added drops. About equal to the control, with no confidence interval reported. A 23-patient study without a control held a 37% fall at four years.",
+    "vsStandard": "As good as twice-daily timolol so far, not better. The gain is freedom from drops, which many patients stop taking.",
+    "mechanism": "Bimatoprost is approved as drops and as an implant for this use, so the drug is proven; what is new is three years of release from a lens.",
+    "path": "Two identical Phase 3 trials of about 400 patients each, no worse than timolol to month 3 and vision at 12 months, then a 505(b)(2) filing planned for 2028. No written FDA agreement on the design was found.",
+    "risk": "A miss on the margin in one trial, or corneal cell loss.",
+    "provesIt": {
+      "event": "Phase 3 12-month results (guided for 2028, no quarter)",
+      "date": "2028-01-01"
+    }
+  }
+}
