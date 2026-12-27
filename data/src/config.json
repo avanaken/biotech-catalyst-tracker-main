@@ -126,7 +126,7 @@
    "price": 35.4,
    "date": "2026-12-24",
    "week52High": 49.7,
-   "week52Low": 12.7,
+   "week52Low": 12.85,
    "name": "Definium Therapeutics, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -173,7 +173,7 @@
   "MDGL": {
    "price": 456.09,
    "date": "2026-12-24",
-   "week52High": 608.34,
+   "week52High": 599.98,
    "week52Low": 353.54,
    "name": "Madrigal Pharmaceuticals, Inc.",
    "exchange": "NasdaqGS"
@@ -205,7 +205,7 @@
   "MLYS": {
    "price": 13.16,
    "date": "2026-12-24",
-   "week52High": 37.75,
+   "week52High": 37.7,
    "week52Low": 12.41,
    "name": "Mineralys Therapeutics, Inc.",
    "exchange": "NasdaqGS"
@@ -277,7 +277,7 @@
   "KROS": {
    "price": 11.19,
    "date": "2026-12-24",
-   "week52High": 21.45,
+   "week52High": 21.055,
    "week52Low": 8.98,
    "name": "Keros Therapeutics, Inc.",
    "exchange": "NasdaqGM"
@@ -333,7 +333,7 @@
   "VERA": {
    "price": 29.52,
    "date": "2026-12-24",
-   "week52High": 55.465,
+   "week52High": 53.76,
    "week52Low": 25.08,
    "name": "Vera Therapeutics, Inc.",
    "exchange": "NasdaqGM"
@@ -701,7 +701,7 @@
   "NUVB": {
    "price": 5.4,
    "date": "2026-12-24",
-   "week52High": 9.56,
+   "week52High": 9.435,
    "week52Low": 3.71,
    "name": "Nuvation Bio Inc.",
    "exchange": "NYSE"
@@ -1061,7 +1061,7 @@
   "DMRA": {
    "price": 34.99,
    "date": "2026-12-24",
-   "week52High": 38.325,
+   "week52High": 36,
    "week52Low": 16.5,
    "name": "Damora Therapeutics, Inc.",
    "exchange": "NasdaqCM"
@@ -1469,7 +1469,7 @@
   "ADMA": {
    "price": 13.54,
    "date": "2026-12-24",
-   "week52High": 19.531,
+   "week52High": 19.4,
    "week52Low": 7.21,
    "name": "ADMA Biologics, Inc.",
    "exchange": "NasdaqGM"
@@ -1581,7 +1581,7 @@
   "LYEL": {
    "price": 14.84,
    "date": "2026-12-24",
-   "week52High": 38.63,
+   "week52High": 37,
    "week52Low": 7.195,
    "name": "Lyell Immunopharma, Inc.",
    "exchange": "NasdaqGS"
@@ -1590,7 +1590,7 @@
    "price": 2.14,
    "date": "2026-12-24",
    "week52High": 4.15,
-   "week52Low": 1.03,
+   "week52Low": 1.04,
    "name": "Pyxis Oncology, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -1643,7 +1643,7 @@
    "exchange": "NasdaqGS"
   },
   "ARGX": {
-   "price": 1157.28,
+   "price": 1157.275,
    "date": "2026-12-24",
    "week52High": 1215.28,
    "week52Low": 661.85,
@@ -1837,7 +1837,7 @@
   "ZBIO": {
    "price": 24.16,
    "date": "2026-12-24",
-   "week52High": 43.17,
+   "week52High": 42.685,
    "week52Low": 13.5,
    "name": "Zenas BioPharma, Inc.",
    "exchange": "NasdaqGS"
@@ -1869,7 +1869,7 @@
   "INO": {
    "price": 1.39,
    "date": "2026-12-24",
-   "week52High": 2.31,
+   "week52High": 2.17,
    "week52Low": 0.56,
    "name": "Inovio Pharmaceuticals, Inc.",
    "exchange": "NasdaqCM"
@@ -1950,7 +1950,7 @@
    "price": 19.61,
    "date": "2026-12-24",
    "week52High": 24.28,
-   "week52Low": 3.355,
+   "week52Low": 3.36,
    "name": "Erasca, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -1998,7 +1998,7 @@
    "price": 18.78,
    "date": "2026-12-24",
    "week52High": 31.439,
-   "week52Low": 12.242,
+   "week52Low": 12.395,
    "name": "GH Research PLC",
    "exchange": "NasdaqGM"
   },
@@ -2205,7 +2205,7 @@
   "GOSS": {
    "price": 9.86,
    "date": "2026-12-24",
-   "week52High": 276.8,
+   "week52High": 268,
    "week52Low": 7.62,
    "name": "Gossamer Bio, Inc.",
    "exchange": "NasdaqGS"
