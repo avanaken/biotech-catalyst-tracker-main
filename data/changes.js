@@ -13988,5 +13988,30 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "builtAt": "2026-12-28T23:41:50.991Z",
+  "checked": [
+   "GILD",
+   "CRMD",
+   "GNLX",
+   "IAM",
+   "INSM",
+   "RCUS",
+   "SLS",
+   "ARVN",
+   "ASND",
+   "MESO",
+   "GERN"
+  ],
+  "summary": "No rNPV moved. Genelux borrowed $6.25M in secured notes (cash and debt both rose, so its value is unchanged); Arcus stopped AB102, which the model did not value; Insmed's merger proxy sets the vote on Sanofi's $175 cash offer for 9 Feb 2027.",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
  }
 ];
