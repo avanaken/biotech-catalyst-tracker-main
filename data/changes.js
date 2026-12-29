@@ -14013,5 +14013,46 @@ window.BT.changes = [
    "down": 0
   },
   "companies": []
+ },
+ {
+  "date": "2026-12-29",
+  "builtAt": "2026-12-29T23:41:01.841Z",
+  "checked": [
+   "ABUS",
+   "ANIP",
+   "INO",
+   "TARS",
+   "GMAB",
+   "PGEN"
+  ],
+  "summary": "Only Tarsus moved, by eight cents a share: it borrowed $100M more from Pharmakon, which adds about the same to cash and to debt. A Federal Circuit ruling against Arbutus on the Moderna government-contract doses is listed for the owner's decision, not applied.",
+  "totals": {
+   "companies": 1,
+   "assets": 0,
+   "up": 0,
+   "down": 1
+  },
+  "companies": [
+   {
+    "ticker": "TARS",
+    "name": "Tarsus Pharmaceuticals Inc.",
+    "perShareOld": 87.22,
+    "perShareNew": 87.14,
+    "deltaPerShare": -0.08,
+    "deltaPct": -0.1,
+    "pipelineOldM": 4588.9,
+    "pipelineNewM": 4588.9,
+    "balanceSheetDeltaM": -4.6,
+    "sharesChanged": false,
+    "assets": [],
+    "why": "Tarsus amended and restated its Pharmakon loan on 24 Dec 2026 and drew $100.0M more (total $175.0M, SOFR plus 5.40%, due 2031, no warrants). Debt raised from $75M to $175M and cash by $95.45M, the $100M less the stated $2.25M prepayment premium and about $2.3M funding fee; shares unchanged.",
+    "sources": [
+     {
+      "title": "Tarsus 8-K, amended and restated loan agreement (filed 29 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000081/tars-20261224.htm"
+     }
+    ]
+   }
+  ]
  }
 ];
