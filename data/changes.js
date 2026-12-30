@@ -14054,5 +14054,32 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "builtAt": "2026-12-30T23:41:25.233Z",
+  "checked": [
+   "INO",
+   "COGT",
+   "IRLA",
+   "RMTX",
+   "ASND",
+   "CLRB",
+   "HCM",
+   "LKFT",
+   "SLGL",
+   "VCRE",
+   "ETRA",
+   "RVMD",
+   "APMD"
+  ],
+  "summary": "No rNPV moved. The FDA extended Cogent's bezuclastinib decision date to 30 Mar 2027 for a REMS, and Inovio moved first VOCERYQ orders to January 2027 and set up a new $100M at-the-market programme; both were date updates only.",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
  }
 ];
