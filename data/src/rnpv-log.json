@@ -14080,6 +14080,82 @@
     "down": 0
    },
    "companies": []
+  },
+  {
+   "date": "2026-12-31",
+   "builtAt": "2026-12-31T23:44:07.318Z",
+   "checked": [
+    "OCS",
+    "COGT",
+    "DMRA",
+    "ALLO",
+    "ASND",
+    "HCM",
+    "KMDA",
+    "RMTX",
+    "IRLA",
+    "RGNX",
+    "GNLX",
+    "IDYA"
+   ],
+   "summary": "Oculis's licaminlimab missed its primary endpoint in PREDICT-1, the dry eye trial, so its odds of approval fell from 22% to 3% and Oculis's model value from $4.89 to $4.26 a share. Nothing else moved: the other filings were a warrant grant, a Nasdaq bid-price notice, share-count notices and an officer change.",
+   "totals": {
+    "companies": 1,
+    "assets": 1,
+    "up": 0,
+    "down": 1
+   },
+   "companies": [
+    {
+     "ticker": "OCS",
+     "name": "Oculis Holding AG",
+     "perShareOld": 4.89,
+     "perShareNew": 4.26,
+     "deltaPerShare": -0.63,
+     "deltaPct": -12.8,
+     "pipelineOldM": 53.1,
+     "pipelineNewM": 8.2,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "licaminlimab-dry-eye",
+       "drug": "Licaminlimab",
+       "indication": "Dry eye disease in patients with the TNFR1 genotype",
+       "rNPVOldM": 4.4,
+       "rNPVNewM": -40.5,
+       "deltaM": -44.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 22,
+         "new": 3
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 3
+        }
+       ],
+       "why": "Missed the primary and key secondary endpoints in PREDICT-1; approval odds 22% to 3%, next-step odds 50% to 3%; development cost kept by rule.",
+       "sources": [
+        {
+         "title": "Oculis release, 31 Dec 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526516440/ocs-ex99_1.htm"
+        }
+       ]
+      }
+     ],
+     "why": "PREDICT-1, the Phase 2b/3 trial of licaminlimab in dry eye, did not meet its primary endpoint (eye discomfort at Day 29 in TNFR1 genotype patients) or its key secondary endpoint in all patients, so it missed the bar on file. Under the missed-endpoint rule the odds of approval go from 22% to 3% and the odds of the next step from 50% to 3%; a second reader gave the same. Oculis will put its money into privosegtor.",
+     "sources": [
+      {
+       "title": "Oculis 6-K of 31 Dec 2026, Exhibit 99.1: PREDICT-1 topline results",
+       "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526516440/ocs-ex99_1.htm"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
