@@ -358,7 +358,7 @@
    "price": 2.89,
    "date": "2026-12-31",
    "week52High": 8.48,
-   "week52Low": 2.704,
+   "week52Low": 2.7,
    "name": "Immuneering Corporation",
    "exchange": "NasdaqGM"
   },
@@ -1294,7 +1294,7 @@
    "price": 0.854,
    "date": "2026-12-31",
    "week52High": 3.23,
-   "week52Low": 0.831,
+   "week52Low": 0.83,
    "name": "Fate Therapeutics, Inc.",
    "exchange": "NasdaqGM"
   },
@@ -2279,7 +2279,7 @@
    "date": "2026-12-31",
    "week52High": 286.55,
    "week52Low": 41.68,
-   "name": "Sol-Gel Technologies Ltd.",
+   "name": "Sol-Gel Therapeutics Ltd.",
    "exchange": "NasdaqCM"
   },
   "SDGR": {

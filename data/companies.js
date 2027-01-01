@@ -93177,7 +93177,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 3.23,
-   "week52Low": 0.831
+   "week52Low": 0.83
   },
   "valuation": {
    "discountRatePct": 12,
@@ -110522,7 +110522,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 17,
    "analystRatingSummary": "Data site, not a primary source (18 Nov 2026): seven analysts, all positive; average target $17, median $15.50, range $11 to $30. Not read again since the fall in December. Short interest is 13.5M shares, about 26% of the float (Finviz, 24 Dec 2026).",
    "week52High": 8.48,
-   "week52Low": 2.704
+   "week52Low": 2.7
   },
   "valuation": {
    "discountRatePct": 12,
