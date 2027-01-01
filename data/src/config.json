@@ -2337,6 +2337,86 @@
    "week52Low": 15.1,
    "name": "IRulya Therapeutics Inc.",
    "exchange": "NasdaqCM"
+  },
+  "ALT": {
+   "price": 1.32,
+   "date": "2026-12-31",
+   "week52High": 6.44,
+   "week52Low": 1.2,
+   "name": "Altimmune, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "CUVL": {
+   "price": 3.65,
+   "date": "2026-12-31",
+   "week52High": 8.67,
+   "week52Low": 3.16,
+   "name": "Clinuvel Pharmaceuticals Limited",
+   "exchange": "NasdaqGS"
+  },
+  "EBS": {
+   "price": 5.39,
+   "date": "2026-12-31",
+   "week52High": 14.06,
+   "week52Low": 4.36,
+   "name": "Emergent BioSolutions Inc.",
+   "exchange": "NYSE"
+  },
+  "PLX": {
+   "price": 3.53,
+   "date": "2026-12-31",
+   "week52High": 3.78,
+   "week52Low": 1.72,
+   "name": "Protalix BioTherapeutics, Inc.",
+   "exchange": "NYSE American"
+  },
+  "ACIU": {
+   "price": 1.71,
+   "date": "2026-12-31",
+   "week52High": 3.9,
+   "week52Low": 1.635,
+   "name": "AC Immune SA",
+   "exchange": "NasdaqGM"
+  },
+  "AGMB": {
+   "price": 5.73,
+   "date": "2026-12-31",
+   "week52High": 17.82,
+   "week52Low": 4.87,
+   "name": "AgomAb Therapeutics NV",
+   "exchange": "NasdaqGS"
+  },
+  "QTTB": {
+   "price": 8.6,
+   "date": "2026-12-31",
+   "week52High": 23.57,
+   "week52Low": 3.19,
+   "name": "Q32 Bio Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "IKT": {
+   "price": 1.52,
+   "date": "2026-12-31",
+   "week52High": 2.61,
+   "week52Low": 1.28,
+   "name": "Inhibikase Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "ATTO": {
+   "price": 16.19,
+   "date": "2026-12-31",
+   "week52High": 28,
+   "week52Low": 12.94,
+   "name": "Attovia Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "ENTX": {
+   "price": 3.15,
+   "date": "2026-12-31",
+   "week52High": 4.29,
+   "week52Low": 0.91,
+   "name": "Entera Bio Ltd.",
+   "exchange": "NasdaqCM"
   }
  },
  "categoryMap": {
@@ -2722,6 +2802,16 @@
   "SGP",
   "KMDA",
   "OCS",
-  "IRLA"
+  "IRLA",
+  "ALT",
+  "CUVL",
+  "EBS",
+  "PLX",
+  "ACIU",
+  "AGMB",
+  "QTTB",
+  "IKT",
+  "ATTO",
+  "ENTX"
  ]
 }

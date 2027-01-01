@@ -1,0 +1,544 @@
+{
+ "ticker": "ACIU",
+ "name": "AC Immune SA",
+ "exchange": "NasdaqGM",
+ "hq": "Lausanne, Switzerland",
+ "website": "https://www.acimmune.com",
+ "status": "independent",
+ "statusNote": "No takeover, merger, strategic review or Nasdaq notice was found to 31 Dec 2026. The chief executive retired on 11 Jun 2026; the chair is interim chief executive and a search is under way. A new chief scientific officer starts on 1 Jan 2027. The shares trade directly on Nasdaq, not as depositary shares; the company files Forms 20-F and 6-K and reports in Swiss francs.",
+ "profile": "clinical_stage",
+ "oneLiner": "AC Immune is a Swiss company that makes vaccines against the proteins behind Alzheimer's and Parkinson's disease. Takeda holds an option on its amyloid vaccine, Johnson & Johnson licenses its tau vaccine, and it owns its Parkinson's vaccine. It has no product on the market.",
+ "whyOnList": "Added on request on 31 Dec 2026. At $1.71 the market value is $175.6M on about 102.7M shares. Take off $140.1M of cash, which counts the CHF 48M that Kiniksa agreed to pay on 10 Dec (receipt not confirmed), and with no borrowings the market pays $35.5M for everything else. The model puts the drugs at $46.0M: ACI-24 $30.6M, ACI-7104 $9.3M and the PI-2620 tracer $6.0M. Other assets add $18.0M: $14.7M for the fee Takeda would pay to exercise its option, at one chance in four, and $3.3M for near-term Kiniksa milestones. With the cash that is $1.91 a share (+11%); without the option fee it would be $1.77. But the overhead and research that the drug lines leave out have a present value of $296.9M, so the drugs and other assets less that spending come to -$232.9M. After those costs the value is $0.96 a share (-44%).",
+ "therapeuticAreas": [
+  "Neurology",
+  "Vaccines"
+ ],
+ "market": {
+  "price": 1.71,
+  "priceDate": "2026-12-31",
+  "marketCapUSDm": 175.6,
+  "sharesBasicM": 102.7,
+  "sharesDilutedM": 107.08,
+  "sharesNote": "Basic: about 102.7M at 30 Sep 2026. This is an estimate: no count was published after 101,742,231 at 31 Dec 2025 (20-F cover). It is built from the balance sheet: share capital CHF 2,268K and treasury shares CHF 213K, each divided by the CHF 0.02 par value, is 113.40M less 10.65M = 102.75M, entered as 102.7M; each input is rounded to 50,000 shares. Diluted 107.08M: plus 4,364,464 restricted share awards at 30 Jun 2026 (1,473,029 not vested and 2,891,435 vested but not yet taken up), all counted, and 14,000 for 15,625 options at CHF 0.15. Some awards may have become shares since June and be counted twice; that is small. The other options (5.9M in all, average CHF 3.54, about $4.07) cost more than $1.71 and add nothing. No warrants or convertibles were found. Treasury shares are left out.",
+  "cashUSDm": 140.1,
+  "cashDate": "2026-09-30",
+  "cashNote": "CHF 73.9M of cash and short-term deposits at 30 Sep 2026, plus the CHF 48M upfront from Kiniksa (licence of 10 Dec 2026) = CHF 121.9M, at $1.1494 per franc on 31 Dec 2026 = $140.1M. That one rate is used for every franc figure in this record. The Form 6-K says the company entered into the licence on 10 Dec and \"will receive\" the money; neither it nor either company's release states a closing condition, an approval to wait for or a payment date. On the day, Kiniksa raised its guidance for 2026 research spending from $160M to $170M to $220M to $230M, about the size of the upfront, which fits a payment booked in 2026. No filing confirms that the money has arrived. No tax or share owed on it was found: Swiss losses carried forward of CHF 362.3M make a large tax bill unlikely. The Kiniksa contract is not public yet. Without the upfront the cash is $85.0M and the model value and the value after costs are $1.39 and $0.75. Cash used since September is not deducted.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings. Left out: leases of CHF 3.9M ($4.5M), because the rent is in the yearly spending, and a pension liability of CHF 9.3M ($10.7M), an accounting figure. Most of the CHF 112.3M of liabilities is CHF 87.0M of deferred partner revenue, nearly all from Takeda: money already received, not owed. Commitments of CHF 52.5M at the end of 2025 are future costs, not debt.",
+  "quarterlyOpexUSDm": 15.4,
+  "runwayGuidance": "4 Nov 2026: into the first quarter of 2028, without milestones. That was before the Kiniksa deal; no new statement was found. On my path of about $40M a year in cash plus the trials, the cash with the upfront is about $70M at the end of 2027 and $5M at the end of 2028. Guidance for 2026 cash spending is CHF 55M to 65M.",
+  "ltmRevenueUSDm": 22.8,
+  "consensusPriceTargetUSD": 8.36,
+  "analystRatingSummary": "The average target of $8.36 is from the tracker's first-pass row (a data service, not checked). Revenue of the last four quarters was CHF 19.8M, all from partners; CHF 11.0M was one-off money from Lilly."
+ },
+ "otherAssetsUSDm": 18,
+ "otherAssetsNote": "$18.0M, in two parts. (1) $14.7M for the fee Takeda pays if it exercises its option on ACI-24. The 20-F puts the fee \"in the low-to-mid nine-figure USD range\". I count $100M, the least that wording allows, at the 25% odds of exercise used on the ACI-24 line, taxed at 21% and paid in mid-2029: $100M x 25% x 0.79 x 0.745. The date is my estimate: the deadline is blacked out in the public contract, and the trial's registry completion is April 2029. The draft had $150M inside the line's milestones, where the engine weighted it by the 7% odds of approval and paid it at launch and at peak. The fee falls due on exercise, so the second check moved it here, as the tracker's Prelude record does with Incyte's fee. It is counted once. The stress test keeps other assets, so it keeps this fee. Without it the model value and the value after costs are $1.77 and $0.93; at $150M $1.97 and $0.98; at $300M $2.18 and $1.04. (2) $3.3M for the CHF 10.5M ($12.1M) of near-term milestones in the Kiniksa licence. The 6-K says the company \"will receive\" them but gives no trigger and no date, and Kiniksa's 2026 guidance rose by about the upfront alone. I count 70% (my estimate), less CHF 3.3M for finishing the Phase 1 trial of ACI-19764, which the company still runs and which no other figure charges (three quarters at the first half's CHF 2.2M a half-year; who pays is not stated), taxed at 21% and paid in about a year. The draft had $5.9M, without that cost. At zero the model value and the value after costs are $1.87 and $0.96. Not valued: the further CHF 638.5M of Kiniksa milestones and royalties of up to 10% on the NLRP3 drugs, because the lead drug (ACI-19764, now KPL-630) is still in Phase 1. If it had a line (8% odds, $2,000M of sales, a 7% royalty and half the milestones, all my assumptions) it would be worth $25.6M and the values would be $2.15 and $1.03. Text only since the second check: ACI-35.030 (JNJ-2056), the tau vaccine licensed to Johnson & Johnson (Janssen). Its Phase 2 trial, ReTain (NCT06544616), was planned for about 500 people over four years. Enrolment was paused on 17 Feb 2026, not for safety, and the registry now shows 60 people, closed to recruitment, with completion on 5 Jan 2027. A partner that cuts its trial to 60 people to see whether the drug does anything is not taking it toward approval; no larger trial is registered; and antibodies against tau have failed one after another, among them Janssen's own posdinemab. The rights remain: more than CHF 418M ($480M) of clinical, regulatory and commercial milestones, none with a public trigger, and royalties from the low double digits to the mid-teens per cent. Janssen pays for the trial and can leave on 90 days' notice. The draft's line (3% odds, $2,500M of sales, a 12.5% royalty, $240M of milestones) would be worth $13.7M, and the model value and the value after costs would be $2.03 and $1.00. Also text only: Lilly's tau small molecules (before the clinic; more than CHF 1.7B of milestones, size of the first not public), the alpha-synuclein small molecule, ACI-6758 and the company's own tracers. The CHF 50.4M of bought research on the balance sheet is not cash. Tax losses of CHF 362.3M (2019 to 2025) are not valued; the company pays no income tax, while the engine taxes each line at 21%.",
+ "thesis": {
+  "bull": [
+   "Cash of $140.1M with the Kiniksa money is $1.31 a diluted share, about three quarters of the price, and there is no debt.",
+   "Four larger companies, Takeda, Johnson & Johnson, Lilly and Kiniksa, have paid for its drugs, and $100.0M came from Takeda for an option alone.",
+   "The Parkinson's vaccine is wholly owned, made antibodies in every treated patient and has FDA Fast Track status.",
+   "ACI-24 showed no brain swelling (ARIA-E) in 12 months, the main problem of the approved Alzheimer's antibodies.",
+   "Costs are falling: research spending in nine months of 2026 was down 30% on a year earlier."
+  ],
+  "bear": [
+   "No drug has shown a benefit to patients in a controlled trial.",
+   "Johnson & Johnson paused its trial and cut it from about 500 people to 60.",
+   "ACI-24's 12-month data came with no plaque result, and the company said the immune response should be stronger.",
+   "At about $46M a year, overhead and other research cost more than the model gives all the drugs.",
+   "The basic patent on the Parkinson's vaccine ends in 2029, before it could be sold.",
+   "There is no permanent chief executive."
+  ],
+  "keyDebate": "Will Takeda pay for ACI-24 before the cash runs down? The rights plus the cash give $1.91 a share; with today's cost base carried to 2038 they give $0.96. Without ACI-24 and its fee they give $1.48 and $0.76. An exercised option would bring a fee of at least $100M (the filing says low-to-mid nine figures), against $175.6M for the whole company. No date for that decision is public."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-05",
+   "windowEnd": "2027-01-05",
+   "dateLabel": "5 January 2027 (registry estimate)",
+   "certainty": "estimated",
+   "event": "ReTain, the cut-down Johnson & Johnson trial of ACI-35, completes; no readout date given",
+   "assetId": "",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "winLooksLike": "A dated plan to report the tau PET results.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06544616"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "FDA talks on the design of Part 2 of the ACI-7104 trial",
+   "assetId": "aci-7104-parkinsons",
+   "type": "Regulatory meeting",
+   "importance": "high",
+   "winLooksLike": "An agreed design that can support Phase 3, with a start date and a way to pay for it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 13 March)",
+   "certainty": "estimated",
+   "event": "Full-year results and Form 20-F: whether the Kiniksa money arrived, the new runway, 2027 spending and the share count",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "The CHF 48M received without deductions, a runway into 2029 or later and lower spending.",
+   "sourceUrl": "https://www.biospace.com/press-releases/ac-immune-reports-full-year-2025-financial-results-and-provides-a-corporate-update"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; first half in the November update)",
+   "certainty": "guided",
+   "event": "Phase 1b blood-marker results for KPL-630 (ACI-19764), licensed to Kiniksa; in August the first results were due by the end of 2026",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "A clear fall in hsCRP, near the 60% or so that rivals reported, and a Kiniksa Phase 2 start that could bring a milestone.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_ex9901.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "March 2028 (registry)",
+   "certainty": "estimated",
+   "event": "ADvance, the Phase 3 trial of the PI-2620 tau tracer, reaches primary completion",
+   "assetId": "pi-2620-tau-pet",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "Full enrolment and a statement that Lantheus will file.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05641688"
+  }
+ ],
+ "assets": [
+  {
+   "id": "aci-24-alzheimers",
+   "drug": "ACI-24.060",
+   "brand": "none yet",
+   "codes": "ACI-24, ACI-24.060",
+   "indication": "Early (prodromal) Alzheimer's disease",
+   "modality": "peptide vaccine (active immunotherapy, injected)",
+   "target": "amyloid beta",
+   "mechanism": "A vaccine that teaches the body to make its own antibodies against clumped amyloid beta, the protein in Alzheimer's plaques. The aim is the plaque removal of the approved antibodies with a few injections a year and less brain swelling.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1b/2, entered as Phase 2 because patients are dosed repeatedly. ABATE (NCT05462106) plans 304 people and is recruiting; primary completion April 2029. Cohorts AD1 to AD3 have 12-month data in 74 patients. AD4, with an added adjuvant, started in April 2026.",
+   "designations": "FDA Fast Track.",
+   "rights": "AC Immune owns it and pays for this trial. Takeda paid $100.0M in May 2024 for an option to take a worldwide licence. It has not used the option. The deadline is blacked out in the public contract, and the agreement ends if Takeda does nothing. If it exercises, Takeda pays for the rest. It can leave on 90 days' notice.",
+   "econType": "royalty",
+   "netMarginPct": 15,
+   "econNote": "Royalty as the margin. The filing says tiered, mid-to-high teens per cent. I use 15%, the low end, because the contract cuts the royalty where no patent covers the product (the main family ends in 2039) or a US negotiated price applies; the sizes of the cuts are blacked out. At 12% the model value is $1.84, at 18% $1.97. Payments: the 20-F names a fee for exercising the option \"in the low-to-mid nine-figure USD range\" and development, commercial and sales milestones of up to about $2,100M. The split and the triggers are blacked out, and the wording leaves open whether the fee is inside that total. The fee is not on this line. It falls due when Takeda exercises, not on approval, while the engine weights a line's milestones by the odds of approval and pays them at launch and at peak. So the second check moved it to other assets, at the odds of exercise (see the note there); it is counted once. On this line I count $350M of the later milestones, about a sixth of the total and the figure the tracker's Prothena record counts for a partnered Alzheimer's antibody. It is my estimate. With none the model value is $1.86; with $2,000M $2.13. The $12.0M paid for the start of AD4 is already in cash. Development cost: $25M: my estimate of what AC Immune still pays to finish ABATE. It spent CHF 3.1M on ACI-24 in the first half of 2026 and AD4 is growing; about $10M a year for two and a half years. Takeda pays everything after exercise.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "My estimate: about 125,000 patients worldwide at about $20,000 net a year = $2,500M, the same as the tracker's Prothena record uses for its partnered Alzheimer's antibody. 7.4 million Americans aged 65 and over have the disease (search extract), so the pool is not the limit. The two approved antibodies sell about $1.6 billion a year at the third-quarter 2026 rate. A vaccine would be easier to take, but it would arrive after trontinemab and remternetug. No published forecast for this drug was found. At $1,250M the model value is $1.75, at $5,000M $2.21.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.5,
+   "yearsToPeak": 7,
+   "loeYear": 2046.5,
+   "loeBasis": "12 years of US biologic exclusivity from a mid-2034 approval. The main patent family ends in 2039 before any extension, so part of the royalty period would rest on exclusivity alone; the 15% allows for that.",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 350,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Down 19 points. Amyloid is a proven target: two antibodies that clear it slow decline. But no vaccine against it has been approved and the first, AN1792, was stopped. The 12-month data showed antibodies at every dose and no brain swelling (ARIA-E), and gave no antibody levels and no amyloid PET result. The company itself said the immune response should be stronger to clear plaque better, and added an adjuvant, so the decision now rests on a new cohort. I put Takeda's exercise at 25% and approval after that at about one in four: 6%. The second check lowered this from 7% (28% and 25%): the exercise odds now also carry the fee, and with no plaque result after a year one chance in four is as much as the data support. Approval after exercise is not cut below the base rate, although Alzheimer's has one of the worst records, because Takeda would exercise only on plaque removal, the measure regulators have accepted for the antibodies. For comparison, the tracker's Prothena record gives a partnered tau antibody in Phase 2 6%: its target is unproven but its owner is committed. The option is counted here and in the fee, each once. With the fee unchanged, at 1% the model value and the value after costs are $1.62 and $0.85; at 11% $2.19 and $1.05. With exercise at 15% or at 35%, which moves the line and the fee together, $1.72 and $0.91 or $2.10 and $1.02. With Takeda declining and the programme stopped, $1.48 and $0.76. Next: AD4 antibody and PET data and then Takeda's decision, neither dated.",
+   "keyTrial": "ABATE (NCT05462106): randomised, placebo-controlled, 304 people planned. Goals are safety, antibodies and amyloid on PET.",
+   "efficacy": "12-month interim (30 Jun 2026, 74 patients): antibodies at every dose, more at higher doses. No antibody levels and no amyloid PET result were given.",
+   "safety": "Generally safe and well tolerated, with no ARIA-E in the 12-month interim.",
+   "evidenceGaps": "No plaque result has been published. Dates for AD4 and the Down syndrome group, the option deadline, the fee and the milestone table are not public.",
+   "nextCatalyst": "AD4 data and Takeda's option decision: no dates given. Registry completion is April 2029.",
+   "competition": "Approved: Leqembi and Kisunla. In Phase 3: trontinemab (about 91% of patients below the amyloid threshold at 28 weeks, ARIA-E under 5%) and remternetug. Other vaccines: ABvac40, UB-311 and ALZ-101, none past Phase 2.",
+   "categoryName": "Alzheimer's disease: disease-modifying and preventive therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Leqembi, Kisunla, trontinemab, remternetug, ABvac40, UB-311.",
+   "risks": [
+    "Takeda lets the option lapse",
+    "The antibodies made are too few to clear plaque",
+    "Antibodies with faster plaque removal take the market first",
+    "The adjuvant brings side effects"
+   ],
+   "sources": [
+    {
+     "name": "AC Immune 6-K: ACI-24 12-month interim data (ABATE)",
+     "date": "2026.06.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326009745/dp249254_ex9901.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05462106 (ABATE, ACI-24)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT05462106"
+    },
+    {
+     "name": "AC Immune 2025 Form 20-F: partner agreements note",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/R19.htm"
+    },
+    {
+     "name": "Takeda option and licence agreement of 11 May 2024, redacted (exhibit 10.1)",
+     "date": "2024.05.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000155837024010944/aciu-20240630xex10d1.htm"
+    },
+    {
+     "name": "AC Immune 2025 Form 20-F (share count, trials, patents)",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/aciu-20251231x20f.htm"
+    },
+    {
+     "name": "AC Immune half-year 2026 statements (6-K exhibit 99.1; shares, awards, partner payments)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d1.htm"
+    },
+    {
+     "name": "Alzheimer's Association 2026 figures (search extract)",
+     "date": "2026.12.31",
+     "url": "https://www.alz.org/news/2026/facts-figures-report-brain-health"
+    },
+    {
+     "name": "Review of vaccines against amyloid (AN1792 stopped; search extract, read on this date)",
+     "date": "2026.12.31",
+     "url": "https://link.springer.com/10.1007/s44194-024-00035-8"
+    }
+   ]
+  },
+  {
+   "id": "aci-7104-parkinsons",
+   "drug": "ACI-7104.056",
+   "brand": "none yet",
+   "codes": "ACI-7104, PD01 line",
+   "indication": "Early Parkinson's disease, to slow worsening",
+   "modality": "peptide vaccine (active immunotherapy, injected)",
+   "target": "aggregated alpha-synuclein",
+   "mechanism": "A vaccine that makes the body produce antibodies against clumped alpha-synuclein, the protein that builds up in nerve cells in Parkinson's disease. The aim is to stop it spreading and so slow the disease.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2. Part 1 of VacSYn (NCT06015841) is done: 34 people, 25 on drug and 9 on placebo. Part 2, up to 150 people in all, waits for talks with the FDA in early 2027. It has no start date. The registry completion date of June 2028 was set before that design.",
+   "designations": "FDA Fast Track (11 Aug 2026).",
+   "rights": "Wholly owned, from the 2021 purchase of a smaller company's alpha-synuclein drugs. Whether anything is still owed to the seller was not found. No partner.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Margin as an owner, 50%: below the 60% to 70% the tracker uses for an owned specialty drug, because a Parkinson's launch needs a large sales force and vaccine supply is not yet set up. At 40% the model value is $1.76, at 60% $2.05. Owned is the base case because no deal exists and the record values what the company holds. It does not mean AC Immune would run Phase 3 alone: with $140.1M it could not, and the raise carries that trial at its odds. The partnered case, a 15% royalty with the partner paying for Phase 3, gives the line $12.7M and needs a raise of $400M; the model value and the value after costs are then $1.94 and $0.91. The two cases are within a few cents of each other, so the result does not turn on which path is taken. Development cost: $275M, my estimate: $45M for Part 2, $180M for one Phase 3 trial of about 900 people (the size of Roche's) at about $200,000 each, and $50M for manufacturing and filing. The engine charges 44% of it, which is close to all of Part 2 and a third of the rest. The $4M charity grant for the extension of Part 1 is left out.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: 70,000 US patients at about $20,000 net ($1,400M) and 60,000 elsewhere at about $10,000 ($600M) = $2,000M. About 1.1 million Americans have the disease and nearly 90,000 are diagnosed a year, so the US figure is about 6% of patients. The tracker's Prothena record has Roche's prasinezumab at $2,500M on the same pool; I am lower because this drug would come about five years later. No drug that slows Parkinson's is approved, so there is no price to compare with. At $1,000M the model value is $1.53, at $4,000M $2.65.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2036.5,
+   "yearsToPeak": 7,
+   "loeYear": 2048.5,
+   "loeBasis": "Regulatory exclusivity alone. The basic patent family ends in 2029, seven years before the modelled launch, and no expiry year was found for the two later families (compositions, formulations, treatment methods), so no patent is counted. Under US law a vaccine is licensed as a biologic, with 12 years of exclusivity from approval (general law, not a company statement): mid-2036 to mid-2048. That date is used for all sales, as the tracker's Prothena record does for prasinezumab. This carries the whole line. Europe gives about ten years, and 30% of the modelled sales are outside the United States: weighting the two would give 2048.0 and a model value of $1.89; ten years everywhere $1.83; no exclusivity at all $1.25.",
+   "remainingDevCostUSDm": 275,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Down 18 points. Part 1 showed safety and antibodies in every treated patient, some of them in spinal fluid. It \"was not designed\" to show a clinical benefit, and nine placebo patients are too few to show one. The marker results at week 76 were found after the fact (p=0.018 for spinal-fluid alpha-synuclein), and the movement scores came without numbers. The week-100 release gave none. The target is unproven: prasinezumab missed its main goal in two Phase 2 trials, and the tracker has it at 22% in Phase 3. I put a clear Part 2 result at 20% and approval after that at 35%: 7%. At 2% the model value and the value after costs are $1.47 and $0.75; at 12% $2.34 and $1.09; without the programme $1.82 and $0.94. The next step is the FDA talks in early 2027; the decisive one is the Part 2 result, about the end of 2030.",
+   "keyTrial": "VacSYn (NCT06015841): randomised, placebo-controlled; Part 1 34 people, up to 150 in all. Main goals are safety and antibodies; a dopamine scan and movement scores are secondary.",
+   "efficacy": "Part 1 to week 100: all treated patients made antibodies after three doses, and the antibodies reached spinal fluid. At week 76 levels were more than 500 times those on placebo. Trends in markers and movement only, with no figures for the scores.",
+   "safety": "To week 76: injection-site reactions 56%, headache 15%, tiredness 12%; no serious event linked to the drug. The week-100 release says safe and gives no rates.",
+   "evidenceGaps": "No controlled evidence of benefit. Part 2 size, cost and start are not set. The expiry of the later patent families was not found.",
+   "nextCatalyst": "FDA talks on the design of Part 2, guided for early 2027.",
+   "competition": "Today's drugs treat symptoms only. Roche's prasinezumab is in Phase 3 (PARAISO, about 900 people, completion June 2029); its result will lift or sink this target. UB-312 is another vaccine against the same protein; its stage was not found.",
+   "categoryName": "Parkinson's disease: slowing progression",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Prasinezumab (Roche, Prothena), BHV-8000 (Biohaven), UB-312 (Vaxxinity).",
+   "risks": [
+    "Alpha-synuclein may be the wrong target outside cells",
+    "PARAISO fails in 2029",
+    "No money or partner for Phase 3",
+    "The basic patent ends before launch"
+   ],
+   "sources": [
+    {
+     "name": "AC Immune 6-K: ACI-7104 week-100 results, Part 1 of VacSYn",
+     "date": "2026.09.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000020/aciu-20260923xex99d1.htm"
+    },
+    {
+     "name": "AC Immune 6-K: ACI-7104 week-76 interim results",
+     "date": "2025.12.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010325015983/dp238614_ex9901.htm"
+    },
+    {
+     "name": "AC Immune 6-K: FDA Fast Track and trial clearance for ACI-7104",
+     "date": "2026.08.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000016/aciu-20260811xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06015841 (VacSYn, ACI-7104)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT06015841"
+    },
+    {
+     "name": "AC Immune 2025 Form 20-F (share count, trials, patents)",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/aciu-20251231x20f.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07174310 (PARAISO, prasinezumab Phase 3)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT07174310"
+    },
+    {
+     "name": "Parkinson's Foundation statistics",
+     "date": "2026.12.31",
+     "url": "https://www.parkinson.org/understanding-parkinsons/statistics"
+    },
+    {
+     "name": "AC Immune half-year 2026 discussion (6-K exhibit 99.2; research cost by programme)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d2.htm"
+    }
+   ]
+  },
+  {
+   "id": "pi-2620-tau-pet",
+   "drug": "PI-2620",
+   "brand": "none yet",
+   "codes": "PI-2620, [18F]PI-2620",
+   "indication": "PET scan for tau tangles in Alzheimer's disease",
+   "modality": "radiopharmaceutical (fluorine-18 PET imaging agent)",
+   "target": "tau tangles (imaging)",
+   "mechanism": "A radioactive tracer that sticks to tau tangles and shows them on a PET scan. It is a diagnostic, not a treatment.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3. ADvance (NCT05641688), run by Lantheus, plans 200 people and is recruiting; primary completion March 2028.",
+   "designations": "FDA Fast Track.",
+   "rights": "Licensed worldwide in 2014 to Life Molecular Imaging, now part of Lantheus, which pays for everything.",
+   "econType": "royalty",
+   "netMarginPct": 7,
+   "econNote": "Royalty as the margin: the 20-F gives mid-single digits to low teens per cent; I use 7% because sales would sit in the low tiers. Milestones: EUR 152.5M (CHF 142.9M in the filing) is still possible, for clinical, regulatory and sales events that the filing does not list; I count about a tenth, $16M, because most of it must depend on sales this market does not reach. Development cost: Zero: Lantheus pays.",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "My estimate: $50M, about 17,000 scans at about $3,000. The second check lowered it from $75M. The market is small: a press report puts the approved rival Tauvid (Lilly) below $100M a year, and a forecast quoted in the press puts Tauklarify, the owner's own approved tracer, below $50M in 2030 (search extracts). A second tracer from the same owner is not given more than the first. At $75M the model value is $1.92.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.75,
+   "yearsToPeak": 5,
+   "loeYear": 2037.5,
+   "loeBasis": "The main patent family ends in 2037.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 16,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Tracers often do better, but the owner already sells a rival: the FDA approved Lantheus's Tauklarify (MK-6240) in August 2026 for the same use. Lantheus may not file a second. I put the trial at 65% and a filing and approval after it at about 60%: 40%. At 60% the model value and the value after costs are $1.93 and $0.97; at zero $1.85 and $0.95.",
+   "keyTrial": "ADvance (NCT05641688): scans compared with brain tissue after death, 200 people planned.",
+   "efficacy": "No Phase 3 result has been published.",
+   "safety": "No safety concern found in what was read.",
+   "evidenceGaps": "Lantheus's plans for a second tau tracer were not found. Curium agreed on 3 Aug 2026 to buy Lantheus, with closing expected in the first half of 2027, and may review the programme; the payment terms of that deal name PI-2620 among the neurology products (release read on a repost).",
+   "nextCatalyst": "ADvance primary completion, March 2028 (registry).",
+   "competition": "Tauvid (Lilly) and Tauklarify (Lantheus), both approved.",
+   "categoryName": "Tau PET imaging",
+   "categoryArea": "Neurology (diagnostic)",
+   "categoryComparators": "Tauvid, Tauklarify.",
+   "risks": [
+    "Lantheus drops it in favour of Tauklarify",
+    "Tau scans stay a small market"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05641688 (ADvance, PI-2620)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT05641688"
+    },
+    {
+     "name": "AC Immune 2025 Form 20-F: partner agreements note",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/R19.htm"
+    },
+    {
+     "name": "AC Immune 2025 Form 20-F (share count, trials, patents)",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/aciu-20251231x20f.htm"
+    },
+    {
+     "name": "Fierce Biotech: FDA clears Lantheus' Tauklarify (search extract; approval and sales outlook)",
+     "date": "2026.08.14",
+     "url": "https://www.fiercebiotech.com/medtech/fda-clears-lantheus-alzheimers-pet-imaging-agent-tauklarify"
+    },
+    {
+     "name": "Curium and Lantheus merger announcement (repost; PI-2620 is named in the payment terms)",
+     "date": "2026.08.03",
+     "url": "https://finviz.com/news/375873/curium-announces-definitive-agreement-to-merge-with-lantheus"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "AC Immune Q3 2026 results release (6-K exhibit 99.1; balance sheet, costs, runway)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-ex99d1.htm"
+  },
+  {
+   "name": "AC Immune half-year 2026 statements (6-K exhibit 99.1; shares, awards, partner payments)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d1.htm"
+  },
+  {
+   "name": "AC Immune half-year 2026 discussion (6-K exhibit 99.2; research cost by programme)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d2.htm"
+  },
+  {
+   "name": "AC Immune 2025 Form 20-F (share count, trials, patents)",
+   "date": "2026.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/aciu-20251231x20f.htm"
+  },
+  {
+   "name": "AC Immune 2025 Form 20-F: partner agreements note",
+   "date": "2026.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/R19.htm"
+  },
+  {
+   "name": "Takeda option and licence agreement of 11 May 2024, redacted (exhibit 10.1)",
+   "date": "2024.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000155837024010944/aciu-20240630xex10d1.htm"
+  },
+  {
+   "name": "AC Immune 6-K: Kiniksa licence for the NLRP3 portfolio",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_6k.htm"
+  },
+  {
+   "name": "AC Immune and Kiniksa licence release (6-K exhibit 99.1)",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_ex9901.htm"
+  },
+  {
+   "name": "AC Immune 6-K: amended Lilly agreement for tau small molecules",
+   "date": "2026.04.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326005409/dp244548_6k.htm"
+  },
+  {
+   "name": "AC Immune 6-K: ACI-19764 update (first blood-marker results then due by the end of 2026)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000018/aciu-20260820xex99d1.htm"
+  },
+  {
+   "name": "AC Immune 6-K: annual meeting results (capital band)",
+   "date": "2026.06.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326008857/dp248284_6k-agmresults.htm"
+  },
+  {
+   "name": "AC Immune 6-K: retirement of the chief executive",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326007082/dp246561_6k.htm"
+  },
+  {
+   "name": "AC Immune 2025 results (repost; 2026 cash spending guidance)",
+   "date": "2026.03.13",
+   "url": "https://www.biospace.com/press-releases/ac-immune-reports-full-year-2025-financial-results-and-provides-a-corporate-update"
+  },
+  {
+   "name": "Frankfurter exchange-rate service, franc to dollar",
+   "date": "2026.12.31",
+   "url": "https://api.frankfurter.app/2026-12-31?from=CHF&to=USD"
+  },
+  {
+   "name": "Public price feed: ACIU daily closes, 2026",
+   "date": "2026.12.31",
+   "url": "https://finance.yahoo.com/quote/ACIU/"
+  },
+  {
+   "name": "AC Immune 6-K: ReTain enrolment paused",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326002195/dp241689_6k.htm"
+  },
+  {
+   "name": "AC Immune Q1 2026 update (repost; ReTain amendment)",
+   "date": "2026.04.30",
+   "url": "https://www.biospace.com/press-releases/ac-immune-first-quarter-2026-financial-and-corporate-updates"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06544616 (ReTain, JNJ-2056)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT06544616"
+  },
+  {
+   "name": "Kiniksa release on the licence (repost; 2026 research spending guidance raised to $220M to $230M)",
+   "date": "2026.12.10",
+   "url": "https://finviz.com/news/432178/kiniksa-pharmaceuticals-announces-exclusive-global-in-licensing-agreement-with-ac-immune-for-nlrp3-inhibitor-portfolio"
+  },
+  {
+   "name": "Kiniksa Q3 2026 results (repost; 2026 research spending guidance then $160M to $170M)",
+   "date": "2026.10.27",
+   "url": "https://finviz.com/news/408613/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-portfolio-execution"
+  }
+ ],
+ "researchNotes": "Researched on request on 31 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. sec.gov was read through a page-reading tool, not as raw text. The Kiniksa 6-K and release, the partner note and the half-year discussion were opened again for this record. Francs are converted at $1.1494, the rate of 31 Dec 2026. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% for a company with no product sales, tax 21%, price $1.71): ACI-24 $30.6M ($610.5M if approval were certain), ACI-7104 $9.3M ($978.6M), PI-2620 $6.0M ($15.1M); drug lines $46.0M, plus cash $140.1M, plus other assets $18.0M, no debt = equity $204.1M; $1.91 per diluted share (+11%). After costs $0.96 (-44%; spending with a present value of $296.9M and a $450M raise, 263M new shares). Stress test $1.50 (-12%); stress test after costs $0.64 (-63%). Sensitivities (model value per share, then after costs). Takeda declines and ACI-24 stops, so no fee either: $1.48 and $0.76. Takeda's exercise at 15% and at 35%, line and fee together: $1.72 and $0.91 and $2.10 and $1.02. Odds five points higher and lower with the fee unchanged: ACI-24 at 11% $2.19 and $1.05, at 1% $1.62 and $0.85; ACI-7104 at 12% $2.34 and $1.09, at 2% $1.47 and $0.75. ACI-24 at the draft's 7% with exercise at 28%: $1.98 and $0.99. PI-2620 at 60% $1.93 and $0.97, at zero $1.85 and $0.95. The option fee at zero $1.77 and $0.93; at $150M $1.97 and $0.98; at $300M $2.18 and $1.04. Kiniksa: nothing beyond the upfront and the near-term milestones is the base case; the near-term milestones at zero $1.87 and $0.96; a full line for the NLRP3 drug $2.15 and $1.03; the upfront not received $1.39 and $0.75. ACI-35 as the draft's line: $2.03 and $1.00. ACI-7104 with a partner that pays for Phase 3: $1.94 and $0.91; launched in mid-2035 as in the draft, with spending to 2037.5: $1.96 and $0.97. Yearly spending 20% higher ($55M, raise $550M) $0.93 after costs; 20% lower ($37M, raise $340M) $1.00. A cost base of $20M a year (raise $210M) $1.24. Spending to 2036.5 as in the draft (raise $370M) $0.94. The franc 10% higher against the dollar $1.97 and $0.96; 10% lower $1.84 and $0.97: a strong franc lifts the cash and, more, the spending. Cash alone, with the upfront, $1.31; the September cash alone $0.79. Discount rate 10.5% (also the neighbouring rate, for a company with sales) $2.14 and $0.98; 13.5% $1.73 and $0.96. All launches a year later $1.82 and $0.94. Every approval certain, and so the fee too, $16.87 and $5.29; ACI-24 certain $7.73 and $2.65; ACI-7104 certain $10.96 and $3.58. Where the price is met: the model value equals $1.71 with ACI-24 at 2.5% odds and the fee unchanged. With the fee left out the model value is $1.77, and with the Kiniksa upfront left out as well $1.25. After costs the price needs ACI-24 at 52%, or ACI-7104 at 37%, or yearly spending of about $3.2M with no raise. Main judgment calls. (1) Takeda's option: 25% exercise, in the odds of ACI-24 (25% times about one in four: 6%) and in the fee ($100M at 25%, in other assets); each payment is counted once. The fee is $0.14 of the $0.20 by which the model value exceeds the price. (2) ACI-35 is text: a partner that shrinks its trial from about 500 people to 60 is not taking the drug toward approval. (3) ACI-7104 is modelled as owned with full trial costs, because no deal exists; a partnered version gives about the same value. (4) The Kiniksa upfront is in cash although receipt is not confirmed, because the filing states no condition. (5) The spending runs to two years after the launch of ACI-7104, the drug the company owns, and assumes today's cost base whatever the trials show, as in every record. (6) PI-2620 has a small line because it is in a Phase 3 trial for approval and the 20-F gives its royalty range and milestone total. Counted once: the $12.0M from Takeda and the CHF 11.0M from Lilly in 2026 are in cash and in no milestone; the Kiniksa upfront is in cash and the near-term milestones in other assets, where the cost of finishing the Phase 1 trial is set against them; Takeda's fee is in other assets and not in the ACI-24 milestones; ACI-24 and ACI-7104 trial costs are on the lines and out of the yearly spending; rent is in the spending and not in debt; the odds hold no financing risk. Launch dates (my estimates; the company gives none). ACI-24: ABATE completes in April 2029, a Takeda Phase 3 from late 2029 to 2033, approval mid-2034; that needs a quick start after exercise, or an early approval on plaque removal as the antibodies had. ACI-7104: Part 2 from late 2027, about 15 months to enrol 116 people and 74 weeks of dosing, so a result about the end of 2030; Phase 3 from late 2031 for about three and a half years, as Roche's PARAISO (November 2025 to June 2029 on the registry); filing late 2035 and approval mid-2036. The draft had mid-2035. PI-2620: completion March 2028, filing by early 2029, approval late 2029. Consistency with the tracker. Kiniksa's record was written before the licence and names neither the deal nor an NLRP3 drug. Parkinson's: the Prothena record has prasinezumab at 22% in Phase 3, $2,500M and a launch in 2031; this vaccine is a phase behind with 34 patients, hence 7%, $2,000M and 2036. Alzheimer's: Prothena's tau antibody is at 6% and $2,500M with $350M of milestones, Voyager's tau drug at 3%, Arrowhead's at 8% and $3,000M; ACI-24 is at 6%, $2,500M and $350M. The option fee follows the Prelude record, which holds Incyte's exercise fee in other assets at the odds of exercise (before tax there, after 21% here). The end year of the spending follows the Keros, Voyager and Arvinas records. The class comparison gives 7.2 million Americans with Alzheimer's (2025); this record uses 7.4 million (2026). It lists the class at about $1.6 billion a year, used here too. The Owners view shows one specialist fund with 19.8M shares, about a fifth of the company. First-pass row (rough, never checked): it had $100M of cash, $5M of debt and 99.4M shares; the cash was $88.5M at 30 Sep at that day's rate, there are no borrowings and the count is about 102.7M. It had ACI-24 and ACI-35 at 15% each on $3,000M with a 10% margin, and ACI-7104 at 15% on $2,000M with a 40% margin; the odds here are lower because of the ReTain cut, the missing plaque data and the record of the targets, and the royalties are higher because the filings say so. It launched all three in 2033, earlier than the trials allow, and it had neither the Kiniksa money nor the tracer. ACI-35 has no line here since the second check. The half-year receivable from Takeda was CHF 9.8M (the $12.0M); its receipt in the third quarter is inferred. The loss per share of CHF 0.13 printed for the third quarter does not fit the net loss of CHF 8.75M (about CHF 0.09) and looks like a misprint. The results of ACI-19764 on a blood marker of inflammation slipped: in August the first were due by the end of 2026, in November in the first half of 2027, in December in 2027. Not found or not confirmed: the share count after 31 Dec 2025; the date and receipt of the Kiniksa upfront, the triggers of its CHF 10.5M, tax on it and who pays for the rest of Phase 1; any runway after the deal; third-quarter cash flow; Takeda's deadline, fee and milestone table (blacked out); what AC Immune owes to third parties on its own drugs; the later patents on ACI-7104; any readout date for ReTain or AD4. From search extracts or secondary sources only: Alzheimer's patient counts, rival results, sales of the tau tracers, the analyst target and the daily share prices. Second check, 31 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day and the engine's code; the Kiniksa 6-K and release, the 20-F's partner note, the half-year statements and the third-quarter release were opened again). What changed, and why. (1) ACI-35 lost its line and is text: Johnson & Johnson cut ReTain from about 500 people to 60, no larger trial is registered and no milestone has a public trigger; the draft's 3% line was worth $13.7M. (2) Takeda's option fee moved out of the ACI-24 milestones ($500M to $350M) into other assets: $100M, the floor of the filed range, at the odds of exercise, worth $14.7M. The draft had $150M at the odds of approval. The fee is paid on exercise, and the Prelude record treats Incyte's fee the same way. (3) ACI-24's odds went from 7% to 6% (exercise from 28% to 25%). (4) ACI-7104's launch moved from mid-2035 to mid-2036, and its 12 years of exclusivity with it, from 2047.5 to 2048.5: Part 1 took about 17 months to enrol 34 people, Part 2 needs 116 more and 74 weeks of dosing, and Roche's Phase 3 of about 900 people runs 3.6 years on the registry. (5) PI-2620's peak sales fell from $75M to $50M, no more than the forecast for its owner's approved tracer. (6) The near-term Kiniksa milestones now bear the CHF 3.3M cost of finishing the Phase 1 trial, which the draft charged nowhere: $5.9M to $3.3M. (7) Spending runs to 2038.5, two years after the launch of the drug the company owns, not 2036.5, and the raise, rebuilt without taking off depreciation, went from $350M to $450M. (8) A dated event that no source dates, the ReTain results in the second half of 2027, was removed, and sources were added for the Curium agreement and for Kiniksa's guidance. The model value went from $2.07 to $1.91 a share, the value after costs from $0.97 to $0.96, the stress test from $1.40 to $1.50 and the stress test after costs from $0.48 to $0.64. The last two rose for reasons of method, not evidence: the fee sits in other assets, which the stress test keeps (without it the stress test is $1.37), and a larger raise at $1.71 spreads the spending over more new shares. What was kept: the Kiniksa upfront in cash (the 6-K says the company \"will receive\" it and states no condition, and Kiniksa's 2026 research guidance rose by about the upfront on the day); the share count (the half-year statements give 10,673,993 treasury shares and no count outstanding, so it stays an estimate from the share capital); the franc rate of $1.1494, read again at the source; $46M of yearly spending; ACI-24's $2,500M, 15% royalty and $350M of later milestones; ACI-7104 as owned at 7%, $2,000M and $275M of cost; PI-2620's line, because the 20-F gives its royalty range and milestone total; the share price history, checked against the public chart feed; the read and both grades. Not confirmed from a primary source: receipt of the Kiniksa upfront and what triggers its near-term milestones; Takeda's fee, deadline and milestone table (blacked out); the share count after 31 Dec 2025; the third-quarter cost by programme. Kiniksa's guidance and the Curium agreement were read on reposts of the company releases. Of the $0.20 by which the model value exceeds the price, $0.14 is the option fee: without the fee the model value is $1.77, and without the upfront $1.39.",
+ "valueCase": {
+  "whyCheap": "The shares closed at $1.71 on 31 Dec 2026, near the bottom of a 52-week range of $1.635 to $3.90 and down 49% from $3.36 on 2 January. The fall came in steps: 12% over two days in February after Johnson & Johnson paused ReTain, 11% on 30 June with the ACI-24 interim data, and a slide from $2.36 on 1 December with no single cause found. On 10 December, the day of the Kiniksa deal, they fell 2%. The market value of $175.6M is $35.5M above the cash counted here.",
+  "marketFears": [
+   "Takeda lets its option on ACI-24 lapse",
+   "Johnson & Johnson drops the tau vaccine",
+   "The cash is spent before any drug shows that it works",
+   "New shares are sold near today's price to pay for the Parkinson's trial"
+  ],
+  "closesGap": [
+   {
+    "event": "ReTain completes on the registry; no date for its results has been given",
+    "date": "2027-01-05"
+   },
+   {
+    "event": "Full-year results: Kiniksa money, runway and 2027 spending (estimated)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "FDA talks on Part 2 of the ACI-7104 trial (guided early 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "ABATE registry completion; Takeda's option decision by about then (my estimate)",
+    "date": "2029-04-30"
+   }
+  ],
+  "trapRisks": [
+   "Spending has a present value of $296.9M, against $46.0M for the drugs.",
+   "Takeda's deadline is not public, so the option could end at any time.",
+   "Most of the cash on the page comes from deals: once the partnered drugs are licensed out there is less left to sell.",
+   "The Parkinson's vaccine needs a large trial that the company cannot pay for."
+  ],
+  "financing": "Cash $140.1M with the Kiniksa upfront, no debt. On my path about $70M is left at the end of 2027 and $5M at the end of 2028, so new money is needed by about the end of 2028 unless a partner pays. Carrying today's plan to 2038 would take about $450M, or 263M new shares at $1.71, 2.5 times the count today. Shareholders have allowed the board to go to about 143.1M issued shares from 113.4M, so most of that would need their vote. An $80.0M at-the-market programme is open; CHF 0.6M net was raised with it in the first half of 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $1.91 a share (+11%): $1.31 of cash, $0.43 for the drugs and $0.17 of other assets, of which $0.14 is the chance of Takeda's option fee. Without that fee it is $1.77, and without the Kiniksa upfront, whose receipt is not confirmed, $1.39. After about $46M a year of spending to 2038 it is $0.96 (-44%). The stress test, which gives nothing to drugs in Phase 2 but keeps the other assets, is $1.50 (-12%), and $0.64 with the costs. Milder readings of the costs do not reach the price either: charged only to the start of 2030, $1.01; only to the start of 2029, $1.10. With a cost base of $20M a year it is $1.24. So the gap to the model value, $21.0M, is less than half a year of spending. What could change the read is Takeda exercising its option, which the model puts at 25%."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ACI-24.060, with Takeda's option",
+  "reason": "No drug is approved and none has shown a benefit in a controlled trial. The rights could pay royalties into the 2040s, but two of the three vaccines are in partners' hands, one partner has cut its trial, and the other has not yet taken its licence. The vaccine the company owns has a basic patent that ends in 2029.",
+  "exclusivityThrough": "2046 (ACI-24, if approved in 2034)",
+  "threats": [
+   "Partners leave",
+   "Antibodies with faster plaque removal",
+   "A target in Parkinson's that may not work",
+   "Money for Phase 3"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-31",
+  "checked": true,
+  "annualUSDm": 46,
+  "annualBasis": "From the third-quarter 2026 accounts, in francs: research and development 9.853M less 3.333M of direct trial cost for ACI-24, ACI-7104 and ACI-19764 (half of the first half's 3.094M, 1.380M and 2.192M, because the third-quarter split is not published) = 6.520M, plus general and administrative 3.522M = 10.042M a quarter, CHF 40.2M or $46M a year. The first two are charged as the drugs' development. The third passes to Kiniksa; what is left of its Phase 1 (about CHF 3.3M) is set against the near-term Kiniksa milestones in other assets. The figure covers scientists, buildings, early programmes and overhead. Stock compensation is in it (about $6M a year); without it the value after costs is $1.07. Interest is not counted. No cut after the Kiniksa deal has been announced and none is assumed. Cross-check: guidance for 2026 is CHF 55M to 65M of cash spending in all; the same base with the direct trial cost and without stock compensation is about CHF 48M, so the guidance points higher. Built on nine months of 2026 in place of the third quarter, the yearly figure would be about $51M, because the third quarter was the cheapest of the year. At $60M a year, which is the middle of the guidance on this footing, the value after costs is $0.92.",
+  "untilYear": 2038.5,
+  "untilBasis": "Two years after the modelled launch of ACI-7104 (2036.5), the lead drug among those AC Immune owns outright. The draft used ACI-24 (2034.5 plus two), the line with the most value. The second check moved it, as the tracker's Keros, Voyager and Arvinas records do where the larger line is a partner's drug: ACI-24 has value here only if Takeda takes it, and the company's stated plan is to put its own alpha-synuclein drugs first. On the draft's date the value after costs is $0.94, with a raise of $370M. Shorter cases, as value after costs: to the start of 2030, $60M raised, $1.01; the same with cash costs only, $1.12; to the start of 2029, no raise, $1.10.",
+  "raiseUSDm": 450,
+  "raiseBasis": "From 30 Sep 2026 to 2038.5 is 11.75 years. Spending in cash: $46M less $6M of stock compensation = $40M a year, $470M. Depreciation is not taken off (the draft took it off): equipment has to be replaced. Trials: $25M for ACI-24, $45M for Part 2 of ACI-7104, and $46M for its Phase 3 and filing ($230M at the 20% odds that Part 2 works) = $116M. Total $586M against cash of $140.1M: a shortfall of $446M, entered as $450M. Milestones, the option fee, royalties and interest are left out. At $1.71 that is 263M new shares, 2.5 times today's count. A raise this large, sold above the value after costs, makes that value look better, because the buyers bear part of the spending. With the same spending and no raise it would be -$0.87.",
+  "_checkNote": "Changed by the second check of 31 Dec 2026. The yearly figure is kept at $46M: it was rebuilt from the third-quarter lines, which an independent checker confirmed at the source that day (9.853 - 3.333 + 3.522 = 10.042 a quarter, in francs). The end year moved from 2036.5 to 2038.5: the rule is two years after the launch of the company's own lead drug, which is ACI-7104 (its launch moved to 2036.5 in the same check), not ACI-24, which has value in this record only through Takeda. The raise went from $350M to $450M: 11.75 years at $40M a year in cash (stock compensation left out; depreciation no longer taken off) plus $116M of trials, less cash of $140.1M. The longer period lowers the value and the larger raise, sold at $1.71, offsets that, which is why the value after costs barely moved."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-31",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "aci-24-alzheimers",
+  "drug": "ACI-24.060",
+  "indication": "Early Alzheimer's disease",
+  "evidence": "74 patients at 12 months: antibodies at every dose, more at higher doses, and no ARIA-E. No antibody levels and no amyloid PET result were given.",
+  "vsStandard": "Leqembi and Kisunla clear plaque and slow decline by about 27% to 29%, with brain swelling in 13% to 24% of patients. ACI-24 has no plaque result to set against that.",
+  "mechanism": "Clearing amyloid is proven to slow decline a little. Whether a vaccine can make enough antibody to do it is not.",
+  "path": "Finish ABATE (registry: April 2029), Takeda's option, then a Phase 3 trial that Takeda would run and pay for; approval about 2034.",
+  "risk": "The antibody response may be too weak to clear plaque, and Takeda may walk away.",
+  "provesIt": {
+   "event": "ABATE primary completion with the AD4 cohort (registry)",
+   "date": "2029-04-30"
+  }
+ }
+}

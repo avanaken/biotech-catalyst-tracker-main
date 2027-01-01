@@ -1,0 +1,504 @@
+{
+  "ticker": "CUVL",
+  "name": "Clinuvel Pharmaceuticals Limited",
+  "exchange": "NasdaqGS",
+  "hq": "Melbourne, Australia",
+  "website": "https://www.clinuvel.com",
+  "status": "independent",
+  "statusNote": "No outside offer was found. The scheme announced on 4 Dec 2026 is the company's own move to a new British Virgin Islands parent listed only on Nasdaq; holders vote on 2 Apr 2027. The US becomes the headquarters on 1 Jan 2027.",
+  "profile": "profitable_commercial",
+  "oneLiner": "Clinuvel sells one medicine, Scenesse, an implant that protects adults with a rare light sensitivity (EPP). It sold $64.3M in the year to June 2026 and held $174.0M of cash at that date, about $165M at today's exchange rates, with no borrowings. Its vitiligo trial failed on 16 Dec 2026, and two rival tablets await FDA decisions in 2027.",
+  "whyOnList": "Added on request on 31 Dec 2026. At $3.65 the market value is $187M on 51.243M diluted shares, only $23M more than the cash. The model values Scenesse at $150M, or $6.13 a share with the cash (+68.1%); after $110M of costs outside the product it is $3.99 (+9.4%), and with the stress test as well $3.26 (-10.6%).",
+  "therapeuticAreas": [
+    "Dermatology",
+    "Rare disease"
+  ],
+  "market": {
+    "price": 3.65,
+    "priceDate": "2026-12-31",
+    "marketCapUSDm": 184.4,
+    "sharesBasicM": 50.508851,
+    "sharesDilutedM": 51.243,
+    "sharesNote": "One American depositary share is one ordinary share. Basic: 50,508,851 ordinary shares at 23 Dec 2026 (share notice). Diluted: plus 733,803 performance rights with no exercise price, counted in full: 51.243M. Some of these rights expire on 31 Dec 2026, so the true number may be lower. No options, warrants or convertibles were found. The ordinary shares closed at A$5.71 in Sydney on 31 Dec 2026, or $3.69 at 0.6471 US dollars, against $3.65 here. Few trade on Nasdaq: about 7% of the shares were held as depositary shares in June.",
+    "cashUSDm": 164.5,
+    "cashDate": "2026-06-30",
+    "cashNote": "$13.9M of cash and $160.1M of term deposits at 30 Jun 2026: $174.0M in the US accounts, which count the whole balance (A$252.1M) at that day's rate of 0.6912 US dollars. The Australian dollar closed at 0.6471 on 31 Dec 2026, 6.4% lower, so the part not held in US dollars is worth less in dollars today. The split is not disclosed. The deposits are in Australian and US dollars (annual report 2025). The currency loss of $2.75M in the year to June 2026 (20-F), which the company puts down to its US dollar deposits, points to about $50M of them: the US dollar lost about 5.5% against the Australian dollar over that year (my estimate). So: $50M as filed, plus the other $124.0M at today's rate, $116.1M, less the A$0.05 dividend of September 2026 (A$2.5M, $1.6M) = $164.5M. The tracker's other records of foreign companies also convert the latest balance at a current rate. With $25M in US dollars it is $162.9M, with $75M $166.1M, with none $161.3M. At the June rate throughout, as the first draft had it, $172.3M: $6.29 ($4.15) a share (after costs in brackets). Nothing later than June is published, and no share purchase since June was found. Not deducted: ordinary spending since June, the Singapore plant included, as in every record; tax payable of $4.6M, the cost of the scheme (not disclosed) and the special dividend, which needs the vote first.",
+    "debtUSDm": 0,
+    "debtNote": "No borrowings. Lease liabilities of $1.3M are left out; their cost is in the running costs.",
+    "quarterlyOpexUSDm": 9.1,
+    "runwayGuidance": "The company earns cash. The 20-F (30 Oct 2026) says cash and expected Scenesse sales cover at least four years of operating spending. There is no sales guidance.",
+    "ltmRevenueUSDm": 64.3,
+    "analystRatingSummary": "FNArena (secondary): Bell Potter A$6.50, hold, 17 Dec 2026 (about $4.21); Canaccord Genuity A$9.52, hold, 30 Aug 2026, before the trial miss. Older averages on other sites predate the miss.",
+    "week52High": 8.67,
+    "week52Low": 3.16
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is added. The injectables plant in Singapore has no contracts or sales forecast. Tax: the company paid 29% in the year to June 2026 and the Australian rate is 30%. The engine taxes the product's profit at 21%, which flatters the value, but it charges the costs outside the product before tax, which goes the other way for a company that pays tax. At 30% on the product alone: $5.80 ($3.66). At 30% on the profit left after those costs the value after costs would be $4.30, above the engine's $3.99, and $3.66 with the stress test as well, against $3.26. Interest on the cash ($7.1M last year) is not counted, because the cash is counted in full. No tax losses are valued.",
+  "thesis": {
+    "bull": [
+      "The price is $23M above the cash, for a product that made an operating profit of $27.9M for the company last year.",
+      "No borrowings, no royalties owed, and no shares sold to raise money since 2016.",
+      "Sales in Europe rose 21% in US dollars, and no generic has appeared in the two years since protection there ended."
+    ],
+    "bear": [
+      "Two tablets may be approved in the US in the first half of 2027. US sales already fell 10%.",
+      "One product, one disease. The vitiligo trial missed (16.88% against 13.95%, p=0.6586).",
+      "The company plans to spend A$275M over five years, partly on an injectables plant with no sales forecast.",
+      "Holders have seen little of the cash: a dividend of A$0.05 a year. Two-thirds of votes went against the pay report in November 2026."
+    ],
+    "keyDebate": "Will holders ever receive the cash? The value after costs stays above the price only if yearly spending outside Scenesse is below about $31M for five years (I use $27M), or below about $22M under the stress test."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-11",
+      "windowEnd": "2027-01-22",
+      "dateLabel": "Mid-January 2027",
+      "certainty": "guided",
+      "event": "Board decision on the vitiligo programme",
+      "assetId": "scenesse-us",
+      "type": "Other",
+      "importance": "high",
+      "winLooksLike": "The programme stops, or goes on at small cost.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm"
+    },
+    {
+      "date": "2027-02-22",
+      "windowEnd": "2027-02-28",
+      "dateLabel": "Late February 2027 (my estimate from last year's date)",
+      "certainty": "estimated",
+      "event": "Results for the half year to 31 Dec 2026",
+      "assetId": "scenesse-eu",
+      "type": "Financial results",
+      "importance": "high",
+      "winLooksLike": "US sales stop falling, and cash is above $174M.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm"
+    },
+    {
+      "date": "2027-02-28",
+      "windowEnd": "2027-02-28",
+      "dateLabel": "End of February 2027 (FDA action date)",
+      "certainty": "fixed",
+      "event": "FDA decision on the rival tablet dersimelagon",
+      "assetId": "scenesse-us",
+      "type": "Competitor decision",
+      "importance": "high",
+      "posPct": 85,
+      "winLooksLike": "The percentage is the chance that the rival is approved, which is bad for Scenesse. A delay or refusal would help.",
+      "sourceUrl": "https://practicaldermatology.com/news/leo-pharma-closes-dersimelagon-acquisition-as-fda-accepts-nda/2488489/"
+    },
+    {
+      "date": "2027-04-02",
+      "windowEnd": "2027-04-20",
+      "dateLabel": "2 April 2027 vote; 20 April in effect (indicative)",
+      "certainty": "guided",
+      "event": "Vote on the new parent, one new share for ten, and the A$0.50 special dividend",
+      "assetId": "scenesse-eu",
+      "type": "Other",
+      "importance": "medium",
+      "winLooksLike": "Approval by 75% of votes, and the dividend is declared.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex99-1.htm"
+    },
+    {
+      "date": "2027-06-30",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "By mid-2027 (expected by Disc)",
+      "certainty": "guided",
+      "event": "FDA decision on the rival tablet bitopertin",
+      "assetId": "scenesse-us",
+      "type": "Competitor decision",
+      "importance": "high",
+      "posPct": 85,
+      "winLooksLike": "The percentage is the chance that the rival is approved, which is bad for Scenesse. A second refusal would help.",
+      "sourceUrl": "https://www.biospace.com/press-releases/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria"
+    },
+    {
+      "date": "2027-06-01",
+      "windowEnd": "2027-07-31",
+      "dateLabel": "Middle of 2027",
+      "certainty": "guided",
+      "event": "Final CUV105 vitiligo results",
+      "assetId": "scenesse-us",
+      "type": "Clinical update",
+      "importance": "low",
+      "winLooksLike": "A lasting gain on the face that holds up statistically.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm"
+    },
+    {
+      "date": "2027-08-26",
+      "windowEnd": "2028-06-30",
+      "dateLabel": "Late August 2027 at the earliest (my arithmetic)",
+      "certainty": "estimated",
+      "event": "European decision on NEURACTHEL Instant",
+      "assetId": "scenesse-eu",
+      "type": "Regulatory decision",
+      "importance": "low",
+      "winLooksLike": "Approval without a new trial, with the price and the use named.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049334/ex99-1.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "scenesse-us",
+      "drug": "Afamelanotide 16 mg implant",
+      "brand": "Scenesse",
+      "codes": "",
+      "modality": "synthetic peptide (implant under the skin)",
+      "target": "Melanocortin-1 receptor (MC1R)",
+      "mechanism": "Copies the hormone that tells skin to make dark pigment, which shields it from light. A doctor places a dissolving implant under the skin about every two months.",
+      "stage": "Approved",
+      "econType": "owned",
+      "netMarginPct": 70,
+      "econNote": "70%, an estimate: 100 less cost of sales 18 and selling cost 12. Cost of revenues was $11.0M in the year to June 2026: 17.1% of the $64.3M reported, and 18.0% of the $61.1M that the same sales come to at today's euro. Communications and marketing was $5.8M (9.5%); 2.5 points are added for training centres and following patients, which the accounts do not show apart. This is a margin before tax, as the engine expects: it taxes the profit at 21%. No licence, royalty or milestone is owed (20-F). Margins by region are not published, so both lines carry the same one. Five points lower on both: $5.93 ($3.79) a share (after costs in brackets, costs held the same).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "keyTrial": "CUV039 (NCT01605136, 93 patients, 180 days) and CUV029 (NCT00979745, 74 patients, 270 days), both against a dummy implant.",
+      "efficacy": "CUV039: a median of 64.1 pain-free hours in direct sun against 40.5. CUV029: 6.0 against 0.75 (US label; not reopened by the source check).",
+      "safety": "Implant site reaction 21% against 10%, nausea 19% against 14%, darker skin 4% against 0% (125 against 119 patients; US label).",
+      "categoryName": "Erythropoietic protoporphyria",
+      "categoryArea": "Dermatology",
+      "categoryComparators": "Dersimelagon (LEO), bitopertin (Disc), both under or back at the FDA; PORT-77 (Portal) in Phase 2b/3.",
+      "indication": "Prevention of light reactions in adults with erythropoietic protoporphyria (EPP): US and Canada",
+      "stageDetail": "FDA approval October 2019, US supply from April 2020. Canada approved it in July 2026; price talks there can take more than 18 months.",
+      "designations": "US orphan exclusivity ended on 8 Oct 2026 (FDA Orange Book).",
+      "rights": "Owned outright. Sold to more than 100 trained US centres through one distributor.",
+      "peakSalesUSDm": 17,
+      "peakSalesBasis": "Sales fall from $27.7M to $17M by 2029. Start: $27.7M booked in the US in the year to June 2026, down 10% from $30.8M. The company blames free drug from rivals and centres holding less stock. Where it goes depends on two tablets. Dersimelagon (LEO) has an FDA date at the end of February 2027; bitopertin (Disc) was refiled on 23 Dec 2026 and a decision is expected by mid-2027. I give each 85%, as in the tracker's Disc record. Then: both approved (72%), half of US sales lost, $13.9M; one approved (26%), a third lost, $18.5M; neither (2%), $30M. That averages $15.4M, and Canada adds about $1.7M: $17M. The shares lost are my estimates; the company gives none. A patient on a tablet needs no trained centre and can start at age 12, but some will want to keep an implant that works. Timing (changed by the second check): the first draft reached $17M in 2031. Its $25.6M for 2027 meant a fall of about 5% a year from the last reported year, which is centred on December 2025. That is half the pace of that year, when no rival was approved. The company put that year's fall down to free drug in rivals' studies and to centres holding less stock, and sizes neither, so part of it was a one-off. Both tablets would be on sale from 2027 and would call on the same trained centres, and new patients would mostly start on a tablet. So the fall stays at about 9% a year to 2027 and then runs at about 15% and 17%, reaching $17M in 2029. The timing is a judgement. With the draft's timing: $6.23 ($4.09). Patients: at about $47,000 an implant (data site), $27.7M is about 590 implants, or about 200 patients at three a year; discounts make the true number higher. Patient numbers, implants per patient and net price are not disclosed. What-ifs, value a share with the value after costs in brackets: US sales halved by 2029 ($13.9M) $5.96 ($3.82); one tablet takes a third ($20.2M with Canada) $6.31 ($4.17); half ($15.6M) $6.06 ($3.92); bitopertin refused, dersimelagon still at 85% ($21.9M) $6.41 ($4.26); no tablet at all ($31.7M) $6.95 ($4.81); US sales gone by 2029 $5.19 ($3.05). Path: 2027 $24M, 2028 $21M, 2029 $17M, 2030 $17M, 2031 $17M, 2032 $17M, 2033 $14M, 2034 $11M, 2035 $8M, 2036 $7M, 2037 $5M, 2038 $4M.",
+      "currentAnnualSalesUSDm": 27.7,
+      "launchYear": 2020.3,
+      "yearsToPeak": 8.7,
+      "loeYear": 2033.05,
+      "loeBasis": "20 Jan 2033, the end of US patent 8,334,265. It is the only patent in the FDA's list for Scenesse and covers the method of use in EPP, not the peptide or the implant (Orange Book, read 31 Dec 2026). EPP is the only US use, so a copy could not easily leave it off its label. The 2029 and 2031 US patents are for vitiligo; the 2036 family is for other peptides. A generic is not quick: it would be a slow-release implant of a peptide for a few hundred patients. So I let sales fall as a biologic's do after 2033, not as a pill's. If the patent is broken and copies arrive in 2029: $5.72 ($3.58). Four years longer: $6.43 ($4.29).",
+      "posRationale": "Approved: 100%. The risk from the two tablets is in the sales path.",
+      "evidenceGaps": "US patients on treatment, implants per patient, net price, how many patients have left for free tablets.",
+      "nextCatalyst": "FDA decision on the rival dersimelagon, end of February 2027.",
+      "competition": "None approved today. Dersimelagon: 23 minutes longer to first symptom (P=.004, 165 patients). Bitopertin: 12.2 more pain-free hours in month 6 (p=0.0010) and 71% fewer reactions (183 patients). The trials measure different things and cannot be compared.",
+      "risks": [
+        "Both tablets approved in 2027",
+        "A patent on the method of use only",
+        "Two hospitals were 26% of company sales (region not stated)",
+        "One maker in China for all of the peptide"
+      ],
+      "sources": [
+        {
+          "name": "Clinuvel Form 20-F, year to 30 Jun 2026 (read in part)",
+          "date": "2026.10.30",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm"
+        },
+        {
+          "name": "Clinuvel 20-F, revenue by place",
+          "date": "2026.10.30",
+          "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/R49.htm"
+        },
+        {
+          "name": "FDA Orange Book: Scenesse patent and exclusivity",
+          "date": "2026.12.31",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=210797&Appl_type=N"
+        },
+        {
+          "name": "Scenesse prescribing information (DailyMed)",
+          "date": "2026.05.13",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94f53286-11dd-7fbb-e053-2a95a90a7c48"
+        },
+        {
+          "name": "Disc Medicine release: bitopertin resubmitted",
+          "date": "2026.12.23",
+          "url": "https://www.biospace.com/press-releases/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria"
+        },
+        {
+          "name": "Practical Dermatology: LEO and the dersimelagon application (trade press)",
+          "date": "2026.09.21",
+          "url": "https://practicaldermatology.com/news/leo-pharma-closes-dersimelagon-acquisition-as-fda-accepts-nda/2488489/"
+        },
+        {
+          "name": "Practical Dermatology: dersimelagon Phase 3 (trade press)",
+          "date": "2026.03.31",
+          "url": "https://practicaldermatology.com/news/dersimelagon-improves-sunlight-tolerance-in-epp-and-xlp/2486452/"
+        },
+        {
+          "name": "Scenesse price per mg (data site; secondary)",
+          "date": "2026.12.07",
+          "url": "https://buyandbill.com/scenesse-j7352/"
+        },
+        {
+          "name": "Clinuvel release: Scenesse approved in Canada",
+          "date": "2026.07.13",
+          "url": "https://www.clinuvel.com/2026/07/scenesse-approved-for-epp-in-canada-20260713/"
+        }
+      ]
+    },
+    {
+      "id": "scenesse-eu",
+      "drug": "Afamelanotide 16 mg implant",
+      "brand": "Scenesse",
+      "codes": "",
+      "modality": "synthetic peptide (implant under the skin)",
+      "target": "Melanocortin-1 receptor (MC1R)",
+      "mechanism": "Copies the hormone that tells skin to make dark pigment, which shields it from light. A doctor places a dissolving implant under the skin about every two months.",
+      "stage": "Approved",
+      "econType": "owned",
+      "netMarginPct": 70,
+      "econNote": "70%, an estimate: 100 less cost of sales 18 and selling cost 12. Cost of revenues was $11.0M in the year to June 2026: 17.1% of the $64.3M reported, and 18.0% of the $61.1M that the same sales come to at today's euro. Communications and marketing was $5.8M (9.5%); 2.5 points are added for training centres and following patients, which the accounts do not show apart. This is a margin before tax, as the engine expects: it taxes the profit at 21%. No licence, royalty or milestone is owed (20-F). Margins by region are not published, so both lines carry the same one. Five points lower on both: $5.93 ($3.79) a share (after costs in brackets, costs held the same).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "keyTrial": "CUV039 (NCT01605136, 93 patients, 180 days) and CUV029 (NCT00979745, 74 patients, 270 days), both against a dummy implant.",
+      "efficacy": "CUV039: a median of 64.1 pain-free hours in direct sun against 40.5. CUV029: 6.0 against 0.75 (US label; not reopened by the source check).",
+      "safety": "Implant site reaction 21% against 10%, nausea 19% against 14%, darker skin 4% against 0% (125 against 119 patients; US label).",
+      "categoryName": "Erythropoietic protoporphyria",
+      "categoryArea": "Dermatology",
+      "categoryComparators": "Dersimelagon (LEO), bitopertin (Disc), both under or back at the FDA; PORT-77 (Portal) in Phase 2b/3.",
+      "indication": "Prevention of light reactions in adults with erythropoietic protoporphyria (EPP): Europe and other countries",
+      "stageDetail": "EU authorisation 22 Dec 2014 under exceptional circumstances, with yearly review; on sale since 2016. Includes Switzerland, Israel and small named-patient supply. Approved but not yet supplied in Australia.",
+      "designations": "EU orphan exclusivity ended in October 2024. No generic maker has tried to enter since, the company says.",
+      "rights": "Owned outright. About 20 centres in Europe, one distributor for Europe and Israel.",
+      "peakSalesUSDm": 34.7,
+      "peakSalesBasis": "$34.7M, close to today at today's euro. Sales booked in Ireland were $36.0M in the year to June 2026 (up 21% from $29.8M) and the rest of the world $0.6M: $36.6M. Those dollars were counted at that year's average rate, about $1.164 to the euro (the mean of the twelve month-end closes on the price feed). The euro closed at about $1.06 on 31 Dec 2026, so the same sales are $32.8M today, and $33.4M with the rest of the world. The first draft started from $36.6M while it counted the company's costs at today's weaker Australian dollar; the second check puts sales, costs and cash on the rates of 31 Dec 2026. In euros the sales rose about 13% (my arithmetic), after the EU label allowed treatment every two months (September 2025). I allow 4% more from fuller dosing, as the draft did, and hold $34.7M to the end of 2029. No tablet is filed in Europe as far as I found: Disc plans to file in the second half of 2027. So tablets reach paid use about 2029 to 2030, and the fall after the patent ends stands for both tablets and copies; they are not also taken off here. Held at $33.4M: $6.08 ($3.94). With the euro back at $1.164 ($36.6M now, $38M held): $6.29 ($4.15). At $28M: $5.85 ($3.71). Prices by country were not found, and sales by currency are not published: all sales booked in Ireland are treated as euro sales, though some are in Swiss francs. Path: 2027 $34M, 2028 $35M, 2029 $35M, 2030 $28M, 2031 $22M, 2032 $17M, 2033 $13M, 2034 $10M, 2035 $8M.",
+      "currentAnnualSalesUSDm": 33.4,
+      "launchYear": 2016.5,
+      "yearsToPeak": 11.5,
+      "loeYear": 2030,
+      "loeBasis": "The end of 2029. European patent 2056855 ends on 31 Aug 2027 and 2865422 on 28 Dec 2029 (20-F). Orphan protection is over. The second date is 15 years after the EU approval of December 2014, the longest that a supplementary protection certificate allows, so it may rest on certificates granted country by country (my inference; the 20-F gives only the date). The same slow fall as in the US applies because the implant is hard to copy; that the market stayed free of copies for two years after October 2024 supports this. A copy at expiry is not likely: it would need its own slow-release implant and trained centres for a market of about $33M. So the fall after 2029 stands mainly for the tablets, which should reach Europe at about that time. The engine's fall is steep (a fifth in the first year, about half by the third, nothing from the seventh) and is kept, because no later protection was found. Sales falling from September 2027, when the first patent ends: $5.55 ($3.41). Four years longer: $6.91 ($4.77).",
+      "posRationale": "Approved: 100%. The risks are in the sales and the end date.",
+      "evidenceGaps": "Sales and price by country, patients, the split between volume and currency in the 2026 rise.",
+      "nextCatalyst": "Half-year results, about late February 2027 (my estimate).",
+      "competition": "None approved. Bitopertin is to be filed in Europe in the second half of 2027; no European filing for dersimelagon was found.",
+      "risks": [
+        "First patent ends in August 2027",
+        "Payers cut the price when tablets arrive",
+        "Yearly review of the exceptional approval"
+      ],
+      "sources": [
+        {
+          "name": "Clinuvel Form 20-F, year to 30 Jun 2026 (read in part)",
+          "date": "2026.10.30",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm"
+        },
+        {
+          "name": "Clinuvel 20-F, revenue by place",
+          "date": "2026.10.30",
+          "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/R49.htm"
+        },
+        {
+          "name": "EMA page on Scenesse",
+          "date": "2026.10.07",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse"
+        },
+        {
+          "name": "Clinuvel 20-F, income statement",
+          "date": "2026.10.30",
+          "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/R4.htm"
+        },
+        {
+          "name": "Disc Medicine release: bitopertin resubmitted",
+          "date": "2026.12.23",
+          "url": "https://www.biospace.com/press-releases/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria"
+        },
+        {
+          "name": "Share prices and the AUD/USD and EUR/USD rates (price feed; secondary)",
+          "date": "2026.12.31",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/CUVL"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Clinuvel Form 20-F, year to 30 Jun 2026 (read in part)",
+      "date": "2026.10.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm"
+    },
+    {
+      "name": "Clinuvel 20-F, balance sheet",
+      "date": "2026.10.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/R2.htm"
+    },
+    {
+      "name": "Clinuvel 20-F, income statement",
+      "date": "2026.10.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/R4.htm"
+    },
+    {
+      "name": "Clinuvel 20-F, revenue by place",
+      "date": "2026.10.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/R49.htm"
+    },
+    {
+      "name": "Clinuvel share notice: 50,508,851 shares and 733,803 rights",
+      "date": "2026.12.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226057974/ex99-2.htm"
+    },
+    {
+      "name": "Clinuvel annual results release (repost)",
+      "date": "2026.08.27",
+      "url": "https://finviz.com/news/385995/a-decade-of-profitability-provides-foundation-for-clinuvels-us-expansion"
+    },
+    {
+      "name": "Clinuvel release: CUV105 vitiligo results",
+      "date": "2026.12.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm"
+    },
+    {
+      "name": "Clinuvel slides: CUV105 (page images)",
+      "date": "2026.12.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-2.htm"
+    },
+    {
+      "name": "Clinuvel scheme announcement: new parent, dividend, timetable",
+      "date": "2026.12.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex99-1.htm"
+    },
+    {
+      "name": "Clinuvel release: long-acting injectables and spending plan",
+      "date": "2026.12.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226054736/ex99-1.htm"
+    },
+    {
+      "name": "Clinuvel release: NEURACTHEL Instant filed in Europe",
+      "date": "2026.10.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049334/ex99-1.htm"
+    },
+    {
+      "name": "FDA Orange Book: Scenesse patent and exclusivity",
+      "date": "2026.12.31",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=210797&Appl_type=N"
+    },
+    {
+      "name": "Scenesse prescribing information (DailyMed)",
+      "date": "2026.05.13",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94f53286-11dd-7fbb-e053-2a95a90a7c48"
+    },
+    {
+      "name": "EMA page on Scenesse",
+      "date": "2026.10.07",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse"
+    },
+    {
+      "name": "Disc Medicine release: bitopertin resubmitted",
+      "date": "2026.12.23",
+      "url": "https://www.biospace.com/press-releases/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria"
+    },
+    {
+      "name": "Practical Dermatology: LEO and the dersimelagon application (trade press)",
+      "date": "2026.09.21",
+      "url": "https://practicaldermatology.com/news/leo-pharma-closes-dersimelagon-acquisition-as-fda-accepts-nda/2488489/"
+    },
+    {
+      "name": "Practical Dermatology: dersimelagon Phase 3 (trade press)",
+      "date": "2026.03.31",
+      "url": "https://practicaldermatology.com/news/dersimelagon-improves-sunlight-tolerance-in-epp-and-xlp/2486452/"
+    },
+    {
+      "name": "Scenesse price per mg (data site; secondary)",
+      "date": "2026.12.07",
+      "url": "https://buyandbill.com/scenesse-j7352/"
+    },
+    {
+      "name": "Clinuvel release: Scenesse approved in Canada",
+      "date": "2026.07.13",
+      "url": "https://www.clinuvel.com/2026/07/scenesse-approved-for-epp-in-canada-20260713/"
+    },
+    {
+      "name": "FNArena: broker targets for CUV (secondary)",
+      "date": "2026.12.17",
+      "url": "https://fnarena.com/stock-price-analysis/sector/CUV"
+    },
+    {
+      "name": "Results of the annual meeting (secondary copy)",
+      "date": "2026.11.06",
+      "url": "https://www.biopharmawatch.com/news/CUVL/clinuvel-annual-general-meeting-results-2026"
+    },
+    {
+      "name": "Clinuvel release: reorganisation",
+      "date": "2026.07.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226034387/ex99-1.htm"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06109649 (CUV105)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT06109649"
+    },
+    {
+      "name": "Share prices and the AUD/USD and EUR/USD rates (price feed; secondary)",
+      "date": "2026.12.31",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CUVL"
+    },
+    {
+      "name": "Clinuvel annual report for the year to June 2025, financial review: the earlier spending plan and the currencies of the deposits (read 31 Dec 2026)",
+      "date": "2026.12.31",
+      "url": "https://annualreport.clinuvel.com/?p=7864"
+    }
+  ],
+  "researchNotes": "Researched on request on 31 Dec 2026 from three fact files and a separate source check. SEC pages were read through a tool that returns extracts, and some notices exist only as page images. No PDF was opened. What the market pays: 51.243M diluted shares x $3.65 = $187M, less cash of $164.5M = $22.5M. Against that the model has Scenesse in the US and Canada at $63.8M and elsewhere at $86.0M, $149.8M in all, and $109.7M of costs outside the product: $40.2M net. So the market pays about 56% of what the model finds after costs. The depositary shares closed at $5.16 before the vitiligo result and $3.41 after it on 16 Dec 2026, down 34%. The 52-week range is $3.16 to $8.67.\n\nModel check (valuation date 2026.9, 9%, tax 21%): scenesse-us $63.8M ($1.25); scenesse-eu $86.0M ($1.68); cash $164.5M ($3.21). Sum $6.13 a share. After costs $3.99, stress test $5.40, both $3.26. Scenesse is approved, so the value with every approval certain is the same $6.13. Cash alone: $3.21, 88% of the price. The 9% rate is for a company with an operating profit ($27.9M in the year to June 2026).\n\nSensitivities, model value a share with the value after costs in brackets. Bitopertin: takes a third of US sales $6.31 ($4.17), half $6.06 ($3.92), refused $6.41 ($4.26). No tablet at all $6.95 ($4.81). US sales halved by 2029 $5.96 ($3.82); the fall spread to 2031, as first drafted, $6.23 ($4.09). Europe falling from September 2027 $5.55 ($3.41). Discount rate 10.5% $6.01 ($3.93), 7.5% $6.27 ($4.06). Tax 30% on the product alone $5.80 ($3.66). Yearly spending 20% higher $3.57, 20% lower $4.42 after costs. The same spending charged to 2036: $2.60. Australian dollar 10% higher against the US dollar (the cash outside US dollars worth $11.4M more, the planned spending $3.7M a year dearer): $6.36 ($3.92); 10% lower: $5.91 ($4.07). Euro 10% higher (sales outside the US up by $3.3M a year, costs unchanged): model value $6.30; 10% lower: $5.97.\n\nHow firm is the gap. After costs the value is $3.99, +9.4% against the price; with the stress test as well it is $3.26, -10.6%. In the order model / after costs / stress test / both, the first draft had $6.54 / $4.64 / $5.75 / $3.84, all above the price, and the second check has $6.13 / $3.99 / $5.40 / $3.26. Each change alone, from the draft: sales outside the US at today's euro $6.38 / $4.48 / $5.63 / $3.72; cash at today's rates $6.39 / $4.49 / $5.59 / $3.69; the US fall by 2029 $6.45 / $4.54 / $5.68 / $3.77; yearly spending of $27M, which follows partly from the other three, $6.54 / $4.40 / $5.75 / $3.61. A gap of this size is inside the error of a cost estimate. On last year's reported costs ($20M a year) the four are $6.13 / $4.55 / $5.40 / $3.82. With 30% tax taken on the profit left after costs, and not 21% on the product with the costs before tax, the last reading is $3.66. Cash alone is $3.21 a share, so the price is 14% above the cash.\n\nWhat the price needs. The model value equals $3.65 if Scenesse sells 15% of the modelled sales. After costs it takes 88% (costs held the same). With US sales running down to nothing by 2029 the value after costs is $3.05. After costs, the price is right if spending outside Scenesse is about $31M a year.\n\nVitiligo: text only. CUV105 (210 patients, open label, implant plus light against light alone) missed: 16.88% against 13.95% had half their pigment back at day 140 (p=0.6586). On the face the gap was 46.67% against 34.21% at day 308 (p=0.0848), not significant. The 20-F had said a miss on both goals would most likely end the programme; the release says it will be adapted; the board decides in mid-January. CUV107, a second trial of about 300, was planned for late 2026 and no start was found. What a line would add: at 15% odds, $100M of peak sales, launch 2031 and $40M of cost, with US patents ending in March 2031, -$0.58 a share; with sales protected to 2036, -$0.37. So leaving it out does not hold the value down.\n\nNEURACTHEL Instant, a copy of an old hormone drug (ACTH), was filed in Europe on 30 Oct 2026. It is filed but has no line: the countries, the use and the price are not disclosed, and the company's own market figures are $150M a year for the product (20-F) and $1.3B for all such drugs (release). As a guide, $15M of sales at a 25% margin from mid-2028 and 65% odds would add $0.19 a share. Also text only: long-acting injectables (animal tests; plant certified about 2029), stroke (not a current focus), xeroderma pigmentosum and variegate porphyria (small open studies, no dated next step), cosmetics (no sales reported) and use in teenagers (a European filing was planned for the second half of 2026; none was found). Their cost is in the yearly spending.\n\nThe scheme. Announced on 4 Dec 2026: a new British Virgin Islands parent, one new share for ten, listed only on Nasdaq; the Australian listing and the depositary programme end. Court on 22 Feb, vote on 2 Apr, in effect on 7 Apr, special dividend paid on 19 Apr, new shares on 20 Apr 2027, all indicative. It needs 75% of votes, courts and regulators, and the company may walk away. It changes no value: the special dividend is A$0.50 on each old share, $16.3M or about $0.32, and only moves cash to holders. Today $6.13 a share; afterwards $58.16 for each new share, which is $5.82 for each old one plus $0.32 of dividend. A $0.05 fee for each depositary share, tax and the cost of the move would come off. The dividend is not taken off cash, because it is neither approved nor declared: it is counted once, as cash. If the scheme takes effect, the depositary shares under this ticker give way to the new parent's ordinary shares, one for ten: about 5.05M shares in place of 50.5M. The listing and the share count of this record would then change, the ticker may, and every value per share here would be ten times as large.\n\nCounted once. US and European sales are split by the entity that books them and add to the reported $64.3M, or $61.1M at today's euro. The weaker euro is in the sales once, and the weaker Australian dollar in the cash and the costs once. The tablets are in the US sales path and, for Europe, in the fall after 2029, and nowhere else. Marketing is in the margin; the calculator takes it out of the spending.\n\nAgainst the tracker. The Disc Medicine record assumes 300 US patients on the implant at the peak, 5% of a pool of 6,000. My $17M is about 120 patients at three implants and about $47,000 each. I start from today's US sales, which support about 200 patients, so 300 would mean growth. Its value barely depends on that figure. The two records use the same odds for both tablets. That record says bitopertin had not been refiled; it was, on 23 Dec 2026. It also cites a 20-F figure of 5,000 to 10,000 patients worldwide, which I did not find in three readings of the 20-F. The first-pass row had Scenesse at an $85M peak to 2032 and vitiligo at 40% odds with $300M of sales. The trial has since failed, US sales have fallen, and the protection dates are 2033 and 2029. Its cash of $164M came from an assumed exchange rate and is close to the figure here by chance, and it called the implant a small molecule.\n\nNot confirmed: patients, implants per patient, net prices, sales by country and by currency; the split of cash by currency (about $50M in US dollars is an estimate); whether the spending plan includes cost of sales; the Australian-dollar results (read from a repost); trading after June 2026. Cash at December 2025 is $131.2M in the registration statement and about A$233M in the press; I use neither. Operating cash flow last year was $12.9M in the US accounts, after a $9.3M currency item and $5.3M of earlier tax payments, and A$36.9M in the Australian accounts.\n\nSecond check, 31 Dec 2026. A second model went through the record input by input against the fact files and the source check, and opened again the release of 1 Dec 2026, the 20-F's note on deposits, the 2025 annual report's financial review and the price feed's exchange rates. It changed four inputs. (1) Sales outside the US start from $33.4M and are held at $34.7M, not $36.6M and $38M. The reported dollars used last year's average euro, about $1.164; the euro closed at about $1.06 on 31 Dec 2026, and the draft already counted the company's costs at today's weaker Australian dollar. (2) Cash is $164.5M, not $172.3M: the part not in US dollars is counted at 0.6471, as the tracker's other foreign records do, with about $50M taken as US dollar deposits. (3) US sales reach $17M in 2029, not 2031: the draft had the fall slowing to half last year's pace in the years in which both tablets would be launched. This change is a judgement, since part of last year's fall was a cut in stock of unknown size; the $17M itself is kept. (4) Yearly spending is $27M, not $24M: the four years the plan has left average A$57.5M, not A$55M, and the calculator was run again on the new lines. Together they take the four readings (model / after costs / stress test / both) from $6.54 / $4.64 / $5.75 / $3.84 to $6.13 / $3.99 / $5.40 / $3.26, so the harshest reading is now below the price and the other three stay above it. Kept: the 70% margin, which is before tax and fits the accounts; the US patent date of 20 Jan 2033 (20-F and the FDA's list; the 2029 and 2031 dates belong to vitiligo); Europe to the end of 2029; the fall after each date; the share count; no debt and no other assets; no line for vitiligo or NEURACTHEL; spending to 2031.9 with no raise; every catalyst date; and the reading. Not confirmed from a primary source: how the cash is split by currency; whether the spending plan includes cost of sales; the currencies of the sales booked in Ireland; patients, implants and net prices; the results in Australian dollars (read from a repost); anything on trading after June 2026; the rivals' FDA dates (trade press and the rival's own release).",
+  "valueCase": {
+    "whyCheap": "At $3.65 the market pays $187M for a company with $165M of cash, so Scenesse and everything else cost $23M, less than last year's $27.9M operating profit (about $18M a year at today's exchange rates and on the company's spending plan). The vitiligo trial failed on 16 Dec 2026 and the shares fell 34% that day. What is left is one product facing two tablets, and a board that has kept its cash and plans to spend more of it.",
+    "marketFears": [
+      "Two tablets approved in the US in 2027",
+      "Cash spent on an injectables plant with no sales forecast, and not returned",
+      "Patents ending in Europe in 2027 and 2029",
+      "Weak trust: 67% of votes went against the pay report in November 2026, a second strike",
+      "Loss of the Australian listing and of Australian company law at the parent"
+    ],
+    "closesGap": [
+      {
+        "event": "Board decision on vitiligo",
+        "date": "2027-01-22"
+      },
+      {
+        "event": "FDA decision on dersimelagon",
+        "date": "2027-02-28"
+      },
+      {
+        "event": "Half-year results: US sales and cash (my estimate of the date)",
+        "date": "2027-02-28"
+      },
+      {
+        "event": "Vote on the scheme and special dividend",
+        "date": "2027-04-02"
+      },
+      {
+        "event": "FDA decision on bitopertin",
+        "date": "2027-06-30"
+      }
+    ],
+    "trapRisks": [
+      "US sales gone by 2029: $5.19 ($3.05), after costs in brackets.",
+      "Europe falling from September 2027: $5.55 ($3.41).",
+      "A spending plan that leaves out cost of sales, so that the yearly charge is $41M and not $27M: $2.88 after costs.",
+      "Spending never cut and charged to 2036: $2.60 after costs.",
+      "A large purchase with the cash. None is announced."
+    ],
+    "financing": "No new shares are needed. The company has about $165M at today's exchange rates after the September dividend, no borrowings, and made an operating profit. The special dividend would use about $16M.",
+    "verdict": "Cheap for a reason",
+    "verdictReason": "The model gives $6.13 a share against $3.65 (+68.1%), $3.99 after costs (+9.4%), $5.40 under the stress test (+48.0%) and $3.26 with both (-10.6%). Three of the four are above the price. With costs and the stress test together the value is little more than the cash, $3.21 a share at today's exchange rates, and the price is 14% above that. So the gap rests on the cash, 52% of the model value, which holders may not receive: the company has kept it for years, plans to spend A$275M over five years, and offers A$0.50 a share only if the move to a new parent is approved. The product is one implant whose US sales fell 10% before either rival tablet was approved, and the vitiligo trial missed on 16 Dec 2026. The price is below the value after costs, so it reads as cheap for a reason, and not as mispriced on the evidence."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Short-lived",
+    "anchorAsset": "Scenesse in EPP",
+    "reason": "One product in one rare disease. Orphan protection is over, the European patents end in 2027 and 2029 and the US method patent in January 2033, and two tablets may be approved in 2027. The implant is hard to copy, which slows the fall. The vitiligo use failed its trial, and nothing else is near the market except a generic hormone drug.",
+    "exclusivityThrough": "US patent to January 2033; Europe to December 2029",
+    "threats": [
+      "Dersimelagon and bitopertin",
+      "Copies after the patents",
+      "Price cuts by payers"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-31",
+    "checked": true,
+    "annualUSDm": 27,
+    "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $43.0M a year. The company projects operating spending of A$55M a year on average over the five years to June 2030, A$275M, without communications, branding and marketing (release of 1 Dec 2026). The year to June 2026 used A$45.0M on that basis (expenses of A$53.5M less A$8.5M of marketing, the marketing figure taken from the US accounts), so the four years left average A$57.5M: $37.2M at 0.6471. Last year's marketing of $5.8M comes on top. The first draft used the five-year average and had $41.4M. The company spent A$171.2M of the A$175M it had planned for the five years before (annual report 2025), so the plan is taken in full. As a check: reported costs were $36.4M last year, cost of sales included, and the Singapore plant (about $23.3M to 2030) adds about $5M a year. The plan is read as including cost of sales: its wording leaves out only the marketing line of the company's own expense statement, whose total includes the cost of making and shipping the implant. The company does not say so outright. If cost of sales came on top, the four years left would have to average A$61.6M, more than twice last year's level, the cost base would be $56.7M and the charge $41M a year: $2.88 after costs. Revenue is $61.1M at today's euro, so the operating result would be $18.1M; the model credits $42.8M, and the gap today is $24.7M. By year with costs flat: 2026 to 2028 $25M, 2029 $26M, 2030 and 2031 $27M; with costs growing 3% a year: 2026 $25M, 2027 $26M, 2028 $27M, 2029 $28M, 2030 $30M, 2031 $32M. The level amount is $27M a year, worth $110M. Without stock pay ($1.6M): $25M a year, $4.15. On last year's reported costs: $20M a year, $4.55. The plan dates from before the vitiligo miss; stopping that programme would save money, but no figure is published.",
+    "untilYear": 2031.9,
+    "untilBasis": "2031.9: five years, the rule's limit. The gap is still open then. The calculator would stop at the end of 2029, when the European line, the larger of the two, loses protection; I set the end by hand because the same product goes on in the US to 2033 and the plant is funded to 2030. Stopping at 2030.0: $4.70. Charged to 2036: $2.60.",
+    "raiseUSDm": 0,
+    "raiseBasis": "No raise. Cash is $164.5M with no borrowings. On the modelled sales ($52M in 2029, $39M in 2031) and the planned costs, the operating result goes from about $15.7M in 2027 to about -$0.4M in 2031 with the cost base flat, $43.7M over the five years. With costs growing 3% a year it ends at about -$5.5M in 2031 and adds up to $28.7M. Both sums are before tax and interest. Cash does not fall over the period, so no shares need to be sold, and the special dividend of about $16M is covered many times over.",
+    "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set by hand (CAP=2031.9). Cost of sales 18.0% of booked revenue on both lines. Revenue $61.1M at the euro rate of 31 Dec 2026, all of it in the two lines. The generator writes the calculator's inputs files.",
+    "_checkNote": "Changed by the second check of 31 Dec 2026: the yearly figure from $24M to $27M. The end year (2031.9) and the absence of a raise are kept. Three things moved the figure. The cost base is $43.0M, not $41.4M: the plan's A$275M covers five years, the first of which used A$45.0M, so the four left average A$57.5M, not A$55M. Revenue is $61.1M, not $64.3M, because sales booked in Ireland are counted at the euro rate of 31 Dec 2026 while the costs stay; each dollar of revenue lost widens the gap by 30 cents. And US sales fall sooner. The calculator was run again on the rebuilt lines: gap today $24.7M, level amount $27M, $25M without stock pay, $20M on last year's reported costs. Checked and kept: the end year set by hand at the five-year limit, the cautious choice for one product on two lines (the calculator alone would stop at 2030.0); stock pay counted; marketing in the cost base and paid for by the 70% margin, so it is not charged twice. The cash schedule was rebuilt: on the modelled sales the operating result adds up to about $43.7M over the five years with costs flat and $28.7M with them growing 3% a year, so no shares need to be sold. Not confirmed: that the plan includes cost of sales (if not, $41M a year), the marketing figure in Australian dollars, and what stopping the vitiligo programme would save."
+  }
+}

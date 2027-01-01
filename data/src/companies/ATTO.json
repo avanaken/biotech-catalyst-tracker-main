@@ -1,0 +1,554 @@
+{
+ "ticker": "ATTO",
+ "name": "Attovia Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Carlos, California",
+ "website": "https://www.attovia.com",
+ "status": "independent",
+ "statusNote": "Listed on Nasdaq on 5 Aug 2026 at $17.00 a share. No takeover approach, merger or strategic review was found in the EDGAR filing list to 31 Dec 2026. The lock-up on shares held before the offering ends 180 days after the prospectus, on 31 Jan 2027, a Sunday; about 26.7M more shares can then be sold, about 15.0M of them held by officers, directors and their affiliates. Alamar Biosciences, which licensed the platform to the company, holds more than 5% of the stock.",
+ "profile": "clinical_stage",
+ "oneLiner": "Attovia makes long-acting proteins built from small antibody fragments; its lead drug, ATTO-1310, blocks the itch signal IL-31 and began a 300-patient Phase 2 in chronic itch of unknown origin in December 2026, with results due in 2028.",
+ "whyOnList": "Added on request on 31 Dec 2026. At $16.19 the market value is $740M on 45.71M shares, or $771M on the 47.65M diluted shares used here. Less cash of $395.9M, the market pays about $376M for the drugs. The model values ATTO-1310 in chronic itch of unknown origin at -$23.7M, below zero: at 25% odds and $500M of peak sales the profits expected do not cover the trials still to pay for ($239.5M if approval were certain). With the cash the shares come to $7.81 (-52%). The overhead and research that the drug line leaves out have a present value of $478.9M; with those and a $550M raise the value is $3.76 (-77%). On these inputs the price needs peak sales of about $2,350M a year at 25% odds, or about $660M with approval certain; at $500M no odds reach it. The Phase 2 result is due in 2028; before it come a rival's small trial in the same disease (first quarter of 2027) and a small trial in China (second half of 2027).",
+ "therapeuticAreas": [
+  "Dermatology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 16.19,
+  "priceDate": "2026-12-31",
+  "marketCapUSDm": 740,
+  "sharesBasicM": 45.71,
+  "sharesDilutedM": 47.65,
+  "sharesNote": "Basic: 45,712,536 shares at 31 Oct 2026 (cover of the Q3 10-Q). Diluted 47.65M by the treasury-stock method at $16.19. At 30 Sep 2026 there were 4,319,416 options at an average $9.25. Of these, 1,642,700 were granted at the $17.00 offering price, are out of the money and add nothing. The other 2,676,716 average about $4.49 (my arithmetic) and add 2.677M x (1 - 4.49 / 16.19) = 1.93M. Some other 2026 grants may also be above the price; no table by strike was found. Unvested stock awards (139,696) are taken to be inside the basic count, and 119,524 shares under the purchase plan are left out as too small to matter. No warrants, pre-funded warrants, preferred stock or stock units were found. With every option counted in full (50.03M shares): $7.44 and $3.58 a share before and after costs. All preferred stock became common shares at the offering. A reverse split of 1 for 9.29 took effect on 29 Jul 2026, before the listing.",
+  "cashUSDm": 395.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $115.366M plus marketable securities $280.573M at 30 Sep 2026 = $395.9M, all US Treasury notes and bills due within a year on the securities side. Restricted cash of $0.4M is left out. It already holds the offering: 19,550,000 shares at $17.00, $332.4M gross and about $305.3M net. No financing since 30 Sep 2026 was found in the EDGAR list. Cash used since then is not deducted; it counts in the raise. Operations used $25.7M of cash in Q3 2026 (computed) and $60.6M in nine months.",
+  "debtUSDm": 0,
+  "debtNote": "None. The balance sheet shows no loan, note or royalty financing; total liabilities were $14.1M. Left out, as in the other records: an operating lease of $3.8M to June 2028. The milestones owed to Alamar are in the drug's development cost.",
+  "quarterlyOpexUSDm": 25,
+  "runwayGuidance": "9 Nov 2026 (Q3 release): cash is expected to last into 2030. The August prospectus had said into 2029. That covers the 2028 Phase 2 result, and not a launch.",
+  "ltmRevenueUSDm": 1.4,
+  "consensusPriceTargetUSD": 43.2,
+  "analystRatingSummary": "StockAnalysis (secondary source, page dated 11 Dec 2026): average target $43.20 from 6 analysts, range $34 to $52. No published analyst estimate of ATTO-1310's sales was found. Revenue of $1.4M over four quarters is research income from EndPath, not product sales."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. EndPath RadioTherapeutics holds a licence to use the platform for radioactive drugs (July 2025). It could pay up to $14.5M of development and regulatory milestones, up to $170.0M of sales milestones and low-single-digit royalties; no trigger date is given and no EndPath drug in trials was found, so nothing is counted. The 24.0M EndPath shares received were handed to Attovia's holders in September 2025. Tax losses are not valued: the accumulated deficit was $172.6M at 30 Sep 2026, and the loss carryforwards were not found in the pages read. The company pays no tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "In the Phase 1b, one dose cut itch by four points or more in 14 of 17 patients with chronic itch (82%) at week 12, against 2 of 9 on placebo (22%), and the higher dose did at least as well (8 of 9 against 6 of 8).",
+   "The target is proven in itch: Nemluvio, which blocks the IL-31 receptor, is approved in prurigo nodularis and atopic dermatitis and sold $735M in the first nine months of 2026.",
+   "No drug is approved in the US for chronic itch of unknown origin, and the company says its Phase 2 design is aligned with the FDA. Management hopes the trial can count as one of two pivotal trials (secondary source).",
+   "One dose held IL-31 down by about 95% for 12 weeks, which may allow dosing every three months.",
+   "Cash of $395.9M with no debt is guided into 2030, past the 2028 results, and the company owns the drug apart from a low-single-digit royalty."
+  ],
+  "bear": [
+   "In the same trial, patients with itchy atopic dermatitis did worse than placebo on the same itch measure at week 12: 8 of 18 (44%) against 6 of 8 (75%). That group did not show a benefit on itch response.",
+   "The chronic itch result rests on 26 patients, 9 of them on placebo, after a single dose, with nominal p-values.",
+   "Dupilumab, the best-selling drug in the class, missed its main goal in a Phase 3 in this same disease in 2024.",
+   "At $16.19 the market pays about $376M for the drugs, against less than nothing in the model (-$23.7M), and $478.9M of other spending lies ahead.",
+   "Doctors often start with antihistamines and other cheap drugs, and how many patients insurers would fund on an injected biologic is unknown.",
+   "The decisive results are in 2028, and the lock-up on about 26.7M shares ends on 31 Jan 2027."
+  ],
+  "keyDebate": "Will a strong result in 17 treated patients hold in 300, and will insurers pay for a biologic in an itch with no visible cause? The model answers with 25% odds and $500M of peak sales, which gives -$23.7M: less than the trials cost. The market pays about $376M, which needs sales near $2,350M at those odds, or near $660M with approval certain, or value in drugs not yet in people."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "31 Jan 2027, a Sunday (first trading day 1 Feb)",
+   "certainty": "fixed",
+   "event": "Lock-up ends: about 26.7M more shares can be sold, about 15.0M held by insiders and their affiliates",
+   "assetId": "",
+   "type": "Share supply",
+   "importance": "medium",
+   "winLooksLike": "Trading that absorbs the new supply without a sharp fall. The date is 180 days from the 4 Aug 2026 prospectus (computed).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002058707/000119312526334997/d40469d424b4.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided by Galderma)",
+   "certainty": "guided",
+   "event": "Rival: nemolizumab Phase 2 result in chronic pruritus of unknown origin (50 patients, drug to placebo 4 to 1)",
+   "assetId": "atto-1310-chronic-pruritus",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A clear fall in itch would support the IL-31 pathway in this disease but would also help a rival. The trial mainly models drug exposure, itch is a secondary measure and only about 10 patients get placebo, so it cannot settle the question.",
+   "sourceUrl": "https://via.tt.se/pressmeddelande/4610656/"
+  },
+  {
+   "date": "2027-03-29",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (registry start 29 Mar 2027)",
+   "certainty": "guided",
+   "event": "ATTUNE-AD, the Phase 2 in high-itch atopic dermatitis, treats its first patient (255 planned)",
+   "assetId": "",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "Started on time, with patients who need rescue treatment counted as failures so that the placebo rate is easier to read.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07967557"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "First human trials of ATTO-2306 (IL-31 and IL-13) and ATTO-1091 (bowel disease)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "medium",
+   "winLooksLike": "Both cleared by regulators and dosing in healthy volunteers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453592/atto-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-02",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion 2 Jun 2027; results after that (my estimate)",
+   "certainty": "estimated",
+   "event": "Rival: dupilumab Phase 3 in chronic pruritus of unknown origin",
+   "assetId": "atto-1310-chronic-pruritus",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "For Attovia the better outcomes are a second miss, or a modest effect that leaves room for a stronger drug. A clear success would put an established drug on the market years earlier.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05263206"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "China Phase 1b of ATTO-1310 in itch from bile-duct disease (about 36 adults): first results",
+   "assetId": "",
+   "type": "Phase 1b readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "A larger fall in itch than on placebo in a second kind of chronic itch.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453592/atto-ex99_1.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028 (conference account; secondary)",
+   "certainty": "guided",
+   "event": "ATTUNE-AD Part A: itch in about 105 patients with high-itch atopic dermatitis at week 16",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A clear gap to placebo on itch, which the Phase 1b did not show at week 12.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/attovia-at-citi-conference-lead-itch-drug-shows-early-edge-93CH-5061920"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (guided; mid-2028 in a conference account, which the registry dates fit)",
+   "certainty": "guided",
+   "event": "ATTUNE-CPUO topline: share of about 300 patients whose worst itch falls four points or more at week 12",
+   "assetId": "atto-1310-chronic-pruritus",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "At least 20 points better than placebo at both doses, a result that holds to week 28, and a dose every 12 weeks that works as well as every four.",
+   "sourceUrl": "https://finviz.com/news/432229/attovia-therapeutics-announces-first-patient-treated-in-phase-2-attune-cpuo-trial-of-atto-1310-in-chronic-pruritus-of-unknown-origin"
+  }
+ ],
+ "assets": [
+  {
+   "id": "atto-1310-chronic-pruritus",
+   "drug": "ATTO-1310",
+   "brand": "none yet",
+   "codes": "none found",
+   "indication": "Chronic pruritus of unknown origin (lasting itch with no cause found) in adults with severe itch",
+   "modality": "Fc-fusion protein (half-life-extended antibody fragments), subcutaneous",
+   "target": "IL-31",
+   "mechanism": "Binds IL-31, a messenger that immune cells send straight to itch nerves, at two sites, and is fused to an antibody tail that keeps it in the blood for longer. It is not a two-target drug. Nemolizumab, the approved rival, blocks the receptor for the same messenger.",
+   "stage": "Phase 2",
+   "stageDetail": "ATTUNE-CPUO (NCT07833306): recruiting; first patient announced on 10 Dec 2026; about 300 patients, randomised 1:1:1 to 300 mg or 150 mg every four weeks after a double first dose, or placebo, for 12 weeks, then 16 weeks of maintenance with doses every 4 or 12 weeks. Patients are followed for safety to week 36. The registry gives 30 Aug 2028 as the primary completion date and 30 Oct 2028 as the end; the two months between them match the visits at weeks 28 and 36, so the last week-12 reading would fall about May 2028 (my reading). Topline guided for 2028. Management hopes it can serve as one pivotal trial and expects to need another Phase 3 (secondary source); no FDA agreement to that was found, so the stage stays Phase 2.",
+   "designations": "None found in the documents read.",
+   "rights": "Owned worldwide, China included: the filings show a wholly owned Shanghai subsidiary and no China partner (my reading; the company does not say so outright). Alamar Biosciences licensed the platform and is owed up to $4.3M of milestones per product and tiered low-single-digit royalties; the rates are blacked out. $0.3M of milestones was recorded as expense in 2024 for this drug.",
+   "econType": "owned",
+   "netMarginPct": 44,
+   "econNote": "My estimate; the company has no sales force and has given no price, cost of goods or sales plan. US (about 83% of sales) sold by the company at 50%: 100 less about 8 for making an injected protein, 3 for the Alamar royalty (low single digits; my reading of a redacted rate), 33 for selling and 6 for overhead and later trials. Selling cost is high because the patients are spread over dermatologists, allergists and general doctors, and the use must be taught and passed by insurers. Elsewhere (about 17%) through a partner at a 20% royalty less the 3% owed = 17%. Weighted: 0.83 x 50 + 0.17 x 17 = 44. The tracker uses 47% for Kymera's pill and 35% for Nektar's injection in atopic dermatitis. The royalty is charged here and nowhere else. At 36%: $7.40 a share; at 52%: $8.23.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, for about 2038; the second check cut it from $900M. No published analyst forecast was found. The prospectus cites a projection of more than $11 billion of US peak sales across four uses, from a report the company paid for and written by an affiliate of an IPO underwriter; neither it nor its count of about 4 million US adults with this disease by 2035 is used. No count of US patients diagnosed or treated was found, so one is built from two published figures, and every other step is an estimate. Published, first: German insurance claims for two million adults (2010 data) show 2.2% coded with chronic pruritus; 51% of them saw a dermatologist in the year and 23.5% were given a systemic drug, at about EUR 190 each (my arithmetic from the abstract), so cheap drugs. The code is a broad one: four in five of these patients saw a general doctor and two in three a gynaecologist. Published, second: a Cochrane review (2020) puts the origin of pruritus as unknown in 8% to 15% of patients, and in 3.6% to 44.5% of those whose itch is generalised. The first draft used 26%, a ratio from the company's paid report. My arithmetic: about 270 million US adults (my round figure) x 2.2% = 5.9 million; x 15%, the top of the review's range for all patients, = about 890,000 with no cause found; x 23.5% on a systemic drug = about 210,000; x 51% in a dermatologist's care = about 107,000, the pool a biologic could reach. At 8% the pool is about 57,000 and at 26% about 185,000. (A US record network counted 1.03 million people with chronic pruritus and 0.12 million with chronic prurigo over 2011 to 2024. Its coverage of the country is not given, so it checks the ratio of the two, about 8 to 1 against 11 to 1 in the German claims, and not the count.) I assume 40% of the pool is on an advanced drug at the peak, about 43,000, and a third of those, about 14,300, on ATTO-1310. For that share: few injections a year and the strongest early itch result. Against it: ATTO-1310 would be the third or fourth such drug to arrive (my reading of the trial dates). Nemolizumab works on the same pathway, is already sold by a large skin company and, if ATTO-1310 works in this disease, probably works too; dupilumab may be approved first and face cheaper copies from about 2031 (the tracker's Regeneron record); remibrutinib is a pill. Net price: $30,000 a year, the figure the tracker's Kymera record uses for the 2030s. List prices today are about $57,900 a year for Nemluvio (one $4,452 pen every four weeks; price from a search extract, not confirmed: PDF only) and $54,509 for Dupixent. A lower price than either list is right for an itch with no visible cause, where insurers will ask for cheap drugs first. US: 14,300 x $30,000 = about $430M. Elsewhere a fifth of that, about $85M, at much lower prices. Total about $515M, entered as $500M. Test against what nemolizumab sells: Nemluvio sold $735M in nine months of 2026 and $302M in the third quarter, a rate of about $1.2 billion a year, in two diseases with firm diagnoses; $500M is about two fifths of that rate, for a later drug from a small company in one disease that is diagnosed by ruling others out, and the draft's $900M was three quarters of it. The answer could be half or double. With the share of itch with no cause found at 8%, about $275M: $6.78 a share; at the draft's 26%, $900M: $9.64. At $300M: $6.90; at $2,000M: $14.68. At $20,000 net: $7.05. At $38,000, the tracker's estimate of dupilumab's net price today: $8.42. At $40,500, Nemluvio's list price less the same 30%: $8.61.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2045.3,
+   "loeBasis": "US patent 12,509,510 (IL31-binding polypeptides and uses thereof, assigned to Attovia) was filed on 23 Apr 2025 and granted on 30 Dec 2025, so its 20-year term ends on 23 Apr 2045, the 2045.3 used (a patent database, read 31 Dec 2026; it shows no term adjustment, and the claims were not read). A search extract of the S-1 says the patent claims the drug itself and is expected to run to 2045 before any extension; the patent pages of the final prospectus could not be read. US law gives a biologic 12 years from approval, to about 2044.5 here, so the patent decides, by about nine months; on the 12 years alone the value is $7.74 a share. An extension of up to five years, capped at 14 years after approval, could reach about 2046.5 and is not counted, because none can be asked for before approval. At 2048: $8.01 a share. Medicare can set a price for a biologic about 13 years after approval (general knowledge), which is about when the period ends, so no cut is modelled.",
+   "remainingDevCostUSDm": 270,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%, and no premium is added (the first draft had 27%). For: one blinded, placebo-controlled dose gave 14 of 17 responders against 2 of 9 at week 12 in patients with chronic itch and no skin disease to explain it; the Phase 2 uses the same measure at the same week, with a design the company says is aligned with the FDA; and a drug that blocks the receptor of the same messenger is approved in two itch diseases. Against: the test had 26 patients and nominal p-values, and the registry entry for the trial lists safety, antibodies and drug levels as its outcomes and no itch measure; groups of 8 and 9 (6 and 8 responders) are too small to show a rise with dose; the other group in the same trial, with atopic dermatitis, had fewer itch responders than placebo at week 12 (44% against 75%), so the two groups together come to 22 of 35 (63%) against 8 of 17 (47%); the approved drug is proven in two diseases with visible skin changes, and the one randomised trial of it in itch without a skin disease, in dialysis patients, showed a modest and statistically uncertain benefit (systematic review, 2026; its reports in itch of unknown origin are uncontrolled cases); dupilumab missed its main goal in this disease; and the Phase 2 takes patients at about 78 sites whose itch the investigator judges to have no cause, a wider net than the 17 sites of the Phase 1b. Management says three of the eight placebo patients in the atopic dermatitis group used rescue treatment and three of the six placebo responders came from one site (secondary source), but the groups are too small to tell. Result 25%. Next decisive event: the ATTUNE-CPUO topline in 2028, 50%, which leaves about 50% for approval after a good result, since at least one Phase 3 must still succeed, a year of safety data is needed and no drug has been approved for this use before. Financing risk is in the raise and not here. At 15%: $7.43 a share; at 35%: $8.19.",
+   "keyTrial": "ATTUNE-CPUO: about 300 adults aged 18 to 90 with at least six months of itch of unknown origin, a worst-itch score of 7 or more and no relief from an antihistamine, at about 78 sites in North America and Europe. Primary endpoint: a fall of four points or more in worst itch at week 12. It is said to assume 30% on placebo and to be able to detect a 20-point gap (secondary source).",
+   "efficacy": "Phase 1b, one dose of 4.5 or 9 mg/kg, 26 patients in each disease, all p-values nominal. Chronic itch, fall of four points or more: week 4, 11 of 17 (65%) against 0 of 9; week 12, 14 of 17 (82%) against 2 of 9 (22%), p<0.01; near itch-free at week 12, 8 of 17 (47%) against 0 of 9. High-itch atopic dermatitis, same measure: week 4, 8 of 18 (44%) against 2 of 8 (25%); week 12, 8 of 18 (44%) against 6 of 8 (75%) on placebo, so no benefit; near itch-free 5 of 18 (28%) against 1 of 8 (13%) at week 12, and 28% against 25% at week 4. Skin measures in that group favoured the drug (75% clearance of eczema in 8 of 18 against 1 of 8). The registry entry for the trial lists safety, antibodies to the drug and drug levels as its outcomes and no itch measure; it defines the chronic itch group as adults with at least six months of itch and no skin disease, regional nerve disease, dialysis or untreated bile-duct disease. Figures by arm were read in a repost of the company release.",
+   "safety": "The company calls it generally well tolerated. No patient stopped for a side effect; one healthy volunteer did (mild fever). One serious event, a worsening hiatal hernia, was judged unrelated. Antibodies to the drug in 7.8%, with no effect seen. Side-effect counts by arm were not found.",
+   "evidenceGaps": "Not found: any repeat-dose result in patients, side effects by arm, the half-life in people, the number of diagnosed or treated patients in the US, a price or sales plan, a Phase 3 plan agreed with the FDA, the royalty rates owed to Alamar, the patent pages of the final prospectus and the claims of the US patent. The management discussion and risk factors of the 10-Q could not be read.",
+   "nextCatalyst": "ATTUNE-CPUO topline in 2028; before it, nemolizumab's small trial in the same disease in the first quarter of 2027.",
+   "competition": "No drug is approved for this use. Dupilumab (Dupixent, Sanofi and Regeneron): Phase 3; the first study missed its main goal in 2024, the record's main completion date is 2 Jun 2027. Remibrutinib (Novartis), a pill: two Phase 3 trials of 180 patients each, due in 2029. Nemolizumab (Nemluvio, Galderma): a 50-patient Phase 2, result due in the first quarter of 2027. Nemluvio sold $302M in Q3 2026 in prurigo nodularis and atopic dermatitis, with about 37% and 5% of US prescriptions.",
+   "categoryName": "Chronic pruritus of unknown origin",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "nemolizumab/Nemluvio (Galderma), dupilumab/Dupixent (Sanofi, Regeneron), remibrutinib (Novartis)",
+   "risks": [
+    "The early result shrinks in a larger trial, or a high placebo response hides it",
+    "The drug does not relieve itch in patients whose itch does not run on IL-31",
+    "Dupilumab or nemolizumab is approved first",
+    "Insurers limit a biologic for itch with no visible cause",
+    "The FDA asks for two further Phase 3 trials and not one",
+    "The drug is made by WuXi companies in China, one of which was put on a US defence list in June 2026"
+   ],
+   "sources": [
+    {
+     "name": "Attovia release: Phase 1b week-12 results for ATTO-1310 (Finviz copy; secondary)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/417683/attovia-therapeutics-announces-positive-topline-12-week-results-from-phase-1b-study-of-atto-1310-in-patients-with-chronic-pruritus-and-high-itch-atopic-dermatitis"
+    },
+    {
+     "name": "Attovia release: first patient treated in ATTUNE-CPUO (Finviz copy; secondary)",
+     "date": "2026.12.10",
+     "url": "https://finviz.com/news/432229/attovia-therapeutics-announces-first-patient-treated-in-phase-2-attune-cpuo-trial-of-atto-1310-in-chronic-pruritus-of-unknown-origin"
+    },
+    {
+     "name": "Attovia Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453592/atto-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07833306 (ATTUNE-CPUO, Phase 2, 300 planned)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT07833306"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07967557 (ATTUNE-AD, Phase 2, 255 planned)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT07967557"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06787586 (ATTO-1310 Phase 1, completed, 108 enrolled)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT06787586"
+    },
+    {
+     "name": "Attovia IPO prospectus (424B4; read to about character 518,000)",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002058707/000119312526334997/d40469d424b4.htm"
+    },
+    {
+     "name": "Attovia S-1 (patent terms; read through a search extract)",
+     "date": "2026.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526303256/d40469ds1.htm"
+    },
+    {
+     "name": "Investing.com account of a Citi conference talk (secondary)",
+     "date": "2026.12.02",
+     "url": "https://www.investing.com/news/transcripts/attovia-at-citi-conference-lead-itch-drug-shows-early-edge-93CH-5061920"
+    },
+    {
+     "name": "Galderma nine-month 2026 results: Nemluvio sales, chronic itch trial timing",
+     "date": "2026.10.22",
+     "url": "https://via.tt.se/pressmeddelande/4610656/"
+    },
+    {
+     "name": "Sanofi release: dupilumab Study A in chronic pruritus of unknown origin missed its primary endpoint",
+     "date": "2024.09.11",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2024/2024-09-11-05-00-00-2944237"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05263206 (dupilumab in chronic pruritus of unknown origin)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT05263206"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07074977 (nemolizumab in chronic pruritus of unknown origin)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT07074977"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07700056 (remibrutinib in chronic pruritus of unknown origin, one of two trials)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT07700056"
+    },
+    {
+     "name": "Healthcare Utilization and Treatment Patterns in Patients with Chronic Prurigo and Chronic Pruritus in Germany, Dermatology 2022 (abstract, PubMed)",
+     "date": "2022.02.17",
+     "url": "https://doi.org/10.1159/000520863"
+    },
+    {
+     "name": "Elevated lymphoma risk in patients with chronic pruritus and chronic prurigo, J Dtsch Dermatol Ges 2026 (US record network count; abstract, PubMed)",
+     "date": "2026.04.06",
+     "url": "https://doi.org/10.1111/ddg.70057"
+    },
+    {
+     "name": "Dupixent cost page (list price; read through a search extract)",
+     "date": "2026.01.02",
+     "url": "https://www.dupixent.com/support-savings/cost-insurance"
+    },
+    {
+     "name": "Interventions for chronic pruritus of unknown origin, Cochrane Database of Systematic Reviews 2020 (share of pruritus with no cause found; abstract, PubMed)",
+     "date": "2020.01.25",
+     "url": "https://doi.org/10.1002/14651858.CD013128.pub2"
+    },
+    {
+     "name": "Nemolizumab for chronic pruritus beyond atopic dermatitis and prurigo nodularis: a systematic review, J Dermatolog Treat 2026 (abstract, PubMed)",
+     "date": "2026.01.08",
+     "url": "https://doi.org/10.1080/09546634.2026.2612882"
+    },
+    {
+     "name": "Google Patents: US 12,509,510 B2, IL31-binding polypeptides and uses thereof (dates; claims not read)",
+     "date": "2025.12.30",
+     "url": "https://patents.google.com/patent/US12509510B2/en"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Attovia Q3 2026 Form 10-Q (balance sheet, cover share count)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002058707/000119312526453622/atto-20260930.htm"
+  },
+  {
+   "name": "Attovia Q3 2026 Form 10-Q, cash flow statement",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/R8.htm"
+  },
+  {
+   "name": "Attovia Q3 2026 Form 10-Q, business, offering and liquidity note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/R11.htm"
+  },
+  {
+   "name": "Attovia Q3 2026 Form 10-Q, licence note (Alamar, EndPath)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/R15.htm"
+  },
+  {
+   "name": "Attovia Q3 2026 Form 10-Q, lease note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/R16.htm"
+  },
+  {
+   "name": "Attovia Q3 2026 Form 10-Q, stock option note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/R20.htm"
+  },
+  {
+   "name": "Attovia Q3 2026 Form 10-Q, research cost by type",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/R24.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Attovia, CIK 2058707 (read 31 Dec 2026)",
+   "date": "2026.12.31",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002058707"
+  },
+  {
+   "name": "Attovia Q2 2026 results release (Finviz copy; secondary)",
+   "date": "2026.09.02",
+   "url": "https://finviz.com/news/388269/attovia-therapeutics-reports-second-quarter-2026-financial-results-and-provides-a-corporate-update"
+  },
+  {
+   "name": "StockAnalysis: analyst targets and price history for ATTO (secondary)",
+   "date": "2026.12.31",
+   "url": "https://stockanalysis.com/stocks/atto/forecast/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07205081 (ATTO-3712 Phase 1, completed)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT07205081"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07819799 (ATTO-1091 Phase 1, not yet recruiting)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT07819799"
+  },
+  {
+   "name": "Johnson & Johnson statement: Phase 2b of an IL-4 receptor and IL-31 antibody stopped",
+   "date": "2025.12.26",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-statement-on-the-phase-2b-duplex-ad-study"
+  },
+  {
+   "name": "Attovia release: Phase 1b week-12 results for ATTO-1310 (Finviz copy; secondary)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/417683/attovia-therapeutics-announces-positive-topline-12-week-results-from-phase-1b-study-of-atto-1310-in-patients-with-chronic-pruritus-and-high-itch-atopic-dermatitis"
+  },
+  {
+   "name": "Attovia release: first patient treated in ATTUNE-CPUO (Finviz copy; secondary)",
+   "date": "2026.12.10",
+   "url": "https://finviz.com/news/432229/attovia-therapeutics-announces-first-patient-treated-in-phase-2-attune-cpuo-trial-of-atto-1310-in-chronic-pruritus-of-unknown-origin"
+  },
+  {
+   "name": "Attovia Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453592/atto-ex99_1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07833306 (ATTUNE-CPUO, Phase 2, 300 planned)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT07833306"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07967557 (ATTUNE-AD, Phase 2, 255 planned)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT07967557"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06787586 (ATTO-1310 Phase 1, completed, 108 enrolled)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT06787586"
+  },
+  {
+   "name": "Attovia IPO prospectus (424B4; read to about character 518,000)",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002058707/000119312526334997/d40469d424b4.htm"
+  },
+  {
+   "name": "Attovia S-1 (patent terms; read through a search extract)",
+   "date": "2026.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526303256/d40469ds1.htm"
+  },
+  {
+   "name": "Investing.com account of a Citi conference talk (secondary)",
+   "date": "2026.12.02",
+   "url": "https://www.investing.com/news/transcripts/attovia-at-citi-conference-lead-itch-drug-shows-early-edge-93CH-5061920"
+  },
+  {
+   "name": "Galderma nine-month 2026 results: Nemluvio sales, chronic itch trial timing",
+   "date": "2026.10.22",
+   "url": "https://via.tt.se/pressmeddelande/4610656/"
+  },
+  {
+   "name": "Sanofi release: dupilumab Study A in chronic pruritus of unknown origin missed its primary endpoint",
+   "date": "2024.09.11",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2024/2024-09-11-05-00-00-2944237"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05263206 (dupilumab in chronic pruritus of unknown origin)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT05263206"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07074977 (nemolizumab in chronic pruritus of unknown origin)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT07074977"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07700056 (remibrutinib in chronic pruritus of unknown origin, one of two trials)",
+   "date": "2026.12.31",
+   "url": "https://clinicaltrials.gov/study/NCT07700056"
+  },
+  {
+   "name": "Healthcare Utilization and Treatment Patterns in Patients with Chronic Prurigo and Chronic Pruritus in Germany, Dermatology 2022 (abstract, PubMed)",
+   "date": "2022.02.17",
+   "url": "https://doi.org/10.1159/000520863"
+  },
+  {
+   "name": "Elevated lymphoma risk in patients with chronic pruritus and chronic prurigo, J Dtsch Dermatol Ges 2026 (US record network count; abstract, PubMed)",
+   "date": "2026.04.06",
+   "url": "https://doi.org/10.1111/ddg.70057"
+  },
+  {
+   "name": "Dupixent cost page (list price; read through a search extract)",
+   "date": "2026.01.02",
+   "url": "https://www.dupixent.com/support-savings/cost-insurance"
+  },
+  {
+   "name": "Interventions for chronic pruritus of unknown origin, Cochrane Database of Systematic Reviews 2020 (share of pruritus with no cause found; abstract, PubMed)",
+   "date": "2020.01.25",
+   "url": "https://doi.org/10.1002/14651858.CD013128.pub2"
+  },
+  {
+   "name": "Nemolizumab for chronic pruritus beyond atopic dermatitis and prurigo nodularis: a systematic review, J Dermatolog Treat 2026 (abstract, PubMed)",
+   "date": "2026.01.08",
+   "url": "https://doi.org/10.1080/09546634.2026.2612882"
+  },
+  {
+   "name": "Google Patents: US 12,509,510 B2, IL31-binding polypeptides and uses thereof (dates; claims not read)",
+   "date": "2025.12.30",
+   "url": "https://patents.google.com/patent/US12509510B2/en"
+  }
+ ],
+ "researchNotes": "Researched on request on 31 Dec 2026 from two fact files (finances and deals; drugs, trials and markets) and a separate check of about 45 figures at the source, which found none wrong. Filings were read through a page tool that cuts long pages, and several releases as copies on Finviz. Reviewed the same day: see the second check at the end. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $16.19, the 31 Dec 2026 close): ATTO-1310 -$23.7M ($239.5M if approval were certain; present value of profits $436.1M, of development $196.6M; the engine weights the profits by the 25% odds and the development by 0.68, its weight for a Phase 2 drug at these odds), plus cash $395.9M = equity $372.2M; $7.81 per diluted share (-52%). After costs $3.76 (-77%). Stress test $8.31 (-49%), which is the cash alone because the drug is before Phase 3, and is above the model value because the drug line is below zero; stress test after costs $2.83 (-83%). What the market pays for. At $16.19 the diluted shares are worth $771.5M; there is no debt; less $395.9M of cash the drugs are priced at $375.6M. The model gives ATTO-1310 -$23.7M, so all of the $375.6M rests on what the model does not count or does not accept, while the spending the model leaves out has a present value of $478.9M. The model does not agree with the price: even with approval certain the value is $13.33. Each $100M of value found outside the model adds about $2.10 a share. What would make the value equal the price: peak sales of about $2,350M at 25% odds, or $660M with approval certain; at $500M no odds do it, since approval certain gives $13.33. After costs it needs a peak of about $4,500M. Sensitivities (value per share, then after costs): approval certain $13.33 and $7.95; no chance of approval, with the development still charged at its early-stage weight, $6.86 and $3.12; odds 15% $7.43 and $3.50, 35% $8.19 and $4.02; peak $300M $6.90 and $3.14, the first draft's $900M $9.64 and $5.07, $2,000M $14.68 and $9.05, $2,000M with approval certain $40.79 and $24.68; net price $20,000 $7.05 and $3.24, $38,000 (near dupilumab's today) $8.42 and $4.18, $40,500 (near nemolizumab's) $8.61 and $4.32; launch a year later, with spending to 2035.5 and a $640M raise, $7.64 and $3.71; margin 36% $7.40 and $3.47, 52% $8.23 and $4.04; development $200M $8.53 and $3.92, $350M $6.99 and $3.51; exclusivity to 2048 $8.01 and $3.89; discount rate 10.5% (also the commercial-stage rate) $8.16 and $3.81, 13.5% $7.54 and $3.74; yearly spending 20% higher ($113M, raise $700M) $3.62 after costs, 20% lower ($75M, raise $400M) $3.95; without the spending on the earlier programmes and the atopic dermatitis trial (taken as the other $44M a year of outside services; $50M a year, raise $210M) $4.39 after costs; cash alone $8.31. Atopic dermatitis added as a second line, which this record does not do: with $800M of peak sales (about 22,000 US patients at $30,000, out of about 3 million people with high itch and milder skin disease), 12% odds, launch in 2033.5 and $355M of development, and its Phase 2 cost moved out of the yearly spending, the value is $6.71 and $4.16. The line is worth -$52.7M: at these odds it does not pay for its trials. It is left out because the only test so far had fewer itch responders on the drug than on placebo at week 12, and its Phase 2 has not started. Lines. One line, for the use with a trial under way. Text only, with their cost in the yearly spending: ATTO-1310 in high-itch atopic dermatitis (Phase 2, 255 patients, registry start 29 Mar 2027); ATTO-1310 in itch from bile-duct disease (Phase 1b in China, about 36 adults; Lynavoy was approved in the US for this use in March 2026, secondary source); ATTO-2306, which blocks IL-31 and IL-13, and ATTO-1091, which blocks three targets in bowel disease, both due in people in the first half of 2027; and ATTO-0330, a research candidate. ATTO-3712, an earlier two-target drug, finished a Phase 1 in 48 people in August 2026 and is now called a prior product candidate; no results were found. A related idea failed elsewhere: Johnson & Johnson stopped a Phase 2b of an antibody to the IL-4 receptor and IL-31 in December 2025. Development cost, my estimate because the company gives no figure by use. Outside costs only: the rest of ATTUNE-CPUO about $65M (the prospectus sets $110M to $130M for ATTO-1310 through Phase 2 in both uses; split by patients, 300 and 255, that is about $65M and $55M); one further Phase 3 and a long-term safety study, about 900 patients in all, $150M; manufacturing for launch $41M; filing $10M; the Alamar milestones still owed, about $4M = $270M. If the Phase 2 counts as one pivotal trial the cost is as above; if two more are needed it is nearer $350M. Launch. The registry gives 30 Aug 2028 as the primary completion date of the Phase 2 and 30 Oct 2028 as its end. The two months between them match the visits at weeks 28 and 36, so the last week-12 reading would fall about May 2028 and the result about the middle of 2028, which is what management is said to expect after about a year of enrolment (conference account; the first draft read 30 Aug as the last week-12 visit and took the result late in 2028). Then the maintenance data late in 2028, a meeting with the FDA, and a Phase 3 from about the middle of 2029, with results about the start of 2031, a year of safety data and a filing by the middle of 2031, and a standard twelve-month review: the middle of 2032. The second check's own count, with the filing in the second half of 2031, gives the second half of 2032, so the date has little slack and none for slow enrolment. No company guidance on a filing or launch was found. How double counting was avoided: the Alamar royalty is only in the margin and its milestones only in development; the cost of the China and atopic dermatitis trials is only in the yearly spending; the company's own staff are only in the yearly spending; the offering is in the cash and the share count once; patients with atopic dermatitis, liver or kidney itch are not in the pool, which holds only itch with no cause found; the risk of failure is in the odds and not in the sales. Shares in 2026: offered at $17.00, first close $21.90 on 5 Aug, highest close $25.55 on 4 Sep, $18.52 on 23 Sep (-11% that day), $13.73 on 16 Oct (low of $12.94 that day), $15.00 on 5 Nov (-4% on the day of the Phase 1b results), $15.01 on 10 Dec (-9% on the day the first Phase 2 patient was announced), $18.61 on 17 Dec (+9%) and $16.06 on 30 Dec (-7%). No company filing explains the fall between 2 Sep and 9 Nov, and no cause was found for the moves of 17 and 30 Dec. Prices from secondary sources. Differences from the tracker. First-pass row (one unchecked pass): atopic dermatitis and itch together, $2,000M of peak sales, 15% odds, 55% margin, launch 2032, exclusivity to 2044 and $600M of development; with those inputs here the value would be $9.67 and $6.26 after costs. This record values only the use with a trial under way, so its sales and development are lower and its odds higher. The row calls ATTO-1310 a two-target drug (it has one target), calls it Phase 1 (Phase 2 since December 2026) and gives $4M of debt (an office lease). Kymera record: its $30,000 net price is used here, and its $735M for Nemluvio in nine months agrees. Regeneron record: it ends Dupixent's US exclusivity in March 2031, which is why cheaper copies are expected before ATTO-1310 could be sold. No record or comparison file mentions the company or its drugs. Could not be confirmed from a primary source: what the US patent claims (its dates come from a patent database, and the patent pages of the prospectus could not be read), the Phase 1b figures by arm and the placebo result in atopic dermatitis (a repost of the release; the SEC copy of the Q3 release gives only the pooled headline figures and does not give the 75%), the conference remarks, Nemluvio's list price, and that there is no China partner (inferred). Not found and material: the number of treated patients, the royalty rates, research cost by drug, and the 10-Q's management discussion and risk factors. People are referred to by role. Second check, 31 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, ClinicalTrials.gov, PubMed abstracts, a patent database and the account of the conference talk, read again). Three inputs changed. Peak sales fell from $900M to $500M. The draft's pool of 185,000 patients took the share of chronic itch with no cause found, 26%, from a ratio in the report the company paid for (the 15 million in that ratio is in neither fact file); a Cochrane review puts that share at 8% to 15%, and at 15% the same chain gives about 107,000 patients, about 14,300 of them on ATTO-1310. The odds fell from 27% to 25%, the base rate. The draft's premium leaned on a rise with dose that groups of 8 and 9 cannot show and on a pathway proven only in diseases with visible skin changes; the itch measures of the Phase 1b were not among its registered outcomes, its two groups together give 63% against 47%, and the one randomised trial of IL-31 receptor blockade in itch without a skin disease was inconclusive. Exclusivity moved from 2045.0 to 2045.3: a patent database shows US 12,509,510, assigned to Attovia, filed on 23 Apr 2025 and granted on 30 Dec 2025, so its term ends on 23 Apr 2045, about nine months after twelve years of biologic exclusivity from the modelled approval; the patent decides. With those changes: model value $9.82 to $7.81 a share; value after costs $5.20 to $3.76; stress test $8.31, unchanged, the cash alone; stress test after costs $3.17 to $2.83, because the new shares are counted at the lower model value. The drug line is now below zero, so the stress test, which drops it, is above the model value. Kept: cash of $395.9M, no debt and 47.65M diluted shares (rebuilt: 2,676,716 options at about $4.49 add 1.93M, and the $17.00 options add nothing); the yearly spending, its end year and the raise (see the check note in the spending block); the margin of 44%, with the Alamar royalty taken at 3% and charged once; development of $270M; the launch in the middle of 2032; the stage, Phase 2, since no FDA agreement that the trial is pivotal was found; EndPath's possible payments at zero; both grades and the read. Corrected in the text: what the registry dates of the Phase 2 mean (a result about the middle of 2028 fits them), the claim that the effect rose with dose, the sentences that no longer held once the drug line fell below zero, and the date of the topline in the list of events. Not confirmed from a primary source: any count of US patients diagnosed or treated for this disease (the pool rests on German claims of 2010 and a review's range); what the US patent claims; the figures of the Phase 1b by arm (a repost of the release); the conference remarks; any FDA agreement on the path to approval; the royalty rates owed to Alamar; the split of research cost by drug; and the management discussion, risk factors and later events in the 10-Q, which could not be read.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are above it. At $16.19 they trade just under the $17.00 offering price, and the market pays about $376M for the drugs on top of $395.9M of cash. The model finds no value in ATTO-1310 for chronic itch of unknown origin once its trials are paid for (-$23.7M). The price rests on better odds or larger sales than used here, on atopic dermatitis and other kinds of itch, and on two drugs not yet in people. What supports it is a large early effect on itch, a proven pathway, no approved rival in the disease and cash into 2030.",
+  "marketFears": [
+   "The effect seen in 17 patients shrinks in 300",
+   "The atopic dermatitis group, where placebo did better on itch response, is the truer guide",
+   "Dupilumab or nemolizumab gets there first",
+   "Insurers will not fund a biologic for itch with no visible cause",
+   "Early holders sell when the lock-up ends on 31 Jan 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "Nemolizumab result in the same disease (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "China trial in bile-duct itch (second half of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "ATTUNE-AD Part A (first half of 2028; secondary source)",
+    "date": "2028-06-30"
+   },
+   {
+    "event": "ATTUNE-CPUO topline (2028)",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "The cash is worth $8.31 a share today, but the yearly spending the model leaves out has a present value of $478.9M, more than all of it.",
+   "The stress test after costs gives $2.83 a share.",
+   "The decisive results are about two years away, so until then the price will follow rivals' results and share sales.",
+   "Even with approval certain the model gives $13.33, and $7.95 after costs."
+  ],
+  "financing": "Cash $395.9M, no debt, guided into 2030. On this record's schedule the company needs about $948M from 30 Sep 2026 to 2034.5 and is short by about $550M. Most of that would be sought after the 2028 results. No share sale programme was found. The model counts the new shares at its own value per share, which makes 70.4M of them; at the share price the same raise would take 34.0M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $7.81 a share against $16.19 (-52%): the cash is $8.31 and ATTO-1310 takes off $0.50, because at 25% odds and $500M of peak sales its expected profits do not cover its trials. After $94M a year of other spending and a $550M raise it is $3.76 (-77%); the stress test gives $8.31 (-49%), the cash alone, and $2.83 with the costs as well. The price needs sales of about $2,350M at these odds; even with approval certain the model gives $13.33. A clear win in the 300-patient trial, with itch relief that lasts on a dose every 12 weeks, would change the picture."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ATTO-1310, long-acting IL-31 blocker, chronic itch of unknown origin",
+  "reason": "One drug in patients, with one small controlled test that worked in one group and not on itch response in the other. If the Phase 2 succeeds it could be the first drug approved for a common and badly served complaint, owned outright and with patent cover to 2045. The size of the market that insurers would pay for is unknown. Graded Unproven until a controlled result in a larger trial.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "Nemolizumab on the same pathway and dupilumab, both already sold",
+   "Insurers limit use",
+   "The early effect does not repeat"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-31",
+  "checked": true,
+  "annualUSDm": 94,
+  "annualBasis": "From the Q3 2026 accounts: research and development $20.290M plus general and administrative $4.734M = $25.0M a quarter, $100M a year. Less about $16M a year for the outside cost of ATTO-1310 in chronic itch of unknown origin, which the drug line charges as development (my estimate: about a quarter of the $15.1M a quarter of outside services; the company gives no split by drug, and the Phase 2 began only in December). Plus about $75M over the period for preparing and starting a launch, $10M a year (my estimate). Total $94M. It includes staff, overhead, the China and atopic dermatitis trials, ATTO-2306, ATTO-1091 and early research. The prospectus sets $60M to $80M for ATTO-2306 through Phase 2; I take the trials that start in 2027 to replace the work on ATTO-3712 and the Phase 1b that has ended, which may be too low. Research cost rose in each quarter of 2026 ($16.7M, $18.9M, $20.3M). Stock compensation of $1.6M a quarter ($6.5M a year) is in the figure; without it, and with the same raise, the value after costs is $4.04. Interest ($2.8M in Q3) is not credited, as in the other records.",
+  "untilYear": 2034.5,
+  "untilBasis": "The launch is modelled at 2032.5, and the tracker charges these costs to two years after the lead drug's launch: 2034.5, 7.6 years from the valuation date.",
+  "raiseUSDm": 550,
+  "raiseBasis": "From 30 Sep 2026 to 2034.5 is 7.75 years. Yearly spending in cash $87.5M ($94M less $6.5M of stock compensation) x 7.75 = $678M, plus $270M of development not weighted by odds = $948M, against $395.9M of cash: short by $552M, entered as $550M. On an even spread, about $135M a year, the cash lasts to about the third quarter of 2029; the company guides into 2030, which fits trial costs that come later and interest on the cash. Not credited: interest, EndPath payments, and product profit in the first two years on sale. The new shares are counted at $7.81, the model value, because the price is above it: 70.4M of them. With no raise the value after costs would be -$2.24.",
+  "_checkNote": "Checked by the review of 31 Dec 2026; no figure changed. Yearly figure: rebuilt from the third-quarter accounts, which an independent checker confirmed at the source the same day (20.290 + 4.734 = 25.024 a quarter, $100.1M a year). The $16M a year taken out for this drug's trial is an estimate, since the company gives no split by drug; only the start-up of that trial could be in the quarter, so no trial cost that the drug line carries is charged here as well. The $10M a year for preparing a launch is the writer's estimate and is kept. As a test, cash said to last into 2030 implies about $95M to $110M a year of cash spending beyond this trial (my arithmetic: $395.9M plus about $30M of interest, less $65M for the trial, over 3.25 to 3.75 years), against $87.5M of cash spending here, so the figure is not too high. End year: the launch modelled for 2032.5 plus two years, the tracker's rule. Raise: $87.5M x 7.75 + $270M - $395.9M = $552M, entered as $550M; it follows from the schedule and not from a round number. The engine charges the yearly spending from the valuation date, so the cash used between 30 Sep 2026 and that date is counted in the raise but taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-31",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "atto-1310-chronic-pruritus",
+  "drug": "ATTO-1310",
+  "indication": "Chronic pruritus of unknown origin",
+  "evidence": "One small blinded test: 14 of 17 patients (82%) had itch fall by four points or more 12 weeks after one dose, against 2 of 9 on placebo (22%). In the atopic dermatitis group of the same trial the drug did worse than placebo on that measure (44% against 75%). The two groups together: 22 of 35 (63%) against 8 of 17 (47%). Too few patients, and too mixed a result, for a higher grade.",
+  "vsStandard": "No drug is approved for this use. Dupilumab missed its main goal in a Phase 3 here. Nemolizumab, on the same pathway, has no result here yet. No head-to-head data exist.",
+  "mechanism": "IL-31 acts directly on itch nerves, and blocking its receptor relieves itch in two approved uses. Whether it drives itch of unknown origin is not proven.",
+  "path": "A 300-patient Phase 2 to 2028, which management hopes will count as one pivotal trial, then at least one Phase 3; launch modelled for the middle of 2032.",
+  "risk": "A high placebo response, a mixed group of patients, and larger rivals testing in the same disease.",
+  "provesIt": {
+   "event": "ATTUNE-CPUO topline (2028)",
+   "date": "2028-12-31"
+  }
+ }
+}
