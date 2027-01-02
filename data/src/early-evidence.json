@@ -1,6 +1,6 @@
 {
  "asOf": "2027-01-01",
- "note": "One pass by the research model, with no second check. Each grade was read from the tracker's own record of the drug (or, for Tenaya, from the linked release), not from a fresh search. Scale: 1 no result in people, 2 human biomarker, 3 early clinical signal, 4 controlled benefit, 5 replicated benefit.",
+ "note": "One pass by the research model on 1 Jan 2027. Each grade was read from the tracker's own record of the drug (or, for Tenaya, from the linked release), not from a fresh search. A second check the same day compared every entry with the record it was read from (Tenaya's with the release) and changed 20 of the 50: it raised one grade, corrected or updated reasons and dates, and added warnings that the records carry (holds, pauses and serious side effects). Scale: 1 no result in people, 2 human biomarker, 3 early clinical signal, 4 controlled benefit, 5 replicated benefit.",
  "grades": {
   "XENE:nbi-921355-epilepsy": {
    "grade": 1,
@@ -14,16 +14,19 @@
   "ARWR:aro-dimer-pa-mixed-hyperlipidemia": {
    "grade": 2,
    "why": "One dose lowered LDL cholesterol and triglycerides, with no placebo-adjusted figure.",
-   "lastData": "2026-11-07"
+   "lastData": "2026-11-07",
+   "flags": [
+    "Injection-site redness in 20 of 21 treated volunteers and none on placebo, and one Grade 3 fainting event at 400 mg"
+   ]
   },
   "ARWR:sarepta-muscle-sirna-dm1-fshd": {
-   "grade": 2,
-   "why": "Drug in muscle and lower target gene activity. No functional result.",
-   "lastData": "2026-03-31"
+   "grade": 3,
+   "why": "Sarepta's data of 14 December 2026: with one of the two drugs the six-minute walk was 14.6 metres longer against 9.9 shorter on placebo, an exploratory measure with no p-values. The other drug's data were mixed.",
+   "lastData": "2026-12-14"
   },
   "BBIO:infigratinib-hypochondroplasia": {
    "grade": 1,
-   "why": "No result in this disease. The trial moved to higher doses in October 2026."
+   "why": "No result in this disease. On 29 October 2026 the company replaced the promised data with a plan to move to higher doses, which had not started."
   },
   "VKTX:vk3019-obesity": {
    "grade": 1,
@@ -69,7 +72,10 @@
   },
   "ALNY:mivelsiran-cerebral-amyloid-angiopathy": {
    "grade": 2,
-   "why": "Large falls in spinal-fluid amyloid markers in another group of patients. No clinical result in this disease."
+   "why": "Large falls in spinal-fluid amyloid markers in another group of patients. No clinical result in this disease.",
+   "flags": [
+    "The FDA has a partial clinical hold on higher or more frequent dosing in the United States, after findings in long-term animal studies"
+   ]
   },
   "ARQT:arq-234-atopic-dermatitis": {
    "grade": 1,
@@ -77,8 +83,11 @@
   },
   "BEAM:beam-301-gsd1a": {
    "grade": 3,
-   "why": "At 40 mg the median time to low blood sugar rose from 2.5 to 15 hours, in a group of three. Six patients treated, no control.",
-   "lastData": "2026-10-27"
+   "why": "At 40 mg the median time to low blood sugar rose from 2.5 to 15 hours in a group of three, one of whom did not respond. Six patients treated, no control.",
+   "lastData": "2026-10-27",
+   "flags": [
+    "Four of six patients had serious events tied to the drug, including three Grade 3 infusion reactions; diarrhoea and muscle breakdown were also serious and resolved"
+   ]
   },
   "BLSM:bh-30643-c797s-nsclc": {
    "grade": 3,
@@ -96,7 +105,7 @@
   "CLDX:cdx-622-severe-asthma": {
    "grade": 2,
    "why": "A lasting fall in tryptase in healthy volunteers. No asthma result.",
-   "lastData": "2026-06-30"
+   "lastData": "2026-06-14"
   },
   "CRSP:ctx310-severe-hypertriglyceridemia": {
    "grade": 2,
@@ -114,11 +123,14 @@
   "DNLI:dnl593-frontotemporal-dementia-grn": {
    "grade": 2,
    "why": "Spinal-fluid progranulin rose in healthy volunteers. No patient result.",
-   "lastData": "2023-07-31"
+   "lastData": "2023-07-31",
+   "flags": [
+    "Dosing was paused in January 2024 after two serious infusion reactions and resumed with premedication"
+   ]
   },
   "FDMT:4d-710-cystic-fibrosis": {
    "grade": 1,
-   "why": "No efficacy figure was found in the sources opened. The promised Phase 1 update had not appeared, so check this grade first."
+   "why": "The company lists early results (restored CFTR production in three patients in 2022, quality-of-life gains in 2023), but no figure was found in the sources opened and the promised Phase 1 update had not appeared. Graded at the lowest step until they are read, so check this grade first."
   },
   "GENB:gb-0895-copd": {
    "grade": 2,
@@ -144,14 +156,16 @@
   },
   "KLRA:kai-4729-obesity": {
    "grade": 4,
-   "why": "Placebo-controlled weight loss at 12 weeks, all in China."
+   "why": "Placebo-controlled weight loss at 12 weeks: 16.0% at the top dose against 4.9%. About ten people a group, all in China, and no better than ribupatide in the same trial."
   },
   "LXEO:lx2020-pkp2-arrhythmogenic-cardiomyopathy": {
    "grade": 3,
    "why": "Runs of fast heartbeat fell in six of seven high-dose patients. Ten treated in all, no control.",
    "lastData": "2026-11-16",
    "flags": [
-    "The FDA told Tenaya, with a rival drug in this disease, that it prefers extra beats (PVCs) to this measure and a randomised control arm"
+    "The FDA told Tenaya, with a rival drug in this disease, that for accelerated approval it prefers extra beats (PVCs) as the measure and a randomised control arm",
+    "Lexeo says the FDA is open to its own measure, runs of fast heartbeat (NSVT), for accelerated approval; its control arm and statistics are not settled",
+    "One serious Grade 3 event of ventricular tachycardia three months after dosing, which the company called consistent with the disease"
    ],
    "sources": [
     {
@@ -172,7 +186,7 @@
   "NKTR:rezpegaldesleukin-alopecia-areata": {
    "grade": 3,
    "why": "More regrowth than placebo, but the main comparison missed. The stronger figures leave out four patients after the fact.",
-   "lastData": "2025-12-16",
+   "lastData": "2026-10-01",
    "flags": [
     "The Phase 2b trial missed its primary endpoint"
    ]
@@ -184,7 +198,7 @@
   },
   "ORIC:enozertinib-egfr-exon20-nsclc": {
    "grade": 2,
-   "why": "The company describes responses; the tracker has not confirmed a figure."
+   "why": "The company describes tumour responses and activity in the brain, but the tracker has not confirmed a figure, so this is held one step below an early clinical signal."
   },
   "PRLD:prt12396-jak2-v617f-mpn": {
    "grade": 1,
@@ -192,8 +206,11 @@
   },
   "PRME:pm359-p47-cgd": {
    "grade": 3,
-   "why": "Both treated patients kept working white cells for four to six months.",
-   "lastData": "2026-11-10"
+   "why": "Both treated patients kept working white cells for four to six months. One stopped preventive antimicrobials and the other's colitis eased. Two patients, no control.",
+   "lastData": "2026-11-10",
+   "flags": [
+    "The study was stopped after two patients at the company's discretion, not for safety or efficacy, and no third patient has been reported"
+   ]
   },
   "PRME:pm577a-wilson-h1069q": {
    "grade": 1,
@@ -201,17 +218,18 @@
   },
   "QURE:amt-191-fabry-disease": {
    "grade": 2,
-   "why": "Enzyme activity rose in all 11 patients, who stopped infusions. No kidney or heart result.",
+   "why": "Enzyme activity rose in all 11 patients, who stopped infusions. The substance that builds up was only stable. No kidney or heart result.",
    "lastData": "2026-01-08",
    "flags": [
-    "Dosing at the middle and high doses was paused for raised liver enzymes and resumed in August 2026"
+    "Dosing at the middle and high doses was paused for raised liver enzymes and resumed in August 2026",
+    "Two high-dose patients had five serious events, two tied to the drug and one possibly"
    ]
   },
   "RCKT:rp-a601-pkp2-acm": {
    "grade": 2,
    "why": "The company reports more PKP2 protein and better heart rhythm, with no numbers.",
    "flags": [
-    "The FDA told Tenaya, with a rival drug in this disease, that it prefers a randomised control arm"
+    "The FDA told Tenaya, with a rival drug in this disease, that it prefers a randomised control arm for accelerated approval"
    ],
    "sources": [
     {
@@ -222,7 +240,7 @@
   },
   "RLAY:zovegalisib-vascular-anomalies": {
    "grade": 3,
-   "why": "Lesions shrank enough to count as a response in 12 of 20 patients. Doses were compared, with no placebo.",
+   "why": "Lesions shrank enough to count as a response in 24 of 32 patients, 20 of them confirmed. Doses were compared, with no placebo.",
    "lastData": "2026-12-14"
   },
   "SYRE:combination-ulcerative-colitis": {
@@ -231,7 +249,8 @@
   },
   "VSTM:vs-7375-colorectal": {
    "grade": 3,
-   "why": "Tumours shrank in 2 of 6 patients at the chosen dose, with another drug given alongside."
+   "why": "Tumours shrank in 2 of 6 patients at the chosen dose, one of them confirmed, and in 4 of 24 at the lower dose, with another drug given alongside.",
+   "lastData": "2026-10-14"
   },
   "WVE:wve-006-aatd": {
    "grade": 2,
@@ -244,7 +263,7 @@
   },
   "PEPG:pgn-edodm1-dm1": {
    "grade": 3,
-   "why": "Splicing improved 46.5% against 6.8% on placebo, and hand opening was faster, in six treated patients. No p-values found.",
+   "why": "Splicing improved 46.5% against 6.8% on placebo, and hand opening was faster, in six patients at the higher dose. The lower dose did no better than placebo on splicing. No p-values found.",
    "lastData": "2026-11-10",
    "flags": [
     "The FDA has a partial clinical hold on the trial in the United States, still in place on 23 Nov 2026"
@@ -255,8 +274,8 @@
    "why": "Extra heartbeats fell 46% at the low dose but only 29% at the high dose at one year, in six patients with no control.",
    "lastData": "2026-12-17",
    "flags": [
-    "The company is looking for a partner and will not fund the pivotal trial itself",
-    "The FDA prefers a randomised control arm",
+    "The company plans to find a partner to pay for late-stage development and is putting its own money into another drug",
+    "The FDA prefers a randomised control arm for accelerated approval",
     "A reverse split is planned before 25 Jan 2027, so check the share price and count"
    ],
    "sources": [
@@ -272,8 +291,9 @@
    "why": "Heart muscle mass fell in all six patients reported. No control.",
    "lastData": "2026-12-17",
    "flags": [
-    "The company is looking for a partner and will not fund the pivotal trial itself",
-    "A reverse split is planned before 25 Jan 2027, so check the share price and count"
+    "The company plans to find a partner to pay for late-stage development and is putting its own money into another drug",
+    "A reverse split is planned before 25 Jan 2027, so check the share price and count",
+    "One high-dose patient had a serious blood-vessel complication (thrombotic microangiopathy), which resolved after treatment"
    ],
    "sources": [
     {
