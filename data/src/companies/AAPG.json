@@ -1,0 +1,1007 @@
+{
+ "ticker": "AAPG",
+ "name": "Ascentage Pharma Group International (Ascentage Pharma)",
+ "exchange": "Nasdaq",
+ "hq": "Suzhou, China",
+ "website": "https://www.ascentage.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found in the documents read. A foreign private issuer: it files Forms 20-F and 6-K and reports by half-year. One American depositary share (ADS) equals four ordinary shares, which trade in Hong Kong (6855). Takeda bought 24.3M ordinary shares in June 2024. A deemed holding of 16.69% was reported for the chairman in September 2026.",
+ "profile": "commercial_stage",
+ "oneLiner": "Ascentage sells two leukemia pills in China, olverembatinib and lisaftoclax ($41.6M of product sales in H1 2026), and is running seven Phase 3 trials of them, four cleared by the FDA.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $15.77 per ADS the market value is $1,478M ($1,500M on diluted shares), so the price puts $1,534M on the drugs after net debt. The model gives them $448M: $102M for the two products sold in China and $346M for the uses in trials. That is $4.35 a share (-72.4%), and $1.29 (-92%) after $712M of costs the drug lines leave out and the shares needed to pay them. With every approval certain it is $12.06. Three results due in 2027 matter most: POLARIS-2, GLORA-4 and Takeda's decision on its option.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 15.77,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 1478.3,
+  "sharesBasicM": 93.741,
+  "sharesDilutedM": 95.11,
+  "sharesNote": "All counts are ADS equivalents: ordinary shares divided by four. Basic: 374,962,086 / 4 = 93.741M (30 Nov 2026 return). Diluted 95.11M: plus 2,064,584 options at HK$0.01 and 3,414,048 new shares due for staff awards, / 4 = 1.37M. Left out: 1,916,206 options at HK$33.62 to HK$63.35, all above today's price (about HK$30.75 per ordinary share at HK$7.8 per US$). No warrants, convertibles or reverse split. A check of the unit: the staff-share trustee paid HK$23.62 to HK$30.16 an ordinary share between 17 September and 24 November 2026, which is US$12.11 to US$15.47 per ADS, so the Nasdaq price and the count are on the same footing. A US$200M at-the-market share programme was announced in July 2026; the returns show none used through 30 November, and December is not known.",
+  "cashUSDm": 273.5,
+  "cashDate": "2026-06-30",
+  "cashNote": "US$273.5M = cash and bank balances of RMB1,895.6M (US$279.4M) at 30 June 2026, unaudited, less RMB5.1M (US$0.8M) of restricted balances, less US$5.1M (HK$39.6M) the staff-share trustee spent on the company's shares between 17 September and 24 November 2026. RMB is converted throughout at the company's rate of 6.7851 per US$ (30 June 2026). No newer balance has been published. Ordinary spending since June is not deducted.",
+  "debtUSDm": 307.7,
+  "debtNote": "US$307.7M = bank loans at face, RMB2,070.8M (US$305.2M), plus US$2.5M still owed for the 2016 purchase of the company that owned olverembatinib. Of the loans, US$216M falls due within a year; US$217M with leases. Left out: leases of US$3.5M (with them $4.31 a share) and US$33.6M of deferred income from Innovent, which needs no cash.",
+  "quarterlyOpexUSDm": 77.7,
+  "runwayGuidance": "19 Aug 2026 call (third-party transcript): cash lasts \"through the end of 2027\". The 20-F says at least twelve months, counting the loan facility. Operations used US$85.7M in H1 2026.",
+  "ltmRevenueUSDm": 94.7,
+  "consensusPriceTargetUSD": null,
+  "analystRatingSummary": "No analyst average was confirmed. The tracker's first-pass row had $44.50 from a data service, not checked. Revenue over twelve months includes income from Innovent; product sales alone were US$83.8M."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Takeda's option payments (up to about US$1.2B in all) depend on a decision not yet made, and the fee is not disclosed; Innovent's remaining milestones (US$115M at most in 2021) are not disclosed. Tax losses are not valued; their size was not collected. The company pays almost no tax today, while the model taxes each line at 21%.",
+ "thesis": {
+  "bull": [
+   "Olverembatinib beat other treatment 54.3% to 10.0% in a randomised Chinese study; POLARIS-2 is worth $140M here and may report in 2027.",
+   "Takeda has paid US$100M for an option; exercise on full terms would give $7.87 a share.",
+   "If both lisaftoclax uses outside China were certain, the model value would be $10.65.",
+   "Both drugs are on China's reimbursement list from 1 January 2027."
+  ],
+  "bear": [
+   "Product sales were RMB282.4M in H1 2026, 1.4% below the half before, although total revenue rose 29% on a year earlier.",
+   "The first US filing planned for lisaftoclax is in a disease where venetoclax, of the same class, failed to improve survival.",
+   "Operations and investment use about $184M a year; cash of $273.5M is less than the loans, $217M of which fall due within a year.",
+   "Olverembatinib's compound patents end in July 2030 in China and June 2031 in the US, and Innovent takes half its Chinese profit."
+  ],
+  "keyDebate": "How much are the uses outside China worth? The two products in China are worth $102M here. The price needs peak sales of about $3,400M from lisaftoclax outside China, against $775M modelled, before any uncharged cost."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "China reimbursement starts for lisaftoclax; olverembatinib renewed",
+   "assetId": "lisaftoclax-cll-china",
+   "type": "Commercial",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Prices disclosed that are not far below today's, and hospital use that grows. With both Chinese products at twice the modelled peak: $5.29 a share; with their growth halved: $4.17.",
+   "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600045.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my window; no date is public. On the August 2026 call management tied the timing to the expiry of a ponatinib patent early in 2027: third-party transcript)",
+   "certainty": "estimated",
+   "event": "Takeda decides whether to take up its option on olverembatinib outside greater China and Russia",
+   "assetId": "olverembatinib-cml-global",
+   "type": "Partnership",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Exercise with a large fee. At a 15.5% royalty and no payments the model value would be $2.77; with $300M of payments (my assumption) $3.99; with all $1.2B and a 19% royalty $7.87.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000110465925006029/tm2415654-19_424b4.htm"
+  },
+  {
+   "date": "2027-03-22",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "Late March to April 2027 (my estimate from the past pattern)",
+   "certainty": "estimated",
+   "event": "2026 results and annual report, with sales by drug",
+   "assetId": "lisaftoclax-cll-china",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Second-half product sales above the RMB282.4M of H1 2026, olverembatinib growing, and research spending falling as enrolment ends.",
+   "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800195.pdf"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By 30 Jun 2027 (maturity within a year of the balance sheet)",
+   "certainty": "fixed",
+   "event": "RMB1,475.1M ($217M) of loans and leases falls due within a year of 30 June 2026",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Loans renewed at similar rates, as in H1 2026 (RMB859.5M borrowed, RMB747.3M repaid). If not renewed, the shortfall comes in 2027.",
+   "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000029.pdf"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my window: enrolment ends by Q1, the registry says December; no readout date is filed)",
+   "certainty": "estimated",
+   "event": "POLARIS-1 result in Ph-positive acute lymphoblastic leukemia",
+   "assetId": "olverembatinib-ph-all",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "More complete responses without residual disease than on the older pills. Approval certain: $4.78 a share; failed: $3.70.",
+   "sourceUrl": "https://stockanalysis.com/quote/hkg/6855/transcripts/687683-h1-2026/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (my estimate: enrolment ends in H1 and the endpoint takes 24 weeks)",
+   "certainty": "estimated",
+   "event": "POLARIS-2 result in CML against bosutinib",
+   "assetId": "olverembatinib-cml-global",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "A clear lead in major molecular response at 24 weeks. Approval certain: $5.00 a share; failed: $2.41.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided)",
+   "certainty": "guided",
+   "event": "First data on APG-3288, a BTK degrader",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Responses in patients whose cancer resists BTK pills. No line in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "GLORA-4 first result in higher-risk myelodysplastic syndrome",
+   "assetId": "lisaftoclax-hr-mds",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 20,
+   "winLooksLike": "More complete responses and at least a trend in survival, with the FDA willing to review. Approval certain: $8.69 a share; failed: $3.40.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (management remark on the August 2026 call)",
+   "certainty": "guided",
+   "event": "Up to three US marketing applications",
+   "assetId": "olverembatinib-cml-global",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "At least one application accepted. I assume the first filing in H1 2028.",
+   "sourceUrl": "https://stockanalysis.com/quote/hkg/6855/transcripts/687683-h1-2026/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "2027 to May 2028 (management: possibly 2027; registry: May 2028)",
+   "certainty": "estimated",
+   "event": "GLORA-3 survival result in acute myeloid leukemia",
+   "assetId": "lisaftoclax-aml",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Longer survival than azacitidine alone. It would also be the first controlled proof that the drug works.",
+   "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000047.pdf"
+  }
+ ],
+ "assets": [
+  {
+   "id": "olverembatinib-cml-china",
+   "drug": "olverembatinib",
+   "brand": "Nailike (China)",
+   "codes": "HQP1351, GZD824",
+   "indication": "China: CML with the T315I mutation, or after first- and second-generation pills",
+   "modality": "oral small molecule",
+   "target": "BCR-ABL",
+   "mechanism": "A pill that blocks BCR-ABL, the abnormal enzyme that drives chronic myeloid leukemia (CML), including the T315I form that resists most older pills.",
+   "stage": "Approved",
+   "stageDetail": "Approved in China in November 2021 (T315I) and November 2023 (resistant or intolerant to earlier pills). No approval outside China. Reimbursed; renewal takes effect on 1 January 2027 at a price that was not disclosed.",
+   "designations": "None counted.",
+   "rights": "Ascentage books the sales in China; Innovent bears half the costs and takes half the profit under the July 2021 agreement, which runs to the later of the last patent or ten years from first sale. Whether the split has been amended was not established.",
+   "econType": "profit_share",
+   "netMarginPct": 25,
+   "econNote": "My estimate, 25%: product profit of about 50% (cost of sales about 4% of product sales in H1 2026, a royalty of 1% to 5% owed to the Guangzhou institute that found the drug, selling and medical costs about 43%), halved for Innovent. Reported selling costs were 80% of product sales in H1 2026, far more than this, because lisaftoclax was being launched; the excess is in the yearly spending. A check on the accounts: in H1 2025, when olverembatinib was the only product, product sales of RMB212.9M less cost of sales of RMB21.7M and selling costs of RMB137.8M (which hold Innovent's charge) left RMB53.4M, 25% of sales.",
+   "peakSalesUSDm": 75,
+   "peakSalesBasis": "My estimate, $75M. Reported sales were RMB217.4M, then RMB217.9M in the two halves of 2025; H1 2026 was not split, and about RMB220M is my estimate, so sales look flat for three half-years: $65M a year. I allow 15% growth as hospital cover widens (879 pharmacies and hospitals), set against a likely price cut at renewal. No published estimate by product was found. At the pharmacy price seen in an unverified listing (about RMB11,900 a month) today's sales are about 3,000 patients on treatment.",
+   "currentAnnualSalesUSDm": 65,
+   "launchYear": 2021.9,
+   "yearsToPeak": 7,
+   "loeYear": 2030.5,
+   "loeBasis": "2030.5: the Chinese compound patent (CN101885722B, filed 1 July 2010, granted in 2013, held by a group company) ends on 1 July 2030 on Google Patents, a database and not a legal ruling. Since June 2021 Chinese patent law (Article 42, read in law-firm summaries) has allowed up to five more years for a new drug, to no more than 14 years from approval (November 2035 here), on a request made within three months of approval; no grant or request was found and none is assumed, as for lisaftoclax. With an extension to mid-2035 the model value is $4.76; at 2031.4, the first draft's date, $4.44.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $5M is for follow-up commitments, my estimate.",
+   "keyTrial": "Randomised switch study in China, 105 patients with CML after two or more pills.",
+   "efficacy": "Major molecular response at six months 54.3% against 10.0% (P<0.001).",
+   "safety": "Grade 3 or 4 low platelets 42.86%, anemia 17.14%.",
+   "evidenceGaps": "Sales by drug for H1 2026 and the 2027 price are not disclosed.",
+   "nextCatalyst": "2026 results, about late March 2027, with sales by drug.",
+   "competition": "Scemblix and generic older pills.",
+   "categoryName": "CML: BCR-ABL inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Scemblix (asciminib), Iclusig (ponatinib), bosutinib.",
+   "risks": [
+    "A larger price cut than expected on 1 January 2027",
+    "Generic copies once the Chinese compound patent ends in July 2030",
+    "Innovent may end the agreement on 180 days' notice"
+   ],
+   "sources": [
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    },
+    {
+     "name": "Ascentage 2025 annual report",
+     "date": "2026.04.28",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800195.pdf"
+    },
+    {
+     "name": "Ascentage interim results to 30 June 2026",
+     "date": "2026.08.20",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000029.pdf"
+    },
+    {
+     "name": "Innovent agreement announcement",
+     "date": "2021.07.14",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0714/2021071401106.pdf"
+    },
+    {
+     "name": "China reimbursement list announcement",
+     "date": "2026.11.16",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600045.pdf"
+    },
+    {
+     "name": "Hong Kong prospectus (licences and royalties)",
+     "date": "2019.10.16",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1016/2019101600007.pdf"
+    },
+    {
+     "name": "Google Patents: CN101885722B (olverembatinib compound patent in China; anticipated expiry 1 July 2030)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/CN101885722B/en"
+    },
+    {
+     "name": "Bird & Bird note on patent term extension in China (Article 42 of the Patent Law; read as a search summary)",
+     "date": "2026.12.22",
+     "url": "https://www.twobirds.com/en/insights/2025/china/chinas-pharmaceutical-patent-term-extension-cases"
+    }
+   ]
+  },
+  {
+   "id": "olverembatinib-cml-global",
+   "drug": "olverembatinib",
+   "brand": "Nailike (China)",
+   "codes": "HQP1351, GZD824",
+   "indication": "Outside China: chronic-phase CML after two or more pills, with or without T315I (POLARIS-2)",
+   "modality": "oral small molecule",
+   "target": "BCR-ABL",
+   "mechanism": "A pill that blocks BCR-ABL, the abnormal enzyme that drives chronic myeloid leukemia (CML), including the T315I form that resists most older pills.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06423911), 333 patients, randomised against bosutinib, cleared by the FDA, EMA and PMDA. Recruiting; the November 2026 presentation puts the end of enrolment in H1 2027 and the registry primary completion is 30 June 2027. The endpoint is read at 24 weeks, so I expect the result in H2 2027, a filing in H1 2028 and a launch at the start of 2029.",
+   "designations": "FDA Fast Track and orphan drug; EU orphan drug (CML).",
+   "rights": "Owned by Ascentage. Takeda holds an exclusive option, signed in June 2024 (US$100M paid), on the rights everywhere except mainland China, Hong Kong, Macau, Taiwan and Russia. If exercised, Ascentage would receive a fee and milestones of up to about US$1.2B in all and royalties of 12% to 19%; until then Ascentage runs and is responsible for the trials. Not exercised in any document found. The model values what the company holds today: the drug itself, sold by Ascentage.",
+   "econType": "",
+   "netMarginPct": 42,
+   "econNote": "My estimate, 42%, if Ascentage sells the drug itself: a first sales force outside China for one modest product, and a royalty of 1% to 5% owed to the originating institute. If Takeda exercises, the royalty of 12% to 19% replaces this.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, $300M. US: 76,692 people live with CML (2023); about 8,000 on third-line or later treatment (my estimate) x 12% x $190,000 a year net = $182M, about 960 patients. Europe, Japan and other $118M. Checks: Iclusig, the nearest drug, sold about JPY15.9B in one 2025 quarter (search extract), roughly $0.4B a year; Scemblix sold $1,588M in nine months of 2026. Generic ponatinib and two newer drugs (TERN-701, ELVN-001) limit the share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "2036.0. The US composition patent ends in June 2031 (company patent table, read as a search extract; Google Patents says 6 June 2031). FDA orphan exclusivity, seven years from approval for an orphan-designated use, would run to about the start of 2036 on a 2029 launch; a patent extension, at most five years, would end in June 2036. Both designations (CML and acute lymphoblastic leukemia) are held; neither the exclusivity nor an extension has been granted. At June 2031, with neither: $2.30; at 2038: $5.06; at 2040, the first-pass date: $5.65.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up: a randomised Chinese study showed 54.3% against 10.0%, the drug is approved in China and the comparator is an older pill. Down: platelet toxicity, and FDA review of a first application from this company. 85% that the trial reads positive x 88% to approval = 75%. The $50M covers the rest of the trial and filings, my estimate.",
+   "keyTrial": "POLARIS-2, NCT06423911; major molecular response at 24 weeks.",
+   "efficacy": "China, after two or more pills: 54.3% against 10.0% at six months. After ponatinib or asciminib failed, with ASXL1 mutations: 4 of 9 responded.",
+   "safety": "Low platelets of grade 3 or 4 in 42.86% in the Chinese study.",
+   "evidenceGaps": "No randomised result outside China; no comparison with Scemblix.",
+   "nextCatalyst": "POLARIS-2 result, H2 2027 (my estimate).",
+   "competition": "Scemblix, Iclusig and its generics, TERN-701, ELVN-001.",
+   "categoryName": "CML: BCR-ABL inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Scemblix, Iclusig, bosutinib.",
+   "risks": [
+    "Scemblix takes the later lines first",
+    "US patent ends in 2031 and exclusivity then rests on orphan status or an extension",
+    "Takeda lets the option lapse and Ascentage must build a sales force"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06423911",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06423911"
+    },
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    },
+    {
+     "name": "Ascentage investor presentation (Form 6-K/A)",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+    },
+    {
+     "name": "US offering prospectus (Takeda option terms)",
+     "date": "2025.01.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023311/000110465925006029/tm2415654-19_424b4.htm"
+    },
+    {
+     "name": "Google Patents: US8846671B2 (olverembatinib family; page does not name the drug)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US8846671B2/en"
+    },
+    {
+     "name": "NCI SEER: chronic myeloid leukemia",
+     "date": "2026.12.22",
+     "url": "https://seer.cancer.gov/statfacts/html/cmyl.html"
+    },
+    {
+     "name": "Novartis Q3 2026 release (Scemblix; read as a search extract)",
+     "date": "2026.12.22",
+     "url": "https://www.novartis.com/sites/novartis_com/files/q3-2026-media-release-en.pdf"
+    }
+   ]
+  },
+  {
+   "id": "olverembatinib-ph-all",
+   "drug": "olverembatinib",
+   "brand": "Nailike (China)",
+   "codes": "HQP1351, GZD824",
+   "indication": "Newly diagnosed Philadelphia-positive acute lymphoblastic leukemia, with chemotherapy (POLARIS-1), outside China",
+   "modality": "oral small molecule",
+   "target": "BCR-ABL",
+   "mechanism": "A pill that blocks BCR-ABL, the abnormal enzyme that drives chronic myeloid leukemia (CML), including the T315I form that resists most older pills.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06051409), 350 patients, against the investigator's choice of pill, both with chemotherapy; cleared by the FDA, EMA and China. Enrolment due to end by Q1 2027; registry primary completion 31 December 2027. Management plans to file on the three-month residual-disease result.",
+   "designations": "FDA orphan drug; China breakthrough designation.",
+   "rights": "Owned by Ascentage. Takeda holds an exclusive option, signed in June 2024 (US$100M paid), on the rights everywhere except mainland China, Hong Kong, Macau, Taiwan and Russia. If exercised, Ascentage would receive a fee and milestones of up to about US$1.2B in all and royalties of 12% to 19%; until then Ascentage runs and is responsible for the trials. Not exercised in any document found. The model values what the company holds today: the drug itself, sold by Ascentage. China is not in this line.",
+   "econType": "",
+   "netMarginPct": 42,
+   "econNote": "My estimate, 42%, as the CML line outside China.",
+   "peakSalesUSDm": 125,
+   "peakSalesBasis": "My estimate, $125M. US: about 700 new adult patients a year x 22% x 2.5 years on treatment x $190,000 = $73M; Europe and Japan $50M. The patient count is my estimate; no count was found at a source. China is left out: its compound patent ends in July 2030, about a year and a half after this launch, some use is probably inside reported Chinese sales already, and at Chinese prices it would add $17M at most.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "2036.0. The US composition patent ends in June 2031 (company patent table, read as a search extract; Google Patents says 6 June 2031). FDA orphan exclusivity, seven years from approval for an orphan-designated use, would run to about the start of 2036 on a 2029 launch; a patent extension, at most five years, would end in June 2036. Both designations (CML and acute lymphoblastic leukemia) are held; neither the exclusivity nor an extension has been granted. Moved together with the CML line in the figures given there.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up: ponatinib, which hits the same target, won US approval on the same kind of endpoint in 2024. Down: only a single-arm lead-in has reported, and the FDA may want survival data. 70% x 86% = 60%. The $50M is my estimate.",
+   "keyTrial": "POLARIS-1, NCT06051409; complete response without residual disease in three cycles.",
+   "efficacy": "Lead-in part, no control: 63.0% reached it.",
+   "safety": "Earlier cut, 53 patients: grade 3 or higher low neutrophils 63.6%, low platelets 56.4%, pneumonia 30.9%.",
+   "evidenceGaps": "No randomised comparison; no patient count from a source.",
+   "nextCatalyst": "POLARIS-1 result, 2027.",
+   "competition": "Ponatinib with chemotherapy (US approval March 2024), dasatinib, blinatumomab without chemotherapy.",
+   "categoryName": "Ph-positive acute lymphoblastic leukemia",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Iclusig, dasatinib.",
+   "risks": [
+    "Chemotherapy-free regimens replace this one",
+    "The endpoint supports only accelerated approval"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06051409",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06051409"
+    },
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    },
+    {
+     "name": "Ascentage investor presentation (Form 6-K/A)",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+    },
+    {
+     "name": "H1 2026 results call transcript (third party)",
+     "date": "2026.08.19",
+     "url": "https://stockanalysis.com/quote/hkg/6855/transcripts/687683-h1-2026/"
+    }
+   ]
+  },
+  {
+   "id": "olverembatinib-sdh-gist-china",
+   "drug": "olverembatinib",
+   "brand": "Nailike (China)",
+   "codes": "HQP1351, GZD824",
+   "indication": "China: SDH-deficient gastrointestinal stromal tumor (POLARIS-3)",
+   "modality": "oral small molecule",
+   "target": "BCR-ABL",
+   "mechanism": "The same pill used against a rare stomach tumor that lacks the enzyme SDH.",
+   "stage": "Phase 3",
+   "stageDetail": "Single-arm registrational trial in China (NCT06640361), 40 patients, entered as Phase 3 because it is meant to support approval; primary completion March 2027.",
+   "designations": "FDA orphan drug (stromal tumor).",
+   "rights": "Assumed to fall under the Innovent profit share in China (not confirmed).",
+   "econType": "profit_share",
+   "netMarginPct": 25,
+   "econNote": "My estimate, 25%, as the Chinese leukemia line.",
+   "peakSalesUSDm": 6,
+   "peakSalesBasis": "My estimate, $6M: about 300 patients on treatment at about $20,000 a year. No Chinese patient count was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 4,
+   "loeYear": 2030.5,
+   "loeBasis": "2030.5, as the approved Chinese line: two years of protected sales.",
+   "remainingDevCostUSDm": 4,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, cut because the trial has no control arm and responses are few: 60% x 83% = 50%. $4M left to spend, my estimate.",
+   "keyTrial": "POLARIS-3; share free of progression at 36 months.",
+   "efficacy": "26 patients: 6 partial responses (23.1%), median 25.7 months without progression.",
+   "safety": "As the leukemia lines.",
+   "evidenceGaps": "No control arm.",
+   "nextCatalyst": "Primary completion March 2027; no result date given.",
+   "competition": "No approved drug for this subtype; bezuclastinib and others are studied in it.",
+   "categoryName": "Gastrointestinal stromal tumor",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Sunitinib; see the tracker's stromal tumor comparison.",
+   "risks": [
+    "Too few patients to matter to the value"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06640361",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06640361"
+    },
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lisaftoclax-cll-china",
+   "drug": "lisaftoclax",
+   "brand": "",
+   "codes": "APG-2575",
+   "indication": "China: relapsed chronic lymphocytic leukemia (CLL) after a BTK pill",
+   "modality": "oral small molecule",
+   "target": "BCL-2",
+   "mechanism": "A pill that blocks BCL-2, the protein that keeps blood cancer cells alive. Venetoclax (Venclexta) works the same way.",
+   "stage": "Approved",
+   "stageDetail": "Conditional approval in July 2025. On the national reimbursement list for the first time from 1 January 2027; the price was not disclosed. Full approval would rest on the GLORA trials.",
+   "designations": "None counted.",
+   "rights": "Worldwide, under a licensed compound patent (University of Michigan is the patent's assignee). Royalties to Michigan were in the low to mid-single digits as described in 2019; later rates are redacted, and that this drug owes them is an inference.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, 35%: a reimbursed price in China, cost of sales about 4%, a royalty of about 3%, and selling costs shared with olverembatinib in the same hospitals.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "My estimate, $40M. Sales were RMB70.6M in the first five months; H1 2026 about RMB62M ($9M) is my estimate, since the company gave no split, so $18M a year before reimbursement. The peak is weighted in the open: 85% that approval is kept, $45M; 15% that it is withdrawn, $10M. $45M is about 1,700 patient-years at $26,500 a year, my guess at the price after listing. CLL is rare in China (0.2 to 0.6 new cases per 100,000, about 3,000 to 8,000 a year), and BeOne's sonrotoclax was approved for the same use in January 2026.",
+   "currentAnnualSalesUSDm": 18,
+   "launchYear": 2025.6,
+   "yearsToPeak": 6,
+   "loeYear": 2037.6,
+   "loeBasis": "2037.6: the compound family filed in August 2017, with no Chinese extension assumed. The Chinese patent itself was not found.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%; the risk of withdrawal is in the sales. $5M of follow-up work, my estimate.",
+   "keyTrial": "Single-arm trial NCT05147467, 77 patients.",
+   "efficacy": "Response 62.5% of 72 evaluable patients; median 23.9 months without progression.",
+   "safety": "Tumor breakdown and low blood counts are the known risks of the class.",
+   "evidenceGaps": "No randomised result; no sales split for 2026.",
+   "nextCatalyst": "Reimbursement starts 1 January 2027.",
+   "competition": "Sonrotoclax (same use), venetoclax, mesutoclax in trials.",
+   "categoryName": "BCL2 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Venclexta (venetoclax), Beqalzi (sonrotoclax).",
+   "risks": [
+    "The reimbursed price is far lower and volume does not follow",
+    "Conditional approval is withdrawn"
+   ],
+   "sources": [
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    },
+    {
+     "name": "Ascentage 2025 annual report",
+     "date": "2026.04.28",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800195.pdf"
+    },
+    {
+     "name": "China reimbursement list announcement",
+     "date": "2026.11.16",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600045.pdf"
+    },
+    {
+     "name": "Google Patents: US10829488B2 (Bcl-2 inhibitors, University of Michigan)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US10829488B2/en"
+    },
+    {
+     "name": "Hong Kong prospectus (licences and royalties)",
+     "date": "2019.10.16",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1016/2019101600007.pdf"
+    },
+    {
+     "name": "Review of CLL in China (incidence 0.2 to 0.6 per 100,000; read as a search extract)",
+     "date": "2026.12.22",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276188"
+    }
+   ]
+  },
+  {
+   "id": "lisaftoclax-cll-global",
+   "drug": "lisaftoclax",
+   "brand": "",
+   "codes": "APG-2575",
+   "indication": "Outside China: CLL already on a BTK pill, lisaftoclax added (GLORA)",
+   "modality": "oral small molecule",
+   "target": "BCL-2",
+   "mechanism": "A pill that blocks BCL-2, the protein that keeps blood cancer cells alive. Venetoclax (Venclexta) works the same way.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06104566), about 400 patients on a BTK pill for at least a year, randomised to add lisaftoclax or carry on; open label; cleared by the FDA, EMA and China. The November 2026 presentation has enrolment ending between year-end 2026 and H1 2027 (management said that week it was already full, which is not confirmed), so the registry primary completion of December 2026 looks out of date. No result date was found; with progression-free survival as the endpoint (the registry gives 12 months as its time frame) I assume 2028 and a launch at the start of 2030.",
+   "designations": "FDA orphan drug (CLL).",
+   "rights": "Worldwide. The main patent is licensed in, probably from the University of Michigan (an inference: the 2019 prospectus calls it licensed without naming the licensor there). A royalty of about 3% is assumed.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "My estimate, 48%, against 60% to 62% in the BeOne record: BeOne has a sales force in place and Ascentage does not, and a royalty of about 3% to Michigan is assumed.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate, $350M, on the BeOne record's basis (7,000 US second-line starts, $170,000 to $185,000 a year). US add-on, the use GLORA tests: about 45,000 on a BTK pill x 4% a year who add a BCL-2 drug x 45% = 810 patients x $185,000 = $150M; US patients moving on from a BTK pill: 7,000 x 35% on a BCL-2 drug x 12% = 290 a year x 1.6 years x $170,000 = $80M; Europe and other $120M. The 45,000, the 4% and the shares are my estimates. The second group is not what GLORA tests (the registry enrols patients who have been on a BTK pill alone for at least 12 months and keeps them on it), so it counts only if the label or the guidelines reach it; without it the peak is $270M and the model value $3.80. That makes this the third BCL-2 drug, behind venetoclax ($2,792M in 2025) and sonrotoclax ($350M in relapsed CLL in the BeOne record). No first-line sales are counted outside China: GLORA-2 is not cleared by the FDA and compares with chemotherapy. US generic venetoclax, about 2031 in one database, is the main price risk.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "2040.0. The University of Michigan compound patent runs to August 2037 (Google Patents); the filings say material patents end between 2037 and 2041. A US extension can add up to five years, to August 2042 (the limit of 14 years from approval would not bind on a 2030 launch); none has been granted. I count about half of it. The BeOne record also uses 2040.0 for its drug of the same class, where the 14-year limit sets the date. With no extension: $3.62; with all five years: $4.97.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up: adding a BCL-2 drug to a BTK pill should delay progression, and 96.9% of 65 relapsed patients responded to the pair with acalabrutinib. Down: open label, and the FDA may ask whether adding a drug to one that still works helps patients live longer or better. 75% x 73% = 55%. $60M left to spend, my estimate.",
+   "keyTrial": "GLORA, NCT06104566; progression-free survival.",
+   "efficacy": "US Phase 1b/2, no control: 67.4% alone (29 of 43), 84.6% with rituximab, 96.9% with acalabrutinib.",
+   "safety": "No comparison with venetoclax exists.",
+   "evidenceGaps": "No randomised result for this drug in any disease.",
+   "nextCatalyst": "GLORA result, not dated by the company.",
+   "competition": "Venetoclax, sonrotoclax, Jaypirca and BTK degraders.",
+   "categoryName": "Relapsed CLL",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Venclexta (venetoclax), Beqalzi (sonrotoclax).",
+   "risks": [
+    "Doctors keep patients on a pill that is working",
+    "Venetoclax generics",
+    "Third drug in its class"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06104566",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06104566"
+    },
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    },
+    {
+     "name": "Ascentage investor presentation (Form 6-K/A)",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+    },
+    {
+     "name": "AbbVie 2025 results (Venclexta sales)",
+     "date": "2026.02.04",
+     "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"
+    },
+    {
+     "name": "NCI SEER: chronic lymphocytic leukemia",
+     "date": "2026.12.22",
+     "url": "https://seer.cancer.gov/statfacts/html/clyl.html"
+    },
+    {
+     "name": "Google Patents: US10829488B2 (Bcl-2 inhibitors, University of Michigan)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US10829488B2/en"
+    }
+   ]
+  },
+  {
+   "id": "lisaftoclax-1l-cll-china",
+   "drug": "lisaftoclax",
+   "brand": "",
+   "codes": "APG-2575",
+   "indication": "China: first-line CLL with acalabrutinib (GLORA-2)",
+   "modality": "oral small molecule",
+   "target": "BCL-2",
+   "mechanism": "A pill that blocks BCL-2, the protein that keeps blood cancer cells alive. Venetoclax (Venclexta) works the same way.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06319456), 344 patients, against chemotherapy with an antibody; all ten listed sites are in China; cleared by China and the EMA, not the FDA. Enrolment is complete; primary completion August 2027.",
+   "designations": "China breakthrough designation (October 2026).",
+   "rights": "Worldwide. The main patent is licensed in, probably from the University of Michigan (an inference: the 2019 prospectus calls it licensed without naming the licensor there). A royalty of about 3% is assumed.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, 35%, as the approved Chinese line.",
+   "peakSalesUSDm": 25,
+   "peakSalesBasis": "My estimate, $25M, China only: about 6,000 treated a year x 15% x 1.1 years x $26,500 = $26M. BTK pills, sonrotoclax with Brukinsa and mesutoclax with orelabrutinib compete.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2037.6,
+   "loeBasis": "2037.6: the compound family filed in August 2017, with no Chinese extension assumed. The Chinese patent itself was not found.",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up: the control arm is chemotherapy, which targeted pairs have beaten; 100% of 22 untreated patients responded. 80% x 94% = 75%. $15M left to spend, my estimate.",
+   "keyTrial": "GLORA-2; progression-free survival.",
+   "efficacy": "All 22 untreated patients on the pair with acalabrutinib responded (US study, no control).",
+   "safety": "As the other CLL lines.",
+   "evidenceGaps": "The control arm does not match care in the US or Europe.",
+   "nextCatalyst": "Primary completion August 2027.",
+   "competition": "BTK pills alone; sonrotoclax and mesutoclax pairs.",
+   "categoryName": "First-line CLL: fixed-duration regimens",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Venclexta (venetoclax), Beqalzi (sonrotoclax).",
+   "risks": [
+    "Chinese prices leave little value"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06319456",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06319456"
+    },
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    },
+    {
+     "name": "China breakthrough designation, first-line CLL",
+     "date": "2026.10.21",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1021/2026102100017.pdf"
+    },
+    {
+     "name": "Review of CLL in China (incidence 0.2 to 0.6 per 100,000; read as a search extract)",
+     "date": "2026.12.22",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276188"
+    }
+   ]
+  },
+  {
+   "id": "lisaftoclax-aml",
+   "drug": "lisaftoclax",
+   "brand": "",
+   "codes": "APG-2575",
+   "indication": "China and other countries outside the US: acute myeloid leukemia in patients unfit for strong chemotherapy, with azacitidine (GLORA-3)",
+   "modality": "oral small molecule",
+   "target": "BCL-2",
+   "mechanism": "A pill that blocks BCL-2, the protein that keeps blood cancer cells alive. Venetoclax (Venclexta) works the same way.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06389292), 486 patients, placebo-controlled; the registry lists sites in Russia and China. Enrolment completed on 30 November 2026. Survival is the endpoint; registry primary completion May 2028, and management says a result could come in 2027. Cleared by China and the EMA, not the FDA.",
+   "designations": "FDA orphan drug (AML).",
+   "rights": "Worldwide. The main patent is licensed in, probably from the University of Michigan (an inference: the 2019 prospectus calls it licensed without naming the licensor there). A royalty of about 3% is assumed.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, 35%, at Chinese prices.",
+   "peakSalesUSDm": 35,
+   "peakSalesBasis": "My estimate, $35M: China about 12,000 unfit patients treated a year x 15% x 0.6 years x $26,500 = $29M, other countries $6M. The patient count is my estimate. Venetoclax is the standard drug.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.3,
+   "yearsToPeak": 5,
+   "loeYear": 2037.6,
+   "loeBasis": "2037.6: the compound family filed in August 2017, with no Chinese extension assumed. The Chinese patent itself was not found.",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up: venetoclax improved survival in this setting against the same control. Down: later rescue with venetoclax could blur the result. 70% x 93% = 65%. $15M left to spend, my estimate.",
+   "keyTrial": "GLORA-3; overall survival.",
+   "efficacy": "After venetoclax failed, with olverembatinib and azacitidine: 30.0% of 20 responded; median survival 4.73 months.",
+   "safety": "That study: grade 3 or higher events 84.8%; 9.1% died within 30 days.",
+   "evidenceGaps": "No controlled result.",
+   "nextCatalyst": "GLORA-3 result, 2027 or 2028.",
+   "competition": "Venetoclax with azacitidine.",
+   "categoryName": "Acute myeloid leukemia, unfit patients",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Venclexta (venetoclax), Beqalzi (sonrotoclax).",
+   "risks": [
+    "No route to the US from this trial"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06389292",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06389292"
+    },
+    {
+     "name": "GLORA-3 enrolment completed",
+     "date": "2026.11.30",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000047.pdf"
+    },
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lisaftoclax-hr-mds",
+   "drug": "lisaftoclax",
+   "brand": "",
+   "codes": "APG-2575",
+   "indication": "Newly diagnosed higher-risk myelodysplastic syndrome, with azacitidine (GLORA-4)",
+   "modality": "oral small molecule",
+   "target": "BCL-2",
+   "mechanism": "A pill that blocks BCL-2, the protein that keeps blood cancer cells alive. Venetoclax (Venclexta) works the same way.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06641414), 490 patients, placebo-controlled, with US sites; cleared by the FDA, EMA, China and Japan. The registry lists overall survival as the only primary endpoint (June 2029). The company's November 2026 presentation says there are two, complete response and survival, and guides to a first result in H2 2027. No FDA document accepting complete response was found.",
+   "designations": "US and EU orphan drug.",
+   "rights": "Worldwide. The main patent is licensed in, probably from the University of Michigan (an inference: the 2019 prospectus calls it licensed without naming the licensor there). A royalty of about 3% is assumed.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "My estimate, 48%, as the other line outside China.",
+   "peakSalesUSDm": 425,
+   "peakSalesBasis": "My estimate, $425M. US: 20,000 new cases a year x 43% higher-risk x 55% treated with azacitidine or similar = 4,700; x 50% x 0.75 years x $150,000 = $265M, about 2,400 patients; Europe, Japan and other $140M; China $20M. No drug of this class is approved for the disease, hence the 50% share; generic venetoclax used off label would cut it. The 55%, the share and the time on treatment are my estimates.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "2040.0. The University of Michigan compound patent runs to August 2037 (Google Patents); the filings say material patents end between 2037 and 2041. A US extension can add up to five years, to August 2042 (the limit of 14 years from approval would not bind on a 2030 launch); none has been granted. I count about half of it. The BeOne record also uses 2040.0 for its drug of the same class, where the 14-year limit sets the date. With no extension: $3.62; with all five years: $4.97.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, cut to 18%. Venetoclax with azacitidine, the same class and partner, failed to improve survival here in the VERONA trial (hazard ratio 0.908, median 22.18 against 21.68 months). I give survival about 15%, and a filing on complete response that the FDA accepts a few points more: about 20% positive x 90% = 18%. Lisaftoclax's own evidence in this disease is a retrospective series of ten patients. At 35% the model value is $5.25; at the 60% base rate $6.57. $90M left to spend, my estimate.",
+   "keyTrial": "GLORA-4; registry endpoint overall survival.",
+   "efficacy": "7 of 10 responded in a retrospective series.",
+   "safety": "Low blood counts and infection are the class risk with azacitidine.",
+   "evidenceGaps": "No controlled data; endpoint sources conflict.",
+   "nextCatalyst": "First result, H2 2027 (company).",
+   "competition": "Azacitidine alone; no approved BCL-2 drug.",
+   "categoryName": "Higher-risk myelodysplastic syndrome",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Azacitidine, venetoclax (failed).",
+   "risks": [
+    "The class has already failed here",
+    "A complete response benefit is not accepted without survival"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06641414",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06641414"
+    },
+    {
+     "name": "Ascentage investor presentation (Form 6-K/A)",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+    },
+    {
+     "name": "AbbVie: VERONA trial result",
+     "date": "2025.06.16",
+     "url": "https://news.abbvie.com/2025-06-16-AbbVie-Provides-Update-on-VERONA-Trial-for-Newly-Diagnosed-Higher-Risk-Myelodysplastic-Syndromes"
+    },
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    },
+    {
+     "name": "JAMA review of myelodysplastic syndromes (read as a search extract)",
+     "url": "https://jamanetwork.com/journals/jama/fullarticle/2795886",
+     "date": "2026.12.22"
+    }
+   ]
+  },
+  {
+   "id": "apg-2449-alk-nsclc-china",
+   "drug": "APG-2449",
+   "brand": "",
+   "codes": "APG-2449",
+   "indication": "China: ALK-positive lung cancer, first line and after a second-generation ALK pill",
+   "modality": "oral small molecule",
+   "target": "FAK, ALK, ROS1",
+   "mechanism": "A pill that blocks ALK, which drives some lung cancers, and FAK, which helps them resist treatment.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials cleared by the Chinese regulator and described as ongoing in the interim report; neither was found on ClinicalTrials.gov, so size and dates are unknown.",
+   "designations": "None counted.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, 35%, at Chinese prices.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "My estimate, $40M, both uses: about 2,700 patients at $15,000 a year. Several reimbursed ALK pills are established in China.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "2040.0, my assumption; no patent date was found.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 42,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, cut to 42% because no controlled data or trial registration was found: 50% x 84%. Launch 2031 and $20M of cost (Chinese trial costs) are my estimates.",
+   "keyTrial": "Two Phase 3 trials in China; registry numbers not found.",
+   "efficacy": "Preliminary benefit, mostly in patients with brain metastases; no figures in the interim report.",
+   "safety": "Not found.",
+   "evidenceGaps": "Trial size, comparator and dates.",
+   "nextCatalyst": "None dated.",
+   "competition": "Alectinib, lorlatinib and Chinese ALK pills.",
+   "categoryName": "ALK-positive lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Alectinib, lorlatinib.",
+   "risks": [
+    "Crowded, cheap market; the line is worth less than its cost"
+   ],
+   "sources": [
+    {
+     "name": "Ascentage 2026 interim report (Hong Kong)",
+     "date": "2026.09.17",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ascentage interim results to 30 June 2026",
+   "date": "2026.08.20",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000029.pdf"
+  },
+  {
+   "name": "Ascentage 2026 interim report (Hong Kong)",
+   "date": "2026.09.17",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700079.pdf"
+  },
+  {
+   "name": "Ascentage 2025 annual report",
+   "date": "2026.04.28",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800195.pdf"
+  },
+  {
+   "name": "Form 20-F for 2025",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026049412/ea0285148-20f_ascentage.htm"
+  },
+  {
+   "name": "Hong Kong monthly return for November 2026 (shares, options, awards)",
+   "date": "2026.12.04",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400737.pdf"
+  },
+  {
+   "name": "Ascentage investor presentation (Form 6-K/A)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026121498/ea031264201ex99-1.htm"
+  },
+  {
+   "name": "At-the-market share programme announcement",
+   "date": "2026.07.19",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0719/2026071900105.pdf"
+  },
+  {
+   "name": "Trustee share purchase of 24 Nov 2026 (eight such notices since September)",
+   "date": "2026.11.24",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112401327.pdf"
+  },
+  {
+   "name": "US offering prospectus (Takeda option terms)",
+   "date": "2025.01.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023311/000110465925006029/tm2415654-19_424b4.htm"
+  },
+  {
+   "name": "Innovent agreement announcement",
+   "date": "2021.07.14",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0714/2021071401106.pdf"
+  },
+  {
+   "name": "China reimbursement list announcement",
+   "date": "2026.11.16",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600045.pdf"
+  },
+  {
+   "name": "H1 2026 results call transcript (third party)",
+   "date": "2026.08.19",
+   "url": "https://stockanalysis.com/quote/hkg/6855/transcripts/687683-h1-2026/"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day and a check of their main figures at the source. Hong Kong filings were read as text. The 20-F could be opened only to page 75. Call transcripts, some rival data and the olverembatinib patent date are secondary.\n\nModel check (valuation date 2026.9, discount rate 10.5%, tax 21%): olverembatinib-cml-china $45M, olverembatinib-cml-global $140M, olverembatinib-ph-all $17M, olverembatinib-sdh-gist-china -$3M, lisaftoclax-cll-china $57M, lisaftoclax-cll-global $176M, lisaftoclax-1l-cll-china $3M, lisaftoclax-aml $5M, lisaftoclax-hr-mds $13M, apg-2449-alk-nsclc-china -$4M. Drug lines $448M, plus cash $273.5M less debt $307.7M = $414M, or $4.35 per ADS. After costs $1.29; stress test $0.84; stress test after costs -$0.14.\n\nSales path in China (olverembatinib and lisaftoclax): 2027 $68M and $20M; 2028 $73M and $24M; 2029 $75M and $30M; 2030 $53M and $36M.\n\nSensitivities (model value, then after costs). China sales alone, every trial failing with its cost still paid: -$2.08 and -$9.57; the same with no trial cost at all: $0.71 and -$0.05; the four uses outside China failing: -$1.59 and -$9.08. Takeda's option not exercised: $4.35 and $1.29. Exercised, trial costs still Ascentage's and the same sales: 15.5% royalty and no payments $2.77 and $0.48; at 12% $2.54; at 19% $3.00; with $300M of fee and milestones (my assumption) $3.99 and $1.09; the same with sales doubled in Takeda's hands $5.06 and $1.72; all $1.2B at 19% $7.87 and $3.71. The 2019 prospectus gives the originating institute 10% to 50% of the net proceeds of the first instalment of an assignment of the technology outside China; whether Takeda's payments count was not found, and nothing is taken off. Lisaftoclax outside China: both uses certain $10.65 and $5.94; GLORA alone certain $6.31, failed $1.96; GLORA-4 certain $8.69, failed $3.40. Growth in China halved: $4.17 and $1.19. Every approval certain: $12.06 and $7.15. Combined lisaftoclax peak outside China at which the value equals the price: about $3,400M before costs (4.4 times the model), $5,150M after costs and before new shares, $1,200M if both approvals were certain. Olverembatinib exclusivity outside China at June 2031: $2.30; 2038: $5.06; 2040: $5.65. In China with a patent extension to mid-2035: $4.76 and $1.54. POLARIS-2 launched half a year later: $4.31. Lisaftoclax in CLL outside China without the patients moving on from a BTK pill ($270M peak): $3.80 and $0.99. Lisaftoclax at 2037.6: $3.62; 2042.6: $4.97. A 60% margin on all four uses outside China: $6.30. Discount rate 9%: $5.14 and $1.67; 12%: $3.67 and $1.00. Yearly spending 20% higher: $0.68; 20% lower: $1.91. Spending ended in mid-2030, where the cost rule's own end year falls ($155M a year, raise $420M): $1.91 after costs; ended at the first draft's 2031.4 ($173M a year, raise $540M): $1.49.\n\nMain judgement calls. (1) Commercial stage, 10.5%: products are sold at a loss. (2) US exclusivity for olverembatinib is set at 2036.0, not the patent's 2031, on seven years of orphan exclusivity after approval; this adds about $2.05 a share. (3) GLORA-4 at 18%. (4) The split of H1 2026 product sales (RMB220M and RMB62M) is mine. (5) APG-2449 and the stromal tumor use are entered because they are in trials meant to support approval; both are worth less than their cost. (6) The yearly spending runs the full five years, not to the end of the Chinese patent in mid-2030.\n\nNo double counting. China is left out of the POLARIS-2, POLARIS-1 and GLORA lines; Chinese sales of those uses, where there are any, are in the approved lines. China sits inside the GLORA-4 line, which has no Chinese line of its own. Innovent's half is in olverembatinib's margin. The cost calculator starts from reported costs, which hold Innovent's charge, so at today's sales the model's profit, its trial charge and the uncharged gap add up to the reported operating loss and nothing is charged twice. Conditional approval risk is in lisaftoclax's Chinese sales only. Loan repayments are in debt; interest is in the cash schedule.\n\nText only: APG-3288 (BTK degrader), APG-5918 (EED inhibitor; 49.2% of 59 patients with relapsed T-cell lymphoma responded, company release of December 2026), alrizomadlin and pelcitoclax are in Phase 1 or 2. Their cost is in the yearly spending.\n\nAgainst the rest of the tracker. BeOne (ONC): the same US second-line starts and prices are used for lisaftoclax; margins are lower here because Ascentage has no sales force outside China. The stromal tumor comparison lists olverembatinib as a Phase 3 drug in the SDH-deficient subtype, as here. First-pass row: it gave olverembatinib $600M outside China at 55% margin to 2040 and lisaftoclax $1.0B in CLL, and called the rights wholly owned. Here the peaks are $300M and $350M, exclusivity is 2036 and 2040, and Takeda's option and Innovent's half are counted. With the first-pass peaks alone the model value would be $10.74. Its Chinese peaks ($400M and $300M) were built on 29% revenue growth, which came from a drug that was not on sale a year earlier; its current sales of $75M and $20M add to total revenue, not product sales.\n\nNot confirmed: sales by drug in H1 2026; the 2027 reimbursed prices; Takeda's fee and deadline; Michigan's current royalty; whether the Innovent split was amended; whether a Chinese patent extension was asked for olverembatinib; the Chinese lisaftoclax patent; the exchange rate after June.\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the cost calculator, ClinicalTrials.gov and Google Patents). The basis was tested first, because the model value is so far below the price. One ADS is four ordinary shares (the July 2026 announcement of the share programme), so 374,962,086 ordinary shares are 93.74M ADS; $15.77 per ADS is about HK$30.75 an ordinary share, and the staff-share trustee paid HK$23.62 to HK$30.16 between 17 September and 24 November 2026, so the market value of $1,478M is not a unit error. Every figure is in US dollars at RMB6.7851 (the company's rate for 30 June 2026) or HK$7.8. Cash and loans are the 30 June 2026 balances, the loans in full. No basis error was found: the gap to the price is in the drug values. Four inputs changed. (1) Olverembatinib's exclusivity in China, on both Chinese lines, from 2031.4 to 2030.5: the Chinese compound patent, CN101885722B, was filed on 1 July 2010 and ends on 1 July 2030 (Google Patents, which shows no extension); the draft had carried over the US family's 2031 date. (2) The acute lymphoblastic leukemia line from $140M of peak sales at 40% to $125M at 42%: China comes out, because the patent there ends about a year and a half after the launch. (3) The yearly spending from $170M to 2031.4 to $181M to 2031.9, the five-year limit (see the spending block). (4) The raise from $520M to $600M, on the cash schedule rebuilt to that date. Text changed: the window for Takeda's decision, which the draft put in the second half of 2027 on no source, is now the whole of 2027 and marked as an estimate; what Takeda's option covers; the share of an assignment that may be owed to the originating institute, which the draft called small; and the CLL sales outside China that GLORA does not test are now marked. With these changes: model value $4.48 to $4.35 a share; after costs $1.56 to $1.29; stress test $0.93 to $0.84; stress test after costs -$0.04 to -$0.14. Kept after checking: the share count and the cash; the 25% kept on olverembatinib in China (the H1 2025 accounts give the same figure); China sales at Chinese prices, built from reported sales; 2036 for olverembatinib outside China (orphan exclusivity follows from approval of a designated use, and a full patent extension would end in June 2036); 75% for POLARIS-2 and 18% for GLORA-4; the lisaftoclax peak outside China on the BeOne record's basis; margins of 42% and 48% (the tracker's owned Phase 3 lines at loss-making companies centre on 45% to 50%); and Takeda's option valued at what the company holds today, with the exercise cases beside it. The checker's nine corrections are all in the text. Grades kept: Strong signal, taken on olverembatinib in CML, and Unproven for the long-term assets. The modelled POLARIS-2 launch at the start of 2029 needs a fast review; half a year later is worth $4.31. Not confirmed from a primary source: sales by drug in H1 2026; the reimbursed prices from 1 January 2027; Takeda's exercise fee, trigger and deadline; the patent dates, which rest on a patent database and on search extracts of filings; whether a Chinese patent extension was asked for, and the Chinese rule itself, read in law-firm summaries; the runway and the US filing plan, which rest on third-party call transcripts; and any share sales in December 2026.",
+ "valueCase": {
+  "whyCheap": "What the market pays for: $15.77 x 95.11M diluted ADS = $1,500M, plus $307.7M of debt less $273.5M of cash = $1,534M for the drugs. The model gives $448M: olverembatinib in China $45M, lisaftoclax in China $57M, olverembatinib outside China in CML $140M, in acute lymphoblastic leukemia $17M, lisaftoclax outside China in CLL $176M, in myelodysplastic syndrome $13M, and three small lines and APG-2449 that net to about zero. The price asks $1,086M more. The model also leaves out costs worth $712M, so the price needs drugs worth $2,247M. The shares are not cheap on this model. They are down from $20.40 on 16 July 2026 and from a 52-week high of $28.81; the low is $11.87. No single cause of the fall was established.",
+  "marketFears": [
+   "GLORA-4 repeats the failure of venetoclax",
+   "Takeda does not take up its option",
+   "Reimbursement cuts prices in China more than it adds patients",
+   "New shares are sold before the 2027 results",
+   "Short-term loans are not renewed"
+  ],
+  "closesGap": [
+   {
+    "event": "China reimbursement starts",
+    "date": "2027-01-01"
+   },
+   {
+    "event": "2026 results with sales by drug (my date)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "POLARIS-2 result (my estimate)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "GLORA-4 first result (guided H2 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "If the four uses outside China fail, the model value is -$1.59 a share: the Chinese products do not cover the debt and the trials.",
+   "Revenue growth of 29% hides product sales that did not grow on the half before.",
+   "If Takeda exercises for a small fee, the value falls, because a 12% to 19% royalty is worth less than the drug kept.",
+   "Complete response in GLORA-4 may be reported as a success and still not support approval."
+  ],
+  "financing": "My cash schedule starts from $273.5M and the H1 2026 rate of cash use, $184M a year with interest, equipment and leases. It adds growth in China and the risk-weighted profit of new launches, and assumes costs stay flat and every bank loan is renewed. By period: second half of 2026 -$92M, leaving $182M; 2027 -$180M, leaving $1M; 2028 -$172M, leaving -$171M; 2029 -$163M, leaving -$334M; 2030 -$156M, leaving -$490M; 2031 to November -$108M, leaving -$598M. The shortfall by November 2031 is $598M, entered as a raise of $600M. That is 137.9M new ADS at the model value, 145% of today's count. Cash runs out about the end of 2027, as management says. A Takeda fee, or lower research costs once the trials end, would shrink the raise; loans called in would bring it forward. The US$200M programme is in place.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $4.35 a share against $15.77 (-72.4%), $1.29 (-92%) after costs, $0.84 (-95%) under the stress test and -$0.14 (-101%) with both. Before any new shares the value after costs is -$3.14. With every approval certain it is $12.06, still below the price. Reaching the price takes lisaftoclax peak sales of about $3,400M outside China, or $1,200M with approval certain in both uses."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Lisaftoclax outside China",
+  "reason": "The compound patent runs to 2037 and may be extended, but lisaftoclax has no controlled result, is third in its class and faces generic venetoclax. Olverembatinib is better proven, but its compound patent ends in July 2030 in China and in June 2031 in the US, and later protection outside China rests on orphan status or an extension.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Generic venetoclax from about 2031 (unconfirmed)",
+   "Sonrotoclax, ahead outside China",
+   "Scemblix in CML",
+   "Generic olverembatinib in China from mid-2030"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 181,
+  "annualBasis": "$181M a year, from the tracker's cost calculator. The company reports by half-year, so H1 2026 x 2 stands in for the latest quarter x 4. Product sales $83.2M a year. Costs $310.8M: research $205.6M, selling $66.7M, administration $35.1M, cost of sales $3.5M. Stock compensation of $9.2M is counted. Left out: \"other expenses\" (exchange loss, donations, an impairment), finance costs, and Innovent's non-cash income. Operating loss $227.6M. At today's sales the model credits $20M of profit and charges $128M of trial cost in the next twelve months, so $120M a year is not charged. The gap widens as the model's trial charges stop while costs are held, and again when olverembatinib loses its Chinese patent in mid-2030: with costs flat $121M in 2027, $128M in 2028, $183M in 2029, $240M in 2030 and $257M in 2031; growing 3% a year $124M, $136M, $196M, $259M and $280M. The midpoint of the present values is $712M. Without stock compensation $171M a year. If the cost base were $60M lower, for example because research falls after the trials end, $119M.",
+  "untilYear": 2031.9,
+  "untilBasis": "2031.9, the five-year limit, set by hand. The rule's own end is the end of exclusivity of the largest product on the market, olverembatinib in China, whose compound patent ends in July 2030. The charge is not stopped there, because the gap is still open and widening then ($240M a year in 2030, $257M in 2031): the costs are mostly research on uses outside China, where olverembatinib's lines run to 2036, and lisaftoclax is protected in China to 2037. The Alkermes, BeOne, BioMarin, argenx and Incyte records also run the full five years. Ended in mid-2030 ($155M a year, raise $420M) the value after costs would be $1.91; ended at the first draft's 2031.4 ($173M a year, raise $540M), $1.49.",
+  "raiseUSDm": 600,
+  "raiseBasis": "The shortfall of the cash schedule in the value case, $598M, rounded up. The new shares are counted at the model value per share, $4.35, because it is below the price. With no raise the value after costs is -$3.14.",
+  "_method": "Worked out on 22 Dec 2026 by the rule in README, \"Stress test and value after costs\" (companies with drugs on the market): costs held flat and growing 3% a year, midpoint taken. Innovent's half of olverembatinib's Chinese profit (25% of sales) is added to its cost of sales so that growth is not credited in full. The end year is set by hand at the five-year limit (CAP=2031.9 in the calculator).",
+  "_checkNote": "Changed by the review of 22 Dec 2026: $170M a year to 2031.4 with a raise of $520M became $181M a year to 2031.9 with a raise of $600M. The review reran the calculator on the draft's inputs (product sales $83.2M and costs $310.8M a year, both H1 2026 x 2 from the interim accounts, which an independent checker confirmed at the source that day) and got the draft's $170M. Two things then changed. Olverembatinib's Chinese compound patent ends in July 2030, not 2031.4 (Google Patents, CN101885722B), which widens the gap from 2030. And the end year: the draft stopped the charge with that patent, which by the rule's letter would now be mid-2030, with the gap still widening; the charge runs the full five years instead, as in the Alkermes, BeOne, BioMarin, argenx and Incyte records. The raise is the shortfall of the cash schedule rebuilt to November 2031 ($598M). Kept: stock compensation in ($9.2M); other expenses and finance costs out of the cost base (interest is in the cash schedule); Innovent's half as a cost that moves with sales. Not in it: any saving once the Phase 3 trials end, and any payment from Takeda."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "olverembatinib-cml-global",
+  "drug": "olverembatinib",
+  "indication": "Chronic-phase CML after two or more pills, outside China",
+  "evidence": "A randomised Chinese study of 105 patients: major molecular response at six months 54.3% against 10.0%. The global trial has not reported, and responses in ASXL1-mutated patients after ponatinib or asciminib were 4 of 9. Graded on olverembatinib in CML, the use in trials with the best evidence. Lisaftoclax added to a BTK pill, which carries a little more value in the model, has no controlled result and would grade Early signal.",
+  "vsStandard": "Better than the older treatments patients had in China. No trial compares it with Scemblix.",
+  "mechanism": "BCR-ABL is the proven cause of CML; the drug also blocks the T315I form.",
+  "path": "POLARIS-2 against bosutinib, then a US filing I place in H1 2028.",
+  "risk": "Low platelets; Scemblix takes patients earlier; exclusivity after 2031 is not yet secured.",
+  "provesIt": {
+   "event": "POLARIS-2 result (my estimate)",
+   "date": "2027-12-31"
+  }
+ }
+}

@@ -1,0 +1,720 @@
+{
+ "ticker": "NVAX",
+ "name": "Novavax, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Gaithersburg, Maryland",
+ "website": "https://www.novavax.com",
+ "status": "independent",
+ "statusNote": "No offer for the company and no strategic review was found. A holder that had pressed for change reported on 16 Oct 2026 that it no longer seeks influence; its fund had sold 2.87M shares, and the group held 6.46%.",
+ "profile": "commercial_stage",
+ "oneLiner": "Novavax invented the protein COVID-19 vaccine Nuvaxovid and the Matrix-M adjuvant and now lives on what partners pay: small royalties today, and payments and a royalty of about 10% if Sanofi's flu and COVID-19 combination, in Phase 3 since October 2026, succeeds.",
+ "whyOnList": "Added on request on 25 Dec 2026. At $7.66 the market value is $1.26B. After $627.0M of cash, $542.4M of debt and refunds owed and $64.9M of other items, the market pays $1.16B for the drugs. The model has $479M. That is $3.68 a share (-52%), and -$1.25 after the spending the drug lines do not carry.",
+ "therapeuticAreas": [
+  "Infectious disease"
+ ],
+ "market": {
+  "price": 7.66,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1264.0,
+  "sharesBasicM": 165.009009,
+  "sharesDilutedM": 170.87,
+  "sharesNote": "Basic: 165,009,009 shares at 31 Oct 2026 (10-Q cover). Diluted 170.87M = 165.01M + 5.36M stock units + about 0.5M for options. Options: 6,997,511 at an average of about $15.02, far above the price; those not yet exercisable average about $8.85 by my arithmetic, so a few are in the money. The filing gives no table by price, so the 0.5M is my estimate; it moves the value by about a cent. Convertible notes would become 22.3M shares at $12.50 and $11.14. Both prices are above $7.66, so the notes are out of the money and count as debt. No warrants, preferred shares or later share sale were found.",
+  "cashUSDm": 627.0,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $222.5M, securities $399.9M and restricted cash $4.6M at 30 Sep 2026 (10-Q). Not in it: the $125M Sanofi earned payment (in other assets) and $49.2M of receivables. The credit agreement requires $100M to be kept at all times.",
+  "debtUSDm": 542.4,
+  "debtNote": "$301.5M borrowed, at face value: $26.5M of 5.00% convertible notes due 2027, $225.0M of 4.625% convertible notes due 2031 and $50.0M drawn on a credit agreement due 1 Mar 2031. Plus fixed refunds to old customers: $210.0M to Gavi, up to $80M a year to the end of 2028, and about $30.9M to the UK, three instalments of $10.3M to 30 Jun 2027. The UK balance at 30 Sep 2026 is my arithmetic from the contract, not a reported figure. Gavi can take part of its refund as vaccine credit, so the cash cost may be lower. Left out: leases ($3.2M of finance leases; $29.2M of operating leases at the end of 2025), up to $225.0M of further credit Gavi can use only on vaccine, and a $23.0M customer claim the company disputes (in full: $3.55 a share).",
+  "quarterlyOpexUSDm": 76,
+  "runwayGuidance": "\"Well into 2029\", said on the call of 5 Nov 2026 and read in a third-party transcript. It rests on $676M of cash and receivables plus $200M from Sanofi, of which $75M is not yet earned. It leaves out the $225M for a US launch. The release has no such statement; the 10-Q says one year is covered. Operations used $94.2M of cash in the third quarter and $199.5M in nine months, refunds included. Quarterly costs shown are third-quarter research and selling and administration.",
+  "ltmRevenueUSDm": 411.6,
+  "consensusPriceTargetUSD": 14.11,
+  "analystRatingSummary": "9 analysts, average target $14.11, median $16, from $7 to $25 (stockanalysis.com, 15 Dec 2026; secondary). The first-pass screen had consensus revenue of $272M in 2028, $442M in 2030 and $762M in 2032 from a data service, not checked. Trailing revenue is mostly one-off or non-cash."
+ },
+ "otherAssetsUSDm": 64.9,
+ "otherAssetsNote": "$64.9M, two items. (1) +$125.0M from Sanofi, earned on 28 Oct 2026 when the fifth patient was dosed; cash is due by the first quarter of 2027. Counted in full and nowhere else. (2) -$60.1M for Australia: up to $92.5M of money already received becomes refundable if the updated vaccine is not approved and delivered in time, x 65% odds. The odds are mine: the application there was withdrawn in 2025 after the regulator advised against it, and the company now waits for a decision on a special import. Owed in full the value is $3.49; not at all, $4.03. Not counted: up to $500M of milestones from Pfizer and up to $200M a product from Sanofi for new Matrix-M vaccines, because none has a date and the products are early or not named. Tax losses are not valued: $2.6B federal and $824.1M state at 31 Dec 2025, with $50.9M of research credits. The company pays almost no tax; the engine takes 21% on every line.",
+ "thesis": {
+  "bull": [
+   "Sanofi carries the cost of the combination and owes $125M for its start, due by March 2027. $300M more is possible: $75M in mid-2027 and $225M on a US launch.",
+   "Nuvaxovid shots in the US by 23 Oct 2026 equalled all of last season, and Sanofi royalties rose 46% in the third quarter.",
+   "The company aims to take research, selling and administration from $315M to $335M in 2026 to $225M in 2027 and $150M to $200M in 2028 (targets of May 2026). The third quarter ran at $289M a year.",
+   "Pfizer took a second field for Matrix-M in December 2026; Sanofi and others test it too."
+  ],
+  "bear": [
+   "Royalties are small: $10.3M from Sanofi in nine months of 2026.",
+   "Cash of $627.0M is nearly matched by $542.4M of debt and refunds.",
+   "The combination pays about 10%, not the 20% of Nuvaxovid, and reaches the market in 2029 at the earliest.",
+   "The placebo trial the FDA asked for ended with no answer, and the FDA has not said what a US combination filing needs.",
+   "Costs ran at $289M a year in the third quarter, against about $39M of royalties over four quarters (Sanofi, Takeda and Serum). Even at the 2028 target the company spends more than its royalties bring until a US launch."
+  ],
+  "keyDebate": "Will Sanofi make the combination a large product? At the model's odds and a 10% royalty it would need $6.0B of peak sales for the model value to reach the price, against $825M here, and $2.8B if approval were certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late February 2027 (my estimate from last year's date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter results, with the first Sanofi royalties from the 2026-27 season and 2027 cost guidance",
+   "assetId": "nuvaxovid-covid-19",
+   "type": "Earnings",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Sanofi royalties well above the $1.6M of the last quarter of 2025, and the $225M cost target for 2027 kept.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By the first quarter of 2027",
+   "certainty": "guided",
+   "event": "Receipt of $125M from Sanofi, earned on 28 Oct 2026",
+   "assetId": "flu-covid-combination-ex-us",
+   "type": "Financial",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "The cash arrives. It is already counted.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1000694/000110465926120221/tm2628546d1_8k.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Manufacturing moves to Sanofi: $75M",
+   "assetId": "nuvaxovid-covid-19",
+   "type": "Financial",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "The transfer is complete and the payment is booked, on the call's timing in the third quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Sanofi starts the US Phase 3 of the combination",
+   "assetId": "flu-covid-combination-us",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "A trial with antibody goals that the FDA has accepted. An efficacy goal would push the $225M out or put it in doubt.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "August to September 2027 (my estimate from past years)",
+   "certainty": "estimated",
+   "event": "Approval of the 2027-28 version of Nuvaxovid",
+   "assetId": "nuvaxovid-covid-19",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Approval in the US, EU and Japan before the season.",
+   "sourceUrl": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
+  },
+  {
+   "date": "2027-12-28",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Registry primary completion 28 Dec 2027; result in the first half of 2028 (est.)",
+   "certainty": "estimated",
+   "event": "Phase 3 result of the flu and COVID-19 combination, 6,000 people",
+   "assetId": "flu-covid-combination-ex-us",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Antibody levels no lower than with separate vaccines for every flu strain and for COVID-19.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07890454"
+  },
+  {
+   "date": "2028-02-22",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Registry primary completion 22 Feb 2028",
+   "certainty": "estimated",
+   "event": "Sanofi H5 pandemic flu vaccine with Matrix-M: Phase 1/2",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "A strong antibody response at a low dose. Sales would depend on government orders.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07779408"
+  }
+ ],
+ "assets": [
+  {
+   "id": "nuvaxovid-covid-19",
+   "drug": "Nuvaxovid (COVID-19 vaccine)",
+   "brand": "Nuvaxovid",
+   "codes": "NVX-CoV2373 and yearly updates",
+   "indication": "Prevention of COVID-19 (US: 65 and over, and 12 to 64 with a high-risk condition)",
+   "modality": "protein vaccine with adjuvant",
+   "target": "SARS-CoV-2 spike protein",
+   "mechanism": "The spike protein itself, made in insect cells, given with the Matrix-M adjuvant. It is the only protein-based COVID-19 vaccine on the US market in the sources read.",
+   "stage": "Approved",
+   "stageDetail": "Full US approval on 16 May 2025. The 2026-27 version (XFG strain) was approved in the US, EU and Japan in August 2026. Sanofi has held the US licence since November 2025.",
+   "designations": "",
+   "rights": "Sanofi sells it in most major markets and Takeda in Japan. Serum Institute shares revenue in its own territory. Novavax makes some supply until the transfer to Sanofi is complete, expected in mid-2027.",
+   "econType": "royalty",
+   "netMarginPct": 20,
+   "econNote": "20% of partner sales, before tax. Sanofi pays high teens to low twenties percent (I use 20%) and Takeda mid to high teens (16.5%). On my settled sales, $125M x 20% + $75M x 16.5% = $37M. Takeda also pays $8M a year when the yearly version is approved, of which $5M counts against royalties; the other $3M brings the total to $40M, or 20%. Takeda's $2M a year for services is left out, because services cost money. The $75M due when manufacturing moves to Sanofi is entered at 90% odds, $67.5M: it depends on work, not on a trial. The engine pays half at once and half in 2029, close to the present value of one payment in 2027.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "$200M, my estimate; neither partner reports sales. Today $135M: royalties over the last four quarters were $11.9M from Sanofi and $10.9M from Takeda, which at the rates above is about $60M and $66M, plus a little for growth. US at the settled level $96M: 40M doses a season (the BioNTech and Moderna records) x 4% x $60 net. Those two records give Pfizer and BioNTech 47% and Moderna 45%, which leaves 8%. The first draft used 6%; the second check cut it to 4%. Sanofi's royalties for the 2025-26 season were $9.9M (July 2025 to June 2026), which at 20% is about $50M of sales, and at $60 a dose a US share of about 1.5% (my arithmetic). Third-quarter royalties then rose 46%, and the company says shots by 23 Oct 2026 already equalled all of last season (transcript), so this season points to a little over 2%. 4% is 1.6M doses a season, against about 1.0M this season on that reading; nothing in the sources supports more. At 6% the value is $3.90. Japan $75M, a little above today; the company calls it the second most used COVID-19 vaccine there. Europe and the rest $29M. The net price is my estimate, near the $58 of the Moderna record; Medicare allows $232.22 a dose, which is a ceiling and not what Sanofi keeps. Path from 2027: $152M, $183M, $200M, $200M, $200M, $200M, $160M.",
+   "currentAnnualSalesUSDm": 135,
+   "launchYear": 2021.97,
+   "yearsToPeak": 7.03,
+   "loeYear": 2033.0,
+   "loeBasis": "2033.0, not a patent date. The 10-K says patents run beyond 2040, some of them pending; twelve years of US exclusivity would end about May 2037 (my arithmetic). The threat is rivals and combinations, Sanofi's own among them. The BioNTech record starts the fade in 2032 and the Moderna record in 2034; I take the middle. With 2032 the value is $3.60, with 2034 $3.75, with 2037.4 $3.96.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 67.5,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. No efficacy trial of the current strain exists: the one the FDA asked for, in people 50 to 64, was stopped on 9 Oct 2026 because too few people caught COVID-19 for a meaningful result, in consultation with the FDA and not over safety. I see a loss of approval as unlikely, under 5%, and take nothing off for it. Without any US sales the value is $3.26.",
+   "keyTrial": "PREVENT-19: 29,949 people, two doses against placebo, in 2021. COMPARE: 1,000 US adults, against mNEXSPIKE.",
+   "efficacy": "90.4% fewer cases than placebo (82.9% to 94.6%; 14 against 63 cases) on the original strain, over about three months. No comparable trial of the present strain was found.",
+   "safety": "The label warns of inflammation of the heart. In COMPARE any general reaction came in 83.6% against 91.6% with mNEXSPIKE, and moderate or severe ones in 43.1% against 61.3%.",
+   "evidenceGaps": "Partner sales, net price and US share are not published. Whether the FDA has released Sanofi from the 50-to-64 trial is not confirmed: the letter exists as a PDF only.",
+   "nextCatalyst": "Royalties for the 2026-27 season, with the fourth-quarter results; transfer of manufacturing in mid-2027 ($75M).",
+   "competition": "Comirnaty (Pfizer and BioNTech), Spikevax and mNEXSPIKE (Moderna).",
+   "categoryName": "COVID-19 vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Comirnaty, Spikevax, mNEXSPIKE",
+   "risks": [
+    "US demand falls further, or eligibility narrows again",
+    "Sanofi puts its effort into the combination",
+    "No efficacy data on present strains",
+    "Partner sales are not published"
+   ],
+   "sources": [
+    {
+     "name": "Novavax Form 10-Q for Q3 2026 (management discussion could not be opened)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+    },
+    {
+     "name": "Novavax Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+    },
+    {
+     "name": "Novavax Form 10-K for 2025 (read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000007/nvax-20251231.htm"
+    },
+    {
+     "name": "FDA: Nuvaxovid page",
+     "date": "2026.12.25",
+     "url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
+    },
+    {
+     "name": "N Engl J Med: efficacy and safety of NVX-CoV2373 in the US and Mexico",
+     "date": "2021.12.15",
+     "url": "https://doi.org/10.1056/NEJMoa2116185"
+    },
+    {
+     "name": "Sanofi release: COMPARE tolerability trial",
+     "date": "2026.04.18",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-04-18-10-00-00-3276558"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07086222: Nuvaxovid against placebo, ages 50 to 64 (terminated)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07086222"
+    },
+    {
+     "name": "CDC: weekly COVID-19 vaccination dashboard",
+     "date": "2026.12.16",
+     "url": "https://www.cdc.gov/covidvaxview/weekly-dashboard/index.html"
+    },
+    {
+     "name": "CMS: Medicare vaccine payment allowances, 2026-27",
+     "date": "2026.12.25",
+     "url": "https://www.cms.gov/medicare/payment/part-b-drugs/vaccine-pricing"
+    },
+    {
+     "name": "Novavax Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/novavax-nvax-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "r21-matrix-m-malaria",
+   "drug": "R21/Matrix-M (malaria vaccine)",
+   "brand": "R21/Matrix-M",
+   "codes": "R21",
+   "indication": "Prevention of malaria in young children",
+   "modality": "protein vaccine with adjuvant",
+   "target": "Malaria circumsporozoite protein",
+   "mechanism": "A protein particle from the malaria parasite, given with Novavax's Matrix-M adjuvant.",
+   "stage": "Approved",
+   "stageDetail": "In use in 24 countries as of February 2026. Made and sold by Serum Institute of India; invented at Oxford.",
+   "designations": "",
+   "rights": "Serum Institute pays single to low double digit royalties for 15 years from first sale. Novavax also sells it the adjuvant. Gavi holds a security interest in what Serum owes, against the refund counted in debt.",
+   "econType": "royalty",
+   "netMarginPct": 15,
+   "econNote": "15% of vaccine sales: royalty 10% (single to low double digits) and about 5 points of gross profit on adjuvant supplied, about $7M a year. Product sales in nine months of 2026 were $86.7M against $68.4M of cost of sales, so supply earns about a fifth; only part of it is for malaria. The split is my estimate.",
+   "peakSalesUSDm": 135,
+   "peakSalesBasis": "$135M: 45M doses a year x $2.99. The company put 2026 adjuvant demand at about 55M units, up to 15M above the rate it expects later (transcript); one unit a dose is my reading, and not all of it is malaria. The Gavi and UNICEF price falls to $2.99 from about $4 around the turn of the year. Today $160M: the Serum revenue line was $16.1M over four quarters, at 10%; the last quarter of 2025 in it includes some other partners. Path from 2027: $148M, $135M, $135M, $135M, $135M, $135M, $135M.",
+   "currentAnnualSalesUSDm": 160,
+   "launchYear": 2024.5,
+   "yearsToPeak": 3.5,
+   "loeYear": 2036.0,
+   "loeBasis": "2036.0. The royalty runs 15 years from first sale, to about 2039 (I count from 2024; no first-sale date is in the filings read). I start the fade in 2036 and let the engine's six-year decline stand for the end in 2039, a rival at a low price and second-generation vaccines.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "In use; recommended and bought through Gavi and UNICEF.",
+   "keyTrial": "NCT04704830: 4,800 children in Africa.",
+   "efficacy": "75% fewer cases over 12 months at seasonal sites (71% to 79%), 68% at standard sites (61% to 74%), as reported by CIDRAP from The Lancet.",
+   "safety": "No safety problem is reported in the sources read; the label was not opened.",
+   "evidenceGaps": "Doses sold, the royalty tiers and the split between royalty and other income from Serum.",
+   "nextCatalyst": "Order volumes at the new price in 2027.",
+   "competition": "RTS,S (GSK), whose price is also falling.",
+   "categoryName": "Malaria vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "RTS,S (Mosquirix, GSK)",
+   "risks": [
+    "Gavi's budget",
+    "The price is falling by about a quarter",
+    "Partners qualify other adjuvant sites"
+   ],
+   "sources": [
+    {
+     "name": "Novavax Form 10-Q for Q3 2026 (management discussion could not be opened)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+    },
+    {
+     "name": "Novavax Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+    },
+    {
+     "name": "Novavax Form 10-K for 2025 (read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000007/nvax-20251231.htm"
+    },
+    {
+     "name": "CIDRAP: R21/Matrix-M Phase 3 (news report)",
+     "date": "2024.02.02",
+     "url": "https://www.cidrap.umn.edu/malaria/clinical-trial-confirms-efficacy-safety-low-cost-malaria-vaccine"
+    },
+    {
+     "name": "Devex: malaria vaccine price falls to $2.99 (search extract)",
+     "date": "2025.11",
+     "url": "https://www.devex.com/news/unicef-gavi-deal-slashes-malaria-vaccine-price-to-2-99-per-dose-111431"
+    },
+    {
+     "name": "Novavax Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/novavax-nvax-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04704830: R21/Matrix-M, Phase 3",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT04704830"
+    }
+   ]
+  },
+  {
+   "id": "flu-covid-combination-ex-us",
+   "drug": "Sanofi flu and COVID-19 combination, outside the US",
+   "brand": "",
+   "codes": "High-dose flu vaccine with Nuvaxovid antigen and Matrix-M",
+   "indication": "Prevention of flu and COVID-19 in one injection, adults 60 and over",
+   "modality": "protein vaccine with adjuvant",
+   "target": "Influenza hemagglutinin and SARS-CoV-2 spike",
+   "mechanism": "Sanofi's high-dose flu vaccine and Nuvaxovid in one injection.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 since 28 Oct 2026: 6,000 people of 60 and over in Europe, Japan, Mexico and Panama, against the two vaccines given apart. Primary completion 28 Dec 2027.",
+   "designations": "",
+   "rights": "Sanofi develops, pays for and sells it. Novavax gets a royalty. The $125M for the start of Phase 3 is earned and sits in other assets. No further milestone is tied to sales outside the US.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "10% of Sanofi's sales. The filing says the effective rate is high single digits to sub-teens percent, after reductions. At 8% on both combination lines the value is $3.55; at 12%, $3.81. The first-pass row used 15%, above the stated range.",
+   "peakSalesUSDm": 325,
+   "peakSalesBasis": "$325M, my estimate. Europe and the UK $200M: about 90M doses a year of COVID-19, flu and RSV vaccine in the target groups (Moderna's count) x 5% x $45, which is 4.5M doses. Japan, Canada, Australia and others $125M, as for mCOMBRIAX in the Moderna record. That record has mCOMBRIAX at $400M on the same doses, with 8% of them at $38. The first draft gave Sanofi 8% too; the second check cut it to 5%. Each combination dose replaces one flu dose and one COVID-19 dose, so two brands at 8% would need about 14M of Europe's COVID-19 vaccinees a year. The BioNTech record has Comirnaty, the largest supplier, settling at about $355M a year in Europe with Germany and Turkiye, which at $25 to $35 a dose (my estimate of tender prices) is 10M to 14M doses. So both could not be right at 8%. At 5% the two brands need about 12M people a year, which still assumes that a combination becomes the usual choice for older people who take both vaccines. Sanofi arrives about two years after Moderna, but it already sells high-dose flu vaccine to these buyers, which is also why I use a higher price. With the draft's $450M the value is $3.81. Path from 2030: $16M, $70M, $146M, $226M, $291M, $324M, $325M, $325M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.7,
+   "yearsToPeak": 6,
+   "loeYear": 2040.0,
+   "loeBasis": "2040.0. The 10-K says COVID-19 patents run beyond 2040 and combination patents beyond 2042 if granted; EU protection of ten years from 2029 gives about 2039.7. How long the combination royalty lasts was not found. With 2042.6 on both lines the value is $3.77.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "65%, against a base rate of 60%. Up: both parts are approved vaccines; the goal is antibody levels no worse than separate shots; Sanofi reported positive Phase 1/2 results, though no figures were found; Moderna's combination met such goals and was approved in the EU. Down: Pfizer and BioNTech's combination missed on influenza B in Phase 3 (BioNTech record), and mixing can weaken one part. 75% for the trial, about 87% after that.",
+   "keyTrial": "NCT07890454, 6,000 people.",
+   "efficacy": "No figures published. Sanofi called two Phase 1/2 trials of 980 people each positive in October 2025.",
+   "safety": "Not published.",
+   "evidenceGaps": "Phase 1/2 figures, price, and which countries would pay for one injection.",
+   "nextCatalyst": "Phase 3 result, expected in the first half of 2028 (my estimate; primary completion 28 Dec 2027).",
+   "competition": "Moderna mCOMBRIAX is approved in the EU and Canada and waits for FDA guidance on filing again in the US. GSK has an mRNA combination in Phase 1/2. The plain rival is two separate injections at one visit.",
+   "categoryName": "Flu and COVID-19 combination vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "mCOMBRIAX (Moderna); separate vaccines",
+   "risks": [
+    "One flu strain misses its antibody goal",
+    "Countries buy the two vaccines apart at lower prices",
+    "Moderna is about two years ahead in Europe"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07890454: Sanofi flu and COVID-19 combination, Phase 3",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07890454"
+    },
+    {
+     "name": "Novavax 8-K: $125M Sanofi milestone",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000110465926120221/tm2628546d1_8k.htm"
+    },
+    {
+     "name": "Novavax Form 10-Q for Q3 2026 (management discussion could not be opened)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+    },
+    {
+     "name": "Novavax Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+    },
+    {
+     "name": "Novavax Form 10-K for 2025 (read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000007/nvax-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "flu-covid-combination-us",
+   "drug": "Sanofi flu and COVID-19 combination, US",
+   "brand": "",
+   "codes": "High-dose flu vaccine with Nuvaxovid antigen and Matrix-M",
+   "indication": "Prevention of flu and COVID-19 in one injection, older adults (US)",
+   "modality": "protein vaccine with adjuvant",
+   "target": "Influenza hemagglutinin and SARS-CoV-2 spike",
+   "mechanism": "The same product as outside the US.",
+   "stage": "Phase 3",
+   "stageDetail": "Entered as Phase 3 because Sanofi intends to start a US Phase 3 in 2027 to support approval. It is not on the registry yet, and its size and goals are not known.",
+   "designations": "FDA Fast Track, December 2024 (search extract)",
+   "rights": "As outside the US. $225M is due on the first US launch.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "10% of Sanofi's sales, as outside the US. The $225M is entered here only and weighted by the 40% odds: $38M of present value. The engine pays half at launch and half at peak; paid in full at launch it would add about $0.06 a share.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "$500M, my estimate: about 17M Americans of 65 and over who now take both vaccines x 26% x $113 net. The 17M: about 60M people x the 30.8% vaccinated against COVID-19 in 2025-26, less a small allowance for those who skip the flu shot. The price is my estimate, a little under the $60 and $65 net that this record and the Moderna record use for the two parts; Medicare allows $122.52 for Fluzone High-Dose and $232.22 for Nuvaxovid. That is about 4.4M people. Sanofi leads in high-dose flu vaccine, which is why the share is well above the 4% of Nuvaxovid. The Moderna record counts no US sales of a combination because none is filed. Path from 2030: $0M, $30M, $119M, $238M, $359M, $456M, $500M, $500M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.6,
+   "yearsToPeak": 6,
+   "loeYear": 2040.0,
+   "loeBasis": "2040.0, as outside the US.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 225,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "40%, against a base rate of 60%. The science is the same as outside the US, but the US trial has not started, its goals are not public, and the FDA has been hard on this route: it did not accept an accelerated path for Novavax's own combination, Moderna withdrew its filing in 2025 and still waits for guidance, and low COVID-19 incidence has just stopped a placebo trial, so an efficacy demand might not be met. Launch in autumn 2030; the company spoke of a possible 2029 on a call and said it does not see Sanofi's plans. With 2029.7 the value is $3.75.",
+   "keyTrial": "None yet. The Phase 3 outside the US (NCT07890454) has antibody goals only.",
+   "efficacy": "As outside the US.",
+   "safety": "As outside the US.",
+   "evidenceGaps": "The design of the US trial and whether the FDA will accept antibody levels.",
+   "nextCatalyst": "Start of the US Phase 3 in 2027.",
+   "competition": "Moderna mCOMBRIAX is approved in the EU and Canada and waits for FDA guidance on filing again in the US. GSK has an mRNA combination in Phase 1/2. The plain rival is two separate injections at one visit.",
+   "categoryName": "Flu and COVID-19 combination vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "mCOMBRIAX (Moderna); separate vaccines",
+   "risks": [
+    "The FDA asks for an efficacy trial",
+    "US vaccine policy",
+    "Sanofi delays or drops the US filing"
+   ],
+   "sources": [
+    {
+     "name": "Novavax Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+    },
+    {
+     "name": "Novavax 8-K: $125M Sanofi milestone",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000110465926120221/tm2628546d1_8k.htm"
+    },
+    {
+     "name": "Novavax Form 10-Q for Q3 2026 (management discussion could not be opened)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+    },
+    {
+     "name": "Novavax Form 10-K for 2025 (read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000007/nvax-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07890454: Sanofi flu and COVID-19 combination, Phase 3",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07890454"
+    },
+    {
+     "name": "CMS: Medicare vaccine payment allowances, 2026-27",
+     "date": "2026.12.25",
+     "url": "https://www.cms.gov/medicare/payment/part-b-drugs/vaccine-pricing"
+    },
+    {
+     "name": "CDC: weekly COVID-19 vaccination dashboard",
+     "date": "2026.12.16",
+     "url": "https://www.cdc.gov/covidvaxview/weekly-dashboard/index.html"
+    },
+    {
+     "name": "Sanofi release: Fast Track for the two combinations (search extract)",
+     "date": "2024.12.11",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2024/2024-12-11-06-00-00-2995072"
+    },
+    {
+     "name": "Moderna Q3 2026 results release (repost)",
+     "date": "2026.11.06",
+     "url": "https://finviz.com/news/418243/moderna-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "Novavax Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/novavax-nvax-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Novavax Form 10-Q for Q3 2026 (management discussion could not be opened)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+  },
+  {
+   "name": "Novavax Q3 2026 results release",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000021/nvax3q26earningspressrelea.htm"
+  },
+  {
+   "name": "Novavax Q1 2026 results release (cost targets for 2027 and 2028)",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000162828026030924/nvaxq1-26earningspressrele.htm"
+  },
+  {
+   "name": "Novavax Q2 2026 results release",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000019/prfinal.htm"
+  },
+  {
+   "name": "Novavax Form 10-K for 2025 (read in part)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000007/nvax-20251231.htm"
+  },
+  {
+   "name": "Novavax 2025 10-K, convertible notes",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000007/R75.htm"
+  },
+  {
+   "name": "Novavax Q3 2026 10-Q, options table",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/R64.htm"
+  },
+  {
+   "name": "Novavax Q3 2026 10-Q, restructuring table",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/R69.htm"
+  },
+  {
+   "name": "Novavax 8-K: $125M Sanofi milestone",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000110465926120221/tm2628546d1_8k.htm"
+  },
+  {
+   "name": "Novavax 8-K: Pfizer licence for Matrix-M",
+   "date": "2026.01.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000110465926004785/tm263587d1_8k.htm"
+  },
+  {
+   "name": "Novavax release: Pfizer takes its second field",
+   "date": "2026.12.15",
+   "url": "https://www.prnewswire.com/news-releases/novavax-announces-that-pfizer-has-exercised-its-second-field-option-under-matrix-m-adjuvant-license-agreement-302966922.html"
+  },
+  {
+   "name": "Novavax 8-K: UK refund schedule",
+   "date": "2024.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000110465924114376/tm2427595d1_8k.htm"
+  },
+  {
+   "name": "Schedule 13D/A: a large holder sells and ends its campaign",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000694/000139834426018323/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Novavax Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.11.05",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/novavax-nvax-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07890454: Sanofi flu and COVID-19 combination, Phase 3",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07890454"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07086222: Nuvaxovid against placebo, ages 50 to 64 (terminated)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07086222"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07779408: H5 pandemic flu vaccine with Matrix-M, Phase 1/2",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07779408"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07861542: Nuvaxovid current formula, Phase 4",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07861542"
+  },
+  {
+   "name": "N Engl J Med: efficacy and safety of NVX-CoV2373 in the US and Mexico",
+   "date": "2021.12.15",
+   "url": "https://doi.org/10.1056/NEJMoa2116185"
+  },
+  {
+   "name": "FDA: Nuvaxovid page",
+   "date": "2026.12.25",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/nuvaxovid"
+  },
+  {
+   "name": "Sanofi release: COMPARE tolerability trial",
+   "date": "2026.04.18",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-04-18-10-00-00-3276558"
+  },
+  {
+   "name": "CDC: weekly COVID-19 vaccination dashboard",
+   "date": "2026.12.16",
+   "url": "https://www.cdc.gov/covidvaxview/weekly-dashboard/index.html"
+  },
+  {
+   "name": "CMS: Medicare vaccine payment allowances, 2026-27",
+   "date": "2026.12.25",
+   "url": "https://www.cms.gov/medicare/payment/part-b-drugs/vaccine-pricing"
+  },
+  {
+   "name": "Moderna Q3 2026 results release (repost)",
+   "date": "2026.11.06",
+   "url": "https://finviz.com/news/418243/moderna-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Georgetown CCF: court pauses the remade vaccine committee",
+   "date": "2026.03.31",
+   "url": "https://ccf.georgetown.edu/2026/03/31/court-order-presses-pause-on-new-acip-committee-and-changes-to-childhood-vaccination-schedule/"
+  },
+  {
+   "name": "CIDRAP: R21/Matrix-M Phase 3 (news report)",
+   "date": "2024.02.02",
+   "url": "https://www.cidrap.umn.edu/malaria/clinical-trial-confirms-efficacy-safety-low-cost-malaria-vaccine"
+  },
+  {
+   "name": "Devex: malaria vaccine price falls to $2.99 (search extract)",
+   "date": "2025.11",
+   "url": "https://www.devex.com/news/unicef-gavi-deal-slashes-malaria-vaccine-price-to-2-99-per-dose-111431"
+  },
+  {
+   "name": "stockanalysis.com: daily closing prices (secondary)",
+   "date": "2026.12.25",
+   "url": "https://stockanalysis.com/stocks/nvax/history/"
+  },
+  {
+   "name": "stockanalysis.com: analyst targets (secondary)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/nvax/forecast/"
+  },
+  {
+   "name": "24/7 Wall St.: vaccine makers fall on 16 Oct 2026 (trade press, headline only)",
+   "date": "2026.10.16",
+   "url": "https://247wallst.com/investing/2026/10/16/novavax-plunges-12-as-selloff-hits-vaccine-makers-moderna-tumbles-10-pfizer-holds-steady/"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from two fact files (finance, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. The management discussion and risk factors of the third-quarter 10-Q could not be opened.\n\nWhat the market pays: 170.87M diluted shares x $7.66 = $1,309M, plus $542.4M of debt and refunds less $627.0M of cash = $1,224M, less $64.9M of other items = $1,159M for the drugs. The model has $479M: Nuvaxovid $221M, the malaria vaccine $112M, the combination $146M ($60M outside the US, $87M in the US, of which $38M is the launch payment). Spending the lines leave out is worth $1,177M. With the two marketed vaccines at model value, the price holds $826M for the combination and for Matrix-M licences not modelled.\n\nThe share price in 2026. The 52-week range is $6.60 to $13.39 (price feed). The shares closed at $12.82 on 15 Oct and have lost 40% since. They fell 12.2% on 16 Oct, when vaccine makers fell together (trade press) and the holder's filing appeared; the trial of ages 50 to 64 had ended on 9 Oct. Results on 5 Nov brought -8.2% and the next day +10.2%. They fell 12.2% on 12 Nov, with no company news found. The Pfizer news of 15 Dec brought -1.8%. Closes are from a daily price page (secondary). This says what each move followed, not why.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): Nuvaxovid $221M ($1.29 a share), malaria vaccine $112M ($0.65), combination outside the US $60M ($0.35), combination in the US $87M ($0.51). Drugs $479M, net cash $85M, other $65M: $629M, $3.68 a share (-52%). After costs -$1.25 (-116%); stress test $2.76 (-64%); stress test after costs -$1.90 (-125%). A figure below zero says that on this model the spending is worth more than the drugs and the cash; shares cannot fall below zero.\n\nSensitivities, value a share (after costs in brackets, the yearly spending and the raise held). Combination certain everywhere $4.63 (-$0.60); failed everywhere $2.82 (-$1.71); US certain $4.44 (-$0.74); US refused $3.17 (-$1.54). Its peak sales halved $3.36 (-$1.44), doubled $4.31 (-$0.83). Nuvaxovid sales halved $3.24 (-$1.51), doubled $4.56 (-$0.65). Australia owed in full $3.49 (-$1.36), not at all $4.03 (-$1.02). Yearly spending 20% higher -$2.23 after costs, 20% lower -$0.26. Costs charged for three years and not five: $0.43. No raise: -$3.21. The debt due in 2031 refinanced, with $80M raised: -$2.43. Yearly spending on the company's targets ($196M), with the same raise: $0.45; with the first draft's $50M raise as well: -$0.50. Discount rate 9% $3.90 (-$1.27), 12% $3.49 (-$1.22). Every approval certain $4.63 (-$0.60). A generous set (all approvals certain, combination and Nuvaxovid sales doubled) $6.76 ($1.10). With the first draft's sales (Nuvaxovid $250M, combination outside the US $450M) $4.04 (-$1.02).\n\nMatrix-M licences beyond the signed payments are already worth nothing in this value; without the malaria vaccine too it is $3.03 (-$1.62). What the licences might be worth: two Pfizer products, each with $1,000M of peak sales from 2034, a 7% royalty and $250M of milestones, add $22M at the 5% odds of work before the clinic ($3.81 a share), and give $3.93 at 10%. That passes the 1% size test. They have no line because the tracker gives lines only to drugs in or near a trial meant to support approval, and Pfizer has named neither the fields nor the stage. The Sanofi H5 flu vaccine (Phase 1/2) and the company's own C. difficile vaccine (before the clinic; Pfizer is in Phase 3) have no line for the same reason.\n\nSales the price needs: $6.0B a year at peak from the combination, against $825M here; $2.8B with approval certain; $15.0B after costs. For scale, the BioNTech record has all of Sanofi's flu vaccines at EUR 2.3B in 2025.\n\nThe stopped trial. The FDA made a placebo trial at ages 50 to 64 a commitment when it approved Nuvaxovid. It enrolled 6,500 people and ended on 9 Oct 2026. Sanofi holds the licence, so any replacement is Sanofi's duty; Sanofi repaid 70% of this trial within a cap. A search summary of the FDA's letter of 27 Aug 2026 says one commitment was released and new smaller studies are due by 15 Jun 2027. The letter is a PDF and was not opened, so this is not confirmed. No cost was found for new studies, and none is added beyond the company's cost targets.\n\nProfile: commercial_stage (10.5%). Novavax sells supply and earns royalties, at a loss: $94.3M in nine months of 2026.\n\nNo double counting. The $125M is in other assets only. The $75M is in the Nuvaxovid line and the $225M in the US combination line. The Gavi and UK refunds are in debt and not in yearly spending. Australia is in other assets only. The notes are debt and not shares. Supply sales and their cost are left out of the spending estimate, because their margin is in the malaria line. The combination will take some Nuvaxovid doses; the fade from 2033 stands for that.\n\nAgainst other records. COVID-19: the same 40M US doses as the BioNTech and Moderna records, with shares that add to 96%. Japan: $75M, beside $200M for Comirnaty in the BioNTech record and $20M for Kostaive in the Arcturus record, in a supply of about 9M doses. Combination: the same European doses as mCOMBRIAX in the Moderna record, at a 5% share against its 8% and at a higher price; the Moderna record has no US combination and this one has, because Sanofi has announced a US trial. The BioNTech record places Sanofi's Phase 3 in Europe; the registry also lists Japan, Mexico and Panama. The first-pass row had Nuvaxovid at $600M today and $1,000M at peak (the royalties imply $115M to $139M), a combination at $2,000M with 15% kept (the filing says high single digits to sub-teens), $400M of milestones to come ($225M for the combination plus $75M), quarterly cash use of $40M (it was $94.2M), and no refunds owed. Its inputs give $11.59 a share here.\n\nNot confirmed from a primary source: the runway, the possible 2029 launch, US shots against last season and adjuvant units (transcripts); the UK balance; R21 prices (search extract); partner sales, which are my reading of royalties. US policy: a federal court paused the remade vaccine committee in March 2026; the appeal was listed for 6 Oct 2026 and no ruling was found.\n\nSecond check, 25 Dec 2026 (a review of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the third-quarter release, the 10-Q's restructuring table and the BioNTech, Moderna, Arcturus and Ultragenyx records). Four inputs changed. (1) Yearly spending is $299M, where the draft had $196M. The draft built on the company's cost targets for 2027 and 2028. The rule asks for the latest reported quarter, and the tracker took the reported rate for Ultragenyx in the same position; the value on the targets is shown beside it. (2) The raise is $250M, where the draft had $50M. The loan and the notes due in 2031 fall inside the period and are repaid in the cash schedule, as in the tracker's other checked records; the draft assumed a refinancing. (3) Nuvaxovid partner sales settle at $200M, where the draft had $250M. The US share is 4%, not 6%: Sanofi's royalties show about 1.5% last season and point to a little over 2% this season. (4) The combination outside the US peaks at $325M, where the draft had $450M. The share of Europe's doses is 5%, not 8%: the Moderna record already gives mCOMBRIAX 8%, and two brands at 8% would need about 14M of Europe's COVID-19 vaccinees a year, as many doses as the largest supplier sells there in the BioNTech record. The model value moved from $4.04 to $3.68 a share, the value after costs from -$0.17 to -$1.25, the stress test from $3.00 to $2.76 and the stress test after costs from -$1.14 to -$1.90. The read is unchanged. Kept after a rebuild: cash; debt and refunds ($301.5M borrowed, $210.0M to Gavi and three UK instalments of $10.3M, which fit the other current liabilities on the balance sheet); the share count; the $125M in other assets and Australia at 65%; the royalty rates (20%, 15% and 10%); the odds (65% outside the US, 40% in the US, 90% on the $75M); the US combination at $500M (4.4M people, about a quarter of the older Americans who take both vaccines); the launch and fade years; the malaria line. Each Sanofi payment is counted once: $125M in other assets, $75M in the Nuvaxovid line and $225M in the US line, none of them in cash. The US line stays at Phase 3: it is the same vaccine as in the Phase 3 trial outside the US, and the US trial that has not started is in its 40% odds. Not confirmed from a primary source: the UK balance at 30 Sep 2026; the withdrawal of the Australian application (the checker did not find it in the part of the 10-K it read); the partners' sales, net price and US share, which are read from royalties; how many Europeans take both vaccines; the 2027 target on a GAAP basis, the runway and the 2029 launch remark (third-party transcript); the FDA's letter on the stopped trial (a PDF, not opened).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $1.16B for the drugs; the model has $479M. The value is $3.68 a share (-52%), and -$1.25 after $1,177M of spending. Most of the cash is spoken for by debt and refunds, so the price rests on a combination vaccine that would pay about 10%.",
+  "marketFears": [
+   "US policy and falling demand for COVID-19 vaccines",
+   "Royalties that stay small",
+   "No clear FDA route for a combination vaccine",
+   "Costs above income until 2029 or later"
+  ],
+  "closesGap": [
+   {
+    "event": "Sanofi starts the US Phase 3 with goals the FDA accepts",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Phase 3 result of the combination (est. first half of 2028)",
+    "date": "2028-06-30"
+   },
+   {
+    "event": "First US launch of the combination, $225M (my estimate)",
+    "date": "2030-09-30"
+   }
+  ],
+  "trapRisks": [
+   "Combination fails everywhere: $2.82 a share.",
+   "US filing refused: $3.17.",
+   "Nuvaxovid sales half my figure: $3.24.",
+   "Australia owed in full: $3.49.",
+   "Costs 20% higher: -$2.23 after costs."
+  ],
+  "financing": "The company says cash lasts well into 2029, counting $200M from Sanofi. On the model's income and the company's cost targets, year-end cash runs: $533M at the end of 2026, $400M at the end of 2027, $233M at the end of 2028, $113M at the end of 2029, $110M at the end of 2030, -$247M at the end of 2031. The last figure is after the $50.0M loan and the $225.0M of notes fall due in 2031. The model counts $250M of new money for that. If the debt were refinanced the raise would be $80M. At the third-quarter cost rate about $785M would be missing by the end of 2031. A further $80M of the first loan tranche is undrawn; later tranches need royalty targets or the lender's consent.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $3.68 a share against $7.66 (-52%), -$1.25 after costs (-116%), $2.76 under the stress test and -$1.90 with both. With the combination certain everywhere it is $4.63. No single change to an input closes the gap: the combination would need $6.0B of yearly sales at peak."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Royalties on Nuvaxovid and on Sanofi's combination vaccine",
+  "reason": "The grade follows the ownership test the tracker uses for Protagonist and Zymeworks: what matters belongs to partners, who set price and effort, and pay about 20% and 10%. The patents are long (beyond 2040, some pending), and Matrix-M is a real platform: it is in two approved vaccines and licensed to Sanofi, Pfizer, Serum and Takeda. But the COVID-19 market is shrinking, the combination has no Phase 3 result, and the newer licences are early and carry mid to high single digit royalties. On length of protection alone the grade would be Solid.",
+  "exclusivityThrough": "beyond 2040 (patents, some pending)",
+  "threats": [
+   "Combination and mRNA vaccines",
+   "Partners' choices",
+   "US vaccine policy",
+   "Partners qualify their own adjuvant sites"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "_method": "README, \"Cost estimates for companies with drugs on the market\", worked with costgap.js on gen/cgq.json: revenue 51, costs 289.2 (the third quarter of 2026 at a yearly rate, net of partner repayments), both marketed lines at their net share with no cost of sales. Supply sales and their cost are left out of both sides. Beside it: gen/cg.json (the company targets: 225, falling by 50 from 2028, entered as a negative otherRev) and gen/cgflat.json (225 with no fall in 2028). The first draft used gen/cg.json; the second check of 25 Dec 2026 moved to the reported rate.",
+  "annualUSDm": 299,
+  "annualBasis": "$299M a year, from the tracker's cost calculator, on the costs reported for the third quarter of 2026 at a yearly rate, as the README's rule asks. Costs: research $52.4M less $3.8M repaid by Sanofi, plus selling and administration $23.6M, is $72.3M in the quarter and $289M a year. Stock pay of about $32M a year is inside. So is $3.1M of severance and write-downs booked in the quarter (10-Q). The release names no one-off item, and such charges came to $12.5M in nine months of 2026, so they stay in; without them the figure would be $286M a year and the value after costs -$1.03. Revenue on the lines' basis: $135M x 20% + $160M x 15% = $51M. The model credits the same $51M and charges no development, since Sanofi pays for the combination, so the whole cost base is uncharged. With costs flat the gap is $289M in 2026, $289M in 2027, $289M in 2028, $289M in 2029, $289M in 2030, $289M in 2031; with 3% growth $289M in 2026, $294M in 2027, $303M in 2028, $312M in 2029, $322M in 2030, $331M in 2031. The midpoint has a present value of $1,178M, or $299M a year. This charge is more likely too high than too low. The company's targets, set in May 2026, are $225M in 2027 and $150M to $200M in 2028, net of repayments. The first draft used them ($225M, then $175M): that gives $196M a year and, with the same raise, $0.45 a share after costs (-$0.50 with the $50M raise of the draft as well). The second check moved to the reported rate, as the tracker did for Ultragenyx on 22 Dec 2026. The rule asks for the latest quarter; no reported quarter is at the target rate; the company's own 2026 guidance ($315M to $335M) leaves $71M to $91M for the fourth quarter; and the third-quarter release does not repeat the targets (the 2028 one was repeated on the call, read in a third-party transcript). The cuts so far are real: net of repayments the cost was $96.5M in the first quarter, $74.8M in the second and $72.3M in the third, and the trial at ages 50 to 64 has ended. Read it again at the fourth-quarter results in February 2027. $225M a year with no second cut gives $233M and -$0.16. Without stock pay, at the reported rate, $267M and -$0.72. What it buys: head office, Matrix-M research, the C. difficile vaccine and what is left of COVID-19 work.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the limit the rule sets: to 2031.9, before the largest line starts to fade (2033.0). The gap does not close on the rule, because the model already credits the royalties in full: in 2031 it is still $289M a year with costs flat, or $175M on the company's targets, and nothing is charged after that. Costs charged for three years only give $0.43.",
+  "raiseUSDm": 250,
+  "raiseBasis": "The shortfall of a cash schedule to the end of 2031. The schedule uses the company's cost targets, not the reported rate behind the yearly charge, because the raise is the equity the company will probably have to sell (the Ultragenyx record does the same). From $627.0M at 30 Sep 2026: the fourth quarter of 2026 at the middle of guidance; the $125M and 90% of the $75M in 2027; royalties and the US launch payment at the model's odds; target costs ($225M in 2027, $175M from 2028) less stock pay; Gavi $20M in late 2026, $80M a year in 2027 and 2028 and $30M in 2029; the UK $10.3M and $20.6M; Australia at 65% in 2027; $26.5M of notes due in 2027; interest paid of about $15M to $16M a year and 3.5% earned on cash; and in 2031 the $50.0M loan (due 1 Mar) and the $225.0M of notes (due 1 Sep) repaid, with a $1.4M exit fee. Year-end cash: $533M at the end of 2026, $400M at the end of 2027, $233M at the end of 2028, $113M at the end of 2029, $110M at the end of 2030, -$247M at the end of 2031. The shortfall, $247M, is entered as $250M. The first draft assumed the debt due in 2031 would be refinanced and raised $50M to keep the $100M the lender requires. The second check counts the repayments, as the tracker's checked records do when debt falls due inside the period (Inhibrx, BioCryst, Mesoblast, Alkermes); new borrowing in 2031 is not contracted. With the debt refinanced, cash at the end of 2031 would be $22M, the raise $80M and the value after costs -$2.43. With no raise it is -$3.21. If costs stayed at the third-quarter rate, about $785M would be missing by the end of 2031; entering that would give $0.62. A larger raise lifts the value after costs because new shares are counted at $3.68, the lower of the price and the model value, which is more than a share is worth after the spending: 67.9M new shares here. That is the tracker's convention, not a forecast.",
+  "_checkNote": "Second check, 25 Dec 2026. Changed: the cost base moved from the company's targets ($225M in 2027 and $175M from 2028, which gave $196M a year) to the rate reported for the third quarter of 2026 ($289M a year net of partner repayments, which gives $299M a year). That is what the rule's wording asks and what the tracker did for Ultragenyx: the targets date from May 2026, no reported quarter is at that rate, and the 2026 guidance leaves $71M to $91M for the fourth quarter. The raise moved from $50M to $250M: the $50.0M loan and the $225.0M of notes fall due in 2031, inside the period, and the schedule now repays them, where the draft assumed a refinancing. Opened at the source: the third-quarter cost lines and their reconciliation to the company's own measure (release of 5 Nov 2026: only partner repayments are taken out, and it gives no target for 2027 or 2028) and the 10-Q's restructuring table ($3.1M in the quarter, $2.6M in research and $0.5M in selling and administration). Checked and kept: revenue on the lines' basis ($51M); stock pay counted; supply sales and their cost left out of both sides; the five-year end, with the gap still open; the Gavi and UK refunds in debt and not in the yearly figure. The schedule behind the raise uses the targets, and the shortfall at the reported rate is given beside it. Not confirmed: the 2027 target on a GAAP basis and the runway (third-party transcript); how much the ended trial saves."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "flu-covid-combination-ex-us",
+  "drug": "Sanofi flu and COVID-19 combination vaccine",
+  "indication": "Prevention of flu and COVID-19, adults 60 and over",
+  "evidence": "Two Phase 1/2 trials of 980 people each, called positive by Sanofi; no figures were found.",
+  "vsStandard": "To be tested against the two vaccines given apart, on antibody levels only.",
+  "mechanism": "Both parts are approved vaccines. The risk is that mixing weakens one of them.",
+  "path": "Phase 3 outside the US, primary completion 28 Dec 2027; a US Phase 3 planned for 2027.",
+  "risk": "Pfizer and BioNTech's combination missed on influenza B. The FDA has not said what it needs. Novavax earns about 10%.",
+  "provesIt": {
+   "event": "Phase 3 result against separate vaccines (est.)",
+   "date": "2028-06-30"
+  }
+ }
+}

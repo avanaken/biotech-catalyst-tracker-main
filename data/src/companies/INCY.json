@@ -1,0 +1,1838 @@
+{
+ "ticker": "INCY",
+ "name": "Incyte Corporation",
+ "exchange": "NasdaqGS",
+ "hq": "Wilmington, Delaware",
+ "website": "https://incyte.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found in the filings read. Incyte bought Vega Therapeutics on 6 Jul 2026 for $1.25B in cash plus up to $750M on later US sales. A new chief financial officer started on 4 May 2026.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Incyte sells Jakafi, the leading pill for myelofibrosis and polycythemia vera ($826.5M in Q3 2026, 63% of net sales), whose US patents end in June and December 2028, the skin cream Opzelura and several cancer drugs; to replace Jakafi it has povorcitinib under FDA review and an antibody against mutant CALR in Phase 3.",
+ "whyOnList": "Added on request on 22 Dec 2026; there was no first-pass row. At $116.26 the market value is $24.9B on 214.49M diluted shares, $21.2B after cash and debt. The model values the drugs at $16.1B, $5,567M of it Jakafi in the US, and the shares at $93.07 (-19.9%), or $48.46 after research and overhead that the drug lines do not charge. The price needs the drugs not yet approved to peak at $9.0B together, against $4.4B modelled, both before odds.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Oncology",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 116.26,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 23697.6,
+  "sharesBasicM": 203.83,
+  "sharesDilutedM": 214.49,
+  "sharesNote": "Basic: 203,832,492 shares at 22 Oct 2026 (10-Q cover). Diluted, treasury-stock method at $116.26: 8,391,588 options at an average $87.70 add 2.061M net; 8,596,154 restricted and performance units are counted in full: 214.49M. The average strike slightly understates the options in the money. No warrants or convertible notes were found. No buyback in 2026: the last, $2.0B at $60.00, ended in 2024. The count fell by 170,008 between 30 Sep and 22 Oct 2026, with no explanation found.",
+  "cashUSDm": 3854.6,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $3,275.9M plus government securities $578.7M at 30 Sep 2026 (10-Q). The $1.25B for Vega and $120.0M for Genesis Molecular AI are already out. No financing or purchase since was found.",
+  "debtUSDm": 92.0,
+  "debtNote": "No borrowings; a $500.0M credit line is unused. The $92.0M is the reported fair value of future royalties to Takeda on Iclusig, carried as a liability; it is counted here and not in the product's margin. Left out: finance leases ($31.8M), operating leases, $10.9M of Iclusig royalty earned but not yet paid (working capital), and the up to $750M of sales payments for Vega, which are in latarcibart's margin.",
+  "quarterlyOpexUSDm": 1032.7,
+  "runwayGuidance": "Profitable, so no runway guidance. The February 2026 10-K says cash and operating cash flow are enough for the foreseeable future; the matching passage of the Q3 10-Q could not be opened. 2026 guidance (29 Oct 2026): net sales $5,210M to $5,300M, including a one-time $246M; research plus selling and administration $4,915M to $4,995M, including the $1.23B Vega charge. Q3 2026 operating costs without that charge: $1,032.7M.",
+  "ltmRevenueUSDm": 6010.8,
+  "consensusPriceTargetUSD": 135.16,
+  "analystRatingSummary": "29 analysts (stockanalysis.com, 22 Dec 2026, secondary): mean target $135.16, median $135, range $100 to $169. Revenue estimates about $6.1B for 2026 and $6.31B for 2027. Trailing revenue is Q4 2025 ($1,506.8M) plus nine months of 2026 ($4,503.9M), with the one-time $246M and milestones inside."
+ },
+ "otherAssetsUSDm": 116.2,
+ "otherAssetsNote": "Two items with a filed size: long-term equity investments at their 30 Sep 2026 value, $91.2M (Syndax $26.7M, Prelude $24.4M, private Genesis Molecular AI $40.0M), and $25.0M received from Mirum in October 2026 for the US approval of zilurgisertib. Together $0.54 a share. Not valued: the deferred tax asset ($281.7M) and any tax losses (balances not found), up to $38M more from Mirum and its royalty, Novartis and Lilly milestones (the Lilly amounts were changed in October 2025 and what is left is not stated), and drugs before a pivotal trial. The tax rate was 74.4% in nine months of 2026 because the Vega charge is not deductible; without the charge it was about 18% (my arithmetic). The model charges 21%.",
+ "thesis": {
+  "bull": [
+   "The business outside Jakafi is growing fast: Opzelura up 36% and the cancer and blood products up 38% in Q3 2026.",
+   "INCA033989 may be the first drug to act on the cause of CALR-mutated blood cancers: durable response in 26 of 27 patients with the Type 1 mutation, with breakthrough status and a Phase 3 under way.",
+   "Povorcitinib has met its goals in hidradenitis suppurativa, vitiligo and prurigo nodularis, six Phase 3 trials in all, and is approved in Europe.",
+   "No borrowings and $3,854.6M of cash, with several hundred million dollars of operating cash flow a quarter before deals.",
+   "Two years of Jakafi at more than $3.2B remain to pay for the next products."
+  ],
+  "bear": [
+   "Jakafi is 61% of net sales in nine months of 2026 and its US patents end in June and December 2028. The model has it falling from $3,298M in 2028 to $663M in 2030.",
+   "The replacements arrive late: INCA033989 about 2030, latarcibart about 2030, the myelofibrosis use about 2032.",
+   "Povorcitinib is up against Rinvoq, already approved in vitiligo and with a larger effect in hidradenitis in its own trial.",
+   "Four generic makers are attacking Opzelura's later patents; the compound patent ends in December 2028.",
+   "Research costs about $2.2B a year and the hit rate in 2026 was mixed: the CDK2 Phase 3 programme and INCB160058 were stopped, and one of two Opzelura hidradenitis trials missed."
+  ],
+  "keyDebate": "Can new drugs replace Jakafi? They peak at $4.4B together in my model, before odds. The price needs $9.0B, or $17.8B once research outside the drug lines is charged. Management speaks of $8B to $10B."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "By year-end 2026 (company guidance; not found by 22 Dec)",
+   "certainty": "guided",
+   "event": "Povorcitinib Phase 2 result in asthma",
+   "assetId": "povorcitinib-hs",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "A clear gain in lung function at week 24. No value is given to this use.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+  },
+  {
+   "date": "2027-01-22",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Registry start 22 Jan 2027 (company: by the end of 2026)",
+   "certainty": "estimated",
+   "event": "EXCALIBUR-MF2, the Phase 3 of INCA033989 in myelofibrosis, starts",
+   "assetId": "inca033989-mf",
+   "type": "Trial start",
+   "importance": "medium",
+   "winLooksLike": "First patient treated by March 2027; the line then moves from Phase 2 to Phase 3 in this record.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07989449"
+  },
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "By 1 Feb 2027",
+   "certainty": "fixed",
+   "event": "CMS publishes the drugs chosen for 2029 Medicare prices, the first list since the small-biotech exemption for ruxolitinib",
+   "assetId": "jakafi-us",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "Ruxolitinib is not on the list.",
+   "sourceUrl": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf"
+  },
+  {
+   "date": "2027-02-09",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (my estimate from last year's date)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "jakafi-us",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Jakafi guided at or above $3.3B and research cost growing more slowly than sales outside Jakafi.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000006/incy-q42025xexx991.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "FDA decision on povorcitinib in hidradenitis suppurativa",
+   "assetId": "povorcitinib-hs",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Approval with a label that allows use before biologics.",
+   "sourceUrl": "https://via.tt.se/pressmeddelande/4644430/povofortay-r-povorcitinib-approved-in-europe-as-the-first-once-daily-oral-treatment-for-adults-with-moderate-to-severe-hidradenitis-suppurativa?lang=en"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "FDA decision on tafasitamab in first-line large B-cell lymphoma",
+   "assetId": "tafasitamab-1l-dlbcl",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "Approval in all the patients studied.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "Axatilimab with ruxolitinib in new chronic graft-versus-host disease: Phase 2 data at a medical meeting",
+   "assetId": "niktimvo-cgvhd",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Longer event-free survival than with ruxolitinib alone.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (call transcript)",
+   "certainty": "guided",
+   "event": "Povorcitinib filed in vitiligo",
+   "assetId": "povorcitinib-vitiligo-pn",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Filed and accepted by mid-2027, with prurigo nodularis close behind.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "In 2027 (company release); first half of 2027 in a summary of a conference talk (secondary)",
+   "certainty": "guided",
+   "event": "First-line Phase 3 of INCA033989 in myelofibrosis starts, after its design is made public",
+   "assetId": "inca033989-mf",
+   "type": "Trial start",
+   "importance": "high",
+   "winLooksLike": "A design agreed with the FDA against ruxolitinib with a goal the drug can reach.",
+   "sourceUrl": "https://finviz.com/news/433431/incyte-presents-compelling-new-inca033989-data-demonstrating-deep-and-durable-responses-in-et-and-mf-and-latarcibart-data-showing-durable-bleed-reduction-at-ash-2026"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "DAWN-302: INCB161734 with cetuximab in treated colorectal cancer starts",
+   "assetId": "incb161734-1l-pancreatic",
+   "type": "Trial start",
+   "importance": "low",
+   "winLooksLike": "First patient treated.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+  },
+  {
+   "date": "2027-09-28",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Primary completion 28 Sep 2027; result early 2028",
+   "certainty": "estimated",
+   "event": "AXemplify-357: axatilimab with steroids in first-line chronic graft-versus-host disease",
+   "assetId": "niktimvo-cgvhd",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 41,
+   "winLooksLike": "Longer event-free survival than steroids alone.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06585774"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "By 30 Nov 2027",
+   "certainty": "fixed",
+   "event": "CMS publishes agreed 2029 Medicare prices",
+   "assetId": "jakafi-us",
+   "type": "Other",
+   "importance": "low",
+   "winLooksLike": "No price for ruxolitinib.",
+   "sourceUrl": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "June 2028",
+   "certainty": "fixed",
+   "event": "First Jakafi patents end; the salt patents follow in December 2028",
+   "assetId": "jakafi-us",
+   "type": "Other",
+   "importance": "high",
+   "winLooksLike": "No generic before the end of December 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+  },
+  {
+   "date": "2028-09-15",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Primary completion 15 Sep 2028; result in 2028",
+   "certainty": "guided",
+   "event": "DAWN-303: INCB161734 in first-line pancreatic cancer",
+   "assetId": "incb161734-1l-pancreatic",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 52,
+   "winLooksLike": "Longer survival than chemotherapy alone.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07522073"
+  },
+  {
+   "date": "2028-10-31",
+   "windowEnd": "2029-03-31",
+   "dateLabel": "Result early 2029",
+   "certainty": "guided",
+   "event": "VIVID-6: latarcibart in von Willebrand disease",
+   "assetId": "latarcibart-vwd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 73,
+   "winLooksLike": "Bleeding down by about 80% with no new clots.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07115004"
+  },
+  {
+   "date": "2028-12-29",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "Primary completion 29 Dec 2028; result in 2029",
+   "certainty": "guided",
+   "event": "NEXERA-303: INCA33890 in first-line colorectal cancer",
+   "assetId": "inca33890-1l-colorectal",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 33,
+   "winLooksLike": "A clear gain in progression-free survival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07284849"
+  },
+  {
+   "date": "2029-06-15",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "Primary completion 15 Jun 2029",
+   "certainty": "estimated",
+   "event": "EXCALIBUR-ET2: INCA033989 in essential thrombocythemia",
+   "assetId": "inca033989-et",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 76,
+   "winLooksLike": "Durable response far above best available therapy.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07623200"
+  }
+ ],
+ "assets": [
+  {
+   "id": "jakafi-us",
+   "drug": "ruxolitinib tablets",
+   "brand": "Jakafi, Jakafi XR",
+   "codes": "INCB018424",
+   "indication": "United States: myelofibrosis, polycythemia vera after hydroxyurea, and graft-versus-host disease (acute and chronic)",
+   "modality": "oral small molecule",
+   "target": "JAK1 and JAK2",
+   "mechanism": "A pill that blocks JAK1 and JAK2, the overactive signal in these blood diseases. It shrinks the spleen, eases symptoms and controls blood counts; it does not remove the diseased cells.",
+   "stage": "Approved",
+   "stageDetail": "Approved in 2011 (myelofibrosis), 2014, 2019 and 2021. The once-daily form, Jakafi XR, was approved on 1 May 2026 on bioequivalence and is reported inside the Jakafi line: about $15M in Q3 2026, about 3% of the franchise (call transcript).",
+   "designations": "Orphan status in myelofibrosis, polycythemia vera and graft-versus-host disease (10-K).",
+   "rights": "Incyte owns US rights and pays Novartis a low single-digit royalty, halved from 1 Jan 2025 ($56.3M in nine months of 2026, 2.3% of sales). Novartis sells the drug elsewhere (own line).",
+   "econType": "owned",
+   "netMarginPct": 85,
+   "econNote": "My estimate, 85% before research and corporate overhead: 100 less cost of sales 4.5 (royalty to Novartis 2.3, making and distribution 2.2, assumed) less selling and medical cost of about 10.5. Reported figures behind it: group cost of sales $108.7M in Q3 2026, 8.3% of net sales; group selling and marketing $296.9M in Q3, of which I give this mature product about $87M a quarter. No split by product is published. At 80%: $91.54 a share.",
+   "peakSalesUSDm": 3400,
+   "peakSalesBasis": "US net sales. Start: Q3 2026, $826.5M x 4 = $3,306M; 2026 guidance is $3,220M to $3,270M. Peak $3,400M in 2028, about 1.5% growth a year. Paid demand rose 12% in Q3 but sales only 4%, so net price fell about 7% (my arithmetic); the August 2026 Medicaid agreement and Mimrylo, approved in polycythemia vera on 28 Aug 2026, work against growth. List price $18,190 a month for every strength of the XR form. Path in the model: $3,354M in 2027, $3,298M in 2028, then $1,326M, $663M, $332M and $167M from 2029 to 2032. Years before generics are worth $4,289M and the years after $1,318M.",
+   "currentAnnualSalesUSDm": 3306,
+   "launchYear": 2011.88,
+   "yearsToPeak": 16.1,
+   "loeYear": 2028.95,
+   "loeBasis": "The compound patent ends in June 2028 and the phosphate salt patents in December 2028, both with the paediatric extension (10-K). Six companies filed for generics; Hikma settled in October 2025 and Granules in February 2026 on confidential terms, and four cases (Apotex, Sun, Dr. Reddy's, Eugia) were open in February 2026, the latest status I could read. No entry date is public. Apotex also has a 505(b)(2) application, a route that can carry a different form of the drug, so a launch after June 2028 cannot be ruled out. I enter 2028.95, the end of the salt patents, in line with the company's own wording of a 2029 transition. A year earlier: $84.33 a share; June 2028: $88.98; a year later: $101.10. What is left afterwards: the engine keeps 40%, 20%, 10%, 5%, 3% and 2% of sales in the first six years. I let that stand for both the old tablets and XR. XR has formulation patents to 2033 and 2034, and the company hopes to hold 10% to 30% of the business with it by 2029, but bioequivalence is no clinical advantage and generics of the same drug will be cheap. If XR held 10%, 20% or 30% of the peak to mid-2033, the share value would rise by $0.48, $2.19 or $4.64. Medicare: ruxolitinib is exempt as a small-biotech drug for price years 2026 to 2028 only. The list for 2029 is due by 1 Feb 2027 and prices would start on 1 Jan 2029, days after the patents end. Its uses here are orphan uses, which can exclude a drug, but CMS groups all dosage forms and Opzelura has uses that are not orphan; no source settles how that works out. If chosen, a price floor may apply in 2029 and 2030, only if Incyte asks to be treated as a small biotech by 1 Mar 2027, and a drug leaves the programme once a generic is truly marketed. No Medicare price is modelled: with half of sales in Medicare and a 34% cut from 2029 (both my assumptions) the loss would be $1.23 a share, because most sales are gone by then anyway.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $40M is the graft-versus-host prevention trial (572 patients, to 2031) and follow-up, my estimate.",
+   "keyTrial": "NCT06615050: ruxolitinib-based prevention of graft-versus-host disease, 572 patients, primary completion January 2031.",
+   "efficacy": "The standard first drug in myelofibrosis. Trials in the class show spleen volume down 35% in about 20% of patients with a CALR mutation on ruxolitinib alone (management, Q1 2026 call; secondary).",
+   "safety": "Anemia and low platelets are common and limit the dose.",
+   "evidenceGaps": "Not disclosed: net price, Medicare share, sales by disease, generic entry dates. The state of the open patent cases after February 2026 could not be read.",
+   "nextCatalyst": "CMS list for 2029 prices, by 1 Feb 2027; first patents end June 2028.",
+   "competition": "Mimrylo (Takeda and Protagonist) in polycythemia vera; Ojjaara, Vonjo and Inrebic in myelofibrosis; Rezurock and Niktimvo in chronic graft-versus-host disease. Selinexor added to ruxolitinib has an FDA date of 28 Jun 2027 and would be used with it, not in its place.",
+   "categoryName": "Myeloproliferative neoplasms and graft-versus-host disease",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Ojjaara (momelotinib), Vonjo (pacritinib), Inrebic (fedratinib), Mimrylo (rusfertide), Rezurock (belumosudil).",
+   "risks": [
+    "Generics in mid-2028, not at the end of the year",
+    "Net price falls faster than demand grows",
+    "XR fails to hold patients once generics arrive",
+    "Mimrylo takes polycythemia vera patients"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte Form 10-Q for Q3 2026 (management discussion and Part II could not be opened)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 10-Q, licence agreements note",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
+    },
+    {
+     "name": "Incyte 8-K: Medicaid price agreement for Jakafi",
+     "date": "2026.08.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000058/incy-20260831.htm"
+    },
+    {
+     "name": "CMS: Medicare negotiation final rule fact sheet",
+     "date": "2026.11.01",
+     "url": "https://www.cms.gov/files/document/negotiation-program-final-rule-fact-sheet.pdf"
+    },
+    {
+     "name": "CMS: Medicare negotiation timeline",
+     "date": "2026.11.01",
+     "url": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf"
+    },
+    {
+     "name": "Incyte: Jakafi XR price filing (Colorado)",
+     "date": "2026.05.01",
+     "url": "https://cdn.incyte.com/Assets/JAKAFI-XR_Colorado_pricing%20data_05.01.2026.pdf"
+    },
+    {
+     "name": "FDA: approval of Mimrylo in polycythemia vera",
+     "date": "2026.08.28",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder"
+    },
+    {
+     "name": "Incyte Q3 2026 call, opening remarks (third-party transcript; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.earningswhispers.com/transcript/INCY/Q32026"
+    },
+    {
+     "name": "Quartr summary of the Wolfe Research conference talk (machine-made; secondary)",
+     "date": "2026.11.10",
+     "url": "https://quartr.com/events/incyte-corporation-incy-8th-annual-wolfe-research-healthcare-conference_3PJzyQji"
+    }
+   ]
+  },
+  {
+   "id": "jakavi-royalty",
+   "drug": "ruxolitinib tablets (royalty)",
+   "brand": "Jakavi",
+   "codes": "INCB018424",
+   "indication": "Outside the United States: myelofibrosis, polycythemia vera and graft-versus-host disease (sold by Novartis)",
+   "modality": "oral small molecule",
+   "target": "JAK1 and JAK2",
+   "mechanism": "The same drug as Jakafi. Novartis sells it and pays Incyte a royalty.",
+   "stage": "Approved",
+   "stageDetail": "First European approval 2012. Novartis reported $564M of sales in Q3 2026 and $1,697M in nine months.",
+   "designations": "None counted.",
+   "rights": "Novartis sells; Incyte receives upper-teens to mid-twenties percent of sales (10-Q).",
+   "econType": "royalty",
+   "netMarginPct": 22,
+   "econNote": "A royalty with no cost against it. Incyte booked $132.5M in Q3 on $564M of sales (23.5%) and $362.2M in nine months on $1,697M (21.3%); the rate steps up through each year. I use 22%.",
+   "peakSalesUSDm": 2350,
+   "peakSalesBasis": "Novartis's end-market sales. Start: $564M x 4 = $2,256M. Peak $2,350M: sales grew 5% in Q3, and patents end within two years.",
+   "currentAnnualSalesUSDm": 2256,
+   "launchYear": 2012.65,
+   "yearsToPeak": 15.3,
+   "loeYear": 2028.3,
+   "loeBasis": "The 10-K gives 2028 for the EU and for Japan, with no month. An EU certificate counted 15 years from the 2012 approval plus six months for paediatric work would end about February 2028 (my arithmetic, not confirmed); Japan later in the year is possible. I use 2028.3. Royalties run in each country until the last of patents, regulatory exclusivity or a set number of years from first sale, so some income continues; lower sales would also fall into lower royalty bands, which the model leaves out. The engine keeps a falling share of sales for six years after 2028.3; on this line that tail is worth $257M ($1.20 a share), which would be lost if the royalty stopped outright when the patents end.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None pending that matters for value.",
+   "efficacy": "As Jakafi.",
+   "safety": "As Jakafi.",
+   "evidenceGaps": "Royalty bands and the month European protection ends.",
+   "nextCatalyst": "European patent expiry, 2028.",
+   "competition": "As Jakafi; generics from 2028.",
+   "categoryName": "Myeloproliferative neoplasms and graft-versus-host disease",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Ojjaara/Omjjara (momelotinib), Inrebic (fedratinib).",
+   "risks": [
+    "Earlier generics in Europe",
+    "Lower royalty bands as sales fall"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 10-Q, licence agreements note",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
+    },
+    {
+     "name": "Incyte 2025 10-K, licence note (royalty terms and their length)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/R16.htm"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    },
+    {
+     "name": "Novartis Q3 2026 results release (Jakavi sales; search extract)",
+     "date": "2026.10.29",
+     "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance.md"
+    }
+   ]
+  },
+  {
+   "id": "opzelura",
+   "drug": "ruxolitinib cream 1.5%",
+   "brand": "Opzelura",
+   "codes": "INCB018424 cream",
+   "indication": "Atopic dermatitis (US from age 2; EU adults, moderate) and nonsegmental vitiligo (US and EU)",
+   "modality": "topical small molecule (cream)",
+   "target": "JAK1 and JAK2",
+   "mechanism": "The Jakafi molecule as a cream. It calms the skin immune signal without steroids.",
+   "stage": "Approved",
+   "stageDetail": "US approvals 2021 (dermatitis), 2022 (vitiligo) and 2025 (children from age 2); EU 2023 (vitiligo) and July 2026 (dermatitis). In hidradenitis suppurativa one Phase 3 trial met its goal and one missed (21 Dec 2026); in prurigo nodularis it is paused.",
+   "designations": "None counted.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55% on average over the period: cost of sales 7%, selling and medical cost 38% (US consumer advertising, a skin sales force that povorcitinib will share, and European launches). At today's sales the true margin is probably lower; the gap is caught by the spending estimate.",
+   "peakSalesUSDm": 1400,
+   "peakSalesBasis": "Worldwide net sales. The 2026 guidance of $1,100M to $1,120M includes a one-time, non-cash $246M; without it the year is $854M to $874M. That is the base. The rate at which the year ends is higher: Q3 was $254.9M and guidance implies $252M to $272M in Q4, but the first quarter is seasonally weak ($143.0M in Q1 2026 after $207.3M in Q4 2025), so I start at $950M a year. Peak $1,400M about 2031: US $1,000M (Q3 rate $832M, call transcript; growth slowed by Rinvoq in vitiligo and by Zoryve and Vtama in dermatitis) and $400M elsewhere (Q3 rate about $188M, plus about $200M from the European dermatitis approval, for which management speaks of $200M to $300M). Management said about $1.3B by 2030 before the July and October guidance increases; one older broker figure is $1.9B (secondary, undated). Hidradenitis suppurativa is left out: one trial of two missed, response rates are not published and no filing is promised. A quarter higher: $95.23 a share; a quarter lower: $90.92.",
+   "currentAnnualSalesUSDm": 950,
+   "launchYear": 2021.75,
+   "yearsToPeak": 9.3,
+   "loeYear": 2032.6,
+   "loeBasis": "A weighted date. The compound patents end in December 2028, the same family as Jakafi, and the 10-K gives 2028 as the minimum exclusivity. Cream patents run to 2031 (November 2031 for some) and use patents to 2040 in the US. Padagis, Taro, Zydus and Encube have filed for generics against the 2031 and 2040 patents; none contests the compound patents and Zydus leaves certain 2031 patents alone. I give 25% to entry at about 2029.0, 35% to 2031.9 and 40% to a settlement or win that holds to about 2035.5: 2032.6. At 2029.0: $86.43 a share; at 2031.9: $91.91; at 2040: $102.00.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $60M is children's vitiligo trials and work after the hidradenitis result, my estimate.",
+   "keyTrial": "TRuE-HS1 (580 patients) and TRuE-HS2 (573); NCT06804811 (vitiligo, ages 6 to 11).",
+   "efficacy": "EU dermatitis study, 241 adults, week 8: 75% clearing of eczema in about 70% against 19% on vehicle. Hidradenitis: TRuE-HS1 met its goal (p=0.0001), TRuE-HS2 missed, pooled p=0.0034; no rates given.",
+   "safety": "Well tolerated on the skin; the US label carries the JAK class warning (from memory, not re-read).",
+   "evidenceGaps": "Response rates in hidradenitis; sales by disease; net price.",
+   "nextCatalyst": "Talks with regulators on hidradenitis (no date).",
+   "competition": "Zoryve ($143.9M in Q3 2026 across all uses), Vtama, generic steroids, Dupixent; Rinvoq, approved in vitiligo on 23 Nov 2026.",
+   "categoryName": "Atopic dermatitis and vitiligo: topical drugs",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Zoryve (roflumilast), Vtama (tapinarof), Rinvoq (upadacitinib), Dupixent (dupilumab).",
+   "risks": [
+    "Generic cream from 2029 if the later patents fall",
+    "Rinvoq takes vitiligo patients with wide disease",
+    "A Medicare price on ruxolitinib would reach the cream too"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte 8-K: Opzelura Medicaid rebate settlement",
+     "date": "2026.06.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000046/incy-20260622.htm"
+    },
+    {
+     "name": "Incyte Q2 2026 results release",
+     "date": "2026.07.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    },
+    {
+     "name": "Incyte release: Opzelura Phase 3 results in hidradenitis suppurativa",
+     "date": "2026.12.21",
+     "url": "https://www.biospace.com/press-releases/incyte-reports-topline-results-from-phase-3-true-hs-program-evaluating-ruxolitinib-cream-opzelura-in-patients-with-hidradenitis-suppurativa"
+    },
+    {
+     "name": "EMA: Opzelura",
+     "date": "2026.08.03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opzelura"
+    },
+    {
+     "name": "AJMC: Rinvoq approved in vitiligo (secondary)",
+     "date": "2026.11.24",
+     "url": "https://www.ajmc.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-vitiligo"
+    },
+    {
+     "name": "Incyte Q3 2026 call, opening remarks (third-party transcript; secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.earningswhispers.com/transcript/INCY/Q32026"
+    },
+    {
+     "name": "Incyte Q1 2026 call transcript (third-party; secondary)",
+     "date": "2026.04.28",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "niktimvo-cgvhd",
+   "drug": "axatilimab",
+   "brand": "Niktimvo",
+   "codes": "SNDX-6352",
+   "indication": "Chronic graft-versus-host disease: after two or more treatments (approved); first line in Phase 3, folded in",
+   "modality": "antibody",
+   "target": "CSF-1R",
+   "mechanism": "An antibody that removes the immune cells that drive scarring after a donor transplant.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval 14 Aug 2024. AXemplify-357 (first line with steroids, 240 patients) is recruiting; its registered primary endpoint is event-free survival, primary completion 28 Sep 2027. The partner's call, as reported, named response at six months instead.",
+   "designations": "None counted.",
+   "rights": "Shared with Syndax: profits split 50/50 in the US; Incyte books sales, pays a mid-teens royalty in Europe and Japan and carries 55% of development.",
+   "econType": "profit_share",
+   "netMarginPct": 30,
+   "econNote": "Incyte books all US sales and keeps half the profit. Syndax's half was $20.3M on $67.4M in Q3 2026 (30%), so Incyte's half is taken as 30% too.",
+   "peakSalesUSDm": 590,
+   "peakSalesBasis": "US net sales. Start: $67.4M x 4 = $270M, up 47% on the year. Third line and later: about 6,250 US patients (Syndax, secondary) x 38% share (about a third today) x 80% of a year on drug = 1,900 patient-years x $250,000 net (list about $311,000 at 70 kg) = $480M. First line: $300M if approved x 37% odds = $110M, folded into this line at those odds. The Syndax record uses the same $300M and 37% but carries the use as a separate Phase 3 line launched in 2029.5; folded in here, its sales start with the line's and the stress test does not cut its odds. Without it the line would peak at $480M and the shares would be worth $92.39. Total $590M. The Syndax record has $600M for the approved use alone, which would give $711M here and $93.83 a share; I am lower because growth slowed to 12% a quarter and Rezurock holds the rest.",
+   "currentAnnualSalesUSDm": 270,
+   "launchYear": 2025.05,
+   "yearsToPeak": 6.0,
+   "loeYear": 2036.6,
+   "loeBasis": "US exclusivity to 2036 (10-K); I use 2036.6, twelve years from approval, as the Syndax record does.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The first-line use sits in the peak at 37%, so it carries no separate odds. The $50M is Incyte's 55% of the running trials, my estimate.",
+   "keyTrial": "AGAVE-201 (approved dose, 79 patients); AXemplify-357 (NCT06585774).",
+   "efficacy": "Response 75% (64 to 84) of 79 patients; 60% of responders alive without new treatment at 12 months. No control arm.",
+   "safety": "Infections and raised liver enzymes are followed; figures not re-read for this record.",
+   "evidenceGaps": "No randomised data.",
+   "nextCatalyst": "Phase 2 with ruxolitinib in new patients, Q1 2027; Phase 3 result early 2028.",
+   "competition": "Rezurock, Jakafi, Imbruvica.",
+   "categoryName": "Chronic graft-versus-host disease",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Rezurock (belumosudil), Imbruvica (ibrutinib), Jakafi (ruxolitinib).",
+   "risks": [
+    "First-line trial fails, as Rezurock's did",
+    "Share stalls near a third"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 10-Q, licence agreements note",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
+    },
+    {
+     "name": "FDA: Niktimvo approval",
+     "date": "2024.08.14",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-axatilimab-csfr-chronic-graft-versus-host-disease"
+    },
+    {
+     "name": "Incyte: Niktimvo price filing (Colorado)",
+     "date": "2026.07.01",
+     "url": "https://cdn.incyte.com/Assets/NIKTIMVO-Colorado_07.01.2026.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06585774 (AXemplify-357)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06585774"
+    },
+    {
+     "name": "Syndax Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15858006883001344"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "tafasitamab-approved-uses",
+   "drug": "tafasitamab",
+   "brand": "Monjuvi, Minjuvi",
+   "codes": "MOR208",
+   "indication": "Relapsed diffuse large B-cell lymphoma and relapsed follicular lymphoma (approved uses)",
+   "modality": "antibody",
+   "target": "CD19",
+   "mechanism": "An antibody that marks lymphoma cells for the immune system, given with lenalidomide.",
+   "stage": "Approved",
+   "stageDetail": "US 2020 (large B-cell lymphoma) and June 2025 (follicular lymphoma); EU and Japan too.",
+   "designations": "Orphan status not checked.",
+   "rights": "Owned worldwide since February 2024; pays Xencor a single-digit to sub-teen double-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate, 50%: cost of sales 20% (Xencor royalty about 9, making an antibody about 11) and selling cost 30%.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Worldwide net sales. Start: $54.6M x 4 = $218.5M, up 30% on the year on the follicular launch. Peak $300M about 2030: the launch matures while bispecific antibodies take relapsed patients. First-line use is its own line and is not in this figure.",
+   "currentAnnualSalesUSDm": 218.5,
+   "launchYear": 2020.6,
+   "yearsToPeak": 9.4,
+   "loeYear": 2032.8,
+   "loeBasis": "10-K: US 2033, EU 2032, Japan 2027; I use 2032.8.",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "inMIND (548 patients, follicular lymphoma).",
+   "efficacy": "inMIND: hazard ratio for progression or death 0.43 (0.32 to 0.58; search extract of the FDA page).",
+   "safety": "Low blood counts and infections.",
+   "evidenceGaps": "No comparison with bispecific antibodies.",
+   "nextCatalyst": "First-line decision (own line).",
+   "competition": "Epkinly, Columvi, Lunsumio, CAR-T treatments.",
+   "categoryName": "B-cell lymphoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Epkinly (epcoritamab), Columvi (glofitamab), Lunsumio (mosunetuzumab).",
+   "risks": [
+    "Bispecific antibodies take relapsed patients"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte 2025 10-K, tafasitamab note (Xencor terms)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/R14.htm"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    },
+    {
+     "name": "FDA: tafasitamab approval in follicular lymphoma (search extract)",
+     "date": "2025.06.18",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-tafasitamab-cxix-relapsed-or-refractory-follicular-lymphoma"
+    }
+   ]
+  },
+  {
+   "id": "tafasitamab-1l-dlbcl",
+   "drug": "tafasitamab with lenalidomide and R-CHOP",
+   "brand": "Monjuvi, Minjuvi",
+   "codes": "MOR208",
+   "indication": "First-line diffuse large B-cell lymphoma, high-intermediate and high risk",
+   "modality": "antibody",
+   "target": "CD19",
+   "mechanism": "Adds two drugs to the standard R-CHOP chemotherapy in the patients most likely to relapse.",
+   "stage": "Filed",
+   "stageDetail": "Under FDA review; submissions were accepted in Q2 2026. The company expects a potential approval and launch in Q1 2027. No FDA date found.",
+   "designations": "None found.",
+   "rights": "As the approved uses. Xencor can still earn up to $145.0M of development and regulatory milestones; which fall due on this approval is not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "My estimate, 45%: as the approved uses, less five points for a launch against stronger rivals.",
+   "peakSalesUSDm": 160,
+   "peakSalesBasis": "Worldwide. frontMIND enrolled only high-intermediate and high-risk patients. US: about 25,000 new cases a year (the count in the tracker's Genmab record) x 45% in that risk group x 70% fit for R-CHOP = 7,900; x 12% share = 950 patients x $105,000 = $100M. Price: 18 doses of about five $1,452 vials is $131,000 at list, less a fifth (my reading of the regimen and my discount). Elsewhere $60M. Total $160M. The share is low on purpose: in its own trial, epcoritamab with R-CHOP cut progression or death by 51% (hazard ratio 0.49) against 25% here. The trials are separate and cannot be compared directly, but doctors will see both, and epcoritamab could launch in 2028. Management says a modest share could double the product (secondary), about $220M more.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.2,
+   "yearsToPeak": 3.5,
+   "loeYear": 2032.8,
+   "loeBasis": "As the approved uses: 2032.8.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 88,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed base rate 90%. The Phase 3 met its goal (p=0.019) and an improvement in event-free survival supports it. Two points off: survival is not improved (0.85, not significant), complete responses were alike and side effects were heavier. 88%. The $30M is filing cost and a Xencor milestone that I assume at $25M.",
+   "keyTrial": "frontMIND (NCT04824092), 899 patients against R-CHOP.",
+   "efficacy": "At 35.2 months: hazard ratio for progression or death 0.75 (0.59 to 0.96; interval from a search extract); at 24 months 71.1% against 62.9% free of progression. Survival 0.85, not significant.",
+   "safety": "Grade 3 or worse events 86.7% against 76.1%. Fatal events 5.9% against 3.8% (search extract), though fewer deaths overall, 18.5% against 21.7%.",
+   "evidenceGaps": "Final survival at five years. No comparison with Polivy-based treatment.",
+   "nextCatalyst": "US decision, guided for Q1 2027.",
+   "competition": "Polivy with R-CHP; epcoritamab with R-CHOP (positive Phase 3, October 2026); glofitamab and golcadomide in Phase 3.",
+   "categoryName": "B-cell lymphoma: first line",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Polivy (polatuzumab vedotin), Epkinly (epcoritamab), Columvi (glofitamab).",
+   "risks": [
+    "Epcoritamab makes the regimen obsolete within two years",
+    "The FDA questions benefit against added harm"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte Q2 2026 results release",
+     "date": "2026.07.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm"
+    },
+    {
+     "name": "ASCO Post: frontMIND results (secondary)",
+     "date": "2026.06.10",
+     "url": "https://ascopost.com/issues/june-10-2026/tafasitamablenalidomide-combination-vs-r-chop-in-high-risk-dlbcl-phase-iii-frontmind-trial/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04824092 (frontMIND)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT04824092"
+    },
+    {
+     "name": "OncLive: epcoritamab with R-CHOP in first-line DLBCL (secondary)",
+     "date": "2026.10.05",
+     "url": "https://www.onclive.com/view/epcoritamab-plus-r-chop-meets-pfs-end-point-in-newly-diagnosed-dlbcl"
+    },
+    {
+     "name": "Incyte: Monjuvi price filing (Colorado)",
+     "date": "2026.07.01",
+     "url": "https://cdn.incyte.com/Assets/MONJUVI-Colorado_07.01.2026.pdf"
+    },
+    {
+     "name": "Incyte 2025 10-K, tafasitamab note (Xencor terms)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/R14.htm"
+    }
+   ]
+  },
+  {
+   "id": "zynyz-pemazyre-iclusig",
+   "drug": "retifanlimab, pemigatinib and ponatinib",
+   "brand": "Zynyz, Pemazyre, Iclusig",
+   "codes": "INCMGA00012; INCB054828; AP24534",
+   "indication": "Anal canal and Merkel cell cancer (Zynyz); bile duct cancer with an FGFR2 fusion (Pemazyre); resistant leukemia in Europe (Iclusig)",
+   "modality": "antibody (Zynyz) and small molecules (Pemazyre, Iclusig)",
+   "target": "PD-1; FGFR1 to 3; BCR-ABL",
+   "mechanism": "Three unrelated cancer drugs in one line because each is small: an immune antibody and two targeted pills.",
+   "stage": "Approved",
+   "stageDetail": "All approved. Zynyz gained first-line anal cancer in the US on 15 May 2025. In lung cancer the FDA sent a complete response letter on 27 Feb 2026 over a contract filling site only; no new filing is announced and it is not in the figures.",
+   "designations": "None counted.",
+   "rights": "MacroGenics receives 15% to 24% of Zynyz sales; Pemazyre is owned; Iclusig is licensed from Takeda for Europe.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate, 50% over the period. Zynyz about 45% (royalty about 16, making 4, selling 35), Pemazyre and Iclusig about 65%. Takeda's Iclusig royalty is not in the margin: Incyte carries it as a $92.0M liability, which is counted as debt here, so it is taken once.",
+   "peakSalesUSDm": 420,
+   "peakSalesBasis": "Net sales. Start, Q3 2026 x 4: Zynyz $233M (up 157%), Pemazyre $85M (down 7%), Iclusig $134M (down 11%) = $452M. In 2031: Zynyz $330M as European and Japanese anal cancer launches add to the US, Pemazyre $80M, Iclusig about $10M after generics from 2028: $420M. The line falls slightly while its mix changes.",
+   "currentAnnualSalesUSDm": 452,
+   "launchYear": 2020.3,
+   "yearsToPeak": 10.9,
+   "loeYear": 2036.0,
+   "loeBasis": "10-K: Zynyz 2036, Pemazyre US 2035, Iclusig EU 2028. I use 2036.0 because Zynyz is most of the line by then; Iclusig's fall is already in the sales path.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $45M is the new Pemazyre study (72 patients) and Zynyz commitments, my estimate.",
+   "keyTrial": "POD1UM-303 (308 patients, anal cancer).",
+   "efficacy": "Anal cancer: hazard ratio for progression or death 0.63 (0.47 to 0.84); survival 29.2 against 23 months at an interim look, not significant.",
+   "safety": "Immune side effects (Zynyz); high phosphate (Pemazyre); clots in arteries (Iclusig).",
+   "evidenceGaps": "Patient numbers in anal cancer were not found.",
+   "nextCatalyst": "A possible new filing of Zynyz in lung cancer (no date).",
+   "competition": "Keytruda and chemotherapy; Lytgobi; other leukemia pills.",
+   "categoryName": "Smaller cancer products",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Keytruda (pembrolizumab), Lytgobi (futibatinib), Bosulif (bosutinib).",
+   "risks": [
+    "Another PD-1 drug enters anal cancer",
+    "Iclusig generics in 2028"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "FDA: Zynyz approval in anal canal cancer",
+     "date": "2025.05.15",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-retifanlimab-dlwr-carboplatin-and-paclitaxel-and-single-agent-squamous-cell-carcinoma"
+    },
+    {
+     "name": "Incyte 8-K: complete response letter for Zynyz in lung cancer",
+     "date": "2026.03.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000013/incy-20260227.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 10-Q, licence agreements note",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 10-Q, fair value note (Iclusig contingent consideration)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R12.htm"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "olumiant-tabrecta-royalty",
+   "drug": "baricitinib and capmatinib (royalties)",
+   "brand": "Olumiant, Tabrecta",
+   "codes": "INCB028050; INCB028060",
+   "indication": "Rheumatoid arthritis, alopecia areata and atopic dermatitis (Olumiant, Lilly); MET exon 14 lung cancer (Tabrecta, Novartis)",
+   "modality": "oral small molecule",
+   "target": "JAK1 and JAK2; MET",
+   "mechanism": "Two drugs Incyte discovered and partners sell.",
+   "stage": "Approved",
+   "stageDetail": "Both approved. A type 1 diabetes use of Olumiant was added to the contract in October 2025.",
+   "designations": "None counted.",
+   "rights": "Lilly pays a fixed amount or tiers up to the mid-teens since October 2025; Novartis pays 12% to 14%.",
+   "econType": "royalty",
+   "netMarginPct": 14.7,
+   "econNote": "Royalties of $39.1M and $6.8M in Q3 2026, $45.9M, on about $312M of sales (Olumiant $263M, from trade press; Tabrecta about $49M, worked back from a 14% rate): 14.7%.",
+   "peakSalesUSDm": 1250,
+   "peakSalesBasis": "Partners' end-market sales, about $312M x 4 = $1,250M, held flat: Olumiant's sales fell 2% in Q3. Milestones from Lilly are not counted: the October 2025 amendment changed them and the amounts left are not stated.",
+   "currentAnnualSalesUSDm": 1250,
+   "launchYear": 2017.12,
+   "yearsToPeak": 10.0,
+   "loeYear": 2032.6,
+   "loeBasis": "10-K: 2032 in the US and EU for both, 2034 in Japan for Olumiant. I use 2032.6.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None that this line counts.",
+   "efficacy": "Not re-read; a flat royalty.",
+   "safety": "JAK class warnings (Olumiant).",
+   "evidenceGaps": "Olumiant sales come from trade press.",
+   "nextCatalyst": "None dated.",
+   "competition": "Rinvoq, Litfulo, Leqselvi; Tepmetko.",
+   "categoryName": "Partner royalties",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Rinvoq (upadacitinib), Tepmetko (tepotinib).",
+   "risks": [
+    "Rinvoq takes alopecia and arthritis patients"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 10-Q, licence agreements note",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    },
+    {
+     "name": "Zacks: Lilly Q3 2026 results (Olumiant $263M; search extract, secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.zacks.com/stock/news/3018734/lly-stock-jumps-as-q3-earnings-beat-estimates-2026-sales-view-raised"
+    }
+   ]
+  },
+  {
+   "id": "povorcitinib-hs",
+   "drug": "povorcitinib",
+   "brand": "Povofortay (EU)",
+   "codes": "INCB054707",
+   "indication": "Moderate to severe hidradenitis suppurativa (HS)",
+   "modality": "oral small molecule",
+   "target": "JAK1",
+   "mechanism": "A once-daily pill that blocks JAK1, a signal behind the inflammation.",
+   "stage": "Filed",
+   "stageDetail": "Filed in the US (accepted Q1 2026); the company expects approval and launch in Q1 2027 and has given no FDA date. Approved in the EU on 12 Nov 2026 for adults after, or unsuited to, an anti-TNF drug. The line is entered as Filed because the US decision carries most of the value.",
+   "designations": "None found.",
+   "rights": "Owned worldwide. A Chinese company plans its own vitiligo trial; the terms were not found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: cost of sales 6%, selling cost 34% with a skin sales force shared with Opzelura.",
+   "peakSalesUSDm": 440,
+   "peakSalesBasis": "Worldwide. US: 150,000 people with moderate to severe disease; 50,000 to 75,000 on advanced drugs now (Q1 2026 call), which I take to 90,000 by 2033 x 9% = 8,100 patients x $40,000 net = $324M. The net price is implied by management's own arithmetic. Outside the US $116M, held back by the label after anti-TNF. Total $440M. Management: about $500M if use sits after biologics, $500M to $1B as a range (transcript and summary; secondary). The effect was modest, 10.5 to 13.7 points over placebo at week 12; AbbVie's Rinvoq, also a daily pill, showed 21.2 points at week 16 in patients who had failed biologics (separate trials) and is not yet filed.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.2,
+   "yearsToPeak": 6.0,
+   "loeYear": 2037.0,
+   "loeBasis": "The 10-K gives 2034 as the minimum and further patents to 2039. A US patent on a drug approved in 2027 can be extended, by up to five years, which would reach about 2039 (my reading; no extension is granted or claimed). I weigh 2034.9 at 40% and 2039 at 60%, rounded down to 2037.0, for both povorcitinib lines. Both at 2034.5: $91.33 a share; at 2039.5: $94.47.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 90,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed base rate 90%, kept: both Phase 3 trials met their goal and the EU has approved it. The modest effect and the class safety warning argue against going higher. The main risk is the label: use only after other drugs, as in Europe. $60M is the running long-term and adolescent studies, my estimate.",
+   "keyTrial": "STOP-HS1 (608 patients) and STOP-HS2 (619), against placebo.",
+   "efficacy": "Half or more of lesions cleared at week 12: 40.2% and 40.6% against 29.7%; 42.3% and 42.3% against 28.6% (trade press). In patients after anti-TNF: about 39% and 36% against 21% (EMA). Week 54: up to 71.4%, with no placebo arm.",
+   "safety": "Serious events 3.7% to 6.4% at week 54; four major heart or clot events. The EU limits use in people over 65, at heart risk or with cancer.",
+   "evidenceGaps": "US label terms; no comparison with biologics or Rinvoq.",
+   "nextCatalyst": "US decision, guided for Q1 2027.",
+   "competition": "Humira and copies, Cosentyx, Bimzelx (response 48% to 52% against 29% to 32% at week 16); sonelokimab, lutikizumab and Rinvoq coming.",
+   "categoryName": "Hidradenitis suppurativa",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Bimzelx (bimekizumab), Cosentyx (secukinumab), Rinvoq (upadacitinib), sonelokimab (MoonLake), lutikizumab (AbbVie).",
+   "risks": [
+    "A US label limited to use after biologics",
+    "Rinvoq reaches the market within about two years with a larger effect",
+    "Payers ask for cheaper adalimumab first"
+   ],
+   "sources": [
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte release: Povofortay approved in Europe, US decision expected Q1 2027",
+     "date": "2026.11.16",
+     "url": "https://via.tt.se/pressmeddelande/4644430/povofortay-r-povorcitinib-approved-in-europe-as-the-first-once-daily-oral-treatment-for-adults-with-moderate-to-severe-hidradenitis-suppurativa?lang=en"
+    },
+    {
+     "name": "EMA: Povofortay (povorcitinib)",
+     "date": "2026.12.22",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/povofortay"
+    },
+    {
+     "name": "Dermatology Times: povorcitinib Phase 3 week 12 results (secondary)",
+     "date": "2025.03.17",
+     "url": "https://www.dermatologytimes.com/view/povorcitinib-demonstrates-promising-phase-3-results-for-hidradenitis-suppurativa-treatment"
+    },
+    {
+     "name": "Incyte release: povorcitinib 54-week data",
+     "date": "2026.03.28",
+     "url": "https://www.biospace.com/press-releases/incyte-announces-new-positive-54-week-late-breaking-data-for-povorcitinib-in-hidradenitis-suppurativa-at-the-2026-american-academy-of-dermatology-aad-annual-meeting"
+    },
+    {
+     "name": "AbbVie release: Rinvoq Phase 3 in hidradenitis suppurativa",
+     "date": "2026.12.14",
+     "url": "https://finviz.com/news/433137/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist"
+    },
+    {
+     "name": "Incyte Q1 2026 call transcript (third-party; secondary)",
+     "date": "2026.04.28",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Quartr summary of the Wolfe Research conference talk (machine-made; secondary)",
+     "date": "2026.11.10",
+     "url": "https://quartr.com/events/incyte-corporation-incy-8th-annual-wolfe-research-healthcare-conference_3PJzyQji"
+    },
+    {
+     "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "povorcitinib-vitiligo-pn",
+   "drug": "povorcitinib",
+   "brand": "none yet for these uses",
+   "codes": "INCB054707",
+   "indication": "Nonsegmental vitiligo and prurigo nodularis",
+   "modality": "oral small molecule",
+   "target": "JAK1",
+   "mechanism": "As in hidradenitis suppurativa.",
+   "stage": "Phase 3",
+   "stageDetail": "All four Phase 3 trials met their goals: vitiligo in April 2026, prurigo nodularis on 3 Dec 2026. Vitiligo filing expected in the first half of 2027 (call); prurigo filings planned, no date. One line for two uses because timing, odds and margin are nearly the same.",
+   "designations": "None found.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "As the hidradenitis line, 60%.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Worldwide, $400M. Vitiligo $210M: management puts the US market for patients with more than 10% of the skin affected at $1.5B to $2B (Q1 2026 call); I take 12%. Rinvoq was approved first, on 23 Nov 2026, with facial clearing in 25% and 23% of patients against 18.9% and 18.9% here (separate trials). Prurigo nodularis $120M: 200,000 US patients, about 25,000 on an advanced drug (assumed) x 12% x $40,000. Elsewhere $70M. With hidradenitis the drug reaches $840M; management speaks of $1B or more for all three (secondary).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.4,
+   "yearsToPeak": 6.0,
+   "loeYear": 2037.0,
+   "loeBasis": "As the hidradenitis line: 2037.0.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 80% because both programmes have met their goals in two controlled trials each. Held below 85%: neither is filed, the prurigo response rates are not published, and clots and skin cancers were seen in vitiligo. The next event, a filing the FDA accepts and no safety surprise in the full data, is 82%.",
+   "keyTrial": "STOP-V1 (467) and STOP-V2 (450); STOP-PN1 (349) and STOP-PN2 (346).",
+   "efficacy": "Vitiligo at week 52: 75% facial repigmentation in 18.9% and 18.9% against 6.8% and 3.1% (trade press). Prurigo nodularis at week 24: both doses beat placebo, p<0.0001; no rates given.",
+   "safety": "Four basal cell carcinomas on drug and none on placebo in vitiligo, and clots in one patient (secondary sources, which differ on the cause).",
+   "evidenceGaps": "Prurigo response rates.",
+   "nextCatalyst": "Vitiligo filing, first half of 2027.",
+   "competition": "Rinvoq and Opzelura in vitiligo; Dupixent and Nemluvio in prurigo nodularis.",
+   "categoryName": "Vitiligo and prurigo nodularis",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Rinvoq (upadacitinib), Opzelura (ruxolitinib cream), Dupixent (dupilumab), Nemluvio (nemolizumab).",
+   "risks": [
+    "Rinvoq is first in vitiligo",
+    "Injections with clean safety hold prurigo nodularis"
+   ],
+   "sources": [
+    {
+     "name": "Practical Dermatology: povorcitinib Phase 3 in vitiligo (secondary)",
+     "date": "2026.04.28",
+     "url": "https://practicaldermatology.com/news/incyte-reports-positive-vitiligo-phase-3-data-supporting-jak-pipeline/2486888"
+    },
+    {
+     "name": "Incyte release: povorcitinib Phase 3 in prurigo nodularis",
+     "date": "2026.12.03",
+     "url": "https://investingnews.com/incyte-announces-positive-topline-results-from-phase-3-povorcitinib-trials-in-prurigo-nodularis/"
+    },
+    {
+     "name": "AJMC: Rinvoq approved in vitiligo (secondary)",
+     "date": "2026.11.24",
+     "url": "https://www.ajmc.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-vitiligo"
+    },
+    {
+     "name": "Incyte Q1 2026 call transcript (third-party; secondary)",
+     "date": "2026.04.28",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Quartr summary of the Wolfe Research conference talk (machine-made; secondary)",
+     "date": "2026.11.10",
+     "url": "https://quartr.com/events/incyte-corporation-incy-8th-annual-wolfe-research-healthcare-conference_3PJzyQji"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    }
+   ]
+  },
+  {
+   "id": "inca033989-et",
+   "drug": "INCA033989",
+   "brand": "none yet",
+   "codes": "INCA033989 (\"989\")",
+   "indication": "Essential thrombocythemia (ET) with a CALR mutation, after at least one treatment",
+   "modality": "antibody",
+   "target": "Mutant calreticulin (CALR)",
+   "mechanism": "An antibody that binds the mutant protein found only on the diseased cells, so it could remove the source of the disease and spare healthy blood.",
+   "stage": "Phase 3",
+   "stageDetail": "EXCALIBUR-ET2 (426 patients resistant to or intolerant of at least one earlier treatment, open label, against best available therapy) is recruiting; registry start 8 Sep 2026, primary completion 15 Jun 2029.",
+   "designations": "FDA breakthrough therapy for ET with a Type 1 mutation in patients resistant to or intolerant of at least one treatment.",
+   "rights": "Discovered by Incyte. Halozyme receives milestones and a royalty on the under-the-skin form (rate not disclosed).",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: antibody making cost 6%, Halozyme royalty about 4% (assumed), selling cost 30% using the Jakafi sales force.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "Worldwide, $850M. US: about 36,000 people with ET and a CALR mutation (the tracker's Damora record), 10% more by the mid-2030s, x 40% on a drug = 15,800; x 50% on a mutant-CALR antibody x 55% on Incyte's = 4,400; x 90% of doses = 3,900 patient-years x $160,000 net = $630M (the shares of patients and the price are my estimates). Elsewhere 37% of that, less rounding: $220M. The Phase 3 enrols patients resistant to or intolerant of an earlier treatment, so half of all treated patients on such an antibody assumes use well beyond those who count as such today; the Damora record assumes the same half. At half this peak the shares would be worth $90.35. The Damora record uses the same pool, gives its own second-comer 25% of the class and uses $130,000; I use $160,000, about a quarter below Jakafi's list price of $218,000, because this is the first drug aimed at the cause. J&J, Lilly and Incyte's own next antibody share the class. Both INCA033989 lines at twice my peaks: $99.70 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6.0,
+   "loeYear": 2042.5,
+   "loeBasis": "Twelve years of US exclusivity for a biologic from a first approval in mid-2030: 2042.5. The 10-K lists no patent date for this drug.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 76,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 70%: durable blood count control in 26 of 27 Type 1 patients, breakthrough status, a disease judged on blood counts and a modest comparator. Held there because no trial has had a control arm, the effect without a Type 1 mutation is weaker (15 of 36), and the Phase 3 is open label. 76% that the trial succeeds x 92% that it is approved = 70%.",
+   "keyTrial": "EXCALIBUR-ET2 (NCT07623200): durable response at week 24.",
+   "efficacy": "Phase 1, 114 patients, at 750 mg or more: durable response in 96% (26 of 27) with Type 1 and 42% (15 of 36) with other mutations. Mutant gene load down by a quarter or more in 74% and 25%.",
+   "safety": "90.4% still on drug; one patient stopped for a side effect. Grade 3 neutropenia in 6 patients.",
+   "evidenceGaps": "No controlled data; no proof yet of fewer clots or slower progression.",
+   "nextCatalyst": "Phase 3 primary completion, June 2029.",
+   "competition": "J&J's JNJ-9968 (deep response in 6 of 11 at the chosen dose, Phase 1); Besremi, approved in ET on 31 Aug 2026; bomedemstat (Phase 3 results from mid-2027); Damora's antibody, about three years behind.",
+   "categoryName": "Essential thrombocythemia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "JNJ-9968 (J&J), DMR-001 (Damora), Besremi (ropeginterferon alfa-2b), bomedemstat (Merck), hydroxyurea.",
+   "risks": [
+    "J&J's bispecific goes deeper",
+    "Weak effect without a Type 1 mutation narrows the label",
+    "Incyte's own next antibody replaces it early"
+   ],
+   "sources": [
+    {
+     "name": "Incyte release: INCA033989 and latarcibart at ASH 2026",
+     "date": "2026.12.14",
+     "url": "https://finviz.com/news/433431/incyte-presents-compelling-new-inca033989-data-demonstrating-deep-and-durable-responses-in-et-and-mf-and-latarcibart-data-showing-durable-bleed-reduction-at-ash-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07623200 (EXCALIBUR-ET2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07623200"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "J&J release: JNJ-9968 in essential thrombocythemia, ASH 2026",
+     "date": "2026.12.14",
+     "url": "https://www.placera.se/telegram/avanza/39_6443f21b-5b43-4287-8f1d-267de3e08a15.html"
+    },
+    {
+     "name": "ASCO Post: Besremi approved in essential thrombocythemia (search extract)",
+     "date": "2026.08.31",
+     "url": "https://ascopost.com/articles/2026/08-august/fda-approves-ropeginterferon-alfa-2b-njft-for-essential-thrombocythemia/"
+    },
+    {
+     "name": "Quartr summary of the Wolfe Research conference talk (machine-made; secondary)",
+     "date": "2026.11.10",
+     "url": "https://quartr.com/events/incyte-corporation-incy-8th-annual-wolfe-research-healthcare-conference_3PJzyQji"
+    },
+    {
+     "name": "Incyte Q1 2026 call transcript (third-party; secondary)",
+     "date": "2026.04.28",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "inca033989-mf",
+   "drug": "INCA033989",
+   "brand": "none yet",
+   "codes": "INCA033989 (\"989\")",
+   "indication": "Myelofibrosis (MF) with a CALR mutation, after a JAK inhibitor and first line",
+   "modality": "antibody",
+   "target": "Mutant calreticulin (CALR)",
+   "mechanism": "As in essential thrombocythemia, in the more serious disease.",
+   "stage": "Phase 2",
+   "stageDetail": "EXCALIBUR-MF2 (406 patients, after a JAK inhibitor, against best available therapy) had not started: the registry gives 22 Jan 2027 and primary completion 31 Jan 2031, while the company said on 14 Dec that it would start by the end of 2026. A first-line Phase 3 is planned for 2027, design not yet published. The company reported positive end-of-Phase 2 talks with the FDA on myelofibrosis in Q3 2026. Entered as Phase 2: a line becomes Phase 3 here once a trial meant to support approval has started, and so far the drug has been given to myelofibrosis patients only in Phase 1 studies with repeated dosing. Launch is modelled at 2032.3: results in the first half of 2031, a filing in mid-2031 and a review of eight to ten months.",
+   "designations": "None found for MF.",
+   "rights": "As the ET line.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "As the ET line, 60%.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Worldwide, $400M, for both settings. US: about 6,000 people with MF and a CALR mutation (Damora record), 10% more by the mid-2030s, x 70% on a drug = 4,600; x 45% on Incyte's antibody, alone or with ruxolitinib = 2,100; x 85% of doses = 1,800 patient-years x $160,000 = $280M. Elsewhere about $120M. Of the 45 points I give 20 to use after a JAK inhibitor and 25 to first line, about $180M and $220M of the $400M; the shares and the price are my estimates. No patient is in both this and the ET line. A two-setting use at twice this figure is the main upside.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.3,
+   "yearsToPeak": 5.0,
+   "loeYear": 2042.5,
+   "loeBasis": "2042.5, as ET: the exclusivity runs from the first approval of the molecule.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 44,
+   "posApprovalPct": 39,
+   "posBaseRatePct": 25,
+   "posRationale": "Phase 2 base rate 25%, raised to 39%, a blend of the two uses. After a JAK inhibitor, 50%: the Phase 3 is registered with 406 patients and due to start within weeks, the FDA has been consulted, and the comparator is best available therapy, not another new drug; held at 50% because only 20% (5 of 25) had the spleen response that is one of the two goals (symptoms halved in 50%, anemia response in 67%), the groups are small, no trial has had a control arm and the Phase 3 is open label. First line, 30%: it counts only on Phase 1 data, a spleen response in 54% (13 of 24) alone at week 24, against about 20% for ruxolitinib in CALR patients in other trials (management; secondary), with no trial design yet and ruxolitinib the likely comparator. (50% x $180M + 30% x $220M) / $400M = 39%. For the next event, 44% that the pivotal results support approval x 90% = 39%. When EXCALIBUR-MF2 is shown as started the label becomes Phase 3; the odds need not move. The first draft had Phase 3 and 52%.",
+   "keyTrial": "EXCALIBUR-MF2 (NCT07989449): spleen volume and symptoms at week 36.",
+   "efficacy": "After a JAK inhibitor, week 36: spleen response 20% (5 of 25), symptoms halved 50% (12 of 24), anemia response 67% (26 of 39). New to JAK drugs, week 24: spleen response 54% (13 of 24) alone; 46% (5 of 11) with ruxolitinib.",
+   "safety": "Two deaths in the first-line groups, judged unrelated. With ruxolitinib, grade 3 or worse events in 67% of 21 patients.",
+   "evidenceGaps": "Small groups; many patients had not reached the assessment.",
+   "nextCatalyst": "Phase 3 start, January 2027; first-line design early 2027.",
+   "competition": "Ruxolitinib (generic from about 2029), Ojjaara, selinexor with ruxolitinib (FDA date 28 Jun 2027), J&J's bispecific.",
+   "categoryName": "Myelofibrosis",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Jakafi (ruxolitinib), Ojjaara (momelotinib), selinexor (Karyopharm), JNJ-9968 (J&J).",
+   "risks": [
+    "Spleen response after a JAK inhibitor is too low to win",
+    "A long wait: approval not before about 2032"
+   ],
+   "sources": [
+    {
+     "name": "Incyte release: INCA033989 in first-line myelofibrosis at ASH 2026",
+     "date": "2026.12.12",
+     "url": "https://www.biospace.com/press-releases/incyte-announces-new-data-demonstrating-robust-and-sustained-clinical-and-molecular-activity-of-inca033989-in-patients-with-myelofibrosis-in-the-first-line-setting"
+    },
+    {
+     "name": "Incyte release: INCA033989 and latarcibart at ASH 2026",
+     "date": "2026.12.14",
+     "url": "https://finviz.com/news/433431/incyte-presents-compelling-new-inca033989-data-demonstrating-deep-and-durable-responses-in-et-and-mf-and-latarcibart-data-showing-durable-bleed-reduction-at-ash-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07989449 (EXCALIBUR-MF2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07989449"
+    },
+    {
+     "name": "Quartr summary of the Wolfe Research conference talk (machine-made; secondary)",
+     "date": "2026.11.10",
+     "url": "https://quartr.com/events/incyte-corporation-incy-8th-annual-wolfe-research-healthcare-conference_3PJzyQji"
+    },
+    {
+     "name": "Incyte Q1 2026 call transcript (third-party; secondary)",
+     "date": "2026.04.28",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    }
+   ]
+  },
+  {
+   "id": "latarcibart-vwd",
+   "drug": "latarcibart",
+   "brand": "none yet",
+   "codes": "VGA039",
+   "indication": "Prevention of bleeding in von Willebrand disease, all types",
+   "modality": "antibody",
+   "target": "Protein S",
+   "mechanism": "An antibody given under the skin once a month. It holds back a natural brake on clotting, so blood clots better without replacing the missing factor.",
+   "stage": "Phase 3",
+   "stageDetail": "VIVID-6 (about 60 patients, each compared with their own earlier bleeding) is recruiting; primary completion October 2028, first results early 2029. Entered as Phase 3; there is no parallel control arm.",
+   "designations": "FDA breakthrough, fast track, orphan and rare pediatric disease.",
+   "rights": "Bought with Vega Therapeutics on 6 Jul 2026 for $1.25B in cash, already out of the September balance. Up to $750M more is due on yearly US sales levels that are not disclosed; no royalty is mentioned.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: cost of sales 5%, selling cost 30%, and five points a year for the sales payments to the seller, which are counted here and nowhere else.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "Worldwide, $550M. US: about 135,000 diagnosed, of whom 7,000 to 10,000 have severe or repeated bleeds (analysts, in GEN); 8,500 x 13% = 1,100 patients x $350,000 net = $390M. Elsewhere $160M. Analysts assume about $500,000 a year at list; preventive treatment today costs $0.5M to $1M and only about 2,000 patients take it. The company and one broker say more than $1B (secondary).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6.0,
+   "loeYear": 2042.0,
+   "loeBasis": "Twelve years of US exclusivity from an approval in early 2030: 2042.0. No patent date was found.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 73,
+   "posApprovalPct": 67,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 67%: an 81% to 88% median fall in bleeding in Phase 1/2, breakthrough status and a trial design regulators have accepted for bleeding drugs. Held there by 16 patients of long-term data, one serious catheter-related clot, and no control arm. 73% x 92% = 67%.",
+   "keyTrial": "VIVID-6 (NCT07115004): bleeding events.",
+   "efficacy": "Extension study, 16 patients: median yearly bleeding down 88% in the first year; 6 of 16 had no bleeds.",
+   "safety": "One serious clot at a catheter; the patient stayed on the drug. Clotting risk is the thing to watch with this target.",
+   "evidenceGaps": "Few patients; no comparison with factor replacement.",
+   "nextCatalyst": "First Phase 3 results, early 2029.",
+   "competition": "Vonvendi and Wilate, given by vein two or three times a week; other new antibodies (not researched).",
+   "categoryName": "Von Willebrand disease",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Vonvendi (von Willebrand factor), Wilate.",
+   "risks": [
+    "Clots in a larger group",
+    "Doctors keep to on-demand treatment"
+   ],
+   "sources": [
+    {
+     "name": "Incyte release: INCA033989 and latarcibart at ASH 2026",
+     "date": "2026.12.14",
+     "url": "https://finviz.com/news/433431/incyte-presents-compelling-new-inca033989-data-demonstrating-deep-and-durable-responses-in-et-and-mf-and-latarcibart-data-showing-durable-bleed-reduction-at-ash-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07115004 (VIVID-6)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07115004"
+    },
+    {
+     "name": "Incyte Q3 2026 10-Q, Vega acquisition note",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R14.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "GEN: Incyte to acquire Vega (analyst views; secondary)",
+     "date": "2026.06.09",
+     "url": "https://www.genengnews.com/topics/translational-medicine/incyte-to-acquire-vega-therapeutics-for-up-to-2b-growing-hematology-pipeline-with-phase-iii-vwd-candidate/"
+    }
+   ]
+  },
+  {
+   "id": "incb161734-1l-pancreatic",
+   "drug": "INCB161734",
+   "brand": "none yet",
+   "codes": "INCB161734 (\"734\")",
+   "indication": "First-line metastatic pancreatic cancer with a KRAS G12D mutation, with chemotherapy",
+   "modality": "oral small molecule",
+   "target": "KRAS G12D",
+   "mechanism": "A pill that blocks the most common KRAS mutation in pancreatic cancer.",
+   "stage": "Phase 3",
+   "stageDetail": "DAWN-303 (588 patients, double blind, with either chemotherapy) is recruiting; primary goals are survival, progression-free survival and response; primary completion 15 Sep 2028, results in 2028.",
+   "designations": "None found.",
+   "rights": "Owned worldwide; no royalty found.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "My estimate, 58%, as the tracker gives Revolution Medicines for its G12D drug.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "Worldwide, $750M. US: about 12,000 first-line patients with the mutation a year (Revolution Medicines record) x 20% share = 2,400 x 9 months x $25,000 net a month = $540M. Elsewhere $210M. Revolution's zoldonrasib has 55% in its record and its Phase 3 ends about three months after this one; its daraxonrasib is already approved in later treatment, and Verastem's drug has 12% in its record. The colorectal (from the first half of 2027) and post-surgery trials are not in the figure. At twice the peak: $96.33 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.7,
+   "yearsToPeak": 5.0,
+   "loeYear": 2041.5,
+   "loeBasis": "No patent date in the 10-K. I assume 2041.5, as other G12D drugs of the same age in the tracker run to 2042 to 2043.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 52,
+   "posApprovalPct": 48,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, cut to 48%, close to what cancer Phase 3 trials achieve: single-arm data only, short follow-up, and four cases of lung inflammation in more than 350 patients (management found no signal; secondary). For it: response in 89% and 69% of patients with the two chemotherapies, and a class proven by a survival gain. 52% x 92% = 48%.",
+   "keyTrial": "DAWN-303 (NCT07522073).",
+   "efficacy": "Phase 1: response 89% with mFOLFIRINOX (27 patients) and 69% with gemcitabine and nab-paclitaxel (26); 81% and 58% on the narrower count, which the release does not define. At six months 90% and 80% free of progression.",
+   "safety": "Manageable with chemotherapy by the company's account; rates by grade not in the facts.",
+   "evidenceGaps": "No randomised data; no survival data.",
+   "nextCatalyst": "Phase 3 result in 2028.",
+   "competition": "Daraxonrasib (approved 26 Aug 2026), zoldonrasib (first-line response 82% and 61% with chemotherapy), VS-7375.",
+   "categoryName": "Pancreatic cancer: KRAS",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Zoldonrasib and daraxonrasib (Revolution Medicines), VS-7375 (Verastem).",
+   "risks": [
+    "Revolution Medicines wins the first-line market",
+    "Lung inflammation in a larger trial"
+   ],
+   "sources": [
+    {
+     "name": "Incyte release: KRAS G12D and INCA33890 data at ESMO 2026",
+     "date": "2026.10.26",
+     "url": "https://via.tt.se/pressmeddelande/4615992/incyte-highlights-new-data-advancing-its-gastrointestinal-cancer-portfolio-at-esmo-2026?lang=en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07522073 (DAWN-303)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07522073"
+    },
+    {
+     "name": "ASCO Post: zoldonrasib with chemotherapy in pancreatic cancer (search extract)",
+     "date": "2026.07.01",
+     "url": "https://ascopost.com/articles/2026/07-july/kras-g12d-mutated-metastatic-pancreatic-cancer-zoldonrasib-plus-chemotherapy/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07621718 (RASolute 305)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07621718"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "Incyte Q1 2026 call transcript (third-party; secondary)",
+     "date": "2026.04.28",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "inca33890-1l-colorectal",
+   "drug": "INCA33890",
+   "brand": "none yet",
+   "codes": "INCA33890",
+   "indication": "First-line metastatic colorectal cancer without mismatch-repair defects, with chemotherapy and bevacizumab",
+   "modality": "bispecific antibody",
+   "target": "TGF-beta receptor 2 and PD-1",
+   "mechanism": "One antibody that blocks PD-1 and, on the same immune cells, the TGF-beta signal that keeps them out of these tumours.",
+   "stage": "Phase 3",
+   "stageDetail": "NEXERA-303 (700 patients, double blind) is recruiting; primary goal progression-free survival; primary completion 29 Dec 2028, results in 2029.",
+   "designations": "None found.",
+   "rights": "From the Merus (now Genmab) antibody platform. General terms from 2017 gave 6% to 10% royalties; whether they cover this drug is not confirmed.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate, 50%: 58% less about 8 points of royalty, assumed.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "Worldwide, $850M. US: about 45,000 first-line patients (Summit record) x 10% share = 4,500 x $130,000 = $590M. Elsewhere $260M. Ivonescimab's larger trial (900 patients) ends seven months earlier and has a 30% share in the Summit record.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5.0,
+   "loeYear": 2042.5,
+   "loeBasis": "Twelve years of US exclusivity from a launch in mid-2030: 2042.5. No patent date in the 10-K.",
+   "remainingDevCostUSDm": 240,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 33,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, cut to 30%: immune drugs have failed in this cancer, and the case rests on 42 patients with no control arm. The Summit record gives ivonescimab 25% in the same setting; I add a little for response in patients with liver metastases, where immune drugs usually do nothing. 33% x 90% = 30%.",
+   "keyTrial": "NEXERA-303 (NCT07284849).",
+   "efficacy": "Phase 1: response 71% of 42 patients; 83% (24 of 29) with liver metastases; 81% free of progression at six months.",
+   "safety": "Four patients (9%) stopped treatment.",
+   "evidenceGaps": "No control arm; chemotherapy with bevacizumab alone gives high response rates too.",
+   "nextCatalyst": "Phase 3 result in 2029.",
+   "competition": "Ivonescimab (Summit and Akeso), pumitamig; bevacizumab copies.",
+   "categoryName": "Colorectal cancer: first line",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Ivonescimab (Summit), pumitamig (BioNTech), bevacizumab.",
+   "risks": [
+    "The immune effect does not hold against a control arm",
+    "Ivonescimab reports first"
+   ],
+   "sources": [
+    {
+     "name": "Incyte release: KRAS G12D and INCA33890 data at ESMO 2026",
+     "date": "2026.10.26",
+     "url": "https://via.tt.se/pressmeddelande/4615992/incyte-highlights-new-data-advancing-its-gastrointestinal-cancer-portfolio-at-esmo-2026?lang=en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07284849 (NEXERA-303)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07284849"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07228832 (HARMONi-GI3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07228832"
+    },
+    {
+     "name": "Marketscreener: Merus and Incyte collaboration terms at signing (search extract; page date not recorded, read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://ca.marketscreener.com/quote/stock/MERUS-N-V-27548017/news/Merus-Announces-Closing-of-Global-Strategic-Research-Collaboration-with-Incyte-to-Discover-and-Devel-35221897"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Incyte Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+  },
+  {
+   "name": "Incyte Form 10-Q for Q3 2026 (management discussion and Part II could not be opened)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm"
+  },
+  {
+   "name": "Incyte Form 10-K for 2025 (patents, generic challengers, Medicare exemption)",
+   "date": "2026.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+  },
+  {
+   "name": "SEC EDGAR: Incyte 8-K list (no financing after 30 Sep 2026)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879169&type=8-K"
+  },
+  {
+   "name": "Mirum Form 10-Q for Q3 2026 (zilurgisertib payments)",
+   "date": "2026.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000062/mirm-20260930.htm"
+  },
+  {
+   "name": "Incyte 8-K: CDK2 Phase 3 MAESTRA-3 will not start",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000068/incy-20261113.htm"
+  },
+  {
+   "name": "Incyte Q3 2026 10-Q, stock options",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R65.htm"
+  },
+  {
+   "name": "stockanalysis.com: Incyte analyst targets and estimates (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/incy/forecast/"
+  },
+  {
+   "name": "Incyte Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.10.29",
+   "url": "https://stockanalysis.com/stocks/incy/transcripts/716921-q3-2026/"
+  },
+  {
+   "name": "Incyte Q3 2026 10-Q, licence agreements note",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
+  },
+  {
+   "name": "Incyte 8-K: Medicaid price agreement for Jakafi",
+   "date": "2026.08.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000058/incy-20260831.htm"
+  },
+  {
+   "name": "CMS: Medicare negotiation final rule fact sheet",
+   "date": "2026.11.01",
+   "url": "https://www.cms.gov/files/document/negotiation-program-final-rule-fact-sheet.pdf"
+  },
+  {
+   "name": "CMS: Medicare negotiation timeline",
+   "date": "2026.11.01",
+   "url": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf"
+  },
+  {
+   "name": "Incyte: Jakafi XR price filing (Colorado)",
+   "date": "2026.05.01",
+   "url": "https://cdn.incyte.com/Assets/JAKAFI-XR_Colorado_pricing%20data_05.01.2026.pdf"
+  },
+  {
+   "name": "FDA: approval of Mimrylo in polycythemia vera",
+   "date": "2026.08.28",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder"
+  },
+  {
+   "name": "Incyte Q3 2026 call, opening remarks (third-party transcript; secondary)",
+   "date": "2026.10.29",
+   "url": "https://www.earningswhispers.com/transcript/INCY/Q32026"
+  },
+  {
+   "name": "Quartr summary of the Wolfe Research conference talk (machine-made; secondary)",
+   "date": "2026.11.10",
+   "url": "https://quartr.com/events/incyte-corporation-incy-8th-annual-wolfe-research-healthcare-conference_3PJzyQji"
+  },
+  {
+   "name": "Incyte 2025 10-K, licence note (royalty terms and their length)",
+   "date": "2026.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/R16.htm"
+  },
+  {
+   "name": "Novartis Q3 2026 results release (Jakavi sales; search extract)",
+   "date": "2026.10.29",
+   "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance.md"
+  },
+  {
+   "name": "Incyte 8-K: Opzelura Medicaid rebate settlement",
+   "date": "2026.06.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000046/incy-20260622.htm"
+  },
+  {
+   "name": "Incyte Q2 2026 results release",
+   "date": "2026.07.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm"
+  },
+  {
+   "name": "Incyte release: Opzelura Phase 3 results in hidradenitis suppurativa",
+   "date": "2026.12.21",
+   "url": "https://www.biospace.com/press-releases/incyte-reports-topline-results-from-phase-3-true-hs-program-evaluating-ruxolitinib-cream-opzelura-in-patients-with-hidradenitis-suppurativa"
+  },
+  {
+   "name": "EMA: Opzelura",
+   "date": "2026.08.03",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opzelura"
+  },
+  {
+   "name": "AJMC: Rinvoq approved in vitiligo (secondary)",
+   "date": "2026.11.24",
+   "url": "https://www.ajmc.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-vitiligo"
+  },
+  {
+   "name": "Incyte Q1 2026 call transcript (third-party; secondary)",
+   "date": "2026.04.28",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/04/28/incyte-incy-q1-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "FDA: Niktimvo approval",
+   "date": "2024.08.14",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-axatilimab-csfr-chronic-graft-versus-host-disease"
+  },
+  {
+   "name": "Incyte: Niktimvo price filing (Colorado)",
+   "date": "2026.07.01",
+   "url": "https://cdn.incyte.com/Assets/NIKTIMVO-Colorado_07.01.2026.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06585774 (AXemplify-357)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06585774"
+  },
+  {
+   "name": "Syndax Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.11.02",
+   "url": "https://www.webull.com/news/15858006883001344"
+  },
+  {
+   "name": "Incyte 2025 10-K, tafasitamab note (Xencor terms)",
+   "date": "2026.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/R14.htm"
+  },
+  {
+   "name": "FDA: tafasitamab approval in follicular lymphoma (search extract)",
+   "date": "2025.06.18",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-tafasitamab-cxix-relapsed-or-refractory-follicular-lymphoma"
+  },
+  {
+   "name": "ASCO Post: frontMIND results (secondary)",
+   "date": "2026.06.10",
+   "url": "https://ascopost.com/issues/june-10-2026/tafasitamablenalidomide-combination-vs-r-chop-in-high-risk-dlbcl-phase-iii-frontmind-trial/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04824092 (frontMIND)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT04824092"
+  },
+  {
+   "name": "OncLive: epcoritamab with R-CHOP in first-line DLBCL (secondary)",
+   "date": "2026.10.05",
+   "url": "https://www.onclive.com/view/epcoritamab-plus-r-chop-meets-pfs-end-point-in-newly-diagnosed-dlbcl"
+  },
+  {
+   "name": "Incyte: Monjuvi price filing (Colorado)",
+   "date": "2026.07.01",
+   "url": "https://cdn.incyte.com/Assets/MONJUVI-Colorado_07.01.2026.pdf"
+  },
+  {
+   "name": "FDA: Zynyz approval in anal canal cancer",
+   "date": "2025.05.15",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-retifanlimab-dlwr-carboplatin-and-paclitaxel-and-single-agent-squamous-cell-carcinoma"
+  },
+  {
+   "name": "Incyte 8-K: complete response letter for Zynyz in lung cancer",
+   "date": "2026.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000013/incy-20260227.htm"
+  },
+  {
+   "name": "Incyte Q3 2026 10-Q, fair value note (Iclusig contingent consideration)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R12.htm"
+  },
+  {
+   "name": "Zacks: Lilly Q3 2026 results (Olumiant $263M; search extract, secondary)",
+   "date": "2026.10.29",
+   "url": "https://www.zacks.com/stock/news/3018734/lly-stock-jumps-as-q3-earnings-beat-estimates-2026-sales-view-raised"
+  },
+  {
+   "name": "Incyte release: Povofortay approved in Europe, US decision expected Q1 2027",
+   "date": "2026.11.16",
+   "url": "https://via.tt.se/pressmeddelande/4644430/povofortay-r-povorcitinib-approved-in-europe-as-the-first-once-daily-oral-treatment-for-adults-with-moderate-to-severe-hidradenitis-suppurativa?lang=en"
+  },
+  {
+   "name": "EMA: Povofortay (povorcitinib)",
+   "date": "2026.12.22",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/povofortay"
+  },
+  {
+   "name": "Dermatology Times: povorcitinib Phase 3 week 12 results (secondary)",
+   "date": "2025.03.17",
+   "url": "https://www.dermatologytimes.com/view/povorcitinib-demonstrates-promising-phase-3-results-for-hidradenitis-suppurativa-treatment"
+  },
+  {
+   "name": "Incyte release: povorcitinib 54-week data",
+   "date": "2026.03.28",
+   "url": "https://www.biospace.com/press-releases/incyte-announces-new-positive-54-week-late-breaking-data-for-povorcitinib-in-hidradenitis-suppurativa-at-the-2026-american-academy-of-dermatology-aad-annual-meeting"
+  },
+  {
+   "name": "AbbVie release: Rinvoq Phase 3 in hidradenitis suppurativa",
+   "date": "2026.12.14",
+   "url": "https://finviz.com/news/433137/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist"
+  },
+  {
+   "name": "Practical Dermatology: povorcitinib Phase 3 in vitiligo (secondary)",
+   "date": "2026.04.28",
+   "url": "https://practicaldermatology.com/news/incyte-reports-positive-vitiligo-phase-3-data-supporting-jak-pipeline/2486888"
+  },
+  {
+   "name": "Incyte release: povorcitinib Phase 3 in prurigo nodularis",
+   "date": "2026.12.03",
+   "url": "https://investingnews.com/incyte-announces-positive-topline-results-from-phase-3-povorcitinib-trials-in-prurigo-nodularis/"
+  },
+  {
+   "name": "Incyte release: INCA033989 and latarcibart at ASH 2026",
+   "date": "2026.12.14",
+   "url": "https://finviz.com/news/433431/incyte-presents-compelling-new-inca033989-data-demonstrating-deep-and-durable-responses-in-et-and-mf-and-latarcibart-data-showing-durable-bleed-reduction-at-ash-2026"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07623200 (EXCALIBUR-ET2)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07623200"
+  },
+  {
+   "name": "J&J release: JNJ-9968 in essential thrombocythemia, ASH 2026",
+   "date": "2026.12.14",
+   "url": "https://www.placera.se/telegram/avanza/39_6443f21b-5b43-4287-8f1d-267de3e08a15.html"
+  },
+  {
+   "name": "ASCO Post: Besremi approved in essential thrombocythemia (search extract)",
+   "date": "2026.08.31",
+   "url": "https://ascopost.com/articles/2026/08-august/fda-approves-ropeginterferon-alfa-2b-njft-for-essential-thrombocythemia/"
+  },
+  {
+   "name": "Incyte release: INCA033989 in first-line myelofibrosis at ASH 2026",
+   "date": "2026.12.12",
+   "url": "https://www.biospace.com/press-releases/incyte-announces-new-data-demonstrating-robust-and-sustained-clinical-and-molecular-activity-of-inca033989-in-patients-with-myelofibrosis-in-the-first-line-setting"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07989449 (EXCALIBUR-MF2)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07989449"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07115004 (VIVID-6)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07115004"
+  },
+  {
+   "name": "Incyte Q3 2026 10-Q, Vega acquisition note",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R14.htm"
+  },
+  {
+   "name": "GEN: Incyte to acquire Vega (analyst views; secondary)",
+   "date": "2026.06.09",
+   "url": "https://www.genengnews.com/topics/translational-medicine/incyte-to-acquire-vega-therapeutics-for-up-to-2b-growing-hematology-pipeline-with-phase-iii-vwd-candidate/"
+  },
+  {
+   "name": "Incyte release: KRAS G12D and INCA33890 data at ESMO 2026",
+   "date": "2026.10.26",
+   "url": "https://via.tt.se/pressmeddelande/4615992/incyte-highlights-new-data-advancing-its-gastrointestinal-cancer-portfolio-at-esmo-2026?lang=en"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07522073 (DAWN-303)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07522073"
+  },
+  {
+   "name": "ASCO Post: zoldonrasib with chemotherapy in pancreatic cancer (search extract)",
+   "date": "2026.07.01",
+   "url": "https://ascopost.com/articles/2026/07-july/kras-g12d-mutated-metastatic-pancreatic-cancer-zoldonrasib-plus-chemotherapy/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07621718 (RASolute 305)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07621718"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07284849 (NEXERA-303)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07284849"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07228832 (HARMONi-GI3)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07228832"
+  },
+  {
+   "name": "Marketscreener: Merus and Incyte collaboration terms at signing (search extract; page date not recorded, read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://ca.marketscreener.com/quote/stock/MERUS-N-V-27548017/news/Merus-Announces-Closing-of-Global-Strategic-Research-Collaboration-with-Incyte-to-Discover-and-Devel-35221897"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts, and the management discussion, legal section and risk factors of the Q3 10-Q could not be opened, so the wording on liquidity and the state of the patent cases date from February 2026. I looked up two figures myself: Novartis's Jakavi sales and Lilly's Olumiant sales (trade press). What the market pays: 214.49M diluted shares x $116.26 = $24,937M, less $3,855M of cash plus $92M of debt = $21,174M. Against that the model has $16,085M of drugs (Jakafi $5,567M, other approved products and royalties $6,776M, drugs not yet approved $3,742M) less $9,570M of spending outside them: $6,514M. Model check (valuation date 2026.9, 9%, tax 21%): Jakafi $5,567M ($25.96); Jakavi royalty $783M ($3.65); Opzelura $2,570M ($11.98); Niktimvo $851M ($3.97); tafasitamab approved uses $652M ($3.04); tafasitamab first line $167M ($0.78); Zynyz, Pemazyre and Iclusig $1,203M ($5.61); Olumiant and Tabrecta royalties $716M ($3.34); povorcitinib HS $716M ($3.34); povorcitinib vitiligo and prurigo $415M ($1.94); INCA033989 ET $997M ($4.65); INCA033989 MF $62M ($0.29); latarcibart $644M ($3.00); INCB161734 $502M ($2.34); INCA33890 $238M ($1.11). Drugs $16,085M, net cash $3,763M, other assets $116M: $19,964M, $93.07 a share (-19.9%). After costs $48.46 (-58.3%); stress test $67.60 (-41.9%); stress test after costs $22.10 (-81.0%). Modelled revenue, new drugs at their odds, is $6.0B in 2027, $6.1B in 2028, $4.3B in 2029, $4.0B in 2030 and $4.1B in 2031; estimates for 2027 average $6.31B (stockanalysis.com, secondary). Product sales outside Jakafi reach $3.1B in 2030, against the company's aim of $3B to $4B. Jakafi: generics a year earlier (2027.95) $84.33, $39.71 after costs; from June 2028 $88.98; a year later (2029.95) $101.10, $56.48 after costs. With Jakafi US at nothing the shares are worth $66.94. The price equals the model value if Jakafi kept its exclusivity to about 2032. If XR held 10%, 20% or 30% of sales to mid-2033, add $0.48, $2.19 or $4.64. Jakafi replacement value: the unapproved drugs peak at $4,400M together in the model before odds; at the modelled odds they must reach $9.0B (2.0 times) for the model value to equal the price, and $17.8B (4.0 times) after costs. Management speaks of $8B to $10B before odds (secondary). With only the two INCA033989 lines moving, they need $5.6B against $1.25B. Povorcitinib certain in all uses $94.06, failing $87.13; in hidradenitis alone $93.48 and $89.46. INCA033989 certain $97.10, failing $86.98; at twice its peaks $99.70. Latarcibart $94.79 and $89.58; INCB161734 $96.60 and $89.82; INCA33890 $97.90 and $91.01; tafasitamab first line $93.20 and $92.16. Every approval certain $108.27, $63.65 after costs; every unapproved drug failing, trials paid for, $71.31. Opzelura's peak a quarter higher $95.23, a quarter lower $90.92; generics in 2029 $86.43, in 2040 $102.00. A generous set (all approvals certain, INCA033989 at twice its peaks, Opzelura at $1.9B to 2036) gives $128.68, $84.06 after costs. Discount rate 10.5% $88.29 ($45.06 after costs), 7.5% $98.54 ($52.46). Yearly spending 20% higher $39.53, 20% lower $57.38 after costs. Tax at 15% on every line $99.21. Profile: profitable_commercial (9%). Reported operating income for nine months of 2026 was $290.7M; adding back the $1,232M Vega charge, $23.2M of property costs and $2.6M of Vega transition pay and taking off the $246.0M Opzelura item gives $1,302M. The neighbouring rate is 10.5%. No double counting: ruxolitinib is split by who sells it and by form (tablets in the US, Novartis's tablets elsewhere, cream), and XR is inside the tablet line. First-line tafasitamab, and the ET and MF uses of INCA033989, are separate patients. First-line Niktimvo sits in the Niktimvo peak at its odds. The Iclusig royalty is in debt, not in the margin. The Vega price is out of the September cash and its later payments are in latarcibart's margin. The Mirum payment is in other assets and out of the revenue base. Fifteen lines, more than the dozen aimed at: merging any two more would mix different end dates or odds. Medicare: no negotiated price is modelled for ruxolitinib; the Jakafi line says what one would do. Against the rest of the tracker: the Damora record gives its antibody a peak of $400M on the same patients at $130,000 net; I use $160,000 for the first drug. The Syndax record has $600M for Niktimvo's approved use and 22% to Syndax after its own royalty; I have $480M and 30%, and I fold the first-line use into the line where the Syndax record carries it apart. The Genmab record has epcoritamab in first-line lymphoma at $1.0B and 65%; my 12% share for tafasitamab leaves room for it. The Revolution Medicines record gives zoldonrasib 55% of first-line G12D pancreatic cancer and Verastem's gives VS-7375 12%; with my 20% the three add to 87%. The Summit record gives ivonescimab 25% odds in first-line colorectal cancer; I give INCA33890 30%. The MoonLake record cites a net price above $100,000 a year in hidradenitis and Spyre and Avalo use $50,000 or so; I use $40,000 for a pill, implied by management. The Oruka and MoonLake records date the EU approval of povorcitinib to 16 Nov 2026, the day it was announced; the EMA page gives 12 Nov. The Arcutis record says oral JAK drugs for vitiligo are in development; Rinvoq has been approved since. The Prelude record values Incyte's option on its JAK2 V617F drug at 45% odds of exercise; the $100M fee is not charged here. The Pyxis record values its royalty on Zynyz; I have not matched the payer's side. Text only, no value: povorcitinib in asthma and urticaria, INCA035784 (CALR and CD3), INCA036978, the next CALR antibody INCA041798 and the next JAK2 V617F drug INCB203954 (both before the clinic), the CDK2 drug INCB123667 (its Phase 3 trials were stopped or withdrawn in 2026; a 168-patient Phase 2 continues), INCB161734 in colorectal cancer and after surgery, INCA33890 after surgery, Opzelura in hidradenitis, and Zynyz in lung cancer. INCB160058 was discontinued in July 2026. A priority review voucher could follow a latarcibart approval; no filing sizes it. Not found: FDA action dates for povorcitinib and tafasitamab, generic entry dates, net prices, response rates in prurigo nodularis and in the Opzelura hidradenitis trials, patent dates for the drugs in trials, the sales levels in the Vega agreement, 2027 guidance, and tax loss balances. From secondary sources only: management remarks from calls and conferences, the week-12 hidradenitis rates, frontMIND, vitiligo rates, patient counts for graft-versus-host and von Willebrand disease, and Olumiant sales. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the saved company releases and registry records, and the engine's code). One line changed. INCA033989 in myelofibrosis is entered as Phase 2, not Phase 3: the Phase 3 after a JAK inhibitor is registered but not yet recruiting (start 22 Jan 2027), the first-line Phase 3 has no published design, and a planned start is not enough for the label. Its odds go from 52% to 39%, a blend of 50% after a JAK inhibitor and 30% first line, where there are only Phase 1 data, and its launch from 2032.0 to 2032.3 (primary completion 31 Jan 2031). The line is worth $62M where the draft had $123M; as a Phase 2 line the stress test drops it, and the stress test after costs takes off its development ($190M). The cost calculator was then run again: $2,356M a year, where the draft had $2,345M. Model value $93.36 to $93.07 a share; after costs $48.95 to $48.46; stress test $67.37 to $67.60; stress test after costs $22.95 to $22.10. Text corrected: the Syndax record carries first-line Niktimvo as a separate line and does not fold it in; the Jakavi line now says what the engine's tail after the patents is worth ($257M); the spending basis now gives the value after costs on the cost rule's own end year ($74.53) and the gap left when the charge stops. Checked and kept: cash, debt and the diluted share count (no buyback in 2026; the Vega price is out of the September cash; the Iclusig liability is in debt and not in a margin); the guided cost base and the one-off items left out of it; Jakafi's exclusivity at 2028.95, the end of the salt patents with the paediatric extension, with the engine's tail standing for the old tablets and XR together (one chance in four of generics from June 2028 would take $1.02 a share off); Opzelura's weighted 2032.6 and povorcitinib's 2037.0, each a judgement with the value at the early date beside it; the odds and the peak sales arithmetic of the other fourteen lines (the largest of the unapproved ones, INCA033989 in essential thrombocythemia, rests on the same patients and the same share for the class as the Damora record; at half its peak the value is $90.35); fifteen lines, none of which holds another's patients; the 9% rate. On the model's own sales, new drugs at their odds, the operating result before tax would be -$0.1B in 2029 and -$0.6B in 2031 with the cost base growing 3% a year ($0.2B and $0.0B with it flat); the rate is set on 2026 figures, as the rule has it, and the value at 10.5% is $88.29. Charged nowhere: milestones Incyte may still owe on marketed products (to Syndax up to $207.5M for development and approvals and $225.0M on sales, to MacroGenics $210.0M and $330.0M, to Xencor $145.0M and $50.0M, of which $25M is assumed in the first-line lymphoma line); their triggers are not disclosed. Not confirmed from a primary source: the state of the Jakafi and Opzelura patent cases after February 2026 and any agreed entry date; FDA action dates; the week-12 hidradenitis and frontMIND figures (trade press); management's remarks from calls and conferences; Jakavi and Olumiant sales; patient counts and net prices.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $116.26 on 21 Dec 2026, inside a 52-week range of $89.25 to $132.60. The market pays $21.2B for the business after cash and debt. The model has the drugs at $16.1B: Jakafi in the US $5,567M, other approved products and royalties $6,776M, and drugs not yet approved $3,742M. With net cash and investments that is $93.07 a share (-19.9%), and $48.46 (-58.3%) after $9.6B of spending outside the drug lines. The market already looks past 2028 and pays for new drugs at about twice the size I give them.",
+  "marketFears": [
+   "Generic Jakafi in 2028 or at the start of 2029",
+   "A hole in earnings from 2029 until the new drugs grow",
+   "Rinvoq ahead of povorcitinib in vitiligo and strong in hidradenitis",
+   "J&J's bispecific antibody catching up with INCA033989",
+   "Generic makers against Opzelura's 2031 and 2040 patents"
+  ],
+  "closesGap": [
+   {
+    "event": "CMS list for 2029 Medicare prices",
+    "date": "2027-02-01"
+   },
+   {
+    "event": "2027 guidance (my estimate of the date)",
+    "date": "2027-02-09"
+   },
+   {
+    "event": "FDA decisions on povorcitinib and first-line tafasitamab (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First Jakafi patents end",
+    "date": "2028-06-30"
+   },
+   {
+    "event": "DAWN-303 in pancreatic cancer, primary completion",
+    "date": "2028-09-15"
+   },
+   {
+    "event": "EXCALIBUR-ET2 for INCA033989, primary completion",
+    "date": "2029-06-15"
+   }
+  ],
+  "trapRisks": [
+   "Generic Jakafi a year early: $84.33 a share, $39.71 after costs.",
+   "INCA033989 fails: $86.98.",
+   "Generic Opzelura in 2029: $86.43.",
+   "Every drug in trials or under review fails: $71.31, with the trials paid for.",
+   "Spending outside the drug lines runs ten years, not five: $19.46 after costs."
+  ],
+  "financing": "No need for new shares. Cash and securities of $3,854.6M, no borrowings. The use of cash is deals: Vega cost $1.25B in July 2026, and management says it will look for assets that can sell from 2029 to 2032 (secondary). Stock pay was $201.2M in nine months.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $93.07 a share against $116.26 (-19.9%), $48.46 after costs (-58.3%; $74.53 if the charge stopped when Jakafi's exclusivity ends, the cost rule's own end year), $67.60 under the stress test (-41.9%) and $22.10 with both (-81.0%). A year more of Jakafi gives $101.10. With every approval certain the value is $108.27, still below the price. The business is profitable and debt-free; the price asks the new drugs to do about twice what I model."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "ruxolitinib (Jakafi), JAK inhibitor, myelofibrosis, polycythemia vera and graft-versus-host disease",
+  "reason": "The largest asset by far loses its US patents in June and December 2028 and its European ones in 2028. The second, Opzelura, is the same molecule as a cream; its compound patent ends in December 2028 and its later patents are contested. Against that, Niktimvo, Zynyz and Pemazyre are protected to about 2035 or 2036, povorcitinib to at least 2034, and INCA033989 could run past 2040. Until one of the new drugs is approved and large, the main asset loses its value before 2032, which is the definition of Short-lived. The Genmab record is graded the same way for the same reason. INCA033989 with a positive Phase 3 would move the grade to Solid.",
+  "exclusivityThrough": "2028",
+  "threats": [
+   "Generic Jakafi and Jakavi in 2028",
+   "Four generic challengers to Opzelura",
+   "Rinvoq in skin disease",
+   "J&J's bispecific antibody in CALR-mutated disease"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 2356,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, with the middle of the 2026 guidance as the cost base. Cost base $4,134M: research plus selling and administration guided at $4,915M to $4,995M, middle $4,955M, less the $1,232M Vega charge and $2.6M of transition pay = $3,720M, plus cost of sales at the Q3 rate without amortisation of the acquired Iclusig rights, ($108.7M - $5.4M) x 4 = $413M. Stock pay of about $268M is counted. Revenue base $5,905M: today's sales of the approved lines, royalties at the rates used, and $28M of other royalties; milestones and the one-time $246M are out. Operating result $1,771M. The model credits more profit than that at today's sales because its margins leave out research and head office. Along the model's sales the gap widens as Jakafi falls, because the rule holds the company's costs, Jakafi's selling cost included, where they are: from 2026 to 2031 $1,681M, $2,016M, $2,193M, $2,303M, $2,434M, $2,469M (present value $9,119M) with costs flat and $1,681M, $2,071M, $2,342M, $2,549M, $2,779M, $2,911M (present value $10,020M) with costs growing 3% a year. The midpoint of the two cases, $9,570M, equals $2,356M a year, $44.62 a share. Most of it is research: about $2.2B a year is spent and the lines charge $1.5B in all over several years. What it buys beyond the lines is listed in the research notes and has no value here, so the figure is hard on the company if that research works, and too low if research keeps growing. Cross-check on the third quarter at an annual rate: research $557.1M without Vega and selling and administration $364.3M, $3,686M a year, 1% below the guided base; on that base the charge would be $2,320M a year and the value after costs $49.14. The July guidance was written on an expected Vega charge of about $1,270M (Q2 release); at that figure the guided base would be $3,685M, the same as the third-quarter rate. The guided year is more likely low than high as a base for 2027: its middle leaves $1,086M for the fourth quarter ($3,720M less $2,634M in nine months), against $921M in the third. Without stock pay $2,078M a year. 20% higher $39.53 a share after costs, 20% lower $57.38. The charge is before tax, as the rule has it.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, set by hand. The rule charges the gap until it closes, or to the end of exclusivity of the largest marketed drug, and for five years at most. The gap does not close in either case. The largest drug is Jakafi, so the calculator left alone stops when its exclusivity ends (2028.95, which it prints as 2029.0) and charges $2,117M a year, $3,978M in all, $18.55 a share: the value after costs would then be $74.53 (-35.9%), against $48.46 here. That end is not used: the costs that Jakafi pays for today, research above all, do not stop when its exclusivity does, and the years after 2028 are when the gap is widest. The Alkermes record made the same choice when its largest drug was about to lose exclusivity, and the tracker's other large records run to the five-year limit or close to it. Which end the rule means in such a case is the owner's choice of convention. When the charge stops, the gap in 2031 is still $2,469M a year with costs flat and $2,911M with costs growing 3% a year, and nothing is charged after that, while the lines go on earning. Charged at the same figure to 2036.9 the value after costs would be $19.46.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash and securities were $3,854.6M at 30 Sep 2026, there are no borrowings, and a $500.0M credit line is unused (to June 2027). Without the Vega purchase, operations brought in about $1.5B in nine months of 2026 ($201.7M reported plus $1,267M). A simple check, before tax and interest: modelled revenue (new drugs at their odds) less the cost base gives $1.9B, $2.0B, $0.2B, -$0.1B, $0.0B a year from 2027 to 2031 with costs flat, and $1.8B, $1.8B, -$0.1B, -$0.5B, -$0.6B with costs growing 3% a year. Together that is $4.1B and $2.4B, so cash covers the weak years in both cases, though not another purchase the size of Vega every year. With tax at 21% on the profitable years, cash and securities would stand at $7.0B at the end of 2031 with costs flat and $5.5B with costs growing 3% a year, never below today's balance; purchases, buybacks and stock pay are left out.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set to the five-year limit (CAP=2031.9). Cost of sales by line: Jakafi 4.5%, Opzelura 7%, Niktimvo 34% (Syndax's half of the profit is booked there), tafasitamab 20%, Zynyz, Pemazyre and Iclusig 14%, royalties none; at today's sales they add to about the $413M in the base. The Iclusig royalty is outside cost of sales in the accounts and in debt here.",
+  "_checkNote": "Second check, 22 Dec 2026. The calculator was run again after the myelofibrosis line moved to Phase 2: $2,356M a year, where the draft had $2,345M. Kept, after rebuilding it from the saved releases: the cost base on the 2026 guidance, $3,720M of research, selling and administration without the $1,232M Vega charge and $2.6M of transition pay, plus $413M of cost of sales without the $5.4M a quarter of amortisation of the acquired Iclusig rights; the $23.2M of property costs is a line of its own and was never in the base; the one-time $246M and the milestones are out of the revenue base. On the third-quarter rate the charge would be $2,320M a year. The end year stays at the five-year limit, as in the Alkermes record; on the rule's own end, when Jakafi's exclusivity ends at the close of 2028, the charge would be $2,117M a year and the value after costs $74.53, and when the charge stops the gap is still $2,469M to $2,911M a year. No raise: the cash schedule was rebuilt year by year with tax, and cash is never below today's balance in both cases. Charged nowhere: milestones Incyte may still owe on marketed products (Syndax, MacroGenics, Xencor), whose triggers are not disclosed; the amounts are in the research notes."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "inca033989-et",
+  "drug": "INCA033989",
+  "indication": "Essential thrombocythemia with a CALR mutation, after at least one treatment",
+  "evidence": "Phase 1, ASH 2026, 114 patients: at 750 mg or more, durable blood count response in 26 of 27 with the Type 1 mutation and 15 of 36 with others; mutant gene load fell by a quarter or more in 74% and 25%. No control arm.",
+  "vsStandard": "No comparison yet. The Phase 3 compares it with best available therapy, mostly hydroxyurea, anagrelide and interferon.",
+  "mechanism": "The mutant protein sits only on diseased cells, and falling gene load shows the drug reaches them. No drug against this target is approved.",
+  "path": "Phase 3 primary completion June 2029, approval about mid-2030 (my estimate).",
+  "risk": "Weaker effect without the Type 1 mutation; J&J's bispecific antibody; Incyte's own next antibody could replace it.",
+  "provesIt": {
+   "event": "EXCALIBUR-ET2, primary completion",
+   "date": "2029-06-15"
+  },
+  "_note": "Chosen as the lead because it is the largest single line among the drugs not yet approved ($997M). Povorcitinib's two lines together carry $1,132M, against $1,059M for the two INCA033989 lines; povorcitinib is further ahead, with controlled trials won in three diseases, and would grade Proven in a controlled trial."
+ }
+}

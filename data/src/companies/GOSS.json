@@ -1,0 +1,467 @@
+{
+ "ticker": "GOSS",
+ "name": "Gossamer Bio, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "San Diego, California",
+ "website": "https://www.gossamerbio.com",
+ "status": "independent",
+ "statusNote": "Independent. No takeover offer, merger or sale process was found to 26 Dec 2026. In March 2026 the company said it was weighing strategic options; a note exchange (June), the return of rights from Chiesi (July) and a placement (August and December) followed. A 1-for-80 reverse split took effect on 10 Sep 2026, and Nasdaq closed its bid-price matter on 25 Sep 2026. The 10-Q of 10 Nov 2026 stated substantial doubt about the company's ability to continue, before the $125.0M closing of 7 Dec; no filing found says the doubt has been lifted.",
+ "profile": "clinical_stage",
+ "oneLiner": "Gossamer has one drug, seralutinib, an inhaled medicine for high blood pressure in the lungs; its only Phase 3 trial missed its statistical bar, and the FDA is due to decide on it by 17 Sep 2027.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $9.86 the 20.786M diluted shares, counting pre-funded warrants, are worth about $204.9M. Add $84.1M of notes and take off about $164.4M of cash, and the market pays about $124.6M for one filed drug. The model values seralutinib at $50.7M (35% odds, $350M of peak sales, 38% kept after royalties), so the shares come to $6.30 (-36%). After $59M a year of other spending and a $260M raise the value is $3.88 (-61%). The price needs 58% odds of approval, or $580M of peak sales. The one large event is the FDA decision on 17 Sep 2027; before it, up to $84.1M of notes fall due in March and June.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Respiratory"
+ ],
+ "market": {
+  "price": 9.86,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 204.1,
+  "sharesBasicM": 20.705,
+  "sharesDilutedM": 20.786,
+  "sharesNote": "All counts are after the 1-for-80 split of 10 Sep 2026. Basic, as used here: 6,116,391 common shares at 15 Dec 2026 plus 14,588,116 pre-funded warrants with almost no price left to pay (417,534 from the June exchange, 2,233,742 from August, 11,936,840 from 7 Dec at $10.4718 each) = 20,704,507. Screens that show 6.1M shares, or a value of about $60M, miss the pre-funded warrants. Diluted: plus 81,488 restricted shares = 20,785,995. By the treasury-stock method nothing else counts at $9.86: 1,645,845 options at an average $34.16 (only $77,000 in the money at 30 Sep); 6,684,509 warrants at $14.96 that open on FDA approval, expire 30 days after notice of it and would bring in about $100.0M; 1,697,363 warrants at $27.20; 383,415 at $163.20; and the 2030 notes, about 4,356,550 shares at about $14.96. The count assumes the older 2,651,276 pre-funded warrants were not exercised between 30 Sep and 15 Dec; the common count rose by one share in that time. Options granted since September are not known. The price feed's 52-week high of $276.80 is a split-adjusted price from before the failed trial.",
+  "cashUSDm": 164.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $51.189M at 30 Sep 2026 (no securities), plus about $118.25M net from the closing of 7 Dec 2026, less the $5.0M owed to Pulmokine because the FDA accepted the application on 30 Nov = $164.4M. A sum, not a reported figure. The $125.0M is gross; net proceeds were not found, and I take 94.6% of it, the share that reached the company in August ($23.653M of $25.0M). Payment of the $5.0M is not confirmed. Cash used since September is not taken off. With no fees at all the value would be $6.63 ($4.13) a share (after costs in brackets).",
+  "debtUSDm": 84.1,
+  "debtNote": "Notes at face value: $18.948M at 5.00% due 1 Jun 2027 and $65.174M at 7.50%, first lien, due 1 Jul 2030 = $84.122M. The balance sheet carries them at only $37.150M. The 2030 notes fall due on 2 Mar 2027 if more than $4.0M of the 2027 notes is still outstanding then, and the company expects that. The indenture stops it from paying the 2027 notes down early out of cash while $4.0M or more remains. Left out: leases of $3.7M, accrued interest, warrant and derivative liabilities ($121.9M, accounting values with no cash due), and up to $100.0M to Chiesi and $278M to Pulmokine that depend on approvals and sales; a part of those is in the margin.",
+  "quarterlyOpexUSDm": 31.2,
+  "runwayGuidance": "21 Aug 2026: both closings of the placement plus existing cash fund operations \"into 2028\"; the statement does not mention repaying the notes. 10 Nov 2026, before the second closing: cash into the first quarter of 2027, with substantial doubt stated. No newer guidance was found. On this record's schedule the cash lasts into 2028 only if the notes are not repaid; if both are, it runs out in about July 2027.",
+  "ltmRevenueUSDm": 78.4,
+  "consensusPriceTargetUSD": 75.33,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 26 Dec 2026): eight analysts, average target $75.33, median $77, range $9 to $160. The targets are recent: the four latest shown were restated on 1 and 11 Dec 2026, after the split and the FDA's acceptance, at $9 (Barclays, rated sell), $33 (Wedbush, rated hold), $64, cut from $100 (Leerink, rated buy) and $90 (H.C. Wainwright, rated buy). Even a sure approval gives $16.32 in this model, so the higher targets rest on much larger sales, or on a share count without the pre-funded warrants; what they assume was not found. Revenue of $78.4M in twelve months was all from Chiesi and has ended; $37.1M of it was a release of deferred revenue with no cash."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing is counted. No payment is due to the company: Chiesi's $5.0M was received in July 2026. The approval warrants' $100.0M is shown as a case, not an asset. Not valued: the paused lung-disease use of seralutinib and the option on RT234. Tax losses are not valued: about $540.6M federal, $10.2M state and $143.3M foreign at 31 Dec 2025, plus about $65.8M of credits, all limited by past ownership changes; the 2026 share issues may limit them further (my inference).",
+ "thesis": {
+  "bull": [
+   "The FDA accepted the application for review on 30 Nov 2026; a decision is due by 17 Sep 2027.",
+   "The gain in walk distance, 13.3 m, had p=0.0320: it missed the trial's own bar of 0.025 but would pass the usual 0.05.",
+   "A heart-strain marker, NT-proBNP, improved clearly (p=0.0002), and in patients at higher risk the walking gain was 20.0 m (p=0.0207). Both are nominal, because the main goal missed.",
+   "It would be the first inhaled drug aimed at the thickening of the vessel wall, and it was tested on top of heavy background treatment.",
+   "Gossamer holds worldwide rights again, and the placement brought $150.0M gross in 2026."
+  ],
+  "bear": [
+   "The only Phase 3 missed its main goal. The FDA told the company that significance and size of effect are \"review issues rather than filing issues\".",
+   "No benefit was shown on clinical worsening: hazard ratio 0.829, p=0.5621. Winrevair's is 0.16 to 0.24 in its trials and ralinepag's 0.45.",
+   "Liver enzymes rose to three times the limit or more in 13% of patients against 1%, and 37.0% coughed against 13.7%.",
+   "About 17% of sales is owed in royalties: 10% to Chiesi until $750.0M has been paid, and an assumed 7% to Pulmokine.",
+   "$84.1M of notes is expected to fall due in March and June 2027, before the FDA decides. Paying both leaves too little to reach the decision on this record's schedule.",
+   "If the FDA refuses, the model leaves $0.91 a share before running costs."
+  ],
+  "keyDebate": "Will the FDA approve a drug whose single Phase 3 missed its bar, in a disease with several good treatments? At 35% odds the shares are worth $6.30; at 25%, $4.76; at 50%, $8.61; at the 90% usual for a filed drug, $14.78. The price needs 58%. Even a sure approval gives $16.32, because sales are modest, royalties are heavy and the notes come first."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-02",
+   "windowEnd": "2027-03-02",
+   "dateLabel": "2 Mar 2027",
+   "certainty": "fixed",
+   "event": "$65.2M of 2030 notes fall due early if more than $4.0M of the 2027 notes is still outstanding; the company expects this",
+   "assetId": "",
+   "type": "Debt due",
+   "importance": "high",
+   "winLooksLike": "The 2027 notes are swapped for shares or junior debt, or the holders waive the date, so that the cash is kept for the FDA review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/R11.htm"
+  },
+  {
+   "date": "2027-03-17",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate: the last annual report was filed on 17 Mar 2026)",
+   "certainty": "estimated",
+   "event": "Annual report: year-end cash, plan for the notes, and whether the doubt about continuing is lifted",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "A stated plan for the notes and cash guidance that includes repaying them.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000017/goss-20251231.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-06-01",
+   "dateLabel": "1 Jun 2027",
+   "certainty": "fixed",
+   "event": "$18.9M of 2027 notes fall due",
+   "assetId": "",
+   "type": "Debt due",
+   "importance": "medium",
+   "winLooksLike": "Repaid or exchanged, with enough cash left to reach September.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/goss-20260930.htm"
+  },
+  {
+   "date": "2027-06-24",
+   "windowEnd": "2027-06-24",
+   "dateLabel": "24 Jun 2027",
+   "certainty": "fixed",
+   "event": "Rival: FDA decision on ralinepag, a once-daily pill (United Therapeutics)",
+   "assetId": "",
+   "type": "Rival decision",
+   "importance": "medium",
+   "winLooksLike": "For Gossamer, a delay. An approval adds a pill with a proven effect on worsening.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+  },
+  {
+   "date": "2027-09-17",
+   "windowEnd": "2027-09-17",
+   "dateLabel": "17 Sep 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on seralutinib in pulmonary arterial hypertension",
+   "assetId": "seralutinib-pah",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Approval for all patients in functional class II and III, without a boxed warning or a restricted programme for liver safety.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm"
+  },
+  {
+   "date": "2027-10-17",
+   "windowEnd": "2027-10-17",
+   "dateLabel": "Within 30 days of approval (about mid-October 2027)",
+   "certainty": "estimated",
+   "event": "Approval warrants expire: 6,684,509 shares at $14.96, about $100.0M",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "winLooksLike": "Exercised for cash, which needs a share price above $14.96.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000134/gossamer-sx3.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "seralutinib-pah",
+   "drug": "seralutinib",
+   "brand": "none yet",
+   "codes": "GB002",
+   "indication": "Pulmonary arterial hypertension (PAH), added to other treatment",
+   "modality": "inhaled small molecule",
+   "target": "PDGFR, CSF1R and c-KIT",
+   "mechanism": "A powder breathed in twice a day. It blocks growth signals that thicken the walls of the small lung arteries. Most other PAH drugs widen the vessels; Winrevair, an injection, also acts on the thickening.",
+   "stage": "Filed",
+   "stageDetail": "Application submitted in September 2026 and accepted on 30 Nov 2026: standard review, FDA date 17 Sep 2027. No advisory meeting has been announced; the company's release says only that the FDA may later decide to hold one. The file rests on one Phase 3 (PROSERA) with the Phase 2 (TORREY) as supporting evidence. No filing in Europe or Japan was found.",
+   "designations": "Orphan status in the US, EU and Japan. No fast-track, breakthrough or priority status was found.",
+   "rights": "Worldwide, since Chiesi returned its rights on 23 Jul 2026 and paid $5.0M. Owed to Chiesi: 10% of worldwide net sales until $750.0M has been paid in royalties, up to $50.0M on regulatory events and up to $50.0M on sales. Owed to Pulmokine (now owned by XOMA Royalty, part of Ligand): a royalty from mid to high single digits, and still up to $43M of development and regulatory, $45M of commercial and $190M of sales milestones after the $5.0M for the filing.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "My estimate, on $350M of sales: 100 less 8 for making the powder and inhaler, 17 for royalties, 27 for selling and medical staff (about $95M a year), 5 for overhead and later trials, and 5 for milestones owed = 38. Royalties: 10 to Chiesi plus 7 to Pulmokine, my reading of \"mid to high single digit\". Chiesi's cap is not reached: the model's lifetime sales of $2.4B would pay it about $240M, against $750.0M. Milestones: triggers are redacted for Chiesi, so I assume $40M on approval and first sale and $25M on sales by about 2031; their present value is about $51M against $1079.5M of sales, about 5%. They sit here so that they are owed only if the drug is approved. Check: the tracker keeps 65% for United Therapeutics' own drugs; less these royalties and milestones that is 43, and a small one-drug company pays more per dollar sold. At 28%: $4.88 ($2.86); at 48%: $7.72 ($4.97) (after costs in brackets).",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate, and the figure the tracker's Ligand record uses for the same drug. US: 35,000 diagnosed patients (Insmed's 10-K; Gossamer says about 50,000). An average of about 1,900 on the drug, 5.4% of them, at $170,000 a year net = $323M; other countries $27M, because there is no filing or partner there. That is about half the 4,000 patients the tracker's Insmed record gives TPIP, which showed a larger walking gain (35.5 m) and is taken once a day. The price is also the Insmed record's. Beside the tracker's other PAH peaks the figure is small: Tyvaso $2,300M, ralinepag $1,500M, Yutrepia $1,300M and TPIP $750M. List prices: Yutrepia about $317,000 a year, Winrevair about $240,000 (secondary sources); no price for seralutinib has been given. Holding the figure down: a small walking gain, no effect on worsening, cough, liver tests, 38 of 197 patients who did not complete 24 weeks, and Winrevair selling $694M in the third quarter of 2026. Holding it up: a different mechanism that can be added to anything. Other estimates: $500M in a Ligand presentation (from the Ligand record) and $550M in a broker note from before the Phase 3 (secondary). At $175M: $3.61 ($1.99); at $500M: $8.61 ($5.67); at $550M: $9.38 ($6.29); at $700M: $11.70 ($7.49).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.9,
+   "yearsToPeak": 6,
+   "loeYear": 2037.0,
+   "loeBasis": "Method-of-use patents licensed from Pulmokine are not due to expire before 2037; I take the start of that year, as the Ligand record does. The compound family, shared with Gilead, is not due to expire before 2034. Protection for a new chemical would run to about September 2032 and orphan status to about September 2034. The tracker counts no patent extension that has not been asked for; with one, to as late as September 2041: $8.19 ($5.33). If only orphan status held, to 2034.7: $4.93 ($2.89). Two later families are applications only.",
+   "remainingDevCostUSDm": 65,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug about 90%. I take off 55 points. The main trial, 35 points: PROSERA missed the bar it set itself (p=0.0320 against 0.025; the 97.5% interval runs from -0.6 to 27.2 m), the gain is small, and three of four key secondary goals were not significant in the whole trial, worsening among them (hazard ratio 0.829, p=0.5621). The FDA said before filing that significance and size of effect are review issues, so acceptance settles nothing, and it gave a standard review, not a priority one. The supporting evidence, 10 points: the law allows one good trial plus confirmation, but the confirmation is a Phase 2 of 86 patients that lowered resistance in the lung vessels (p=0.0310) and did not lengthen the walk (6.5 m, p=0.5972). Safety against need, 10 points: raised liver enzymes in 13% against 1%, more cough, and several good drugs already on sale, so the FDA has less reason to bend. For: p=0.0320 would pass the usual 0.05, NT-proBNP improved, and deaths and serious events were no worse (4 against 3; 16.0% against 18.9%). Whether an advisory meeting will be held is not known: none has been announced, and the release of 30 Nov 2026 says only that the FDA may later decide to hold one, so this counts neither way. The Ligand record also has 35%. For comparison the tracker gives 70% to sonelokimab, where one of two Phase 3 trials passed, and 40% to troriluzole, where both controlled comparisons failed but there is no approved drug. A broker's 70% dates from before the Phase 3 (secondary source).",
+   "keyTrial": "PROSERA (NCT05934526): 390 patients in functional class II or III, 90 mg twice a day or placebo for 24 weeks on top of other treatment; completed November 2025, results posted 22 Dec 2026.",
+   "efficacy": "PROSERA: walk distance +28.2 m against +13.5 m, a placebo-adjusted gain of 13.3 m (p=0.0320, bar 0.025). Time to clinical worsening: hazard ratio 0.829 (0.393 to 1.708), p=0.5621. Clinical improvement 19.3% against 13.0%, p=0.0812. NT-proBNP 120 ng/L lower, p=0.0002. Risk score improved in 52.8% against 44.0%, p=0.0877. Functional class: no difference, p=0.7626. Higher-risk group (234 patients): +20.0 m, p=0.0207. Connective tissue disease group (87): +37.0 m, p=0.0104. All but the main result are nominal. TORREY (86 patients): resistance down 96 units, p=0.0310; walk +6.5 m, p=0.5972.",
+   "safety": "PROSERA: deaths 4 against 3; serious events 16.0% against 18.9%; cough 37.0% against 13.7%; liver enzymes at three times the limit or more 13% against 1%; stopped for side effects 21 against 8 patients. In the Phase 2 extension 27.0% stopped for side effects.",
+   "evidenceGaps": "Not found: the FDA's own minutes (known only from the company), the Chiesi milestone triggers, the exact Pulmokine royalty, a planned price, a launch budget, a journal paper on PROSERA. A report that the effect in North America was +25.9 m rests on a machine-made summary and is not used.",
+   "nextCatalyst": "FDA decision, 17 Sep 2027.",
+   "competition": "Winrevair (Merck, injection every three weeks): +41 m and hazard ratios for worsening of 0.16 to 0.24; $694M of sales in the third quarter of 2026. Tyvaso ($503.8M) and Yutrepia ($222.7M), inhaled treprostinil. Ralinepag, a once-daily pill (hazard ratio 0.45), FDA date 24 Jun 2027. TPIP (Insmed), once-daily inhaled, in Phase 3 to December 2028. IKT-001 (Inhibikase), a pill with a related target, in Phase 3 to June 2029. Trials differ, so these comparisons are rough.",
+   "categoryName": "Pulmonary arterial hypertension",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Winrevair (Merck); Tyvaso (United Therapeutics); Yutrepia (Liquidia); Uptravi (Johnson & Johnson); ralinepag (filed); TPIP (Insmed; Phase 3)",
+   "risks": [
+    "The FDA refuses, or asks for a second Phase 3 the company cannot pay for",
+    "Approval only for higher-risk patients, or with a warning on the liver",
+    "An advisory meeting is called and goes badly",
+    "Doctors reach for Winrevair and the once-daily pill first",
+    "A first launch by a company with no sales force and little cash"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05934526 (PROSERA, Phase 3, results posted 22 Dec 2026)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05934526"
+    },
+    {
+     "name": "Gossamer 8-K: PROSERA topline results",
+     "date": "2026.02.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000004/goss-20260223.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04456998 (TORREY, Phase 2, with results)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT04456998"
+    },
+    {
+     "name": "TORREY open-label extension, Advances in Therapy (PubMed 40788460; read as a search extract)",
+     "date": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40788460/"
+    },
+    {
+     "name": "Gossamer 8-K: FDA accepts the seralutinib application, decision date 17 Sep 2027",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm"
+    },
+    {
+     "name": "Gossamer release: application accepted for a standard review; the FDA may later hold an advisory meeting (repost)",
+     "date": "2026.11.30",
+     "url": "https://www.biospace.com/press-releases/gossamer-bio-announces-fda-filing-acceptance-of-new-drug-application-for-seralutinib-for-the-treatment-of-pulmonary-arterial-hypertension"
+    },
+    {
+     "name": "Gossamer release: rights back from Chiesi; FDA pre-filing meeting (\"review issues\")",
+     "date": "2026.07.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000064/goss-20260727xexx991xprchi.htm"
+    },
+    {
+     "name": "Gossamer Form 10-K for 2025 (patents, licences, risks, tax losses)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000017/goss-20251231.htm"
+    },
+    {
+     "name": "Gossamer Q3 2026 Form 10-Q, licence page (Pulmokine milestones and royalty)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/R12.htm"
+    },
+    {
+     "name": "Gossamer Q3 2026 Form 10-Q, Chiesi page (10% royalty, $750.0M cap, milestones)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/R16.htm"
+    },
+    {
+     "name": "Rights Reacquisition Agreement with Chiesi (amounts redacted)",
+     "date": "2026.07.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000064/goss-20260727xex101xchiesi.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06274801 (Phase 3 extension)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06274801"
+    },
+    {
+     "name": "United Therapeutics release: FDA accepts the ralinepag application, decision date 24 Jun 2027",
+     "date": "2026.08.24",
+     "url": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+    },
+    {
+     "name": "Yutrepia list price, Pulmonary Hypertension News (secondary)",
+     "date": "2025.05.28",
+     "url": "https://pulmonaryhypertensionnews.com/news/fda-approves-yutrepia-inhaled-treprostinil-treat-pah-ph-ild/"
+    },
+    {
+     "name": "TipRanks on a broker note (secondary, before the Phase 3): $550M peak sales, 70% odds",
+     "date": "2025",
+     "url": "https://www.tipranks.com/news/the-fly/guggenheim-starts-gossamer-at-neutral-after-underwhelming-data"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Gossamer Q3 2026 Form 10-Q (balance sheet, notes, warrants, licences)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/goss-20260930.htm"
+  },
+  {
+   "name": "Gossamer Q3 2026 Form 10-Q, notes payable page (principal, early due date, covenants)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/R11.htm"
+  },
+  {
+   "name": "Gossamer Q3 2026 Form 10-Q, licence page (Pulmokine milestones and royalty)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/R12.htm"
+  },
+  {
+   "name": "Gossamer Q3 2026 Form 10-Q, Chiesi page (10% royalty, $750.0M cap, milestones)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/R16.htm"
+  },
+  {
+   "name": "Gossamer Q3 2026 Form 10-Q, stock pay by cost line",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000114/R51.htm"
+  },
+  {
+   "name": "Gossamer Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000116/goss-20261110xexx991xearni.htm"
+  },
+  {
+   "name": "Gossamer Form S-3, resale by placement investors (share and warrant counts)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000134/gossamer-sx3.htm"
+  },
+  {
+   "name": "Gossamer 8-K: second closing of the placement, about $125.0M gross",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000132/goss-20261207.htm"
+  },
+  {
+   "name": "Gossamer placement release (8-K Exhibit 99.1): cash \"into 2028\"",
+   "date": "2026.08.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000077/ex991.htm"
+  },
+  {
+   "name": "Indenture of the 2030 convertible notes",
+   "date": "2026.06.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000045/goss-20260604xexx101inde.htm"
+  },
+  {
+   "name": "Gossamer 8-K: FDA accepts the seralutinib application, decision date 17 Sep 2027",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm"
+  },
+  {
+   "name": "Gossamer release: application accepted for a standard review; the FDA may later hold an advisory meeting (repost)",
+   "date": "2026.11.30",
+   "url": "https://www.biospace.com/press-releases/gossamer-bio-announces-fda-filing-acceptance-of-new-drug-application-for-seralutinib-for-the-treatment-of-pulmonary-arterial-hypertension"
+  },
+  {
+   "name": "Gossamer release: rights back from Chiesi; FDA pre-filing meeting (\"review issues\")",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000064/goss-20260727xexx991xprchi.htm"
+  },
+  {
+   "name": "Rights Reacquisition Agreement with Chiesi (amounts redacted)",
+   "date": "2026.07.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000064/goss-20260727xex101xchiesi.htm"
+  },
+  {
+   "name": "Gossamer Form 10-K for 2025 (patents, licences, risks, tax losses)",
+   "date": "2026.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000017/goss-20251231.htm"
+  },
+  {
+   "name": "Gossamer 8-K: PROSERA topline results",
+   "date": "2026.02.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000004/goss-20260223.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05934526 (PROSERA, Phase 3, results posted 22 Dec 2026)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05934526"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04456998 (TORREY, Phase 2, with results)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT04456998"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06274801 (Phase 3 extension)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06274801"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07181382 (SERANATA, suspended)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07181382"
+  },
+  {
+   "name": "TORREY open-label extension, Advances in Therapy (PubMed 40788460; read as a search extract)",
+   "date": "2025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40788460/"
+  },
+  {
+   "name": "Respira release: Gossamer option on RT234 (repost)",
+   "date": "2025.09.25",
+   "url": "https://finviz.com/news/175524/respira-therapeutics-enters-into-agreement-with-gossamer-bio-gossamer-granting-gossamer-option-to-acquire-respira-from-samsara-biocapital"
+  },
+  {
+   "name": "United Therapeutics release: FDA accepts the ralinepag application, decision date 24 Jun 2027",
+   "date": "2026.08.24",
+   "url": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+  },
+  {
+   "name": "Yutrepia list price, Pulmonary Hypertension News (secondary)",
+   "date": "2025.05.28",
+   "url": "https://pulmonaryhypertensionnews.com/news/fda-approves-yutrepia-inhaled-treprostinil-treat-pah-ph-ild/"
+  },
+  {
+   "name": "TipRanks on a broker note (secondary, before the Phase 3): $550M peak sales, 70% odds",
+   "date": "2025",
+   "url": "https://www.tipranks.com/news/the-fly/guggenheim-starts-gossamer-at-neutral-after-underwhelming-data"
+  },
+  {
+   "name": "StockAnalysis forecast page (secondary; analyst targets)",
+   "date": "2026.12.26",
+   "url": "https://stockanalysis.com/stocks/goss/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for GOSS (secondary; adjusted for the split)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOSS?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC EDGAR filing list for Gossamer, CIK 1728117",
+   "date": "2026.12.26",
+   "url": "https://data.sec.gov/submissions/CIK0001728117.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets), a separate source check whose corrections are taken in, and a few pages opened by the writer (stock pay by cost line, analyst targets, daily prices). A second check followed the same day; it is the last paragraph. Model check (valuation date 2026.9, 12% because there are no product sales, tax 21%, price $9.86): seralutinib $50.7M = 35% of $320.3M of profits ($112.1M) less $61.4M of development, plus cash $164.4M less notes $84.1M = equity $131.0M; on 20.786M diluted shares $6.30 (-36%). After costs $3.88 (-61%): spending with a present value of $150.0M ($7.22 a share) and the $260M raise, 41.3M new shares at $6.30. Stress test $3.61 (-63%); after costs as well $2.98 (-70%). How the four values arise. Model value: equity of $131.0M on 20.786M shares, $6.30. After costs: $131.0M less $150.0M of spending is -$19.1M; with the $260M raised it is $240.9M, on 62.0M shares (41.3M new ones sold at $6.30, the model value, because the share price is above it): $3.88. With nothing raised it is -$0.92: the spending is worth more than the equity. It is $3.88 and not less because the buyers pay $6.30 for shares worth $3.88 afterwards. They carry $99.8M of the $150.0M, and today's holders $50.3M, the $2.42 a share between the model value and the value after costs. Stress test: odds of 23.3% and a quarter off the commercial value give the drug -$5.4M and equity of $74.9M, $3.61 a share. Stress test after costs: $74.9M less $150.0M plus $260M is $184.9M, on the same 62.0M shares, $2.98. It is only $0.63 below the stress test because the engine sells the same 41.3M shares at $6.30, the value before the stress, so the buyers carry $137.1M of the spending and today's holders $13.0M. With the new shares sold at the stressed value ($3.61) it would be $1.99; with nothing raised, -$3.61. Both figures after costs therefore lean on the engine's rule for pricing new shares, which is a convention and not a forecast of an offering price. The raise is the approval path's in full, as in the tracker's other records. Weighted by the odds ($24M needed in any case, and 35% of the other $238M) it would be $107M, and the value after costs $2.33, or $0.84 under the stress test. With the raise at half the share price ($4.93) the value after costs is $3.28; with only the $25M needed before the decision, $0.24. What the market pays for: $204.9M of diluted shares plus $84.1M of notes less $164.4M of cash = $124.6M for seralutinib, 2.5 times the model's $50.7M. A holder also pays for the spending outside the model, so the drug would have to be worth about $274.7M to support the price. By outcome, because the engine holds one share count. Approved (35%), warrants exercised for $100.0M: $15.99 a share, $7.96 after costs ($99M a year, raise $160M). Approved, warrants not exercised: $16.32 and $7.37. Refused (65%): $0.91, and -$3.18 after costs ($33M a year, no raise), which means nothing is left for holders. Weighted, with a floor of zero: $6.19 before costs and $2.78 after. The warrants pay only if the shares trade above $14.96. Sensitivities (value per share, after costs in brackets). Odds: 20% $3.99 ($2.24), 25% $4.76 ($2.77), 45% $7.84 ($5.06), 50% $8.61 ($5.67), 70% $11.70 ($7.49), the plain 90% $14.78 ($8.85), certain $16.32 ($9.53), refused $0.91 ($0.42). The model value equals the price at 58% odds; after costs it takes more than 100%. Peak sales halved $3.61 ($1.99), doubled $11.70 ($7.49); the price needs $580M, 1.7 times the figure used, or $230M at 90% odds. Launch, and the end of the spending, a year later $5.40 ($2.64), with no extra cost for a new trial. Warrants exercised at today's 35% odds $8.41 ($5.18). Margin 28% $4.88 ($2.86), 48% $7.72 ($4.97). Exclusivity to 2041.7 $8.19 ($5.33), to 2034.7 $4.93 ($2.89). Development $30M higher $4.94 ($2.90). Discount rate 10.5% (the commercial-stage rate) $6.81 ($4.21), 13.5% $5.86 ($3.60). Yearly spending 20% higher $3.40, 20% lower $4.37 after costs. Raise net of the warrants' $100.0M $3.05. The 2030 notes converted instead of repaid, about 5.50M shares with the interest make-whole (my estimate) $7.46 ($4.60); at $9.86 those shares are worth about $54.2M against $65.2M of principal, so holders gain by waiting for cash until the price is about $11.85. Cash schedule to the decision, my estimates, from $164.4M: overhead $29.8M and development $55M to 30 Sep 2027, launch preparation $15M, notes $84.1M and their interest about $4.6M = $188.5M, short by about $24M. The cash runs out in about July 2027, eleven weeks before the FDA date. Without repaying the notes about $65M would be left at the end of September 2027, which fits the company's \"into 2028\". So that guidance appears to leave the notes out (my reading; the company has not said so). It could meet the dates by swapping notes for shares, a waiver or new money; none was found in the filing list to 22 Dec 2026. A minimum cash rule of up to $40M appears to have fallen to zero after $150.0M was raised, but the indenture says \"aggregate proceeds\" without saying gross or net; if net counts, $10M must be kept. What the shares did (daily closes, secondary, split-adjusted): $258.40 on 26 Dec 2025; down 80% to $33.84 on 23 Feb 2026, the day of the PROSERA miss; down 43% to $15.44 on 18 May (reason not established); up 46% to $15.92 on 27 Jul, when the rights came back and the pre-filing meeting was reported; $14.07 on 25 Nov; down 11% on 30 Nov and 19% on 1 Dec to $9.54, around the FDA's acceptance with a standard review; low close $7.83 on 14 Dec; $9.86 on 24 Dec. The year's fall is about 96%. No double counting: the placement's money is in cash once and its warrants in the share count once; the notes are in debt and in the raise, which pays for them, not in the yearly spending; royalties and milestones owed are only in the margin, except the $5.0M already due, which is off the cash; financing risk is in the raise, not the odds; selling after launch is in the margin, and only the part the margin does not cover is in the yearly figure. Text only, not valued. SERANATA, a Phase 3 of 480 patients in pulmonary hypertension with lung scarring, has been suspended since February 2026 with no restart date; a rival, mosliciguat (Roivant), showed +35.2 m in Phase 2 and is in Phase 3. RT234, an as-needed inhaler from Respira: an option signed in September 2025 for up to about two years; the company called it not a near-term focus. Against the tracker. Ligand's record holds a 3% net royalty on seralutinib: same odds (35%), peak ($350M), launch (2027.9), ramp and exclusivity (2037.0) as here; it gives the trial's bar as 0.0257, the sources read here as 0.025. Its share is lower than the 7% assumed here because part goes to Pulmokine's former holders. The Insmed record's 35,000 US patients and $170,000 net price are used. The PAH comparison file is out of date on seralutinib: it says acceptance is undecided, that three of four key secondary goals reached significance (true only in the higher-risk group), and that the safety figures are unverified (they are now on the registry). The Liquidia record says only that the application was submitted. There is no first-pass row for this company. Corrections taken from the source check: hazard ratio 0.829 is the whole trial and the 0.744 in the topline is the higher-risk group, not a change; the job cuts were 73 people, about 46%. Not confirmed from a primary source: net proceeds of the December closing; payment of the $5.0M; whether the FDA plans an advisory meeting; why the trial's bar was 0.025 (the 8-K of 23 Feb 2026 gives no reason); the $550M broker estimate; list prices; analyst targets and what they assume; daily closes. The 10-Q's discussion section could not be read through the page tool. SEC pages were read as extracts, so quotations should be checked before reuse. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code and the tracker's Ligand, Insmed, United Therapeutics and Liquidia records; opened again for it: the 8-K of 23 Feb 2026, the 8-K and the release of 30 Nov 2026, the S-3 of 22 Dec 2026, the SEC's filing list, the United Therapeutics release of 24 Aug 2026 and the analyst page). No valuation input changed, so the four values are the draft's: $6.30, $3.88, $3.61 and $2.98. Four statements were corrected. One: the draft said that no advisory meeting was scheduled and counted that in the drug's favour. Neither the 8-K nor the release of 30 Nov 2026 says what the FDA plans; both say only that it may later decide to hold one. The point is out of the reasons for approval, and the odds stay at 35%. Two: the draft read the wide spread of analyst targets as old targets. The page shows that the four latest were restated on 1 and 11 Dec 2026, at $9 to $90. Three: the rival's FDA date, 24 Jun 2027, now cites the release that gives it. Four: the opening sum of what the market pays uses the diluted share count throughout, and the cash schedule's outgoings are written as $475.7M, which is what the listed items add to. Added: how each of the four values arises, with the part of the spending that falls on the buyers of the new shares, and the raise weighted by the odds. Kept, each rebuilt from the facts. Cash: $51.189M reported, plus an estimated $118.25M net from 7 Dec, less the $5.0M due to Pulmokine. Notes at face, $84.122M. Shares: 20.786M with the pre-funded warrants in and the approval warrants out, because $14.96 is above the price. Odds of 35%: the same as the Ligand record gives the same decision, and below the 40% the tracker gives troriluzole, which has no approved rival. This check would not put them higher; its own range is 25% to 35%; at 30% the value is $5.53 and at 25% $4.76. Peak sales of $350M and exclusivity to 2037.0, also the Ligand record's. A margin of 38% after 17 points of royalties and 5 of milestones, each taken once. Development of $65M. Spending of $59M a year to 2029.9; the narrow reading of the rule, without the selling after launch and the saving on a refusal, gives $53M. The $260M raise. The engine's stepped margin was worked through: it credits $20.9M of profit on $71M of sales in 2028 and 2029, which leaves about $25M for selling against $160M. The cash schedule to the decision was rebuilt month by month: with $65.2M repaid on 2 Mar and $18.9M on 1 Jun 2027 the cash is gone at about the end of June 2027. The SEC's filing list shows no 8-K after 8 Dec and no filing after 22 Dec 2026, so no deal on the notes has been filed. Not confirmed from a primary source: the net proceeds of 7 Dec; payment of the $5.0M; whether the FDA plans an advisory meeting; why the trial's bar was 0.025; the triggers of Chiesi's milestones and Pulmokine's royalty rate; what the brokers' targets assume. The news search for December 2026 was cut short by a search limit after two searches; they found nothing later than the closing of 7 Dec.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares fell about 96% in a year, from $258.40 to $9.86 after adjusting for the split, mainly on the day the Phase 3 missed (-80%). But most of the company's equity now belongs to pre-funded warrants that many screens leave out: the market value is about $204M, not $60M. With the notes and after the cash, the market pays $124.6M for seralutinib, against $50.7M in the model. At 35% odds a holder gets $6.30 a share, and the running costs to 2029 have a present value of $150.0M, more than the whole of that.",
+  "marketFears": [
+   "The FDA refuses a drug whose one Phase 3 missed its bar",
+   "$84.1M of notes comes due before the decision",
+   "More shares are sold at low prices",
+   "Winrevair and a once-daily pill leave little room even with approval"
+  ],
+  "closesGap": [
+   {
+    "event": "A deal on the notes, or the early due date passes with cash repayment",
+    "date": "2027-03-02"
+   },
+   {
+    "event": "FDA decision on seralutinib",
+    "date": "2027-09-17"
+   }
+  ],
+  "trapRisks": [
+   "Refusal leaves $0.91 a share before running costs and, on this record's figures, nothing after them.",
+   "A sure approval is worth $16.32 before costs and $9.53 after them.",
+   "The cash looks large, but about half of it is owed to note holders by June 2027.",
+   "A fall below about $11.85 makes cash worth more to the holders of the 2030 notes than shares, and the price is below that now.",
+   "About 17% of sales goes out in royalties before any cost."
+  ],
+  "financing": "Cash about $164.4M after the December closing, against $84.1M of notes: $65.2M expected due on 2 Mar 2027 and $18.9M on 1 Jun 2027. The cash covers both dates, but on this record's schedule is then gone by about July, about $24M short of the FDA date. After approval a launch needs far more: about $260M in all to late 2029. The approval warrants could supply $100.0M of it if the shares trade above $14.96.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $6.30 a share against $9.86 (-36%), $3.88 after costs (-61%), $3.61 under the stress test and $2.98 with both. The figure after costs leans on new shares sold at the model value; with nothing raised it is -$0.92, and weighted by outcome $2.78. The price needs 58% odds of approval, and the evidence, one trial that missed its bar with no effect shown on worsening, does not support that."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "seralutinib, pulmonary arterial hypertension",
+  "reason": "One drug, not approved, whose Phase 3 missed its main goal. If approved it would hold a small add-on place in a market led by Winrevair, pay about 17% of sales in royalties, and lose its licensed method patents from 2037. The second use is suspended, and nothing else is in active development.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "FDA refusal",
+   "Winrevair, and once-daily drugs from United Therapeutics and Insmed",
+   "Debt that ranks ahead of the shares"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 59,
+  "annualBasis": "The rule for a company with no product sales. General and administrative cost was $9.637M in Q3 2026, $38.5M a year with $8.8M of stock pay; research stock pay, which the drug's development leaves out, adds $6.4M: $44.9M. Add $25M of launch preparation (my estimate; no budget is published), $8.3M a year over 3.0 years. Add selling after launch that the margin does not cover: a PAH sales and support team at $80M a year for two years is $160M (my estimate); the margin, as the engine phases it in, leaves room for about $23M on the first sales; the other $137M counts at 35% odds, $16.0M a year. Take off $10.7M a year: if the FDA refuses (65%), I assume half the overhead is cut from October 2027. Total $58.5M, entered as $59M. All other research is seralutinib's and is in the line. Interest owed on the notes (about $4.6M) and interest earned are left out. With selling after launch left wholly to the margin: $43M a year, $4.54 after costs. With no saving on a refusal: $69M, $3.47.",
+  "untilYear": 2029.9,
+  "untilBasis": "Two years after the modelled launch of seralutinib, the only drug (2027.9): 2029.9, 3.0 years from the valuation date. The model has $61M of sales in 2029, too little to cover the company's costs.",
+  "raiseUSDm": 260,
+  "raiseBasis": "A cash schedule on the approval path, 30 Sep 2026 to 2029.9 (3.25 years). Out: overhead without stock pay $97M ($7.44M a quarter); development $65M; launch preparation $25M; selling after launch $160M; notes $84.1M and interest $4.6M; milestones assumed on approval $40M = $475.7M. In: gross profit after royalties $49M (75% of about $65M of sales to 2029.9) and cash of $164.4M. Short by $262M, entered as $260M. About $24M of it is needed before the FDA decision. The other part comes only with approval, and the approval warrants could supply $100.0M of it (6.68M shares at $14.96). If the FDA refuses, there is no launch to fund. The price is above the model value, so the engine sells the new shares at $6.30: 41.3M of them, against 26.4M at today's price.",
+  "_checkNote": "Checked at the second check of 26 Dec 2026; no figure changed. The yearly figure was rebuilt from the Q3 2026 accounts, which an independent checker confirmed at the source: general and administrative cost of $9.637M a quarter, $38.5M a year with its $8.8M of stock pay; stock pay in research of $1.593M a quarter, $6.4M a year (the two stock pay figures add to the reported $3.791M a quarter); and $25M of launch preparation over 3.0 years, $8.3M a year. That is $53.2M, the narrow reading of the rule. Two further items follow the tracker's Apimeds and MoonLake records. Selling after launch that the engine's stepped margin cannot carry: $160M, less the $23M to $25M the margin leaves on $65M to $71M of first sales, at 35% odds, $16.0M a year. And the saving if the FDA refuses: half the overhead for 2.2 years at 65% odds, $10.7M a year. Total $58.5M, entered as $59M. No cost is in twice: research on seralutinib is in the drug's $65M, royalties and milestones are in the margin, the notes are in debt and in the cash schedule only, and stock pay is in the yearly figure and out of the cash schedule. The end year follows the rule: the launch at 2027.9 plus two years. The raise was rebuilt on the approval path from 30 Sep 2026 to 2029.9: overhead in cash $96.7M, development $65M, launch preparation $25M, selling $160M, the notes $84.1M with $4.6M of interest, and $40M of assumed milestones are $475.7M; less $49M of gross profit and $164.4M of cash that is $262M, entered as $260M. It follows the tracker's convention, a schedule on the approval path that is not weighted by the odds. Weighted, it would be about $107M. Because the engine sells the new shares at $6.30, a smaller raise lowers the value after costs, to $2.33 in that case: the value after costs leans on that convention, as the research notes set out. Estimates with no filed figure behind them: the launch preparation, the selling cost, the milestones on approval, the net proceeds of 7 Dec, and that both notes are repaid in cash. The 10-Q says the company expects the early due date; no plan for the notes has been filed."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "seralutinib-pah",
+  "drug": "seralutinib",
+  "indication": "Pulmonary arterial hypertension",
+  "evidence": "One placebo-controlled Phase 3 (390 patients): walk distance +13.3 m, p=0.0320 against a bar of 0.025, a miss. Worsening hazard ratio 0.829, p=0.5621. NT-proBNP better, p=0.0002 (nominal). A Phase 2 (86 patients) met its goal on vessel resistance, p=0.0310, but not on walking.",
+  "vsStandard": "Winrevair gained 41 m and cut worsening by about three quarters or more; ralinepag gained 20.4 m and cut worsening by 55%. These are separate trials. Seralutinib was tested on heavy background treatment, which leaves less room to show a gain.",
+  "mechanism": "Blocking growth signals in the vessel wall is a sound idea with a partial record; an inhaled form is meant to spare the rest of the body. Liver enzymes still rose.",
+  "path": "FDA decision 17 Sep 2027; launch late 2027 if approved. Europe and Japan have no filing date.",
+  "risk": "The FDA asks for a second Phase 3, which the company could not pay for.",
+  "provesIt": {
+   "event": "FDA decision on seralutinib",
+   "date": "2027-09-17"
+  }
+ }
+}

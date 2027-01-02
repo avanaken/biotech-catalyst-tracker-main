@@ -1,247 +1,669 @@
 {
  "ticker": "TRDA",
- "name": "Entrada Therapeutics Inc.",
+ "name": "Entrada Therapeutics, Inc.",
  "exchange": "NasdaqGM",
- "hq": "United States",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.entradatx.com",
  "status": "independent",
+ "statusNote": "No merger, strategic review, job cut or Nasdaq notice was found in the filing index to 21 Dec 2026. Since 1 Oct 2026 the company has filed only the 14 Oct, 5 Nov and 21 Dec 8-Ks and the third-quarter 10-Q. MPM funds sold 346,319 shares on the market from 1 to 9 Sep 2026 at daily averages of $7.06 to $7.41 and then held 3,885,115, 9.98%. Baker Brothers held 5,072,730 shares in the tracker's holder data. Vertex took 1,618,613 shares in 2023; its present holding was not checked. No change of chief executive, finance chief or director has been reported since June 2026.",
  "profile": "clinical_stage",
- "oneLiner": "The company expects exon 44 cohort 2 in Q1 and exon 45 cohort 2 in H1 2027.",
- "whyOnList": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
+ "oneLiner": "Entrada attaches genetic medicines to a small ring-shaped peptide that helps them get inside muscle cells: two Duchenne drugs in early dose escalation (exons 44 and 45) and a royalty on Vertex's VX-670 for myotonic dystrophy.",
+ "whyOnList": "Full review of 21 Dec 2026, replacing the single-pass record of 15 Dec 2026. The $4.26 is the close of 21 Dec 2026, two minutes before Vertex's VX-670 release at 4:02 pm Eastern, so it does not reflect that news. At that price the market value is $181.1M on 42.52M shares (common plus pre-funded warrants), against $193.0M of cash and securities at 30 Sep 2026 and no borrowings, so the market gave the three drugs together about -$11.9M before the news. The model gives them -$38.0M: VX-670 $12.3M, ENTR-601-44 -$28.7M and ENTR-601-45 -$21.6M, both Duchenne lines below zero because the trials still to pay for cost more than the weighted profits (dropping both at no cost would give $4.55 a share on the model, before the overhead and the rent, which no model value here counts). With the cash the shares come to $3.43 (-19%). The overhead and research that the drug lines leave out have a present value of $541.7M; after them and a $720M raise the value is $1.31 (-69%). The company says its cash lasts into the fourth quarter of 2027 and that there is substantial doubt about its ability to continue as a going concern.",
  "therapeuticAreas": [
-  "Duchenne muscular dystrophy (exon 44)"
+  "Neuromuscular disease",
+  "Rare genetic disease"
  ],
  "market": {
-  "price": 5.11,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 199.8,
-  "sharesBasicM": 39.1,
-  "sharesDilutedM": 39.1,
-  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
-  "cashUSDm": 193,
+  "price": 4.26,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 181.1,
+  "sharesBasicM": 42.517,
+  "sharesDilutedM": 45.161,
+  "sharesNote": "Basic 42.52M: 39,150,334 common shares at 31 Oct 2026 (Q3 10-Q cover) plus 3,367,003 pre-funded warrants, exercisable at $0.0001 with no expiry, which the company also counts in its per-share figures. Diluted 45.16M: plus 2,643,460 unvested restricted units at 30 Sep 2026, all counted. The 6,624,824 options have an average exercise price of $11.61 and add nothing by the treasury-stock method at $4.26; how many are priced below that is not disclosed. Left out: 441,250 performance units whose condition the company does not judge probable ($3.40 a share with them). Without the restricted units the value is $3.64. No other warrants, no convertible debt, no preferred shares. 150,000,000 common shares are authorised.",
+  "cashUSDm": 193.0,
   "cashDate": "2026-09-30",
+  "cashNote": "As reported: cash $112.2M and securities $80.8M at 30 Sep 2026, $193.0M in all; $3.3M of restricted cash for the building is left out. Nothing is taken off for cash used since, as in the tracker's other records. My estimate for 21 Dec 2026, the date of the price, is $164.5M (82 days at $32M a quarter), on which the model value would be $2.80 a share. No share sale since 30 Sep is reported; a $150.0M at-the-market programme had not been used by then.",
   "debtUSDm": 0,
-  "debtNote": "",
-  "ltmRevenueUSDm": 4,
-  "runwayGuidance": "Estimated net use of $30M per quarter before new funding. This is a scenario input."
+  "debtNote": "No loan, note, convertible or royalty financing at 30 Sep 2026. Left out: operating lease liabilities of $47.3M for the Boston building, because the rent is in the yearly spending. Payments due from 1 January 2027 are $59.5M in all: $9.1M in 2027, $9.3M in 2028, $9.6M in 2029, $9.9M in 2030 and $21.6M after.",
+  "quarterlyOpexUSDm": 42.6,
+  "runwayGuidance": "5 Nov 2026: cash lasts into the fourth quarter of 2027, without counting new financing or Vertex milestones. The 10-Q of the same day states substantial doubt about continuing as a going concern within 12 months of its issue; the earnings release did not mention it. In August 2026 the guidance was the third quarter of 2027. At the cash used in Q3 2026 ($30.0M) the money would last 6.4 quarters, into the second quarter of 2028, and at the nine-month average ($34.7M) 5.6, into the first, so the guidance implies that spending rises.",
+  "ltmRevenueUSDm": 4.0,
+  "consensusPriceTargetUSD": 17.75,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 21 Dec 2026, before any change for the VX-670 data): 8 analysts, average $17.75, range $10 to $25. Guggenheim cut from $17 to $13 on 18 Nov 2026 and Roth from $11 to $10 on 5 Nov. Revenue is the last four quarters: $1.3M (full year 2025 less nine months), $0.9M, $0.9M and $0.9M, all from Vertex."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "",
+ "otherAssetsNote": "Zero. No payment outside the modelled drugs has both a size and a date in a filing: Vertex's milestones are on the VX-670 line, and a rare pediatric voucher for ENTR-601-44 would need approval by 30 Sep 2029, before the modelled launch. The company pays no income tax; the engine taxes each line's profit at 21%. Tax losses are not valued: at 31 Dec 2025 federal losses of $178.3M that do not expire, state losses of $192.9M and research credits of $14.9M, fully reserved. The accumulated deficit was $395.3M at 30 Sep 2026.",
  "thesis": {
   "bull": [
-   "Exon 44 is about 6% of DMD; patients times price for exon-skipper class"
+   "Cash and securities of $193.0M at 30 Sep 2026 with no borrowings, $4.27 a diluted share, about the same as the price, which is the close before the VX-670 news.",
+   "At 12 mg/kg VX-670 corrected splicing by 38.6% in three people, a level near the best rival's, and Vertex pays for everything that follows, with up to about $392.5M of milestones not yet received (my subtraction).",
+   "ENTR-601-44's lowest dose raised dystrophin by 2.36 points with no serious side effects, and doses two and three times as high report from Q1 2027.",
+   "Amondys 45, the only exon 45 drug sold, is weak and runs at about $288M a year (the tracker's split), so a clearly better drug would have a market."
   ],
   "bear": [
-   "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved."
+   "The third-quarter 10-Q states substantial doubt about the company's ability to continue as a going concern; the cash lasts into the fourth quarter of 2027.",
+   "Del-zota, a rival exon 44 drug under FDA priority review, raised dystrophin by about ten times as much as ENTR-601-44's first dose.",
+   "ENTR-601-45's first dose raised dystrophin by 0.10 points, below what the assay can reliably measure.",
+   "VX-670 did nothing measurable for splicing up to 8 mg/kg; the case rests on three people, without a functional result, in a disease where a rival has just failed Phase 3.",
+   "On the tracker's rule the company needs about $720M before its drugs could pay for it, about 4 times its market value."
   ],
-  "keyDebate": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved."
+  "keyDebate": "Is a company priced at about its September cash a free look at three drugs, or cash on its way out? $4.26 was the price before the VX-670 news. The model gives $3.43 a share, which is $4.27 of cash and $0.27 for VX-670, less what the two Duchenne drugs are expected to cost beyond what they earn, and $1.31 after the costs. On my path the cash is $2.72 a share when the 12 mg/kg exon 44 data are due and $0.93 when VX-670's update period is half over. The answer turns on whether higher doses close the gap to del-zota before the company must raise."
  },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "By year-end 2026 (the company expects to receive the data then; publication may follow)",
+   "certainty": "guided",
+   "event": "ENTR-601-44: open-label data from the 6 mg/kg cohort after six more doses",
+   "assetId": "entr-601-44-duchenne-muscular-dy-1",
+   "type": "Phase 1/2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Dystrophin clearly above the 2.36-point rise seen after three doses, with clean kidney markers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000063/entradatherapeuticsq32026e.htm"
+  },
+  {
+   "date": "2027-01-21",
+   "windowEnd": "2027-01-21",
+   "dateLabel": "21 Jan 2027 (FDA target date, Dyne release)",
+   "certainty": "fixed",
+   "event": "FDA decision on Dyne's exon 51 drug z-rostudirsen, a sign of how the FDA treats dystrophin as evidence",
+   "assetId": "entr-601-44-duchenne-muscular-dy-1",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 78,
+   "winLooksLike": "Accelerated approval on dystrophin would keep that route open for Entrada (the odds are those of the tracker's Dyne record).",
+   "sourceUrl": "https://finviz.com/news/416822/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About late February 2027 (my estimate; last year 26 Feb)",
+   "certainty": "estimated",
+   "event": "Annual report: cash at 31 Dec 2026, a new runway statement, and whether the going-concern doubt stays",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Cash of about $161.0M or more and a funded plan that lets the going-concern statement go.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "28 Feb 2027 (FDA target date; news source)",
+   "certainty": "fixed",
+   "event": "FDA decision on full approval of Amondys 45, the exon 45 drug already sold",
+   "assetId": "entr-601-45-duchenne-muscular-dy-2",
+   "type": "Competitor decision",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "A refusal would weaken the incumbent and also show less tolerance for low dystrophin (the odds are those of the tracker's Sarepta record).",
+   "sourceUrl": "https://www.neurologylive.com/view/fda-accepts-sarepta-sndas-casimersen-golodirsen-dmd"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided 5 Nov 2026; first guided for year-end 2026)",
+   "certainty": "guided",
+   "event": "ENTR-601-44 cohort 2 data (12 mg/kg)",
+   "assetId": "entr-601-44-duchenne-muscular-dy-1",
+   "type": "Phase 1/2 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A dystrophin rise of at least 5 points from baseline with no kidney or infusion problem; about 10 points or more would begin to compare with del-zota.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000063/entradatherapeuticsq32026e.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (Dyne guidance)",
+   "certainty": "guided",
+   "event": "Dyne's registrational data for z-basivarsen in myotonic dystrophy type 1",
+   "assetId": "vx-670-myotonic-dystrophy-t-3",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "A gain in function that follows splicing would support VX-670's approach and also put a rival years ahead (the odds are those of the tracker's Dyne record).",
+   "sourceUrl": "https://finviz.com/news/416822/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "ENTR-601-45 cohort 2 data (10 mg/kg)",
+   "assetId": "entr-601-45-duchenne-muscular-dy-2",
+   "type": "Phase 1/2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A dystrophin rise of at least 1 point, well above the assay's 0.25% limit of quantification.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000063/entradatherapeuticsq32026e.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "By about the third quarter of 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "New money or a deep cut: share sales, a partner or a smaller plan before the cash runs out",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A partner for the Duchenne drugs, or cost cuts, in place of new shares near the price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (Vertex)",
+   "certainty": "guided",
+   "event": "VX-670 update: splicing after repeated 12 mg/kg doses in extension participants",
+   "assetId": "vx-670-myotonic-dystrophy-t-3",
+   "type": "Phase 1/2 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Splicing correction near 40% held in most participants, with a placebo figure and a gain in hand opening, and a plan for a pivotal trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689375/000110465926139617/tm2632498d1_8k.htm"
+  }
+ ],
  "assets": [
   {
    "id": "entr-601-44-duchenne-muscular-dy-1",
-   "drug": "ENTR-601-44 (endosomal escape vehicle exon 44 skipper)",
+   "drug": "ENTR-601-44",
+   "brand": "none yet",
+   "codes": "ENTR-601-44",
    "indication": "Duchenne muscular dystrophy (exon 44)",
-   "modality": "biologic",
-   "target": "Dystrophin exon 44",
-   "mechanism": "Dystrophin exon 44",
+   "modality": "Peptide-conjugated antisense oligonucleotide (intravenous, every six weeks)",
+   "target": "Dystrophin messenger RNA, exon 44",
+   "mechanism": "An antisense strand that makes muscle cells skip exon 44, so that boys with matching gene errors can make a shortened dystrophin. It is joined to a cyclic peptide (the Endosomal Escape Vehicle) meant to get more of the strand out of the cell's uptake bubbles.",
    "stage": "Phase 2",
-   "stageDetail": "The company expects exon 44 cohort 2 in Q1 and exon 45 cohort 2 in H1 2027.",
-   "rights": "Wholly owned",
+   "stageDetail": "Phase 1/2 on the registry, tracked as Phase 2, as the single-pass record had it: the trial gives repeated doses to patients and measures dystrophin, a single-dose study in 32 healthy volunteers came before it, and the tracker's nearest records are tracked the same way (Wave's exon 53 drug, Sarepta's SRP-1003). ELEVATE-44-201 (NCT07037862) has two parts. Part A has three dose groups of eight, randomised 3:1 against placebo: 6 mg/kg reported on 7 May 2026, 12 mg/kg fully enrolled with data guided for Q1 2027 (first guided for year-end 2026), 18 mg/kg enrolling. Part B then tests the chosen dose. All eight in the first group finished six open-label doses and entered the extension. No US site: a US study (ELEVATE-44-102) has not started and its design and timing are still being discussed with the FDA. Registry primary completion 28 Mar 2029.",
+   "designations": "FDA rare pediatric disease designation (December 2025). Orphan status: not found.",
+   "rights": "Entrada owns it worldwide. Ohio State's foundation is owed tiered royalties in the low single digits and up to $7.95M of milestones in all where its peptide patents cover a product; cover by product was not confirmed.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "Exon 44 is about 6% of DMD; patients times price for exon-skipper class",
+   "netMarginPct": 57,
+   "econNote": "57%: the tracker's guide of 65% for a self-sold rare-disease drug, less 5 points for the cost of making a conjugate (as in the Dyne record) and 3 for Ohio State's royalty. My estimate: the company has no sales force and gives no cost figures. At 45% on both Duchenne drugs the value is $3.19 a share.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate, worldwide. United States: about 12,000 people with Duchenne (Dyne's 10-K, as in the tracker) x 7% open to exon 44 skipping (Entrada says about 8%, Avidity 6%) = 840, x 25% share = 210 patients, x $700,000 net = $147M. Elsewhere: about 29,000 in Europe (the 10-K's 41,000 less the US) x 7% = 2,030, x 10% = about 200 patients x $250,000 = $50M. Together $200M from about 410 patients. The share is low because Novartis's del-zota is likely to be sold about four years earlier and reported a dystrophin rise of about 25 points, ten times Entrada's first dose; the 25% assumes that a higher dose narrows that gap, since otherwise there would be no approval. Price yardstick: Sarepta's three exon skippers sold $240.3M in Q3 2026, roughly $740,000 to $960,000 a year for each treated patient on the tracker's estimate. The single-pass record had $600M. Half: $3.08 a share; twice: $4.13.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029,
+   "launchYear": 2031.0,
    "yearsToPeak": 5,
-   "loeYear": 2041,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 120,
+   "loeYear": 2042.0,
+   "loeBasis": "My estimate: 2042, the last expiry the 10-K gives for the Ohio State peptide patents, before any extension. The company's own 81 patent families run from 2036 to 2045, but the 10-K does not split them by drug, and it says the granted patents on this drug are Russian. Five years of new-chemical exclusivity, and seven for an orphan drug, would end by about 2038. The drug is an oligonucleotide, so 12 years of biologic exclusivity is not assumed.",
+   "remainingDevCostUSDm": 150,
    "milestonesUSDm": 0,
-   "posApprovalPct": 20,
-   "posBaseRatePct": 20,
-   "posNextCatalystPct": 50,
-   "posRationale": "Phase 1/2 with multiple dose-escalation cohorts; validated exon-skipping mechanism but need higher dystrophin delivery; accelerated approval path possible",
-   "keyTrial": "ELEVATE-44-201 cohort 2 data",
-   "efficacy": "The company expects exon 44 cohort 2 in Q1 and exon 45 cohort 2 in H1 2027.",
-   "safety": "",
-   "evidenceGaps": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
-   "nextCatalyst": "ELEVATE-44-201 cohort 2 data",
-   "competition": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%; the study is a Phase 1/2 whose first dose group has reported. Down about 13 points: +2.36 points on a 4.00% baseline is small, the release gives no placebo figure and no p-value for it, exposure was lower than expected, the gain in time to rise came from an analysis done after the fact, the two higher doses have not reported, no US trial is open, and an exon 44 rival that reported about ten times the dystrophin rise is under FDA priority review, which may raise the bar. For it: the FDA has given accelerated approval to four exon skippers on small dystrophin gains, and the drug raised exon skipping and dystrophin in treated boys. Result 12%, the same as the tracker's Wave line for exon 53, which is also a Phase 1/2 tracked as Phase 2. The single-pass record had 20%. The next event: 45% that 12 mg/kg gives at least 5 points with clean safety, which leaves about 27% from there to approval. The decisive event is the 12 and 18 mg/kg data (Q1 2027 for the first; no date for the second). At the plain 25%: $3.74 a share; at 10%: $3.38. The line stays below zero at any odds under about 39%, because the trials still to pay for cost more than the weighted profit.",
+   "keyTrial": "ELEVATE-44-201 (NCT07037862): randomised, double-blind, placebo-controlled dose escalation in walking boys and men aged 4 to 20, intravenous every six weeks; 24 planned; sites in Europe, the UK, Canada and Turkey. Primary endpoint: safety. Dystrophin and function are secondary. Extension: NCT07682129.",
+   "efficacy": "6 mg/kg, three doses, eight participants randomised 3:1: dystrophin rose 2.36 points from a 4.00% baseline and exon skipping 2.31 points from 2.66% in treated participants. The release gives no placebo change for either, no p-value for dystrophin and no assay method. Time-to-rise velocity: 0.115 better than placebo (p<.05), in a post hoc analysis.",
+   "safety": "6 mg/kg: no serious adverse events, no one stopped, all events mild to moderate, headache most common, kidney markers normal.",
+   "evidenceGaps": "A placebo figure for dystrophin; how much dystrophin 12 and 18 mg/kg give; the open-label data; FDA agreement on a US trial or on dystrophin as the basis for approval; which patents cover the drug.",
+   "nextCatalyst": "Open-label 6 mg/kg data by year-end 2026; 12 mg/kg data in Q1 2027.",
+   "competition": "Del-zota (Novartis, from Avidity): dystrophin up about 25 points (reported as about 25% of normal), FDA priority review for accelerated approval, Phase 3 recruiting; no FDA decision and no stated decision date were found. Brogidirsen (Nippon Shinyaku): Phase 2, primary completion February 2027. Dyne's exon 44 drug is preclinical. Assays differ, so dystrophin figures are not a head-to-head comparison.",
+   "categoryName": "Duchenne muscular dystrophy: exon 44 skipping",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "del-zota (Novartis), brogidirsen (Nippon Shinyaku), DYNE-244 (Dyne, preclinical).",
    "risks": [
-    "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved."
+    "Higher doses still leave dystrophin far below del-zota's",
+    "Del-zota is approved first and takes most exon 44 patients",
+    "The FDA does not open a US trial or does not accept dystrophin as enough",
+    "The cash runs out before the 18 mg/kg and expansion data"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.entradatx.com",
-     "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+     "name": "Entrada release: ENTR-601-44 cohort 1 data (8-K exhibit)",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000027/entradatherapeuticscohort1.htm"
     },
     {
-     "name": "Q3 2026 results · www.sec.gov",
+     "name": "Entrada Q3 2026 results release (8-K Exhibit 99.1; cash guidance and data timing)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000063/entradatherapeuticsq32026e.htm"
+    },
+    {
+     "name": "Entrada Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, going-concern statement, research cost by programme)",
+     "date": "2026.11.05",
      "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
     },
     {
-     "name": "StockAnalysis TRDA news",
-     "url": "https://stockanalysis.com/stocks/trda/"
+     "name": "ClinicalTrials.gov NCT07037862 (ELEVATE-44-201)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07037862"
     },
     {
-     "name": "StockAnalysis TRDA statistics",
-     "url": "https://stockanalysis.com/stocks/trda/statistics/"
+     "name": "ClinicalTrials.gov NCT07682129 (ELEVATE-LTE extension)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07682129"
+    },
+    {
+     "name": "Entrada 2025 Form 10-K (patients, patents, licences, commercial plans)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/trda-20251231.htm"
+    },
+    {
+     "name": "Parent Project Muscular Dystrophy: del-zota application accepted with priority review (patient group)",
+     "date": "2026.09.08",
+     "url": "https://www.parentprojectmd.org/?p=29061"
+    },
+    {
+     "name": "Parent Project Muscular Dystrophy: del-zota dystrophin and function data (patient group copy of the company release)",
+     "date": "2025.09.10",
+     "url": "https://www.parentprojectmd.org/avidity-biosciences-announces-positive-new-data-from-explore44-and-explore44-ole-phase-1-2-studies/"
+    },
+    {
+     "name": "Dyne Q3 2026 release (Finviz copy; secondary source)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416822/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
     }
    ]
   },
   {
    "id": "entr-601-45-duchenne-muscular-dy-2",
-   "drug": "ENTR-601-45 (exon 45 skipper)",
+   "drug": "ENTR-601-45",
+   "brand": "none yet",
+   "codes": "ENTR-601-45",
    "indication": "Duchenne muscular dystrophy (exon 45)",
-   "modality": "biologic",
-   "target": "Dystrophin exon 45",
-   "mechanism": "Dystrophin exon 45",
+   "modality": "Peptide-conjugated antisense oligonucleotide (intravenous, every six weeks)",
+   "target": "Dystrophin messenger RNA, exon 45",
+   "mechanism": "The same design as ENTR-601-44, aimed at exon 45: an antisense strand on a cyclic peptide that makes muscle cells skip the exon and produce a shortened dystrophin.",
    "stage": "Phase 2",
-   "stageDetail": "",
-   "rights": "Wholly owned",
+   "stageDetail": "Phase 1/2 on the registry, tracked as Phase 2 on the same grounds as ENTR-601-44 (repeated doses in patients, with dystrophin measured). ELEVATE-45-201 (NCT07038824): 5 mg/kg reported on 14 Oct 2026; 10 mg/kg fully enrolled, data guided for the first half of 2027; the safety committee recommended starting 15 mg/kg on 18 Nov 2026. No US site. Registry primary completion 1 Mar 2029.",
+   "designations": "FDA orphan drug designation (24 Oct 2026).",
+   "rights": "Entrada owns it worldwide; the same possible royalty to Ohio State's foundation as ENTR-601-44.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "Exon 45 is about 8% of DMD; patients times price for exon-skipper class",
+   "netMarginPct": 57,
+   "econNote": "57%, on the same grounds as ENTR-601-44.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, worldwide. United States: 12,000 x 8.5% open to exon 45 skipping (Entrada says about 9% now and 8% in its 2022 report) = 1,020, x 35% share = about 360 patients, x $700,000 net = $250M. Elsewhere: 29,000 x 8.5% = 2,465, x 8% = about 200 x $250,000 = $50M. Together $300M from about 560 patients. Yardstick: Amondys 45, the only exon 45 drug sold, runs at about $288M a year on the tracker's split of Sarepta's sales, with the field to itself. The share is higher than in exon 44 because the incumbent is a weekly infusion with a small dystrophin gain; it is held at 35% because Novartis (first trial planned for the first half of 2027) and Dyne have exon 45 drugs coming. The single-pass record had $700M. Half: $3.21 a share; twice: $3.88.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030,
+   "launchYear": 2032.0,
    "yearsToPeak": 5,
-   "loeYear": 2042,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 150,
+   "loeYear": 2042.0,
+   "loeBasis": "My estimate: 2042, on the same grounds as ENTR-601-44. Orphan exclusivity of seven years from a 2032 approval would end in 2039.",
+   "remainingDevCostUSDm": 130,
    "milestonesUSDm": 0,
-   "posApprovalPct": 18,
-   "posBaseRatePct": 20,
-   "posNextCatalystPct": 18,
-   "posRationale": "Phase 1/2 Cohort 1 met safety; Cohort 3 at 15 mg/kg starting; efficacy not yet shown No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 1/2 Cohort 1 met safety; Cohort 3 at 15 mg/kg starting; efficacy not yet shown",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%; the study is a Phase 1/2 whose first dose group has reported. Down about 19 points: dystrophin rose by 0.10 points at 5 mg/kg against a fall of 0.02 on placebo (nominal p=0.03), less than half the 0.25% that the assay can reliably measure, so the first dose showed almost no drug effect, and the dose must do many times better to match even the first-generation drugs (about 1% to 6%); the two higher doses have not reported and no US trial is open. For it: approved exon skippers show the route, and exposure matched the prediction from animals. Result 6%. The single-pass record had 18%, written before this result was counted. The next event: 35% that 10 mg/kg gives a rise of at least 1 point. That result and the 15 mg/kg data decide the drug. At 10%: $3.61 a share; at the plain 25%: $4.30. The line stays below zero at any odds under about 16%.",
+   "keyTrial": "ELEVATE-45-201 (NCT07038824): the same design as the exon 44 study; 24 planned; primary endpoint safety; dystrophin and function secondary.",
+   "efficacy": "5 mg/kg, three doses, eight participants randomised 3:1: dystrophin +0.10 points on the drug (n=6) against -0.02 on placebo, nominal p=0.03; exon skipping +0.15 points (n=5) against -0.04. The assay cannot reliably quantify dystrophin below 0.25%. No functional benefit was expected or seen.",
+   "safety": "5 mg/kg: two serious events (vomiting and fever) in one participant, both resolved; no one stopped; no kidney or magnesium signal.",
+   "evidenceGaps": "Any dystrophin gain that the assay can quantify; whether the dose response is steep enough; any functional effect; a US trial.",
+   "nextCatalyst": "10 mg/kg data in the first half of 2027.",
+   "competition": "Amondys 45 (Sarepta): sold under accelerated approval; its confirmatory trial missed and the FDA decides on full approval by 28 Feb 2027. Novartis's exon 45 conjugate is to enter trials in the first half of 2027 (search extract of a patient group's page); Dyne's is preclinical.",
+   "categoryName": "Duchenne muscular dystrophy: exon 45 skipping",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Amondys 45 (Sarepta), DYNE-245 (Dyne, preclinical), Novartis exon 45 conjugate (preclinical).",
    "risks": [
-    "Phase 1/2 Cohort 1 met safety; Cohort 3 at 15 mg/kg starting; efficacy not yet shown"
+    "10 and 15 mg/kg still give too little dystrophin",
+    "Better conjugates reach exon 45 patients first",
+    "The FDA becomes stricter after the Amondys 45 trial missed",
+    "The company stops the programme to save cash"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.entradatx.com",
-     "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+     "name": "Entrada release: ENTR-601-45 cohort 1 data (8-K exhibit)",
+     "date": "2026.10.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000057/entradatherapeuticselevate.htm"
     },
     {
-     "name": "Q3 2026 results · www.sec.gov",
+     "name": "Entrada release: committee recommends the 15 mg/kg cohort of ENTR-601-45 (Finviz copy; secondary source)",
+     "date": "2026.11.18",
+     "url": "https://finviz.com/news/424418/independent-safety-data-monitoring-committee-recommends-initiation-of-cohort-3-at-the-increased-dose-of-15-mgkg-in-entrada-therapeutics-elevate-45-201-study"
+    },
+    {
+     "name": "Entrada Q3 2026 results release (8-K Exhibit 99.1; cash guidance and data timing)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000063/entradatherapeuticsq32026e.htm"
+    },
+    {
+     "name": "Entrada Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, going-concern statement, research cost by programme)",
+     "date": "2026.11.05",
      "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
     },
     {
-     "name": "StockAnalysis TRDA news",
-     "url": "https://stockanalysis.com/stocks/trda/"
+     "name": "ClinicalTrials.gov NCT07038824 (ELEVATE-45-201)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07038824"
     },
     {
-     "name": "StockAnalysis TRDA statistics",
-     "url": "https://stockanalysis.com/stocks/trda/statistics/"
+     "name": "Entrada 2025 Form 10-K (patients, patents, licences, commercial plans)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/trda-20251231.htm"
+    },
+    {
+     "name": "NeurologyLive: FDA review of Amondys 45 and Vyondys 53 (news; read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://www.neurologylive.com/view/fda-accepts-sarepta-sndas-casimersen-golodirsen-dmd"
     }
    ]
   },
   {
    "id": "vx-670-myotonic-dystrophy-t-3",
-   "drug": "VX-670 (EEV oligonucleotide)",
+   "drug": "VX-670",
+   "brand": "none yet",
+   "codes": "VX-670",
    "indication": "Myotonic dystrophy type 1 (DM1)",
-   "modality": "biologic",
-   "target": "DMPK",
-   "mechanism": "DMPK",
-   "stage": "Phase 1",
-   "stageDetail": "",
-   "rights": "Vertex runs development and sales; Entrada receives milestones and tiered royalties (assumed about 12 percent)",
+   "modality": "Peptide-conjugated antisense oligonucleotide (intravenous)",
+   "target": "CUG repeats in DMPK messenger RNA",
+   "mechanism": "An antisense strand on a cyclic peptide that blocks the long repeat in faulty DMPK messenger RNA. The repeat traps a protein that muscle cells need to splice other genes correctly; freeing it should correct splicing and ease the muscle stiffness and weakness.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2 on the registry, run by Vertex, and tracked as Phase 2: single doses and then repeated doses in patients, with splicing measured in muscle, as Sarepta's SRP-1003 is tracked and as the tracker's myotonic dystrophy comparison lists this drug. The single-pass record and the first draft had Phase 1; the stage changes nothing in this line's value, because Entrada pays none of the cost. GALILEO (NCT06185764): 47 enrolled, no longer recruiting, primary completion 2 Feb 2027. Interim data came on 21 Dec 2026 at 4:02 pm Eastern, two minutes after the close that this record is priced on. Vertex will move all extension participants (NCT06926621) to 12 mg/kg and give an update in the second half of 2027. No pivotal trial has been announced.",
+   "designations": "Not checked for this record.",
+   "rights": "Vertex holds an exclusive worldwide licence (closed February 2023) and pays for development, manufacture and sale. Entrada receives tiered royalties in the mid to high single digits and up to $485.0M of milestones, of which $92.5M has been received. The rates, sales bands, milestone amounts and triggers are redacted; the royalty can be cut for lost patent cover, competing products and third-party licences.",
    "econType": "royalty",
-   "econNote": "Vertex runs development and sales; Entrada receives milestones and tiered royalties (assumed about 12 percent)",
-   "netMarginPct": 12,
-   "peakSalesUSDm": 2000,
-   "peakSalesBasis": "DM1 patients times high price; Vertex-led, assumed analog; interim data due 1H 2027",
+   "netMarginPct": 6,
+   "econNote": "6%, used as the margin because Vertex pays the costs. The filing says only 'mid to high single digits' in tiers; I take about 7% at this level of sales, less about 1 point for the redacted cuts and any share owed to Ohio State's foundation. The single-pass record had 12%, which no filing supports. At 5%: $3.40 a share; at 8%: $3.49.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "My estimate, worldwide; no published forecast for the drug was found. United States: about 35,000 people with the disease (as in the tracker's Dyne record) x 6.5% on this drug = about 2,280, x $300,000 net = $680M. Elsewhere about 1,100 patients at $200,000 = $220M. Together $900M from about 3,400 patients. It would arrive more than four years after Dyne's z-basivarsen ($2,500M in the tracker) and be one of several; Sarepta's SRP-1003 is at $700M, and I put this a little higher because Vertex would sell it. The single-pass record had $2,000M. Half: $3.35 a share; twice: $3.60.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031,
+   "launchYear": 2033.0,
    "yearsToPeak": 6,
-   "loeYear": 2043,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "loeYear": 2044.0,
+   "loeBasis": "My estimate: 2044, within the 2036 to 2045 range of the company's patent families (10-K, not split by drug) and past the 2042 end of the licensed peptide patents. How long the royalty lasts was not found.",
    "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 100,
-   "posApprovalPct": 10,
-   "posBaseRatePct": 10,
-   "posNextCatalystPct": 10,
-   "posRationale": "Phase 1/2 first-in-disease; Vertex partnership is a positive signal No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 1/2 first-in-disease; Vertex partnership is a positive signal",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "milestonesUSDm": 196,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%; the study is a Phase 1/2 that has given repeated doses. Down about 17 points: no correction at any dose up to 8 mg/kg, so everything rests on three or four people at one dose; no placebo splicing figure and no functional result was given; urine protein rose for a time in some participants, which matters if doses must go higher; del-desiran missed its Phase 3 on hand opening in September 2026, so a good laboratory marker may not bring benefit; no pivotal trial is planned. For it: at 12 mg/kg splicing was corrected by 24.5% at Day 15 (n=4) and 38.6% at Day 120 (n=3), a level near PepGen's 46.5% with a similar design, with no related serious events in 45 people, and Vertex is going on. Result 8%, below the 10% of Sarepta's SRP-1003, which has shown a gain in hand opening. The next event: 45% that the update in the second half of 2027 confirms the 12 mg/kg effect. At 10%: $3.50 a share; at the plain 25%: $4.01.",
+   "keyTrial": "GALILEO (NCT06185764): randomised, placebo-controlled Phase 1/2 in adults with DM1; dose groups of eight, 6 on the drug and 2 on placebo; the 12 mg/kg group was added by an amendment in 2026. The trial also measures hand opening and strength.",
+   "efficacy": "Interim data, 21 Dec 2026 (45 participants): no splicing correction at doses up to 8 mg/kg. At 12 mg/kg, mean correction of 24.5% at Day 15 after the first dose (n=4) and 38.6% at Day 120, five weeks after the third (n=3). No placebo splicing figure and no functional result were given.",
+   "safety": "No related serious adverse events and no dose-limiting toxicity. Infusion reactions and headache were most common, mostly mild to moderate; some short-lived rises in urine protein.",
+   "evidenceGaps": "Splicing in the full 12 mg/kg group and on placebo; hand opening and strength; whether higher doses are safe; the pivotal plan; royalty tiers; the size and trigger of the next milestone.",
+   "nextCatalyst": "Vertex update in the second half of 2027.",
+   "competition": "z-basivarsen (Dyne): registrational data Q1 2027, possible launch in the first half of 2028. PGN-EDODM1 (PepGen): 46.5% splicing correction at 10 mg/kg (search extract). Del-desiran (Novartis) missed its Phase 3 primary endpoint on 8 Sep 2026. SRP-1003 (Sarepta): 54% cut in DMPK, but splicing did not follow. Panels and time points differ, so the splicing figures are not directly comparable.",
+   "categoryName": "Myotonic dystrophy type 1",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "z-basivarsen (Dyne), PGN-EDODM1 (PepGen), del-desiran (Novartis), SRP-1003 (Sarepta), ATX-01 (ARTHEx).",
    "risks": [
-    "Phase 1/2 first-in-disease; Vertex partnership is a positive signal"
+    "The 12 mg/kg effect in three people does not hold in more",
+    "Splicing improves but hand opening and strength do not",
+    "Vertex stops or returns the drug",
+    "Dyne and others take the market first"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.entradatx.com",
-     "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+     "name": "Entrada 8-K relaying Vertex's VX-670 interim data",
+     "date": "2026.12.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000110465926139617/tm2632498d1_8k.htm"
     },
     {
-     "name": "Q3 2026 results · www.sec.gov",
-     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+     "name": "Vertex release on the GALILEO study of VX-670 (syndicated copy, 4:02 pm Eastern)",
+     "date": "2026.12.21",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-vertex-provides-update-on-phase-12-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1"
     },
     {
-     "name": "StockAnalysis TRDA news",
-     "url": "https://stockanalysis.com/stocks/trda/"
+     "name": "ClinicalTrials.gov NCT06185764 (GALILEO, VX-670)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06185764"
     },
     {
-     "name": "StockAnalysis TRDA statistics",
-     "url": "https://stockanalysis.com/stocks/trda/statistics/"
+     "name": "ClinicalTrials.gov NCT06926621 (VX-670 extension)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06926621"
+    },
+    {
+     "name": "Entrada 2025 Form 10-K: Vertex agreement note",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/R21.htm"
+    },
+    {
+     "name": "Entrada and Vertex licence agreement (redacted exhibit)",
+     "date": "2024.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001689375/000168937524000016/ex1016entrada-vertexlicens.htm"
+    },
+    {
+     "name": "Entrada 2025 Form 10-K (patients, patents, licences, commercial plans)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/trda-20251231.htm"
+    },
+    {
+     "name": "NeurologyLive: del-desiran misses its Phase 3 primary endpoint (news)",
+     "date": "2026.09.08",
+     "url": "https://www.neurologylive.com/view/del-desiran-fails-meet-primary-endpoint-phase-3-harbor-trial-myotonic-dystrophy-1"
+    },
+    {
+     "name": "Dyne Q3 2026 release (Finviz copy; secondary source)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416822/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "ELEVATE-44-201 cohort 2 data",
-   "assetId": "entr-601-44-duchenne-muscular-dy-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 50,
-   "winLooksLike": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
-   "sourceUrl": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 31,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $30M per quarter.",
-  "untilYear": 2031,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 299,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "2026 product or financial update · ir.entradatx.com",
-   "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
-  },
-  {
-   "name": "Q3 2026 results · www.sec.gov",
+   "name": "Entrada Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, going-concern statement, research cost by programme)",
+   "date": "2026.11.05",
    "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
   },
   {
-   "name": "StockAnalysis TRDA news",
-   "url": "https://stockanalysis.com/stocks/trda/"
+   "name": "Entrada Q3 2026 results release (8-K Exhibit 99.1; cash guidance and data timing)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000063/entradatherapeuticsq32026e.htm"
   },
   {
-   "name": "StockAnalysis TRDA statistics",
-   "url": "https://stockanalysis.com/stocks/trda/statistics/"
+   "name": "Entrada Q2 2026 Form 10-Q (cash guidance before the going-concern statement)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000054/trda-20260630.htm"
+  },
+  {
+   "name": "Entrada 8-K relaying Vertex's VX-670 interim data",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000110465926139617/tm2632498d1_8k.htm"
+  },
+  {
+   "name": "Vertex release on the GALILEO study of VX-670 (syndicated copy, 4:02 pm Eastern)",
+   "date": "2026.12.21",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-vertex-provides-update-on-phase-12-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1"
+  },
+  {
+   "name": "Entrada release: ENTR-601-44 cohort 1 data (8-K exhibit)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000027/entradatherapeuticscohort1.htm"
+  },
+  {
+   "name": "Entrada release: ENTR-601-45 cohort 1 data (8-K exhibit)",
+   "date": "2026.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000057/entradatherapeuticselevate.htm"
+  },
+  {
+   "name": "Entrada release: committee recommends the 15 mg/kg cohort of ENTR-601-45 (Finviz copy; secondary source)",
+   "date": "2026.11.18",
+   "url": "https://finviz.com/news/424418/independent-safety-data-monitoring-committee-recommends-initiation-of-cohort-3-at-the-increased-dose-of-15-mgkg-in-entrada-therapeutics-elevate-45-201-study"
+  },
+  {
+   "name": "Entrada 2025 Form 10-K (patients, patents, licences, commercial plans)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/trda-20251231.htm"
+  },
+  {
+   "name": "Entrada 2025 Form 10-K: stockholders' equity note (pre-funded warrants, at-the-market programme)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/R16.htm"
+  },
+  {
+   "name": "Entrada 2025 Form 10-K: income tax note",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/R18.htm"
+  },
+  {
+   "name": "Entrada 2025 Form 10-K: leases note",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/R20.htm"
+  },
+  {
+   "name": "Entrada 2025 Form 10-K: Vertex agreement note",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000011/R21.htm"
+  },
+  {
+   "name": "Entrada and Vertex licence agreement (redacted exhibit)",
+   "date": "2024.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001689375/000168937524000016/ex1016entrada-vertexlicens.htm"
+  },
+  {
+   "name": "SEC data feed for Entrada (quarterly costs, stock compensation, depreciation)",
+   "date": "2026.12.21",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001689375.json"
+  },
+  {
+   "name": "SEC filing index for Entrada, CIK 1689375 (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://data.sec.gov/submissions/CIK0001689375.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07037862 (ELEVATE-44-201)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07037862"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07038824 (ELEVATE-45-201)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07038824"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07682129 (ELEVATE-LTE extension)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07682129"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06185764 (GALILEO, VX-670)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06185764"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06926621 (VX-670 extension)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06926621"
+  },
+  {
+   "name": "Parent Project Muscular Dystrophy: del-zota application accepted with priority review (patient group)",
+   "date": "2026.09.08",
+   "url": "https://www.parentprojectmd.org/?p=29061"
+  },
+  {
+   "name": "Parent Project Muscular Dystrophy: del-zota dystrophin and function data (patient group copy of the company release)",
+   "date": "2025.09.10",
+   "url": "https://www.parentprojectmd.org/avidity-biosciences-announces-positive-new-data-from-explore44-and-explore44-ole-phase-1-2-studies/"
+  },
+  {
+   "name": "NeurologyLive: del-desiran misses its Phase 3 primary endpoint (news)",
+   "date": "2026.09.08",
+   "url": "https://www.neurologylive.com/view/del-desiran-fails-meet-primary-endpoint-phase-3-harbor-trial-myotonic-dystrophy-1"
+  },
+  {
+   "name": "NeurologyLive: FDA review of Amondys 45 and Vyondys 53 (news; read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.neurologylive.com/view/fda-accepts-sarepta-sndas-casimersen-golodirsen-dmd"
+  },
+  {
+   "name": "Dyne Q3 2026 release (Finviz copy; secondary source)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/416822/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
+  },
+  {
+   "name": "MPM funds: Schedule 13D amendment, 9.98% held",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000123191926001160/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Clinical Trials Arena: ENTR-601-44 cohort 1 results and share fall (news; search extract, read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.clinicaltrialsarena.com/news/entrada-therapeutics-ent-601-44-dmd-phase-i-ii-cohort-1-results/"
+  },
+  {
+   "name": "StockAnalysis: TRDA daily price history (secondary source)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/trda/history/"
+  },
+  {
+   "name": "StockAnalysis: TRDA analyst targets (secondary source)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/trda/forecast/"
   }
  ],
- "_verified": false
+ "researchNotes": "Full review of 21 Dec 2026, replacing the single-pass record of 15 Dec 2026, from two fact files compiled that day (finances and deals; drugs, trials and markets) and a third check of the main figures against SEC filings, company releases, ClinicalTrials.gov and news. sec.gov was read through a page-reading tool, not as raw text, so its wording is paraphrased. The $4.26 is the close of 21 Dec 2026, two minutes before Vertex's VX-670 release at 4:02 pm Eastern, so it does not reflect that news. No price after the release was found. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $4.26, the 21 Dec 2026 close): ENTR-601-44 -$28.7M ($143.4M if approval were certain), ENTR-601-45 -$21.6M ($236.6M), VX-670 $12.3M ($153.6M; $4.7M of the $12.3M is milestones), drug lines -$38.0M, plus cash of $193.0M and no debt = equity $155.0M; $3.43 per diluted share (-19%). After costs $1.31 (-69%; spending with a present value of $541.7M, and a $720M raise counted as 210M new shares at the model value). Stress test $4.27 (+0%; all three drugs are before Phase 3, so only the cash is left); stress test after costs $1.06 (-75%; it also takes off $101.8M of development). Sensitivities (model value per share, then after costs). ENTR-601-44, the lead drug the company owns: peak sales halved $3.08 and $1.14; launch a year later $3.40 and $1.29; odds at the plain 25% base rate $3.74 and $1.46, at 10% $3.38 and $1.28; certain $7.24 and $2.36; dropped at no cost $4.07 and $1.63. ENTR-601-45: peak halved $3.21 and $1.20; launch a year later $3.41 and $1.30; odds at 25% $4.30 and $1.74, at 10% $3.61 and $1.40; certain $9.15 and $2.76; dropped at no cost $3.91 and $1.55. Both dropped $4.55 and $1.79. VX-670, the line with the most value: peak halved $3.35 and $1.27; launch a year later $3.39 and $1.29; odds at the 25% base rate $4.01 and $1.60, at 10% $3.50 and $1.34; certain $6.56 and $2.22; at zero $3.16 and $1.18; milestones at zero $3.33 and $1.26, at the full $392.5M $3.54 and $1.36. The model value equals the price with ENTR-601-44's peak sales at $440M (or its odds at 46.7%), or VX-670's at $5,330M (or its odds at 32.4%). Every approval certain $16.09 and $4.23. All three drugs entered as Phase 1, as in the first draft, with the same odds, so that less of the Duchenne cost is charged: $4.02 and $1.61; the Duchenne drugs' remaining cost at half $4.56 and $1.79. Discount rate 10.5% $3.60 and $1.31, 13.5% $3.30 and $1.32. Cash as estimated for 21 Dec 2026 ($164.5M) $2.80 and $1.01. Yearly spending a fifth higher $0.88 after costs, a fifth lower $1.73, with the raise unchanged; with the raise moved by $127M to match, $1.20 and $1.44. Without stock compensation $1.64. The raise priced at half the share price ($2.13, 338M new shares) $0.87; no raise -$8.56; half the raise -$0.18. Spending charged to 2035.0, two years after VX-670's modelled launch, as in the first draft, with a $920M raise: $1.35. Main judgment calls. Profile: clinical stage at 12%, because the company sells no product; its revenue is Vertex's repayment of costs. Price history: the shares fell by more than 55% on 7 May 2026, when ENTR-601-44's first dose raised dystrophin by 2.36 points against the 10 or so that analysts had expected (news reports); they closed at $5.50 on 12 Oct, $6.55 on 4 Dec, $4.91 on 8 Dec and $4.26 on 21 Dec 2026 (data site). No company news was found that explains the fall of early December. The tracker's 52-week range is $4.11 to $16.45. Stage: the registry lists all three trials as Phase 1/2; each gives repeated doses to patients and measures the drug's effect, so they are tracked as Phase 2 with a 25% base rate, and the odds are set on the data. Odds, dystrophin: a rival with about ten times the dystrophin rise is ahead in exon 44, so the odds, the share (25% of US patients) and the launch year (2031, not 2029) all carry it, each once: the odds for a higher bar at the FDA, the share for patients already taken, the year for the trials still to run. Launch dates: the exon 44 study completes in March 2029, an expansion group is still to come and no US trial is open; a filing in 2030 and approval at the start of 2031, with exon 45 a year behind; VX-670's next update is late 2027, so a pivotal trial from 2028 to about 2031 and a review give 2033. Development cost, my estimate, outside costs only: ENTR-601-44 ran at $18.2M in nine months of 2026, plus half of $6.7M of shared Duchenne cost, about $29M a year, x 4.25 years = about $122M, plus about $28M for filing and a start on a confirmatory trial = $150M; ENTR-601-45 at $11.1M plus the other half, about $19M a year, x 5.25 years = about $101M, plus about $29M = $130M. The model charges 51% and 43% of these after weighting, $60.2M and $41.7M, against $31.5M and $20.0M of weighted profit; that is why both Duchenne lines come out below zero. A line below zero does not say that the drug will fail: it says that at these odds the trials still to pay for are expected to cost more than the drug will earn, so on the model the company would be worth more if it dropped both at no cost ($4.55 a share, before the overhead and the rent, which no model value counts) than if it goes on ($3.43); the cost is the price of finding out whether higher doses work. The company's own scientists are in the yearly spending, not here. Milestones: the filing states up to $485.0M in all and $92.5M received; $392.5M left is my subtraction, and it assumes that the total includes what was paid. The split is redacted. I enter half, $196M, because the total is a ceiling that includes sales targets and possibly further candidates; the model weights it by the 8% odds and pays it half at launch and half at peak. Counted once: Vertex's payments are only on the VX-670 line; its repayment of research cost is taken out of the yearly spending; shared Duchenne cost is in the two drugs' development and not in the spending; the lease is in the spending and not in debt. At the third quarter's rate the yearly spending before launch preparation ($118.4M) and the outside Duchenne cost on the drug lines ($48.7M a year) add up to all of the research and general cost less Vertex's repayment ($167.2M a year), so no dollar is in both places and none is left out. No value: ENTR-601-50 and ENTR-601-51 (filings wait for data from the current trials, with no timeline), the eye programme ENTR-801 for Usher syndrome type 2A and a second eye candidate due to be named by year-end 2026, other DM1 candidates, and PTI-501, licensed to Pierrepont with no terms found. Priority review voucher: ENTR-601-44 holds the designation, and vouchers were reported sold at $180M to $205M in 2026 (search extract), but approval would have to come by 30 Sep 2029, before the modelled launch, so nothing is counted. Consistency with the tracker: the first-pass row has $600M, $700M and $2,000M of peak sales, 20%, 18% and 10% odds, a 12% royalty and 39.1M shares without the pre-funded warrants; the reasons for each change are on the drug lines. The tracker's MSLE record still cites the old 20% for exon 44. The Duchenne comparison says that no dystrophin result had been released for ENTR-601-44, but the 6 mg/kg result came on 7 May 2026; the myotonic dystrophy comparison predates the VX-670 data of 21 Dec 2026. Patient shares there (6% for exon 44, 8% for exon 45) are marked unverified; I use 7% and 8.5%. Not found and material: a dystrophin figure on placebo for ENTR-601-44; any reaction of the shares to the VX-670 data; the Vertex milestone schedule; the FDA's decision date for del-zota; how many options are priced below $4.26; any share sale since 30 Sep 2026 (none is reported). Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and ClinicalTrials.gov). Two things changed, and the yearly spending and the raise with the second. Stage: all three drugs are now tracked as Phase 2, not Phase 1. The registry lists each trial as Phase 1/2, each gives repeated doses to patients and measures the drug's effect, and the tracker's nearest records are tracked that way (Wave's exon 53 drug, Sarepta's SRP-1003, and VX-670 itself in the myotonic dystrophy comparison). The odds stay at 12%, 6% and 8%, set on the data and now written as cuts from the 25% base rate. The stage matters because the engine charges more of a Phase 2 drug's remaining cost (51% and 43% here, against 41% and 28% as Phase 1), and the company must pay for both dose escalations through 2027 before it can decide on either drug: the Duchenne lines moved from -$16.7M and -$7.0M to -$28.7M and -$21.6M. End year: the spending is now charged to 2033.0, not 2035.0. The tracker's rule is two years after the lead drug's modelled launch, and it asks when the company can fund itself; a royalty of about $54M a year at VX-670's peak would not, so the lead drug is ENTR-601-44 (2031.0), as the Voyager record was settled. The launch preparation is then spread over fewer years ($122M to $123M a year), and the raise, rebuilt on the same cash schedule, fell from $915M to $720M. Model value $4.02 to $3.43 a share; value after costs $1.65 to $1.31; stress test $4.27, unchanged; stress test after costs $1.42 to $1.06. The stage alone took the value after costs to $1.36. Every version is below the price, which is the close before the VX-670 release. Checked and kept: cash of $193.0M with no debt at 30 Sep 2026 and 45.16M diluted shares (confirmed at the source; no share sale since is reported); the split of costs, in which the yearly spending and the outside Duchenne cost on the drug lines add up to all of the third quarter's research and general cost less Vertex's repayment, so nothing is charged twice; development of $150M and $130M (the 2026 outside spending carried to launch; the tracker's other Duchenne lines carry $100M to $300M); peak sales of $200M, $300M and $900M; launches in 2031, 2032 and 2033; 57% kept; the 6% royalty, the middle of the filed range after the cuts the contract allows; other assets at zero; the read and both grades. Milestones, kept at $196M: the filings size the ceiling ($485.0M) and what has been received ($92.5M), and the first announcement, in December 2022, gave the same ceiling before anything was paid, so up to $392.5M is left; the split is redacted, and half is a judgment, in line with the tracker's records that count development and regulatory milestones and leave out sales milestones whose thresholds are not disclosed. The model weights it at 8% and pays it in 2033 and 2039: $4.7M in all, with zero giving $3.33 a share and the whole remainder $3.54. Ohio State's foundation may be owed up to 15% of some sublicence income; nothing is taken off for that (under $0.02 a share). Text added: what a line below zero means, and what a stop would return a share beside the value after costs. Not confirmed from a primary source: the wording of the SEC filings, read through a summarising tool; the Vertex royalty rates, milestone amounts and triggers (redacted); the 10-Q's Part II items 2 and 5; the price history and analysts' targets (a data site); the facts on Dyne, PepGen, del-zota and Amondys 45, which rest on copies of releases, a patient group and news; any move in the shares after the VX-670 data.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares fell by more than 55% on 7 May 2026, when ENTR-601-44's first dose gave far less dystrophin than hoped, and were lower still by the end of the year (closes from a data site): $5.50 on 12 Oct 2026, two days before ENTR-601-45's first dose showed almost none, $6.55 on 4 Dec, $4.91 on 8 Dec, a fall for which no company news was found, and $4.26 on 21 Dec, after a 10-Q with a going-concern statement in November. The $4.26 is the close of 21 Dec 2026, two minutes before Vertex's VX-670 release at 4:02 pm Eastern, so it does not reflect that news. What the market paid for: $181.1M of market value less $193.0M of cash is -$11.9M for all three drugs, against the model's -$38.0M. By 21 Dec about $164.5M of that cash was left on my estimate, so against the cash of that day the market was paying about $16.6M for the drugs.",
+  "marketFears": [
+   "The cash runs out in late 2027 and new shares are sold near today's price",
+   "Del-zota takes exon 44 before Entrada has a dose",
+   "ENTR-601-45 does not work at any dose",
+   "VX-670's splicing effect does not turn into better muscle function"
+  ],
+  "closesGap": [
+   {
+    "event": "ENTR-601-44 data at 12 mg/kg (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "ENTR-601-45 data at 10 mg/kg (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "New money, a partner or a smaller plan (my estimate: by the third quarter of 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Vertex's VX-670 update (second half of 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "The cash shrinks by roughly $0.84 to $0.93 a share each quarter of 2027 on my path: $3.57 at the end of 2026, $2.72 at March, $1.84 at June, $0.93 at September and nothing at the end of 2027.",
+   "Good data at 12 mg/kg help less than they seem to: the model value goes only from $3.43 to $3.78 on a win, still below the 21 Dec close, because the company must then pay for more trials.",
+   "A $720M raise at the model value would be 210M new shares, 4.6 times today's count; only about 98M shares are free under the charter.",
+   "The Boston lease costs $9M to $10M a year into the 2030s whatever happens to the research."
+  ],
+  "financing": "Cash and securities $193.0M at 30 Sep 2026, no borrowings. Operating cash use $41.7M, $32.5M and $30.0M in the first three quarters of 2026. My schedule, set to meet the company's guidance: $32M in Q4 2026, then $38M, $40M, $41M and $42M in the four quarters of 2027, as the 18 mg/kg and 15 mg/kg groups and the extension fill. That leaves $161.0M at the end of 2026, $123.0M at 31 Mar 2027, $83.0M at 30 Jun, $42.0M at 30 Sep and nothing at the end of 2027. At the third quarter's rate the money would last into the second quarter of 2028. The at-the-market programme allows $150.0M, more than four fifths of the market value; nothing had been sold under it by 30 Sep 2026. What the price implies. At $4.26, the close before the VX-670 release, the shares stood at about the cash reported for 30 Sep 2026 ($4.27 a diluted share), which can look like three drugs for nothing. It is not. About $164.5M was left by 21 Dec 2026 on my estimate, $3.64 a share. Stopping everything that day would have returned about $143.3M, $3.17 a share, after $21.1M of payables and accruals, or about $83.8M, $1.86 a share, if all $59.5M of rent still due on the Boston lease also had to be paid, in both cases before severance and closing costs ($2.13 on the lower count with VX-670 kept at the model's value). Stopping at the end of March 2027 would leave $44.6M, $0.99 a share, on the lower count. No such plan has been announced. Going on, paid for with new shares, leaves $1.31 a share on the tracker's value after costs. So the price stood above what a stop would return and far above the value after costs: it paid for the drugs to go on, not for the cash to come back.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $155.0M, $3.43 per diluted share against $4.26 (-19%): $193.0M of cash less $38.0M for the drugs. After $123M a year of overhead and research to 2033 and a $720M raise it is $1.31 (-69%); the stress test gives $4.27, which is the cash alone, and $1.06 with the costs as well. The value after costs flatters if anything, because it counts new shares sold at $3.43 that would each be worth $1.31 after the spending; with half the raise it is -$0.18. A stop on 21 Dec 2026 would have returned about $1.86 to $3.17 a share on my estimate, also below the price. The price is that of 21 Dec 2026, set before the VX-670 data; in the model VX-670 is worth $0.27 a share, and $3.16 a share is left without it. What could change the read: dystrophin of about 10 points or more at 12 mg/kg, a partner that pays for the Duchenne trials, or a much smaller cost base."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "The Endosomal Escape Vehicle peptide platform (ENTR-601-44, ENTR-601-45, VX-670)",
+  "reason": "No drug has shown a clear benefit to patients. The platform gets some drug into muscle, but the first Duchenne doses gave far less dystrophin than the leading rival and VX-670 needed 12 mg/kg to show an effect, in three people. If higher doses work, the peptide patents run to 2042 and several drugs could follow; no granted US patent on either Duchenne drug was identified. Graded Unproven.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Antibody-linked rivals (Novartis, Dyne) deliver more drug to muscle and are years ahead",
+   "Higher doses bring kidney or infusion problems",
+   "The cash runs out before the platform is proven"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 123,
+  "annualBasis": "From the Q3 2026 accounts. Research and development $32.369M, less the outside costs of ENTR-601-44 ($6.245M), ENTR-601-45 ($4.467M) and shared Duchenne work ($1.475M), which are in the drugs' development, and less about $0.8M of research that Vertex repaid = $19.382M. General and administrative $10.225M. Together $29.607M a quarter, $118.4M a year. It covers the company's own scientists ($11.9M a quarter), buildings ($5.5M, including the rent), early programmes and overhead. Plus $4.9M a year for preparing to sell the Duchenne drugs: about $30M before the first launch (my estimate; the company has no sales force), spread over the 6.1 years charged. Total $123M a year. Cross-check: the outside Duchenne costs taken out here ($12.187M a quarter, $48.7M a year) are what the drug lines charge as development, and the two parts together are the whole of the quarter's research and general cost less Vertex's repayment ($167.2M a year), so nothing is in both places and nothing is left out. On the nine-month figures the same sum gives about $124M a year before launch preparation, against $118.4M; the third quarter is used because spending on ENTR-601-50 and ENTR-601-51 has fallen. Stock compensation was $4.778M in Q3, $19.1M a year; without it the value after costs is $1.64. Interest ($2.0M in Q3) is not counted. Sublease income of about $0.2M a month ran to August 2026, so the quarter holds part of it; it is not adjusted for.",
+  "untilYear": 2033.0,
+  "untilBasis": "Two years after the modelled launch of ENTR-601-44 (2031.0), the lead drug among those the company owns: to 2033.0, 6.1 years from the valuation date. The first draft charged to 2035.0, two years after the launch of Vertex's VX-670, the only line above zero. The second check moved it: the rule asks when the company can fund itself, and a royalty of about $54M a year at VX-670's peak would not pay for $123M a year of spending; the tracker's Voyager record was settled the same way. The rule is kind here: ENTR-601-45 is launched only in 2032.0, and on the model's own sales the two drugs, if both are approved, would not cover today's costs before about 2034 (my rough estimate). Charged to 2035.0 with a $920M raise, the value after costs is $1.35. If the spending stopped at the end of 2027 with no raise it would be $0.61, with the drugs kept at the model's value as if someone else carried them on.",
+  "raiseUSDm": 720,
+  "raiseBasis": "From 30 Sep 2026, the date of the balance sheet, to 2033.0 is 6.25 years. Spending in cash: $101.2M a year ($123M less $19.1M of stock compensation and $2.7M of depreciation) x 6.25 = $632M. Development of the two Duchenne drugs, not weighted by odds, $280M. Need $912M against $193.0M: a shortfall of $720M, entered as $720M. No Vertex milestone and no interest is counted. Set against the company's guidance: $101.2M a year and the drugs' development ($48M a year at the 2026 rate) come to about $37M a quarter, on which $193.0M would last 5.2 quarters from 30 Sep 2026, into January 2028. The company says into the fourth quarter of 2027, and states substantial doubt that it can continue for twelve months from 5 Nov 2026, so its own plan spends rather more (my path for 2027 has $38M to $42M a quarter) and the raise is if anything light. The new shares are counted at the model value, $3.43, because it is below the price: 210M new shares, 4.6 times the diluted count. That is the tracker's convention, not a forecast, and it could not be carried out as it stands: about 98M shares are free under the charter after shares, warrants, units and options (before any held back for the stock plans), worth about $417M at $4.26, which with the cash would pay for the plan only to about late 2030. More would need holders to approve new shares, or a much higher price. A larger raise lifts the value after costs, because each new share is counted as sold for more than it would be worth after the spending. At half the share price ($2.13, 338M new shares) the value is $0.87; with no raise -$8.56, which means the plan cannot be paid for from the present cash.",
+  "_checkNote": "Changed by the second check of 21 Dec 2026: the end year moved from 2035.0 to 2033.0, the yearly figure from $122M to $123M (the $30M of launch preparation is spread over fewer years) and the raise from $915M to $720M. The yearly figure was rebuilt from the third-quarter research and general costs, which an independent checker confirmed at the source the same day (32.369 - 6.245 - 4.467 - 1.475 - 0.8 + 10.225 = 29.607 a quarter, $118.4M a year): the outside costs of the two Duchenne drugs and their shared work are out, because they are the drugs' development ($48.7M a year at that rate, against the $280M entered on the two lines to their launches), Vertex's repayment is out, the rent is in once and not in debt, and stock compensation is in. The two parts together hold the whole of the quarter's cost ($167.2M a year), so nothing is charged twice and nothing is left out; the company's own scientists and buildings are all in the yearly figure because no filing splits them by drug. On the nine-month figures the yearly figure would be about $124M before launch preparation. The end year follows the tracker's rule, the lead drug's launch plus two years; the lead drug is ENTR-601-44, since a royalty on VX-670 would not pay for the company (the Voyager record was settled the same way). The cash schedule from the balance sheet of 30 Sep 2026 ($101.2M x 6.25 = $632M, plus 280, less 193.0) gives a shortfall of $720M. Set against the company's statement that the cash lasts into the fourth quarter of 2027, the schedule is slightly light: about $37M a quarter would use the cash by about January 2028. The raise could not be made as it stands: about 98M shares are free under the charter, and the new shares counted are 210M."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "entr-601-44-duchenne-muscular-dy-1",
+  "drug": "ENTR-601-44",
+  "indication": "Duchenne muscular dystrophy (exon 44)",
+  "evidence": "Eight participants, three doses of 6 mg/kg: dystrophin up 2.36 points from a 4.00% baseline and exon skipping up 2.31 points in treated participants; no placebo figure was given. Time to rise improved against placebo in a post hoc analysis. No serious side effects.",
+  "vsStandard": "No exon 44 drug is approved. Del-zota (Novartis), under FDA priority review, reported a rise of about 25 points; assays differ.",
+  "mechanism": "Exon skipping has four accelerated approvals behind it, on small dystrophin gains; benefit to patients has been hard to confirm, and Sarepta's confirmatory trial missed.",
+  "path": "12 mg/kg data in Q1 2027, 18 mg/kg later, then an expansion group meant to support accelerated approval. No FDA agreement and no US trial yet.",
+  "risk": "Higher doses may still fall far short of del-zota, and the cash lasts only into the fourth quarter of 2027.",
+  "provesIt": {
+   "event": "ENTR-601-44 cohort 2 data at 12 mg/kg (guided Q1 2027)",
+   "date": "2027-03-31"
+  }
+ }
 }

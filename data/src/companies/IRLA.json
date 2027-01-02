@@ -1,0 +1,711 @@
+{
+ "ticker": "IRLA",
+ "name": "IRulya Therapeutics Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "New Haven, Connecticut",
+ "website": "https://irulya.com",
+ "status": "independent",
+ "statusNote": "Independent. Formerly Quince Therapeutics (QNCX); renamed on 9 Oct 2026 and trading as IRLA since 12 Oct. No takeover approach or current strategic review was found in the SEC filing list to 26 Dec 2026. The last company 8-K is of 13 Nov and the last filing listed is a holder's form of 7 Dec: Janus Henderson, 1,714,957 shares (15.8%). The chief executive and the chief operating officer resigned on 8 Oct; Orphai's former head now leads the company. No new chief medical officer was named in what was read. Insider lock-ups end at the BOS news or 12 months after the May merger, whichever is first.",
+ "profile": "clinical_stage",
+ "oneLiner": "IRulya is the former Quince Therapeutics, rebuilt around one drug: rapamycin, an old transplant medicine, as a powder breathed in once a day. A 19-patient placebo-controlled trial in slow rejection of transplanted lungs reports in the first quarter of 2027.",
+ "whyOnList": "Added on request on 26 Dec 2026. The share count comes first. There are 10.84M common shares, 12.00M with the preferred shares still to convert, and 16.36M with options and with the $19.17 warrants that come alive after the BOS data. At $72.53 that is $786M, $871M or $1,187M. Take off $103.1M of cash (there is no debt) and the market pays about $1,083M for LAM-001. The model finds a present value of $259M for its profits in BOS and $99M in PH-ILD if each were certain. After odds and trial costs BOS is worth -$4.9M and PH-ILD -$54.5M. With the cash the shares come to $2.68 (-96%); the cash alone is $6.30. Overhead and other costs the lines leave out have a present value of $255.5M; after them and a $560M raise the value is $1.54 (-98%). With both uses certain of approval it is $15.52. Without the PH-ILD line, which is worth less than zero, it would be $6.00. The shares closed at $39.31 on 25 Nov, $54.99 on 7 Dec and $72.53 on 24 Dec 2026 (daily closes, secondary source). No company news was found that explains the rise and no cause is known. Trading is thin: 80,700 shares on 24 Dec, though 1.57 million on 11 Dec.",
+ "therapeuticAreas": [
+  "Respiratory"
+ ],
+ "market": {
+  "price": 72.53,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 786.3,
+  "sharesBasicM": 10.841,
+  "sharesDilutedM": 16.36,
+  "sharesNote": "Basic: 10,841,470 common shares at 5 Nov 2026 (10-Q cover). Diluted 16.36M: plus 1.163M for 22,371.499 Series C preferred shares at 52 common each; 3.178M for 4,319,400 warrants at $19.17; 1.063M for 1,369,573 options in the money (1,190,547 at $14.71, 103,726 at $7.00, 75,300 at $53.06), warrants and options by the treasury-stock method at $72.53; and 0.112M stock units. No pre-funded warrants remain. The warrants can be used only in the 30 days after the BOS data or a stop or suspension of the trial, for cash; below $19.17 they would lapse, and the count would be 13.18M. Counts are after the 1-for-10 and 1-for-20 reverse splits of April and June 2026.",
+  "cashUSDm": 103.141,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $39.821M and short-term investments $65.420M = $105.241M at 30 Sep 2026 (10-Q), less about $2.1M of severance for two officers who left on 8 Oct (10-Q, events after the quarter; whether it was paid is not stated) = $103.141M. The May placement ($115.0M gross, $103.6M net) is already in it. No share sale, new debt or warrant exercise was found since. Spending since September is not deducted. Operations used $9.8M in the third quarter (derived) and $36.4M in nine months. A possible share of an Italian tax refund (about $2.3M) is left out because its direction is not clear.",
+  "debtUSDm": 0,
+  "debtNote": "None. The European Investment Bank loan was settled in full for $5.5M on 30 Mar 2026. Left out: the $20.6M warrant liability, which is not cash owed and whose shares are counted; up to $480M of payments to EryDel's former holders, tied to a drug that failed and was sold, carried at zero; and other long-term liabilities of $0.6M.",
+  "quarterlyOpexUSDm": 14.9,
+  "runwayGuidance": "13 Nov 2026: cash is expected to fund operations through the end of 2028. That covers the BOS data and the PH-ILD Phase 2b data, not a pivotal trial of either. Whether it counts warrant cash is not stated.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 78.78,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 26 Dec 2026, updated 8 Dec): 9 analysts, average target $78.78, range $68 to $98. The tracker's first-pass row holds a sales consensus of $129.8M in 2032 from a data service (not checked)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No contract with a filed size and date pays the company anything. Small possible rights (35% of certain payments on NOV004, and reported milestones on old Cortexyme drugs, not confirmed) are not counted. Tax losses are not valued, as in the other records, and the company expects the merger to limit their use. The model taxes product profit at 21%; the company pays no tax on product profit today.",
+ "thesis": {
+  "bull": [
+   "BOS has no approved drug after a transplant, and LAM-001 has orphan status in the US and Europe.",
+   "Everolimus, a close relative, slowed failure at 12 months in a 213-patient double-blind trial (21.8% against 33.9%).",
+   "A placebo-controlled answer comes in the first quarter of 2027, and a good one could bring in up to $82.8M from warrants.",
+   "Cash of $105.2M, no debt, and a company statement that it lasts through 2028.",
+   "In six patients with pulmonary hypertension who finished 24 weeks, walking distance rose 81 m, without a control group."
+  ],
+  "bear": [
+   "The market pays about $1,083M for one drug that the model values at less than zero after trial costs.",
+   "No efficacy result for LAM-001 in BOS exists, and the trial has only 19 patients at one centre that the company does not run.",
+   "The early gain with everolimus was gone at 24 months, and inhaled cyclosporine missed in two Phase 3 trials.",
+   "Issued patents end in 2034 and 2035, within two years of a realistic launch.",
+   "The share price has risen 85% since 25 Nov without any company news that explains it."
+  ],
+  "keyDebate": "Can 19 patients show enough to carry a price of $1,187M? If the result is good the model rises only to $4.80 a share, or $9.22 if every warrant is exercised, because a full pivotal trial must follow. BOS would need about $5,600M of peak sales after a good result to match $72.53, against $450M here."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Was due in Q4 2026; no start found (window is my estimate)",
+   "certainty": "estimated",
+   "event": "Start of the Phase 2 trial in pulmonary hypertension tied to sarcoidosis (60 patients)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "First patient treated and the late-2028 data date kept.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460775/d190919dex991.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Phase 2 data in BOS: LAM-001 against placebo, change in FEV1 at 48 weeks, 19 patients",
+   "assetId": "lam-001-bos",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A gap of 10 points or more in FEV1 change, few patients worsening on the drug, and no harm to the kidneys or blood. Management is reported to call 5 to 10 points a success (secondary source).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460775/d190919dex991.htm"
+  },
+  {
+   "date": "2027-01-16",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "The 30 days after the BOS data (contract term; dates follow the readout)",
+   "certainty": "estimated",
+   "event": "Window to exercise 4,319,400 warrants at $19.17, for up to $82.8M in cash",
+   "assetId": "lam-001-bos",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "The shares stay well above $19.17 and most holders pay in cash, which would lengthen the runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526228133/d109149dex41.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027 (registry estimate)",
+   "certainty": "estimated",
+   "event": "Rival: main completion of a belumosudil trial to prevent chronic lung rejection (234 patients)",
+   "assetId": "lam-001-bos",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For IRulya: a modest effect. A strong one would leave fewer people to develop BOS.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06476132"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (guided)",
+   "certainty": "guided",
+   "event": "Phase 2b data in PH-ILD: two doses against placebo, lung vessel resistance at 24 weeks, about 75 patients",
+   "assetId": "lam-001-ph-ild",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "PVR down 20% or more against placebo on top of treprostinil, with a dose response and a longer walk.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460775/d190919dex991.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lam-001-bos",
+   "drug": "inhaled rapamycin (sirolimus)",
+   "brand": "",
+   "codes": "LAM-001",
+   "indication": "Bronchiolitis obliterans syndrome (BOS) after a lung transplant",
+   "modality": "small molecule, inhaled (dry powder)",
+   "target": "mTOR",
+   "mechanism": "BOS is slow rejection that scars and closes the small airways of a transplanted lung. Rapamycin, a transplant drug since 1999 as a pill, blocks mTOR, a growth switch in scar-forming and immune cells. LAM-001 is a dry powder breathed in once a day. At 100 micrograms the dose is about a twentieth of a 2 mg pill, with less than 1 ng/mL in the blood against 5 to 15 ng/mL for the pill (company, across trials). The aim is effect in the lung without the harm that rapamycin pills do elsewhere.",
+   "stage": "Phase 2",
+   "stageDetail": "NCT06018766: 19 adults with BOS found within the past 12 months after a double lung transplant, 100 micrograms a day or placebo (1:1), double-blind, 48 weeks, at one centre. Main measure: percentage change in FEV1, the air blown out in one second. It is run by an investigator at the University of California, San Francisco, not by the company, which says it has limited control over conduct and data. The company says enrolment was completed in January 2026; the registry still says recruiting with 30 planned, perhaps for an expansion group (reason not found). The trial is not meant to support approval by itself. The company says pivotal trials wait for regulatory feedback (secondary source) and has published no design.",
+   "designations": "Orphan designation in the US and the EU for BOS. No fast track or breakthrough designation was found. The company speaks of \"supportive\" FDA feedback without detail; no FDA document was found.",
+   "rights": "Worldwide, no partner found. LAM-001 came with the Orphai merger of 18 May 2026, paid for in stock. No royalty, milestone or earn-out on it was found, but the merger agreement leaves out its contract schedules, so that is not proof. Plastiape licenses and supplies the only inhaler; its terms are not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "My estimate; no price or cost is published. US 62%: 100 less about 10 for the powder, the inhaler and any inhaler royalty, 22 for a small sales and patient-support team serving transplant centres, and 6 for overhead and later trials. Elsewhere 20%, a partner's royalty. Weighted: 57%. The tracker uses 56% for Palvella's rapamycin gel and 63% for Savara's rare lung drug. Both lines at 45%: $2.05 a share; at 65%: $3.24.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, for about 2039. Patients: the company counts about 17,000 people with BOS in the US and about 11,000 in Europe by 2032, and does not show how. That US figure cannot be squared with the company's own inputs, about 4,000 US lung transplants a year and a median survival of 2.5 years after BOS begins. Even if half of all recipients developed BOS, 2,000 a year, and lived 3.6 years with it on average (the mean that goes with a 2.5-year median when deaths come at a steady rate), about 7,000 would be alive with it; 17,000 would need 8.5 years each. The record: 3,375 adult and 29 child lung transplants in the US in 2024 and five-year survival of 60% (registry report, read as a search extract), and about 14,000 people living with a lung transplant in 2017. My rebuild: about 4,000 transplants a year, 65% of patients in time losing function to chronic rejection (my estimate, at the top of what those survival figures allow), about 70% of those with BOS (60% in one Canadian series, up to 85% if unclassified cases are added), makes about 1,800 new cases a year; at about three years each, about 5,500. In the control group of the 21-patient cyclosporine trial, median survival was 2.9 years. The second check rebuilt the count at 5,000 to 7,000 and kept 6,000. A third of them on LAM-001: 2,000 patients. Price: $200,000 net a year. It sits a little above the tracker's $170,000 to $190,000 for inhaled drugs in pulmonary hypertension and below its $350,000 for Savara's drug, because sirolimus pills are cheap generics and payers can point to them. US 2,000 x $200,000 = $400M, plus $50M elsewhere = $450M. A third is a large share when belumosudil could arrive first. On the company's 17,000 patients at the same share the value is $6.54 a share. Peak sales halved: $1.49; doubled: $5.05. Price of $150,000 for both uses: $1.85; $350,000: $5.14.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.0,
+   "yearsToPeak": 5,
+   "loeYear": 2041.0,
+   "loeBasis": "The start of 2041: seven years of US orphan exclusivity from an approval at the start of 2034 (the first draft had mid-2039 from a mid-2032 approval; the date moves with the launch). The US orphan designation is the company's statement; the FDA's list was not opened. The European one was read at the EMA: EU/3/21/2570, sirolimus for BOS, 14 Jan 2022; the page names an agent as sponsor, not the company, and gives no route. The molecule is old. The company lists nine issued US patents that end in 2034 and 2035. Two were looked up on Google Patents: 12,171,874 (lung disease) ends on 7 Oct 2034 and 11,491,143 (pulmonary hypertension) on 7 Oct 2035; their claims were not read. Pending applications could run to 2047 but are not granted and not counted. Orphan exclusivity blocks the same drug for the same disease only. A copy approved for lung scarring with pulmonary hypertension, where LAM-001 has no orphan status, could be used in BOS too: if BOS sales eroded from mid-2036, $0.84 a share. If the pending patents were granted and held to 2047 for both uses: $8.02.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up, 6 points: the drug class has some evidence here. Everolimus, a close relative given as a pill, cut the rate of failure at 12 months from 33.9% to 21.8% (p=0.046, 213 patients) in people without BOS, and in a 2005 study 8 of 11 people with worsening BOS held or gained FEV1 on rapamycin pills. Down, 16 points: LAM-001 has no efficacy result in BOS at all; the everolimus gain was gone at 24 months, and two later randomised trials found no difference in BOS (p=0.174 and p=0.95, all patients counted); and the closest precedent failed. Inhaled cyclosporine, another transplant drug moved to the lung, looked good in a randomised 48-week trial of 21 patients at one centre (free of worsening 82% against 50%, p=0.1; FEV1 steady against falling, p<0.0001) and then missed in both Phase 3 trials, where the treated patients lost a little more FEV1 than the controls; a Phase 3 trial to prevent BOS, stopped early, missed as well. This trial is the same size. With 9 or 10 patients in each arm and a spread of about 15 points between patients (my assumption), the gap in FEV1 change will be known only to within about 14 points either way. A drug with no effect would show a gap of 5 points or more in its favour about one time in four, and a true 10-point gap would reach significance about one time in four. The readout can show whether the powder is tolerated on top of three transplant drugs, how much sirolimus reaches the blood and the lung, and the direction of FEV1. It cannot settle the size of an effect or support approval; a full pivotal trial must follow. Result 15%: a result good enough to go on 40%, Phase 3 about 42% (50% in the first draft; lowered at the second check for the cyclosporine precedent), approval about 90%. The blinded count of 5 of 19 patients with a fall of 10% or more says nothing about the drug. Financing is in the raise, not here. At 10%: $2.20 a share; 18%, the first draft's figure: $2.96; 25%: $3.62; 40%: $5.04; certain: $13.89. If the result is good, the odds rise to about 38% and the value to $4.80.",
+   "keyTrial": "NCT06018766, 19 patients, one centre, placebo-controlled, 48 weeks; data guided for the first quarter of 2027.",
+   "efficacy": "None yet for LAM-001 in BOS. Rapamycin pills: 8 of 11 patients with worsening BOS improved or held steady (2005, no control group). Inhaled cyclosporine, for scale: FEV1 at week 48 fell 0.096 L with the drug and 0.067 L without in BOSTON-2 (169 patients; p=0.66 one-sided); BOSTON-1 (62 patients) also missed (p=0.73). A fall that small in the control group leaves little to improve on.",
+   "safety": "No BOS safety data are published; dosing went on after a safety look in February 2026. In pulmonary hypertension, 10 patients: two coughs and one gum inflammation related to the drug, no drug-related serious events. Four of the ten stopped, and one of them had respiratory failure and a gut infection leading to death. The company judged all four unrelated to the drug.",
+   "evidenceGaps": "Not found: how the trial was powered, baseline data, what the FDA would want next, a planned price, the cost of goods, the inhaler terms, and any count of treated BOS patients.",
+   "nextCatalyst": "Phase 2 data, guided for the first quarter of 2027.",
+   "competition": "No drug is approved for BOS after a transplant. Belumosudil (Sanofi) is in Phase 3 (180 patients, begun in October 2023, main completion January 2029), with a separate prevention trial (234 patients, May 2027). ARINA-1 (Renovion) is in an open-label Phase 3 (100 patients, February 2028). Light treatment of blood cells (photopheresis) is in use and in a 280-patient study. Zambon's inhaled cyclosporine failed twice.",
+   "categoryName": "Chronic lung rejection after transplant",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Belumosudil (Sanofi, Phase 3), ARINA-1 (Renovion, Phase 3), photopheresis, sirolimus pills (generic)",
+   "risks": [
+    "A 19-patient trial gives an unclear answer",
+    "The company does not run the trial",
+    "Belumosudil arrives first",
+    "Payers point to cheap sirolimus pills",
+    "Issued patents end in 2034 and 2035",
+    "One supplier for the inhaler"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06018766 (BOS)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06018766"
+    },
+    {
+     "name": "Orphai business section (8-K/A Exhibit 99.4)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526324786/d163930dex994.htm"
+    },
+    {
+     "name": "Risk factors (8-K/A Exhibit 99.5)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526324786/d163930dex995.htm"
+    },
+    {
+     "name": "Investor presentation (8-K Exhibit 99.1)",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526424731/d123526dex991.htm"
+    },
+    {
+     "name": "IRulya Q3 2026 results release (8-K Exhibit 99.1: cash, runway, trial dates)",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460775/d190919dex991.htm"
+    },
+    {
+     "name": "Investor presentation (8-K Exhibit 99.3)",
+     "date": "2026.05.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526228133/d109149dex993.htm"
+    },
+    {
+     "name": "Quartr summary of a September 2026 investor talk (machine-made, secondary)",
+     "date": "2026.09",
+     "url": "https://quartr.com/events/quince-therapeutics-inc-qncx-12th-annual-cantor-fitzgerald-global-healthcare-conference_F6gL01S2"
+    },
+    {
+     "name": "Everolimus against azathioprine after lung transplant, Am J Transplant (PubMed)",
+     "date": "2006.01",
+     "url": "https://doi.org/10.1111/j.1600-6143.2005.01134.x"
+    },
+    {
+     "name": "Everolimus against mycophenolate after lung transplant, Am J Transplant (PubMed)",
+     "date": "2016.11",
+     "url": "https://doi.org/10.1111/ajt.13835"
+    },
+    {
+     "name": "Everolimus to prevent BOS, three-year result, J Heart Lung Transplant (PubMed)",
+     "date": "2015.01",
+     "url": "https://doi.org/10.1016/j.healun.2014.06.001"
+    },
+    {
+     "name": "Inhaled liposomal cyclosporine for BOS: randomised single-centre trial, ERJ Open Res (PubMed)",
+     "date": "2019.10",
+     "url": "https://doi.org/10.1183/23120541.00167-2019"
+    },
+    {
+     "name": "Inhaled liposomal cyclosporine to prevent BOS: Phase 3 trial, Am J Transplant (PubMed)",
+     "date": "2022.01",
+     "url": "https://doi.org/10.1111/ajt.16858"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03656926 (BOSTON-2, inhaled cyclosporine)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT03656926"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03657342 (BOSTON-1, inhaled cyclosporine)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT03657342"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06082037 (belumosudil, ROCKaspire)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06082037"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06476132 (belumosudil, prevention)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06476132"
+    },
+    {
+     "name": "US transplant registry report 2017: Lung (PubMed)",
+     "date": "2019.02",
+     "url": "https://doi.org/10.1111/ajt.15279"
+    },
+    {
+     "name": "US transplant registry report 2024: Lung (read as a search extract)",
+     "date": "2026.12.26",
+     "url": "https://srtr.hrsa.gov/adr/2024/Lung"
+    },
+    {
+     "name": "Types of chronic lung rejection and survival, J Heart Lung Transplant (PubMed)",
+     "date": "2020.08",
+     "url": "https://doi.org/10.1016/j.healun.2020.04.012"
+    },
+    {
+     "name": "EMA orphan designation EU/3/21/2570: sirolimus for BOS",
+     "date": "2022.01.14",
+     "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-21-2570"
+    },
+    {
+     "name": "Google Patents: US 12,171,874 B2 (inhaled rapamycin, lung disease)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US12171874B2/en"
+    },
+    {
+     "name": "Google Patents: US 11,491,143 B2 (inhaled rapamycin, pulmonary hypertension)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US11491143B2/en"
+    }
+   ]
+  },
+  {
+   "id": "lam-001-ph-ild",
+   "drug": "inhaled rapamycin (sirolimus)",
+   "brand": "",
+   "codes": "LAM-001",
+   "indication": "Pulmonary hypertension with interstitial lung disease (PH-ILD)",
+   "modality": "small molecule, inhaled (dry powder)",
+   "target": "mTOR",
+   "mechanism": "In PH-ILD, scarred lungs come with thickened, narrowed blood vessels that strain the heart. Approved treatment opens the vessels. Rapamycin may slow the growth of cells in the vessel wall, so LAM-001 would probably be added to an inhaled treprostinil, not replace it.",
+   "stage": "Phase 2",
+   "stageDetail": "Part B of NCT05798923, Phase 2b: about 75 patients, 100 micrograms, 200 micrograms or placebo (1:1:1), double-blind, 24 weeks, then 12 months open-label. Main measure: resistance in the lung vessels (PVR). The company says it is ongoing, with data in the first quarter of 2028; patients treated so far were not found. The October 2026 presentation plans about 60 sites; the registry lists 21, of which 12 were recruiting on 26 Dec 2026. The trial is not meant to support approval: the registry names finding the dose for Phase 3 among its aims. It has a line because it is a placebo-controlled trial that the company runs, that is recruiting and that is paid for; the tracker gives other Phase 2 drugs with a running trial a line in the same way. The line is worth less than zero, -$54.5M: profits of $99.3M if approval were certain, $14.9M after the odds, against trial costs of $127.3M, of which the engine counts 54% ($69.4M) as likely to be spent. That does not say the drug cannot work. It says that with about three years of protection after launch the trials would cost more than the profits they bring, even if approval were certain (-$27.9M). The company can stop after the Phase 2b, and the loss would then be about $30M, the cost of that trial. With no line, and that cost moved into the yearly spending, the model value would be $6.00 a share and the value after costs $2.73.",
+   "designations": "None found for PH-ILD. US orphan designations cover BOS, sarcoidosis, pulmonary arterial hypertension and LAM, a rare lung disease.",
+   "rights": "As for BOS: worldwide, no partner found, no royalty found but contract schedules not public.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "My estimate: US 55%, lower than in BOS because many more lung specialists must be reached; elsewhere 20%; weighted 52%. The tracker uses 60% for Insmed's inhaled powder and 54% for Roivant's mosliciguat in the same disease.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate. Patients: the company counts about 86,000 in the US; the tracker's Insmed record uses 50,000 diagnosed and United Therapeutics speaks of at least 30,000. I use 50,000 and put 5% on LAM-001 as an add-on: 2,500. The tracker has 6,500 on mosliciguat and about 4,400 on Insmed's powder. Price $200,000 net, one price for one product; on top of an inhaled treprostinil at about $170,000 that is a hard sell. US $500M plus $50M elsewhere = $550M. On the exclusivity date used, sales top out at $249M and never reach that figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 5,
+   "loeYear": 2036.5,
+   "loeBasis": "Mid-2036: three years of US exclusivity for a new form of an old drug, from a mid-2033 approval (my reading of the law). There is no orphan status here. The patents on pulmonary hypertension end at about the same time: 11,491,143 on 7 Oct 2035, and 12,611,398, granted on 28 Apr 2026, on 28 Apr 2036 by Google Patents, which is later than the company's \"2034 to 2035\" and is not confirmed. Pending applications to 2047 are not counted. If protection held to mid-2039: $4.20 a share.",
+   "remainingDevCostUSDm": 185,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up, 3 points: in the open-label Phase 2a, PVR fell and walking distance rose in every group reported, and the next trial is placebo-controlled. Down, 13 points: the \"PH-ILD\" result rests on four people who finished, all on treprostinil and with no control group; one of the four was probably the sarcoidosis patient (an inference from the filed counts), and without that person the walking gain would be about 36 m, not 67 m; four of ten stopped; there is no orphan status and no agreed path; and seralutinib, with a similar aim, has its PH-ILD Phase 3 suspended. Result 15%: Phase 2b 40%, Phase 3 about 45%, approval about 85%. At 25%: $2.27 a share, lower because more of the trial cost is then counted; certain: $4.30.",
+   "keyTrial": "NCT05798923 Part B, about 75 patients, 24 weeks, placebo-controlled; data guided for the first quarter of 2028.",
+   "efficacy": "Phase 2a, open-label, 24 weeks, people who finished only. All six: walk +81.3 m, resting PVR -28.1%. The four the company calls PH-ILD: +67.4 m and -33.9%. No p-values. Six of ten finished. For scale, mosliciguat cut PVR by 56.3% against placebo in 135 patients and added 35.2 m.",
+   "safety": "Ten patients: two coughs and one gum inflammation related to the drug. Four stopped (three with pulmonary arterial hypertension, one with PH-ILD). One of the three had respiratory failure and a gut infection leading to death, judged unrelated by the company.",
+   "evidenceGaps": "Not found: patients treated so far in Phase 2b, a Phase 3 design, FDA minutes, price or budget.",
+   "nextCatalyst": "Phase 2b data, guided for the first quarter of 2028.",
+   "competition": "Tyvaso (United Therapeutics) is approved; $503.8M in Q3 2026 in all uses. Yutrepia (Liquidia) is leaving this use after a court ruling of 30 Sep 2026. In Phase 3: mosliciguat (Roivant, January 2029), TPIP (Insmed) and L606 (Liquidia). Seralutinib's Phase 3 is suspended.",
+   "categoryName": "PH-ILD",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tyvaso (United Therapeutics), mosliciguat (Roivant), TPIP (Insmed), L606 (Liquidia)",
+   "risks": [
+    "The Phase 2a gain vanishes against placebo",
+    "Mosliciguat sets a high bar",
+    "Payers refuse a second costly inhaled drug",
+    "About three years of protection after launch",
+    "A Phase 3 that does not repay its cost"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05798923 (PH-ILD)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05798923"
+    },
+    {
+     "name": "Investor presentation (8-K Exhibit 99.1)",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526424731/d123526dex991.htm"
+    },
+    {
+     "name": "Investor presentation (8-K Exhibit 99.3)",
+     "date": "2026.05.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526228133/d109149dex993.htm"
+    },
+    {
+     "name": "Orphai business section (8-K/A Exhibit 99.4)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526324786/d163930dex994.htm"
+    },
+    {
+     "name": "Company release: Phase 2a results (BioSpace repost)",
+     "date": "2026.05.18",
+     "url": "https://www.biospace.com/press-releases/update-quince-therapeutics-announces-clinically-meaningful-improvements-across-functional-hemodynamic-and-biomarker-measures-in-phase-2-study-in-pah-and-ph-ild"
+    },
+    {
+     "name": "IRulya Q3 2026 results release (8-K Exhibit 99.1: cash, runway, trial dates)",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460775/d190919dex991.htm"
+    },
+    {
+     "name": "Roivant release: mosliciguat Phase 2 in PH-ILD (repost)",
+     "date": "2026.09",
+     "url": "https://finviz.com/news/389323/roivant-announces-positive-results-from-phocus-study-of-mosliciguat-in-patients-with-pulmonary-hypertension-associated-with-interstitial-lung-disease-ph-ild-and-unveils-ongoing-phase-3-phrontier-study"
+    },
+    {
+     "name": "Pulmonary Hypertension News: Yutrepia list price (secondary)",
+     "date": "2025",
+     "url": "https://pulmonaryhypertensionnews.com/news/fda-approves-yutrepia-inhaled-treprostinil-treat-pah-ph-ild/"
+    },
+    {
+     "name": "Google Patents: US 11,491,143 B2 (inhaled rapamycin, pulmonary hypertension)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US11491143B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,611,398 B2 (inhaled rapamycin, pulmonary hypertension)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US12611398B2/en"
+    },
+    {
+     "name": "IRulya Q3 2026 Form 10-Q (statements, cover share count)",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/irla-20260930.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "IRulya Q3 2026 Form 10-Q (statements, cover share count)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/irla-20260930.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, Note 1 (preferred shares left, conversion, going concern)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R10.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, Orphai merger",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R12.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, EryDel contingent payments",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R13.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, European Investment Bank loan",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R17.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, May placement and share sales",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R18.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, warrants",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R20.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, options and stock pay",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R21.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, loss per share (full share count)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R23.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, cost by type",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R25.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, sale of the Italian subsidiary",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R26.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 Form 10-Q, events after 30 Sep",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460562/R27.htm"
+  },
+  {
+   "name": "IRulya Q3 2026 results release (8-K Exhibit 99.1: cash, runway, trial dates)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526460775/d190919dex991.htm"
+  },
+  {
+   "name": "Form of warrant (8-K Exhibit 4.1)",
+   "date": "2026.05.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526228133/d109149dex41.htm"
+  },
+  {
+   "name": "Quince 8-K: Orphai merger and placement",
+   "date": "2026.05.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526228133/d109149d8k.htm"
+  },
+  {
+   "name": "Investor presentation (8-K Exhibit 99.3)",
+   "date": "2026.05.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526228133/d109149dex993.htm"
+  },
+  {
+   "name": "Investor presentation (8-K Exhibit 99.1)",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526424731/d123526dex991.htm"
+  },
+  {
+   "name": "Orphai business section (8-K/A Exhibit 99.4)",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526324786/d163930dex994.htm"
+  },
+  {
+   "name": "Risk factors (8-K/A Exhibit 99.5)",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526324786/d163930dex995.htm"
+  },
+  {
+   "name": "Company release: Phase 2a results (BioSpace repost)",
+   "date": "2026.05.18",
+   "url": "https://www.biospace.com/press-releases/update-quince-therapeutics-announces-clinically-meaningful-improvements-across-functional-hemodynamic-and-biomarker-measures-in-phase-2-study-in-pah-and-ph-ild"
+  },
+  {
+   "name": "Quince release: NEAT Phase 3 result",
+   "date": "2026.01.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526029524/d61547dex991.htm"
+  },
+  {
+   "name": "Quince 8-K: Nasdaq equity notice",
+   "date": "2026.09.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662774/000119312526382838/d105528d8k.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06018766 (BOS)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06018766"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05798923 (PH-ILD)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05798923"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07886554 (sarcoidosis)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07886554"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03656926 (BOSTON-2, inhaled cyclosporine)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT03656926"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03657342 (BOSTON-1, inhaled cyclosporine)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT03657342"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06082037 (belumosudil, ROCKaspire)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06082037"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06476132 (belumosudil, prevention)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06476132"
+  },
+  {
+   "name": "Everolimus against azathioprine after lung transplant, Am J Transplant (PubMed)",
+   "date": "2006.01",
+   "url": "https://doi.org/10.1111/j.1600-6143.2005.01134.x"
+  },
+  {
+   "name": "Everolimus against mycophenolate after lung transplant, Am J Transplant (PubMed)",
+   "date": "2016.11",
+   "url": "https://doi.org/10.1111/ajt.13835"
+  },
+  {
+   "name": "Everolimus to prevent BOS, three-year result, J Heart Lung Transplant (PubMed)",
+   "date": "2015.01",
+   "url": "https://doi.org/10.1016/j.healun.2014.06.001"
+  },
+  {
+   "name": "Inhaled liposomal cyclosporine for BOS: randomised single-centre trial, ERJ Open Res (PubMed)",
+   "date": "2019.10",
+   "url": "https://doi.org/10.1183/23120541.00167-2019"
+  },
+  {
+   "name": "Inhaled liposomal cyclosporine to prevent BOS: Phase 3 trial, Am J Transplant (PubMed)",
+   "date": "2022.01",
+   "url": "https://doi.org/10.1111/ajt.16858"
+  },
+  {
+   "name": "Types of chronic lung rejection and survival, J Heart Lung Transplant (PubMed)",
+   "date": "2020.08",
+   "url": "https://doi.org/10.1016/j.healun.2020.04.012"
+  },
+  {
+   "name": "US transplant registry report 2017: Lung (PubMed)",
+   "date": "2019.02",
+   "url": "https://doi.org/10.1111/ajt.15279"
+  },
+  {
+   "name": "US transplant registry report 2024: Lung (read as a search extract)",
+   "date": "2026.12.26",
+   "url": "https://srtr.hrsa.gov/adr/2024/Lung"
+  },
+  {
+   "name": "EMA orphan designation EU/3/21/2570: sirolimus for BOS",
+   "date": "2022.01.14",
+   "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-21-2570"
+  },
+  {
+   "name": "Google Patents: US 12,171,874 B2 (inhaled rapamycin, lung disease)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US12171874B2/en"
+  },
+  {
+   "name": "Google Patents: US 11,491,143 B2 (inhaled rapamycin, pulmonary hypertension)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US11491143B2/en"
+  },
+  {
+   "name": "Google Patents: US 12,611,398 B2 (inhaled rapamycin, pulmonary hypertension)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US12611398B2/en"
+  },
+  {
+   "name": "Roivant release: mosliciguat Phase 2 in PH-ILD (repost)",
+   "date": "2026.09",
+   "url": "https://finviz.com/news/389323/roivant-announces-positive-results-from-phocus-study-of-mosliciguat-in-patients-with-pulmonary-hypertension-associated-with-interstitial-lung-disease-ph-ild-and-unveils-ongoing-phase-3-phrontier-study"
+  },
+  {
+   "name": "Pulmonary Hypertension News: Yutrepia list price (secondary)",
+   "date": "2025",
+   "url": "https://pulmonaryhypertensionnews.com/news/fda-approves-yutrepia-inhaled-treprostinil-treat-pah-ph-ild/"
+  },
+  {
+   "name": "Quartr summary of a September 2026 investor talk (machine-made, secondary)",
+   "date": "2026.09",
+   "url": "https://quartr.com/events/quince-therapeutics-inc-qncx-12th-annual-cantor-fitzgerald-global-healthcare-conference_F6gL01S2"
+  },
+  {
+   "name": "IRulya release: November staff grants (repost)",
+   "date": "2026.11",
+   "url": "https://finviz.com/news/419404/irulya-therapeutics-announces-inducement-grants-under-nasdaq-listing-rule-5635c4"
+  },
+  {
+   "name": "IRulya release: December staff grants (repost)",
+   "date": "2026.12.10",
+   "url": "https://finviz.com/news/432507/irulya-therapeutics-announces-inducement-grants-under-nasdaq-listing-rule-5635c4"
+  },
+  {
+   "name": "Largest holder found: Schedule 13G",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1274173/000127417326000287/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "StockAnalysis: analyst targets (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/irla/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for IRLA (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IRLA?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC filing index for IRulya, CIK 1662774",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1662774&type=&dateb=&owner=exclude&count=100"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a source check that opened the main figures again. The writer also opened the October presentation, three patent records, five transplant papers on PubMed, a talk summary, an analyst page and the daily closes. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $72.53, the 24 Dec 2026 close): BOS -$4.9M, PH-ILD -$54.5M, plus cash $103.1M = equity $43.8M; $2.68 per diluted share (-96%). After costs $1.54 (-98%; spending with a present value of $255.5M, and the $560M raise counted as 209.3M new shares at $2.68, the model value, because the price is above it). Stress test $6.30 (-91%); stress test after costs $1.31 (-98%). The stress test is just the cash per share: it counts nothing for a drug before Phase 3, and comes out above the model value because both lines are worth less than zero here. That is not a sign of strength. PH-ILD both ways: with the line, as above; with no line and the $30M for the running Phase 2b moved into the yearly spending ($48.3M a year, raise $405M), model value $6.00, after costs $2.73, stress test $6.30 and stress test after costs $2.27. The line stays because the trial is running and the company plans a Phase 3; what a value below zero means is set out beside the line. BOS profits weighted by odds are $38.8M against $43.7M of trial cost weighted by the chance it is spent; PH-ILD $14.9M against $69.4M. The share count. Common stock on 5 Nov 2026: 10,841,470. Series C preferred left unconverted because of holder limits: 22,371.499 at 52 common each = 1,163,318. Together 12,004,788; the 10-Q's loss per share uses 12,004,791. Pre-funded warrants: none. Then by the treasury-stock method at $72.53: 4,319,400 warrants at $19.17 = 3.178M; 1,190,547 options at $14.71, 103,726 at $7.00 and 75,300 at $53.06 = 1.063M; 111,957 stock units. Total 16.36M. Left out: 67,045 options at $110 to $596, and 80,000 units promised to the finance chief that may already be in the November grant. The November and December grants were seen only as reposts. Value per share on other counts (then after costs): common stock alone $4.04 and $2.33; common plus preferred $3.65 and $2.10; without the warrants $3.32 and $1.92. Market value: $786M on common stock, $871M with the preferred, $1,187M diluted. The warrants. They can be exercised, for cash only, from the trading day after the BOS data, or after the trial is stopped or suspended, until the 30th day after; then they lapse. All of them would bring in $82.8M and add 4.32M shares. That cash is not in the model, because the treasury method already uses it. On the inputs here with every warrant exercised and the raise cut by the same sum: $7.23 and $4.17. If the BOS result is good and all are exercised: $9.22 and $5.53. If it fails, the BOS line goes and the warrants lapse: $3.69 and $2.14. What the market pays for: $1,187M less $103.1M of cash = $1,083M for LAM-001, against -$59.4M in the model ($258.9M and $99.3M of profits if certain, before the odds and $80.3M and $127.3M of trial costs). A holder also pays for spending the model leaves out ($255.5M). What the price needs: in BOS alone, peak sales of about $13,700M at 15% odds or $2,100M with approval certain, about 10.3 thousand US patients at $200,000, more than exist on this record's count. With both uses certain, both peaks must be 3.6 times this record's. With both certain and the pending patents granted and held to 2047, 1.4 times; at this record's peaks that case gives $51.17, still below the price. With every approval certain on the dates used: $15.52 and $10.64. Sensitivities (value per share, then after costs). BOS odds 10% $2.20 and $1.26; 18%, the first draft's figure, $2.96 and $1.72; 25% $3.62 and $2.13; 40% $5.04 and $3.03; certain $13.89 and $9.39. PH-ILD odds 25% $2.27 and $1.30; certain $4.30 and $2.55. Both failed, with part of the development spent, $1.86 and $1.06. BOS peak sales halved $1.49 and $0.84; doubled $5.05 and $3.04; both peaks halved $1.03 and $0.58; doubled $5.96 and $3.64. Net price for both uses $100,000 $1.03 and $0.58; $150,000 $1.85 and $1.05; $250,000 $3.50 and $2.05; $350,000 $5.14 and $3.10. The company's 17,000 US BOS patients at the same share $6.54 and $4.04. Both launches a year later (exclusivity moves too; spending to 2037.0, raise $595M) $2.70 and $1.56. BOS launched in mid-2032, the first draft's date, with two years to enrol the pivotal trial (exclusivity to mid-2039, spending to 2034.5, raise $500M) $2.94 and $1.71. PH-ILD with no line and the cost of its running trial in the yearly spending (raise $405M) $6.00 and $2.73. BOS exclusivity ending in mid-2036 $0.84 and $0.47; both to 2047 $8.02 and $5.06; PH-ILD to mid-2039 $4.20 and $2.49. Margins 45% $2.05 and $1.17; 65% $3.24 and $1.89. Development half as much again (raise unchanged) -$0.78; the model value is then below zero, so the engine can sell no shares. Discount rate 10.5% (the commercial-stage rate) $2.90 and $1.62; 13.5% $2.52 and $1.50. Yearly spending 20% higher (raise $640M) $1.48 after costs; 20% lower (raise $475M) $1.62; without stock pay $1.71; at $6M a year less, about what the company's cash guidance implies (raise $500M), $1.59. The raise priced at half the share price ($36.27, 15.4M new shares) $10.95 after costs, and at the full share price $14.46: both are higher than the tracker's figure because the tracker prices new shares at the lower model value. What drives the result: the odds in BOS, the BOS patient count and price, and how long protection lasts after a launch in 2033 or later. Timing, an estimate; the company gives no launch date. BOS: data in early 2027, FDA talks that year, a pivotal trial of about 180 patients from early 2028. The two pivotal BOS trials of that size on the registry each needed about five years from the first patient to the main result: BOSTON-2 (169 patients, a 48-week measure) ran from 26 Mar 2019 to 12 Mar 2024, and belumosudil's trial (180 patients, a 26-week measure) began on 10 Oct 2023 and is due on 29 Jan 2029. Allowing 4.5 years, because the first of them ran through the pandemic: results in the second half of 2032, filing in early 2033 and about ten months of review: the start of 2034. The first draft allowed two years to enrol and had mid-2032. PH-ILD, kept: Phase 2b data in early 2028, a Phase 3 of about 350 patients from early 2029, results in early 2032, launch mid-2033. Development cost, my estimates because no budget is published; outside costs only. BOS $120M: rest of Phase 2 and extension $5M, pivotal trial $90M, supply, inhaler and small studies $15M, filing $10M. PH-ILD $185M: Phase 2b and extension $30M, Phase 3 $140M, filing and safety follow-up $15M. Clinical and manufacturing cost was $3.7M in the third quarter. The sarcoidosis use has no line. That Phase 2 (NCT07886554, 60 patients) was due to start in the fourth quarter of 2026, but no start was found and the registry says not yet recruiting. Its case rests on one patient in the Phase 2a (+162 m, resting PVR -41%), who probably also sits in the PH-ILD group. The company counts about 60,000 patients in all. The cost of the trial, $18M by my estimate, is in the yearly spending. Also without value: AIT-101 and AIT-102, limited to outside funding, and eDSP, the old Quince drug, which failed its Phase 3 in January 2026 (105 patients, p=0.0851) and was sold in September for $450,000, with a net cash outflow of $2.8M. How double counting was avoided: BOS and PH-ILD patients are different people; staff cost is only in the yearly spending and outside trial cost only in the lines; the May placement is in the cash once and in the shares once; warrant cash is not added to a treasury-method count; the $20.6M warrant liability is not treated as debt; the settled bank loan and the lapsed EryDel payments are not deducted. One result of BOS will also shift the odds in PH-ILD, which the model treats as separate. Old obligations. The European Investment Bank loan was settled in full for EUR 4.8M ($5.5M) on 30 Mar 2026. Up to $480M could still be owed to EryDel's former holders, all tied to eDSP; the company says the terms will not be met and carries it at zero. No release or transfer of the duty was found. Shares in 2026. All prices are adjusted for two reverse splits, 1 for 10 on 10 Apr and 1 for 20 on 29 Jun. The 52-week high of $744 is about $3.72 before them. The shares fell from about $600 to $34 by 30 Jan, when eDSP failed. They were at $19.90 on 18 May, the day of the merger and a $115.0M placement at $15.34 a common share equivalent, and $16.75 on 1 Jul. The shares closed at $39.31 on 25 Nov, $54.99 on 7 Dec and $72.53 on 24 Dec 2026 (daily closes, secondary source). No company news was found that explains the rise and no cause is known. Trading is thin: 80,700 shares on 24 Dec, though 1.57 million on 11 Dec. Differences from the tracker. First-pass row (one unchecked pass): it gives $32.23 a share on 10.84M common shares only, which leaves out the preferred, the warrants and the options; this record rebuilds it at $32.23. On 16.36M shares its lines give $21.23. It has BOS at $600M and 20% (here $450M and 15%), PH-ILD at $1,200M and 15% ($550M and 15%), sarcoidosis at $400M and 15% (no line), a 65% margin, launches from 2031 and exclusivity to 2041 for every use, which issued patents do not support (here only BOS reaches 2041, on orphan exclusivity counted from approval). Its quarterly cash use of $18M is too high: operations used $9.8M in the third quarter. With its three lines certain of approval the row would give $128.73, so even on those generous inputs the price needs more than half of a complete success. Insmed record: 50,000 US PH-ILD patients and $170,000 net, used here for the count; the price here is higher because one price covers BOS too. Roivant record: 87,000 and $190,000. Gossamer record: the same suspended Phase 3. Avalyn record: the same treatment of three-year exclusivity and pending patents. Palvella record: rapamycin gel at $100,000 net. No tracker comparison covers BOS. Not settled: whether the FDA would accept one pivotal trial; whether the inhaler carries a royalty; whether the company's runway counts warrant cash; whether Nasdaq has closed its three notices of 2026, although the shares moved to the Nasdaq Capital Market on 12 Oct. Not confirmed from a primary source: rival prices, analyst targets, daily prices, the 2024 transplant count, the staff grants and the talk summary. The management discussion and risk factors of the third-quarter 10-Q could not be opened; the risk points here come from the July 8-K/A. SEC filings were read through a page tool that returns extracts, so wording should be checked before it is quoted. People are referred to by role. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code, ClinicalTrials.gov, PubMed and the SEC filing list). Two inputs of the BOS line changed, and the spending dates with one of them. First, the odds fell from 18% to 15%. The draft lacked the closest precedent: inhaled liposomal cyclosporine looked good in a randomised 48-week trial of 21 BOS patients at one centre (ERJ Open Research, 2019) and then missed in both Phase 3 trials. The chance that a pivotal trial confirms a good result from 19 patients is therefore put at about 42%, not 50%. On the draft's other inputs that alone took the model value from $3.31 to $2.94. Second, the launch moved from mid-2032 to the start of 2034. The draft allowed two years to enrol a pivotal trial; the registry shows that the two pivotal BOS trials of that size each needed about five years from the first patient to the main result (dates in the timing note above). Orphan exclusivity moves with the approval, from mid-2039 to the start of 2041. On the draft's odds that alone took the model value from $3.31 to $2.96. The yearly spending is now charged to 2036.0, not 2034.5, and is $45M, not $46M, because its two one-time items are spread over more years. The raise, rebuilt on the same schedule ($38.5M x 9.25 years = $356M, plus $305M of development, less $103.1M of cash), rose from $510M to $560M. Result: model value $3.31 to $2.68 a share; value after costs $1.93 to $1.54; stress test $6.30, unchanged, because it is the cash alone; stress test after costs $1.52 to $1.31. The read stays Not cheap on closer look. Kept after checking. The share count, class by class: 10,841,470 common shares on the 10-Q cover, 22,371.499 preferred shares at 52 each, and warrants, options and units by the treasury-stock method; the price of $72.53 is for shares as they are after both reverse splits, and the market value on 16.36M shares is $1,187M. Cash: the reported $105.241M less the $2.1M of severance that the 10-Q's note on later events sizes. No financing and no news: the SEC list, read on 26 Dec 2026, shows no company 8-K since 13 Nov and nothing after the holder's form of 7 Dec, and a news search found only the staff-grant release of 10 Dec and market commentary, so no cause is known for the rise in the shares. The PH-ILD line: the registry shows the Phase 2b recruiting under the company's name with 12 of 21 listed sites open, so the trial has started. It is a dose-finding trial, not one meant to support approval, and its value is below zero; the tracker's checked records keep such lines (Avalyn, Tectonic), and dropping it would more than double the model value by leaving out a cost the company plans to pay. Both values are given. Also kept: 6,000 US BOS patients (rebuilt at 5,000 to 7,000), the net price of $200,000 (the tracker's rare lung disease prices run from $170,000 for inhaled treprostinil to $350,000 for Savara's drug), the margins, the PH-ILD inputs, the development costs and the base of the yearly spending, although that base spends about $6M a year faster than the company's cash guidance implies. Not confirmed from a primary source: the US orphan designation for BOS, on which the 2041 date rests (the FDA's list was not opened; the European designation was read at the EMA, under an agent's name); whether the $2.1M of severance is cash and has been paid; the split of one-off costs in third-quarter overhead; the inhaler licence terms and any royalty on LAM-001; the 2036 expiry that Google Patents gives for one patent; daily prices, trading volumes and analyst targets; and the 10-Q's management discussion and risk factors, which could not be opened.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: the price is 27 times the model value of $2.68 a share. In May investors paid $15.34 a share equivalent; the shares are now at $72.53 without a new trial result. The price appears to assume that the BOS trial works, that a small trial opens a short path to approval, that patients number close to the company's 17,000, and that pending patents are granted.",
+  "marketFears": [
+   "The BOS trial fails or is unclear",
+   "A full pivotal trial is needed and takes years to enrol",
+   "Belumosudil reaches BOS patients first",
+   "New shares: the warrants, then a large raise",
+   "Issued patents end soon after launch"
+  ],
+  "closesGap": [
+   {
+    "event": "BOS Phase 2 data (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "FDA view on what a pivotal BOS trial must show (my estimate: by the end of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "PH-ILD Phase 2b data (guided Q1 2028)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "With both uses certain of approval the value is $15.52, still 79% below the price.",
+   "If the BOS trial fails and the warrants lapse, what is left is worth $3.69 a share, $2.14 after costs.",
+   "If the price is below $19.17 after the data, the $82.8M of warrant money is lost as well.",
+   "Few shares trade, so moves in both directions can be large.",
+   "With 19 patients a good result could be chance, and a poor one could hide a real effect."
+  ],
+  "financing": "Cash $105.2M, no debt; the company says it lasts through 2028. No pivotal trial is funded. On this record's schedule about $560M more is needed by the start of 2036. Warrants could bring up to $82.8M in the month after the BOS data, and $47.5M was left on a share-sale programme at 30 Sep. The model counts the new shares at its own value, 209M of them; at today's price it would take 7.7M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $2.68 a share against $72.53 (-96%). After $45M a year of other spending and a $560M raise it is $1.54 (-98%); the stress test gives $6.30 (-91%), which is the cash alone, and $1.31 with the costs as well. The number of shares does not change the read: on common stock alone the value is $4.04. With both uses certain of approval it is $15.52."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "LAM-001, inhaled rapamycin, in BOS after a lung transplant",
+  "reason": "One old molecule in a new form, with no controlled result in any disease. Orphan exclusivity would protect BOS for seven years from approval in the US, but issued patents end in 2034 and 2035, and pending ones to 2047 are not granted. There is no orphan status in PH-ILD, the largest use. A clear BOS result and a granted later patent would be the case for a higher grade.",
+  "exclusivityThrough": "BOS: the start of 2041 on seven years of US orphan exclusivity from an approval at the start of 2034. PH-ILD: mid-2036. Issued patents: 2034 to 2035 (company); pending applications to 2047",
+  "threats": [
+   "Belumosudil in BOS",
+   "Mosliciguat and inhaled treprostinils in PH-ILD",
+   "Cheap sirolimus pills and later inhaled copies"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 45,
+  "annualBasis": "From the Q3 2026 accounts, times four: general and administrative $9.022M less $2.2M of one-off cost (the former president's $1.0M severance, which I take to be in the quarter because the post ended on 8 Sep, and about $1.2M of merger-related fees, my estimate; the company names both kinds of cost but gives no split), research staff $1.731M and research stock pay $0.776M = $37.3M a year. Outside clinical and manufacturing cost ($3.714M) is left to the drug lines. Added, my estimates spread over the 9.1 years for which the yearly figure is charged: $18M for the sarcoidosis Phase 2, which has no line, and $50M to prepare a launch at transplant centres = $7.5M a year. Total $45M. Stock pay of $6.5M a year is in it; without it the value after costs is $1.71. Not credited: interest on the cash ($1.0M in the quarter).",
+  "untilYear": 2036.0,
+  "untilBasis": "BOS is the lead use: the furthest advanced and the one with the larger profits after odds ($38.8M against $14.9M). It is modelled to launch at the start of 2034 (2034.0), and the tracker charges these costs to two years after that: 2036.0, 9.1 years from the valuation date. PH-ILD is modelled half a year earlier but is not the lead: its line is worth less than zero.",
+  "raiseUSDm": 560,
+  "raiseBasis": "From 30 Sep 2026 to 2036.0 is 9.25 years. Yearly spending in cash $38.5M ($45M less $6.5M of stock pay) x 9.25 = about $356M, plus $305M of development not weighted by odds ($120M and $185M) = about $661M, against $103.1M of cash: short by about $560M. If PH-ILD stopped after the Phase 2b it would be about $405M. Up to $82.8M of warrant cash is not credited, because the treasury-method share count already uses it. Check: to the end of 2028, without a pivotal trial or launch preparation, spending of about $31M a year in cash plus about $53M for the three Phase 2 trials comes to about $122M, above the $103.1M, so this record spends somewhat faster than the company's \"through the end of 2028\". The new shares are counted at $2.68, the model value, because the price is above it: 209.3M of them. At the share price it would take 7.7M.",
+  "_checkNote": "Changed by the second check of 26 Dec 2026: the yearly figure from $46M to $45M, the end year from 2034.5 to 2036.0 and the raise from $510M to $560M. All three follow from one change: BOS, the lead use, is now modelled to launch at the start of 2034, not in mid-2032, and the tracker charges these costs to two years after that. The base of the yearly figure was rebuilt from the third-quarter cost table in the 10-Q (general and administrative 3.743 + 0.859 + 3.677 + 0.743 = 9.022; research staff 1.731 and research stock pay 0.776; outside clinical and manufacturing cost of 3.714 left to the lines) and kept: $37.3M a year after $2.2M a quarter of one-off cost. That $2.2M is the writer's estimate; the company names severance, retention and merger fees but gives no figures. The two one-time items ($18M for the sarcoidosis trial, $50M to prepare a launch) are now spread over 9.1 years. No cost is in two places: the outside cost of the BOS and PH-ILD trials is only in the lines, and the $2.1M of officers' severance after 30 Sep is taken off the cash, not added here. The cash schedule was rebuilt: $38.5M a year in cash x 9.25 years = $356M, plus $305M of development in full, less $103.1M = $558M, entered as $560M. Development is counted in full, as in the tracker's Avalyn record; with no Phase 3 in PH-ILD the raise would be $405M. Not settled: the record spends about $6M a year faster than the company's \"through the end of 2028\" implies; at $6M a year less the value after costs would be $1.59. Because new shares are counted at the model value, which is far below the price, a larger raise lifts the value after costs a little; that follows from the convention and is not a sign of strength."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "lam-001-bos",
+  "drug": "LAM-001 (inhaled rapamycin)",
+  "indication": "BOS after a lung transplant",
+  "evidence": "No LAM-001 result in BOS. Rapamycin pills held or improved lung function in 8 of 11 people in a 2005 study without a control group. In pulmonary hypertension, six of ten patients finished an open-label trial and improved.",
+  "vsStandard": "No drug is approved, so placebo on top of usual care is the comparison. In a rival's Phase 3 the control group lost only 0.067 L of FEV1 in 48 weeks, which leaves little room to show a benefit.",
+  "mechanism": "mTOR drugs are used in transplant care. As pills, everolimus helped at 12 months in one trial but not at 24, and two later trials found no difference in BOS.",
+  "path": "BOS data in the first quarter of 2027, then one pivotal trial of about 180 patients, which took about five years in the two trials of that size, and a launch about the start of 2034 (an estimate). No pivotal design has been published.",
+  "risk": "Nineteen patients are too few to be sure either way. A 21-patient trial of inhaled cyclosporine in BOS looked good in 2019, and both Phase 3 trials then missed.",
+  "provesIt": {
+   "event": "BOS Phase 2 data at 48 weeks (guided Q1 2027)",
+   "date": "2027-03-31"
+  }
+ }
+}

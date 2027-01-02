@@ -1,0 +1,683 @@
+{
+ "ticker": "VYGR",
+ "name": "Voyager Therapeutics, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Lexington, Massachusetts",
+ "website": "https://www.voyagertherapeutics.com",
+ "status": "independent",
+ "statusNote": "No merger, tender offer, strategic review or activist campaign was found in the EDGAR filing list to 18 Dec 2026 (read 21 Dec 2026). An 8-K of 5 Nov 2026 was tagged as a completed acquisition by mistake and corrected on 18 Nov. Neurocrine, the main partner, holds 8,575,316 shares, 14.2% at 31 Mar 2026 (proxy; rests on a February 2023 filing); Millennium 7.4% (30 Jun 2026) and Armistice Capital 3,872,000 shares, 6.28% (30 Sep 2026); EcoR1 has left. The chief medical officer left in February 2026 and the chief financial officer in May; an outside consultant became interim finance chief on 9 Dec 2026. The operating chief became president on 20 Oct 2026 and is expected to succeed the chief executive after VY1706's first acute safety data. No insider purchase on the market was found in the forms opened (about a third of the 2026 filings).",
+ "profile": "clinical_stage",
+ "oneLiner": "Voyager designs AAV capsids that carry gene therapies from the blood into the brain; its Alzheimer's antibody VY7523 was stopped on 10 Dec 2026, leaving VY1706, a one-time tau-silencing gene therapy about to be given to its first patient, and royalties and milestones from Neurocrine, Novartis and Alexion.",
+ "whyOnList": "Added on request on 21 Dec 2026. At $1.04 the market value is $64.7M on 62.23M shares, against cash and securities of $132.1M reported at 30 Sep 2026 (about $114.6M by 21 Dec on my estimate), so the market gives the drugs and partnerships a value of about -$66.4M: it expects the cash to be spent. The model puts VY1706 at $11.8M and the royalty on Neurocrine's Friedreich's ataxia gene therapy at $17.0M, and with the cash the shares come to $2.49 (+140%). The overhead and research the drug lines leave out have a present value of $487.2M; after them, and a $605M raise at today's price, the value is $0.43 (-59%). On my cash path the money left equals today's share price by about the summer of 2027, before any evidence that VY1706 lowers tau in people (about early 2028).",
+ "therapeuticAreas": [
+  "Neurology",
+  "Gene therapy"
+ ],
+ "market": {
+  "price": 1.04,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 64.7,
+  "sharesBasicM": 62.229,
+  "sharesDilutedM": 64.138,
+  "sharesNote": "Basic: 62,229,182 common shares at 30 Oct 2026 (Q3 10-Q cover). Diluted 64.138M: plus 1,807,401 unvested restricted and performance units at 30 Sep 2026, all counted, and 101,250 units granted to two officers on 1 Nov 2026. Some units may have vested in October, a small possible double count. The 9,783,553 options at 30 Sep (average exercise price $6.43, total intrinsic value $1 thousand) and the 472,500 granted on 1 Nov at $1.72 are out of the money at $1.04 and add nothing by the treasury-stock method. No pre-funded warrants are left: those of January 2024 were all exercised in 2025. No convertible debt. With every option and unit converted: about 74.4M.",
+  "cashUSDm": 132.1,
+  "cashDate": "2026-09-30",
+  "cashNote": "As reported: $132.133M of cash and securities at 30 Sep 2026 (cash $48.408M, current securities $58.398M, non-current $25.327M; restricted lease deposit of $2.736M left out). This is the last reported balance with nothing taken off for cash used since, as in the tracker's other records. My estimate for 25 Nov 2026, the date the model values from, is $120.1M ($12.0M used in 56 days at the third quarter's operating cash use of $19.666M a quarter), on which the model value would be $2.31 a share ($0.41 after costs, with the raise unchanged); for 21 Dec 2026, the date of the price, it is about $114.6M, $1.79 a share. No share sale since 30 Sep was found: the count rose by only 55,717 shares in October.",
+  "debtUSDm": 1.0,
+  "debtNote": "No borrowings or convertible notes at 30 Sep 2026. The $1.0M is research funding from a non-profit (2016 agreement), carried as a liability because it can be repayable; up to 2.6 times the funding could be owed if a product succeeds. Left out: operating lease liabilities of $30.5M (undiscounted payments of $35.0M, nearly all for the Lexington site to 31 Jan 2031: $2.3M in the rest of 2026, $7.8M in 2027, $8.0M in 2028, $8.2M in 2029, $8.5M in 2030, $0.2M after), because the rent is inside the yearly spending. The Cambridge lease and its sublease income ($1.2M in nine months) ended on 30 Nov 2026. Up to $500.0M could be owed to Transition Bio, only if Voyager takes up its option.",
+  "quarterlyOpexUSDm": 30.4,
+  "runwayGuidance": "5 Nov 2026: cash, expected partner reimbursements and interest fund the plan 'into the second quarter of 2028'. That was before VY7523 was stopped; no newer runway statement, cost cut or restructuring was found to 21 Dec 2026. Earlier in 2026: 'into 2028'; the March statement said milestones were not assumed. From 30 Sep 2026 to the second quarter of 2028 is six to seven quarters, so $18.9M to $22.0M a quarter, in line with the $19.7M used in Q3.",
+  "ltmRevenueUSDm": 25.1,
+  "consensusPriceTargetUSD": 11.5,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 21 Dec 2026): 10 analysts, average $11.50, range $3 to $22; some targets are older than the 10 Dec 2026 result. After it Leerink cut from $10 to $6, Wells Fargo from $10 to $8 and Wedbush from $8 to $3; H.C. Wainwright repeated $25, which conflicts with the site's own high of $22. Revenue is the last four quarters ($15.3M + $2.6M + $3.2M + $4.0M), now mostly repayment of partners' costs."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No partner payment outside the modelled drugs has both a size and a date in a filing. The contracts allow up to $6.8 billion of further milestones ($2.4 billion of development), but these are maximums, with no split by event. The nearest item belongs to the Friedreich's line: in May and August 2025 the company said that the Friedreich's and GBA1 programmes entering the clinic could bring up to $35 million of milestones in total. Neurocrine now says the first has entered; the split, the trigger and the date are not disclosed and no payment has been reported, so it is not in cash and not counted here. It is part of the $200M of milestones on the Friedreich's line, at that line's 10% odds, so counting it here as well would count it twice. If half ($17.5M) were due now it would add about $0.22 a share after tax ($2.71). Each $10M of cash adds about $0.16 a share. Text only, no line: GBA1 (Neurocrine; Parkinson's and Gaucher; up to $985.0M development and $950.0M sales milestones a product, royalties from low double digits to 20% in the US), which was to enter the clinic in 2026 but is missing from Voyager's August and November 2026 releases and from Neurocrine's pipeline page; three further Neurocrine programmes, two in studies meant to support a first trial; three Novartis programmes (Huntington's, spinal muscular atrophy, one undisclosed); one Alexion programme; the ALPL NeuroShuttle; and TDP-43 molecules, where Voyager would pay Transition Bio. The company pays no income tax; the engine taxes each line's profit at 21%. Tax losses are not valued: federal net operating losses of $249.4M that do not expire, state losses of $236.4M and $47.2M of federal and state research credits at 31 Dec 2025, fully reserved, and a change of ownership could limit them. The accumulated deficit was $523.0M at 30 Sep 2026.",
+ "thesis": {
+  "bull": [
+   "The market value of $64.7M is about half of the cash ($132.1M reported at 30 Sep 2026; about $114.6M by 21 Dec on my estimate), with no borrowings.",
+   "VY1706 lowers tau production, the one approach in tau with a signal in patients: diranersen slowed decline by 26% at its lowest dose in a 416-patient Phase 2. In monkeys one dose of VY1706 cut tau messenger RNA by up to 75%.",
+   "Partners pay for the other programmes. Neurocrine's Friedreich's ataxia gene therapy has just entered human testing, with data in 2027, up to $195.0M of development milestones and royalties up to the high teens.",
+   "Partners have paid more than $500M to date, and the operating cash use fell from $33.4M in Q1 2026 to $19.7M in Q3."
+  ],
+  "bear": [
+   "VY7523, the lead drug until December, cut a spinal-fluid tau marker by more than 70% and still did not slow tau on PET; it was stopped on 10 Dec 2026.",
+   "No TRACER capsid has data in people. The nearest human test of a rival's engineered capsid ended with a child's death.",
+   "The cash lasts to about the second quarter of 2028 and the first evidence that VY1706 lowers tau in people is due about early 2028, so the company must raise or sign a deal before or as it learns whether the drug works.",
+   "On the tracker's rule the company needs about $605M before its drugs could pay for it. At $1.04 that is 582M new shares, more than twice the 240M the charter allows in all; the shares still free would raise about $167M.",
+   "VY1706's first dose has slipped from Q4 2026, GBA1 has dropped out of the company's updates, and Novartis handed back two targets in February 2026.",
+   "The shares closed below $1.00 on 16 Dec 2026; a long run below $1.00 would break Nasdaq's minimum bid rule (general rule, not checked for this record)."
+  ],
+  "keyDebate": "Is $64.7M for a company that reported $132.1M of cash at 30 Sep 2026 a discount on money that will be kept, or a fair price for money that will be spent? The model gives $2.49 a share before costs, of which $2.04 is cash, and $0.43 after them. On my cash path $1.44 a share is left when the first VY1706 safety data arrive, $0.51 at the end of 2027 and $0.19 by the spinal-fluid data. The answer turns on whether management cuts the cost base, signs a partner or keeps spending until those data."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By about March 2027 (my estimate; guided \"in the next few months\" on 5 Nov 2026 and again on 10 Dec)",
+   "certainty": "guided",
+   "event": "First patient dosed with VY1706, the first Voyager-owned TRACER capsid in a person",
+   "assetId": "vy1706-early-alzheimers",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Dosing announced by March 2027 with enrolment of the first group under way.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 9 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash at 31 Dec 2026, the first runway statement since VY7523 was stopped, and any cost cuts",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Cash of about $112.4M or more at 31 Dec 2026, a runway beyond the spinal-fluid data (second half of 2028 or later) and a lower cost base.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q1 2027 (guided 5 Nov 2026; my window allows a slip)",
+   "certainty": "guided",
+   "event": "First acute safety data for VY1706",
+   "assetId": "vy1706-early-alzheimers",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "No serious liver, blood or brain reaction in the first patients and the next dose level opened.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (Denali's guidance, as in the tracker's Denali record)",
+   "certainty": "guided",
+   "event": "Denali's first patient data for DNL628, a rival tau-lowering medicine",
+   "assetId": "vy1706-early-alzheimers",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A clear fall in spinal-fluid tau would support the approach and also strengthen a rival that can be stopped and repeated (the odds are those of the tracker's Denali record).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000107/ex991pressreleaseq32026.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (Neurocrine; no quarter given)",
+   "certainty": "guided",
+   "event": "First human data for NBIB-'223 in Friedreich's ataxia: the first look at a TRACER capsid in people from the partner's trial",
+   "assetId": "nbib-223-friedreichs-ataxia",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Frataxin above baseline in tissue in the first adults and no serious safety event.",
+   "sourceUrl": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "By about mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "New money: share sales or a partner deal before the cash runs out in about the second quarter of 2028",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A partner that pays for VY1706 after Phase 1, or milestones, in place of new shares near today's price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "About early 2028 (guided as about one year after dosing starts)",
+   "certainty": "estimated",
+   "event": "First spinal-fluid tau data for VY1706, with tau PET to follow",
+   "assetId": "vy1706-early-alzheimers",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A dose-related fall in total tau in spinal fluid of about half or more, the range diranersen reached, and no late safety problem.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+  },
+  {
+   "date": "2028-11-30",
+   "windowEnd": "2028-11-30",
+   "dateLabel": "November 2028 (registry, estimated)",
+   "certainty": "estimated",
+   "event": "Primary completion of FACET, NBIB-'223 in Friedreich's ataxia",
+   "assetId": "nbib-223-friedreichs-ataxia",
+   "type": "Trial milestone",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "All 24 patients dosed and a registrational plan agreed.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07934303"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vy1706-early-alzheimers",
+   "drug": "VY1706",
+   "brand": "none yet",
+   "codes": "VY1706",
+   "indication": "Early Alzheimer's disease (mild cognitive impairment or mild dementia with amyloid and tau pathology)",
+   "modality": "AAV gene therapy (one intravenous dose)",
+   "target": "MAPT messenger RNA (tau)",
+   "mechanism": "A one-time gene therapy given into a vein. An engineered AAV capsid from the company's TRACER platform binds ALPL, a receptor on brain blood vessels, to cross into the brain, and carries an artificial microRNA that silences the tau gene, so nerve cells make less tau inside and outside the cell. It cannot be withdrawn or, as far as is known, repeated.",
+   "stage": "Preclinical",
+   "stageDetail": "Cleared for a first trial but no dosing announced, so tracked as preclinical. The FDA cleared the IND (announced 1 Jun 2026) and Health Canada cleared the trial in July 2026. NCT07764146 is recruiting at four US sites (registry, read 21 Dec 2026): 18 patients, three doses, open label, no placebo. The registry's start date of 3 Sep 2026 is not evidence of dosing: on 10 Dec 2026 the company still expected the first dose 'in the next few months', pending enrolment. In August it had said the fourth quarter of 2026. Acute safety data are guided for Q1 2027 and spinal-fluid tau about a year after dosing starts, so about early 2028 (my inference). Registry primary completion: 28 Apr 2029.",
+   "designations": "None found.",
+   "rights": "Wholly owned, worldwide. No partner. Touchlight is owed low single-digit royalties on certain capsid uses and licence income; the 10-K says these do not apply to Voyager's own programmes.",
+   "econType": "mixed",
+   "netMarginPct": 20,
+   "econNote": "About 20% of end-market sales, my estimate. The company had $132.1M of cash at 30 Sep 2026 and cannot pay for Alzheimer's trials in many hundreds of patients, so I assume it licenses the drug out after the spinal-fluid data and the partner pays for everything after Phase 1. The 20% stands for royalties, upfront and milestones together; the tracker's Arrowhead record uses the same 20% for its tau medicine, ARO-MAPT, on the same assumption. Arrowhead's licence is assumed to follow a Phase 2 that Arrowhead pays for; Voyager's would follow an 18-patient open-label trial and come from a company short of cash, so 20% is at the generous end (the company's own partnered programmes pay royalties from the low teens to 20% in the US, plus milestones). No such deal exists or is guided. At 30% the value is $2.63 a share, at 12% $2.38.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate; no published forecast was found. It is a yearly rate of new patients times a one-time price: about 6,000 US patients a year at about $250,000 net ($1,500M) and about 3,300 elsewhere at about $150,000 ($500M) = $2,000M, about 9,300 patients a year. Yardsticks: the two amyloid antibodies sold about $395M in Q3 2026 (Leqembi about $202M worldwide, Kisunla $193M), $1.6 billion a year, at list prices of about $26,500 to $32,000 a year (secondary source); $250,000 is about nine years of that. There are 7.4 million Americans aged 65 and over with Alzheimer's (2026), so the pool is not the limit. What limits it: people with antibodies to AAV9 are excluded, a dose needs steroids and close watching, it cannot be undone, and by launch repeat-dose rivals that lower the same protein would be sold (diranersen into the spine, ARO-MAPT under the skin). The tracker's Arrowhead record puts ARO-MAPT at $3,000M (150,000 patients at $20,000); I am lower because this is a one-time infusion that arrives later. The price is about a ninth of the $2.2M this record uses for the Friedreich's gene therapy; no figure was found for what a dose of up to 5E13 vg/kg for an adult costs to make, so whether $250,000 would leave a margin is not known. Half: $2.35 a share; twice: $2.77.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2035.0,
+   "yearsToPeak": 6,
+   "loeYear": 2047.0,
+   "loeBasis": "My estimate. The 10-K groups patents by subject: tau-silencing RNA 2043 to 2046 (five families, all pending in what was read), capsid variants 2041 to 2045, capsid-plus-payload constructs 2042 to 2047, before any extension. A biologic licence brings 12 years of exclusivity from approval: 2035.0 plus 12 is 2047.0, at the end of the patent range. The filing does not say which patent covers VY1706.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 3,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate before the clinic about 5%. Up about 1 point: the best human evidence in tau is for this approach. Biogen's diranersen, which also lowers tau production, slowed decline on the CDR-SB scale by 26% at 76 weeks at its lowest dose in a 416-patient Phase 2, and is going to Phase 3; VY1706 lowered tau messenger RNA by up to 51% to 75% and protein by up to 48% to 64% in key monkey brain regions at the top dose, with no adverse findings in brain, dorsal root ganglia or liver. Down about 3 points: that Phase 2 missed its primary endpoint (dose response, P=.21) and its higher doses did less, a warning for a treatment that cannot be adjusted; no TRACER capsid has data in people; a child given a rival engineered brain-crossing capsid (Capsida, a different receptor) died of cerebral oedema in September 2025 and the cause is unresolved; the first trial has no control group; and the treatment cannot be undone, while the company cannot pay for the trials after Phase 1. VY7523's failure counts for little here: it was an antibody against tau outside cells, but it shows that a fall of more than 70% in a spinal-fluid tau marker need not slow tau on PET, so VY1706's first biomarker result will prove less than it once would. Result 3%. The first draft had 4%; the second check cut it, because a good first spinal-fluid result (40% in this record) would put VY1706 about where ARO-MAPT stands in the tracker's Arrowhead record (8%, with spinal-fluid tau lowered in healthy volunteers), and 40% of 8% is about 3%. Next catalyst: first acute safety data, 75% (my estimate) that they show no serious problem. The decisive event is spinal-fluid tau and tau PET at a year, about early 2028. At 2%: $2.41 a share; at the draft's 4%: $2.58; at 8%: $2.91.",
+   "keyTrial": "NCT07764146: open-label, non-randomised Phase 1 in 18 people with early Alzheimer's, aged 55 to 80 (30 to 80 with an inherited form), MMSE 18 to 30, amyloid and tau confirmed. One intravenous infusion at a low, middle or high dose (none above 5E13 vg/kg). Primary endpoint: safety at 52 weeks. Secondary: spinal-fluid tau markers and tau PET at 52 weeks. Excludes people with AAV9 antibodies and anyone who has had an approved disease-modifying drug.",
+   "efficacy": "No human data. Monkeys: one intravenous dose of 1.3E13 vg/kg lowered tau messenger RNA by 50% to 73% across the cortex, and tau protein in neurons by an average of 41% to 78% across eight brain regions at 11 weeks (three treated, six control). In the formal toxicology study the top dose (5E13) lowered messenger RNA by up to 51% to 75% and protein by 48% to 64% in key regions at three months, and the effect held through six months. The three lower doses are not disclosed, so what the first human doses should do is unknown.",
+   "safety": "No human data. Monkeys: no adverse findings in brain, dorsal root ganglia or liver up to 5E13 vg/kg and no typical rise in liver enzymes, with daily steroids for eight weeks. Class risk: severe reactions to high intravenous AAV doses, and the 2025 death in Capsida's trial, before which no significant signal had been seen in animals (Voyager's 10-K).",
+   "evidenceGaps": "Whether the capsid crosses into the human brain at all; the human dose that gives a useful fall in tau; whether lowering tau for life is safe; the starting and middle doses; the cost of the programme; any partner interest. No clinical effect can be read from 18 patients without a control group.",
+   "nextCatalyst": "First patient dosed (expected within a few months of 10 Dec 2026), then acute safety data in Q1 2027 (guided); spinal-fluid tau about a year after dosing starts.",
+   "competition": "Lowering tau production: diranersen (Biogen and Ionis, spinal antisense, Phase 3 planned; 38% slowing at two years in an open-label extension), ARO-MAPT (Arrowhead, injected under the skin; spinal-fluid tau down 73% on average at the top dose in healthy volunteers) and DNL628 (Denali, shuttle antisense, data due in the first half of 2027). All can be stopped; VY1706 cannot. Tau antibodies have mostly failed: posdinemab (J&J) stopped in November 2025, bepranemab (UCB) missed its primary endpoint though it slowed tau PET, VY7523 stopped in December 2026; etalanetug (Eisai) and BMS-986446 continue. Approved: Leqembi and Kisunla, against amyloid.",
+   "categoryName": "Alzheimer's disease: tau-lowering therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "diranersen (Biogen, Ionis), ARO-MAPT (Arrowhead), DNL628 (Denali), etalanetug (Eisai), BMS-986446 (Bristol Myers Squibb), Leqembi, Kisunla.",
+   "risks": [
+    "The capsid does not reach the human brain in useful amounts, or causes a serious reaction at the dose needed",
+    "Lowering tau does not help patients enough, or deeper lowering does less, as the higher diranersen doses did",
+    "The cash runs out about when the first spinal-fluid data arrive, so the company must raise or partner first",
+    "Repeat-dose rivals reach the market years earlier",
+    "A side effect of lowering tau cannot be reversed"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07764146 (VY1706 Phase 1 in early Alzheimer's disease)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07764146"
+    },
+    {
+     "name": "Voyager Q3 2026 results release (8-K/A Exhibit 99.1; runway into Q2 2028, VY1706 and NBIB-223 timing)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+    },
+    {
+     "name": "Voyager Q2 2026 results release (8-K Exhibit 99.1; VY1706 dosing then guided for Q4 2026)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000164026626000007/vygr-ex99_1.htm"
+    },
+    {
+     "name": "Voyager release: FDA clears the IND for VY1706 (BioSpace copy)",
+     "date": "2026.06.01",
+     "url": "https://www.biospace.com/press-releases/voyager-receives-fda-ind-clearance-for-vy1706-first-gene-therapy-approach-to-reducing-tau-production-in-the-brain-for-alzheimers-disease"
+    },
+    {
+     "name": "Voyager 8-K: VY1706 six-month monkey data",
+     "date": "2026.07.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926082906/tm2620191d1_8k.htm"
+    },
+    {
+     "name": "Voyager poster at the Alzheimer's Association International Conference (AAIC), July 2026: 'IND-Enabling GLP NHP Study of VY1706, a BBB-Crossing AAV Gene Therapy Targeting Tau in Alzheimer's Disease' (listed on the company's Publications and Presentations page)",
+     "date": "2026.07.15",
+     "url": "https://www.voyagertherapeutics.com/science-publications/"
+    },
+    {
+     "name": "Voyager 2025 Form 10-K (programmes, partners, patents, restructuring)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926025197/vygr-20251231x10k.htm"
+    },
+    {
+     "name": "Voyager 8-K: VY7523 topline and discontinuation; interim finance chief",
+     "date": "2026.12.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526492671/d70198d8k.htm"
+    },
+    {
+     "name": "Boston Globe on the VY7523 result (news; 34% share fall; VY1706 dosing in the next few months)",
+     "date": "2026.12.10",
+     "url": "https://www.bostonglobe.com/2026/12/10/business/voyager-therapeutics-alzheimers-drug-tau/"
+    },
+    {
+     "name": "NeurologyLive: diranersen Phase 2 CELIA results (secondary source)",
+     "date": "2026.07.14",
+     "url": "https://www.neurologylive.com/view/anti-tau-agent-diranersen-slows-cognitive-decline-across-multiple-endpoints-phase-2-celia-trial-biogen-advance-phase-3"
+    },
+    {
+     "name": "Diranersen two-year data (Finviz copy; secondary source)",
+     "date": "2026.11.17",
+     "url": "https://finviz.com/news/424351/biogens-diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-early-alzheimers-disease"
+    },
+    {
+     "name": "RTTNews: Arrowhead ARO-MAPT Phase 1/2a data (secondary source)",
+     "date": "2026.10.14",
+     "url": "https://www.rttnews.com/3699001/arrowhead-reports-positive-phase-1-2a-data-for-alzheimer-s-candidate-aro-mapt.aspx"
+    },
+    {
+     "name": "STAT: Capsida gene therapy death and ADAM15 (opening only read; secondary source)",
+     "date": "2026.05.12",
+     "url": "https://www.statnews.com/2026/05/12/capsida-gene-therapy-trial-death-protein-target-adam-15/"
+    },
+    {
+     "name": "Capsida update, 12 May 2026: CAP-002 and CAP-003 trials closed (Business Wire; search extract, page refused access)",
+     "date": "2026.05.12",
+     "url": "https://www.businesswire.com/news/home/20260512189033/en/"
+    },
+    {
+     "name": "BioSpace on tau at AAIC 2026 (secondary source; DNL628 data first half of 2027)",
+     "date": "2026.07.20",
+     "url": "https://www.biospace.com/drug-development/aaic-2026-anti-tau-space-begins-to-clarify-as-biogen-presents-detailed-data-on-antisense-drug"
+    },
+    {
+     "name": "Lilly Q3 2026 results release (Kisunla sales; search extract)",
+     "date": "2026.10.29",
+     "url": "https://investor.lilly.com/node/55191"
+    },
+    {
+     "name": "Alzheimer's Association facts (7.4 million Americans aged 65 and over, 2026)",
+     "date": "2026.12.21",
+     "url": "https://alz.org/facts/"
+    }
+   ]
+  },
+  {
+   "id": "nbib-223-friedreichs-ataxia",
+   "drug": "NBIB-'223",
+   "brand": "none yet",
+   "codes": "NBIB-0000223, NBIB-223; formerly VY-FXN01",
+   "indication": "Friedreich's ataxia (nerve and heart disease)",
+   "modality": "AAV gene therapy (one intravenous dose)",
+   "target": "FXN (frataxin)",
+   "mechanism": "One intravenous dose of a TRACER capsid that carries a working frataxin gene to sensory nerves, brain and heart, to replace the protein that people with Friedreich's ataxia lack.",
+   "stage": "Phase 1",
+   "stageDetail": "Neurocrine runs it. On 15 Dec 2026 Neurocrine said the drug 'recently entered first-in-human development', with first human data in 2027; no first-dose date was found. A patient alliance reported in October 2026, from a Neurocrine statement, that the FDA had cleared the trial (secondary source). FACET (NCT07934303), an open-label dose escalation in 24 people aged 8 to 40 (adults, then children, then people with heart disease), was still listed as not yet recruiting when read on 21 Dec 2026 (record verified in November 2026, before that statement); registry primary completion November 2028, completion November 2032.",
+   "designations": "FDA orphan drug designation (Voyager Q1 2026 release).",
+   "rights": "Neurocrine holds worldwide rights under the 2019 agreement and pays all development costs. Voyager receives up to $195.0M of development and regulatory milestones, up to $275.0M of sales milestones a product, and royalties from low-teens to high-teens per cent in the US and high single digits to mid-teens elsewhere, which can be cut by up to 50% in stated cases. Voyager may instead share US development, profits and losses, 60% Neurocrine and 40% Voyager, giving up some US milestones and royalties; the option opens when milestones or metrics in the development plan are met, as the joint committee decides (10-K agreements note; the fact files also found it described as opening on Phase 1 topline data, which in that note is when development passes to Neurocrine). Royalties last to the latest of patent expiry, ten years from first sale or the end of exclusivity, by country.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "Royalty rate as the margin. At $400M of sales the lower and middle tiers apply: about 15% on the US (82% of sales) and 10% elsewhere (18%) = about 14%, less about 2 points for possible cuts and the low single-digit share Voyager owes Touchlight on certain licence income = 12% (my estimate; exact tiers are not published). At 15% the value is $2.53 a share. The 40% US option is not modelled: using it would mean paying 40% of US costs with cash the company does not have.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate. About 5,000 people in the US have the disease (10-K). A one-time treatment uses up its patients, so the peak is a yearly average: about 150 US patients a year at about $2.2M net ($330M) and about 70 elsewhere at about $1.0M ($70M) = $400M, about 220 patients a year. Over ten years that is 1,500 US patients, 30% of the total, after leaving out people with AAV9 antibodies and those outside the age and function limits. The prices are those of the tracker's Lexeo record. Consistency: Lexeo's LX2006 (heart only) is at $550M and Solid's SGT-212 at $500M in the tracker; I am lower because both are ahead and a patient is unlikely to receive two AAV treatments. Market check: Skyclarys, a daily pill at $370,000 a year list, sold $178M in Q3 2026. Half: $2.41 a share; twice: $2.66.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2044.5,
+   "loeBasis": "My estimate. Friedreich's patents run 2036 to 2044 and capsid variants 2041 to 2045 (10-K, before extensions). Biologic exclusivity of 12 years from approval gives 2044.5; royalties last at least ten years from first sale.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 200,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1 about 10%, kept. It is tracked as Phase 1 on Neurocrine's statement that it has entered first-in-human development; no dosed patient has been reported, and if none has been dosed the base rate before the clinic, 5%, would be the starting point. Up: a single-gene disease with a known missing protein that can be measured in people; a rival frataxin gene therapy (Lexeo) has shown falls in heart muscle mass in small trials and has a registrational design; orphan status. Down: no human data for this capsid; Capsida's 2025 death on another engineered capsid; intravenous doses in children; an open-label trial of 24; the nerve disease has no agreed short-term endpoint; two rivals are ahead. The two sides roughly cancel. The tracker's record for Solid's SGT-212 also uses 10%. Next catalyst: first patient data in 2027, 45% (my estimate) that they show frataxin made in tissue without a serious safety problem. At 5%: $2.36 a share; at 20%: $2.76.",
+   "keyTrial": "FACET (NCT07934303): Phase 1/2, open-label, single intravenous infusion; Part A adults (dose escalation), Part B children, Part C people with heart disease; 24 planned at five US sites. Primary endpoint: adverse events to 48 weeks. Secondary: change in frataxin protein. Excludes people with AAV9 antibodies.",
+   "efficacy": "No human data. In monkeys an intravenous dose produced frataxin in sensory ganglia and heart (10-K; no percentages found).",
+   "safety": "No human data. Neurocrine completed the formal toxicology studies (Voyager Q1 2026 release); results were not found.",
+   "evidenceGaps": "Whether anyone has been dosed and when; whether a milestone was earned; the dose; toxicology findings; exact royalty tiers; how the $195.0M splits by event.",
+   "nextCatalyst": "First human data in 2027 (Neurocrine, 15 Dec 2026; no quarter given).",
+   "competition": "Skyclarys (Biogen, oral, approved). Gene therapies ahead: LX2006 (Lexeo, heart disease only, 26-patient registrational trial recruiting) and SGT-212 (Solid, into the brain and a vein, Phase 1 recruiting). Nomlabofusp (Larimar, daily injection of frataxin, filed).",
+   "categoryName": "Friedreich's ataxia",
+   "categoryArea": "Neurology (rare genetic)",
+   "categoryComparators": "Skyclarys (Biogen), nomlabofusp (Larimar), LX2006 (Lexeo), SGT-212 (Solid Biosciences).",
+   "risks": [
+    "A safety problem with a capsid never tested in people",
+    "Neurocrine ends the programme on 180 days' notice",
+    "Two rival gene therapies treat the available patients first",
+    "Royalties are cut by up to half under the agreement"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07934303 (FACET, NBIB-223 in Friedreich's ataxia)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07934303"
+    },
+    {
+     "name": "Neurocrine R&D day release (NBIB-223 recently entered first-in-human development; data in 2027)",
+     "date": "2026.12.15",
+     "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+    },
+    {
+     "name": "Friedreich's Ataxia Research Alliance: Neurocrine and Voyager gene therapy cleared for the clinic (patient alliance; secondary source)",
+     "date": "2026.10.07",
+     "url": "https://www.curefa.org/drug-development/neurocrine-biosciences-voyager-therapeutics-aav-gene-therapy/"
+    },
+    {
+     "name": "Voyager 2025 Form 10-K: agreements note (Neurocrine, Novartis, Alexion terms)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926025197/R15.htm"
+    },
+    {
+     "name": "Voyager 2025 Form 10-K (programmes, partners, patents, restructuring)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926025197/vygr-20251231x10k.htm"
+    },
+    {
+     "name": "Voyager Q3 2026 results release (8-K/A Exhibit 99.1; runway into Q2 2028, VY1706 and NBIB-223 timing)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+    },
+    {
+     "name": "Voyager Q1 2025 results release (8-K Exhibit 99.1; $35 million of milestones as FA and GBA1 enter the clinic)",
+     "date": "2025.05.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640266/000155837025006482/vygr-20250506xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07721025 (Lexeo LX2006 in Friedreich's ataxia heart disease)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT07721025"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07180355 (Solid SGT-212 in Friedreich's ataxia)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT07180355"
+    },
+    {
+     "name": "Biogen Q3 2026 release (Skyclarys $178.2M; as cited in the tracker's Larimar record)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Voyager Q3 2026 Form 10-Q (balance sheet, shares at 30 Oct 2026, leases, programme costs, agreements)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449719/vygr-20260930.htm"
+  },
+  {
+   "name": "Voyager Q3 2026 Form 10-Q: statement of operations",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449719/R4.htm"
+  },
+  {
+   "name": "Voyager Q3 2026 Form 10-Q: cash flow statement",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449719/R6.htm"
+  },
+  {
+   "name": "Voyager Q3 2026 Form 10-Q: leases note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449719/R14.htm"
+  },
+  {
+   "name": "Voyager Q3 2026 Form 10-Q: segment note (research cost by programme)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449719/R20.htm"
+  },
+  {
+   "name": "Voyager Q3 2026 results release (8-K/A Exhibit 99.1; runway into Q2 2028, VY1706 and NBIB-223 timing)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454dex991.htm"
+  },
+  {
+   "name": "Voyager 8-K: VY7523 topline and discontinuation; interim finance chief",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526492671/d70198d8k.htm"
+  },
+  {
+   "name": "Voyager 2025 Form 10-K (programmes, partners, patents, restructuring)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926025197/vygr-20251231x10k.htm"
+  },
+  {
+   "name": "Voyager 2025 Form 10-K: agreements note (Neurocrine, Novartis, Alexion terms)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926025197/R15.htm"
+  },
+  {
+   "name": "Voyager 2025 Form 10-K: income taxes note",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926025197/R20.htm"
+  },
+  {
+   "name": "Voyager Q2 2026 Form 10-Q: cash flow statement",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000164026626000006/R6.htm"
+  },
+  {
+   "name": "Voyager Q2 2026 results release (8-K Exhibit 99.1; VY1706 dosing then guided for Q4 2026)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000164026626000007/vygr-ex99_1.htm"
+  },
+  {
+   "name": "Voyager Q1 2025 results release (8-K Exhibit 99.1; $35 million of milestones as FA and GBA1 enter the clinic)",
+   "date": "2025.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000155837025006482/vygr-20250506xex99d1.htm"
+  },
+  {
+   "name": "Voyager 8-K: president appointed, planned chief executive handover after first VY1706 safety data",
+   "date": "2026.10.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526427224/d157795d8k.htm"
+  },
+  {
+   "name": "Voyager 8-K: authorised common stock raised to 240,000,000",
+   "date": "2026.06.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926072324/tm2617230d1_8k.htm"
+  },
+  {
+   "name": "Voyager prospectus supplement: at-the-market programme of up to $100M",
+   "date": "2025.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465925117339/tm2530415-4_424b3.htm"
+  },
+  {
+   "name": "Voyager 2026 proxy statement (holders)",
+   "date": "2026.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926050297/tm2611464-4_def14a.htm"
+  },
+  {
+   "name": "Voyager release: FDA clears the IND for VY1706 (BioSpace copy)",
+   "date": "2026.06.01",
+   "url": "https://www.biospace.com/press-releases/voyager-receives-fda-ind-clearance-for-vy1706-first-gene-therapy-approach-to-reducing-tau-production-in-the-brain-for-alzheimers-disease"
+  },
+  {
+   "name": "Voyager 8-K: VY1706 six-month monkey data",
+   "date": "2026.07.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926082906/tm2620191d1_8k.htm"
+  },
+  {
+   "name": "Voyager poster at the Alzheimer's Association International Conference (AAIC), July 2026: 'IND-Enabling GLP NHP Study of VY1706, a BBB-Crossing AAV Gene Therapy Targeting Tau in Alzheimer's Disease' (listed on the company's Publications and Presentations page)",
+   "date": "2026.07.15",
+   "url": "https://www.voyagertherapeutics.com/science-publications/"
+  },
+  {
+   "name": "Voyager pipeline page (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.voyagertherapeutics.com/pipeline/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07764146 (VY1706 Phase 1 in early Alzheimer's disease)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07764146"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07934303 (FACET, NBIB-223 in Friedreich's ataxia)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07934303"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06874621 (VY7523 multiple ascending dose trial)",
+   "date": "2026.10.23",
+   "url": "https://clinicaltrials.gov/study/NCT06874621"
+  },
+  {
+   "name": "Voyager release on VY7523 topline data (Finviz copy; secondary source; 56 participants)",
+   "date": "2026.12.10",
+   "url": "https://finviz.com/news/432208/voyager-reports-topline-data-from-vy7523-multiple-ascending-dose-trial-in-alzheimers-disease"
+  },
+  {
+   "name": "Boston Globe on the VY7523 result (news; 34% share fall; VY1706 dosing in the next few months)",
+   "date": "2026.12.10",
+   "url": "https://www.bostonglobe.com/2026/12/10/business/voyager-therapeutics-alzheimers-drug-tau/"
+  },
+  {
+   "name": "Neurocrine R&D day release (NBIB-223 recently entered first-in-human development; data in 2027)",
+   "date": "2026.12.15",
+   "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+  },
+  {
+   "name": "Friedreich's Ataxia Research Alliance: Neurocrine and Voyager gene therapy cleared for the clinic (patient alliance; secondary source)",
+   "date": "2026.10.07",
+   "url": "https://www.curefa.org/drug-development/neurocrine-biosciences-voyager-therapeutics-aav-gene-therapy/"
+  },
+  {
+   "name": "NeurologyLive: diranersen Phase 2 CELIA results (secondary source)",
+   "date": "2026.07.14",
+   "url": "https://www.neurologylive.com/view/anti-tau-agent-diranersen-slows-cognitive-decline-across-multiple-endpoints-phase-2-celia-trial-biogen-advance-phase-3"
+  },
+  {
+   "name": "Diranersen two-year data (Finviz copy; secondary source)",
+   "date": "2026.11.17",
+   "url": "https://finviz.com/news/424351/biogens-diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-early-alzheimers-disease"
+  },
+  {
+   "name": "RTTNews: Arrowhead ARO-MAPT Phase 1/2a data (secondary source)",
+   "date": "2026.10.14",
+   "url": "https://www.rttnews.com/3699001/arrowhead-reports-positive-phase-1-2a-data-for-alzheimer-s-candidate-aro-mapt.aspx"
+  },
+  {
+   "name": "STAT: Capsida gene therapy death and ADAM15 (opening only read; secondary source)",
+   "date": "2026.05.12",
+   "url": "https://www.statnews.com/2026/05/12/capsida-gene-therapy-trial-death-protein-target-adam-15/"
+  },
+  {
+   "name": "Capsida update, 12 May 2026: CAP-002 and CAP-003 trials closed (Business Wire; search extract, page refused access)",
+   "date": "2026.05.12",
+   "url": "https://www.businesswire.com/news/home/20260512189033/en/"
+  },
+  {
+   "name": "BioSpace on tau at AAIC 2026 (secondary source; DNL628 data first half of 2027)",
+   "date": "2026.07.20",
+   "url": "https://www.biospace.com/drug-development/aaic-2026-anti-tau-space-begins-to-clarify-as-biogen-presents-detailed-data-on-antisense-drug"
+  },
+  {
+   "name": "Lilly Q3 2026 results release (Kisunla sales; search extract)",
+   "date": "2026.10.29",
+   "url": "https://investor.lilly.com/node/55191"
+  },
+  {
+   "name": "Alzheimer's Association facts (7.4 million Americans aged 65 and over, 2026)",
+   "date": "2026.12.21",
+   "url": "https://alz.org/facts/"
+  },
+  {
+   "name": "Biogen Q3 2026 release (Skyclarys $178.2M; as cited in the tracker's Larimar record)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07721025 (Lexeo LX2006 in Friedreich's ataxia heart disease)",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT07721025"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07180355 (Solid SGT-212 in Friedreich's ataxia)",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT07180355"
+  },
+  {
+   "name": "StockAnalysis: VYGR price, history and analyst targets (secondary source; read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/vygr/forecast/"
+  },
+  {
+   "name": "StockAnalysis: VYGR daily price history (secondary source)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/vygr/history/"
+  },
+  {
+   "name": "SEC EDGAR filing list for Voyager, CIK 1640266 (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001640266"
+  }
+ ],
+ "researchNotes": "Researched on request on 21 Dec 2026 from two fact files compiled that day (finances and partnerships; programmes and markets) from SEC filings, company releases, ClinicalTrials.gov and news. sec.gov was read through a page-reading tool, not as raw text; the discussion section of the Q3 10-Q could not be opened. For this record the cash flow, income, lease, agreements and tax notes, the 8-K of 10 Dec 2026, Neurocrine's release of 15 Dec 2026, the May 2025 release and both registry entries were read again. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $1.04, the 21 Dec 2026 close): VY1706 $11.8M ($568.7M if approval were certain), NBIB-'223 $17.0M ($170.1M; $6.6M of the $17.0M is milestones), drug lines $28.8M, plus cash $132.1M (as reported at 30 Sep 2026) less $1.0M = equity $159.9M; $2.49 per diluted share (+140%). After costs $0.43 (-59%; spending with a present value of $487.2M, and the $605M raise counted as 582M new shares at the price). Stress test $2.04 (+97%; both drugs are before Phase 3, so only the cash is left); stress test after costs $0.38 (-64%; it also takes off $6.1M of VY1706's development). Sensitivities (model value per share, then after costs): VY1706 certain $11.18 and $1.29; failing at the first safety data $2.24 and $0.41; at zero with no cost $2.31 and $0.41; odds 2% $2.41 and $0.42, 4% $2.58 and $0.44, 8% $2.91 and $0.47; peak sales at half $2.35 and $0.42, at twice $2.77 and $0.46; share kept 12% $2.38 and $0.42, 30% $2.63 and $0.44; launch and exclusivity a year later $2.47 and $0.43. Every partner milestone at zero $2.39 and $0.42; at the contract maximum of $470M $2.63 and $0.44. NBIB-'223 certain $4.88 and $0.67; failing $2.23 and $0.40; odds 5% $2.36 and $0.42, 20% $2.76 and $0.46; peak at half $2.41 and $0.42, at twice $2.66 and $0.45. Every approval certain $13.56 and $1.53. Discount rate 10.5% $2.60 and $0.40, 13.5% $2.41 and $0.46. Cash as estimated for 25 Nov 2026 ($120.1M) $2.31 and $0.41; as estimated for 21 Dec ($114.6M) $2.22 and $0.40. Yearly spending a fifth higher $0.28 after costs, a fifth lower $0.58, with the raise unchanged; with the raise moved by $139M to match, $0.41 and $0.46. Without stock compensation ($71M a year) $0.52. The raise at the share price $0.43; at half of it ($0.52, 1,163M new shares) $0.23; no raise -$5.10. Spending charged only to mid-2034, two years after NBIB-'223's modelled launch, with a $440M raise, as in the first draft: $0.38; to 2037 with the raise held at $440M: $0.23. If the spending stopped at the end of March 2028 with no raise: $0.91, or $0.55 after the rent still owed then ($22.9M); if it stopped at the end of March 2027: $2.06, or $1.58 after rent ($30.8M). Both keep the drugs at the model's value ($28.8M), as if someone else carried them on, start from the reported cash, so that the $12.0M or so used between 30 Sep and 25 Nov 2026 is not taken off ($0.19 a share), and leave out $10.4M of payables and accruals, severance and closing costs. The VY1706 peak sales at which the model value equals the price: none, because cash alone ($2.04 a share) is above it and the model value with VY1706 at zero is $2.31. After costs the price needs peak sales of about $46 billion at 3% odds, or odds of about 73% at $2,000M: neither is realistic. Main judgment calls. Why the price is where it is: about $3.93 at the end of 2025; $1.72 on 9 Dec 2026; $1.14 on 10 Dec, when VY7523 failed (down 34%); a low close of $0.96 on 16 Dec (data sites). Cash: reported balance less 56 days of use, as the writer's brief asks; most records do not deduct. Lines: one for VY1706, because regulators have cleared its trial, at the odds of a drug before the clinic; one for NBIB-'223, because Neurocrine says it has entered human testing. VY7523 has no line and no value. Text only, no line: GBA1 (Neurocrine; Parkinson's and Gaucher; up to $985.0M development and $950.0M sales milestones a product, royalties from low double digits to 20% in the US), which was to enter the clinic in 2026 but is missing from Voyager's August and November 2026 releases and from Neurocrine's pipeline page; three further Neurocrine programmes, two in studies meant to support a first trial; three Novartis programmes (Huntington's, spinal muscular atrophy, one undisclosed); one Alexion programme; the ALPL NeuroShuttle; and TDP-43 molecules, where Voyager would pay Transition Bio. What VY7523's result says about tau: an antibody against tau outside cells removed most of a fluid marker without changing PET, in line with posdinemab's failure; bepranemab slowed PET but missed its clinical endpoint. It says little about lowering tau production, but it weakens spinal-fluid tau as proof. Milestones on the Friedreich's line: $200M, my estimate, about $150M of the $195.0M for development and approval in one disease and $50M of the $275.0M for sales; the engine weights them by the 10% odds and pays them half at launch and half at peak, which understates early payments such as one for a first patient. Counted once: partner milestones and royalties are only on the Friedreich's line; research that partners repay is taken out of the yearly spending; VY1706's outside costs are in its development and not in the spending; the lease is in the spending and not in debt; VY7523's outside cost after 30 Sep 2026 is in no figure, because the cash is the balance at that date and the yearly spending leaves the programme out; its wind-down cost is not disclosed and not counted either. VY1706 development, $45M, my estimate, outside costs only (the company's own scientists are in the yearly spending): 18 patients at about $1.2M each for vector, treatment, PET and follow-up (about $22M), making the drug for a next trial (about $15M) and long-term follow-up (about $8M); it spent $11.3M of outside cost in nine months of 2026. A partner is assumed to pay for later trials. Launch dates: VY1706's Phase 1 completes in April 2029, a combined later-stage trial from 2029 to about 2033 and a review give 2035.0; FACET completes in November 2028, a registrational step to about 2031 gives 2032.5. Consistency with the tracker: no first-pass row exists for Voyager. ARO-MAPT (ARWR) has 8% odds after human data and $3,000M; VY1706 is below both. LX2006 (LXEO) $550M and SGT-212 (SLDB) $500M; NBIB-'223 is at $400M for the reasons given on its line. The Target evidence and Trial record views still list VY7523 as a live Phase 1/2 trial with no results posted; its topline came out on 10 Dec 2026. Not found and material: any runway, cost or staffing statement after 10 Dec 2026; how the $35 million of clinical-entry milestones splits and whether any was paid; a first-dose date for either drug; current headcount (141 at 31 Dec 2025, before cuts in January to March and September 2026); GBA1's status; VY1706's lower doses. People are referred to by role. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and ClinicalTrials.gov). Two inputs changed in the review, and the raise with one of them. VY1706's odds fell from 4% to 3%: a good first spinal-fluid result (40% in this record) would put it about where ARO-MAPT stands in the tracker's Arrowhead record (8%, with spinal-fluid tau lowered in healthy volunteers), and 40% of 8% is about 3%; nothing earns it more, since the treatment cannot be undone and the company cannot pay for the trials after Phase 1. The yearly spending is now charged to 2037.0, not 2034.5. The tracker's rule is two years after the lead drug's modelled launch, and the lead drug is VY1706 (2035.0); the draft had used the launch of Neurocrine's drug, whose 12% royalty would bring about $17M in 2034 and $48M a year at its peak, against $81M a year of spending. The tracker's checked records whose lead drug is not the first to launch do the same (Annexon, Dyne, Recursion, Spyre, Wave). The raise, rebuilt on the same cash schedule ($67.7M x 10.1 years = $684M, plus $45M, less $120.1M), rose from $440M to $610M. With those changes, and cash still the writer's estimate for 25 Nov 2026 ($120.1M): model value $2.39 to $2.31 a share; value after costs $0.37 to $0.42; stress test $1.86, unchanged; stress test after costs $0.29 to $0.36. The value after costs rose although the drug is worth less and more spending is charged, because the new shares are counted at the share price, which is above what a share is worth after the spending. Cash, in two steps. The review kept the writer's estimate of cash at 25 Nov 2026 (the reported balance less 56 days of cash use), because the engine charges the yearly spending only from that date. The lead then set cash to the reported balance, $132.1M at 30 Sep 2026, so that this record follows the same convention as every other record in the tracker: the last reported balance, with nothing taken off for cash used since. The raise was rebuilt on the cash schedule from the balance-sheet date ($67.7M x 10.25 years = $694M, plus $45M, less $132.1M = $607M, entered as $605M). The record now stands on the reported footing: model value $2.49 a share, value after costs $0.43, stress test $2.04, stress test after costs $0.38. On the review's footing they were $2.31, $0.42, $1.86 and $0.36. The difference is the $12.0M or so used in the 56 days between the balance sheet and 25 Nov 2026, which the reported balance still holds and the yearly charge does not reach. With the raise held at $440M the value after costs is $0.23, and with the draft's end year and raise $0.38; every version is far below the price. Kept: debt of $1.0M and 64.138M shares; $81M a year of spending (the third-quarter figures were confirmed at the source; savings from the September 2026 job cuts and from the end of the Cambridge lease are not disclosed and not counted); VY1706 as a drug before the clinic with $2,000M of peak sales, 20% on assumed partner terms, launch in 2035.0 and $45M of development; NBIB-'223 at Phase 1, 10%, $400M, a 12% royalty, $200M of milestones and launch in 2032.5; other assets at zero; the read and both grades. Judged and left for VY1706: its launch in 2035.0 needs the trial after Phase 1 to be the one that supports approval and to start in 2029 (a year later: $2.47 a share); 20% matches the tracker's Arrowhead record, where the licence follows a Phase 2 that Arrowhead pays for; and the $2,000M rests on a price of $250,000 a patient, about a ninth of the $2.2M this record uses for the Friedreich's gene therapy, with no figure found for what a dose costs to make. The clinical-entry milestone for NBIB-'223 stays out of other assets: the only filed figure is up to $35 million for two programmes together, no filing gives the Friedreich's share, its trigger or its date, and none has been reported as earned; it is part of the $200M on the drug's line. Text corrected: the read now gives the money left on a stop today ($68M, $1.06 a share) and at the end of March 2027 ($50.2M, $0.78) on one basis, before any value for the drugs; the draft's $1.48 for March 2027 counted the drugs at the model's value and left out $10.4M of payables and accruals. The raise is now set against the charter in figures. The date and odds of Denali's DNL628 data now match the tracker's Denali record. One quotation that could not be checked word for word became a paraphrase. After the review, on the lead's decision, the address of the July 2026 conference poster, whose file name held two surnames, was replaced by the company's page that lists the poster; no other address in the record names a person. Read again on 21 Dec 2026 for this check: both registry entries (NCT07764146 recruiting, 18 patients, primary completion 28 Apr 2029; NCT07934303 not yet recruiting, record verified in November 2026, 24 patients, primary completion November 2028, completion November 2032). Not confirmed from a primary source: whether any patient has received NBIB-'223, and FDA clearance of its trial (a patient alliance's report only); any milestone received in 2026 and the size of the September 2026 job cuts (the discussion section of the third-quarter 10-Q could not be opened); the Capsida death and trial closures, the rival tau results, and the sales and prices of the Alzheimer's antibodies (news and search extracts); the analyst figures and the share-price history (data sites). Not re-checked: the depreciation figure in the cash schedule, the patent expiry years and the holders' filings. Words quoted from SEC filings were read through a page-reading tool, not as raw text.",
+ "valueCase": {
+  "whyCheap": "VY7523, the lead drug, failed on 10 Dec 2026: it did not slow tau on PET, and the shares fell from $1.72 to $1.14 that day and to a low close of $0.96 on 16 Dec. They had already lost more than half their value in 2026. At $1.04 the market value is $64.7M against about $114.6M of cash on 21 Dec 2026 (my estimate). The company spends about $20M a quarter and expects its money to last into the second quarter of 2028. So the market is saying that most of the cash will be gone before anything shows its worth. The model gives $2.49 a share before those costs and $0.43 after them.",
+  "marketFears": [
+   "The cash is spent before VY1706 shows that it lowers tau in people",
+   "Tau as a target is failing: three antibodies have missed",
+   "The capsid platform has no human data, and a rival's engineered capsid was linked to a death",
+   "Partners slow down: GBA1 has no date and two Novartis targets came back",
+   "New shares at about $1"
+  ],
+  "closesGap": [
+   {
+    "event": "Full-year results: a new runway and any cost cuts (my estimate)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "First VY1706 acute safety data (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First human data for NBIB-'223 (Neurocrine, 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "First VY1706 spinal-fluid tau data (about early 2028)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Cash shrinks by about $0.31 a share each quarter on my path: $1.75 at the end of 2026, $1.44 at March 2027, $1.13 at June, $0.82 at September, $0.51 at December and $0.19 at March 2028. It passes today's price in the summer of 2027.",
+   "The first safety data in 2027 can end VY1706 but cannot show that it works; the proof comes when the cash is nearly gone.",
+   "A $605M raise at $1.04 would be 582M new shares, 9.1 times today's count; the charter allows 240M shares in all, 62.2M are in issue, and holders would have to approve more.",
+   "The Lexington lease runs to January 2031 and costs about $8M a year whatever happens to the research.",
+   "A long run below $1.00 would bring a Nasdaq notice and probably a reverse split."
+  ],
+  "financing": "Cash and securities $132.1M at 30 Sep 2026, the figure the model uses; about $120.1M at 25 Nov and $114.6M at 21 Dec 2026 at the third quarter's rate of use. No borrowings. Operating cash use: $33.4M, $25.8M and $19.7M in the first three quarters of 2026. My path from here, $19.7M in Q4 2026 and then $20M a quarter (VY7523's $2.5M a quarter of outside cost ends, VY1706's rises as patients are treated, reimbursed partner work is neutral: about $17M of running cost, $4M for VY1706, less $1M of interest): $112.4M at the end of 2026, $92.4M at 31 Mar 2027, $72.4M at 30 Jun, $52.4M at 30 Sep, $32.4M at the end of 2027 and $12.4M at 31 Mar 2028, running out in the second quarter of 2028 as the company guides. At-the-market sales raised $8.7M in nine months of 2026 (2.24M shares at an average of $3.89), under a $100M programme. No saving from stopping VY7523 has been announced. For scale, a closure now would leave about $68M ($1.06 a share) after the remaining rent of $35.0M, $10.4M of payables and accruals and the $1.0M liability, before severance, closing costs and any value for the drugs, close to today's price (my arithmetic; receivables of $4.3M and the $2.7M lease deposit are not added; nothing suggests the company plans it).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $159.9M, $2.49 per diluted share against $1.04 (+140%), but $2.04 of it is the cash reported at 30 Sep 2026 (about $1.79 a share is left by now, on my estimate) and the drugs add $28.8M. After $81M a year of overhead and research to 2037 and a $605M raise it is $0.43 (-59%); the stress test gives $2.04, and $0.38 with the costs as well. With spending a fifth lower and the raise cut to match it is $0.46. So the shares are below the model value and below the cash, and far above what is left after the spending: not cheap. What the price says: the market value of $64.7M is about the money that would be left if the company stopped today, $68M ($1.06 a share) after the remaining rent, the bills and the non-profit's funding, before severance and closing costs and with nothing for the drugs. Each further quarter of spending takes about $0.31 a share off that. A stop at the end of March 2027 would leave about $50.2M ($0.78 a share) on the same basis, so the shares would then be worth more than today's price only if the drugs fetched more than about $16.5M (the model has them at $28.8M); no such plan is announced. What could change the read is a decision, not a model input: a deep cost cut, a partner that pays for VY1706, or a clinical-entry milestone from Neurocrine would each lift the value after costs."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "VY1706, one-time tau-silencing gene therapy, early Alzheimer's disease",
+  "reason": "No drug here has human data. If the TRACER capsids reach the human brain safely, the platform would support several products with patents and biologic exclusivity into the mid-2040s, and partners would pay for most of them. But the capsid has not been tested in people, the lead antibody has just failed, and the company would own only a royalty on the partnered products. Graded Unproven.",
+  "exclusivityThrough": "2047",
+  "threats": [
+   "No useful or safe delivery to the human brain",
+   "Tau-lowering rivals that can be stopped and repeated arrive first",
+   "The cash runs out before the platform is proven"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 81,
+  "annualBasis": "From the Q3 2026 accounts. Research and development $24.371M, less outside costs of VY7523 ($2.514M, stopped) and VY1706 ($2.762M, charged as the drug's development), less $3.402M of research that partners repaid (booked as revenue) = $15.693M. General and administrative $6.065M. Less $1.4M of one-off separation pay booked in the quarter. Total $20.358M a quarter, $81M a year. It covers the company's own scientists ($8.4M a quarter before reimbursement), buildings and other research ($6.0M, including the Lexington rent of about $8M a year), early programmes and platforms ($2.4M) and overhead. No selling cost: partners would sell both drugs. Stock compensation was $2.603M in Q3, $10.4M a year; without it $71M and a value after costs of $0.52. Interest ($1.3M in Q3) is not counted, as elsewhere in the tracker. Cross-check with cash: $19.7M was used in Q3, $79M a year; adding back interest ($1.3M) and taking out the outside costs of the two drugs ($5.3M) leaves $15.7M a quarter, about $63M a year, against the $67.7M a year in cash used for the raise; the gap is more than covered by a $2.4M fall in prepaid expenses that helped the quarter. Savings from the September 2026 job cuts are not disclosed and not counted, and neither is any cut after VY7523. The Cambridge lease ended on 30 Nov 2026: its payments ran at about $2.8M a year (my estimate from the lease table) against about $1.6M a year of sublease income, and how much of either sat in the third-quarter costs is not disclosed, so no saving is counted.",
+  "untilYear": 2037.0,
+  "untilBasis": "Two years after the modelled launch of VY1706 (2035.0), the lead drug and the only one the company owns: to 2037.0, 10.1 years from the valuation date. The first draft charged to 2034.5, two years after the launch of Neurocrine's NBIB-'223. The second check moved it: the rule asks when the company can fund itself, and a 12% royalty on NBIB-'223 would bring about $17M in 2034 and $48M a year at its peak, against $81M a year of spending; with VY1706 on the assumed partner terms the model has about $120M from it in 2037. With the draft's end year and its $440M raise the value after costs would be $0.38. The charge assumes today's cost base for all that time, which the company could not pay from its own cash: if spending stopped at the end of March 2028, about when the money runs out and the first spinal-fluid data are due, the value would be $0.91 with no raise, or $0.55 after the rent still owed, with the drugs kept at the model's value and the cash as reported (about $0.19 a share less on my estimate of cash at 25 Nov 2026).",
+  "raiseUSDm": 605,
+  "raiseBasis": "From 30 Sep 2026, the date of the balance sheet, to 2037.0 is 10.25 years. Spending in cash: $67.7M a year ($81M less $10.4M of stock compensation and $3.3M of depreciation; capital spending was $14 thousand in nine months) x 10.25 = $694M. VY1706 development, not weighted by odds, $45M. Need $739M against the reported cash of $132.1M: a shortfall of $607M, entered as $605M. Contracted inflows: none; Neurocrine's milestones are contingent and left out, and so is interest on the cash. At $1.04 it is 582M new shares, 9.1 times the diluted count, counted at the price because the price is below the model value. That is the tracker's convention, not a forecast, and here it could not be carried out as it stands: the charter allows 240M shares, about 160M are free after the shares in issue, options, units and plan shares, and at today's price those would raise about $167M, which with the cash pays for the plan only to about mid-2030. More would need holders to approve new shares or a reverse split, or a much higher price. The convention also flatters: each new share is counted as sold for $1.04 when it would be worth $0.43 after the spending, so a larger raise lifts the value after costs (with the raise held at $440M it is $0.23). At half the price ($0.52, 1,163M new shares) the value after costs is $0.23; with no raise -$5.10, which means the plan cannot be paid for from the present cash. In practice the company must cut the plan, find a partner for VY1706, or both.",
+  "_checkNote": "Changed by the review of 21 Dec 2026: the yearly figure is kept at $81M, the end year moved from 2034.5 to 2037.0 and the raise from $440M to $610M. After the review the lead set cash to the reported balance at 30 Sep 2026, as in the tracker's other records, and the raise, rebuilt on the cash schedule from that date, became $605M. The yearly figure was rebuilt from the third-quarter research and general costs, which an independent checker confirmed at the source the same day (24.371 - 2.514 - 2.762 - 3.402 + 6.065 - 1.4 = 20.358 a quarter): the outside costs of VY7523 (stopped) and of VY1706 (in the drug's development) and the research that partners repay are out, the rent is in once and not in debt, and stock compensation is in. Not in it, because not disclosed: savings from the September 2026 job cuts and from the Cambridge lease that ended on 30 Nov 2026, and the cost of closing VY7523. The end year follows the tracker's rule, the lead drug's launch plus two years, and the lead drug is VY1706; a 12% royalty on NBIB-'223 would not pay for the company. The cash schedule from the balance sheet of 30 Sep 2026 ($67.7M x 10.25 = $694M, plus 45, less 132.1) gives a shortfall of $607M. The engine charges the yearly spending from 25 Nov 2026, so the 56 days between the balance sheet and that date (about $12.0M of cash use) are counted in the raise but taken off neither the cash nor the value, as in the tracker's other records. The review had kept the writer's estimate of cash at 25 Nov ($120.1M), on which the model value would be $2.31 a share."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "vy1706-early-alzheimers",
+  "drug": "VY1706",
+  "indication": "Early Alzheimer's disease",
+  "evidence": "Monkey data only: one intravenous dose cut tau messenger RNA by up to 51% to 75% and protein by 48% to 64% in key brain regions, through six months for messenger RNA, with no adverse findings. No patient had been reported dosed by 21 Dec 2026.",
+  "vsStandard": "Leqembi and Kisunla slow decline modestly by clearing amyloid. No tau medicine is approved. Diranersen and ARO-MAPT lower tau with repeat doses and already have human data.",
+  "mechanism": "Lowering tau production slowed decline at the lowest dose of diranersen in Phase 2, but that trial missed its dose-response primary endpoint. Crossing into the brain on an ALPL-binding capsid is untested in people.",
+  "path": "An 18-patient open-label Phase 1 to April 2029, then larger controlled trials that need a partner. No registrational plan exists.",
+  "risk": "The capsid may not reach the human brain or may harm at the dose needed, and the treatment cannot be reversed.",
+  "provesIt": {
+   "event": "First VY1706 spinal-fluid tau data (about early 2028)",
+   "date": "2028-03-31"
+  }
+ }
+}

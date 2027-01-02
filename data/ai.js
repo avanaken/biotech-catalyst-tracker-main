@@ -304,85 +304,9 @@ window.BT.ai = {
      "url": "https://stockanalysis.com/stocks/sdgr/"
     }
    ],
-   "model": "quick",
-   "quick": {
-    "ticker": "SDGR",
-    "name": "Schrödinger, Inc.",
-    "businessType": "platform or royalty",
-    "profile": "clinical_stage",
-    "price": 24.39,
-    "marketCapUSDm": 1832,
-    "cashUSDm": 366.4,
-    "debtUSDm": 0,
-    "evUSDm": 1465,
-    "netCashPct": 0.20003275645575147,
-    "quarterlyBurnUSDm": 32.2,
-    "balanceSheetDate": "2026-09-30",
-    "perShare": 14.35374405500819,
-    "gap": -0.4114906086507507,
-    "pipelineUSDm": 8,
-    "otherUSDm": 703.9,
-    "drugs": [
-     {
-      "drug": "SGR-1505 (MALT1 inhibitor)",
-      "indication": "Relapsed or refractory B-cell malignancies (Waldenström macroglobulinaemia, CLL, lymphomas)",
-      "stage": "Phase 1",
-      "peakSalesUSDm": 600,
-      "approvalPct": 10,
-      "rNPVUSDm": 6,
-      "share": 0.7691732311194981,
-      "peakSalesBasis": "My estimate: niche later-line B-cell malignancy use (Waldenström plus combination use in CLL/lymphoma) for a MALT1 inhibitor with a 25% response rate (13 of 52) in dose escalation; no published consensus"
-     },
-     {
-      "drug": "SGR-3515 (Wee1/Myt1 inhibitor)",
-      "indication": "Advanced solid tumours",
-      "stage": "Phase 1",
-      "peakSalesUSDm": 500,
-      "approvalPct": 6,
-      "rNPVUSDm": 2,
-      "share": 0.23082676888050188,
-      "peakSalesBasis": "My estimate: a biomarker-selected solid-tumour niche for a DNA-damage-response drug; no objective responses yet, stable disease in 8 of 23 evaluable"
-     }
-    ],
-    "analystTargetUSD": 33.57,
-    "thesis": "Schrödinger licenses physics-based and machine-learning molecular simulation software to drug makers (about two-thirds of revenue) and runs partnered drug discovery, with two own Phase 1 cancer drugs it intends to partner rather than develop alone. In this model about three-quarters of the value is cash and the software business; the two own drugs add little.",
-    "whyCheap": "Software revenue is falling in GAAP terms during the move to hosted licences, net dollar retention dropped to 100% from 113%, the company still loses money, and it has stepped back from developing its own drugs after one clinical drug was stopped for deaths.",
-    "keyRisk": "Software growth stays slow while losses continue to consume cash, and the two Phase 1 drugs find no partner.",
-    "nextCatalyst": "Updated SGR-1505 Phase 1 data, oral presentation at ASH, 12 to 15 Dec 2026; FDA decision on Takeda's zasocitinib (platform-derived, Nimbus) in Q1 2027",
-    "nextCatalystDate": "2026-12-13",
-    "confidence": "medium",
-    "unverified": "The software multiple is my choice from one peer, not a company figure; trailing software revenue for Q4 2025 may include some grant (contribution) revenue, which was reported in that line in 2025; ENPICOM price from press coverage (EUR 22M) and converted at about 1.16 USD per EUR without checking the rate; quarterly burn is the nine-month 2026 average (operating cash outflow $96.5M / 3), not the Q3 figure alone; peak sales for both drugs are my estimates; the 10-Q MD&A and any subsequent-events note were not read in full.",
-    "flags": [
-     "basic shares used (no diluted count found)"
-    ],
-    "sources": [
-     {
-      "name": "10-Q for the quarter ended 30 Sep 2026 (cover shares, cash flow, equity investments)",
-      "date": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/sdgr-20260930.htm"
-     },
-     {
-      "name": "Q3 2026 results press release (8-K exhibit 99.1, 4 Nov 2026)",
-      "date": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000075/sdgr-20260930x8kxexx991.htm"
-     },
-     {
-      "name": "Q4 and full-year 2025 results press release (25 Feb 2026)",
-      "date": "",
-      "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000009/sdgr-20251231xexx991.htm"
-     },
-     {
-      "name": "stockanalysis.com: SDGR analyst forecast and Certara (CERT) statistics for the software multiple",
-      "date": "",
-      "url": "https://stockanalysis.com/stocks/sdgr/forecast/"
-     }
-    ],
-    "deep": false,
-    "triage": null,
-    "priceDate": "2026-12-08",
-    "addedOn": "2026-12-09"
-   },
-   "quickNote": "Mainly a software business. Shares: 65,913,601 common + 9,164,193 limited common at 28 Oct 2026 (cover page) = 75.1M; market cap matches the quoted market value ($1,830M). Cash excludes $7.0M restricted cash (secures a credit card facility); no borrowings, only leases. 2025 operating cash flow was positive ($13.9M) only because of Novartis's $150M upfront in January 2025; nine-month 2026 operating cash use was $96.5M. The 'other' line (software at 4.0x trailing software revenue, equity stakes, less ENPICOM) is $703.9M, about 65% of the model value of $1,078M; net cash is about 34%; the two Phase 1 drugs contribute $8M (under 1%). 2026 guidance (4 Nov): ACV $222M to $232M, drug discovery revenue $75M to $85M. ENPICOM (Dutch biologics bioinformatics software) acquired for about EUR 22M cash on 25 Nov 2026. The company has said it will start no further clinical trials on its own; if SGR-1505 and SGR-3515 are dropped or partnered, the drug lines change.",
+   "model": "full",
+   "quick": null,
+   "quickNote": "",
    "rank": 3
   },
   {
@@ -1306,7 +1230,7 @@ window.BT.ai = {
      "url": "https://stockanalysis.com/stocks/pbls/"
     }
    ],
-   "model": "firstpass",
+   "model": "full",
    "quick": null,
    "quickNote": "",
    "rank": 14
@@ -1584,7 +1508,7 @@ window.BT.ai = {
      "url": "https://stockanalysis.com/stocks/anro/"
     }
    ],
-   "model": "firstpass",
+   "model": "full",
    "quick": null,
    "quickNote": "",
    "rank": 17

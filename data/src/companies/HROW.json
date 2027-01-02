@@ -1,0 +1,1149 @@
+{
+ "ticker": "HROW",
+ "name": "Harrow, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "Nashville, Tennessee, US",
+ "website": "https://www.harrow.com",
+ "status": "independent",
+ "statusNote": "No offer for the company was found. Harrow is a buyer: Melt in November 2025 and Tyrvaya on 1 Oct 2026. The chief accounting officer left on 4 Sep 2026; the president and chief financial officer took on the role.",
+ "profile": "commercial_stage",
+ "oneLiner": "Harrow sells eye medicines in the US: Vevye for dry eye, Iheezo to numb the eye, Triesence for inflammation and surgery, Tyrvaya (bought in October 2026), two biosimilars, older brands and compounded medicines. Revenue was $99.3M in Q3 2026. G-MELT, a sedation tablet for cataract surgery, is next in line.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $38 the market value is $1,480M on 38.957M diluted shares, and $1,730M with net debt. The model values the products at $1,234M and the two uses in trials at $12M, or $25.58 a share (-32.7%); after $173M of costs the lines do not carry it is $21.13 (-44.4%).",
+ "therapeuticAreas": [
+  "Ophthalmology"
+ ],
+ "market": {
+  "price": 38,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1426.3,
+  "sharesBasicM": 37.53316,
+  "sharesDilutedM": 38.957,
+  "sharesNote": "Basic: 37,533,160 shares at 5 Nov 2026 (10-Q cover). Diluted at $38: about 1.339M options at about $10.80 add 0.958M (my estimate at 30 Sep 2026 from the 10-K table less 298,376 exercised; the Q3 10-Q showed no table), 214,212 restricted units (31 Dec 2025) and 251,141 shares owed to directors: 38.957M. Left out: 1,295,250 performance units that vest only at $50 to $100 a share, and about 1.112M shares owed to former Melt holders, which are in the G-MELT line's cost. No warrants or convertibles were found.",
+  "cashUSDm": 45.3,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $75.3M at 30 Sep 2026 (10-Q; no securities) less $30.0M paid for Tyrvaya on 1 Oct 2026 = $45.3M. The $5.0M court settlement due in November is in other assets because its receipt was not confirmed. Fourth-quarter cash flow is not counted. Operations used $27.4M in nine months, while receivables rose $39.0M to $155.3M; accrued rebates and co-pay help stand at $67.0M.",
+  "debtUSDm": 300,
+  "debtNote": "Face value of the 8.625% senior notes due September 2030 ($250M in September 2025, $50M in March 2026). Interest is about $25.9M a year. Nothing falls due before 2030. Left out: contingent payments on Melt and Tyrvaya (in those lines' costs), undisclosed Vevye and Samsung sales milestones (not sized in any filing), $0.5M on the first Byqlovi sale, and leases ($8.1M). A $40M credit line is unused.",
+  "quarterlyOpexUSDm": 82.3,
+  "runwayGuidance": "The 10-Q (9 Nov 2026) says cash and cash from operations cover at least the next 12 months, Tyrvaya payments included. It does not mention the $87.2M due if G-MELT is approved, guided for Q4 2027. 2026 guidance: revenue $350M to $365M, kept; adjusted EBITDA more than $40M, cut from $80M to $100M.",
+  "ltmRevenueUSDm": 303.3,
+  "consensusPriceTargetUSD": 62.25,
+  "analystRatingSummary": "9 analysts (stockanalysis.com, updated 15 Dec 2026, secondary): mean target $62.25, median $60, range $42 to $88. Revenue estimates: $350.8M for 2026 and $520.3M for 2027. Trailing revenue is Q4 2025 ($89.1M) plus nine months of 2026 ($214.2M).",
+  "week52High": 54.85,
+  "week52Low": 25.76
+ },
+ "otherAssetsUSDm": 5,
+ "otherAssetsNote": "$5.0M: a court settlement with a rival compounder, payable to Harrow from the court registry in November 2026 (10-Q). The gain is already booked; receipt was not confirmed. Without it: $25.45. Not valued: about 20% of Surface Ophthalmics (carried at zero), Canadian and Japanese royalties, and tax losses: $37.1M federal, nearly all from Melt and limited in use, and $75.3M state at the end of 2025. Income tax booked in nine months of 2026 was $0.5M on a pre-tax loss of $34.6M, so there is no useful effective rate; the engine takes 21%.",
+ "thesis": {
+  "bull": [
+   "Vevye sold $39.7M in Q3 2026, up 75% on the year, and gains a plan with more than 10 million members on 1 Jan 2027.",
+   "Triesence units doubled in a year, to 20,022 in Q3 2026.",
+   "Q3 2026 brought an operating profit of $11.5M, with revenue up 39%.",
+   "The dry eye sales force was about tripled in 2026, so added sales should bring more profit from here."
+  ],
+  "bear": [
+   "The price needs a Vevye peak of $766M on this model, against $400M used and $115.9M sold in the last four quarters.",
+   "The Vevye licence bars other prescription dry eye drugs, and Harrow bought Tyrvaya without the licensor's consent.",
+   "Vevye's exclusivity ended on 30 May 2026; its protection is now patents that no court has tested.",
+   "2026 profit guidance was cut by about half, and revenue guidance needs a fourth quarter 37% to 52% above the third.",
+   "$300M of notes at 8.625%, and approval of G-MELT would bring a bill of $87.2M against $45.3M of cash."
+  ],
+  "keyDebate": "How large does Vevye get and how long does it last? Half the peak gives $18.79 a share, twice the peak $39.16; a generic at the end of 2030 gives $18.97, none until September 2037 $29.86."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "By 31 Dec 2026 by the company plan; no filing found on 26 Dec",
+   "certainty": "guided",
+   "event": "G-MELT application to the FDA",
+   "assetId": "gmelt",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "A filing announced, then accepted about 60 days later with no age limit raised.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company); the settlement allows it from January",
+   "certainty": "guided",
+   "event": "Opuviz US launch",
+   "assetId": "biosimilars",
+   "type": "Launch",
+   "importance": "medium",
+   "winLooksLike": "A launch in the first half with several large retina groups on contract.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "January 2027",
+   "certainty": "guided",
+   "event": "Full QUELL results for Iheezo",
+   "assetId": "iheezo",
+   "type": "Clinical update",
+   "importance": "low",
+   "winLooksLike": "Clear comfort gains that keep doctors ordering although the main goal was missed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Early March 2027 (my estimate from last year's date, 2 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "vevye",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Fourth-quarter revenue of at least $135.8M, the low end of guidance, and 2027 revenue guided above the $520M analysts expect.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xlettertoshar.htm"
+  },
+  {
+   "date": "2027-03-22",
+   "windowEnd": "2027-03-22",
+   "dateLabel": "22 Mar 2027",
+   "certainty": "fixed",
+   "event": "Investor day in New York",
+   "assetId": "vevye",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "A five-year plan with numbers, and a settled position on Tyrvaya.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226036865/ex99-2.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Triesence Phase 3 result after cataract surgery",
+   "assetId": "triesence-cataract",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 67,
+   "winLooksLike": "Both main measures met: no cells at day 14 and no pain at day 8.",
+   "sourceUrl": "https://finviz.com/news/430535/harrow-announces-completion-of-enrollment-in-clinical-study-of-triesence-in-cataract-surgery"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027 (company), if filed by the end of 2026",
+   "certainty": "guided",
+   "event": "FDA decision on G-MELT; about $87.2M falls due if approved",
+   "assetId": "gmelt",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 89,
+   "winLooksLike": "Approval with no upper age limit, and a source of funds for the payment.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vevye",
+   "drug": "cyclosporine 0.1% eye drops, water-free",
+   "brand": "Vevye",
+   "codes": "",
+   "indication": "Signs and symptoms of dry eye disease (US)",
+   "modality": "small molecule (cyclosporine eye drop in a water-free carrier)",
+   "target": "Calcineurin",
+   "mechanism": "Cyclosporine calms the T cells that inflame the eye surface. The carrier is a semifluorinated alkane, so the drop holds no water or preservative.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in 2023. Harrow sells it; small investigator studies are running, none meant to widen the label.",
+   "designations": "Exclusivity as a new product ended on 30 May 2026. Five patents are listed: Dec 2030, Sep 2036, Sep 2037, Oct 2039 and Apr 2042 (FDA Orange Book, read 26 Dec 2026).",
+   "rights": "US and Canada, licensed from Novaliq; Canadian rights passed to Apotex. Low double-digit royalty in three tiers (rates redacted) and further sales milestones (sizes not disclosed). The licence bars Harrow from any other prescription dry eye drug (three compounded drops excepted). A material breach has 60 days to be cured, then the licence can be ended. Novaliq has not agreed that Tyrvaya is outside the bar (10-Q).",
+   "econType": "owned",
+   "netMarginPct": 44,
+   "econNote": "My estimate, 44%: 100 less cost of sales 18 (royalties and partner shares in, amortisation out), less direct selling cost 38. Group royalties were $10.95M in nine months of 2026 and $5.1M in Q3, all in cost of sales, and most must be Vevye's: at most 12.2% of its sales in nine months and 12.8% in Q3. The Q3 letter says certain product royalties step up to a slightly higher tier in the fourth quarter, as yearly sales pass set levels. Vevye's is the only large one, so I take about 13% for the royalty and about 5% for making the product. Branded cost of sales without amortisation was 14.1% of branded sales in Q3 2026. Selling cost is what I expect once sales are near the peak: the whole branded business spent $35.4M on it in Q3. Five points less on every line: $21.36 a share.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "US net sales. $88.7M in 2025, $90.0M in nine months of 2026, $115.9M in the last four quarters (not $160M as the first-pass row had), and $39.7M in Q3 2026: +75% on the year, +35% on the quarter with prescriptions +17%, so the rest was price. I start at $159M (Q3 x 4). Peak $400M in 2031, my estimate: $410M if the licence holds, less a 3% chance that it ends. No product forecast was found. At about $1,150 net a patient a year (nine refills at about $128, my estimate; Harrow publishes no net price) it means about 350,000 people on treatment all year, against about 140,000 today. The company counts 1.2 million Americans on prescription treatment, growing about 20% a year lately; if that slows to 12% a year it is 2.1 million in 2031, and 350,000 is about 17% of them. Rivals sell on the same scale: Miebo $119M in Q3 2026 and Xiidra $173M in the first half (search extracts, not opened). Halved $18.79 ($14.34), doubled $39.16 ($34.71) a share (after costs in brackets). Path: 2027 $184M, 2028 $244M, 2029 $315M, 2030 $375M, 2031 $400M, 2032 $400M, 2033 $400M, 2034 $280M, 2035 $120M, 2036 $60M, 2037 $30M, 2038 $16M, 2039 $10M, 2040 $4M.",
+   "currentAnnualSalesUSDm": 159,
+   "launchYear": 2024,
+   "yearsToPeak": 7,
+   "loeYear": 2034.5,
+   "loeBasis": "2034.5, a weighted date. The patent to 13 Dec 2030 (8,614,178) claims any drug of this class in this kind of carrier and is broad. The ones behind it are narrower: the 2037 patent (10,813,976) claims cyclosporine that holds under about 1% water, dissolved in the one carrier Vevye uses (claim 1, read again on 26 Dec 2026), and none has been tested in court. With exclusivity over, a generic maker can file at any time; none was found, but the FDA's list of challenges is a PDF and was not read, and the FDA's data show no approved copy (22 Dec 2026). My odds: 25% a generic when the 2030 patent ends, 35% in mid-2034 by settlement, 40% none until September 2037. Entry at the end of 2030: $18.97 ($14.53); September 2037: $29.86 ($25.42); October 2039, the date the company's slides use: $31.97 ($27.52). The middle case, mid-2034, is the weighted date itself and gives the model value.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "ESSENCE-2 (NCT04523129), Phase 3, 834 patients, against the carrier alone.",
+   "efficacy": "Corneal staining at day 29 fell by 4.0 against 3.6 (difference -0.4, p=0.03); 71.6% against 59.7% had a clear response. The dryness score, the other main measure, was not better: -12.2 against -13.6 (p=0.38).",
+   "safety": "Reactions at the eye 8%, brief blurring 3%, in 738 people.",
+   "evidenceGaps": "Net price, prescription counts, royalty tiers, and what Novaliq will accept on Tyrvaya.",
+   "nextCatalyst": "A national plan with more than 10 million commercial members starts on 1 Jan 2027; 2027 guidance follows in early 2027.",
+   "competition": "Miebo and Xiidra (Bausch + Lomb), generic cyclosporine 0.05%, Restasis, Cequa, Tryptyr (Alcon), Tyrvaya (now Harrow's own).",
+   "categoryName": "Dry eye disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Miebo, Xiidra, Restasis and generics, Cequa, Tryptyr, Tyrvaya.",
+   "risks": [
+    "The licence is ended over Tyrvaya",
+    "A generic filing now that exclusivity is over",
+    "Discounts and co-pay help take price, as in Q1 2026",
+    "Symptoms were no better than the carrier in the main trial"
+   ],
+   "sources": [
+    {
+     "name": "Harrow Form 10-Q for Q3 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000162828026072325/hrow-20260930.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 results release",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 letter to stockholders",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xlettertoshar.htm"
+    },
+    {
+     "name": "Harrow investor slides (8-K of 16 Nov 2026)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+    },
+    {
+     "name": "Harrow Form 10-K for 2025 (read in part)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/form10-k.htm"
+    },
+    {
+     "name": "Vevye licence of June 2023 (10-K exhibit)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/ex10-28.htm"
+    },
+    {
+     "name": "Vevye licence amendment of February 2024 (10-K exhibit)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/ex10-29.htm"
+    },
+    {
+     "name": "FDA Orange Book: Vevye patents",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=217469&Appl_type=N"
+    },
+    {
+     "name": "US patent 8,614,178 (Google Patents)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US8614178B2/en"
+    },
+    {
+     "name": "US patent 10,813,976 (Google Patents)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US10813976B2/en"
+    },
+    {
+     "name": "FDA Drugs@FDA data (openFDA): approved cyclosporine eye drops",
+     "date": "2026.12.22",
+     "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22CYCLOSPORINE%22+AND+products.route:%22OPHTHALMIC%22&limit=30"
+    },
+    {
+     "name": "JAMA Ophthalmology: ESSENCE-2 trial of Vevye",
+     "date": "2023.05",
+     "url": "https://doi.org/10.1001/jamaophthalmol.2023.0709"
+    },
+    {
+     "name": "Harrow Q1 2026 call, transcript (third party; secondary)",
+     "date": "2026.05.12",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/harrow-hrow-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "Harrow Q4 2025 call, transcript (third party; secondary)",
+     "date": "2026.03.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/03/harrow-hrow-q4-2025-earnings-call-transcript/"
+    },
+    {
+     "name": "Harrow Q3 2026 call, transcript (third party; secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/harrow-hrow-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "iheezo",
+   "drug": "chloroprocaine 3% eye gel",
+   "brand": "Iheezo",
+   "codes": "",
+   "indication": "Numbing the eye surface before procedures (US)",
+   "modality": "small molecule (chloroprocaine eye gel)",
+   "target": "Sodium channels in nerves",
+   "mechanism": "A short-acting local anaesthetic in a gel, one dose per procedure.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in 2022. The Phase 4 QUELL trial against drops plus a lidocaine injection missed its main goal (November 2026); no second trial in that use is planned.",
+   "designations": "Patents to Sep 2038 and May 2039 (FDA Orange Book). No exclusivity is left.",
+   "rights": "Licensed from Sintetica in 2021. The original agreement had a royalty per unit and milestones, redacted and amended in 2022; whether a royalty is paid now was not found.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55%: 100 less cost of sales 8 (royalties and partner shares in, amortisation out), less direct selling cost 37. Management says gross margin is above 90% (call; secondary).",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "US net sales. $81.3M in 2025, $42.8M in nine months of 2026, $78.7M in the last four quarters. Quarters swing with stocking: $35.9M in Q4 2025, $1.9M in Q1 2026, $25.3M in Q3. So I use units: 235,855 in the last four quarters at about $407 net in Q3 (after a price rise of about 25% on 1 July) = $96M. Peak $120M in 2030, about 290,000 units, 2% of the 14 million yearly procedures the company counts. Growth is held down because separate Medicare payment in surgery centres ended on 31 Mar 2026 (they were about 30% of 2025 units) and QUELL did not show it to be as good as cheap drops with lidocaine. Halved: $21.75 ($17.31). Path: 2027 $100M, 2028 $108M, 2029 $116M, 2030 $120M, 2031 $120M, 2032 $120M, 2033 $120M, 2034 $120M, 2035 $120M, 2036 $120M, 2037 $120M, 2038 $98M, 2039 $41M, 2040 $20M, 2041 $10M, 2042 $5M, 2043 $3M, 2044 $2M.",
+   "currentAnnualSalesUSDm": 96,
+   "launchYear": 2022.8,
+   "yearsToPeak": 7.2,
+   "loeYear": 2038.7,
+   "loeBasis": "2038.7: the first listed patent ends in September 2038. No challenge was found, but the FDA's list was not read. All products two years earlier: $18.48 ($14.03).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "QUELL (NCT07456826), Phase 4, 231 took part.",
+   "efficacy": "Main measure 55.2% (63 of 115) against 59.7% (68 of 113): not shown to be as good within the 12-point margin. Pain at 24 hours 2.9 against 3.7.",
+   "safety": "Side effects 27% against 47% in QUELL, none serious.",
+   "evidenceGaps": "Royalty owed, stock at wholesalers, full QUELL data (January 2027).",
+   "nextCatalyst": "Full QUELL results at a retina meeting, January 2027.",
+   "competition": "Generic proparacaine and tetracaine drops, lidocaine gel and injection.",
+   "categoryName": "Eye anaesthesia",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Proparacaine, tetracaine, lidocaine.",
+   "risks": [
+    "Retina practices go back to cheap generics after QUELL",
+    "Medicare cuts the payment that makes the product worthwhile to doctors",
+    "Stocking hides weak demand"
+   ],
+   "sources": [
+    {
+     "name": "Harrow Form 10-Q for Q3 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000162828026072325/hrow-20260930.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 results release",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+    },
+    {
+     "name": "Harrow investor slides (8-K of 16 Nov 2026)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+    },
+    {
+     "name": "Harrow Q2 2026 results release",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000149315226036865/ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07456826: Iheezo against lidocaine (QUELL)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07456826"
+    },
+    {
+     "name": "FDA Orange Book: Iheezo patents",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216227&Appl_type=N"
+    },
+    {
+     "name": "Medicare payment limit for Iheezo (data site; secondary)",
+     "date": "2026.12",
+     "url": "https://buyandbill.com/iheezo-j2403/"
+    },
+    {
+     "name": "Harrow Q4 2025 call, transcript (third party; secondary)",
+     "date": "2026.03.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/03/harrow-hrow-q4-2025-earnings-call-transcript/"
+    },
+    {
+     "name": "Harrow Q2 2026 call, transcript (third party; secondary)",
+     "date": "2026.08",
+     "url": "https://www.webull.com/news/15420848966550528"
+    },
+    {
+     "name": "Harrow Q3 2026 call, transcript (third party; secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/harrow-hrow-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "triesence",
+   "drug": "triamcinolone acetonide 40 mg/mL, preservative-free injection",
+   "brand": "Triesence",
+   "codes": "",
+   "indication": "Inflammation inside the eye and seeing the gel during eye surgery (US)",
+   "modality": "small molecule (triamcinolone suspension for injection)",
+   "target": "Glucocorticoid receptor",
+   "mechanism": "A steroid suspension injected into the eye. It calms inflammation and stains the clear gel so the surgeon can see it.",
+   "stage": "Approved",
+   "stageDetail": "Approved in 2007; back on sale under Harrow since late 2024. The new use after cataract surgery is a separate line.",
+   "designations": "Two patents: March 2029 (method) and December 2029 (composition) (FDA Orange Book).",
+   "rights": "Owned, bought from Novartis ($130M in 2023 with other brands and $37M in 2024 for supply, both paid). No royalty is described.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55%: 100 less cost of sales 10 (royalties and partner shares in, amortisation out), less direct selling cost 35. The split by product is not published.",
+   "peakSalesUSDm": 60,
+   "peakSalesBasis": "US net sales. $9.9M in 2025, $20.1M in nine months of 2026, $10.7M in Q3 (20,022 units at about $535), so about $43M a year. Units doubled in a year. I hold the line at $60M a year from 2027 to the end of the patents, about 112,000 units a year, or about 28,000 a quarter against 20,022 in Q3 2026. Surgery was 54% of volume in Q2 2026 and leans on a separate Medicare payment that began on 1 Apr 2025 (10-K); such payments normally last three years at most, so it should lapse about the end of March 2028 (general rule, not confirmed). Iheezo's surgery-centre units fell away when its own payment ended. What surgery centres will do here is not known: I let office use keep growing and count surgery use after the lapse at a little over half. Growing instead to $80M in 2029: $25.88 ($21.44). Path: 2027 $60M, 2028 $60M, 2029 $60M, 2030 $24M, 2031 $12M, 2032 $6M, 2033 $3M, 2034 $2M, 2035 $1M.",
+   "currentAnnualSalesUSDm": 43,
+   "launchYear": 2024.8,
+   "yearsToPeak": 2.2,
+   "loeYear": 2030,
+   "loeBasis": "2030: the last patent ends in December 2029. A sterile steroid suspension is hard to copy and none was found, so the engine's quick fall may be harsh: exclusivity to 2033 gives $26.76 ($22.31).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "No controlled trial was read for the approved uses.",
+   "efficacy": "Approved for these uses since 2007; not re-read.",
+   "safety": "Steroid class: raised eye pressure, cataract, infection after injection.",
+   "evidenceGaps": "End date of the separate Medicare payment; how a successor product, H-N08, would replace it.",
+   "nextCatalyst": "Phase 3 result in cataract surgery, first half of 2027.",
+   "competition": "Compounded and off-label steroids, Dextenza, Xipere.",
+   "categoryName": "Eye inflammation and surgery",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Off-label triamcinolone, Dextenza, steroid drops.",
+   "risks": [
+    "Separate Medicare payment lapses",
+    "Generic after 2029"
+   ],
+   "sources": [
+    {
+     "name": "Harrow Form 10-Q for Q3 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000162828026072325/hrow-20260930.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 results release",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+    },
+    {
+     "name": "Harrow investor slides (8-K of 16 Nov 2026)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+    },
+    {
+     "name": "Harrow 10-K for 2025, deals note",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R13.htm"
+    },
+    {
+     "name": "FDA Orange Book: Triesence patents",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=022048&Appl_type=N"
+    },
+    {
+     "name": "Harrow Form 10-K for 2025 (read in part)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/form10-k.htm"
+    }
+   ]
+  },
+  {
+   "id": "tyrvaya",
+   "drug": "varenicline 0.03 mg nasal spray",
+   "brand": "Tyrvaya",
+   "codes": "",
+   "indication": "Signs and symptoms of dry eye disease (world except Japan)",
+   "modality": "small molecule (varenicline nasal spray)",
+   "target": "Nicotinic acetylcholine receptor",
+   "mechanism": "A nasal spray that triggers a nerve in the nose to make natural tears.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in October 2021. Bought from Viatris on 1 Oct 2026.",
+   "designations": "Twelve patents, all to 19 Oct 2035 (FDA Orange Book).",
+   "rights": "Owned outside Japan. $30M paid on 1 Oct 2026; up to $70M more on sales in twelve-month periods to the ends of 2027, 2028 and 2029, amounts and thresholds redacted. The company expects none for 2027.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, 35%: 100 less cost of sales 14 (royalties and partner shares in, amortisation out), less direct selling cost 51. Harrow expects more than $30M of revenue in 2027 against about $20M of new yearly operating cost, and a gross margin in line with its other brands. No royalty is owed.",
+   "peakSalesUSDm": 30,
+   "peakSalesBasis": "Harrow expects more than $30M in 2027. Sales under Viatris were not found; the last public ones were $5.6M in Q3 2022 (search extract). I start at $28M. Kept and rebuilt, I would put it at $45M; I give 65% to keeping it and 35% to a forced sale under the Vevye licence, so the line carries $30M. Kept for certain: $26.05 ($21.60). Worth nothing: $24.52 ($20.08). Sold for half of what was paid ($15M): $24.91 ($20.46). Path: 2027 $28M, 2028 $29M, 2029 $30M, 2030 $30M, 2031 $30M, 2032 $30M, 2033 $30M, 2034 $30M, 2035 $12M, 2036 $6M, 2037 $3M, 2038 $2M.",
+   "currentAnnualSalesUSDm": 28,
+   "launchYear": 2021.85,
+   "yearsToPeak": 8.15,
+   "loeYear": 2035,
+   "loeBasis": "2035.0: the company models exclusivity through 2034. The patents end in October 2035. A suit against Apotex closed in September 2025 with a bar to patent end \"except as expressly licensed\", so an earlier licensed date may exist (secondary).",
+   "remainingDevCostUSDm": 7,
+   "devCostNote": "$7M: about 10% of the $70M of sales milestones, my odds that they fall due on this path. All $70M due with sales at $45M: $24.47.",
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "ONSET-2 (NCT04036292), 758 patients, against the carrier.",
+   "efficacy": "Tear gain of 10 mm or more at week 4: 47.3% against 27.8% (p<0.0001). Dryness in the test chamber was not clearly better.",
+   "safety": "Sneezing in 82%.",
+   "evidenceGaps": "Sales under Viatris, milestone thresholds, any licensed generic date.",
+   "nextCatalyst": "First sales under Harrow, with full-year results in early 2027; Novaliq's answer has no date.",
+   "competition": "Vevye, Miebo, Xiidra, generic cyclosporine.",
+   "categoryName": "Dry eye disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Vevye, Miebo, Xiidra, Tryptyr.",
+   "risks": [
+    "It must be sold because of the Vevye licence, with milestones perhaps still owed",
+    "It takes patients from Vevye"
+   ],
+   "sources": [
+    {
+     "name": "Harrow 8-K: Tyrvaya purchase closed",
+     "date": "2026.10.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026064749/hrow-20261001.htm"
+    },
+    {
+     "name": "Tyrvaya purchase agreement (10-Q exhibit; read in part)",
+     "date": "2026.10.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072325/hrow-20260930xexx21.htm"
+    },
+    {
+     "name": "Harrow Form 10-Q for Q3 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000162828026072325/hrow-20260930.htm"
+    },
+    {
+     "name": "FDA Orange Book: Tyrvaya patents",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213978&Appl_type=N"
+    },
+    {
+     "name": "Ophthalmology: ONSET-2 trial of Tyrvaya",
+     "date": "2022.04",
+     "url": "https://doi.org/10.1016/j.ophtha.2021.11.004"
+    },
+    {
+     "name": "Harrow Q2 2026 call, transcript (third party; secondary)",
+     "date": "2026.08",
+     "url": "https://www.webull.com/news/15420848966550528"
+    }
+   ]
+  },
+  {
+   "id": "biosimilars",
+   "drug": "ranibizumab-nuna and aflibercept-yszy",
+   "brand": "Byooviz, Opuviz",
+   "codes": "",
+   "indication": "Wet macular degeneration and other retinal vessel disease (US)",
+   "modality": "biologic (biosimilar antibody fragment and fusion protein)",
+   "target": "VEGF",
+   "mechanism": "Close copies of Lucentis and of Eylea 2 mg, injected into the eye.",
+   "stage": "Approved",
+   "stageDetail": "Both approved. Harrow has sold Byooviz since 1 Jul 2026. Opuviz may launch from January 2027 under a settlement; Harrow says 2027.",
+   "designations": "None. Protection does not apply to a copy.",
+   "rights": "US selling rights from Samsung Bioepis, which makes them. $4M paid in February 2026; sales milestones and a share of US net sales are owed, sizes not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 25,
+   "econNote": "My estimate, 25%: 100 less cost of sales 50 (royalties and partner shares in, amortisation out), less direct selling cost 25. Samsung's share is not disclosed; I put it and supply at half of sales.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "US net sales, end market. Byooviz is not reported; all small brands with it were $7.6M in Q3 2026 against $3.2M a year before, so I put it at about $10M a year. Peak $100M in 2031, my estimate: about $65M of Opuviz, 5% of an Eylea 2 mg pool that sells about $2.8B a year now (Eylea $400M and Pavblu $294M in the US in Q3 2026) and that I halve by 2031 as prices fall and patients move to the 8 mg dose, and $35M of Byooviz. Management spoke of \"a handful of percentage points\" (call; secondary). At least three copies are ahead: Pavblu, Yesafili and Enzeevu. Path: 2027 $19M, 2028 $42M, 2029 $68M, 2030 $91M, 2031 $100M, 2032 $100M, 2033 $80M, 2034 $62M, 2035 $48M, 2036 $38M, 2037 $30M, 2038 $24M.",
+   "currentAnnualSalesUSDm": 10,
+   "launchYear": 2026.5,
+   "yearsToPeak": 4.5,
+   "loeYear": 2033,
+   "loeBasis": "2033.0: no patent protects a copy. I start the wear of prices about five years after the Opuviz launch, close to the Amgen record's 2032.0 for its biosimilars.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Approved on likeness to the original drugs.",
+   "efficacy": "As the originals, by design.",
+   "safety": "As the originals.",
+   "evidenceGaps": "Byooviz sales, Samsung's share, net price.",
+   "nextCatalyst": "Opuviz launch, 2027.",
+   "competition": "Pavblu, Yesafili, Enzeevu, Eydenzelt, Cimerli, bevacizumab, Eylea HD, Vabysmo.",
+   "categoryName": "Retinal vascular disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Pavblu, Yesafili, Enzeevu, Eydenzelt, bevacizumab.",
+   "risks": [
+    "Prices fall faster than volume grows",
+    "Late entry into a crowded field"
+   ],
+   "sources": [
+    {
+     "name": "Harrow 10-K for 2025, deals note",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R13.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 results release",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 letter to stockholders",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xlettertoshar.htm"
+    },
+    {
+     "name": "Goodwin: Samsung Bioepis and Regeneron settlement (secondary)",
+     "date": "2026.02",
+     "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/02/samsung-and-regeneron-settle-aflibercept-bpcia-case"
+    },
+    {
+     "name": "Pearce IP: third Eylea biosimilar on the US market (secondary)",
+     "date": "2026.11.16",
+     "url": "https://www.pearceip.law/2026/11/16/sandozs-enzeevu-aflibercept-launches-as-third-eylea-biosimilar-on-us-market/"
+    },
+    {
+     "name": "Amgen Q3 2026 results release (Pavblu)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000153/amgn-20260930earningsrelea.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 call, transcript (third party; secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/harrow-hrow-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Harrow Q4 2025 call, transcript (third party; secondary)",
+     "date": "2026.03.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/03/harrow-hrow-q4-2025-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "older",
+   "drug": "older branded eye medicines and compounded medicines",
+   "brand": "Ilevro, Verkazia, Zerviate, Natacyn, Byqlovi and others; ImprimisRx",
+   "codes": "",
+   "indication": "Eye infection, allergy, inflammation and surgery (US)",
+   "modality": "small molecule (older eye drops and compounded medicines)",
+   "target": "Several",
+   "mechanism": "A dozen older drops and more than 30 pharmacy-made formulas.",
+   "stage": "Approved",
+   "stageDetail": "On sale. Byqlovi (clobetasol 0.05%), approved for inflammation and pain after eye surgery, was guided to launch in Q4 2026; no launch was confirmed.",
+   "designations": "Mixed: Ilevro to 2030 and 2032, Zerviate 2030 to 2033, Byqlovi May 2036. Compounded medicines have none.",
+   "rights": "Owned or licensed, with royalties on Verkazia, Zerviate and Freshkote and a profit share on Byqlovi.",
+   "econType": "owned",
+   "netMarginPct": 13,
+   "econNote": "My estimate, 13%: 100 less cost of sales 37 (royalties and partner shares in, amortisation out), less direct selling cost 50. Compounding earned a segment contribution of only $0.8M on $43.9M in nine months of 2026 ($15.5M the year before); I put it at about 4% and the older brands at about 40%.",
+   "peakSalesUSDm": 65,
+   "peakSalesBasis": "A level, not a peak. Compounding $43.9M in nine months of 2026 (-29%), $15.8M in Q3, so $63M a year; older brands and other revenue without Byooviz about $21M a year. I let the line slide from $84M to $65M by 2031, with Byqlovi filling part of the gap. The compounded forerunner of G-MELT would stop if G-MELT is approved. Path: 2027 $80M, 2028 $76M, 2029 $73M, 2030 $69M, 2031 $65M, 2032 $65M, 2033 $65M, 2034 $65M, 2035 $65M, 2036 $26M, 2037 $13M, 2038 $7M, 2039 $3M, 2040 $2M, 2041 $1M.",
+   "currentAnnualSalesUSDm": 84,
+   "launchYear": 2014,
+   "yearsToPeak": 17,
+   "loeYear": 2036,
+   "loeBasis": "2036.0: a stand-in for when the last brand patents end. A generic maker (Micro Labs) was sued over Zerviate on 22 Oct 2026.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None that decides value.",
+   "efficacy": "Byqlovi: no cells at day 15 in 57.8% against 18.9% in one Phase 3 trial (search extract).",
+   "safety": "A product liability case over a compounded drug was set for trial on 7 Dec 2026; the outcome was not found and no charge is stated.",
+   "evidenceGaps": "Sales by brand; Byqlovi launch.",
+   "nextCatalyst": "Byqlovi launch news.",
+   "competition": "Generic drops, other compounders.",
+   "categoryName": "General eye care",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Generic steroid, antibiotic and anti-inflammatory drops.",
+   "risks": [
+    "Compounding keeps shrinking",
+    "FDA or state action against the pharmacies",
+    "Product liability"
+   ],
+   "sources": [
+    {
+     "name": "Harrow Form 10-Q for Q3 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000162828026072325/hrow-20260930.htm"
+    },
+    {
+     "name": "Harrow Form 10-K for 2025 (read in part)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/form10-k.htm"
+    },
+    {
+     "name": "Harrow 10-K for 2025, deals note",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R13.htm"
+    },
+    {
+     "name": "Harrow investor slides (8-K of 16 Nov 2026)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+    },
+    {
+     "name": "Harrow Q4 2025 call, transcript (third party; secondary)",
+     "date": "2026.03.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/03/harrow-hrow-q4-2025-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "gmelt",
+   "drug": "midazolam 3 mg and ketamine 50 mg tablet under the tongue",
+   "brand": "G-MELT (planned)",
+   "codes": "MELT-300",
+   "indication": "Sedation for cataract surgery",
+   "modality": "small molecule (midazolam and ketamine tablet under the tongue)",
+   "target": "GABA-A receptor and NMDA receptor",
+   "mechanism": "Two old sedatives in one fast-dissolving tablet, meant to replace sedation through a vein and opioids.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 complete (November 2024). The filing was planned for the first half of 2027 until November 2026, when the company brought it forward to the end of 2026. No filing was found by 26 Dec 2026 (searches of releases and trade press, and the SEC list of 8-K filings; the company news page refused access), so it stays at Phase 3. One non-clinical study and three drug-level studies were still to finish in March 2026.",
+   "designations": "The FDA agreed the Phase 3 design in advance (Special Protocol Assessment). The pre-filing meeting is complete; its minutes were not published.",
+   "rights": "Owned through Melt, bought in November 2025. Owed on it: about $87.2M in cash at approval, about 1,112,000 shares once Medicare pays for it separately with its own code, and up to about $260M (10-K; $261.0M in the 8-K) on yearly sales of $100M to $1.0B, all if reached by 31 Dec 2035. None of it is on the balance sheet. Some executives and directors owned Melt shares and may share in these payments.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate, 50%: 100 less cost of sales 15 (royalties and partner shares in, amortisation out), less direct selling cost 35. No price has been given.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "US net sales. Launch 2028.4: the company says early 2028 if it files by the end of 2026; I allow a quarter more, because no filing was confirmed and a Medicare payment code follows approval. Peak $120M in 2033, my estimate: 5 million cataract operations a year x 10% x $200 = $100M, plus $20M in other short procedures. That is about 600,000 uses. A branded drug used in the same operations, Omidria, sold $30.7M in Q4 2025 with separate Medicare payment (search extract). Management calls the chance \"billions of dollars per year\"; that is a claim, not a forecast. The Phase 3 trial took ages 18 to 65, while many cataract patients are older; Phase 2 took 55 and over. A label limited by age would cut the market sharply. Doubled: $28.57 ($24.12). Path: 2029 $15M, 2030 $46M, 2031 $81M, 2032 $110M, 2033 $120M, 2034 $120M, 2035 $120M, 2036 $81M, 2037 $35M, 2038 $18M, 2039 $9M, 2040 $5M, 2041 $3M, 2042 $1M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.4,
+   "yearsToPeak": 5,
+   "loeYear": 2036.46,
+   "loeBasis": "2036.46: the patent on midazolam with ketamine in a solid form under the tongue (9,918,993) ends on 16 Jun 2036 (Google Patents, an estimate). The 10-K table gives no year.",
+   "remainingDevCostUSDm": 119,
+   "devCostNote": "$119M: $15M of studies and filing (my estimate), $69.8M for the approval payment (80% x $87.2M) and $33.8M for the shares (80% x 1.112M x $38, the close). The two payments are the sizes the filings give, weighted by this line's odds of approval and nothing else: the sales in this line assume that Medicare pays for the product separately, which is also the condition for the shares. The sales milestones are not in the figure, because no filing gives the size of any tier: this path passes $100M of yearly sales, the first level, in 2032, and each $10M owed then would take about $0.12 a share. The engine charges the cost of a Phase 3 line whole, so the payments are weighted here, by hand. In the stress test it does not shrink them with the odds, which makes the stress test about $0.82 a share harsher than it would otherwise be. Dropping the product, payments and all: $25.42 ($20.97).",
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 60,
+   "posRationale": "80%. Base rate for Phase 3 about 60%, for a filed drug about 90%. Up: two controlled trials won, the FDA agreed the design in advance, and both ingredients are old. Down: no filing found, studies and tablet manufacture still to be accepted, response rates never published in a source I could open, and the age limit. The next step, an accepted filing, I put at 90%.",
+   "keyTrial": "NCT06383273, Phase 3, more than 530 patients at 13 US sites, 4:1:1 against midazolam and placebo.",
+   "efficacy": "Successful sedation better than midazolam (p=0.009) and placebo (p<0.001); rescue sedation nearly twice as common on midazolam (p=0.003). Trade press only; no response rates by arm.",
+   "safety": "Described as like placebo; no rates found.",
+   "evidenceGaps": "Response and side-effect rates, label age range, price, who pays once separate Medicare payment ends.",
+   "nextCatalyst": "Filing (planned by end 2026) and acceptance about 60 days later.",
+   "competition": "Midazolam and fentanyl through a vein, no sedation, remimazolam in hospital studies.",
+   "categoryName": "Sedation for eye surgery",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Intravenous midazolam, fentanyl, propofol, remimazolam.",
+   "risks": [
+    "The label is limited by age",
+    "Approval brings an $87.2M bill before any sales",
+    "Surgery centres will not pay once separate payment ends"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06383273: G-MELT Phase 3",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06383273"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05133518: G-MELT Phase 2",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05133518"
+    },
+    {
+     "name": "Trade press on the G-MELT Phase 3 result (secondary)",
+     "date": "2024.11.26",
+     "url": "https://glance.eyesoneyecare.com/stories/2024-11-26/melt-reports-favorable-phase-3-data-on-preop-procedural-sedation-tablet/"
+    },
+    {
+     "name": "Harrow 8-K: terms of the Melt purchase",
+     "date": "2025.09.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315225015054/form8-k.htm"
+    },
+    {
+     "name": "Harrow 10-K for 2025, Melt note",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R14.htm"
+    },
+    {
+     "name": "Harrow Form 10-K for 2025 (read in part)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/form10-k.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 results release",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+    },
+    {
+     "name": "Harrow investor slides (8-K of 16 Nov 2026)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+    },
+    {
+     "name": "US patent 9,918,993, midazolam and ketamine under the tongue (Google Patents)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US9918993B2/en"
+    },
+    {
+     "name": "SEC list of Harrow 8-K filings",
+     "date": "2026.12.26",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1360214&type=8-K&dateb=&owner=include&count=40"
+    }
+   ]
+  },
+  {
+   "id": "triesence-cataract",
+   "drug": "triamcinolone acetonide 40 mg/mL, preservative-free injection",
+   "brand": "Triesence",
+   "codes": "",
+   "indication": "Inflammation and pain after cataract surgery",
+   "modality": "small molecule (triamcinolone suspension for injection)",
+   "target": "Glucocorticoid receptor",
+   "mechanism": "One injection under the eye's outer skin at the end of surgery, meant to replace weeks of steroid drops.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT07832552), 2:1 against a sham, double-masked. 252 patients were enrolled by 30 Nov 2026; first results in the first half of 2027.",
+   "designations": "None found.",
+   "rights": "Owned.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55%: 100 less cost of sales 10 (royalties and partner shares in, amortisation out), less direct selling cost 35. As the marketed line.",
+   "peakSalesUSDm": 35,
+   "peakSalesBasis": "Only sales added to the marketed line, so no unit is counted twice: surgeons already use it off label. $35M in 2031, about 65,000 more injections at $535, 1.3% of 5 million operations; in the path exclusivity ends just as it gets there, so sales stop short of it. Dextenza, the nearest rival, sells about $51M a year and falling (Ocular record). Path: 2029 $11M, 2030 $27M, 2031 $22M, 2032 $10M, 2033 $5M, 2034 $2M, 2035 $1M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.4,
+   "yearsToPeak": 3,
+   "loeYear": 2031.4,
+   "loeBasis": "2031.4: three years of data exclusivity from an approval about the second quarter of 2028 (the usual rule for a new use, not a company statement). The patents end in 2029.",
+   "remainingDevCostUSDm": 6,
+   "devCostNote": "$6M to finish the trial and file, my estimate.",
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 67,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "60%, the base rate. Up: steroids calm this inflammation reliably, and the control is a sham. Down: both main measures must succeed, no cells at day 14 and no pain at day 8, each with about 90% power by the registry, so about 81% together at best. I put the readout at 67% and approval after it at 90%.",
+   "keyTrial": "NCT07832552, Phase 3, 252 patients.",
+   "efficacy": "No result yet.",
+   "safety": "Raised eye pressure is the class risk.",
+   "evidenceGaps": "All efficacy data; filing date.",
+   "nextCatalyst": "First results, first half of 2027.",
+   "competition": "Steroid drops, Dextenza, Byqlovi, compounded injections.",
+   "categoryName": "Inflammation after eye surgery",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Dextenza, Byqlovi, prednisolone drops.",
+   "risks": [
+    "One of the two main measures fails",
+    "Payment is folded into the price of surgery"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07832552: Triesence Phase 3",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07832552"
+    },
+    {
+     "name": "Company release on Triesence enrolment (repost)",
+     "date": "2026.12.07",
+     "url": "https://finviz.com/news/430535/harrow-announces-completion-of-enrollment-in-clinical-study-of-triesence-in-cataract-surgery"
+    },
+    {
+     "name": "Harrow investor slides (8-K of 16 Nov 2026)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+    },
+    {
+     "name": "Harrow Q3 2026 call, transcript (third party; secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/harrow-hrow-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Harrow Form 10-Q for Q3 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000162828026072325/hrow-20260930.htm"
+  },
+  {
+   "name": "Harrow Q3 2026 10-Q, balance sheet",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072325/R2.htm"
+  },
+  {
+   "name": "Harrow Q3 2026 10-Q, income statement",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072325/R4.htm"
+  },
+  {
+   "name": "Harrow Q3 2026 10-Q, cash flow statement",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072325/R6.htm"
+  },
+  {
+   "name": "Harrow Q3 2026 results release",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xpressrelease.htm"
+  },
+  {
+   "name": "Harrow Q3 2026 letter to stockholders",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072195/hrow-20261109xlettertoshar.htm"
+  },
+  {
+   "name": "Harrow investor slides (8-K of 16 Nov 2026)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm"
+  },
+  {
+   "name": "Harrow Q2 2026 letter to stockholders",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226036865/ex99-2.htm"
+  },
+  {
+   "name": "Harrow Q2 2026 results release",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001360214/000149315226036865/ex99-1.htm"
+  },
+  {
+   "name": "Harrow Form 10-K for 2025 (read in part)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/form10-k.htm"
+  },
+  {
+   "name": "Harrow 10-K for 2025, deals note",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R13.htm"
+  },
+  {
+   "name": "Harrow 10-K for 2025, Melt note",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R14.htm"
+  },
+  {
+   "name": "Harrow 10-K for 2025, equity note",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R24.htm"
+  },
+  {
+   "name": "Harrow 10-K for 2025, tax note",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/R25.htm"
+  },
+  {
+   "name": "Vevye licence of June 2023 (10-K exhibit)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/ex10-28.htm"
+  },
+  {
+   "name": "Vevye licence amendment of February 2024 (10-K exhibit)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/ex10-29.htm"
+  },
+  {
+   "name": "Harrow 8-K: Tyrvaya purchase closed",
+   "date": "2026.10.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026064749/hrow-20261001.htm"
+  },
+  {
+   "name": "Tyrvaya purchase agreement (10-Q exhibit; read in part)",
+   "date": "2026.10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072325/hrow-20260930xexx21.htm"
+  },
+  {
+   "name": "Harrow 8-K: terms of the Melt purchase",
+   "date": "2025.09.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315225015054/form8-k.htm"
+  },
+  {
+   "name": "Harrow 8-K: 8.625% notes due 2030",
+   "date": "2025.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315225013268/form8-k.htm"
+  },
+  {
+   "name": "Harrow Q3 2026 call, transcript (third party; secondary)",
+   "date": "2026.11.10",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/harrow-hrow-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Harrow Q1 2026 call, transcript (third party; secondary)",
+   "date": "2026.05.12",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/harrow-hrow-q1-2026-earnings-transcript/"
+  },
+  {
+   "name": "Harrow Q4 2025 call, transcript (third party; secondary)",
+   "date": "2026.03.03",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/03/03/harrow-hrow-q4-2025-earnings-call-transcript/"
+  },
+  {
+   "name": "Harrow Q2 2026 call, transcript (third party; secondary)",
+   "date": "2026.08",
+   "url": "https://www.webull.com/news/15420848966550528"
+  },
+  {
+   "name": "Company release on Triesence enrolment (repost)",
+   "date": "2026.12.07",
+   "url": "https://finviz.com/news/430535/harrow-announces-completion-of-enrollment-in-clinical-study-of-triesence-in-cataract-surgery"
+  },
+  {
+   "name": "Trade press on the G-MELT Phase 3 result (secondary)",
+   "date": "2024.11.26",
+   "url": "https://glance.eyesoneyecare.com/stories/2024-11-26/melt-reports-favorable-phase-3-data-on-preop-procedural-sedation-tablet/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06383273: G-MELT Phase 3",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06383273"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05133518: G-MELT Phase 2",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05133518"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07832552: Triesence Phase 3",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07832552"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07456826: Iheezo against lidocaine (QUELL)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07456826"
+  },
+  {
+   "name": "FDA Orange Book: Vevye patents",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=217469&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: Tyrvaya patents",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213978&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: Iheezo patents",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216227&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: Triesence patents",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=022048&Appl_type=N"
+  },
+  {
+   "name": "US patent 8,614,178 (Google Patents)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US8614178B2/en"
+  },
+  {
+   "name": "US patent 10,813,976 (Google Patents)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US10813976B2/en"
+  },
+  {
+   "name": "US patent 9,918,993, midazolam and ketamine under the tongue (Google Patents)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US9918993B2/en"
+  },
+  {
+   "name": "FDA Drugs@FDA data (openFDA): approved cyclosporine eye drops",
+   "date": "2026.12.22",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22CYCLOSPORINE%22+AND+products.route:%22OPHTHALMIC%22&limit=30"
+  },
+  {
+   "name": "JAMA Ophthalmology: ESSENCE-2 trial of Vevye",
+   "date": "2023.05",
+   "url": "https://doi.org/10.1001/jamaophthalmol.2023.0709"
+  },
+  {
+   "name": "Ophthalmology: ONSET-2 trial of Tyrvaya",
+   "date": "2022.04",
+   "url": "https://doi.org/10.1016/j.ophtha.2021.11.004"
+  },
+  {
+   "name": "Medicare payment limit for Iheezo (data site; secondary)",
+   "date": "2026.12",
+   "url": "https://buyandbill.com/iheezo-j2403/"
+  },
+  {
+   "name": "Goodwin: Samsung Bioepis and Regeneron settlement (secondary)",
+   "date": "2026.02",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/02/samsung-and-regeneron-settle-aflibercept-bpcia-case"
+  },
+  {
+   "name": "Pearce IP: third Eylea biosimilar on the US market (secondary)",
+   "date": "2026.11.16",
+   "url": "https://www.pearceip.law/2026/11/16/sandozs-enzeevu-aflibercept-launches-as-third-eylea-biosimilar-on-us-market/"
+  },
+  {
+   "name": "Amgen Q3 2026 results release (Pavblu)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000153/amgn-20260930earningsrelea.htm"
+  },
+  {
+   "name": "stockanalysis.com: HROW analyst forecasts (secondary)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/hrow/forecast/"
+  },
+  {
+   "name": "stockanalysis.com: HROW daily closes (secondary)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/hrow/history/"
+  },
+  {
+   "name": "SEC list of Harrow 8-K filings",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1360214&type=8-K&dateb=&owner=include&count=40"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. Second-checked on 26 Dec 2026 (last paragraph). What the market pays: 38.957M diluted shares x $38 = $1,480M, plus $254.7M of net debt, less the $5.0M settlement = $1,730M. Against that the model has Vevye $630M, Iheezo $357M, Triesence $82M, Tyrvaya $41M, the biosimilars $79M, older brands and compounding $45M, and in trials G-MELT $6M (after the payments it would trigger) and Triesence after cataract surgery $6M: $1,246M in all, less $173M of costs outside the lines. The shares have ranged from $25.76 to $54.85 in a year. They fell 9.4% to $26.04 on 5 Nov 2026, rose 10.5% on 10 Nov after third-quarter results, and closed at $38.00 on 24 Dec, 46% above 5 Nov (price site; secondary). No single event was found for the later rise, and the fall before October was not researched.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): vevye $629.6M ($16.16); iheezo $357.3M ($9.17); triesence $81.7M ($2.10); tyrvaya $41.0M ($1.05); biosimilars $78.9M ($2.02); older $45.3M ($1.16); gmelt $6.2M ($0.16); triesence-cataract $6.1M ($0.16). Sum $1,246.1M, less net debt $254.7M, plus $5.0M = $996.4M, $25.58 a share. After costs $21.13, stress test $15.97, both $11.52. Every approval certain, with the Melt payments then due in full ($144M): $25.92 ($21.47).\n\nSensitivities, value a share with the value after costs in brackets (the cost figure is held the same in each). Vevye's peak halved: $18.79 ($14.34); at $600M: $32.37 ($27.92); doubled: $39.16 ($34.71); at $600M with no generic until September 2037: $38.80 ($34.35). Tyrvaya at zero: $24.52 ($20.08). Every product's exclusivity two years shorter: $18.48 ($14.03). The share of sales kept five points lower on every line: $21.36 ($16.92). All operating costs 10% higher, run again in the calculator ($81M a year outside the lines to 2031.9): $17.39 after costs. The notes refinanced at 12% in September 2030 for seven years ($35M of added interest today): $24.68 ($20.23). Yearly spending 20% higher: $20.24; 20% lower: $22.02 after costs. Discount rate 9%, the rate for a company with an operating profit: $27.86 ($23.27); 12%: $23.51 ($19.20). Sales of every product 10% higher: $29.09 ($24.64); 10% lower: $22.06 ($17.62). Iheezo's peak halved: $21.75 ($17.31). The biosimilars' peak halved: $24.60 ($20.15).\n\nWhat the price needs: the model value equals $38 with Vevye's peak at $766M instead of $400M; after costs it needs $897M.\n\nThe dry eye licence. Vevye and Tyrvaya are not both at full value: Tyrvaya carries a 35% chance of a forced sale, Vevye a 3% chance that the licence ends. Vevye lost and Tyrvaya kept: $9.89 ($5.44). Tyrvaya sold for $15M and Vevye safe: $24.91 ($20.46). Losing Vevye would leave most of its selling cost in place for a time, so the first figure is generous. The 10-Q names a third outcome, worse terms on Vevye in return for consent; no filing sizes it and it is not valued, but it could not sensibly cost more than Tyrvaya is worth to Harrow ($41M here). The chief executive spoke of \"active discussions\" (transcript; secondary).\n\nThe debt. The shares sit on $254.7M of net debt, $6.54 a share. A change of 10% in the value of the lines ($125M) moves the value by $3.20 a share, 13% of it. The notes are taken at face value and interest is not charged again.\n\nGuidance. 2026 revenue of $350M to $365M needs $135.8M to $150.8M in the fourth quarter after $99.3M in the third; the last two years rose about 30% in that quarter, which would give about $129M, and the company itself says a result \"modestly below the low end\" is possible. First-half revenue missed its range. I do not build on it: the lines start from third-quarter sales and units ($420M a year with Tyrvaya). Their sum is $472M in 2027, $559M in 2028 and $782M in 2030, against analysts' $520M for 2027 (secondary) and the $665M and $926M for 2028 and 2030 in the first-pass row (unverified). The August goal of $250M a quarter by the end of 2027 is not in these figures.\n\nProfile. Nine-month operating loss $21.6M. If the fourth quarter meets the \"more than $33M\" of adjusted EBITDA, 2026 ends near break-even after stock pay and amortisation. That is not yet a profit, so the rate is 10.5%.\n\nDiscounts. A two-point change in the rebate rate would have moved 2025 product revenue by about $10.6M (10-K), so gross sales were about $530M and about half was given up (my inference). In Q1 2026 more co-pay help than expected cost Vevye about $8M. No gross-to-net rate by product is published. Proposed Medicare models (GLOBE and GUARD) would tie rebates to foreign prices; they are not in the figures.\n\nCounted once: royalties and partner shares are in cost of sales inside each margin; the $30M for Tyrvaya is off cash; Melt's approval payment and shares are in the G-MELT cost and not in debt or the share count, and its sales milestones are in no figure; the Triesence line in trials holds only added sales; Byooviz is taken out of the older brands. Text only: YOCHIL (midazolam for children, before Phase 3, filing guided for late 2027 to early 2028), H-N08 (prefilled Triesence, not found in a trial) and CR-01 (a device for eye cancer, first patients treated; first findings Q4 2026 by the release, March 2027 by the slides). Their cost is in the yearly spending.\n\nNot confirmed: whether G-MELT was filed, Byqlovi launched or the $5.0M arrived; the outcome of the trial set for 7 Dec 2026; G-MELT response rates (trade press gives p-values only); Tyrvaya's past sales and milestone thresholds; Vevye's net price; any generic filing. Web search was not available when the draft was written. The second check ran three searches on 26 Dec 2026 and read the SEC list of 8-K filings: no announcement that G-MELT was filed, and no 8-K after 16 Nov 2026. The search allowance then ran out, so the outcome of the 7 Dec trial was not searched.\n\nAgainst the tracker. The first-pass row had Vevye at $160M of sales, wholly owned, with a $450M peak and exclusivity to 2038: here the last four quarters are $115.9M, the drug is licensed, the peak is $400M and the date a weighted 2034.5. It put all other brands at $90M with a $250M peak and counted G-MELT as approved; here they are separate lines and G-MELT is unapproved with $119M of cost the row left out. It had no compounding, trailing revenue of $340M ($303.3M here) and no costs. The retinal vascular disease comparison names Opuviz and Byooviz as rivals only; it still has Enzeevu as a coming launch, while it has been on sale since 16 Nov 2026. The Amgen, Regeneron and Ocular records give the same Pavblu, Eylea and Dextenza sales as used here.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source, the engine's code, the Q3 2026 letter to stockholders, the 2037 Vevye patent and a news search). Four inputs changed. One: Vevye's cost of sales rose from 17% to 18% of sales, so the share kept fell from 45% to 44%. Royalties were at most 12.8% of Vevye's sales in Q3 2026, above the nine-month 12.2% the draft used, and the Q3 letter says certain product royalties step up to a slightly higher tier in the fourth quarter. The same point ($1.6M a year at today's sales) went into the cost base, so that the costs outside the lines are not understated. At the draft's 45%: $25.94 ($21.50). Two: Triesence holds at $60M a year from 2027. The draft let it grow to $80M in 2029, although its own note said the separate Medicare payment behind the surgery half of the volume should lapse about March 2028, and Iheezo lost its surgery-centre units when its payment ended. On the draft's path: $25.88 ($21.44). Three: G-MELT's cost is $119M, from $118M, and is built another way: the approval payment and the shares at the sizes the filings give, weighted by the line's odds of approval alone. The draft also cut the shares by a fifth by hand and added a guess of $15M for a first sales milestone that no filing sizes. Four: G-MELT's launch moved from 2028.2 to 2028.4, because no filing was found five days before the end of the year in which the company planned it. With the draft's cost and launch: $25.68 ($21.23). Together: model value $26.35 to $25.58 a share, after costs $22.11 to $21.13, stress test $16.52 to $15.97, stress test after costs $12.28 to $11.52. The yearly spending, run again in the calculator, rose from $42M to $44M, because Triesence now adds less profit to set against the costs; the what-ifs here hold it at $44M. The verdict does not turn on any of the changes: the price was above all four figures before and is above them now. Kept after checking: cash ($75.3M reported less the $30.0M paid for Tyrvaya on 1 Oct 2026, with no financing since in the SEC list), the $5.0M settlement as another asset, debt at the $300M face of the notes, 38.957M diluted shares (the performance units vest only from $50 a share), the 10.5% rate (a nine-month operating loss of $21.6M), Vevye's $400M peak and its weighted end date, Iheezo, Tyrvaya at 65% of $45M, the biosimilars, the older brands, the Triesence trial line, the odds on both trial lines, the way the yearly spending is worked out and no raise. Not confirmed from a primary source: G-MELT's Phase 3 response rates (trade press, p-values only); Vevye's net price, prescription counts and royalty tiers; Tyrvaya's past sales and milestone levels; Samsung's share; the size of any sales milestone owed on Vevye, the biosimilars or Melt; the end date of Triesence's separate Medicare payment; whether the $5.0M arrived; the outcome of the trial set for 7 Dec 2026; rivals' sales (search extracts). Options and restricted units are counted from the 2025 annual report less the 2026 exercises, because no table was seen in the Q3 report.",
+ "valueCase": {
+  "whyCheap": "They are not cheap on this model. With net debt the market pays $1,730M, about 4.8 times the middle of 2026 revenue guidance, for lines the model puts at $1,246M. The price assumes that Vevye becomes much larger than its rivals are today and keeps its patents.",
+  "marketFears": [
+   "A missed fourth quarter after two guidance failures in 2026",
+   "The dispute with the Vevye licensor",
+   "Discounts eating the growth of Vevye",
+   "$300M of notes at 8.625%",
+   "Medicare payment changes for drugs used in the doctor's office"
+  ],
+  "closesGap": [
+   {
+    "event": "Fourth-quarter results and 2027 guidance (my estimate of the date)",
+    "date": "2027-03-01"
+   },
+   {
+    "event": "Investor day with a five-year plan",
+    "date": "2027-03-22"
+   },
+   {
+    "event": "Triesence Phase 3 result",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA decision on G-MELT, if filed on time",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Vevye lost through the licence: $9.89 ($5.44) after costs in brackets.",
+   "A Vevye generic at the end of 2030: $18.97 ($14.53).",
+   "Vevye's peak halved: $18.79 ($14.34).",
+   "G-MELT approved with an age limit: the $87.2M is still due."
+  ],
+  "financing": "Cash is $45.3M after Tyrvaya, with a $40M credit line unused. If G-MELT is approved in Q4 2027, $87.2M falls due before it sells. My sketch leaves $22M at the end of 2027 after that payment and $131M at the end of 2028, so the payment can be met if sales grow as modelled; a weak 2027 would need the credit line, a loan or shares. The $300M of notes falls due in September 2030; the sketch has $290M of cash at the end of 2029, enough for most or all of it if Vevye grows as modelled; with Vevye at half that peak it would have to be refinanced. The model takes the notes at face value and assumes they are repaid from cash or refinanced without new shares; refinanced at 12% for seven years: $24.68 ($20.23).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $25.58 a share against $38 (-32.7%), $21.13 after costs (-44.4%), $15.97 under the stress test (-58.0%) and $11.52 with both (-69.7%). The read is taken after costs and under the stress test, and the price is above all four figures. It would take a Vevye peak near $766M for the model value to reach the price, or $897M after costs; a $600M peak with no generic until September 2037 gives $38.80. The shares are a thin slice above the debt, so the answer moves fast: with every product selling 10% more it is $29.09."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Vevye (cyclosporine 0.1%), dry eye, US",
+  "reason": "Vevye is growing fast in a large market and has listed patents to 2042, and Iheezo has patents to 2038 and 2039. But Vevye is licensed, its exclusivity as a new product is over, its broad patent ends in 2030, and the licence is in dispute. Triesence loses its patents in 2029. I grade it Solid and not Franchise for those reasons.",
+  "exclusivityThrough": "2034 (Vevye, my weighted date; listed patents to 2042); 2038 (Iheezo)",
+  "threats": [
+   "A Vevye generic from the end of 2030",
+   "The licensor of Vevye",
+   "Medicare payment rules for Iheezo and Triesence"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 44,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $355M: Q3 2026 x 4, that is cost of sales $24.4M less $5.6M of amortisation of bought product rights = $75M, selling and administration $53.1M = $213M, research $10.3M = $41M, plus Tyrvaya's first year ($20M of operating cost and $4M of cost of sales) and $1.6M for the Vevye royalty step-up of the fourth quarter (one point of today's sales, the point taken off the line), neither of which Q3 holds. Stock pay ($15M) is counted; interest and the $5.0M settlement gain are out. Revenue on the same footing as the lines is $420M, so the operating result is $65M. The model credits $149M at today's sales ($170M at full margins, less because newer products earn less in their first years) and charges $14M of development in the next twelve months. The gap is mostly corporate overhead (about $40M a year in the segment note), stock pay, early research and a sales force built ahead of sales. By year with costs flat: 2026 $70M, 2027 $71M, 2028 $49M, 2029 $22M, 2030 $6M, 2031 $1M; with costs growing 3% a year: 2026 $70M, 2027 $75M, 2028 $62M, 2029 $42M, 2030 $36M, 2031 $38M. The level amount with the middle present value is $44M a year, worth $173M. Without stock pay: $30M a year to 2031.9, $22.54 a share after costs. Full-year 2026 costs would look worse than Q3 because sales came late in the year.",
+  "untilYear": 2031.9,
+  "untilBasis": "2031.9: the rule charges the gap until it closes, or to the end of exclusivity of the largest marketed drug (Vevye, 2034.5), and for five years at most. In 2031 the gap is $1M with costs flat; with costs growing 3% a year it is still $38M in 2031, so the later case runs to the five-year limit.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash sketch from $50.3M (the settlement in): modelled profit less the yearly gap above (the middle of the two cases, year by year), $25.9M of interest, $21M of trial and filing cost in 2027, 21% tax and a quarter of each year's added sales tied up in receivables, with $15M of stock pay added back, gives 2027 $59M, 2028 $109M, 2029 $159M, 2030 $205M, 2031 $240M. With $87.2M for Melt in 2027, year-end cash is $22M, $131M, $290M, $495M, $734M, before the notes fall due in 2030. The unused $40M credit line stands behind it, and the $87.2M is itself owed only on approval. The notes are assumed to be repaid from cash or refinanced at face value in 2030, without new shares. Sales milestones on Vevye, the biosimilars and Melt, and any payment to settle the Tyrvaya dispute, are not in the sketch because no filing sizes them. If $50M of shares had to be sold, at the lower of price and model value: $21.34 after costs.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line, royalties and partner shares included: vevye 18%, iheezo 8%, triesence 10%, tyrvaya 14%, biosimilars 50%, older 37%; they add to $81M against $81M in the cost base. Development inside the calculator: G-MELT $15M and Triesence $6M; the contingent payments on Melt and Tyrvaya are not in the company's cost base and are left out of it.",
+  "_checkNote": "Second check, 26 Dec 2026: the method is kept. The yearly figure, run again in the calculator after the review's changes to the lines, rose from $42M to $44M, still to 2031.9, with no raise. The cost base was rebuilt from the Q3 2026 statements, whose figures an independent checker confirmed at the source: cost of sales 24.394 less the 5.558 of amortisation inside it (the writer's reading of the 10-Q, which gives $5.572M of amortisation in all), selling and administration 53.145 and research 10.287, times four, is $329.1M; Tyrvaya's first year adds $23.9M and the Vevye royalty step-up $1.6M: $354.6M. The review added the step-up together with the matching point off Vevye's margin. The figure rose because Triesence now adds less profit to set against the costs after 2027, and because G-MELT's study cost is spread to a later launch, which lowers the development the model charges in the next twelve months from $15.5M to $14.0M. The amortisation taken out is mostly for product rights that were bought; the part that belongs to licensed rights (Vevye, Iheezo, the biosimilars), which the rule would keep, is not published. My estimate is no more than $3M a year, under $0.30 a share. Against reported profit: the model credits $149.4M at today's sales; less the gap today ($70.0M) and twelve months of development ($14.0M) that is $65.4M, the operating result on this footing. Reported, it is Q3 operating income of $11.5M plus the $5.6M of amortisation, times four ($68.1M), plus $4.1M for Tyrvaya, less $5.2M because Iheezo is taken at its units and not at Q3 sales, less the step-up: $65.4M. So no profit is credited twice at today's sales. The base is one quarter, though, and the best of the year: nine months of 2026 show an operating loss of $21.6M and $27.4M of cash used in operations, with receivables up $39.0M. With all costs 10% higher the figure is $81M a year and the value after costs $17.39. End year: the five-year limit, because the gap is still open in 2031 with costs growing 3% a year. Raise: the cash schedule was rebuilt from $50.3M. On the model's own sales it leaves $22M at the end of 2027 after $87.2M for Melt, with a $40M bank line unused, so no shares need be sold on this path; a 2027 that earned about $20M less would need the bank line. The $300M of notes due in September 2030 are assumed to be repaid from cash or refinanced at face value: the schedule holds $290M at the end of 2029, and refinancing at 12% would take $0.90 a share. Not in the schedule, because no filing sizes them: sales milestones owed on Vevye, the biosimilars and Melt, and any payment to settle the Tyrvaya dispute."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "gmelt",
+  "drug": "G-MELT (midazolam and ketamine)",
+  "indication": "Sedation for cataract surgery",
+  "evidence": "A Phase 3 trial of more than 530 patients beat midazolam alone (p=0.009) and placebo (p<0.001) on successful sedation, after a Phase 2 trial of 338 had done the same. Response rates were not published in any source opened (trade press).",
+  "vsStandard": "Not compared with sedation through a vein, the usual care.",
+  "mechanism": "Proven: both sedatives have been used for decades.",
+  "path": "Filing planned by the end of 2026 and not confirmed; decision Q4 2027 and launch early 2028 by the company, mid-2028 in this model.",
+  "risk": "The Phase 3 trial stopped at age 65, payment after the first years is unclear, and approval triggers about $87.2M in cash.",
+  "provesIt": {
+   "event": "FDA decision, if the filing was made on time",
+   "date": "2027-12-31"
+  }
+ }
+}

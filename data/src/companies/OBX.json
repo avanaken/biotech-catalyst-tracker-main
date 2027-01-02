@@ -1,0 +1,490 @@
+{
+ "ticker": "OBX",
+ "name": "Obsidian Therapeutics, Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.obsidiantx.com",
+ "status": "independent",
+ "statusNote": "Independent. Listed through a merger with Galera Therapeutics that closed on 3 Aug 2026; trading as OBX began on 4 Aug. Investors paid $350.0M for new shares at $12.00 in a placement that closed on 31 Jul. The SEC filing list to 26 Dec 2026 shows no offering, merger or takeover filing since. The 29.2M placement shares have been registered for resale since 9 Sep 2026. Some earlier holders, directors and officers are locked up for 180 days from closing, to about 30 Jan 2027 (my arithmetic). Former Galera holders keep rights to most proceeds from Galera's old drugs.",
+ "profile": "clinical_stage",
+ "oneLiner": "Obsidian makes amsoki-cel (OBX-115), a cell therapy grown from a patient's own tumour that needs no interleukin-2. A single-arm trial meant to support approval in melanoma after PD-1 treatment is enrolling, with results due by the end of 2027.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $15.18 the 65.22M diluted shares are worth $990M. Less $324.4M of cash and with no debt, the market pays about $666M for one drug. The model puts it at $200.7M. That gives $8.05 a share (-47%). After the spending the drug line leaves out (present value $362.1M) and a $330M share sale it is $4.64 (-69%). At these odds the price needs peak sales of about $1,370M, 2.3 times the figure used. Ten of 15 patients responded, but no patient has been added to that group since January 2026.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Cell therapy"
+ ],
+ "market": {
+  "price": 15.18,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 937.7,
+  "sharesBasicM": 61.77,
+  "sharesDilutedM": 65.22,
+  "sharesNote": "Basic: 61,774,046 common shares at 9 Nov 2026 (cover of the Q3 10-Q). Diluted 65.22M by the treasury-stock method at $15.18: plus 3.435M for 6,888,083 options at an average $7.61 (6.888M x (1 - 7.61 / 15.18)) and 0.007M for a director's option on 75,364 shares at $13.74 granted on 10 Nov. No pre-funded warrants, preferred shares or stock units were found outstanding. 46,676 warrants at an average $561.33 are far out of the money. Not counted: shares reserved for future awards (7.49M in the 2026 plan, 0.75M in the staff purchase plan at closing).",
+  "cashUSDm": 324.354,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $66.507M, current securities $148.398M and long-term securities $109.449M at 30 Sep 2026 = $324.354M (Q3 10-Q). The $350.0M placement (about $331M net) closed on 31 Jul and is already in it. No financing since was found. Restricted cash of $1.104M is left out. Cash used since is not deducted; the company's own merger projection had $36.9M of cash use in the fourth quarter.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note, convertible or royalty financing on the balance sheet. Left out: operating leases of $4.054M, which is what the first-pass row counted as debt, and M.D. Anderson's milestones, which are in the drug's costs and margin.",
+  "quarterlyOpexUSDm": 37.9,
+  "runwayGuidance": "12 Nov 2026: cash is expected to support planned operations \"into the second half of 2028\". Operating cash use was $84.0M in nine months and $36.7M in the third quarter (derived: 84.004 - 47.284). This record's schedule uses about $172M a year and runs out at about 2028.6, in line with that. The melanoma result comes before then; approval does not.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 38.33,
+  "analystRatingSummary": "Five analysts cover the company, all with a positive rating. Three give targets ($31, $42 and $42): average $38.33, on an aggregator page read on 26 Dec 2026 (targets last updated 23 Nov 2026; secondary, the reports were not read). The first-pass screen had $38.67. No published peak sales estimate was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No partner owes the company money. Former Galera holders have rights to 80% of net proceeds from tilarginine for five years and 95% of net proceeds from the drugs sold to Biossil for ten years, so what is left for OBX holders is small and unsized. Tax losses are not valued: no dollar figure was found, and the company says it has not studied whether the merger and placement limit their use. It pays no income tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "Ten of 15 patients with melanoma that had progressed on PD-1 drugs responded (67%), two of them completely. The approved therapy of the same kind showed 31.5% in its own trial. These are separate trials, not a comparison.",
+   "Five of the 15 were still in response a year after treatment, and the median time without progression was 8.3 months.",
+   "No interleukin-2 and half the usual cyclophosphamide: in 37 melanoma patients there was no treatment-related death, no ICANS and no transfer to intensive care.",
+   "The FDA has accepted single-arm trials here twice: Amtagvi in 2024 and Tudriqev in August 2026. The company reports alignment on endpoints and on the potency test.",
+   "Amtagvi sells about $102M a quarter in the US, so centres already give and insurers already pay for this kind of treatment.",
+   "Cash of $324.4M and no debt pay for the melanoma result."
+  ],
+  "bear": [
+   "The market pays about $666M for a drug worth $561.0M on these inputs even if approval were certain.",
+   "The 67% rests on the same 15 patients as in January 2026. The 95% range is 38% to 88%, and three more of the ten responders had lost their response by September.",
+   "In the first 10 lung cancer patients, three had pneumonitis of Grade 3 or worse, four had Grade 3 cytokine release and one had Grade 3 ICANS. The dose was cut. No response rate has been given.",
+   "A similar therapy without interleukin-2, GC101 in China, had a 42% response rate in a randomised trial.",
+   "Three rivals are ahead for the same patients: Amtagvi and Tudriqev are sold, and Immatics' anzu-cel reports Phase 3 in the first half of 2027.",
+   "Each dose is made for one patient by outside contractors. Iovance keeps only about 60% of sales after making the product.",
+   "Cash ends before a launch. I assume $330M of new shares."
+  ],
+  "keyDebate": "Is amsoki-cel a better version of a treatment few patients can take, or one that opens it to many more? The model has about 1,000 US patients a year at the peak, against roughly 740 a year on Amtagvi now (my arithmetic). At the same odds the price needs about 2,280, 23% of the 10,000 the company counts, or lung cancer as well."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-30",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "About 30 January 2027 (my arithmetic: 180 days from 3 Aug 2026)",
+   "certainty": "estimated",
+   "event": "Lock-up on some earlier holders, directors and officers ends",
+   "assetId": "",
+   "type": "Share overhang",
+   "importance": "low",
+   "winLooksLike": "No large sale of shares.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526330810/d309963d8k.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By end of Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Registration-enabling melanoma group fully enrolled (about 100 patients)",
+   "assetId": "amsoki-cel-melanoma",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "winLooksLike": "Full on time, with no new safety signal and no change of dose.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002130606/000119312526458347/d20599dex991.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided by Immatics)",
+   "certainty": "guided",
+   "event": "Rival: anzu-cel SUPRAME Phase 3 result in the same disease",
+   "assetId": "amsoki-cel-melanoma",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "winLooksLike": "For Obsidian: a modest result, or one limited to a small group. A strong one raises the bar in HLA-A*02:01-positive patients.",
+   "sourceUrl": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Phase 1 data for amsoki-cel in non-small cell lung cancer",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Confirmed responses in at least a third of patients, and Grade 3 or worse pneumonitis well under the 30% seen so far.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002130606/000119312526458347/d20599dex991.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By year-end 2027 (guided)",
+   "certainty": "guided",
+   "event": "Topline result of the registration-enabling melanoma group (response rate by central review)",
+   "assetId": "amsoki-cel-melanoma",
+   "type": "Pivotal readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "A response rate of 45% or more by central review, at least half of responses lasting beyond six months, and no treatment-related deaths.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002130606/000119312526458347/d20599dex991.htm"
+  },
+  {
+   "date": "2028-09-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Second half of 2028 (my estimate; guided \"as early as 2028\")",
+   "certainty": "estimated",
+   "event": "US licence application for amsoki-cel in melanoma",
+   "assetId": "amsoki-cel-melanoma",
+   "type": "Regulatory filing",
+   "importance": "medium",
+   "winLooksLike": "Accepted with priority review and an agreed confirmatory trial already enrolling.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526330810/d309963dex993.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "amsoki-cel-melanoma",
+   "drug": "Amsoki-cel",
+   "brand": "none yet",
+   "codes": "OBX-115; amsokigene autoleucel",
+   "indication": "Advanced melanoma after PD-1 treatment",
+   "modality": "autologous engineered TIL cell therapy",
+   "target": "Tumour antigens, through the patient's own T cells; membrane-bound IL-15",
+   "mechanism": "Immune cells are taken from a piece of the patient's tumour, multiplied in a factory and given back once. They carry a growth signal, IL-15, on their surface that is switched on by acetazolamide, an old approved pill. That replaces the high-dose interleukin-2 that Amtagvi needs, which is hard on patients. The basic idea is proven: Amtagvi is approved. The switched IL-15 is new.",
+   "stage": "Phase 3",
+   "stageDetail": "Entered as Phase 3 because the group now enrolling is meant to support approval; it is Cohort 3 of a Phase 1/2 study, Agni-01 (NCT06060613). Open label, one arm, about 100 patients with melanoma that progressed on PD-1 treatment and at most two earlier lines of drug treatment. The main measure is the response rate judged by blinded central review. First patient August 2026; full by the end of March 2027 and topline by the end of 2027 (guided). The registry plans 254 patients across all groups, with primary completion on 30 Jun 2029. A first-line melanoma group (Cohort 4) is also open; no size, date or data. Lung cancer (Cohort 2, Phase 1) is described in the notes and not valued.",
+   "designations": "FDA Fast Track and RMAT (regenerative medicine advanced therapy), both for advanced melanoma resistant to checkpoint drugs. No breakthrough, orphan or European PRIME status was found.",
+   "rights": "Worldwide commercial rights. The M.D. Anderson licence (October 2021) carries up to $75.0M of clinical and regulatory milestones, up to $90.0M of sales milestones, a low single-digit royalty on net sales and a share of sublicence income. About $11.1M had been paid to 31 Dec 2025, a total that includes option fees, patent and research costs, so it is not taken off the $165.0M. Triggers and the exact rate are not disclosed. Past deals with Vertex and Celgene have ended.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "My estimate; the company gives no price or cost of goods. In the US, of each 100 of sales: making and delivering the cells 35, selling and medical staff 14, M.D. Anderson's royalty 3 (disclosed: low single digits), its sales milestones 2 ($90.0M spread over the sales to 2041), overhead and follow-up studies 4. That leaves 42. Outside the US a partner is assumed to pay about 20. Weighted: 40%. The tracker uses 40% for Amtagvi (a rough single-pass record), 45% for anzu-cel and 35% to 42% for Lyell's cell therapy, which takes 33 to 35 for making the cells. The one reported figure in this field is Iovance's: cost of sales of $48.0M on $121.5M of product revenue in Q3 2026, 40% before depreciation, down from 44% a quarter earlier. That is at about 740 Amtagvi patients a year, in its own plant, with Proleukin in the same figure. The 35 used here is for about 1,000 patients a year in 2034, so it assumes gains from volume that Iovance is still making; the company also says its engineered feeder cell line reduces the cost and variability of using donor cells. Against that, outside makers take a profit and the cells have an added engineering step. The first draft also counted the absence of interleukin-2 as a saving. It is one for the patient and the hospital, not for the maker, and the second check took that reason out. With 40 for making, the share kept would be 36% and the value $7.50 a share. At 30%: $6.67; at 50%: $9.43.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate, about 2034. US: 1,000 patients a year x $550,000 = $550M. The company counts about 10,000 US patients a year eligible for second-line treatment (2023), of whom about 65% could be given a cell therapy; it says about 25% can have Amtagvi and believes amsoki-cel could reach around 50%. A thousand is 10% of all of them and a fifth of the 5,000 in reach. Check against real sales: Amtagvi sold about $102M in the US in Q3 2026, $408M a year, two and a half years after launch, 77% more than a year earlier and 12% more than the quarter before. At $550,000 that is about 740 patients a year, 7% of the 10,000 and about 30% of the 2,500 the company says can have it. Iovance's own count, in its release of 5 Nov 2026, is more than 1,000 patients treated commercially in all since the launch in February 2024; it gives no yearly figure. So the model gives amsoki-cel about a third more patients a year than Amtagvi treats now: 57% of the two together if Amtagvi stood still, and less as Amtagvi grows. For more: no interleukin-2, under 10 days in hospital after infusion against 17 for the older kind (the company's comparison across trials), and possible use of a needle biopsy. For less: 73% of patients still needed surgery; Amtagvi has more than 100 centres and a five-year start; Tudriqev needs no cell collection; anzu-cel may arrive first. Price: Amtagvi lists at $562,000 and Iovance puts discounts under 2% (both secondary), so $550,000 net. Outside the US: $50M through a partner, about 170 patients at $300,000, my assumption; the company says only that it may look for partners there. First-line melanoma and lung cancer are not in this figure. The tracker's peaks for Amtagvi ($900M), anzu-cel ($800M) and Tudriqev ($480M) draw on the same patients, so there is little room for more. Halved: $5.29; doubled: $13.57.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041.5,
+   "loeBasis": "Launch at 2029.5, my estimate. Topline is due by the end of 2027; responses then need at least six months of follow-up, and a first licence application for a cell therapy made by contractors takes time, so I assume it goes in during the second half of 2028. Eight months of priority review gives approval about mid-2029. The company says \"as early as 2028\" for the filing, which rules out sales before late 2028 at best. Exclusivity: twelve years for a new US biologic, to mid-2041. The filings give no patent expiry. One Obsidian patent on the switch (US 11,058,725) shows September 2040 on Google Patents, an estimate by the site; an extension is possible but cannot be asked for before approval, so none is counted. To September 2040 only: $7.90. A year later to market: $7.59. Medicare price-setting reaches a biologic only after 11 years on the licence, about 2040, so no cut is modelled.",
+   "remainingDevCostUSDm": 185,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3: 60%, cut to 50%. Two steps. (1) The melanoma group gives a result good enough to file: 75%. The bar has been low: Amtagvi was approved on 31.5% of 73 patients and Tudriqev on 24.2% of 91, both as accelerated approvals, which need a confirmatory trial. With 100 patients, a 40% rate would put the lower end of the range at about 30%. I expect about 45%, not 67%: the 67% is 10 of 15 patients judged by the trial's own doctors, the new group is judged centrally, the first-in-human study had 40% in its first 10, and GC101, which also needs no interleukin-2, had 42% in a randomised trial. The 67% also counts only patients who were infused; 3 of 23 enrolled were not. Six of the 15 were treated before the dose was chosen, partly on their responses; the nine treated after it had six responses (Nature Medicine), so the choice of dose does not explain the rate. (2) The FDA approves on it: 67%. For: RMAT status, two earlier single-arm approvals and reported agreement on endpoints and the potency test. Against: that agreement is known only from the company, which says it binds nobody; a rival with controlled data by then could raise the bar; a confirmatory trial will normally have to be under way and none is described; the product is made by outside contractors, whose plants the FDA would have to pass; and the safety question. Melanoma looks clean (37 patients, no treatment-related death), but the first patient ever treated had swelling around a brain tumour, and 30% severe pneumonitis in lung cancer shows what the same cells can do. That is a small part of the cut: no such event in 37 melanoma patients still allows a true rate of up to about 8% (my arithmetic), and Amtagvi was approved with treatment-related deaths in 7.5%. 75% x 67% = 50%. The need for money is in the raise, not here. At 25%: $5.29; at the plain 60%: $9.15; certain: $13.57; failure, with the full development cost still charged: $2.53. A good topline would lift the model to $9.89.",
+   "keyTrial": "Agni-01 Cohort 3: open label, single arm, about 100 patients. Main measure: response rate by blinded central review. Topline by the end of 2027.",
+   "efficacy": "Agni-01, 15 patients at the chosen dose, cut-off 25 Sep 2026: 10 responses (67%; 95% range 38% to 88%), two complete and eight partial, all confirmed. Median follow-up 14.3 months; median time without progression 8.3 months; five of the ten responses continuing; median length of response not reached. There are no new patients since the January 2026 cut-off, when eight of ten responses were continuing. The May 2026 abstract listed the same responders as one complete and nine partial. The Nature Medicine paper of 3 Nov 2026 reports the same 10 of 15, six of them among the nine treated in the Phase 2 part; the company dates its safety and efficacy data to 5 May 2026 (releases of 6 and 12 Nov 2026), and the abstract gives no date. Earlier single-centre study: 40% of the first 10, at lower or varied doses. There is no control group.",
+   "safety": "Melanoma, 37 patients in two studies (cut-off 5 May 2026): no treatment-related death, no dose-limiting toxicity, no ICANS, one Grade 3 cytokine release; Grade 3 or worse neutropenia in 65%, from the preparative chemotherapy at least in part; serious events in 10. The first patient ever treated had brain swelling at an irradiated metastasis, and doses were cut before being raised again. Lung cancer, first 10 patients: Grade 3 or worse pneumonitis in three (all resolved), Grade 3 cytokine release in four, Grade 3 ICANS in one, no treatment-related death; the cell dose is now capped at 60 billion.",
+   "evidenceGaps": "More than 15 patients at the chosen dose; a centrally judged response rate; survival; any controlled comparison; the design and cost of a confirmatory trial; the FDA's own view; a lung cancer response rate; cost of goods, price and turnaround time; patent expiry in a filing.",
+   "nextCatalyst": "Lung cancer Phase 1 data in the first half of 2027, then the melanoma topline by the end of 2027 (both guided).",
+   "competition": "Amtagvi (Iovance; approved February 2024; 31.5% responses, boxed warning, 7.5% treatment-related deaths in its safety set). Tudriqev with nivolumab (Replimune; approved 6 Aug 2026; 24.2% responses lasting a median 14.1 months; injected into tumours, no cell collection). Anzu-cel (Immatics; Phase 3 result in the first half of 2027; 56% responses in Phase 1b; only HLA-A*02:01-positive patients). GC101 (Juncell, China; 42.0% against 6.1% on chemotherapy). Engineered rivals of the same kind are in early trials at Iovance. No trial compares any of these with amsoki-cel.",
+   "categoryName": "Melanoma after PD-1 treatment",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Amtagvi, Tudriqev, anzu-cel, tebentafusp, GC101",
+   "risks": [
+    "The response rate falls in 100 patients judged centrally",
+    "A rival's controlled data raise the bar for a single-arm approval",
+    "A death or severe lung toxicity",
+    "Manufacturing or potency questions delay the licence",
+    "Doctors keep to Amtagvi or start with Tudriqev"
+   ],
+   "sources": [
+    {
+     "name": "Obsidian release: SITC 2026 data (repost on Finviz)",
+     "date": "2026.11.06",
+     "url": "https://finviz.com/news/418408/obsidian-therapeutics-to-present-updated-amsoki-cel-efficacy-and-pooled-safety-data-in-advanced-melanoma-at-sitc-2026-annual-meeting"
+    },
+    {
+     "name": "Obsidian release: ASCO 2026 data and FDA alignment (repost on BioSpace)",
+     "date": "2026.05.22",
+     "url": "https://www.biospace.com/press-releases/obsidian-therapeutics-to-present-phase-2-clinical-data-for-obx-115-in-advanced-melanoma-in-oral-presentation-at-2026-asco-annual-meeting"
+    },
+    {
+     "name": "Nature Medicine, 2026: pooled analysis of the Phase 1 and 1/2 trials (abstract, PubMed)",
+     "date": "2026.11.03",
+     "url": "https://doi.org/10.1038/s41591-026-04743-6"
+    },
+    {
+     "name": "Obsidian business section (8-K Exhibit 99.3: patients, lung safety, licence, plans)",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526330810/d309963dex993.htm"
+    },
+    {
+     "name": "Obsidian investor deck (Galera 8-K Exhibit 99.2)",
+     "date": "2026.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563577/000119312526154009/d124753dex992.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06060613 (Agni-01)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06060613"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05470283 (M.D. Anderson first-in-human study)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05470283"
+    },
+    {
+     "name": "Obsidian Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002130606/000119312526458347/d20599dex991.htm"
+    },
+    {
+     "name": "Obsidian prospectus supplement 424B3 reprinting the 10-Q (options, warrants, cash flow, licences)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526458456/d68232d424b3.htm"
+    },
+    {
+     "name": "Iovance Q3 2026 results release (Amtagvi sales, gross margin, lung data)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm"
+    },
+    {
+     "name": "Amtagvi US label (DailyMed)",
+     "date": "2025.09",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91b0c63a-9a7e-46d0-a562-dc0d7d7867f3"
+    },
+    {
+     "name": "FDA: accelerated approval of vusolimogene oderparepvec (Tudriqev) with nivolumab",
+     "date": "2026.08.06",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-vusolimogene-oderparepvec-wtpg-combination-nivolumab-melanoma"
+    },
+    {
+     "name": "Immatics Q3 2026 results release (repost on Finviz; SUPRAME timing, patients)",
+     "date": "2026.11.10",
+     "url": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+    },
+    {
+     "name": "Juncell release: GC101 randomised trial",
+     "date": "2026.06",
+     "url": "https://prnewswire.com/news-releases/2026-asco-lba--juncell-therapeutics-gc101-til-therapy-achieves-primary-endpoint-in-the-pivotal-phase-ii-trial-for-pd-1-antibody-failed-advanced-melanoma-302790931.html"
+    },
+    {
+     "name": "MedCity News: list prices of Amtagvi and Tudriqev (secondary)",
+     "date": "2026.08",
+     "url": "https://medcitynews.com/2026/08/replimune-fda-approval-melanoma-oncolytic-viral-therapy-cancer-tudriqev-rp1-repl/"
+    },
+    {
+     "name": "Iovance Q4 2025 call transcript: price rise, discounts under 2% (secondary)",
+     "date": "2026.02.24",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/24/iovance-iova-q4-2025-earnings-call-transcript"
+    },
+    {
+     "name": "Google Patents: US 11,058,725 (expiry date is an estimate by the site)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US11058725B2/en"
+    },
+    {
+     "name": "Obsidian Form S-1",
+     "date": "2026.08.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526374729/d127696ds1.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Obsidian Form 10-Q, 30 Sep 2026 (balance sheet, cover share count, costs)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526458414/obx-20260930.htm"
+  },
+  {
+   "name": "Obsidian prospectus supplement 424B3 reprinting the 10-Q (options, warrants, cash flow, licences)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526458456/d68232d424b3.htm"
+  },
+  {
+   "name": "Obsidian Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130606/000119312526458347/d20599dex991.htm"
+  },
+  {
+   "name": "Obsidian Form 8-K: closing of the Galera merger and placement",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526330810/d309963d8k.htm"
+  },
+  {
+   "name": "Obsidian business section (8-K Exhibit 99.3: patients, lung safety, licence, plans)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526330810/d309963dex993.htm"
+  },
+  {
+   "name": "Obsidian pro forma accounts (8-K/A Exhibit 99.3)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526352388/obx-ex99_3.htm"
+  },
+  {
+   "name": "Obsidian discussion of first-half results (8-K/A Exhibit 99.2)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526352388/obx-ex99_2.htm"
+  },
+  {
+   "name": "Obsidian Form S-1",
+   "date": "2026.08.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526374729/d127696ds1.htm"
+  },
+  {
+   "name": "Merger prospectus 424B3 (company cash projection for 2026)",
+   "date": "2026.07.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130606/000119312526294834/d117787d424b3.htm"
+  },
+  {
+   "name": "Obsidian investor deck (Galera 8-K Exhibit 99.2)",
+   "date": "2026.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563577/000119312526154009/d124753dex992.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06060613 (Agni-01)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06060613"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05470283 (M.D. Anderson first-in-human study)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05470283"
+  },
+  {
+   "name": "Obsidian release: SITC 2026 data (repost on Finviz)",
+   "date": "2026.11.06",
+   "url": "https://finviz.com/news/418408/obsidian-therapeutics-to-present-updated-amsoki-cel-efficacy-and-pooled-safety-data-in-advanced-melanoma-at-sitc-2026-annual-meeting"
+  },
+  {
+   "name": "Obsidian release: ASCO 2026 data and FDA alignment (repost on BioSpace)",
+   "date": "2026.05.22",
+   "url": "https://www.biospace.com/press-releases/obsidian-therapeutics-to-present-phase-2-clinical-data-for-obx-115-in-advanced-melanoma-in-oral-presentation-at-2026-asco-annual-meeting"
+  },
+  {
+   "name": "Nature Medicine, 2026: pooled analysis of the Phase 1 and 1/2 trials (abstract, PubMed)",
+   "date": "2026.11.03",
+   "url": "https://doi.org/10.1038/s41591-026-04743-6"
+  },
+  {
+   "name": "Iovance Q3 2026 results release (Amtagvi sales, gross margin, lung data)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm"
+  },
+  {
+   "name": "Amtagvi US label (DailyMed)",
+   "date": "2025.09",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91b0c63a-9a7e-46d0-a562-dc0d7d7867f3"
+  },
+  {
+   "name": "FDA: accelerated approval of vusolimogene oderparepvec (Tudriqev) with nivolumab",
+   "date": "2026.08.06",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-vusolimogene-oderparepvec-wtpg-combination-nivolumab-melanoma"
+  },
+  {
+   "name": "Immatics Q3 2026 results release (repost on Finviz; SUPRAME timing, patients)",
+   "date": "2026.11.10",
+   "url": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+  },
+  {
+   "name": "Juncell release: GC101 randomised trial",
+   "date": "2026.06",
+   "url": "https://prnewswire.com/news-releases/2026-asco-lba--juncell-therapeutics-gc101-til-therapy-achieves-primary-endpoint-in-the-pivotal-phase-ii-trial-for-pd-1-antibody-failed-advanced-melanoma-302790931.html"
+  },
+  {
+   "name": "MedCity News: list prices of Amtagvi and Tudriqev (secondary)",
+   "date": "2026.08",
+   "url": "https://medcitynews.com/2026/08/replimune-fda-approval-melanoma-oncolytic-viral-therapy-cancer-tudriqev-rp1-repl/"
+  },
+  {
+   "name": "Iovance Q4 2025 call transcript: price rise, discounts under 2% (secondary)",
+   "date": "2026.02.24",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/02/24/iovance-iova-q4-2025-earnings-call-transcript"
+  },
+  {
+   "name": "Google Patents: US 11,058,725 (expiry date is an estimate by the site)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US11058725B2/en"
+  },
+  {
+   "name": "Press report of the 1 Dec 2026 conference (secondary)",
+   "date": "2026.12.01",
+   "url": "https://ng.investing.com/news/stock-market-news/obsidian-therapeutics-at-piper-sandler-conference-melanoma-push-gains-ground-93CH-2836686"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05660083 (tilarginine)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05660083"
+  },
+  {
+   "name": "Yahoo Finance daily closes for OBX (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/OBX?range=1y&interval=1d"
+  },
+  {
+   "name": "Stock Analysis: analyst ratings and targets for OBX (secondary)",
+   "date": "2026.12.26",
+   "url": "https://stockanalysis.com/stocks/obx/forecast/"
+  },
+  {
+   "name": "SEC EDGAR filing list for Obsidian, CIK 0002130606",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130606&type=&dateb=&owner=include&count=40"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov, and from daily share prices. A separate source check the same day opened the main figures again. Filings were read through a page tool that returns extracts, so check wording before quoting it. The check asked not to date the Nature Medicine efficacy figures to 5 May 2026. The second check opened the results release of 12 Nov 2026 on sec.gov: it says the paper summarises \"safety and efficacy data as of a May 5, 2026, data cutoff\", and the release of 6 Nov says the same. The abstract gives no date. So the date stands, on the company's authority and not the journal's.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $15.18): amsoki-cel $200.7M (present value of profits $720.7M before odds, of development $159.7M), plus cash $324.4M = equity $525.0M; $8.05 per diluted share (-47%). After costs $4.64 (-69%; spending with a present value of $362.1M and a $330M raise). Stress test $5.29 (-65%); stress test after costs $2.94 (-81%). Modelled sales before odds: $62M in 2030, $389M in 2032, $600M in 2035.\n\nWhat the market pays for. $990M on diluted shares ($938M on basic), no debt, less $324.4M of cash = $666M for the drug, 3.3 times the model's $200.7M; and the model leaves out spending worth $362.1M on top. At 50% odds the model value equals the price at peak sales of about $1,370M: about 2,280 US patients a year at the same price and mix, 23% of the 10,000 and 46% of the 5,000 the company hopes to reach. After costs it takes about $1,980M. With approval certain it still takes about $690M. No odds alone close the gap: certain approval gives $13.57. My reading is that the price pays for a large share of the market, for lung cancer, or for both. The company counts about 36,000 US lung cancer patients a year going on to second-line treatment, but it has published no response rate there.\n\nSensitivities (value per share, then after costs). Odds 25% $5.29 and $2.45; plain base rate 60% $9.15 and $5.58; every approval certain $13.57 and $9.53; failure $2.53 and $0.68 (development and spending unchanged, though both would be cut; cash alone is $4.97 a share). Peak sales halved $5.29 and $2.45, doubled $13.57 and $9.53. Launch a year later, with exclusivity and spending a year longer and a $425M raise, $7.59 and $4.14. Share kept ten points lower (30%) $6.67 and $3.51, higher (50%) $9.43 and $5.82; at 36%, with Iovance's present cost of making, $7.50 and $4.18. The raise priced at half the share price ($7.59) in place of the model value: $4.54 after costs. Exclusivity to September 2040 $7.90 and $4.51. Development cost half as much again $6.83 and $4.03. Discount rate 10.5% (also the commercial-stage rate) $8.82 and $5.19, 13.5% $7.40 and $4.19. Yearly spending 20% higher ($121M, raise $430M) $4.39 after costs, 20% lower ($81M, raise $235M) $4.98. No raise $2.50 after costs.\n\nProfile: clinical stage, because the company sells nothing. What drives the result: the cash ($4.97 of the $8.05), then patients times price, then the odds, then the share kept.\n\nDevelopment cost, my estimate because no budget is given: $185M. Treating and following about 100 patients $55M; final follow-up and analysis $15M; proving the manufacturing process, launch batches and the application $50M; a confirmatory trial $60M before approval, spent only if the topline is good (75%), $45M; M.D. Anderson milestones to approval in this use, my guess of $40M of the $75.0M, at 50%, $20M. The rest of the $75.0M is assumed to belong to other uses. Clinical and manufacturing cost was $18.7M in Q3 2026 for all groups together.\n\nLung cancer (Phase 1; text only). In the first 10 patients: Grade 3 or worse pneumonitis in three, Grade 3 cytokine release in four, Grade 3 ICANS in one, no treatment-related death. Patients could not take the pill at the melanoma dose. The company now caps the cells at 60 billion, gives the pill every other week and is adding gemcitabine to cut the cyclophosphamide. It speaks of \"multiple confirmed partial responses\" among six evaluable patients and gives no count. Iovance's lifileucel has 24.6% responses in 69 patients and a filing planned in 2027. Leaving the line out gives no credit for a success there; its cost is in the yearly spending. Tilarginine is in one academic Phase 2 (36 planned; primary completion listed as 1 Dec 2026, results not found), and 80% of its net proceeds belong to former Galera holders. Two preclinical ideas (LIGHT and IL-12) are barely funded.\n\nHow double counting was avoided: one drug and one use; first-line melanoma and lung cancer are in neither sales nor odds, only in spending; the royalty and sales milestones are in the margin, the clinical and regulatory milestones in development; staff, overhead and the lung cancer trial are in spending; the placement is in the September cash and not added again; the need for money is in the raise and not in the odds; rivals are in the share of patients, and in the odds only where they could raise the FDA's bar.\n\nDifferences from the tracker. The Iovance record gives Amtagvi $900M and 40% in the same patients; this record uses its margin. That record is a rough single pass: the second check confirmed its Q3 2026 revenue ($121.5M), its 2026 guidance ($410M to $420M of product revenue) and its gross margin (about 60% before depreciation) in Iovance's release of 5 Nov 2026; the $900M and the 40% are that record's own estimates. The Replimune record takes 10,000 US patients too, but guesses $500,000 net for Amtagvi (about 800 patients a year); the under-2% discount Iovance reported points to about $550,000 and 740 patients. The Immatics record splits its 10,000 HLA-A*02:01-positive patients between the US and Europe, so it is a different count. First-pass row (unchecked): $1,200M of sales at a 60% margin from 2031, 10% odds as Phase 2, $450M of development, $4M of debt. On this record's cash and shares that row gives $4.94. This record halves the sales, because the row had lung cancer in them and Amtagvi's actual sales are the better guide; takes a cell therapy's margin; uses Phase 3 odds because the trial meant for approval is enrolling; and finds no debt. The row's $27M of quarterly cash use is out of date: it was $36.7M.\n\nShares in 2026: the placement was priced at $12.00. OBX closed at $34.00 on 4 Aug, its first day, on 13,400 shares, and at a high of $35.00 on 10 Aug. It fell to $18.92 by 13 Aug as volume rose, and traded between $16 and $21 until 22 Sep, two weeks after the placement shares were registered for resale. It closed at $9.60 on 5 Nov after three days of falls, then rose 44% to $13.87 on 6 Nov, the day of the SITC release. It reached $18.38 on 7 Dec, fell 16% to $15.00 on 18 Dec with no company news found, and closed at $15.18 on 24 Dec. The link between news and moves is my reading of the dates. The feed's 52-week high of $49.97 is not a close since the listing.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker had opened again at the source, and pages opened again that day: the company's results release of 12 Nov 2026 and its business section on sec.gov, Iovance's results release of 5 Nov 2026, the Nature Medicine abstract on PubMed, the SEC filing list and an analyst-target page). No model input changed, so the four values are the writer's: $8.05, $4.64 after costs, $5.29 under the stress test and $2.94 with both. The check changed reasons and sourcing. (1) Share kept: 40% stays, but the reason beside it is rewritten. The draft allowed 35 for making the cells partly because the therapy needs no interleukin-2; that saves the patient and the hospital, not the maker. The reason now rests on Iovance's reported cost of sales (40% of product revenue in Q3 2026 before depreciation, 44% a quarter earlier) and on volume. With 40 for making, the share kept would be 36% and the value $7.50, within a tenth of the value kept; 40% is inside the range of the tracker's checked cell therapy records (35% to 45%). (2) Patients: the 1,000 a year in the US now stands beside Iovance's own count (more than 1,000 treated commercially in all since February 2024) and the roughly 740 a year its latest quarter implies. (3) The date of the Nature Medicine data is settled as the writer had it: the release filed with the SEC on 12 Nov 2026 gives 5 May 2026 for both safety and efficacy. The abstract adds that six of the nine patients treated after the dose was chosen responded. (4) News, which the writer could not search: no SEC filing since 16 Nov 2026 and no company release found since the results of 12 Nov; a search found no company news behind the 16% fall of 18 Dec, no Phase 3 result for anzu-cel and no FDA action on Amtagvi in December 2026. (5) The analyst target is now $38.33, from an aggregator page. Kept after a rebuild: cash, debt and shares (the placement is inside the September cash; no pre-funded warrants; options by the treasury method); the yearly spending, its end year and the raise; the odds, where my own rough range for the two steps is 45% to 55%; peak sales; launch at 2029.5; exclusivity; development cost. The lung cancer safety is weighed in the odds as a small cut: 37 melanoma patients show no such event, and the approved therapy of the same kind carries treatment-related deaths in 7.5% on its label. Not confirmed from a primary source: the FDA's own view of the single-arm plan (company statements only), list prices and discounts, patent expiry, analyst targets, and the cost of making a dose.\n\nCould not be confirmed from a primary source: list prices and discounts, patent expiry, the FDA's view of the single-arm plan (company statements only), the conference remarks of 1 Dec 2026, analyst targets, and share prices. Not found: M.D. Anderson's milestone triggers and exact royalty, cost of goods, a confirmatory trial design, a lung cancer response rate, the amount of tax losses. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are 1.9 times it. The market pays about $666M for amsoki-cel; the model finds $200.7M. What supports the price is a 67% response rate in a field where approved drugs show 24% to 32%, a result within a year, and Amtagvi's growing sales.",
+  "marketFears": [
+   "The response rate drops in the larger group",
+   "Lung toxicity ends or shrinks the lung cancer plan",
+   "Anzu-cel wins on controlled data first",
+   "More shares are sold before launch",
+   "Slow uptake, as with other cell therapies"
+  ],
+  "closesGap": [
+   {
+    "event": "Lung cancer Phase 1 data (guided)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Melanoma topline (guided)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "US licence application (my estimate)",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Even with approval certain the model gives $13.57 a share, 89% of the price.",
+   "Cash is $4.97 a share, and at about $172M a year most of it is spent by the time the application goes in.",
+   "Fifteen patients carry the whole case.",
+   "A good melanoma topline lifts the model only to $9.89."
+  ],
+  "financing": "Cash $324.4M, no debt, guided \"into the second half of 2028\". On this record's schedule the company is short by about $332M to 2031.5, entered as $330M. The model counts the new shares at its own value, $8.05, which makes 41.0M; at the share price the same raise would take 21.7M. A sale after a good topline is the likely time (my inference).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "$8.05 before costs, $4.64 after them and $2.94 with the stress test as well, against $15.18. The drug may well work, and the FDA has approved on less. But treatments of this kind reach few patients and cost a lot to make, and the evidence is 15 people. The price needs about $1,370M a year of melanoma sales at these odds, or lung cancer, where the first data were rough."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Amsoki-cel, engineered TIL cell therapy, melanoma after PD-1 treatment",
+  "reason": "No approved drug and no controlled result. If approved, amsoki-cel would have twelve years of US exclusivity, to about 2041, but in a small market with at least two approved rivals and a low share of sales kept.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Amtagvi, Tudriqev and anzu-cel in the same patients",
+   "No patent expiry stated in the filings; one key patent appears to end in 2040",
+   "Next-generation cells from Iovance and others",
+   "Better first-line treatment, which leaves fewer patients"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 101,
+  "annualBasis": "From the Q3 2026 accounts times four. General and administrative cost $10.316M in the quarter, less $1.6M, half of the $3.2M rise in professional fees, as one-off merger cost: $8.716M, $34.9M a year. Research costs that belong to no drug line: staff $6.047M, occupancy and other $1.884M, discovery $0.127M and stock pay $0.828M: $35.5M a year. Outside cost of the lung cancer and first-line melanoma groups: $22M a year, my estimate (about 130 patients left of the 254 planned at about $500,000 each over three years). Preparing a US launch: $50M, spent only if the topline is good (75%), over 4.6 years: $8.2M. Total $100.6M, entered as $101M. Selling after launch is left to the drug's margin. Stock compensation of $2.259M a quarter ($9.0M a year) is in it; without it the value after costs is $4.95. Not in it: the $15.1M acquired-research charge, the melanoma trial's outside cost, which the drug line carries, and interest income of $2.3M a quarter, which is not credited.",
+  "untilYear": 2031.5,
+  "untilBasis": "Amsoki-cel is modelled to launch at 2029.5; the tracker charges these costs to two years after it: 2031.5, 4.6 years from the valuation date.",
+  "raiseUSDm": 330,
+  "raiseBasis": "From 30 Sep 2026 to 2031.5 is 4.75 years. Yearly spending in cash $92.0M ($101M less stock compensation) x 4.75 = $437M, plus $220M of development not weighted by odds = $657M, against $324.4M of cash: short by $332M, entered as $330M. At about $172M a year, close to the $36.7M used in Q3 and the $36.9M the company projected for Q4, the cash lasts to about 2028.6, which fits \"into the second half of 2028\". Not credited: interest and profit on the first two years of sales. The new shares are counted at $8.05, the model value, because the price is above it: 41.0M of them. Less would be needed if the melanoma trial failed.",
+  "_checkNote": "Kept by the review of 26 Dec 2026: $101M a year to 2031.5 and a $330M raise. The yearly figure was rebuilt from third-quarter lines that an independent checker confirmed at the source: general and administrative 10.316 less 1.6 = 8.716; research staff 6.047, occupancy and other 1.884, discovery 0.127 and research stock pay 0.828 = 8.886; together 17.602 a quarter, $70.4M a year. The other two parts are the writer's estimates: $22M a year for the outside cost of the lung cancer and first-line melanoma groups, and $8.2M a year for launch preparation. The filing does not split the $18.66M of clinical and manufacturing cost in the quarter by group, so the split between this figure and the drug's development is an estimate too; the two together ($22M here plus $80M a year of development to launch) come to $102M a year against $75M at the third-quarter rate, which leaves room for the larger melanoma group, the manufacturing work for the application and the licensor's milestones. The melanoma trial is on the drug's line only. Stock pay is in the yearly figure and not in the raise. Taking out half of the $3.2M rise in professional fees is a judgement: with all of it left in, the yearly figure would be $107M and the value after costs $4.57. The end year follows the rule: the modelled launch at 2029.5 plus two years. The raise was rebuilt: ($101M less $9.0M of stock pay) x 4.75 years from 30 Sep 2026, plus $220M of development in full, less $324.4M of cash = $332M, entered as $330M. Set against the company's own figures: the schedule uses about $172M a year, $43M a quarter; the merger prospectus projected $42.8M of operating cost and $36.9M of cash use for Q4 2026 (a projection, not guidance), and cash is guided \"into the second half of 2028\" against about 2028.6 here. Nothing is counted twice with the cash: the placement is inside the 30 Sep balance, and the filing list, read again on 26 Dec 2026, shows no financing since."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "amsoki-cel-melanoma",
+  "drug": "Amsoki-cel",
+  "indication": "Advanced melanoma after PD-1 treatment",
+  "evidence": "Open label, 15 patients at the chosen dose: 10 responded (67%; range 38% to 88%), five still responding at a median 14.3 months of follow-up. No control group.",
+  "vsStandard": "Amtagvi showed 31.5% and Tudriqev 24.2% in their own larger single-arm trials. Patients differ, and nothing compares them directly.",
+  "mechanism": "Tumour-infiltrating cells are proven by Amtagvi's approval. The switched IL-15 that replaces interleukin-2 is new.",
+  "path": "Single-arm group of about 100, topline by the end of 2027, filing in 2028 (guided \"as early as\"), launch modelled at mid-2029.",
+  "risk": "The response rate may fall in more patients under central review; severe lung toxicity in lung cancer; no confirmatory trial described.",
+  "provesIt": {
+   "event": "Melanoma topline by central review (guided)",
+   "date": "2027-12-31"
+  }
+ }
+}

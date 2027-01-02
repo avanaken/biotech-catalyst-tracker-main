@@ -1,0 +1,1583 @@
+{
+ "ticker": "ONC",
+ "name": "BeOne Medicines Ltd.",
+ "exchange": "Nasdaq",
+ "hq": "Basel, Switzerland",
+ "website": "https://beonemedicines.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found in the filings read. BeiGene, Ltd. became BeOne Medicines Ltd. and moved from the Cayman Islands to Switzerland on 27 May 2025; some data sites, and parts of its own filings, write BeOne Medicines AG. The shares also trade in Hong Kong (06160) and Shanghai (688235). Amgen holds about 17% (30 Sep 2026). BeOne files Forms 10-K and 10-Q in US dollars. In August 2026 it took Asian rights to four Revolution Medicines cancer drugs in return for running and paying for a Phase 3 trial.",
+ "profile": "profitable_commercial",
+ "oneLiner": "BeOne sells Brukinsa, a leading pill for chronic lymphocytic leukemia and other B-cell cancers ($1,391M of sales in Q3 2026, up 34%), and the PD-1 antibody Tevimbra; its new blood cancer drugs are sonrotoclax, approved in 2026 for a small use, and tacabrutideg, a BTK degrader that the company plans to file in mid-2027.",
+ "whyOnList": "Added on request on 21 Dec 2026; there was no first-pass row. At $447.76 for one American depositary share (13 ordinary shares) the market value is $54.5B on 121.66M diluted shares, $49.8B after cash and debt. The model values the drugs at $33.8B, $25,432M of it Brukinsa, and the shares at $316.60 (-29.3%), or $253.79 after the research and overhead the drug lines do not charge. With all else as modelled, the price needs Brukinsa to peak at about $13.3B a year, against $7.6B modelled and a highest published estimate found of $6.8B.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 447.76,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 51147.6,
+  "sharesBasicM": 114.23,
+  "sharesDilutedM": 121.66,
+  "sharesNote": "All counts are in American depositary shares (ADSs); one ADS is 13 ordinary shares. Basic: 1,484,939,031 ordinary shares at 30 Oct 2026 (10-Q cover) / 13 = 114.23M. Diluted, treasury-stock method at $447.76 ($34.44 per ordinary share), on awards at 30 Sep 2026: 35.59M options at $12.46 (the average at 31 Dec 2025; the September figure was not found) add 22.7M ordinary shares net; 73.95M restricted and performance units counted in full: 1,581.6M / 13 = 121.66M. No warrants or convertible notes were found. The company guides to about 118M diluted ADSs for 2026, because its method also nets pay not yet expensed; on 118M the model value would be $326.42.",
+  "cashUSDm": 5781.1,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1088.6,
+  "debtNote": "Bank loans at face value: $560.0M US dollar term loan, $320.7M renminbi loan under the same facility, and $207.9M of Chinese bank loans (carried at $1,074.1M after $14.5M of issue costs). Not in it: the $912.6M liability for the Imdelltra royalty sold to Royalty Pharma. The 10-K says repayment is made when royalties arrive from Amgen, with no fixed schedule, and is expected to run to at least 2041. The royalty gets no value here and its revenue ($25.7M in Q3) is left out of the cost estimate, so counting the liability as debt would count the sale twice. The filings do not say whether anything else stands behind it. Counted as debt, it would take $7.50 off each share. Leases ($74.7M) are left out. Cash note: cash and equivalents at 30 Sep 2026 (10-Q), time deposits of $174.8M inside. Left out: $85.2M of restricted cash and $59.5M of equity investments. $1,964.5M of the net assets of the Chinese subsidiaries cannot be freely distributed. Cash earned since September is not added: free cash flow was $473.5M in Q3.",
+  "quarterlyOpexUSDm": 1471.1,
+  "runwayGuidance": "Profitable, so no runway guidance. 2026 guidance (5 Nov 2026): revenue $6.9B to $7.0B, research plus selling and administration $4.9B to $5.0B, operating income $1.2B to $1.3B as reported and $1.9B to $2.0B adjusted (before stock pay, depreciation and amortisation). Q3 2026: revenue $1,889.8M, cost of sales $216.9M, research $660.8M, selling and administration $593.5M, operating income $418.7M. Free cash flow was $1,069.4M in nine months.",
+  "ltmRevenueUSDm": 6606.5,
+  "consensusPriceTargetUSD": 488.88,
+  "analystRatingSummary": "28 analysts (stockanalysis.com, 17 Dec 2026): mean target $488.88, median $486.46, range $420 to $564. Revenue estimates: about $7.7B for 2027 and $8.7B for 2028 on 4 Sep 2026, before the November guidance increase; CNY 56.14B for 2027 on 17 Dec, about $8.0B. All secondary. Trailing revenue is Q4 2025 ($1,498.2M) plus nine months of 2026 ($5,108.3M)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing added. Not valued: tax losses of $7,598.5M (Switzerland $5,359.3M, China $2,239.2M) and Swiss tax credits of $704.9M, against a full valuation allowance of $3,648.0M at 31 Dec 2025; the company expects to release it in Q4 2026 and gives no size. The effective tax rate was 31.2% in 2025 and 13.5% in nine months of 2026; the model charges 21%. At 15% on every line the value would be $338.61. Also not valued: BeOne's part of Imdelltra royalties on yearly sales above $1.5B, the Asian rights to four Revolution Medicines drugs (terms not disclosed), and drugs before a pivotal trial.",
+ "thesis": {
+  "bull": [
+   "Brukinsa is growing fast at scale: $1,390.9M in Q3 2026, up 34%, with growth in every region. The class has moved from ibrutinib to newer drugs, and Brukinsa beat ibrutinib in a head-to-head trial (hazard ratio 0.68).",
+   "First-line mantle cell lymphoma comes next: MANGROVE cut the risk of progression or death by 43% against chemotherapy with rituximab, and the FDA gave priority review in November 2026.",
+   "The two likely successors are in house: sonrotoclax for treatment that can stop, and tacabrutideg for patients whose cancer has outgrown BTK pills (85% response in 67 heavily treated patients).",
+   "The one US generic settlement so far sets entry in June 2037, and all five US uses carry orphan status, which should keep Brukinsa out of Medicare negotiation (not confirmed).",
+   "Profits are rising: operating income of $993.6M in nine months of 2026 against $262.1M a year earlier, $5.8B of cash and $1.1B of bank debt."
+  ],
+  "bear": [
+   "Brukinsa is 75% of the modelled drug value, and the compound patent ends in 2034; a second generic maker is contesting the later patents.",
+   "Treatment is moving towards fixed courses: venetoclax with acalabrutinib was approved first line in February 2026, and pirtobrutinib followed in October. Fewer years on drug means lower Brukinsa sales.",
+   "Sonrotoclax with Brukinsa did not beat venetoclax-obinutuzumab on undetectable disease in the first Phase 3 look (from a third-party call transcript), and the degrader filing has slipped to mid-2027.",
+   "Tevimbra lost a head-to-head trial in lung cancer to ivonescimab in China (survival hazard ratio 0.66).",
+   "Research is expensive and wide: $660.8M in Q3 2026, much of it on drugs with no value here. Ten early or failed programmes were stopped in 2025 and 2026, so I do not give the early ones a value."
+  ],
+  "keyDebate": "How large does Brukinsa get, and for how long? The model has it rising from $5.4B a year today to $7.6B about 2031 and holding to 2036. The price needs about $13.3B, or $16.1B once spending outside the drug lines is charged, or a pipeline worth several times what I give it."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "By 1 Feb 2027",
+   "certainty": "fixed",
+   "event": "CMS publishes the drugs chosen for 2029 Medicare prices, the first list for which Brukinsa is old enough",
+   "assetId": "brukinsa-us",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Brukinsa is not on the list, which fits the orphan exclusion.",
+   "sourceUrl": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late February 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: 2027 guidance, the size of the tax allowance release, Brukinsa price outlook",
+   "assetId": "brukinsa-us",
+   "type": "Other",
+   "importance": "high",
+   "winLooksLike": "Guidance of about $8B or more of revenue for 2027, with costs growing more slowly than sales.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "European Commission decision on Beqalzi in relapsed mantle cell lymphoma, after the positive EMA opinion of 10 Dec 2026",
+   "assetId": "sonrotoclax-approved-uses",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 97,
+   "winLooksLike": "Conditional authorisation in the EU.",
+   "sourceUrl": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi"
+  },
+  {
+   "date": "2027-05-04",
+   "windowEnd": "2027-05-04",
+   "dateLabel": "By early May 2027 (my estimate: the goal for a priority review of a new use is six months from submission, and the FDA had accepted the filing by 4 Nov 2026; the company gives no date)",
+   "certainty": "estimated",
+   "event": "FDA decision on Brukinsa with rituximab in first-line mantle cell lymphoma (priority review)",
+   "assetId": "brukinsa-us",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 95,
+   "winLooksLike": "Approval, with the accelerated approval in relapsed disease made full.",
+   "sourceUrl": "https://via.tt.se/pressmeddelande/4628768/us-fda-grants-priority-review-to-beone-medicines-brukinsa-combination-in-first-line-mantle-cell-lymphoma?lang=en"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "China decisions on Tevimbra and Ziihera in first-line HER2-positive gastroesophageal cancer",
+   "assetId": "tevimbra",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 88,
+   "winLooksLike": "Both approved, in time for the 2028 reimbursement list.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Phase 3 starts: tacabrutideg with sonrotoclax in relapsed CLL, and BGB-B2033 in first-line liver cancer",
+   "assetId": "tacabrutideg-rr-cll",
+   "type": "Other",
+   "importance": "low",
+   "winLooksLike": "First patients dosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Potential filing of tacabrutideg for accelerated approval in relapsed CLL, with the pivotal Phase 2 data",
+   "assetId": "tacabrutideg-rr-cll",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Filed by September 2027, with response near the 85% of Phase 1.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+  },
+  {
+   "date": "2027-10-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Primary completion 30 Oct 2027",
+   "certainty": "estimated",
+   "event": "Under-the-skin Tevimbra Phase 3 (drug levels)",
+   "assetId": "tevimbra",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Drug levels at least equal to the infusion.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07043400"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Primary completion 31 Mar 2028",
+   "certainty": "estimated",
+   "event": "BGB-B2033 single-arm trial in liver cancer (GroundBBreaker-201)",
+   "assetId": "bgb-b2033-hcc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Confirmed response of 30% or more that lasts, and an FDA filing.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07911683"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Primary completion April 2028",
+   "certainty": "estimated",
+   "event": "CaDAnCe-304: tacabrutideg head to head with pirtobrutinib in relapsed CLL",
+   "assetId": "tacabrutideg-rr-cll",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 62,
+   "winLooksLike": "Longer progression-free survival than pirtobrutinib.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06973187"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "About mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "CELESTIAL-304: undetectable disease with sonrotoclax and zanubrutinib against venetoclax and acalabrutinib",
+   "assetId": "sonrotoclax-1l-cll",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A clear win, which CELESTIAL-301 did not give, and a path to early approval.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07277231"
+  },
+  {
+   "date": "2028-07-31",
+   "windowEnd": "2029-01-31",
+   "dateLabel": "Primary completion July 2028",
+   "certainty": "estimated",
+   "event": "MAHOGANY: Brukinsa in marginal zone and follicular lymphoma (confirms two accelerated approvals)",
+   "assetId": "brukinsa-us",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Progression-free survival improved, so both uses become full approvals.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05100862"
+  },
+  {
+   "date": "2028-08-31",
+   "windowEnd": "2029-02-28",
+   "dateLabel": "Primary completion August 2028",
+   "certainty": "estimated",
+   "event": "Sonrotoclax with zanubrutinib in relapsed mantle cell lymphoma (confirms the accelerated approval)",
+   "assetId": "sonrotoclax-approved-uses",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Better than zanubrutinib with placebo.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06742996"
+  },
+  {
+   "date": "2029-06-30",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "Primary completion June 2029",
+   "certainty": "estimated",
+   "event": "KANDELA-302: BGB-43395 against a CDK4/6 drug in first-line breast cancer",
+   "assetId": "bgb-43395-1l-breast",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 42,
+   "winLooksLike": "Longer progression-free survival than today's drugs.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07492641"
+  },
+  {
+   "date": "2029-09-30",
+   "windowEnd": "2030-03-31",
+   "dateLabel": "Primary completion September 2029",
+   "certainty": "estimated",
+   "event": "Sonrotoclax against venetoclax-rituximab in relapsed CLL",
+   "assetId": "sonrotoclax-rr-cll",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 62,
+   "winLooksLike": "A win on progression-free survival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06943872"
+  },
+  {
+   "date": "2029-11-30",
+   "windowEnd": "2030-06-30",
+   "dateLabel": "Primary completion 30 Nov 2029",
+   "certainty": "estimated",
+   "event": "Starstone-301: BG-C9074 in first-line ovarian maintenance",
+   "assetId": "bg-c9074-ovarian",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 38,
+   "winLooksLike": "Longer progression-free survival than bevacizumab alone.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271"
+  }
+ ],
+ "assets": [
+  {
+   "id": "brukinsa-us",
+   "drug": "zanubrutinib",
+   "brand": "Brukinsa",
+   "codes": "BGB-3111",
+   "indication": "United States: chronic lymphocytic leukemia (CLL), Waldenstrom macroglobulinemia, and relapsed mantle cell, marginal zone and follicular lymphoma; first-line mantle cell lymphoma (FDA decision in 2027) folded in",
+   "modality": "oral small molecule",
+   "target": "BTK",
+   "mechanism": "A pill that blocks BTK, a signal B-cell cancers need, permanently and with fewer effects on other enzymes than ibrutinib. Taken every day until the disease returns, or for a fixed time with sonrotoclax.",
+   "stage": "Approved",
+   "stageDetail": "First FDA approval 14 Nov 2019; five uses. Mantle cell, marginal zone and follicular uses are accelerated approvals: MANGROVE (first-line mantle cell) has succeeded and is under priority review; MAHOGANY (marginal zone and follicular) is fully enrolled, primary completion July 2028. A 160 mg tablet replaced the capsule from October 2025.",
+   "designations": "The FDA approval letters for the tablet (approved 10 Jun 2025) say the product has orphan designation for these indications, all five uses (read at source).",
+   "rights": "Owned worldwide; no royalty owed was found.",
+   "econType": "owned",
+   "netMarginPct": 72,
+   "econNote": "Margin before research and corporate overhead, which the spending estimate carries. My estimate: cost of sales about 4% (the group figure was 10.5% of product sales in Q3 2026 without a one-off, but most of that is stock bought from partners) and about 24% for selling and medical cost (group selling and administration was 32% of product sales in Q3 2026, with overhead and launches inside it) = 72%. The tracker has Vyvgart in the US at about 71%. Eight points higher or lower on both Brukinsa lines: $341.75 or $291.45 a share.",
+   "peakSalesUSDm": 5100,
+   "peakSalesBasis": "My estimate, $5.1B from 2030. Start: Q3 2026 US sales of $1,005.1M (read in a third-party copy of the 10-Q; the company's release rounds to $1.0B) less about $50M of order timing (a management comment reported second hand), x 4 = $3,820M. Patients at peak: first-line CLL, about 16,000 of 22,760 new US cases a year needing treatment (assumed 70%) x 45% on a BTK pill until progression (60% today in one US dataset; I cut it for fixed-duration regimens) x 50% on Brukinsa = about 3,600 a year x 4.7 years = 16,900; later-line CLL 4,500; mantle cell 3,800; Waldenstrom 3,800; marginal zone and follicular 2,000: about 31,000 patients on drug x $165,000 net (about 20% below the $206,000 yearly Part D price) = $5.1B. Today's sales imply about 23,000. All shares, years on drug and the net price are my assumptions; the company says only that Brukinsa has the leading share of new patients in its class (Q2 2026 10-Q), with no figure. The net price is held flat: the company expects it flat to slightly lower in 2027 as its Medicare Part D liability rises (a call summary, second hand). Time on drug: 86% of Medicare patients were still on it at 24 months, but 51% of patients in a community study stopped a BTK pill by then. With the line outside the US the peak is $7.6B. Published: about $6.8B by 2030 (December 2025) and Bernstein $6.0B in 2033 (March 2026); both came before the 2026 guidance increases, and Q3 2026 already annualises at $5.6B. Worldwide at $6.8B: $298.30 a share; at 2026's level (about $5.1B): $261.75. The shape is a simplification both ways. The curve starts slowly ($4.0B in 2027, after a third quarter up 36% on the year, or about 29% without the order timing) and then holds the peak flat to 2036, although fixed-duration treatment, pirtobrutinib and degraders will take patients in the 2030s. Two paths worked by hand bracket it: $4.25B in 2027 and $5.1B in 2030 and 2031, then down to $4.2B by 2036, gives $311.91 a share; $4.5B in 2027, $5.8B in 2031 and 2032 and $5.1B in 2036 gives $332.57. Brukinsa taken for a fixed time with sonrotoclax would be Brukinsa sales; it is in neither this patient count nor the sonrotoclax lines, so no month of treatment is counted twice.",
+   "currentAnnualSalesUSDm": 3820,
+   "launchYear": 2019.87,
+   "yearsToPeak": 10.1,
+   "loeYear": 2036.8,
+   "loeBasis": "A weighted date. MSN may sell a generic from 15 Jun 2037 under its settlement; the 8-K says the date can move earlier or later in circumstances customary for such settlements. Zydus filed on the tablets, was sued on 25 Feb 2026 and did not challenge the compound patent (April 2034); the patents it attacks are not named, and the later listed patents end in 2037 (crystal form, method), 2039, 2040 and 2043. No extension is counted on the compound patent: it already runs more than 14 years past the first approval of 14 Nov 2019, which is as far as an extension may reach (my reading of the statute; the 10-K says only that its dates leave extensions out). I give Zydus a 20% chance of entry at about 2034.3: 0.8 x 2037.45 + 0.2 x 2034.3 = 2036.8. At 2037.45: $322.60; at 2034.3: $289.96; three years earlier than modelled (2033.8): $283.93. Medicare: no negotiated price is assumed. From the 2028 price year a drug whose approved uses are all orphan uses is excluded (10-K), and both FDA approval letters for the tablet say the product has orphan designation for its indications, all five uses; the kidney disease in trials (membranous nephropathy) is designated too. A table published with a Health Affairs article in August 2025 lists Brukinsa among the drugs no longer eligible, with $1.53B of Medicare spending in 2024 before rebates (read as a search extract). A published summary of the CMS rule says the seven-year wait would start only when a use that is not an orphan use is approved (secondary). This is unconfirmed: the company does not address Brukinsa's eligibility, and its absence from the CMS lists so far proves nothing because it was too young to qualify. If it were chosen by 1 Feb 2027 for 2029, and US sales fell 15% from then (about 55% of sales in Medicare and a 27% lower net price there, both assumed): $298.69; at 25%: $286.75.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. First-line mantle cell is folded in: MANGROVE won in a randomised Phase 3. The $90M is MAHOGANY, the kidney trial and follow-up, my estimate.",
+   "keyTrial": "SEQUOIA (first-line CLL against bendamustine-rituximab); ALPINE (relapsed CLL against ibrutinib, 652 patients); MANGROVE (first-line mantle cell, 510 patients, against bendamustine-rituximab).",
+   "efficacy": "ALPINE: hazard ratio for progression or death 0.68 (0.54 to 0.84) at 42.5 months; survival 0.75, not significant. SEQUOIA: 71.8% against 31.0% free of progression at 78 months. MANGROVE: hazard ratio 0.57 (0.43 to 0.76); four-year survival 75.1% against 67.6% (0.71, not significant at this interim look).",
+   "safety": "Atrial fibrillation or flutter 7.1% against 17.0% with ibrutinib in ALPINE. Bleeding, infections and low blood counts are the class risks. In MANGROVE, serious adverse events were more frequent than with chemotherapy (56.6% against 46.0%, from the tracker's ASH brief).",
+   "evidenceGaps": "No randomised comparison with acalabrutinib or pirtobrutinib. Not disclosed: US net price, Medicare share of sales, sales by use, new-patient share in 2026.",
+   "nextCatalyst": "CMS list for 2029 prices (by 1 Feb 2027); FDA decision in first-line mantle cell (2027, no date given).",
+   "competition": "Calquence ($1,982M in the US in nine months of 2026, +16%), approved with venetoclax for 14 cycles in February 2026; Imbruvica (shrinking); Jaypirca, approved first line on 2 Oct 2026; venetoclax-obinutuzumab; degraders from 2028. Merck stopped nemtabrutinib in November 2026. Both older rivals have Medicare prices well below list, Imbruvica 38% lower from 2026 and Calquence 40% lower from 2027 (trade summaries of the CMS prices); Brukinsa has none.",
+   "categoryName": "B-cell cancers: BTK inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Calquence (acalabrutinib), Imbruvica (ibrutinib), Jaypirca (pirtobrutinib), Venclexta (venetoclax) combinations.",
+   "risks": [
+    "Fixed-duration regimens and pirtobrutinib take first-line patients faster than assumed",
+    "Zydus wins and sells tablets from 2034",
+    "Brukinsa turns out to be open to Medicare negotiation",
+    "Net price falls from 2027 on Part D liability and US pricing models"
+   ],
+   "sources": [
+    {
+     "name": "BeOne Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+    },
+    {
+     "name": "BeOne Q3 2026 10-Q, third-party full-text copy (Brukinsa by region, litigation)",
+     "date": "2026.11.05",
+     "url": "https://www.boardroomalpha.com/sec/onc-10-q-2026-11-05-0001628280-26-070477"
+    },
+    {
+     "name": "FDA approval letters for Brukinsa tablets, NDA 218785 (orphan designation of all five uses; confirmatory trials)",
+     "date": "2025.06.10",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/218785Orig1s000,%20218785Orig2s000Approv.pdf"
+    },
+    {
+     "name": "BeOne Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+    },
+    {
+     "name": "BeOne Form 10-Q for Q2 2026 (company PDF)",
+     "date": "2026.08.05",
+     "url": "https://ir.beonemedicines.com/media/document/e8111d44-9cdd-4326-80a1-f3158a471bd2/assets/beone2q2026_10Q.pdf"
+    },
+    {
+     "name": "BeOne 8-K: MSN settlement",
+     "date": "2024.11.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130824000157/bgne-20241114.htm"
+    },
+    {
+     "name": "Health Affairs Forefront exhibit: orphan drugs no longer eligible for negotiation (search extract)",
+     "date": "2025.08.27",
+     "url": "https://www.healthaffairs.org/do/10.1377/forefront.20250827.726892/full/media/martin_exhibit1.pdf"
+    },
+    {
+     "name": "CMS: drugs selected for negotiation, by year",
+     "date": "2026.12.21",
+     "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+    },
+    {
+     "name": "Summary of the CMS proposed rule for 2029 and later price years, hlc.com (seven-year clock for drugs that lose the orphan exclusion; secondary; page date not recorded)",
+     "date": "2026.12.21",
+     "url": "https://www.hlc.com/en/publications/cms-issues-first-proposed-rule-for-the-iras-drug-price-negotiation-program-for-ipay-2029-and-beyond"
+    },
+    {
+     "name": "Finviz: Q3 US order timing and 2027 set-up (secondary)",
+     "date": "2026.11.06",
+     "url": "https://finviz.com/news/418709/beone-medicines-beats-big-and-raises-guidance-again-as-brukinsa-tops-1-billion-in-the-us-but-the-2027-setup-gets-harder"
+    },
+    {
+     "name": "Quartr summary of BeOne Q3 2026 call (secondary)",
+     "date": "2026.11.05",
+     "url": "https://quartr.com/events/beone-medicines-ag-onc-q3-2026_F9cmdhD3"
+    },
+    {
+     "name": "Tiger Brokers / MT Newswires: Brukinsa peak sales about $6.8B by 2030 (secondary)",
+     "date": "2025.12.15",
+     "url": "https://www.itiger.com/news/2590444539"
+    },
+    {
+     "name": "Bernstein note on BeOne, Chinese aggregator (peak $6B in 2033; search extract)",
+     "date": "2026.03.01",
+     "url": "https://fxbaogao.com/detail/5289906"
+    },
+    {
+     "name": "NCI SEER: chronic lymphocytic leukemia",
+     "date": "2026.12.21",
+     "url": "https://seer.cancer.gov/statfacts/html/clyl.html"
+    },
+    {
+     "name": "ConcertAI: US treatment sequence in CLL (search extract)",
+     "date": "2026.12.21",
+     "url": "https://www.concertai.com/publications/impact-of-real-world-treatment-sequencing-patterns-on-time-to-next-treatment-among-patients-with-chronic-lymphocytic-leukemia-in-the-united-states"
+    },
+    {
+     "name": "HelloPharmacist: Medicare Part D price of Brukinsa tablets (secondary)",
+     "date": "2026.12.21",
+     "url": "https://hellopharmacist.com/ndc/72579-0122-01"
+    },
+    {
+     "name": "AJMC: time on zanubrutinib, acalabrutinib and ibrutinib in Medicare (search extract)",
+     "date": "2026.08.17",
+     "url": "https://www.ajmc.com/view/zanubrutinib-outlasting-acalabrutinib-in-cll"
+    },
+    {
+     "name": "AJMC: BTK inhibitor discontinuation in community care (search extract)",
+     "date": "2026.12.21",
+     "url": "https://www.ajmc.com/view/btk-inhibitor-discontinuation-outpaces-cll-trials-in-community-care"
+    },
+    {
+     "name": "ASCO Post: MANGROVE in first-line mantle cell lymphoma",
+     "date": "2026.12.13",
+     "url": "https://ascopost.com/articles/2026/12-december/chemotherapy-free-regimen-shows-superiority-in-first-line-mantle-cell-lymphoma/"
+    },
+    {
+     "name": "BeOne release: priority review for Brukinsa in first-line mantle cell lymphoma",
+     "date": "2026.11.04",
+     "url": "https://via.tt.se/pressmeddelande/4628768/us-fda-grants-priority-review-to-beone-medicines-brukinsa-combination-in-first-line-mantle-cell-lymphoma?lang=en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04002297 (MANGROVE)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT04002297"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05100862 (MAHOGANY)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT05100862"
+    }
+   ]
+  },
+  {
+   "id": "brukinsa-outside-us",
+   "drug": "zanubrutinib",
+   "brand": "Brukinsa",
+   "codes": "BGB-3111",
+   "indication": "Outside the United States: the same blood cancers, approved in more than 80 markets in all",
+   "modality": "oral small molecule",
+   "target": "BTK",
+   "mechanism": "As the US line.",
+   "stage": "Approved",
+   "stageDetail": "Sold in China, Europe, Japan (approval December 2024) and other markets. All four Chinese uses were renewed on the national reimbursement list from 1 Jan 2026. First-line mantle cell filed in the EU and China; Japan planned for Q4 2026.",
+   "designations": "None that affects the value.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55%: cost of sales about 4%, lower prices, and separate sales forces in Europe, China, Japan and other markets (about 40% of sales).",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "My estimate, $2.5B from 2031. Start: Q3 2026 Europe $217.6M, China $103.1M, rest of world $65.2M (third-party copy of the 10-Q) = $385.9M x 4 = $1,544M. Peak: Europe $1,450M (now $870M a year and growing 33%; about 25,000 patients on drug at about $58,000 net, both assumed), China $470M (now $412M, growing 12%, prices renegotiated), rest of world $580M (now $261M, growing 40%).",
+   "currentAnnualSalesUSDm": 1544,
+   "launchYear": 2020.4,
+   "yearsToPeak": 10.6,
+   "loeYear": 2036,
+   "loeBasis": "Weighted across regions: Europe 2036 where certificates are granted (France, Germany, Italy, Spain, UK), otherwise 2034; Japan and China 2034 with extensions applied for and crystal-form patents to 2037. I use 2036.0.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $30M is filings and local trials, my estimate.",
+   "keyTrial": "ALPINE, SEQUOIA, MANGROVE, as the US line.",
+   "efficacy": "As the US line.",
+   "safety": "As the US line.",
+   "evidenceGaps": "Sales by country, net prices and patients on treatment are not disclosed.",
+   "nextCatalyst": "EU and China decisions in first-line mantle cell lymphoma (dates not given).",
+   "competition": "Calquence, Imbruvica, Jaypirca; in China also lisaftoclax.",
+   "categoryName": "B-cell cancers: BTK inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Calquence, Imbruvica, Jaypirca.",
+   "risks": [
+    "Price cuts in Europe and at Chinese list renewals",
+    "Chinese extension application fails, so the compound patent ends in 2034"
+   ],
+   "sources": [
+    {
+     "name": "BeOne Q3 2026 10-Q, third-party full-text copy (Brukinsa by region, litigation)",
+     "date": "2026.11.05",
+     "url": "https://www.boardroomalpha.com/sec/onc-10-q-2026-11-05-0001628280-26-070477"
+    },
+    {
+     "name": "BeOne Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+    },
+    {
+     "name": "BeOne Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04002297 (MANGROVE)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT04002297"
+    }
+   ]
+  },
+  {
+   "id": "tevimbra",
+   "drug": "tislelizumab",
+   "brand": "Tevimbra",
+   "codes": "BGB-A317",
+   "indication": "Lung, stomach, oesophageal, liver, nasopharyngeal and other solid tumours; mostly sold in China",
+   "modality": "antibody (PD-1)",
+   "target": "PD-1",
+   "mechanism": "An antibody that blocks PD-1, a brake on immune cells.",
+   "stage": "Approved",
+   "stageDetail": "Approved in 51 markets; 13 uses on the Chinese reimbursement list. In the US: oesophageal and stomach cancer, and since 25 Aug 2026 first-line HER2-positive gastroesophageal cancer with Ziihera and chemotherapy. An under-the-skin form is in Phase 3 (351 patients, primary completion 30 Oct 2027).",
+   "designations": "None that affects the value.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "My estimate, 40%: cost of sales about 16% and about 44% for hospital selling, mostly in China. Drugs HUTCHMED owns in China carry 35% to 45% in the tracker.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate, $1.2B from 2030. Start: Q3 2026 $243.3M x 4 = $973M, +28% on the year. BeOne gives no split. My arithmetic from all Chinese product sales ($527.4M) less Brukinsa and partner products puts China at about $205M to $215M a quarter, about $840M a year. China at peak: lung, assumed 40% of that ($335M), halves as ivonescimab spreads; the rest ($505M) grows to $730M: about $900M. Outside China: $130M grows to $300M, about $170M of it in US HER2-positive gastroesophageal cancer (3,500 patients x 55% on Ziihera, as in the tracker's Zymeworks record, x 75% with Tevimbra x 0.8 years x $150,000). At half this peak: $308.28 a share.",
+   "currentAnnualSalesUSDm": 973,
+   "launchYear": 2019.98,
+   "yearsToPeak": 10,
+   "loeYear": 2034.5,
+   "loeBasis": "China composition patent 2033, extension filed; US 2033, extension to 2038 applied for, and US biologic exclusivity to March 2036 (my reading). I use mid-2034 because China is most of the sales; more than 20 rival antibodies already compete there. At 2038: $320.52.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $60M is the under-the-skin trial and local filings, my estimate.",
+   "keyTrial": "HERIZON-GEA-01 (920 patients, with zanidatamab), and NCT07043400 for the under-the-skin form.",
+   "efficacy": "HERIZON-GEA-01, second interim: survival hazard ratio 0.65 (0.52 to 0.80) for the Ziihera regimen with Tevimbra against trastuzumab and chemotherapy.",
+   "safety": "The usual immune side effects of the class.",
+   "evidenceGaps": "No sales by region or tumour; terms on the 2027 Chinese list not found.",
+   "nextCatalyst": "China decision in first-line HER2-positive gastroesophageal cancer (first half of 2027).",
+   "competition": "Ivonescimab (Akeso) beat Tevimbra with chemotherapy in first-line squamous lung cancer in China: survival hazard ratio 0.66 (HARMONi-6). Keytruda, Opdivo and more than 20 Chinese products.",
+   "categoryName": "PD-1 and PD-L1 antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Keytruda, Opdivo, Imfinzi, Tecentriq, ivonescimab.",
+   "risks": [
+    "Ivonescimab takes Chinese lung cancer faster",
+    "Chinese price cuts"
+   ],
+   "sources": [
+    {
+     "name": "BeOne Q3 2026 10-Q data page: net product revenue by product",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R75.htm"
+    },
+    {
+     "name": "BeOne Q3 2026 10-Q data page: revenue by region",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R24.htm"
+    },
+    {
+     "name": "BeOne Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+    },
+    {
+     "name": "FDA: zanidatamab and tislelizumab in HER2-positive gastroesophageal cancer",
+     "date": "2026.08.25",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction"
+    },
+    {
+     "name": "PubMed: HARMONi-6, ivonescimab against tislelizumab with chemotherapy",
+     "date": "2026.06.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42218899/"
+    },
+    {
+     "name": "OncLive: HARMONi-3 squamous result",
+     "date": "2026.11.30",
+     "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07043400 (subcutaneous form)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07043400"
+    }
+   ]
+  },
+  {
+   "id": "partner-products-china",
+   "drug": "denosumab, blinatumomab, carfilzomib, tarlatamab (Amgen); goserelin (Luye); zanidatamab (Zymeworks)",
+   "brand": "Xgeva, Blincyto, Kyprolis, Antaishi, Baituowei, Ziihera",
+   "codes": "",
+   "indication": "Cancer medicines BeOne sells for partners, mainly in mainland China",
+   "modality": "antibodies and other biologics sold for partners",
+   "target": "Several",
+   "mechanism": "Partners' approved medicines, sold through BeOne's Chinese hospital sales force.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026: Xgeva $105.5M, Blincyto $38.9M, Kyprolis $13.9M, goserelin $22.1M; tarlatamab about $9M (my inference), approved in China in April 2026. Ziihera is approved in China for bile duct cancer; a decision in gastroesophageal cancer is expected in the first half of 2027. Pobevcy is being dropped and is not counted.",
+   "designations": "None that affects the value.",
+   "rights": "Amgen: Chinese profits shared equally; a November 2025 amendment keeps the rights to Xgeva, Blincyto and Kyprolis for so long as each is sold there (10-K, read at source). Pipeline drugs, among them tarlatamab as I read it: seven years, then back to Amgen. Zymeworks is owed royalties from mid-single digits up to 19.5% and up to $144M of milestones for Asia without Japan and India, Australia and New Zealand.",
+   "econType": "mixed",
+   "netMarginPct": 18,
+   "econNote": "What BeOne keeps after stock bought from partners, their profit share or royalty, and selling: about 18%, my estimate (Amgen products about 35% before an equal split; royalty products about 20%). Amgen stock purchases were 54% of Amgen product sales in 2025. At 25%: $319.54.",
+   "peakSalesUSDm": 1050,
+   "peakSalesBasis": "My estimate, $1,050M from 2030. Start: the products above in Q3 2026 x 4 = $758M. Peak: Xgeva, Blincyto and Kyprolis $780M (from $633M), tarlatamab $100M, goserelin $80M, Ziihera about $90M (about a tenth of the Ziihera sales in the tracker's Zymeworks record, after 85% odds for the gastroesophageal use in China).",
+   "currentAnnualSalesUSDm": 758,
+   "launchYear": 2020.5,
+   "yearsToPeak": 9.5,
+   "loeYear": 2034,
+   "loeBasis": "No fixed end to the main rights, so biosimilars and list prices decide. Tarlatamab returns to Amgen about 2033 and the goserelin formulation patent ends in 2034. I start the decline in 2034.0.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $50M is Zymeworks milestones likely to fall due ($15M on the gastroesophageal approval, from a search extract; the rest my estimate).",
+   "keyTrial": "HERIZON-GEA-01 for Ziihera.",
+   "efficacy": "Partners' approved medicines; see the Zymeworks record for Ziihera.",
+   "safety": "As labelled.",
+   "evidenceGaps": "BeOne's sales of tarlatamab and Ziihera are not disclosed; margins are my estimate; Chinese biosimilar entry was not researched.",
+   "nextCatalyst": "China decision on Ziihera in gastroesophageal cancer (first half of 2027).",
+   "competition": "Local versions of the same medicines (not researched).",
+   "categoryName": "Partnered cancer medicines in China",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Not applicable.",
+   "risks": [
+    "Biosimilars of Xgeva",
+    "Price cuts at Chinese list renewals"
+   ],
+   "sources": [
+    {
+     "name": "BeOne Q3 2026 10-Q data page: net product revenue by product",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R75.htm"
+    },
+    {
+     "name": "BeOne Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+    },
+    {
+     "name": "Zymeworks Form 10-K for 2025 (BeOne royalties and milestones)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/zyme-20251231.htm"
+    },
+    {
+     "name": "Pharmaceutical Executive: tarlatamab approved in China",
+     "date": "2026.04.10",
+     "url": "https://www.pharmexec.com/view/amgen-tarlatamab-approved-china"
+    },
+    {
+     "name": "BeOne Q3 2026 10-Q data page: Royalty Pharma liability and collaborations",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R11.htm"
+    }
+   ]
+  },
+  {
+   "id": "sonrotoclax-approved-uses",
+   "drug": "sonrotoclax",
+   "brand": "Beqalzi",
+   "codes": "BGB-11417",
+   "indication": "Approved uses: relapsed mantle cell lymphoma after a BTK drug (US, China), relapsed CLL after a BTK drug (China)",
+   "modality": "oral small molecule",
+   "target": "BCL2",
+   "mechanism": "A pill that blocks BCL2, which keeps cancer cells alive; the company says it is more potent than venetoclax and cleared faster.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval 13 May 2026; conditional approval in China in January 2026 (month from the trade press); positive EMA opinion for conditional authorisation in mantle cell lymphoma 10 Dec 2026, Commission decision pending. Confirmatory trial with zanubrutinib: 300 patients, primary completion August 2028.",
+   "designations": "FDA priority review (used).",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: sold by the Brukinsa sales force; lower prices outside the US.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate, $250M. The approval can be withdrawn, so this is weighted in the open: 60% odds the confirmatory trial works, $320M (US 900 patients x 0.8 years x $180,000 = $130M; use with zanubrutinib, Europe and China $190M); 40% odds it does not, $140M (mostly China): about $250M. Kept: $318.26; withdrawn: $313.98. Sales are not disclosed; the $30M starting rate is my estimate (all US products other than Brukinsa sold about $8M in Q3 2026).",
+   "currentAnnualSalesUSDm": 30,
+   "launchYear": 2026,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Compound patent 2039 in the US, Europe, Japan and China. A US extension cannot run past 14 years from approval, May 2040; I use 2040.0 and assume part of it is granted. At 2039 for all three sonrotoclax lines: $315.30.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%; the risk of withdrawal is in the sales. The $60M is the confirmatory trial, my estimate.",
+   "keyTrial": "Single-arm trial behind the label; NCT06742996, confirmatory, with zanubrutinib against placebo and zanubrutinib.",
+   "efficacy": "Label: response 52% (54 of 103), complete 16%, median duration 15.8 months.",
+   "safety": "In 115 patients: tumour lysis syndrome 7%, serious infections 14%, fatal infections 2.6%.",
+   "evidenceGaps": "No sales figure; no randomised result in this use.",
+   "nextCatalyst": "European Commission decision, early 2027 (my estimate).",
+   "competition": "Jaypirca, CAR-T cells, venetoclax off label.",
+   "categoryName": "BCL2 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Venclexta (venetoclax), lisaftoclax.",
+   "risks": [
+    "The confirmatory trial fails and the approval is withdrawn"
+   ],
+   "sources": [
+    {
+     "name": "FDA label: Beqalzi (sonrotoclax)",
+     "date": "2026.05.13",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220711Orig1s000Lbl.pdf"
+    },
+    {
+     "name": "BeOne 8-K: FDA approval of Beqalzi",
+     "date": "2026.05.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130826000012/bgne-20260513.htm"
+    },
+    {
+     "name": "BeOne Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+    },
+    {
+     "name": "EMA: Beqalzi, positive opinion of 10 Dec 2026",
+     "date": "2026.12.10",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06742996 (confirmatory trial)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06742996"
+    }
+   ]
+  },
+  {
+   "id": "sonrotoclax-1l-cll",
+   "drug": "sonrotoclax",
+   "brand": "Beqalzi",
+   "codes": "BGB-11417",
+   "indication": "First-line CLL, for a fixed time with zanubrutinib",
+   "modality": "oral small molecule",
+   "target": "BCL2",
+   "mechanism": "BCL2 and BTK blocked together so that treatment can stop.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials: CELESTIAL-301 against venetoclax-obinutuzumab (652 patients, closed, registry primary completion February 2032) and CELESTIAL-304 against venetoclax-acalabrutinib (500 patients, February 2031; the company says it enrolled in 10 months). CELESTIAL-301 did not reach statistical superiority on undetectable residual disease and continues to progression-free survival, its primary regulatory endpoint; the company says it does not have the hazard ratio. This result rests on a third-party transcript of the 5 Aug 2026 call only: no release or filing mentions it. What the miss changed: an early filing on undetectable disease from CELESTIAL-301 is gone, so the first chance of one is CELESTIAL-304, and the odds are set just under the base rate. The modelled launch, 2031.0, sits between an approval about 2030 on that result and one in 2032 or later on progression-free survival (my estimate; at 2032.4: $315.05).",
+   "designations": "None counted.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "My estimate, 62%: sold by the Brukinsa sales force, with lower prices outside the US.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, $1.0B, sonrotoclax only. US: 16,000 treated x 45% fixed-duration x 45% on this pair = 3,240 a year x $185,000 a course = $0.60B; Europe $0.27B; China, Japan and other $0.13B. The three sonrotoclax lines add to $1.6B before odds; Morgan Stanley is reported at about $2.4B. With this line at $1.8B: $322.12. Venetoclax sold $803M for AbbVie in Q3 2026. US venetoclax generics (compound patent about 2031 in one database, unconfirmed) are the main price risk.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "As the approved line: 2040.0.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up: 100% response and nobody progressed at three years in 86 patients; two trials, two comparators. Down: the only randomised result missed superiority; both trials are open-label with long follow-up. 65% that a trial reads positive x 90% to approval = 58%.",
+   "keyTrial": "CELESTIAL-304 (NCT07277231): co-primary endpoints are progression-free survival and undetectable disease at about 16 months. CELESTIAL-301 (NCT06073821).",
+   "efficacy": "Phase 1, 86 patients, 39.5 months: 100% response; undetectable disease 87% at week 48. No control arm.",
+   "safety": "No tumour lysis in the first 56 evaluable patients on a simpler dose build-up (secondary source).",
+   "evidenceGaps": "The size of the CELESTIAL-301 miss was not published. Whether the FDA would accept undetectable disease for an accelerated approval in CLL was not established.",
+   "nextCatalyst": "CELESTIAL-304 undetectable-disease result, about mid-2028 (my estimate); progression-free survival February 2031.",
+   "competition": "Venetoclax-acalabrutinib (approved February 2026), venetoclax-obinutuzumab, and BTK pills taken until progression, including Brukinsa.",
+   "categoryName": "First-line CLL: fixed-duration regimens",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Venclexta with Calquence or Gazyva.",
+   "risks": [
+    "Progression-free survival also fails to separate",
+    "Cheap generic venetoclax"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07277231 (CELESTIAL-304)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07277231"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06073821 (CELESTIAL-301)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06073821"
+    },
+    {
+     "name": "OncLive: sonrotoclax with zanubrutinib in first-line CLL, ASH 2026",
+     "date": "2026.12.13",
+     "url": "https://www.onclive.com/view/sonrotoclax-plus-zanubrutinib-maintains-deep-durable-responses-in-treatment-naive-cll-sll"
+    },
+    {
+     "name": "BeOne Q2 2026 call transcript (third-party)",
+     "date": "2026.08.05",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/beone-medicines-onc-q2-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Quartr summary of BeOne investor event at ASH (secondary)",
+     "date": "2026.12.14",
+     "url": "https://quartr.com/events/beone-medicines-ag-onc-investor-update_F9cm0GG5"
+    },
+    {
+     "name": "TipRanks: Morgan Stanley sonrotoclax estimate (secondary; page date not recorded)",
+     "date": "2026.12.21",
+     "url": "https://www.tipranks.com/news/the-fly/beone-medicines-price-target-raised-to-383-from-350-at-morgan-stanley-thefly"
+    },
+    {
+     "name": "NCI SEER: chronic lymphocytic leukemia",
+     "date": "2026.12.21",
+     "url": "https://seer.cancer.gov/statfacts/html/clyl.html"
+    }
+   ]
+  },
+  {
+   "id": "sonrotoclax-rr-cll",
+   "drug": "sonrotoclax",
+   "brand": "Beqalzi",
+   "codes": "BGB-11417",
+   "indication": "Relapsed CLL with an anti-CD20 antibody",
+   "modality": "oral small molecule",
+   "target": "BCL2",
+   "mechanism": "BCL2 blocked, with an antibody against CD20.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06943872) against venetoclax-rituximab, 630 patients, primary completion September 2029.",
+   "designations": "None counted.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate, $350M. US: about 7,000 second-line starts x 35% on a BCL2 regimen x 30% = 735 a year x 1.6 years x $170,000 = $0.20B; elsewhere $0.15B. The Chinese approval in relapsed CLL is in the approved line. Patients are not counted again in the tacabrutideg line, which takes 28% of starts after a BTK drug.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.7,
+   "yearsToPeak": 4,
+   "loeYear": 2040,
+   "loeBasis": "As the approved line: 2040.0.",
+   "remainingDevCostUSDm": 130,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 62,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. A drug against its own class with a similar partner antibody; a clear win is needed for wide use. 62% x 94% = 58%.",
+   "keyTrial": "NCT06943872.",
+   "efficacy": "China single-arm trial after a BTK drug: 77% response in 100 patients.",
+   "safety": "As the approved line.",
+   "evidenceGaps": "No randomised data against venetoclax in relapsed disease.",
+   "nextCatalyst": "Primary completion September 2029.",
+   "competition": "Venetoclax-rituximab, Jaypirca, degraders.",
+   "categoryName": "Relapsed CLL",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Venclexta with rituximab, Jaypirca.",
+   "risks": [
+    "No advantage over venetoclax"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06943872",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06943872"
+    },
+    {
+     "name": "BeOne Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "tacabrutideg-rr-cll",
+   "drug": "tacabrutideg",
+   "brand": "none yet",
+   "codes": "BGB-16673",
+   "indication": "Relapsed CLL after a BTK drug (other B-cell lymphomas folded in)",
+   "modality": "oral small molecule (BTK degrader)",
+   "target": "BTK (degrader)",
+   "mechanism": "Tags BTK for destruction instead of blocking it, so it works on many of the mutations that defeat BTK pills.",
+   "stage": "Phase 3",
+   "stageDetail": "The pivotal Phase 2 part met its response endpoint. The potential filing for relapsed CLL is now listed for mid-2027 (5 Nov 2026 release); the August release said the second half of 2026. Secondary reports say the FDA asked for longer follow-up. Phase 3: against pirtobrutinib (500 patients, April 2028); against investigator's choice (250, May 2028); China (153, November 2029); with sonrotoclax (360, starting).",
+   "designations": "FDA Fast Track in relapsed CLL and mantle cell lymphoma; EMA PRIME in Waldenstrom.",
+   "rights": "Owned worldwide. AbbVie is suing over trade secrets (N.D. Illinois; motion to dismiss denied 12 May 2026; no trial date or sum).",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "My estimate, 62%: the same doctors and sales force as Brukinsa.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "My estimate, $1.8B, on the tracker's Nurix figures: about 20,000 patients a year in the US, EU and Japan start treatment after a BTK drug x 28% x 2.0 years x $160,000 = $1.8B. The Nurix record has 22% and $170,000 for its degrader; BeOne is about 1.5 years ahead, and together they make half the market. Published: Clarivate $1.19B in 2031, read as a search extract (at that peak: $309.36). A high case of $3B: $330.83. Many of these patients will have taken Brukinsa first; they are counted there only while on it.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.4,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "No patent date for this drug is in the 10-K table. 2040.0 is my assumption, a year short of the 2041 in the tracker's Nurix record. At 2037: $311.48.",
+   "remainingDevCostUSDm": 320,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 68,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Up: 85% response in 67 heavily treated patients, the pivotal part met its endpoint, more than 1,400 patients dosed. Down: single-arm data, a filing already delayed, 17.9% stopped for side effects, and the wide use needs a win over pirtobrutinib. 80% for the accelerated approval x 85% that it is confirmed = 68%.",
+   "keyTrial": "CaDAnCe-304 (NCT06973187): head to head with pirtobrutinib. CaDAnCe-302 (NCT06846671).",
+   "efficacy": "Phase 1, 67 patients, median four earlier treatments: response 85.1%, 94.1% at the chosen 200 mg dose (17 patients); median progression-free survival 24.2 months.",
+   "safety": "Grade 3 or worse events 64.2%; infections 37.3%.",
+   "evidenceGaps": "The pivotal figures have not been released. No controlled data.",
+   "nextCatalyst": "Potential filing in mid-2027; CaDAnCe-304 from April 2028.",
+   "competition": "Jaypirca (pirtobrutinib); bexobrutideg (Nurix and Roche), with a Phase 3 due about October 2029.",
+   "categoryName": "Relapsed CLL after a BTK inhibitor: degraders and non-covalent inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Jaypirca, bexobrutideg.",
+   "risks": [
+    "No win over pirtobrutinib",
+    "A further filing delay",
+    "AbbVie wins damages or an injunction"
+   ],
+   "sources": [
+    {
+     "name": "OncLive: tacabrutideg in relapsed CLL, ASH 2026",
+     "date": "2026.12.14",
+     "url": "https://www.onclive.com/view/tacabrutideg-shows-sustained-responses-in-heavily-pretreated-r-r-cll-sll"
+    },
+    {
+     "name": "BeOne Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+    },
+    {
+     "name": "BeOne Q2 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026052877/exhibit991-q22026earningsr.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06973187 (CaDAnCe-304)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06973187"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06846671 (CaDAnCe-302)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06846671"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07997977 (with sonrotoclax)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07997977"
+    },
+    {
+     "name": "BeOne Q3 2026 10-Q, third-party full-text copy (Brukinsa by region, litigation)",
+     "date": "2026.11.05",
+     "url": "https://www.boardroomalpha.com/sec/onc-10-q-2026-11-05-0001628280-26-070477"
+    },
+    {
+     "name": "Clarivate Drugs to Watch: BGB-16673 (search extract; page date not recorded)",
+     "date": "2026.12.21",
+     "url": "https://clarivate.com/drugs-to-watch/drugs-to-watch-listing/bgb-16673"
+    }
+   ]
+  },
+  {
+   "id": "bgb-43395-1l-breast",
+   "drug": "BGB-43395",
+   "brand": "none yet",
+   "codes": "BGB-43395",
+   "indication": "First-line hormone-receptor-positive, HER2-negative advanced breast cancer, with letrozole",
+   "modality": "oral small molecule",
+   "target": "CDK4",
+   "mechanism": "Blocks CDK4 but spares CDK6, whose loss causes the low white counts of today's CDK4/6 drugs.",
+   "stage": "Phase 3",
+   "stageDetail": "KANDELA-302 (1,200 patients, against a CDK4/6 drug with letrozole) began 22 May 2026; primary completion June 2029. It went from Phase 1 straight to Phase 3.",
+   "designations": "None found.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "My estimate, 57%: a new breast cancer sales force against three very large companies.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "My estimate, $1.8B. US: about 35,000 first-line starts a year (13,500 newly metastatic plus relapses, my estimate) x 12% x 2.1 years x $125,000 = $1.1B; elsewhere $0.7B. About 12% of a class that sold about $14.6B in 2025. The tracker's first-pass row for Avenzo gives a third entrant $1.5B. At half: $312.51; at $5B, a figure cited in the trade press: $331.14.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.7,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "2041.0, my assumption; no patent date was found.",
+   "remainingDevCostUSDm": 320,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 42,
+   "posApprovalPct": 38,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Cut because it must beat the current drugs, no controlled data exist, about 19 patients a dose support the choice, and Phase 2 was skipped. 42% x 90% = 38%.",
+   "keyTrial": "KANDELA-302 (NCT07492641), primary endpoint progression-free survival.",
+   "efficacy": "Phase 1 with letrozole: confirmed response 68.4% at 240 mg and 63.2% at 400 mg.",
+   "safety": "Grade 3 or worse neutropenia 5.3% and 0%.",
+   "evidenceGaps": "No progression-free survival figure; no comparison.",
+   "nextCatalyst": "KANDELA-302 primary completion June 2029.",
+   "competition": "Kisqali, Verzenio, Ibrance; Pfizer's atirmociclib, same design, started about 16 months earlier and no longer recruiting.",
+   "categoryName": "First-line HR+/HER2- breast cancer: CDK4 and CDK4/6 inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Kisqali, Verzenio, Ibrance, atirmociclib.",
+   "risks": [
+    "No better than CDK4/6 drugs",
+    "Pfizer arrives first",
+    "US price tied to other countries under the August 2026 agreement"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07492641 (KANDELA-302)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07492641"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06760637 (atirmociclib)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06760637"
+    },
+    {
+     "name": "BeOne release: solid tumour data at ASCO 2026",
+     "date": "2026.06.01",
+     "url": "https://www.biospace.com/press-releases/beone-medicines-highlights-accelerating-solid-tumor-pipeline-with-new-data-at-asco-2026"
+    },
+    {
+     "name": "NCI SEER: female breast cancer",
+     "date": "2026.12.21",
+     "url": "https://seer.cancer.gov/statfacts/html/breast.html"
+    },
+    {
+     "name": "Managed Healthcare Executive: BeOne agreement with the US government (secondary)",
+     "date": "2026.09.01",
+     "url": "https://www.managedhealthcareexecutive.com/view/beone-medicines-reaches-voluntary-agreement-with-u-s-government-to-expand-cancer-drug-access"
+    }
+   ]
+  },
+  {
+   "id": "bgb-b2033-hcc",
+   "drug": "BGB-B2033",
+   "brand": "none yet",
+   "codes": "BGB-B2033",
+   "indication": "Liver cancer after a PD-1 drug",
+   "modality": "bispecific antibody",
+   "target": "GPC3 and 4-1BB",
+   "mechanism": "An antibody that holds a liver tumour marker with one arm and switches on T cells with the other.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 against sorafenib or lenvatinib (492 patients, survival, September 2029) and a 100-patient single-arm trial the company calls potentially pivotal (March 2028). A first-line Phase 3 is planned for the first half of 2027 and is not modelled.",
+   "designations": "FDA Fast Track (December 2025); orphan in the US and EU.",
+   "rights": "Owned worldwide.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55%.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "My estimate, $650M. US: about 6,000 second-line patients x 75% with the marker x 45% = 2,000 x 0.7 years x $230,000 = $0.33B; Europe and Japan $0.20B; China $0.12B. All factors are assumptions: no count of treated patients was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 5,
+   "loeYear": 2041.8,
+   "loeBasis": "Twelve years of US biologic exclusivity from the modelled launch: 2041.8.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 42,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Response of 36% against about 5% for the pills in use (company figure), but from one early trial, and the full approval needs a survival gain. 55% x 77% = 42%.",
+   "keyTrial": "GroundBBreaker-301 (NCT07836530) and GroundBBreaker-201 (NCT07911683).",
+   "efficacy": "Phase 1: 36.0% confirmed response at the Phase 3 dose; 28.9% at 300 mg or more in an earlier cut.",
+   "safety": "Grade 3 or worse related events 5.3%.",
+   "evidenceGaps": "The number treated at the Phase 3 dose is not given; no survival data.",
+   "nextCatalyst": "Single-arm primary completion 31 Mar 2028.",
+   "competition": "Lenvatinib, sorafenib and other pills; no other GPC3 drug found in Phase 3.",
+   "categoryName": "Liver cancer after immunotherapy",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Lenvatinib, sorafenib.",
+   "risks": [
+    "Responses do not lengthen survival",
+    "FDA does not accept the single-arm trial"
+   ],
+   "sources": [
+    {
+     "name": "BeOne release: liver and lung cancer data at ESMO 2026 (October 2026)",
+     "date": "2026.10.23",
+     "url": "https://newshub.medianet.com.au/2026/10/beone-presents-compelling-data-in-hard-to-treat-liver-and-lung-cancers-at-esmo-2026/178277/"
+    },
+    {
+     "name": "BeOne release: solid tumour data at ASCO 2026",
+     "date": "2026.06.01",
+     "url": "https://www.biospace.com/press-releases/beone-medicines-highlights-accelerating-solid-tumor-pipeline-with-new-data-at-asco-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07911683 (GroundBBreaker-201)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07911683"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07836530 (GroundBBreaker-301)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07836530"
+    },
+    {
+     "name": "NCI SEER: liver and bile duct cancer",
+     "date": "2026.12.21",
+     "url": "https://seer.cancer.gov/statfacts/html/livibd.html"
+    }
+   ]
+  },
+  {
+   "id": "bg-c9074-ovarian",
+   "drug": "BG-C9074",
+   "brand": "none yet",
+   "codes": "BG-C9074, DB-1312",
+   "indication": "First-line maintenance in ovarian cancer, with bevacizumab",
+   "modality": "antibody-drug conjugate",
+   "target": "B7-H4",
+   "mechanism": "An antibody that carries chemotherapy to cells with B7-H4.",
+   "stage": "Phase 3",
+   "stageDetail": "Starstone-301 (600 patients, against bevacizumab) began 19 Oct 2026; primary completion 30 Nov 2029.",
+   "designations": "None found.",
+   "rights": "Global rights from DualityBio; terms not found.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "My estimate, 47%: 57% less about 10 points of royalty to DualityBio (assumed).",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, $500M. US: about 11,300 women with distant disease a year x 50% not suited to a PARP drug and reaching maintenance x 18% = 1,000 x 1.1 years x $230,000 = $0.26B; elsewhere $0.24B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Twelve years of US biologic exclusivity from the modelled launch: 2043.0.",
+   "remainingDevCostUSDm": 160,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 38,
+   "posApprovalPct": 34,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. Cut because only Phase 1 responses exist, not in maintenance, and GSK runs a near-identical trial. 38% x 90% = 34%.",
+   "keyTrial": "Starstone-301 (NCT07811271).",
+   "efficacy": "Phase 1: confirmed response 45.5% in ovarian cancer; patient numbers not given.",
+   "safety": "Grade 3 or worse related events 31.5%.",
+   "evidenceGaps": "No maintenance data.",
+   "nextCatalyst": "Primary completion November 2029.",
+   "competition": "GSK's mocertatug rezetecan (720 patients, September 2029); PARP drugs; Rina-S in later lines.",
+   "categoryName": "Ovarian cancer: first-line maintenance",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Mocertatug rezetecan, PARP inhibitors, bevacizumab.",
+   "risks": [
+    "GSK is first",
+    "Side effects too heavy for maintenance"
+   ],
+   "sources": [
+    {
+     "name": "BeOne release: solid tumour data at ASCO 2026",
+     "date": "2026.06.01",
+     "url": "https://www.biospace.com/press-releases/beone-medicines-highlights-accelerating-solid-tumor-pipeline-with-new-data-at-asco-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07811271 (Starstone-301)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07811271"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07694427 (GSK trial)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07694427"
+    },
+    {
+     "name": "NCI SEER: ovarian cancer",
+     "date": "2026.12.21",
+     "url": "https://seer.cancer.gov/statfacts/html/ovary.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "BeOne Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026070469/exhibit991-q32026earningsr.htm"
+  },
+  {
+   "name": "BeOne Form 10-Q for Q3 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/bgne-20260930.htm"
+  },
+  {
+   "name": "BeOne Q3 2026 10-Q, third-party full-text copy (Brukinsa by region, litigation)",
+   "date": "2026.11.05",
+   "url": "https://www.boardroomalpha.com/sec/onc-10-q-2026-11-05-0001628280-26-070477"
+  },
+  {
+   "name": "BeOne Q3 2026 10-Q data page: net product revenue by product",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R75.htm"
+  },
+  {
+   "name": "BeOne Q3 2026 10-Q data page: revenue by region",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R24.htm"
+  },
+  {
+   "name": "BeOne Q3 2026 10-Q data page: debt",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R17.htm"
+  },
+  {
+   "name": "BeOne Q3 2026 10-Q data page: Royalty Pharma liability and collaborations",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R11.htm"
+  },
+  {
+   "name": "BeOne Q3 2026 10-Q data page: share awards",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070477/R20.htm"
+  },
+  {
+   "name": "BeOne 2025 10-K data page: option exercise prices",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/R23.htm"
+  },
+  {
+   "name": "BeOne Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+  },
+  {
+   "name": "BeOne Form 10-Q for Q2 2026 (company PDF)",
+   "date": "2026.08.05",
+   "url": "https://ir.beonemedicines.com/media/document/e8111d44-9cdd-4326-80a1-f3158a471bd2/assets/beone2q2026_10Q.pdf"
+  },
+  {
+   "name": "BeOne Q2 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001651308/000162828026052877/exhibit991-q22026earningsr.htm"
+  },
+  {
+   "name": "BeOne 2025 10-K data page: income taxes",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/R18.htm"
+  },
+  {
+   "name": "BeOne 8-K: Imdelltra royalty sale to Royalty Pharma",
+   "date": "2025.08.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828025041082/bgne-20250825.htm"
+  },
+  {
+   "name": "BeOne 8-K: name change and move to Switzerland (13 ordinary shares per ADS)",
+   "date": "2025.05.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000110465925052750/tm2515777d13_8k.htm"
+  },
+  {
+   "name": "Amgen Form 10-Q for Q3 2026 (its BeOne holding)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000155/R14.htm"
+  },
+  {
+   "name": "BeOne and Revolution Medicines collaboration release (newswire copy)",
+   "date": "2026.08.10",
+   "url": "https://finviz.com/news/379625/beone-medicines-and-revolution-medicines-announce-clinical-development-and-regional-commercialization-collaboration"
+  },
+  {
+   "name": "Revolution Medicines Q3 2026 release (newswire copy)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+  },
+  {
+   "name": "Managed Healthcare Executive: BeOne agreement with the US government (secondary)",
+   "date": "2026.09.01",
+   "url": "https://www.managedhealthcareexecutive.com/view/beone-medicines-reaches-voluntary-agreement-with-u-s-government-to-expand-cancer-drug-access"
+  },
+  {
+   "name": "StockAnalysis: BeOne forecast and price targets",
+   "date": "2026.12.17",
+   "url": "https://stockanalysis.com/stocks/onc/forecast/"
+  },
+  {
+   "name": "StockAnalysis: BeOne price history",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/onc/history/"
+  },
+  {
+   "name": "Simply Wall St: revenue estimates to 2028 (secondary)",
+   "date": "2026.09.04",
+   "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/otc-beig.f/beone-medicines/future"
+  },
+  {
+   "name": "CMS: drugs selected for negotiation, by year",
+   "date": "2026.12.21",
+   "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "name": "FDA approval letters for Brukinsa tablets, NDA 218785 (orphan designation of all five uses; confirmatory trials)",
+   "date": "2025.06.10",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/218785Orig1s000,%20218785Orig2s000Approv.pdf"
+  },
+  {
+   "name": "BeOne 8-K: MSN settlement",
+   "date": "2024.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130824000157/bgne-20241114.htm"
+  },
+  {
+   "name": "Health Affairs Forefront exhibit: orphan drugs no longer eligible for negotiation (search extract)",
+   "date": "2025.08.27",
+   "url": "https://www.healthaffairs.org/do/10.1377/forefront.20250827.726892/full/media/martin_exhibit1.pdf"
+  },
+  {
+   "name": "Summary of the CMS proposed rule for 2029 and later price years, hlc.com (seven-year clock for drugs that lose the orphan exclusion; secondary; page date not recorded)",
+   "date": "2026.12.21",
+   "url": "https://www.hlc.com/en/publications/cms-issues-first-proposed-rule-for-the-iras-drug-price-negotiation-program-for-ipay-2029-and-beyond"
+  },
+  {
+   "name": "Finviz: Q3 US order timing and 2027 set-up (secondary)",
+   "date": "2026.11.06",
+   "url": "https://finviz.com/news/418709/beone-medicines-beats-big-and-raises-guidance-again-as-brukinsa-tops-1-billion-in-the-us-but-the-2027-setup-gets-harder"
+  },
+  {
+   "name": "Quartr summary of BeOne Q3 2026 call (secondary)",
+   "date": "2026.11.05",
+   "url": "https://quartr.com/events/beone-medicines-ag-onc-q3-2026_F9cmdhD3"
+  },
+  {
+   "name": "Tiger Brokers / MT Newswires: Brukinsa peak sales about $6.8B by 2030 (secondary)",
+   "date": "2025.12.15",
+   "url": "https://www.itiger.com/news/2590444539"
+  },
+  {
+   "name": "Bernstein note on BeOne, Chinese aggregator (peak $6B in 2033; search extract)",
+   "date": "2026.03.01",
+   "url": "https://fxbaogao.com/detail/5289906"
+  },
+  {
+   "name": "NCI SEER: chronic lymphocytic leukemia",
+   "date": "2026.12.21",
+   "url": "https://seer.cancer.gov/statfacts/html/clyl.html"
+  },
+  {
+   "name": "ConcertAI: US treatment sequence in CLL (search extract)",
+   "date": "2026.12.21",
+   "url": "https://www.concertai.com/publications/impact-of-real-world-treatment-sequencing-patterns-on-time-to-next-treatment-among-patients-with-chronic-lymphocytic-leukemia-in-the-united-states"
+  },
+  {
+   "name": "HelloPharmacist: Medicare Part D price of Brukinsa tablets (secondary)",
+   "date": "2026.12.21",
+   "url": "https://hellopharmacist.com/ndc/72579-0122-01"
+  },
+  {
+   "name": "AJMC: time on zanubrutinib, acalabrutinib and ibrutinib in Medicare (search extract)",
+   "date": "2026.08.17",
+   "url": "https://www.ajmc.com/view/zanubrutinib-outlasting-acalabrutinib-in-cll"
+  },
+  {
+   "name": "AJMC: BTK inhibitor discontinuation in community care (search extract)",
+   "date": "2026.12.21",
+   "url": "https://www.ajmc.com/view/btk-inhibitor-discontinuation-outpaces-cll-trials-in-community-care"
+  },
+  {
+   "name": "ASCO Post: MANGROVE in first-line mantle cell lymphoma",
+   "date": "2026.12.13",
+   "url": "https://ascopost.com/articles/2026/12-december/chemotherapy-free-regimen-shows-superiority-in-first-line-mantle-cell-lymphoma/"
+  },
+  {
+   "name": "BeOne release: priority review for Brukinsa in first-line mantle cell lymphoma",
+   "date": "2026.11.04",
+   "url": "https://via.tt.se/pressmeddelande/4628768/us-fda-grants-priority-review-to-beone-medicines-brukinsa-combination-in-first-line-mantle-cell-lymphoma?lang=en"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04002297 (MANGROVE)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT04002297"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05100862 (MAHOGANY)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT05100862"
+  },
+  {
+   "name": "FDA: zanidatamab and tislelizumab in HER2-positive gastroesophageal cancer",
+   "date": "2026.08.25",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction"
+  },
+  {
+   "name": "PubMed: HARMONi-6, ivonescimab against tislelizumab with chemotherapy",
+   "date": "2026.06.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42218899/"
+  },
+  {
+   "name": "OncLive: HARMONi-3 squamous result",
+   "date": "2026.11.30",
+   "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07043400 (subcutaneous form)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07043400"
+  },
+  {
+   "name": "Zymeworks Form 10-K for 2025 (BeOne royalties and milestones)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000015/zyme-20251231.htm"
+  },
+  {
+   "name": "Pharmaceutical Executive: tarlatamab approved in China",
+   "date": "2026.04.10",
+   "url": "https://www.pharmexec.com/view/amgen-tarlatamab-approved-china"
+  },
+  {
+   "name": "FDA label: Beqalzi (sonrotoclax)",
+   "date": "2026.05.13",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220711Orig1s000Lbl.pdf"
+  },
+  {
+   "name": "BeOne 8-K: FDA approval of Beqalzi",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130826000012/bgne-20260513.htm"
+  },
+  {
+   "name": "EMA: Beqalzi, positive opinion of 10 Dec 2026",
+   "date": "2026.12.10",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06742996 (confirmatory trial)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06742996"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07277231 (CELESTIAL-304)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07277231"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06073821 (CELESTIAL-301)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06073821"
+  },
+  {
+   "name": "OncLive: sonrotoclax with zanubrutinib in first-line CLL, ASH 2026",
+   "date": "2026.12.13",
+   "url": "https://www.onclive.com/view/sonrotoclax-plus-zanubrutinib-maintains-deep-durable-responses-in-treatment-naive-cll-sll"
+  },
+  {
+   "name": "BeOne Q2 2026 call transcript (third-party)",
+   "date": "2026.08.05",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/beone-medicines-onc-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Quartr summary of BeOne investor event at ASH (secondary)",
+   "date": "2026.12.14",
+   "url": "https://quartr.com/events/beone-medicines-ag-onc-investor-update_F9cm0GG5"
+  },
+  {
+   "name": "TipRanks: Morgan Stanley sonrotoclax estimate (secondary; page date not recorded)",
+   "date": "2026.12.21",
+   "url": "https://www.tipranks.com/news/the-fly/beone-medicines-price-target-raised-to-383-from-350-at-morgan-stanley-thefly"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06943872",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06943872"
+  },
+  {
+   "name": "OncLive: tacabrutideg in relapsed CLL, ASH 2026",
+   "date": "2026.12.14",
+   "url": "https://www.onclive.com/view/tacabrutideg-shows-sustained-responses-in-heavily-pretreated-r-r-cll-sll"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06973187 (CaDAnCe-304)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06973187"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06846671 (CaDAnCe-302)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06846671"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07997977 (with sonrotoclax)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07997977"
+  },
+  {
+   "name": "Clarivate Drugs to Watch: BGB-16673 (search extract; page date not recorded)",
+   "date": "2026.12.21",
+   "url": "https://clarivate.com/drugs-to-watch/drugs-to-watch-listing/bgb-16673"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07492641 (KANDELA-302)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07492641"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06760637 (atirmociclib)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06760637"
+  },
+  {
+   "name": "BeOne release: solid tumour data at ASCO 2026",
+   "date": "2026.06.01",
+   "url": "https://www.biospace.com/press-releases/beone-medicines-highlights-accelerating-solid-tumor-pipeline-with-new-data-at-asco-2026"
+  },
+  {
+   "name": "NCI SEER: female breast cancer",
+   "date": "2026.12.21",
+   "url": "https://seer.cancer.gov/statfacts/html/breast.html"
+  },
+  {
+   "name": "BeOne release: liver and lung cancer data at ESMO 2026 (October 2026)",
+   "date": "2026.10.23",
+   "url": "https://newshub.medianet.com.au/2026/10/beone-presents-compelling-data-in-hard-to-treat-liver-and-lung-cancers-at-esmo-2026/178277/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07911683 (GroundBBreaker-201)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07911683"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07836530 (GroundBBreaker-301)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07836530"
+  },
+  {
+   "name": "NCI SEER: liver and bile duct cancer",
+   "date": "2026.12.21",
+   "url": "https://seer.cancer.gov/statfacts/html/livibd.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07811271 (Starstone-301)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07811271"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07694427 (GSK trial)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07694427"
+  },
+  {
+   "name": "NCI SEER: ovarian cancer",
+   "date": "2026.12.21",
+   "url": "https://seer.cancer.gov/statfacts/html/ovary.html"
+  }
+ ],
+ "researchNotes": "Researched on 21 Dec 2026 from three fact files (finance, blood cancer, solid tumours), checked against the filings by a separate reader. The 2025 10-K and the Q2 2026 10-Q were read in full text; the Q3 10-Q partly in a third-party copy, which is where US Brukinsa sales of $1,005.1M and the regional split come from. The Revolution Medicines releases were read as newswire copies, and the sonrotoclax setback in a third-party call transcript. What the market pays: 121.66M diluted shares x $447.76 = $54,474M, less $5,781.1M of cash plus $1,088.6M of debt = $49,782M. Against that the model has $33,825M of drugs less $7,641M of spending outside them: $26,184M. The market pays $23,598M more, about nine tenths of the modelled value of Brukinsa ($25,432M) again. Model check (valuation date 2026.9, 9%, tax 21%): Brukinsa US $19,039M ($156.49 a share), Brukinsa elsewhere $6,393M ($52.55), Tevimbra $2,409M ($19.80), partner products $872M ($7.17), sonrotoclax approved uses $684M ($5.62), first-line CLL $656M ($5.39), relapsed CLL $223M ($1.83), tacabrutideg $2,298M ($18.89), BGB-43395 $724M ($5.95), BGB-B2033 $399M ($3.28), BG-C9074 $129M ($1.06); drugs $33,825M, plus net cash $4,693M = $38,517M, $316.60 a share (-29.3%). After costs $253.79 (-43.3%); stress test $232.64 (-48.0%); stress test after costs $169.84 (-62.1%). Risk-weighted modelled sales are $7.5B in 2027 and $8.4B in 2028, near the published revenue estimates. What the price needs, moving both Brukinsa lines together: a peak of $13.3B (1.8 times mine) before costs, $16.1B (2.1 times) after them. On the most generous set I tried (Brukinsa $9.5B, no US generic until June 2037, every trial drug approved) the value is $409.70, $346.89 after costs. Brukinsa: at the 2026 sales level (about $5.1B) $261.75, $198.94 after costs; at $6.0B (Bernstein) $280.01; at $6.8B, the highest published estimate found, $298.30, $235.50 after costs (my $7.6B is above it because Q3 2026 already annualises at $5.6B); at $9B $348.61; at $10B $371.48. US generics three years earlier (2033.8) $283.93; from June 2037, the settlement date, $322.60. Medicare: my position is that no negotiated price applies while every approved use is an orphan use. The 10-K sets out the rule and the FDA letters give the status of all five uses; neither CMS nor the company has said it for Brukinsa. The drug is on no CMS list so far, but it was too young to qualify. Without a Medicare price $316.60; with one from 2029 that cuts US sales by 15% $298.69 ($235.88 after costs), by 25% $286.75. Approval in a non-orphan use would end the exclusion. Pipeline: sonrotoclax trials certain $323.58, failing $306.95; tacabrutideg certain $326.65, failing $295.25; BGB-43395 certain $329.95, failing $308.42; every approval certain $357.51 ($294.70 after costs); every pipeline line at zero $280.20 ($217.40). Trial drugs' peaks a quarter lower, for example under US prices tied to other countries, $305.12. Tevimbra at half my peak $308.28. Other inputs: discount rate 10.5% $296.07 ($235.21 after costs), 7.5% $339.77 ($274.89); yearly spending 20% higher $241.24, 20% lower $266.35; Royalty Pharma's liability counted as debt $309.10. Profile: profitable_commercial (9%), because operating income as reported was $993.6M in nine months of 2026; the neighbouring commercial-stage rate is 10.5%. No double counting. Brukinsa is split by region. Brukinsa taken with sonrotoclax would be Brukinsa sales and is in no patient count; the sonrotoclax lines hold sonrotoclax sales only. The tacabrutideg and relapsed sonrotoclax lines take separate shares of relapsed patients. Tevimbra's part of the gastroesophageal regimen is in Tevimbra, Ziihera's Chinese part in partner products. First-line mantle cell and the kidney trial are in Brukinsa US. Payments owed to Amgen, Zymeworks and DualityBio are in margins or development cost, once. Stress test: odds of the six trial lines cut by a third and commercial value by a quarter; no line is dropped, because none is before Phase 3. Drugs are then $23,611M, of which Brukinsa $19,045M. Against the rest of the tracker: the Nurix record has 20,000 patients a year, a 22% share and $1.5B for its degrader; I use the same pool and 28% for BeOne. The Zymeworks record has $1.0B worldwide for Ziihera in gastroesophageal cancer; I take about a tenth for BeOne's territory. Zoldonrasib belongs to Revolution Medicines, where it has its lines. BeOne pays for its colorectal trial (NCT07989293, 520 patients, starting in December 2026) and holds rights in part of Asia, where the terms are undisclosed, so there is no line. The trial starts at the very end of the year the spending estimate is based on, so the estimate carries it only by keeping the cost base level as other trials end. That record says the trial was not yet on the registry; it is now. Text only, no value: BG-C477 (CEA conjugate, 56% response in 25 selected lung cancer patients), BGB-58067 (PRMT5, 25.3% response in 75 lung cancer patients), sonrotoclax in myeloma, first-line liver cancer for BGB-B2033, and earlier drugs. Late-stage trials of the first two are intended for 2027. Not found: US net price, Medicare share, sonrotoclax sales, a patent date for tacabrutideg, the reason for the 2026 share price low, and terms of the Revolution Medicines and DualityBio deals. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the fact files, the saved FDA approval letters and 10-K text, the engine's year-by-year sales and the tracker's Nurix, Zymeworks, Revolution Medicines, Summit and BioNTech records). Two inputs changed. US Brukinsa peak $5,200M to $5,100M: the draft's own patient count multiplies to less than it wrote (16,000 x 45% x 50% is 3,600 first-line patients a year, not 3,700), which gives 31,000 patients on drug and $5.1B at $165,000. Yearly spending outside the drug lines $1,929M to $1,881M, in two steps. The review kept the third quarter at an annual rate as the cost base and corrected the calculator, which now takes Brukinsa's cost of sales at the 4% its margin note states (it used 3.5%); with the lower peak that gave $1,951M a year and $251.45 after costs. The lead then moved the cost base to the middle of the company's 2026 guidance, so that this record follows the same practice as the tracker's other large records whose companies guide their costs (Alnylam, argenx, Genmab, BioNTech, Alkermes): $1,881M a year. The figure is more likely low than high, because the guided year is the lower of the two bases, the zoldonrasib trial starts at its very end and the company expects costs to grow. Model value $319.17 to $316.60 a share, after costs $254.76 to $253.79, stress test $234.58 to $232.64, stress test after costs $170.17 to $169.84, against $447.76. The long-term grade goes from Franchise to Solid: the top grade asks for exclusivity to 2035 or later, the US compound patent ends in April 2034 and cannot be extended, and the years after it rest on later patents that a second generic maker is contesting. Kept, each after a rebuild from the facts: the starting sales rate; the shape of the US curve, which two year-by-year paths bracket at $311.91 and $332.57; exclusivity at 2036.8 in the US and 2036.0 elsewhere; no Medicare price (the FDA letters, the 10-K's account of the rule and a published list of excluded drugs agree, but neither CMS nor the company has said it for Brukinsa; the list due by 1 Feb 2027 is the first test); the margins, which already carry about $2.2B of the $2.4B of selling and administration, so the spending estimate is research the lines do not charge plus a little overhead and nothing is charged twice; the five-year end of the spending and no raise; cash, bank debt at face value and 121.66M diluted shares; the Royalty Pharma liability left out of debt (counted, $309.10); Tevimbra and partner products; tacabrutideg at 68% and 2028.4, in step with the Nurix record; the three sonrotoclax lines; the Strong signal grade; and the read. Text corrected: the FDA decision in first-line mantle cell lymphoma is due by early May 2027, six months after a filing the FDA had accepted by 4 Nov 2026, not in mid-2027; the zoldonrasib trial starts in December 2026, at the very end of the year the spending estimate is based on, so it is hardly in the figure, where the draft said it was in it; Brukinsa taken with sonrotoclax is in no patient count, where the draft said it was counted in the Brukinsa lines; a broker range for tacabrutideg that had no source is removed; the June 2037 settlement covers one generic maker, not all; and the reasons for no patent extension and for the first-line sonrotoclax launch year are now given. Not confirmed from a primary source: US Brukinsa sales by quarter (a third-party copy of the 10-Q), the $50M of order timing, the sonrotoclax Phase 3 miss (a third-party transcript), Brukinsa's Medicare status, the September 2026 option strike, sonrotoclax sales, the share of partner product sales BeOne keeps, and the Medicare prices of the two rival pills (trade summaries).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $447.76 on 21 Dec 2026, near the 52-week high of $457.80 (8 Dec) and well above the low of $253.95; one site puts the 2026 low at $260.27 on 11 Jun, and no reason for it was found. Guidance was raised with each quarterly report in 2026. The market pays $49.8B for the business after cash and debt. The model has the drugs at $33.8B: Brukinsa $25,432M, Tevimbra, partner products and approved sonrotoclax $3,964M, and six lines in trials $4,428M. With net cash that is $316.60 a share (-29.3%), and $253.79 (-43.3%) after $7.6B of spending outside the drug lines. With all else as modelled, Brukinsa would have to peak at $13.3B.",
+  "marketFears": [
+   "Fixed-duration treatment and pirtobrutinib shorten or replace years on Brukinsa",
+   "US price: higher Medicare Part D liability in 2027, and models that tie prices to other countries",
+   "A generic before 2037 if Zydus wins",
+   "Sonrotoclax did not beat venetoclax on undetectable disease in its first Phase 3 comparison",
+   "Ivonescimab takes Chinese lung cancer from Tevimbra"
+  ],
+  "closesGap": [
+   {
+    "event": "CMS list for 2029 Medicare prices",
+    "date": "2027-02-01"
+   },
+   {
+    "event": "2026 results and 2027 guidance (my estimate of the date)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Potential tacabrutideg filing (mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Tacabrutideg against pirtobrutinib, primary completion",
+    "date": "2028-04-30"
+   },
+   {
+    "event": "CELESTIAL-304 undetectable-disease result (my estimate)",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "Brukinsa stops growing at its 2026 level: $261.75 a share, $198.94 after costs.",
+   "US generics arrive about 2033.8: $283.93.",
+   "A Medicare price from 2029 cuts US sales by a quarter: $286.75.",
+   "Every drug in trials fails: $270.67, with the trials paid for.",
+   "Spending outside the drug lines runs ten years, not five: $212.97 after costs."
+  ],
+  "financing": "No need for new shares. Cash of $5.8B, free cash flow of $1,069.4M in nine months of 2026, bank debt of $1.1B with $560.0M due between June and December 2027. New share awards are the real dilution: stock pay was $393.4M in nine months.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $316.60 a share against $447.76 (-29.3%), $253.79 after costs (-43.3%), $232.64 under the stress test (-48.0%) and $169.84 with both (-62.1%). My Brukinsa peak is already above every published figure found, no Medicare price is charged, and with every trial drug approved the value is $357.51, still below the price. The most generous set I tried gives $409.70. The business is strong; the price asks for a Brukinsa of about $13.3B or new drugs worth far more than their evidence supports today."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "zanubrutinib (Brukinsa), BTK inhibitor, chronic lymphocytic leukemia and other B-cell cancers",
+  "reason": "Brukinsa sells $5.6B a year at the Q3 2026 rate and is growing 34%; it beat ibrutinib head to head and outsells Calquence in the US ($2,658.7M against $1,982M in nine months of 2026). BeOne owns it worldwide, and a second leg is in place: sonrotoclax is approved for a small use and tacabrutideg has met the response endpoint of its pivotal Phase 2 part. One weakness keeps it from the top grade: 75% of the modelled drug value is this one drug, and its US protection past the compound patent (April 2034) rests on later patents that one generic maker has accepted to June 2037 and a second is contesting; the model weights the two to late 2036. Treatment is also moving towards fixed courses. The grade judges the assets, not the price.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "Fixed-duration venetoclax combinations and pirtobrutinib",
+   "The Zydus case over US patents that run past 2034",
+   "Medicare negotiation if the orphan exclusion is lost"
+  ],
+  "checked": true,
+  "_checkNote": "Changed from Franchise to Solid by the review of 21 Dec 2026, which is told to downgrade when in doubt. The top grade asks for exclusivity to 2035 or later. The US compound patent ends in April 2034 and cannot be extended (it already runs more than 14 years past the first approval); the years to 2037 rest on later patents (crystal form, method of treatment, formulation) that one generic maker accepted in a settlement and a second has contested since February 2026. The other parts of the test are met: a leading drug in a growing market, owned worldwide, with sonrotoclax and tacabrutideg behind it. The tracker's one other Franchise grade, argenx, rests on a composition patent to 2036."
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 1881,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, with the middle of the company's 2026 guidance as the cost base. What is in the figure: research on drugs with no line (about a dozen early drugs, from the PRMT5 drug to antibody conjugates), discovery, the part of the modelled drugs' research that their lines do not charge, and overhead that the drug margins do not carry. Research was $612.3M in Q2 2026, of which $194.0M was outside cost by programme and $364.7M internal cost. Revenue base $7,257M: starting sales of the approved lines plus $132M of other products and fees; the Amgen royalty is left out. Cost base $5,730M: research plus selling and administration as guided for 2026 on 5 Nov 2026, $4.9B to $5.0B, so $4,950M ($3,556.1M was spent in nine months), plus cost of sales at the Q3 rate ($194.9M a quarter without a $22M write-down), stock pay ($132.6M a quarter) included. Operating result $1,527M. The model credits $4,132M of profit at today's sales and charges $777M of development in the next 12 months, so $1,829M a year is not charged. Along the model's sales, the gap from 2026 to 2031 is $1,539M, $1,802M, $1,877M, $1,680M, $1,575M, $1,702M with costs flat (present value $7,032M) and $1,539M, $1,876M, $2,078M, $2,013M, $2,043M, $2,301M with costs growing 3% a year ($8,252M). The midpoint, $7,642M, equals $1,881M a year to late 2031, $62.81 a share. Cross-check, the third quarter at an annual rate, which is what the rule's wording asks for: cost base $5,797M and $1,951M a year ($251.45 after costs; $167.50 under the stress test). The first draft and the review of 21 Dec 2026 used that base; the lead then moved the record to the guided year, the practice of the tracker's other large records whose companies guide their costs (Alnylam, argenx, Genmab, BioNTech, Alkermes). Sensitivities: the fourth-quarter rate that guidance implies $2,529M ($232.16; $148.20 under the stress test), a seasonal high, since research plus selling and administration were 11% above the third quarter in Q4 2025 and fell 6% in Q1 2026; without stock pay $1,332M ($272.12); 20% higher $241.24, 20% lower $266.35. The figure is more likely low than high. The guided year is the lower of the two bases because costs rose through 2026 (the third quarter ran at $5,017M a year of research plus selling and administration, against $4,950M guided); the company says 2027 costs will grow at least in line with recent years (secondary), and the rule lets costs grow 3% a year at most. Against that, Amgen's shared development, $30.3M in Q2, reached its funding cap in Q3 2026. The zoldonrasib trial that BeOne runs and pays for starts in December 2026, at the very end of the guided year: the figure carries it only by keeping the cost base level as other trials end.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the rule's limit: the gap does not close in either case. At the same figure to 2036.9 the value after costs would be $212.97. That spending also pays for drugs the model gives no value.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash $5,781M at 30 Sep 2026. Due by the end of 2027: the $560.0M term loan (June to December 2027), $59.7M and $33.6M of Chinese loans, and about $38M of instalments on the renminbi loan: about $690M. Free cash flow was $1,069.4M in nine months of 2026, before any growth. Up to $144M is still possible to Zymeworks and $100M if the Huahui option is used. Cash stays above $5B without new shares.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, five-year limit. Cost base: the middle of the 2026 guidance for research plus selling and administration ($4,950M) plus cost of sales at the Q3 rate. This is the base since 21 Dec 2026, when the lead decided that the record should follow the other large records; the third quarter at an annual rate, the base of the first draft and of the review, stays in the basis as the cross-check. Cost of sales by line, as each margin note has it: Brukinsa 4%, Tevimbra 16%, partner products 55%, sonrotoclax 4%; at today's sales they add to about $788M, against $780M reported without the write-down.",
+  "_checkNote": "Review of 21 Dec 2026, then the lead's decision the same day. The review kept the third quarter at an annual rate as the cost base, with two corrections that moved the figure from $1,929M to $1,951M a year ($251.45 after costs): the lower US Brukinsa peak, and Brukinsa's cost of sales at 4% as its margin note says (the calculator had 3.5%). The lead then moved the base to the guided year, so that this record follows the same practice as the tracker's other large records whose companies guide their costs: $1,881M a year ($253.79 after costs). Both figures are in the basis. The review also rebuilt the gap from the reported quarter: the drug margins already carry about $2.2B of the $2.4B of selling and administration at the Q3 rate, so the figure is research the lines do not charge (about $1.9B a year) plus the rest of the overhead, less other revenue; nothing is charged twice and nothing is left out. The figure is more likely low than high: the guided year is the lower of the two bases, the zoldonrasib trial starts at its very end, and the company expects costs to grow. No raise: confirmed against the debt due and the cash flow."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "tacabrutideg-rr-cll",
+  "drug": "tacabrutideg (BGB-16673)",
+  "indication": "Relapsed chronic lymphocytic leukemia after a BTK drug",
+  "evidence": "Phase 1, ASH 2026: response in 85.1% of 67 patients with a median of four earlier treatments, 94.1% of 17 at the chosen dose, median progression-free survival 24.2 months. Of 12 patients who had taken all three classes of targeted pills, 75% responded. The pivotal Phase 2 part met its response endpoint; figures not released. No control arm.",
+  "vsStandard": "No direct comparison yet. The trial against pirtobrutinib, the drug it must beat, has primary completion in April 2028.",
+  "mechanism": "BTK is a proven target; destroying it is a new way to reach it, and no BTK degrader was found to be approved. Nurix's bexobrutideg is the closest rival.",
+  "path": "Potential filing for accelerated approval in mid-2027, then approval about the first half of 2028 (my estimate); two Phase 3 trials due in 2028 would confirm it.",
+  "risk": "Side effects stopped treatment in 17.9% of patients and infections are listed at 37.3%; the filing has slipped once; AbbVie is suing over trade secrets.",
+  "provesIt": {
+   "event": "CaDAnCe-304 against pirtobrutinib, primary completion",
+   "date": "2028-04-30"
+  },
+  "_checkNote": "Strong signal kept by the review of 21 Dec 2026. The registrational single-arm Phase 2 part met its response endpoint (the company has not released the figures), Phase 1 showed response in 85.1% of 67 patients, BTK is a target proven by approved drugs, and two Phase 3 trials are running, one head to head with pirtobrutinib. It is not the top grade because no controlled result exists yet. The Nurix record uses the same patient pool and gives its rival degrader lower odds (60% against 68% here) because BeOne is ahead."
+ }
+}

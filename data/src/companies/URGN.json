@@ -5,259 +5,182 @@
  "hq": "Princeton, New Jersey (incorporated in Israel)",
  "website": "https://www.urogen.com",
  "status": "independent",
- "statusNote": "No acquisition offer, merger, tender offer or strategic review found. The stocktitan press-release list runs through 2026-11-24 and the EDGAR 8-K list through its latest entry, 2026-11-04 (Q3 results). Ticker URGN, Nasdaq, confirmed in the 24 Nov 2026 Piper Sandler release.",
+ "statusNote": "No takeover offer, merger or strategic review was found in the SEC filing list to 22 Dec 2026; the last 8-K is that of 4 Nov 2026 (Q3 results). Listed on Nasdaq under URGN.",
  "profile": "commercial_stage",
- "oneLiner": "UroGen sells two mitomycin hydrogel cancer drugs, Zusduri for recurrent low-grade intermediate-risk bladder cancer and Jelmyto for low-grade upper tract urothelial cancer, and has a next-generation version of Zusduri (UGN-103) under FDA review.",
- "whyOnList": "The stock is down about 33% from $43.25 on 18 Sep to $28.91 after a Q3 print where Zusduri growth slowed to 35% quarter over quarter and Jelmyto 2026 guidance was cut, yet the market cap of $1.42B sits below the roughly $1.6B EV-implied value of a $272M annualized Zusduri run-rate still growing. The next 18 months hold the UGN-103 FDA decision (14 Jun 2027), quarterly Zusduri sales prints that test the roughly $535M 2027 revenue consensus, and UGN-104 Phase 3 data. Clean execution on these would close the gap; a growth plateau would not.",
+ "oneLiner": "UroGen sells two mitomycin gels, Zusduri for recurrent low-grade intermediate-risk bladder cancer and Jelmyto for low-grade cancer of the upper urinary tract, and has UGN-103, the planned replacement for Zusduri, under FDA review.",
+ "whyOnList": "Full review on 22 Dec 2026. At $29.75 the market value is $1,459M on 49.0M shares. With debt, cash and awards counted, the price puts $1,829M on the drugs. The model gives them $1,785M, or $28.93 a share (-3%), and $23.78 (-20%) after costs the drug lines do not carry. Zusduri sold $68.0M in Q3 2026, up 35% on the quarter after 73%. The shares fell from $43.25 on 18 Sep to $24.75 on 6 Nov, including 25% in the two days after those results. The next tests are Q4 sales in early March 2027 and the FDA decision on UGN-103 on 14 Jun 2027.",
  "therapeuticAreas": [
   "Urologic oncology",
   "Bladder cancer",
   "Upper tract urothelial cancer"
  ],
  "market": {
-  "price": 28.91,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 1418,
+  "price": 29.75,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 1459,
   "sharesBasicM": 49.048,
-  "sharesDilutedM": 53.8,
-  "sharesNote": "Basic 49,047,823 ordinary shares per the 10-Q cover (28 Oct 2026); 1 ordinary share = 1 share (not an ADR). Diluted adds 1,615,522 pre-funded warrants ($0.001 strike; 472,665 from July 2023 plus 1,142,857 from June 2024; both verified in the 10-Q, and not in the cover count since Q3 weighted-average shares of 50.56M exceed shares outstanding by about the warrant amount) and an estimated 3.1M from options, RSUs and PSUs at the treasury method. The 10-Q gives only a combined 5,229,885 shares under outstanding awards, with no option count or strike, so the 3.1M is an estimate that assumes about 1.7M RSUs/PSUs (including 336,411 PSUs that vest on UGN-103 approval) and about 3.5M options at an assumed $17 average strike (unverified). No convertible notes. No financing has closed since quarter end (no 8-K or press release through 24 Nov 2026); the ATM had $42.4M of capacity left at 30 Sep 2026 and shows no 2026 sales.",
+  "sharesDilutedM": 54.3,
+  "sharesNote": "Basic: 49,047,823 shares at 28 Oct 2026 (Q3 10-Q cover); x $29.75 = $1,459M. Diluted 54.3M = basic + 1,615,522 pre-funded warrants ($0.001 each, no expiry) + 2.90M stock units and performance units counted in full + 0.70M for options + 0.04M units granted to new staff on 4 Dec 2026. The split of awards is an estimate: the 10-Q gives only a total of 5,229,885 at 30 Sep 2026, and the split in the proxy at 31 Mar 2026 is applied (2,390,854 options at an average $25.42 and 2,965,586 full-value awards). Options, changed by the second check: the average strike hides a wide spread. The 10-K gives the options an intrinsic value of $13.7M at 31 Dec 2025 ($10.5M of it on exercisable options with an average strike of $27.24), at a share price of about $23.40 (worked back from those figures; shares sold in that quarter fetched about $23.20 net). So, on my arithmetic, a million or more options sit well below today's price, and carried to $29.75 the treasury method gives 0.7M to 0.8M shares, depending on how low those strikes are. 0.70M is entered (my estimate), against 0.34M on the average strike alone. The units include 336,411 that vest on US approval of UGN-103. No convertible notes. Nothing was sold under the at-the-market programme in nine months of 2026; about $42.4M of it is left.",
   "cashUSDm": 90.5,
   "cashDate": "2026-09-30",
-  "debtUSDm": 333.1,
-  "debtNote": "$200.0M Pharmakon senior secured term loan at face (8.25% fixed; four equal quarterly repayments from Q2 2030, so $150M falls in 2030 and $50M in Q1 2031; 1% exit fee; carrying value $189.4M) plus $133.1M RTW prepaid forward (royalty-financing) obligation at carrying value ($125.0M non-current plus $8.1M current). RTW is paid royalties on Jelmyto and Zusduri sales until it has received $300M in total ($59.5M paid or payable so far); the model uses the $133.1M carrying value, not the $240.5M undiscounted remainder. Excludes $6.9M of finance and operating leases. An optional $50M second tranche (request by 30 Jun 2027, funding by 29 Aug 2027) is undrawn and not counted. stockanalysis.com shows $196.3M debt because it counts the term loan at carrying value plus leases and omits the RTW obligation.",
+  "cashNote": "$90.5M = cash and equivalents $85.6M + marketable securities $5.0M at 30 Sep 2026 (Q3 10-Q). Restricted cash of $1.3M is left out. No financing or deal payment after that date was found. Ordinary spending since then is not deducted. Up to $3M more may go to IntraGel.",
+  "debtUSDm": 308.5,
+  "debtNote": "$308.5M in two parts. (1) $200.0M Pharmakon term loan at face value (carried at $189.4M): 8.25% fixed, repaid in four equal quarters from Q2 2030, due February 2031, no financial covenants. Left out: the 1% exit fee ($2.0M), early repayment premiums, and an undrawn $50.0M second tranche that must be requested by 30 Jun 2027. A change of control forces full repayment. (2) $108.5M for the RTW royalty financing. RTW paid $75.0M in 2021 and is paid from sales until it has received $300M; $59.5M is paid or payable, so $240.5M is left. It takes 13.0% of the first $200M of upper tract sales (the base is 9.5%; the higher rate applies because sales thresholds were missed) and 2.5%, 1.0% and 0.5% of bladder sales up to $200M, $200M to $300M and above. I count the present value at 10.5% of those rates on this model's own sales, unapproved drugs at their odds, plus the $4.4M already payable. On these sales the cap is not reached before 2060: about $81M is never paid. The books carry $133.2M; at that figure $28.47 ($23.33 after costs). If all $240.5M fell due today $26.42 ($21.27 after costs). The payments are therefore not taken off any drug's margin. Leases of $6.9M are left out.",
   "quarterlyOpexUSDm": 73.2,
-  "runwayGuidance": "No stated runway. The 10-Q says cash is sufficient to fund operations for more than one year from issuance (4 Nov 2026), subject to Jelmyto and Zusduri sales, Zusduri adoption and the ability to raise capital; no going-concern doubt is stated. FY2026 opex guided to $260-270M (upper end), including $20-24M of share-based compensation. Q3 opex of $73.2M is R&D $26.0M plus SG&A $47.2M, excluding $7.5M cost of revenue.",
-  "ltmRevenueUSDm": 250.3,
-  "consensusPriceTargetUSD": 60.71,
-  "analystRatingSummary": "7 analysts: 6 Strong Buy, 1 Buy, 0 Hold; mean target $60.71, median $60, range $54-75 (S&P Global via stockanalysis.com, Nov 2026). finviz shows 12 analysts (9 Buy, 3 Hold) with the same $60.71 mean. After the Q3 print Ladenburg cut its target to $62 from $65 and Guggenheim to $56 from $58."
+  "runwayGuidance": "No dated runway. The 10-Q says cash funds operations for more than a year from 4 Nov 2026 and that more capital may be needed. On the Q3 call management expected profit and positive cash flow in Q4 2026 (transcript; the release does not say it). 2026 guidance: research plus selling and overhead of $260M to $270M, share pay of $20M to $24M included. Nine months used $206.0M, so the top of the range leaves $64.0M for Q4 against $73.2M in Q3.",
+  "ltmRevenueUSDm": 250.2,
+  "consensusPriceTargetUSD": 62.13,
+  "analystRatingSummary": "8 analysts (StockAnalysis, updated 14 Dec 2026, secondary): 7 Strong Buy, 1 Buy; average target $62.13, median $60, range $54 to $75. Revenue estimates: $320.0M for 2026 and $533.4M for 2027."
  },
- "otherAssetsUSDm": 4,
- "otherAssetsNote": "IntraGel Therapeutics private equity stake at cost ($4M invested in Q3 2026 of up to $7M committed; no market value). The TumoCure (head and neck cancer) license option, three further SRGel product options and UGN-501 (Phase 1 oncolytic virus, first patient dosed Nov 2026) carry no value here.",
+ "otherAssetsUSDm": 4.0,
+ "otherAssetsNote": "$4.0M: the stake in IntraGel Therapeutics at cost, bought in Q3 2026 (10-Q). There is no market price for it. Not counted: the options on IntraGel's products, whose terms are not disclosed, and UGN-501. Tax: the model taxes every line at 21%. The company has made losses, and its tax losses were carried at $153.4M (tax-effected) at 31 Dec 2025, fully reserved with the other tax assets ($198.4M). It says a large part of the reserve may be released soon. The tracker does not value tax losses.",
  "thesis": {
   "bull": [
-   "Zusduri revenue went from $1.8M (Q3 2025) to $29.3M (Q1 2026), $50.4M (Q2) and $68.0M (Q3); activated sites rose to 1,538, unique prescribers to 662 and repeat prescribers to 50% of the base, which supports consensus of about $535M total revenue in 2027 and a $700M Zusduri peak.",
-   "Operating income turned positive in Q3 2026 ($8.3M on $89.0M revenue, 91.6% gross margin) and operating cash burn fell from $45.3M in Q1 to $15.2M in Q3, so rising sales can fund the pipeline.",
-   "UGN-103 repeats the Zusduri design and endpoint (UTOPIA, 99 patients: 77.8% complete response at 3 months, 94.5% event-free at 6 months), has a 14 Jun 2027 FDA date, and the company says a patent runs into July 2044.",
-   "UGN-104 can replace Jelmyto before the Teva generic license starts on 15 Sep 2030.",
-   "The Pharmakon term loan is fixed at 8.25% with no principal due until Q2 2030, which gives time for sales to scale."
+   "Zusduri went from $1.8M in Q3 2025 to $68.0M in Q3 2026, and only about 10% of the 6,500 urologists it targets had prescribed it. At a peak of $1,000M, near the company's own view, the value is $42.09 ($36.94 after costs).",
+   "Operations made $8.3M in Q3 2026 before interest, on $89.0M of revenue.",
+   "A patent on Zusduri's approved use has issued and is listed by the FDA to July 2044. If it holds, the value is $41.70 ($36.55 after costs).",
+   "UGN-103 matched Zusduri: 77.8% complete response at three months and 85.6% of responses lasting 12 months, with an FDA date of 14 Jun 2027.",
+   "The loan has no financial covenants and nothing to repay before Q2 2030."
   ],
   "bear": [
-   "Quarter-over-quarter Zusduri growth fell from 72% to 35%, and 2027 consensus (about $535M, up 67% on 2026) needs sales to keep adding roughly $15-20M a quarter; any plateau would reset expectations.",
-   "Accounts receivable rose to $117.3M (about 120 days of sales) and trailing operating cash flow is -$132M, so revenue is not yet turning into cash; the largest of two distributors is 48% of sales.",
-   "Net debt is large: $333M of term loan and RTW obligation against $90.5M of cash, with first-priority liens held by Pharmakon and RTW on the key assets and prepayment subject to make-whole terms.",
-   "Jelmyto is shrinking (2026 guidance cut to about $90M from $97-101M; Teva generic from Sep 2030), and J&J's TAR-210 Phase 3 (MoonRISe-1, 641 patients, primary completion Jun 2028) targets FGFR-altered intermediate-risk disease.",
-   "The FDA approved Zusduri after an advisory committee voted against it, on a single-arm trial, and UGN-103 is also single-arm, so a durability or manufacturing question could delay the 14 Jun 2027 decision."
+   "The record gives the 2044 patent one chance in three. If it falls, the four older ones end on 20 Jan 2031 and the value is $22.48 ($17.34 after costs).",
+   "Two rivals given after surgery reported positive Phase 3 trials in November and December 2026: cretostimogene and J&J's erda-iDRS. A little under 40% of Zusduri's use is after surgery (company, on its call).",
+   "Costs the drug lines do not carry are worth $279M, $5.15 a share. A consumer campaign of $30M to $40M planned for 2027 is not in that figure.",
+   "Cash of $90.5M stands against $200.0M of debt and $240.5M still owed to RTW out of sales. Receivables rose from $33.1M to $117.3M in nine months, about 119 days of sales.",
+   "Jelmyto is shrinking: guidance for 2026 was cut to about $90M, and Teva may sell a generic from 15 Sep 2030."
   ],
-  "keyDebate": "Can Zusduri keep adding roughly $15-20M of quarterly sales through 2027 and turn them into cash, or does growth flatten near $300-400M a year with $333M of debt still in place?"
+  "keyDebate": "How far does Zusduri go once rivals arrive, and how long is it protected? The price equals the value after costs at a peak of $809M, against $650M modelled and $272M a year now."
  },
  "catalysts": [
   {
-   "date": "2026-12-02",
-   "windowEnd": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "certainty": "fixed",
-   "event": "Piper Sandler 38th Annual Healthcare Conference fireside chat (3:30 PM ET, Boston, webcast); management commentary on Q4 Zusduri trends",
-   "assetId": "zusduri-lg-ir-nmibc",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "Management confirms continued sequential Zusduri growth and a path to positive operating cash flow.",
-   "sourceUrl": "https://www.stocktitan.net/news/URGN/uro-gen-pharma-to-present-at-the-piper-sandler-38th-annual-r64ms8libufn.html"
-  },
-  {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Guided for Q4 2026; no start found",
    "certainty": "guided",
-   "event": "UGN-103 LONGVIEW-HR Phase 3 (recurrent papillary-only high-risk NMIBC after BCG, about 300 patients vs gemcitabine) initiation",
+   "event": "Start of LONGVIEW-HR, UGN-103 against gemcitabine in high-risk papillary bladder cancer (about 300 patients). Not in the registry on 22 Dec 2026",
    "assetId": "ugn-103-hr-nmibc",
    "type": "Other",
    "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "Trial starts in Q4 2026 as guided; a slip would signal cash conservation.",
-   "sourceUrl": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+   "posPct": 80,
+   "winLooksLike": "The registry shows the trial recruiting. The line would then move to Phase 3 in this record.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
   },
   {
    "date": "2027-01-15",
    "windowEnd": "2027-03-31",
    "dateLabel": "End 2026 or early 2027",
    "certainty": "guided",
-   "event": "UGN-104 Phase 3 (LG-UTUC, about 70 patients) enrollment complete",
+   "event": "UGN-104 trial in the upper urinary tract fully enrolled (70 patients)",
    "assetId": "ugn-104-lg-utuc",
    "type": "Other",
    "importance": "low",
    "posPct": 85,
-   "winLooksLike": "Enrollment closes by Q1 2027, which puts topline data in mid-2027.",
-   "sourceUrl": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+   "winLooksLike": "Enrolment closes by March 2027, which allows a result in mid-2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
   },
   {
-   "date": "2027-02-15",
-   "windowEnd": "2027-04-30",
-   "dateLabel": "Q1-Q2 2027 (during NDA review)",
-   "certainty": "estimated",
-   "event": "UroGen submits 12-month duration-of-response data from UTOPIA to the FDA during UGN-103 review (company guided only 'during the review'; ClinicalTrials.gov shows UTOPIA completed 15 Sep 2026)",
-   "assetId": "ugn-103-lg-ir-nmibc",
-   "type": "Regulatory submission",
-   "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "12-month durability in line with ENVISION (79% of responders at 12 months or longer per the Zusduri label).",
-   "sourceUrl": "https://www.stocktitan.net/news/URGN/uro-gen-announces-fda-acceptance-of-the-new-drug-application-for-ugn-ogs2bo7m7vt8.html"
-  },
-  {
-   "date": "2027-03-03",
+   "date": "2027-03-02",
    "windowEnd": "2027-03-10",
-   "dateLabel": "Early Mar 2027",
+   "dateLabel": "Early March 2027 (my estimate, from last year)",
    "certainty": "estimated",
-   "event": "Q4 and FY2026 results with first 2027 guidance; Zusduri Q4 sales, receivables and cash (FY2025 results came on 2 Mar 2026)",
+   "event": "Q4 2026 results and first cost guidance for 2027",
    "assetId": "zusduri-lg-ir-nmibc",
    "type": "Commercial update",
    "importance": "high",
    "posPct": 60,
-   "winLooksLike": "Zusduri Q4 sales of $82M or more (at least 20% quarter-over-quarter growth, in line with the consensus-implied 2026 total of $319.6M), receivables stable or falling, and opex guidance that implies positive operating cash flow in 2027.",
-   "sourceUrl": "https://stockanalysis.com/stocks/urgn/forecast/"
+   "winLooksLike": "Zusduri at $83M or more, which is $15M above Q3 and the low end of management's $15M to $20M a quarter; receivables growing no faster than sales; positive operating cash flow as management expects.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/04/urogen-urgn-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "From March 2027, the registry's primary completion date; no company date",
+   "certainty": "estimated",
+   "event": "UGN-104 Phase 3 result",
+   "assetId": "ugn-104-lg-utuc",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Complete response at or above Jelmyto's 58%, with no more blockage of the ureter.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06774131"
   },
   {
    "date": "2027-04-15",
    "windowEnd": "2027-04-15",
    "dateLabel": "15 Apr 2027",
    "certainty": "fixed",
-   "event": "Jelmyto orphan drug exclusivity expires (Teva generic license is not before 15 Sep 2030)",
+   "event": "Jelmyto's orphan exclusivity ends (Teva's licence starts on 15 Sep 2030)",
    "assetId": "jelmyto-lg-utuc",
    "type": "Other",
    "importance": "low",
    "posPct": 90,
-   "winLooksLike": "No other generic filer gains approval or launches before the Teva 2030 date.",
+   "winLooksLike": "No other generic is approved before Teva's date.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm"
   },
   {
    "date": "2027-05-05",
    "windowEnd": "2027-05-12",
-   "dateLabel": "Early May 2027",
+   "dateLabel": "Early May 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q1 2027 results; Zusduri sales and cash (Q1 2026 results came on 6 May 2026)",
+   "event": "Q1 2027 results, after the yearly insurance resets",
    "assetId": "zusduri-lg-ir-nmibc",
    "type": "Commercial update",
-   "importance": "high",
-   "posPct": 60,
-   "winLooksLike": "Zusduri sales of about $95-100M or more and operating cash flow near breakeven.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Zusduri at $90M or more. The model has $405M for the year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001668243/000143774926015018/ex_956006.htm"
   },
   {
    "date": "2027-06-14",
    "windowEnd": "2027-06-14",
    "dateLabel": "14 Jun 2027",
    "certainty": "fixed",
-   "event": "FDA target action date (PDUFA) for UGN-103 NDA (LG-IR-NMIBC)",
+   "event": "FDA decision on UGN-103 in recurrent low-grade intermediate-risk bladder cancer",
    "assetId": "ugn-103-lg-ir-nmibc",
    "type": "FDA decision",
    "importance": "high",
-   "posPct": 85,
-   "winLooksLike": "Approval on or before 14 Jun 2027 with a label matching Zusduri's and no post-marketing trial beyond those already running.",
-   "sourceUrl": "https://www.stocktitan.net/news/URGN/uro-gen-announces-fda-acceptance-of-the-new-drug-application-for-ugn-ogs2bo7m7vt8.html"
+   "posPct": 90,
+   "winLooksLike": "Approval with a label like Zusduri's, in time for the billing code application due by 1 Jul 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
   },
   {
    "date": "2027-06-30",
    "windowEnd": "2027-06-30",
    "dateLabel": "30 Jun 2027",
    "certainty": "fixed",
-   "event": "Deadline to request the optional $50M second tranche of the Pharmakon term loan (funding by 29 Aug 2027)",
+   "event": "Last day to ask for the second $50.0M of the Pharmakon loan",
    "assetId": "",
    "type": "Other",
    "importance": "low",
    "posPct": 60,
-   "winLooksLike": "UroGen does not need the tranche, or draws it as cheap insurance without an equity raise.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
-  },
-  {
-   "date": "2027-08-15",
-   "windowEnd": "2027-09-30",
-   "dateLabel": "Mid-2027",
-   "certainty": "estimated",
-   "event": "UGN-104 Phase 3 topline data (ClinicalTrials.gov primary completion Mar 2027, estimated; company has not guided a date)",
-   "assetId": "ugn-104-lg-utuc",
-   "type": "Phase 3 readout",
-   "importance": "medium",
-   "posPct": 85,
-   "winLooksLike": "Complete response rate at or above Jelmyto's (58% in OLYMPUS per the label) with comparable safety.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=UGN-104&pageSize=10"
+   "winLooksLike": "The company does not need it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/R16.htm"
   },
   {
    "date": "2027-08-04",
    "windowEnd": "2027-08-11",
-   "dateLabel": "Early Aug 2027",
+   "dateLabel": "Early August 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q2 2027 results; Zusduri sales and UGN-103 launch preparation (Q2 2026 results came on 5 Aug 2026)",
+   "event": "Q2 2027 results",
    "assetId": "zusduri-lg-ir-nmibc",
    "type": "Commercial update",
    "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "Continued sequential Zusduri growth and positive operating cash flow.",
+   "posPct": 55,
+   "winLooksLike": "Zusduri above $100M in the quarter.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926025793/ex_995856.htm"
   },
   {
-   "date": "2027-11-03",
-   "windowEnd": "2027-11-10",
-   "dateLabel": "Early Nov 2027",
+   "date": "2028-05-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "About May 2028 (news summary)",
    "certainty": "estimated",
-   "event": "Q3 2027 results; Zusduri sales, UGN-103 launch status and cash (Q3 2026 results came on 4 Nov 2026)",
-   "assetId": "zusduri-lg-ir-nmibc",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "Zusduri sales still growing sequentially, positive operating cash flow and receivables stable.",
-   "sourceUrl": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
-  },
-  {
-   "date": "2027-11-15",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "H2 2027",
-   "certainty": "estimated",
-   "event": "UGN-104 NDA submission (505(b)(2)); company has not guided timing",
-   "assetId": "ugn-104-lg-utuc",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 80,
-   "winLooksLike": "NDA filed in H2 2027 with a standard review that puts a decision in 2028.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm"
-  },
-  {
-   "date": "2028-02-15",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "Q1 2028",
-   "certainty": "estimated",
-   "event": "UGN-103 full launch once a unique J-code is effective (Zusduri's J9282 took about 6.5 months from approval to effect; company says full launch follows the J-code)",
+   "event": "Full launch of UGN-103, once its own billing code is in force; Zusduri is then withdrawn over some months",
    "assetId": "ugn-103-lg-ir-nmibc",
    "type": "Launch",
    "importance": "medium",
    "posPct": 80,
-   "winLooksLike": "UGN-103 replaces Zusduri without a gap in sales and the new J-code is effective on 1 Jan or 1 Apr 2028.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926025793/ex_995856.htm"
-  },
-  {
-   "date": "2028-03-01",
-   "windowEnd": "2028-03-08",
-   "dateLabel": "Early Mar 2028",
-   "certainty": "estimated",
-   "event": "Q4 and FY2027 results",
-   "assetId": "zusduri-lg-ir-nmibc",
-   "type": "Commercial update",
-   "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "FY2027 Zusduri plus Jelmyto revenue at or above about $535M (consensus) with positive free cash flow.",
-   "sourceUrl": "https://stockanalysis.com/stocks/urgn/forecast/"
-  },
-  {
-   "date": "2028-05-03",
-   "windowEnd": "2028-05-10",
-   "dateLabel": "Early May 2028",
-   "certainty": "estimated",
-   "event": "Q1 2028 results; first UGN-103 sales print",
-   "assetId": "ugn-103-lg-ir-nmibc",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "UGN-103 conversion from Zusduri is visible and total Zusduri-franchise sales keep growing.",
-   "sourceUrl": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+   "winLooksLike": "Doctors move over without a dip in the combined sales.",
+   "sourceUrl": "https://in.investing.com/news/stock-market-news/urogen-at-piper-sandler-conference-growth-profit-in-sight-93CH-5736144"
   }
  ],
  "assets": [
@@ -271,70 +194,120 @@
    "target": "DNA crosslinking (alkylating agent)",
    "mechanism": "Mitomycin in a thermosensitive RTGel hydrogel that coats the bladder wall and releases drug over several hours, instilled weekly for six weeks to chemoablate tumors without surgery.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 12 Jun 2025; Q3 2026 net sales $68.0M, up 35% from Q2 ($50.4M); permanent J-code J9282 effective 1 Jan 2026.",
-   "designations": "None found in sources opened; not an orphan indication.",
-   "rights": "Wholly owned by UroGen; no partner disclosed in sources opened. RTW holds a 2.5% / 1.0% / 0.5% tiered royalty on annual net sales (up to $200M / $200-300M / above $300M) until it has received $300M in total from Jelmyto and Zusduri (modelled as debt).",
+   "stageDetail": "FDA approval on 12 Jun 2025, for recurrent disease only. Net sales: $1.8M in Q3 2025, about $14.0M in Q4, then $29.2M, $50.4M and $68.0M in the first three quarters of 2026. Permanent billing code J9282 since 1 Jan 2026. 1,538 sites activated, 662 prescribers and 331 repeat prescribers at 30 Sep 2026. The number of patients treated is not published.",
+   "designations": "None found. Regulatory exclusivity (new product) to 12 Jun 2028 (FDA Orange Book, read 22 Dec 2026).",
+   "rights": "Owned by UroGen. RTW takes 2.5%, 1.0% and 0.5% of yearly sales of this drug and UGN-103 (up to $200M, $200M to $300M, above) until it has been paid $300M in all; this is counted in debt.",
    "econType": "owned",
    "netMarginPct": 58,
-   "econNote": "Gross margin about 92% (Q3 2026: 81.5 / 89.0), less about 25% SG&A including share-based pay (Q3 SG&A was 53% of sales and falls with scale; $175M on $700M), less about 9% for ongoing platform R&D, gives 58%. This is below the 60-70 guide for owned specialty drugs because it is a large-salesforce urology launch. RTW royalties are excluded because they sit in debt.",
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "Judgment anchored to consensus. stockanalysis.com (7 analysts, Nov 2026) shows total company revenue of $319.6M for 2026 and about $534.8M for 2027; less about $85M of Jelmyto implies roughly $450M of Zusduri in 2027. Later years are paywalled and the first pass's $1.0B 2030-32 consensus could not be verified. $700M is 2.6x the Q3 2026 run-rate and fits the 10-K's 82,000 treatable US patients a year (59,000 recurrent); net price per course is not disclosed, so patients x penetration x price was not completed.",
-   "currentAnnualSalesUSDm": 272,
+   "econNote": "My estimate, 58%: 100 less cost of sales 8 (8.4% in Q3 2026: $7.5M on $89.0M), selling and medical 27, a share of overhead and support research 7. Selling and overhead were $47.2M in Q3, 53% of revenue; spread over about $735M of combined yearly sales at the peak they are about a quarter. The RTW royalty is in debt and not here. The margin at today's sales is far lower; the yearly spending charge makes up the difference. At 53% $26.67 ($21.52 after costs); at 63% $31.19 ($26.04 after costs).",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "US sales, for Zusduri and for UGN-103 when it takes over. The company counts about 82,000 treatable US patients a year, 23,000 new and 59,000 recurrent (10-K). The label covers recurrent disease, so the pool is 59,000. I take 10.5% at the peak, about 6,200 patients (my estimate), at $105,000 net each = $650M. Price: Medicare's payment limit for October to December 2026 is $272.918 a milligram (secondary listing of the public file), which is the average selling price plus 6%. That is about $19,300 for a 75 mg dose, or $20,600 if the full 80 mg kit is billed, against $21,500 at list, and $116,000 to $124,000 for six doses. I take about 10% to 15% off for discounts that figure leaves out and for unfinished courses. Q3 2026 sales at that price are about 2,600 patients a year, 4.4% of the pool. Why not more: cretostimogene (HR 0.37 in the low-grade patients of its trial, 69.0% against 39.0% free of recurrence at 12 months) and erda-iDRS should be on sale from about 2028, and the CG Oncology record already gives cretostimogene 10,000 of about 50,000 patients. With 6,200 here, about a fifth of the 82,000 would get one of the two. Both rivals are given after surgery; Zusduri dissolves the tumour in its place, and management puts more than 60% of use there. Why not less: sales grew by $15.2M, $21.2M and $17.6M in the last three quarters, and about 90% of target urologists have not yet prescribed. Pace: management speaks of $15M to $20M more each quarter. The model has $405M in 2027 and $611M in 2028; analysts' $533.4M of company revenue for 2027 implies about $450M. Published range: the company says $1,000M and more, and spoke of $1.2 billion on its Q3 call; the tracker's first pass quotes estimates of about $1,000M of company revenue for 2030 to 2032 (not confirmed). No bank's low case was found. At $500M $23.29 ($18.14 after costs), $800M $34.57 ($29.42 after costs), $1,000M $42.09 ($36.94 after costs). Not modelled: a Medicare price, which could apply from 2035 at the earliest and only if the 2044 patent holds (see the exclusivity note).",
+   "currentAnnualSalesUSDm": 272.2,
    "launchYear": 2025.5,
-   "yearsToPeak": 5,
-   "loeYear": 2038,
-   "loeBasis": "Estimate, the midpoint of 2031 and 2044. The FY2025 10-K lists four Zusduri patents in the Orange Book, with three US patents expiring in 2031. The company says a newly allowed US method-of-treatment patent protects Zusduri into July 2044; its issuance, Orange Book listing and validity were not verified, and a patent challenge (Teva challenged Jelmyto) could shorten it. No orphan exclusivity.",
+   "yearsToPeak": 3,
+   "loeYear": 2033.9,
+   "loeBasis": "A blend, rebuilt by the second check from the FDA's Orange Book and the patent's text (both read 22 Dec 2026). The Orange Book lists five patents for Zusduri: four that end on 20 Jan 2031, and US 12,740,940, first filed on 25 Jul 2023 and granted on 22 Sep 2026, which ends on 25 Jul 2044. The 2044 patent has four claims, one of them independent: a way of making it more likely that a complete response lasts at least 15 months, by giving 75 mg of mitomycin in the gel once a week for six weeks, without surgery, to a patient whose low-grade disease has come back after an earlier tumour was removed by surgery. Those steps are the label's own dose, schedule and patients, so a generic could probably not avoid the claim by leaving a use off its label; the question is whether the patent is valid. Against it: a paper in The Journal of Urology, online in August 2021, reported the same gel given once a week for six weeks to dissolve tumours in this disease, and the examiner cited it; what the claim adds is the stated result in patients whose disease has come back. A count of US suits between brand and generic makers that were fought to a decision found the brand winning 32% of those on patents other than the active ingredient (Science, 2013). Teva has already sought to copy Jelmyto, the sister gel, and settled for a licence from 15 Sep 2030. No challenge to this patent was found in the filings read; the legal section of the Q3 10-Q could not be opened. The odds that it keeps generics out to 2044 are set at one in three (my estimate; the draft had even odds, before the claims were read): held, exclusivity to 2044.5, worth $2,324M; lost, a generic from 20 Jan 2031, worth $970M. The weighted value, $1,421M, is what the engine gives with one end date of 2033.9. A settlement would set a date between the two, which the blend stands for. Held for certain, with nothing left for UGN-103 to add, $41.70 ($36.55 after costs); lost, with UGN-103's protection counted in full, $22.48 ($17.34 after costs); at even odds $32.10 ($26.96 after costs); with the generic a year later, in 2032, $30.03 ($24.88 after costs). Medicare price talks, my reading and not confirmed for this drug. Medicare groups an owner's products that share an active substance, and drugs given by doctors can be chosen from 2028. A 2025 change in the law counts a drug that was approved only for a rare disease from the day it first gains another use; Jelmyto alone was an orphan drug, so the count would start with Zusduri's approval on 12 Jun 2025 and not with Jelmyto's in 2020, as the draft had it. A small-molecule drug can be chosen seven years on, and the price applies about two years later: 2035 at the earliest, and only if Medicare's spending on the gels ranks among the highest. That matters only if the patent holds. With 60% of sales in Medicare at 28% less (the draft's assumptions) it would take $4.58 a share off the value with the patent held, or $1.53 at the odds used here. It is not in the value.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved in the US; the value risk is commercial (peak sales) and patent life, not regulatory.",
-   "keyTrial": "ENVISION (NCT05243550), Phase 3, single-arm, 240 patients treated (223 evaluable), no comparator.",
-   "efficacy": "Complete response rate at 3 months 78% (95% CI 72-83). Among 173 responders, 79% (137) kept response at 12 months or longer (label); company and journal headlines report 72.2% at 24 months and 64.5% at 36 months with median duration not reached (headlines only, papers not opened).",
-   "safety": "Serious adverse reactions 12% (urinary retention 0.8%, urethral stenosis 0.4%); one fatal cardiac failure (0.4%); 2.9% permanently discontinued for adverse reactions (1.7% renal or urinary). Warnings: bladder perforation and embryo-fetal toxicity; contraindicated with bladder perforation or mitomycin hypersensitivity.",
-   "evidenceGaps": "Single-arm, no randomized comparison to surgery (TURBT). The FDA advisory committee voted against UGN-102 in May 2025 before the 12 Jun 2025 approval (vote count not verified). The FDA requires a post-marketing update of duration-of-response data; real-world persistence and retreatment rates and net price per course are not disclosed in sources opened.",
-   "nextCatalyst": "Q4 and FY2026 results, early Mar 2027 (estimated).",
-   "competition": "Standard care is surgical resection (TURBT) with off-label intravesical chemotherapy. J&J's TAR-210 erdafitinib system (MoonRISe-1, NCT06319820, 641 patients vs single-agent chemotherapy, FGFR-altered intermediate-risk disease, primary completion Jun 2028) is the main late-stage rival, and Tyra Biosciences fell on bladder cancer pill news in Sep 2026 (headline only). Zusduri is the only approved drug for this indication.",
+   "posRationale": "On the market, so the engine counts it as certain. The risks are in the sales path and in how long it is protected.",
+   "keyTrial": "ENVISION (NCT05243550): single arm, 240 patients, 223 in the label's efficacy set. ATLAS (NCT04688931): randomised against surgery, 282 patients, listed as terminated.",
+   "efficacy": "Complete response at three months in 78% (label). Of responses, 82.3% lasted 12 months, 72.2% 24 months and 64.5% 36 months. In ATLAS the risk of recurrence, progression or death was 55% lower than with surgery alone.",
+   "safety": "Serious adverse reactions in 12%, among them urinary retention in 0.8% and narrowing of the urethra in 0.4% (10-K).",
+   "evidenceGaps": "No randomised trial against the new drugs given after surgery. Patients treated, second courses and net price are not published. An FDA advisory committee voted against the drug before approval (earlier record; not read again).",
+   "nextCatalyst": "Q4 2026 sales, early March 2027.",
+   "competition": "Surgery is standard. Cretostimogene (CG Oncology), after surgery: in low-grade patients 69.0% against 39.0% free of recurrence at 12 months; application planned for Q2 2027. Its trial also took high-grade patients (83 of 367). Erda-iDRS (J&J), for tumours with an FGFR change: met its main goal against chemotherapy, no figures yet. Dabogratinib (Tyra), a pill: 57% complete response at three months in 14 patients. Generic mitomycin and gemcitabine are used off label.",
    "categoryName": "Low-grade intermediate-risk NMIBC",
    "categoryArea": "Oncology",
-   "categoryComparators": "Zusduri (UroGen), UGN-103 (UroGen), TAR-210 erdafitinib intravesical system (Johnson & Johnson), TYRA-300 (Tyra Biosciences), intravesical mitomycin and gemcitabine (generic, off-label), TURBT surgery",
+   "categoryComparators": "Zusduri and UGN-103 (UroGen), cretostimogene (CG Oncology), erda-iDRS (Johnson & Johnson), dabogratinib (Tyra), generic mitomycin and gemcitabine, surgery",
    "risks": [
-    "Growth slows below the roughly $535M consensus for 2027.",
-    "Receivables of $117M (about 120 days of sales) and distributor concentration may signal weaker cash conversion.",
-    "Patent life shorter than 2044 if the new method patent is narrow or challenged; the older Orange Book patents expire in 2031.",
-    "Competing intravesical device (TAR-210) from 2028."
+    "The 2044 patent is challenged and falls",
+    "Cretostimogene and erda-iDRS take the use after surgery, and doctors prefer them to dissolving the tumour",
+    "Receivables keep growing faster than sales",
+    "A Medicare price from 2035, if the 2044 patent holds"
    ],
    "sources": [
     {
-     "name": "UroGen Q3 2026 results press release (stocktitan)",
+     "name": "UroGen 10-Q for Q3 2026 (balance sheet, costs, shares, royalty financing, Teva settlement)",
      "date": "2026.11.04",
-     "url": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
     },
     {
-     "name": "DailyMed Zusduri label (ENVISION results, safety)",
-     "date": "2025.06.20",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8dc68793-bca8-4e3d-b672-622961b58255"
+     "name": "UroGen Q3 2026 results release (sales, guidance, issued 2044 patent, trial plans)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
     },
     {
-     "name": "UroGen 10-K FY2025 (patients, J-code J9282, Orange Book patents)",
+     "name": "UroGen Form 10-K for 2025 (patients, label, patents, exclusivity)",
      "date": "2026.03.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm"
     },
     {
-     "name": "finviz URGN headline list (ENVISION 24- and 36-month headlines, ODAC headline)",
-     "date": "2026.11.27",
-     "url": "https://finviz.com/quote.ashx?t=URGN"
+     "name": "UroGen Q2 2026 results release (36-month ENVISION data)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926025793/ex_995856.htm"
     },
     {
-     "name": "stockanalysis.com forecast (consensus revenue, price targets)",
-     "date": "2026.11.28",
-     "url": "https://stockanalysis.com/stocks/urgn/forecast/"
+     "name": "UroGen Q3 2026 call transcript (third party; secondary)",
+     "date": "2026.11.04",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/urogen-urgn-q3-2026-earnings-call-transcript/"
     },
     {
-     "name": "ClinicalTrials.gov NCT06319820 (TAR-210 MoonRISe-1)",
-     "date": "2026.11.03",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06319820"
+     "name": "FDA Orange Book: patents and exclusivity listed for Zusduri (application N215793)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=215793&Appl_type=N"
+    },
+    {
+     "name": "US patent 12,740,940 (Google Patents): claims, dates and the papers the examiner cited",
+     "date": "2026.09.22",
+     "url": "https://patents.google.com/patent/US12740940B2/en"
+    },
+    {
+     "name": "The Journal of Urology, 2022: 'Primary Chemoablation of Low-Grade Intermediate-Risk Nonmuscle-Invasive Bladder Cancer Using UGN-102, a Mitomycin-Containing Reverse Thermal Gel (Optima II)' (abstract; Europe PMC record of PubMed 34433303)",
+     "date": "2021.08.26",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34433303%20AND%20SRC:MED&resultType=core&format=json"
+    },
+    {
+     "name": "Science, 2013: 'Drug Patents at the Supreme Court' (authors' copy, NYU Engelberg Center)",
+     "date": "2013.03.22",
+     "url": "https://corpus.nyuengelberg.org/doc/cfc123efaf0f/"
+    },
+    {
+     "name": "hcpcs.codes: Medicare payment limits for October to December 2026, J9282 (search extract; secondary)",
+     "date": "2026.10.01",
+     "url": "https://hcpcs.codes/drugs/10-2026/?page=30"
+    },
+    {
+     "name": "UroGen: Zusduri list price disclosure",
+     "date": "2025.07",
+     "url": "https://www.urogen.com/download/pdf/zusduri-colorado-and-connecticut-disclosure-july-2025.pdf"
+    },
+    {
+     "name": "OncLive: cretostimogene after surgery, PIVOT-006 (secondary)",
+     "date": "2026.12.03",
+     "url": "https://www.onclive.com/view/adjuvant-cretostimogene-grenadenorepvec-improves-rfs-vs-surveillance-in-intermediate-risk-nmibc"
+    },
+    {
+     "name": "Urology Times: erda-iDRS meets its endpoint in MoonRISe-1 (search extract; secondary)",
+     "date": "2026.12.03",
+     "url": "https://www.urologytimes.com/view/erda-idrs-meets-primary-end-point-phase-3-moonrise-1-trial"
+    },
+    {
+     "name": "KFF: Medicare drug price negotiation, key facts (secondary)",
+     "date": "2026",
+     "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+    },
+    {
+     "name": "Covington: CMS final guidance for the 2028 Medicare price negotiations, orphan drug rule (law firm note; secondary)",
+     "date": "2025.10",
+     "url": "https://www.cov.com/en/news-and-insights/insights/2025/10/cms-issues-final-ipay-2028-guidance-for-the-ira-medicare-drug-price-negotiation-program"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05243550 (ENVISION)",
+     "date": "2026.04",
+     "url": "https://clinicaltrials.gov/study/NCT05243550"
     }
    ]
   },
@@ -348,59 +321,89 @@
    "target": "DNA crosslinking (alkylating agent)",
    "mechanism": "Same mitomycin-in-RTGel concept as Zusduri using medac's lyophilized mitomycin, with simpler reconstitution and manufacturing.",
    "stage": "Filed",
-   "stageDetail": "NDA submitted 17 Aug 2026 (finviz headline) and accepted on 19 Oct 2026 with a PDUFA date of 14 Jun 2027; UTOPIA 12-month duration-of-response data to be sent during review.",
+   "stageDetail": "Application accepted by the FDA in October 2026, decision date 14 Jun 2027. The 12-month durability data are public (1 Dec 2026) and go to the FDA during the review.",
    "designations": "None stated in the acceptance release.",
-   "rights": "Wholly owned by UroGen; mitomycin licensed from and supplied by medac under a Jan 2024 agreement (financial terms not disclosed); RTW and Pharmakon first-priority liens on UGN-103.",
+   "rights": "Owned by UroGen. The mitomycin is licensed from medac: exclusive, worldwide and royalty-free, with medac supplying at an agreed price that is not disclosed. RTW's royalty on bladder sales covers this drug too and is in debt.",
    "econType": "owned",
    "netMarginPct": 55,
-   "econNote": "Starts from the 58% used for Zusduri, less about 3 points for medac supply cost or royalties (terms undisclosed, assumed). RTW royalty not charged here because it is in debt.",
-   "peakSalesUSDm": 100,
-   "peakSalesBasis": "Incremental to Zusduri only. UGN-103 mostly replaces Zusduri in the same patients (the first pass used $250M, which double counts). $100M reflects extra penetration from a simpler product plus about 14% of the Zusduri line; judgment, not a consensus figure.",
+   "econNote": "55%: Zusduri's 58 less 3 points for medac's supply price, which is not disclosed (my allowance). There is no royalty to medac.",
+   "peakSalesUSDm": 88,
+   "peakSalesBasis": "Only what UGN-103 adds to the Zusduri line, not its own sales. The company plans to withdraw Zusduri once UGN-103 is established, so the same patients would otherwise be counted twice. What it adds is protection if the 2044 patent falls. A generic of Zusduri could then come from 20 Jan 2031, but UGN-103 itself is covered by medac's patents to June 2035 (medac 8-K, January 2024; UroGen's own applications to December 2041 are not counted). The Zusduri line is worth $1,627M with exclusivity to 2035.5 and $970M with a generic from January 2031. Half of that difference is counted (my estimate; the second check lowered it from three quarters): a generic of the older gel would be the same drug in the same gel for the same patients, and health plans could steer doctors to it, so UGN-103 is taken to keep about 70% of the sales in the first year of a generic and a little over half after that. Weighted by the two chances in three that the patent falls, and at this line's 55% margin, that is $208M before the odds of approval. It equals a level $88M of yearly sales over this line's life; $88M is entered. These are not sales the company will book: the line's figures stand for value that falls in 2031 to 2035. No extra patients are counted for easier preparation. With nothing added $25.51 ($20.36 after costs); with three quarters kept $30.63 ($25.48 after costs).",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
+   "launchYear": 2028.3,
    "yearsToPeak": 4,
    "loeYear": 2044.5,
-   "loeBasis": "Company says the July 2044 patent covers the RTGel-medac combination and its use in LG-IR-NMIBC; issuance and validity not verified.",
+   "loeBasis": "July 2044, the listed method patent, which the company expects to cover UGN-103 too. The date is part of the sizing: the line's level sales were set so that their value over a life to July 2044 equals the protection described under peak sales. A different date would need a different size.",
    "remainingDevCostUSDm": 5,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 85,
-   "posApprovalPct": 85,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 90,
    "posBaseRatePct": 90,
-   "posRationale": "Filed-stage base rate is about 90%. Cut to 85 because the design is single-arm, the FDA has not yet seen the 12-month durability data, the FDA advisory committee voted against the Zusduri dataset in 2025, and a new manufacturing process (medac supply) must pass inspection; the primary endpoint (77.8% complete response) matches ENVISION's 78%.",
-   "keyTrial": "UTOPIA (NCT06331299), Phase 3, single-arm, 99 patients, 75 mg weekly for six weeks; enrollment finished Jul 2025 and the study is listed as completed (15 Sep 2026); primary endpoint complete response at 3 months.",
-   "efficacy": "Complete response at 3 months 77.8% (95% CI 68.3-85.5, 10-K); among complete responders 94.5% event-free at 6 months (Kaplan-Meier). 12-month duration of response not yet reported.",
-   "safety": "No UGN-103 adverse event data in sources opened; the company says safety was consistent with ENVISION, and the Zusduri class warnings (bladder perforation, embryo-fetal toxicity) apply.",
-   "evidenceGaps": "12-month duration of response and full safety tables are pending; no randomized data; manufacturing comparability to Zusduri; a unique J-code is needed for full launch.",
+   "posRationale": "Base rate for a filed drug 90%, kept. For: the same drug and gel as an approved product, the same design and the same result (77.8% against 78%), and 12-month durability in line. Against: a single-arm trial of 99 patients, a new source of mitomycin whose manufacture must pass inspection, and the advisory committee's vote on Zusduri. These cancel. The earlier record had 85% before the 12-month data. Next event: the FDA decision on 14 Jun 2027.",
+   "keyTrial": "UTOPIA (NCT06331299): single arm, 99 patients, completed 15 Sep 2026.",
+   "efficacy": "Complete response at three months in 77.8% (95% CI 68.3 to 85.5). Of responses, 94.5% lasted six months and 85.6% 12 months (Kaplan-Meier, 95% CI 74.8 to 92.0); 75% were observed at 12 months, against 79% on Zusduri's label.",
+   "safety": "Serious events in 2 of 99 patients and no deaths (registry). The company calls safety consistent with Zusduri.",
+   "evidenceGaps": "No randomised comparison with Zusduri or surgery. medac's supply price is not known. How much of the sales UGN-103 would keep against a generic of the older gel is an estimate.",
    "nextCatalyst": "FDA decision on 14 Jun 2027.",
-   "competition": "No other approved drug for LG-IR-NMIBC besides Zusduri; J&J TAR-210 Phase 3 reads out after mid-2028. UGN-103 competes mainly with Zusduri, so its value is lifecycle protection and manufacturing, not new patients.",
+   "competition": "Mainly Zusduri, which it replaces; otherwise the same rivals: cretostimogene, erda-iDRS, dabogratinib and surgery.",
    "categoryName": "Low-grade intermediate-risk NMIBC",
    "categoryArea": "Oncology",
-   "categoryComparators": "Zusduri (UroGen), TAR-210 erdafitinib intravesical system (Johnson & Johnson), TYRA-300 (Tyra Biosciences), intravesical mitomycin and gemcitabine (generic, off-label), TURBT surgery",
+   "categoryComparators": "Zusduri (UroGen), cretostimogene (CG Oncology), erda-iDRS (Johnson & Johnson), dabogratinib (Tyra), generic mitomycin and gemcitabine, surgery",
    "risks": [
-    "Complete response letter over manufacturing or durability.",
-    "Delay in the unique J-code pushes full launch into 2028 or later.",
-    "Cannibalizes Zusduri without adding patients."
+    "The FDA refuses or delays it over manufacturing",
+    "The billing code comes later than January 2028 and the change-over slips",
+    "The change-over costs sales"
    ],
    "sources": [
     {
-     "name": "UroGen announces FDA acceptance of UGN-103 NDA",
-     "date": "2026.10.19",
-     "url": "https://www.stocktitan.net/news/URGN/uro-gen-announces-fda-acceptance-of-the-new-drug-application-for-ugn-ogs2bo7m7vt8.html"
+     "name": "UroGen Q3 2026 results release (sales, guidance, issued 2044 patent, trial plans)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
     },
     {
-     "name": "ClinicalTrials.gov NCT06331299 (UTOPIA)",
-     "date": "2026.10.22",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=UGN-103&pageSize=10"
+     "name": "UroGen release on UTOPIA 12-month durability (as carried by finviz)",
+     "date": "2026.12.01",
+     "url": "https://finviz.com/news/428406/urogen-reports-856-twelve-month-duration-of-response-in-phase-3-utopia-trial-of-ugn-103-for-recurrent-low-grade-intermediate-risk-nmibc"
     },
     {
-     "name": "UroGen Q2 2026 results exhibit (NDA timing, J-code launch plan)",
+     "name": "UroGen Q1 2026 results release (UTOPIA response)",
+     "date": "2026.05.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001668243/000143774926015018/ex_956006.htm"
+    },
+    {
+     "name": "UroGen Q2 2026 results release (36-month ENVISION data)",
      "date": "2026.08.05",
      "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926025793/ex_995856.htm"
     },
     {
-     "name": "UroGen 10-K FY2025 (UTOPIA 77.8% CI, J9282 timeline)",
-     "date": "2026.03.02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm"
+     "name": "UroGen 8-K: medac licence and supply agreement",
+     "date": "2024.01.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000119312524009259/0001193125-24-009259.txt"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Zusduri (application N215793)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=215793&Appl_type=N"
+    },
+    {
+     "name": "US patent 12,740,940 (Google Patents): claims, dates and the papers the examiner cited",
+     "date": "2026.09.22",
+     "url": "https://patents.google.com/patent/US12740940B2/en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06331299 (UTOPIA)",
+     "date": "2026.10",
+     "url": "https://clinicaltrials.gov/study/NCT06331299"
+    },
+    {
+     "name": "UroGen Q3 2026 call transcript (third party; secondary)",
+     "date": "2026.11.04",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/urogen-urgn-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Investing.com summary of UroGen at the Piper Sandler conference (secondary)",
+     "date": "2026.12.02",
+     "url": "https://in.investing.com/news/stock-market-news/urogen-at-piper-sandler-conference-growth-profit-in-sight-93CH-5736144"
     }
    ]
   },
@@ -414,59 +417,63 @@
    "target": "DNA crosslinking (alkylating agent)",
    "mechanism": "Mitomycin in RTGel hydrogel instilled into the kidney collecting system through a catheter to ablate low-grade tumors without removing the kidney.",
    "stage": "Approved",
-   "stageDetail": "Approved Apr 2020 (marketing start 1 May 2020); Q3 2026 net sales $21.0M versus $25.7M a year earlier, including a one-time $1.5M unfavorable adjustment; 2026 guidance cut to about $90M from $97-101M.",
+   "stageDetail": "Approved in April 2020. Net sales $94M in 2025; $21.7M, $22.0M and $21.0M in the first three quarters of 2026, the last after a one-off charge of about $1.5M. 2026 guidance cut to about $90M from $97M to $101M.",
    "designations": "Orphan drug designation; orphan exclusivity ends 15 Apr 2027 (10-K).",
-   "rights": "Wholly owned by UroGen worldwide; RTW royalty on annual net sales up to $200M (9.5% base; the 10-Q says 13.0% was in effect for the nine months to 30 Sep 2026), modelled as debt.",
+   "rights": "Owned by UroGen. RTW takes 13.0% of the first $200M of yearly sales of this drug and UGN-104 (base rate 9.5%); this is counted in debt.",
    "econType": "owned",
    "netMarginPct": 62,
-   "econNote": "Same cost structure as Zusduri with a shared sales force, so incremental margin is slightly higher: about 92% gross margin less about 20% SG&A and 10% R&D allocation, roughly 62%. RTW royalty is excluded because it is counted in debt.",
+   "econNote": "My estimate, 62%: cost of sales 8, selling and medical 22, a share of overhead 8. It shares Zusduri's sales force. The RTW royalty is in debt.",
    "peakSalesUSDm": 85,
-   "peakSalesBasis": "Annualised Q3 2026 sales are $84M (about $85M excluding the $1.5M one-time item) and 2026 guidance is about $90M; the first pass used $80M. Set at $85M because sales are flat to declining as competing trials take LG-UTUC patients, and the model holds sales flat to loss of exclusivity.",
-   "currentAnnualSalesUSDm": 84,
+   "peakSalesBasis": "Held at $85M. Q3 2026 sales at a yearly rate are $84M, or $90M without the one-off charge. Sales fell 18% on the year in Q3, but were level through 2026. Management blames four or five trials that draw the same patients, and still speaks of $100M to $150M in the long run; I count no recovery. At $65M $28.46 ($23.31 after costs).",
+   "currentAnnualSalesUSDm": 83.8,
    "launchYear": 2020.3,
    "yearsToPeak": 1,
    "loeYear": 2030.7,
-   "loeBasis": "Settlement of 2 Jun 2026 grants Teva a non-exclusive generic license from 15 Sep 2030 if the FDA approves it; the 10-K lists main patents expiring Jan 2031 and orphan exclusivity ending 15 Apr 2027.",
+   "loeBasis": "15 Sep 2030, when Teva may sell a generic under the settlement of 2 Jun 2026, if the FDA approves it. The main patents end in January 2031 and orphan exclusivity on 15 Apr 2027.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved in the US.",
-   "keyTrial": "OLYMPUS (NCT02793128), Phase 3, single-arm, 71 patients; five-year follow-up final results released 28 Oct 2026.",
-   "efficacy": "Complete response 58% (41 of 71; 95% CI 45-69, label). Of the 41 responders, 23 (56%) remained in response at 12 months in the label analysis. Five-year follow-up: median duration of response 47.8 months (95% CI 13.1-60.1, median follow-up 28.1 months); 75% (15 of 20) of the long-term cohort stayed event-free at the March 2025 cutoff with no progression to high-grade disease.",
+   "posRationale": "On the market.",
+   "keyTrial": "OLYMPUS (NCT02793128): single arm, 71 patients.",
+   "efficacy": "Complete response in 58% (41 of 71). Median duration 47.8 months among the 41 responders (company, final five-year results).",
    "safety": "Serious adverse reactions 39%; ureteric obstruction 58% (17% grade 3-4); 24% (17 patients) permanently discontinued for adverse reactions; two deaths (cerebrovascular accident, failure to thrive). Warnings: ureteric obstruction, bone marrow suppression, embryo-fetal toxicity; contraindicated with bladder or upper urinary tract perforation.",
    "evidenceGaps": "Open-label single-arm data; the long-term cohort is only 20 patients; the five-year paper was not opened (summary taken from the press release).",
-   "nextCatalyst": "Q4 2026 results (early Mar 2027); UGN-104 data in mid-2027 sets the successor.",
-   "competition": "Surgery (nephroureterectomy or endoscopic ablation) is standard; the company says competing clinical trials are slowing patient starts. UGN-104 is the planned successor.",
+   "nextCatalyst": "Q4 2026 results, early March 2027.",
+   "competition": "Surgery, including removal of the kidney. UGN-104 is the planned successor. Behind them Tyra's and Lilly's FGFR3 pills are in Phase 2 for the same cancer.",
    "categoryName": "Low-grade upper tract urothelial cancer",
    "categoryArea": "Oncology",
    "categoryComparators": "Jelmyto (UroGen), UGN-104 (UroGen), nephroureterectomy (surgery), endoscopic ablation (surgery), generic mitomycin (Teva license from 2030)",
    "risks": [
-    "Continued decline in patient starts.",
-    "Teva generic from Sep 2030 if UGN-104 is not approved and adopted.",
-    "Medicare discarded-drug refund adjustments (about $1.5M one-time in Q3 2026)."
+    "Trials keep drawing patients away",
+    "A generic from September 2030"
    ],
    "sources": [
     {
-     "name": "UroGen Olympus five-year follow-up release",
-     "date": "2026.10.28",
-     "url": "https://www.stocktitan.net/news/URGN/uro-gen-s-final-results-from-olympus-five-year-follow-up-study-zbrch5h0bjvi.html"
+     "name": "UroGen 10-Q for Q3 2026 (balance sheet, costs, shares, royalty financing, Teva settlement)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
     },
     {
-     "name": "DailyMed Jelmyto label (OLYMPUS CR 58%, safety)",
-     "date": "2025.07.21",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d3d5053-5427-4a68-a40b-edb60699521e"
+     "name": "UroGen Q3 2026 results release (sales, guidance, issued 2044 patent, trial plans)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
     },
     {
-     "name": "UroGen 10-K FY2025 (orphan expiry, patents)",
+     "name": "UroGen Form 10-K for 2025 (patients, label, patents, exclusivity)",
      "date": "2026.03.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm"
     },
     {
-     "name": "UroGen Q3 2026 10-Q (Jelmyto sales, RTW terms, Teva settlement)",
+     "name": "UroGen Q3 2026 call transcript (third party; secondary)",
      "date": "2026.11.04",
-     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/urogen-urgn-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT02793128 (OLYMPUS)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT02793128"
     }
    ]
   },
@@ -480,54 +487,59 @@
    "target": "DNA crosslinking (alkylating agent)",
    "mechanism": "Next-generation Jelmyto using medac's lyophilized mitomycin in RTGel for the upper urinary tract.",
    "stage": "Phase 3",
-   "stageDetail": "Single-arm Phase 3 (NCT06774131, about 70 patients, started 6 Aug 2025) recruiting; enrollment guided to finish by end of 2026 or early 2027; ClinicalTrials.gov primary completion March 2027 (estimated); no NDA timing guided.",
+   "stageDetail": "Single-arm Phase 3 (NCT06774131), 70 patients, recruiting since August 2025; enrolment due to finish by early 2027; registry primary completion March 2027.",
    "designations": "None found.",
-   "rights": "Wholly owned by UroGen under a Jan 2024 license and supply agreement with medac (financial terms not disclosed); RTW and Pharmakon first-priority liens on UGN-104.",
+   "rights": "Owned by UroGen; mitomycin from medac under the same royalty-free licence as UGN-103. RTW's royalty on upper tract sales covers this drug and is in debt.",
    "econType": "owned",
-   "netMarginPct": 55,
-   "econNote": "Jelmyto-like margin of 62% less about 7 points for medac supply cost or royalty (undisclosed, assumed).",
+   "netMarginPct": 57,
+   "econNote": "57%: Jelmyto's 62 less 5 points for medac's supply price (not disclosed) and for selling to a small market on its own. There is no royalty to medac.",
    "peakSalesUSDm": 55,
-   "peakSalesBasis": "Incremental to Jelmyto: protects roughly $55M of sales that would otherwise erode after the Teva generic license in Sep 2030, net of overlap with Jelmyto during 2029-2030. Judgment; the 10-K sizes the UTUC market at up to 7,000 US cases a year, 40% of newly diagnosed cases low grade.",
+   "peakSalesBasis": "What it keeps after Jelmyto meets a generic in September 2030: about 65% of $85M (my estimate) = $55M. It is ramped from 2029 to 2033 so that it follows Jelmyto's decline and the two never add to more than Jelmyto sells today (together $62M in 2031 before odds). The Tyra record has its pill, Jelmyto, UGN-104 and Lilly's pill share about 1,500 patients from 2032, which this fits.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029,
-   "yearsToPeak": 3,
-   "loeYear": 2040,
-   "loeBasis": "Unverified; the 10-K says company patents expire between 2026 and 2044 without naming UGN-104 (the July 2044 patent is described for LG-IR-NMIBC use); 2040 is an assumption.",
+   "launchYear": 2029.25,
+   "yearsToPeak": 4,
+   "loeYear": 2038.25,
+   "loeBasis": "2038.25, the middle of June 2035 (medac's patents) and December 2041 (UroGen's applications, from releases of January 2024). My estimate; no filing gives a date for this drug.",
    "remainingDevCostUSDm": 15,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 85,
-   "posApprovalPct": 72,
-   "posBaseRatePct": 50,
-   "posRationale": "Phase 3 oncology base rate is about 50%. Raised because the active drug and delivery system are already approved as Jelmyto and the FDA accepted a single-arm design; reduced for a small trial, Jelmyto's 24% discontinuation rate setting a safety bar, and a new formulation with single-source supply.",
-   "keyTrial": "NCT06774131, Phase 3, single-arm, about 70 patients (estimated), LG-UTUC; no comparator.",
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 60%, raised to 75%: the same drug and gel are approved for this use on a trial of the same design, and UGN-103 has just matched Zusduri in the same kind of step. Held back by a small trial with no control group, no data yet, and Jelmyto's safety record. Next event: the result, expected in mid to late 2027.",
+   "keyTrial": "NCT06774131: single arm, 70 patients planned.",
    "efficacy": "No results yet.",
    "safety": "No results yet; expected to resemble Jelmyto (ureteric obstruction 58%, bone marrow suppression).",
-   "evidenceGaps": "No efficacy or safety data; NDA timing not guided; comparability to Jelmyto must be shown.",
-   "nextCatalyst": "Enrollment completion (end 2026 or early 2027), then topline in mid-2027 (estimated).",
-   "competition": "Same as Jelmyto: surgery and endoscopic ablation, plus competing clinical trials mentioned but not named by the company.",
+   "evidenceGaps": "No results. No filing date given. medac may end the licence if no product is approved in the US by 30 Jun 2029; UGN-103 should meet that.",
+   "nextCatalyst": "Enrolment complete by early 2027, then the result in mid to late 2027 (my estimate).",
+   "competition": "Jelmyto, generic mitomycin gel from 2030, surgery, and later the FGFR3 pills of Tyra and Lilly.",
    "categoryName": "Low-grade upper tract urothelial cancer",
    "categoryArea": "Oncology",
    "categoryComparators": "Jelmyto (UroGen), UGN-104 (UroGen), nephroureterectomy (surgery), endoscopic ablation (surgery), generic mitomycin (Teva license from 2030)",
    "risks": [
-    "Single-arm data in a small trial may be read below Jelmyto's.",
-    "NDA could slip beyond 2027.",
-    "Value depends on Jelmyto erosion in 2030."
+    "A response rate below Jelmyto's",
+    "The application slips past 2028",
+    "A generic takes the market before doctors move over"
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov NCT06774131",
-     "date": "2026.09.03",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=UGN-104&pageSize=10"
+     "name": "ClinicalTrials.gov NCT06774131 (UGN-104)",
+     "date": "2026.09",
+     "url": "https://clinicaltrials.gov/study/NCT06774131"
     },
     {
-     "name": "UroGen Q3 2026 results press release",
+     "name": "UroGen Q3 2026 results release (sales, guidance, issued 2044 patent, trial plans)",
      "date": "2026.11.04",
-     "url": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
     },
     {
-     "name": "UroGen 10-K FY2025 (medac license, patent range, UTUC market)",
-     "date": "2026.03.02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm"
+     "name": "UroGen 8-K: medac licence and supply agreement",
+     "date": "2024.01.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000119312524009259/0001193125-24-009259.txt"
+    },
+    {
+     "name": "UroGen 10-Q for Q3 2026 (balance sheet, costs, shares, royalty financing, Teva settlement)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
     }
    ]
   },
@@ -540,180 +552,292 @@
    "modality": "small molecule",
    "target": "DNA crosslinking (alkylating agent)",
    "mechanism": "Post-resection adjuvant instillation of mitomycin hydrogel to prevent recurrence in high-risk bladder cancer.",
-   "stage": "Phase 3",
-   "stageDetail": "Phase 3 of about 300 patients versus intravesical gemcitabine planned to start in Q4 2026 (not yet started; no trial registered under the drug name on ClinicalTrials.gov on 28 Nov 2026); primary endpoint disease-free survival.",
+   "stage": "Phase 2",
+   "stageDetail": "No trial in this use has started. LONGVIEW-HR, a randomised Phase 3 of about 300 patients against gemcitabine, was guided to start in Q4 2026; no start and no registry entry were found on 22 Dec 2026. The tracker enters a use as Phase 3 only once its trial has started. It is entered as Phase 2 because the gel has been given to patients in other bladder uses.",
    "designations": "None announced.",
-   "rights": "Wholly owned by UroGen; medac mitomycin supply.",
+   "rights": "Owned by UroGen; mitomycin from medac, royalty-free.",
    "econType": "owned",
    "netMarginPct": 55,
-   "econNote": "Same as UGN-103 LG-IR (58% less 3 points medac cost) given similar cost structure.",
-   "peakSalesUSDm": 250,
-   "peakSalesBasis": "Judgment: a crowded market (BCG, Keytruda, Adstiladrin, Anktiva, Inlexzo and others) where an adjuvant chemotherapy gel in papillary-only, BCG-exposed patients would take a niche; no consensus found. Not double counted with the LG-IR line.",
+   "econNote": "55%, as for UGN-103 in low-grade disease.",
+   "peakSalesUSDm": 165,
+   "peakSalesBasis": "My estimate. The CG Oncology record has about 15,000 US patients a year treated after BCG has failed, papillary disease included; the enGene and Protara records have 4,000 with carcinoma in situ, which this trial leaves out. That leaves about 11,000. UGN-103 takes 10%, 1,100, at about $150,000 net for a course and some repeat doses = $165M. A small share, because Anktiva is approved for papillary disease and cretostimogene is ahead. The earlier record had $250M. These patients have high-risk disease and are not in the Zusduri line. At $250M $29.14 ($23.99 after costs).",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031.5,
+   "launchYear": 2032.25,
    "yearsToPeak": 5,
-   "loeYear": 2044.5,
-   "loeBasis": "July 2044 patent covers UGN-103 per the company; whether it covers this indication is unverified.",
+   "loeYear": 2038.25,
+   "loeBasis": "2038.25, as for UGN-104. The 2044 patent covers recurrent low-grade disease and is not assumed to cover this use.",
    "remainingDevCostUSDm": 90,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 35,
-   "posApprovalPct": 28,
-   "posBaseRatePct": 50,
-   "posRationale": "Oncology Phase 3 base rate is about 50%. Cut because the trial has not started, there is no Phase 2 in this setting, the endpoint is disease-free survival against an active comparator, and the market is crowded; next decisive event is a readout around 2030.",
-   "keyTrial": "LONGVIEW-HR, Phase 3, about 300 patients, randomized, adjuvant UGN-103 versus intravesical gemcitabine in recurrent papillary-only high-risk NMIBC after BCG; primary endpoint DFS; not yet started.",
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 25%, cut to 20%. No data in high-risk disease, and the trial must beat an active drug on time without disease. In favour: mitomycin put into the bladder after surgery is known to lower recurrence, and the gel holds it there longer. Next event: the start of the trial; a result around 2031 (my estimate).",
+   "keyTrial": "LONGVIEW-HR, planned: about 300 patients, randomised against gemcitabine, primary endpoint disease-free survival.",
    "efficacy": "No data.",
    "safety": "No data.",
-   "evidenceGaps": "No efficacy data in high-risk disease; statistical design and readout timing are not disclosed.",
-   "nextCatalyst": "Trial start, Q4 2026 (guided); no readout inside the 18-month window.",
-   "competition": "High-risk NMIBC has BCG, pembrolizumab (Merck), nadofaragene (Ferring), N-803 (ImmunityBio), TAR-200 (J&J, Inlexzo) and cretostimogene (CG Oncology) in or near the market. UGN-103 would be an adjuvant after BCG, not a BCG replacement.",
+   "evidenceGaps": "No data. The design's statistics, cost and timing are not published. The $90M of cost is my estimate, about $300,000 a patient.",
+   "nextCatalyst": "Trial start, guided for Q4 2026 and not yet confirmed.",
+   "competition": "Anktiva with BCG (approved for papillary disease in October 2026), Inlexzo, Adstiladrin, Keytruda, cretostimogene, and gemcitabine itself.",
    "categoryName": "BCG-treated high-risk NMIBC",
    "categoryArea": "Oncology",
    "categoryComparators": "Keytruda (Merck), Adstiladrin (Ferring), Anktiva (ImmunityBio), Inlexzo/TAR-200 (Johnson & Johnson), cretostimogene (CG Oncology), intravesical gemcitabine (generic)",
    "risks": [
-    "Spends about $90M with a low chance of a positive Phase 3.",
-    "Slow enrollment in a crowded trial landscape.",
-    "Negative result would not affect LG-IR value."
+    "The trial costs about $90M with one chance in five of approval",
+    "Slow enrolment among many rival trials"
    ],
    "sources": [
     {
-     "name": "UroGen Q3 2026 results press release (LONGVIEW-HR design)",
+     "name": "UroGen Q3 2026 results release (sales, guidance, issued 2044 patent, trial plans)",
      "date": "2026.11.04",
-     "url": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
     },
     {
-     "name": "ClinicalTrials.gov search for UGN-103 (only UTOPIA returned)",
-     "date": "2026.10.22",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=UGN-103&pageSize=10"
+     "name": "UroGen 10-Q for Q3 2026 (balance sheet, costs, shares, royalty financing, Teva settlement)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
+    },
+    {
+     "name": "UroGen 8-K: medac licence and supply agreement",
+     "date": "2024.01.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000119312524009259/0001193125-24-009259.txt"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "UroGen 10-Q for quarter ended 30 Sep 2026 (cover shares, balance sheet, debt, RTW, ATM, pre-funded warrants)",
+   "name": "UroGen 10-Q for Q3 2026 (balance sheet, costs, shares, royalty financing, Teva settlement)",
    "date": "2026.11.04",
    "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
   },
   {
-   "name": "UroGen Q3 2026 results press release",
+   "name": "UroGen Q3 2026 results release (sales, guidance, issued 2044 patent, trial plans)",
    "date": "2026.11.04",
-   "url": "https://www.stocktitan.net/news/URGN/uro-gen-reports-68-0-million-of-zusduri-revenue-and-provides-third-4agfeuq66l53.html"
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm"
   },
   {
-   "name": "UroGen Q2 2026 results (8-K exhibit 99.1)",
+   "name": "UroGen 10-Q for Q3 2026, debt note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/R16.htm"
+  },
+  {
+   "name": "UroGen Q2 2026 results release (36-month ENVISION data)",
    "date": "2026.08.05",
    "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926025793/ex_995856.htm"
   },
   {
-   "name": "UroGen 10-K FY2025",
+   "name": "UroGen Q1 2026 results release (UTOPIA response)",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001668243/000143774926015018/ex_956006.htm"
+  },
+  {
+   "name": "UroGen Q4 and FY2025 results release",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006233/ex_925621.htm"
+  },
+  {
+   "name": "UroGen Form 10-K for 2025 (patients, label, patents, exclusivity)",
    "date": "2026.03.02",
    "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm"
   },
   {
-   "name": "IntraGel and UroGen collaboration press release",
-   "date": "2026.08.20",
-   "url": "https://www.stocktitan.net/news/URGN/intra-gel-therapeutics-and-uro-gen-pharma-sign-strategic-q4k3ugecou3b.html"
+   "name": "UroGen Form 10-K for 2025, share options note (intrinsic value at 31 Dec 2025)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/R79.htm"
   },
   {
-   "name": "UroGen Piper Sandler conference release",
-   "date": "2026.11.24",
-   "url": "https://www.stocktitan.net/news/URGN/uro-gen-pharma-to-present-at-the-piper-sandler-38th-annual-r64ms8libufn.html"
+   "name": "UroGen 8-K: Pharmakon loan of up to $250M",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000119312526084282/0001193125-26-084282.txt"
   },
   {
-   "name": "UroGen UGN-501 first patient dosed release",
-   "date": "2026.11.02",
-   "url": "https://www.stocktitan.net/news/URGN/uro-gen-announces-first-patient-dosed-in-phase-1-trial-of-ugn-501-an-tnvlhd5bdybb.html"
+   "name": "UroGen 8-K: RTW prepaid forward contract",
+   "date": "2021.03.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000119312521085025/d133682d8k.htm"
   },
   {
-   "name": "stockanalysis.com statistics, quarterly balance sheet and cash flow, forecast, price history",
-   "date": "2026.11.28",
-   "url": "https://stockanalysis.com/stocks/urgn/statistics/"
+   "name": "UroGen 8-K: medac licence and supply agreement",
+   "date": "2024.01.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000119312524009259/0001193125-24-009259.txt"
   },
   {
-   "name": "finviz URGN quote and headline list",
-   "date": "2026.11.27",
-   "url": "https://finviz.com/quote.ashx?t=URGN"
+   "name": "UroGen proxy statement (options and share awards at 31 Mar 2026)",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926014237/urgn20260312_def14a.htm"
   },
   {
-   "name": "SEC EDGAR 8-K filing list for URGN (latest 8-K 2026-11-04)",
-   "date": "2026.11.28",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=URGN&type=8-K&dateb=&owner=include&count=10"
+   "name": "FDA Orange Book: patents and exclusivity listed for Zusduri (application N215793)",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=215793&Appl_type=N"
+  },
+  {
+   "name": "US patent 12,740,940 (Google Patents): claims, dates and the papers the examiner cited",
+   "date": "2026.09.22",
+   "url": "https://patents.google.com/patent/US12740940B2/en"
+  },
+  {
+   "name": "The Journal of Urology, 2022: 'Primary Chemoablation of Low-Grade Intermediate-Risk Nonmuscle-Invasive Bladder Cancer Using UGN-102, a Mitomycin-Containing Reverse Thermal Gel (Optima II)' (abstract; Europe PMC record of PubMed 34433303)",
+   "date": "2021.08.26",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34433303%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "name": "Science, 2013: 'Drug Patents at the Supreme Court' (authors' copy, NYU Engelberg Center)",
+   "date": "2013.03.22",
+   "url": "https://corpus.nyuengelberg.org/doc/cfc123efaf0f/"
+  },
+  {
+   "name": "UroGen Q3 2026 call transcript (third party; secondary)",
+   "date": "2026.11.04",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/urogen-urgn-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Investing.com summary of UroGen at the Piper Sandler conference (secondary)",
+   "date": "2026.12.02",
+   "url": "https://in.investing.com/news/stock-market-news/urogen-at-piper-sandler-conference-growth-profit-in-sight-93CH-5736144"
+  },
+  {
+   "name": "UroGen release on UTOPIA 12-month durability (as carried by finviz)",
+   "date": "2026.12.01",
+   "url": "https://finviz.com/news/428406/urogen-reports-856-twelve-month-duration-of-response-in-phase-3-utopia-trial-of-ugn-103-for-recurrent-low-grade-intermediate-risk-nmibc"
+  },
+  {
+   "name": "OncLive: cretostimogene after surgery, PIVOT-006 (secondary)",
+   "date": "2026.12.03",
+   "url": "https://www.onclive.com/view/adjuvant-cretostimogene-grenadenorepvec-improves-rfs-vs-surveillance-in-intermediate-risk-nmibc"
+  },
+  {
+   "name": "Urology Times: erda-iDRS meets its endpoint in MoonRISe-1 (search extract; secondary)",
+   "date": "2026.12.03",
+   "url": "https://www.urologytimes.com/view/erda-idrs-meets-primary-end-point-phase-3-moonrise-1-trial"
+  },
+  {
+   "name": "hcpcs.codes: Medicare payment limits for October to December 2026, J9282 (search extract; secondary)",
+   "date": "2026.10.01",
+   "url": "https://hcpcs.codes/drugs/10-2026/?page=30"
+  },
+  {
+   "name": "UroGen: Zusduri list price disclosure",
+   "date": "2025.07",
+   "url": "https://www.urogen.com/download/pdf/zusduri-colorado-and-connecticut-disclosure-july-2025.pdf"
+  },
+  {
+   "name": "KFF: Medicare drug price negotiation, key facts (secondary)",
+   "date": "2026",
+   "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+  },
+  {
+   "name": "Covington: CMS final guidance for the 2028 Medicare price negotiations, orphan drug rule (law firm note; secondary)",
+   "date": "2025.10",
+   "url": "https://www.cov.com/en/news-and-insights/insights/2025/10/cms-issues-final-ipay-2028-guidance-for-the-ira-medicare-drug-price-negotiation-program"
+  },
+  {
+   "name": "StockAnalysis: URGN price history (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/urgn/history/"
+  },
+  {
+   "name": "StockAnalysis: URGN forecasts (secondary)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/urgn/forecast/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05243550 (ENVISION)",
+   "date": "2026.04",
+   "url": "https://clinicaltrials.gov/study/NCT05243550"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06331299 (UTOPIA)",
+   "date": "2026.10",
+   "url": "https://clinicaltrials.gov/study/NCT06331299"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06774131 (UGN-104)",
+   "date": "2026.09",
+   "url": "https://clinicaltrials.gov/study/NCT06774131"
   }
  ],
- "researchNotes": "VERIFIED this session: status (no deal in the stocktitan list to 24 Nov or the EDGAR 8-K list to 4 Nov 2026); HQ Princeton NJ (10-K); 10-Q cover shares 49,047,823 (28 Oct 2026); cash $90.5M; Pharmakon $200.0M principal and terms; RTW obligation $125.0M non-current plus $8.1M current; pre-funded warrants 1,615,522; ATM capacity $42.4M; Q3 revenue split ($68.0M Zusduri, $21.0M Jelmyto); Q3 opex $73.2M; PDUFA 14 Jun 2027; UTOPIA and ENVISION label numbers; Jelmyto OLYMPUS label numbers (58% CR, 39% serious ARs, 24% discontinuation); Jelmyto orphan expiry 15 Apr 2027; Teva license 15 Sep 2030; J-code J9282 effective 1 Jan 2026; LONGVIEW-HR design; Piper Sandler 2 Dec 3:30 PM ET; price path (close $43.25 on 18 Sep, $34.40 on 3 Nov, $28.74 on 4 Nov, $25.73 on 5 Nov, $24.75 on 6 Nov, $27.65 on 20 Nov, $28.91 on 25 Nov; finviz and stockanalysis show $29.54 on 27 Nov, price fixed at $28.91 per instructions).\n\nUNVERIFIED: option count and strikes (the 10-Q text I could read gives only a combined 5,229,885 awards; the 3.1M diluted add is an estimate); whether the July 2044 patent has issued, is Orange Book listed or covers Zusduri as opposed to the medac combination; Pharmakon financial covenants (not in the 10-Q text I could read); the 10-Q subsequent-events note (text truncated); Zusduri net price per course; first-pass consensus for 2028-2032 (paywalled); the five-year OLYMPUS paper and ENVISION 24/36-month figures beyond headlines; the ODAC vote count; cause of the 12.9% drop on 20 Nov (no press release found); the Q3 call and corporate deck (investors.urogen.com returned 403). \n\nCONFLICTS: (1) analyst count: stockanalysis 7 (6 Strong Buy, 1 Buy) versus finviz 12 (9 Buy, 3 Hold); same $60.71 mean; used stockanalysis (S&P Global). (2) Debt: stockanalysis $196.3M omits the $133.1M RTW obligation; used the 10-Q. (3) RTW Jelmyto royalty: the 10-Q text states 9.5% on the first $200M and also a 13.0% rate in effect for the nine months; I could not reconcile them, and the $15.8M paid or payable in nine months exceeds either rate applied to reported sales. The 10-Q is the more credible source; the effect on value is small because the obligation is carried in debt. (4) Zusduri patent life: the 10-K lists Orange Book patents expiring 2031 while the company press releases cite July 2044; the draft used 2044.5 and I used 2038.\n\nCHANGES FROM DRAFT: Zusduri loeYear 2044.5 to 2038; Jelmyto peak $80M to $85M; Jelmyto efficacy and safety completed from the label (CR 58%, serious ARs 39%, discontinuation 24%); Zusduri growth rate corrected to 72% (50.4 / 29.3) and the 2027 consensus step-up to 67%; catalyst dates and certainty adjusted (UGN-104 enrollment window, UTOPIA 12-month submission is estimated not guided); Q3 2027 results added; draft wording that Zusduri growth would 'stop cash burn' removed (Q3 operating cash flow was -$15.2M).\n\nMODEL CHECK: I re-ran the draft model with my own approximation (smooth S-curve, one-year erosion, 21% tax, 10.5% discount), calibrated to within about 5% of the draft read-out for Zusduri, Jelmyto and UGN-103 LG-IR. With the corrected inputs Zusduri is worth about $1.85B, Jelmyto about $0.15B, UGN-103 LG-IR about $0.20B, UGN-104 about $0.06B and UGN-103 HR about $0.03B; sum about $2.28B, plus $90.5M cash and $4M other assets, less $333M debt, gives equity of about $2.05B, or about $38 per diluted share (53.8M) versus $28.91 (+31%) and the $60.71 analyst target. The draft read-out was $46.91 (+62%); the Zusduri patent-life correction explains most of the difference. Sensitivity: each $100M of Zusduri peak sales is worth about $260M (about $4.8 per share) and each year of Zusduri loss of exclusivity between 2036 and 2040 is worth about $110M. The price implies a Zusduri peak near $520M at a 2038 loss of exclusivity. The model charges no standalone platform R&D (UGN-501, IntraGel) beyond the margin haircut and applies a 21% tax rate although the company has a $999M accumulated deficit that may shelter profits; these roughly offset.\n\nPROGRAMS LEFT OUT: UGN-501 (oncolytic virus, Phase 1 NCT07725796, first patient dosed Nov 2026, IND cleared Jul 2026), the 2027 non-registrational UGN-103 adjuvant trial in newly diagnosed intermediate-risk NMIBC, IntraGel options (TumoCure, head and neck cancer).",
+ "researchNotes": "Full review on 22 Dec 2026, from two fact files gathered that day and a separate check of 49 figures at the source, whose three corrections are applied. It replaces a record written in late November 2026. SEC pages were read through a tool that returns extracts. Call remarks, analyst figures, share prices and the Medicare payment limit are secondary.\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's cost calculator and ClinicalTrials.gov, and with sources that neither the writer nor the checker had opened: the FDA's Orange Book entry for Zusduri, the text of the 2044 patent, the 10-K's note on share options, a law firm's note on Medicare's 2028 negotiation guidance, and two papers). Five inputs changed. First, the odds that the 2044 patent keeps generics out fell from even to one in three. The draft had not read the patent. It has one independent claim, to the label's own dose, schedule and patients with a stated result; the examiner cited a 2021 paper on the same gel given the same way; and a published count of patent suits fought to a decision has the brand winning 32% of those on patents other than the active ingredient. Second, if the patent falls a generic is counted from 20 Jan 2031, when the Orange Book shows the four older patents ending, not from 2032. Third, UGN-103's protection in that case is counted at half, not three quarters, because a generic of the older gel would be the same drug for the same patients. Together these move Zusduri's single end date from 2036.4 to 2033.9 and its value from $1,728M to $1,424M; UGN-103's line, which now has more to protect, goes from $164M to $181M (its level sales from $80M to $88M). Fourth, options add 0.70M shares, not 0.34M: the 10-K's intrinsic value shows that many strikes sit far below the average strike the draft used. Fifth, the yearly spending rose from $63M to $71M: UGN-103's line, a level amount that stands for later protection, is no longer treated as sales booked in the five years. With these the model value moved from $34.22 to $28.93 a share, the value after costs from $29.62 to $23.78, the stress test from $23.74 to $19.76 and the stress test after costs from $18.36 to $13.84. With the draft's three settings on the patent and the other changes kept, the model value would be $33.90. The draft's figure for the patent lost ($23.47) had left UGN-103's protection at its weighted size; counted in full it is $22.48. Also changed: the long-term grade, from Solid to Short-lived, because the main product more likely than not meets a generic in January 2031; the Medicare note, since a 2025 law counts a drug once approved only for a rare disease from its first other use, which puts a set price in 2035 at the earliest and not in 2030 to 2032; the dated event for a UGN-104 application, removed because no source gives a date; and the wording that said the value after costs equalled the price. Kept after checking: cash of $90.5M and the loan at $200.0M; RTW in debt at the present value of its royalties on the model's sales, as the Syndax record treats its own royalty financing; Zusduri's peak of $650M (the Q3 pace would reach it during 2028, two rivals arrive about then, and the owner's own figure is $700M), its ramp and its 58% margin (the CG Oncology and Tyra records keep 58% to 63% in the US on drugs sold to the same doctors); Jelmyto and UGN-104; the high-risk use, which is still absent from the registry and stays Phase 2; other assets of $4.0M; and no raise. Not confirmed from a primary source: Zusduri's net price (a secondary listing of the Medicare payment limit) and patients treated; UGN-103's 12-month data and launch timing (a copy of the company release, a call transcript and a news summary); the rivals' trial results (news reports); whether Medicare would in fact group the two gels; the share price at 31 Dec 2025 behind the option count (worked back from the 10-K's figures); and the Q3 10-Q's management discussion and legal section, which could not be opened, so a generic maker's challenge since September 2026 cannot be ruled out.\n\nWhat the market pays for. $29.75 x 54.3M diluted shares = $1,615M, plus $308M of debt, less $90.5M of cash and $4M of other assets = $1,829M for the drugs, net of costs they do not carry. The model has $1,785M for the drugs and $279M for those costs: $1,505M.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): Zusduri $1,424M, UGN-103 $181M, Jelmyto $151M, UGN-104 $49M, UGN-103 in high-risk disease -$20M; drugs $1,785M, plus cash $90.5M and $4.0M, less debt $308.5M = $1,571M, $28.93 a share (-3%). After costs $23.78 (-20%); stress test $19.76 (-34%); stress test after costs $13.84 (-53%). Sales in the model for the bladder gels, all on the Zusduri line: $405M in 2027, $611M in 2028 and $650M in 2030 (UGN-103's line is a value of protection, not sales); upper tract $85M, $79M and $52M in 2027, 2030 and 2032.\n\nSensitivities (model value, then after costs with the yearly spending unchanged). Zusduri's peak halved to $325M $16.72 and $11.57; $400M $19.54 and $14.39; $550M $25.17 and $20.02; $700M $30.81 and $25.66; $800M $34.57 and $29.42; $1,000M $42.09 and $36.94. Its peak a year later $27.65 and $22.51; a year earlier $30.13 and $24.98. The peak at which the value equals the price: $672M before costs, $809M after. Exclusivity end 2034 $29.19 and $24.04; 2038 $37.27 and $32.12. The 2044 patent held for certain, with nothing left for UGN-103 to add, $41.70 and $36.55; lost, with UGN-103's protection in full, $22.48 and $17.34; at even odds $32.10 and $26.96; at one in four $27.31 and $22.16. The odds at which the value equals the price: about 38% before costs and about 65% after. A generic a year later if it falls $30.03 and $24.88. Three quarters of UGN-103's protection kept $30.63 and $25.48; a quarter $27.19 and $22.04. UGN-103 certain $29.31 and $24.16; refused $25.51 and $20.36; a year later $28.51 and $23.37. UGN-104 at 60% $28.77 and $23.62; failing $28.13 and $22.98. High-risk use dropped with its cost saved $29.30 and $24.15; at 25% $28.95 and $23.80; entered as Phase 3 with the same odds $28.43 and $23.29. Every approval certain $30.69 and $25.54. Discount rate 12% $27.12 and $22.13; 9% $30.94 and $25.63. Yearly spending 20% higher $22.75, 20% lower $24.81. In these runs the RTW claim is worked out again on each sales path.\n\nProfile and rate. Commercial stage, 10.5%: operations lost $11.8M in nine months of 2026, although Q3 made $8.3M and Q4 may lift the full year above zero. If the full-year accounts show an operating profit before one-offs, the rule moves the company to 9%.\n\nNo double counting. RTW is in debt and in no margin. Zusduri's line carries the patients of both bladder gels; UGN-103's line carries only added protection. UGN-104's line starts as Jelmyto's falls. High-risk patients are apart from low-grade ones. The high-risk trial's cost sits in its own line and not in the yearly spending. UGN-103's level amount is left out of the cost calculator, the cash schedule and the RTW sum, because it is not sales. medac is owed no royalty.\n\nBladder cancer pools across the tracker. enGene and Protara: 4,000 US patients with carcinoma in situ after BCG, none of them here. CG Oncology: 15,000 after BCG, of whom about 11,000 have papillary disease only, the pool of the high-risk line here; and 50,000 at intermediate risk, of whom cretostimogene takes 10,000 at $175,000. Tyra: 35,000 at intermediate risk with an FGFR3 change, of whom its pill takes 3,150 at $130,000 net. The 82,000 here is UroGen's count of low-grade intermediate-risk patients, new and recurrent; the three counts overlap and come from three companies. Taken together the tracker has about 6,200 patients on UroGen's gels, 10,000 on cretostimogene and 3,150 on dabogratinib, about 24% of 82,000 before erda-iDRS. The CG Oncology record (November) says J&J's trial has 641 patients and reads out in 2028; it has since met its goal at a first look.\n\nAgainst the owner's separate valuation in this tracker (13 Dec 2026, base case $23.53 a share; $23.78 after costs here). Patients and price: both use the 59,000 recurrent patients; it has 7,000 courses at $100,000, $700M, and this record 6,200 at $105,000, $650M. The Q3 pace, the Medicare payment limit and two rivals with positive trials support the two about equally. Odds: the approved drug is certain on both sides, and both use one line of sales for the two gels. Launch: its file sets four years from 2027 to the peak; here the peak comes in mid-2028, which the Q3 rate of $272M a year and management's $15M to $20M more each quarter support. Exclusivity: 2039 in its base case and 2032 in its low case, 2033.9 here; the Orange Book and the patent's claims, read on 22 Dec, support the earlier date. Costs: it takes $245M a year of fixed costs off for as long as the drug sells, after an 83% margin; this record charges selling and overhead inside the 58% margin (34% of sales, $221M a year at the peak) and $71M a year more for five years. The filings show $293M a year of research, selling and overhead at the Q3 rate, so over the five years the two charge about the same; after 2031 the evidence supports its side, because these costs do not stop, though $104M of them is research the company can cut. Cash: it takes $10M off for Q4 and holds back $20M; the tracker uses the reported balance by its convention, and management expects Q4 to bring cash in. Debt: $333.1M there, with RTW at book value, $308.5M here, with RTW at present value; each counts it once. Jelmyto: $200M here with UGN-104, $175M there. Money to be raised: none on either side. The draft stood above the price where this valuation stood below it; after the second check both are below.\n\nOther differences. The first-pass screen has Zusduri at $700M to 2040 and UGN-103 at $250M, which counts the same patients twice. The Sales pace tab reads Zusduri as ahead of what the price needs; that uses the earlier record's peak of $700M reached in 2030 and will move with this one.\n\nLeft out of the lines, with their cost in the yearly spending: UGN-501 (an oncolytic virus, Phase 1, first patient November 2026, first data in 2027; $15.0M on a sales milestone and a low royalty are owed to its seller), a trial of UGN-103 after surgery in newly diagnosed intermediate-risk disease (2027, not for registration), and the IntraGel options. UGN-301 was stopped in November 2025.\n\nNot found: patients treated with Zusduri; its net price; medac's supply price; RTW's redacted thresholds; a start of the high-risk trial; options and share units at 30 Sep 2026 apart; figures from MoonRISe-1. The Q3 10-Q's management discussion and legal section could not be opened.",
  "valueCase": {
-  "whyCheap": "The stock slid from $43.25 on 18 Sep to $34.40 on 3 Nov, then fell 16.5% on 4 Nov and 10.5% on 5 Nov, bottoming at $24.75 on 6 Nov before recovering to $28.91. The Q3 print showed Zusduri growth slowing to 35% after 72%, Jelmyto 2026 guidance cut to about $90M, opex at the top of its $260-270M range, and receivables up to $117M, which investors read as a launch normalizing while debt is heavy. Short interest is 12.4% of shares.",
+  "whyCheap": "The price puts $1,829M on the drugs: $1,615M of market value on diluted shares, plus $308M of debt, less $90.5M of cash and $4M of other assets. The model has $1,424M for Zusduri, $181M for what UGN-103 adds, $151M for Jelmyto, $49M for UGN-104 and -$20M for UGN-103 in high-risk disease, $1,785M in all. The costs the lines do not carry are worth $279M, which leaves $1,505M, $324M less than the price asks. The shares closed at $43.25 on 18 Sep and $34.40 on 3 Nov, fell 16.5% on 4 Nov and 10.5% on 5 Nov after the Q3 results, and reached $24.75 on 6 Nov. They rose 12.1% on 2 Dec and fell 11.6% on 3 Dec, around the reports of rivals' trial data dated 3 Dec; no source found states the cause.",
   "marketFears": [
-   "Zusduri plateaus well below the roughly $535M 2027 total-revenue consensus after the early launch surge.",
-   "Revenue is not turning into cash: receivables were about 120 days of sales and trailing operating cash flow was -$132M.",
-   "Leverage and dilution: $333M of term loan and RTW obligation against $90.5M of cash, with $42.4M of ATM capacity and an optional $50M loan tranche.",
-   "A regulatory or manufacturing setback on UGN-103, a shrinking Jelmyto franchise ahead of a 2030 generic, and shorter patent life than the company's 2044 claim."
+   "Zusduri levels off once cretostimogene and erda-iDRS arrive",
+   "The 2044 patent does not hold and a generic comes from January 2031",
+   "Sales do not turn into cash: receivables were about 119 days of sales",
+   "Debt and royalty claims rank ahead of shareholders"
   ],
   "closesGap": [
    {
-    "event": "Q4 and FY2026 results: Zusduri Q4 sales, receivables, 2027 guidance",
-    "date": "2027-03-03"
+    "event": "Q4 2026 sales, cash flow and 2027 cost guidance (my date)",
+    "date": "2027-03-02"
    },
    {
-    "event": "Q1 2027 results: Zusduri sales and operating cash flow",
-    "date": "2027-05-05"
+    "event": "UGN-104 result, from March 2027 (registry date; no company date)",
+    "date": "2027-03-31"
    },
    {
-    "event": "FDA decision on UGN-103 (PDUFA)",
+    "event": "FDA decision on UGN-103",
     "date": "2027-06-14"
    },
    {
-    "event": "Decision on the optional $50M loan tranche",
-    "date": "2027-06-30"
+    "event": "Q2 2027 results: Zusduri near $100M a quarter or not (my date)",
+    "date": "2027-08-04"
    },
    {
-    "event": "UGN-104 Phase 3 topline data (estimated)",
-    "date": "2027-08-15"
-   },
-   {
-    "event": "Q3 2027 results: Zusduri growth and cash after the UGN-103 decision",
-    "date": "2027-11-03"
-   },
-   {
-    "event": "UGN-103 full launch after unique J-code (estimated)",
-    "date": "2028-02-15"
+    "event": "UGN-103 launch and withdrawal of Zusduri (news summary)",
+    "date": "2028-05-01"
    }
   ],
   "trapRisks": [
-   "Zusduri peak sales land near $400M instead of $700M, which would cut model value by about $0.8B and leave the stock fairly priced against $333M of debt.",
-   "Patent life: the Orange Book patents expire in 2031 and the July 2044 method patent is unverified as issued or listed, so a generic could arrive well before 2044.",
-   "Dilution: about $42M of ATM capacity plus a possible $50M tranche; a raise near $29 adds about 3.5% to the share count, and the $150M due in 2030 and $50M due in 2031 can be refinanced only if sales hold.",
-   "Cash goes into low-probability projects: about $90M for the LONGVIEW-HR Phase 3, UGN-501 Phase 1 and up to $7M for IntraGel.",
-   "Pharmakon and RTW hold first-priority liens on the key assets, so a stumble hands lenders the value before equity; a take-under is possible if growth stalls."
+   "Zusduri peaks at $400M: $19.54 ($14.39 after costs).",
+   "The 2044 patent falls: $22.48 ($17.34 after costs).",
+   "Costs stay about $35M a year above the Q3 rate, for example because the consumer campaign planned for 2027 is kept up: $21.17 after costs.",
+   "A Medicare price from 2035, possible only if the 2044 patent holds (my reading of the rules, not confirmed for this drug), would take about $4.58 a share off that case."
   ],
-  "financing": "Cash of $90.5M against a Q3 operating cash burn of $15.2M (Q2 -$33.0M, Q1 -$45.3M; cash fell $17.5M in Q3 including $4M for IntraGel) gives about 5-6 quarters at the Q3 burn, longer if operating income stays positive, though receivable growth absorbs cash. Next need: possibly the $50M second tranche (request by 30 Jun 2027) or ATM sales; a $50M equity raise at $28.91 would be about 1.7M shares, roughly 3.5% dilution.",
+  "financing": "No raise is assumed. My schedule from $90.5M at 30 Sep 2026 holds running costs at the Q3 rate without share pay ($268M a year), adds $35M a year for the consumer campaign and $18M a year for the high-risk trial, and lets receivables take a third of each year's added sales. Q4 2026: gross profit $94M, running costs $58M, high-risk trial $0M, interest $4.1M, RTW $4M, receivables $10M, cash $108M; 2027: gross profit $449M, running costs $303M, high-risk trial $18M, interest $16.5M, RTW $18M, receivables $26M, cash $176M; 2028: gross profit $637M, running costs $303M, high-risk trial $18M, interest $16.5M, RTW $19M, receivables $68M, cash $389M; 2029: gross profit $673M, running costs $303M, high-risk trial $18M, interest $16.5M, RTW $19M, receivables $13M, cash $694M; 2030: gross profit $668M, running costs $303M, high-risk trial $18M, interest $10.3M, RTW $18M, receivables -$2M, loan $152M, cash $863M; 2031: gross profit $644M, running costs $303M, high-risk trial $18M, interest $0.7M, RTW $15M, receivables -$9M, loan $50M, cash $1,129M. With costs growing 3% a year cash at the end of 2031 is $1,004M. Tax is left out. The result depends on Zusduri: at today's sales the same costs, interest and RTW would use about $29M a year. Reserves are the second $50.0M of the loan and $42.4M of at-the-market capacity. For scale, $50M of new shares at $29.75 would give $23.94 after costs, and at half that price $23.26.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "A skeptical challenge put the value between about $26.50 and $32.50 a share against a price of $28.91, not $38.47. The Zusduri patents listed today expire in 2031 and the 2044 patent is still an application, the launch is adding fewer new sales each quarter, and the model leaves out about $285M of spending and working capital."
+  "verdictReason": "The model value is $28.93 a share, -3% against $29.75, and $23.78 (-20%) after costs the drug lines do not carry. The stress test gives $19.76 (-34%), and $13.84 (-53%) with the costs as well. No reading is above the price. The price pays for Zusduri more than doubling and for better odds on the 2044 patent than the one in three used here: $36.55 after costs if it holds and $17.34 if it falls; the price equals the value after costs at odds of about 65%."
  },
  "_verified": true,
  "longTermAssets": {
-  "grade": "Solid",
-  "anchorAsset": "Zusduri (mitomycin intravesical hydrogel)",
-  "reason": "Zusduri is approved and is the only approved drug for recurrent low-grade intermediate-risk bladder cancer, with $272M of sales now, a $700M peak estimate, about a 58% pre-tax margin kept by the company and exclusivity to 2038. The weakness is concentration: the second leg, Jelmyto, is shrinking with a Teva generic from Sep 2030, UGN-103 is mostly lifecycle protection for Zusduri, and $333M of debt with liens on the key assets sits against $90.5M of cash.",
-  "exclusivityThrough": "2038",
+  "grade": "Short-lived",
+  "anchorAsset": "Zusduri (mitomycin gel for the bladder)",
+  "reason": "Downgraded from Solid by the second check. The main product is approved, owned outright and growing fast, with a replacement under FDA review. But its four older patents end on 20 Jan 2031, and the one patent listed beyond them, a method patent to July 2044 with a single independent claim, is given one chance in three of keeping generics out. More likely than not the main asset loses exclusivity before 2032. UGN-103 would hold part of the sales to mid-2035 on medac's patents. The record's single end date is 2033.9. Zusduri is $1,424M of the $1,785M of drug value. Jelmyto faces a generic in September 2030. It would be Solid if the 2044 patent were upheld or a settlement set a late date.",
+  "exclusivityThrough": "20 Jan 2031 on the older patents; July 2044 if the method patent holds (one chance in three); 2033.9 as a single date",
   "threats": [
-   "J&J's TAR-210 erdafitinib system (Phase 3 MoonRISe-1, primary completion Jun 2028) could enter the same intermediate-risk bladder cancer setting, and growth already slowed from 72% to 35% quarter over quarter.",
-   "Jelmyto generic entry from Teva in Sep 2030 plus the 2026 guidance cut to about $90M erodes the second product, leaving the company dependent on Zusduri.",
-   "$333M of Pharmakon and RTW debt with first-priority liens and make-whole terms, negative operating cash flow of about $132M and receivables near 120 days of sales could force dilutive financing or cap what the company keeps."
+   "A generic of Zusduri from January 2031 if the 2044 patent falls",
+   "Cretostimogene and erda-iDRS in the same patients from about 2028",
+   "Claims ahead of shareholders: $200.0M of loan and up to $240.5M to RTW"
   ],
   "checked": true
  },
  "_challenged": true,
  "spending": {
-  "date": "2026-12-08",
+  "date": "2026-12-22",
   "checked": true,
-  "annualUSDm": 58,
-  "annualBasis": "Q3 2026 at an annual rate: revenue $356M and costs of $323M (R&D $26.0M, SG&A $47.2M and cost of revenue $7.5M a quarter), an operating profit of $33M. The costs include $25.0M a year of share-based compensation ($6.2M in Q3), which counts as a cost here: it is paid in new shares, and the model adds no shares for awards still to be made (those already granted are in the share count). The record also set the Zusduri margin with share-based pay inside SG&A. At today's sales the model credits $147M of pre-tax profit and charges $31M a year of development, so it has the company earning $115M: about $82M a year is not charged. Along the model's own sales the gap is $89M in 2027, $86M in 2028 and $34M in 2029 and closes in 2030 with the cost base flat (present value $192M), or $94M, $99M, $55M, $24M and $47M a year from 2027 to 2031 with costs growing 3% a year ($267M). $58M a year is the level amount with the midpoint present value, about $228M or $4.24 a share. Without share-based compensation the figure is $52M a year to the start of 2030 (about $139M, $2.58 a share). Q3 was the dearest quarter of 2026: operating expenses were $67.1M in Q1, $65.8M in Q2 and $73.2M in Q3, R&D included the UGN-103 filing fee, and the full-year guide of $260M to $270M implies at most $64.0M in Q4. On the nine-month average the figure would be $42M a year (about $165M), so on that count the estimate is high. Against that, the Phase 3 in high-risk disease that the model charges at $20M a year had not started, so its cost is not yet in the base; with it added the figure would be $79M a year (about $311M). The record's own skeptic counted 'about $285M of spending and working capital'; it is not used because the record does not split it and receivables alone rose $84M in nine months of 2026.",
+  "_checkNote": "Second check, 22 Dec 2026. The calculator was run again on the reviewed lines. The yearly figure moved from $63M to $71M; the end year, 2031.9, and the raise, none, are kept. One step changed: UGN-103's line is left out of the calculator on both sides. Its yearly figure is a level amount that stands for protection after January 2031, not sales the company will book by 2031, so it can bring no gross profit to set against today's costs; in the draft it did, and the gap with costs flat was $39M, $35M and $44M a year in 2029, 2030 and 2031 (present value $207M; $286M with costs growing). The cost base was checked against the Q3 2026 accounts, which an independent checker confirmed at the source: research $25.964M, selling and overhead $47.206M and cost of sales $7.502M in the quarter, $322.7M a year, on revenue of $89.001M, with $6.246M of share pay in it ($25.0M a year). The end year is the rule's five-year limit. The gap is still $66M a year in 2031 with costs flat and $107M with costs growing, so the rule stops charging costs that go on; the owner's separate valuation charges them for as long as the drug sells. No raise: the cash schedule, rebuilt without the UGN-103 line's level amount, has its lowest year-end balance, $108M, at the end of 2026; management told its Q3 call that it expects positive cash flow in Q4 2026, and the 10-Q says cash lasts more than a year. Not in the figure: the consumer campaign of $30M to $40M planned for 2027 (news summary), which the basis sentence shows as a sensitivity.",
+  "annualUSDm": 71,
+  "annualBasis": "$71M a year, from the tracker's cost calculator, by the README's rule for companies with drugs on the market. Q3 2026 at a yearly rate: revenue $356M; costs $323M (research $26.0M, selling and overhead $47.2M, cost of sales $7.5M a quarter), with $25M of share pay counted. Operating result $33M. At today's sales the model credits $147M of profit before tax and charges $10M of development in the next twelve months, so $103M a year is not charged. Followed along the model's own sales, the gap is $103M in 2026, $75M in 2027, $55M in 2028, $48M in 2029, $54M in 2030, $66M in 2031 with costs flat (present value $240M), and $103M in 2026, $80M in 2027, $69M in 2028, $70M in 2029, $86M in 2030, $107M in 2031 with costs growing 3% a year ($319M). The midpoint, $279M, is $71M a year, $5.15 a share. The high-risk trial is left out of this sum on both sides, because it had not started and is not in the Q3 costs; its own line carries its cost. UGN-103's line is left out on both sides too (second check): its yearly figure stands for protection after January 2031 and is not sales the company will book in these five years, so it brings no gross profit to set against today's costs. Other cost bases: at the top of the 2026 guidance ($297M with cost of sales) $44M a year and $25.74 a share after costs; with $35M a year more for the consumer campaign planned for 2027 (news summary) $107M and $21.17. The Q3 rate is used because the rule names it and because 2027 costs look set to rise, not fall. Without share pay $45M a year and $25.67. 20% more or less: $22.75 and $24.81. Loan interest and RTW are not in it.",
   "untilYear": 2031.9,
-  "untilBasis": "The gap closes in 2030 with the cost base flat, when the model's sales leave room in the margins for today's cost base, and is still open at the five-year limit with costs growing 3% a year, so the charge runs to the limit. Without share-based compensation it closes in 2030 in both cases.",
+  "untilBasis": "The five-year limit from the valuation date. The gap is still open then in both cases, so the charge stops by rule. Zusduri's modelled exclusivity ends later.",
   "raiseUSDm": 0,
-  "raiseBasis": "Cash was $90.5M and the Q3 operating cash burn $15.2M, about five to six quarters. The record names the $50M second loan tranche (request by 30 Jun 2027) or at-the-market sales as possible next steps, in no order. No share sale is assumed; $50M of shares at $28.91 would add about 3.5% of basic shares (3.2% of the diluted count the engine uses).",
-  "_method": "Worked out on 2026-12-08 by the rule in README, \"Stress test and value after costs\": the gap between operating costs, with stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken. The first version used the record's $285M; a skeptic checked it the same day and could not confirm that as a cost figure. What changed is in _checkNote.",
-  "_checkNote": "I checked the figures against the releases and the 10-Q and rebuilt the path from the engine, counting share pay. The first version charged $72M a year from the record's $285M. That mixes spending with working capital and gives no split. I used the rule's figure, with development charged as the engine does: $58M a year to late 2031. My main doubt is the cost base. Q3 was the dearest quarter of 2026 and guidance implies less in Q4. The unstarted high-risk Phase 3 would add to it."
+  "raiseBasis": "None. On the cash schedule in the value case the lowest year-end balance is $108M at the end of 2026, and the loan is repaid from cash in 2030 and 2031. Management expects positive cash flow from Q4 2026. The schedule rests on Zusduri's growth; if sales stalled near today's level the loan would have to be refinanced.",
+  "_method": "Worked out on 2026-12-22 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market): the gap between what the company spends, share pay counted, and what the model charges, followed along the model's own sales with costs flat and growing 3% a year, midpoint taken, for five years at most."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "ugn-103-lg-ir-nmibc",
+  "drug": "UGN-103",
+  "indication": "Recurrent low-grade intermediate-risk bladder cancer",
+  "evidence": "UTOPIA, 99 patients, single arm: complete response at three months in 77.8%; 85.6% of responses lasted 12 months.",
+  "vsStandard": "Level with Zusduri, the same drug in an older form (78% and 82.3%), across separate trials. No comparison with surgery or with the drugs given after it.",
+  "mechanism": "Proven: mitomycin in the same gel is approved as Zusduri.",
+  "path": "FDA decision 14 Jun 2027; full launch about May 2028 once it has its own billing code; Zusduri then withdrawn.",
+  "risk": "Manufacturing questions at the FDA. It adds protection, not patients: its value rests on how much of the sales it would keep against a generic of the older gel.",
+  "provesIt": {
+   "event": "FDA decision on UGN-103",
+   "date": "2027-06-14"
+  }
  }
 }

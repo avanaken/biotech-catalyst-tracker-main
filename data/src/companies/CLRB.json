@@ -2,131 +2,537 @@
  "ticker": "CLRB",
  "name": "Cellectar Biosciences, Inc.",
  "exchange": "NasdaqCM",
- "hq": "United States",
+ "hq": "Florham Park, New Jersey",
+ "website": "https://www.cellectar.com",
  "status": "independent",
+ "statusNote": "No merger, offer or partner was found in the EDGAR filing list to 21 Dec 2026. A review of strategic alternatives was announced on 30 Apr 2025, including a search for an iopofosine partner; no outcome was found. The 10-Q of 10 Nov 2026 states substantial doubt about the company's ability to continue as a going concern, says it may be unable to fund its operations beyond the second quarter of 2027, names a sale, a merger, a wind-down and bankruptcy protection among its fallbacks, and reports disclosure controls that were not effective because of material weaknesses in financial reporting. On a price-data site the shares have closed below $1.00 on every trading day since 17 Nov 2026; Nasdaq's rule counts closing bid prices, which were not seen. The company has reported no Nasdaq notice in 2026 and none was found. The thirtieth such day in a row, after which Nasdaq's rules provide for a deficiency notice, would be about 30 Dec 2026: that date is this record's own count of trading days, not a statement by the company or by Nasdaq. The lead investor in the May 2026 financing has a designated director on the board.",
  "profile": "clinical_stage",
- "oneLiner": "A small radiopharmaceutical developer whose iopofosine I 131 delivers iodine-131 through a phospholipid ether carrier; in Waldenstrom patients relapsing after a BTK inhibitor it showed high response rates, and the company plans an accelerated-approval NDA in 1H 2027 with a confirmatory Phase 3 starting Q1 2027.",
- "whyOnList": "It uses a phospholipid ether carrier taken up broadly by tumour cells, rather than a receptor-specific ligand, to deliver radiation in Waldenström macroglobulinaemia, where no radiotherapeutic is approved.",
+ "oneLiner": "Cellectar attaches radioactive iodine to a fat-like molecule that tumour cells take up; its lead drug, iopofosine I 131, brought major responses in about six in ten of 55 people with the blood cancer Waldenstrom macroglobulinaemia, but the cash lasts only into the second quarter of 2027 and the trial that must confirm the result has not started.",
+ "whyOnList": "One of the 47 single-pass records of 15 Dec 2026, reviewed in full on request on 21 Dec 2026. At $0.4742 the market value is $8.3M on 17.46M shares, pre-funded warrants included, against $24.6M of cash at 30 Sep 2026 and no borrowings, so the market values everything but the cash at -$16.3M. The model puts iopofosine at -$22.0M: sales worth $65.3M today if it is approved, at 45% odds, less $51.3M for the trials and the filing. With the cash that is $0.15 a share (-68%). Overhead and other research cost $84.2M more in present value; after them, and a $130M raise, the value is $0.06 (-88%). A stop today would leave about $10.0M, or $0.57 a share, before severance and closing costs (my estimate). So the price is below what a stop would leave and above what the company's plan is worth on this model: it gives the drug no value and allows for part of the cash being spent for no return.",
  "therapeuticAreas": [
-  "Relapsed or refractory Waldenstrom macroglobulinaemia after a BTK inhibitor"
+  "Oncology",
+  "Radiopharmaceuticals"
  ],
  "market": {
-  "price": 0.73,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 12.78,
-  "sharesBasicM": 17.5,
-  "sharesDilutedM": 17.5,
-  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "price": 0.4742,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 8.28,
+  "sharesBasicM": 17.463,
+  "sharesDilutedM": 17.463,
+  "sharesNote": "Listed common shares: 10,039,183 at 6 Nov 2026 (Q3 10-Q cover). Plus 7,423,709 pre-funded warrants exercisable at $0.00001, counted as shares = 17,462,892, used as both the basic and the diluted count. On the listed shares alone the market value is $4.76M. Nothing else is in the money at $0.4742, so the treasury-stock method adds nothing: 39,618,078 milestone warrants at $2.65 (three tranches of 13,206,026, expiring 7 Jul 2027, 7 Jul 2028 and 7 Jul 2031); 3,825,254 other warrants at $4.11 to $165.00; and 920,792 options, whose average price at 30 Sep 2026 was not found (the lowest price of the past year is $0.4705, so options granted at market in that time add next to nothing). I use $2.65 for every milestone warrant, as the 10-Q table does; the May 2026 8-K gives $2.88 for the few sold to executives. The milestone warrants matter only on success. The company can call them after a first Phase 3 patient (A), acceptance of the US application (B) and approval (C), and only if the shares have stood at $3.45 or more for 20 trading days in a row with more than $500,000 traded a day; $3.45 is 7.3 times today's price. Exercised in full they would bring in about $105M before a 4% fee and raise the count from 17.5M to 57.1M. On this model they never come into the money: even with approval treated as certain a share is worth $2.21 before costs, below the $2.65 exercise price, so no holder would exercise and the $105M would not arrive. Above $2.65 a share they would take a large part of any further gain. Tranche A lapses in July 2027 and B on 7 July 2028, just before the FDA decision modelled here.",
   "cashUSDm": 24.6,
   "cashDate": "2026-09-30",
+  "cashNote": "As reported: cash and equivalents of $24,582,115 at 30 Sep 2026 (Q3 10-Q), with no securities. Nothing is taken off for cash used since, as in the tracker's other records. The 10-Q puts unrestricted cash at about $21 million when it was issued on 10 Nov 2026. Operations used $9.41M in the third quarter (my subtraction from the two 10-Qs), of which $2.28M was a deposit placed with the contract research company for the Phase 3; without it, $7.13M. From the $21 million of 10 Nov, at that rate, about $17.8M is left at 21 Dec 2026 (my estimate). The deposit is held against the last part of the trial's cost and is not counted as cash. No financing after 30 Sep 2026 was found.",
   "debtUSDm": 0,
-  "debtNote": "",
-  "ltmRevenueUSDm": 0,
-  "runwayGuidance": "Estimated net use of $6.8M per quarter before new funding. This is a scenario input."
+  "debtNote": "None: no loans, notes or royalty financing at 30 Sep 2026 (Q3 10-Q). Left out: lease payments of $2.10M to April 2032 (the rent is in the yearly spending), payables and accruals of $5.73M (operating items) and a warrant liability of $0.07M.",
+  "quarterlyOpexUSDm": 8.1,
+  "runwayGuidance": "10 Nov 2026: cash is 'adequate to fund its budgeted operations' 'into the second quarter of 2027'. The 10-Q of the same day states substantial doubt about continuing as a going concern and says the cash is 'not sufficient to complete the Phase 3 confirmatory trial'. Operating cash use was $20.27M in nine months of 2026.",
+  "ltmRevenueUSDm": 0
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "Not valued: CLR 125 (iodine-125, triple-negative breast cancer, Phase 1b) and CLR 225 (actinium-225, preclinical), and the May 2026 Tranche A/B/C warrants (39.6M shares at $2.65, up to $105M, mandatory exercise only at milestones and a VWAP of at least $3.45); counting them would add cash and shares together.",
+ "otherAssetsNote": "Zero. No payment with a filed size and date is due to the company. Text only, no line: CLR 125 (iodine-125) for triple-negative breast cancer, Phase 1b, 60 patients planned, whose first human data (10 Dec 2026) gave no patient number or response rate; CLR 225 (actinium-225), before the clinic; and iopofosine in children with high-grade glioma, Phase 1, where seven patients on the higher doses went 5.4 months on average without progression (June 2025, trade press). An approval in the children's cancer could earn a priority review voucher, which sold for $180M to $210M in 2026 (news extracts); no registration trial for it exists, so it is not valued. The cost of these programmes is in the yearly spending. A National Cancer Institute grant of about $2.0M over three years pays costs as they arise; none had been received by 30 Sep 2026. The milestone warrants (up to $105M) are not an asset: they bring shares with the cash. Tax: the company pays none; the engine taxes the drug's profit at 21%. Federal losses of about $109.4M (expiring to 2037) and $184.9M (no expiry) and credits of $22.5M at 31 Dec 2025 are not valued, and changes of ownership may limit them.",
  "thesis": {
   "bull": [
-   "It uses a phospholipid ether carrier taken up broadly by tumour cells, rather than a receptor-specific ligand, to deliver radiation in Waldenström macroglobulinaemia, where no radiotherapeutic is approved."
+   "In 55 people with a median of four earlier treatments, 61.8% had a major response to iopofosine, against the 20% the trial had to beat, and the median time without progression was 13.5 months.",
+   "The FDA gave Breakthrough Therapy designation in June 2025 and, on the company's account, accepts that this trial can support accelerated approval. The company says no drug is approved in the US for use after a BTK inhibitor.",
+   "The market value of $8.3M is about a third of the cash reported at 30 Sep 2026, with no borrowings.",
+   "The company owns the drug worldwide, and no royalty that it still owes was found."
   ],
   "bear": [
-   "Cash covers operations only into Q2 2027 and the market value is far below cash needs, so the Phase 3 and NDA depend on new money; the efficacy figures are from a 24-patient subset.",
-   "Running out of money before the NDA is accepted; a raise at under $1 would heavily dilute holders, and the FDA could refuse to file on a 24-patient post-BTK subset."
+   "By the company's own statement the cash funds its budget only into the second quarter of 2027, before the US application can be decided, and its 10-Q states substantial doubt about its ability to continue as a going concern.",
+   "The plan needs about $130M of new money, 16 times the market value. At today's price that is 274M new shares; the charter leaves room for about 108M, worth about $51M.",
+   "The US application cannot go in until the Phase 3 is at least partly enrolled, and no patient has been reported dosed. The first was planned for late 2026 and is now guided for the first quarter of 2027.",
+   "81.5% of patients had a severe fall in platelets and 66.2% in neutrophils.",
+   "Pirtobrutinib, a daily tablet already sold for other blood cancers, kept Waldenstrom patients free of progression for a median of 35.9 months in 80 people, though they had had less treatment before.",
+   "The shares are below Nasdaq's $1.00 minimum, and the last reverse split (1 for 30) was in June 2025."
   ],
-  "keyDebate": "First enrollment would reduce execution risk. Compare durable disease control and cytopenias against available BTK inhibitors."
+  "keyDebate": "Who pays for the next eighteen months? The drug has a real response rate and a plausible route to approval, but the money for the trial, the filing and a launch is 16 times what the market says the company is worth. Even with approval treated as certain the value after costs and new shares is $0.29, against a price of $0.47. A partner that pays for the Phase 3 would change the result; better data alone would not."
  },
+ "catalysts": [
+  {
+   "date": "2026-12-30",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "About 30 Dec 2026 (this record's own count of trading days on a price-data site; not a statement by the company or by Nasdaq)",
+   "certainty": "estimated",
+   "event": "If the shares stay below $1.00: the thirtieth trading day in a row, after which Nasdaq's rules provide for a deficiency notice, usually with 180 days to recover (the rule counts closing bid prices, which were not seen; no notice had been reported by 21 Dec 2026)",
+   "assetId": "",
+   "type": "Listing",
+   "importance": "medium",
+   "winLooksLike": "A close above $1.00 before the count completes, or a plan that does not need another reverse split.",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2025-01-23/html/2025-01621.htm"
+  },
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 4 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash at 31 Dec 2026, the runway and how the Phase 3 will be paid for",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Cash of about $17M or more at the end of 2026 and a named source of money beyond the second quarter of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q1 2027 (guided 10 Nov and 15 Dec 2026; my window allows a slip)",
+   "certainty": "guided",
+   "event": "First patient in the randomised Phase 3 of iopofosine",
+   "assetId": "iopofosine-i-131-relapsed-or-refracto-1",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "A first patient dosed by 31 March 2027 with several sites open. It also meets the milestone for the Tranche A warrants, which cannot be called unless the shares hold $3.45.",
+   "sourceUrl": "https://www.biospace.com/press-releases/cellectar-biosciences-presents-updated-results-from-pivotal-phase-2b-clover-wam-clinical-trial-of-iopofosine-i-131-in-waldenstroms-macroglobulinemia-wm-at-american-society-of-hematology-annual-meeting-and-exposition"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By the second quarter of 2027 (when the stated runway ends)",
+   "certainty": "estimated",
+   "event": "New money: a share sale, a partner or a sale of the company before the cash runs out",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "winLooksLike": "A partner that pays for the Phase 3, in place of new shares near today's price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "First half of 2027 (guided); I model the fourth quarter",
+   "certainty": "guided",
+   "event": "US application (NDA) for accelerated approval of iopofosine",
+   "assetId": "iopofosine-i-131-relapsed-or-refracto-1",
+   "type": "Regulatory filing",
+   "importance": "high",
+   "winLooksLike": "Submitted, with the Phase 3 partly enrolled, and accepted with priority review.",
+   "sourceUrl": "https://www.biospace.com/press-releases/cellectar-biosciences-presents-updated-results-from-pivotal-phase-2b-clover-wam-clinical-trial-of-iopofosine-i-131-in-waldenstroms-macroglobulinemia-wm-at-american-society-of-hematology-annual-meeting-and-exposition"
+  },
+  {
+   "date": "2027-07-07",
+   "windowEnd": "2027-07-07",
+   "dateLabel": "7 July 2027",
+   "certainty": "fixed",
+   "event": "Tranche A warrants expire (13.2M shares at $2.65, about $35M)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "winLooksLike": "Exercise, which needs a share price above $2.65.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926057460/tm2613728d1_8k.htm"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "About mid-2027 (deferred by about nine months, on the 10 Nov 2026 call only)",
+   "certainty": "estimated",
+   "event": "European application for conditional approval of iopofosine",
+   "assetId": "iopofosine-i-131-relapsed-or-refracto-1",
+   "type": "Regulatory filing",
+   "importance": "medium",
+   "winLooksLike": "Filed with a European partner named.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/10/cellectar-clrb-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2028-08-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "About the third quarter of 2028 (my estimate; the company speaks of late 2027 or early 2028)",
+   "certainty": "estimated",
+   "event": "FDA decision on iopofosine in Waldenstrom macroglobulinaemia",
+   "assetId": "iopofosine-i-131-relapsed-or-refracto-1",
+   "type": "Regulatory decision",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Accelerated approval after a BTK inhibitor, with the Phase 3 enrolling. The odds are for the drug and the regulator, and take the trial and the filing as paid for.",
+   "sourceUrl": "https://stockanalysis.com/stocks/clrb/transcripts/732488-q3-2026/"
+  }
+ ],
  "assets": [
   {
    "id": "iopofosine-i-131-relapsed-or-refracto-1",
-   "drug": "Iopofosine I 131 (phospholipid ether radioconjugate)",
+   "drug": "Iopofosine I 131",
+   "brand": "none yet",
+   "codes": "CLR 131",
    "indication": "Relapsed or refractory Waldenstrom macroglobulinaemia after a BTK inhibitor",
-   "modality": "small molecule",
-   "target": "Iodine-131 phospholipid conjugate",
-   "mechanism": "Phospholipid ether drug conjugate that is taken up by cancer cell membranes, carrying iodine-131",
+   "modality": "small molecule (radiopharmaceutical, iodine-131)",
+   "target": "Tumour cell membranes (phospholipid ether uptake)",
+   "mechanism": "A fat-like molecule (a phospholipid ether) that cancer cells take up more than most normal cells, carrying iodine-131, whose radiation kills the cells. It is given twice in each of two cycles, and then treatment stops.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned as far as read (no partner named); with about $25M of cash a launch would need new money or a partner, so margin is set below the owned level",
+   "stageDetail": "Staged Phase 3 by the tracker's convention for a registration trial that has read out, not because the Phase 3 is running. The case for approval is CLOVER WaM, a finished single-arm Phase 2b with 55 patients in its main analysis (part of NCT02952508). The randomised Phase 3 (NCT07766421, up to 219 patients) was not yet recruiting, with no sites listed, when the registry was read on 21 Dec 2026, and no patient has been reported dosed; its primary completion is January 2032. The company guides the first patient for Q1 2027 and a US filing for accelerated approval in the first half of 2027, but its 10-Q says the Phase 3 must have started and be at least partly enrolled before that filing. On the 10 Nov 2026 call management put off the European filing by about nine months, over US price rules tied to foreign prices; the release and the 10-Q do not mention the delay.",
+   "designations": "FDA Breakthrough Therapy (4 Jun 2025, relapsed or refractory Waldenstrom), Fast Track (after two or more treatments) and orphan (January 2020); EMA PRIME and EU orphan (January 2021).",
+   "rights": "Owned worldwide. No partner; the company says it will not sell the drug in Europe itself. A 2003 licence from the University of Michigan (3% royalty) ran to the last covered patent, put at 2016, and appears to have lapsed; no filing that says so was found.",
    "econType": "owned",
-   "econNote": "Wholly owned as far as read (no partner named); with about $25M of cash a launch would need new money or a partner, so margin is set below the owned level",
-   "netMarginPct": 50,
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "My estimate: about 1,500 treated patients a year in the US and Europe with Waldenstrom relapsing after a BTK inhibitor at about $200,000 a course = 300; a rare lymphoma with several later-line options",
+   "netMarginPct": 40,
+   "econNote": "40% of end-market sales, my estimate; the company gives no cost figures. US, 80% of sales, sold by a small team of its own: about 25% for the iodine, contract making and rapid delivery, 6% for distribution and patient support, and 25% for selling and medical staff (about $14M a year) leaves about 44%. Europe, 20% of sales, through a partner at about 22%. Together 40%. The tracker's radiation drugs carry 30% to 55%. At sales of this size $14M pays for only a small team, and the fixed cost of making a radioactive drug to order weighs more, so 40% is on the generous side. Overhead is not in it: that is in the yearly spending, and only to 2030.75. At 50%, the old record's figure, the values are $0.57 and $0.19 after costs; at 30%, -$0.27 and -$5.09.",
+   "peakSalesUSDm": 70,
+   "peakSalesBasis": "My estimate; no published forecast was found. US: about 205 people treated a year at about $275,000 net a course = $56M. Europe: about 110 at about $125,000 = $14M. Total $70M, about 315 patients a year. It is a short course given once, so sales follow the number of patients who newly reach it each year, not the number living with the disease. US patients: 1,500 to 1,900 new cases a year (company), 1,700 at the midpoint. How many go on to a third treatment is not published. Among 255 US veterans recorded on a first treatment in 2014 to 2018, 96 (38%) went on to a second and 34 (13%) to a third within that period; over a lifetime the share is higher, and the company's own count of 4,700 people needing a third or later treatment points to more, perhaps half (my arithmetic, if such patients live about five more years). I take three in ten, about 510 a year, nearly all of whom will by then have had a BTK inhibitor, and assume that four in ten of them are given iopofosine at some point: about 205 a year. Europe is scaled from the US in the proportion the first draft used; no partner has been found and the filing there has been put off. Price: four doses of Lutathera list at $268,177 and six of Pluvicto at $307,009 (search extracts, my multiplication); management says European prices may be about half of US ones. Why not more: tablets come first for most patients (pirtobrutinib, already on sale for other uses; tacabrutideg, in trials); the blood toxicity needs a centre that can handle it; and radiation drugs for small groups of patients have a poor record. Zevalin, for a far commoner lymphoma, sold only $30.3M in 2012, $29.4M in 2013 and $22.1M in 2014 (its seller's 10-K), and the maker of Azedra, an iodine-131 drug for a rare tumour, said in August 2023 that it would stop making and promoting it (the notice read gives no reason). Four in ten is therefore a generous share. The first draft of this review had $120M, 350 US patients a year, on the assumption that half of all new patients reach a third treatment; the second check cut that to three in ten. The old record had $300M, 1,500 patients a year at $200,000, which is about 26% of the company's whole US pool of 5,700 every year. Half: -$0.69 and -$5.51 after costs; $120M: $1.35 and $0.24; $300M: $5.68 and $0.50.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
+   "launchYear": 2028.75,
    "yearsToPeak": 5,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 60,
+   "loeYear": 2035.75,
+   "loeBasis": "Seven years of US orphan exclusivity from an approval in the third quarter of 2028: 2035.75. It is the longest protection found. The 10-K puts the patents at 'various expiry until 2034 without extensions' and gives no date by drug; its 'at least 2035' is about pending applications on conjugates that carry chemotherapy, not iopofosine. The old record's 2040 has no support in a filing. A dosing patent family granted in Europe and Australia could run to about 2039 (my inference from its publication number; no US grant found): at 2039 the values are $0.58 and $0.19 after costs. After exclusivity the engine applies its slow decline, as for the tracker's other radiation drugs, because a copy needs its own iodine supply and delivery; on the fast decline of a tablet they are -$0.17 and -$4.99. No Medicare negotiated price is modelled: a drug on sale only from 2028 would be too new.",
+   "remainingDevCostUSDm": 57,
    "milestonesUSDm": 0,
-   "posApprovalPct": 40,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 60,
-   "posRationale": "Phase 3 (pivotal single-arm Phase 2 CLOVER-WaM, NDA for accelerated approval planned 1H 2027) oncology base 45; +5 for 87.5% response and 79.2% major response in 24 post-BTK patients and EMA PRIME; -10 because the FDA asked for a dosimetry trial, the confirmatory randomised Phase 3 has not started, the efficacy set is small, and the company has a going-concern warning",
-   "keyTrial": "",
-   "efficacy": "In 24 post-BTK inhibitor Waldenström patients in CLOVER-WaM: overall response 87.5%, major response 79.2%, median duration of response 16.0 months; grade 3+ events were cytopenias only.",
-   "safety": "",
-   "evidenceGaps": "First enrollment would reduce execution risk. Compare durable disease control and cytopenias against available BTK inhibitors.",
-   "nextCatalyst": "First patient in the confirmatory Phase 3 (triggers mandatory exercise of Tranche A warrants if the price conditions are met); NDA submission 1H 2027",
-   "competition": "First enrollment would reduce execution risk. Compare durable disease control and cytopenias against available BTK inhibitors.",
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 48,
+   "posRationale": "Base 48%, the tracker's figure for a cancer drug at this stage (the general Phase 3 rate is about 60%). Up 15 points: the trial beat its hurdle (major response 58.2% in the 10-K's analysis, 95% interval 44.5% to 75.8%, against 20%), responses last a median 17.8 months, it has Breakthrough designation, and at an FDA meeting in March 2025, on the company's account, this trial was accepted as able to support accelerated approval. Down 18: 7 because it is one uncontrolled trial in 55 patients, and the best figures rest on 24 of them picked afterwards; 3 for severe blood toxicity; 5 because the application must wait until a Phase 3 that has not begun is partly enrolled, the FDA has set no number, and the company's dates have slipped before; 3 because an approval of pirtobrutinib or tacabrutideg in this disease would weaken the case that nothing else is available. That gives 45%. These are odds for the drug and the regulator, on the footing that the trial and the filing are paid for, which is how the tracker counts them: the cost of finding the money is carried by the spending and the raise. The first draft of this review multiplied them by two in three, its chance that the money is found, to reach 30%; the second check took that out. The model already charges the whole trial, four years of overhead and a $130M raise as if the money is found, so cutting the odds as well counted the shortage twice: where no money is found, the trial is not paid for either. What that case would leave is set out in the value case (the cash after the bills); it is not in the odds. Next event, 70%: the first Phase 3 patient dosed by mid-2027. The deposit with the contract research company is paid and, on my reading of the company's budget statement, the cash on hand covers the start, but the date has already slipped from late 2026. The decisive event is the FDA decision, about the third quarter of 2028. At the base rate of 48%: $0.26 and $0.10 after costs; at the first draft's 30%: -$0.41 and -$5.23; at 60%: $0.71 and $0.20.",
+   "keyTrial": "CLOVER WaM (Phase 2b, part of NCT02952508): single arm, open label, 65 treated, 55 in the main analysis; primary endpoint major response, to beat 20%. Phase 3 (NCT07766421): up to 219 people after at least one treatment and a BTK inhibitor, open label, randomised to iopofosine or rituximab, cyclophosphamide and dexamethasone; primary endpoint time without progression; no interim analysis described. On the November call management called it blinded; the registry says it is not. A dosimetry trial of 20 to 30 patients, asked for by the FDA, is in preparation; its data are meant for the later full approval, not for the first filing.",
+   "efficacy": "CLOVER WaM, 55 patients, median four earlier treatments. 10-K (data of September 2024): major response 58.2%, overall response 83.6%, complete response 7.3%. Twelve-month follow-up (2026, a differently defined group of 55): major response 61.8%, overall 83.6%, median duration 17.8 months, median time without progression 13.5 months. In 39 who had had a BTK inhibitor: major response 64.1%, 15.9 months without progression. In the 24 treated straight after one, a group picked afterwards: major response 79.2%. The December release gives 75.0% and 76.7% by number of earlier treatments but 61.8% overall; both parts cannot exceed the whole, so those groups must come from a different population, which the release does not name.",
+   "safety": "Severe (grade 3 or worse) treatment-related events in 65 patients: low platelets 81.5%, low neutrophils 66.2%, anaemia 47.7%, fever with low neutrophils 10.8%; 4.6% stopped because of side effects; no treatment-related deaths in this trial, though the 10-K notes deaths after treatment in the separate CLOVER-1 study. Two 2026 releases say events occurred 'in less than 10% of patients', which does not fit these rates; the 10-K is used.",
+   "evidenceGaps": "Any controlled comparison; severe side effects and time without progression in the 24 patients; how many Phase 3 patients the FDA wants before the filing and at the decision (management works to 5% to 15% at the decision); a 2026 figure for the cost of the Phase 3; any price, cost of goods or partner; how many patients reach a third treatment each year.",
+   "nextCatalyst": "First patient in the Phase 3 (guided Q1 2027), then the US application (guided for the first half of 2027).",
+   "competition": "BTK inhibitors (ibrutinib, zanubrutinib) are the approved class. After them, all taken by mouth: pirtobrutinib (Lilly; major response 72.5% and 35.9 months without progression in 80 patients, 17 of them new to the older drugs of the class; not approved for this disease), tacabrutideg (BeOne; major response 76.7%, EMA PRIME for this use) and sonrotoclax (BeOne; Phase 2, response in this disease not found). None has been compared directly with iopofosine. Rituximab with chemotherapy is the Phase 3 comparison.",
+   "categoryName": "Waldenstrom macroglobulinaemia: after a BTK inhibitor",
+   "categoryArea": "Oncology (blood cancer)",
+   "categoryComparators": "pirtobrutinib (Lilly), tacabrutideg (BeOne), sonrotoclax (BeOne), rituximab with chemotherapy.",
    "risks": [
-    "First enrollment would reduce execution risk. Compare durable disease control and cytopenias against available BTK inhibitors."
+    "The cash runs out before the filing or the FDA decision",
+    "The FDA refuses a filing on 55 uncontrolled patients, or waits for more enrolment in the Phase 3",
+    "Tablets for the same patients are approved first",
+    "Severe blood toxicity limits use",
+    "New shares at a very low price leave today's holders with little of any success"
    ],
    "sources": [
     {
-     "name": "Cellectar Biosciences 10-Q for the quarter ended 30 Sep 2026 (cover shares, pre-funded and tranche warrants, operating cash use, going concern)",
+     "name": "ClinicalTrials.gov NCT02952508 (Phase 2, CLOVER-1 and CLOVER WaM)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT02952508"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07766421 (Phase 3, iopofosine against rituximab, cyclophosphamide and dexamethasone)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07766421"
+    },
+    {
+     "name": "Cellectar 2025 Form 10-K (trial results, safety, FDA meeting, patents, exclusivity, patients)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926023167/clrb-20251231x10k.htm"
+    },
+    {
+     "name": "Cellectar Q3 2026 Form 10-Q (balance sheet, shares at 6 Nov 2026, warrants, going concern, Phase 3 needed before the US application)",
+     "date": "2026.11.10",
      "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
     },
     {
-     "name": "Cellectar Biosciences Q3 2026 results and corporate updates (BioSpace)",
+     "name": "Cellectar release: 12-month follow-up of CLOVER WaM (StockTitan copy)",
+     "date": "2026.05.05",
+     "url": "https://www.stocktitan.net/news/CLRB/cellectar-biosciences-reports-positive-12-month-follow-up-data-from-v68xx7tcemnr.html"
+    },
+    {
+     "name": "Cellectar release: CLOVER WaM update at the American Society of Hematology meeting (BioSpace copy)",
+     "date": "2026.12.15",
+     "url": "https://www.biospace.com/press-releases/cellectar-biosciences-presents-updated-results-from-pivotal-phase-2b-clover-wam-clinical-trial-of-iopofosine-i-131-in-waldenstroms-macroglobulinemia-wm-at-american-society-of-hematology-annual-meeting-and-exposition"
+    },
+    {
+     "name": "Cellectar Q3 2026 results release (BioSpace copy)",
+     "date": "2026.11.10",
      "url": "https://biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
     },
     {
-     "name": "stockanalysis.com CLRB price history (close 10 Dec 2026 $0.71)",
-     "url": "https://stockanalysis.com/stocks/clrb/history/"
+     "name": "Cellectar Q2 2026 results release (8-K Exhibit 99.1; enrolment 18 to 24 months)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926095460/tm2623056d1_ex99-1.htm"
+    },
+    {
+     "name": "Cellectar Q3 2026 call transcript (third party; EU filing deferred, enrolment at the FDA decision)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/cellectar-clrb-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Cellectar 8-K Exhibit 99.1 (EMA scientific advice; patients)",
+     "date": "2025.10.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465925096928/tm2528016d1_ex99-1.htm"
+    },
+    {
+     "name": "Cellectar 8-K Exhibit 99.1 (Phase 3 cost $40M to $45M)",
+     "date": "2025.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465925023216/tm259072d1_ex99-1.htm"
+    },
+    {
+     "name": "Cellectar Q3 2025 call transcript (third party; trial cost by stage, European prices)",
+     "date": "2025.11.13",
+     "url": "https://equibles.com/stocks/clrb/calls/2025-q3"
+    },
+    {
+     "name": "Lymphoma Hub: five-year follow-up of pirtobrutinib in Waldenstrom macroglobulinaemia (secondary source)",
+     "date": "2026.12.21",
+     "url": "https://lymphomahub.com/medical-information/bruin-phase-iii-5-year-follow-up-pirtobrutinib-in-rr-wm"
+    },
+    {
+     "name": "CancerNetwork on tacabrutideg in Waldenstrom macroglobulinaemia (secondary source)",
+     "date": "2026.11.30",
+     "url": "https://www.cancernetwork.com/view/discussing-btk-degradation-with-tacabrutideg-in-r-r-waldenstrom-macroglobulinemia"
+    },
+    {
+     "name": "Novartis: Pluvicto list price from January 2026 (search extract; page refused access)",
+     "date": "2026.12.21",
+     "url": "https://us.pluvicto.com/pluvicto-cost-information"
+    },
+    {
+     "name": "Spectrum Pharmaceuticals Form 10-K for 2014 (Zevalin sales 2012 to 2014)",
+     "date": "2015.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/831547/000119312515091493/d856294d10k.htm"
+    },
+    {
+     "name": "Federal Practitioner (AVAHO meeting abstract): treatment patterns in Waldenstrom macroglobulinaemia in the Veterans Health Administration, 2014 to 2018",
+     "date": "2020.09.02",
+     "url": "https://mdedge.com/fedprac/avaho/article/227909/oncology/real-world-evidence-treatment-patterns-costs-and-healthcare"
+    },
+    {
+     "name": "Purdue University nuclear pharmacy news: a Lantheus subsidiary to stop making and promoting Azedra (secondary source)",
+     "date": "2023.08.22",
+     "url": "https://nuclear.pharmacy.purdue.edu/news-and-updates/lantheus-subsidiary-stop-production-promotion-azedra"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "2027-03 estimate",
-   "certainty": "estimated",
-   "event": "First patient in the confirmatory Phase 3 (triggers mandatory exercise of Tranche A warrants if the price conditions are met); NDA submission 1H 2027",
-   "assetId": "iopofosine-i-131-relapsed-or-refracto-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 60,
-   "winLooksLike": "First enrollment would reduce execution risk. Compare durable disease control and cytopenias against available BTK inhibitors.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 7,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $6.8M per quarter.",
-  "untilYear": 2030,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 60,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Efficacy figures (87.5% ORR, 79.2% major response, 16.0-month median duration in 24 post-BTK patients) are from the Q3 release; the release does not say the FDA has agreed to an accelerated-approval filing. The model counts no future financing, so with cash into Q2 2027 the value per share overstates what current holders would keep after the raises a launch needs. Royalties or licence obligations on iopofosine not found. Out-of-the-money warrants not counted. Peak sales, launch year, cost and patent expiry are my estimates.",
  "sources": [
   {
-   "name": "Cellectar Biosciences 10-Q for the quarter ended 30 Sep 2026 (cover shares, pre-funded and tranche warrants, operating cash use, going concern)",
+   "name": "Cellectar Q3 2026 Form 10-Q (balance sheet, shares at 6 Nov 2026, warrants, going concern, Phase 3 needed before the US application)",
+   "date": "2026.11.10",
    "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
   },
   {
-   "name": "Cellectar Biosciences Q3 2026 results and corporate updates (BioSpace)",
+   "name": "Cellectar Q3 2026 Form 10-Q: research cost by project",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/R36.htm"
+  },
+  {
+   "name": "Cellectar Q3 2026 Form 10-Q: stock compensation",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/R10.htm"
+  },
+  {
+   "name": "Cellectar Q3 2026 Form 10-Q: lease payments",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/R35.htm"
+  },
+  {
+   "name": "Cellectar Q2 2026 Form 10-Q (cash at 30 Jun 2026, six-month cash use)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926095426/clrb-20260630x10q.htm"
+  },
+  {
+   "name": "Cellectar 2025 Form 10-K (trial results, safety, FDA meeting, patents, exclusivity, patients)",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926023167/clrb-20251231x10k.htm"
+  },
+  {
+   "name": "Cellectar 2025 Form 10-K: income taxes note",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926023167/R14.htm"
+  },
+  {
+   "name": "Cellectar Q3 2026 results release (BioSpace copy)",
+   "date": "2026.11.10",
    "url": "https://biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
   },
   {
-   "name": "stockanalysis.com CLRB price history (close 10 Dec 2026 $0.71)",
+   "name": "Cellectar Q2 2026 results release (8-K Exhibit 99.1; enrolment 18 to 24 months)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926095460/tm2623056d1_ex99-1.htm"
+  },
+  {
+   "name": "Cellectar Q3 2026 call transcript (third party; EU filing deferred, enrolment at the FDA decision)",
+   "date": "2026.11.10",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/cellectar-clrb-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "StockAnalysis: summary of the Q3 2026 call (secondary source)",
+   "date": "2026.11.10",
+   "url": "https://stockanalysis.com/stocks/clrb/transcripts/732488-q3-2026/"
+  },
+  {
+   "name": "Cellectar release: CLOVER WaM update at the American Society of Hematology meeting (BioSpace copy)",
+   "date": "2026.12.15",
+   "url": "https://www.biospace.com/press-releases/cellectar-biosciences-presents-updated-results-from-pivotal-phase-2b-clover-wam-clinical-trial-of-iopofosine-i-131-in-waldenstroms-macroglobulinemia-wm-at-american-society-of-hematology-annual-meeting-and-exposition"
+  },
+  {
+   "name": "Cellectar release: 12-month follow-up of CLOVER WaM (StockTitan copy)",
+   "date": "2026.05.05",
+   "url": "https://www.stocktitan.net/news/CLRB/cellectar-biosciences-reports-positive-12-month-follow-up-data-from-v68xx7tcemnr.html"
+  },
+  {
+   "name": "Cellectar 8-K: May 2026 financing and milestone warrants",
+   "date": "2026.05.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926057460/tm2613728d1_8k.htm"
+  },
+  {
+   "name": "Cellectar prospectus supplement (May 2026; limit on shelf sales)",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926056031/tm2613726d1_424b5.htm"
+  },
+  {
+   "name": "Cellectar 8-K: 2026 annual meeting results",
+   "date": "2026.07.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926082719/tm2620219d1_8k.htm"
+  },
+  {
+   "name": "Cellectar 8-K Exhibit 99.1 (Phase 3 cost $40M to $45M)",
+   "date": "2025.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465925023216/tm259072d1_ex99-1.htm"
+  },
+  {
+   "name": "Cellectar Q3 2025 call transcript (third party; trial cost by stage, European prices)",
+   "date": "2025.11.13",
+   "url": "https://equibles.com/stocks/clrb/calls/2025-q3"
+  },
+  {
+   "name": "Cellectar 8-K Exhibit 99.1 (EMA scientific advice; patients)",
+   "date": "2025.10.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465925096928/tm2528016d1_ex99-1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07766421 (Phase 3, iopofosine against rituximab, cyclophosphamide and dexamethasone)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07766421"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02952508 (Phase 2, CLOVER-1 and CLOVER WaM)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT02952508"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07311993 (CLR 125 in triple-negative breast cancer)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07311993"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05610891 (iopofosine in paediatric high-grade glioma)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT05610891"
+  },
+  {
+   "name": "Lymphoma Hub: five-year follow-up of pirtobrutinib in Waldenstrom macroglobulinaemia (secondary source)",
+   "date": "2026.12.21",
+   "url": "https://lymphomahub.com/medical-information/bruin-phase-iii-5-year-follow-up-pirtobrutinib-in-rr-wm"
+  },
+  {
+   "name": "CancerNetwork on tacabrutideg in Waldenstrom macroglobulinaemia (secondary source)",
+   "date": "2026.11.30",
+   "url": "https://www.cancernetwork.com/view/discussing-btk-degradation-with-tacabrutideg-in-r-r-waldenstrom-macroglobulinemia"
+  },
+  {
+   "name": "Novartis: Pluvicto list price from January 2026 (search extract; page refused access)",
+   "date": "2026.12.21",
+   "url": "https://us.pluvicto.com/pluvicto-cost-information"
+  },
+  {
+   "name": "Spectrum Pharmaceuticals Form 10-K for 2014 (Zevalin sales 2012 to 2014)",
+   "date": "2015.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/831547/000119312515091493/d856294d10k.htm"
+  },
+  {
+   "name": "Federal Practitioner (AVAHO meeting abstract): treatment patterns in Waldenstrom macroglobulinaemia in the Veterans Health Administration, 2014 to 2018",
+   "date": "2020.09.02",
+   "url": "https://mdedge.com/fedprac/avaho/article/227909/oncology/real-world-evidence-treatment-patterns-costs-and-healthcare"
+  },
+  {
+   "name": "Purdue University nuclear pharmacy news: a Lantheus subsidiary to stop making and promoting Azedra (secondary source)",
+   "date": "2023.08.22",
+   "url": "https://nuclear.pharmacy.purdue.edu/news-and-updates/lantheus-subsidiary-stop-production-promotion-azedra"
+  },
+  {
+   "name": "Federal Register: Nasdaq minimum bid price rule",
+   "date": "2025.01.23",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-23/html/2025-01621.htm"
+  },
+  {
+   "name": "Manatt: SEC review of the Nasdaq $5M market value rule (law firm; secondary source)",
+   "date": "2026.09.15",
+   "url": "https://www.manatt.com/insights/newsletters/client-alert/sec-grants-petitions-for-review-of-nasdaq-s-new-5m-mvls-continued-listing-standard"
+  },
+  {
+   "name": "StockAnalysis: CLRB daily price history (secondary source)",
+   "date": "2026.12.21",
    "url": "https://stockanalysis.com/stocks/clrb/history/"
+  },
+  {
+   "name": "SEC EDGAR filing list for Cellectar (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1279704&type=&dateb=&owner=include&count=100"
   }
  ],
- "_verified": false
+ "researchNotes": "Full review of a single-pass record, researched on request on 21 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases, call transcripts, ClinicalTrials.gov and news. A separate checker opened the main figures again the same day in the filings as posted on the company's site and corrected five points, all taken in here: what the patent dates cover, the need for Phase 3 enrolment before the US filing, the $2.88 price of the executives' warrants, the trial deposit inside the third quarter's cash use, and the purpose of the dosimetry trial. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and two further sources opened for the check). Four inputs changed. Odds 30% to 45%: the draft had multiplied the drug's own 45% by two in three for the chance that the money is found, while the model also charged the whole trial, the overhead and a $130M raise as if it is found, so the shortage of money was counted twice; it is now counted once, in the raise. Peak sales $120M to $70M: the draft assumed, with no source, that half of all new patients reach a third treatment; among 255 US veterans recorded on a first treatment in 2014 to 2018 only 13% went on to a third within that period, and three in ten is used here, with the draft's price, its four-in-ten share and its proportion of Europe to the US kept. Next event 60% to 70%, so that the odds the engine implies after a first Phase 3 patient (64%) stay believable now that the odds no longer carry the shortage of money. Yearly spending $26M to $27M: the launch loss in it is weighted by the odds, which rose; the raise, rebuilt on the same schedule (a shortfall of $132.0M), stays $130M. The values per share moved from $0.39 to $0.15 (model), $0.16 to $0.06 (after costs), -$0.57 to -$0.69 (stress test) and $0.11 to $0.04 (stress test after costs). With the change to the odds alone the model value would have been $1.35, above the price, and $0.24 after costs. The read, Not cheap on closer look, and both grades stay. Corrected in the text: today's cash is now estimated from the $21 million the 10-Q reports for 10 Nov 2026, so a stop today would leave about $0.57 a share and not $0.60; the milestone warrants do not dilute on this model, because even with approval certain a share is worth less than their $2.65 price; the drug's profit would not cover the yearly spending two years after launch, so the end year, which follows the tracker's rule, is generous; and the going-concern and Nasdaq positions are worded as the filings have them. Kept: cash $24.6M as reported, with nothing taken off for cash used since; no debt; 17.463M shares; the stage (Phase 3, the tracker's label for a trial meant to support approval); launch 2028.75; exclusivity 2035.75 with the engine's slow decline for a radiation drug; 40% kept; development $57M charged in full; the end year of the spending. Not confirmed from a primary source: the delay to the European filing and the company's launch timing (call transcripts); daily share prices and closing bids; rival drugs' data; list prices of other radiation drugs; the Nasdaq $5 million rule; and a commercial-insurance study of treatment lines (a search extract gave 5% reaching a third treatment; its page could not be opened). The share of patients who reach a third treatment, the share given iopofosine and the margin remain estimates. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, the rate for a company with no sales, tax 21%, price $0.4742, the 21 Dec 2026 close): iopofosine -$22.0M ($65.3M of sales value x 45% less $51.3M of development; $13.9M if approval were certain), plus cash $24.6M, no debt = equity $2.6M; $0.15 per diluted share (-68%). After costs $0.06 (-88%; spending with a present value of $84.2M, and the $130M raise counted as 858M new shares at $0.15, the model value, which is below the price). Stress test -$0.69; stress test after costs $0.04. The stress test is below zero because it cuts the odds by a third (to 30%) and the value of the sales by a quarter but still charges the trials in full, as the engine does for any drug entered at Phase 3: that puts the drug at -$36.6M, a loss larger than the $24.6M of cash. A share cannot be worth less than nothing; the figure means that under those cuts the trials would cost more than the drug and the cash together are worth. With the costs it is above zero only because the raise is counted as sold. Sensitivities (model value per share, then after costs). Peak sales at half -$0.69 and -$5.51, at twice $1.83 and $0.27, at the first draft's $120M $1.35 and $0.24, at the old record's $300M $5.68 and $0.50. Launch and exclusivity a year later, with a year more of spending and a $155M raise, $0.13 and $0.05. Odds at the base rate of 48% $0.26 and $0.10, at the first draft's 30% -$0.41 and -$5.23, at 60% $0.71 and $0.20. Approval certain, and as this is the only line every approval certain, $2.21 and $0.29. Development at $48M $0.62 and $0.19. Exclusivity to 2039 $0.58 and $0.19; fast decline after exclusivity -$0.17 and -$4.99. Margin 50% $0.57 and $0.19, 30% -$0.27 and -$5.09. Discount rate 10.5%, the rate for a company with sales, $0.30 and $0.11; 13.5% $0.03 and $0.01. The raise priced at half the share price $0.06 after costs (no change: the new shares are already counted at the model value, which is lower still); no raise -$4.67, which means the plan cannot be paid for from present cash. Yearly spending a fifth higher $0.04 after costs, a fifth lower $0.07; without stock compensation $0.06. The model value equals the price at peak sales of about $83M, or odds of about 53.6%. After costs the price needs peak sales of about $284M at 45% odds. Where the model value is below zero the engine sells no shares, so those values after costs show the unpaid bill per share, not a price. The model value is sensitive: each $10M of peak sales moves it by about $0.24 a share and each point of odds by about $0.04, so it would reach the price at peak sales of about $83M or odds of about 54%, both inside the error of these estimates, and it is above the price ($0.62) if a refusal by the FDA is taken to end the Phase 3 early, which the engine does not assume for a drug entered at Phase 3. The read does not rest on it. It rests on the value after costs, which stays below the price in every case above but one, the old record's $300M of peak sales ($0.50), more than four times this record's figure, approval certain included. What the market pays for: market value $8.3M, no debt, less cash $24.6M = -$16.3M, against -$22.0M for iopofosine in the model and $84.2M of spending the model leaves out. On both views the plan costs more than it is worth at these odds. Main judgement calls. Odds: 45%, for the drug and the regulator; the chance that the money is not found is not in them, and its cost is carried by the raise (see the second check). Peak sales: $70M, which turns on two estimates, how many patients reach a third treatment (three in ten) and how many of those are given a radiation drug (four in ten). Development, $57M: the Phase 3 at the company's last filed figure, $40M to $45M (March 2025; about $40M in a November 2025 call transcript; no 2026 total found), midpoint $42.5M less $1.1M spent in 2026 and the $2.3M deposit = $39M; the dosimetry trial, 25 patients at about $0.2M = $5M; the filing $3M (an orphan drug pays no FDA fee); making the drug at the third quarter's $1.0M for eight quarters = $8M; the end of the Phase 2, $2M (the last four are my estimates or run-rates). A European partner is assumed to pay for that filing. The engine charges all of it by launch and in full whatever the FDA decides, as it does for the tracker's other drugs with a confirmatory trial; in fact enrolment takes 18 to 24 months and follow-up runs to 2032, so a refusal would save perhaps $17M, about $9M after the 55% chance of one, which is the $48M case above. Launch, 2028.75: first patient by mid-2027, filing in the fourth quarter once the trial is partly enrolled (the company guides the first half, after several slips), acceptance about two months later and six months of priority review. Counted once: the dosimetry trial, the drug's manufacturing and the Phase 2's last costs are in development and not in the yearly spending; CLR 125, the children's trials and early research are in the spending only; the rent is in the spending and not in debt; the trial deposit is taken off development and not added to cash; the milestone warrants are in neither cash nor shares; the shortage of money is counted once, in the raise and its new shares, and not in the odds. One line for one use: the 24 patients treated straight after a BTK inhibitor are part of CLOVER WaM. Changed from the single-pass record: peak sales $300M to $70M, odds 40% to 45%, share kept 50% to 40%, exclusivity 2040 to 2035.75, launch 2028 to 2028.75, development $60M to $57M, spending $7M to $27M a year (administration alone runs at $10.7M a year) and the raise $60M to $130M. Cash, debt and stage are unchanged; the 17.5M shares were common plus pre-funded, now 17.463M. Consistency with the tracker. The Candidates tab's quick record of 11 Dec 2026 holds the old inputs ($300M, 40%, 2028 to 2040, $60M, 50%) and calls the 24-patient group the efficacy set; the filing rests on 55 patients. Its cash and share count agree with this record. The records of Remix (RMTX) and PMV Pharma (PMVP) compare their drugs with iopofosine at 40% odds, in Remix's case on 24 patients; those sentences now lag this record. PMV Pharma's 55% and Remix's 30% are for single-arm cases too; this record's 45% sits between them. The tracker's Perspective Therapeutics record puts the chance that its Phase 3 is paid for into its odds; this record does not, for the reason given in the second check. The BeOne record values tacabrutideg in leukaemia, not in this disease. No first-pass row exists for Cellectar. Not found, and it matters: a published forecast of sales; a 2026 cost for the Phase 3; any financing, partner or Nasdaq notice after 10 Nov 2026; the number of people who relapse after a BTK inhibitor each year; the options' average price; net prices of radiation drugs. Secondary sources only: share-price history, the European delay and the company's launch timing (call transcripts), rival data, list prices. A $5 million minimum market value rule that the SEC approved in July 2026 is on hold (law firm note, September 2026); on the listed shares alone Cellectar would be at $4.76M. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "The shares closed at $1.01 on 16 Nov 2026, $0.71 on 10 Dec and $0.47 on 21 Dec, against $2.65 paid in the May 2026 financing. No company event was found that explains the December fall. The third-quarter report on 10 Nov repeated that cash lasts only into the second quarter of 2027 and put the first Phase 3 patient in 2027, and on the call the European filing was put off. The market value of $8.3M is a third of the $24.6M of cash at 30 Sep, because the cash is being spent: after the bills and the rent about $16.8M ($0.96 a share) would have been left on a stop at 30 Sep, and about $10.0M ($0.57) today. The model gives $0.15 a share if the company carries on, and $0.06 after the spending and the new shares. So the price is below what a stop today would leave and above what the plan is worth on the model.",
+  "marketFears": [
+   "No money past the second quarter of 2027",
+   "A very large share sale at under $1.00",
+   "A US filing that must wait for a Phase 3 that has not started",
+   "Tablets take the patients",
+   "A Nasdaq notice and another reverse split"
+  ],
+  "closesGap": [
+   {
+    "event": "Full-year results: cash and how the Phase 3 is paid for (my estimate)",
+    "date": "2027-03-05"
+   },
+   {
+    "event": "First Phase 3 patient (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "New money or a partner before the runway ends",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA decision (about the third quarter of 2028, my estimate)",
+    "date": "2028-08-31"
+   }
+  ],
+  "trapRisks": [
+   "The cash behind the price is going: $1.41 a share at 30 Sep 2026, about $1.02 now, $0.98 at the end of 2026 and $0.57 at the end of March 2027, before $7.8M ($0.45 a share) of bills and rent and before the Phase 3's own costs rise.",
+   "A $130M raise at today's price is 274M shares, 16 times today's count: a holder of 1% would be left with about 0.06%.",
+   "The charter leaves room for about 108M shares, about $51M at today's price; more needs a vote.",
+   "The 39.6M warrants at $2.65 bring no money unless the shares pass that price, and above it they take a large part of the gain. On this model a share is worth $2.21 with approval certain, before any spending or raise, so the $105M cannot be relied on.",
+   "If the FDA refuses the drug there is no second one near the market."
+  ],
+  "financing": "Cash $24.6M at 30 Sep 2026, the figure the model uses, and no borrowings. About $21 million was left on 10 Nov 2026 (10-Q); at $7.13M a quarter (the third quarter without the trial deposit) that is about $17.0M at the end of 2026 and $9.9M at the end of March 2027. The company says the cash funds its budget into the second quarter of 2027 and is not enough to complete the Phase 3. To late 2030 the plan needs about $157M, so about $130M more. The last raise, in May 2026, brought in $31.7M net at $2.65 a share, each share with three milestone warrants. Those could bring up to $105M more, but only above $2.65 a share, and the company can call them only if the shares hold $3.45. Its shelf registration was limited to $4.6M in any twelve months at the May 2026 count, and the May sale used most of that, so a large quick sale from the shelf looks closed until May 2027 (my inference). No at-the-market programme was found. What is left: a private sale of new shares, a partner for iopofosine, a sale of the company, or a cut to the plan. If none comes, the drug brings today's holders nothing and what remains is the cash after the bills, which falls by about $0.41 a share each quarter. That case is in no input: the odds are for the drug and the regulator, and the model counts the raise as made.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The equity value is $2.6M, $0.15 a share against $0.47 (-68%): cash of $24.6M less $22.0M for a drug whose trials cost more than its sales are worth at 45% odds. After $27M a year of overhead and other research to late 2030 and a $130M raise it is $0.06 (-88%); the stress test gives -$0.69, and $0.04 with the costs. With approval certain the value after costs is $0.29, still not above today's price. The price is below none of these, so the shares are not cheap on the model. What holds the price up is the cash: a stop today would leave about $0.57 a share before severance and closing costs (my estimate), about 21% more than the price. But no stop is planned, each further quarter takes about $0.41 a share off that figure, and the odds here leave out the chance that the money for the trial is not found, in which case the drug brings holders nothing. What could change the read is a partner that pays for the Phase 3 and the launch, a decision to stop and return the cash, or an offer for the drug."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Iopofosine I 131, Waldenstrom macroglobulinaemia after a BTK inhibitor",
+  "reason": "One drug with a good response rate in 55 patients, no controlled proof and no money to finish the trial that must confirm it. Even if approved, its protection is short: seven years of orphan exclusivity, and patents that end by 2034. The market is a few hundred patients a year, with tablets ahead of it. The other programmes are in Phase 1 or earlier. Graded Unproven.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "The company runs out of money first",
+   "Oral drugs for the same patients",
+   "Patents end by 2034, before the orphan exclusivity"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 27,
+  "annualBasis": "From the Q3 2026 accounts. General and administrative $2.668M a quarter = $10.7M a year ($8.09M in nine months, the same rate). Research on no modelled drug: CLR 125 $1.281M, children's trials $0.683M, preclinical $0.110M and general research $0.688M = $2.762M a quarter, $11.0M a year (the nine months, at a yearly rate, give $8.1M). Selling before launch: none today; management says readiness takes at least twelve months, so about $12M in the year before launch, $3.1M a year spread over 3.85 years (my estimate). Launch loss: in the first two years a field team and supply would cost about $20M more than the margin leaves room for, $9M at 45% odds, $2.3M a year (my estimate). Total $27.2M, entered as $27M a year. Left out because they are iopofosine's development: the Phase 2 ($0.736M in the quarter), the Phase 3 ($0.904M) and manufacturing ($1.034M). Stock compensation is in: $0.518M in the quarter, $2.1M a year; without it $0.06 after costs. If CLR 125 and the other early work were stopped the yearly figure would be about $16M and the value after costs $0.09 on the same raise.",
+  "untilYear": 2030.75,
+  "untilBasis": "Two years after the modelled launch of iopofosine (2028.75), the lead and only modelled drug: to 2030.75, 3.85 years from the valuation date. That is the tracker's rule, and it is generous here. On the model's sales the drug earns $5.0M after tax in 2030 and $12.7M in 2031 if approved, against $21.7M a year of overhead and other research at today's rate, so it would not carry the company until about 2033, and then only just.",
+  "raiseUSDm": 130,
+  "raiseBasis": "From 30 Sep 2026, the date of the balance sheet, to 2030.75 is 4.00 years. Spending in cash $24.9M a year ($27M less $2.1M of stock compensation) x 4.00 = $99.6M. Iopofosine development, not weighted by odds, $57M. Need $156.6M against $24.6M of cash: a shortfall of $132.0M, entered as $130M. Left out: interest, the launch profit to late 2030 ($5.8M after tax in 2029 and 2030 if approved) and any milestone warrant, because the company can call them only at $3.45. Against the company's statement: it says the cash lasts into the second quarter of 2027; this schedule, about $13M a quarter with the Phase 3 running against $7.1M today, uses it up at the same time if the trial starts early in 2027. Who pays: nobody yet. At today's price $130M is 274M new shares; the engine counts 858M at $0.15, because the model value is the lower. That is the tracker's convention, not a forecast: a sale of 16 times the market value could not be made at the market price, and the charter has room for about 108M shares. Priced at half the share price the value after costs is $0.06; with no raise -$4.67.",
+  "_checkNote": "Checked in the second check of 21 Dec 2026. The yearly figure was rebuilt from the third-quarter table of research cost by project, which adds up to the reported research cost (1.281 + 0.683 + 0.110 + 0.688 + 0.736 + 0.904 + 1.034 = 5.436): the three iopofosine items ($2.674M a quarter) are in the drug's development and not here, so the Phase 3 is charged once. General and administrative cost and stock compensation are in; the rent is in once and not in debt. The two parts the accounts do not show yet, $12M of selling cost before launch and a launch loss of $20M weighted by the odds, are built as in the tracker's PMV Pharma record. Changed: $26M to $27M a year, because the launch loss is weighted by the odds, which rose from 30% to 45%. The end year, 2030.75, follows the tracker's rule (launch plus two years) and is generous, as its basis says. The raise was rebuilt on the cash schedule from 30 Sep 2026 ($24.9M a year in cash x 4.00 years = $99.6M, plus $57M of development, less $24.6M of cash = $132.0M) and stays $130M. Against the company's statement: it says the cash funds its budget into the second quarter of 2027; at $7.1M a quarter today and about $13M once the Phase 3 is running, the schedule agrees. The raise is 16 times the market value and more than the unissued shares in the charter allow at today's price; the engine counts it as made, at the model value per share, which is a convention and not a forecast."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "iopofosine-i-131-relapsed-or-refracto-1",
+  "drug": "Iopofosine I 131",
+  "indication": "Waldenstrom macroglobulinaemia after a BTK inhibitor",
+  "evidence": "One single-arm trial: major response in 61.8% of 55 patients with a median of four earlier treatments, 13.5 months without progression, responses lasting a median 17.8 months.",
+  "vsStandard": "No direct comparison. Pirtobrutinib, a tablet, showed a major response of 72.5% and 35.9 months without progression in 80 less heavily treated patients. Iopofosine is a short course followed by a break from treatment, but with severe blood toxicity in most patients.",
+  "mechanism": "Radiation is a proven way to kill lymphoma cells; delivery by a phospholipid ether has not been proven in a controlled trial or by an approved drug.",
+  "path": "US filing for accelerated approval guided for the first half of 2027, which needs a randomised Phase 3 of about 200 patients to be partly enrolled first; that trial reads out about 2032.",
+  "risk": "The company cannot pay for the path, and a tablet approved for the same patients would weaken it.",
+  "provesIt": {
+   "event": "FDA decision (about the third quarter of 2028, my estimate); the randomised Phase 3 completes about January 2032",
+   "date": "2028-08-31"
+  }
+ }
 }

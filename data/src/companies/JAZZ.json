@@ -1,0 +1,1510 @@
+{
+ "ticker": "JAZZ",
+ "name": "Jazz Pharmaceuticals plc",
+ "exchange": "NasdaqGS",
+ "hq": "Dublin, Ireland",
+ "website": "https://www.jazzpharma.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found. Jazz is a buyer: Chimerix in April 2025 ($944.2M) and Actio on 15 Sep 2026 ($820.0M). The board chair leaves on 1 Feb 2027 and an independent director succeeds; the chief commercial officer will retire by 30 Jun 2027. The chief executive has been in office since August 2025.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Jazz sells the sleep drug Xywav ($482.8M in Q3 2026), the epilepsy drug Epidiolex ($295.4M) and seven smaller products, mostly in cancer. In 2026 it won US approval of Ziihera in first-line stomach cancer and paid $820.0M for JZP6979, a pill for a rare childhood epilepsy.",
+ "whyOnList": "Added on request on 23 Dec 2026; there was no first-pass row. At $238.895 the market value is $17.3B on 72.247M diluted shares, $20.3B with net debt. The model values the products and drugs at $18.3B, 35% of it oxybate, and the shares at $211.11 (-11.6%), or $129.53 after research and overhead that the drug lines do not charge.",
+ "therapeuticAreas": [
+  "Sleep medicine",
+  "Neurology",
+  "Oncology"
+ ],
+ "market": {
+  "price": 238.895,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 15334.4,
+  "sharesBasicM": 64.189,
+  "sharesDilutedM": 72.247,
+  "sharesNote": "Basic: 64,189,052 ordinary shares at 26 Oct 2026 (10-Q cover). Diluted at $238.895: the 2030 exchangeable notes, 6.5339M shares at $153.05, add 2.348M for the excess over principal; 1.160M options at $134.57 add 0.507M; 4.406M restricted units, 0.789M performance units at target and 0.009M nominal options count in full: 72.247M. The award counts date from 31 Dec 2025, the latest found. Since then 1,890,193 shares were issued on the 2026 notes, about 0.903M were bought back and, by my arithmetic from the share counts (61.435M to 64.189M), about 1.77M were issued under employee plans. Those shares are already in the basic count, and a new yearly grant, whose size was not found, has taken their place among the units; I take the two as offsetting. Jazz guides to 69M to 70M average diluted shares for 2026; at 70M the value is $217.89. The 2032 notes add nothing below $355.24. No warrants were found. $225.0M of shares were bought back in Q3 2026; none is known under the new $500.0M programme.",
+  "cashUSDm": 2606.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $2,036.4M plus time deposits $820.0M = $2,856.4M at 30 Sep 2026 (10-Q), less the $250.0M Ziihera milestone, which Zymeworks says it received in October 2026: $2,606.4M. Jazz itself gives no payment date. The $820.0M for Actio is already out.",
+  "debtUSDm": 5687.3,
+  "debtNote": "Face value: term loan $1,887.3M (derived), 4.375% secured notes $1,500.0M, 3.125% exchangeable notes due 2030 $1,000.0M, 1.875% exchangeable notes due 2032 $1,250.0M = $5,637.3M, plus $50.0M of milestones booked as owed (purpose not found). The 2030 notes are in the money: their principal is here and only the excess is in the share count. Left out: leases ($75.6M), contingent payments (charged to the drugs they belong to) and an unused $885.0M credit line.",
+  "quarterlyOpexUSDm": 619.8,
+  "runwayGuidance": "Profitable: $1,330.0M of operating cash flow in nine months of 2026, so no runway. The company's own wording on liquidity could not be opened. 2026 guidance (2 Nov 2026): revenue $4,775M to $4,850M; selling and administration $1,544M to $1,597M; research $819M to $876M. No 2027 guidance.",
+  "ltmRevenueUSDm": 4718.1,
+  "consensusPriceTargetUSD": 297.73,
+  "analystRatingSummary": "22 analysts (stockanalysis.com, updated 7 Dec 2026, secondary): mean target $297.73, median $300, range $220 to $333. Revenue estimates: $4.81B for 2026 and $5.07B for 2027. Trailing revenue is Q4 2025 ($1,197.9M) plus nine months of 2026 ($3,520.2M)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Not valued: the net deferred tax asset ($998.7M gross of $506.1M of deferred tax liabilities), a minority stake in the Actio spin-out, a possible priority review voucher, and early drugs (JZP269, JZP047, JZP3507, JZP815, JZP898, JZP053). Tax: the engine takes 21%. Jazz guides to an adjusted rate of 19.5% to 21.5% for 2026, raised from 11.5% to 13.5% because the Actio charge is not deductible, so later years may be lower: at 15% on every line the value is $231.06.",
+ "thesis": {
+  "bull": [
+   "Three growth products at once: Xywav up 12% in Q3 2026, Ziihera just launched in stomach cancer, Modeyso new in brain tumours.",
+   "Ziihera with tislelizumab cut the risk of death by 28% against trastuzumab on its label, and by 35% at a later look (trade press); Jazz speaks of $3B to $5B at peak for all uses (secondary).",
+   "Epidiolex is protected to the late 2030s: all ten generic filers have settled.",
+   "JZP6979 cut seizures by 96.9% in its first 11 patients.",
+   "$1,330.0M of operating cash flow in nine months; 2026 revenue guidance was raised twice."
+  ],
+  "bear": [
+   "Oxybate is 35% of the model value. Orexin drugs have arrived and three generic makers are in court over Xywav.",
+   "Zepzelca lost a use in September 2026 and faces tarlatamab in 2027.",
+   "Modeyso rests on an accelerated approval from 50 patients.",
+   "Net debt is $3,081M by this record's count, after two purchases of more than $800M each.",
+   "Research and overhead outside the drug lines are worth $81.58 a share."
+  ],
+  "keyDebate": "How long does Xywav last, and how big does Ziihera get? The price needs Ziihera in stomach cancer at $1,744M a year, against $900M here, or about 11% more sales from every product."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion January 2027 (registry); no company readout date",
+   "certainty": "estimated",
+   "event": "KYRON: placebo-controlled result for JZP6979 in KCNT1 epilepsy",
+   "assetId": "jzp6979-kcnt1",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 72,
+   "winLooksLike": "A clear gap to placebo and clean heart-rhythm data.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07600736"
+  },
+  {
+   "date": "2027-02-23",
+   "windowEnd": "2027-03-02",
+   "dateLabel": "Late February 2027 (my estimate from last year's date)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "xywav",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Xywav guided to grow against Orzeyful, and a strong first full quarter for Ziihera.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+  },
+  {
+   "date": "2027-04-16",
+   "windowEnd": "2027-04-16",
+   "dateLabel": "16 Apr 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on the cannabidiol capsule",
+   "assetId": "epidiolex",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Approval in all three uses, with a launch in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "ACTION: interim survival analysis of dordaviprone in newly diagnosed glioma",
+   "assetId": "modeyso-first-line",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 25,
+   "winLooksLike": "The trial stops early for longer survival. A decision to go on is not a failure.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (February 2026 guidance)",
+   "certainty": "guided",
+   "event": "EmpowHER-303 in breast cancer completes enrolment",
+   "assetId": "ziihera-gea",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "550 patients enrolled on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+  },
+  {
+   "date": "2027-12-23",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Primary completion 23 Dec 2027",
+   "certainty": "estimated",
+   "event": "XYRISE: higher Xywav doses",
+   "assetId": "xywav",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Less sleepiness than placebo at the higher dose.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07625280"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (company expectation; secondary)",
+   "certainty": "estimated",
+   "event": "Tarlatamab launches in first-line maintenance of small-cell lung cancer",
+   "assetId": "zepzelca",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "Zepzelca keeps more than half of its maintenance use.",
+   "sourceUrl": "https://www.webull.com/news/15857967546801152"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 or early 2028",
+   "certainty": "guided",
+   "event": "EmpowHER-303: Ziihera in HER2-positive breast cancer after Enhertu",
+   "assetId": "ziihera-gea",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Longer control than trastuzumab with chemotherapy. No value is given to this use.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+  },
+  {
+   "date": "2028-01-21",
+   "windowEnd": "2028-01-21",
+   "dateLabel": "21 Jan 2028",
+   "certainty": "fixed",
+   "event": "Xywav orphan exclusivity in narcolepsy ends; patents remain",
+   "assetId": "xywav",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "No generic launch at risk.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R17.htm"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-03-01",
+   "dateLabel": "1 Mar 2028",
+   "certainty": "fixed",
+   "event": "Lumryz may be sold in idiopathic hypersomnia, if approved",
+   "assetId": "xywav",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "Xywav keeps adding patients in this use.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000119312525245815/d65147d8k.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "xywav",
+   "drug": "low-sodium oxybate",
+   "brand": "Xywav",
+   "codes": "JZP-258",
+   "indication": "Narcolepsy with cataplexy or daytime sleepiness from age 7, and idiopathic hypersomnia in adults (US)",
+   "modality": "oral small molecule (low-sodium oxybate solution)",
+   "target": "GABA-B receptor (presumed)",
+   "mechanism": "A liquid taken at night in one or two doses (label). How it works is not known; the label supposes an action on GABA-B receptors. It carries 92% less sodium than Xyrem (10-K).",
+   "stage": "Approved",
+   "stageDetail": "Approved on 21 Jul 2020 (narcolepsy) and 12 Aug 2021 (idiopathic hypersomnia) (FDA). XYRISE, a 120-patient placebo-controlled trial of doses above the present range, is recruiting (primary completion 23 Dec 2027).",
+   "designations": "Orphan exclusivity to 21 Jan 2028 in narcolepsy (with the paediatric extension) and 12 Aug 2028 in idiopathic hypersomnia (10-K; FDA Orange Book).",
+   "rights": "Jazz owns it; no royalty is stated. Sold through one central pharmacy, ESSDS, under a safety programme.",
+   "econType": "owned",
+   "netMarginPct": 75,
+   "econNote": "My estimate, 75%: 100 less cost of sales 5 (made by Patheon and at Athlone; not disclosed) less selling, pharmacy and patient support 20, about $390M a year. Reported figures behind it: group cost of product sales $110.6M in Q3 2026, 9.2% of product sales; group selling and administration $407.9M. No split by product is published. Lumryz has 55% in the Alkermes record: a smaller product with a royalty and the same kind of support.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "US net sales. Start: Q3 2026, $482.8M x 4 = $1,931M, up 12% on a year earlier. Active patients: 17,550 (11,375 narcolepsy, 6,175 idiopathic hypersomnia), about 425 more than in Q2, so about $111,000 a patient a year. The path is a slow fall to $1,800M in 2031, in the open: (1) growth goes on in 2027, about 1,000 patients and $110M; (2) Orzeyful, the first orexin drug, launched in November 2026 in narcolepsy type 1. If half the narcolepsy patients have type 1 (my assumption; severe patients are the ones on oxybate) and a third of those leave by 2031, that is about 1,900 patients, $210M; (3) alixorexton (2029 in the Alkermes record, 2030 in idiopathic hypersomnia) and once-nightly Lumryz, barred from idiopathic hypersomnia until 1 Mar 2028, take about 600 more between them, $70M. Net about 1,500 fewer patients, $1,770M, entered as $1,800M. The Alkermes record holds Lumryz about flat for the same reasons. Path from 2027: $1905M, $1879M, $1852M, $1826M, $1800M, $1800M, $1260M, $540M, $270M, $135M. At $1,200M in 2031 the share is worth $193.50; at $2,200M $222.80. No published estimate by product was found.",
+   "currentAnnualSalesUSDm": 1931,
+   "launchYear": 2020.85,
+   "yearsToPeak": 10.15,
+   "loeYear": 2033.5,
+   "loeBasis": "Probability-weighted, from the patents and the suits. The patents listed with the FDA fall in three groups (Orange Book): the first ends between 11 Jan and 15 Sep 2033, the later date with the paediatric extension; the second on 19 Sep 2037; the third on 22 Feb 2041. The 10-K counts 15 patents from 2033 to 2041. Orphan exclusivity ends on 21 Jan 2028 in narcolepsy and 12 Aug 2028 in idiopathic hypersomnia. Lupin (tentative approval since October 2023), Teva and Tris are in court with no trial date; Tris is stayed to about July 2028 (my estimate). Granules settled in March 2026 on confidential terms; a press report says a court order bars its launch until patents that end by September 2037, which fits the second group, but the licence date is not public. I give 25% to entry about 2029.5 after a court loss or a launch at risk, once orphan exclusivity has ended; 35% to entry about 2033, as the first group ends; 40% to a settled entry about 2036.5, a year before the second group ends: 0.25 x 2029.5 + 0.35 x 2033 + 0.4 x 2036.5 = 2033.6, used as 2033.5, which is also the middle of the months in which the first group ends. The other cases, a share: entry in 2029.5 $173.40; at the first group's first date, 2033.0, $207.19; in 2036.5 $231.87; the second group holding to September 2037 $238.79. Weighting the three values in the mix, not the three years, gives $208.61. The Alkermes record does the same for Lumryz (2034.0). Medicare may exclude drugs approved only for orphan diseases; no negotiated price is modelled.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The generic and orexin risks are in the sales path and the end date. The $20M is XYRISE and follow-up, my estimate.",
+   "keyTrial": "Two randomised-withdrawal trials: 134 patients randomised in narcolepsy, 115 in idiopathic hypersomnia (label).",
+   "efficacy": "Both withdrawal trials met their goals; it is the only oxybate approved in idiopathic hypersomnia.",
+   "safety": "Boxed warning for central nervous system depression and abuse; sold under a safety programme.",
+   "evidenceGaps": "Not disclosed: the Granules entry date, net price, the split of narcolepsy patients by type, Medicare share.",
+   "nextCatalyst": "2027 guidance, expected in February 2027; first full quarters against Orzeyful.",
+   "competition": "Orzeyful (oveporexton, Takeda; list price $16,500 a month), Lumryz (Alkermes, about 4,100 patients), Wakix (Harmony), Xyrem generics; alixorexton (Alkermes) and cleminorexton (Lilly) in late trials.",
+   "categoryName": "Narcolepsy and idiopathic hypersomnia",
+   "categoryArea": "Sleep medicine",
+   "categoryComparators": "Orzeyful, Lumryz, Wakix, Sunosi, Xyrem and its generics, alixorexton.",
+   "risks": [
+    "A court loss brings a generic soon after orphan exclusivity ends in 2028",
+    "Orexin drugs take patients faster than one in three with type 1",
+    "Lumryz in idiopathic hypersomnia from March 2028",
+    "One pharmacy and one ingredient supplier"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 10-Q, legal proceedings note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R17.htm"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15857967546801152"
+    },
+    {
+     "name": "Managed Healthcare Executive: Orzeyful launch and list price (search extract; read 23 Dec 2026)",
+     "date": "2026.11.17",
+     "url": "https://www.managedhealthcareexecutive.com/view/takeda-launches-orzeyful-first-orexin-agonist-narcolepsy-type-1"
+    },
+    {
+     "name": "Bloomberg Government: Jazz and Granules pact (search extract; read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://news.bgov.com/ip-law/jazz-granules-pact-blocks-copy-of-narcolepsy-drug-into-2037"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07625280 (XYRISE)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07625280"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Xywav (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=212690&Appl_type=N"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    }
+   ]
+  },
+  {
+   "id": "xyrem-ag-royalty",
+   "drug": "sodium oxybate",
+   "brand": "Xyrem, and royalties on authorised generics",
+   "codes": "",
+   "indication": "Narcolepsy (US)",
+   "modality": "oral small molecule (sodium oxybate solution)",
+   "target": "GABA-B receptor (presumed)",
+   "mechanism": "The older, high-sodium form of oxybate.",
+   "stage": "Approved",
+   "stageDetail": "Approved on 17 Jul 2002 (FDA). Generic makers have settled; Hikma has sold an authorised generic since January 2023, and generics from Amneal and Ascent were approved in September and November 2025.",
+   "designations": "None left.",
+   "rights": "Jazz owns it and collects a royalty from Hikma. That supply runs to 31 Dec 2029, with royalty cuts in steps, and either side could give notice from 1 Oct 2026 (10-K). The rate is not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 90,
+   "econNote": "My estimate, 90%, the most the tracker allows on a line: this line holds what Jazz books, brand sales and royalty together. The royalty ($154M a year) has almost no cost; the brand ($125M) has cost of sales and pharmacy cost.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Booked revenue: Q3 2026 brand $31.2M plus royalty $38.4M, x 4 = $278M. A year earlier it was $88.6M in the quarter, so it fell 21%. \"Peak\" here is the level in 2029, $150M: royalty steps down and the brand shrinks about 15% a year. Management expects no more effect from the generics soon (call; secondary); I do not lean on that, because either side can end the Hikma deal on notice. Path from 2027: $235M, $193M, $150M, $60M, $30M, $15M, $8M, $5M, $3M, $0M. If either side ended the Hikma agreement two years early and the whole line fell away from the end of 2027: $208.58 a share.",
+   "currentAnnualSalesUSDm": 278,
+   "launchYear": 2002.8,
+   "yearsToPeak": 26.2,
+   "loeYear": 2030,
+   "loeBasis": "2030.0: the end of the Hikma agreement, 31 Dec 2029. Generics are here already; the date marks the end of the royalty, and the fall after it is the small-molecule curve.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None running.",
+   "efficacy": "Established since 2002.",
+   "safety": "Boxed warning, as for Xywav; the label also warns of the high sodium content.",
+   "evidenceGaps": "The royalty rate, its steps and any notice to end it are not public.",
+   "nextCatalyst": "Any notice ending the Hikma agreement.",
+   "competition": "Generic high-sodium oxybate, Lumryz, Xywav.",
+   "categoryName": "Narcolepsy and idiopathic hypersomnia",
+   "categoryArea": "Sleep medicine",
+   "categoryComparators": "Xywav, Lumryz, generic oxybate.",
+   "risks": [
+    "Hikma or Jazz ends the agreement early",
+    "More generic makers cut the price"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 10-Q, revenue note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R20.htm"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    }
+   ]
+  },
+  {
+   "id": "epidiolex",
+   "drug": "cannabidiol oral solution, and the capsule under FDA review",
+   "brand": "Epidiolex, Epidyolex",
+   "codes": "GWP42003-P; JZP926 (capsule)",
+   "indication": "Seizures in Lennox-Gastaut syndrome, Dravet syndrome and tuberous sclerosis complex, from age 1",
+   "modality": "oral small molecule (cannabidiol)",
+   "target": "Not established (label)",
+   "mechanism": "Cannabidiol, which occurs naturally in the cannabis plant (label). It lowers seizure counts when added to other drugs; the label says how is not known.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US on 25 Jun 2018 (FDA) and in Europe in September 2019 (10-K). A capsule for the same three uses has an FDA date of 16 Apr 2027. New uses in trials, not valued: other developmental epilepsies (Phase 3, 120 patients, September 2029) and juvenile myoclonic epilepsy (Phase 2/3, 260 patients, August 2028).",
+   "designations": "US orphan exclusivity ended in September 2025 for Lennox-Gastaut and Dravet and ends on 31 Jul 2027 for tuberous sclerosis (FDA Orange Book); in Europe it runs to September 2029 for the first two (10-K).",
+   "rights": "Jazz owns it; no royalty is stated. Nippon Zoki will sell it in Japan if approved.",
+   "econType": "owned",
+   "netMarginPct": 72,
+   "econNote": "My estimate, 72%: 100 less cost of sales 8 (a plant extract) less selling and patient support 20. Group cost of product sales is 9.2%. The drug sells mostly in the US through the epilepsy team that would also sell JZP6979.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "Worldwide net sales. Start: last four quarters, $287.1M + $837.3M = $1,124M; Q3 2026 alone was $295.4M, down 2%, against a quarter with lower rebates. Management puts underlying growth at 11% worldwide (secondary). Peak $1,300M in 2031, about 3% a year. US patients: 35,000 to 50,000 with Lennox-Gastaut, about 10,000 with Dravet, about 50,000 with tuberous sclerosis (10-K). Growth is held down by bexicaserin (seizures down 47% against 4% in Phase 3; filing about mid-2027), relutrigine and Fintepla, and by the end of European orphan exclusivity in 2029. The capsule is inside this figure at about $75M, for older patients who stop or refuse the oily liquid: the same uses, the same patients and the same patents, so it is not a second market. If the capsule adds nothing: $207.66 a share. At a $1,700M peak $229.55, at $1,100M $201.89. Path from 2027: $1143M, $1187M, $1238M, $1282M, $1300M, $1300M, $1300M, $1300M, $1300M, $1300M.",
+   "currentAnnualSalesUSDm": 1125,
+   "launchYear": 2018.85,
+   "yearsToPeak": 12.15,
+   "loeYear": 2038.9,
+   "loeBasis": "All ten generic filers settled between October 2023 and January 2025, with entry from \"the very late 2030s\", or earlier in some circumstances (10-K). I read that as about the end of 2038 (2038.9). The 10-K gives patents from 2035 to 2041; those listed with the FDA end between 17 Jun 2035 and 24 Sep 2042 (Orange Book). Two years earlier: $203.66 a share. The capsule has no effect on patents or settlements (chief executive; secondary). Medicare may exclude it as a drug for orphan diseases only; no negotiated price is modelled.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $40M is the capsule and label follow-up, my estimate. The two new-use trials have no value here and their cost is in the spending block.",
+   "keyTrial": "Capsule: application on bioavailability work whose results are not published. NCT07723976 and NCT07723963 are the new-use trials.",
+   "efficacy": "Approved on placebo-controlled trials in all three uses.",
+   "safety": "The label warns of liver injury and of sleepiness and sedation; diarrhoea is among the most common side effects. A liver safety study runs to August 2027.",
+   "evidenceGaps": "Not found: sales by region, the exact generic date, the capsule data and its price.",
+   "nextCatalyst": "FDA decision on the capsule, 16 Apr 2027.",
+   "competition": "Fintepla (UCB), Diacomit, clobazam, Ztalmy; bexicaserin (Lundbeck), relutrigine (Praxis) and zorevunersen (Stoke) coming.",
+   "categoryName": "Developmental and epileptic encephalopathies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Fintepla, Diacomit, clobazam, bexicaserin, relutrigine, zorevunersen.",
+   "risks": [
+    "Bexicaserin takes new patients from 2028",
+    "Settlement terms allow an earlier entry",
+    "European copies from 2029"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q2 2026 results release",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000044/a2q26financialpr.htm"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15857967546801152"
+    },
+    {
+     "name": "Jazz at the Citi healthcare conference (third-party transcript; secondary)",
+     "date": "2026.12.02",
+     "url": "https://stockanalysis.com/stocks/jazz/transcripts/793501-citi-annual-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "Pharmaphorum: bexicaserin Phase 3 data (search extract; read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://pharmaphorum.com/news/positive-ph3-data-lundbecks-epilepsy-therapy-bexicaserin"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07723976 (developmental epilepsies)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07723976"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07723963 (juvenile myoclonic epilepsy)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07723963"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Epidiolex (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=210365&Appl_type=N"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    }
+   ]
+  },
+  {
+   "id": "ziihera-gea",
+   "drug": "zanidatamab",
+   "brand": "Ziihera",
+   "codes": "ZW25, JZP598",
+   "indication": "First-line HER2-positive stomach and oesophageal adenocarcinoma, with chemotherapy, with or without tislelizumab",
+   "modality": "bispecific antibody",
+   "target": "HER2 (two sites)",
+   "mechanism": "An antibody that grips HER2 in two places at once, pulls it off the cell and calls in immune cells.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA on 25 Aug 2026: with chemotherapy and tislelizumab (IHC 3+, or IHC 2+ with gene amplification), and with chemotherapy alone (IHC 3+ only). No European or Japanese decision was found.",
+   "designations": "Breakthrough Therapy and Orphan Drug in this use (the tracker's Zymeworks record, from that company's filings).",
+   "rights": "Licensed from Zymeworks in 2022. Jazz has the US, Europe, Japan and most other areas; BeOne has Asia outside Japan. Jazz owes 10% to 20% of sales. The $250M US milestone was paid in October 2026. Up to $190M is left for approvals outside the US, from Jazz and BeOne together; the Zymeworks record puts $100M on Europe and $75M on Japan.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55%: 100 less royalty 13, making 6 and selling 26. Jazz pays 10% today, and the rate climbs to the high teens on sales up to $2.0B; the Zymeworks record uses a 12% blend that includes BeOne's lower rate.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "Jazz's share of the figure in the Zymeworks record: $1,000M worldwide less about a tenth sold by BeOne = $900M. That record builds it from about 3,500 US patients a year on HER2 therapy, 55% on Ziihera, 0.8 years on drug and about $420,000 a year net = about $650M in the US, plus sales outside. The same launch, years to peak and end date. The start, $22M a year, is what Q3 2026 sales of $20.6M leave after $15M for biliary cancer; the Zymeworks record has $20M. Jazz speaks of $3B to $5B for all uses (secondary). Path from 2027: $95M, $274M, $502M, $719M, $868M, $900M, $900M, $900M, $900M, $882M. With both Ziihera lines at nothing the share is worth $178.79; at $3.0B for the two together $276.16. Breast cancer is not valued in either record: EmpowHER-303 (550 patients after Enhertu) reads out late in 2027 or early in 2028. A line of my own making for scale, $700M at 45% odds from 2029, gives $216.38 a share, and $225.14 if certain.",
+   "currentAnnualSalesUSDm": 22,
+   "launchYear": 2026.65,
+   "yearsToPeak": 5,
+   "loeYear": 2036.9,
+   "loeBasis": "Twelve years of US exclusivity from the first approval in November 2024: 2036.9, as in the Zymeworks record. The main patent ends in 2034 before any extension.",
+   "remainingDevCostUSDm": 155,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $155M is what Jazz may owe Zymeworks: Europe $100M at 70% and Japan $75M at 60% = $115M, and $40M of sales milestones, all as the Zymeworks record weights them. The engine takes it early, which is cautious.",
+   "keyTrial": "HERIZON-GEA-01 (NCT05152147), 914 randomised.",
+   "efficacy": "Label: with tislelizumab, survival 26.4 months against 19.2 on trastuzumab (hazard ratio 0.72); with chemotherapy alone in IHC 3+ patients, 25.5 against 19.8 months (0.74). Second interim (trade press): 27.0 and 22.9 months against 19.6; hazard ratios 0.65 and 0.76.",
+   "safety": "Boxed warning for severe diarrhoea, with deaths, and for harm to an unborn child; the label also warns of weaker heart function and infusion reactions. Severe diarrhoea in 25% and 20%, against 13%; 45% and 35% stopped a drug for side effects, against 29% (trade press).",
+   "evidenceGaps": "No list price or European filing date found.",
+   "nextCatalyst": "First full quarters of the launch, in the February and May 2027 results.",
+   "competition": "Trastuzumab with pembrolizumab; HLX22 (Henlius) and Enhertu in first-line Phase 3 trials.",
+   "categoryName": "HER2-positive gastroesophageal cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Trastuzumab with chemotherapy and pembrolizumab, Enhertu, HLX22.",
+   "risks": [
+    "Side effects slow uptake",
+    "Enhertu or HLX22 shows a larger gain",
+    "No approval outside the US"
+   ],
+   "sources": [
+    {
+     "name": "Jazz 8-K: FDA approval of Ziihera in first-line gastroesophageal cancer",
+     "date": "2026.08.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000162828026058864/jazz-20260825.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Zymeworks Q3 2026 results release ($250M received in October 2026; up to $190M left outside the US)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+    },
+    {
+     "name": "Zymeworks 8-K exhibit: licence terms with Jazz",
+     "date": "2022.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312522264856/d399364dex991.htm"
+    },
+    {
+     "name": "OncoDaily: HERIZON-GEA-01 second interim at ESMO 2026 (trade press)",
+     "date": "2026.10.23",
+     "url": "https://oncodaily.com/gastrointestinal-oncology/herizon-gea-01-2"
+    },
+    {
+     "name": "Healio: HERIZON-GEA-01 survival and safety (trade press)",
+     "date": "2026.11.03",
+     "url": "https://www.healio.com/news/hematology-oncology/20261103/zanidatamab-regimens-confer-unprecedented-survival-for-gastroesophageal-adenocarcinoma"
+    },
+    {
+     "name": "Jazz Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15857967546801152"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05152147 (HERIZON-GEA-01)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05152147"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06435429 (EmpowHER-303)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06435429"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    }
+   ]
+  },
+  {
+   "id": "ziihera-btc",
+   "drug": "zanidatamab",
+   "brand": "Ziihera",
+   "codes": "ZW25, JZP598",
+   "indication": "Previously treated HER2-positive (IHC 3+) biliary tract cancer",
+   "modality": "bispecific antibody",
+   "target": "HER2 (two sites)",
+   "mechanism": "As the stomach cancer line, given alone.",
+   "stage": "Approved",
+   "stageDetail": "Accelerated approval in the US on 20 Nov 2024 (FDA); conditional approvals in Europe (June 2025) and Canada (January 2026) (10-K). HERIZON-BTC-302 (286 patients, first line) must confirm it; primary completion 1 Dec 2028.",
+   "designations": "Breakthrough Therapy, Fast Track and Orphan Drug in biliary tract cancer (the tracker's Zymeworks record, from that company's filings).",
+   "rights": "As the stomach cancer line.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "55%, as the stomach cancer line.",
+   "peakSalesUSDm": 135,
+   "peakSalesBasis": "Jazz's nine-tenths of the $150M in the Zymeworks record: $135M. Ziihera sold $24.8M in 2025 and $15.4M in Q2 2026, nearly all here. The first-line use is not valued. Path from 2027: $68M, $87M, $110M, $128M, $135M, $135M, $135M, $135M, $135M, $132M. If the approval were withdrawn at once: $206.52 a share.",
+   "currentAnnualSalesUSDm": 60,
+   "launchYear": 2024.9,
+   "yearsToPeak": 6,
+   "loeYear": 2036.9,
+   "loeBasis": "2036.9, as the stomach cancer line.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%, as in the Zymeworks record, though the approval is conditional. The $60M is the confirmatory trial, my estimate.",
+   "keyTrial": "HERIZON-BTC-01: 62 IHC 3+ patients, response 52%, median duration 14.9 months (label).",
+   "efficacy": "See key trial.",
+   "safety": "Diarrhoea, weaker heart function and infusion reactions (label). The boxed warning, added with the stomach cancer use, covers severe diarrhoea when the drug is given with chemotherapy, and harm to an unborn child.",
+   "evidenceGaps": "No patient count found.",
+   "nextCatalyst": "Confirmatory trial, December 2028.",
+   "competition": "Enhertu, chemotherapy.",
+   "categoryName": "HER2-positive biliary tract cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Enhertu, trastuzumab, chemotherapy.",
+   "risks": [
+    "The confirmatory trial fails"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q4 and full-year 2025 results release",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    },
+    {
+     "name": "Zymeworks Q3 2026 results release ($250M received in October 2026; up to $190M left outside the US)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06282575 (HERIZON-BTC-302)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06282575"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    }
+   ]
+  },
+  {
+   "id": "rylaze",
+   "drug": "recombinant Erwinia asparaginase",
+   "brand": "Rylaze, Enrylaze",
+   "codes": "JZP-458",
+   "indication": "Acute lymphoblastic leukaemia and lymphoma after an allergy to E. coli asparaginase, from age 1 month",
+   "modality": "recombinant enzyme",
+   "target": "Asparagine",
+   "mechanism": "An enzyme that removes asparagine from the blood, which leukaemia cells need.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US on 30 Jun 2021 (FDA) and launched in July 2021 (10-K). Jazz reports its sales as Rylaze/Enrylaze.",
+   "designations": "None found in the texts read. As a biologic it has twelve years of US exclusivity by the general rule.",
+   "rights": "Licensed from Pfenex, now Ligand; the royalty rate was not found.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "My estimate, 70%: 100 less cost of sales 20 (biologic, with a royalty assumed in it) less selling 10. The product has one ingredient maker (AGC).",
+   "peakSalesUSDm": 420,
+   "peakSalesBasis": "Worldwide net sales. Start: Q3 2026, $106.3M x 4 = $425M; $402.9M in 2025. Held flat at $420M: most eligible children and young adults who react to the first drug already get it, and no rival is sold in the US. Path from 2027: $424M, $422M, $421M, $420M, $420M, $420M, $378M, $298M, $231M, $181M.",
+   "currentAnnualSalesUSDm": 425,
+   "launchYear": 2021.5,
+   "yearsToPeak": 8,
+   "loeYear": 2033.5,
+   "loeBasis": "Twelve years of US exclusivity as a biologic from the approval of 30 Jun 2021 (FDA): 2033.5. This is the general rule; no exclusivity date was in the texts read. Process patents run to 2038 (10-K). Biosimilar curve after that.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Single-arm trial with 225 evaluable patients; by simulation the enzyme activity target was held in 96% on the 48-hour schedule (label).",
+   "efficacy": "See key trial.",
+   "safety": "Allergy, pancreatitis, clots, bleeding and liver effects (label).",
+   "evidenceGaps": "Patheon stops finishing the product at the end of 2026; the new finisher was not found.",
+   "nextCatalyst": "Proof of supply after Patheon, in the 2027 results.",
+   "competition": "Erwinase outside the US; none in the US.",
+   "categoryName": "Acute lymphoblastic leukaemia",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Erwinase, pegaspargase, calaspargase.",
+   "risks": [
+    "A supply gap when the finishing contract ends",
+    "Royalty higher than assumed"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    }
+   ]
+  },
+  {
+   "id": "zepzelca",
+   "drug": "lurbinectedin",
+   "brand": "Zepzelca",
+   "codes": "PM1183",
+   "indication": "Extensive-stage small-cell lung cancer: first-line maintenance with atezolizumab (US)",
+   "modality": "small molecule (infusion)",
+   "target": "DNA (an alkylating drug, label)",
+   "mechanism": "An infused alkylating drug (label): it binds DNA and stops tumour cells copying genes.",
+   "stage": "Approved",
+   "stageDetail": "Approved in first-line maintenance on 2 Oct 2025. The second-line use, approved on 15 Jun 2020, was taken off the label on 30 Sep 2026 after the LAGOON trial missed (FDA; label).",
+   "designations": "New-chemical exclusivity ended in June 2025. Orphan exclusivity for the maintenance use runs to 2 Oct 2032 (FDA Orange Book).",
+   "rights": "US rights from PharmaMar (December 2019); Canada was added in October 2020 (10-K). Jazz owes a tiered royalty from the high teens to 30%, up to $550M of sales milestones, and any regulatory milestones left, which could not be sized.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: 100 less cost of sales 23 (royalty about 20, making 3) less selling 17.",
+   "peakSalesUSDm": 180,
+   "peakSalesBasis": "US net sales, falling. Start: Q3 2026, $104.4M x 4 = $418M. Sales ran at $63.0M in Q1 2025, all second line, and $101.0M in Q1 2026 after the new use. The model takes them to $180M in 2028: the lost second-line use goes (I put it at about $120M of the $418M; no split is published) and tarlatamab with durvalumab, which cut the risk of death by 58% in maintenance in a different trial, launches in 2027 and takes about 40% of the rest. IMforte cut it by 27%. Jazz itself calls the launch a likely headwind (call; secondary). Path from 2027: $299M, $180M, $169M, $68M, $34M, $17M, $9M, $5M, $3M. If sales held at $420M to the end of the patent: $215.23 a share; with nothing from today: $206.45.",
+   "currentAnnualSalesUSDm": 418,
+   "launchYear": 2020.5,
+   "yearsToPeak": 7.5,
+   "loeYear": 2029.9,
+   "loeBasis": "The main patent ends on 13 Dec 2029 with its extension (FDA Orange Book; the 10-K says 2029): entered as 2029.9. Two later patents are listed to 2040 and 2041 and are not counted. Generic makers are stayed until about December 2027 at the latest for the first suits (my estimate); Qilu was sued in June 2026. One point could help: orphan exclusivity for the maintenance use, now the only use on the label, runs to 2 Oct 2032, and the FDA may not be able to approve a copy for that use before then (my reading; no filing says so). With sales held to 2032.75: $213.27 a share. Not counted.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The label loss and the rival are in the sales path, with no further odds.",
+   "keyTrial": "IMforte (NCT05091567): 483 randomised, survival 13.2 against 10.6 months, hazard ratio 0.73.",
+   "efficacy": "Maintenance: hazard ratio 0.73 for death and 0.54 for progression. LAGOON in second line: 1.19 alone and 0.90 with irinotecan against standard drugs.",
+   "safety": "The label warns of low blood counts (myelosuppression).",
+   "evidenceGaps": "Sales by line of treatment are not published.",
+   "nextCatalyst": "Tarlatamab in first-line maintenance, FDA date not found; Jazz expects a 2027 launch.",
+   "competition": "Tarlatamab (Imdelltra, Amgen); zocilurtatug pelitecan (Zai Lab), which the tracker follows in its record of that company.",
+   "categoryName": "Small-cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Tarlatamab, durvalumab, atezolizumab, topotecan.",
+   "risks": [
+    "Tarlatamab takes most of maintenance within a year",
+    "Generic launch at risk from 2028"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 10-Q, legal proceedings note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R17.htm"
+    },
+    {
+     "name": "Jazz 8-K: PharmaMar licence terms",
+     "date": "2019.12.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312519318368/d829466d8k.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15857967546801152"
+    },
+    {
+     "name": "AJMC: tarlatamab with durvalumab as first-line maintenance (search extract; read 23 Dec 2026)",
+     "date": "2026.11.12",
+     "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05091567 (IMforte)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05091567"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Zepzelca (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213702&Appl_type=N"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "defitelio",
+   "drug": "defibrotide",
+   "brand": "Defitelio",
+   "codes": "",
+   "indication": "Severe liver veno-occlusive disease after stem-cell transplant",
+   "modality": "oligonucleotide mixture (infusion)",
+   "target": "Endothelial cells",
+   "mechanism": "A mix of DNA strands from pig intestine that, in laboratory tests, protects the cells lining blood vessels (label).",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US on 30 Mar 2016 (FDA); also approved in Europe, Japan and other markets (10-K).",
+   "designations": "No exclusivity is listed for it now in the FDA Orange Book.",
+   "rights": "Jazz owns it and makes the ingredient in Italy.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "My estimate, 78%: 100 less cost of sales 10 less selling 12.",
+   "peakSalesUSDm": 235,
+   "peakSalesBasis": "Worldwide net sales. Start: last four quarters, $58.9M + $170.1M = $229M. Use swings with the number of severe cases; held at $235M. Path from 2027: $232M, $235M, $235M, $235M, $188M, $146M, $113M, $89M, $71M, $56M.",
+   "currentAnnualSalesUSDm": 229,
+   "launchYear": 2016.25,
+   "yearsToPeak": 11.75,
+   "loeYear": 2031,
+   "loeBasis": "Almaject has filed for a generic; the stay ends about September 2027 (my estimate), the court ruled on the meaning of the patent claims on 2 Oct 2026, and there is no trial date. The patents listed with the FDA end on 22 Jun 2032 (Orange Book); the 10-K speaks of issued patents to 2035, a wider set. I give about two-thirds to no copy before the listed patents end (2032.5), because the drug is a mixture from animal tissue that is hard to copy and Almaject must still win in court, and one-third to entry about 2028: 0.65 x 2032.5 + 0.35 x 2028.0 = 2030.9, entered as 2031.0. Entry in 2028.0: $207.26 a share; in 2032.5: $212.68. The slow curve used for biologics applies, because the drug is a mixture that is hard to copy and part of the sales are outside the US.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None running that Jazz sponsors.",
+   "efficacy": "The pages read name no other approved drug for the severe disease.",
+   "safety": "Bleeding (label warning).",
+   "evidenceGaps": "No patient counts or US share found.",
+   "nextCatalyst": "A trial date in the Almaject case.",
+   "competition": "No direct rival in severe disease.",
+   "categoryName": "Transplant complications",
+   "categoryArea": "Haematology",
+   "categoryComparators": "Supportive care.",
+   "risks": [
+    "Almaject wins and launches in 2028"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q4 and full-year 2025 results release",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 10-Q, legal proceedings note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R17.htm"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Defitelio (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208114&Appl_type=N"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    }
+   ]
+  },
+  {
+   "id": "vyxeos",
+   "drug": "daunorubicin and cytarabine liposome",
+   "brand": "Vyxeos",
+   "codes": "CPX-351",
+   "indication": "Therapy-related acute myeloid leukaemia, or with myelodysplasia-related changes, from age 1",
+   "modality": "small molecule (liposomal chemotherapy)",
+   "target": "DNA synthesis",
+   "mechanism": "Two old chemotherapies in one fat bubble at a fixed 1:5 ratio.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US on 3 Aug 2017 (FDA) and in Europe in August 2018 (10-K).",
+   "designations": "European orphan status to August 2028 (10-K). US orphan exclusivity to 30 Mar 2028, or 30 Sep 2028 with the paediatric extension (FDA Orange Book).",
+   "rights": "Jazz sells it; no royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 76,
+   "econNote": "My estimate, 76%: 100 less cost of sales 10 less selling 14.",
+   "peakSalesUSDm": 110,
+   "peakSalesBasis": "Worldwide net sales. Start: last four quarters, $34.7M + $92.0M = $127M, down from $146.7M in 2025. Falls to $110M in 2029 as venetoclax regimens take patients. Path from 2027: $121M, $116M, $110M, $110M, $110M, $77M, $33M, $17M, $8M, $4M.",
+   "currentAnnualSalesUSDm": 127,
+   "launchYear": 2017.6,
+   "yearsToPeak": 11.4,
+   "loeYear": 2032.5,
+   "loeBasis": "The patents listed with the FDA end between June 2026 and 15 Oct 2032, or 15 Apr 2033 with the paediatric extension (Orange Book; the 10-K counts six patents from 2026 to 2033). Entered as 2032.5. No generic filing was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Pivotal trial of 153 against 156 patients (label). A children's Phase 3 is run by a US cooperative group (NCT04293562).",
+   "efficacy": "Median survival 9.6 months against 5.9 on the standard two-drug regimen, in patients aged 60 to 75 (label).",
+   "safety": "The label warns of serious bleeding with long-lasting low platelet counts, and of heart damage.",
+   "evidenceGaps": "No patient counts found.",
+   "nextCatalyst": "None dated.",
+   "competition": "Standard chemotherapy, venetoclax with azacitidine, targeted pills.",
+   "categoryName": "Acute myeloid leukaemia",
+   "categoryArea": "Oncology",
+   "categoryComparators": "7+3 chemotherapy, venetoclax with azacitidine.",
+   "risks": [
+    "Faster loss to venetoclax"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q4 and full-year 2025 results release",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Vyxeos (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=209401&Appl_type=N"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    }
+   ]
+  },
+  {
+   "id": "modeyso-recurrent",
+   "drug": "dordaviprone",
+   "brand": "Modeyso",
+   "codes": "ONC201",
+   "indication": "Recurrent H3 K27M-mutant diffuse midline glioma, from age 1",
+   "modality": "oral small molecule",
+   "target": "ClpP and dopamine receptor D2",
+   "mechanism": "A weekly capsule that switches on a protease inside the tumour cell and disturbs its energy supply.",
+   "stage": "Approved",
+   "stageDetail": "Accelerated approval on 6 Aug 2025 on response rate. It stays only if the ACTION trial confirms benefit. The Japanese partner filed in January 2026; approval there was mentioned on the Q3 call (secondary).",
+   "designations": "New-chemical exclusivity to 6 Aug 2030 and orphan exclusivity to 6 Aug 2032 (FDA Orange Book).",
+   "rights": "Bought with Chimerix in April 2025 for $944.2M. Chimerix bought the drug with Oncoceutics in January 2021; that company's former holders are owed 15% of yearly sales of ONC201 and ONC206 together up to $750M and 20% above, and up to $360M in milestones across three programmes (Chimerix release, January 2021). How much of the milestones has been paid was not found.",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "My estimate, 57%: 100 less cost of sales 18 (royalty 15, making 3) less selling 25 for a small field. The royalty is the 15% owed to former Oncoceutics holders on yearly sales up to $750M.",
+   "peakSalesUSDm": 140,
+   "peakSalesBasis": "Sales weighted for withdrawal. Start: Q3 2026 $61.1M less a $14M Japanese stocking order = $47M x 4 = $188M; Q2 was $48.2M, so use is flat after a first wave. About 725 patients have been treated since launch, while the FDA review's incidence of 0.06 per 100,000 gives only about 200 new US cases a year: some of today's use is a waiting pool. If ACTION succeeds I expect $215M here; if it fails, 65% odds of withdrawal, or about $75M left on average. At 45% odds of success: 0.45 x $215M + 0.55 x $75M = $138M, entered as $140M from 2029. Path from 2027: $172M, $156M, $140M, $140M, $140M, $140M, $140M, $140M, $140M, $140M. If ACTION succeeds, this line and the next give $217.43 a share; if it fails $206.14. With both Modeyso lines gone: $203.73. Management speaks of a $500M US peak for all uses (secondary).",
+   "currentAnnualSalesUSDm": 188,
+   "launchYear": 2025.6,
+   "yearsToPeak": 3.4,
+   "loeYear": 2037.1,
+   "loeBasis": "The last patent ends on 30 Jan 2037 (2037.1; FDA Orange Book and 10-K). A two-year extension has been applied for and is not counted.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so 100% in the engine; the risk of withdrawal is in the sales path.",
+   "keyTrial": "Five open-label studies, 50 patients: response 22% (12% to 36%), median duration 10.3 months.",
+   "efficacy": "73% of responses lasted six months or more. No control arm.",
+   "safety": "Heart-rhythm (QT) and allergy warnings.",
+   "evidenceGaps": "No controlled data. The patient count is unsettled.",
+   "nextCatalyst": "Interim survival analysis of ACTION, first half of 2027.",
+   "competition": "No approved rival was found; radiotherapy again.",
+   "categoryName": "H3 K27M-mutant diffuse glioma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Radiotherapy.",
+   "risks": [
+    "ACTION fails and the FDA withdraws the approval",
+    "The waiting pool runs out"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15857967546801152"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "FDA multidisciplinary review of dordaviprone (incidence; search extract)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219876Orig1s000MultidisciplineR.pdf"
+    },
+    {
+     "name": "openFDA label records (read by brand name)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/label.json"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05580562 (ACTION)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05580562"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for Modeyso (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219876&Appl_type=N"
+    },
+    {
+     "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "Chimerix release on buying Oncoceutics: royalty and milestones (8-K exhibit)",
+     "date": "2021.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1117480/000110465921003850/tm212959d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "modeyso-first-line",
+   "drug": "dordaviprone",
+   "brand": "Modeyso",
+   "codes": "ONC201",
+   "indication": "Newly diagnosed H3 K27M-mutant diffuse glioma, after radiotherapy",
+   "modality": "oral small molecule",
+   "target": "ClpP and dopamine receptor D2",
+   "mechanism": "As the recurrent line.",
+   "stage": "Phase 3",
+   "stageDetail": "ACTION (510 planned, randomised, against placebo) is recruiting; overall survival is the goal. Interim in the first half of 2027; registry primary completion June 2028. In May 2026 the company had guided to a top-line readout in late 2026 or early 2027.",
+   "designations": "As the recurrent line.",
+   "rights": "As the recurrent line.",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "57%, as the recurrent line. Milestones to former Oncoceutics holders are in the cost, not the margin.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Sales on top of the recurrent line, before odds. The two lines then add to $515M with a win ($215M and $300M), about management's $500M for the US (secondary), with a little from Japan. In patients: at about $47M a quarter and an unknown number on drug, no price per patient can be worked out; at an assumed $500,000 a year net, $300M is about 600 patient-years, which needs more patients than the 200 new US cases a year on the FDA's figure, or long treatment. 725 treated since launch point to a larger pool. So the figure leans on management and may be high. Path from 2027: $0M, $0M, $18M, $106M, $215M, $292M, $300M, $300M, $300M, $300M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.9,
+   "yearsToPeak": 4,
+   "loeYear": 2037.1,
+   "loeBasis": "2037.1, as the recurrent line.",
+   "remainingDevCostUSDm": 135,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 42,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, cut to 45% for the trial: response in 22% of recurrent patients shows the drug works in some, but no controlled trial has shown longer life, drugs have failed in this tumour for decades, and the timing has slipped (in May 2026 the company expected top-line results late in 2026 or early in 2027; in November, an interim in the first half of 2027). 45% x 93% for approval = 42%. Launch 2028.9: of the 45 points I put 25 on the 2027 interim (filing late in 2027, approval about 2028.5) and 20 on the final analysis (registry primary completion June 2028, approval about 2029.5); (25 x 2028.5 + 20 x 2029.5) / 45 = 2028.9. The $135M: $110M for the trial and filing, and $25M for milestones to former Oncoceutics holders. No filing sizes a single milestone (up to $360M in all, across three programmes), so I take $60M as due on this approval, a guess, and weight it by the 42% odds, because the engine charges the cost of a Phase 3 drug in full.",
+   "keyTrial": "ACTION (NCT05580562).",
+   "efficacy": "None in this setting from a controlled trial.",
+   "safety": "As the recurrent line.",
+   "evidenceGaps": "No survival data against a control arm.",
+   "nextCatalyst": "Interim survival analysis, first half of 2027. I put about one in four on a positive result then and 20 points more on the final analysis, 45% in all.",
+   "competition": "None approved after radiotherapy.",
+   "categoryName": "H3 K27M-mutant diffuse glioma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Radiotherapy, then watchful waiting.",
+   "risks": [
+    "No survival gain",
+    "The final result waits until 2028"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Q1 2026 results release",
+     "date": "2026.05.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000024/a1q26financialpr.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15857967546801152"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "FDA multidisciplinary review of dordaviprone (incidence; search extract)",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219876Orig1s000MultidisciplineR.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05580562 (ACTION)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05580562"
+    },
+    {
+     "name": "Chimerix release on buying Oncoceutics: royalty and milestones (8-K exhibit)",
+     "date": "2021.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1117480/000110465921003850/tm212959d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "jzp6979-kcnt1",
+   "drug": "JZP6979",
+   "brand": "none yet",
+   "codes": "ABS-1230",
+   "indication": "KCNT1-related epilepsy, from age 1 month",
+   "modality": "oral small molecule",
+   "target": "KCNT1 potassium channel",
+   "mechanism": "A pill that blocks the overactive channel that causes this inherited epilepsy.",
+   "stage": "Phase 3",
+   "stageDetail": "KYRON (61 planned) is a registrational Phase 1b/2: 12 weeks open label, then 12 weeks randomised, double blind against placebo, which holds the main goal. The registry calls it Phase 2, with primary completion in January 2027. Entered as Phase 3 because it is meant to support approval.",
+   "designations": "Fast Track, Rare Pediatric Disease, Orphan Drug; accepted into the FDA's Rare Disease Evidence Principles process.",
+   "rights": "Bought with Actio on 15 Sep 2026 for $820.0M. Still owed if earned: $250M on approval, $100M at $500M of yearly sales, $150M at $1.0B. No royalty is stated.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "My estimate, 70%: 100 less making 5 less selling and patient support 25; the epilepsy team already exists. No royalty is stated.",
+   "peakSalesUSDm": 440,
+   "peakSalesBasis": "About 2,500 US patients (company; it cites no study). I assume 60% are found and 65% of those stay on drug, about 975, at about $350,000 a year net = $341M. The price is set beside the tracker's records for the drugs it would be used with: relutrigine $330,000 net (Praxis; list $400,000 to $600,000), zorevunersen $350,000 (Stoke) and Daybue $326,000 net (Acadia); only elsunersen, for about 450 patients, is far higher ($750,000). Outside the US, in the first draft's proportion, $96M. Total $437M, entered as $440M, my estimate; no price or company figure exists. The first draft had $400,000 and $500M: $212.58 a share. The older seizure drugs these patients take cost far less: Fintepla was about $96,000 a year at its 2020 launch (a search summary; weak evidence). At $150,000 a year the peak would be about $190M: $205.01 a share. The FDA process it is in is generally for diseases with fewer than 1,000 US patients, so the true number may be smaller. Path from 2027: $0M, $0M, $23M, $118M, $246M, $366M, $435M, $440M, $440M, $440M. At $1,000M: $224.79 a share. The deal's own sales milestones, at $500M and $1.0B, show what both sides thought possible.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2041.8,
+   "loeBasis": "No patent date was found (it is not in the 10-K; two searches of patent news, one of them in the review, found only trade-press mentions of a patent filing, with no number or date). Orphan exclusivity alone gives seven years, to 2035.8: $206.64 a share. A new compound first published in the last few years would normally be protected into the early 2040s; I use thirteen years from launch, 2041.8, the tracker's default.",
+   "remainingDevCostUSDm": 266,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 72,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 65%: seizures fell 96.9% in 11 patients and every one had at least a 50% fall; the drug hits the cause; and the FDA has agreed that one good trial may do. Held there because the data are open label and short (4 patients had 12 weeks), no child under 2 is in them, heart-rhythm data were not given, and the placebo part has not read out. 72% for the trial x 90% for approval = 65%. A 2028 launch is \"possible\" (company; secondary); 2028.8 allows for the placebo part ending in mid-2027, a filing about the end of 2027 and an eight-month review. The $266M: $70M of trials and filing, my estimate, plus the approval payment $250M x 65% = $163M and $100M x 50% x 65% = $33M (the 50% is kept although the modelled peak is now below $500M). The purchase itself is paid. A priority review voucher could follow approval (Jazz sold one for $200M in January 2026); it is not counted.",
+   "keyTrial": "KYRON (NCT07600736).",
+   "efficacy": "Open-label part, 11 patients: pooled seizure count down 96.9% (95% interval 93.9% to 98.4%); 2 had none; seizure-free days rose from 15% to 89%.",
+   "safety": "22 adverse events in 9 patients, one judged drug-related (mild sleepiness). Serious events and heart-rhythm data were not reported.",
+   "evidenceGaps": "No controlled data, no heart-rhythm data, no patent date, no agreed filing plan.",
+   "nextCatalyst": "KYRON primary completion, January 2027 (registry); the company gives no readout date.",
+   "competition": "None approved. Servier's S230815 is in Phase 1/2 (2028) and Praxis plans PRAX-206 for the clinic in 2027.",
+   "categoryName": "KCNT1-related epilepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Quinidine, bromide, ketogenic diet; S230815 (Servier).",
+   "risks": [
+    "The placebo-controlled part shows less",
+    "Heart-rhythm effects in children",
+    "Fewer patients than 2,500",
+    "Praxis's suit against Actio over trade secrets, trial on 31 Jul 2028"
+   ],
+   "sources": [
+    {
+     "name": "Jazz release: first JZP6979 patient data (repost)",
+     "date": "2026.12.04",
+     "url": "https://finviz.com/news/430271/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy"
+    },
+    {
+     "name": "Jazz 8-K: terms of the Actio purchase",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526342667/d151973d8k.htm"
+    },
+    {
+     "name": "Jazz release on the Actio purchase (8-K exhibit)",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526341270/d106596dex991.htm"
+    },
+    {
+     "name": "Jazz at the Citi healthcare conference (third-party transcript; secondary)",
+     "date": "2026.12.02",
+     "url": "https://stockanalysis.com/stocks/jazz/transcripts/793501-citi-annual-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "Jazz Q3 2026 10-Q, legal proceedings note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R17.htm"
+    },
+    {
+     "name": "FDA: Rare Disease Evidence Principles",
+     "date": "2025.09.03",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-advances-rare-disease-drug-development-new-evidence-principles"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07600736 (KYRON)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07600736"
+    }
+   ]
+  },
+  {
+   "id": "partner-royalties",
+   "drug": "royalties on Lumryz and Sunosi",
+   "brand": "Lumryz (Alkermes), Sunosi (Axsome)",
+   "codes": "",
+   "indication": "Narcolepsy, and idiopathic hypersomnia if approved",
+   "modality": "oral small molecule",
+   "target": "Various",
+   "mechanism": "Royalties on two sleep drugs sold by others.",
+   "stage": "Approved",
+   "stageDetail": "Both are on the market. Alkermes pays 3.85% of Lumryz narcolepsy sales from 1 Oct 2025, and 10% of other uses from 1 Mar 2028. Axsome pays a high single-digit rate on Sunosi.",
+   "designations": "Not applicable.",
+   "rights": "Lumryz: patent settlement with Avadel, October 2025. Sunosi: sold to Axsome in 2022.",
+   "econType": "royalty",
+   "netMarginPct": 5.5,
+   "econNote": "5.5%: a blend of 3.85% on Lumryz in narcolepsy, 10% on Lumryz in idiopathic hypersomnia and about 8% on Sunosi (a high single-digit rate). At the peak that is $45M; royalties have no cost.",
+   "peakSalesUSDm": 830,
+   "peakSalesBasis": "The two products' sales, sold by others. Start: Lumryz $360M and Sunosi $154M a year (Alkermes and Axsome records) = $514M; at 5.5% that is $28M, against $32M a year of other royalty and contract revenue at the Q3 2026 rate, which holds other small items. Peak $830M in 2032, from the same records: Lumryz $400M in narcolepsy, $150M x 85% odds in idiopathic hypersomnia, Sunosi $300M. Path from 2027: $537M, $596M, $672M, $748M, $807M, $830M, $830M, $830M, $830M, $382M.",
+   "currentAnnualSalesUSDm": 514,
+   "launchYear": 2023.4,
+   "yearsToPeak": 8.6,
+   "loeYear": 2036.1,
+   "loeBasis": "2036.1: the Lumryz royalty ends in February 2036 (Alkermes record, which has Lumryz generics from 2034.0). The Axsome record runs Sunosi to 2040.2; how long its royalty to Jazz lasts was not found, so after 2036.1 only the engine's falling curve is counted.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Both products are sold.",
+   "keyTrial": "None of Jazz's.",
+   "efficacy": "Not applicable.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "Jazz does not split this revenue.",
+   "nextCatalyst": "Lumryz filing in idiopathic hypersomnia.",
+   "competition": "As for Xywav; Lumryz also takes sales from Xywav.",
+   "categoryName": "Narcolepsy and idiopathic hypersomnia",
+   "categoryArea": "Sleep medicine",
+   "categoryComparators": "As for Xywav.",
+   "risks": [
+    "Lumryz generic entry before 2034"
+   ],
+   "sources": [
+    {
+     "name": "Jazz Q3 2026 10-Q, revenue note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R20.htm"
+    },
+    {
+     "name": "Jazz 8-K: Avadel settlement",
+     "date": "2025.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312525245815/d65147d8k.htm"
+    },
+    {
+     "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Jazz Q3 2026 results release",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+  },
+  {
+   "name": "Jazz Form 10-Q for Q3 2026 (management discussion could not be opened)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/jazz-20260930.htm"
+  },
+  {
+   "name": "Jazz Q3 2026 10-Q, legal proceedings note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R17.htm"
+  },
+  {
+   "name": "Jazz Q3 2026 10-Q, debt note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R16.htm"
+  },
+  {
+   "name": "Jazz Q3 2026 10-Q, revenue note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/R20.htm"
+  },
+  {
+   "name": "Jazz Q2 2026 results release",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000044/a2q26financialpr.htm"
+  },
+  {
+   "name": "Jazz Q1 2026 results release",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000024/a1q26financialpr.htm"
+  },
+  {
+   "name": "Jazz Q4 and full-year 2025 results release",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+  },
+  {
+   "name": "Jazz Form 10-K for 2025 (patents, settlements, rights; read in part)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+  },
+  {
+   "name": "Jazz 2025 10-K, share awards note",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/R28.htm"
+  },
+  {
+   "name": "Jazz 8-K: 1.875% exchangeable notes due 2032 and share purchase",
+   "date": "2026.08.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526377073/d127542d8k.htm"
+  },
+  {
+   "name": "Jazz 8-K: terms of the Actio purchase",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526342667/d151973d8k.htm"
+  },
+  {
+   "name": "Jazz release on the Actio purchase (8-K exhibit)",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526341270/d106596dex991.htm"
+  },
+  {
+   "name": "Jazz 8-K: Avadel settlement",
+   "date": "2025.10.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312525245815/d65147d8k.htm"
+  },
+  {
+   "name": "Jazz 8-K: board chair leaves on 1 Feb 2027",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526502156/d143130d8k.htm"
+  },
+  {
+   "name": "Jazz 8-K: FDA approval of Ziihera in first-line gastroesophageal cancer",
+   "date": "2026.08.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000162828026058864/jazz-20260825.htm"
+  },
+  {
+   "name": "Zymeworks Q3 2026 results release ($250M received in October 2026; up to $190M left outside the US)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000067/ex991q32026_earningsxrelea.htm"
+  },
+  {
+   "name": "Zymeworks 8-K exhibit: licence terms with Jazz",
+   "date": "2022.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312522264856/d399364dex991.htm"
+  },
+  {
+   "name": "Jazz 8-K: PharmaMar licence terms",
+   "date": "2019.12.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312519318368/d829466d8k.htm"
+  },
+  {
+   "name": "Jazz Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.11.02",
+   "url": "https://www.webull.com/news/15857967546801152"
+  },
+  {
+   "name": "Jazz at the Citi healthcare conference (third-party transcript; secondary)",
+   "date": "2026.12.02",
+   "url": "https://stockanalysis.com/stocks/jazz/transcripts/793501-citi-annual-global-healthcare-conference-2026/"
+  },
+  {
+   "name": "Jazz release: first JZP6979 patient data (repost)",
+   "date": "2026.12.04",
+   "url": "https://finviz.com/news/430271/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy"
+  },
+  {
+   "name": "stockanalysis.com: Jazz analyst targets and estimates (secondary)",
+   "date": "2026.12.07",
+   "url": "https://stockanalysis.com/stocks/jazz/forecast/"
+  },
+  {
+   "name": "OncoDaily: HERIZON-GEA-01 second interim at ESMO 2026 (trade press)",
+   "date": "2026.10.23",
+   "url": "https://oncodaily.com/gastrointestinal-oncology/herizon-gea-01-2"
+  },
+  {
+   "name": "Healio: HERIZON-GEA-01 survival and safety (trade press)",
+   "date": "2026.11.03",
+   "url": "https://www.healio.com/news/hematology-oncology/20261103/zanidatamab-regimens-confer-unprecedented-survival-for-gastroesophageal-adenocarcinoma"
+  },
+  {
+   "name": "Managed Healthcare Executive: Orzeyful launch and list price (search extract; read 23 Dec 2026)",
+   "date": "2026.11.17",
+   "url": "https://www.managedhealthcareexecutive.com/view/takeda-launches-orzeyful-first-orexin-agonist-narcolepsy-type-1"
+  },
+  {
+   "name": "AJMC: tarlatamab with durvalumab as first-line maintenance (search extract; read 23 Dec 2026)",
+   "date": "2026.11.12",
+   "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc"
+  },
+  {
+   "name": "FDA multidisciplinary review of dordaviprone (incidence; search extract)",
+   "date": "2026.12.23",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219876Orig1s000MultidisciplineR.pdf"
+  },
+  {
+   "name": "FDA: Rare Disease Evidence Principles",
+   "date": "2025.09.03",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-advances-rare-disease-drug-development-new-evidence-principles"
+  },
+  {
+   "name": "Pharmaphorum: bexicaserin Phase 3 data (search extract; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://pharmaphorum.com/news/positive-ph3-data-lundbecks-epilepsy-therapy-bexicaserin"
+  },
+  {
+   "name": "Bloomberg Government: Jazz and Granules pact (search extract; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://news.bgov.com/ip-law/jazz-granules-pact-blocks-copy-of-narcolepsy-drug-into-2037"
+  },
+  {
+   "name": "openFDA label records (read by brand name)",
+   "date": "2026.12.23",
+   "url": "https://api.fda.gov/drug/label.json"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity by product (read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm"
+  },
+  {
+   "name": "openFDA drugs@FDA records: approval dates by brand name (read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://api.fda.gov/drug/drugsfda.json"
+  },
+  {
+   "name": "Chimerix release on buying Oncoceutics: royalty and milestones (8-K exhibit)",
+   "date": "2021.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1117480/000110465921003850/tm212959d1_ex99-1.htm"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; the management discussion in the 10-Q and 10-K could not be opened, so sales by price and volume, research cost by drug and the wording on liquidity are missing. What the market pays: 72.247M diluted shares x $238.895 = $17,259M, plus $3,081M of net debt = $20,340M. Against that the model has $18,333M of products and drugs (approved $17,719M, not yet approved $614M) less $5,894M of spending outside them: $12,439M. The shares have ranged from $156.95 to $266.38 in a year; the year's news was two raises of guidance, the Ziihera approval in August, the Actio purchase in September and the Zepzelca label cut on 30 Sep 2026.\n\nModel check (valuation date 2026.9, 9%, tax 21%): Xywav $5,913M ($81.84); Xyrem and its generic royalty $441M ($6.10); Epidiolex $5,488M ($75.96); Ziihera in stomach cancer $2,004M ($27.73); Ziihera in biliary cancer $332M ($4.59); Rylaze $1,478M ($20.45); Zepzelca $337M ($4.66); Defitelio $735M ($10.17); Vyxeos $332M ($4.60); Modeyso, recurrent $450M ($6.23); Modeyso, newly diagnosed $83M ($1.15); JZP6979 $531M ($7.35); Lumryz and Sunosi royalties $209M ($2.90). Products and drugs $18,333M, net debt $3,081M: $15,252M, $211.11 a share (-11.6%). After costs $129.53 (-45.8%); stress test $142.06 (-40.5%); stress test after costs $60.48 (-74.7%). Modelled revenue, new drugs at their odds, is $4.7B, $4.8B, $5.0B, $5.2B, $5.3B from 2027 to 2031; analysts expect $5.07B for 2027 (secondary), above the model because it takes Zepzelca, Xyrem and Modeyso down and Xywav slightly down at once.\n\nSensitivities, value a share (after costs in brackets). Oxybate sales falling twice as fast (Xywav to $1,669M in 2031, Xyrem and the royalty to $22M in 2029): $204.45 ($122.86); Xywav at $1,200M $193.50, at $2,200M $222.80; Xywav generics in 2029.5 $173.40, in 2036.5 $231.87; no oxybate at all $123.17. Epidiolex generics two years earlier $203.66 ($122.07). Zanidatamab: its lines are approved uses, so \"certain\" is already the base; both lines at nothing $178.79 ($97.20); $3.0B at peak, the low end of management's range, $276.16 ($194.58); a breast cancer line of $700M from 2029 at 45% $216.38, if certain $225.14. Modeyso and Zepzelca both gone $199.07 ($117.48); Modeyso alone $203.73, Zepzelca alone $206.45; ACTION succeeding $217.43, failing $206.14. JZP6979 worth nothing $203.76 ($122.18); certain, with its approval payment in full, $215.57. Every approval certain $220.86 ($139.28); neither unapproved line $202.61. A generous set (Xywav at $2,200M to 2036.5, Epidiolex at $1,700M, Ziihera at $3.0B, every approval certain) $341.41 ($259.82). Discount rate 10.5% $195.13 ($116.08), 7.5% $229.00 ($144.73). Yearly spending 20% higher $113.21, 20% lower $145.85 after costs.\n\nSales the price needs: modelled sales in 2030 are $5.2B at the odds. The model value equals the price if every product sells 11% more, $5.7B in 2030; after costs it takes $7.3B, 42% more. Moving one input alone: Xywav at $2,752M from 2031, or Xywav exclusivity to 2037.7, or Epidiolex at $1,903M, or Ziihera in stomach cancer at $1,744M.\n\nProfile: profitable_commercial (9%). Operating income for nine months of 2026 was $171.4M after $831.2M of acquired research; adding that and $34.2M of restructuring back and taking off the $122.8M voucher gain gives $914.0M, before adding back $514.1M of amortisation.\n\nNo double counting. The capsule is inside Epidiolex. The two Modeyso lines hold different patients, and the recurrent line already carries the odds of withdrawal. The authorised-generic royalty is with Xyrem and in no other line. Zymeworks's royalty is in the Ziihera margin; the $250.0M already paid is out of cash and nowhere else; what may still be owed for Europe and Japan is a cost on the stomach cancer line. The Actio payments are a cost on JZP6979 only, and the $820.0M is out of cash. The 2030 notes are debt for the principal and shares for the excess. $150M due if JZP6979 passes $1.0B is not charged, because the model stays below that.\n\nAgainst other records. Zymeworks: the same Ziihera sales, start, launch and end date, cut by a tenth for BeOne; royalty 13% here against a 12% blend there. That record and this one both leave out breast cancer. It counts payments for a third use ($50M and $25M, at 35%) that are not charged here, where that use has no line, and it calls the October survival result final; trade press calls it the second interim. BeOne's record has about $90M for its part, near the tenth used here. Alkermes: Lumryz held flat at $400M and generic entry in 2034.0; Xywav here falls slowly and ends in 2033.5 on the same method. Harmony has Wakix growing to $1,280M in 2029, so the tracker as a whole is a little kinder to Wakix than to Xywav. The epilepsy comparison annualises Epidiolex at about $1.1B, as here. Praxis lists its own KCNT1 drug for the clinic in 2027. The epilepsy comparison leaves JZP6979 out and predates its December data. JZP6979 is priced at $350,000 a year, beside relutrigine ($330,000 net in the Praxis record) and zorevunersen ($350,000 in the Stoke record). Axsome's record runs Sunosi to 2040.2; the royalty line here stops counting in full at 2036.1.\n\nNot found or unsure: the Granules entry date, the Hikma royalty terms, the Ligand royalty rate, how much of the $360M of Oncoceutics milestones is paid and what each is, the PharmaMar milestones left, the finisher of Rylaze after 2026, JZP6979's patents, and the purpose of the $50.0M accrued milestone. Margins by product are my estimates throughout; they matter less after costs, because the spending block is worked out as the gap between them and reported profit.\n\nSecond check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the source checker's table, the engine's code and the tracker's other records; the reviewer also opened, that day, the FDA's Orange Book, its approval and label records, the 10-K and a Chimerix release of January 2021). Four inputs changed. (1) Modeyso's margin fell from 62% to 57% on both lines: the royalty owed to former Oncoceutics holders is 15% of yearly sales up to $750M and 20% above, not the 10% the draft assumed. (2) Modeyso in new patients launches in 2028.9, not 2028.3: 25 of the 45 points of trial success come at the 2027 interim and 20 at the final analysis in 2028, and the draft's date fitted only the first. (3) Its cost fell from $170M to $135M: the $60M set aside for milestones is owed only on success, so it is weighted by the 42% odds like the record's other payments of that kind ($25M); its size is still a guess. (4) JZP6979's peak fell from $500M to $440M: the price is $350,000 a year net, not $400,000, beside the tracker's records for relutrigine ($330,000) and zorevunersen ($350,000). The yearly spending, worked again by the calculator on the changed lines, moved from $1,459M to $1,451M. One grade changed: JZP6979 is Early signal, not Strong signal, because its data are open label, from 11 patients and short. Per share: model value $213.17 to $211.11; after costs $131.14 to $129.53; stress test $142.98 to $142.06; stress test after costs $60.94 to $60.48. Kept after checking: cash ($2,606.4M after the October payment; payables rose by $251.8M in the third quarter, which fits an unpaid $250.0M), debt at face value with the $50.0M of booked milestones, the share count (the 2030 notes at $153.05 with principal in cash; the 2032 notes out of the money; units in full), Xywav's end year (2033.5; the first patents listed with the FDA end between 11 Jan and 15 Sep 2033), Zepzelca's (the listed patent ends on 13 Dec 2029), Defitelio's (2031.0, on new reasons: the listed patents end on 22 Jun 2032, not 2035), both Ziihera lines (they mirror the Zymeworks record: nine-tenths of its sales, the same dates, what Jazz owes in the margin and the cost), JZP6979's stage, odds and sized payments, the cost method and its five-year limit. Text corrected: approval dates now come from the FDA's records; Defitelio's European approval year and Rylaze's \"Europe\" and \"orphan\" wording, which no source read supports, are out; Zepzelca's licence covers the US and, from October 2020, Canada; orphan exclusivity for Zepzelca's maintenance use (to 2 Oct 2032) and for Modeyso (to 6 Aug 2032) is granted, not \"if granted\"; Epidiolex's target is \"not established\", as its label says; Ziihera's survival figures lead with the label; safety wording follows each label. Not confirmed at a primary source: the Granules licence date, the Hikma royalty rates and whether notice has been given, Ligand's royalty on Rylaze, what PharmaMar is still owed, the single Oncoceutics milestones and how much is paid, the purpose of the $50.0M of booked milestones, JZP6979's patents, award counts after 31 Dec 2025, both management discussions, Ziihera's second-interim figures (trade press) and the JZP6979 release (a repost).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $20.3B for the business with net debt. The model has $18.3B: oxybate $6,354M, Epidiolex $5,488M, Ziihera $2,004M in stomach cancer, and $614M for drugs not yet approved. That is $211.11 a share (-11.6%), and $129.53 (-45.8%) after $5,894M of spending outside the drug lines. The market pays for a longer life for Xywav and for more uses of Ziihera than the model counts.",
+  "marketFears": [
+   "Orexin drugs taking Xywav patients",
+   "A generic Xywav after orphan exclusivity ends in 2028",
+   "Tarlatamab against Zepzelca",
+   "ACTION failing and Modeyso losing its approval",
+   "More purchases on top of $5.6B of debt"
+  ],
+  "closesGap": [
+   {
+    "event": "2027 guidance (my estimate of the date)",
+    "date": "2027-02-23"
+   },
+   {
+    "event": "FDA decision on the cannabidiol capsule",
+    "date": "2027-04-16"
+   },
+   {
+    "event": "ACTION interim survival analysis (first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Ziihera breast cancer result (late 2027 or early 2028)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Generic Xywav in mid-2029: $173.40 a share, $91.81 after costs.",
+   "Oxybate falling twice as fast: $204.45.",
+   "Ziihera worth nothing: $178.79.",
+   "Modeyso and Zepzelca both gone: $199.07.",
+   "Spending outside the drug lines running ten years, not five: $76.51 after costs."
+  ],
+  "financing": "No need for new shares. $2,606.4M of cash after the October milestone, an unused $885.0M credit line and more than $1.3B of operating cash flow in nine months. Little debt falls due before the $1.5B of notes in January 2029.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $211.11 a share against $238.895 (-11.6%), $129.53 after costs (-45.8%), $142.06 under the stress test (-40.5%) and $60.48 with both (-74.7%). With every approval certain the value is $220.86. Getting above the price takes a kinder view of Xywav or Ziihera: at $3.0B of Ziihera the value is $276.16, but $194.58 after costs. The business is profitable and growing; the price already counts that."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "cannabidiol (Epidiolex), seizures in rare epilepsies",
+  "reason": "Epidiolex sells more than $1.1B a year, all ten generic filers have settled, and entry is in the very late 2030s. Ziihera has a survival gain in a controlled trial and exclusivity to about 2036. Against that, the largest product, Xywav, has patents to 2033 and beyond that are contested in court, and a new class of drug has arrived. That mix is Solid, not Franchise: no asset is both the leader in a growing market and safe past 2035.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Orexin drugs in narcolepsy",
+   "Generic challengers to Xywav (Lupin, Teva, Tris)",
+   "Bexicaserin in rare epilepsies",
+   "Enhertu and HLX22 in stomach cancer"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 1451,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, with the middle of the 2026 guidance as the cost base. Cost base $2,826M: selling and administration $1,570.5M less $34.2M of restructuring, research $847.5M, cost of product sales $110.6M x 4 = $442M. Stock pay of about $300M is counted ($225.0M in nine months); amortisation of acquired rights and acquired research are out. Revenue base $4,833M: today's sales of the lines, and the royalty on Lumryz and Sunosi at the rate used. Operating result $2,007M. The model credits $3,456M of profit at today's sales and charges $175M of development in the next 12 months. Payments that may be owed to Zymeworks, former Oncoceutics holders and Actio's sellers are not in the company's cost base, so the calculator leaves them out, as it does JZP6979's trials (Actio was bought two weeks before the quarter ended). The gap from 2026 to 2031: $1,154M, $1,322M, $1,406M, $1,425M, $1,383M, $1,357M (present value $5,573M) with costs flat; $1,154M, $1,361M, $1,512M, $1,600M, $1,628M, $1,672M (present value $6,214M) with costs growing 3% a year. The midpoint equals $1,451M a year, $81.58 a share. It pays for head office, early drugs (orexin, JZP3507, JZP815, JZP898, JZP047, AbCellera), the Ziihera breast trial and the two new epilepsy trials, none of which has value in the model, so it is hard on the company if they work. On the third quarter's cost rate ($2,785M) it would be $1,408M a year; without stock pay $1,140M. 20% higher $113.21 a share after costs, 20% lower $145.85. The charge is before tax, as the rule has it.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit. The gap does not close in either case, and the largest marketed drug, Xywav, keeps its exclusivity past that date in the model (2033.5). In 2031 the gap is still $1,357M a year with costs flat and $1,672M with costs growing 3%, and nothing is charged after that. Charged at the same figure to 2036.9 the value after costs would be $76.51.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash was $2,606.4M after the October milestone and operations brought in $1,330.0M in nine months. A simple check, before tax and interest (about $160M to $200M a year): modelled revenue less the cost base gives $1.9B, $1.9B, $2.1B, $2.3B, $2.4B from 2027 to 2031 with costs flat, $10.6B in all, and $1.8B, $1.8B, $1.9B, $2.0B, $2.0B with costs growing 3% a year, $9.5B in all. Repayments are small until the $1.5B of notes in January 2029. Purchases and buybacks are left out.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line, royalties owed included: Xywav 5%, Xyrem and royalty 4%, Epidiolex 8%, Zepzelca 23%, Rylaze 20%, Defitelio 10%, Vyxeos 10%, Modeyso 18%, Ziihera 19%, partner royalties none; at today's sales they add to $464M, against $442M reported at the third-quarter rate.",
+  "_checkNote": "Checked in the review of 23 Dec 2026. The method and the end year are kept; the yearly figure moved from $1,459M to $1,451M when the calculator was run again on the changed lines (Modeyso's margin and launch date, JZP6979's peak). Rebuilt from the fact files: selling and administration $1,570.5M less $34.2M of restructuring, research $847.5M and cost of product sales $110.6M x 4 = $442M give $2,826M; today's sales of the lines ($4,803M) plus the Lumryz and Sunosi royalty ($28M) give the revenue base, against a 2026 guidance midpoint of $4,812.5M. Revenue less costs is $2,007M; the nine months as reported, before one-off items and the amortisation of acquired rights, run at $1,904M a year ($914.0M + $514.1M, x 4/3), so the base is in line with the accounts. What each line's margin carries: its cost of sales with the royalties owed, $464M over all lines at today's sales against $442M reported, and its own selling and patient support, $855M of the $1,536M. The block carries the rest: about $681M of selling and administration, and research of $848M less the $175M that the lines charge themselves in the next 12 months. The model credits $3,456M at today's sales, with launches of the last three years at the engine's reduced early margin. No cost is in twice: payments that hang on approvals or sales (Zymeworks, former Oncoceutics holders, Actio's sellers) are on their own lines and are not in the company's costs. Left out: everything after 2031.9, though the overhead goes on; the rule sets that limit. Royalties booked as owed were $54.8M at 30 Sep 2026, which does not suggest the rates in the margins are too high. One rate now comes from a filing: 15% on Modeyso. Not confirmed at a primary source: cost of sales and selling by product, which Jazz does not publish, and the Ligand rate on Rylaze."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "jzp6979-kcnt1",
+  "drug": "JZP6979",
+  "indication": "KCNT1-related epilepsy",
+  "evidence": "Open-label part of KYRON, 11 patients: pooled seizure count down 96.9% (95% interval 93.9% to 98.4%), all 11 with at least a 50% fall, 2 with no seizures. Four had completed 12 weeks. No control arm. It stays below Strong signal because the data are open label, small and short, and the placebo-controlled part, which holds the main goal, has not read out.",
+  "vsStandard": "No drug is approved for this disease; quinidine, bromide and diet help only in part. No comparison has been run.",
+  "mechanism": "The disease is caused by an overactive KCNT1 channel, and the drug blocks it, including all 63 mutant forms tested in the laboratory.",
+  "path": "Placebo-controlled part, primary completion January 2027 on the registry; launch about late 2028 (my estimate).",
+  "risk": "Small numbers, short follow-up, no heart-rhythm data given, and no child under 2 in the first data.",
+  "provesIt": {
+   "event": "KYRON placebo-controlled part (registry primary completion; no company readout date)",
+   "date": "2027-01-31"
+  },
+  "_note": "Chosen as the larger of the two unapproved lines ($531M against $83M for Modeyso in new patients)."
+ }
+}

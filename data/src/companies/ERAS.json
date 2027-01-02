@@ -1,0 +1,680 @@
+{
+ "ticker": "ERAS",
+ "name": "Erasca, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "San Diego, California",
+ "website": "https://www.erasca.com",
+ "status": "independent",
+ "statusNote": "No merger, tender offer, strategic review or listing notice was found in the 2026 filing list (read 23 Dec 2026). The company added a president of research and development on 10 Aug 2026, ended the chief operating officer role on 2 Nov 2026 and added an independent director on 11 Dec 2026. Forms 144 for proposed share sales were filed on 16 Nov and on 1, 2, 14 and 15 Dec 2026, the last by the company's foundation; the sizes were not read. The company, its directors and officers are under a 60-day lock-up, with exceptions, from the December offering.",
+ "profile": "clinical_stage",
+ "oneLiner": "Erasca develops RAS-blocking cancer drugs; its lead, ERAS-0015, a once-daily pill of the same kind as Revolution Medicines' approved Rasonque, gave confirmed responses in 11 of 25 heavily treated pancreatic cancer patients at 32 mg, the higher of its two expansion doses, and is due to enter two trials meant to support approval in the first half of 2027.",
+ "whyOnList": "Added on request on 23 Dec 2026. The shares cost $19.64, a market value of $7,643M with the shares sold and issued in December. The model gives $4.57 a share, of which $3.00 is cash, and $2.95 after the spending it leaves out. With every approval certain it is $10.59.",
+ "therapeuticAreas": [
+  "Oncology",
+  "RAS-mutant solid tumors"
+ ],
+ "market": {
+  "price": 19.64,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 7642.7,
+  "sharesBasicM": 389.138,
+  "sharesDilutedM": 432.756,
+  "sharesNote": "Basic: 350,956,416 shares at 5 Nov 2026 (10-Q cover) + 27,878,788 sold in the offering that closed on 16 Dec 2026, option included, + 10,303,030 issued or issuable to Apeiron for the ERAS-182 licence ($170.0M at $16.50) = 389,138,234. The company expected to issue the licence shares on 15 Dec 2026; no filing was found that confirms it, and they are counted either way because they are owed. Diluted 432.8M adds 58,000,116 options at 30 Sep 2026 (average exercise price $4.87) by the treasury-stock method at $19.64 = 43.6M net shares. Options exercised between 30 Sep and 5 Nov may be counted twice, a small error. No stock units, warrants, pre-funded warrants, preferred stock or convertible notes were found. About 0.8M employee purchase plan shares are left out.",
+  "cashUSDm": 1299.6,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and marketable securities of $947.8M at 30 Sep 2026 (cash $119.0M, short-term securities $524.7M, long-term $304.1M), + $431.8M net from the December offering, less the $80.0M cash price of the ERAS-182 licence = $1,299.6M. Of the $80.0M, $72.5M falls due within 30 days of 14 Dec and $7.5M is held back for patent costs; all of it is taken off. Nothing is taken off for cash used since 30 Sep ($32.7M in the third quarter), as in the tracker's other records.",
+  "debtUSDm": 0,
+  "debtNote": "No loans, notes or sold royalties at 30 Sep 2026. Left out: operating leases of $43.4M (San Diego and South San Francisco, to 2032), because the rent is inside the yearly spending. Contingent payments are not debt: up to $57.5M and $125.0M to Joyo (ERAS-0015; in the drug's costs and margin), up to $30.0M and $130.0M to Medshine (ERAS-4001) and up to $20.0M, $150.0M and $100.0M to Apeiron (ERAS-182).",
+  "quarterlyOpexUSDm": 59.5,
+  "runwayGuidance": "12 Nov 2026: cash is enough to fund the milestones listed in the release; no date given. In March and May 2026 it was \"into the second half of 2028\", before the July ($593.5M net) and December ($431.8M net) offerings. No statement after the December licence was found. The discussion section of the 10-Q could not be read.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 25.4,
+  "analystRatingSummary": "StockAnalysis (secondary source, updated 18 Dec 2026): 10 analysts, average $25.40, median $23, range $21 to $35; 6 strong buy, 2 buy, 2 hold."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. The only possible incoming payment found is contingent and unsized (Katmai, for ERAS-801). Three drugs have no line and are text only. ERAS-4001, a pan-KRAS pill in Phase 1 (NCT07021898, 200 planned), has shown \"preliminary antitumor activity\" with no patient count, dose or rate; the plan is now to combine it with ERAS-0015 from 2027. ERAS-182, a PRMT5 inhibitor licensed on 14 Dec 2026 for $80.0M in cash and $170.0M in shares, has been given to more than 200 patients by its licensor (confirmed responses in 33% of 46 lung and 18% of 34 pancreatic patients; Erasca says it has not verified the data), but Erasca's own first trial starts between 2027 and the first half of 2028 and no trial meant to support approval is planned. ERAS-12 is not yet in people. If ERAS-182 were worth just the $250.0M paid, it would add $0.58 a share. Colorectal cancer (with panitumumab) and biliary cancer rest on a handful of patients. Tax: the company pays none; the engine taxes each line's profit at 21%. Tax losses are not valued: federal $413.8M, California $576.7M and other states $4.8M at 31 Dec 2025, fully reserved.",
+ "thesis": {
+  "bull": [
+   "The kind of drug works: daraxonrasib nearly doubled survival in pancreatic cancer (13.2 against 6.7 months) and sold $197.6M in its first five weeks or so, including stocking.",
+   "At 32 mg ERAS-0015 gave confirmed responses in 11 of 25 mostly third-line pancreatic patients, and 9 of 13 with the G12D or G12V mutations that make up nearly 70% of cases.",
+   "No one stopped treatment for side effects among 54 patients at 32 mg (1.6% of 122 at 16 to 32 mg), which helps in combinations.",
+   "Cash of about $1,300M after the December deals, no borrowings, and worldwide rights with royalties owed only in the low to mid single digits."
+  ],
+  "bear": [
+   "The price needs about $23,707M of peak ERAS-0015 sales at the model's odds, or $7,241M with every approval certain, against $3,650M in the model.",
+   "The 44% comes from 25 patients at one dose; at 16 to 24 mg the rate was 14% (secondary source). No duration of response or survival has been published.",
+   "Daraxonrasib is approved, about two years ahead in the first line on the tracker's dates, and may be the standard by the time Erasca's Phase 3 reads out.",
+   "Revolution Medicines alleges patent infringement and use of its trade secrets. No suit was found, but the threat stands.",
+   "Three late-stage trials cost about $900M on my estimate, on top of about $205M a year of other spending."
+  ],
+  "keyDebate": "Is ERAS-0015 better than daraxonrasib, or a good second drug? The market pays about $7,200M above the cash. The model, which treats it as a second or third drug with a 15% to 20% share, puts $678M on it. Only a clearly better drug, or many more uses, would close that gap, and 25 patients without durability cannot show it."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-12",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 12 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash after the December offering and licence, and a new runway statement",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "A dated runway past the first Phase 3 result and a budget for the three late-stage trials.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458350/eras-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided 20 Nov 2026)",
+   "certainty": "guided",
+   "event": "First patient in the first-line pancreatic Phase 3 of ERAS-0015",
+   "assetId": "eras-0015-1l-pancreatic",
+   "type": "Trial milestone",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Dosing by June 2027 with 32 mg in the combination and a control arm that will still be accepted in 2029.",
+   "sourceUrl": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided 20 Nov 2026)",
+   "certainty": "guided",
+   "event": "Start of the potentially registration-enabling trial in second-line lung cancer",
+   "assetId": "eras-0015-2l-lung",
+   "type": "Trial milestone",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "A design the FDA has accepted, with a control arm or endpoint that survives an approval of daraxonrasib.",
+   "sourceUrl": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided 12 Nov 2026; not repeated on 20 Nov)",
+   "certainty": "guided",
+   "event": "ERAS-0015 monotherapy expansion data: more patients at 32 mg and the first durability",
+   "assetId": "eras-0015-1l-pancreatic",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A confirmed response rate of about 40% or more in at least 50 pancreatic patients and progression-free survival above 7 months.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458350/eras-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "ERAS-0015 combination data, including gemcitabine with nab-paclitaxel",
+   "assetId": "eras-0015-1l-pancreatic",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "32 mg cleared with chemotherapy, and first-line responses near the 61% reported for daraxonrasib with the same chemotherapy.",
+   "sourceUrl": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (Revolution Medicines guidance, as in the tracker's record)",
+   "certainty": "guided",
+   "event": "Daraxonrasib lung Phase 3 (RASolve 301): a win proves the class in lung cancer and closes the quick route for ERAS-0015",
+   "assetId": "eras-0015-2l-lung",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "For Erasca, a clear win for the class with a response rate or side effects that leave room for a second drug.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06881784"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Second half of 2027 to first half of 2028 (guided)",
+   "certainty": "guided",
+   "event": "Start of the first-line lung Phase 3 of ERAS-0015",
+   "assetId": "eras-0015-1l-lung",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "The full regimen tolerated at a dose of 24 to 32 mg and the trial open by mid-2028.",
+   "sourceUrl": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "2027 to first half of 2028 (guided)",
+   "certainty": "guided",
+   "event": "Start of the US Phase 1 of ERAS-182 (PRISMATIC-1), alone and with ERAS-0015",
+   "assetId": "",
+   "type": "Trial milestone",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "The combination opened with both drugs at active doses.",
+   "sourceUrl": "https://finviz.com/news/433355/erasca-announces-exclusive-worldwide-license-for-clinical-stage-next-generation-prmt5-inhibitor-eras-182"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "About the second quarter of 2028 (the Revolution record's estimate from the registry's primary completion of April 2028; not guided)",
+   "certainty": "estimated",
+   "event": "Daraxonrasib first-line pancreatic Phase 3 (RASolute 303)",
+   "assetId": "eras-0015-1l-pancreatic",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 78,
+   "winLooksLike": "For Erasca, proof that the class works in the first line; but it would also set a new standard while Erasca's own trial is enrolling. The odds are those of the tracker's Revolution Medicines record.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07491445"
+  }
+ ],
+ "assets": [
+  {
+   "id": "eras-0015-1l-pancreatic",
+   "drug": "ERAS-0015",
+   "brand": "none yet",
+   "codes": "ERAS-0015, JYP0015",
+   "modality": "small molecule",
+   "target": "RAS (pan-RAS: mutant and wild-type)",
+   "mechanism": "An oral molecular glue taken once a day. It joins cyclophilin A to RAS and blocks the signal that drives the cancer. It is the same kind of drug as daraxonrasib (Rasonque, Revolution Medicines), at a much lower dose: 32 mg against 300 mg.",
+   "stage": "Phase 2",
+   "rights": "Licensed from Joyo (May 2024); worldwide since March 2026, when Erasca paid $150.0M to add mainland China, Hong Kong and Macau. Owed to Joyo: up to $57.5M of development and regulatory milestones, up to $125.0M of sales milestones and a tiered royalty in the low to mid single digits. $7.5M of milestones were paid in 2025; the filing text read does not say whether they count against the $57.5M.",
+   "econType": "owned",
+   "yearsToPeak": 5,
+   "currentAnnualSalesUSDm": 0,
+   "milestonesUSDm": 0,
+   "indication": "First-line metastatic pancreatic cancer with a RAS mutation, with gemcitabine and nab-paclitaxel (design not published)",
+   "stageDetail": "Phase 1/2 dosing (AURORAS-1, NCT06983743, titled Phase 1/2 and registered as Phase 1; recruiting, 600 planned, 148 treated by the 1 Sep 2026 cutoff on a secondary source), so tracked as Phase 2; the licensor lists its own trial in China (NCT06895031, 210 patients) as Phase 2. The first-line Phase 3 is guided to start in the first half of 2027: planned, not started, and no Phase 3 of ERAS-0015 was on the registry on 23 Dec 2026. The combination with gemcitabine and nab-paclitaxel had cleared 16 mg and was dosing at 24 mg at 14 Oct 2026, below the 32 mg used alone, with no efficacy data yet.",
+   "designations": "FDA Fast Track, metastatic pancreatic cancer (August 2026). No breakthrough or orphan designation found.",
+   "netMarginPct": 51,
+   "econNote": "Erasca would sell it itself in the US and possibly Europe, with partners elsewhere (10-K). Steady-state margin before what it owes: 60%, my estimate, against 62% in the tracker's Revolution Medicines record for the same kind of drug sold by the first and larger company. Less 4 points for the Joyo royalty (low to mid single digits; exact tiers not published) and 1 point for the $125.0M of sales milestones spread over the sales = 55%. Less 4 points for the patent and trade-secret claims by Revolution Medicines = 51%. Revolution's counsel said in a letter received on 24 Apr 2026 that ERAS-0015 infringes US patent 12,409,225 under the doctrine of equivalents and rests on trade secrets taken by a third party. Erasca says the claims are without merit. No suit was found to 23 Dec 2026 (court and patent office dockets were not searched), and the patent's expiry was not found. The second check moved this risk here from the odds, where the first draft had taken a tenth off: a legal claim does not change the chance that the FDA approves the drug and saves no trial cost, and on my reading a dispute of this kind between two drug makers ends more often in a paid licence than in a ban on sales. The 4 points are my judgement: about one chance in three of a royalty of about 8% on US sales, which are about 72% of the total (1.9 points), and about one chance in twenty that US sales are stopped or most of the profit is taken (2.0 points). With nothing taken off for the claims the value is $4.78 a share; with an 8% royalty on US sales for certain, $4.48. Joyo's regulatory milestones are in the development cost, so nothing is taken twice. No cost of goods was found. With the Joyo royalty a tier higher (2 points, on all three lines) the value is $4.46 a share.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "My estimate. US: about 30,000 people treated in the first line each year (the figure in the tracker's Revolution Medicines record; Erasca's deck says 39,900 first-line patients), x 15% on ERAS-0015 = 4,500, x 12 months x $25,000 net a month = $1,350M. Rest of the world a third of that, $450M, the same proportion as the Revolution record. The net price is 37% below the $39,800 list price per 30 days of daraxonrasib; the Revolution record uses $29,000, and I take less because the second or third drug of a kind has to discount. No net price is published. Why 15%: ERAS-0015 would be the second drug of its kind. Daraxonrasib will have been on sale for over four years, with first-line approval about two years earlier (2029.1 in that record, which gives it 60% of first-line patients, 18,000), and zoldonrasib, a G12D drug from the same company, INCB161734, VS-7375 and atebimetinib are also ahead or level. The tracker's records already place 28,100 to 34,700 of the 30,000 first-line patients before ERAS-0015 (the table is in the research notes), so its patients have to come from daraxonrasib, and I give it one in four of that record's 18,000. One yardstick for a second drug of a kind with no head-to-head result: of the two approved G12C drugs the second has about 36% of their combined sales (about $58M against $102M in the third quarter of 2026, from the tracker's lung comparison; the smaller figure is from a secondary source). I use less, a quarter, because daraxonrasib has a survival result, a two-year lead in this use and partner drugs of its own. The first draft had 20% (6,000 patients, a third of the leader's count, $2,400M) and called it generous; the second check cut it. At 20% the value is $5.12 a share. Second-line use is not counted: daraxonrasib is approved there, no Erasca trial is planned, and nothing shows that ERAS-0015 works after it. At half the share or half the sales on this line $3.75 a share; at twice $6.21.",
+   "launchYear": 2031,
+   "loeYear": 2043,
+   "loeBasis": "The licensed composition patent, US 12,458,647, runs to September 2043 (2043.7) and Joyo's use patents to 2045; Erasca's own families, if issued, to 2045 or 2046, all before any extension (10-K). I enter 2043.0. An extension could reach about 14 years from the first approval (2044.5), but a small molecule first approved in 2030 could face a Medicare price from about 2040, on my reading of the general rule, and daraxonrasib earlier; the entry nets the two. With exclusivity to 2044.5 on all three lines and no Medicare cut the value is $4.77 a share.",
+   "remainingDevCostUSDm": 400,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 25%. Up about 20 points because the target and the kind of drug are proven: daraxonrasib cut the risk of death by 60% against chemotherapy in a 500-patient Phase 3 and gave 61% confirmed responses with this same chemotherapy in the first line (61 patients, one arm). At 32 mg ERAS-0015 gave confirmed responses in 11 of 25 patients (44%), most of them third line or later, with no one stopping for side effects among 54. Down about 10 points: the 44% is 25 patients at one dose; at 16 to 24 mg it was 14% (secondary source), so all doses together give about 27% (my arithmetic on that source), close to daraxonrasib's 30% in its Phase 3; of the 12 patients without G12D or G12V about 2 responded; no duration of response, progression-free or overall survival is published; the combination has not reached 32 mg and has no efficacy data; and by 2028 daraxonrasib may be the standard, so a trial against chemotherapy alone could become hard to enrol or be judged against it. That makes 35%. The second check set it against the tracker's other lines at this stage in this cancer: VS-7375 has 30% (confirmed responses in 9 of 22 patients) and vopimetostat with daraxonrasib 25%. ERAS-0015 is 5 points above the first because its kind of drug, and not only its target, has won a Phase 3; the first draft's 39% before its legal cut was too far above them. A good combination result (65%) would put ERAS-0015 about where the tracker has INCB161734 (48%, in a Phase 3 with first-line responses on record) or zoldonrasib (58%), and 65% of those is 31% to 38%. The patent and trade-secret claims by Revolution Medicines are not in the odds: they are in what the company keeps. At the base rate of 25% on all three lines the value is $4.21 a share; at 39%, 33% and 22% it would be $4.80. For scale, the tracker gives daraxonrasib 73% in this use with its Phase 3 enrolling. Next event: the combination data due in 2027, 65% that they support 32 mg with chemotherapy (my estimate).",
+   "keyTrial": "AURORAS-1 (NCT06983743): open-label dose escalation and expansion in RAS-mutant solid tumours, alone and with pembrolizumab, panitumumab or gemcitabine plus nab-paclitaxel; US, Canada and South Korea; started 5 Jun 2025, primary completion 1 May 2028 (estimate). People already treated with a RAS inhibitor are excluded. The Phase 3 design, control arm and size are not published.",
+   "efficacy": "Cutoff 1 Sep 2026, alone, second line or later. At 32 mg: 44% confirmed responses in 25 (84% third line or later, 44% with G12R); 63% in 8 with G12D and 80% in 5 with G12V, together 9 of 13 (69%). At 16 to 24 mg: 14% in about 35 (secondary source). All 11 responders at 32 mg and 6 of 11 with stable disease were still on treatment. No data in the first line and none with chemotherapy.",
+   "safety": "At 16 to 32 mg (122 patients): rash 81.1%, diarrhoea 32.0%, nausea 23.8%, mouth sores 21.3%; Grade 3 rash 3.3%, mouth sores 2.5%, diarrhoea 0.8%; doses interrupted in 12.3%, reduced in 10.7%, stopped in 1.6%. At 32 mg (54): interrupted in 13.0%, reduced in 16.7%, none stopped. One death: pneumonitis at 24 mg that became fatal after the patient withdrew from supportive care. These are treatment-related events from the 8-K of 20 Nov 2026. Two patients at 40 mg had Grade 3 rash (secondary source).",
+   "evidenceGaps": "How long responses last; progression-free and overall survival; the dose with chemotherapy; the Phase 3 control arm and whether the FDA has agreed the plan; whether the drug works after daraxonrasib.",
+   "nextCatalyst": "Phase 3 start, guided for the first half of 2027; combination data in 2027.",
+   "competition": "Daraxonrasib (Revolution Medicines): approved 26 Aug 2026 after prior therapy; first-line Phase 3 RASolute 303 (900 patients) with US enrolment complete and primary completion about April 2028. Zoldonrasib (G12D, two first-line Phase 3 trials dosing), INCB161734 (Incyte), VS-7375 (Verastem), setidegrasib (Astellas), atebimetinib (Immuneering) and vopimetostat with daraxonrasib (Tango, Phase 3 due in the first half of 2027). Rival data are from the tracker's records.",
+   "categoryName": "KRAS-mutant pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "daraxonrasib and zoldonrasib (Revolution Medicines), INCB161734 (Incyte), VS-7375 (Verastem), setidegrasib (Astellas), atebimetinib (Immuneering), gemcitabine with nab-paclitaxel, FOLFIRINOX, NALIRIFOX",
+   "risks": [
+    "The 44% shrinks with more patients, as rates from one small dose group often do",
+    "Daraxonrasib becomes the first-line standard before the Phase 3 reads out",
+    "The dose with chemotherapy has to stay below 32 mg",
+    "A patent or trade-secret suit by Revolution Medicines",
+    "Lung inflammation"
+   ],
+   "sources": [
+    {
+     "name": "Erasca release: ERAS-0015 Phase 1 data of 20 Nov 2026 (Finviz copy)",
+     "date": "2026.11.20",
+     "url": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+    },
+    {
+     "name": "Erasca 8-K: ERAS-0015 data and planned trials",
+     "date": "2026.11.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"
+    },
+    {
+     "name": "Quartr summary of the 20 Nov 2026 investor event (secondary source: 14% response at 16 to 24 mg)",
+     "date": "2026.11.20",
+     "url": "https://quartr.com/events/erasca-inc-eras-study-update_FLf2EVqI"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06983743 (AURORAS-1, ERAS-0015)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06983743"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06895031 (JYP0015M101, the licensor's Phase 2 in China)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06895031"
+    },
+    {
+     "name": "Erasca 8-K: letter from counsel to Revolution Medicines",
+     "date": "2026.04.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526179214/eras-20260427.htm"
+    },
+    {
+     "name": "FDA: approval of daraxonrasib in metastatic pancreatic cancer",
+     "date": "2026.08.26",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+     "name": "Newsweek: Rasonque list price of $39,800 per 30 days (news; search extract)",
+     "date": "2026.08.26",
+     "url": "https://www.newsweek.com/rasonque-fda-approval-pancreatic-cancer-cost-availability-12371530"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07491445 (RASolute 303; as cited in the tracker's Revolution Medicines record)",
+     "date": "2026.11.06",
+     "url": "https://clinicaltrials.gov/study/NCT07491445"
+    },
+    {
+     "name": "SEER: pancreatic cancer facts (67,530 new US cases in 2026)",
+     "date": "2026.12.23",
+     "url": "https://seer.cancer.gov/statfacts/html/pancreas.html"
+    },
+    {
+     "name": "Erasca presentation on ERAS-182 (8-K Exhibit 99.1)",
+     "date": "2026.12.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495901/eras-ex99_1.htm"
+    },
+    {
+     "name": "Erasca 2025 Form 10-K (licences, patents, tax losses, manufacturing)",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526104150/eras-20251231.htm"
+    },
+    {
+     "name": "Erasca Q3 2026 Form 10-Q: licence agreements note (Joyo, Medshine, Novartis)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458289/R15.htm"
+    },
+    {
+     "name": "BioPharma Dive on the ERAS-0015 data (news)",
+     "date": "2026.11.20",
+     "url": "https://www.biopharmadive.com/news/erasca-kras-pancreatic-cancer-drug-results-revolution-rasonque/875314/"
+    }
+   ]
+  },
+  {
+   "id": "eras-0015-2l-lung",
+   "drug": "ERAS-0015",
+   "brand": "none yet",
+   "codes": "ERAS-0015, JYP0015",
+   "modality": "small molecule",
+   "target": "RAS (pan-RAS: mutant and wild-type)",
+   "mechanism": "An oral molecular glue taken once a day. It joins cyclophilin A to RAS and blocks the signal that drives the cancer. It is the same kind of drug as daraxonrasib (Rasonque, Revolution Medicines), at a much lower dose: 32 mg against 300 mg.",
+   "stage": "Phase 2",
+   "rights": "Licensed from Joyo (May 2024); worldwide since March 2026, when Erasca paid $150.0M to add mainland China, Hong Kong and Macau. Owed to Joyo: up to $57.5M of development and regulatory milestones, up to $125.0M of sales milestones and a tiered royalty in the low to mid single digits. $7.5M of milestones were paid in 2025; the filing text read does not say whether they count against the $57.5M.",
+   "econType": "owned",
+   "yearsToPeak": 4,
+   "currentAnnualSalesUSDm": 0,
+   "milestonesUSDm": 0,
+   "indication": "RAS-mutant non-small cell lung cancer, second line or later",
+   "stageDetail": "Phase 1/2 dosing (AURORAS-1, NCT06983743), so tracked as Phase 2. A \"potentially registration-enabling\" trial is guided to start in the first half of 2027: planned, not started, design not published.",
+   "designations": "None found in lung cancer.",
+   "netMarginPct": 51,
+   "econNote": "As for the first-line pancreatic line: 60% before what is owed, less 4 points of royalty and 1 point of sales milestones to Joyo and 4 points for the claims by Revolution Medicines = 51%.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "My estimate. US: about 11,000 people a year treated in the second line with a RAS mutation other than G12C (the Revolution record's figure, an estimate) x 20% = 2,200, x 8 months x $25,000 net a month = $440M. Rest of the world $210M, about half the US figure as in that record. That record gives daraxonrasib 50% in this use (5,500 patients) from 2028.6, so ERAS-0015 comes two years later to the same patients. Here the tracker's records leave room (the Verastem record adds about 1,500 for VS-7375), so ERAS-0015 is added to the leader and not taken from it: 2,200 of the 7,700 on a drug of this kind is 29%, a little above the one in four used in pancreatic cancer. The second check kept it: at one in four ($540M) the value is $4.47 a share. G12C is left out: approved drugs already serve it. At half $4.27 a share; at twice $5.17.",
+   "launchYear": 2030.5,
+   "loeYear": 2043,
+   "loeBasis": "As for the first-line pancreatic line: the same patents, entered as 2043.0.",
+   "remainingDevCostUSDm": 190,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 25%. Up about 12 points: the mechanism is proven in pancreatic cancer; at 16 to 32 mg 7 of 12 patients (58%) had a confirmed response after immunotherapy and platinum, against 42% in 38 patients for daraxonrasib; and docetaxel, the usual control, is a low bar. Down about 7 points: 12 patients (5 at 32 mg), no durability, and the lung trial of daraxonrasib (RASolve 301) reports in 2027. If it succeeds, daraxonrasib would probably be on sale about 2028.6, which weakens the case for a quick approval on response rate and for a docetaxel control. That makes 30%. The tracker's VS-7375 lung line, at the same stage with confirmed responses in 10 of 23 patients, has 25%; daraxonrasib has 62% here with its Phase 3 enrolled. The claims by Revolution Medicines are in what the company keeps, not in the odds. Next event: the first look at more lung patients and the trial start in 2027, 65%.",
+   "keyTrial": "AURORAS-1 (NCT06983743), lung cohorts. The planned trial is not on the registry; size, control and endpoint are not published.",
+   "efficacy": "Cutoff 1 Sep 2026, after immunotherapy and platinum: 60% confirmed responses in 5 patients at 32 mg and 58% in 12 at 16 to 32 mg. In the second line or later at 32 mg: 60% in 5 with G12D, 50% in 4 with G12V; all 5 responders and all 5 with stable disease were still on treatment. The 62% in 37 patients reported in April 2026 counted unconfirmed responses and pooled US and Chinese patients, so it cannot be compared.",
+   "safety": "As for the pancreatic line. Lung inflammation matters more here, because many patients have had immunotherapy.",
+   "evidenceGaps": "Duration of response and progression-free survival; the trial's design and whether the FDA would accept one arm; results in more than 12 patients.",
+   "nextCatalyst": "Start of the trial, guided for the first half of 2027; the daraxonrasib Phase 3 result in 2027.",
+   "competition": "Daraxonrasib (Phase 3 RASolve 301 against docetaxel, 590 patients, result guided for 2027), zoldonrasib (G12D, 52% in 27 patients), VS-7375 (G12D, 43% in 23), setidegrasib (Phase 3); sotorasib and adagrasib in G12C. Rival data are from the tracker's records.",
+   "categoryName": "KRAS-mutant non-small cell lung cancer (non-G12C)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "docetaxel, daraxonrasib and zoldonrasib (Revolution Medicines), VS-7375 (Verastem), setidegrasib (Astellas)",
+   "risks": [
+    "Daraxonrasib is approved first and removes the quick route",
+    "The response rate falls beyond the first 12 patients",
+    "Lung inflammation after immunotherapy",
+    "Patients move to RAS drugs in the first line"
+   ],
+   "sources": [
+    {
+     "name": "Erasca release: ERAS-0015 Phase 1 data of 20 Nov 2026 (Finviz copy)",
+     "date": "2026.11.20",
+     "url": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06983743 (AURORAS-1, ERAS-0015)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06983743"
+    },
+    {
+     "name": "Erasca release: first ERAS-0015 Phase 1 data (Finviz copy)",
+     "date": "2026.04.27",
+     "url": "https://finviz.com/news/347944/erasca-announces-positive-preliminary-phase-1-dose-escalation-data-for-potentially-best-in-class-pan-ras-molecular-glue-eras-0015-in-kras-mutant-solid-tumors"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06881784 (RASolve 301; as cited in the tracker's Revolution Medicines record)",
+     "date": "2026.11.06",
+     "url": "https://clinicaltrials.gov/study/NCT06881784"
+    },
+    {
+     "name": "KRAS mutations in 17,095 lung cancer samples (PubMed search extract; not opened in full)",
+     "date": "2026.12.23",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40814365/"
+    }
+   ]
+  },
+  {
+   "id": "eras-0015-1l-lung",
+   "drug": "ERAS-0015",
+   "brand": "none yet",
+   "codes": "ERAS-0015, JYP0015",
+   "modality": "small molecule",
+   "target": "RAS (pan-RAS: mutant and wild-type)",
+   "mechanism": "An oral molecular glue taken once a day. It joins cyclophilin A to RAS and blocks the signal that drives the cancer. It is the same kind of drug as daraxonrasib (Rasonque, Revolution Medicines), at a much lower dose: 32 mg against 300 mg.",
+   "stage": "Phase 2",
+   "rights": "Licensed from Joyo (May 2024); worldwide since March 2026, when Erasca paid $150.0M to add mainland China, Hong Kong and Macau. Owed to Joyo: up to $57.5M of development and regulatory milestones, up to $125.0M of sales milestones and a tiered royalty in the low to mid single digits. $7.5M of milestones were paid in 2025; the filing text read does not say whether they count against the $57.5M.",
+   "econType": "owned",
+   "yearsToPeak": 5,
+   "currentAnnualSalesUSDm": 0,
+   "milestonesUSDm": 0,
+   "indication": "First-line RAS-mutant non-small cell lung cancer, with pembrolizumab and probably platinum and pemetrexed (design not published)",
+   "stageDetail": "Phase 1/2 dosing (AURORAS-1, NCT06983743), so tracked as Phase 2. The combination with pembrolizumab has cleared 32 mg; the one with carboplatin, pemetrexed and pembrolizumab began in the fourth quarter of 2026. The Phase 3 is guided to start between the second half of 2027 and the first half of 2028: planned, not started.",
+   "designations": "None found in lung cancer.",
+   "netMarginPct": 51,
+   "econNote": "As for the first-line pancreatic line: 60% before what is owed, less 4 points of royalty and 1 point of sales milestones to Joyo and 4 points for the claims by Revolution Medicines = 51%.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate. US: about 18,500 people a year start first-line treatment with a KRAS mutation other than G12C (about 112,000 treated, which the Revolution record's 4,500 G12D patients at 4% imply, x 27.5% with a KRAS mutation x 60% not G12C) x 15% = about 2,775, x 12 months x $25,000 net a month = about $830M. Rest of the world about $370M. Pembrolizumab with chemotherapy stays the backbone and zoldonrasib is about a year ahead in G12D. Some of these patients would otherwise be on the second-line line; the overlap is not taken out, which flatters the total a little. At half $4.32 a share; at twice $5.07.",
+   "launchYear": 2032.3,
+   "loeYear": 2043,
+   "loeBasis": "As for the first-line pancreatic line: the same patents, entered as 2043.0.",
+   "remainingDevCostUSDm": 310,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 25%. Up about 5 points for the proven mechanism, the lung responses alone and a clean safety window with pembrolizumab at 32 mg. Down about 10 points: \"multiple responses\" with pembrolizumab, but no rate; the full regimen has only just begun; adding a targeted drug to immunotherapy has failed on side effects for other KRAS drugs (the Revolution record); and a result needs a win over an active standard. That makes 20%. The tracker gives zoldonrasib 50% in its first-line lung Phase 3. The claims by Revolution Medicines are in what the company keeps, not in the odds. Next event: combination data in 2027, 55%.",
+   "keyTrial": "AURORAS-1 (NCT06983743), pembrolizumab cohorts. Merck supplies pembrolizumab free. The Phase 3 design is not published.",
+   "efficacy": "None published as a rate. The company reports multiple responses with pembrolizumab across several tumour types (cutoff 14 Oct 2026).",
+   "safety": "With pembrolizumab: no dose-limiting side effects through 32 mg. No rates published.",
+   "evidenceGaps": "Any response rate in first-line lung cancer; side effects with pembrolizumab, platinum and pemetrexed together; the Phase 3 design.",
+   "nextCatalyst": "Combination data in 2027, then the Phase 3 start (second half of 2027 to first half of 2028).",
+   "competition": "Zoldonrasib (Phase 3 RASolve 308 with pembrolizumab and chemotherapy, dosing since October 2026); G12C drugs in their own subset; pembrolizumab with chemotherapy is the standard. Rival data are from the tracker's records.",
+   "categoryName": "KRAS-mutant non-small cell lung cancer (non-G12C)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "pembrolizumab with chemotherapy (Keytruda, Merck), zoldonrasib and daraxonrasib (Revolution Medicines)",
+   "risks": [
+    "Side effects of the four-drug regimen",
+    "No first-line response rate yet",
+    "Zoldonrasib takes the G12D patients first",
+    "The start slips beyond the first half of 2028"
+   ],
+   "sources": [
+    {
+     "name": "Erasca release: ERAS-0015 Phase 1 data of 20 Nov 2026 (Finviz copy)",
+     "date": "2026.11.20",
+     "url": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06983743 (AURORAS-1, ERAS-0015)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06983743"
+    },
+    {
+     "name": "Erasca 2025 Form 10-K (licences, patents, tax losses, manufacturing)",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526104150/eras-20251231.htm"
+    },
+    {
+     "name": "KRAS mutations in 17,095 lung cancer samples (PubMed search extract; not opened in full)",
+     "date": "2026.12.23",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40814365/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Erasca Q3 2026 Form 10-Q (balance sheet, shares at 5 Nov 2026, costs, cash flow; discussion section and risk factors could not be read)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458289/eras-20260930.htm"
+  },
+  {
+   "name": "Erasca Q3 2026 Form 10-Q: options and stock compensation note",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458289/R17.htm"
+  },
+  {
+   "name": "Erasca Q3 2026 Form 10-Q: licence agreements note (Joyo, Medshine, Novartis)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458289/R15.htm"
+  },
+  {
+   "name": "Erasca Q3 2026 Form 10-Q: legal proceedings note (class action and derivative suit)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458289/R19.htm"
+  },
+  {
+   "name": "Erasca Q3 2026 Form 10-Q: leases note",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458289/R18.htm"
+  },
+  {
+   "name": "Erasca Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458350/eras-ex99_1.htm"
+  },
+  {
+   "name": "Erasca 2025 Form 10-K (licences, patents, tax losses, manufacturing)",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526104150/eras-20251231.htm"
+  },
+  {
+   "name": "Erasca 8-K: ERAS-182 licence agreements with Apeiron",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495901/eras-20261214.htm"
+  },
+  {
+   "name": "Erasca presentation on ERAS-182 (8-K Exhibit 99.1)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495901/eras-ex99_1.htm"
+  },
+  {
+   "name": "Erasca release: ERAS-182 licence (Finviz copy)",
+   "date": "2026.12.14",
+   "url": "https://finviz.com/news/433355/erasca-announces-exclusive-worldwide-license-for-clinical-stage-next-generation-prmt5-inhibitor-eras-182"
+  },
+  {
+   "name": "Erasca 8-K: share offering and licence shares",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497472/d245648d8k.htm"
+  },
+  {
+   "name": "Erasca prospectus supplement (offering at $16.50; shares after the offering)",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497454/d909460d424b5.htm"
+  },
+  {
+   "name": "Erasca release: closing of the offering with the option in full (Finviz copy)",
+   "date": "2026.12.16",
+   "url": "https://finviz.com/news/434395/erasca-announces-closing-of-upsized-public-offering-of-common-stock-including-full-exercise-of-underwriters-option-to-purchase-additional-shares"
+  },
+  {
+   "name": "Erasca release: ERAS-0015 Phase 1 data of 20 Nov 2026 (Finviz copy)",
+   "date": "2026.11.20",
+   "url": "https://finviz.com/news/425694/erasca-reports-broad-and-robust-phase-1-clinical-efficacy-and-favorable-safety-data-for-pan-ras-molecular-glue-eras-0015"
+  },
+  {
+   "name": "Erasca 8-K: ERAS-0015 data and planned trials",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"
+  },
+  {
+   "name": "Quartr summary of the 20 Nov 2026 investor event (secondary source: 14% response at 16 to 24 mg)",
+   "date": "2026.11.20",
+   "url": "https://quartr.com/events/erasca-inc-eras-study-update_FLf2EVqI"
+  },
+  {
+   "name": "Erasca release: first ERAS-0015 Phase 1 data (Finviz copy)",
+   "date": "2026.04.27",
+   "url": "https://finviz.com/news/347944/erasca-announces-positive-preliminary-phase-1-dose-escalation-data-for-potentially-best-in-class-pan-ras-molecular-glue-eras-0015-in-kras-mutant-solid-tumors"
+  },
+  {
+   "name": "Erasca 8-K: letter from counsel to Revolution Medicines",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526179214/eras-20260427.htm"
+  },
+  {
+   "name": "BioSpace on the Revolution letter and the share fall (news)",
+   "date": "2026.04.28",
+   "url": "https://www.biospace.com/drug-development/revolution-levels-legal-threat-on-erasca-as-pancreatic-cancer-rivalry-heats-up"
+  },
+  {
+   "name": "BioPharma Dive on the ERAS-0015 data (news)",
+   "date": "2026.11.20",
+   "url": "https://www.biopharmadive.com/news/erasca-kras-pancreatic-cancer-drug-results-revolution-rasonque/875314/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06983743 (AURORAS-1, ERAS-0015)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06983743"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06895031 (JYP0015M101, the licensor's Phase 2 in China)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06895031"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07021898 (BOREALIS-1, ERAS-4001)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07021898"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07897734 (Tango: vopimetostat with ERAS-0015)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07897734"
+  },
+  {
+   "name": "FDA: approval of daraxonrasib in metastatic pancreatic cancer",
+   "date": "2026.08.26",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+  },
+  {
+   "name": "Newsweek: Rasonque list price of $39,800 per 30 days (news; search extract)",
+   "date": "2026.08.26",
+   "url": "https://www.newsweek.com/rasonque-fda-approval-pancreatic-cancer-cost-availability-12371530"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07491445 (RASolute 303; as cited in the tracker's Revolution Medicines record)",
+   "date": "2026.11.06",
+   "url": "https://clinicaltrials.gov/study/NCT07491445"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06881784 (RASolve 301; as cited in the tracker's Revolution Medicines record)",
+   "date": "2026.11.06",
+   "url": "https://clinicaltrials.gov/study/NCT06881784"
+  },
+  {
+   "name": "SEER: pancreatic cancer facts (67,530 new US cases in 2026)",
+   "date": "2026.12.23",
+   "url": "https://seer.cancer.gov/statfacts/html/pancreas.html"
+  },
+  {
+   "name": "KRAS mutations in 17,095 lung cancer samples (PubMed search extract; not opened in full)",
+   "date": "2026.12.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40814365/"
+  },
+  {
+   "name": "StockAnalysis: ERAS analyst targets (secondary source; read 23 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://stockanalysis.com/stocks/eras/forecast/"
+  },
+  {
+   "name": "StockAnalysis: ERAS daily closes (secondary source; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://stockanalysis.com/stocks/eras/history/"
+  },
+  {
+   "name": "Erasca 8-K: chief operating officer role ends 2 Nov 2026",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526423433/eras-20261015.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Erasca, CIK 1761918 (read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001761918"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets), whose main figures were opened again by a separate checker, from SEC filings, company releases, ClinicalTrials.gov, the FDA and news. sec.gov was read through a page-reading tool, not as raw text; the discussion section and risk factors of the Q3 10-Q could not be read. Company releases were read as copies on Finviz. Rival data come mostly from the tracker's own records. A second check followed the same day (the next paragraph). Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $19.64, the 23 Dec 2026 close): ERAS-0015 first-line pancreatic $454.3M ($1,710.1M if approval were certain), second-line lung $144.6M ($709.1M), first-line lung $78.9M ($862.5M), together $677.7M, plus cash $1,299.6M = equity $1,977.3M; $4.57 per diluted share (-77%). After costs $2.95 (-85%; spending with a present value of $902.8M, and the $565M raise counted as 123.7M new shares at the model value, because the price is above it). Stress test $3.00 (-85%; cash only); stress test after costs $0.81 (-96%; it also takes off $509.2M of risk-weighted development).\n\nSecond check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's records of the same cancers and ClinicalTrials.gov). Two inputs changed. First, peak sales of the first-line pancreatic line fell from $2,400M to $1,800M: the share went from 20% to 15% of first-line patients. The tracker's records already place about as many first-line patients as there are (the table below), so a second drug of this kind takes its patients from daraxonrasib, and one in four of the 18,000 in the leader's record is 4,500; the draft's 6,000 was a third of them, and its own text called 20% generous. Second, what the company keeps fell from 55% to 51% on all three lines: the patent and trade-secret claims by Revolution Medicines moved out of the odds, where the draft had taken a tenth off, into the margin as 4 points. A legal claim does not change the chance of approval and saves no trial cost, and the likelier bad outcome is a paid licence, which is a margin item; it is counted once. The odds stay at 35%, 30% and 20% and now stand for the trials and the regulator alone. The draft reached them as 39%, 33% and 22% less a tenth; those were above the tracker's lines at the same stage in the same cancers (VS-7375 at 30% and 25%, vopimetostat with daraxonrasib at 25%), and the reasons beside each figure were rewritten to say what supports it. With those changes: model value $5.37 to $4.57 a share; after costs $3.70 to $2.95; stress test unchanged at $3.00 (cash only: every line is before Phase 3, and the engine confirms that it then counts neither value nor cost); stress test after costs $0.84 to $0.81. Kept after a rebuild: cash ($947.8M + $431.8M - $80.0M = $1,299.6M), no debt, 389.138M shares with the licence shares counted once and 432.756M diluted; Phase 2 for all three lines (on 23 Dec 2026 the registry titles AURORAS-1 a Phase 1/2 study, lists its phase as Phase 1 and shows no Phase 3 of ERAS-0015, so none is entered as Phase 3); the launch years; exclusivity to 2043.0; $900M of development; Joyo's royalty and sales milestones in the margin and its regulatory milestones in the development cost, each once; $205M a year of other spending to 2033.0 and the $565M raise ($154M x 6.25 + $900M - $1,299.6M = $562.9M). The company gives no cost guidance, so the spending and the trial costs were set against the reported run-rate: they add up with nothing in both places (the reconciliation is in the spending note), and together come to about $362M a year in cash from 2027 to 2030 against about $190M today. Also corrected: 32 mg is the higher of two expansion doses, not the top dose (40 mg was given), and the two rival readouts now carry the dates of the Revolution Medicines record. Opened again in the review and matched: the registry, the news report of the April fall, the data site's closes and the analyst targets. Could not be confirmed from a primary source: the research cost by drug, so the $18M a quarter taken out for ERAS-0015 stays an estimate (the discussion section of the 10-Q did not open on a second attempt); that the licence shares were issued; the closing of the offering (a reposted release); the 14% response at 16 to 24 mg; whether the $7.5M paid to Joyo in 2025 counts against the $57.5M limit (if not, $7.5M more is owed, about $0.01 a share); and whether Revolution Medicines has sued (court dockets were not searched).\n\nShares by use, on the patient counts of the tracker's Revolution Medicines record. The figures are US patients a year at each drug's peak, as each record has them if its own drug is approved; the records were not built to add up. First-line pancreatic cancer, about 30,000 treated: daraxonrasib 18,000 (60%); zoldonrasib 6,600 (55% of the 12,000 with G12D, in part taken together with daraxonrasib); INCB161734 2,400 (20% of G12D, Incyte record); VS-7375 about 3,500 across the first and second line (Verastem record); atebimetinib 4,200 (12% of that record's 35,000, Immuneering record); vopimetostat about 1,950, added to daraxonrasib (Tango record); ERAS-0015 4,500 (15%). Before ERAS-0015 that is 28,100 to 34,700 of the 30,000, depending on how many take zoldonrasib with daraxonrasib, so ERAS-0015 is counted as taking one in four of the leader's 18,000 and adding no patients. Second-line lung cancer with a RAS mutation other than G12C, about 11,000: daraxonrasib 5,500 (50%); VS-7375 about 1,500 across both lines of its G12D patients; ERAS-0015 2,200 (20%), which is 29% of the 7,700 on a drug of this kind. First-line lung cancer with a KRAS mutation other than G12C, about 18,500: zoldonrasib 2,475 (55% of the 4,500 with G12D); daraxonrasib has no first-line lung line in its record; ERAS-0015 2,775 (15%). Colorectal cancer: ERAS-0015 has no line; the Revolution record has zoldonrasib at 40% of about 6,000 first-line G12D patients. In all, the $3,650M of peak sales stands for about 9,475 US patients a year on ERAS-0015 and is 32% of the $11,500M that record gives daraxonrasib, which includes $4,500M in second-line pancreatic cancer, where ERAS-0015 has no line. The first draft's $4,250M stood for 10,975 patients and 37%. If ERAS-0015 is approved, the Revolution record's 60% for daraxonrasib is too high by the patients counted here; that record was not changed.\n\nWhat the market pays for: $8,499M with options, less $1,300M of cash = $7,200M, against $678M for the three lines and -$903M for the spending left out. The peak sales of ERAS-0015 at which the model value equals the price: $23,707M at the model's odds (6.5 times $3,650M), $11,260M at the odds the tracker gives Revolution's drugs in the same uses (73%, 62%, 50%), $7,241M with every approval certain ($8,069M after costs). For scale, the Revolution record puts daraxonrasib at $11,500M across its three uses.\n\nSensitivities (model value per share, then after costs). ERAS-0015 certain in all three uses, which is also every approval certain: $10.59 and $8.73. Failing in all three: $2.37 and $1.02 (the cash less development already committed; spending and raise unchanged, though a company that had failed would cut both). First-line pancreatic alone certain $7.47 and $5.70; its odds at 25% $4.20 and $2.60, at 50% $5.13 and $3.47. Peak sales halved $3.20 and $1.72, doubled $7.31 and $5.54; its share of treated patients at half and at twice my figure gives the same numbers, because sales are patients times share times price. Net price $29,000 a month, as in the Revolution record: $5.01 and $3.35. Launch a year later on all lines, with spending to 2034.0 and the raise at $715M: $4.20 and $2.54. Royalty a tier higher (2 points): $4.46 and $2.85. First-line lung left out (no value, no cost): $4.39. Every development cost half as high again: $3.98 and $2.41, with the raise unchanged. Discount rate 10.5%, the rate for a company with sales at a loss: $4.97 and $3.25; 13.5%: $4.24 and $2.70. Yearly spending a fifth higher: $2.62 after costs with the raise unchanged, $2.80 with the raise at $820M; a fifth lower: $3.27, or $3.12 with the raise at $305M. Without the licence shares: $4.68 and $3.02. Every line at the base rate for Phase 2 (25%): $4.21 and $2.62; at the base rate for Phase 1 (10%), with the lines tracked as Phase 1 as the registry lists the trial: $3.34 and $1.84. First-line pancreatic share at the first draft's 20% ($2,400M): $5.12 and $3.45. Nothing taken off for the claims by Revolution Medicines (margin 55%): $4.78 and $3.15; an 8% royalty on US sales for certain (margin 49.3%): $4.48 and $2.86. Profile: clinical_stage (12%), because the company has no product sales.\n\nMain judgment calls. Lines: one drug, three lines, because the three planned trials differ in patients, partners and dates. All are tracked as Phase 2: repeated dosing in patients in a Phase 1/2, with the late-stage trials planned but not started. Second-line pancreatic has no line. Development: about $400M for the pancreatic line (a Phase 3 of about 700 to 900 patients $300M, the rest of AURORAS-1 $70M, milestones $30M), $190M for second-line lung ($180M and $10M) and $310M for first-line lung ($300M and $10M); all my estimates, set beside the $300M that the Revolution record has left for its first-line pancreatic trial. The $50M of milestones assumes the $7.5M paid in 2025 counts against the $57.5M limit. Launch dates: daraxonrasib's first-line trial takes 3.1 years from first dose to modelled launch; I use 3.7 years from the second quarter of 2027 for ERAS-0015 in pancreatic cancer, without a priority voucher and in a more crowded field, 3.2 years in second-line lung, and 4.3 years from about the start of 2028 in first-line lung. No filing date has been given. Nothing is counted twice: Joyo's royalty and sales milestones are in the margin and its regulatory milestones in the development cost; the ERAS-182 cash price is out of cash and its shares are in the count; the claims by Revolution Medicines are 4 points of margin and nowhere else; the outside cost of the ERAS-0015 trial is left out of the yearly spending; the risk of raising money is in the raise and not in the odds.\n\nConsistency with the tracker. The patient numbers are those of the Revolution Medicines record (30,000 first-line pancreatic, 11,000 second-line lung). The net price is lower ($25,000 against $29,000 a month), as is the margin (51% against 60%, which in that record leaves out a royalty held as debt). The odds are lower because its trials are enrolling or done. The pancreatic comparison says the 69% in G12D or G12V does not reconcile: it does, as 5 of 8 plus 4 of 5 = 9 of 13. It also says Tango's trial with ERAS-0015 started on 4 Nov 2026; the registry says 23 Nov. The lung comparison calls ERAS-0015 a pan-KRAS drug; the company calls it pan-RAS. The first-pass row (never checked) differs: shares 351M (before December's shares; 389.1M now), cash $948M (before the offering and licence; $1,299.6M now), \"wholly owned\" (it is licensed and a rival disputes its patent, so a 51% margin, not 65%), a second-line pancreatic line at $3,000M (none here, because daraxonrasib holds that use and no trial is planned), lung $2,000M in the second line ($650M here, with $1,200M in the first line), ERAS-4001 at $1,500M (text only here: no figures published), odds of 10% (20% to 35% here, because the class is now proven and there are response data) and exclusivity to 2041 to 2043 (2043.0 here). Its consensus revenue for 2032 is $1,875M; this model has $719M that year before odds and a high of $3,650M.\n\nNot found: duration of response, progression-free or overall survival for ERAS-0015; the Phase 3 designs; any figure for ERAS-4001; a runway statement after December; research cost by drug; confirmation that the licence shares were issued; the net price of Rasonque; the expiry of Revolution's patent; whether the class action moved after November. The 14% response at 16 to 24 mg, the 27% I build on it and the 148 patients treated rest on a secondary summary of the company's event; the group of about 35 is a subtraction, not a reported number. The April closing price and next-day quote are from a news report, the daily closes from a data site; the second check opened both again and they matched.",
+ "valueCase": {
+  "whyCheap": "They are not cheap. At $19.64 the market value is $7,643M ($8,499M with options), against about $1,300M of cash and no debt, so the market pays about $7,200M for the drugs. The model gives the three uses of ERAS-0015 $678M, and the spending it leaves out has a present value of $903M. The shares rose sharply in 2026: from a 52-week low of $3.36, to an offering at $10.00 in January and $19.15 on 27 Apr, the day the first response data, a patient's death and Revolution's legal letter were disclosed. They were quoted at $11.09 before the next day's open. New shares were sold at $17.50 in July. The price was $13.61 on 20 Nov, the day of the latest data, and climbed to $18.19 by 14 Dec, when the ERAS-182 licence and an offering at $16.50 were announced. It closed at $19.64 on 23 Dec.",
+  "marketFears": [
+   "The 44% response rate does not hold in more patients, or does not last",
+   "Daraxonrasib and zoldonrasib take the first line before Erasca's trials finish",
+   "A suit over the patent or the trade secrets",
+   "A second serious lung reaction",
+   "More share sales: $593.5M net in July and $431.8M net in December 2026"
+  ],
+  "closesGap": [
+   {
+    "event": "First durability and expansion data at 32 mg (guided first half of 2027)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "Phase 3 start in first-line pancreatic cancer, with its control arm (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Combination data with chemotherapy (guided 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Daraxonrasib lung Phase 3 result (2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Failure in all three uses leaves about $2.37 a share on the model, less what is spent before it is known.",
+   "New US patients who have not had a RAS drug become scarcer now that daraxonrasib is sold, and the trial excludes those who have had one.",
+   "A trial against chemotherapy could be out of date before it reads out.",
+   "The securities class action filed in June 2026 is open; no loss is recorded."
+  ],
+  "financing": "Cash about $1,300M after the December offering and licence, no debt. Operating cash use $32.7M in the third quarter and $87.4M in nine months, before the $150.0M paid to Joyo in 2026 for China rights. My schedule: $154M a year of running cost in cash plus $900M for three trials, which leaves a shortfall of about $565M by 2033. At today's price that is 29M shares, 7% of the diluted count. A $200.0M at-the-market programme is unused.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $1,977M, $4.57 per diluted share against $19.64 (-77%): $3.00 of cash and $1.57 for ERAS-0015. After $205M a year of other spending and a $565M raise it is $2.95 (-85%). The stress test gives $3.00 (-85%): the drug is before Phase 3, so only the cash is left; with the costs as well it is $0.81. The gap does not rest on the odds alone: with every approval certain the value is $10.59, still below the price, and $8.73 after costs. At the odds the tracker gives Revolution's drugs in the same uses (73%, 62% and 50%) the price needs $11,260M of peak sales, 3.1 times the model's $3,650M. What the model does not count is ERAS-182, ERAS-4001, colorectal and biliary cancer, earlier-stage disease and a buyer's premium. Durable responses in 50 or more patients at 32 mg, and first-line data with chemotherapy at least as good as daraxonrasib's, would move the odds and the share."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ERAS-0015, oral pan-RAS inhibitor, pancreatic and lung cancer",
+  "reason": "The kind of drug is proven by a rival and the patents run to 2043, so a success would be a long-lived product in large cancers. But ERAS-0015 has early data without durability, no trial meant to support approval has started, a rival is on the market and claims its patents are infringed. Graded Unproven.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Daraxonrasib and zoldonrasib are established first",
+   "A patent or trade-secret ruling against ERAS-0015",
+   "Drugs aimed at G12D alone take the largest group of patients"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 205,
+  "annualBasis": "From the Q3 2026 accounts. Research and development $47.2M, of which I take $18M a quarter as the outside cost of the ERAS-0015 trial, which the drug lines charge as development; no split by drug could be found (the segment note has none and the discussion section of the 10-Q could not be read), so this is my estimate. That leaves $29.2M. General and administrative $12.3M. Together $41.5M a quarter, $166M a year, which covers staff, laboratories, ERAS-4001, early research and rent. Added: ERAS-182, its transfer and first US trial, about $21M a year, with the $20.0M development milestone spread in it ($3M a year); its regulatory and sales milestones (up to $150.0M and $100.0M) are contingent and left out. Selling and medical preparation before launch, about $110M over the period, $18M a year. Total $205M. Stock compensation is in it ($11.9M in Q3, $48M a year). Interest ($8.3M in Q3) is not counted, as elsewhere in the tracker. If the ERAS-0015 share were $12M a quarter the figure would be about $229M; if $24M, about $181M.",
+  "untilYear": 2033,
+  "untilBasis": "Two years after the modelled launch of the lead line, first-line pancreatic cancer (2031.0): to 2033.0, 6.1 years from the valuation date.",
+  "raiseUSDm": 565,
+  "raiseBasis": "From 30 Sep 2026 to 2033.0 is 6.25 years. Spending in cash: $154M a year ($205M less $48M of stock compensation and about $3M of depreciation) x 6.25 = $962.5M. Trials and milestones of the modelled drug, not weighted by odds: $900M. Need $1,862.5M against $1,299.6M of cash: a shortfall of $562.9M, entered as $565M. On that path the money lasts to about 2030, before the modelled approvals. Interest and early sales, which would lower it, and the ERAS-182 milestones, which would raise it, are left out. The new shares are counted at the model value, $4.57, because the price is above it: 124M shares. At today's price it would be 29M, so a company that can sell shares at $19.64 dilutes much less than this reading says: sold at the price, the value after costs would be $3.55.",
+  "_checkNote": "Kept by the second check of 23 Dec 2026: $205M a year to 2033.0 and a $565M raise. The yearly figure was rebuilt from the third-quarter costs that an independent checker confirmed at the source: 47.195 - 18 + 12.326 = 41.5 a quarter, $166M a year, plus $21M for ERAS-182 and $18M of selling preparation before launch. The $18M a quarter taken out as the outside cost of ERAS-0015 stays an estimate: the company gives no cost guidance and no split by drug could be read (the discussion section of the 10-Q did not open on a second attempt), so the total could be set only against the reported run-rate. It reconciles: the yearly figure in cash ($154M) plus the ERAS-0015 cost taken out ($72M) is $226M, against $190M of operating cost before stock compensation at the third-quarter rate, and the difference of $36M is ERAS-182 ($21M) and the selling preparation ($18M), which the third quarter did not hold, less $3M of depreciation. With the drug lines' $900M spread to their launches (about $208M a year), the model has the company spending about $362M a year in cash from 2027 to 2030. Nothing is in both places; the company's own staff on ERAS-0015 stay in the yearly figure because no source splits them out. The end year follows the rule: the first-line pancreatic line carries the most value ($454M of $678M) and launches in 2031.0, plus two years. The cash schedule gives $154M x 6.25 + $900M - $1,299.6M = $562.9M, entered as $565M. Left out: interest, sales before 2033, the ERAS-182 regulatory and sales milestones (up to $150.0M and $100.0M) and any trial larger than assumed."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "eras-0015-1l-pancreatic",
+  "drug": "ERAS-0015",
+  "indication": "First-line metastatic pancreatic cancer with a RAS mutation",
+  "evidence": "One-arm data: 44% confirmed responses in 25 patients with later-line pancreatic cancer at 32 mg, 14% in about 35 at 16 to 24 mg (secondary source), and 58% in 12 lung cancer patients. No duration of response or survival, and no first-line data.",
+  "vsStandard": "Daraxonrasib gave 30% responses and doubled survival against chemotherapy in a 500-patient Phase 3 in the second line, and 61% with chemotherapy in the first line. Comparisons across trials with 25 patients prove nothing.",
+  "mechanism": "Proven: daraxonrasib, a drug of the same kind, cut the risk of death by 60%.",
+  "path": "A first-line Phase 3 and a second-line lung trial are guided to start in the first half of 2027. Designs are not published.",
+  "risk": "The response rate may shrink, the rival may become the standard first, and the patent claims are unresolved.",
+  "provesIt": {
+   "event": "Expansion data at 32 mg with the first durability (guided first half of 2027)",
+   "date": "2027-04-30"
+  }
+ }
+}

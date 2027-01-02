@@ -1,0 +1,1786 @@
+{
+ "ticker": "REGN",
+ "name": "Regeneron Pharmaceuticals, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Tarrytown, New York",
+ "website": "https://www.regeneron.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found in the filings read.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Regeneron earns half of its revenue from its share of profit on Dupixent, which Sanofi sells ($6,540.5M in Q3 2026, +35%), and most of the rest from the eye drugs Eylea HD and Eylea and the cancer drug Libtayo. Its next large bets are Factor XI antibodies against clots, an obesity drug and a fatty liver drug, all in Phase 3.",
+ "whyOnList": "Added on request on 24 Dec 2026; there was no first-pass row. At $1,049.51 the market value is $115.1B on 109.67M diluted shares, or $98.3B after cash and debt. The model has the drugs at $88.8B, $47.4B of it Dupixent, and the shares at $967.50 (-7.8%), or $696.03 (-33.7%) after research and overhead that the drug lines do not charge.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Ophthalmology",
+  "Oncology",
+  "Cardiovascular"
+ ],
+ "market": {
+  "price": 1049.51,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 108569.6,
+  "sharesBasicM": 103.448,
+  "sharesDilutedM": 109.67,
+  "sharesNote": "Basic: 101,630,713 common plus 1,817,146 Class A shares at 22 Oct 2026 (10-Q cover) = 103,447,859. Options: 11.8M at an average $596.65 at 31 Dec 2025. Awards at 30 Sep 2026 were not found, but $513.2M came in from share issues in nine months; at the $536.47 average of exercisable options that is about 0.96M options already turned into shares. That leaves 10.84M at about $601.96, or 4.62M net shares at $1,049.51. Unvested stock and performance units: 3.3M. About 1.7M of these seem to be in the cover count already, because basic weighted shares were 101.7M in Q3 while 103.4M were outstanding; I add 1.6M. Total 109.67M. With every option and unit added in full: 111.84M and $948.73 a share. The September 2026 awards to two executives (up to 5.6M units, none before 2032 revenue is certified) are left out.",
+  "cashUSDm": 19551.3,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and securities of $18,858.5M at 30 Sep 2026, plus Sanofi's $1.0B received in October 2026 less 21% tax ($210.0M, my estimate), less the $0.94 dividend paid on 3 Dec 2026 ($97.2M). The $1.0B is counted here once and is not in any drug line. Buybacks since 30 Sep are not known and are not taken off.",
+  "debtUSDm": 2720.0,
+  "debtNote": "Senior notes at face value, $1,250M due 2030 and $750M due 2050 (carried at $1,987.0M), plus the $720.0M lease on the headquarters, due in March 2027. The lease stands against a property that the company may buy; the building itself is not counted, which is cautious. Left out: operating leases ($266.8M at December 2025) and the balance repaid to Bayer out of profit share, which is in that line's margin. The $750M credit line is unused.",
+  "quarterlyOpexUSDm": 3067.6,
+  "runwayGuidance": "Profitable, so no runway guidance. Operating cash flow was $3,675.3M in nine months of 2026. 2026 guidance (30 Oct 2026): research $6,600M to $6,735M, selling and administration $2,730M to $2,860M, capital spending $1,050M to $1,100M. A call summary says research will grow by a mid-teens percentage in 2027 (secondary).",
+  "ltmRevenueUSDm": 16896.2,
+  "consensusPriceTargetUSD": 1043,
+  "analystRatingSummary": "29 analysts (stockanalysis.com, 23 Dec 2026, secondary): mean target $1,043, median $1,068, range $812 to $1,290. Revenue estimates about $18.8B for 2026 and $20.4B for 2027. Trailing revenue is Q4 2025 plus nine months of 2026."
+ },
+ "otherAssetsUSDm": 481.5,
+ "otherAssetsNote": "Private company stakes ($334.0M) and a fund holding ($147.5M) that the 10-K values at 31 Dec 2025 (the figures at 30 Sep 2026 were not found) and that are not in the cash figure: $481.5M, $4.39 a share. Not valued: Sanofi's milestones of up to $7.0B on four long-acting antibodies (no split by trigger or date; the first is in Phase 1; as an illustration, a tenth of them paid around 2033 would be worth about $2.86 a share), the profit share on those antibodies, the $406.8M Praluent verdict against Amgen (motions pending), deferred tax assets of $4,535.6M, and early drugs. The model taxes every line at 21%; the company's own rate was 14.4% in nine months of 2026.",
+ "thesis": {
+  "bull": [
+   "Dupixent grew 35% in Q3 2026, and since 1 Jul 2026 Regeneron keeps its whole profit share: $2,574.9M in the quarter.",
+   "Biosimilars may come later than the 2031 patent: entry in 2035 gives $1,099.88 a share.",
+   "Libtayo (+51%) and Eylea HD (+62%) are growing fast.",
+   "Net cash is $16.8B, and nine months of 2026 brought in $3,675.3M of operating cash.",
+   "Five late-stage lines are owned outright or nearly so, four of them in very large markets."
+  ],
+  "bear": [
+   "Dupixent is 53% of the drug value. Its US composition patent ends on 28 Mar 2031.",
+   "US Eylea sales have stopped growing in total, with three copies on sale and two more due by January 2027.",
+   "Research and overhead outside the drug lines are worth $271.47 a share over five years.",
+   "The large Factor XI trials do not report until 2029 and the class has a mixed record.",
+   "Itepekimab was stopped in July 2026 and fianlimab missed in first-line melanoma in May."
+  ],
+  "keyDebate": "How long does Dupixent last, and does the research budget replace it? The model value reaches the price with biosimilars held off everywhere until 2033.6, against March 2031 in the US and late 2032 elsewhere in the model, or with Dupixent peaking at $38.7B in place of $31.0B."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Hoped for by year-end 2026 (company, secondary); no decision found by 24 Dec",
+   "certainty": "estimated",
+   "event": "FDA decision on the Eylea HD pre-filled syringe",
+   "assetId": "eylea-hd-us",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Approval, which removes a reason for doctors to stay with Vabysmo.",
+   "sourceUrl": "https://www.tradingkey.com/zh-hant/news/transcripts/262262037-"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "31 Dec 2026 and January 2027 (settlements)",
+   "certainty": "guided",
+   "event": "Celltrion and Samsung Bioepis may launch Eylea copies in the US",
+   "assetId": "eylea-2mg-us",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "Eylea HD keeps growing while the 2 mg dose falls no faster than in 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R23.htm"
+  },
+  {
+   "date": "2027-01-29",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "29 Jan 2027 (company notice, not opened; another calendar says 1 Feb)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year results, first 2027 cost guidance",
+   "assetId": "dupixent-us",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Profit share stays near 38% of Dupixent and Kevzara sales without price adjustments, and research spending grows less than the mid-teens rate reported from the call. Strip out the $1.0B from Sanofi.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027",
+   "certainty": "guided",
+   "event": "FDA decision on Ordspono in large B-cell lymphoma",
+   "assetId": "lynozyfic-ordspono",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First US approval after two rejections.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+  },
+  {
+   "date": "2027-03-03",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By 3 Mar 2027 if the usual one-year limit holds (my estimate)",
+   "certainty": "estimated",
+   "event": "US patent office ruling on Eylea HD patent 12,168,036",
+   "assetId": "eylea-hd-us",
+   "type": "Legal",
+   "importance": "high",
+   "winLooksLike": "The claims stand, which supports protection past 2032.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/R18.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "Geographic atrophy: 26-week data from the lead-in group of cemdisiran with and without pozelimab",
+   "assetId": "livsayis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 25,
+   "winLooksLike": "Slower lesion growth than placebo without new infections. This use has no line; the drug is the one in Livsayis.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027",
+   "certainty": "guided",
+   "event": "FDA decision on Libtayo every six weeks",
+   "assetId": "libtayo",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Approval, matching the longer intervals of Keytruda.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (search extract)",
+   "certainty": "estimated",
+   "event": "Rival milvexian against apixaban in atrial fibrillation",
+   "assetId": "factor-xi-af-stroke-pad",
+   "type": "Competitor",
+   "importance": "high",
+   "winLooksLike": "Milvexian matches apixaban on stroke with less bleeding, which would support ROXI-EVEREST.",
+   "sourceUrl": "https://www.tctmd.com/news/milvexian-misses-primary-endpoint-librexia-stroke-trial"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "European Commission decision on Pasatru",
+   "assetId": "evkeeza-pasatru-other",
+   "type": "EU decision",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Approval in line with the December opinion.",
+   "sourceUrl": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Fianlimab with Libtayo after melanoma surgery: final analysis (1,564 patients)",
+   "assetId": "libtayo",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 20,
+   "winLooksLike": "Longer time without relapse than pembrolizumab. Opdualag failed in the same setting. This use has no line.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027; primary completion 20 Feb 2027",
+   "certainty": "guided",
+   "event": "ROXI-APEX: first pivotal Factor XI data, knee replacement",
+   "assetId": "factor-xi-vte",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Fewer clots than enoxaparin and no more bleeding than apixaban.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07015905"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Second olatorepatide Phase 3 starts, in type 2 diabetes",
+   "assetId": "olatorepatide-obesity",
+   "type": "Trial start",
+   "importance": "low",
+   "winLooksLike": "First patient treated on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company call, secondary; registry says 2033)",
+   "certainty": "estimated",
+   "event": "LINKER-MM3: linvoseltamab in relapsed myeloma",
+   "assetId": "linvoseltamab-earlier-lines",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A hazard ratio below 0.5, near what Tecvayli has shown.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05730036"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "US filing of cemdisiran with pozelimab in PNH",
+   "assetId": "livsayis",
+   "type": "Regulatory filing",
+   "importance": "low",
+   "winLooksLike": "Filed in 2027 with the infection risk accepted by the FDA. This use has no line.",
+   "sourceUrl": "https://mfn.se/all/a/regeneron/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary-endpoints-of-non-inferiority-compared-to-eculizumab-in-transfusion-avoidance-and-control-of-hemolysis-in-patients-with-paroxysmal-nocturnal-hemoglobinuria-2b3be92f"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "European decision on Livsayis",
+   "assetId": "livsayis",
+   "type": "EU decision",
+   "importance": "low",
+   "posPct": 88,
+   "winLooksLike": "Approval on the NIMBLE data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+  }
+ ],
+ "assets": [
+  {
+   "id": "dupixent-us",
+   "drug": "dupilumab",
+   "brand": "Dupixent",
+   "codes": "REGN668, SAR231893",
+   "indication": "United States: atopic dermatitis, asthma, nasal polyps, eosinophilic esophagitis, COPD, hives and other type 2 inflammatory diseases",
+   "modality": "antibody",
+   "target": "IL-4 receptor alpha",
+   "mechanism": "Blocks the receptor through which IL-4 and IL-13 drive type 2 inflammation.",
+   "stage": "Approved",
+   "stageDetail": "First approved on 28 Mar 2017; nine approved uses. New in 2026: allergic fungal sinusitis (February) and hives at ages 2 to 11 (April). The trials in lichen simplex chronicus missed.",
+   "designations": "None counted.",
+   "rights": "Developed with Sanofi, which books all sales. US profits are shared equally. Regeneron owed Sanofi nothing for past development after 30 Jun 2026.",
+   "econType": "profit_share",
+   "netMarginPct": 38.5,
+   "econNote": "Regeneron's profit share was $2,574.9M in Q3 2026 on $6,796.1M of Dupixent and Kevzara sales, 37.9%, the first quarter with no repayment of development costs to Sanofi. Before that deduction ($530.0M in nine months) the share was 36.6% of sales in nine months of 2026 and 34.4% in Q3 2025 (my arithmetic): it rises as sales grow faster than selling costs. US profit is split 50/50; outside the US Regeneron's part moves from 35% to 45% with sales. I use 38.5% in the US and 34.5% elsewhere, which with Kevzara at 37.5% gives $2,555M on Q3 sales, 1% below the reported figure (price adjustments helped that quarter; their size is not disclosed). In 2027 the three lines give Regeneron $10,512M, against $10,300M a year at the Q3 rate. Three points lower on all three lines: $931.35 a share; three higher: $1,003.65.",
+   "peakSalesUSDm": 23500,
+   "peakSalesBasis": "Sanofi's US sales. Start: $5,064.1M in Q3 2026 (+40%) x 4 = $20,256M. Peak $23,500M in 2030; with $7,500M elsewhere that is $31.0B worldwide. Sanofi speaks of about EUR 25B in 2030 (about $28.8B at the Q3 rate; search summary), and another report says EUR 22B. An older Evaluate consensus of $25.8B is already below the current rate. I go above the target because the current rate is $26.2B and rising, but only to 18% growth in four years: Ebglyss ($202M in Q3, +59%), Nemluvio, Rinvoq, Exdensur, tozorakimab in COPD and later pills such as KT-621 take new patients, and Medicaid prices fell under the April 2026 agreement. Modelled: $20,754M in 2027, $23,499M in 2030. The engine's curve starts slowly, so 2027 may prove low. Both Dupixent peaks 20% lower: $901.55; higher: $1,033.41. For the model value to equal the share price the two lines would have to peak at $38.7B together.",
+   "currentAnnualSalesUSDm": 20256,
+   "launchYear": 2017.24,
+   "yearsToPeak": 12.8,
+   "loeYear": 2031.24,
+   "loeBasis": "The extended US composition patent (7,608,693) ends 28 Mar 2031. Formulation patents run to 17 Oct 2032 and method patents to February 2043; a second composition patent ends in October 2027 (10-K). US biologic exclusivity ends about 28 Mar 2029 (my arithmetic). I enter 2031.24, the day the extended composition patent ends: the tracker takes the date that a patent, a settlement or a court fixes, and no settlement, court date or challenge was found. A copy needs three things. First, trial data against Dupixent: the registry shows Chong Kun Dang's CKD-706 compared with US and EU Dupixent in 519 volunteers (primary completion November 2026), and three Chinese makers' equivalence trials in atopic dermatitis that end between April 2027 and July 2028 (GS101, also compared with US Dupixent; QL2108; IBI3027). A US filing by about 2029 is possible; none was found. Second, FDA approval, possible from 28 Mar 2029. Third, a way past the later patents: its own formulation, a challenge or a licence. Those patents are untested, so they are not in the base. The engine lets sales fall slowly after the date (80% kept in the first year, 62% in the second), so a late arrival is partly allowed for. Sanofi says it will defend patents that run to 2045 (secondary), and one broker expects October 2033 (search extract). The first draft's 2032.0: $994.12 a share; the US held to October 2032 by the formulation patents: $1,019.83; outside the US in March 2031 as well: $951.61; everywhere in 2033: $1,027.18; in 2035: $1,099.88. By my reading Medicare could set a price from 2031, which is not in the path.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $200M is Regeneron's part of follow-up and new-use trials, my estimate; direct spending was $82.4M in nine months of 2026.",
+   "keyTrial": "NCT05263206: dupilumab in itch of unknown origin, 284 patients, primary completion June 2027.",
+   "efficacy": "Week 16 in atopic dermatitis, SOLO 1 and 2: EASI-75 in 51% and 44% (tracker, Kymera record).",
+   "safety": "Eye inflammation is common. Suits claim a link to T-cell lymphoma: federal cases were joined in New Jersey in June 2026, and the FDA said in September 2025 that it was looking at the signal (search summary).",
+   "evidenceGaps": "Not disclosed: sales by use, net price, the size of 2026 price adjustments, Medicare share. No biosimilar date.",
+   "nextCatalyst": "Q4 2026 results, 29 Jan 2027.",
+   "competition": "Ebglyss, Adbry, Nemluvio, Rinvoq, Cibinqo; Tezspire, Nucala, Fasenra, Exdensur; Xolair and Rhapsido in hives.",
+   "categoryName": "Type 2 inflammation",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Ebglyss (lebrikizumab), Adbry (tralokinumab), Nemluvio (nemolizumab), Rinvoq (upadacitinib), Tezspire (tezepelumab), Nucala (mepolizumab), Exdensur (depemokimab), KT-621 (Kymera, Phase 2).",
+   "risks": [
+    "Biosimilars in 2031",
+    "Pills and half-yearly antibodies take new patients",
+    "Medicare price-setting about 2031",
+    "A lymphoma warning"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron Form 10-Q for Q3 2026, full text (management discussion and pipeline tables)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+    },
+    {
+     "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    },
+    {
+     "name": "Regeneron 10-K for 2025, collaboration agreements note",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R10.htm"
+    },
+    {
+     "name": "Sanofi Q3 2026 release",
+     "date": "2026.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+    },
+    {
+     "name": "Fierce Pharma: Sanofi on Dupixent exclusivity after March 2031 (search extract; secondary)",
+     "date": "2026",
+     "url": "https://www.fiercepharma.com/pharma/sanofi-expects-extend-its-loe-dupixent-beyond-2031"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07358156: CKD-706 against US and EU Dupixent",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07358156"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07386743: GS101 against Dupixent in atopic dermatitis",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07386743"
+    }
+   ]
+  },
+  {
+   "id": "dupixent-ex-us",
+   "drug": "dupilumab",
+   "brand": "Dupixent (outside the US)",
+   "codes": "REGN668, SAR231893",
+   "indication": "Outside the United States: the same type 2 inflammatory diseases",
+   "modality": "antibody",
+   "target": "IL-4 receptor alpha",
+   "mechanism": "The same drug as in the US line.",
+   "stage": "Approved",
+   "stageDetail": "Sold in more than 60 countries. The EU application in bullous pemphigoid was withdrawn in 2026 (10-Q).",
+   "designations": "None counted.",
+   "rights": "Sanofi books sales. Regeneron receives 35% to 45% of profit, rising with sales.",
+   "econType": "profit_share",
+   "netMarginPct": 34.5,
+   "econNote": "Regeneron's profit share was $2,574.9M in Q3 2026 on $6,796.1M of Dupixent and Kevzara sales, 37.9%, the first quarter with no repayment of development costs to Sanofi. Before that deduction ($530.0M in nine months) the share was 36.6% of sales in nine months of 2026 and 34.4% in Q3 2025 (my arithmetic): it rises as sales grow faster than selling costs. US profit is split 50/50; outside the US Regeneron's part moves from 35% to 45% with sales. At the top band of 45% and the same profitability as the US the figure is about 34.9%; I use 34.5%. The split between the US and elsewhere is my estimate; the company gives only the total.",
+   "peakSalesUSDm": 7500,
+   "peakSalesBasis": "Start: $1,476.4M in Q3 2026 (+19%) x 4 = $5,906M. Peak $7,500M in 2030, about 6% growth a year, with price cuts as uses are added. No sale is in both Dupixent lines.",
+   "currentAnnualSalesUSDm": 5906,
+   "launchYear": 2017.74,
+   "yearsToPeak": 12.3,
+   "loeYear": 2032.9,
+   "loeBasis": "The EU composition patent has supplementary protection to 28 Sep 2032, or 28 Mar 2033 with the paediatric extension (10-K). I enter 2032.9, between the two, because the grant of the paediatric extension was not confirmed. Dates for Japan and China were not found; with the rest of the world they sell more than Europe (EUR 723M against EUR 588M in Q3 2026).",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. $50M of follow-up cost, my estimate.",
+   "keyTrial": "As the US line.",
+   "efficacy": "As the US line.",
+   "safety": "As the US line.",
+   "evidenceGaps": "Sales and net prices by country.",
+   "nextCatalyst": "Japanese decision in allergic fungal sinusitis, 2027.",
+   "competition": "As the US line.",
+   "categoryName": "Type 2 inflammation",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Ebglyss (lebrikizumab), Adtralza (tralokinumab), Rinvoq (upadacitinib), Tezspire (tezepelumab).",
+   "risks": [
+    "European biosimilars from late 2032",
+    "Price cuts"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron Form 10-Q for Q3 2026, full text (management discussion and pipeline tables)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+    },
+    {
+     "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    },
+    {
+     "name": "Sanofi Q3 2026 release",
+     "date": "2026.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+    }
+   ]
+  },
+  {
+   "id": "kevzara",
+   "drug": "sarilumab",
+   "brand": "Kevzara",
+   "codes": "REGN88, SAR153191",
+   "indication": "Rheumatoid arthritis, polymyalgia rheumatica and juvenile arthritis (sold by Sanofi)",
+   "modality": "antibody",
+   "target": "IL-6 receptor",
+   "mechanism": "Blocks the IL-6 signal that drives joint and vessel inflammation.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US in 2017. A Phase 3 in early polymyalgia rheumatica (300 patients) is running.",
+   "designations": "None counted.",
+   "rights": "Inside the Sanofi profit share, on the same terms as Dupixent.",
+   "econType": "profit_share",
+   "netMarginPct": 37.5,
+   "econNote": "The company reports one profit share for Dupixent and Kevzara. I give Kevzara the blended rate, 37.5%, and take its sales out of the Dupixent lines, so each dollar of the profit share is in one line only. Its true margin is not disclosed.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "Start: $255.6M in Q3 2026 (+66%; US $192.7M) x 4 = $1,022M. Peak $1,300M by 2030, my estimate: growth comes from polymyalgia rheumatica.",
+   "currentAnnualSalesUSDm": 1022,
+   "launchYear": 2017.4,
+   "yearsToPeak": 12.6,
+   "loeYear": 2031.0,
+   "loeBasis": "No patent date was found. I assume 2031: biologic exclusivity ends about May 2029 (my arithmetic) and copies take time.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "NCT07286214: early polymyalgia rheumatica, 300 patients.",
+   "efficacy": "Not collected.",
+   "safety": "Infections and low white cell counts, as for the class.",
+   "evidenceGaps": "Patent dates; profit by product.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Actemra and its biosimilars, JAK inhibitors, steroids.",
+   "categoryName": "Rheumatology",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Actemra (tocilizumab) and biosimilars, Rinvoq (upadacitinib).",
+   "risks": [
+    "Cheap tocilizumab copies",
+    "Unknown patent life"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "eylea-hd-us",
+   "drug": "aflibercept 8 mg",
+   "brand": "Eylea HD",
+   "codes": "",
+   "indication": "United States: wet macular degeneration, diabetic macular edema, diabetic retinopathy and retinal vein occlusion",
+   "modality": "antibody-like fusion protein",
+   "target": "VEGF and PlGF",
+   "mechanism": "A higher dose of the VEGF trap in Eylea, injected into the eye less often.",
+   "stage": "Approved",
+   "stageDetail": "Approved in August 2023. Vein occlusion and monthly dosing were added in November 2025, dosing up to every 20 weeks in April 2026. The pre-filled syringe was rejected in October 2025 over a filler; the new application was pending on 30 Oct 2026 and no approval was found.",
+   "designations": "None counted.",
+   "rights": "Regeneron keeps all US profit.",
+   "econType": "owned",
+   "netMarginPct": 73,
+   "econNote": "73% before research and head office, my estimate: 100 less 10 for making and distribution and 17 for selling, rebate administration and donations to patient-aid funds. Group cost of sales was 18% of product sales in Q3 2026, with Sanofi's Libtayo royalty and amortisation inside.",
+   "peakSalesUSDm": 3800,
+   "peakSalesBasis": "Start: $698.8M in Q3 2026 (+62%) x 4 = $2,795M. Peak $3,800M in 2030. The two US Eylea products together have stopped growing ($1,098.5M, -1%), so growth is mostly switching: at the peak HD would sell 86% of today's total. The company expects Q4 demand up about 10%, partly lost to price (secondary). Vabysmo grew 2% in the US in nine months. Zenkuda and Axpaxli are in the path from 2028, as in the Kodiak and Ocular records. HD sales halved from today on: $915.16 a share.",
+   "currentAnnualSalesUSDm": 2795,
+   "launchYear": 2023.63,
+   "yearsToPeak": 6.4,
+   "loeYear": 2032.0,
+   "loeBasis": "Patents: formulation to 15 May 2039, methods to 11 Jan 2032 and 10 May 2039 (10-K). Patent 12,168,036, which ends in May 2039, is under review at the US patent office at Alvotech's request, argued on 4 Dec 2026, no ruling found. Amgen has an 8 mg copy in Phase 3 (304 patients, primary completion July 2027; tracker's retinal comparison), so a copy could be approved about 2029. I enter 2032.0 and do not count the contested 2039 patents. It is a judgement: 2032 is the last listed patent date before 2039, but Pavblu has been on sale since 2024 although the 2 mg dose has method patents to the same date. What holds until then is the time a copier needs and whatever the 2039 patents prove to be worth. Copies in mid-2029: $938.74; protection to 2036: $1,002.29; to 2039: $1,023.71.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "PULSAR (1,009 patients) and PHOTON (658): 12- and 16-week dosing matched Eylea every 8 weeks at week 48.",
+   "efficacy": "Vision equal to Eylea at longer intervals; most patients kept 12 weeks or longer.",
+   "safety": "Like Eylea.",
+   "evidenceGaps": "Net price; syringe timing; outcome of the patent review.",
+   "nextCatalyst": "FDA decision on the pre-filled syringe (company hopes by year-end 2026).",
+   "competition": "On sale in the US: Pavblu (Amgen; $300M in Q3 2026, search extract), Yesafili (Biocon, August 2026, list price $1,445) and Enzeevu (Sandoz, 16 Nov 2026, trade press). Dated by settlement: Celltrion 31 Dec 2026, Samsung Bioepis January 2027; Formycon could enter in Q4 2026, no launch found. Vabysmo is the main branded rival; cheap bevacizumab takes patients who cannot pay.",
+   "categoryName": "Retinal vascular disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Vabysmo (faricimab), Eylea and biosimilars, Zenkuda (Kodiak, not yet filed), Axpaxli (Ocular Therapeutix), bevacizumab.",
+   "risks": [
+    "The 2039 patents fall and copies arrive before 2032",
+    "Cheap 2 mg copies pull prices down",
+    "No pre-filled syringe"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    },
+    {
+     "name": "Regeneron Q3 2026 10-Q, legal matters note",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/R18.htm"
+    },
+    {
+     "name": "Regeneron 10-K for 2025, legal note (Eylea biosimilar settlements)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R23.htm"
+    },
+    {
+     "name": "Regeneron Q3 2026 call, machine-made summary in Chinese (secondary)",
+     "date": "2026.10.30",
+     "url": "https://www.tradingkey.com/zh-hant/news/transcripts/262262037-"
+    }
+   ]
+  },
+  {
+   "id": "eylea-2mg-us",
+   "drug": "aflibercept 2 mg",
+   "brand": "Eylea",
+   "codes": "",
+   "indication": "United States: the same retinal diseases",
+   "modality": "antibody-like fusion protein",
+   "target": "VEGF and PlGF",
+   "mechanism": "The original VEGF trap.",
+   "stage": "Approved",
+   "stageDetail": "Approved in November 2011. Sales are falling as biosimilars arrive and patients move to Eylea HD.",
+   "designations": "None counted.",
+   "rights": "Regeneron keeps all US profit.",
+   "econType": "owned",
+   "netMarginPct": 75,
+   "econNote": "75%, my estimate: 10 for making and distribution, 15 for selling and patient aid.",
+   "peakSalesUSDm": 1400,
+   "peakSalesBasis": "This product is past its peak; the figure is today's level. $399.7M in Q3 2026 (-41%) x 4 = $1,599M, less 12.5% because the company expects Q4 demand down by a low to mid-teens percentage (secondary) = $1,400M. The engine then lets it fall to $1,088M in 2027 and $681M in 2029. The last year fell faster, so the path may be kind (at 12.5% a quarter, the pace of the last year and of the company's Q4 outlook, kept up for good, the line would be worth about $3.20 a share less); the whole line is worth $15.13 a share.",
+   "currentAnnualSalesUSDm": 1400,
+   "launchYear": 2011.88,
+   "yearsToPeak": 5,
+   "loeYear": 2024.8,
+   "loeBasis": "Biosimilars have been on sale since Amgen launched Pavblu in Q4 2024. I enter 2024.8. On sale in the US: Pavblu (Amgen; $300M in Q3 2026, search extract), Yesafili (Biocon, August 2026, list price $1,445) and Enzeevu (Sandoz, 16 Nov 2026, trade press). Dated by settlement: Celltrion 31 Dec 2026, Samsung Bioepis January 2027; Formycon could enter in Q4 2026, no launch found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None that decides value.",
+   "efficacy": "The standard comparator in the class.",
+   "safety": "Well known; rare infection and inflammation of the eye.",
+   "evidenceGaps": "Net price; how much of the fall is switching to HD.",
+   "nextCatalyst": "Celltrion and Samsung Bioepis launches, around 1 Jan 2027.",
+   "competition": "On sale in the US: Pavblu (Amgen; $300M in Q3 2026, search extract), Yesafili (Biocon, August 2026, list price $1,445) and Enzeevu (Sandoz, 16 Nov 2026, trade press). Dated by settlement: Celltrion 31 Dec 2026, Samsung Bioepis January 2027; Formycon could enter in Q4 2026, no launch found.",
+   "categoryName": "Retinal vascular disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Pavblu, Yesafili, Enzeevu, Vabysmo, bevacizumab.",
+   "risks": [
+    "Faster loss to five or more copies"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron 10-K for 2025, legal note (Eylea biosimilar settlements)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R23.htm"
+    },
+    {
+     "name": "Managed Healthcare Executive: Yesafili launch (secondary)",
+     "date": "2026.08.03",
+     "url": "https://www.managedhealthcareexecutive.com/view/yesafili-an-eylea-biosimilar-launches-with-a-price-of-1-445"
+    },
+    {
+     "name": "Goodwin: Sandoz launches Enzeevu (secondary)",
+     "date": "2026.12.18",
+     "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/sandoz-launches-aflibercept-biosimilar-in-the-united-states-and-announces-private-label-agreement"
+    },
+    {
+     "name": "Regeneron Q3 2026 call, machine-made summary in Chinese (secondary)",
+     "date": "2026.10.30",
+     "url": "https://www.tradingkey.com/zh-hant/news/transcripts/262262037-"
+    }
+   ]
+  },
+  {
+   "id": "eylea-ex-us-bayer",
+   "drug": "aflibercept 2 mg and 8 mg",
+   "brand": "Eylea and Eylea 8 mg (Bayer)",
+   "codes": "",
+   "indication": "Outside the United States: retinal diseases (sold by Bayer)",
+   "modality": "antibody-like fusion protein",
+   "target": "VEGF and PlGF",
+   "mechanism": "The same drugs, sold by Bayer.",
+   "stage": "Approved",
+   "stageDetail": "The 8 mg dose sold $384.0M in Q3 2026 (+65%), the 2 mg dose $258.7M (-58%).",
+   "designations": "None counted.",
+   "rights": "Profits are shared equally. Regeneron repays half of Bayer's development spending out of its part; about $296M was left at 31 Dec 2025.",
+   "econType": "profit_share",
+   "netMarginPct": 34,
+   "econNote": "Regeneron booked $211.5M on $642.7M of sales in Q3 2026, 32.9%, after $14.8M of repayment (35.2% before). I use 34%, because the repayment ends in time. The balance is in the margin and not in debt.",
+   "peakSalesUSDm": 2400,
+   "peakSalesBasis": "Start: $642.7M x 4 = $2,571M, down 25% on a year earlier. I take $2,400M by 2030: the 8 mg dose grows while the 2 mg dose fades. The entry is a level, not a new peak. In the three quarters of 2026 the total fell from $728.7M to $666.5M and $642.7M: the 8 mg dose added $34M and $18M while the 2 mg dose lost $96M and $42M, so the level holds only if the 8 mg dose keeps growing as the 2 mg dose runs out.",
+   "currentAnnualSalesUSDm": 2571,
+   "launchYear": 2012.9,
+   "yearsToPeak": 17.1,
+   "loeYear": 2032.0,
+   "loeBasis": "Copies of the 2 mg dose are already sold (Biocon: UK January 2026, other places March 2026), and its sales fell 58% in a year. The 8 mg dose has a European patent to May 2042 and a Japanese one to March 2040, not tested; no other protection was found. I enter 2032.0, the year used for the same dose in the US, where patents to 2039 are not counted either: a copier needs its own 8 mg trial (Amgen's ends in July 2027) and a way past untested patents. The first draft had 2035 for the mix and gave no reason: $975.50 a share. Copies in 2030: $960.90.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None that decides value.",
+   "efficacy": "As the US lines.",
+   "safety": "As the US lines.",
+   "evidenceGaps": "The balance owed to Bayer at 30 Sep 2026.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Vabysmo, 2 mg copies, ranibizumab copies.",
+   "categoryName": "Retinal vascular disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Vabysmo (faricimab), aflibercept and ranibizumab biosimilars.",
+   "risks": [
+    "The fall in the 2 mg dose outruns the 8 mg dose"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron Form 10-Q for Q3 2026, full text (management discussion and pipeline tables)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+    },
+    {
+     "name": "Regeneron 10-K for 2025, collaboration agreements note",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R10.htm"
+    },
+    {
+     "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "libtayo",
+   "drug": "cemiplimab",
+   "brand": "Libtayo",
+   "codes": "REGN2810",
+   "indication": "Skin squamous cell cancer (advanced and after surgery), basal cell cancer and first-line lung cancer, worldwide",
+   "modality": "antibody",
+   "target": "PD-1",
+   "mechanism": "Releases the brake that tumors put on T cells.",
+   "stage": "Approved",
+   "stageDetail": "Use after surgery was approved on 8 Oct 2025. Dosing every six weeks has an FDA date in March 2027.",
+   "designations": "None counted.",
+   "rights": "Regeneron owns it worldwide and pays Sanofi 11% of net sales to 31 Mar 2034 (2022 agreement). A 2.5% third-party licence ends on 31 Dec 2026.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "58%, my estimate: 100 less 11 for Sanofi, 9 for making and distribution, and 22 for selling. The 2.5% licence is left out because it ends this month. The line keeps 58% after March 2034 too, when the royalty ends: crediting that would add about $4.35 a share, which is left out.",
+   "peakSalesUSDm": 3300,
+   "peakSalesBasis": "Start: $550.0M in Q3 2026 (+51%; US $395.8M) x 4 = $2,200M. Peak $3,300M in 2031. Growth comes from use after surgery and lung cancer, where it had 20% of new US patients (secondary). Against it: cheaper copies of Keytruda and the new PD-1/VEGF drugs in lung cancer around the end of the decade. At $4,500M: $993.63 a share; at $2,500M: $950.08.",
+   "currentAnnualSalesUSDm": 2200,
+   "launchYear": 2018.75,
+   "yearsToPeak": 12.3,
+   "loeYear": 2035.3,
+   "loeBasis": "US composition patents to 10 Apr and 18 Sep 2035, EU to January 2035, formulation to 2038 (10-K). I enter 2035.3.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. $150M is for trials already running, my estimate.",
+   "keyTrial": "C-POST, 415 patients after surgery for high-risk skin cancer.",
+   "efficacy": "C-POST: the risk of relapse or death fell by 68% (hazard ratio 0.32, 95% CI 0.20 to 0.51).",
+   "safety": "Immune side effects, as for the class.",
+   "evidenceGaps": "Sales by cancer type; the survival figures shown in October 2026.",
+   "nextCatalyst": "FDA decision on dosing every six weeks, March 2027.",
+   "competition": "Keytruda, Opdivo, Imfinzi, Tecentriq; Unloxcyt in skin cancer.",
+   "categoryName": "PD-1 antibodies in skin and lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Keytruda (pembrolizumab), Opdivo (nivolumab), Unloxcyt (cosibelimab), ivonescimab (Summit).",
+   "risks": [
+    "PD-1/VEGF drugs in lung cancer",
+    "Pembrolizumab copies lower the class price"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    },
+    {
+     "name": "Regeneron 8-K: 2022 Libtayo agreement with Sanofi (11% royalty)",
+     "date": "2022.06.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465922067375/tm2217255d1_8k.htm"
+    },
+    {
+     "name": "FDA: cemiplimab after surgery",
+     "date": "2025.10.08",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cemiplimab-rwlc-adjuvant-treatment-cutaneous-squamous-cell-carcinoma"
+    }
+   ]
+  },
+  {
+   "id": "praluent-us",
+   "drug": "alirocumab",
+   "brand": "Praluent",
+   "codes": "REGN727",
+   "indication": "United States: high LDL cholesterol",
+   "modality": "antibody",
+   "target": "PCSK9",
+   "mechanism": "Blocks PCSK9 so that the liver clears more LDL cholesterol.",
+   "stage": "Approved",
+   "stageDetail": "Approved in July 2015. Sold direct to patients at $225 since the April 2026 agreement (search extract).",
+   "designations": "None counted.",
+   "rights": "Regeneron sells it in the US. Sanofi sells it elsewhere ($179.4M in Q3 2026) and pays a royalty of an undisclosed rate. It has no line: it is booked in other revenue, so it is counted once, either in the figure from which the Ilaris rate is taken or in the other revenue of the cost calculation.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "40%, my estimate: 30 for making and distribution, 30 for selling.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Start: $81.5M in Q3 2026 (+20%) x 4 = $326M. Peak $350M: lower prices and the PCSK9 pill Lipfendra, sold since July 2026, hold it back.",
+   "currentAnnualSalesUSDm": 326,
+   "launchYear": 2015.56,
+   "yearsToPeak": 13.4,
+   "loeYear": 2030.0,
+   "loeBasis": "No patent date was found; I assume 2030.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "NCT07477704: weekly dosing, 438 patients, Phase 2.",
+   "efficacy": "Lowers LDL cholesterol by more than half (class).",
+   "safety": "Mild injection-site reactions.",
+   "evidenceGaps": "Patent dates; royalty rate.",
+   "nextCatalyst": "Registrational trials of the combination with olatorepatide, 2027 (secondary).",
+   "competition": "Repatha, Leqvio, Lerochol, Lipfendra.",
+   "categoryName": "LDL cholesterol lowering",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Repatha (evolocumab), Leqvio (inclisiran), Lipfendra (enlicitide).",
+   "risks": [
+    "Oral PCSK9 drugs"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "lynozyfic-ordspono",
+   "drug": "linvoseltamab and odronextamab",
+   "brand": "Lynozyfic, Ordspono",
+   "codes": "REGN5458, REGN1979",
+   "indication": "Approved late-line uses: myeloma after four lines (US), and lymphoma (EU, with US lymphoma pending)",
+   "modality": "bispecific antibody (T-cell engager)",
+   "target": "BCMA x CD3; CD20 x CD3",
+   "mechanism": "Each antibody ties a T cell to a cancer cell.",
+   "stage": "Approved",
+   "stageDetail": "Lynozyfic: FDA accelerated approval 2 Jul 2025. Ordspono: approved in the EU, not in the US; the FDA date in large B-cell lymphoma is February 2027. A second US rejection, in follicular lymphoma in July 2025, was over an outside filler.",
+   "designations": "Orphan status for both (10-K).",
+   "rights": "Regeneron owns both. Sanofi is owed a royalty on Lynozyfic, rate not found; no royalty on Ordspono was found.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "50%, my estimate, after about 25 for making and royalties and 25 for selling to cancer centers.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Start: Lynozyfic $19.0M in Q3 2026 x 4 = $76M; Ordspono sales are not reported. Peak $300M for late lines only, my estimate. About $75M of it is US lymphoma, which still needs approval. Tecvayli, Elrexfio and epcoritamab are far ahead.",
+   "currentAnnualSalesUSDm": 76,
+   "launchYear": 2025.5,
+   "yearsToPeak": 6,
+   "loeYear": 2037.5,
+   "loeBasis": "No patent dates were found. US biologic exclusivity from July 2025 runs to mid-2037.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The unapproved US lymphoma part is small and is held down in the peak.",
+   "keyTrial": "LINKER-MM1, 80 patients.",
+   "efficacy": "Myeloma: 70% responded (95% CI 59 to 80). Marginal zone lymphoma, 78 patients: 73% responded, 64% fully.",
+   "safety": "Boxed warning for cytokine release and nerve effects on Lynozyfic; serious infections on both.",
+   "evidenceGaps": "Ordspono sales; US follicular lymphoma plans.",
+   "nextCatalyst": "FDA decision on Ordspono in large B-cell lymphoma, February 2027.",
+   "competition": "Tecvayli, Talvey, Elrexfio, Carvykti; Epkinly, Columvi, Lunsumio.",
+   "categoryName": "T-cell engagers in blood cancers",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Tecvayli (teclistamab), Elrexfio (elranatamab), Epkinly (epcoritamab), Columvi (glofitamab).",
+   "risks": [
+    "A third US rejection of Ordspono",
+    "Late lines shrink as rivals move earlier"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron: Ordspono in marginal zone lymphoma",
+     "date": "2026.12.14",
+     "url": "https://mfn.se/all/a/regeneron/ordspono-r-odronextamab-demonstrates-high-rates-of-deep-and-durable-responses-in-patients-with-relapsed-refractory-marginal-zone-lymphoma-r-r-mzl-in-potentially-pivotal-clinical-trial-e8614f21"
+    },
+    {
+     "name": "FDA: linvoseltamab accelerated approval",
+     "date": "2025.07.02",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-linvoseltamab-gcpt-relapsed-or-refractory-multiple-myeloma"
+    }
+   ]
+  },
+  {
+   "id": "livsayis",
+   "drug": "cemdisiran",
+   "brand": "Livsayis",
+   "codes": "ALN-CC5",
+   "indication": "Generalized myasthenia gravis with acetylcholine receptor antibodies",
+   "modality": "small interfering RNA",
+   "target": "complement C5",
+   "mechanism": "Lowers the liver's production of C5, part of the immune attack on the nerve-muscle junction, with one injection every three months.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval 18 Nov 2026, with a boxed warning for meningococcal infection. EU decision expected in the second half of 2027.",
+   "designations": "Orphan status in PNH only (with pozelimab).",
+   "rights": "Licensed from Alnylam. Regeneron has it worldwide, pays all costs and owes tiered double-digit royalties of up to 15%.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "50%, my estimate: 12 for the royalty (the rate in the Alnylam record), 5 for making, 33 for a first neurology sales force.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "$700M, the figure in the Alnylam record. About 85,000 Americans have the disease (company). At the $410,000 list price and my $300,000 net, it takes about 2,300 patient-years. One analyst projects $1.5B (secondary). The field is crowded: Vyvgart, Rystiggo, Imaavy, Ultomiris, Zilbrysq, Klygefa.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.0,
+   "yearsToPeak": 6,
+   "loeYear": 2038.0,
+   "loeBasis": "2038, as in the Alnylam record: an inference, with no patent date found.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $45M is $25M owed to Alnylam on approval (press report) and $20M of filing cost.",
+   "keyTrial": "NIMBLE, 64 patients on cemdisiran and 59 on placebo in the main analysis.",
+   "efficacy": "Week 24: daily-living score 2.3 points better than placebo (p=0.0005), muscle score 2.8 points (p=0.0015).",
+   "safety": "Raised risk of meningococcal infection; vaccination and a restricted program.",
+   "evidenceGaps": "Net price, first sales, patents.",
+   "nextCatalyst": "First sales in 2027; EU decision in the second half of 2027.",
+   "competition": "Vyvgart, Ultomiris, Zilbrysq, Rystiggo, Imaavy, Uplizna, Klygefa.",
+   "categoryName": "Generalized myasthenia gravis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart (efgartigimod), Ultomiris (ravulizumab), Zilbrysq (zilucoplan), Klygefa (gefurulimab).",
+   "risks": [
+    "Slow start in a crowded market",
+    "Meningococcal infection"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron: Livsayis approval",
+     "date": "2026.11.18",
+     "url": "https://mfn.se/all/a/regeneron/livsayis-cemdisiran-approved-by-the-fda-as-first-and-only-sirna-therapy-in-generalized-myasthenia-gravis-and-only-treatment-with-four-times-a-year-subcutaneous-dosing-7c173b84"
+    },
+    {
+     "name": "FDA novel drug approvals 2026 (Livsayis, Pasatru)",
+     "date": "2026.12.24",
+     "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+     "name": "Alnylam Q3 2026 release (cemdisiran royalty)",
+     "date": "2026.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001178670/000117867026000074/alny2026q3earningsrelease.htm"
+    },
+    {
+     "name": "BioPharma Dive: Livsayis approval, price and terms (secondary)",
+     "date": "2026.11.18",
+     "url": "https://www.biopharmadive.com/news/regeneron-fda-approve-cemdisiran-livsayis-myasthenia-gravis-alnylam/875160/"
+    }
+   ]
+  },
+  {
+   "id": "evkeeza-pasatru-other",
+   "drug": "evinacumab, garetosmab and the Ebola antibodies",
+   "brand": "Evkeeza, Pasatru, Inmazeb",
+   "codes": "REGN1500, REGN2477, REGN-EB3",
+   "indication": "Inherited very high cholesterol (US), fibrodysplasia ossificans progressiva, and Ebola stockpiles",
+   "modality": "antibody",
+   "target": "ANGPTL3; activin A; Ebola glycoprotein",
+   "mechanism": "Three separate antibodies for rare or stockpile uses.",
+   "stage": "Approved",
+   "stageDetail": "Evkeeza approved in February 2021. Pasatru approved by the FDA on 19 Aug 2026, positive EU opinion in December 2026. Inmazeb: US supply contract for 2027 to 2031.",
+   "designations": "Orphan and breakthrough status for garetosmab (10-K).",
+   "rights": "Regeneron sells them. Sanofi is owed a royalty on garetosmab, rate not found. Ultragenyx sells Evkeeza outside the US (its own record; not here). Otarmeni, the hearing gene therapy, is given free in the US and has no value here.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "62%, my estimate: 20 for making and royalties, 18 for selling to few centers.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Start: Evkeeza US $55.5M x 4 = $222M. Peak $600M: Evkeeza $330M, Pasatru $220M, Inmazeb $50M a year (about $270M over five years; search extract). Pasatru: about 900 people are diagnosed worldwide; 200 on treatment at $1.1M net, against an average list price of about $1.4M.",
+   "currentAnnualSalesUSDm": 222,
+   "launchYear": 2021.12,
+   "yearsToPeak": 11,
+   "loeYear": 2036.5,
+   "loeBasis": "Evkeeza 2036.5, as in the Ultragenyx record. Pasatru has US biologic exclusivity to August 2038 (my arithmetic).",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "OPTIMA, 63 patients with fibrodysplasia ossificans progressiva.",
+   "efficacy": "New bone lesions at week 56: 2 and 1 on the two doses, 19 on placebo.",
+   "safety": "Skin infections in up to 78% on the higher dose. An earlier trial was paused after deaths that the company judged unlikely to be due to the drug.",
+   "evidenceGaps": "Pasatru patients and net price; Inmazeb contract value at a primary source.",
+   "nextCatalyst": "European Commission decision on Pasatru, early 2027.",
+   "competition": "Juxtapid; Sohonos.",
+   "categoryName": "Rare disease antibodies",
+   "categoryArea": "Rare disease",
+   "categoryComparators": "Juxtapid (lomitapide), Sohonos (palovarotene).",
+   "risks": [
+    "Few patients found",
+    "Infections"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+    },
+    {
+     "name": "Regeneron: Pasatru approval",
+     "date": "2026.08.19",
+     "url": "https://mfn.se/all/a/regeneron/pasatru-garetosmab-grts-first-and-only-fda-approved-treatment-demonstrating-reduction-in-new-heterotopic-ossification-ho-lesions-and-clinician-assessed-flare-ups-in-a-placebo-controlled-trial-in-adults-with-fibrodysplasia-ossificans-progressiva-fop-3cb671a6"
+    },
+    {
+     "name": "FDA novel drug approvals 2026 (Livsayis, Pasatru)",
+     "date": "2026.12.24",
+     "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+     "name": "EMA: Pasatru opinion",
+     "date": "2026.12.11",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru"
+    },
+    {
+     "name": "BioPharma Dive: Pasatru approval and price (secondary)",
+     "date": "2026.08.19",
+     "url": "https://biopharmadive.com/news/regeneron-pasatru-fda-approve-fibrodysplasia-ossificans-progressiva/828375"
+    }
+   ]
+  },
+  {
+   "id": "arcalyst-profit-share",
+   "drug": "rilonacept",
+   "brand": "Arcalyst",
+   "codes": "",
+   "indication": "Recurrent pericarditis (sold by Kiniksa)",
+   "modality": "fusion protein",
+   "target": "IL-1",
+   "mechanism": "Traps IL-1, which drives repeated inflammation around the heart.",
+   "stage": "Approved",
+   "stageDetail": "Approved for this use in March 2021.",
+   "designations": "None counted.",
+   "rights": "Discovered by Regeneron, which supplies the drug. Kiniksa sells it and splits profit equally.",
+   "econType": "profit_share",
+   "netMarginPct": 35,
+   "econNote": "35%, the figure the Kiniksa record leaves for each side at peak. Kiniksa's collaboration cost, mostly this split, was $105.8M on $286.0M of revenue in Q3 2026 (37%).",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "Kiniksa's sales, as in its record: $1,144M a year now, $2,000M at peak. Kiniksa guides to $1.045B to $1.050B for 2026.",
+   "currentAnnualSalesUSDm": 1144,
+   "launchYear": 2021.3,
+   "yearsToPeak": 10.5,
+   "loeYear": 2038.0,
+   "loeBasis": "2038, as in the Kiniksa record.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None pending.",
+   "efficacy": "The only drug approved for the disease.",
+   "safety": "Injection-site reactions, infections.",
+   "evidenceGaps": "Regeneron does not publish its exact receipt.",
+   "nextCatalyst": "Kiniksa's 2027 guidance.",
+   "competition": "Kiniksa's own KPL-387, on which Regeneron has no share, is in Phase 3.",
+   "categoryName": "Recurrent pericarditis",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "KPL-387 (Kiniksa, Phase 3), anakinra (off label).",
+   "risks": [
+    "Kiniksa moves patients to KPL-387 from about 2029"
+   ],
+   "sources": [
+    {
+     "name": "Kiniksa Form 10-Q for Q3 2026 (Arcalyst profit split)",
+     "date": "2026.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730430/000110465926119186/knsa-20260930x10q.htm"
+    },
+    {
+     "name": "Regeneron Form 10-Q for Q3 2026, full text (management discussion and pipeline tables)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+    }
+   ]
+  },
+  {
+   "id": "ilaris-royalty",
+   "drug": "canakinumab",
+   "brand": "Ilaris (Novartis)",
+   "codes": "ACZ885",
+   "indication": "Periodic fever syndromes, Still's disease and gout flares (sold by Novartis)",
+   "modality": "antibody",
+   "target": "IL-1 beta",
+   "mechanism": "Blocks IL-1 beta.",
+   "stage": "Approved",
+   "stageDetail": "Approved in June 2009.",
+   "designations": "None counted.",
+   "rights": "Novartis pays a royalty from 4% up to 15% above $1.5B of yearly sales, for as long as it sells the drug (2017 company statement, search extract).",
+   "econType": "royalty",
+   "netMarginPct": 14,
+   "econNote": "14% with no cost against it. Royalties and profit shares were $510.5M in nine months of 2026; less Kiniksa's $269.5M that leaves $241M, about 14% of Ilaris sales (my arithmetic). Q3 held a catch-up of about $60M for the top rate (secondary), so I do not multiply Q3 by four.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "Novartis's sales: $591M in Q3 2026 (+26%, secondary) x 4 = $2,364M. Peak $3,000M by 2030, my estimate.",
+   "currentAnnualSalesUSDm": 2364,
+   "launchYear": 2009.46,
+   "yearsToPeak": 20.5,
+   "loeYear": 2031.0,
+   "loeBasis": "No reliable patent date was found (sources give 2024 to the mid-2030s). I assume 2031, with sales fading after it.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None pending.",
+   "efficacy": "Not collected.",
+   "safety": "Infections.",
+   "evidenceGaps": "Patent dates; the exact royalty.",
+   "nextCatalyst": "None that decides value.",
+   "competition": "Anakinra, Arcalyst, Actemra.",
+   "categoryName": "Autoinflammatory disease",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Kineret (anakinra).",
+   "risks": [
+    "Copies before 2031"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron Form 10-Q for Q3 2026, full text (management discussion and pipeline tables)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+    },
+    {
+     "name": "Kiniksa Form 10-Q for Q3 2026 (Arcalyst profit split)",
+     "date": "2026.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730430/000110465926119186/knsa-20260930x10q.htm"
+    },
+    {
+     "name": "Regeneron: Ilaris royalty terms, 4% to 15% (search extract)",
+     "date": "2017.08.27",
+     "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-details-royalty-agreement-novartis-canakinumab-acz885"
+    },
+    {
+     "name": "Zacks: Novartis Q3 2026, Ilaris $591M (search extract; secondary)",
+     "date": "2026.10.27",
+     "url": "https://www.zacks.com/stock/news/3016202/"
+    }
+   ]
+  },
+  {
+   "id": "factor-xi-vte",
+   "drug": "cenvacibart and amrecibart",
+   "brand": "",
+   "codes": "REGN7508, REGN9933",
+   "indication": "Preventing and treating clots: after knee replacement, in cancer, and with central lines",
+   "modality": "antibody",
+   "target": "Factor XI",
+   "mechanism": "Blocks Factor XI, which helps clots grow but matters less for stopping a bleed. Cenvacibart is the stronger; amrecibart is meant to bleed less.",
+   "stage": "Phase 3",
+   "stageDetail": "Five Phase 3 trials, 8,628 patients planned: two in knee replacement (primary completion 20 Feb and 17 May 2027), two in cancer (2030 and 2031) and one with central lines (2029).",
+   "designations": "None found.",
+   "rights": "Owned by Regeneron. No partner or royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "50%, my estimate: an owned antibody at a low price, with a new hospital sales force.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "$900M, my estimate: cancer clots 150,000 patient-years at $4,000 net = $600M; knee replacement about 175,000 US operations (a quarter of roughly 700,000 a year, a figure not confirmed) at $1,000 = $175M; central lines $125M. Cheap apixaban copies from April 2028 cap the price. Sales take nine years to reach the peak: two thirds of it is the cancer uses, whose trials end in January 2030 and July 2031, after the first launch.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.7,
+   "yearsToPeak": 9,
+   "loeYear": 2040.7,
+   "loeBasis": "No patents were found. Twelve years of US biologic exclusivity from launch.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Base 60%. The first knee trial has a 75% chance: the Phase 2 effect was large and the endpoint is a scan. 60% overall, because the more valuable cancer trials are against apixaban or placebo and end in 2030 and 2031. Trial cost left $350M: 8,628 patients at about $40,000 (my estimate).",
+   "keyTrial": "ROXI-APEX (NCT07015905): 2,000 patients, against apixaban and enoxaparin.",
+   "efficacy": "Knee replacement, Phase 2, open label, one dose: clots in 7.1% on cenvacibart (8 of 113) against 17.2% on enoxaparin (10 of 58). Amrecibart: 17.2% (20 of 116), against 22.2% on enoxaparin and 12.4% on apixaban.",
+   "safety": "No clinically relevant bleeding in any arm of the Phase 2 (search extract).",
+   "evidenceGaps": "The Phase 2 pages were not opened; no cancer data; no price plan.",
+   "nextCatalyst": "ROXI-APEX result, 2027.",
+   "competition": "Apixaban, enoxaparin and aspirin, all cheap; abelacimab; CTX611 (CRISPR).",
+   "categoryName": "Factor XI inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Sunharbo (asundexian), milvexian, abelacimab, apixaban, CTX611 (CRISPR, Phase 2).",
+   "risks": [
+    "No better than cheap pills",
+    "Few hospitals pay more for one dose"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07015905: ROXI-APEX, knee replacement",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07015905"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07213778: ROXI-ASPEN",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07213778"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07493304: ROXI-CAT-II",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07493304"
+    },
+    {
+     "name": "Factor XI antibodies, Phase 2 in knee replacement (search extract)",
+     "date": "2025.11",
+     "url": "https://www.hcplive.com/view/regeneron-s-factor-xi-antibodies-prevent-thromboembolism-after-knee-replacement"
+    }
+   ]
+  },
+  {
+   "id": "factor-xi-af-stroke-pad",
+   "drug": "cenvacibart and amrecibart",
+   "brand": "",
+   "codes": "REGN7508, REGN9933",
+   "indication": "Preventing strokes and artery clots: atrial fibrillation, after a stroke, and peripheral artery disease",
+   "modality": "antibody",
+   "target": "Factor XI",
+   "mechanism": "As the line above.",
+   "stage": "Phase 3",
+   "stageDetail": "Four Phase 3 trials: atrial fibrillation against apixaban (15,364 patients, to September 2029), atrial fibrillation in people who cannot take pills (2,628, to March 2029), peripheral artery disease (7,050, to August 2029) and second stroke (6,106, not yet recruiting, to December 2029), with a 1,200-patient Phase 2.",
+   "designations": "None found.",
+   "rights": "Owned by Regeneron. No partner or royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "55%, my estimate, after a large heart and primary care sales force.",
+   "peakSalesUSDm": 4000,
+   "peakSalesBasis": "$4,000M, my estimate: 800,000 patient-years worldwide at $5,000 net. More than 5 million Americans have atrial fibrillation and many at risk take no blood thinner. Asundexian lists at $748.50 for 30 days; the Medicare price of apixaban is $231, and copies come in April 2028.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 7,
+   "loeYear": 2043.0,
+   "loeBasis": "No patents were found. Twelve years of US biologic exclusivity from a 2031 launch.",
+   "remainingDevCostUSDm": 1250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 60,
+   "posRationale": "Half the 60% base. The class is mixed: asundexian won after stroke (hazard ratio 0.74) but is not approved in atrial fibrillation, and milvexian missed after stroke in December 2026. Four different trials give several chances, but the largest must match apixaban. 30% is for the sales figure as a whole. Trial cost left $1,250M: 32,348 patients at about $39,000 (my estimate). Factor XI cost $62.2M of direct research in Q3 2026 and will rise.",
+   "keyTrial": "ROXI-EVEREST (NCT07626411): 15,364 patients, against apixaban.",
+   "efficacy": "Knee replacement, Phase 2, open label, one dose: clots in 7.1% on cenvacibart (8 of 113) against 17.2% on enoxaparin (10 of 58). Amrecibart: 17.2% (20 of 116), against 22.2% on enoxaparin and 12.4% on apixaban. No outcome data in these uses.",
+   "safety": "The case rests on less bleeding than apixaban, not yet shown.",
+   "evidenceGaps": "No Phase 2 outcome data in atrial fibrillation; dosing and price unknown.",
+   "nextCatalyst": "Milvexian against apixaban in atrial fibrillation (rival), early 2027; own results from 2029.",
+   "competition": "Apixaban and its copies, asundexian, milvexian, abelacimab.",
+   "categoryName": "Factor XI inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Sunharbo (asundexian), milvexian (Bristol Myers Squibb and Johnson & Johnson), abelacimab, apixaban.",
+   "risks": [
+    "More strokes than on apixaban",
+    "Generic apixaban from 2028",
+    "Milvexian or abelacimab arrives first"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07626411: ROXI-EVEREST, atrial fibrillation",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07626411"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07430956: ROXI-INCLINE",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07430956"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07318610: ROXI-PALISADE",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07318610"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07876492: ROXI-DAISEN",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07876492"
+    },
+    {
+     "name": "TCTMD: asundexian approval (search extract)",
+     "date": "2026.11",
+     "url": "https://www.tctmd.com/news/asundexian-first-factor-xia-inhibitor-gain-fda-approval"
+    },
+    {
+     "name": "TCTMD: milvexian misses after stroke (search extract)",
+     "date": "2026.12",
+     "url": "https://www.tctmd.com/news/milvexian-misses-primary-endpoint-librexia-stroke-trial"
+    }
+   ]
+  },
+  {
+   "id": "olatorepatide-obesity",
+   "drug": "olatorepatide",
+   "brand": "",
+   "codes": "HS-20094",
+   "indication": "Obesity",
+   "modality": "peptide",
+   "target": "GLP-1 and GIP receptors",
+   "mechanism": "A weekly injection that acts on the same two gut-hormone receptors as tirzepatide.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 RISE-1 has recruited since 18 Nov 2026 (3,000 patients, weight at week 72, to December 2028). A second Phase 3, in type 2 diabetes, is dated for the first half of 2027.",
+   "designations": "None found.",
+   "rights": "Licensed from Hansoh outside mainland China, Hong Kong and Macau: $80.0M paid, then milestones and a low double-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "35%, my estimate: 100 less 12 royalty, 13 making, 40 selling against Lilly and Novo Nordisk.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "$1,500M, my estimate: 600,000 patient-years at $2,500 net, below the $346 a month announced for Zepbound because prices are falling and it arrives about seven years later. A fixed mix with Praluent is planned and is the only clear difference.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.2,
+   "yearsToPeak": 6,
+   "loeYear": 2042.2,
+   "loeBasis": "No patents were found. Twelve years from launch, my assumption.",
+   "remainingDevCostUSDm": 650,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Above base: a 604-patient, 48-week Phase 3 in China worked and the class rarely fails. Held at 65% because the filing needs global trials that have only begun. Doubt about selling it is in the peak. The Kailera record gives ribupatide, a drug with the same kind of evidence, 75%. Trial cost left $650M, my estimate: 3,000 patients, a diabetes trial and milestones to Hansoh.",
+   "keyTrial": "RISE-1 (NCT07896265).",
+   "efficacy": "China Phase 3: weight down by up to 19% at week 48; up to 97% lost at least 5%.",
+   "safety": "Average nausea below 10%, vomiting below 5% (company).",
+   "evidenceGaps": "Weight loss by dose rests on a search extract; no data outside China; milestone sizes not disclosed.",
+   "nextCatalyst": "Diabetes Phase 3 start, first half of 2027.",
+   "competition": "Zepbound, Wegovy and many drugs in Phase 3.",
+   "categoryName": "Obesity",
+   "categoryArea": "Metabolic",
+   "categoryComparators": "Zepbound (tirzepatide), Wegovy (semaglutide).",
+   "risks": [
+    "Late and not different",
+    "Falling prices"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07896265: RISE-1, olatorepatide",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07896265"
+    },
+    {
+     "name": "Regeneron: olatorepatide China Phase 3",
+     "date": "2026.03.09",
+     "url": "https://mfn.se/all/a/regeneron/olatorepatide-obesity-treatment-licensed-by-regeneron-demonstrates-positive-phase-3-results-in-chinese-patients-5ec3ce29"
+    },
+    {
+     "name": "Regeneron Form 10-Q for Q3 2026, full text (management discussion and pipeline tables)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+    }
+   ]
+  },
+  {
+   "id": "cideb-sirna-mash",
+   "drug": "CIDEB siRNA",
+   "brand": "",
+   "codes": "ALN-CIDEB",
+   "indication": "Fatty liver disease with inflammation and scarring (MASH)",
+   "modality": "small interfering RNA",
+   "target": "CIDEB",
+   "mechanism": "Switches off a liver gene. People born with a broken copy have less liver disease.",
+   "stage": "Phase 3",
+   "stageDetail": "Entered as Phase 3: a 1,500-patient safety trial has recruited since 28 Oct 2026, and a 360-patient biopsy trial that the registry calls Phase 2b is meant to support approval (company, secondary), to January 2029.",
+   "designations": "None found.",
+   "rights": "From the Alnylam work. Regeneron has it alone; Alnylam receives milestones and royalties, rates not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "50%, my estimate, after about 12 of royalty; near the 52% in the Madrigal record.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "$2,500M, my estimate: 125,000 patients at $20,000 net. The US has 5.0 to 5.5 million people with moderate to advanced scarring, under 10% diagnosed (secondary). Rezdiffra sold $431.3M in Q3 2026 to 55,850 patients; the Madrigal record has it at $4,500M at peak.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 7,
+   "loeYear": 2042.5,
+   "loeBasis": "No patents were found. Twelve years from launch, my assumption.",
+   "remainingDevCostUSDm": 450,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 42,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Below base: human genetics support the target, but the only result is liver fat after one dose in 30 patients, with no biopsy. The 360-patient trial is the test: 42% for it, times about 83% for the safety trial, the filing and the review, gives 35%. That is above the 25% base for a Phase 2 drug, for the genetics and the size of the effect; the line is entered as Phase 3 because the registry lists a Phase 3 safety trial that is recruiting. Trial cost left $450M, my estimate for 1,860 patients, a larger outcome trial and milestones.",
+   "keyTrial": "NCT07631637: 360 patients with F2 or F3 scarring.",
+   "efficacy": "One dose: liver fat down 58% to 80% at week 36, against 2.9% on placebo; normal in 62%.",
+   "safety": "No nausea or vomiting; one serious high-glucose event judged unrelated.",
+   "evidenceGaps": "No biopsy data; royalty rate.",
+   "nextCatalyst": "Biopsy trial, January 2029.",
+   "competition": "Rezdiffra, Wegovy, efruxifermin, pegozafermin.",
+   "categoryName": "MASH",
+   "categoryArea": "Metabolic",
+   "categoryComparators": "Rezdiffra (resmetirom), Wegovy (semaglutide), efruxifermin (Novo Nordisk), pegozafermin (Roche).",
+   "risks": [
+    "Less fat but no less scarring",
+    "Weight-loss drugs treat the cause"
+   ],
+   "sources": [
+    {
+     "name": "Regeneron: CIDEB siRNA first data",
+     "date": "2026.11.08",
+     "url": "https://mfn.se/all/a/regeneron/cideb-sirna-normalizes-liver-fat-and-improves-liver-injury-markers-in-masld-patients-as-highlighted-at-aasld-57bdd93a"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07631637: CIDEB siRNA in MASH",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07631637"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07854782: CIDEB siRNA safety trial",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07854782"
+    }
+   ]
+  },
+  {
+   "id": "linvoseltamab-earlier-lines",
+   "drug": "linvoseltamab",
+   "brand": "Lynozyfic",
+   "codes": "REGN5458",
+   "indication": "Myeloma from the first relapse on, first-line myeloma, high-risk smoldering myeloma and AL amyloidosis",
+   "modality": "bispecific antibody (T-cell engager)",
+   "target": "BCMA x CD3",
+   "mechanism": "Ties T cells to myeloma cells.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3: LINKER-MM3 (410 patients), MM5 (915), MM6 (1,000), smoldering myeloma (270); one in AL amyloidosis (382) is about to start.",
+   "designations": "Orphan status in myeloma (10-K).",
+   "rights": "Regeneron owns it; Sanofi is owed a royalty, rate not found.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "50%, as the approved line.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "$1,200M on top of the approved line, my estimate: about 8,000 patient-years at $150,000 net. Tecvayli with daratumumab was approved from second line in March 2026 with a hazard ratio of 0.17, so this drug starts far behind. AL amyloidosis (about 4,400 new US cases a year) is the open field.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 6,
+   "loeYear": 2037.5,
+   "loeBasis": "US biologic exclusivity runs from the first approval in July 2025, to mid-2037. No patents were found.",
+   "remainingDevCostUSDm": 650,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Below base. The drug works and the class wins its trials, but the comparator in LINKER-MM3 is old, the design is years behind Tecvayli, and a 2027 readout (company) sits oddly with a registry date of 2033. Trial cost left $650M, my estimate for about 2,980 patients; direct spending was $64.2M in Q3 2026.",
+   "keyTrial": "LINKER-MM3 (NCT05730036), against an elotuzumab combination.",
+   "efficacy": "AL amyloidosis, 20 patients: complete blood response in 5 of 7 and 13 of 13 by dose.",
+   "safety": "AL amyloidosis: infections in 85%, a quarter of them severe.",
+   "evidenceGaps": "Which analysis reads out in 2027.",
+   "nextCatalyst": "LINKER-MM3, 2027 (secondary).",
+   "competition": "Tecvayli, Elrexfio, Carvykti, Blenrep, Darzalex.",
+   "categoryName": "T-cell engagers in blood cancers",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Tecvayli (teclistamab), Elrexfio (elranatamab), Carvykti (cilta-cel), etentamig (AbbVie).",
+   "risks": [
+    "Tecvayli holds second line",
+    "Infections"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05730036: LINKER-MM3",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05730036"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07222761: LINKER-MM5",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07222761"
+    },
+    {
+     "name": "Regeneron: Lynozyfic in AL amyloidosis",
+     "date": "2026.05.21",
+     "url": "https://mfn.se/all/a/regeneron/lynozyfic-r-linvoseltamab-monotherapy-demonstrates-deep-and-rapid-responses-in-all-treated-patients-with-second-line-plus-systemic-amyloid-light-chain-amyloidosis-5236734e"
+    },
+    {
+     "name": "Regeneron Q3 2026 call, machine-made summary (secondary)",
+     "date": "2026.10.30",
+     "url": "https://quartr.com/events/regeneron-pharmaceuticals-inc-regn-q3-2026_3g9vFXQ3"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Regeneron Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
+  },
+  {
+   "name": "Regeneron Form 10-Q for Q3 2026, full text (management discussion and pipeline tables)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/0000872589-26-000034.txt"
+  },
+  {
+   "name": "Regeneron Form 10-K for 2025 (patents, partners, products)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+  },
+  {
+   "name": "Regeneron 10-K for 2025, collaboration agreements note",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R10.htm"
+  },
+  {
+   "name": "Sanofi Q3 2026 release",
+   "date": "2026.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+  },
+  {
+   "name": "Fierce Pharma: Sanofi on Dupixent exclusivity after March 2031 (search extract; secondary)",
+   "date": "2026",
+   "url": "https://www.fiercepharma.com/pharma/sanofi-expects-extend-its-loe-dupixent-beyond-2031"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07358156: CKD-706 against US and EU Dupixent",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07358156"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07386743: GS101 against Dupixent in atopic dermatitis",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07386743"
+  },
+  {
+   "name": "Regeneron Q3 2026 10-Q, legal matters note",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/R18.htm"
+  },
+  {
+   "name": "Regeneron 10-K for 2025, legal note (Eylea biosimilar settlements)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R23.htm"
+  },
+  {
+   "name": "Regeneron Q3 2026 call, machine-made summary in Chinese (secondary)",
+   "date": "2026.10.30",
+   "url": "https://www.tradingkey.com/zh-hant/news/transcripts/262262037-"
+  },
+  {
+   "name": "Managed Healthcare Executive: Yesafili launch (secondary)",
+   "date": "2026.08.03",
+   "url": "https://www.managedhealthcareexecutive.com/view/yesafili-an-eylea-biosimilar-launches-with-a-price-of-1-445"
+  },
+  {
+   "name": "Goodwin: Sandoz launches Enzeevu (secondary)",
+   "date": "2026.12.18",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/sandoz-launches-aflibercept-biosimilar-in-the-united-states-and-announces-private-label-agreement"
+  },
+  {
+   "name": "Regeneron 8-K: 2022 Libtayo agreement with Sanofi (11% royalty)",
+   "date": "2022.06.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465922067375/tm2217255d1_8k.htm"
+  },
+  {
+   "name": "FDA: cemiplimab after surgery",
+   "date": "2025.10.08",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cemiplimab-rwlc-adjuvant-treatment-cutaneous-squamous-cell-carcinoma"
+  },
+  {
+   "name": "Regeneron: Ordspono in marginal zone lymphoma",
+   "date": "2026.12.14",
+   "url": "https://mfn.se/all/a/regeneron/ordspono-r-odronextamab-demonstrates-high-rates-of-deep-and-durable-responses-in-patients-with-relapsed-refractory-marginal-zone-lymphoma-r-r-mzl-in-potentially-pivotal-clinical-trial-e8614f21"
+  },
+  {
+   "name": "FDA: linvoseltamab accelerated approval",
+   "date": "2025.07.02",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-linvoseltamab-gcpt-relapsed-or-refractory-multiple-myeloma"
+  },
+  {
+   "name": "Regeneron: Livsayis approval",
+   "date": "2026.11.18",
+   "url": "https://mfn.se/all/a/regeneron/livsayis-cemdisiran-approved-by-the-fda-as-first-and-only-sirna-therapy-in-generalized-myasthenia-gravis-and-only-treatment-with-four-times-a-year-subcutaneous-dosing-7c173b84"
+  },
+  {
+   "name": "FDA novel drug approvals 2026 (Livsayis, Pasatru)",
+   "date": "2026.12.24",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "name": "Alnylam Q3 2026 release (cemdisiran royalty)",
+   "date": "2026.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001178670/000117867026000074/alny2026q3earningsrelease.htm"
+  },
+  {
+   "name": "BioPharma Dive: Livsayis approval, price and terms (secondary)",
+   "date": "2026.11.18",
+   "url": "https://www.biopharmadive.com/news/regeneron-fda-approve-cemdisiran-livsayis-myasthenia-gravis-alnylam/875160/"
+  },
+  {
+   "name": "Regeneron: Pasatru approval",
+   "date": "2026.08.19",
+   "url": "https://mfn.se/all/a/regeneron/pasatru-garetosmab-grts-first-and-only-fda-approved-treatment-demonstrating-reduction-in-new-heterotopic-ossification-ho-lesions-and-clinician-assessed-flare-ups-in-a-placebo-controlled-trial-in-adults-with-fibrodysplasia-ossificans-progressiva-fop-3cb671a6"
+  },
+  {
+   "name": "EMA: Pasatru opinion",
+   "date": "2026.12.11",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru"
+  },
+  {
+   "name": "BioPharma Dive: Pasatru approval and price (secondary)",
+   "date": "2026.08.19",
+   "url": "https://biopharmadive.com/news/regeneron-pasatru-fda-approve-fibrodysplasia-ossificans-progressiva/828375"
+  },
+  {
+   "name": "Kiniksa Form 10-Q for Q3 2026 (Arcalyst profit split)",
+   "date": "2026.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730430/000110465926119186/knsa-20260930x10q.htm"
+  },
+  {
+   "name": "Regeneron: Ilaris royalty terms, 4% to 15% (search extract)",
+   "date": "2017.08.27",
+   "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-details-royalty-agreement-novartis-canakinumab-acz885"
+  },
+  {
+   "name": "Zacks: Novartis Q3 2026, Ilaris $591M (search extract; secondary)",
+   "date": "2026.10.27",
+   "url": "https://www.zacks.com/stock/news/3016202/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07015905: ROXI-APEX, knee replacement",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07015905"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07213778: ROXI-ASPEN",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07213778"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07493304: ROXI-CAT-II",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07493304"
+  },
+  {
+   "name": "Factor XI antibodies, Phase 2 in knee replacement (search extract)",
+   "date": "2025.11",
+   "url": "https://www.hcplive.com/view/regeneron-s-factor-xi-antibodies-prevent-thromboembolism-after-knee-replacement"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07626411: ROXI-EVEREST, atrial fibrillation",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07626411"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07430956: ROXI-INCLINE",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07430956"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07318610: ROXI-PALISADE",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07318610"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07876492: ROXI-DAISEN",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07876492"
+  },
+  {
+   "name": "TCTMD: asundexian approval (search extract)",
+   "date": "2026.11",
+   "url": "https://www.tctmd.com/news/asundexian-first-factor-xia-inhibitor-gain-fda-approval"
+  },
+  {
+   "name": "TCTMD: milvexian misses after stroke (search extract)",
+   "date": "2026.12",
+   "url": "https://www.tctmd.com/news/milvexian-misses-primary-endpoint-librexia-stroke-trial"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07896265: RISE-1, olatorepatide",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07896265"
+  },
+  {
+   "name": "Regeneron: olatorepatide China Phase 3",
+   "date": "2026.03.09",
+   "url": "https://mfn.se/all/a/regeneron/olatorepatide-obesity-treatment-licensed-by-regeneron-demonstrates-positive-phase-3-results-in-chinese-patients-5ec3ce29"
+  },
+  {
+   "name": "Regeneron: CIDEB siRNA first data",
+   "date": "2026.11.08",
+   "url": "https://mfn.se/all/a/regeneron/cideb-sirna-normalizes-liver-fat-and-improves-liver-injury-markers-in-masld-patients-as-highlighted-at-aasld-57bdd93a"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07631637: CIDEB siRNA in MASH",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07631637"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07854782: CIDEB siRNA safety trial",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07854782"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05730036: LINKER-MM3",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT05730036"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07222761: LINKER-MM5",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07222761"
+  },
+  {
+   "name": "Regeneron: Lynozyfic in AL amyloidosis",
+   "date": "2026.05.21",
+   "url": "https://mfn.se/all/a/regeneron/lynozyfic-r-linvoseltamab-monotherapy-demonstrates-deep-and-rapid-responses-in-all-treated-patients-with-second-line-plus-systemic-amyloid-light-chain-amyloidosis-5236734e"
+  },
+  {
+   "name": "Regeneron Q3 2026 call, machine-made summary (secondary)",
+   "date": "2026.10.30",
+   "url": "https://quartr.com/events/regeneron-pharmaceuticals-inc-regn-q3-2026_3g9vFXQ3"
+  },
+  {
+   "name": "Regeneron 8-K: October 2026 amendment with Sanofi",
+   "date": "2026.10.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926113895/tm2627077d1_8k.htm"
+  },
+  {
+   "name": "Regeneron 10-K for 2025, share awards note",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R20.htm"
+  },
+  {
+   "name": "Regeneron 10-K for 2025, leases note",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R18.htm"
+  },
+  {
+   "name": "Regeneron 10-K for 2025, fair value note (private stakes and fund)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/R12.htm"
+  },
+  {
+   "name": "Regeneron 8-K: $1.250B and $750M senior notes",
+   "date": "2020.08.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465920093924/tm2027319-1_8k.htm"
+  },
+  {
+   "name": "Regeneron 8-K: September 2026 performance awards",
+   "date": "2026.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926112340/tm2626090d1_8k.htm"
+  },
+  {
+   "name": "Regeneron: cemdisiran with pozelimab in PNH",
+   "date": "2026.12.22",
+   "url": "https://mfn.se/all/a/regeneron/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary-endpoints-of-non-inferiority-compared-to-eculizumab-in-transfusion-avoidance-and-control-of-hemolysis-in-patients-with-paroxysmal-nocturnal-hemoglobinuria-2b3be92f"
+  },
+  {
+   "name": "Regeneron: fianlimab misses in first-line melanoma",
+   "date": "2026.05.15",
+   "url": "https://mfn.se/all/a/regeneron/regeneron-provides-update-on-phase-3-trial-of-fianlimab-lag-3-inhibitor-combination-in-first-line-unresectable-or-metastatic-melanoma-eb50ab8b"
+  },
+  {
+   "name": "stockanalysis.com: REGN analyst forecasts (secondary)",
+   "date": "2026.12.23",
+   "url": "https://stockanalysis.com/stocks/regn/forecast/"
+  },
+  {
+   "name": "PubMed Central: atrial fibrillation in the US (search extract)",
+   "date": "2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276627"
+  },
+  {
+   "name": "Pfizer: apixaban copies not before 1 Apr 2028 (search extract)",
+   "date": "2021",
+   "url": "https://www.pfizer.com/news/announcements/bristol-myers-squibb-pfizer-alliance-pleased-decision-us-court-appeals-federal"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. I looked up the face value of the notes, share awards, Ilaris sales and royalty, analyst figures, and broker views on Dupixent biosimilars myself; the last three are secondary. What the market pays: 109.67M diluted shares x $1,049.51 = $115,100M, plus $2,720M of debt less $19,551M of cash = $98,268M. Against that the model has Dupixent $47,377M, Eylea in all forms $16,756M, other approved products and royalties $21,354M, and drugs not yet approved $3,307M: $88,793M in all, before $29,772M of spending that the lines leave out. So the market pays for all of the drugs and $9,476M more, before that spending. After it, the gap is $39,247M. Model check (engine run on these inputs, valuation date 2026.9, 9%, tax 21%), rNPV and dollars a share: Dupixent (dupixent-us) $35,656M, $325.12; Dupixent (outside the US) (dupixent-ex-us) $11,721M, $106.88; Kevzara (kevzara) $1,840M, $16.78; Eylea HD (eylea-hd-us) $11,431M, $104.23; Eylea (eylea-2mg-us) $1,659M, $15.13; Eylea and Eylea 8 mg (Bayer) (eylea-ex-us-bayer) $3,665M, $33.42; Libtayo (libtayo) $9,640M, $87.90; Praluent (praluent-us) $491M, $4.47; Lynozyfic, Ordspono (lynozyfic-ordspono) $683M, $6.23; Livsayis (livsayis) $1,409M, $12.85; Evkeeza, Pasatru, Inmazeb (evkeeza-pasatru-other) $1,775M, $16.18; Arcalyst (arcalyst-profit-share) $3,928M, $35.82; Ilaris (Novartis) (ilaris-royalty) $1,587M, $14.48; cenvacibart and amrecibart (factor-xi-vte) $529M, $4.82; cenvacibart and amrecibart (factor-xi-af-stroke-pad) $882M, $8.04; olatorepatide (olatorepatide-obesity) $576M, $5.25; CIDEB siRNA (cideb-sirna-mash) $960M, $8.75; Lynozyfic (linvoseltamab-earlier-lines) $359M, $3.28. Plus net cash $16,831M and other assets $482M = $106,106M, $967.50 a share (-7.8%). After costs $696.03 (-33.7%); stress test $742.87 (-29.2%); both $471.40 (-55.1%). No line is before Phase 3, so the stress test drops none. Dupixent after the US patent ends: about $12,530M of the two lines is earned from 2032 on, as sales fade. Profile: profitable_commercial, 9%, because operating income was $3,984.6M in nine months of 2026. At 7.5%: $1,022.47 ($742.08 after costs); at 10.5%, the rate for a company that sells at a loss: $918.43 ($655.39). Sensitivities (model value, then after costs). Dupixent biosimilars outside the US in March 2031 as well: $951.61, $680.15; in the US at the start of 2032, the first draft's date: $994.12, $722.66; in the US in October 2032, the end of the formulation patents: $1,019.83, $748.37; everywhere in 2033: $1,027.18, $755.71; in October 2033, one broker's view: $1,057.51, $786.04; in 2035: $1,099.88, $828.41. Dupixent peaks 20% lower: $901.55, $630.08; higher: $1,033.41, $761.94. Profit share three points lower: $931.35, $659.89; higher: $1,003.65, $732.18. US Eylea HD halved from today: $915.16, $643.69; only its peak halved: $925.93, $654.47. Eylea HD copies in mid-2029: $938.74; protection to 2036: $1,002.29; to 2039: $1,023.71. Eylea outside the US protected to 2035: $975.50; copies in 2030: $960.90. Every unapproved line worth nothing: $937.35, $665.88; every one certain: $1,050.92, $779.46. Factor XI certain on both lines: $1,013.74, $742.27; worth nothing: $954.63, $683.17. Libtayo peak $4,500M: $993.63; $2,500M: $950.08. Without the lease in debt: $974.06. Spending 20% higher: $641.74 after costs; lower: $750.33. Research budget 20% higher ($8.0B a year): $644.86 after costs; lower ($5.3B): $747.17. Break-even: the model value equals the price at Dupixent peak sales of $38,715M worldwide (1.25 times my $31,000M), or biosimilars held off everywhere until 2033.6, or unapproved drugs peaking 2.4 times higher than modelled. After costs it takes $64,251M of Dupixent, or biosimilars held off until 2044.9, or 7.2 times the pipeline. Lines left out by the 1% test. A drug got a line if its risk-weighted value before trial costs was about $1B (1% of the total) or more; the two Factor XI lines were tested together. Rough figures for those left out, risk-weighted before trial costs: cemdisiran with pozelimab in PNH $744M ($450M peak: 1,500 of about 6,000 US patients at $300,000; 85%), in geographic atrophy $305M ($1,200M; 15%, near the odds in the Annexon and Belite records), fianlimab after melanoma surgery $280M ($900M; 18%, because Opdualag failed there), odronextamab in earlier lines $465M ($700M; 42%, epcoritamab is ahead), and a quarter of nexiguran ziclumeran in heart disease $160M (the Intellia record's $1,500M and 27%). Together $1,954M, $17.82 a share; their costs are in the spending block. Text only: cat allergy (Phase 3; an earlier trial failed), baloncibart in POTS (Phase 3 in 2027; it missed in sepsis), ubamatamab in ovarian cancer (registrational group of 100), mibavademab in lipodystrophy, trevogrumab (Phase 2), the four long-acting antibodies with Sanofi (Phase 1). Stopped: itepekimab and birch allergy, no value. There are 18 lines, two above the usual limit, because Dupixent, Eylea and Factor XI each need a split. No double counting: Kevzara is out of the Dupixent lines but inside the same reported profit share; the three lines give back $2,555M of the $2,574.9M reported. Arcalyst and Livsayis use the Kiniksa and Alnylam records' figures. The $1.0B from Sanofi is in cash only. Against other records: the Kymera record speaks of cheaper dupilumab from about 2031 and of biosimilars about 2032 or later, and the Upstream record of the market before 2031; this record takes the patent date, March 2031, and the engine's slow fade after it. The Celldex record names Dupixent only as a rival in hives and gives no date. Cemdisiran matches Alnylam ($700M, 12%, 2038). Arcalyst matches Kiniksa ($2,000M, 35%, 2038). Evkeeza's 2036.5 is the Ultragenyx record's. The retinal comparison and the Kodiak and Ocular records use the same Q3 Eylea sales. The BioNTech record puts Libtayo at $1.5B, its 2025 level; it now runs at $2.2B. Not found or not confirmed: the size of the 2026 Dupixent price adjustments; profit by region; awards outstanding and the Bayer balance at 30 Sep 2026; any decision on the Eylea HD syringe or the December patent argument; patents on Kevzara, Praluent, Ilaris and every drug in trials; Sanofi's royalty on linvoseltamab, garetosmab and pozelimab. The 2027 research growth, the Q4 comments and the Ilaris catch-up rest on call summaries. Factor XI Phase 2 figures and olatorepatide doses are search extracts. Second check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the saved company releases, ClinicalTrials.gov, the engine's year-by-year sales and the tracker's Kymera, Upstream, Genmab, Incyte, Kiniksa, Alnylam and Kailera records). Three inputs changed, and the end of the spending charge is now set by hand. (1) US Dupixent exclusivity, 2032.0 to 2031.24. The draft's date lay between the composition patent and the formulation patents, and nothing fixed it. The tracker takes the date that a patent, a settlement or a court fixes, with an extension only where one is on record: here the extended composition patent, 28 Mar 2031, as the Genmab record does for Kesimpta. The formulation patents to October 2032 and the method patents to 2043 are untested, no settlement was found, and the registry shows copies already in comparative trials. Effect: $26.62 a share less. (2) Eylea outside the US, 2035.0 to 2032.0. The draft gave no reason for 2035. Copies of the 2 mg dose are on sale, and the 8 mg patents of 2040 and 2042 are as untested as the 2039 patents that the US line does not count, so both lines now end in 2032. Effect: $8.00 less. (3) The Factor XI clot line takes nine years to reach its peak, not seven: two thirds of its peak is the cancer uses, whose trials end in January 2030 and July 2031, after the modelled first launch. Effect: $1.09 less. (4) Spending: the yearly figure, $7,329M, and its end, 2031.9, are as in the draft, but the end is now set by hand, because with the patent date in the model the calculator would stop in March 2031; the reason is in the spending block. Also corrected: the source of the milvexian date, and the reasons written beside the Eylea HD date and the Praluent royalty. Values per share, draft to now: model $1,003.21 to $967.50; after costs $731.74 to $696.03; stress test $769.38 to $742.87; both $497.91 to $471.40. The read stays Not cheap on closer look. Checked and kept. Cash: $18,858.5M plus $790.0M from Sanofi after tax, less the $97.2M dividend; the $1.0B is in no line and not in the revenue base. Debt: the notes at face value plus the lease. Shares: 109.67M; the treasury arithmetic holds; of 3.3M unvested units 1.6M are added, because about 1.7M seem to be in the cover count already, which is the writer's inference from the Q3 weighted count, and the market note gives the value with every option and unit added in full (reported diluted shares were 105.6M in Q3, at a lower price). Other assets: filed carrying values of 31 Dec 2025, as the Incyte record counts its stakes. The three Sanofi margins: they return $2,555M of the $2,574.9M reported, so Kevzara is not counted twice. The $31.0B Dupixent peak: it is above Sanofi's target of about EUR 25B, which rests on a search summary; reported sales grew 35%, so if this input is wrong it is more likely too low, and each $1B of peak is worth about $10.63 a share. Eylea HD at $3,800M to 2032, the US 2 mg path and Libtayo at 58%. Arcalyst and Livsayis: the Kiniksa and Alnylam records' figures. The Ilaris rate of 14%: the 10-Q's $510.5M of profits and royalties in nine months less Kiniksa's $269.5M, over Ilaris sales that rest on a secondary source. Olatorepatide at 65%, the CIDEB siRNA at 35% and both Factor XI odds. The 1% test: PNH, geographic atrophy and fianlimab stay without a line, each below about $1B before trial costs. Eighteen lines: no two can be merged without losing a date or a margin. The cost base: the guidance midpoint, as in the Incyte, Genmab and argenx records; it is more likely low than high, since research ran at $7,179M a year in Q3. Not confirmed from a primary source: Ilaris sales and the wording of its royalty tiers; Sanofi's 2030 target; the size of the Q3 price adjustments; patent dates for Kevzara, Praluent and Ilaris; the $25M owed to Alnylam; any decision on the Eylea HD syringe or the patent review after 30 Oct 2026; Enzeevu's launch date; the 2027 research growth; the private stakes at 30 Sep 2026; how many unvested shares are already in the cover count; any US filing of a dupilumab copy.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $1,049.51 on 24 Dec 2026, near the top of a 52-week range of $591.52 to $1,068. The market pays $98,268M for the business after cash and debt. The model has Dupixent at $47,377M, Eylea $16,756M, other products $21,354M and drugs in trials $3,307M. With net cash that is $967.50 a share (-7.8%), and $696.03 (-33.7%) after $29,772M of spending outside the drug lines. The end of the Sanofi repayments and Dupixent's 35% growth were both reported on 30 Oct 2026, so the price already counts them. Said plainly: the price is 8% above the model value and 51% above the value after costs. With nothing else changed, the model value reaches the price if Dupixent peaks at $38.7B a year, against $31.0B modelled and $26.2B at the Q3 2026 rate.",
+  "marketFears": [
+   "Dupixent biosimilars from 2031",
+   "More Eylea copies in 2027 and pressure on Eylea HD prices",
+   "Research spending rising faster than sales",
+   "Late-stage failures after itepekimab and fianlimab"
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 results and 2027 cost guidance",
+    "date": "2027-01-29"
+   },
+   {
+    "event": "Patent office ruling on Eylea HD (my estimate of the date)",
+    "date": "2027-03-03"
+   },
+   {
+    "event": "First pivotal Factor XI data, knee replacement (2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "A dated Dupixent biosimilar settlement (no date known; end of the composition patent)",
+    "date": "2031-03-28"
+   }
+  ],
+  "trapRisks": [
+   "Dupixent copies outside the US in March 2031 as well: $951.61 a share, $680.15 after costs.",
+   "Dupixent peaking 20% lower: $901.55.",
+   "US Eylea HD sales halved: $915.16.",
+   "Every drug in trials worth nothing, with its costs stopped: $937.35.",
+   "Research 20% above guidance: $644.86 after costs."
+  ],
+  "financing": "No need for new shares. Net cash is about $16.8B. The company bought back $2,344.2M of stock in nine months of 2026 and pays $0.94 a quarter. The $720.0M headquarters lease is due in March 2027 and can be paid from cash.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $967.50 a share against $1,049.51 (-7.8%), $696.03 after costs (-33.7%), $742.87 under the stress test (-29.2%) and $471.40 with both (-55.1%). Before costs the gap closes if Dupixent peaks at $38.7B in place of $31.0B, or if copies stay away everywhere until 2033.6. After costs it closes only if biosimilars stay away until about 2045, or the pipeline does 7.2 times what I model."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "dupilumab (Dupixent), IL-4 receptor antibody, type 2 inflammation",
+  "reason": "Dupixent leads a growing market and is approved in nine diseases, but its US composition patent ends in March 2031, the date the model takes for copies, so it is not safe past 2035. Behind it, Libtayo is protected to 2035, Arcalyst to 2038 in the model and Eylea HD to 2032, or 2039 if contested patents hold. The company owns most of its late-stage drugs. That mix is Solid, not Franchise.",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "Dupixent biosimilars",
+   "Eylea HD patents under review",
+   "Half-yearly antibodies and STAT6 pills",
+   "PD-1/VEGF drugs against Libtayo"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 7329,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, on the middle of the 2026 guidance. Cost base $11,568M: research $6,667.5M, selling and administration $2,795.0M, cost of product sales at the Q3 rate without $47.1M of amortisation of acquired rights (($321.7M - $47.1M) x 4 = $1,098.4M) and manufacturing for partners ($251.9M x 4 = $1,007.6M). Stock pay of about $1,008M is counted; acquired research is out. Revenue base $19,928M: today's sales of the lines at the shares used, $818M paid by Sanofi and Bayer for manufacturing and $266M of other revenue; the $1.0B from Sanofi and the Ilaris catch-up are out. Operating result $8,359M, against $2,048.2M x 4 = $8,193M reported in Q3. The model credits $16,482M at today's sales and charges $1,828M of development in the next 12 months, so $6,296M is not charged. From 2026 to 2031 the gap is $5,696M, $6,401M, $7,003M, $7,164M, $7,301M, $7,701M with costs flat (present value $28,509M) and $5,696M, $6,556M, $7,421M, $7,854M, $8,271M, $8,943M with costs growing 3% a year ($31,037M). The midpoint is a level $7,329M a year, $29,772M in all, $271.47 a share. It pays for early research, the late-stage drugs without a line and head office; the lines' margins already carry cost of sales, royalties and each product's selling cost. Other cost bases: Q3 rate $7,772M a year ($679.62 a share after costs); research up 15%, as a call summary says for 2027, $8,365M ($657.65); research 20% higher $8,711M ($644.86), 20% lower $5,948M ($747.17); without stock pay $6,285M ($734.69). The charge itself 20% higher: $641.74; lower: $750.33.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit, set by hand. The calculator would stop in March 2031, when Dupixent in the US, the largest line, loses its patent ($7,207M a year to 2031.2, $729.58 a share after costs). But Dupixent sits on two lines, and the later date, 2032.9 outside the US, is past the five-year limit; the Genmab record takes the later date for Darzalex in the same way, and the research goes on. So the charge runs the full five years. The gap does not close in either case. After 2031.9 nothing is charged, although research would go on. Charged at the same figure for ten years the value after costs would be $519.60.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash and securities were $18,858.5M at 30 Sep 2026 against $2,720M of notes and lease, operations brought in $3,675.3M in nine months, and a $750.0M credit line is unused.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set by hand at 2031.9 (CAP). Cost of sales by line, royalties owed included: Eylea HD and Eylea 10%, Libtayo 24% (11% royalty, the licence that ends this month, and making), Praluent 30%, Lynozyfic and Ordspono 25%, Livsayis 17%, Evkeeza and Pasatru 20%, partner lines none. At today's sales they add to $1,109M, against $1,098M in the base.",
+  "_checkNote": "Checked on 24 Dec 2026 by a second model. The yearly figure is $7,329M to 2031.9, with no raise. Rebuilt by hand: the cost base (6,667.5 + 2,795.0 + 1,098.4 + 1,007.6 = 11,568.5; the $47.1M of amortisation is in the release's own reconciliation), the revenue base, the $16,482M the model credits at today's sales and the $1,828M of development it charges. The calculator was then run again on the changed record. One thing changed: the end year is set by hand. With US Dupixent ending in March 2031 the calculator would stop there ($7,207M a year to 2031.2), which would make the charge smaller because exclusivity ends sooner. Dupixent sits on two lines, as Darzalex does in the Genmab record, where the end is also set by hand, and the research goes on. The base is more likely low than high: research ran at $7,179M a year in Q3 2026 against the $6,667.5M used, and a call summary says it grows by a mid-teens percentage in 2027 ($8,365M a year, $657.65 a share after costs). The Incyte, Genmab and argenx records use the guidance midpoint too."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "cideb-sirna-mash",
+  "drug": "CIDEB siRNA",
+  "indication": "MASH with moderate to advanced scarring",
+  "evidence": "Phase 1/2, one dose, 30 treated and 10 on placebo: liver fat down 58% to 80% at week 36 against 2.9%, normal in 62% against none. Placebo-controlled but small, one dose, and on a scan, not a biopsy.",
+  "vsStandard": "Approved drugs cut liver fat by 47% to 57% at about a year (company, not head to head). They have shown less scarring on biopsy; this drug has not been tested on that.",
+  "mechanism": "People born with a broken CIDEB gene have less liver disease, and the drug switches the same gene off.",
+  "path": "A 360-patient biopsy trial to January 2029 and a 1,500-patient safety trial to March 2029; launch about mid-2030 (my estimate).",
+  "risk": "Less fat without less scarring; weight-loss drugs.",
+  "provesIt": {
+   "event": "Biopsy trial in F2 and F3 MASH, primary completion",
+   "date": "2029-01-29"
+  },
+  "_note": "Chosen as the largest single unapproved line ($960M). The two Factor XI lines together carry $1,411M; on their own they would grade Early signal as well, on an open-label Phase 2 in knee surgery."
+ }
+}

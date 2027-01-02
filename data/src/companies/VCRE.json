@@ -1,0 +1,441 @@
+{
+ "ticker": "VCRE",
+ "name": "Vicore Pharma Holding",
+ "exchange": "NasdaqCM",
+ "hq": "Stockholm, Sweden",
+ "website": "https://vicorepharma.com",
+ "status": "independent",
+ "statusNote": "No takeover approach, merger or strategic review was found in the SEC filing list or the company's releases to 26 Dec 2026. The shares trade in Stockholm (VICO) and, since July 2026, as American depositary shares on Nasdaq (VCRE). Largest holders at 30 Jun 2026: HealthCap VII 9.75%, the Fourth Swedish National Pension Fund 8.46%, HBM Healthcare Investments 8.06%, Capital Group 6.10% and Sanofi 6.04%. No option or first right for Sanofi on the drug was found. The 20-F reports a material weakness in computer controls on an accounting system replaced in January 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Vicore has one drug, buloxibutid, a pill for the fatal lung-scarring disease IPF. A 378-patient trial against placebo reports in mid-2027; the only earlier trial in the disease had no control group and lost almost half its patients.",
+ "whyOnList": "Added on request on 26 Dec 2026. One US share stands for ten ordinary shares, so at $10.7949 the market value is $304M, not the $3 billion in the tracker's first-pass screen. Counting 28.24M diluted shares and less $73.4M of cash, the market pays about $231M for the drug. The model values it at $19.9M: 18% odds of approval, $1,150M of peak sales and a launch in mid-2032, less a Phase 3 the company has no money for. With the cash the shares come to $3.30 (-69%). After $30M a year of other spending and a $455M raise the value is $2.38 (-78%). The price needs about 54% odds, or peak sales of about $2,750M.",
+ "therapeuticAreas": [
+  "Respiratory"
+ ],
+ "market": {
+  "price": 10.7949,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 304,
+  "sharesBasicM": 28.164,
+  "sharesDilutedM": 28.236,
+  "sharesNote": "All counts are in US depositary shares; one stands for ten ordinary shares (20-F). Basic: 281,644,509 ordinary shares at 30 Sep 2026 / 10 = 28.164M. Diluted 28.236M adds 0.071M for board awards at no price (833,511 ordinary shares registered for the four board plans in the Form S-8 of 21 Aug 2026, less the 118,916 delivered by 30 Sep) and nothing for staff options. The S-8 fee table gives the options outstanding under each plan and their average exercise price, in dollars at SEK 9.50895 to the dollar (14 Aug 2026): 2,391,599 at SEK 23.48 (2021 plan), 4,566,759 at SEK 13.46 (2023), 6,397,433 at SEK 12.78 (2025) and 2,350,000 at SEK 15.34 (2026), 15,705,791 in all. Every average is above the Stockholm close of SEK 11.42, so the treasury-stock method adds none; single grants priced below the close, if there are any, cannot be seen in the averages. With every option counted in full (29.806M shares) the model value is $3.13. Not counted: 9,396,931 ordinary shares kept for grants not yet made, 8,650,000 of them under the 2026 plan (S-8). No investor warrants or pre-funded warrants were found. The US share is thinly traded (3,200 on 23 Dec, none on 24 Dec). Stockholm closed at SEK 11.42 on 23 Dec = $10.86 a US share at SEK 10.51086 to the dollar, so the US price is 0.6% lower.",
+  "cashUSDm": 73.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and short-term investments of SEK 772.0M at 30 Sep 2026 (release), at SEK 10.51086 to the dollar, the central bank rate of 23 Dec 2026 used throughout this record = $73.4M. The company states $77.4M, at the stronger krona of September; that would add $0.14 a share. Part of the cash is held in other currencies, in a split that was not found, so the true figure lies between the two. No share issue or other financing since September was found. Spending since then is not deducted; operations used SEK 137.5M ($14.2M as stated) in the third quarter.",
+  "debtUSDm": 0,
+  "debtNote": "None. The June 2026 report shows no loans and no lease liabilities. For 30 Sep 2026 this rests on a data site, because the full report is on the SEC site only as page images. No royalty financing was found. Total liabilities of SEK 94.4M are ordinary payables and accruals (data site).",
+  "quarterlyOpexUSDm": 12.9,
+  "runwayGuidance": "22 Oct 2026: cash \"into the second half of 2028\", past the mid-2027 result. No source says this includes a Phase 3. The 20-F says the company has no committed outside source of funds.",
+  "ltmRevenueUSDm": 0.4,
+  "consensusPriceTargetUSD": 25,
+  "analystRatingSummary": "Three targets seen in search extracts of a data site, not confirmed: $15 (Chardan), $25 (Jefferies) and $35 (Cantor, 22 Oct 2026); the figure shown is their average. Revenue of about SEK 3.8M in twelve months is the Japanese partner repaying some costs, not sales."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No Japanese milestone is counted here or in the drug line: the filing gives only a ceiling of $275M, and the contract blacks out every amount. Tax losses of SEK 2,010.1M (about $191M) at 31 Dec 2025 are reported and, as in the other records, not valued. The company pays almost no tax today; the model taxes product profit at 21%. Almee, a digital therapy for anxiety in lung fibrosis, gets no value: nothing since its trial was found.",
+ "thesis": {
+  "bull": [
+   "ASPIRE is a proper test: 378 patients, 52 weeks, two doses against placebo, on the measure regulators accept. It is fully enrolled, and it reports in mid-2027.",
+   "The aim differs from the approved drugs: buloxibutid is meant to help the cells lining the air sacs repair themselves, where the others slow scarring. A pill that adds to them would have a place.",
+   "Few side effects so far: diarrhea in 5.8% and nausea in 3.8% in AIR, against 62% diarrhea with Ofev in its own trials. Hair loss, in 19%, was mild to moderate and generally reversible.",
+   "Cash of $73.4M and no debt carry the company past the result. It keeps all rights outside Japan.",
+   "A clear win would change the sum: with the odds at 60% the model gives $12.51 a share."
+  ],
+  "bear": [
+   "The headline gain of 216 mL comes from an uncontrolled trial that 25 of 52 patients left. With them filled in, it is 9 mL.",
+   "New IPF drugs often fail when tested against placebo. Bexotegrast looked good in Phase 2a and then did harm in a larger trial.",
+   "The patent on the molecule expired in 2024. Protection rests on formulation patents to 2041 and US use patents to 2042.",
+   "A Phase 3 is still needed, with no design, date or money. This record puts the raise at $455M, more than the whole market value today.",
+   "By 2032 the drug would meet cheap generic nintedanib and pirfenidone, Jascayd, and probably Tyvaso and admilparant."
+  ],
+  "keyDebate": "Is the late gain in AIR a real sign of repair, or what is left when the sicker patients drop out? ASPIRE answers that in mid-2027. The model gives a 30% chance of a result good enough for Phase 3, and $3.30 a share today. If it comes the value is $12.51, above today's price, but $9.31 once the other spending and the raise are counted. If not, about $0.98 of cash a share is left when the trial is paid for."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-25",
+   "dateLabel": "25 Feb 2027 (company calendar)",
+   "certainty": "fixed",
+   "event": "Year-end report for 2026: cash, runway and Phase 3 preparation",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "The runway still reaches the second half of 2028 and the ASPIRE date holds.",
+   "sourceUrl": "https://vicorepharma.com/investors/financial-calendar/"
+  },
+  {
+   "date": "2027-05-05",
+   "windowEnd": "2027-05-05",
+   "dateLabel": "5 May 2027 (company calendar)",
+   "certainty": "fixed",
+   "event": "Annual meeting and first-quarter report: the last accounts before the ASPIRE result. The board's authority to issue new shares (up to 20% without offering them to holders first) runs only to this meeting",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "The ASPIRE date holds and the cash still reaches the second half of 2028.",
+   "sourceUrl": "https://vicorepharma.com/investors/financial-calendar/"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027 (guided; registry main completion May 2027)",
+   "certainty": "guided",
+   "event": "ASPIRE Phase 2b results in IPF: change in lung capacity at 52 weeks against placebo, 378 patients",
+   "assetId": "buloxibutid-ipf",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 30,
+   "winLooksLike": "At least one dose keeps about 80 mL or more of lung capacity over placebo, with p below 0.05, the same direction in patients already on nintedanib or Jascayd, and fewer patients worsening, going to hospital or dying.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0002124403/000143774926033290/ex_1029869.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "buloxibutid-ipf",
+   "drug": "buloxibutid",
+   "brand": "",
+   "codes": "C21",
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "modality": "small molecule, oral",
+   "target": "Angiotensin II type 2 receptor (AT2R), agonist",
+   "mechanism": "A pill that switches on the angiotensin II type 2 receptor. The receptor is found on the cells that line the air sacs and keep them open; the idea is that switching it on helps those cells survive and repair the lung, so that less scar forms.",
+   "stage": "Phase 2",
+   "stageDetail": "ASPIRE (NCT06588686), Phase 2b: 378 patients, 100 mg or 50 mg twice a day or placebo, one third each, 52 weeks, double-blind. Main measure: change in forced vital capacity (FVC) in mL at week 52. Patients may take nintedanib or Jascayd; pirfenidone is not allowed, because of possible drug interactions. Enrolment finished in April 2026. On 22 Oct 2026 it passed a planned futility check based on about the first 100 patients (27%); the trial could have been stopped only if the chance of success looked below 20%. No effect was disclosed. That rules out a very poor start. Whether it says more depends on how the 20% was worked out, which the release does not say; the odds below give it almost no weight. The company calls the trial registrational in quality, but a Phase 3 must follow, so it is entered as Phase 2.",
+   "designations": "FDA orphan drug and Fast Track (January 2025); orphan in the EU and Japan. No breakthrough or PRIME status was found.",
+   "rights": "Worldwide except Japan. Nippon Shinyaku has Japan (February 2024): $10M received, up to $275M of development and sales milestones, and tiered royalties up to the low 20s percent of sales in Japan. The filed contract blacks out every milestone amount, sales threshold and royalty step, so no milestone is counted. Nippon Shinyaku pays for development in Japan and must either take part in a global trial or pay a share of its cost; that share is blacked out too, so nothing is taken off the development cost for it. It has a right of first refusal on further uses of the drug in Japan only (contract, section 2.6). Payments owed to earlier owners of the drug: none found, which is not proof there are none.",
+   "econType": "mixed",
+   "netMarginPct": 55,
+   "econNote": "My estimate; no price or cost of goods is published. US ($880M) at 65%: 100 less 5 for making the pill, 22 for selling and medical staff and 8 for overhead and later trials; no royalty owed was found. The tracker uses 61% for Trevi's cough drug in the same patients, which owes a royalty, and 60% for Tyvaso. Elsewhere outside Japan ($200M) at 25%, a partner's royalty. Japan ($70M) at 18%, below the top of the royalty range. Weighted: 55%. At 45%: $2.33 and $1.64; at 65%: $4.28 and $3.14 (value, then value after costs).",
+   "peakSalesUSDm": 1150,
+   "peakSalesBasis": "My estimate, for about 2038. US patients with IPF: 120,000, the figure in the tracker's Trevi record (halfway between 100,000 and 140,000) and in Avalyn's prospectus; Vicore says 150,000. On a drug that slows the disease: 35% = 42,000. Vicore says 26% start one, for about ten months on average; Avalyn's prospectus gives about 30%, and the tracker's Trevi record cites two sets of US insurance claims for 2013 to 2019 with 9.2% and 29.1%; better-tolerated drugs should lift that. On buloxibutid: 19% of those = 8,000, or 7% of all patients. It would come after generic nintedanib and pirfenidone, Jascayd, and probably Tyvaso and admilparant. A pill that is easy to take can be added to them, but patients on pirfenidone are outside the trial. The tracker has about 17,500 patients on Tyvaso, which has two good Phase 3 trials, and 11,000 on Trevi's cough drug; the three can overlap, because they are taken together. Price: $110,000 a year net. Jascayd lists at about $194,600; Medicare pays about $76,000 for Ofev from January 2027 (secondary source); $110,000 is Jascayd's list less 43%, because five drugs would be competing. US: 8,000 x $110,000 = $880M. Europe and other countries $200M (about 8,000 patients at $25,000) and Japan $70M are rough, with no sourced patient count. Total $1,150M. At Tyvaso's $170,000 net in the US the total would be $1,630M: $5.97 and $4.51. At $76,000 it would be $878M: $1.82 and $1.27 (the margin moves with the US share of sales, to 58% and 52%).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Start of 2041, a weighted date. The patent on the molecule expired in 2024. Left are formulation patents in the US, Europe and Japan (2041) and three US patents on treating IPF with the drug (2042), before any extension. By law a new molecule gets five years without copies in the US and an orphan drug seven, so to mid-2039 on this launch. A copy maker can attack the patents four years after approval; a stay of 30 months then runs to 7.5 years after approval, the start of 2040. I give the patents even odds: 2042 if they hold, 2040 if not. IPF would be the only approved use, so a copy could not leave it off the label. With copies at the end of regulatory exclusivity in mid-2039: $2.32 and $1.64. With patents holding to 2042: $3.86 and $2.82. A Medicare price could not apply before about 2041, and drugs with rare-disease uses only are exempt (my knowledge, not from a source read here).",
+   "remainingDevCostUSDm": 310,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Down, 10 points. AIR had no control group, 25 of 52 patients left, and the gain of 216 mL falls to 9 mL when they are filled in; at week 24 the filled-in figure is a loss of 70 mL. No drug that works through this receptor is approved, and in COVID-19, a different disease, this one failed its Phase 3 (10 deaths of 136 on each side). New mechanisms in IPF have a poor record: bexotegrast had a good Phase 2a and then did harm. And the bar is high. Jascayd's label gives a gain of 64 mL over placebo (95% interval 25 to 102) in a trial of 1,177 patients in three arms, which works back to a spread of about 275 mL between patients. With 126 patients in each arm ASPIRE then needs a gain of about 68 mL to reach p<0.05, more than Jascayd's whole effect, and a true effect of about 97 mL for an 80% chance of success (my arithmetic; the draft took 225 mL from the design of a trial in another group of patients and got 56 and 79 mL). Tyvaso's effect was 96 to 130 mL. About 60% of ASPIRE's patients already take an approved drug (a congress abstract of September 2026, seen only as a search extract), so the gain has to come on top of it. Up, 3 points: ASPIRE is large and long for Phase 2 and uses the Phase 3 measure, so a win would carry over well. The futility check is given almost no weight, because the release does not say how the 20% chance was worked out. Worked on the effect the trial was planned to find, a drug that does nothing would still pass more than nine times in ten. Worked on the trend seen so far, it would pass about one time in four, and the pass would then be real support (my arithmetic, with 27% of the patients in). Result 18%: ASPIRE good enough to go on 30%, then Phase 3 about 65%, then approval about 92%. The missing Phase 3 money is in the raise, not here. At 25%: $4.66 and $3.45; at 40%: $7.58 and $5.85.",
+   "keyTrial": "AIR (NCT04533022), Phase 2a: 52 patients, open-label, 100 mg twice a day for 36 weeks, no control group, completed in March 2024. ASPIRE (above) is the first controlled trial in IPF.",
+   "efficacy": "In AIR, an open-label trial with no control group, 52 patients started and 27 finished. Among those still measured, lung capacity (FVC) changed by -4.9 mL at week 12, +16.0 mL at week 24 and +216.0 mL at week 36 (90% interval 36.9 to 395.1). With missing patients filled in, the changes were -57.6, -70.3 and +9.4 mL (90% interval at week 36: -115.6 to 134.4). The median was +63 mL. The company also compares AIR with matched outside patients (+23.2 mL against -114.8 mL at 36 weeks), a comparison its own filing calls less reliable. The late jump, and a mean far above the median, suggest that the patients who stayed were the ones doing well (my reading).",
+   "safety": "AIR: 37 of 52 patients had a side effect; five had serious events, none linked to the drug; 12 stopped for side effects, three linked to the drug; two died. Hair loss 19%, diarrhea 5.8%, nausea 3.8%, vomiting 1.9%. There was no placebo group to compare with. The safety review at the October 2026 check of ASPIRE raised no concerns.",
+   "evidenceGaps": "Not found: the effect ASPIRE was sized to detect; a Phase 3 design, size, cost or date; FDA or EMA advice in a primary source; a price; the cost of goods; how AIR patients were counted at each visit; the milestone schedule and royalty steps in Japan (redacted).",
+   "nextCatalyst": "ASPIRE results, guided for mid-2027.",
+   "competition": "Approved: nintedanib (Ofev; +94 to +131 mL against placebo), with a US generic approved in April 2026; pirfenidone, generic (+193 mL in one trial, one other missed); and Jascayd, since October 2025 (+64 mL). Filed: inhaled Tyvaso (+95.6 and +130.1 mL), with an FDA date of about 26 Apr 2027 (tracker figure, not rechecked). Phase 3: admilparant, a pill from Bristol Myers Squibb, met its goal at one dose and missed at the other on 12 Oct 2026, sizes not released; also rentosertib and deupirfenidone. At least eight more are in Phase 2, among them Avalyn's inhaled nintedanib and AstraZeneca's AZD8965.",
+   "categoryName": "Idiopathic and progressive pulmonary fibrosis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Ofev and generic nintedanib; pirfenidone; Jascayd (Boehringer Ingelheim); Tyvaso (United Therapeutics; filed); admilparant (Bristol Myers Squibb; Phase 3)",
+   "risks": [
+    "ASPIRE shows no useful effect against placebo",
+    "A small effect wins on statistics but not with doctors",
+    "No money or partner for Phase 3",
+    "Copies arrive once regulatory exclusivity ends, because the molecule is off patent",
+    "Newer drugs take the add-on place first",
+    "Single suppliers make the substance and the capsules"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06588686 (ASPIRE)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06588686"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04533022 (AIR, results posted)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT04533022"
+    },
+    {
+     "name": "Vicore release: ASPIRE passes its futility analysis (Form 6-K exhibit)",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002124403/000143774926033290/ex_1029869.htm"
+    },
+    {
+     "name": "Vicore registration statement, Form 20-F, amendment 1 (trials, patents, licence, risks)",
+     "date": "2026.06.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2124403/000110465926071924/tm269615-10_20fr12ba.htm"
+    },
+    {
+     "name": "Licence agreement with Nippon Shinyaku (redacted exhibit)",
+     "date": "2026.05.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002124403/000110465926065450/tm269615d8_ex4-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04880642 (C21 in COVID-19, Phase 3, results posted)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT04880642"
+    },
+    {
+     "name": "Managed Healthcare Executive: Jascayd approval and list price (secondary)",
+     "date": "2025.10.09",
+     "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+    },
+    {
+     "name": "Jascayd (nerandomilast) US label on DailyMed (effect on lung capacity and its interval; figures as checked in the tracker's pulmonary fibrosis comparison, not reopened)",
+     "date": "2026.08",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391"
+    },
+    {
+     "name": "CMS: drugs with negotiated Medicare prices (Ofev from 1 Jan 2027)",
+     "date": "2026.12.26",
+     "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+    },
+    {
+     "name": "Cipla release: US approval of generic nintedanib (repost, search extract)",
+     "date": "2026.04",
+     "url": "https://www.barchart.com/story/news/1128846/cipla-expands-u-s-respiratory-portfolio-with-approval-of-nintedanib-capsules-100mg-150mg-for-idiopathic-pulmonary-fibrosis"
+    },
+    {
+     "name": "Bristol Myers Squibb: ALOFT-IPF met its main goal (admilparant)",
+     "date": "2026.10.12",
+     "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06097260 (bexotegrast, BEACON-IPF, results posted)",
+     "date": "2026.08.05",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06097260"
+    },
+    {
+     "name": "Avalyn prospectus (120,000 US patients with IPF, about 30% on treatment)",
+     "date": "2026.04.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526197686/424b4.htm"
+    },
+    {
+     "name": "Design paper of the MIST trial, BMJ Open Respir Res (spread of lung function change)",
+     "date": "2025.12.25",
+     "url": "https://doi.org/10.1136/bmjresp-2024-003059"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Vicore third-quarter 2026 results release (Form 6-K exhibit)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002124403/000143774926035333/ex_1010861.htm"
+  },
+  {
+   "name": "Vicore interim report, January to June 2026 (Form 6-K exhibit; balance sheet, options, tax losses)",
+   "date": "2026.08.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124403/000110465926099719/tm2619602d1_ex99-1.htm"
+  },
+  {
+   "name": "Vicore share count notice (Form 6-K exhibit)",
+   "date": "2026.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124403/000143774926031613/ex_1020801.htm"
+  },
+  {
+   "name": "Vicore Form S-8, filing fee table (options outstanding by plan, their average exercise prices, shares for the board plans)",
+   "date": "2026.08.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124403/000110465926099739/tm2623670d1_ex-filingfees.htm"
+  },
+  {
+   "name": "Vicore financial calendar (year-end report 25 Feb 2027; annual meeting and first-quarter report 5 May 2027)",
+   "date": "2026.12.26",
+   "url": "https://vicorepharma.com/investors/financial-calendar/"
+  },
+  {
+   "name": "Vicore press release list (newest item 17 Nov 2026; read 26 Dec 2026)",
+   "date": "2026.12.26",
+   "url": "https://vicorepharma.com/investors/press-releases/"
+  },
+  {
+   "name": "SEC filing list for Vicore (newest filing 5 Nov 2026; read 26 Dec 2026)",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002124403&owner=include&count=40"
+  },
+  {
+   "name": "Vicore notice of the nomination committee (annual meeting on 5 May 2027; Form 6-K exhibit)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124403/000143774926034704/ex_1037115.htm"
+  },
+  {
+   "name": "Jascayd (nerandomilast) US label on DailyMed (effect on lung capacity and its interval; figures as checked in the tracker's pulmonary fibrosis comparison, not reopened)",
+   "date": "2026.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391"
+  },
+  {
+   "name": "Vicore release: ASPIRE passes its futility analysis (Form 6-K exhibit)",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002124403/000143774926033290/ex_1029869.htm"
+  },
+  {
+   "name": "Vicore registration statement, Form 20-F, amendment 1 (trials, patents, licence, risks)",
+   "date": "2026.06.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124403/000110465926071924/tm269615-10_20fr12ba.htm"
+  },
+  {
+   "name": "Licence agreement with Nippon Shinyaku (redacted exhibit)",
+   "date": "2026.05.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002124403/000110465926065450/tm269615d8_ex4-1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06588686 (ASPIRE)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06588686"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04533022 (AIR, results posted)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT04533022"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04880642 (C21 in COVID-19, Phase 3, results posted)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT04880642"
+  },
+  {
+   "name": "Vicore release: start of trading on Nasdaq in New York (ratio of shares)",
+   "date": "2026.07.01",
+   "url": "https://www.vicorepharma.com/investors/press-releases/vicore-pharma-to-commence-trading-in-the-united-states-on-the-nasdaq-stock-market/"
+  },
+  {
+   "name": "Vicore release: directed share issue at SEK 9.70 (repost)",
+   "date": "2025.11.13",
+   "url": "https://www.inderes.dk/releases/vicore-pharma-announces-successful-execution-of-a-directed-share-issue-of-approximately-usd-48-million-approximately-sek-455-million"
+  },
+  {
+   "name": "Vicore year-end report 2025 (repost)",
+   "date": "2026.02.27",
+   "url": "https://www.inderes.dk/en/releases/year-end-report-2025-20"
+  },
+  {
+   "name": "StockAnalysis: Vicore quarterly balance sheet (secondary)",
+   "date": "2026.12.26",
+   "url": "https://stockanalysis.com/quote/sto/VICO/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "StockAnalysis: VCRE analyst forecasts (secondary, search extract)",
+   "date": "2026.12.26",
+   "url": "https://stockanalysis.com/stocks/vcre/forecast/"
+  },
+  {
+   "name": "Quartr summary of the third-quarter 2026 report (secondary)",
+   "date": "2026.11.05",
+   "url": "https://quartr.com/events/vicore-pharma-holding-vico-q3-2026_3gxoJe6I"
+  },
+  {
+   "name": "Swedish central bank: krona per US dollar, 23 Dec 2026",
+   "date": "2026.12.23",
+   "url": "https://api.riksbank.se/swea/v1/Observations/sekusdpmi/2026-12-14/2026-12-25"
+  },
+  {
+   "name": "Yahoo Finance daily closes for VICO, Stockholm (secondary)",
+   "date": "2026.12.23",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/VICO.ST?range=1y&interval=1d"
+  },
+  {
+   "name": "Yahoo Finance daily closes for VCRE (secondary)",
+   "date": "2026.12.23",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/VCRE?range=1y&interval=1d"
+  },
+  {
+   "name": "Managed Healthcare Executive: Jascayd approval and list price (secondary)",
+   "date": "2025.10.09",
+   "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "name": "CMS: drugs with negotiated Medicare prices (Ofev from 1 Jan 2027)",
+   "date": "2026.12.26",
+   "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "name": "Cipla release: US approval of generic nintedanib (repost, search extract)",
+   "date": "2026.04",
+   "url": "https://www.barchart.com/story/news/1128846/cipla-expands-u-s-respiratory-portfolio-with-approval-of-nintedanib-capsules-100mg-150mg-for-idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "name": "Bristol Myers Squibb: ALOFT-IPF met its main goal (admilparant)",
+   "date": "2026.10.12",
+   "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06097260 (bexotegrast, BEACON-IPF, results posted)",
+   "date": "2026.08.05",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06097260"
+  },
+  {
+   "name": "Avalyn prospectus (120,000 US patients with IPF, about 30% on treatment)",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526197686/424b4.htm"
+  },
+  {
+   "name": "Design paper of the MIST trial, BMJ Open Respir Res (spread of lung function change)",
+   "date": "2025.12.25",
+   "url": "https://doi.org/10.1136/bmjresp-2024-003059"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a source check that opened the main figures again; its corrections are taken in. The writer also read daily share prices and the June 2026 report for tax losses and staff. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $10.7949, the last US close, 23 Dec 2026): buloxibutid $19.9M plus cash $73.4M = equity $93.3M; $3.30 per diluted share (-69%). After costs $2.38 (-78%; spending with a present value of $152.8M, and the $455M raise counted as 137.8M new shares at $3.30). Stress test $2.60 (-76%), which is the cash alone; stress test after costs $1.47 (-86%). What the market pays for. Diluted shares worth $304.8M, less cash, put $231.4M on the drug, against $19.9M in the model. A holder also pays for the spending the model leaves out, with a present value of $152.8M. The price needs 54% odds at the peak used, or a peak of $2,750M at 18% odds (about 19,000 US patients at the same mix and price). After costs it needs 72% or $3,900M. Sensitivities (value per share, then after costs). Peak sales halved $0.62 and $0.42; doubled $8.67 and $6.78. Odds at the plain Phase 2 base rate of 25% $4.66 and $3.45; 40% $7.58 and $5.85; approval certain $24.45 and $14.10. ASPIRE a success (60% odds) $12.51 and $9.31. Launch a year later (copies half a year later, spending to 2035.5, raise $485M) $2.70 and $1.91. A partner paying for Phase 3 and taking half the economics (margin 27.5%, $35M of development left, raise $180M) $4.76 and $2.44. The raise priced at half the share price ($5.40) $3.51 after costs; that is above the headline figure because the model value is lower still. No raise -$2.11. Copies in mid-2039 $2.32 and $1.64; in 2042 $3.86 and $2.82. Japanese milestones of $100M counted, as in the draft, $3.50 and $2.54; all $275M $3.86 and $2.81. Development a third higher (about $415M) $1.72 and $1.29; with a second Phase 3 (about $510M, raise $655M) $0.29 and $0.22; with $20M of it paid by the Japanese partner $3.60 and $2.58. Discount rate 10.5% (also the commercial-stage rate) $4.01 and $2.88; 13.5% $2.73 and $1.98. Yearly spending 20% higher $2.28 after costs, 20% lower $2.50. Cash as the company states it, $77.4M $3.44 and $2.48. If ASPIRE fails: cash of $73.4M less $30M for the rest of the trial and about $16M of overhead to mid-2027 leaves $0.98 a share, before any closing costs. The site's own figure for a miss is lower, because the engine then charges part of a Phase 3 that would not be run. What drives the result: the odds, peak sales, and the cost of Phase 3. Timing, my estimate. ASPIRE in mid-2027; talks with regulators and money to early 2028; a Phase 3 from about the second quarter of 2028, 18 months to enrol (ASPIRE took 16 for 378 patients) and 52 weeks of treatment, to about the end of 2030; an application in mid-2031 and a year's review: mid-2032. The company gives no launch date. Development cost $310M, my estimate, because the company gives none; outside costs only. The rest of ASPIRE $30M; one Phase 3 of about 900 patients at about $230,000 each, $205M (Jascayd's had 1,177); manufacturing for launch $35M; extension and small safety studies $25M; filing $15M. Nothing is taken off for Nippon Shinyaku. It pays for development in Japan and must either join a global trial or pay a share of its cost, but the contract blacks out the share; the draft took off $20M, which was a guess. That one Phase 3 is enough is commentary in a secondary source, not an agreement found with the FDA; a second trial would add about $200M. Milestones: none counted. The filing gives up to $275M. The contract blacks out every amount, sets some of the development payments on a second use that is not named, and ties ten payments to yearly sales in Japan at thresholds that are blacked out too. The tracker counts only milestones that a filing sizes; the draft counted $100M as a guess at the part within reach. How double counting was avoided: ASPIRE and Phase 3 are only in the drug line, staff and overhead only in the yearly spending, and Japanese royalties only in the margin; no Japanese milestone is counted. The raise counts development as cash to be found, not as a second charge. Differences from the tracker. First-pass row: it set the US price against 281.6M ordinary shares and so showed a market value near $3 billion; the right figure is $304M, a tenfold error. Its cash of $120M was a guess ($73.4M), its cash use of $12M a quarter is $14.2M, and \"wholly owned\" leaves out Japan. Its drug inputs ($2,500M peak, 40% margin, 20% odds, launch in 2031, $500M of development, no milestones) would give $6.74 on this record's cash and shares; its own count and cash give $0.84. Pulmonary fibrosis comparison: it says 100,000 to 150,000 US patients and calls the AIR results not verified; the registry figures are above. It also says the timing of a US generic of nintedanib is not verified; one was approved in April 2026. United Therapeutics record: 100,000 US patients and $170,000 net for Tyvaso, against 120,000 and $110,000 here, because this drug would arrive five years later among more rivals. Trevi record: the same 120,000 US patients; it puts 11,000 of them, 9%, on its cough drug at $70,000 net. That drug treats a symptom and can be taken with this one, so the two counts can overlap. Avalyn record (written and reviewed the same day): 120,000 patients as well. It has 40% of them treated by the late 2030s against 35% here, 10% of the treated (4,800 patients) on its inhaled nintedanib against 19% (8,000) here, $100,000 net against $110,000, a launch in mid-2033 against mid-2032, and the same 18% odds. The gaps in patients and price are deliberate: a pill with a new mechanism that is added to the other drugs should reach more patients than an inhaled form of a medicine sold as a cheap generic pill. At Avalyn's price the peak here would be $1,070M: $2.87 and $2.06. At its price and its patient count as well it would be $750M: $1.11 and $0.76. Shares in 2026 (daily closes in Stockholm, secondary source): SEK 12.20 on 7 Jan (up 16%; no reason looked for); 10.88 on 25 Mar (up 14%); 13.00 on 2 Jul (up 8%), the first day of US trading; 15.68 on 7 Jul (up 16%) and 13.38 the next day (down 15%); a low of 8.70 on 8 Oct; 9.52 on 23 Oct (up 7%), the day after the futility news; 10.06 on 5 Nov (up 9%), the day of the third-quarter results; 11.42 on 23 Dec. The last share sale, in November 2025, was at SEK 9.70, $9.23 a US share. Not settled. The nine-month losses in the third-quarter release are about SEK 11.5M larger than the first half and third quarter added together; the release does not explain it, and the full report is on the SEC site as page images only. Third-quarter research and administration costs in krona are estimates. Not confirmed from a primary source: debt at 30 Sep 2026, rivals' net prices, the Tyvaso date, analyst targets, regulators' advice on Phase 3, the share of ASPIRE's patients on an approved drug. The 20-F's financial notes could not be read, so its going-concern wording is unchecked. SEC filings were read through a page tool that returns extracts, so wording should be checked before it is quoted. People are referred to by role. Second check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the source check of that day and the engine's code; opened again for it: the Form S-8 fee table, the licence contract, the June 2026 report, the company's calendar and release list, and the SEC filing list). Three inputs changed, and the raise with one of them. (1) Shares: 28.397M to 28.236M. The draft could not find what the staff options cost to exercise and assumed SEK 10. The S-8 fee table gives the averages, SEK 12.78 to 23.48 by plan, all above the close of SEK 11.42, so the options add no shares; the board awards are now the S-8's count less those delivered. Model value $3.78 to $3.81. (2) Japanese milestones: $100M to none, for the reasons given above. Model value to $3.60. (3) Development: $290M to $310M, because the $20M taken off for the Japanese partner was a guess at a share the contract blacks out. Model value to $3.30. The raise, rebuilt on the same schedule, went from $435M to $455M. In all: model value $3.78 to $3.30; after costs $2.72 to $2.38; stress test $2.58 to $2.60, the same cash over fewer shares; stress test after costs $1.62 to $1.47. Also changed: the start of Phase 3 is no longer listed as a dated event, because the company gives no date; the year-end report is on 25 Feb 2027 by the company's calendar, and the annual meeting of 5 May 2027 is added; the Japanese partner's right of first refusal covers further uses in Japan only; and the bar for ASPIRE is worked from the spread in Jascayd's own trial, which puts it at 68 mL, not 56 mL. Kept: cash of SEK 772.0M at the rate of 23 Dec 2026; no debt; odds of 18% (this check puts ASPIRE's own chance at 25% to 30%, so the draft's 30% stands as the top of that range, and the higher bar is a reason to go no further; passing the futility check is given almost no weight, because the release does not say how its 20% bar was worked out, and on one of the two usual ways a drug that does nothing would pass more than nine times in ten); peak sales of $1,150M; the 55% margin; launch in mid-2032; copies from the start of 2041, with a model value of $2.32 if they come when US regulatory exclusivity ends in mid-2039; spending of $30M a year to 2034.5. What the raise does: $455M is 1.5 times the market value. The model counts the new shares at its own value per share, 137.8M of them, which leaves today's holders about 17% of the company; at today's price it would be 42.1M and about 40%. A point about the method: the engine charges 58% of the development cost against a Phase 2 drug at these odds, although most of that cost is a Phase 3 that is run only if ASPIRE works; with the rest of ASPIRE charged in full and everything after it at ASPIRE's 30% chance, the model value would be about $5.03, still far below the price. Could not be confirmed from a primary source: the balance sheet of 30 Sep 2026 beyond cash and equity, and so the absence of debt at that date (the report is filed as page images); the split of third-quarter costs; the Japanese partner's share of trial costs and every milestone amount (blacked out); rivals' net prices; the Tyvaso date; analysts' targets; any view of the FDA on a single Phase 3. News: the web search allowance was used up on the day of the check, so no search was run. The company's release list (newest item 17 Nov 2026) and the SEC filing list (newest filing 5 Nov 2026) were read instead and show nothing in December 2026.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: the price is 3.3 times the model value of $3.30. In Stockholm the shares closed at SEK 11.08 on 23 Dec 2025, reached SEK 15.68 on 7 Jul 2026, days after the US listing, fell to SEK 8.70 on 8 Oct and ended at SEK 11.42, up 3% in a year. The market pays about $231M for buloxibutid against $19.9M here. It appears to give ASPIRE better odds, or the drug a larger market, and not to count the Phase 3 money.",
+  "marketFears": [
+   "ASPIRE misses, as many IPF drugs have",
+   "A large share sale before or after the result",
+   "Bigger companies are ahead with new IPF drugs",
+   "Copies, with the molecule already off patent"
+  ],
+  "closesGap": [
+   {
+    "event": "ASPIRE Phase 2b results (guided mid-2027)",
+    "date": "2027-08-31"
+   },
+   {
+    "event": "A partner or money for Phase 3 (my estimate: by the end of 2028)",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "One drug carries everything: if ASPIRE fails, about $0.98 a share of cash is left by mid-2027 (my arithmetic).",
+   "A win at ASPIRE gives $12.51, but $9.31, below today's price, after the other spending and the raise.",
+   "Net cash is only about a quarter of the market value.",
+   "With copies at the end of regulatory exclusivity in mid-2039 the value is $2.32."
+  ],
+  "financing": "Cash $73.4M, no debt, runway into the second half of 2028 without a Phase 3 (my reading). On this record's schedule about $455M more is needed by mid-2034, 1.5 times the market value of $304M. The board may issue up to 20% more shares without offering them to holders first, so a raise of this size needs a shareholder vote or a partner. The model counts the new shares at the share price or at its own value per share, whichever is lower, here its own value of $3.30: 137.8M of them against 28.2M today, which leaves today's holders about 17% of the company. At today's price it would be 42.1M new shares and about 40%. Most of the money is needed only if ASPIRE works, when the price would be different. If a partner paid for Phase 3 and took half the economics the raise would be about $180M and the value $4.76, or $2.44 after costs.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $3.30 a share against $10.7949 (-69%), and $2.38 (-78%) after $30M a year of other spending and a $455M raise. The stress test, which gives a Phase 2 drug no value, leaves the cash, $2.60 (-76%), and $1.47 with the costs. The price needs about 54% odds of approval, from one uncontrolled trial that half the patients left."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "buloxibutid, AT2 receptor agonist, IPF",
+  "reason": "One molecule carries the company, its own patent has expired, and no controlled trial in IPF has reported. If it works, a pill with a new mechanism could be added to every other IPF drug, with about eight and a half years of protection on the date the model counts on. A clear ASPIRE result would be the case for a higher grade.",
+  "exclusivityThrough": "start of 2041 as a single date; 2042 if the US use patents hold; mid-2039 on regulatory exclusivity alone",
+  "threats": [
+   "Challenges to the formulation and use patents",
+   "Generic nintedanib and pirfenidone",
+   "Tyvaso, Jascayd and admilparant, all ahead of it"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 30,
+  "annualBasis": "My estimate from the third-quarter accounts at SEK 10.51086 to the dollar. (1) Administration: at most SEK 28.9M a quarter (an estimate: operating expenses of SEK 136.1M, from a secondary source, times the 21.2% not spent on research) = $11M a year. (2) Research on no trial: 32 research staff at 30 Jun 2026 at about $220,000 each, and early discovery of about $3M = $10M a year. The rest of the research cost is mostly ASPIRE and is left to the drug line. (3) Preparing the launch: about $70M over 7.6 years = $9M a year. Total $30M. Check: today's costs run at about $52M a year; $21M of that is items 1 and 2, and $30M is what the drug line holds for ASPIRE over about a year. On these figures, without a Phase 3, the cash lasts to about late 2028, close to the company's guidance. Stock pay of about $1.8M a year (SEK 9.5M in the first half) is taken to be in the $30M. Interest is not credited. At 20% more a year (raise $500M) the value after costs is $2.28; at 20% less ($410M) $2.50.",
+  "untilYear": 2034.5,
+  "untilBasis": "Buloxibutid, the only drug, is modelled to launch in mid-2032 (2032.5), and the tracker charges these costs to two years after that: 2034.5, 7.6 years from the valuation date.",
+  "raiseUSDm": 455,
+  "raiseBasis": "From 30 Sep 2026 to 2034.5 is 7.75 years. Yearly spending in cash $28.2M ($30M less $1.8M of stock pay) x 7.75 = about $219M, plus $310M of development not weighted by odds = about $529M, against $73.4M of cash: short by about $455M. If ASPIRE fails most of this is never raised. Not credited: Japanese milestones, which no filing sizes or dates, interest, and product profit in the first two years. The new shares are counted at the model value, $3.30, because the price is above it: 137.8M of them against 28.2M today, so today's holders would keep about 17% of the company. At today's price it would take 42.1M (holders keep about 40%), and the value after costs would be $5.62; at half the price 84.3M and $3.51.",
+  "_checkNote": "Checked on 26 Dec 2026. The yearly figure is kept at $30M. Administration of at most SEK 28.9M a quarter rests on a third party's total for the third quarter, because the full report is on the SEC site as page images; the June report, opened again, gives SEK 33.0M for the second quarter and SEK 54.5M for the half-year, which carried one-off costs of the US listing. The same report confirms 46 staff, 32 of them in research, and stock pay of SEK 9.5M in the half-year. The $70M to prepare a launch is an estimate, close to the $75M and $90M in the tracker's Trevi and Avalyn records. The end year follows the tracker's rule: the only drug's modelled launch (2032.5) plus two years. The raise was rebuilt on the same schedule: $28.2M x 7.75 years = about $219M, plus $310M of development, less $73.4M of cash = about $455M. It was $435M in the draft; the difference is the $20M the draft took off the development cost for the Japanese partner's share of a global trial, a share the contract blacks out. The engine charges the yearly spending from 25 Nov 2026, so the 56 days from the balance sheet date are in the raise but taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "buloxibutid-ipf",
+  "drug": "buloxibutid",
+  "indication": "Idiopathic pulmonary fibrosis",
+  "evidence": "One open-label trial in 52 patients with no control group; 27 finished. Lung capacity rose 216 mL at week 36 in those still measured and 9 mL with missing patients filled in.",
+  "vsStandard": "Ofev, Jascayd and Tyvaso each slowed the loss of lung capacity against placebo by 64 to 131 mL over a year. Buloxibutid has no figure against placebo. It seems easier on the stomach.",
+  "mechanism": "No drug that switches on this receptor is approved, and no human genetic support was found. The case rests on laboratory work and AIR.",
+  "path": "ASPIRE in mid-2027, a Phase 3 from about 2028, an application in about mid-2031 and a launch in about mid-2032 (my estimates after ASPIRE).",
+  "risk": "The gain in AIR may be only the patients who did well enough to stay.",
+  "provesIt": {
+   "event": "ASPIRE Phase 2b results against placebo (guided mid-2027)",
+   "date": "2027-08-31"
+  }
+ }
+}

@@ -1,0 +1,1170 @@
+{
+  "ticker": "EXEL",
+  "name": "Exelixis, Inc.",
+  "exchange": "NasdaqGS",
+  "hq": "Alameda, California",
+  "website": "https://www.exelixis.com",
+  "status": "independent",
+  "statusNote": "No offer for the company, strategic review or change in senior roles was found in the last six months. The FDA approved a rival maker's cabozantinib tablet on 14 Aug 2026 and another's capsule on 3 Sep 2026. The FDA's drug listing gives the capsule a marketing start date of 1 Nov 2026, as its maker reports it; no price, seller or announcement of sales was found, and the tablet is not in the listing.",
+  "profile": "profitable_commercial",
+  "oneLiner": "Exelixis sells Cabometyx, a pill for kidney, liver, thyroid and neuroendocrine cancers ($603.2M in the US in Q3 2026), which faces licensed generics from 1 Jan 2031 and two approved copies today; its successor zanzalintinib has an FDA date of 3 Mar 2027 in colorectal cancer and is in Phase 3 in kidney cancer and neuroendocrine tumours.",
+  "whyOnList": "Added on request on 24 Dec 2026; there was no first-pass row. At $67.57 the market value is $17.7B on 261.23M diluted shares, $16.3B after cash. The model values the drugs at $8.0B, $5,811M of it Cabometyx in the US, and the shares at $35.88 (-46.9%), or $20.10 after costs that the drug lines do not carry. The price needs zanzalintinib to peak at $11.8B worldwide, against $2.4B modelled, both before odds.",
+  "therapeuticAreas": [
+    "Oncology"
+  ],
+  "market": {
+    "price": 67.57,
+    "priceDate": "2026-12-24",
+    "marketCapUSDm": 16532.9,
+    "sharesBasicM": 244.68,
+    "sharesDilutedM": 261.23,
+    "sharesNote": "Basic: 244,678,000 shares at the balance sheet date, 2 Oct 2026 (10-Q, SEC structured data), which is the date of the cash. The cover gives 244,010,895 at 19 Oct 2026: 0.667M fewer, bought back after the balance sheet with cash that the balance still holds, at a cost that is not disclosed. The second check counts shares and cash at the same date. On the cover count, with $37.2M taken off cash (0.667M shares at $55.77, the third-quarter average), the model value would be $35.83 a share. Diluted at $67.57: 15.8M stock units counted in full, some of them tied to market conditions, and 1.1M options by the treasury-stock method at $21.31, which add 0.753M: 261.23M. The $21.31 is the average at the end of 2025; no September figure was found. No warrants or convertible notes were seen. The count is falling: 21.0M shares were bought in nine months of 2026. Purchases after 19 Oct 2026 are not disclosed; those after 2 Oct are not counted.",
+    "cashUSDm": 1399.8,
+    "cashDate": "2026-10-02",
+    "cashNote": "Cash $304.8M, current securities $587.2M and long-term securities $507.8M at the end of the third quarter (2 Oct 2026, labelled 30 Sep in the 10-Q). Buybacks to that date are already out: $1,001.1M of stock retired in nine months ($1,003.3M of cash paid). $347.9M of the May 2026 programme is left, to 31 Dec 2027. No financing or deal since was found. The shares bought between 2 and 19 Oct 2026 stay in the share count, so their cost is not taken off here.",
+    "debtUSDm": 0,
+    "debtNote": "No borrowings. Left out: operating leases (about $201M at the end of 2025), the 3% royalty owed on cabozantinib (in the margins), and possible milestones on licensed early drugs (up to $441.5M development, $278.0M regulatory and $2.5B sales, per product or target; no timing).",
+    "quarterlyOpexUSDm": 390.3,
+    "runwayGuidance": "Profitable, so no runway guidance. The May 2026 10-Q says cash is enough for at least 12 months and the foreseeable future; the October wording could not be read. 2026 guidance (29 Oct 2026): total revenue $2,500M to $2,550M, net product revenue $2,300M to $2,350M, research $825M to $875M, selling and administration $575M to $625M, tax 16% to 18%.",
+    "ltmRevenueUSDm": 2496.9,
+    "consensusPriceTargetUSD": 61.36,
+    "analystRatingSummary": "17 analysts (stockanalysis.com, read 24 Dec 2026, secondary): mean target $61.36, median $59, range $41 to $78, all in all below the share price. Revenue estimates $2.56B for 2026 and $2.88B for 2027. Trailing revenue is Q4 2025 ($598.7M) plus nine months of 2026 ($1,898.2M)."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is added. Not valued: the net deferred tax asset ($295.6M at the end of September 2026; loss balances were not found); Ipsen's remaining milestones ($2.0M regulatory, up to $200.0M and CAD 23.5M on sales, at levels not disclosed); revenue from Genentech's Cotellic and other licensees (at most $19.0M in nine months of 2026, my arithmetic); and the early drugs. The tax rate was 21.2% in nine months of 2026. The 16% to 18% guided for the year reflects a yearly review of reserves, by the company's account on the call, and is not carried forward. The model charges 21%.",
+  "thesis": {
+    "bull": [
+      "Cabometyx still grows: US sales up 12% in Q3 2026 to $603.2M, with 49% of prescriptions for oral kinase inhibitors in its uses (company, from the call).",
+      "The business earns $218.1M a quarter, has $1,399.8M of cash and securities and no borrowings, and has bought back $1,001.1M of stock in nine months.",
+      "Zanzalintinib lengthened survival in a 901-patient Phase 3 in late colorectal cancer (hazard ratio 0.80) and is wholly owned, with patents to 2039 or later.",
+      "Three generic makers are bound to 1 Jan 2031 by name, and an appeals court upheld three patents against a fourth on 31 Aug 2026.",
+      "Late-stage trials of zanzalintinib are running in four more uses; Merck runs the two in clear cell kidney cancer."
+    ],
+    "bear": [
+      "US cabozantinib is about 91% of revenue and loses exclusivity on 1 Jan 2031 at the latest. The model has US sales of $2,300M in 2030 and $920M in 2031.",
+      "Two copies already have full FDA approval. Handa's capsule is in the FDA's drug listing with a marketing start date of 1 Nov 2026, its maker's own entry; a patent ruling due after a trial set for 2 Nov 2026 could let MSN's generic in from January 2030.",
+      "Zanzalintinib's colorectal gain is 1.5 months, with serious side effects in 59% against 37%, and it missed in patients without liver metastases.",
+      "The kidney cancer result has slipped three times, now to the first quarter of 2027, and is measured against sunitinib, an old drug.",
+      "By 2031 zanzalintinib will be sold beside cheap generic cabozantinib, a close relative."
+    ],
+    "keyDebate": "Can zanzalintinib replace Cabometyx? It peaks at $2.4B worldwide in my model before odds, in five uses. The price needs $11.8B, or $16.5B after costs. The company has spoken of $5B of US sales by 2033 (secondary)."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-11",
+      "windowEnd": "2027-01-31",
+      "dateLabel": "January 2027 (my estimate; last year 11 Jan)",
+      "certainty": "estimated",
+      "event": "2027 guidance, with first figures for 2026",
+      "assetId": "cabometyx-us",
+      "type": "Financial results",
+      "importance": "high",
+      "winLooksLike": "Net product revenue guided above $2,550M, my underlying path for 2027.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+    },
+    {
+      "date": "2027-02-01",
+      "windowEnd": "2027-02-01",
+      "dateLabel": "By 1 Feb 2027",
+      "certainty": "fixed",
+      "event": "CMS publishes the drugs chosen for 2029 Medicare prices, the first list since the small-biotech exemption for cabozantinib",
+      "assetId": "cabometyx-us",
+      "type": "Other",
+      "importance": "high",
+      "winLooksLike": "Cabozantinib is not on the list. Certain not to be chosen: $36.72 a share; certain to be: $35.32.",
+      "sourceUrl": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf"
+    },
+    {
+      "date": "2027-02-09",
+      "windowEnd": "2027-02-28",
+      "dateLabel": "February 2027 (my estimate; last year 10 Feb)",
+      "certainty": "estimated",
+      "event": "Full-year 2026 results",
+      "assetId": "cabometyx-us",
+      "type": "Financial results",
+      "importance": "medium",
+      "winLooksLike": "Fourth-quarter net product revenue above $592M, the middle of what guidance implies.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+    },
+    {
+      "date": "2027-03-03",
+      "windowEnd": "2027-03-03",
+      "dateLabel": "3 Mar 2027 (FDA goal date, extended by three months)",
+      "certainty": "fixed",
+      "event": "FDA decision on zanzalintinib with atezolizumab in previously treated colorectal cancer",
+      "assetId": "zanzalintinib-crc-3l",
+      "type": "FDA decision",
+      "importance": "high",
+      "posPct": 85,
+      "winLooksLike": "Approval in all previously treated patients, with or without liver metastases: $36.42 a share, against $32.80 if refused.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000108/exel-20260910.htm"
+    },
+    {
+      "date": "2027-03-31",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "First quarter of 2027 (company)",
+      "certainty": "guided",
+      "event": "STELLAR-304: zanzalintinib with nivolumab against sunitinib in first-line non-clear cell kidney cancer",
+      "assetId": "zanzalintinib-nccrcc-1l",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 70,
+      "winLooksLike": "A clear gain in time without progression and in response, with survival not worse. A failure gives $33.57 a share.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+    },
+    {
+      "date": "2027-06-30",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "No date set (my estimate: 2027). The trial was set for 2 Nov 2026; whether it was held was not found",
+      "certainty": "estimated",
+      "event": "Court decision on patent 12,128,039 (to 10 Feb 2032) in the case against MSN",
+      "assetId": "cabometyx-us",
+      "type": "Other",
+      "importance": "high",
+      "winLooksLike": "The patent is held valid, so that MSN stays out until the settled date. MSN certain to be kept out to 2031: $37.05 a share.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+    },
+    {
+      "date": "2028-02-29",
+      "windowEnd": "2028-06-30",
+      "dateLabel": "Primary completion 29 Feb 2028 (registry)",
+      "certainty": "estimated",
+      "event": "STELLAR-201: zanzalintinib in recurrent meningioma, Phase 2",
+      "assetId": "zanzalintinib-crc-3l",
+      "type": "Phase 2 readout",
+      "importance": "low",
+      "winLooksLike": "A response rate good enough to file on. No value is given to this use.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07428616"
+    },
+    {
+      "date": "2029-06-30",
+      "windowEnd": "2029-12-31",
+      "dateLabel": "Primary completion 30 Jun 2029 (registry)",
+      "certainty": "estimated",
+      "event": "STELLAR-311: zanzalintinib against everolimus in neuroendocrine tumours",
+      "assetId": "zanzalintinib-net",
+      "type": "Phase 3 readout",
+      "importance": "medium",
+      "posPct": 55,
+      "winLooksLike": "A clear gain in time without progression over everolimus.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06943755"
+    },
+    {
+      "date": "2030-12-01",
+      "windowEnd": "2031-01-01",
+      "dateLabel": "1 Dec 2030 (Azurity) and 1 Jan 2031 (licensed generics)",
+      "certainty": "fixed",
+      "event": "Licensed copies of Cabometyx may be sold in the US",
+      "assetId": "cabometyx-us",
+      "type": "Other",
+      "importance": "high",
+      "winLooksLike": "No copy has taken sales before this date.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "cabometyx-us",
+      "drug": "cabozantinib tablets and capsules",
+      "brand": "Cabometyx, Cometriq",
+      "codes": "XL184",
+      "indication": "United States: advanced kidney cancer (alone and with nivolumab), previously treated liver cancer, thyroid cancer and neuroendocrine tumours",
+      "modality": "oral small molecule",
+      "target": "MET, VEGF receptors, AXL, RET",
+      "mechanism": "A pill that blocks several receptors tumours use to grow new blood vessels and to escape other drugs.",
+      "stage": "Approved",
+      "stageDetail": "First approved in 2012 (Cometriq, medullary thyroid cancer) and 2016 (Cabometyx, kidney cancer); neuroendocrine tumours were added on 26 Mar 2025. Cometriq sells under $10M a year and is in this line.",
+      "designations": "Orphan exclusivity in differentiated thyroid cancer to 17 Sep 2028 and pancreatic neuroendocrine tumours to 26 Mar 2032 (Orange Book). None is listed for kidney cancer.",
+      "rights": "Exelixis owns US rights. It owes 3% of worldwide cabozantinib sales: outside the US to Royalty Pharma, in the US to GSK again since September 2026. The payee changed; the cost did not end.",
+      "econType": "owned",
+      "netMarginPct": 80,
+      "econNote": "My estimate, 80% before research and head office: 100 less cost of sales 4.3 (Q3 2026: $26.2M on $604.9M, the 3% royalty inside it) less selling and medical cost of about 16, or $385M a year out of group selling and administration of $618M at the Q3 rate. No split is published. At 75%: $34.49 a share; at 85%: $37.27.",
+      "peakSalesUSDm": 2300,
+      "peakSalesBasis": "Not a peak but a level: the flat figure that has the same present value to 1 Jan 2031 and after as my weighted path. Start: $2,420M, Q3 2026 net product revenue x 4. Guidance implies $567M to $617M for Q4, so the year ends near $2,325M. Underlying path, before the risks: $2,550M in 2027, $2,720M, $2,840M and $2,900M in 2030; the company speaks of a $3B peak (secondary), and belzutifan with lenvatinib, approved on 24 Sep 2026 after beating cabozantinib on progression, takes second-line kidney patients. Four things then come off, in the open. (1) Zanzalintinib takes its own share: 40% of its expected US kidney (STELLAR-304) and neuroendocrine sales, $37M in 2030. (2) Omcazio, Handa's approved capsule: 80% odds that it is sold, raised from even odds by the second check on the FDA's drug listing, and 10% of sales lost if it is, phased in through 2027. A pharmacist cannot swap it for the tablet (my reading: it is another salt, in capsules of other strengths, and its bottle label says it is not substitutable milligram for milligram). So no sale is automatic: a doctor must prescribe it by name or a health plan must ask for it, and it cannot be used in pancreatic neuroendocrine or thyroid cancer. What it can do is give health plans a cheaper choice for new patients and press Exelixis on price. It has no clinical trials of its own in the label uses that I found, and management calls the risk minimal (secondary); the 10-Q says a launch could significantly decrease revenue. Whether its sale brings the licensed generics forward is not known, because the licence terms are not disclosed. (3) A Medicare price from 2029: 60% odds that cabozantinib is chosen, times 12% of sales (45% of sales in Medicare x about 26% lower, both mine). The exemption ends after 2028 and a floor of 66% of a reference price applies in 2029 and 2030 if the company still qualifies. (4) MSN's generic from 15 Jan 2030: 30% odds, and if it comes I assume the settled makers follow at once. Weighted path: $2,468M in 2027, $2,502M, $2,414M, $2,022M in 2030 and $837M in 2031. The line in the model: $2,380M, $2,340M, $2,300M, $2,300M and $920M, lower than the path to 2029 and higher after. With none of the risks: $39.75 a share; with underlying sales flat from 2027 and the risks kept: $33.29; at the company's $3B: $36.54.",
+      "currentAnnualSalesUSDm": 2420,
+      "launchYear": 2016.32,
+      "yearsToPeak": 12.68,
+      "loeYear": 2031,
+      "loeBasis": "1 Jan 2031, the date fixed by settlement for Teva, Cipla and Biocon. The end year is that date; the chance of anything earlier is in the sales level, once, and not in the odds or the margin. Azurity's tablet may enter a month earlier, on 1 Dec 2030; Sun has settled, with no date given by name. Such licences carry conditions that are not disclosed, and an earlier generic can bring them forward. What stands between each approved copy and the market: MSN's tablet has had full FDA approval since 14 Aug 2026, interchangeable with Cabometyx. The FDA letter names no later date. What holds it back is the court judgment on three salt patents that end on 15 Jan 2030, upheld on appeal on 31 Aug 2026 (the opinion itself names no date; 15 Jan 2030 is Exelixis's own statement), and after that patent 12,128,039, to 10 Feb 2032: MSN has accepted that it infringes if the patent is valid, and a trial on validity was set for 2 Nov 2026. No outcome was found, nor whether it was held or whether MSN asked for the appeal to be reheard. I give MSN 30%: the same court has upheld related claims before, but the appeals court set aside its finding on a sister patent and the claims at issue are broader. Handa's capsule, another salt, had full approval on 3 Sep 2026 and a labelling supplement on 19 Nov 2026. Nothing found stands in its way: Exelixis's suit was dismissed without prejudice on 31 Aug, its petition was refused, and the letter names no patent, stay or date. A new suit is possible. Its label leaves out pancreatic neuroendocrine and thyroid cancer. The FDA's drug listing (read 24 Dec 2026) shows its three strengths with a marketing start date of 1 Nov 2026. That date is the maker's own entry and not proof of a sale: no price, seller or announcement was found. MSN's tablet is not in the listing. Other makers, from the 10-Q: Accord was sued on 6 Jul 2026 over a generic tablet and the case is open; Almatica (notice in May 2026) and MSN (September 2026) have applied to sell tablets of a fumarate salt by the route Handa used, and Exelixis had not said whether it would sue. If approved, those too would be copies that a pharmacist cannot swap. Interchangeable copies with certainty from 1 Jan 2028: $23.68 a share ($7.90 after costs); from 15 Jan 2030: $33.14 ($17.36); from 1 Jan 2031: $37.05 ($21.27). Omcazio never sold: $37.46; sold and taking 5% of sales: $36.47; 10%: $35.48; 40%: $29.55. After entry the engine keeps 40%, 20%, 10%, 5%, 3% and 2% of sales.",
+      "remainingDevCostUSDm": 10,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved: 100%. The risk of early copies and of a Medicare price is in the sales path, not in the odds. The $10M is follow-up of finished trials, my estimate.",
+      "keyTrial": "CheckMate 9ER (NCT03141177), 651 patients: cabozantinib with nivolumab against sunitinib in first-line kidney cancer.",
+      "efficacy": "First-line kidney cancer with nivolumab, final analysis: 16.4 against 8.3 months without progression (hazard ratio 0.58) and survival 46.5 against 35.5 months (0.79). Neuroendocrine tumours (FDA figures): 13.8 against 3.3 months without progression in pancreatic and 8.5 against 4.2 in other tumours, with no survival gain yet.",
+      "safety": "Diarrhoea, high blood pressure, fatigue and hand-foot reactions; treatment-related grade 3 or 4 events in 67.8% with nivolumab against 55.0% on sunitinib.",
+      "evidenceGaps": "Not disclosed: sales by tumour, Medicare share, net price. Not found: the outcome of the November 2026 patent trial, a first sale, price or seller for Omcazio (only the listing date), any launch of MSN's tablet, Sun's date.",
+      "nextCatalyst": "CMS list for 2029 prices, by 1 Feb 2027; the patent ruling has no date.",
+      "competition": "Belzutifan with lenvatinib (14.6 against 10.6 months without progression on cabozantinib, hazard ratio 0.74); pembrolizumab with axitinib or lenvatinib; casdatifan with cabozantinib in Phase 3, which would add to use from about 2030; Lutathera, everolimus and sunitinib in neuroendocrine tumours.",
+      "categoryName": "Kidney cancer and other solid tumours: kinase inhibitors",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Lenvima (lenvatinib), Inlyta (axitinib), Welireg (belzutifan), Afinitor (everolimus), Lutathera.",
+      "risks": [
+        "MSN wins on the 2032 patent and sells from January 2030",
+        "Omcazio is launched at a low price and payers prefer it",
+        "Cabozantinib is chosen for a Medicare price from 2029",
+        "Belzutifan combinations take second-line kidney patients faster"
+      ],
+      "sources": [
+        {
+          "name": "Exelixis Form 10-Q for Q3 2026 (read as extracts; the management discussion is cut off)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+        },
+        {
+          "name": "Exelixis Q3 2026 results release (8-K exhibit 99.1)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+        },
+        {
+          "name": "Exelixis Form 10-K for 2025",
+          "date": "2026.02.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+        },
+        {
+          "name": "FDA approval letter, MSN's cabozantinib tablets (ANDA 213878)",
+          "date": "2026.08.14",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213878Orig1s000ltr.pdf"
+        },
+        {
+          "name": "US Court of Appeals for the Federal Circuit, opinion 25-1236 (Exelixis and MSN)",
+          "date": "2026.08.31",
+          "url": "https://www.cafc.uscourts.gov/opinions-orders/25-1236.OPINION.8-31-2026_2747765.pdf"
+        },
+        {
+          "name": "Exelixis 8-K: appeal ruling in the MSN case",
+          "date": "2026.08.31",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000104/exel-20260831.htm"
+        },
+        {
+          "name": "FDA approval letter, Handa's Omcazio capsules (NDA 220613)",
+          "date": "2026.09.03",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220613Orig1s000ltr.pdf"
+        },
+        {
+          "name": "Handa Oncology release on Omcazio",
+          "date": "2026.09.11",
+          "url": "https://handapharma.com/handa-oncology-receives-fda-final-approval-for-omcazio-cabozantinib-capsules/"
+        },
+        {
+          "name": "FDA drug listing (NDC directory, openFDA): Omcazio, with the marketing start date its maker reports",
+          "date": "2026.12.23",
+          "url": "https://api.fda.gov/drug/ndc.json?search=brand_name:omcazio"
+        },
+        {
+          "name": "FDA label for Omcazio as listed (openFDA; effective 11 Nov 2026)",
+          "date": "2026.11.11",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:omcazio"
+        },
+        {
+          "name": "FDA Orange Book: Cabometyx patents and exclusivity",
+          "date": "2026.12.24",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208692&Appl_type=N"
+        },
+        {
+          "name": "Exelixis 8-K: settlement with Teva",
+          "date": "2023.07.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976723000072/exel-20230718.htm"
+        },
+        {
+          "name": "Exelixis 8-K: settlement with Cipla",
+          "date": "2024.05.20",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976724000074/exel-20240520.htm"
+        },
+        {
+          "name": "Exelixis Form 10-Q for Q3 2025 (Biocon settlement)",
+          "date": "2025.11.04",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976725000128/exel-20251003.htm"
+        },
+        {
+          "name": "FDA: belzutifan with lenvatinib approved in kidney cancer (LITESPARK-011)",
+          "date": "2026.09.24",
+          "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component"
+        },
+        {
+          "name": "FDA: cabozantinib approved in neuroendocrine tumours (CABINET)",
+          "date": "2025.03.26",
+          "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cabozantinib-adults-and-pediatric-patients-12-years-age-and-older-pnet-and-epnet"
+        },
+        {
+          "name": "Annals of Oncology: CheckMate 9ER, final analysis",
+          "date": "2026.01",
+          "url": "https://doi.org/10.1016/j.annonc.2025.09.006"
+        },
+        {
+          "name": "Exelixis: Cabometyx price filing (Vermont)",
+          "date": "2026.07",
+          "url": "https://www.exelixis.com/wp-content/uploads/2026/07/Cabometyx-VT-Long-Form-Disclosure_July-2026.pdf"
+        },
+        {
+          "name": "Health Affairs Forefront: final rule for 2029 Medicare prices (read as a search extract)",
+          "date": "2026.11.20",
+          "url": "https://www.healthaffairs.org/content/forefront/administration-finalizes-medicare-drug-price-negotiation-program-rule-2029"
+        },
+        {
+          "name": "CMS: Medicare negotiation timeline",
+          "date": "2026.11.01",
+          "url": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf"
+        },
+        {
+          "name": "Investing.com summary of the Wells Fargo conference talk (secondary)",
+          "date": "2026.09.08",
+          "url": "https://www.investing.com/news/transcripts/exelixis-at-wells-fargo-conference-zanzalintinib-takes-center-stage-93CH-4892072"
+        },
+        {
+          "name": "Investing.com summary of the UBS conference talk (secondary)",
+          "date": "2026.11.17",
+          "url": "https://ng.investing.com/news/stock-market-news/exelixis-at-ubs-conference-zanzalintinib-sets-up-next-growth-phase-93CH-2812329"
+        },
+        {
+          "name": "Q3 2026 call, third-party transcript (secondary)",
+          "date": "2026.10.29",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/exelixis-exel-q3-2026-earnings-call-transcript/"
+        }
+      ]
+    },
+    {
+      "id": "cabometyx-ex-us-royalty",
+      "drug": "cabozantinib (royalties)",
+      "brand": "Cabometyx, Cometriq",
+      "codes": "XL184",
+      "indication": "Outside the United States: kidney, liver, thyroid and neuroendocrine cancers, sold by Ipsen and, in Japan, Takeda",
+      "modality": "oral small molecule",
+      "target": "MET, VEGF receptors, AXL, RET",
+      "mechanism": "The same drug as in the United States; partners sell it and pay a royalty.",
+      "stage": "Approved",
+      "stageDetail": "Approved in Europe since 2016, in neuroendocrine tumours since 23 Jul 2025; in Japan since 2020.",
+      "designations": "None counted.",
+      "rights": "Ipsen has the world outside the US and Japan and pays 22% to 26% of yearly sales; Takeda has Japan and now pays 20% to 30%. The rates reset each year. Exelixis owes 3% of these sales to Royalty Pharma.",
+      "econType": "royalty",
+      "netMarginPct": 20.5,
+      "econNote": "Royalties were $150.9M in nine months of 2026, about 23.1% of partners' sales of about $653M; less the 3% owed, 20.1%, and 21.4% on Q3 alone. I use 20.5%. Partners' sales are my arithmetic: the 3% fee was $71.6M in all, $52.0M of it on US sales. No other cost is set against the line.",
+      "peakSalesUSDm": 1000,
+      "peakSalesBasis": "Partners' end-market sales. Start $850M: Q3 2026 was about $212M by the same arithmetic, and the call gives about $818M worldwide for the quarter, which leaves $213M. Ipsen's sales grew 15.6% in nine months (secondary). Peak $1,000M: $889M in 2027, $961M in 2028, then the patents end during 2029: $700M and $300M in 2030.",
+      "currentAnnualSalesUSDm": 850,
+      "launchYear": 2016.7,
+      "yearsToPeak": 12.3,
+      "loeYear": 2029.5,
+      "loeBasis": "Mid 2029. The molecule is protected in Europe to 2029 with supplementary certificates, and in Japan to 2029 if an extension Takeda has asked for is granted (10-K); the month was not found, so I take the middle of the year. Royalty Pharma expects its share outside the US to run through 2029. The royalty lasts by country to the latest of patent end, regulatory exclusivity or ten years from first sale, so it may stop rather than fade; the years after 2029 are therefore generous. A year earlier $35.40 a share, a year later $36.33.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved: 100%.",
+      "keyTrial": "As for the United States.",
+      "efficacy": "As for the United States.",
+      "safety": "As for the United States.",
+      "evidenceGaps": "The sales levels that trigger Ipsen's remaining $200.0M of milestones; Ipsen's quarterly sales in a primary source; the exact European end date.",
+      "nextCatalyst": "Ipsen and Exelixis full-year results, February 2027.",
+      "competition": "As in the United States; European price rules press harder.",
+      "categoryName": "Kidney cancer and other solid tumours: kinase inhibitors",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Lenvima, Kisplyx, Inlyta, Welireg.",
+      "risks": [
+        "Generics in some countries before 2029",
+        "The royalty ends with the patents instead of fading"
+      ],
+      "sources": [
+        {
+          "name": "Exelixis Form 10-K for 2025",
+          "date": "2026.02.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+        },
+        {
+          "name": "Exelixis Form 10-Q for Q3 2026 (read as extracts; the management discussion is cut off)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+        },
+        {
+          "name": "Exelixis Q3 2026 results release (8-K exhibit 99.1)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+        },
+        {
+          "name": "Royalty Pharma presentation (end of its non-US cabozantinib royalty)",
+          "date": "2025.12.19",
+          "url": "https://www.royaltypharma.com/wp-content/uploads/2025/12/RP-Pre-Quarterly-2025-Q4_vFinal.pdf"
+        },
+        {
+          "name": "Quartr summary of Ipsen nine-month sales (secondary)",
+          "date": "2026.10",
+          "url": "https://quartr.com/events/ipsen-s-a-ipn-q3-2026-tu_oCJfc3Qu"
+        },
+        {
+          "name": "Q3 2026 call, third-party transcript (secondary)",
+          "date": "2026.10.29",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/exelixis-exel-q3-2026-earnings-call-transcript/"
+        }
+      ]
+    },
+    {
+      "id": "zanzalintinib-crc-3l",
+      "drug": "zanzalintinib with atezolizumab",
+      "brand": "",
+      "codes": "XL092",
+      "indication": "Previously treated metastatic colorectal cancer (not MSI-high)",
+      "modality": "oral small molecule",
+      "target": "VEGF receptors, MET, TAM kinases (TYRO3, AXL, MER)",
+      "mechanism": "A shorter-acting relative of cabozantinib against much the same targets, meant to work with drugs that release the immune system.",
+      "stage": "Filed",
+      "stageDetail": "Application filed in December 2025. On 10 Sep 2026 the FDA extended its review by three months after the company sent updated safety and efficacy data. Goal date 3 Mar 2027.",
+      "designations": "None found; standard review.",
+      "rights": "Exelixis keeps all commercial rights worldwide (10-Q). No royalty owed on this drug was found in the parts read; the 3% owed on cabozantinib is described for that drug only.",
+      "econType": "owned",
+      "netMarginPct": 54,
+      "econNote": "My estimate, 54% of worldwide sales: 65% on US sales (100 less about 4 for making the drug and about 31 for selling and medical cost, in a company that already calls on the same cancer doctors) and 22% abroad, the lowest rate Ipsen pays on cabozantinib, because Exelixis sells nothing outside the US and no partner was found. At 55% on US sales in every zanzalintinib line $34.71 a share, at 75% $36.90.",
+      "peakSalesUSDm": 405,
+      "peakSalesBasis": "US $300M: 23,000 patients in third line or later (company, from a call) x 16% = 3,700 patients x 4.5 months x $18,000. Net price $18,000 a month is my assumption, since no price is set: Cabometyx is $32,508 a month at average wholesale price (July 2026), about $27,000 at list if the usual 1.2 ratio holds, and about $19,000 after 30% of discounts. The company's own market figure, $1.5B for those 23,000 (secondary), is $65,000 a patient; mine is $81,000 for a treated patient, and $300M is a fifth of its market. The share is modest because trifluridine/tipiracil with bevacizumab gave 10.8 against 7.5 months in its own trial and is gentler, and zanzalintinib was not tested against it. Abroad I add 35% of US sales: that is the ratio for cabozantinib today, $850M against $2,420M. Worldwide $405M. Cross-check: Fruzaqla, a pill for the same patients, sells about $371M a year outside China in the tracker's HUTCHMED record. Published: $518M worldwide by 2035 after odds (search extract). Half this peak gives $34.35 a share, twice $38.96.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2027.3,
+      "yearsToPeak": 4,
+      "loeYear": 2039.07,
+      "loeBasis": "25 Jan 2039, the end of US patent 11,542,259 as listed by Google Patents (filed 25 Jan 2019; that it covers the molecule is my inference from its summary). The 10-K says this patent and others end between 2039 and 2044 and ties no year to any one of them. Nothing is counted for later patents or for a patent extension, because no request is on record. To 2042: $37.68 a share for all five lines; to 2044: $38.67. A Medicare price could apply from about 2037 and is not taken off.",
+      "remainingDevCostUSDm": 15,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 85,
+      "posApprovalPct": 85,
+      "posBaseRatePct": 90,
+      "posRationale": "Filed base rate 90%. Up: survival, the hardest endpoint, improved in all patients (P=0.0045), one of two primary endpoints. Down: the second, survival without liver metastases, missed (P=0.1185); what atezolizumab adds is not proven (hazard ratio for survival 0.89, 0.56 to 1.42, in a small randomized study); side effects are heavy; and the review was extended on new data. 85%. What label the data support: all previously treated patients whatever their liver status, because that was the comparison that won; the point estimate without liver metastases (0.83) leans the same way, but no separate claim can be made for them. The $15M is filing and follow-up.",
+      "keyTrial": "STELLAR-303 (NCT05425940), Phase 3, 901 patients: zanzalintinib with atezolizumab against regorafenib.",
+      "efficacy": "Survival 10.9 against 9.4 months (hazard ratio 0.80, 95% CI 0.69 to 0.93); alive at two years 20% against 10%; without progression 3.7 against 2.0 months. Without liver metastases 15.9 against 12.7 months (0.83, 0.66 to 1.05), not significant.",
+      "safety": "Treatment-related grade 3 or 4 events 59% against 37%; five treatment-related deaths against one; 18% against 15% stopped all treatment for side effects.",
+      "evidenceGaps": "Response rate not found. No comparison with trifluridine/tipiracil and bevacizumab. No price set.",
+      "nextCatalyst": "FDA decision, 3 Mar 2027.",
+      "competition": "Trifluridine/tipiracil with bevacizumab, fruquintinib and regorafenib. Two rivals have fallen away or stumbled: the Phase 3 of botensilimab with balstilimab was terminated, and adagrasib missed in its confirmatory trial (search extract).",
+      "categoryName": "Colorectal cancer: third line and later",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Lonsurf with bevacizumab, Fruzaqla (fruquintinib), Stivarga (regorafenib).",
+      "risks": [
+        "Refusal, or a label narrowed on side effects",
+        "Doctors keep Lonsurf with bevacizumab first",
+        "Payers object to the cost of two brands"
+      ],
+      "sources": [
+        {
+          "name": "Exelixis 8-K: FDA review of zanzalintinib extended",
+          "date": "2026.09.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000108/exel-20260910.htm"
+        },
+        {
+          "name": "Lancet: STELLAR-303 (abstract)",
+          "date": "2025.10",
+          "url": "https://doi.org/10.1016/S0140-6736(25)02025-2"
+        },
+        {
+          "name": "Exelixis release: STELLAR-303 in detail (reposted)",
+          "date": "2025.10",
+          "url": "https://investingnews.com/exelixis-announces-detailed-results-from-phase-3-stellar-303-pivotal-trial-evaluating-zanzalintinib-in-combination-with-an-immune-checkpoint-inhibitor-in-metastatic-colorectal-cancer-presented-at-esmo/"
+        },
+        {
+          "name": "Exelixis Form 10-Q for Q3 2026 (read as extracts; the management discussion is cut off)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+        },
+        {
+          "name": "Exelixis Form 10-K for 2025",
+          "date": "2026.02.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05425940 (STELLAR-303)",
+          "date": "2026.12.24",
+          "url": "https://clinicaltrials.gov/study/NCT05425940"
+        },
+        {
+          "name": "Q1 2026 call, third-party transcript (secondary)",
+          "date": "2026.05.05",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/exelixis-exel-q1-2026-earnings-transcript/"
+        },
+        {
+          "name": "Quartr summary of the Citi conference talk (machine-made; secondary)",
+          "date": "2026.12.01",
+          "url": "https://quartr.com/events/exelixis-inc-exel-citi-annual-global-healthcare-conference-2026_ofXj34sW"
+        },
+        {
+          "name": "Exelixis: Cabometyx price filing (Vermont)",
+          "date": "2026.07",
+          "url": "https://www.exelixis.com/wp-content/uploads/2026/07/Cabometyx-VT-Long-Form-Disclosure_July-2026.pdf"
+        },
+        {
+          "name": "Google Patents: US 11,542,259",
+          "date": "2026.12.24",
+          "url": "https://patents.google.com/patent/US11542259B2/en"
+        }
+      ]
+    },
+    {
+      "id": "zanzalintinib-nccrcc-1l",
+      "drug": "zanzalintinib with nivolumab",
+      "brand": "",
+      "codes": "XL092",
+      "indication": "First-line advanced non-clear cell kidney cancer",
+      "modality": "oral small molecule",
+      "target": "VEGF receptors, MET, TAM kinases",
+      "mechanism": "As above; many of these tumours are driven by MET.",
+      "stage": "Phase 3",
+      "stageDetail": "STELLAR-304 is fully enrolled (May 2025). The first result has moved from the first half of 2026 to the first quarter of 2027, because events came more slowly than planned. Launch 2028.4: a result by the end of March 2027, about four months to file and a standard ten-month review. No faster review is on record, so the second check moved the launch from 2028.0.",
+      "designations": "None found.",
+      "rights": "Exelixis keeps all commercial rights worldwide (10-Q). No royalty owed on this drug was found in the parts read; the 3% owed on cabozantinib is described for that drug only.",
+      "econType": "owned",
+      "netMarginPct": 54,
+      "econNote": "My estimate, 54% of worldwide sales: 65% on US sales (100 less about 4 for making the drug and about 31 for selling and medical cost, in a company that already calls on the same cancer doctors) and 22% abroad, the lowest rate Ipsen pays on cabozantinib, because Exelixis sells nothing outside the US and no partner was found.",
+      "peakSalesUSDm": 525,
+      "peakSalesBasis": "US $390M: 22,000 first-line kidney cancer patients (10-K) x 25% non-clear cell = 5,500 x 33% = 1,800 patients x 12 months x $18,000. Abroad I add 35% of US sales: that is the ratio for cabozantinib today, $850M against $2,420M. Worldwide $525M. No patient is counted twice: I assume 40% of these patients would have had Cabometyx, and their sales are taken out of that line to 2030. What the franchise keeps after generics arrive: this line and the belzutifan line peak at $715M in the US before odds and $411M after, 17% of what cabozantinib sells in all uses today. Cabozantinib with nivolumab will be a cheap alternative by then, and no trial compares the two drugs in untreated patients.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2028.4,
+      "yearsToPeak": 5,
+      "loeYear": 2039.07,
+      "loeBasis": "25 Jan 2039, the end of US patent 11,542,259 as listed by Google Patents (filed 25 Jan 2019; that it covers the molecule is my inference from its summary). The 10-K says this patent and others end between 2039 and 2044 and ties no year to any one of them. Nothing is counted for later patents or for a patent extension, because no request is on record.",
+      "remainingDevCostUSDm": 35,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 70,
+      "posApprovalPct": 62,
+      "posBaseRatePct": 60,
+      "posRationale": "Phase 3 base rate 60%. Up: sunitinib is a weak comparator, and cabozantinib with nivolumab gave 48% responses and 12.5 months in small studies (search extract). Down: no data for zanzalintinib in this disease were found; the disease is several cancers in one; three delays on event rates say nothing either way about the drug. 70% for a win, times 88% for approval on progression and response if survival does not look worse: 62%. The $35M is follow-up to 2028 and filing.",
+      "keyTrial": "STELLAR-304 (NCT05678673), Phase 3, open label, 317 patients, two to one against sunitinib; progression-free survival and response by blinded review.",
+      "efficacy": "None in non-clear cell disease. In untreated clear cell disease with nivolumab, 40 patients: 63% confirmed responses and a median of 18.5 months without progression.",
+      "safety": "As in colorectal cancer; no figures for this trial.",
+      "evidenceGaps": "Dropouts, event counts and the plan for survival were not discussed by management (secondary).",
+      "nextCatalyst": "First result, first quarter of 2027.",
+      "competition": "Cabozantinib with nivolumab and lenvatinib with pembrolizumab, both used on small single-arm studies; savolitinib with durvalumab missed its goal by the tracker's HUTCHMED record (no primary source found).",
+      "categoryName": "Kidney cancer: non-clear cell, first line",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Cabometyx with Opdivo, Lenvima with Keytruda, sunitinib.",
+      "risks": [
+        "A win over sunitinib that does not change practice",
+        "Survival leans the wrong way",
+        "Generic cabozantinib from 2031"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT05678673 (STELLAR-304)",
+          "date": "2026.12.24",
+          "url": "https://clinicaltrials.gov/study/NCT05678673"
+        },
+        {
+          "name": "Exelixis Q3 2026 results release (8-K exhibit 99.1)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+        },
+        {
+          "name": "Exelixis Form 10-Q for Q3 2026 (read as extracts; the management discussion is cut off)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+        },
+        {
+          "name": "Exelixis Form 10-K for 2025",
+          "date": "2026.02.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+        },
+        {
+          "name": "OncLive: zanzalintinib with nivolumab in untreated clear cell kidney cancer (secondary)",
+          "date": "2025.09.03",
+          "url": "https://www.onclive.com/view/zanzalintinib-plus-nivolumab-generates-early-antitumor-activity-in-untreated-advanced-ccrcc"
+        },
+        {
+          "name": "Quartr summary of the Stifel conference talk (machine-made; secondary)",
+          "date": "2026.11.12",
+          "url": "https://quartr.com/events/exelixis-inc-exel-stifel-2026-healthcare-conference-2026_ofXj3YrC"
+        },
+        {
+          "name": "ASCO journal article on zanzalintinib as cabozantinib's successor (read as a search extract)",
+          "date": "2025",
+          "url": "https://ascopubs.org/doi/abs/10.1200/OA-25-00112"
+        },
+        {
+          "name": "Google Patents: US 11,542,259",
+          "date": "2026.12.24",
+          "url": "https://patents.google.com/patent/US11542259B2/en"
+        }
+      ]
+    },
+    {
+      "id": "zanzalintinib-net",
+      "drug": "zanzalintinib",
+      "brand": "",
+      "codes": "XL092",
+      "indication": "Advanced neuroendocrine tumours, as first oral therapy",
+      "modality": "oral small molecule",
+      "target": "VEGF receptors, MET, TAM kinases",
+      "mechanism": "As above. Cabozantinib, which hits the same targets, is approved in this disease.",
+      "stage": "Phase 3",
+      "stageDetail": "STELLAR-311, a Phase 2/3 trial meant to support approval, has been recruiting since July 2025 and is entered as Phase 3.",
+      "designations": "None found.",
+      "rights": "Exelixis keeps all commercial rights worldwide (10-Q). No royalty owed on this drug was found in the parts read; the 3% owed on cabozantinib is described for that drug only.",
+      "econType": "owned",
+      "netMarginPct": 54,
+      "econNote": "My estimate, 54% of worldwide sales: 65% on US sales (100 less about 4 for making the drug and about 31 for selling and medical cost, in a company that already calls on the same cancer doctors) and 22% abroad, the lowest rate Ipsen pays on cabozantinib, because Exelixis sells nothing outside the US and no partner was found.",
+      "peakSalesUSDm": 475,
+      "peakSalesBasis": "US $350M: the company puts the oral market at about $1B (secondary), about 6,200 patient courses at nine months x $18,000; I give zanzalintinib 35%, 2,150 patients. Abroad I add 35% of US sales: that is the ratio for cabozantinib today, $850M against $2,420M. Worldwide $475M. The launch comes months before generic cabozantinib, which has shown its benefit in the same tumours after earlier treatment, so payers may ask for that first. 40% of its small sales before 2031 are taken out of the Cabometyx line.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2030.6,
+      "yearsToPeak": 5,
+      "loeYear": 2039.07,
+      "loeBasis": "25 Jan 2039, the end of US patent 11,542,259 as listed by Google Patents (filed 25 Jan 2019; that it covers the molecule is my inference from its summary). The 10-K says this patent and others end between 2039 and 2044 and ties no year to any one of them. Nothing is counted for later patents or for a patent extension, because no request is on record.",
+      "remainingDevCostUSDm": 110,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 55,
+      "posApprovalPct": 50,
+      "posBaseRatePct": 60,
+      "posRationale": "Phase 3 base rate 60%. Up: cabozantinib cut progression by 60% to 78% against placebo (FDA figures) in the same disease. Down: the control here is an active drug, everolimus, which cut progression by 52% to 65% against placebo in its own trials (11.0 months against 3.9 and 4.6), about as much as cabozantinib did; and no data for zanzalintinib in this disease were found, so the first part of this trial is its first test there. 55% for a win, times 90%: 50%. The second check cut this from 60%. The $110M is my estimate for 440 patients at about $200,000 each and the filing, part already spent.",
+      "keyTrial": "STELLAR-311 (NCT06943755), Phase 2/3, 440 patients planned, against everolimus; progression-free survival by blinded review; primary completion 30 Jun 2029.",
+      "efficacy": "None in this disease. Cabozantinib: hazard ratio 0.22 in pancreatic and 0.40 in other tumours against placebo.",
+      "safety": "No figures for this trial.",
+      "evidenceGaps": "No data for this drug in this disease.",
+      "nextCatalyst": "Primary completion, mid 2029.",
+      "competition": "Cabometyx itself, everolimus, sunitinib, capecitabine with temozolomide, Lutathera and newer radioligands.",
+      "categoryName": "Neuroendocrine tumours",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Cabometyx, Afinitor (everolimus), Sutent (sunitinib), Lutathera.",
+      "risks": [
+        "Generic cabozantinib months after launch",
+        "Radioligands move earlier"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT06943755 (STELLAR-311)",
+          "date": "2026.12.24",
+          "url": "https://clinicaltrials.gov/study/NCT06943755"
+        },
+        {
+          "name": "Exelixis Q3 2026 results release (8-K exhibit 99.1)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+        },
+        {
+          "name": "Exelixis Form 10-K for 2025",
+          "date": "2026.02.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+        },
+        {
+          "name": "FDA: cabozantinib approved in neuroendocrine tumours (CABINET)",
+          "date": "2025.03.26",
+          "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cabozantinib-adults-and-pediatric-patients-12-years-age-and-older-pnet-and-epnet"
+        },
+        {
+          "name": "NEJM: cabozantinib in advanced neuroendocrine tumours (CABINET)",
+          "date": "2025.02.13",
+          "url": "https://doi.org/10.1056/NEJMoa2403991"
+        },
+        {
+          "name": "NEJM: everolimus for advanced pancreatic neuroendocrine tumors (RADIANT-3)",
+          "date": "2011.02.10",
+          "url": "https://doi.org/10.1056/NEJMoa1009290"
+        },
+        {
+          "name": "Lancet: everolimus for advanced neuroendocrine tumours of the lung or gastrointestinal tract (RADIANT-4)",
+          "date": "2016.03.05",
+          "url": "https://doi.org/10.1016/S0140-6736(15)00817-X"
+        },
+        {
+          "name": "Investing.com summary of the UBS conference talk (secondary)",
+          "date": "2026.11.17",
+          "url": "https://ng.investing.com/news/stock-market-news/exelixis-at-ubs-conference-zanzalintinib-sets-up-next-growth-phase-93CH-2812329"
+        },
+        {
+          "name": "Quartr summary of the Citi conference talk (machine-made; secondary)",
+          "date": "2026.12.01",
+          "url": "https://quartr.com/events/exelixis-inc-exel-citi-annual-global-healthcare-conference-2026_ofXj34sW"
+        },
+        {
+          "name": "Google Patents: US 11,542,259",
+          "date": "2026.12.24",
+          "url": "https://patents.google.com/patent/US11542259B2/en"
+        }
+      ]
+    },
+    {
+      "id": "zanzalintinib-crc-mrd",
+      "drug": "zanzalintinib, alone or with subcutaneous pembrolizumab",
+      "brand": "",
+      "codes": "XL092",
+      "indication": "Stage II and III colorectal cancer with tumour DNA still in the blood after treatment",
+      "modality": "oral small molecule",
+      "target": "VEGF receptors, MET, TAM kinases",
+      "mechanism": "As above, used before the cancer can be seen on scans.",
+      "stage": "Phase 3",
+      "stageDetail": "STELLAR-316: started in August 2026 by the company; the registry gives an estimated start of 18 Dec 2026.",
+      "designations": "None found.",
+      "rights": "Exelixis keeps all commercial rights worldwide (10-Q). No royalty owed on this drug was found in the parts read; the 3% owed on cabozantinib is described for that drug only. Merck supplies pembrolizumab and Natera the blood test.",
+      "econType": "owned",
+      "netMarginPct": 54,
+      "econNote": "My estimate, 54% of worldwide sales: 65% on US sales (100 less about 4 for making the drug and about 31 for selling and medical cost, in a company that already calls on the same cancer doctors) and 22% abroad, the lowest rate Ipsen pays on cabozantinib, because Exelixis sells nothing outside the US and no partner was found.",
+      "peakSalesUSDm": 515,
+      "peakSalesBasis": "US $380M: 12,500 patients a year (company: 12,000 to 13,000, secondary) x 21% = 2,640 x 8 months x $18,000. Abroad I add 35% of US sales: that is the ratio for cabozantinib today, $850M against $2,420M. Worldwide $515M. These patients have no visible disease, so they are not those of the third-line use.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2031.5,
+      "yearsToPeak": 5,
+      "loeYear": 2039.07,
+      "loeBasis": "25 Jan 2039, the end of US patent 11,542,259 as listed by Google Patents (filed 25 Jan 2019; that it covers the molecule is my inference from its summary). The 10-K says this patent and others end between 2039 and 2044 and ties no year to any one of them. Nothing is counted for later patents or for a patent extension, because no request is on record.",
+      "remainingDevCostUSDm": 130,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 33,
+      "posApprovalPct": 30,
+      "posBaseRatePct": 60,
+      "posRationale": "Phase 3 base rate 60%, cut to 30%: no data in this setting, bevacizumab, a drug against blood vessels, did not lengthen disease-free survival after surgery in two large trials (NSABP C-08: hazard ratio 0.89, not significant; AVANT: 1.17 and 1.07), immune drugs do little in this type, and side effects weigh more in people who feel well. Two ways to win (alone and combined) help a little. The $130M is my estimate for 600 patients.",
+      "keyTrial": "STELLAR-316 (NCT07750158), Phase 3, 600 patients planned, three arms with placebo; disease-free survival; primary completion 5 Apr 2030.",
+      "efficacy": "None in this setting.",
+      "safety": "No figures for this trial.",
+      "evidenceGaps": "No early data; the actual date of the first patient.",
+      "nextCatalyst": "Primary completion, April 2030.",
+      "competition": "No approved treatment; patients are watched.",
+      "categoryName": "Colorectal cancer: residual disease after surgery",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Watching; further chemotherapy.",
+      "risks": [
+        "No effect before visible disease",
+        "Patients stop for side effects"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07750158 (STELLAR-316)",
+          "date": "2026.12.24",
+          "url": "https://clinicaltrials.gov/study/NCT07750158"
+        },
+        {
+          "name": "Exelixis Q3 2026 results release (8-K exhibit 99.1)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+        },
+        {
+          "name": "Quartr summary of the Citi conference talk (machine-made; secondary)",
+          "date": "2026.12.01",
+          "url": "https://quartr.com/events/exelixis-inc-exel-citi-annual-global-healthcare-conference-2026_ofXj34sW"
+        },
+        {
+          "name": "Journal of Clinical Oncology: bevacizumab in stages II and III colon cancer (NSABP C-08)",
+          "date": "2011.01.01",
+          "url": "https://doi.org/10.1200/JCO.2010.30.0855"
+        },
+        {
+          "name": "Lancet Oncology: bevacizumab with chemotherapy after surgery for colon cancer (AVANT)",
+          "date": "2012.12",
+          "url": "https://doi.org/10.1016/S1470-2045(12)70509-0"
+        },
+        {
+          "name": "Google Patents: US 11,542,259",
+          "date": "2026.12.24",
+          "url": "https://patents.google.com/patent/US11542259B2/en"
+        }
+      ]
+    },
+    {
+      "id": "zanzalintinib-belzutifan-ccrcc",
+      "drug": "zanzalintinib with belzutifan",
+      "brand": "",
+      "codes": "XL092",
+      "indication": "Advanced clear cell kidney cancer: after adjuvant immunotherapy, and in later lines",
+      "modality": "oral small molecule",
+      "target": "VEGF receptors, MET, TAM kinases (belzutifan: HIF-2a)",
+      "mechanism": "Joins zanzalintinib to Merck's approved belzutifan.",
+      "stage": "Phase 3",
+      "stageDetail": "Two Phase 3 trials run by Merck: LITESPARK-033 (since November 2025) and LITESPARK-034 (since April 2026). Launch 2032.3: LITESPARK-034, in later lines, collects the data for its main result to 27 Nov 2030; a result, a filing and a ten-month review follow. The use after adjuvant therapy comes about a year later (27 Feb 2032) and sits inside the five-year ramp. The second check moved the launch from 2031.9.",
+      "designations": "None found.",
+      "rights": "Exelixis keeps all commercial rights worldwide (10-Q). No royalty owed on this drug was found in the parts read; the 3% owed on cabozantinib is described for that drug only. Merck pays for one of the two trials; Exelixis shares the cost of the other and supplies the drug.",
+      "econType": "owned",
+      "netMarginPct": 54,
+      "econNote": "My estimate, 54% of worldwide sales: 65% on US sales (100 less about 4 for making the drug and about 31 for selling and medical cost, in a company that already calls on the same cancer doctors) and 22% abroad, the lowest rate Ipsen pays on cabozantinib, because Exelixis sells nothing outside the US and no partner was found.",
+      "peakSalesUSDm": 440,
+      "peakSalesBasis": "US $325M, zanzalintinib only: 1,500 patients x 12 months x $18,000 = $324M (the draft had rounded this up to $330M). Of these, 900 are in second line and later: the tracker's Arcus record has about 2,200 second-line starts a year on a HIF-2a drug with a kinase inhibitor and gives casdatifan 35%; I give zanzalintinib half of belzutifan's 1,430, plus a quarter for later lines. The other 600 are a fifth of about 3,000 who relapse after adjuvant immunotherapy (my assumption). Abroad I add 35% of US sales: that is the ratio for cabozantinib today, $850M against $2,420M. Worldwide $440M. These are clear cell patients, so none is in the STELLAR-304 line. Cabozantinib is generic by launch, so nothing is taken from Cabometyx.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2032.3,
+      "yearsToPeak": 5,
+      "loeYear": 2039.07,
+      "loeBasis": "25 Jan 2039, the end of US patent 11,542,259 as listed by Google Patents (filed 25 Jan 2019; that it covers the molecule is my inference from its summary). The 10-K says this patent and others end between 2039 and 2044 and ties no year to any one of them. Nothing is counted for later patents or for a patent extension, because no request is on record.",
+      "remainingDevCostUSDm": 120,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 58,
+      "posApprovalPct": 52,
+      "posBaseRatePct": 60,
+      "posRationale": "Phase 3 base rate 60%. Up: belzutifan with a like drug, lenvatinib, beat cabozantinib (hazard ratio for progression 0.74). Down: no data for the pair were found, both trials also name survival as a primary endpoint, and one tests zanzalintinib's own part against belzutifan alone. 58% for a win in at least one, times 90%: 52%. The $120M is my estimate of Exelixis's share of one trial of 758 or 904 patients and the drug it supplies; the filings do not say which trial or what share.",
+      "keyTrial": "LITESPARK-033 (NCT07227402), 904 patients, against cabozantinib, primary completion 27 Feb 2032; LITESPARK-034 (NCT07489495), 758 patients, against belzutifan with placebo, primary completion 27 Nov 2030.",
+      "efficacy": "Zanzalintinib alone in 32 treated patients: 38% responses, 24% (4 of 17) after cabozantinib.",
+      "safety": "No figures for the pair found.",
+      "evidenceGaps": "No data for the pair; the cost split with Merck.",
+      "nextCatalyst": "LITESPARK-034 primary completion, November 2030.",
+      "competition": "Belzutifan with lenvatinib (approved 24 Sep 2026); casdatifan with cabozantinib (Phase 3, primary completion April 2028).",
+      "categoryName": "Kidney cancer: clear cell, HIF-2a combinations",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Welireg with Lenvima, casdatifan with cabozantinib.",
+      "risks": [
+        "Lenvatinib is already the approved partner",
+        "Merck controls the trials"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07227402 (LITESPARK-033)",
+          "date": "2026.12.24",
+          "url": "https://clinicaltrials.gov/study/NCT07227402"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07489495 (LITESPARK-034)",
+          "date": "2026.12.24",
+          "url": "https://clinicaltrials.gov/study/NCT07489495"
+        },
+        {
+          "name": "Exelixis Form 10-Q for Q3 2026 (read as extracts; the management discussion is cut off)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+        },
+        {
+          "name": "Exelixis Form 10-K for 2025",
+          "date": "2026.02.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+        },
+        {
+          "name": "FDA: belzutifan with lenvatinib approved in kidney cancer (LITESPARK-011)",
+          "date": "2026.09.24",
+          "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component"
+        },
+        {
+          "name": "Google Patents: US 11,542,259",
+          "date": "2026.12.24",
+          "url": "https://patents.google.com/patent/US11542259B2/en"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Exelixis Form 10-Q for Q3 2026 (read as extracts; the management discussion is cut off)",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+    },
+    {
+      "name": "Exelixis Q3 2026 results release (8-K exhibit 99.1)",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm"
+    },
+    {
+      "name": "Exelixis Form 10-Q for Q2 2026",
+      "date": "2026.08.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000098/exel-20260703.htm"
+    },
+    {
+      "name": "Exelixis Q2 2026 results release (8-K exhibit 99.1)",
+      "date": "2026.08.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000096/exel20260630exhibit991.htm"
+    },
+    {
+      "name": "Exelixis Form 10-K for 2025",
+      "date": "2026.02.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+    },
+    {
+      "name": "SEC company data for Exelixis (XBRL)",
+      "date": "2026.12.24",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000939767.json"
+    },
+    {
+      "name": "Exelixis 8-K: appeal ruling in the MSN case",
+      "date": "2026.08.31",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000104/exel-20260831.htm"
+    },
+    {
+      "name": "Exelixis 8-K: FDA review of zanzalintinib extended",
+      "date": "2026.09.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000108/exel-20260910.htm"
+    },
+    {
+      "name": "US Court of Appeals for the Federal Circuit, opinion 25-1236 (Exelixis and MSN)",
+      "date": "2026.08.31",
+      "url": "https://www.cafc.uscourts.gov/opinions-orders/25-1236.OPINION.8-31-2026_2747765.pdf"
+    },
+    {
+      "name": "FDA approval letter, MSN's cabozantinib tablets (ANDA 213878)",
+      "date": "2026.08.14",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213878Orig1s000ltr.pdf"
+    },
+    {
+      "name": "FDA approval letter, Handa's Omcazio capsules (NDA 220613)",
+      "date": "2026.09.03",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220613Orig1s000ltr.pdf"
+    },
+    {
+      "name": "Handa Oncology release on Omcazio",
+      "date": "2026.09.11",
+      "url": "https://handapharma.com/handa-oncology-receives-fda-final-approval-for-omcazio-cabozantinib-capsules/"
+    },
+    {
+      "name": "FDA Orange Book: Cabometyx patents and exclusivity",
+      "date": "2026.12.24",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208692&Appl_type=N"
+    },
+    {
+      "name": "Exelixis 8-K: settlement with Teva",
+      "date": "2023.07.18",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976723000072/exel-20230718.htm"
+    },
+    {
+      "name": "Exelixis 8-K: settlement with Cipla",
+      "date": "2024.05.20",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976724000074/exel-20240520.htm"
+    },
+    {
+      "name": "Exelixis Form 10-Q for Q3 2025 (Biocon settlement)",
+      "date": "2025.11.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976725000128/exel-20251003.htm"
+    },
+    {
+      "name": "Lancet: STELLAR-303 (abstract)",
+      "date": "2025.10",
+      "url": "https://doi.org/10.1016/S0140-6736(25)02025-2"
+    },
+    {
+      "name": "Exelixis release: STELLAR-303 in detail (reposted)",
+      "date": "2025.10",
+      "url": "https://investingnews.com/exelixis-announces-detailed-results-from-phase-3-stellar-303-pivotal-trial-evaluating-zanzalintinib-in-combination-with-an-immune-checkpoint-inhibitor-in-metastatic-colorectal-cancer-presented-at-esmo/"
+    },
+    {
+      "name": "FDA: belzutifan with lenvatinib approved in kidney cancer (LITESPARK-011)",
+      "date": "2026.09.24",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component"
+    },
+    {
+      "name": "FDA: cabozantinib approved in neuroendocrine tumours (CABINET)",
+      "date": "2025.03.26",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cabozantinib-adults-and-pediatric-patients-12-years-age-and-older-pnet-and-epnet"
+    },
+    {
+      "name": "NEJM: cabozantinib in advanced neuroendocrine tumours (CABINET)",
+      "date": "2025.02.13",
+      "url": "https://doi.org/10.1056/NEJMoa2403991"
+    },
+    {
+      "name": "Annals of Oncology: CheckMate 9ER, final analysis",
+      "date": "2026.01",
+      "url": "https://doi.org/10.1016/j.annonc.2025.09.006"
+    },
+    {
+      "name": "Exelixis: Cabometyx price filing (Vermont)",
+      "date": "2026.07",
+      "url": "https://www.exelixis.com/wp-content/uploads/2026/07/Cabometyx-VT-Long-Form-Disclosure_July-2026.pdf"
+    },
+    {
+      "name": "Royalty Pharma presentation (end of its non-US cabozantinib royalty)",
+      "date": "2025.12.19",
+      "url": "https://www.royaltypharma.com/wp-content/uploads/2025/12/RP-Pre-Quarterly-2025-Q4_vFinal.pdf"
+    },
+    {
+      "name": "Quartr summary of Ipsen nine-month sales (secondary)",
+      "date": "2026.10",
+      "url": "https://quartr.com/events/ipsen-s-a-ipn-q3-2026-tu_oCJfc3Qu"
+    },
+    {
+      "name": "Google Patents: US 11,542,259",
+      "date": "2026.12.24",
+      "url": "https://patents.google.com/patent/US11542259B2/en"
+    },
+    {
+      "name": "Q3 2026 call, third-party transcript (secondary)",
+      "date": "2026.10.29",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/exelixis-exel-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "name": "Q1 2026 call, third-party transcript (secondary)",
+      "date": "2026.05.05",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/exelixis-exel-q1-2026-earnings-transcript/"
+    },
+    {
+      "name": "Quartr summary of the Citi conference talk (machine-made; secondary)",
+      "date": "2026.12.01",
+      "url": "https://quartr.com/events/exelixis-inc-exel-citi-annual-global-healthcare-conference-2026_ofXj34sW"
+    },
+    {
+      "name": "Quartr summary of the Stifel conference talk (machine-made; secondary)",
+      "date": "2026.11.12",
+      "url": "https://quartr.com/events/exelixis-inc-exel-stifel-2026-healthcare-conference-2026_ofXj3YrC"
+    },
+    {
+      "name": "Investing.com summary of the UBS conference talk (secondary)",
+      "date": "2026.11.17",
+      "url": "https://ng.investing.com/news/stock-market-news/exelixis-at-ubs-conference-zanzalintinib-sets-up-next-growth-phase-93CH-2812329"
+    },
+    {
+      "name": "Investing.com summary of the Wells Fargo conference talk (secondary)",
+      "date": "2026.09.08",
+      "url": "https://www.investing.com/news/transcripts/exelixis-at-wells-fargo-conference-zanzalintinib-takes-center-stage-93CH-4892072"
+    },
+    {
+      "name": "OncLive: zanzalintinib with nivolumab in untreated clear cell kidney cancer (secondary)",
+      "date": "2025.09.03",
+      "url": "https://www.onclive.com/view/zanzalintinib-plus-nivolumab-generates-early-antitumor-activity-in-untreated-advanced-ccrcc"
+    },
+    {
+      "name": "ASCO journal article on zanzalintinib as cabozantinib's successor (read as a search extract)",
+      "date": "2025",
+      "url": "https://ascopubs.org/doi/abs/10.1200/OA-25-00112"
+    },
+    {
+      "name": "Exelixis Q2 2025 release (head and neck Phase 3 dropped; reposted)",
+      "date": "2025.07.28",
+      "url": "https://www.biospace.com/press-releases/exelixis-announces-second-quarter-2025-financial-results-and-provides-corporate-update"
+    },
+    {
+      "name": "CMS: Medicare negotiation timeline",
+      "date": "2026.11.01",
+      "url": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf"
+    },
+    {
+      "name": "Health Affairs Forefront: final rule for 2029 Medicare prices (read as a search extract)",
+      "date": "2026.11.20",
+      "url": "https://www.healthaffairs.org/content/forefront/administration-finalizes-medicare-drug-price-negotiation-program-rule-2029"
+    },
+    {
+      "name": "StockAnalysis: analyst estimates (secondary; ratings updated 13 Nov 2026)",
+      "date": "2026.12.24",
+      "url": "https://stockanalysis.com/stocks/exel/forecast/"
+    },
+    {
+      "name": "FDA drug listing (NDC directory, openFDA): Omcazio, with the marketing start date its maker reports",
+      "date": "2026.12.23",
+      "url": "https://api.fda.gov/drug/ndc.json?search=brand_name:omcazio"
+    },
+    {
+      "name": "FDA label for Omcazio as listed (openFDA; effective 11 Nov 2026)",
+      "date": "2026.11.11",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:omcazio"
+    },
+    {
+      "name": "NEJM: everolimus for advanced pancreatic neuroendocrine tumors (RADIANT-3)",
+      "date": "2011.02.10",
+      "url": "https://doi.org/10.1056/NEJMoa1009290"
+    },
+    {
+      "name": "Lancet: everolimus for advanced neuroendocrine tumours of the lung or gastrointestinal tract (RADIANT-4)",
+      "date": "2016.03.05",
+      "url": "https://doi.org/10.1016/S0140-6736(15)00817-X"
+    },
+    {
+      "name": "Journal of Clinical Oncology: bevacizumab in stages II and III colon cancer (NSABP C-08)",
+      "date": "2011.01.01",
+      "url": "https://doi.org/10.1200/JCO.2010.30.0855"
+    },
+    {
+      "name": "Lancet Oncology: bevacizumab with chemotherapy after surgery for colon cancer (AVANT)",
+      "date": "2012.12",
+      "url": "https://doi.org/10.1016/S1470-2045(12)70509-0"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05425940 (STELLAR-303)",
+      "date": "2026.12.24",
+      "url": "https://clinicaltrials.gov/study/NCT05425940"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05678673 (STELLAR-304)",
+      "date": "2026.12.24",
+      "url": "https://clinicaltrials.gov/study/NCT05678673"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06943755 (STELLAR-311)",
+      "date": "2026.12.24",
+      "url": "https://clinicaltrials.gov/study/NCT06943755"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07750158 (STELLAR-316)",
+      "date": "2026.12.24",
+      "url": "https://clinicaltrials.gov/study/NCT07750158"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07227402 (LITESPARK-033)",
+      "date": "2026.12.24",
+      "url": "https://clinicaltrials.gov/study/NCT07227402"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07489495 (LITESPARK-034)",
+      "date": "2026.12.24",
+      "url": "https://clinicaltrials.gov/study/NCT07489495"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07428616 (STELLAR-201)",
+      "date": "2026.12.24",
+      "url": "https://clinicaltrials.gov/study/NCT07428616"
+    }
+  ],
+  "researchNotes": "Researched on request on 24 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; the balance sheet, income, cash flow and share figures were matched to the SEC's structured data, and the FDA letters and the appeals opinion were read in full. What the market pays: 261.23M diluted shares x $67.57 = $17,651M, less $1,400M of cash = $16,252M. Against that the model has $7,973M of drugs (Cabometyx in the US $5,811M, royalties $443M, zanzalintinib $1,719M) less $4,123M of costs outside them: $3,850M. The shares in 2026: the 52-week range is $39.71 to $73.69; the company paid an average $47.85 for its shares in the second quarter and $55.77 in the third. The causes of the rise were not established. Model check (valuation date 2026.9, 9%, tax 21%): Cabometyx US $5,811M ($22.25 a share); royalties $443M ($1.69); zanzalintinib in third-line colorectal $789M ($3.02), non-clear cell kidney $570M ($2.18), neuroendocrine $206M ($0.79), residual colorectal disease $54M ($0.21), with belzutifan $101M ($0.39). Drugs $7,973M plus cash $1,400M = $9,373M, $35.88 a share (-46.9%). After costs $20.10 (-70.3%); stress test $25.94 (-61.6%); stress test after costs $10.15 (-85.0%). Modelled company revenue, new uses at their odds: $2,564M in 2027, $2,597M in 2028, $2,707M in 2030, $1,417M in 2031. Analysts expect $2.88B for 2027 (secondary). Copies of cabozantinib. The weighted case has MSN at 30% from 15 Jan 2030, everyone else from 1 Jan 2031, and Omcazio sold at 80% odds with a 10% loss. With certainty: interchangeable copies from 1 Jan 2028 $23.68 ($7.90 after costs), from 15 Jan 2030 $33.14 ($17.36), from 1 Jan 2031 $37.05 ($21.27), and, if every settled date moved to the end of the 2032 patents, $41.11. MSN at even odds $35.10, kept out $37.05. Omcazio never sold $37.46, sold and taking 5% $36.47, 10% $35.48, 40% $29.55. Medicare price certain $35.32, none $36.72. None of these risks $39.75. Cabometyx underlying sales flat from 2027 $33.29 ($17.51 after costs); at the company's $3B by 2030 $36.54. These cases move the weighted path and hold the other lines. Zanzalintinib. Colorectal decision: refused $32.80, approved $36.42 ($17.02 and $20.64 after costs). STELLAR-304 failing $33.57, approval certain $37.30; both kidney lines failing $32.82; neuroendocrine $34.73 and $37.03; residual disease $35.26 and $37.32; with belzutifan $35.13 and $36.57. All peaks halved $31.94, doubled $43.78 ($16.16 and $27.99 after costs). Every approval certain $41.11 ($25.33 after costs); every use refused, trials paid for, $27.98. US sales only, nothing abroad: $35.02. Exclusivity to 2044 $38.67. What the price asks for: with all else unchanged zanzalintinib must peak at $11.8B worldwide over its five uses, 5.0 times my $2.4B (about $8.8B in the US), or $16.5B after costs, before odds; with every approval certain, $7.1B. The company spoke in 2025 of about $5B of US sales by 2033 (search extract); in November 2026 a summary of a talk has $5B or more as the total opportunity of seven pivotal studies, which is a market size and not a forecast. At $5B in the US and my odds the model gives $50.60 a share, $34.82 after costs. Or, with zanzalintinib as modelled, cabozantinib would have to stay free of interchangeable copies in the US until about 2044, some 13 years past the settled date, with sales held at the 2030 level. Its last listed patent ends on 9 Jul 2033; exclusivity to that date would give $45.85 a share. Discount rate 10.5% $34.35 ($19.06 after costs), 7.5% $37.58 ($21.28). Yearly spending 20% higher $16.94, 20% lower $23.25 after costs. Profile: profitable_commercial (9%): operating profit was $768.2M in nine months of 2026 with no one-off items added back. The neighbouring rate is 10.5%. No double counting: US sales and partners' sales are separate; the 3% royalty owed is inside cost of sales in the US line and taken off the rate in the royalty line; zanzalintinib's five uses are different patients; what it takes from Cabometyx to 2030 is out of that line; early copies and a Medicare price are in the sales path and not in the odds or the end date; buybacks are out of the September cash and the shares bought are out of the count. Against the rest of the tracker: the Arcus record values casdatifan with cabozantinib only and names zanzalintinib as a rival; it does not value the STELLAR-009 pairing, which was terminated in 2025 with 25 patients, so nothing there needs changing on that point. I use its second-line kidney counts. It has cabozantinib generics from 2030 to 2031, as here. The Kura record starts from the same Arcus count: about 4,800 second-line patients who could take a cabozantinib regimen, before the 8% that the Arcus record then takes off. The Lyell record assumes 20,000 US third-line colorectal patients; I use the company's 23,000. The HUTCHMED record has fruquintinib at a $520M peak outside China. The colorectal comparison file covers first line and gives the same FDA date. The Inhibrx record still lists zanzalintinib among late-stage rivals in head and neck cancer; Exelixis dropped that Phase 3 in July 2025. Text only, no value: STELLAR-201 in meningioma and STELLAR-202 in squamous lung cancer (Phase 2, 2028); a planned second group of pivotal trials, likely with first-line kidney cancer; in Phase 1 XL309 (USP1, licensed from Insilico; the registry now says not recruiting), XB010 (5T4 conjugate), XB628 (PD-L1 and NKG2A), XB371 (tissue factor conjugate) and an option on Sairopa's ADU-1805; before the clinic XL558, XB773 and XB404. Stopped: zanzalintinib in head and neck cancer, XL495, XB064, XB033, XB002 and XL102. Not found: the outcome of the 2 Nov 2026 patent trial, whether it was held, any request for rehearing, a first sale, price or seller of Omcazio beyond its listing date, any launch of MSN's tablet, Sun's date, sales by tumour, a zanzalintinib price, the STELLAR-303 response rate, 2027 guidance, buybacks after September, option prices at September, and the October 10-Q's management discussion. From secondary sources only: remarks from calls and conferences, rival trial data where marked, and the company's market sizes. Second check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the SEC's structured data, the FDA's drug listing and the engine's code). Six inputs changed. (1) Shares. The draft took the cover count of 19 Oct 2026 (244.01M) with the cash of 2 Oct, so the 0.667M shares bought in between were out of the count while their cost was still in the cash. Both are now at 2 Oct: 244.68M basic, 261.23M diluted. (2) The odds that Handa's capsule is sold rose from 50% to 80%. The FDA's drug listing, opened for this check, shows its three strengths with a marketing start date of 1 Nov 2026, the maker's own entry. The loss if it is sold stays at 10% of sales, because a pharmacist cannot swap it for the tablet. The Cabometyx level fell from $2,380M to $2,300M. (3) Zanzalintinib in non-clear cell kidney cancer launches at 2028.4, not 2028.0: no faster review is on record. (4) With belzutifan it launches at 2032.3, not 2031.9: the first of the two trials collects its main data to 27 Nov 2030. (5) In neuroendocrine tumours the odds fell from 60% to 50%: the control is an active drug that did about as well against placebo as cabozantinib, and zanzalintinib has no data there. (6) The US peak with belzutifan is $325M, not $330M: 1,500 patients for 12 months at $18,000 is $324M. The cost calculator was run again: $1,015M a year, where the draft had $1,004M. Model value $36.99 to $35.88 a share; after costs $21.34 to $20.10; stress test $26.65 to $25.94; stress test after costs $11.00 to $10.15. Kept after a rebuild: cash of $1,399.8M and no borrowings; MSN at 30% from 15 Jan 2030, and the settled date of 1 Jan 2031 as the end year, with the chance of earlier copies in the sales level once; the Medicare cut; the royalty rate of 20.5% (royalties of $51.8M on about $212M of partners' sales in the third quarter, 24.4%, less the 3% owed) and its end in mid 2029, the middle of the year in which the European and Japanese protection ends; the 3% owed taken once in each cabozantinib line, which agrees with the Royalty Pharma record written the same day (its US share ended in September 2026; the cost to Exelixis did not); the colorectal odds of 85% and the other odds and peaks; the five-year end of the cost charge, the tracker's convention for a company with sales, with the rule's own end beside it; tax at 21%. Added: the other makers with filings, the trials of bevacizumab and everolimus behind two sets of odds, and the years of exclusivity the price needs. Not confirmed from a primary source: whether the patent trial of 2 Nov 2026 was held and how it ended (a search on 24 Dec 2026 found no ruling); any sale, price or seller of Omcazio beyond its listing date; the cost of the shares bought after 2 Oct; Sun's licence date; the October 10-Q's management discussion; and the remarks from calls and conferences.",
+  "valueCase": {
+    "whyCheap": "It is not cheap on the model. The shares closed at $67.57 on 24 Dec 2026, inside a 52-week range of $39.71 to $73.69. The market pays $16.3B for the business after cash. The model has the drugs at $8.0B: Cabometyx in the US $5,811M, royalties $443M and zanzalintinib $1,719M. With cash that is $35.88 a share (-46.9%), and $20.10 (-70.3%) after costs the lines do not carry. The rest of the price is a bet that zanzalintinib becomes far larger than I model.",
+    "marketFears": [
+      "Copies of Cabometyx before 2031",
+      "A Medicare price from 2029",
+      "A small gain and heavy side effects for zanzalintinib in colorectal cancer",
+      "A disappointing STELLAR-304",
+      "Belzutifan combinations taking kidney patients"
+    ],
+    "closesGap": [
+      {
+        "event": "CMS list for 2029 Medicare prices",
+        "date": "2027-02-01"
+      },
+      {
+        "event": "FDA decision on zanzalintinib in colorectal cancer",
+        "date": "2027-03-03"
+      },
+      {
+        "event": "STELLAR-304 first result (guided Q1 2027)",
+        "date": "2027-03-31"
+      },
+      {
+        "event": "Ruling on the 2032 patent against MSN (my estimate; no date set)",
+        "date": "2027-06-30"
+      }
+    ],
+    "trapRisks": [
+      "Interchangeable copies from January 2030: $33.14 a share, $17.36 after costs; from 2028: $23.68.",
+      "Zanzalintinib refused in colorectal cancer: $32.80.",
+      "Zanzalintinib fails in every use: $27.98, $12.20 after costs.",
+      "Omcazio sold and taking 40% of sales: $29.55.",
+      "Costs outside the lines run ten years, not five: $9.84 after costs."
+    ],
+    "financing": "No need for new shares. Cash and securities of $1,399.8M, no borrowings, and $839.5M of operating cash flow in nine months of 2026, $94.3M of it from prepaid items. The company spends more than that on its own shares: $1,001.1M in the same months, with $347.9M still authorised.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model gives $35.88 a share against $67.57 (-46.9%), $20.10 after costs (-70.3%), $25.94 under the stress test (-61.6%) and $10.15 with both (-85.0%). With every zanzalintinib approval certain it is $41.11, still below the price, and with none of the risks of early copies or a Medicare price it is $39.75. The business is very profitable and free of debt, but its main product has about four years of exclusivity left, and the price asks the successor to peak at 5.0 times what I model."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Short-lived",
+    "anchorAsset": "cabozantinib (Cabometyx), kinase inhibitor, kidney, liver, thyroid and neuroendocrine cancers",
+    "reason": "The main asset loses exclusivity on 1 Jan 2031 by settlement, before the 2032 line the grades draw, and two copies already have full FDA approval, one of them listed by its maker as marketed from 1 Nov 2026. Outside the US its patents end in 2029. Zanzalintinib is wholly owned and protected to 2039 or later, but it is not yet approved and is worth $1,719M in the model against $5,811M for Cabometyx in the US. Approval in colorectal cancer and a clear win in kidney cancer would move the grade towards Solid.",
+    "exclusivityThrough": "1 Jan 2031 in the US (settled generics); 2029 abroad; zanzalintinib to 2039 or later",
+    "threats": [
+      "MSN's approved generic from January 2030 if it wins on the 2032 patent",
+      "Handa's approved capsule",
+      "A Medicare price from 2029",
+      "Belzutifan combinations in kidney cancer"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-24",
+    "checked": true,
+    "annualUSDm": 1015,
+    "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator on the third quarter of 2026 at an annual rate. Costs $1,561M: cost of sales $26.2M, research $209.5M and selling, general and administrative $154.6M, x 4. Stock pay of $115M is counted; the release names no one-off items. Revenue $2,633M: US sales $2,420M, partners' royalties at the net rate used $174M, and $39M of other licence and service income with no line, which I let stop from 2030 (my assumption). Operating result $1,072M, against $1,074M reported at the same rate. At today's sales the lines credit $2,110M of pre-tax profit and charge $128M of development in the next twelve months, a gap of $909M. Along the model's sales the gap runs $884M in 2026, $919M in 2027, $928M in 2028, $911M in 2029, $958M in 2030, $1,196M in 2031 (present value $3,927M) with costs flat and $884M in 2026, $943M in 2027, $992M in 2028, $1,017M in 2029, $1,107M in 2030, $1,387M in 2031 ($4,316M) with costs growing 3% a year. The midpoint, $4,122M, equals $1,015M a year, $15.78 a share. It pays for research: about $838M a year is spent and the lines charge $420M in all, over several years. The rest is head office and the launch cost that the ramped margins leave out. What that research may yield beyond the seven lines has no value here, so the figure is hard on the company if it works. On the middle of the 2026 guidance (costs $1,543M) $996M a year and $20.39 a share after costs. Without stock pay $896M a year and $21.95. 20% higher $16.94 a share after costs, 20% lower $23.25. The charge is before tax, as the rule has it.",
+    "untilYear": 2031.9,
+    "untilBasis": "Five years, to 2031.9, the limit of the rule, set by hand. The gap does not close in either case. The rule also stops at the end of exclusivity of the largest marketed drug, and the calculator left alone stops on 1 Jan 2031: $966M a year to 2031.0, $3,336M in all, and $23.11 a share after costs. That end is not used, because the research that Cabometyx pays for does not stop with it; the Incyte and Alkermes records made the same choice. When the charge stops the gap in 2031 is $1,196M a year with costs flat and $1,387M with costs growing; part of that is the selling cost of Cabometyx, which the company would cut. Charged at the same figure to 2036.9 the value after costs would be $9.84.",
+    "raiseUSDm": 0,
+    "raiseBasis": "No raise. Cash and securities $1,399.8M, no borrowings, $839.5M of operating cash flow in nine months of 2026. Modelled revenue at the odds used less the same cost base, before tax: $1,042M in 2027, $1,075M in 2028, $1,112M in 2029, $1,146M in 2030, -$144M in 2031 with costs flat, and $995M in 2027, $980M in 2028, $967M in 2029, $950M in 2030, -$393M in 2031 with costs growing 3% a year. With tax at 21% on the profitable years, cash would stand at $4,712M and $4,082M at the end of 2031, before buybacks, which could use most of it.",
+    "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set to the five-year limit (CAP=2031.9). Cost of sales by line: Cabometyx 4.34% (the 3% royalty inside it), royalties none (the 3% is taken off the rate), zanzalintinib in colorectal cancer 4% of the 80% of worldwide sales that the company would book. Inputs in gen/cost.json.",
+    "_checkNote": "Second check, 24 Dec 2026. The calculator was run again on the built record after the review's changes to the lines: $1,015M a year to 2031.9, where the draft had $1,004M. Rebuilt and kept: costs at the third-quarter rate, $1,561M (26.2 + 209.5 + 154.6 = 390.3, x 4; each figure confirmed at the source by the checker), with stock pay in and no one-off item named; revenue of $2,633M on the lines' own footing, against $2,635M reported at the same rate; the 3% royalty owed counted once, inside cost of sales in the US and off the rate abroad. The end year stays at the five-year limit, the tracker's convention for a company with sales (Incyte, Alkermes, BeOne, BioMarin, argenx). The rule's own end is the end of exclusivity of the largest drug, 1 Jan 2031: $966M a year and $23.11 a share after costs, against $20.10 here. No raise: the cash schedule in the basis was rebuilt, and cash grows in every year to 2030. The charge gives no value to what the research may yield beyond the seven lines."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-24",
+    "checked": true,
+    "grade": "Proven in a controlled trial",
+    "assetId": "zanzalintinib-crc-3l",
+    "drug": "zanzalintinib with atezolizumab",
+    "indication": "Previously treated metastatic colorectal cancer",
+    "evidence": "Phase 3, 901 patients against regorafenib: survival 10.9 against 9.4 months (hazard ratio 0.80, P=0.0045). The second primary endpoint, survival in patients without liver metastases, missed (0.83, P=0.1185).",
+    "vsStandard": "Better than regorafenib. Not tested against trifluridine/tipiracil with bevacizumab, which gave 10.8 against 7.5 months in its own trial.",
+    "mechanism": "The targets are those of cabozantinib, approved in several cancers. What atezolizumab adds is not proven.",
+    "path": "FDA decision due 3 Mar 2027, after a three-month extension.",
+    "risk": "The gain is 1.5 months with grade 3 or 4 side effects in 59% against 37%; the evidence in the other four uses is thin or absent.",
+    "provesIt": {
+      "event": "FDA decision",
+      "date": "2027-03-03"
+    }
+  }
+}

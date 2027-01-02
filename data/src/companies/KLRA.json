@@ -5,167 +5,166 @@
  "hq": "Waltham, Massachusetts",
  "website": "https://www.kailera.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer appears in the StockTitan and Finviz press-release lists or in the EDGAR filing list (latest filings are the 10-Q and an Item 2.02 8-K dated 2026-11-04). Hengrui Pharma (licensor) received 5,677,603 Series A-2 preferred shares worth 19.9% of fully diluted capital at issuance in 2024 (10-Q related-party note); its current stake is not disclosed. My estimate, if it kept all shares, is about 6M common shares, roughly 5% of 129.85M (preferred converted at about 1.074 common per preferred).",
+ "statusNote": "Independent. Listed in April 2026 at $16.00 a share. SEC's filing list, read on 23 Dec 2026, shows no offering, merger or tender offer since; the latest filings are the 10-Q and 8-K of 4 Nov 2026. Two Bain Capital entities held about 37.7% and Hengrui, the licensor, 8.9% (filings of April and August 2026). By my count the IPO lock-up ended in mid-October 2026. Under the licence, Hengrui's commercial supply duties end if control changes, and a sale to a company based in Greater China needs its consent.",
  "profile": "clinical_stage",
- "oneLiner": "Obesity-focused biotech that holds rights outside Greater China to Hengrui Pharma's incretin portfolio: once-weekly ribupatide injection (Phase 3), oral ribupatide, oral safiglipron (KAI-7535) and the KAI-4729 tri-agonist.",
- "whyOnList": "The stock trades at $12.34, below the $16.00 IPO price, with $1,037.6M of cash (about $7.91 net cash per share) against a $1,602M market cap, so the market ascribes about $0.56B of enterprise value to a fully enrolled Phase 3 obesity injectable. The next 18 months bring U.S. Phase 2b high-dose ribupatide data (mid-2027), global safiglipron Phase 2 data (mid-2027) and the oral ribupatide Phase 3 start (1H 2027); a financing of about $1B is likely before the KaiNETIC Phase 3 topline (mid-2028, at the edge of the window). The Phase 2b result and the financing terms are the events most likely to move the stock 20% or more.",
+ "oneLiner": "Kailera develops obesity drugs licensed from Hengrui of China, for the world outside Greater China: ribupatide, a weekly injection in Phase 3, its tablet form, the pill safiglipron, and the triple agonist KAI-4729. It has $1,037.6M of cash and no sales.",
+ "whyOnList": "At $14.27 the market value is $1,853M. Cash is $1,037.6M with no debt, so the market pays about $815M for four drugs. The model gives ribupatide injection $795.6M after odds and costs, and the other three together -$334M, because their trials cost more than their weighted profit. That is $10.94 a share (-23%), and $7.66 (-46%) after overhead and a share sale. The US high-dose Phase 2b is due in mid-2027 and the KaiNETIC Phase 3 results in mid-2028.",
  "therapeuticAreas": [
   "Obesity",
   "Metabolic and endocrine"
  ],
  "market": {
-  "price": 12.34,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 1602.4,
+  "price": 14.27,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 1853,
   "sharesBasicM": 129.85,
-  "sharesDilutedM": 136.1,
-  "sharesNote": "Basic: 129,850,481 common shares on the 10-Q cover as of 2026-10-29 (single class); 12.34 x 129.85 = $1,602.4M. Diluted adds about 6.3M from the treasury method on 19.15M options at a $9.32 weighted-average strike (10-Q Note 10, 2026-09-30): 3.90M exercisable options at $5.37 give about 2.2M; the other roughly 8.5M pre-2026 options (implied average strike about $6.4, my arithmetic from the table) give about 4.1M; the 6.74M options granted in 2026 at a $15.34 average strike add nothing (the 10-Q intrinsic value of $67.1M is consistent with only the pre-2026 options being in the money). No warrants, convertible notes or preferred stock remain (all preferred converted into 84,596,391 shares at the 2026-04-20 IPO). RSU count not disclosed; the 1.30M-share ESPP is ignored. Cash is the 2026-09-30 balance; no financing has closed since (IPO of 44,921,875 shares at $16.00, gross $718.8M, net $662.0M, is already in cash and shares). No S-3 or 424B filing appears in the EDGAR list.",
+  "sharesDilutedM": 137,
+  "sharesNote": "Basic: 129,850,481 common shares at 29 Oct 2026 (10-Q cover). Diluted 137.0M adds 7.15M by the treasury-stock method at $14.27. The 10-Q has 19,150,119 options at an average of $9.32. The 3,895,203 that can be exercised, at $5.37, add 2.43M. The other older options, about 8.51M at an implied $6.36 (my arithmetic), add 4.72M. The 6,741,274 granted in 2026 at $15.34 are taken as out of the money, which leans low. 1,302,000 options vest only on share price levels that are not disclosed; they are counted. No warrants, preferred stock or stock units were found. The 2026 plan has 9,156,475 shares left for new awards and can grow by up to 5% of the shares outstanding each 1 January from 2027; awards not yet made are not counted, and the stock pay in the yearly spending stands for them. The cover count is 166,298 shares above the count at 30 Sep 2026; if those came from options exercised in October, about 0.1M shares are counted twice.",
   "cashUSDm": 1037.6,
   "cashDate": "2026-09-30",
+  "cashNote": "Cash $106.537M, current securities $794.917M and long-term securities $136.187M = $1,037.641M (Q3 10-Q). It includes the April 2026 IPO ($662.0M net). No financing is on file since. Spending since that date is not deducted, as in every record.",
   "debtUSDm": 0,
-  "debtNote": "No borrowings. stockanalysis.com shows $9.97M total debt, which equals operating lease liabilities ($1.09M current plus $8.88M non-current); excluded from debt.",
+  "debtNote": "No loans, notes or royalty financing. Left out: office leases of $10.0M, whose rent is in the yearly spending. Nothing fixed is owed to Hengrui; milestones that depend on events are in the drug lines.",
   "quarterlyOpexUSDm": 106.3,
-  "runwayGuidance": "Cash, equivalents and marketable securities of $1,037.6M are expected to fund operations \"into mid-2028\" (Q3 2026 release, 2026.11.04). 10-Q Note 1 says the cash is sufficient for at least twelve months and that the company's future viability depends on raising additional capital; it does not conclude that substantial doubt exists.",
+  "runwayGuidance": "4 Nov 2026: 'runway into mid-2028' (Q3 release). Cash used in Q3 was $133.7M against $106.3M of expenses, mainly because about $40M of bills and accruals were paid down; without that it was about $93M. The 10-Q says the cash covers at least twelve months and that more capital will be needed.",
   "ltmRevenueUSDm": 0,
   "consensusPriceTargetUSD": 43,
-  "analystRatingSummary": "7 analysts: 6 Strong Buy, 1 Buy, 0 Hold; mean target $43, median $44, range $30 to $57 per stockanalysis.com forecast page, data updated 2026-11-19"
+  "analystRatingSummary": "StockAnalysis (secondary source, data of 19 Nov 2026, not refreshed): seven analysts, average target $43, range $30 to $57. The tracker's first-pass row cites a 2032 revenue consensus of $2,089M, not confirmed at a source."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. No royalty interests, listed stakes or priority review vouchers. Hengrui keeps Greater China rights and runs the China trials.",
+ "otherAssetsNote": "Nothing counted. No royalties, listed stakes or vouchers. Tax losses are not valued: the accumulated deficit was $654.5M at 30 Sep 2026, and the usable tax loss was not found. The company pays no tax; the engine taxes profit at 21%. Rights in mainland China, Hong Kong, Macau and Taiwan belong to Hengrui and are not counted.",
  "thesis": {
   "bull": [
-   "KaiNETIC (about 5,000 patients, three 76-week trials) reproduces the GEMINI-1 effect in a Western population: 15.0 to 16.3 points of placebo-adjusted weight loss at 48 weeks in China at 4 mg and 6 mg, a tirzepatide-class result.",
-   "KaiNETIC-3 includes an open-label semaglutide 2.4 mg arm with a head-to-head weight-loss comparison; a win would support premium positioning.",
-   "U.S. Phase 2b at 10 to 20 mg in patients with BMI 35 or higher shows no plateau and acceptable tolerability, giving a higher-efficacy dose and a path to a Class II/III obesity label.",
-   "Oral ribupatide (11.9% treatment-policy and 12.1% efficacy-estimand weight loss at 26 weeks at 25 mg, low GI rates) enters global Phase 3 in 1H 2027 and could reach the large oral market that Foundayo and the Wegovy pill are opening.",
-   "Net cash of $7.91 per share covers 64% of the share price, and four programs share one licensor-supplied supply chain."
+   "Ribupatide injection has a positive Phase 3 in China: 17.7% weight loss at 48 weeks against 1.4% on placebo in 567 people (JAMA, November 2026).",
+   "The three global KaiNETIC trials (5,070 people) are fully enrolled, and one compares ribupatide with semaglutide 2.4 mg.",
+   "The mechanism is that of tirzepatide, whose Zepbound brand sold about $5.3 billion in the US in one quarter.",
+   "The tablet cut weight by 11.9% at 26 weeks against 2.1% on placebo, and nobody stopped for gut side effects.",
+   "Cash of $1,037.6M is $7.57 a diluted share, and there is no debt."
   ],
   "bear": [
-   "Four late entrants (ribupatide, oral ribupatide, safiglipron, KAI-4729) face Lilly (tirzepatide, orforglipron approved April 2026, retatrutide) and Novo (Wegovy pill, CagriSema planned for early 2027) with self-pay prices already at $149 to $299 per month.",
-   "Cash lasts only into mid-2028, before the first approval (estimated late 2029); a raise of about $1B is likely, probably near or below the current price.",
-   "Kailera pays Hengrui tiered royalties (mid-single-digit to low-tens percent of net sales) plus up to $5.7B in commercial milestones, cutting margin versus an owned drug, and depends on Hengrui for clinical supply.",
-   "Safiglipron's China Phase 3 showed 70% nausea and 67-69% vomiting for 9.8% treatment-policy weight loss at 180 mg, a weak tolerability profile that cut the stock 10% on 2026-07-07.",
-   "The KaiNETIC topline (mid-2028) lands after the cash-runway signal and at the edge of the tracking window; essentially all positive modelled value sits in one injectable drug."
+   "It would launch about 2030, after tirzepatide, semaglutide and Glemway and probably after retatrutide and Viking's drug.",
+   "Prices are falling: Medicare pays $245 a month and new brands start at $149 to $299 for people who pay themselves.",
+   "Hengrui takes a royalty from mid-single digit to low-tens percent, up to $5.7B of sales milestones and up to $200.0M of milestones on safiglipron.",
+   "Cash lasts into mid-2028, about when KaiNETIC reads out. The model has $1,130M still to raise.",
+   "The other three drugs cost more to develop than they are worth here (-$334M together)."
   ],
-  "keyDebate": "Can ribupatide injection, arriving about 2030 as a fourth or fifth incretin from a Chinese-sourced supply chain, win enough share at falling net prices to justify the roughly $1.1B of further financing it needs?"
+  "keyDebate": "Can a late obesity drug, licensed with royalties, earn enough at falling prices? On my inputs ribupatide injection reaches $3,000M of peak sales. At the record's odds the price needs about $4,000M, or about $3,000M if approval were certain, before the overhead. The first Western test is the high-dose Phase 2b in mid-2027; the answer comes with KaiNETIC in mid-2028."
  },
  "catalysts": [
   {
    "date": "2026-12-31",
    "windowEnd": "2026-12-31",
-   "dateLabel": "By end-2026",
+   "dateLabel": "By end-2026 (company guidance)",
    "certainty": "guided",
-   "event": "KAI-4729 (tri-agonist) first Phase 1 trial outside China starts under the active U.S. IND",
+   "event": "KAI-4729: first trial outside China starts (single dose, 60 people, blood levels only)",
    "assetId": "kai-4729-obesity",
    "type": "Other",
    "importance": "low",
    "posPct": 90,
-   "winLooksLike": "First participants dosed by year-end with no regulatory delay.",
-   "sourceUrl": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html"
+   "winLooksLike": "First person dosed. No start had been announced by 23 Dec 2026.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07924761"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Early January 2027 (Novo Nordisk)",
+   "certainty": "guided",
+   "event": "Rival: US launch of Glemway (cagrilintide with semaglutide), approved 17 Dec 2026",
+   "assetId": "ribupatide-injection-obesity",
+   "type": "Competitor launch",
+   "importance": "low",
+   "winLooksLike": "For Kailera, prices that hold near $299 a month for people who pay themselves.",
+   "sourceUrl": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643"
   },
   {
    "date": "2027-03-31",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "1H 2027",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (Lilly plan)",
    "certainty": "guided",
-   "event": "Global Phase 3 program for oral ribupatide (two trials, up to 25 mg daily, 60 weeks) begins; follows the completed FDA end-of-Phase 2 meeting",
+   "event": "Rival: Lilly files retatrutide for obesity in the US",
+   "assetId": "ribupatide-injection-obesity",
+   "type": "Competitor filing",
+   "importance": "low",
+   "winLooksLike": "For Kailera, a delay. Retatrutide showed 28.3% weight loss at 80 weeks at 12 mg (press reports).",
+   "sourceUrl": "https://www.pharmacytimes.com/view/lilly-prepares-for-retatrutide-fda-filing-following-additional-phase-3-data-in-diabetes-cvd"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (company guidance)",
+   "certainty": "guided",
+   "event": "Ribupatide tablet: global Phase 3 starts (two trials, up to 25 mg a day, 60 weeks)",
    "assetId": "ribupatide-oral-obesity",
    "type": "Other",
    "importance": "medium",
    "posPct": 90,
-   "winLooksLike": "First patient dosed in both trials on the FDA-agreed design, with U.S. sites.",
-   "sourceUrl": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html"
+   "winLooksLike": "First person dosed in both trials, with trial sizes and US sites disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
   },
   {
-   "date": "2027-06-15",
+   "date": "2027-06-30",
    "windowEnd": "2027-09-30",
-   "dateLabel": "Estimated mid-2027",
+   "dateLabel": "First half of 2027 (conference transcript; registry completion March 2027)",
    "certainty": "estimated",
-   "event": "Hengrui China Phase 3 head-to-head of ribupatide injection versus semaglutide injection (NCT07285902, n=572) reports; registry primary completion is March 2027, release date not announced",
+   "event": "Hengrui's Phase 3 in China: ribupatide injection against semaglutide in obesity (572 people, 52 weeks, open-label)",
    "assetId": "ribupatide-injection-obesity",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "Weight loss at least equal to semaglutide with statistical superiority at the top dose; the first controlled ribupatide versus semaglutide comparison in obesity. Timing is my estimate from the registry date.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07285902"
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Clearly more weight loss than semaglutide, with no more people stopping.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07285902"
   },
   {
    "date": "2027-07-01",
    "windowEnd": "2027-08-31",
-   "dateLabel": "Mid-2027",
+   "dateLabel": "Mid-2027 (company guidance)",
    "certainty": "guided",
-   "event": "U.S. Phase 2b high-dose ribupatide injection topline (264 patients, BMI 35 or higher, 10/13/16/20 mg, 48 weeks)",
+   "event": "US Phase 2b of high-dose ribupatide injection (264 people with BMI 35 or higher; 10 to 20 mg; 48 weeks)",
    "assetId": "ribupatide-injection-obesity",
    "type": "Phase 2 readout",
    "importance": "high",
    "posPct": 65,
-   "winLooksLike": "Mean weight loss of 18% or more at 48 weeks at 16-20 mg (treatment-policy) with no plateau and adverse-event discontinuations under 8%; ClinicalTrials.gov lists primary completion 2027-05.",
-   "sourceUrl": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html"
+   "winLooksLike": "Weight loss of 18% or more counting everyone, at 16 to 20 mg, with fewer than 8% stopping for side effects. It is the first controlled repeat-dose result outside China.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
   },
   {
-   "date": "2027-07-01",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "2027",
+   "date": "2027-07-07",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guidance); registry completion 7 Jul 2027, so the third quarter is likelier",
    "certainty": "guided",
-   "event": "KAI-4729 Phase 1 data from the trial outside China",
-   "assetId": "kai-4729-obesity",
-   "type": "Phase 1 readout",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "Exposure and tolerability in non-Asian participants consistent with the China first-in-human data (up to 16.0% weight loss at 12 weeks at 12 mg, n=10).",
-   "sourceUrl": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html"
-  },
-  {
-   "date": "2027-08-15",
-   "windowEnd": "2027-08-31",
-   "dateLabel": "Mid-2027",
-   "certainty": "guided",
-   "event": "Global Phase 2 safiglipron (KAI-7535) obesity topline (306 patients in the U.S. and Australia, 44 weeks, up to 180 mg with a 360 mg option)",
+   "event": "Safiglipron global Phase 2 in obesity (306 people, 44 weeks)",
    "assetId": "safiglipron-obesity",
    "type": "Phase 2 readout",
    "importance": "medium",
    "posPct": 30,
-   "winLooksLike": "Placebo-adjusted weight loss of 10% or more at week 44 (HARBOR-1 gave 7.4 to 8.4 points) with nausea under 40% and vomiting under 30%. ClinicalTrials.gov primary completion is 2027-07-07, so release may slip into September.",
-   "sourceUrl": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html"
+   "winLooksLike": "Ten points better than placebo with nausea under 40%. In China it was 7.4 points with 70% nausea.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07497880"
   },
   {
-   "date": "2027-08-15",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "Estimated H2 2027 to H1 2028",
-   "certainty": "estimated",
-   "event": "Follow-on equity offering likely after Phase 2b data and before KaiNETIC (cash guided only into mid-2028)",
-   "assetId": "",
-   "type": "Other",
-   "importance": "medium",
-   "posPct": 75,
-   "winLooksLike": "A raise of $500M or more priced at or above $12 with a discount no worse than 8%; analyst inference, not company guidance.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/ck0002096997-20260930.htm"
-  },
-  {
-   "date": "2027-11-15",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "Estimated Q4 2027 to Q1 2028",
-   "certainty": "estimated",
-   "event": "China NMPA (National Medical Products Administration) decision on Hengrui's ribupatide injection NDA for long-term weight management (Hengrui territory; validates the molecule and supply chain)",
-   "assetId": "ribupatide-injection-obesity",
-   "type": "Other",
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company guidance)",
+   "certainty": "guided",
+   "event": "KAI-4729: Phase 1 data from outside China (blood levels, not weight loss)",
+   "assetId": "kai-4729-obesity",
+   "type": "Phase 1 readout",
    "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "Approval of the weight-management indication. Kailera says Hengrui has submitted the NDA (release of 2026-09-30) but gives no submission or acceptance date, so timing is my estimate from a typical 12-month Chinese review.",
-   "sourceUrl": "https://www.stocktitan.net/news/KLRA/kailera-therapeutics-announces-completion-of-enrollment-in-kai-netic-dvug3ucocd7c.html"
+   "posPct": 60,
+   "winLooksLike": "Similar blood levels in Asian and non-Asian people. It cannot show Western efficacy.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
   },
   {
    "date": "2028-06-30",
    "windowEnd": "2028-08-31",
-   "dateLabel": "Mid-2028",
+   "dateLabel": "Mid-2028 (company guidance)",
    "certainty": "guided",
-   "event": "KaiNETIC-1, -2 and -3 Phase 3 topline for ribupatide injection (about 5,000 patients, 76 weeks); likely falls just after the 31 May 2028 window end",
+   "event": "KaiNETIC-1, -2 and -3: Phase 3 results for ribupatide injection (5,070 people, 76 weeks)",
    "assetId": "ribupatide-injection-obesity",
    "type": "Phase 3 readout",
    "importance": "high",
-   "posPct": 80,
-   "winLooksLike": "At the 10 mg dose, placebo-adjusted weight loss of 15% or more at 76 weeks in KaiNETIC-1, a statistically significant win versus semaglutide 2.4 mg in KaiNETIC-3, and adverse-event discontinuations under 8%. ClinicalTrials.gov primary completion dates are 2028-02 to 2028-03.",
-   "sourceUrl": "https://www.stocktitan.net/news/KLRA/kailera-therapeutics-announces-completion-of-enrollment-in-kai-netic-dvug3ucocd7c.html"
+   "posPct": 88,
+   "winLooksLike": "At 10 mg, 15 points or more better than placebo at 76 weeks, and better than semaglutide 2.4 mg in KaiNETIC-3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
   }
  ],
  "assets": [
@@ -173,91 +172,142 @@
    "id": "ribupatide-injection-obesity",
    "drug": "ribupatide (injection)",
    "brand": "none",
-   "codes": "KAI-9531; HRS9531",
+   "codes": "KAI-9531; HRS9531 (Hengrui)",
    "indication": "Obesity and overweight (chronic weight management), ex-Greater China",
    "modality": "peptide",
    "target": "GLP-1 receptor and GIP receptor",
-   "mechanism": "Once-weekly dual agonist of the glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP) receptors, the same mechanism as tirzepatide.",
+   "mechanism": "Weekly injection that acts on the GLP-1 and GIP hormone receptors, the same mechanism as tirzepatide.",
    "stage": "Phase 3",
-   "stageDetail": "Global KaiNETIC Phase 3 (three 76-week trials, about 5,000 patients, doses up to 10 mg) fully enrolled as of 2026-09-30; topline guided to mid-2028 (Q1 and Q2 2026 releases said 2028). U.S. Phase 2b high-dose trial (264 patients, up to 20 mg) fully enrolled with data guided to mid-2027. Hengrui has submitted a China NDA (date not disclosed).",
-   "designations": "None disclosed in the sources reviewed.",
-   "rights": "Kailera holds exclusive rights outside China, Hong Kong, Macau and Taiwan to specified programs under the May 2024 Hengrui license; Hengrui holds Greater China and must manufacture clinical material on request. Kailera paid $100M upfront plus a $10M technology transfer fee and issued 5,677,603 Series A-2 preferred shares; it owes up to $200M of clinical and regulatory milestones, up to $5.7B of commercial milestones and tiered royalties from mid-single-digit to low-tens percent of net sales (10-Q Note 11, 2026-09-30). Kailera bears all development and commercialization costs in its territory.",
+   "stageDetail": "Three global Phase 3 trials (KaiNETIC-1, -2 and -3; 2,530, 1,270 and 1,270 people; 76 weeks; up to 10 mg) are fully enrolled and shown as active on the registry, with primary completion in February and March 2028. Kailera said on 14 Oct 2025 that it had completed End-of-Phase 2 meetings with the FDA before starting them; the FDA's feedback is not published. A US Phase 2b of 10 to 20 mg (264 people) is fully enrolled. In China, Hengrui's application for weight management was accepted in September 2025 and was still under review in July 2026; one for type 2 diabetes was reported accepted in September 2026 (secondary source).",
+   "designations": "None found. No clinical hold found.",
+   "rights": "Licensed from Jiangsu Hengrui on 15 May 2024: exclusive rights worldwide except mainland China, Hong Kong, Macau and Taiwan. Kailera paid $100.0M, a $10.0M technology transfer fee and 5,677,603 preferred shares. It owes royalties from mid-single digit to low-tens percent of net sales and sales milestones, up to $5.7B across three compounds. The filed licence names no clinical or regulatory milestone for ribupatide. The rates and sales limits are redacted. Royalties run by country until the last of patent expiry, regulatory exclusivity or ten years from first sale.",
    "econType": "owned",
-   "netMarginPct": 33,
-   "econNote": "Wholly owned primary-care obesity drug: 47% pre-tax operating margin at scale, less Hengrui royalty of about 10% of net sales (tiers run mid-single-digit to low-tens percent; I assume the average at peak is about 10%), less about 4 points for sales-based commercial milestones (up to $5.7B in total across programs; I assume about $2.5B is paid on this line over its peak years). 47 - 10 - 4 = 33.",
-   "peakSalesUSDm": 5000,
-   "peakSalesBasis": "My estimate of ex-China worldwide end-market sales: a 2030 entrant taking about 4% of a roughly $120B ex-China obesity incretin market by the mid-2030s, with net price falling toward $300 to $400 a month (Zepbound self-pay from $299 and Foundayo from $149 per month as of Nov 2026). No consensus peak found; analyst revenue estimates are behind a paywall.",
+   "netMarginPct": 27,
+   "econNote": "My estimate. US sales (60%) at 48% before royalties and sales elsewhere (40%) at 30%, the rates of the tracker's Structure record: 0.6 x 48 + 0.4 x 30 = 41%; the Viking record takes 40%. The cost of making the injection is taken as about 8% of sales inside that. Less 10 points of royalty: the filing says mid-single digit to low-tens percent in four tiers, the rates are redacted, and 10% is my cautious estimate. Less 4 points for sales milestones: about $1,300M on $33 billion of sales over the drug's life, out of a filed ceiling of $5.7B for all three compounds. 41 - 10 - 4 = 27%. Both are taken here and nowhere else. A royalty five points higher on all four drugs gives $8.61 a share; no sales milestones, $12.79.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "My estimate, in 2030s prices a sceptic would accept. Market outside Greater China in the mid-2030s: about 30 million people treated for a full year in the US at $245 a month net, today's Medicare price, is $88 billion; about 30 million elsewhere at $120 a month (my estimate) is $43 billion; together about $131 billion. The Viking record uses $150 billion worldwide. Ribupatide is given about 2.3%, the Viking record's share for a sixth or later injection: $3,000M. That is $1,800M in the US, about 610,000 people a year or 2% of those treated, and $1,200M elsewhere, about 830,000 people. For scale, 11% of US adults told Gallup in 2026 that they take such a drug for weight loss. The Viking record has $3,500M for a launch a year earlier that includes China. At $300 a month the value is $13.19 a share; at $150, $7.06. The earlier record had $5,000M, at $300 to $400 a month.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2030.3,
    "yearsToPeak": 7,
-   "loeYear": 2043,
-   "loeBasis": "Unverified. Patents were not opened this session. Estimate: composition of matter filed about 2022 expires about 2042; a patent term extension could add about one year. A peptide NDA carries only 5 years of new-chemical-entity exclusivity, so patents set the date.",
-   "remainingDevCostUSDm": 1000,
+   "loeYear": 2042,
+   "loeBasis": "An estimate: no patent year could be read. The licence's patent lists are redacted, and the prospectus section on patents could not be opened. The first trial in people began in December 2021, so the compound patent was probably filed by about 2021 and would end about 2041; I add one year for a possible extension. An extension to 2044 on both ribupatide lines gives $11.91 a share; no extension $10.37. Data protection alone would end about 2035. Medicare can choose a drug of this kind about seven years after approval, with the price in force about two years later, so about 2040. The model takes no cut; ending exclusivity in 2040, a harsh bound, gives $9.73. The engine uses its slow decline for peptides; on the small-molecule decline the value is $9.84.",
+   "remainingDevCostUSDm": 700,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 80,
-   "posApprovalPct": 70,
-   "posBaseRatePct": 55,
-   "posRationale": "Base rate for Phase 3 to approval is about 55%. Raised because the mechanism is validated by tirzepatide, the China Phase 3 (GEMINI-1, n=567) delivered 16.4% to 17.7% weight loss at 4 to 6 mg versus 1.4% for placebo, and KaiNETIC uses the same endpoint. Held below the 85-95 range because the global trials use a different population and dose range (up to 10 mg at 76 weeks), no Western efficacy data exist beyond a single-dose Phase 1, the supply chain is Chinese, and FDA scrutiny of foreign data and manufacturing is a risk. The next dated event is the Phase 2b (mid-2027); 80 is the chance KaiNETIC reads out positive, and 70 allows for filing and review risk.",
-   "keyTrial": "KaiNETIC-1 (NCT07284875), Phase 3, n=2,530, BMI 30 or higher or 27 or higher with comorbidity, no diabetes; 4/6/8/10 mg weekly vs placebo for 76 weeks; primary completion 2028-02. KaiNETIC-2 (NCT07284901, n=1,270, with type 2 diabetes; co-primary weight and HbA1c, primary completion 2028-03). KaiNETIC-3 (NCT07284979, n=1,270, BMI 35 or higher, no diabetes; 8 and 10 mg vs placebo and open-label semaglutide 2.4 mg; primary completion 2028-03).",
-   "efficacy": "China Phase 3 GEMINI-1 (JAMA, 2026-11-15; n=567, 48 weeks, treatment-policy estimand): weight change -10.7% (2 mg), -16.4% (4 mg), -17.7% (6 mg) vs -1.4% placebo; placebo-adjusted -9.3, -15.0 and -16.3 points, all p<0.001; 5% or greater weight loss in 68.1%, 88.0% and 85.7% vs 16.0% on placebo. Hengrui China Phase 2 in polycystic ovary syndrome with obesity: up to 21.2% at Week 32. Hengrui Phase 3 in type 2 diabetes: HbA1c fell 2.78% at 4 mg vs 2.29% for semaglutide 1 mg (4 mg statistically superior).",
-   "safety": "GEMINI-1: gastrointestinal adverse events 47.9%, 58.2% and 63.1% by dose vs 23.1% placebo, mostly mild to moderate; 0.7% of participants stopped treatment for adverse events; 90.7% completed 48 weeks. More than 3,000 participants dosed for up to 52 weeks. Phase 1 single-dose study in Australia (n=49): no serious events; decreased appetite 62.5% to 81.8%, nausea 25% to 75%, vomiting 0% to 50%. No clinical hold disclosed.",
-   "evidenceGaps": "No Western efficacy data beyond 29-day single-dose Phase 1; GEMINI-1 enrolled a lower-BMI Chinese population (mean BMI 33.3, age 34); no cardiovascular outcomes trial; discontinuation by arm not reported in the abstract; Hengrui manufacturing inspection status unknown.",
-   "nextCatalyst": "U.S. Phase 2b high-dose topline, mid-2027 (about 2027-07-01); KaiNETIC topline mid-2028.",
-   "competition": "Obesity incretins are led by Lilly (Zepbound; retatrutide in Phase 3 with obesity-related Phase 3 readouts in Nov 2026) and Novo (Wegovy; CagriSema U.S. launch expected early 2027 subject to approval, 21% weight loss at 68 weeks in REDEFINE 9 per Novo). Pfizer (berobenatide, with up to $1.5B Blackstone co-funding announced 2026-11-11) and Amgen (MariTide, Phase 3 enrollment completing in some studies) follow. Ribupatide's 48-week China efficacy is in the tirzepatide range, but it would arrive about 2030 without outcomes data and against self-pay prices from $299 per month.",
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate about 60%. Up 15 points. The mechanism is proven by tirzepatide. Ribupatide has already won a placebo-controlled Phase 3 in China (17.7% against 1.4% at 48 weeks, 567 people), and in type 2 diabetes it beat semaglutide 1 mg on blood sugar at 4 mg. KaiNETIC uses the same kind of goal in 5,070 people. Held back by: no controlled repeat-dose data outside China; a 10 mg dose chosen on the assumption that heavier people need more; one in five people at 6 mg cut the dose; three thyroid cancers, judged probably unrelated; and a move of manufacturing out of China. A rough sum: 0.95 for the effect x 0.93 for finishing without a safety stop x 0.85 for approval = 75%. The Viking record has 75% on a 13-week Phase 2. Next decisive event: KaiNETIC in mid-2028, 88%. At the plain 60% the value is $8.94 a share; at 85%, $12.28.",
+   "keyTrial": "KaiNETIC-1 (NCT07284875): 2,530 people without diabetes, 4 to 10 mg against placebo. KaiNETIC-2 (NCT07284901): 1,270 people with type 2 diabetes. KaiNETIC-3 (NCT07284979): 1,270 people with BMI of 35 or higher, 8 or 10 mg against semaglutide 2.4 mg and placebo. All 76 weeks.",
+   "efficacy": "GEMINI-1 (China Phase 3, 567 people, 48 weeks, average BMI 33.3), counting everyone: -10.7%, -16.4% and -17.7% at 2, 4 and 6 mg against -1.4%. Counting only time on the drug: 11.2%, 17.4% and 19.2%. Phase 2 at 8 mg (61 people in all, randomised 3 to 1, about 49 on the drug): 22.8% against 1.7% at 36 weeks. In type 2 diabetes, blood sugar (HbA1c) fell 2.78 points at 4 mg against 2.29 on semaglutide 1 mg.",
+   "safety": "GEMINI-1 at 6 mg: nausea 27.0%, vomiting 24.1%, diarrhoea 35.5%; 19.9% had a dose cut and 1.4% stopped for side effects. Serious events 4.3% against 5.6% on placebo. Papillary thyroid cancer in three people, judged probably unrelated (secondary source). 90.7% completed 48 weeks.",
+   "evidenceGaps": "No controlled repeat-dose data outside China, none beyond 48 weeks in obesity, and no heart outcome data (Hengrui's trial of 9,262 people runs to 2031). Above 6 mg there are about 49 people. The FDA's feedback on the KaiNETIC design is not published; the company has said only that it completed End-of-Phase 2 meetings.",
+   "nextCatalyst": "US high-dose Phase 2b, mid-2027 (guided); KaiNETIC, mid-2028 (guided).",
+   "competition": "Zepbound (tirzepatide, Lilly) and Wegovy (Novo Nordisk) lead. Glemway (Novo Nordisk) was approved on 17 Dec 2026: 22.7% at 68 weeks among people who stayed on it, against ribupatide's 19.2% at 48 weeks on the same footing. Retatrutide (Lilly) showed 28.3% at 80 weeks and is to be filed in Q1 2027. VK2735 (Viking) completes Phase 3 in 2027 and enicepatide (Roche) is in Phase 3. The trials are separate and not directly comparable.",
    "categoryName": "Obesity: injectable incretins",
    "categoryArea": "Metabolic and endocrine",
-   "categoryComparators": "Zepbound (tirzepatide, Lilly), Wegovy (semaglutide, Novo Nordisk), CagriSema (Novo Nordisk), retatrutide (Lilly), MariTide (Amgen), berobenatide (Pfizer)",
+   "categoryComparators": "Zepbound (tirzepatide, Lilly), Wegovy (semaglutide, Novo Nordisk), Glemway (Novo Nordisk), retatrutide (Lilly), VK2735 (Viking), enicepatide (Roche), MariTide (Amgen)",
    "risks": [
-    "Fourth-to-market entrant facing price compression to about $300 per month",
-    "Dependence on Hengrui for supply and licensed IP; FDA scrutiny of China-sourced data",
-    "KaiNETIC delivers less than 15% placebo-adjusted loss or tolerability worse than the China data",
-    "About $1.1B of further financing before launch, likely near or below the current price"
+    "Launch about 2030 into a crowded class at falling prices",
+    "KaiNETIC shows less weight loss, or more side effects, than the China trials",
+    "Royalties and sales milestones take about 14 points of sales",
+    "Patent years are not disclosed in anything that could be read",
+    "Supply rests on Hengrui until a network outside China is ready"
    ],
    "sources": [
     {
-     "name": "Kailera Q3 2026 results release (via StockTitan)",
-     "url": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html",
-     "date": "2026.11.04"
+     "name": "GEMINI-1 in JAMA",
+     "date": "2026.11.15",
+     "url": "https://doi.org/10.1001/jama.2026.24796"
     },
     {
-     "name": "JAMA GEMINI-1 abstract (PubMed 43035098)",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43035098",
-     "date": "2026.11.15"
+     "name": "Kailera Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
     },
     {
-     "name": "KaiNETIC enrollment completion release (via StockTitan)",
-     "url": "https://www.stocktitan.net/news/KLRA/kailera-therapeutics-announces-completion-of-enrollment-in-kai-netic-dvug3ucocd7c.html",
-     "date": "2026.09.30"
+     "name": "Kailera release on its Series B financing (copy on Bain Capital's site): End-of-Phase 2 meetings with the FDA completed",
+     "date": "2025.10.14",
+     "url": "https://www.baincapital.com/news/kailera-therapeutics-announces-600-million-series-b-financing-further-advance-pipeline-next"
     },
     {
-     "name": "ClinicalTrials.gov ribupatide studies (NCT07284875, NCT07284901, NCT07284979, NCT07458269)",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ribupatide&pageSize=20",
-     "date": "2026.11.28"
+     "name": "ClinicalTrials.gov NCT07284875 (KaiNETIC-1)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07284875"
     },
     {
-     "name": "ClinicalTrials.gov NCT07285902 (Hengrui China ribupatide vs semaglutide)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07285902",
-     "date": "2026.11.28"
+     "name": "ClinicalTrials.gov NCT07284901 (KaiNETIC-2)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07284901"
     },
     {
-     "name": "10-Q Hengrui License Agreement note",
-     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R20.htm",
-     "date": "2026.11.04"
+     "name": "ClinicalTrials.gov NCT07284979 (KaiNETIC-3)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07284979"
     },
     {
-     "name": "Kailera Q2 2026 results release (Hengrui Phase 3 diabetes data; 2028 guidance)",
-     "url": "https://www.stocktitan.net/news/KLRA/kailera-reports-second-quarter-2026-financial-results-and-provides-6odinlpxt3hh.html",
-     "date": "2026.08.12"
+     "name": "ClinicalTrials.gov NCT07458269 (US Phase 2b)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07458269"
     },
     {
-     "name": "Novo Nordisk news list (Q3 results, CagriSema timing)",
-     "url": "https://www.stocktitan.net/news/NVO/",
-     "date": "2026.11.04"
+     "name": "ClinicalTrials.gov NCT07285902 (Hengrui, against semaglutide)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07285902"
     },
     {
-     "name": "Pfizer news list (berobenatide, Blackstone)",
-     "url": "https://www.stocktitan.net/news/PFE/",
-     "date": "2026.11.11"
+     "name": "GEMINI-1 slides, ObesityWeek 2025",
+     "date": "2025.11",
+     "url": "https://www.kailera.com/wp-content/uploads/2025/11/Hengrui_ObesityWeek-2025_HRS9531_Phase_3_Clinical_Trial_Results.pdf"
+    },
+    {
+     "name": "Kailera IPO prospectus (424B4)",
+     "date": "2026.04.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm"
+    },
+    {
+     "name": "Hengrui licence of 15 May 2024 (S-1 exhibit 10.12, redacted)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526128952/d113532dex1012.htm"
+    },
+    {
+     "name": "10-Q licence note (milestones, royalties, amounts paid)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R20.htm"
+    },
+    {
+     "name": "10-Q spending by programme",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R22.htm"
+    },
+    {
+     "name": "Kailera Q2 2026 results (Finviz copy)",
+     "date": "2026.08.12",
+     "url": "https://finviz.com/news/381382/kailera-reports-second-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "Novo Nordisk: FDA approval of Glemway",
+     "date": "2026.12.17",
+     "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643"
+    },
+    {
+     "name": "CMS Medicare GLP-1 Bridge (read in search extracts)",
+     "date": "2026",
+     "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge"
+    },
+    {
+     "name": "Lilly Q3 2026 results",
+     "date": "2026.10.29",
+     "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio"
+    },
+    {
+     "name": "Gallup survey of GLP-1 use",
+     "date": "2026.09.08",
+     "url": "https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx"
+    },
+    {
+     "name": "Investing.com on the 2 Dec 2026 Evercore conference (AI-assisted transcript summary, secondary source)",
+     "date": "2026.12.02",
+     "url": "https://www.investing.com/news/transcripts/kailera-at-9th-annual-evercore-isi-healthconx-conference-pipeline-widens-93CH-5061813"
     }
    ]
   },
@@ -265,65 +315,90 @@
    "id": "ribupatide-oral-obesity",
    "drug": "ribupatide (oral tablet)",
    "brand": "none",
-   "codes": "KAI-9531-T; HRS9531 tablets",
+   "codes": "KAI-9531-T; HRS9531 tablets (Hengrui)",
    "indication": "Obesity and overweight, ex-Greater China",
    "modality": "peptide",
    "target": "GLP-1 receptor and GIP receptor",
-   "mechanism": "Once-daily oral formulation of the dual GLP-1/GIP receptor agonist ribupatide.",
+   "mechanism": "Daily tablet of the same molecule as the injection, acting on the GLP-1 and GIP receptors.",
    "stage": "Phase 2",
-   "stageDetail": "Hengrui's China Phase 2 (n=166, 26 weeks) is complete; Kailera completed the FDA end-of-Phase 2 meeting and plans to start two global Phase 3 trials in 1H 2027; Hengrui is advancing a China Phase 3.",
-   "designations": "None disclosed in the sources reviewed.",
-   "rights": "Kailera holds ex-Greater China rights under the Hengrui license (same royalty and milestone structure). The 10-Q says a mid-seven or low-eight-figure option payment applies for specified new-form or combination products; whether the oral tablet counts as a new form is not stated (unverified).",
+   "stageDetail": "Phase 2 is complete in China (166 people). Kailera has completed its end-of-Phase 2 meeting with the FDA and plans two global Phase 3 trials (up to 25 mg a day, 60 weeks) to start in the first half of 2027. None is on the registry yet, so the line stays in Phase 2. Hengrui's own Phase 3 in China (692 people) is fully enrolled, with primary completion in October 2027.",
+   "designations": "None found.",
+   "rights": "Same licence, territory, royalties and sales milestones as the injection. New forms can also carry an option payment of a mid-seven to low-eight figure amount; whether the tablet counts as one is not stated.",
    "econType": "owned",
-   "netMarginPct": 32,
-   "econNote": "Same structure as the injection: 47% scale margin less about 10% Hengrui royalty less about 4 points for sales milestones, less about 1 point for higher oral cost of goods and any new-form option payments. 47 - 10 - 4 - 1 = 32.",
-   "peakSalesUSDm": 2000,
-   "peakSalesBasis": "My estimate: a 2031 oral entrant taking about 2% of a roughly $100B ex-China incretin market. The oral segment is large (Novo's Wegovy pill sold DKK 5,394M in Q3 2026 alone) but crowded by Foundayo, and oral ribupatide would partly cannibalize Kailera's own injection, so it is held below the draft's $2.5B. No published estimate found.",
+   "netMarginPct": 18,
+   "econNote": "My estimate. Mostly US sales, at 48% before royalties as for the injection. Less 15 points for the extra peptide: the tablet needs about 750 mg a patient a month against 30 to 40 mg for the injection, about twenty times as much, and management called a cost of $50 a patient by 2030 an aggressive target (conference transcript, secondary; the period is not stated, and I read it as a month). $50 on a net price of about $220 is 23% of sales, against about 8% allowed for the injection. 48 - 15 = 33. Less 10 for royalties and 4 for sales milestones (about $450M on $12 billion of sales), and one point for thinner sales abroad: 18%. The Viking record takes 5 points off for its tablet and owes no royalty. At the injection's 27% the value is $11.53 a share.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate: about 0.9% of the same $131 billion market, or about 3% to 4% of an oral part taken at 25% to 30% of it. At about $220 a month net, below the $245 of the injection because pills already start at $149, $1,200M is about 450,000 people a year. The Viking record has $1,500M for a tablet launching a year earlier; Kailera's would follow the Wegovy pill, Foundayo and probably aleniglipron and VK2735. It is a separate group of patients from the injection's. The earlier record had $2,000M.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2031.5,
    "yearsToPeak": 7,
-   "loeYear": 2043,
-   "loeBasis": "Unverified; assumed to share the ribupatide composition-of-matter patent expiry (about 2042, plus about one year extension). Patents not opened this session.",
-   "remainingDevCostUSDm": 450,
+   "loeYear": 2042,
+   "loeBasis": "An estimate, as for the injection: the same compound, so 2041 plus one year. A patent on the tablet form could run longer; none was found.",
+   "remainingDevCostUSDm": 360,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 36,
-   "posApprovalPct": 33,
+   "posNextCatalystPct": 46,
+   "posApprovalPct": 40,
    "posBaseRatePct": 25,
-   "posRationale": "Base rate from Phase 2 for metabolic drugs is about 25%. Raised to 33 for the validated mechanism, 12% weight loss at 26 weeks and low GI events, but held at the top of the Phase 2 human-proof-of-concept range (20 to 35) because the dataset is a 166-patient Chinese trial not yet replicated in a Western population. The next decisive event is the Phase 3 readout (about 2029); 36 is the chance it reads out positive.",
-   "keyTrial": "Hengrui Phase 2 NCT06841445: n=166, BMI 28 or higher, no diabetes, randomised placebo-controlled, 10/25/50 mg daily, 26 weeks.",
-   "efficacy": "Week 26 weight loss (efficacy estimand) 6.9% (10 mg), 12.1% (25 mg), 12.1% (50 mg) vs 2.3% placebo; treatment-policy 6.7%, 11.9%, 11.4% vs 2.1%; 38.6% of the 25 mg group lost 15% or more (treatment policy). Primary endpoint met; no p-values reported.",
-   "safety": "Nausea 11.9% to 22.7%, vomiting 2.4% to 11.4%, diarrhea 4.8% to 20.5% across doses; no permanent discontinuations or down-titrations from GI events. Placebo AE rates and overall discontinuations by arm not reported.",
-   "evidenceGaps": "Small Chinese Phase 2 with 26-week duration; no food-effect or Western efficacy data; placebo AE rates not reported; oral formulation technology not disclosed.",
-   "nextCatalyst": "Global Phase 3 start in 1H 2027 (about 2027-03-31).",
-   "competition": "Lilly's Foundayo (orforglipron) was approved by the FDA in April 2026 and sells from $149 per month self-pay; Novo's Wegovy pill has launched in eight markets. Oral ribupatide's 12% at 26 weeks looks competitive on paper, but it starts Phase 3 about a year after those launches and would reach market two years or more behind.",
+   "posRationale": "Phase 2 base rate about 25%. Up 15 points: the same molecule has won Phase 3 as an injection in China, and the tablet's own Phase 2 was placebo-controlled and is now published (11.9% against 2.1% at 26 weeks), with no one stopping for gut side effects. Held back by: 166 people, all in China; 26 weeks; no gain from 25 to 50 mg; and Phase 3 trials not yet started. Next decisive event: the global Phase 3 result, about 2029, at 46%; approval after that about 87%. The Viking record gives its tablet 60%, with Phase 3 recruiting; that stage and those odds here would give $11.27 a share.",
+   "keyTrial": "Hengrui Phase 2 (NCT06841445): 166 people in China without diabetes, 10, 25 or 50 mg a day against placebo, 26 weeks.",
+   "efficacy": "Counting everyone at 26 weeks: -6.7%, -11.9% and -11.4% at 10, 25 and 50 mg against -2.1% on placebo. Up to 38.6% lost 15% or more.",
+   "safety": "Nausea 11.9% to 22.7% and vomiting 2.4% to 11.4% by dose. Nobody stopped or cut the dose for gut side effects. One possibly related serious event (gallstones, 25 mg). 91% completed.",
+   "evidenceGaps": "No data outside China or beyond 26 weeks. The FDA's feedback, the trial sizes and the real cost of the tablet are not disclosed.",
+   "nextCatalyst": "Global Phase 3 start, first half of 2027 (guided).",
+   "competition": "Foundayo (orforglipron, Lilly), approved 1 Apr 2026, showed 11.1% at 72 weeks and sells from $149 a month. The Wegovy pill (Novo Nordisk) sold DKK 5,394M in Q3 2026 (secondary source). Aleniglipron (Structure) and Viking's tablet are in Phase 3.",
    "categoryName": "Obesity: oral incretins",
    "categoryArea": "Metabolic and endocrine",
-   "categoryComparators": "Foundayo (orforglipron, Lilly), Wegovy pill (oral semaglutide, Novo Nordisk), safiglipron (Kailera/Hengrui)",
+   "categoryComparators": "Foundayo (orforglipron, Lilly), Wegovy pill (semaglutide, Novo Nordisk), aleniglipron (Structure), VK2735 tablet (Viking), safiglipron (Kailera)",
    "risks": [
-    "Phase 2 data are small, short and Chinese",
-    "Late entry into an oral market with $149 per month entry pricing",
-    "Phase 3 financing competes with injectable launch spend"
+    "The cost of about twenty times the peptide leaves little profit at pill prices",
+    "It arrives fourth or fifth among pills",
+    "Chinese data over 26 weeks do not hold in global trials"
    ],
    "sources": [
     {
-     "name": "Hengrui and Kailera ADA 2026 release (via Finviz)",
-     "url": "https://finviz.com/news/360023/hengrui-pharma-and-kailera-therapeutics-present-ribupatide-clinical-data-at-ada-2026",
-     "date": "2026.06.05"
+     "name": "Oral ribupatide Phase 2 in Lancet Diabetes & Endocrinology",
+     "date": "2026.12.18",
+     "url": "https://doi.org/10.1016/S2213-8587(26)00283-4"
     },
     {
-     "name": "Kailera Q3 2026 results release (via StockTitan)",
-     "url": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html",
-     "date": "2026.11.04"
+     "name": "Kailera Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
     },
     {
-     "name": "Lilly news list (Foundayo approval April 2026, $149 pricing)",
-     "url": "https://www.stocktitan.net/news/LLY/",
-     "date": "2026.11.10"
+     "name": "ClinicalTrials.gov NCT06841445 (oral Phase 2, China)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06841445"
     },
     {
-     "name": "Novo news list (Wegovy pill Q3 sales, eight markets)",
-     "url": "https://www.stocktitan.net/news/NVO/",
-     "date": "2026.11.04"
+     "name": "ClinicalTrials.gov NCT07670884 (oral Phase 3, China)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07670884"
+    },
+    {
+     "name": "Investing.com on the 2 Dec 2026 Evercore conference (AI-assisted transcript summary, secondary source)",
+     "date": "2026.12.02",
+     "url": "https://www.investing.com/news/transcripts/kailera-at-9th-annual-evercore-isi-healthconx-conference-pipeline-widens-93CH-5061813"
+    },
+    {
+     "name": "Foundayo self-pay prices (LillyDirect)",
+     "date": "2026.12.23",
+     "url": "https://lilly.com/lillydirect/medicines/foundayo"
+    },
+    {
+     "name": "Kailera IPO prospectus (424B4)",
+     "date": "2026.04.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm"
+    },
+    {
+     "name": "10-Q licence note (milestones, royalties, amounts paid)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R20.htm"
+    },
+    {
+     "name": "Kailera Q2 2026 results (Finviz copy)",
+     "date": "2026.08.12",
+     "url": "https://finviz.com/news/381382/kailera-reports-second-quarter-2026-financial-results-and-provides-business-updates"
     }
    ]
   },
@@ -331,65 +406,85 @@
    "id": "safiglipron-obesity",
    "drug": "safiglipron",
    "brand": "none",
-   "codes": "KAI-7535; HRS-7535",
+   "codes": "KAI-7535; HRS-7535 (Hengrui)",
    "indication": "Obesity and overweight, ex-Greater China",
    "modality": "small molecule",
    "target": "GLP-1 receptor",
-   "mechanism": "Once-daily oral small-molecule GLP-1 receptor agonist.",
+   "mechanism": "Daily small-molecule pill that acts on the GLP-1 receptor.",
    "stage": "Phase 2",
-   "stageDetail": "Global Phase 2 obesity trial (NCT07497880, n=306, U.S. and Australia, started 2026-04-06) is fully enrolled; registry primary completion 2027-07-07; company guides data to mid-2027. Hengrui's China Phase 3 HARBOR-1 (obesity) and OUTSTAND-2 (type 2 diabetes) read out positive in July 2026; Hengrui intends to file China NDAs.",
-   "designations": "None disclosed in the sources reviewed.",
-   "rights": "Kailera holds ex-Greater China rights under the Hengrui license; Hengrui intends to file China NDAs for type 2 diabetes and obesity.",
+   "stageDetail": "Global Phase 2 (NCT07497880; 306 people, US and Australia, 44 weeks) is fully enrolled, with primary completion on 7 Jul 2027 on the registry. In China, Hengrui's Phase 3 trials in obesity and type 2 diabetes are complete, and applications for both were reported accepted in September 2026 (secondary sources).",
+   "designations": "None found.",
+   "rights": "Same licence and territory. As filed, this is the only compound with clinical and regulatory milestones: one payment for a trial event and one for a US regulatory event. The 10-Q caps clinical and regulatory milestones at $200.0M; that all of it belongs here is my reading, because the amounts are redacted. Royalties and sales milestones also apply. The prospectus says the company knows of third-party patents relevant to this drug.",
    "econType": "owned",
-   "netMarginPct": 35,
-   "econNote": "Small molecule with lower cost of goods than a peptide: 50% scale margin less about 10% royalty less about 5 points for sales milestones. 50 - 10 - 5 = 35.",
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "My estimate: a 2032 oral GLP-1 entrant with tolerability behind orforglipron, taking about 1% of the ex-China market; includes limited type 2 diabetes use. No published estimate found.",
+   "netMarginPct": 26.5,
+   "econNote": "My estimate. 41% before royalties, as for the injection, plus 2 points because a small molecule is cheap to make. Less 10 points of royalty and 3 for sales milestones (about $200M on $6 billion of sales). Less 3.5 points for the regulatory milestone: the licence has two one-time payments for this drug, the amounts are redacted, and I take half of the $200.0M, $100M, as due at US approval; paid then, it is worth as much as 3.5% of the drug's sales in present value. 43 - 10 - 3 - 3.5 = 26.5%. The other half, taken as due at a trial event, is in the development cost.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate if it clears its bar in Phase 2: about 0.6% of the same $131 billion market, $800M, or about 300,000 people a year at $220 a month. It would arrive about 2032 behind the Wegovy pill, Foundayo, aleniglipron and Kailera's own tablet. No published estimate was found. The earlier record had $1,000M.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2032,
    "yearsToPeak": 6,
-   "loeYear": 2043,
-   "loeBasis": "Unverified; the first HRS-7535 Phase 1 started in 2022, so the patent family was likely filed about 2021, giving expiry about 2041 plus extension. Patents not opened this session.",
-   "remainingDevCostUSDm": 600,
+   "loeYear": 2042,
+   "loeBasis": "An estimate: the first trial in people began in May 2022, so the compound patent was probably filed by about 2021; 2041 plus one year for a possible extension. No patent year could be read.",
+   "remainingDevCostUSDm": 580,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 30,
    "posApprovalPct": 18,
    "posBaseRatePct": 25,
-   "posRationale": "Base rate from Phase 2 for metabolic drugs is about 25%. Cut to 18 because HARBOR-1 showed weak tolerability (nausea about 70%, vomiting 67-69%) for 9.8% treatment-policy weight loss at 180 mg (7.4 points placebo-adjusted), and a Western Phase 3 would still be needed. The Phase 2 readout counts as positive only if slower titration lowers nausea below 40% while placebo-adjusted loss reaches 10%, which I put at 30%; about 60% of positives would then clear Phase 3 and review.",
-   "keyTrial": "Global Phase 2 NCT07497880: n=306 (actual), BMI 30 or higher or 27 or higher with a comorbidity, four dose-schedule arms plus placebo (4:1 active to placebo), morning and evening dosing cohorts, 15 mg rising every 4 weeks to 180 mg (360 mg option), primary endpoint percent weight change at week 44.",
-   "efficacy": "China Phase 3 HARBOR-1 (NCT06904105, n=556, 44 weeks): treatment-policy weight loss 8.0% (120 mg) and 9.8% (180 mg) vs 2.4% placebo; efficacy estimand 9.5% and 10.9% vs 2.5%; ad hoc week 50 efficacy estimand 11.1% at 180 mg. In type 2 diabetes (OUTSTAND-2, n=810, 32 weeks) HbA1c fell 1.50% to 1.68% across 30/60/90 mg vs 1.28% for dapagliflozin; all doses non-inferior and 90 mg superior. No p-values reported.",
-   "safety": "HARBOR-1: nausea 70.3% and 70.0% vs 16.2% placebo; vomiting 66.7% and 68.6% vs 4.5%; diarrhea 36.9% and 35.9%; discontinuation for adverse events 4.1% and 3.1% vs 2.7%. No liver safety signal; no Grade 3 hypoglycemia in OUTSTAND-2.",
-   "evidenceGaps": "Global Phase 2 not yet read out; no Western Phase 3 plan announced; tolerability well behind competitors; FDA view on a 70% emesis profile unknown.",
-   "nextCatalyst": "Global Phase 2 topline, mid-2027 (about 2027-08-15).",
-   "competition": "Same oral obesity field as oral ribupatide, led by Lilly's approved Foundayo and Novo's Wegovy pill. William Blair analyst Andy Hsieh said nausea near the mid-30s percent and vomiting near the mid-20s percent are the thresholds to be competitive; HARBOR-1 was about double that. Safiglipron is Kailera's third priority behind ribupatide.",
+   "posRationale": "Phase 2 base rate about 25%. Down 7 points. It works in China: 9.8% against 2.4% at 44 weeks in 556 people. But 70% had nausea and 69% vomited at 180 mg, far more than on Foundayo (33.7% and 24.0% at its top dose, in a separate trial). Kailera's trial starts at half the dose to soften that. I put the chance of a result worth taking forward at 30%, and Phase 3 and approval after it at 60%: 18%. Checked and kept from the earlier record.",
+   "keyTrial": "Global Phase 2 (NCT07497880): 306 people, starting at 15 mg a day with doses up to 360 mg, weight change at week 44.",
+   "efficacy": "HARBOR-1 (China Phase 3, 556 people, 44 weeks), counting everyone: -8.04% and -9.79% at 120 and 180 mg against -2.39%. In type 2 diabetes (810 people) it was no worse than dapagliflozin at every dose and better only at 90 mg.",
+   "safety": "HARBOR-1: nausea 70.3% and 70.0% against 16.2%; vomiting 66.7% and 68.6% against 4.5%. Stopped for side effects 4.1% and 3.1% against 2.7%. No liver abnormality events.",
+   "evidenceGaps": "No result outside China. Whether slower dosing fixes the nausea. No Phase 3 plan outside China. The milestone amounts and triggers.",
+   "nextCatalyst": "Global Phase 2 result, mid-2027 by guidance; the third quarter is likelier on the registry date.",
+   "competition": "Foundayo and the Wegovy pill are on the market from $149 a month. Aleniglipron (Structure) showed 16.3 points over placebo at 44 weeks in 85 people. Safiglipron showed 7.4 points.",
    "categoryName": "Obesity: oral incretins",
    "categoryArea": "Metabolic and endocrine",
-   "categoryComparators": "Foundayo (orforglipron, Lilly), Wegovy pill (oral semaglutide, Novo Nordisk), oral ribupatide (Kailera)",
+   "categoryComparators": "Foundayo (orforglipron, Lilly), Wegovy pill (semaglutide, Novo Nordisk), aleniglipron (Structure), ribupatide tablet (Kailera)",
    "risks": [
-    "Tolerability prevents competitive positioning",
-    "Global Phase 3 cost of about $600M for a modest-sales asset",
-    "Diverts management attention and cash from ribupatide"
+    "Nausea and vomiting keep it from competing",
+    "Up to $200.0M of milestones to Hengrui on top of a Phase 3",
+    "The company may stop it after Phase 2; the model charges 58% of the full plan"
    ],
    "sources": [
     {
-     "name": "Kailera release on Hengrui Phase 3 HRS-7535 data (via StockTitan)",
-     "url": "https://www.stocktitan.net/news/KLRA/kailera-therapeutics-announces-positive-topline-data-from-two-27tc1l3zusfg.html",
-     "date": "2026.07.07"
+     "name": "HARBOR-1 poster, ObesityWeek",
+     "date": "2026.11",
+     "url": "https://www.kailera.com/wp-content/uploads/2026/11/Kailera_HRS7535-303_Main_Poster_11.17.pdf"
     },
     {
-     "name": "Yahoo Finance/Quartz: stock falls on nausea data",
-     "url": "https://finance.yahoo.com/healthcare/articles/kailera-weight-loss-pill-trial-141057393.html",
-     "date": "2026.07.08"
+     "name": "Kailera Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
     },
     {
      "name": "ClinicalTrials.gov NCT07497880 (global Phase 2)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07497880",
-     "date": "2026.11.28"
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07497880"
     },
     {
-     "name": "ClinicalTrials.gov HRS-7535 studies (HARBOR-1 NCT06904105)",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=HRS-7535&pageSize=20",
-     "date": "2026.11.28"
+     "name": "OUTSTAND-2 in Nature Medicine",
+     "date": "2026.10.05",
+     "url": "https://doi.org/10.1038/s41591-026-04713-y"
+    },
+    {
+     "name": "Hengrui licence of 15 May 2024 (S-1 exhibit 10.12, redacted)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526128952/d113532dex1012.htm"
+    },
+    {
+     "name": "10-Q licence note (milestones, royalties, amounts paid)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R20.htm"
+    },
+    {
+     "name": "Foundayo self-pay prices (LillyDirect)",
+     "date": "2026.12.23",
+     "url": "https://lilly.com/lillydirect/medicines/foundayo"
+    },
+    {
+     "name": "Kailera IPO prospectus (424B4)",
+     "date": "2026.04.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm"
     }
    ]
   },
@@ -397,192 +492,278 @@
    "id": "kai-4729-obesity",
    "drug": "KAI-4729",
    "brand": "none",
-   "codes": "HRS-4729",
+   "codes": "KAI-4729; HRS-4729 (Hengrui)",
    "indication": "Obesity and overweight; liver fat reduction, ex-Greater China",
    "modality": "peptide",
    "target": "GLP-1, GIP and glucagon receptors",
-   "mechanism": "Once-weekly injectable tri-agonist of the GLP-1, GIP and glucagon receptors, with dose-dependent liver fat reduction.",
+   "mechanism": "Weekly injection that acts on three hormone receptors: GLP-1, GIP and glucagon.",
    "stage": "Phase 1",
-   "stageDetail": "Hengrui's China Phase 1 (single and multiple ascending dose) is complete; Kailera plans a first Phase 1 trial outside China starting by end-2026 under an active U.S. IND, with data in 2027. Hengrui has China Phase 2 trials registered in obesity (NCT07690826, n=252, not yet recruiting, primary completion 2027-03), type 2 diabetes (n=240) and MASH (NCT07660848, n=160, recruiting since 2026-08).",
-   "designations": "None disclosed in the sources reviewed.",
-   "rights": "Kailera holds ex-Greater China rights under the Hengrui license (same royalty tiers, per the draft; the 10-Q note does not name KAI-4729 specifically, unverified).",
+   "stageDetail": "Kailera's first trial (NCT07924761; 60 people, single dose, blood levels) was not yet recruiting on the registry in November 2026; the company guides to a start by the end of 2026. Hengrui has finished Phase 1 in China and has a Phase 2 in fatty-liver disease recruiting; its obesity Phase 2 was not recruiting at the last registry check, in July 2026.",
+   "designations": "None found.",
+   "rights": "Same licence and territory, with its own royalty table and its own sales milestones. The filed licence names no clinical or regulatory milestone for it.",
    "econType": "owned",
-   "netMarginPct": 33,
-   "econNote": "Same structure as ribupatide injection: 47 - 10 - 4 = 33.",
-   "peakSalesUSDm": 2000,
-   "peakSalesBasis": "My estimate for a next-generation injectable arriving about 2034, taking about 1.5% of the market plus MASH (metabolic dysfunction-associated steatohepatitis) use, and partly replacing Kailera's own ribupatide, so cut from the draft's $3.0B to avoid double counting across lines. No analyst estimate found.",
+   "netMarginPct": 27,
+   "econNote": "My estimate, the same as the injection: 41 - 10 - 4 = 27%. Its royalty table is separate and redacted.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 1.1% of the same $131 billion market, $1,500M, the figure the Viking record gives its Phase 1 drug. At the injection's prices that is about 300,000 people a year in the US and 420,000 elsewhere. It would launch about 2034, some six years after retatrutide, which works the same way, and would partly replace ribupatide. The earlier record had $2,000M.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2034,
    "yearsToPeak": 7,
-   "loeYear": 2046,
-   "loeBasis": "Unverified; assumed composition-of-matter filing about 2024 with expiry about 2044 plus extension.",
-   "remainingDevCostUSDm": 1000,
+   "loeYear": 2045,
+   "loeBasis": "An estimate: the first trial in people began in January 2025, so the compound patent was probably filed by about 2024; 2044 plus one year for a possible extension. No patent year could be read.",
+   "remainingDevCostUSDm": 500,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 60,
    "posApprovalPct": 8,
-   "posBaseRatePct": 15,
-   "posRationale": "Base rate from Phase 1 for metabolic drugs is about 15%, and the first-in-human sample is 10 patients per arm. Set to 8 because the data (up to 16.0% at 12 weeks at 12 mg vs 16.7% for ribupatide 4 mg) do not yet show an advantage over the lead drug. The next event is a bridging Phase 1 outside China, so 60 reflects technical success.",
-   "keyTrial": "Hengrui first-in-human randomised double-blind placebo-controlled Phase 1 (60 healthy participants): multiple ascending doses 1, 4, 8, 12 mg weekly for 12 weeks; ribupatide 4 mg as active control.",
-   "efficacy": "Week 12 multiple-dose cohort at 12 mg (n=10): weight loss up to 16.0% vs 5.4% placebo (Q2 2026 release) and liver fat -67.3%; ribupatide 4 mg (n=10): 16.7% weight loss and -38.4% liver fat. Half-life about 4 to 5 days.",
-   "safety": "Described as mostly mild to moderate GI events; no adverse event rates published.",
-   "evidenceGaps": "Ten patients per arm; no data beyond 12 weeks; no Western data; no published adverse event rates; no peer-reviewed paper.",
-   "nextCatalyst": "Phase 1 outside China starts by end-2026; data 2027.",
-   "competition": "Lilly's retatrutide (triple agonist) is in Phase 3 and is the benchmark for glucagon-added mechanisms; Lilly broke ground on a $3.5B injectable plant in Pennsylvania on 2026-11-12 that will add capacity for retatrutide and other next-generation obesity drugs. KAI-4729 trails by about five years.",
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base rate about 10%. Down 2 points. The mechanism is supported by retatrutide's Phase 3 results, and in China weight fell 16.0% in 12 weeks at 12 mg. But ribupatide 4 mg did as well in the same trial (16.7%), there were about ten people a group, and Kailera's own trial tests single doses only. Next event: that trial, 60%, on blood levels. A better signal would be Hengrui's Phase 2 in obesity, for which no date can be given. Checked and kept from the earlier record.",
+   "keyTrial": "Hengrui Phase 1 (NCT06762600): 1 to 12 mg a week for 12 weeks, about ten people a group, with placebo and ribupatide 4 mg for comparison.",
+   "efficacy": "At 12 weeks: -8.7%, -12.8%, -12.5% and -16.0% at 1, 4, 8 and 12 mg, against -4.9% on placebo and -16.7% on ribupatide 4 mg. Liver fat fell by up to 67.3%, against 17.2% on placebo and 38.4% on ribupatide.",
+   "safety": "No one stopped for side effects. Full rates were not found.",
+   "evidenceGaps": "No data outside China, none past 12 weeks, and no lead over ribupatide on weight.",
+   "nextCatalyst": "First trial outside China, by the end of 2026 (guided); blood level data in 2027.",
+   "competition": "Retatrutide (Lilly) works the same way, has finished Phase 3 and is to be filed in Q1 2027.",
    "categoryName": "Obesity: triple agonists",
    "categoryArea": "Metabolic and endocrine",
-   "categoryComparators": "retatrutide (Lilly), MariTide (Amgen), CagriSema (Novo Nordisk)",
+   "categoryComparators": "retatrutide (Lilly), Glemway (Novo Nordisk), MariTide (Amgen), survodutide (Boehringer Ingelheim)",
    "risks": [
-    "Glucagon component raises heart-rate or tolerability issues",
-    "No visible advantage over ribupatide at 12 weeks",
-    "Phase 3 cost exceeds expected value"
+    "Years behind retatrutide",
+    "No advantage over ribupatide on weight",
+    "A Phase 3 programme costs more than the line is worth at these odds"
    ],
    "sources": [
     {
-     "name": "Kailera EASD 2026 data release (via StockTitan)",
-     "url": "https://www.stocktitan.net/news/KLRA/kailera-therapeutics-presents-new-clinical-data-at-easd-2026-annual-69pxf6grz92i.html",
-     "date": "2026.10.01"
+     "name": "KAI-4729 Phase 1 poster, EASD",
+     "date": "2026.09",
+     "url": "https://www.kailera.com/wp-content/uploads/2026/09/HRS-4729-101_EASD-LBA_eposter_LBA-41.pdf"
     },
     {
-     "name": "Kailera Q2 2026 results release (placebo comparator; via StockTitan)",
-     "url": "https://www.stocktitan.net/news/KLRA/kailera-reports-second-quarter-2026-financial-results-and-provides-6odinlpxt3hh.html",
-     "date": "2026.08.12"
+     "name": "Kailera Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
     },
     {
-     "name": "ClinicalTrials.gov HRS-4729 studies (NCT07660848, NCT07690826)",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=HRS-4729&pageSize=10",
-     "date": "2026.11.28"
+     "name": "ClinicalTrials.gov NCT07924761 (first trial outside China)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07924761"
     },
     {
-     "name": "Lilly news list (retatrutide plant)",
-     "url": "https://www.stocktitan.net/news/LLY/",
-     "date": "2026.11.12"
+     "name": "ClinicalTrials.gov NCT07690826 (Hengrui Phase 2 in obesity)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07690826"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07660848 (Hengrui Phase 2 in fatty-liver disease)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07660848"
+    },
+    {
+     "name": "Hengrui licence of 15 May 2024 (S-1 exhibit 10.12, redacted)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526128952/d113532dex1012.htm"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Kailera 10-Q for the quarter ended 2026-09-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/ck0002096997-20260930.htm",
-   "date": "2026.11.04"
+   "name": "Kailera Q3 2026 Form 10-Q (balance sheet, costs, shares)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/ck0002096997-20260930.htm"
   },
   {
-   "name": "Kailera Q3 2026 results and business update (via StockTitan)",
-   "url": "https://www.stocktitan.net/news/KLRA/kailera-reports-third-quarter-2026-financial-results-and-provides-ws2ljp2f4zff.html",
-   "date": "2026.11.04"
+   "name": "Kailera Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
   },
   {
-   "name": "Kailera ObesityWeek 2026 announcement (via StockTitan)",
-   "url": "https://www.stocktitan.net/news/KLRA/kailera-therapeutics-to-present-at-obesity-week-tzhk5fyszzn1.html",
-   "date": "2026.11.10"
+   "name": "10-Q spending by programme",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R22.htm"
   },
   {
-   "name": "Kailera November investor conferences announcement (via StockTitan)",
-   "url": "https://www.stocktitan.net/news/KLRA/kailera-therapeutics-to-participate-in-november-investor-plnj06o4tgnu.html",
-   "date": "2026.11.03"
+   "name": "10-Q stock option note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R18.htm"
   },
   {
-   "name": "Kailera Q1 2026 results (IPO terms; via Finviz)",
-   "url": "https://finviz.com/news/357080/kailera-reports-first-quarter-2026-financial-results-and-provides-clinical-data-updates",
-   "date": "2026.05.26"
+   "name": "10-Q licence note (milestones, royalties, amounts paid)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R20.htm"
   },
   {
-   "name": "SEC EDGAR filing list for Kailera (CIK 0002096997)",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2096997&type=&dateb=&owner=include&count=20",
-   "date": "2026.11.28"
+   "name": "Hengrui licence of 15 May 2024 (S-1 exhibit 10.12, redacted)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526128952/d113532dex1012.htm"
   },
   {
-   "name": "stockanalysis.com KLRA forecast page",
-   "url": "https://stockanalysis.com/stocks/klra/forecast/",
-   "date": "2026.11.19"
+   "name": "Kailera IPO prospectus (424B4)",
+   "date": "2026.04.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm"
   },
   {
-   "name": "stockanalysis.com KLRA statistics",
-   "url": "https://stockanalysis.com/stocks/klra/statistics/",
-   "date": "2026.11.27"
+   "name": "Kailera release on its Series B financing (copy on Bain Capital's site): End-of-Phase 2 meetings with the FDA completed",
+   "date": "2025.10.14",
+   "url": "https://www.baincapital.com/news/kailera-therapeutics-announces-600-million-series-b-financing-further-advance-pipeline-next"
+  },
+  {
+   "name": "SEC filing list for Kailera (read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2096997&type=&dateb=&owner=include&count=100"
+  },
+  {
+   "name": "Hengrui Schedule 13G (8.9% holding)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096997/000110465926090642/primary_doc.xml"
+  },
+  {
+   "name": "Kailera Q2 2026 results (Finviz copy)",
+   "date": "2026.08.12",
+   "url": "https://finviz.com/news/381382/kailera-reports-second-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "GEMINI-1 in JAMA",
+   "date": "2026.11.15",
+   "url": "https://doi.org/10.1001/jama.2026.24796"
+  },
+  {
+   "name": "GEMINI-1 slides, ObesityWeek 2025",
+   "date": "2025.11",
+   "url": "https://www.kailera.com/wp-content/uploads/2025/11/Hengrui_ObesityWeek-2025_HRS9531_Phase_3_Clinical_Trial_Results.pdf"
+  },
+  {
+   "name": "Oral ribupatide Phase 2 in Lancet Diabetes & Endocrinology",
+   "date": "2026.12.18",
+   "url": "https://doi.org/10.1016/S2213-8587(26)00283-4"
+  },
+  {
+   "name": "HARBOR-1 poster, ObesityWeek",
+   "date": "2026.11",
+   "url": "https://www.kailera.com/wp-content/uploads/2026/11/Kailera_HRS7535-303_Main_Poster_11.17.pdf"
+  },
+  {
+   "name": "KAI-4729 Phase 1 poster, EASD",
+   "date": "2026.09",
+   "url": "https://www.kailera.com/wp-content/uploads/2026/09/HRS-4729-101_EASD-LBA_eposter_LBA-41.pdf"
+  },
+  {
+   "name": "Investing.com on the 2 Dec 2026 Evercore conference (AI-assisted transcript summary, secondary source)",
+   "date": "2026.12.02",
+   "url": "https://www.investing.com/news/transcripts/kailera-at-9th-annual-evercore-isi-healthconx-conference-pipeline-widens-93CH-5061813"
+  },
+  {
+   "name": "Novo Nordisk: FDA approval of Glemway",
+   "date": "2026.12.17",
+   "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643"
+  },
+  {
+   "name": "Glemway self-pay price (Finviz, secondary source)",
+   "date": "2026.12",
+   "url": "https://finviz.com/news/435110/novo-nordisk-receives-fda-approval-for-glemway-obesity-treatment-ahead-of-january-2027-launch"
+  },
+  {
+   "name": "CMS Medicare GLP-1 Bridge (read in search extracts)",
+   "date": "2026",
+   "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge"
+  },
+  {
+   "name": "Foundayo self-pay prices (LillyDirect)",
+   "date": "2026.12.23",
+   "url": "https://lilly.com/lillydirect/medicines/foundayo"
+  },
+  {
+   "name": "Lilly Q3 2026 results",
+   "date": "2026.10.29",
+   "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio"
+  },
+  {
+   "name": "Pharmacy Times on the retatrutide filing plan",
+   "date": "2026.07.24",
+   "url": "https://www.pharmacytimes.com/view/lilly-prepares-for-retatrutide-fda-filing-following-additional-phase-3-data-in-diabetes-cvd"
+  },
+  {
+   "name": "Gallup survey of GLP-1 use",
+   "date": "2026.09.08",
+   "url": "https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx"
+  },
+  {
+   "name": "StockAnalysis analyst page for KLRA (secondary source)",
+   "date": "2026.11.19",
+   "url": "https://stockanalysis.com/stocks/klra/forecast/"
   }
  ],
- "researchNotes": "VALUATION. The draft model read-out gave $23.42 per diluted share (+90%). After my input changes (injection launch 2030.3, approval probability 70%, oral peak $2.0B, KAI-4729 peak $2.0B, safiglipron probability 18%), my approximate re-scaling of that read-out (I did not re-run the model) gives a pipeline rNPV of about $1.8B (injection about $1.96B, oral about $0.13B, safiglipron about -$0.15B, KAI-4729 about -$0.12B). Adding $1,037.6M cash gives about $2.86B, or about $21 per diluted share, 70% above $12.34. After an assumed $1.1B raise at $12.34 (about 89M shares) it is about $17.6, 42% above the price. I kept the gap rather than forcing it. Likely reasons the model sits above the market: it charges only a small risk-weighted development cost (the four lines list $3.05B of remaining cost) and omits pre-launch commercial build-up and early launch losses; it uses a 12% discount rate on a single-asset, China-sourced pipeline; and the market is waiting for the first Western efficacy data. Analyst mean target $43 implies a $5.6B market cap and likely assumes an earlier launch and higher peak sales; I did not follow it.\n\nCORRECTIONS TO THE DRAFT. (1) The draft said Phase 3 timing 'slipped'; the Q1 and Q2 2026 releases guided KaiNETIC data to 2028 and the Q3 release narrowed it to mid-2028, so no slip is shown. The Q3 release says safiglipron Phase 2 data are 'now anticipated in mid-2027' (earlier releases said 2027) and gives no prior timing. (2) KAI-4729 catalyst text ('single-dose bridging', 'injection-site and ethnic bridging') was not in company sources and was removed. (3) GEMINI-1 adverse-event rates are gastrointestinal events, not all treatment-emergent events. (4) OUTSTAND-1 was not reported in the 2026-07-07 release; OUTSTAND-2 HbA1c range corrected. (5) The oral ribupatide modality is peptide (same molecule as the injection), not small molecule. (6) Draft burn text understated recent cash use: cash fell $134.2M from $1,171.8M at 2026-06-30 to $1,037.6M; nine-month operating cash use was $279.5M ($93M a quarter) and Q3 operating expenses were $106.3M. (7) Added Hengrui's China head-to-head ribupatide versus semaglutide Phase 3 (NCT07285902, primary completion March 2027) as a low-importance read-through catalyst. (8) KaiNETIC bar of 17 points was inconsistent with an 80%+ success probability and was set to 15 points; Phase 2b bar lowered from 20% to 18% for a BMI 35 or higher population.\n\nUNVERIFIED. Patent expiry for all four lines (loeYear is an estimate). Hengrui's current ownership (my 5% figure is arithmetic from the 5,677,603 preferred shares and the 1.074 conversion ratio). RSU count. Date of the Hengrui NDA submission to NMPA (the release says submitted, no date). Whether KAI-4729 and the oral tablet fall under the standard royalty tiers or the new-form option. Cause and date of the stock's decline from the $28.23 52-week high to the $9.76 52-week low (only the 10% fall on 2026-07-07 is documented; IPO lock-up expiry about mid-October 2026 is a possible contributor, unconfirmed). The 10-Q management discussion text was not retrievable; liquidity statements come from Note 1 and the Q3 release. The remaining development cost of $1.0B for injection is my estimate (Q3 external research cost for injection was $54.0M). Third-party competitor facts were checked only against the Lilly, Novo, Pfizer and Amgen press-release headlines cited.\n\nSOURCE CONFLICTS. Price: the tracker price is $12.34 (2026-11-25 close, the previous close on stockanalysis.com); the latest close is $12.84 on 2026-11-27 (market cap $1.67B); I kept the tracker values. Shares: Finviz 129.68M (the 2026-09-30 balance-sheet count is 129,684,183) and stockanalysis 129.85M; the 10-Q cover (129,850,481 on 2026-10-29) is the most recent. Safiglipron Phase 2 size: about 320 in the Q1 and Q2 releases, about 300 in the Q3 release, 306 actual on ClinicalTrials.gov; I use the registry. The HRS-7535 topline release is dated 2026-07-07 on StockTitan and 2026-06-29 on Finviz; Quartz says the stock fell 10% on Tuesday, 2026-07-07, so I use that date. Safiglipron data timing: the company says mid-2027 but registry primary completion is 2027-07-07, so release in August or September is likelier; I treat the registry as the better guide to timing. KaiNETIC-3 is NCT07284979 (Kailera, n=1,270); NCT07285902 (n=572, sponsor Fujian Shengdi, a Hengrui company) is a separate China study.\n\nTIMING NOTE. KaiNETIC primary completion dates are 2028-02 and 2028-03, so topline probably lands June or July 2028, just after the 31 May 2028 window; it is listed because it is the main value event.\n\nPROGRAMS LEFT OUT. Hengrui-run China indications (type 2 diabetes, heart failure with preserved ejection fraction, hypertension, chronic kidney disease, knee osteoarthritis, MASH, cardiovascular outcomes) are in Hengrui's territory and not valued. Preclinical work and future combination or new-form options are not valued. The three Kailera registry entries called 'Impact of Novel GLP-1/GIP Medicines' are observational studies, not drug trials. Kailera's Phase 1 renal-impairment study of ribupatide (NCT07793929) is a clinical pharmacology study with no value impact.\n\nGAP I COULD NOT CLOSE. Enterprise value is about $0.56B against my risk-adjusted pipeline value of about $1.8B. I found no clinical hold, debt, going-concern conclusion or partner dispute to explain it; the 10-Q and EDGAR list show no shelf, at-the-market program or financing since the IPO.",
+ "researchNotes": "Rewritten on 23 Dec 2026 from two fact files gathered that day (finances and deals; drugs, trials and markets) and a separate source check of the main figures; a second model then checked the draft (see 'Second check' at the end; every figure below is after that check). sec.gov was read through a page-reading tool that returns extracts. The 10-Q's management discussion, risk factors and legal part were not readable, nor was the prospectus section on patents.\n\nMODEL CHECK (engine run on these inputs, valuation date 2026.9, discount rate 12% for a company with no sales, tax 21%, price $14.27, the 23 Dec 2026 close). Ribupatide injection $795.6M ($1,253.3M if approval were certain); tablet -$80.7M ($124.3M); safiglipron -$192.6M (-$94.9M); KAI-4729 -$60.8M ($243.0M). Drugs $461.6M plus cash $1,037.6M = equity $1,499M, or $10.94 per diluted share (-23%). After costs $7.66 (-46%; spending with a present value of $788M and a raise of $1,130M). Stress test $8.37 (-41%); stress test after costs $3.69 (-74%).\n\nWHAT THE MARKET PAYS FOR. $1,853M on basic shares ($1,955M diluted) less $1,037.6M of cash leaves $815M ($917M diluted) for the four drugs, before the $788M of overhead it also has to cover. The model has $461.6M. The shares closed at $12.34 on 25 Nov 2026 and $14.27 on 23 Dec 2026; the year's range is $9.76 to $28.23. They fell 10% on 7 Jul 2026 after the safiglipron data. No company news that explains the December rise was found.\n\nSENSITIVITIES (model value per share, then after costs). Ribupatide injection: peak sales halved $5.93 and $3.53; doubled $20.96 and $14.87; launch a year later, with spending a year longer, $9.65 and $6.16; odds at the base rate of 60% $8.94 and $5.95; ten points lower $9.61 and $6.51; ten higher $12.28 and $8.84; approval certain $14.28 and $10.64; failure of both forms, trials paid for, $1.51 and $0.62 with the tablet's cost dropped. Every approval certain $18.71 and $13.44. Peak sales of the injection at which the model value equals the price: about $4,000M (3.0% of the market) at the record's odds, about $5,700M after costs, and about $3,000M if approval were certain. Net US and foreign prices in line with $300 a month $13.19 and $9.66; with $150, $7.06 and $4.41. Royalty five points higher on all four $8.61 and $5.68; no sales milestones $12.79 and $9.29. Exclusivity of ribupatide to 2044 $11.91 and $8.52; to 2041 $10.37 and $7.17. Development of the injection 30% dearer $9.68 and $6.57. Safiglipron left out with its cost $12.35 and $8.90; the injection alone $13.38 and $9.82, still below the price. Discount rate 10.5% (the rate for a company with sales) $12.67 and $9.08; 13.5% $9.53 and $6.54. Yearly spending 20% higher $7.01 after costs, 20% lower $8.32. Raise priced at half the share price ($7.13) $6.23 after costs.\n\nMILESTONES OWED. The 10-Q gives up to $200.0M of clinical and regulatory milestones and up to $5.7B of commercial ones. Section 9.4 of the filed licence ties the first group to safiglipron alone, as two one-time payments: one on a trial event in Kailera's territory and one on a regulatory event in the US. Amounts and exact triggers are redacted. The first draft put all $200.0M in the drug's development cost, which the engine charges at 58%, although the record gives the drug an 18% chance of US approval. The second check split it in half, as the tracker's Agios record does with the milestones that company owes: $100M in the cost, for the trial event, and $100M out of the margin (3.5 points), so that it counts only if the drug is approved. All of it in the cost gives $10.68 a share; all of it at approval $11.20; none $11.32. The earlier record charged no milestone to any drug and put $20M a year in the spending instead.\n\nHOW DOUBLE COUNTING IS AVOIDED. Royalties and sales milestones come out of the margin only. Of safiglipron's clinical and regulatory milestones, half is in its cost and half in its margin, each once; none is in the spending or in debt. Staff, stock pay and overhead are in the yearly spending; outside trial costs are in the drugs. The injection and the tablet share one market estimate and take separate slices of it; the four lines at full success would hold about 5% of it. Financing risk is in the raise, not in the odds. Hengrui's trials are used as evidence and not charged, because Hengrui pays for them.\n\nCOSTS. The prospectus sets aside about $625M for the injection, $150M for the tablet and $50M for safiglipron, each into the second quarter of 2028 or through Phase 2. Outside spending on the injection was $124.5M in the second and third quarters, which leaves about $500M; I add about $200M for the follow-up, the filing and commercial-scale manufacture: $700M. Tablet $360M: two trials at about the Viking record's $350M, and $10M for a possible option payment. Safiglipron $580M: about $30M to finish Phase 2, $450M for Phase 3 and filing, and $100M, the half of the $200.0M taken as due at a trial event. KAI-4729 $500M, close to the Viking and Structure records' figures for their Phase 1 drugs. Beyond the filed amounts these are my estimates.\n\nDATES. KaiNETIC completes in February to March 2028 and reads out in mid-2028; filing around early 2029 and a standard review give early 2030, 2030.3, kept from the earlier record. The tablet: start by mid-2027, about half a year to enrol, 60 weeks, then filing and review, 2031.5, kept. The company gives no launch dates.\n\nCONSISTENCY WITH THE TRACKER. Viking record (written in November 2026, not reviewed since): $3,500M and $1,500M for its injection and tablet on a $150 billion worldwide market, 40% and 35% kept with no royalty, exclusivity to 2043. With Viking's $3,500M and 2043 the injection here would give $13.14 a share. Structure record: $3,500M for aleniglipron on an oral market near $50 billion, larger than the oral part used here (about $33 billion to $39 billion), because it does not use the $245 price. The first-pass row has $6,000M for ribupatide in both forms, 45% kept and a launch in 2029, with no royalty known. The obesity comparison still shows CagriSema as filed; it was approved as Glemway on 17 Dec 2026. None was edited.\n\nNOT FOUND AND MATERIAL. Patent numbers and years; royalty rates, milestone amounts and sales limits; the FDA's view of the KaiNETIC design; the sizes of the tablet's Phase 3 trials; whether the $50 cost target is a month's supply; a date for China's decision on ribupatide; whether the KAI-4729 trial has started; the cause of the December rise in the shares. The September 2026 acceptances in China, the $299 Glemway price and the tablet's peptide need rest on secondary sources. People are referred to by role.\n\nSecond check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's Viking, Structure, Braveheart and Agios records). Two inputs changed, both on safiglipron, and the raise with them; one grade changed. Safiglipron's licence milestones: the first draft put all $200.0M in the drug's development cost. The filed licence makes them two payments, one on a trial event and one on a US regulatory event, and the engine charges the cost of a Phase 2 drug with these odds at 58%, while the record gives the drug an 18% chance of US approval. The check split the sum in half, as the Agios record does: the cost fell from $680M to $580M and the share kept from 30% to 26.5%. The raise, rebuilt line by line on the draft's schedule with the two payments at $100M each, moved from $1,120M to $1,130M. Per share, first draft to now: model value $10.68 to $10.94; after costs $7.43 to $7.66; stress test $8.37, unchanged because it leaves out every drug before Phase 3; stress test after costs $3.45 to $3.69. The evidence grade of ribupatide injection moved from Early signal to Strong signal. It rests on a placebo-controlled Phase 3 in 567 people on the endpoint the global trials use, the mechanism is that of an approved drug, the three global trials are fully enrolled, and Kailera said on 14 Oct 2025 that it had completed End-of-Phase 2 meetings with the FDA before it started them. The draft held the grade down because no statement of FDA agreement was found; the tracker's LB Pharmaceuticals and Ascentage records are graded Strong signal on smaller controlled trials with the pivotal trial still running, while the older Structure record is graded Early signal on two controlled Phase 2 trials of 85 and 230 people. It is not Proven: every controlled result is from China, and doses above 6 mg rest on about 49 people. The read does not change: the price is above all four readings. Kept: cash of $1,037.6M at 30 Sep 2026 with no debt and nothing taken off for spending since; 137.0M diluted shares; $195M a year to 2032.3 (the seven lines of the 10-Q's cost table add to the $106.3M of operating expenses, so nothing is charged twice); ribupatide injection at Phase 3, 75%, $3,000M, 27% kept, launch 2030.3, exclusivity to 2042 and $700M of cost; the tablet at Phase 2, 40%, $1,200M and 18% kept; safiglipron's 18% odds and $800M; KAI-4729 at Phase 1 and 8%; other assets at zero; every dated event; the long-term grade. Judged and left. The US market of $88 billion is about four times Zepbound's present US rate of about $21 billion a year, and its 30 million people equal about the 11% of US adults who told Gallup in 2026 that they take such a drug, so it assumes that as many are treated all year in the mid-2030s as say they take one now; the 2.3% share is the Viking record's for a late injection. The 10% royalty is near the top of the filed range and the four points of sales milestones stand for about $1,300M, so both lean cautious. Exclusivity to 2042 counts one year of patent extension, where the Structure record counts up to the legal limit of 14 years after approval; that would be 2044 here ($11.91 a share), and Medicare's price setting from about 2040 pulls the other way. Safiglipron's $450M for Phase 3 is light beside the $1,200M the Structure record has for aleniglipron's larger programme; $150M more would give $10.46 a share. The three earlier drugs together count for -$334M, because the engine charges 87%, 58% and 32% of their full cost to approval although the company can stop each after its next trial; with all three left out the value is $13.38, still below the price. Text corrected: the share note now gives the plan's yearly increase of up to 5% and the 166,298 shares issued in October; the injection's text and sources carry the October 2025 statement on the FDA meetings; a statement about which patients a rival's 28.3% counted, which the fact file does not support, was removed; and the check of the cash schedule against 'into mid-2028' now says that the schedule leaves about $115M at that date before interest, so it spends less by then than the company's statement implies. Read again for this check: the company's release of 14 Oct 2025, in a copy on an investor's site. Not confirmed from a primary source: patent numbers and years (a web search for the patent family found none that names the drug); royalty rates, milestone amounts, triggers and sales limits (redacted in the filing); the tablet's peptide need and $50 cost target, and the timing and dose of Hengrui's trial against semaglutide (a conference transcript); Glemway's self-pay price, the September 2026 acceptances in China and the thyroid cancers (press); Medicare's $245 (search extracts of CMS's pages); the analyst figures and the share-price history, which come from the earlier record and were not checked again; the 10-Q's management discussion, risk factors and Part II and the prospectus section on patents, which could not be opened. Words quoted from SEC filings were read through a page-reading tool, not as raw text.",
  "valueCase": {
-  "whyCheap": "The stock is down from a $28.23 52-week high and below the $16.00 IPO price. The 10% fall on 2026-07-07 followed the safiglipron data (about 70% nausea, 9.8% treatment-policy weight loss), and the rest of the decline is not documented. Cash covers 64% of the price, but runway ends mid-2028 before the first approval, a raise of about $1B is likely, and four incretin entrants face Lilly and Novo with $149 to $299 per month self-pay pricing.",
+  "whyCheap": "It is not cheap on the model. The shares fell from $28.23 to as low as $9.76 in 2026 and closed at $14.27 on 23 Dec 2026, below the $16.00 IPO price. Cash is 56% of the market value. The market pays about $815M for four obesity drugs; the model gives them $461.6M, because prices are falling, Hengrui takes a share of sales, and three of the four cost more to develop than they are worth at these odds.",
   "marketFears": [
-   "A large equity raise near or below $12 before KaiNETIC reads out",
-   "Net price compression and late-entrant share loss versus Zepbound, Wegovy pill, Foundayo, CagriSema and retatrutide",
-   "Dependence on Hengrui for supply and IP, with royalties and up to $5.7B of milestones cutting margin",
-   "Weak oral tolerability (safiglipron) and no Western efficacy data or outcomes data for ribupatide"
+   "A large share sale before or around the KaiNETIC result",
+   "Falling prices and stronger rivals before a 2030 launch",
+   "Weight loss or side effects in KaiNETIC that fall short of the China data",
+   "The nausea seen with safiglipron, and the cost of making the tablet"
   ],
   "closesGap": [
    {
-    "event": "Oral ribupatide Phase 3 starts (1H 2027)",
-    "date": "2027-03-31"
-   },
-   {
-    "event": "U.S. Phase 2b high-dose ribupatide data",
+    "event": "US high-dose Phase 2b of ribupatide injection (guided, mid-2027)",
     "date": "2027-07-01"
    },
    {
-    "event": "Global safiglipron Phase 2 data",
-    "date": "2027-08-15"
+    "event": "Safiglipron global Phase 2 (guided, mid-2027)",
+    "date": "2027-07-07"
    },
    {
-    "event": "Probable follow-on equity raise, size and price",
-    "date": "2027-08-15"
-   },
-   {
-    "event": "KaiNETIC Phase 3 topline (efficacy vs placebo and semaglutide)",
+    "event": "KaiNETIC Phase 3 results (guided, mid-2028)",
     "date": "2028-06-30"
    }
   ],
   "trapRisks": [
-   "Raise of about $1.1B at or below $12 transfers value to new holders; about 89M new shares would lift the diluted count by about 65%",
-   "Single-asset concentration: ribupatide injection carries essentially all positive modelled value (the other three lines net to about -$0.14B), so a KaiNETIC miss removes most of it",
-   "Hengrui royalties, milestones and supply control could weigh more if Kailera needs more supply or combination rights",
-   "Cash spent on oral ribupatide Phase 3 and safiglipron Phase 3 (about $1.05B combined) for modest-value assets"
+   "If ribupatide fails in both forms after the trials are paid for, about $1.51 a share is left, and $0.62 after overhead.",
+   "Certain approval of the injection gives $14.28, about the price, before overhead.",
+   "Royalties and sales milestones to Hengrui grow with success.",
+   "Money spent on safiglipron and KAI-4729 lowers the value unless their data improve."
   ],
-  "financing": "Cash is $1,037.6M. Nine-month operating cash use was $279.5M (about $93M a quarter), but Q3 operating expenses were $106.3M and cash fell $134.2M in the quarter, and management guides runway only into mid-2028 (about 7 quarters). Spending to a late-2029 injection approval is about $1.7B to $1.9B (my estimate at $130M to $150M a quarter), so a raise of about $1.1B is likely in H2 2027 or H1 2028; at $12.34 that is about 89M shares, 65% of the diluted count. No shelf or at-the-market program appears in the EDGAR list.",
-  "verdict": "Cheap for a reason",
-  "verdictReason": "On my inputs pipeline plus cash is worth about 1.7 times the market cap before dilution (about $21 versus $12.34 per diluted share) and about $17.6 per share after a $1.1B raise at $12.34. A real funding gap, one-asset concentration, late entry into a falling-price market and China-sourced supply explain much of the gap, and the decisive KaiNETIC data arrive only after the tracking window."
+  "financing": "Needed, and probably around the KaiNETIC result. Cash of $1,037.6M at 30 Sep 2026 lasts 'into mid-2028' on the company's plan. To 2032.3 the model needs about $2,230M and expects $63M from first sales, so the shortfall is about $1,130M. That is 103.3M new shares at the model value, or 79.2M at today's price. No programme to sell shares at market prices is on file.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $10.94 a share against $14.27 (-23%), $7.66 after costs (-46%), $8.37 under the stress test and $3.69 with both. The lead drug alone, with the other three and their costs left out, gives $13.38. For the price to hold at these odds, ribupatide injection must sell about $4,000M a year at its peak, or about $5,700M once overhead is counted. The read would change with US data at 16 to 20 mg that match the best injections, or with prices that settle near $300 a month."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Short-lived",
   "anchorAsset": "ribupatide (injection)",
-  "reason": "The anchor ribupatide injection has positive China Phase 3 data (GEMINI-1, 16.4% to 17.7% weight loss versus 1.4% for placebo) but is a fourth or fifth incretin arriving about 2030 against Lilly and Novo, with self-pay prices already at $149 to $299 per month. Kailera keeps only about 33% of sales as pre-tax profit after Hengrui royalties and up to $5.7B in milestones, and the second leg is weak: oral ribupatide is a Phase 2 asset, safiglipron had about 70% nausea, and KAI-4729 is Phase 1.",
-  "exclusivityThrough": "2043",
+  "reason": "A good drug that comes late. Ribupatide has a positive Phase 3 in China, but it works like tirzepatide, would launch about 2030 behind at least three stronger or established brands, and leaves Kailera about 27% of sales after royalties and milestones. The other three drugs are earlier and worth less than their cost here. Graded Short-lived as a late entrant with the same mechanism as the leader, not because exclusivity ends soon.",
+  "exclusivityThrough": "about 2042 (my estimate; no patent year could be read)",
   "threats": [
-   "Late entry against Lilly (tirzepatide, orforglipron, retatrutide) and Novo (Wegovy, Wegovy pill, CagriSema) at falling net prices could cap share and peak sales.",
-   "Dependence on Hengrui for clinical supply and the licensed portfolio, with tiered royalties plus up to $5.7B in commercial milestones that cut margin, and a Chinese-sourced supply chain.",
-   "Cash lasts only into mid-2028, before the first approval (estimated late 2029), so a roughly $1B raise is likely, and the global trials rely on a China-derived data package."
+   "Tirzepatide, Glemway and retatrutide at falling prices",
+   "Royalties and up to $5.7B of sales milestones to Hengrui",
+   "Medicare price setting, possible from about 2040, and cheaper older drugs"
   ],
   "checked": true
  },
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
-  "annualUSDm": 135,
-  "annualBasis": "The record gives only total opex ($106.3M in Q3 2026, about $425M a year) and no G&A/research split, so I assumed about $75M a year of G&A plus research tied to none of the four drugs (Q3 external cost for the injection was $54.0M; the rest is other drugs, staff and G&A). I added about $40M a year of pre-launch commercial build (about $200-250M in the 2029-2030.3 run-up, averaged over the window; the record says the model omits this build-up) and about $20M a year for the Hengrui clinical and regulatory milestones of up to $200M that the model sets at $0 (10-Q Note 11, expected cost about $100M).",
+  "annualUSDm": 195,
+  "annualBasis": "The rule for a company with no product sales. From the 10-Q's table for Q3 2026: staff including stock pay $29.8M, outside general and administrative cost $7.1M and research on no named drug $4.5M = $41.3M a quarter, $165M a year. The other $65.0M is outside spending on the four drugs, which their lines carry. General and administrative cost in all was $21.7M, already inside the $41.3M. Plus preparing a launch in general practice: about $200M (my estimate), 75% likely to be spent because most of it follows KaiNETIC, $28M a year over 5.4 years. Total $193M, entered as $195M. Selling after launch is left to the drug's margin. It includes $40M a year of stock pay; without it the value after costs is $8.34. With no launch cost, $165M a year, it is $8.17. The earlier record had $135M: it had no split of costs and guessed at overhead. Interest earned ($10.6M in Q3) is not counted.",
   "untilYear": 2032.3,
-  "untilBasis": "Modelled injection launch 2030.3 plus two years: no partner or sales income covers cost sooner (revenue $0, no collaboration income) and launch-year margins are stepped at 40% and 60%.",
-  "raiseUSDm": 1700,
-  "raiseBasis": "Need from 2026-09-30 to 2032.3: $1.8B to late-2029 approval (record $1.7-1.9B; matches the $1,038M lasting to mid-2028, about $590M a year), plus 2.4 years at about $475M a year of development and overhead (about $1.14B), plus about $100M of Hengrui milestones, less about $250M of launch contribution (40% and 60% of the 33% margin on a seven-year ramp to $5B), is about $2.79B; less $1,038M cash and no debt due is about $1.75B, about 140M shares at $12.34.",
-  "_checkNote": "Annual cost raised from $100M to $135M: pre-launch build was light and the up-to-$200M of Hengrui clinical and regulatory milestones, which the model charges at $0, was missing. G&A of about $75M, the 2032.3 year and the arithmetic were sound, but the milestones and a higher post-approval run-rate lift the raise from $1.6B to about $1.7B."
+  "untilBasis": "Ribupatide injection carries all the positive value ($795.6M). Its modelled launch is 2030.3; plus two years is 2032.3, 5.4 years from the valuation date.",
+  "raiseUSDm": 1130,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to 2032.3, 5.55 years. Out: running costs without stock pay $707M; launch preparation at its odds $150M; the injection $700M; the tablet $360M; safiglipron $213M (Phase 3 and milestones at their odds); KAI-4729 $100M (my estimate of what is spent by then). Total $2,230M. In: $1,037.6M of cash and $63M of margin on first sales at 75% odds. Short by $1,129M, entered as $1,130M. Set against the company's 'into mid-2028': by then the schedule uses about $223M of running costs, $500M on the injection, $150M on the tablet and about $50M on the other two, about $923M, which leaves about $115M before interest (about $42M a year at the third-quarter rate, not counted). So the schedule spends somewhat less by then than the company's statement implies; what else the company's plan holds is not disclosed. Q3 cash use of $133.7M would run out sooner, but about $40M of it was bills paid down. The engine counts the new shares at the lower of the price and the model value, here $10.94: 103.3M.",
+  "_checkNote": "Checked in the review of 23 Dec 2026. The yearly figure was rebuilt from the third-quarter cost table that an independent checker confirmed at the source that day: staff 29.802, outside general and administrative cost 7.060 and research on no named drug 4.470 make 41.332 a quarter, $165M a year. The table's seven lines add to the $106.336M of operating expenses, so the $65.0M of outside spending on the four drugs is left to their lines and nothing is charged twice. The $28M a year of launch preparation is the writer's estimate and is kept: the tracker's Braveheart and LB Pharmaceuticals records add $120M and $90M before a launch in the same way. The end year follows the rule: the injection is the lead drug, and its modelled launch plus two years is 2032.3. The cash schedule was rebuilt line by line and gives $1,129M. The raise moved from $1,120M to $1,130M only because safiglipron's two licence payments are now taken at $100M each, $30M and $18M at their odds, where the draft had $15M and $27M. Set against the company's 'into mid-2028', the schedule leaves about $115M at that date before interest, so it is somewhat lighter than the company's own plan: staff cost rose from $17.7M to $29.8M a quarter in a year and the rule holds it level. Not opened: the 10-Q's management discussion, so what else the company's plan holds is not known."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
-  "grade": "Early signal",
+  "grade": "Strong signal",
   "assetId": "ribupatide-injection-obesity",
   "drug": "ribupatide (injection)",
   "indication": "Obesity and overweight (chronic weight management), ex-Greater China",
-  "evidence": "The best controlled evidence is China Phase 3 GEMINI-1 (randomized, placebo-controlled, n=567, 48 weeks, JAMA 2026-11-15): weight change -10.7%, -16.4% and -17.7% at 2, 4 and 6 mg vs -1.4% on placebo (placebo-adjusted -9.3, -15.0 and -16.3 points, all p<0.001; 5% or more loss in 68.1%, 88.0% and 85.7% vs 16.0%). It enrolled a lower-BMI Chinese population (mean BMI 33.3, age 34), and there are no Western efficacy data beyond a 29-day single-dose Phase 1 (n=49).",
-  "vsStandard": "The record calls the 48-week China result 'in the tirzepatide range' but gives no tirzepatide number and no head-to-head weight-loss result; Novo's CagriSema reached 21% at 68 weeks (per Novo). The only head-to-head so far is in type 2 diabetes in China: HbA1c -2.78% at 4 mg vs -2.29% for semaglutide 1 mg.",
-  "mechanism": "Validated: ribupatide is a once-weekly GLP-1/GIP dual agonist, the same mechanism as tirzepatide (Zepbound), which is approved for chronic weight management.",
-  "path": "The three global KaiNETIC Phase 3 trials (about 5,000 patients, 76 weeks, doses up to 10 mg) are fully enrolled and running, but the record does not say the FDA agreed their design (an FDA end-of-Phase 2 meeting is recorded only for the oral tablet), no designations are disclosed, and nothing is filed in the U.S. Only Hengrui's China NDA (date undisclosed; NMPA decision estimated 2027-11-15) is submitted, and U.S. approval is modelled for late 2029.",
-  "risk": "KaiNETIC delivering under 15 points of placebo-adjusted loss, or tolerability worse than in China, in a Western population, as a fourth-to-market entrant with China-sourced supply and FDA scrutiny of foreign data.",
+  "evidence": "One placebo-controlled Phase 3 in China (GEMINI-1, 567 people, 48 weeks): 17.7% weight loss at 6 mg against 1.4%. Above 6 mg, about 49 people. No controlled repeat-dose data outside China. Strong signal and not Proven because the global trials that a US filing will rest on have not read out and every controlled result so far is from China.",
+  "vsStandard": "No trial against tirzepatide. Among people who stayed on treatment, 19.2% at 48 weeks against 22.7% at 68 weeks for Glemway, in separate trials. In type 2 diabetes it beat semaglutide 1 mg on blood sugar at 4 mg.",
+  "mechanism": "Proven: tirzepatide acts on the same two receptors and is approved for weight loss.",
+  "path": "Three global Phase 3 trials are fully enrolled; results in mid-2028, filing about early 2029, launch about 2030. Kailera said in October 2025 that it had completed End-of-Phase 2 meetings with the FDA before starting them; the FDA's feedback is not published.",
+  "risk": "Less weight loss or more side effects in heavier people outside China, at doses not yet tested there.",
   "provesIt": {
-   "event": "U.S. Phase 2b high-dose topline (264 patients, BMI 35 or higher, 10 to 20 mg, 48 weeks), the first Western efficacy read; a company statement that the FDA agreed the KaiNETIC design would also lift the grade, and KaiNETIC topline (guided mid-2028) would make it Proven or Contested.",
+   "event": "US high-dose Phase 2b (guided, mid-2027), then KaiNETIC (guided, mid-2028)",
    "date": "2027-07-01"
-  },
-  "_checkNote": "Downgraded from Strong signal to Early signal because the record does not show the FDA agreed the KaiNETIC pivotal design (no designations, and an end-of-Phase 2 meeting is recorded only for the oral tablet), and the only controlled efficacy is a China-only Phase 3 with no Western controlled data. I also corrected the 5%-loss figures to 68.1/88.0/85.7% by dose, removed the unsupported \"run by Hengrui\" and \"2030.3\" wording, and moved provesIt to the next dated event, the 2027-07-01 Phase 2b."
+  }
  }
 }

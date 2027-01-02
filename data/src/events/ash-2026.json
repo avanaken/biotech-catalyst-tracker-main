@@ -445,6 +445,11 @@
      "date": "2026-11-05",
      "url": "https://www.stocktitan.net/news/IRON/disc-medicine-reports-third-quarter-2026-financial-results-and-5rqul5ok19l1.html"
     }
+   ],
+   "assetIds": [
+    "bitopertin-epp",
+    "selcodebart-myelofibrosis-anemia",
+    "disc-3405-polycythemia-vera"
    ]
   },
   {
@@ -840,6 +845,9 @@
      "date": "2026-11-23",
      "url": "https://www.stocktitan.net/news/CTY/city-therapeutics-reports-third-quarter-2026-financial-results-and-zecmyqrxvi93.html"
     }
+   ],
+   "assetIds": [
+    "city-fxi-thrombosis-prevention"
    ]
   },
   {
@@ -1108,6 +1116,9 @@
      "date": "2026-11-04",
      "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=693466"
     }
+   ],
+   "assetIds": [
+    "rusfertide-polycythemia-vera"
    ]
   },
   {
@@ -1116,6 +1127,9 @@
    "tier": "Lower",
    "drug": "Relcobatinib (ELVN-001)",
    "setting": "Chronic myeloid leukemia",
+   "assetIds": [
+    "relcobatinib-previously-treated-cml"
+   ],
    "place": "Only clinical drug; nothing of its own at the meeting",
    "newData": "A rival's results",
    "headline": "No data of its own; the closest rival, now Merck's, gives an update",
@@ -1297,6 +1311,7 @@
   {
    "drug": "Zanubrutinib with rituximab (MANGROVE)",
    "owner": "BeOne Medicines",
+   "ticker": "ONC",
    "setting": "Untreated mantle cell lymphoma in older patients",
    "presentations": [
     {
@@ -1709,6 +1724,7 @@
   {
    "drug": "Tacabrutideg (BGB-16673)",
    "owner": "BeOne Medicines",
+   "ticker": "ONC",
    "setting": "Relapsed or refractory CLL (BTK degrader)",
    "presentations": [
     {
@@ -1794,7 +1810,8 @@
      "date": "2026-11-04",
      "url": "https://www.biospace.com/press-releases/incyte-to-present-new-data-highlighting-progress-across-its-hematology-portfolio-at-ash-2026"
     }
-   ]
+   ],
+   "ticker": "INCY"
   },
   {
    "drug": "Divesiran (SANRECO)",

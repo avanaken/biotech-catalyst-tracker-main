@@ -5,7 +5,9 @@ const R = require('../js/rnpv');
 const sandbox = { window: {} };
 require('node:vm').runInNewContext(require('node:fs').readFileSync(require.resolve('../data/companies.js'), 'utf8'), sandbox);
 const companies = sandbox.window.BT.companies;
-const celc = companies.find(c => c.ticker === 'CELC');
+// Celcuity as built on 21 Dec 2026, before its full review of 22 Dec 2026. The answers below were worked from that record,
+// so it is fixed here: these two tests check the method, and the first test still runs on every live record.
+const celc = require('./fixtures/celc-2026-12-21.json');
 const company = { ...celc, market: { ...celc.market, price: 64.3 } };
 const mutant = 'gedatolisib-2l-pik3ca-mutant', wt = 'gedatolisib-2l-pik3ca-wt';
 

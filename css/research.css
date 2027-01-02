@@ -1,0 +1,74 @@
+.research-hub .page-head,
+.rs-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+.rs-tools { display: flex; gap: 18px; }
+.research-hub h2 { font-size: 15px; font-weight: 600; }
+.research-hub small {
+  display: block;
+  color: var(--ink-2);
+  font-size: 12px;
+  line-height: 1.45;
+  font-weight: 400;
+  margin-top: 2px;
+}
+.rs-previews, .rs-directory {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 36px;
+  overflow-wrap: anywhere;
+}
+.rs-head {
+  padding: 10px 12px;
+  background: var(--bg-2);
+  border-radius: 6px;
+}
+.rs-head a { font-weight: 500; }
+.rs-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--rule);
+}
+.rs-row > a, .rs-row details { flex: 1; min-width: 0; }
+.rs-row > a, .rs-row summary {
+  font-weight: 500;
+  color: var(--ink);
+  cursor: pointer;
+}
+.rs-row summary:hover, .rs-row a:hover { color: var(--link); }
+.rs-row summary::marker { color: var(--ink-3); }
+.rs-row .tick { color: var(--link); }
+.rs-row time {
+  color: var(--ink-2);
+  font-size: 12px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.rs-more { display: grid; gap: 8px; padding: 12px 0 6px; }
+.rs-directory { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 24px; }
+.rs-directory h2 { border-bottom: 1px solid var(--rule-2); padding-bottom: 8px; }
+.rs-directory ul { margin: 0; padding: 0; list-style: none; }
+.rs-directory li + li { border-top: 1px solid var(--rule); }
+.rs-directory a { display: block; padding: 8px 6px; font-weight: 500; }
+.rs-directory a:hover, .rs-directory a:focus-visible {
+  text-decoration: none;
+  background: var(--accent-wash);
+}
+@media (max-width: 920px) {
+  .rs-previews, .rs-directory { column-gap: 16px; }
+  .rs-head { display: grid; }
+}
+@media (max-width: 740px) {
+  .rs-previews, .rs-directory { grid-template-columns: minmax(0, 1fr); }
+  .rs-head { display: flex; }
+}
+@media (max-width: 420px) {
+  .rs-row { flex-wrap: wrap; }
+  .rs-row time { margin-left: auto; }
+}

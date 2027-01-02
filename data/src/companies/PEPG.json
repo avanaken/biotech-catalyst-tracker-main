@@ -1,0 +1,537 @@
+{
+ "ticker": "PEPG",
+ "name": "PepGen Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Boston, Massachusetts",
+ "website": "https://pepgen.com",
+ "status": "independent",
+ "statusNote": "No merger, strategic review, job cut or Nasdaq notice was found in the filing list to 22 Dec 2026. Since the 12 Nov 2026 offering papers the company has filed one 8-K (the 23 Nov investor deck) and Forms 4. RA Capital, the largest holder, took 8,625,000 of the 25,000,000 new shares and then held 28,742,212, or 30.5% (including 52,667 vested options), in its filing of 17 Nov 2026. No change of a senior officer has been reported since June 2026. No purchase by a company officer was found; one officer sold 2,539 shares on 9 Dec 2026 to cover tax on vested units.",
+ "profile": "clinical_stage",
+ "oneLiner": "PepGen links short strands of genetic material to a peptide that carries them into muscle cells. It has one drug in trials, PGN-EDODM1 for myotonic dystrophy type 1, which corrected the faulty splicing by 46.5% in six patients but cannot yet be given to patients in the United States.",
+ "whyOnList": "Added on request on 22 Dec 2026. The market value of $412.9M is $221.7M of cash after the November share sale and $191.2M for one drug. The model puts the drug at $25.7M, on 15% odds of approval and $800M of peak sales, which makes $2.59 a share against $4.38 (-41%). After $55M a year of spending to 2034 and a $340M raise it is $1.41 (-68%). For the model value to equal the price the drug needs $1,830M of peak sales, or odds of about 42%.",
+ "therapeuticAreas": [
+  "Neuromuscular",
+  "Rare genetic disease"
+ ],
+ "market": {
+  "price": 4.38,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 412.9,
+  "sharesBasicM": 94.261,
+  "sharesDilutedM": 95.354,
+  "sharesNote": "Basic 94,261,282: 69,261,282 on the third-quarter 10-Q cover (4 Nov 2026) plus the 25,000,000 sold on 13 Nov 2026; the largest holder's filing of 17 Nov uses the same total. Diluted 95.354M: plus 1,092,270 unvested stock units, all counted (1,067,795 at 30 Sep 2026 and 24,475 granted later). The 7,995,891 options have an average exercise price of $4.86, above $4.38, so on the average the treasury-stock method adds nothing, and none is counted. They are not all alike: 3,557,903 were repriced to $4.53 and 2,771,316 were granted in 2026 at an average of $5.61; by the 10-Q's table of movements the rest, about 1.7M to 2.4M, average about $4.30 to $4.40, so some of those are in the money, as are 31,875 granted after 30 September at $2.36. The filing gives no split by price; my estimate is at most about 1.0M more shares, about 1% (which would give $2.57). No warrant or pre-funded warrant was found, and no sale under the at-the-market programme since 30 September; the annual report will show any. Not counted: the underwriters' 30-day option on 3,750,000 more shares. It has run out, and no filing says whether it was used. If it was used in full, about $17.6M more cash and 3.75M more shares give $2.67.",
+  "cashUSDm": 221.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "$104.805M of cash and securities at 30 Sep 2026 (cash $21.957M, US Treasury notes $82.848M; $1.548M of restricted cash left out) plus about $116.9M net from the share sale of November 2026 (25,000,000 at $5.00 = $125.0M, less $7.5M of underwriting discount and about $0.6M of other costs) = $221.7M. The net figure is the company's estimate in the prospectus supplement. Nothing is taken off for cash used since 30 September, as in the tracker's other records. My estimate for 21 Dec 2026 is $207.5M (82 days at the nine-month average of $15.8M a quarter), on which the model value would be $2.45.",
+  "debtUSDm": 0,
+  "debtNote": "No loan, note, convertible or royalty financing at 30 Sep 2026. Left out: lease liabilities of $15.6M for the Boston site, because the rent is in the yearly spending. A data site shows this as debt. Payments due from the start of 2027 are $18.7M in all ($3.3M in 2027).",
+  "quarterlyOpexUSDm": 20.4,
+  "runwayGuidance": "23 Nov 2026 deck: \"into 2029\". On 10 Nov, before the share sale, it was into 2028; in August, into the fourth quarter of 2027. The company says it needs significant further funding to take the drug beyond the FREEDOM2 results. No going-concern doubt was expressed in the third-quarter 10-Q.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 13.75,
+  "analystRatingSummary": "StockAnalysis (data site, read 22 Dec 2026): 8 analysts, average $13.75, range $6 to $20, last updated 16 Nov 2026."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. The company has no partner, no contracted payment to come and no revenue. PGN-EDO51 for Duchenne was stopped on 28 May 2025 (0.59% of normal dystrophin in four patients) and has no value or cost here. Early research in other genetic diseases, among them Charcot-Marie-Tooth, is text only; its cost is in the yearly spending. The company pays almost no income tax ($44 thousand in nine months); the engine taxes the drug's profit at 21%. Tax losses are not valued: deferred tax assets of $49.8M for operating losses and $11.1M for research credits at 31 Dec 2025 (tax values, not gross losses), fully reserved. The accumulated deficit was $416.1M at 30 Sep 2026.",
+ "thesis": {
+  "bull": [
+   "PGN-EDODM1 at 10 mg/kg corrected splicing by 46.5% on average in six patients, against 6.8% in four on placebo. The company calls it the highest reported in this disease, although tests and time points differ.",
+   "Patients opened their hands 3.9 seconds faster at week 16, against 0.2 seconds on placebo, and grip rose by 6.3 points of the predicted value against 0.9.",
+   "No serious side effect in the 5 and 10 mg/kg repeat-dose groups, and more than 135 further doses in the extension study.",
+   "$221.7M of cash after the November sale, no debt, and money into 2029 by the company's account.",
+   "Vertex's VX-670, which blocks the same repeat by a similar route, corrected splicing by 38.6% at its top dose (three patients, 21 Dec 2026): some independent support for the mechanism."
+  ],
+  "bear": [
+   "The case rests on six patients. Half the dose, in six others, corrected splicing by only 7.3%, no better than placebo.",
+   "The FDA does not let the trial open in the United States, and the company has given no date for a lift. The planned meeting on a Phase 3 depends on it.",
+   "Novartis's Phase 3 (159 patients) missed on hand opening time in September 2026, the measure on which PepGen's drug looks best.",
+   "Dyne could be on the US market in 2028, about three and a half years earlier; Novartis, Sarepta and Vertex have far more money.",
+   "The dose cannot go much higher: 15 mg/kg caused a kidney reaction in the single-dose study and is not being repeated.",
+   "The Phase 3 is not funded. On the tracker's rule the company needs about $340M more before the drug could pay for it, about 82% of its market value."
+  ],
+  "keyDebate": "Is $191.2M a fair price for a drug with the best splicing figure in the disease, from six patients, under a US hold? The model says $25.7M. The price is reached if the odds are 42% and not 15%, or if peak sales are $1,830M, about 6,850 patients in place of 3,000. If the 12.5 mg/kg group repeats the 10 mg/kg result the model value goes to $3.58, still below the price; if it does not, to $1.61."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "January 2027 (guided 10 and 23 Nov 2026)",
+   "certainty": "guided",
+   "event": "FREEDOM-OLE: first open-label extension data, 5 mg/kg clinical results and 10 mg/kg safety",
+   "assetId": "pgn-edodm1-dm1",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Hand opening and strength hold or improve over months at 5 mg/kg, clean kidney markers at 10 mg/kg and no further allergic reactions. There is no placebo group, so it cannot prove an effect; the next-catalyst odds on the drug do not refer to this event.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526470938/pepg-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 4 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash, the share count after the underwriters' option, and any word on the US hold",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "The hold lifted or a dated plan to answer the FDA, and cash of about $206M or more at 31 Dec 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (Dyne guidance, 5 Nov 2026)",
+   "certainty": "guided",
+   "event": "Dyne: registrational data for z-basivarsen in DM1, on hand opening time at six months",
+   "assetId": "pgn-edodm1-dm1",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A clear hit would show that better splicing can move hand opening, and would open a route to approval, but it would also put a rival on the market in 2028. A miss would be the second in a row on this measure. The odds are those of the tracker's Dyne record.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000013/dyn-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided 10 and 23 Nov 2026)",
+   "certainty": "guided",
+   "event": "FREEDOM2: results of the 12.5 mg/kg group (eight people, six on the drug), the top repeat dose",
+   "assetId": "pgn-edodm1-dm1",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Mean splicing correction of about 40% or more, hand opening and grip again better than placebo, and no lasting kidney change. This is the event that the next-catalyst odds on the drug refer to.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526470938/pepg-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (Vertex, 21 Dec 2026; dated as in the tracker's Entrada record)",
+   "certainty": "guided",
+   "event": "Vertex: next update on VX-670, a rival that blocks the same repeat",
+   "assetId": "pgn-edodm1-dm1",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "For PepGen the best case is a splicing effect that supports the mechanism but stays below its own. The odds are those of the tracker's Entrada record, for VX-670 to confirm its effect.",
+   "sourceUrl": "https://www.financialcontent.com/article/bizwire-2026-12-21-vertex-provides-update-on-phase-12-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided; needs the hold lifted and the 12.5 mg/kg results)",
+   "certainty": "guided",
+   "event": "End-of-Phase 2 meeting with the FDA on the Phase 3 design",
+   "assetId": "pgn-edodm1-dm1",
+   "type": "Regulatory meeting",
+   "importance": "high",
+   "posPct": 30,
+   "winLooksLike": "The hold gone, one Phase 3 of about 150 patients agreed and an endpoint named that could support approval. My odds: about 60% that the hold is lifted by then x 50% that the 12.5 mg/kg results support a Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526470938/pepg-ex99_1.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "January 2028 (registry, estimated)",
+   "certainty": "estimated",
+   "event": "Primary completion of FREEDOM2, including the placebo-controlled expansion group dosed for 32 weeks",
+   "assetId": "pgn-edodm1-dm1",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "winLooksLike": "About 30 patients finish the longer controlled part, the first comparison with placebo beyond 16 weeks.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06667453"
+  }
+ ],
+ "assets": [
+  {
+   "id": "pgn-edodm1-dm1",
+   "drug": "PGN-EDODM1",
+   "brand": "none yet",
+   "codes": "PGN-EDODM1",
+   "indication": "Myotonic dystrophy type 1 (DM1)",
+   "modality": "Peptide-conjugated oligonucleotide (intravenous)",
+   "target": "CUG repeats in DMPK messenger RNA",
+   "mechanism": "In DM1 a long repeat in the DMPK message traps MBNL1, a protein that muscle cells need to splice other messages correctly. The drug, a short strand linked to a cell-penetrating peptide and given into a vein, sits on the repeat and frees the protein. It does not destroy the message, as the drugs from Novartis, Dyne and Sarepta do.",
+   "stage": "Phase 2",
+   "stageDetail": "FREEDOM2 (NCT06667453) is a randomised, placebo-controlled Phase 2 in adults: three groups of eight (5, 10 and 12.5 mg/kg, four doses four weeks apart), then an expansion group on placebo or drug every four weeks for 32 weeks; 54 people planned, 13 sites, none in the United States, primary completion January 2028 on the registry. The 12.5 mg/kg group is full. The extension study had 20 people on 19 Nov 2026. The company announced on 4 Mar 2026 that the FDA had placed a partial clinical hold on FREEDOM2. It stops the company opening the trial to patients in the United States; no US patient has been dosed. Dosing goes on in Canada, the United Kingdom, Australia, New Zealand and South Korea. The FDA cited findings in mice from studies it already held (a fall in blood pressure, according to trade press); its notice did not cite the blinded clinical data. The company said in March that it was sending further analyses, and it is running new mouse studies to answer the FDA. It has given no date for lifting the hold, which was still in place on 23 Nov 2026; the filing list, read on 22 Dec, shows only Forms 4 since then. The hold letter is not public, and no filing read says whether it also limits the dose. It is the drug's second hold: one of May 2023 was lifted in October 2023 (search extract).",
+   "designations": "FDA orphan drug and Fast Track; EMA orphan. Chosen in October 2026 for the FDA's pilot programme on manufacturing readiness.",
+   "rights": "Wholly PepGen's, worldwide. The peptide technology is licensed exclusively from Oxford University Innovation and the UK Medical Research Council: royalties of a sub-single to low single-digit per cent on net sales above £20M to £30M a year, falling after patents expire, and only £100,000 of commercial milestones in all.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "58%: the tracker's guide of 65% for a self-sold rare-disease drug, less 5 points for the cost of making a conjugate (as in the Dyne and Entrada records) and 2 for the Oxford royalty. My estimate: the company has no sales force, no partner and gives no cost of goods. It may use partners outside the US, which would keep less. At 45%: $2.28 a share.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate; no published forecast for the drug was opened. United States: about 35,000 people with the disease (as in the tracker's Dyne, Sarepta and Entrada records; PepGen says about 40,000) x 5.7% on this drug = 2,000 x $300,000 net = $600M. Elsewhere 1,000 patients at $200,000 = $200M. Together $800M from 3,000 patients. The tracker has Dyne at 18% of US patients ($2,500M), Vertex's VX-670 at 6.5% ($900M) and Sarepta's SRP-1003 at 4.8% ($700M); this drug is set between the last two. Above Sarepta's, because it has the best splicing figure and a controlled signal on hand opening, where SRP-1003 did not move splicing reliably. Below Vertex's, although it is modelled a year earlier, because the two drugs work in a similar way and Vertex would sell its own, while PepGen has no sales force and no partner, is given by infusion every four weeks in its trial and has a kidney limit not far above its working dose. Far below Dyne's, which would be on the market about three and a half years earlier with an infusion every eight weeks. The first draft had 7.1% and $1,000M, more than Vertex's drug; the second check cut it (at $1,000M: $2.94 a share). With all four approved 35% of US patients would be on treatment, before any share for Novartis; each record's figure assumes that its own drug is approved, and on the tracker's odds all four seldom would be. No drug of this kind is sold in DM1, so the price is untested; the $300,000 is well below the list price of about $750,000 a year for exon-skipping drugs in Duchenne, a much rarer disease. Half: $1.90 a share; twice: $3.98.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2042.75,
+   "loeBasis": "The company expects US exclusivity from the composition patent (US 12,465,646) into the second half of 2042, before any extension (search extract; the 10-K names the patent and gives 2039 to 2042 for the drug's patents). I take the middle of that half-year, 2042.75. A term extension is not counted: it could add up to five years, capped at 14 years after approval, so to about 2046 here ($2.79 a share). US orphan exclusivity would end first, in 2039. The engine lets sales of this class fall slowly after exclusivity; the drug is a synthetic product that would be filed as a drug, not a biologic, and at the faster decline of a small molecule the value is $2.45.",
+   "remainingDevCostUSDm": 260,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%, cut to 15%. For it: a randomised, blinded comparison, with 46.5% splicing correction in six patients against 6.8% in four on placebo and hand opening 3.7 seconds better than placebo at week 16; higher single doses also did more (12.3%, 29.1% and 53.7% at 5, 10 and 15 mg/kg, in four to six people each); and Vertex's similar drug now shows an effect at its top dose. Against it: 5 mg/kg did nothing in six others (7.3% against 6.8%), so the case is one dose in six people; patient-reported results were inconclusive; the two dose groups differed at the start (75% women at 10 mg/kg, 25% at 5 mg/kg), so the jump between them may not be all dose; about one untreated patient in nine improves by more than 20% by chance; Novartis's drug missed its Phase 3 on hand opening; and the US hold. My chain: 75% that the hold is lifted in time for a Phase 3 with US patients, x 50% that the 12.5 mg/kg group confirms the effect at a dose the kidneys tolerate, x 45% that a Phase 3 succeeds on an endpoint the FDA accepts, x 90% for approval = 15%. The hold is counted once in the odds, as the 75%; the time it costs is in the launch year, and the lack of money for a Phase 3 is in the raise, not here. If it were lifted tomorrow I would use 20% and a launch in 2031.5 ($3.07 a share). It stands above Sarepta's SRP-1003 (10%) and VX-670 (8%), because SRP-1003 did not reliably move splicing and VX-670 has done so in three patients with no functional result, and far below Dyne (42%), which is in its registrational trial. The next decisive event is the 12.5 mg/kg result in the first half of 2027, and the next-catalyst odds of 50% refer to it; the extension data in January come first but have no control group. At 10%: $2.27; at the plain 25%: $3.25.",
+   "keyTrial": "FREEDOM2-DM1 (NCT06667453): Phase 2, randomised 6 to 2 against placebo in each dose group, adults with DM1. Primary endpoint: adverse events. Secondary: splicing in a muscle biopsy at week 13, hand opening time, grip, walking.",
+   "efficacy": "10 mg/kg (10 Nov 2026; 6 on drug, 4 on placebo pooled from two groups): mean splicing correction 46.5% against 6.8% at week 13; four of six above 50%. Week 16: hand opening 3.9 seconds faster (from 7.4) against 0.2; grip up 6.3 points of percent predicted against 0.9; Timed Up and Go 0.6 seconds faster against 0.5 slower; 10-metre walk 0.4 seconds faster against 0.2. No p-values were found. Patient-reported results were inconclusive. 5 mg/kg (30 Mar 2026; 6 on drug, 2 on placebo): 7.3% against 6.8%, or 22.9% without one patient whose splicing worsened by 70.8%; hand opening was back to baseline by week 16.",
+   "safety": "10 mg/kg group: no serious events, no withdrawals, nothing severe; nausea most common. Short-lived albumin in urine after the first dose; one creatinine reading above normal, normal a day later. Extension study: one person stopped after an allergic reaction. Single-dose study: one drug-related serious event at 10 mg/kg (severe abdominal pain) and one dose-limiting kidney reaction at 15 mg/kg, which resolved; that dose is not being repeated. Four mild kidney-related events were reported with the 10 mg/kg data; the March release reported none at 5 mg/kg.",
+   "evidenceGaps": "What the FDA wants before it lifts the hold, and when; the mouse data; whether 46.5% repeats in more patients; anything controlled beyond 16 weeks; whether better splicing makes patients stronger; the size of the expansion group from the company (about 30 by subtraction); the Phase 3 design and endpoint; price and cost of goods.",
+   "nextCatalyst": "Open-label extension data in January 2027; then the decisive one, the 12.5 mg/kg group, in the first half of 2027, to which the next-catalyst odds refer.",
+   "competition": "What PepGen must beat. Dyne's z-basivarsen: hand opening 3.6 seconds better than placebo at six months (14 on placebo), about 20% splicing correction by management's account; registrational data in Q1 2027, possible US launch in the first half of 2028. If it hits, approval on hand opening becomes possible and PepGen must show clearly better function, not only splicing; if it misses, PepGen will probably need strength or walking as its endpoint. Novartis's del-desiran: missed its 159-patient Phase 3 on hand opening on 8 Sep 2026, numbers not released; further pivotal work is under review. It says that a gain in small early groups can vanish. Sarepta's SRP-1003 (14 Dec 2026): 54% less DMPK after one dose, but splicing did not follow; hand opening 3.8 seconds faster at 4 mg/kg, with no placebo figure in the release (1.0 second on placebo, according to a secondary source in the tracker's Sarepta record). It helps PepGen as a rival that has slipped, and warns that splicing and hand opening can part ways. Vertex's VX-670 (21 Dec 2026): nothing up to 8 mg/kg, 38.6% splicing correction at 12 mg/kg in three patients. Also ATX-01 (ARTHEx, Phase 1/2) and Sanofi's gene therapy (Phase 1/2). Tests, doses and time points differ, so the figures are not directly comparable.",
+   "categoryName": "Myotonic dystrophy type 1",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "z-basivarsen (Dyne), del-desiran (Novartis), VX-670 (Vertex), SRP-1003 (Sarepta), ATX-01 (ARTHEx).",
+   "risks": [
+    "The splicing result in six patients does not repeat",
+    "The FDA keeps the US hold, or lifts it only after long animal studies",
+    "Better splicing does not make patients stronger, or the endpoint is not accepted",
+    "Kidney or allergic reactions limit the dose or long-term use",
+    "Dyne and others take the diagnosed patients first",
+    "The company cannot pay for a Phase 3 without a large share sale or a partner"
+   ],
+   "sources": [
+    {
+     "name": "PepGen release: FREEDOM2 10 mg/kg results",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_2.htm"
+    },
+    {
+     "name": "PepGen data slides: FREEDOM2 10 mg/kg cohort",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_3.htm"
+    },
+    {
+     "name": "PepGen investor deck (runway into 2029, extension study, hold)",
+     "date": "2026.11.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526470938/pepg-ex99_1.htm"
+    },
+    {
+     "name": "PepGen Q3 2026 results release (hold, milestones, runway before the offering)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_1.htm"
+    },
+    {
+     "name": "PepGen release: FREEDOM2 5 mg/kg results",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526131786/pepg-ex99_1.htm"
+    },
+    {
+     "name": "PepGen investor deck (single-dose data)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526336767/pepg-ex99_2.htm"
+    },
+    {
+     "name": "PepGen release: FDA partial clinical hold on FREEDOM2",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526091503/pepg-ex99_2.htm"
+    },
+    {
+     "name": "BioPharma Dive on the hold (trade press; mouse blood-pressure finding, US sites)",
+     "date": "2026.03.05",
+     "url": "https://biopharmadive.com/news/pepgen-fda-hold-myotonic-dystrophy-drug-trial/813883"
+    },
+    {
+     "name": "PepGen release: first hold lifted (search extract, page not opened)",
+     "date": "2023.10.12",
+     "url": "https://www.globenewswire.com/news-release/2023/10/12/2759094/0/en/PepGen-Inc-Announce"
+    },
+    {
+     "name": "PepGen 2025 Form 10-K (patients, patents, licence, manufacturing, single-dose safety)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526091536/pepg-20251231.htm"
+    },
+    {
+     "name": "PepGen release on US Patent 12,465,646 (search extract, page not opened)",
+     "date": "2025.11.12",
+     "url": "https://www.businesswire.com/news/home/20251112120642/en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06667453 (FREEDOM2-DM1)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06667453"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06204809 (FREEDOM-DM1, single dose)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06204809"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07220603 (FREEDOM-OLE)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07220603"
+    },
+    {
+     "name": "Novartis release: HARBOR misses its primary endpoint (search extract, page refused access)",
+     "date": "2026.09.08",
+     "url": "https://www.novartis.com/us-en/news/media-releases/novartis-provides-update-delpacibart-etedesiran-del-desiran-phase-iii-harbor-study-treatment-myotonic-dystrophy-type-1-dm1"
+    },
+    {
+     "name": "Dyne Q3 2026 results release (8-K Exhibit 99.1; registrational data Q1 2027)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000013/dyn-ex99_1.htm"
+    },
+    {
+     "name": "Dyne one-year ACHIEVE data (Finviz copy; secondary source)",
+     "date": "2026.09.29",
+     "url": "https://finviz.com/news/396722/dyne-therapeutics-announces-additional-one-year-clinical-data-from-phase-12-achieve-trial-of-z-basivarsen-dyne-101-for-myotonic-dystrophy-type-1-dm1"
+    },
+    {
+     "name": "Sarepta release: SRP-1003 data (reposted copy)",
+     "date": "2026.12.14",
+     "url": "https://www.webull.com/news/16091911945798656"
+    },
+    {
+     "name": "Vertex release on VX-670 (syndicated copy, 4:02 pm Eastern)",
+     "date": "2026.12.21",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-vertex-provides-update-on-phase-12-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PepGen Q3 2026 Form 10-Q (balance sheet, cover share count, statements)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454407/pepg-20260930.htm"
+  },
+  {
+   "name": "PepGen Q3 2026 Form 10-Q: segment note (research cost by programme)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454407/R41.htm"
+  },
+  {
+   "name": "PepGen Q3 2026 Form 10-Q: stock compensation note (options, units, repricing)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454407/R16.htm"
+  },
+  {
+   "name": "PepGen Q3 2026 Form 10-Q: Oxford licence note",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454407/R13.htm"
+  },
+  {
+   "name": "PepGen Q2 2026 Form 10-Q: cash flow statement (depreciation, six-month cash use)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526336754/R5.htm"
+  },
+  {
+   "name": "PepGen prospectus supplement: 25,000,000 shares at $5.00",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526458571/d548742d424b5.htm"
+  },
+  {
+   "name": "PepGen 8-K: underwriting agreement of 11 Nov 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526458597/d80190d8k.htm"
+  },
+  {
+   "name": "Largest holder's Schedule 13D/A (94,261,282 shares as the denominator)",
+   "date": "2026.11.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1346824/000134682426000301/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "PepGen Q3 2026 results release (hold, milestones, runway before the offering)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_1.htm"
+  },
+  {
+   "name": "PepGen release: FREEDOM2 10 mg/kg results",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_2.htm"
+  },
+  {
+   "name": "PepGen data slides: FREEDOM2 10 mg/kg cohort",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_3.htm"
+  },
+  {
+   "name": "PepGen investor deck (runway into 2029, extension study, hold)",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526470938/pepg-ex99_1.htm"
+  },
+  {
+   "name": "PepGen release: FREEDOM2 5 mg/kg results",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526131786/pepg-ex99_1.htm"
+  },
+  {
+   "name": "PepGen release: FDA partial clinical hold on FREEDOM2",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526091503/pepg-ex99_2.htm"
+  },
+  {
+   "name": "PepGen investor deck (single-dose data)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526336767/pepg-ex99_2.htm"
+  },
+  {
+   "name": "PepGen 2025 Form 10-K (patients, patents, licence, manufacturing, single-dose safety)",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526091536/pepg-20251231.htm"
+  },
+  {
+   "name": "PepGen 2025 Form 10-K: lease payments",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526091536/R46.htm"
+  },
+  {
+   "name": "PepGen 2025 Form 10-K: deferred tax assets",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000119312526091536/R56.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for PepGen, CIK 1835597 (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835597"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06667453 (FREEDOM2-DM1)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06667453"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06204809 (FREEDOM-DM1, single dose)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06204809"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07220603 (FREEDOM-OLE)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07220603"
+  },
+  {
+   "name": "BioPharma Dive on the hold (trade press; mouse blood-pressure finding, US sites)",
+   "date": "2026.03.05",
+   "url": "https://biopharmadive.com/news/pepgen-fda-hold-myotonic-dystrophy-drug-trial/813883"
+  },
+  {
+   "name": "PepGen release on US Patent 12,465,646 (search extract, page not opened)",
+   "date": "2025.11.12",
+   "url": "https://www.businesswire.com/news/home/20251112120642/en"
+  },
+  {
+   "name": "PepGen release: PGN-EDO51 stopped (search extract, page not opened)",
+   "date": "2025.05.28",
+   "url": "https://www.businesswire.com/news/home/20250528874012/en"
+  },
+  {
+   "name": "PepGen release: first hold lifted (search extract, page not opened)",
+   "date": "2023.10.12",
+   "url": "https://www.globenewswire.com/news-release/2023/10/12/2759094/0/en/PepGen-Inc-Announce"
+  },
+  {
+   "name": "Novartis release: HARBOR misses its primary endpoint (search extract, page refused access)",
+   "date": "2026.09.08",
+   "url": "https://www.novartis.com/us-en/news/media-releases/novartis-provides-update-delpacibart-etedesiran-del-desiran-phase-iii-harbor-study-treatment-myotonic-dystrophy-type-1-dm1"
+  },
+  {
+   "name": "Dyne Q3 2026 results release (8-K Exhibit 99.1; registrational data Q1 2027)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818794/000181879426000013/dyn-ex99_1.htm"
+  },
+  {
+   "name": "Dyne one-year ACHIEVE data (Finviz copy; secondary source)",
+   "date": "2026.09.29",
+   "url": "https://finviz.com/news/396722/dyne-therapeutics-announces-additional-one-year-clinical-data-from-phase-12-achieve-trial-of-z-basivarsen-dyne-101-for-myotonic-dystrophy-type-1-dm1"
+  },
+  {
+   "name": "Sarepta release: SRP-1003 data (reposted copy)",
+   "date": "2026.12.14",
+   "url": "https://www.webull.com/news/16091911945798656"
+  },
+  {
+   "name": "Vertex release on VX-670 (syndicated copy, 4:02 pm Eastern)",
+   "date": "2026.12.21",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-vertex-provides-update-on-phase-12-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1"
+  },
+  {
+   "name": "StockAnalysis: PEPG daily closes (data site, read 22 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/pepg/history/"
+  },
+  {
+   "name": "StockAnalysis: PEPG analyst targets (data site, read 22 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/pepg/forecast/"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases, ClinicalTrials.gov and news. sec.gov was read through a page-reading tool, not as raw text, so quoted words should be checked before reuse. For this record the segment, option and cash flow notes, the hold release, the Q3 release, the 23 Nov deck, the prospectus supplement (first half) and Vertex's release of 21 Dec 2026 were read again. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $4.38, the 21 Dec 2026 close): PGN-EDODM1 $25.7M ($684.4M if approval were certain) plus cash of $221.7M and no debt = equity $247.4M; $2.59 per diluted share (-41%). After costs $1.41 (-68%; spending with a present value of $268.3M, and a $340M raise counted as 131M new shares at the model value). Stress test $2.33 (-47%; the drug is before Phase 3, so only the cash is left); stress test after costs $0.83 (-81%; it also takes off $106.1M of development). What the market pays for: $412.9M of market value, with no debt and $221.7M of cash, leaves $191.2M for the drug. The model gives the drug $25.7M and puts the spending it leaves out at $268.3M in present value. So the market pays about 7.4 times the model's figure for the drug and expects someone to bear the costs. Sensitivities (model value per share, then after costs). Drug certain, which is also every approval certain, $9.50 and $5.65; the 12.5 mg/kg group fails $1.61 before costs; drug at zero with no cost $2.33 and $1.21. Hold never lifted, sales outside the US only ($200M peak) $1.56 and $0.70, at the same odds and the full development cost: the drug would then be worth less than its remaining cost. Launch a year later $2.44 and $1.30; half a year later $2.53 and $1.36. Half the share $1.90 and $0.92; twice $3.98 and $2.49; the first draft's $1,000M $2.94 and $1.67. Odds 10% $2.27 and $1.17, 20% $2.92 and $1.66, 25% $3.25 and $1.91. Development cost $200M $2.85 and $1.60, $320M $2.34 and $1.22. Discount rate 10.5% (the rate for a company that sells products at a loss) $2.81 and $1.52, 13.5% $2.42 and $1.33. The raise sold at the share price ($4.38, 78M new shares) $1.85 after costs; at half of it ($2.19, 155M) $1.27; no raise -$0.22. Yearly spending a fifth higher $1.17 after costs, a fifth lower $1.65, with the raise unchanged. Cash as estimated for 21 Dec 2026 ($207.5M) $2.45 and $1.30. The model value equals the price at peak sales of $1,830M or odds of 42%; the value after costs equals it at peak sales of about $3,500M or odds of about 75%. Main judgment calls. One line: the drug at Phase 2. Profile: clinical stage at 12%, because the company sells nothing. The hold is counted once in each place: its chance of never being lifted in the odds (75% that it is), its time in the launch year. The share of patients is set between those the tracker gives the two rivals at the same stage. Launch in 2032.0: the end-of-Phase 2 meeting is guided for the second half of 2027 and needs the hold lifted; I allow about half a year of slip for that, a Phase 3 that starts in mid-2028, takes about two years to enrol and treat 150 patients (Dyne's HARMONIA plans July 2026 to July 2028) and reads out in the second half of 2030, a filing in early 2031 and approval about the turn of the year. The schedule has no slack, and the trial would be enrolling against placebo when Dyne's drug may already be on sale. The tracker has Sarepta's SRP-1003 at 2032.5 and VX-670 at 2033, later than this drug because neither has a next step in view, where PepGen has guided a meeting. No route to accelerated approval has been agreed; if Dyne's is accepted it could be faster. Development cost, $260M, my estimate, outside costs only: finishing FREEDOM2 and the extension at about $35M a year for 15 months ($45M; the drug's outside cost was $7.7M in Q3 2026), the rest of the extension ($15M), a Phase 3 of 150 patients at about $0.8M each ($120M), commercial-scale manufacturing ($50M) and long-term animal studies and the filing ($30M). The Phase 3 is sized on the rivals' trials: Novartis's HARBOR treated 159 patients for about a year and Dyne's HARMONIA plans 150 for 49 weeks. The last three items, $200M, are close to the $220M in the Sarepta record for a Phase 3, supply and filing of SRP-1003; the Dyne record has $300M for a drug whose Phase 3 has begun. The engine charges 54.5% of it at these odds. Counted once: the drug's outside cost is on its line and not in the yearly spending; the company's own scientists are in the spending; the rent is in the spending and not in debt; the Oxford royalty is in the margin; the November shares and their cash are both in; the financing risk is in the raise and not in the odds. Price history (closes, data site): $2.39 on 9 Nov 2026; $4.61 on 10 Nov, up 93%, on the 10 mg/kg data; $5.26 on 11 Nov; $5.00 offering; $3.77 on 23 Nov; $4.95 on 17 Dec; $4.41 on 18 Dec, a fall of 11% for which no company news was found; $4.38 on 21 Dec. Earlier in 2026 the shares fell almost 20% the day after the hold (trade press) and 58% the day after the 5 mg/kg result (a headline only). The 52-week range is $1.31 to $7.80. The $4.38 close came two minutes before Vertex's VX-670 release at 4:02 pm Eastern, so it does not reflect it. Consistency with the tracker. Same US patient pool (35,000) and net price ($300,000; $200,000 elsewhere) as the Dyne, Sarepta and Entrada records; the share of US patients sits between those of SRP-1003 (4.8%) and VX-670 (6.5%). The Arrowhead record has PepGen up 132% on 10 Nov from a headline; the close was up 93%. The myotonic dystrophy comparison was written before the offering closed and before Vertex reported: it has cash into 2028 (now 2029), no human data for VX-670 (out on 21 Dec 2026) and grip strength as +16.2%, which is the relative gain (6.3 points of percent predicted from 38.8). The targets file has FREEDOM2 ending in March 2027; the registry now says January 2028. First-pass row (26 Nov 2026): 119.3M shares, which seems to count the 25M new shares twice (filings: 94.26M); $1,500M of peak sales, 25% odds, a 2030 launch, 55% margin, $300M of development. This record uses $800M because four rivals are in trials, at least one should be years ahead and Vertex would sell a similar drug; 15% for the failed lower dose, the hold and Novartis's miss; 2032 because no Phase 3 can start before 2028. The row calls the drug a cell or gene therapy; it is a conjugated oligonucleotide. Its cash ($222M) holds. Not found and material: the FDA's letter and the mouse data; any date for lifting the hold; whether the underwriters used their option; individual patient results and p-values; how many options are below $4.38; dollar commitments for manufacturing; whether a sale of the company would bring Oxford a second exit fee (0.5% to 2%, capped at £5M; one was paid on the 2022 listing). Rests on search extracts or secondary sources, not opened at a primary source: the patent's \"second half of 2042\", the 2023 hold, the end of the Duchenne programme, Novartis's miss, the Dyne and Sarepta trial figures (reposts; Dyne's dates are from its SEC exhibit), the mouse blood-pressure finding, the share prices and analyst targets. People are referred to by role. A separate checker opened 48 of the main figures again the same day: cash, shares, offering terms, costs, cash use, trial results, registry entries, licence terms and dated events were confirmed. One correction was applied: the kidney events are described as reported with the 10 mg/kg data, because the November deck could not be read clearly enough to place them at 5 mg/kg. Dyne's dates are cited to its SEC exhibit. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the 48 figures an independent checker opened again at the source that day, the engine's code, the tracker's Dyne, Sarepta, Entrada and Atrium records and the SEC filing list as it stood that day). Three inputs changed. Peak sales fell from $1,000M to $800M: the draft gave this drug 7.1% of US patients, more than the tracker gives Vertex's VX-670 (6.5%), a similar drug that Vertex would sell; a company with no sales force, an infusion every four weeks and a kidney limit close to its working dose cannot be given more, so the drug is set at 5.7%, between Sarepta's SRP-1003 (4.8%) and Vertex's. Launch preparation fell from $40M to $30M, the figure in the tracker's Entrada and Atrium records for a company with no sales force, because the draft gave no basis for more; with it the yearly spending moved from $56M to $55M and the raise, rebuilt on the cash schedule, from $350M to $340M. In the list of events the odds of a good end-of-Phase 2 meeting in the second half of 2027 fell from 50% to 30%, to agree with the record's own chain (the meeting needs both the hold lifted and good 12.5 mg/kg results); that changes no value. Model value $2.94 to $2.59 a share; value after costs $1.67 to $1.41; stress test $2.33, unchanged; stress test after costs $0.90 to $0.83. Kept: cash ($104.805M reported plus $116.9M net from the November sale, with nothing taken off for spending since) and no debt; 94,261,282 shares plus the stock units; the 15% odds, whose chain counts the hold once, with its delay in the launch year and the lack of money in the raise; the 2032.0 launch; the 58% margin; exclusivity to 2042.75 with no extension; $260M of development, with the Phase 3 sized on the rivals' trials; the stage, the verdict and both grades. Text corrected: the profit the model shows after launch (the draft's $218M for 2034 left out the engine's lower margin in the first years on sale), the gap to Dyne's launch (three and a half years, not four), what the comparison file says about placebo patients, and the split of the offering costs. The checker's correction on kidney events is in the record, and what the record says about VX-670 matches the tracker's Entrada record. Not confirmed from a primary source: whether the underwriters took up their 3,750,000 shares; how many options are below $4.38; the FDA's letter, the mouse finding and whether the hold limits the dose; Novartis's result and the Sarepta and Dyne trial figures (reposts and search extracts); the patent's \"second half of 2042\"; and that the company said in March it was sending the FDA further analyses (a search summary of its release and trade press). After the close used here and Vertex's release, a data site showed the shares at $5.09 before the market opened on 22 Dec 2026, 16% above the close; no company news was found, and the filing list shows nothing after the Forms 4 of 15 Dec.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares nearly doubled on 10 Nov 2026, from $2.39 to $4.61, when 10 mg/kg corrected splicing by 46.5%; the company then sold 25,000,000 shares at $5.00, and they have settled at $4.38, below that price. The market value of $412.9M is $221.7M of cash and $191.2M for the drug, against $25.7M in the model. The price is below what the data alone might suggest because the drug is under a US hold, comes behind Dyne, and depends on a measure that has just failed for Novartis.",
+  "marketFears": [
+   "The FDA keeps the US hold",
+   "The 46.5% came from six patients and does not repeat",
+   "Hand opening fails again, at Dyne in Q1 2027",
+   "Dyne takes the market from 2028",
+   "Another share sale before a Phase 3"
+  ],
+  "closesGap": [
+   {
+    "event": "Extension-study data (guided January 2027)",
+    "date": "2027-01-31"
+   },
+   {
+    "event": "Dyne's registrational data (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "12.5 mg/kg results (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "End-of-Phase 2 meeting, if the hold is lifted (guided second half of 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Good data help less than they seem to: the model value goes from $2.59 to $3.58 if the 12.5 mg/kg group confirms the effect, still below the price, because a Phase 3 must then be paid for.",
+   "The hold has no end date. A long animal programme would push the drug further behind Dyne while the cash is spent.",
+   "A $340M raise is about 82% of the market value; at the model value it means 131M new shares, more than today's whole count.",
+   "One holder has 30.5% of the shares; the lock-up on the November sale ends about 10 Jan 2027."
+  ],
+  "financing": "$221.7M: $104.8M at 30 Sep 2026 and about $116.9M net from the November sale. No borrowings. Operating cash use was $18.4M, $15.8M and $13.2M in the first three quarters of 2026. My path, set to meet the company's \"into 2029\": $16M in Q4 2026, $82M in 2027 and $98M in 2028 as a Phase 3 starts, which leaves about $206M at the end of 2026, $124M at the end of 2027 and $26M at the end of 2028. That is before the Phase 3 reads out, so new money is needed by about 2028. An at-the-market programme has $98.5M left. For scale, a stop today would leave about $180M, $1.88 a share, after $9.1M of bills and $18.7M of rent, before severance and with nothing for the drug (my arithmetic; no such plan is known).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $247.4M, $2.59 per diluted share against $4.38 (-41%): $2.33 of cash and $0.27 for the drug, each rounded. After $55M a year of overhead and research to 2034 and a $340M raise it is $1.41 (-68%); the stress test gives $2.33, the cash alone, and $0.83 with the costs as well. The price needs peak sales of $1,830M or odds of 42%, before any cost of running the company; the tracker gives 42% to Dyne's drug, which is already in its registrational trial. With the drug certain the value is $9.50, so good results could narrow the gap, but the price asks a reader to believe six patients, a lifted hold and a measure that has failed once. What could change the read: the hold lifted, a 12.5 mg/kg result at least as good as the last one, a hit for Dyne on hand opening, or a partner that pays for the Phase 3."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "PGN-EDODM1, myotonic dystrophy type 1",
+  "reason": "One drug, with a controlled signal in six patients, no agreed Phase 3 and a US hold. If it works it would treat a lifelong disease with no approved drug and have patent cover into the second half of 2042, about eleven years of sales. But a better-funded rival should be on the market years earlier, the same peptide technology has already failed in Duchenne, and nothing else is near the clinic. Graded Unproven.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "The splicing effect does not repeat or does not help patients",
+   "Dyne, Novartis, Vertex and Sarepta hold the market first",
+   "The US hold and kidney limits keep the dose or the trial back"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 55,
+  "annualBasis": "From the Q3 2026 accounts. Research and development $14.476M less the outside cost of PGN-EDODM1 ($7.724M), which is on the drug's line = $6.752M. General and administrative $5.907M. Together $12.659M a quarter, $50.6M a year. It covers the company's own scientists ($5.0M a quarter), buildings, early research and overhead. On the nine-month figures the same sum gives about $51.7M a year. Plus $4.2M a year for preparing to sell the drug: about $30M before the launch, spread over the 7.1 years charged. That is the figure in the tracker's Entrada and Atrium records for a company with no sales force; the first draft had $40M and gave no basis. Total $55M a year. Nothing in the quarter was called one-off. Stock compensation was $2.965M, $11.9M a year, and includes $0.5M a quarter for the 2025 option repricing, which ends in March 2027; it is left in because the awards made in nine months of 2026 were worth more ($18.7M) than the $9.1M expensed. Without any stock compensation the value after costs is $1.67. Interest ($1.0M in Q3) is not counted.",
+  "untilYear": 2034,
+  "untilBasis": "Two years after the modelled launch of PGN-EDODM1 (2032.0), the only drug: to 2034.0, 7.1 years from the valuation date. On the model the drug, if approved, earns about $44M before tax in 2033 and $140M in 2034, so it covers this spending from 2034. If the launch slipped a year and the spending with it, the value after costs would be $1.28 (raise $380M).",
+  "raiseUSDm": 340,
+  "raiseBasis": "From 30 Sep 2026, the date of the balance sheet, to 2034.0 is 7.25 years. Running costs in cash: $37.7M a year ($50.6M less $11.9M of stock compensation and $1.1M of depreciation) x 7.25 = $273M. Launch preparation $30M. Development of the drug, not weighted by odds, $260M, of which about $200M is the Phase 3, its supply and the filing. Need $563M against $221.7M: a shortfall of $341M, entered as $340M. No interest is counted, and no sales of the drug in its first two years. The cash alone covers the plan to about the start of 2029, as the company says. The new shares are counted at the model value, $2.59, because it is below the price: 131M, 1.4 times the diluted count. The charter allows 500,000,000 shares, so they could be issued. That is the tracker's convention, not a forecast: at the share price it would take 78M shares and give $1.85; at half the price 155M and $1.27; with no raise -$0.22. A partner that paid for the Phase 3 would cut the need by more than half and take a share of the sales.",
+  "_checkNote": "Changed by the second check of 22 Dec 2026: the yearly figure from $56M to $55M and the raise from $350M to $340M; the end year is kept. The run-rate part was rebuilt from third-quarter figures that an independent checker confirmed at the source the same day (14.476 - 7.724 + 5.907 = 12.659 a quarter, $50.6M a year): the outside cost of PGN-EDODM1 is out, because the drug's line charges it as development; the company's own scientists, the rent and stock compensation are in once, and the rent is not also in debt. Launch preparation was cut from $40M to $30M: the draft gave no basis, and $30M is what the tracker's Entrada and Atrium records, both checked on 21 Dec 2026, use for a company with no sales force. Selling costs after launch are left to the drug's margin. The end year follows the rule, the only drug's modelled launch plus two years; on the model the drug would earn about $44M before tax in 2033 and $140M in 2034, not the $218M the draft gave for 2034, which left out the engine's lower margin in the first years on sale. The raise was rebuilt on a cash schedule from the balance sheet of 30 Sep 2026: $37.7M a year x 7.25 = $273M, plus $30M of launch preparation and $260M of development, less $221.7M = $341M, entered as $340M. The engine charges the yearly spending from 25 Nov 2026, so the 56 days from the balance sheet to that date are in the raise but taken off neither the cash nor the value, as in the tracker's other records. Cross-check with cash: research and general costs in nine months of 2026 were $58.3M, or about $48.3M in cash after $9.1M of stock compensation and about $0.8M of depreciation, $64M a year: about $38M outside the drug, as here, and $26M on it."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "pgn-edodm1-dm1",
+  "drug": "PGN-EDODM1",
+  "indication": "Myotonic dystrophy type 1",
+  "evidence": "Six patients at 10 mg/kg against four on placebo: splicing corrected by 46.5% against 6.8%, hand opening 3.7 seconds better than placebo at week 16. Six patients at 5 mg/kg: no effect (7.3% against 6.8%). No p-values and nothing controlled beyond 16 weeks.",
+  "vsStandard": "No drug that treats the cause is approved. Dyne reports 3.6 seconds against placebo at six months with less splicing correction and is in its registrational trial. Vertex has 38.6% in three patients; Sarepta's drug did not move splicing reliably.",
+  "mechanism": "Freeing the trapped splicing protein is well grounded in the biology of the disease, and two drugs that block the repeat now show it in muscle. That it makes patients stronger is not shown; a drug that lowers the same message missed its Phase 3.",
+  "path": "12.5 mg/kg data in the first half of 2027, a longer placebo-controlled group to January 2028, an FDA meeting in the second half of 2027 if the US hold is lifted, then a Phase 3 that is neither agreed nor funded.",
+  "risk": "The result comes from six patients, and the FDA does not yet let the trial open in the United States.",
+  "provesIt": {
+   "event": "FREEDOM2 12.5 mg/kg results (guided first half of 2027)",
+   "date": "2027-06-30"
+  }
+ }
+}

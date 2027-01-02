@@ -1,0 +1,600 @@
+{
+ "ticker": "MANE",
+ "name": "Veradermics, Incorporated",
+ "exchange": "NYSE",
+ "hq": "New Haven, Connecticut",
+ "website": "https://veradermics.com",
+ "status": "independent",
+ "statusNote": "Listed on the New York Stock Exchange on 4 Feb 2026 at $17.00 a share. No takeover approach, merger, strategic review or activist was found in the SEC filing list to 23 Dec 2026. A venture holder with a board seat sold 500,000 shares at $150.38 on 11 Nov 2026 and kept 9.8% of the company. A prospectus of August 2026 lets early holders resell about 40.6% of the shares; the company gets nothing from those sales. A chief R&D officer became a reporting insider in August 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Veradermics has one active drug, VDPHL01, a slow-release minoxidil pill for pattern hair loss: it beat placebo in two pivotal trials in men in 2026, the pivotal trial in women reads out in the first half of 2027, and the plan is to sell it for cash, without insurance.",
+ "whyOnList": "Added on request on 23 Dec 2026. At $153.34 the 47.19M diluted shares are worth $7,236M. Less $798.4M of cash, the market pays about $6,438M for one pill. The model puts $367.0M on men and $152.6M on women, so with the cash the shares come to $27.93 (-82%). After the overhead and the launch costs that the drug lines leave out (present value $443.0M; no share sale is counted) the value is $18.54 (-88%). The price needs sales of about $10,800M a year at the peak, 10.8 times the figure used. The trials worked; the gap is about how many people will pay for a branded form of a cheap old drug, and for how long.",
+ "therapeuticAreas": [
+  "Dermatology"
+ ],
+ "market": {
+  "price": 153.34,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 6470,
+  "sharesBasicM": 42.2,
+  "sharesDilutedM": 47.19,
+  "sharesNote": "Basic: 42,195,472 common shares at 5 Nov 2026 (cover of the Q3 10-Q). Diluted 47.19M: plus 4.94M net new shares for 5,478,455 options at 30 Sep 2026 by the treasury-stock method, 5.478M x (1 - 14.95 / 153.34), and 0.05M for 51,835 stock units. The $14.95 average is my estimate, because the 10-Q gives none: 3,713,205 options at $12.65 (31 Dec 2025) and 1,847,169 granted later at $19.58 (April prospectus). Later grants at higher prices would lower the count a little; with no offset for the exercise price the count is 47.73M and the value $27.62. No warrants or preferred shares are left: the 300,000 pre-funded warrants were exercised in August 2026. Not counted: about 2.1M shares reserved for future awards.",
+  "cashUSDm": 798.35,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and cash equivalents $132.156M and marketable securities $666.194M at 30 Sep 2026 = $798.350M (Q3 10-Q). The IPO ($269.1M net), the May follow-on at $100.00 ($414.3M net) and the May private placement ($28.1M net) closed before that date and are in it. No financing since was found. Cash used since is not deducted.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note or royalty financing on the 30 Sep 2026 balance sheet. Left out: a small office lease (about $0.6M of payments).",
+  "quarterlyOpexUSDm": 28.8,
+  "runwayGuidance": "10 Nov 2026 (Q3 release): cash is expected to fund operations \"into 2030\", through several Phase 3 results and a possible launch. Operating cash use was $58.6M in nine months and $22.9M in Q3 (derived). At that pace the cash would last well past 2030, so the guidance assumes several hundred million dollars of launch spending.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 192,
+  "analystRatingSummary": "Average target about $192 from eight analysts (a data-site article of mid-December 2026; secondary). Consensus revenue of about $126M in 2028 (same source); the first-pass screen's data service had $724M for 2030 and $1,551M for 2032. Brokers' published peak sales run from about $2B to $3B (secondary, as cited in the tracker's Absci record)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No partner, so no milestones or royalties are due. Three older projects (warts, alopecia areata, molluscum) are not being advanced and cost $6 thousand in Q3 2026; they are not valued. Tax losses are not valued: the accumulated deficit was $195.2M at 30 Sep 2026, and the size of the tax losses was not in the parts of the filings read. The company pays no tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "Two placebo-controlled trials in 1,055 men both met both main endpoints (p<0.0001). At month 6 hair count rose 33.0 and 36.4 per square centimetre on the twice-daily dose against 7.3 and 6.6 on placebo.",
+   "The effect kept growing on the twice-daily dose, to +43.9 at month 12, and 68.0% of those men rated their hair improved or much improved.",
+   "It was well tolerated: no treatment-related serious events and no cardiac events of special interest in either trial. Swelling was seen in 2.8% to 6.3% and unwanted hair in 2.2% to 9.0%.",
+   "Few competitors have finished. No new oral drug for hair loss has been approved in almost 30 years, and women have no approved oral drug at all.",
+   "Cash of $798.4M and no debt covers the women's result, the filing and the start of a launch. The company owns the drug outright."
+  ],
+  "bear": [
+   "The market pays about $6,438M for a drug that is worth $675.7M on these inputs even if approval in both sexes were certain.",
+   "The active ingredient is a generic at about $15 a month, already prescribed about 3 million times in 2024, and no trial compares the two.",
+   "Protection is thin: two method-of-use patents to 2043, no claim on the drug itself and probably only three years of exclusivity.",
+   "Branded cosmetic drugs sold for cash have mostly stayed small. Propecia, the one hair-loss pill of scale, peaked at $447M worldwide; Latisse stayed near $100M.",
+   "The once-daily dose did not improve after month 6 (+30.3, then +29.7). The better dose has to be taken twice a day, for good, and 86% of topical minoxidil users stop within a year.",
+   "Oral minoxidil carries a boxed warning in its blood-pressure use. The company says it does not know whether the FDA will ask for one here."
+  ],
+  "keyDebate": "Is this a consumer brand like Nutrafol (over $1B a year at about $90 a month) with drug-grade proof, or a costly version of a $15 generic? The model gives it 1.20 million patient-years at about $840 net, 80% of the 1.5 million people the 10-K counts as Nutrafol users, and $1,000M of peak sales, 2.2 times Propecia's best year. The price needs about $10,800M, or $8,600M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (my estimate; on 9 Nov 2026 management promised an update \"in the near term\")",
+   "certainty": "estimated",
+   "event": "Update on the US application: men first or both sexes together, and which dose",
+   "assetId": "vdphl01-men",
+   "type": "Regulatory",
+   "importance": "high",
+   "winLooksLike": "A filing for men in the first half of 2027 with both doses, and no FDA request for more safety data.",
+   "sourceUrl": "https://stockanalysis.com/stocks/mane/transcripts/797173-study-result/"
+  },
+  {
+   "date": "2027-03-30",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late March 2027 (my estimate, from the 30 Mar 2026 filing)",
+   "certainty": "estimated",
+   "event": "Annual report for 2026: launch budget, cash, patents issued",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "winLooksLike": "A formulation patent issued, and the runway still into 2030.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (guided by Cosmo in April 2026)",
+   "certainty": "guided",
+   "event": "Rival: Cosmo files clascoterone 5% solution for male hair loss with the FDA",
+   "assetId": "",
+   "type": "Competitor filing",
+   "importance": "low",
+   "winLooksLike": "For Veradermics, a delay.",
+   "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-04/68199444-cosmo-pharmaceuticals-n-v-phase-iii-12-month-data-for-clascoterone-5-topical-solution-confirm-positive-safety-for-chronic-use-and-continued-hair-gr-296.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided; the registry gives June 2027 for primary completion)",
+   "certainty": "guided",
+   "event": "Study 306 topline: VDPHL01 4.5 mg once or twice a day against placebo in 556 women with pattern hair loss, hair count and self-rating at month 6",
+   "assetId": "vdphl01-women",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Both main endpoints met at both doses, at least 15 hairs per square centimetre over placebo, and few women stopping for unwanted hair.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided by Absci)",
+   "certainty": "guided",
+   "event": "Rival: full 26-week data for Absci's ABS-201 injection in men",
+   "assetId": "",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "winLooksLike": "For Veradermics, a gain no larger than its own and no lasting effect after dosing stops.",
+   "sourceUrl": "https://finviz.com/news/433523/absci-announces-positive-interim-proof-of-concept-phase-12a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "About mid-2027 (registry: study completion July 2027; the company gives no date)",
+   "certainty": "estimated",
+   "event": "Study 304 month 12 data in men",
+   "assetId": "vdphl01-men",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The month 6 gain is held or improved at month 12 on both doses, with no new heart or swelling findings.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06972264"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid to late 2027 (my estimate; the company gives no date)",
+   "certainty": "estimated",
+   "event": "Submission of the US application (505(b)(2) route)",
+   "assetId": "vdphl01-men",
+   "type": "Regulatory filing",
+   "importance": "high",
+   "winLooksLike": "Filed and accepted with a standard ten-month review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000043/mane-20260930.htm"
+  },
+  {
+   "date": "2028-06-15",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Mid to late 2028 (my estimate: about ten months after an application in the second half of 2027)",
+   "certainty": "estimated",
+   "event": "FDA decision on VDPHL01 in men",
+   "assetId": "vdphl01-men",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Approval of the twice-daily dose with no boxed warning and no restricted distribution.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000043/mane-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vdphl01-men",
+   "drug": "VDPHL01 (extended-release oral minoxidil)",
+   "brand": "none yet",
+   "codes": "VDPHL01",
+   "indication": "Pattern hair loss in men",
+   "modality": "small molecule (oral)",
+   "target": "ATP-sensitive potassium channel (through minoxidil sulfate)",
+   "mechanism": "Minoxidil opens potassium channels in blood vessels and, by a route not fully understood, keeps hair follicles in their growth phase longer (general knowledge). Topical minoxidil has been sold for hair loss for decades. This tablet releases it slowly so that the peak in the blood stays below the level linked to heart effects, by the company's account.",
+   "stage": "Phase 3",
+   "stageDetail": "Two pivotal trials reported: Study 302 (NCT06724614, registered as Phase 2/3, 519 men; months 6 and 12) and Study 304 (NCT06972264, Phase 3, 536 men; month 6, with months 7 to 12 still running). No US application has been filed and no date is given. On 19 Oct 2026 management was still choosing between men alone and both sexes, and had not chosen the dose.",
+   "designations": "None found.",
+   "rights": "Exclusive worldwide rights, no partner. No royalty or milestone owed on this drug was found.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "My estimate; the company declined to discuss margins and gives no cost of goods. At about $1,000M of sales in both uses: consumer advertising and telehealth fees 25%, pharmacy and delivery 10%, sales force and medical staff 8% (the company speaks of 100 to 150 representatives), overhead 7%, making the tablet 5%, continuing research 3% = 58%, leaving 42%. No royalty is owed on this drug. The cash-pay sellers in the tracker's Absci record earn less: Evolus lost money on $297M of sales in 2025, Hims & Hers earned 4.5% with marketing at 39% of sales, and Galderma's core EBITDA margin was 23.3%. Those are whole companies; this is one cheap pill at a high gross margin. The Absci record uses 34% in the US for an antibody, and the Apnimed record 40% for a pill advertised to consumers. Selling in the launch years beyond what this margin leaves room for is charged in the yearly spending, once. At 34% in both uses: $25.49 a share; at 50%: $30.37.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate, US only, for about 2036; the second check lowered it from $800M. Patients: about 50 million US men have pattern hair loss and about 20% of patients are in treatment (10-K), so about 10 million men, growing to 12 million as new drugs are advertised (my estimate). Share: 6%, 720,000 patient-years of paid use, counting early quitters for the months they pay. Net price: $840 a year, $70 a month. No price is set. Management names Nutrafol, a supplement, as a benchmark: about $90 a month at full price, and $700 to $1,000 a year on average by the 10-K; $840 is the middle of that, and Nutrafol's level is the top of the range the company says it is studying. 12M x 6% x $840 = $605M, entered as $600M. Generic minoxidil tablets cost about $15 a month and telehealth sellers charge roughly $24 to $35 (the latter from search summaries). Nothing stops a doctor from prescribing them off label. A pharmacist should not swap them for this tablet, because an immediate-release tablet is not a rated equivalent of a slow-release one (general knowledge), but a patient or doctor can simply ask for the cheap one. What the company has instead is an approved label, the right to advertise, large controlled trials and a flatter blood peak. It has no trial against the generic. Who would pay it: in the company's survey 21% of patients already spend more than $80 a month, which would be about 2.5 million of the 12 million men, and men who use only non-prescription products average $76 a month; 37% to 55% of men not on prescription treatment said they would pay more than for a generic, but stated intent runs well above sales. The 6% is 29% of the men who already spend that much. The first draft had 8%, 960,000 patient-years: twice the number of people of both sexes who take oral minoxidil today (about 3 million prescriptions in 2024 and about 0.6% of the eligible population, some 480,000 people if that means all 80 million patients; 10-K), at about five times the generic's price. Checks: both uses together, 1.20 million patient-years, are 7% of those treated, 80% of the 1.5 million people the 10-K counts as Nutrafol users, who need no prescription, and 30% of the 4 million people the tracker's Absci record expects to be spending $1,000 a year or more. $1,000M is 2.2 times the best year of Propecia ($447M worldwide), a patented brand from Merck. Brokers publish $2B to $3B; with the first draft's $800M and $500M the value is $31.85 a share. Dose: I assume the label carries both doses and that twice a day is the one most use, because once a day stopped improving at month 6; twice-daily use costs some patients. Safety label: the figure allows for roughly even odds of a boxed warning (my judgement); if it cut use in both sexes by a quarter the value would be $24.73. Outside the US nothing is counted, because no plan is disclosed. Sales in both uses halved, whether through share or net price: $21.53; doubled: $40.73. A halved net price would also squeeze the margin: at half the price and a 34% margin, $20.31.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.75,
+   "yearsToPeak": 7,
+   "loeYear": 2037.5,
+   "loeBasis": "Launch: my estimate; the second check moved it from 2028.5. The company gives no date for its application, and \"early 2027\" appears on outside sites only. Management will choose the dose after longer data and has not decided between men alone and both sexes; the women's result is due in the first half of 2027. On either route the application would go in during the second half of 2027, and a standard review of this kind takes about ten months. Men alone: approval about mid-2028 and a launch soon after. Both sexes together: approval and launch late in 2028. 2028.75 is the middle of the two. With the first draft's dates (2028.5 and 2029.0): $28.58 a share; launch at 2028.0: $29.26; both uses a year later: $25.20. Exclusivity: Two issued US patents, both on methods of use and running to 2043, and more than 100 pending US applications on the tablet, its use and its blood levels (10-K). Nobody can claim minoxidil itself, and the drug does not qualify for five-year exclusivity. It may get three years for its new trials, to about the second half of 2031, which covers only the conditions of use those trials support. That is all a sceptic can take as given; the rest depends on use patents that no court has tested. How a rival gets round it: a generic of this tablet can file soon after approval and challenge the patents as obvious, because oral minoxidil was already used for hair loss; another company can run its own trials on a different slow-release form; compounders can sell something close to it (essential copies are barred, but the 10-K says the FDA may not police that); and ordinary tablets are there already. My weights: 35% that the patents hold to about 2043.5, 45% that a settlement lets a generic in about 2037, 20% that they fail and copies arrive about 2032.5. Those dates average 2038.4, and the first draft entered 2038.5. The second check kept the cases and the weights but entered 2037.5: the three cases are worth $34.65, $27.16 and $18.74 a share, $28.09 on the weights, and the single year that gives that value is 2037.6. It is earlier than the average date because the later years are discounted more. To 2043.5: $34.65 a share; at the first draft's 2038.5: $29.39; ending in 2033: $19.58; five years earlier than entered (2032.5): $18.74.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for a Phase 3 drug about 60%, for a filed one about 90%. Both pivotal trials are in and both met both main endpoints at both doses with p<0.0001, so the trial risk is gone; the odds sit just under the filed rate because nothing is filed. What is left: whether the FDA accepts the safety database for a cosmetic drug whose ingredient carries a boxed warning in another use (heart rate and blood pressure figures have not been published), whether it agrees to the 505(b)(2) route (the company warns it may not), and one contract manufacturer. A boxed warning is a sales risk and is in the peak, not here. Next decisive event: the FDA decision, mid to late 2028 (my estimate). Approval certain: $29.45 a share; refused in men only: $19.29; refused in both sexes: $15.13, below the $16.92 of cash because the development will have been paid for.",
+   "keyTrial": "Studies 302 and 304: randomised, double-blind, placebo-controlled for six months (8.5 mg once daily, 8.5 mg twice daily or placebo), then all on drug to month 12. Co-primary endpoints at month 6: change in non-vellus hair count and the patient's own rating of coverage.",
+   "efficacy": "Month 6 hair count per square centimetre, once daily, twice daily, placebo: Study 302 +30.3, +33.0, +7.3; Study 304 +28.6, +36.4, +6.6. Men who rated themselves improved or much improved: 48.4%, 62.9%, 13.4% and 55.7%, 68.7%, 15.0%. Month 12 in Study 302 (421 of the 519 men; no placebo arm by then): +29.7 once daily and +43.9 twice daily. So the once-daily dose was flat after month 6 and the twice-daily dose was not. Over placebo at month 6: 22 to 30 hairs. The month 12 jump may be partly noise: the slide values, as extracted, seem to run 35.9, 33.0 and 43.9 for the twice-daily arm at three visits (order inferred by the source check).",
+   "safety": "Swelling of the legs 5.3% and 6.3% in Study 302 and 2.8% and 4.5% in Study 304 (once and twice daily), against 0% and 0.6% on placebo; unwanted hair 3.5% and 6.3%, and 2.2% and 9.0%, against 0.6% and 0%. Stopped for side effects 4.7% and 3.4%, and 2.2% and 2.8%, against 3.5% and 1.1%. No treatment-related serious events and no cardiac events of special interest. No new swelling and no stops for side effects between months 6 and 12 of Study 302. The old high-dose tablet (Loniten) carries a boxed warning; its label describes fluid around the heart in about 3% of severely hypertensive patients not on dialysis.",
+   "evidenceGaps": "Any FDA view on the route, the safety database or a boxed warning; which dose will be filed; heart rate and blood pressure figures; any comparison with ordinary minoxidil tablets or finasteride; what happens after a year or on stopping; price; cost of goods. SEC pages were read through a page-reading tool, so check wording before quoting it.",
+   "nextCatalyst": "Update on the US application, expected early in 2027 (my estimate).",
+   "competition": "Generic minoxidil tablets and finasteride, topical minoxidil, Nutrafol and other supplements, and compounded mixes from telehealth sellers. In late trials: Cosmo's topical clascoterone 5% (Phase 3 done, US filing planned early 2027), Pelage's topical PP405 (Phase 2/3 in 600 men, primary completion December 2027), Absci's injected ABS-201 (interim +30.6 hairs over placebo at week 26 at the lowest dose) and Samson's sublingual minoxidil (Phase 3 completed May 2026, no result found).",
+   "categoryName": "Pattern hair loss",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Generic oral minoxidil, finasteride, topical minoxidil, Nutrafol, clascoterone 5% (Cosmo), PP405 (Pelage), ABS-201 (Absci), sublingual minoxidil (Samson)",
+   "risks": [
+    "Patients and doctors stay with the $15 generic",
+    "The FDA asks for a boxed warning, restricted distribution or more safety data",
+    "The method-of-use patents are successfully challenged",
+    "Patients stop within months, as with topical minoxidil",
+    "A longer-lasting injection or a new topical drug takes the higher-paying patients",
+    "One contract manufacturer makes the tablet"
+   ],
+   "sources": [
+    {
+     "name": "Study 302 Part A, month 6: release (8-K exhibit)",
+     "date": "2026.04.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000162828026027354/exhibit991-8xk.htm"
+    },
+    {
+     "name": "Study 302 Part B, month 12: release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm"
+    },
+    {
+     "name": "Study 302 Part B: call slides (surveys of men not on prescription treatment)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/study302partbcallslides-.htm"
+    },
+    {
+     "name": "Study 304 result: call slides (8-K exhibit)",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/a304acallslidesfinal130a.htm"
+    },
+    {
+     "name": "Veradermics Form 10-K for 2025 (patients, spending survey, patents, competition, contracts)",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm"
+    },
+    {
+     "name": "Veradermics Form 10-Q, 30 Sep 2026 (balance sheet, shares, costs, risk factors in part)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000043/mane-20260930.htm"
+    },
+    {
+     "name": "Veradermics IPO prospectus (boxed warning, exclusivity, rights)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000162828026005505/veradermicsinc424b4.htm"
+    },
+    {
+     "name": "Transcript of the Study 304 call (third party): dose and filing undecided, price benchmarks",
+     "date": "2026.10.19",
+     "url": "https://stockanalysis.com/stocks/mane/transcripts/774663-study-result/"
+    },
+    {
+     "name": "Transcript of the Study 302 Part B call (third party)",
+     "date": "2026.11.09",
+     "url": "https://stockanalysis.com/stocks/mane/transcripts/797173-study-result/"
+    },
+    {
+     "name": "Transcript of a conference on 8 Jun 2026 (third party): size of the sales force",
+     "date": "2026.06.08",
+     "url": "https://stockanalysis.com/stocks/mane/transcripts/682593-goldman-sachs-47th-annual-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06724614 (Study 302, men)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06724614"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06972264 (Study 304, men)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06972264"
+    },
+    {
+     "name": "Loniten (oral minoxidil) US label",
+     "date": "2023.09.01",
+     "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=2199"
+    },
+    {
+     "name": "Merck 10-K for 2011 (Propecia sales, as used in the tracker's Absci record)",
+     "date": "2011.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/d274705d10k.htm"
+    },
+    {
+     "name": "Allergan 10-K for 2014 (Latisse sales, as used in the Absci record)",
+     "date": "2014.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/850693/000085069315000002/agn10-k2014.htm"
+    },
+    {
+     "name": "Evolus 10-K for 2025 (cash-pay seller; as used in the Absci record)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1570562/000162828026014001/eols-20251231.htm"
+    },
+    {
+     "name": "Hims & Hers 2025 results (as used in the Absci record)",
+     "date": "2026.02.23",
+     "url": "https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx"
+    },
+    {
+     "name": "Galderma 2025 results (as used in the Absci record)",
+     "date": "2026.03.05",
+     "url": "https://www.galderma.com/news/galderma-delivers-record-2025-results"
+    },
+    {
+     "name": "Investing.com: a broker's peak US sales of about $2B (secondary, as used in the Absci record)",
+     "date": "2026.03.02",
+     "url": "https://uk.investing.com/news/analyst-ratings/jefferies-initiates-veradermics-stock-with-buy-rating-on-phase-3-prospects-93CH-4533494"
+    },
+    {
+     "name": "Cosmo: clascoterone 5% 12-month Phase 3 data and filing plan (repost of the release)",
+     "date": "2026.04.15",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-04/68199444-cosmo-pharmaceuticals-n-v-phase-iii-12-month-data-for-clascoterone-5-topical-solution-confirm-positive-safety-for-chronic-use-and-continued-hair-gr-296.htm"
+    },
+    {
+     "name": "Absci: interim ABS-201 hair-loss data (repost of the release)",
+     "date": "2026.12.15",
+     "url": "https://finviz.com/news/433523/absci-announces-positive-interim-proof-of-concept-phase-12a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07819435 (PP405 Phase 2/3 in men)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07819435"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06924632 (Samson sublingual minoxidil, Phase 3, completed)",
+     "date": "2026.05.18",
+     "url": "https://clinicaltrials.gov/study/NCT06924632"
+    }
+   ]
+  },
+  {
+   "id": "vdphl01-women",
+   "drug": "VDPHL01 (extended-release oral minoxidil)",
+   "brand": "none yet",
+   "codes": "VDPHL01",
+   "indication": "Pattern hair loss in women",
+   "modality": "small molecule (oral)",
+   "target": "ATP-sensitive potassium channel (through minoxidil sulfate)",
+   "mechanism": "The same slow-release tablet at about half the men's dose, 4.5 mg once or twice a day. Finasteride is approved for men only, so women have only topical minoxidil among approved drugs.",
+   "stage": "Phase 3",
+   "stageDetail": "Study 306 (NCT07146022): fully enrolled, 556 women by the company's count (552 in the registry), started July 2025. The registry lists it as Phase 3; the company calls it Phase 2/3. Topline guided for the first half of 2027.",
+   "designations": "None found.",
+   "rights": "As for men: owned worldwide, no royalty found.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "The same 42% as in men, built on the sales of both uses together. The sales force, the tablet and much of the advertising are shared.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, US only; the second check lowered it from $500M. Patients, from the filing: about 30 million US women have pattern hair loss, nearly 40% of all patients, and about 20% of patients are in treatment (10-K), so about 6 million women. The company's July slides give about 5 million women on treatment, 4.2 million of them on prescription and 0.8 million on over-the-counter products only. That split does not fit the 10-K, which counts about 3 million oral minoxidil prescriptions a year for both sexes and which the tracker's Absci record reads as about 1 million people of both sexes on prescription pills. So the filing is used, the slides' split is not, and no growth is added to the 6 million. A share of 8% gives 480,000 patient-years, at the same $840 net a year = $403M, entered as $400M. The share is higher than in men because women have no approved pill and, by the company's account, typically spend $50 to $150 a month. The first draft had 10%; the second check took 8% because unwanted hair was seen in 6 of 28 women (21.4%, against 2% to 9% of men), no controlled trial in women has read out, and any such drug needs caution around pregnancy. Women are a separate group from the men's line. With the women's use worth nothing and its costs not spent: $24.69 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.25,
+   "yearsToPeak": 7,
+   "loeYear": 2037.5,
+   "loeBasis": "Launch at 2029.25, my estimate; the second check moved it from 2029.0. Either the women's use is approved together with the men's late in 2028, or it follows by a supplement filed once men are approved about mid-2028 and reviewed in about ten months, so about mid-2029. 2029.25 is the middle. The patents and the end date are those of the men's line (2037.5).",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Two steps. Study 306 positive: 80%. Up from the 60% base rate because the same tablet met both endpoints twice in men, topical minoxidil works in women, and 28 women in an open-label Phase 2 gained 22.7 to 23.3 hairs at month 6. Held below the men's odds because there is no controlled result in women, the dose is about half, the trial must also win on the patient's own rating, and the open-label trial in men overstated the controlled ones (+47.3 at month 4 against +33.0 and +36.4 at month 6; the 10-K says those men took it twice daily, the registry once). Then 88% for the filing and review. 80% x 88% = 70%. At 60%: $27.33 a share. Failure in women: $23.77; approval certain: $29.71.",
+   "keyTrial": "Study 306: randomised, double-blind, placebo-controlled for six months (4.5 mg once or twice daily), then all on drug to 52 weeks. Co-primary endpoints: non-vellus hair count and the patient's own rating at month 6.",
+   "efficacy": "Study 207, open-label, 28 women, month 6: hair count +22.7 per square centimetre once daily and +23.3 twice daily; 88.9% and 90.0% rated themselves improved or much improved. No placebo arm.",
+   "safety": "Study 207, 28 women: any side effect 53.6%, unwanted hair 21.4% (6 women), swelling 7.1% (2), one stopped (for unwanted hair), no serious events. The rate of unwanted hair is well above the 2% to 9% in men, on small numbers.",
+   "evidenceGaps": "Any controlled result in women; the number of women per dose in Study 207; the pregnancy wording a label would carry; the split of treated women between prescription and other products.",
+   "nextCatalyst": "Study 306 topline in the first half of 2027 (guided).",
+   "competition": "Topical minoxidil, off-label minoxidil tablets and spironolactone, and Nutrafol, whose users are largely women (general knowledge). In trials: 1 mg oral minoxidil from Industrial Farmaceutica Cantabria in Spain (Phase 3, 520 women, primary completion October 2026, no result found) and Pelage's PP405 (Phase 2).",
+   "categoryName": "Pattern hair loss",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Topical minoxidil, generic oral minoxidil, spironolactone, Nutrafol, PP405 (Pelage)",
+   "risks": [
+    "Study 306 misses on the patient's own rating",
+    "Unwanted facial and body hair limits use",
+    "Pregnancy cautions narrow the group",
+    "The men's approval slips and takes this one with it"
+   ],
+   "sources": [
+    {
+     "name": "Study 207 in women: release (8-K exhibit)",
+     "date": "2026.07.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000023/exhibit991datarelease1.htm"
+    },
+    {
+     "name": "Study 207 in women: call slides",
+     "date": "2026.07.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000023/a207_resultscallxfinal71.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07146022 (Study 306, women)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07146022"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06527365 (Study 207)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06527365"
+    },
+    {
+     "name": "Study 302 Part B, month 12: release (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm"
+    },
+    {
+     "name": "Veradermics Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001827635/000182763526000041/ex991q326earnings.htm"
+    },
+    {
+     "name": "Veradermics Form 10-K for 2025 (patients, spending survey, patents, competition, contracts)",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Veradermics Form 10-Q, 30 Sep 2026 (balance sheet, shares, costs, risk factors in part)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000043/mane-20260930.htm"
+  },
+  {
+   "name": "Veradermics Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001827635/000182763526000041/ex991q326earnings.htm"
+  },
+  {
+   "name": "Veradermics Form 10-K for 2025 (patients, spending survey, patents, competition, contracts)",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm"
+  },
+  {
+   "name": "Veradermics follow-on prospectus (option averages, use of proceeds)",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000162828026029027/veradermics-424bxapril2026.htm"
+  },
+  {
+   "name": "Veradermics IPO prospectus (boxed warning, exclusivity, rights)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000162828026005505/veradermicsinc424b4.htm"
+  },
+  {
+   "name": "SEC filing list for Veradermics, CIK 1827635",
+   "date": "2026.12.23",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1827635&type=&dateb=&owner=exclude&count=100"
+  },
+  {
+   "name": "Schedule 13D/A: venture holder's sale of 500,000 shares",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000119312526461091/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Yahoo Finance daily closes (secondary)",
+   "date": "2026.12.23",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/MANE?range=1y&interval=1d"
+  },
+  {
+   "name": "TIKR article (analyst estimates, share move of 15 Dec 2026; secondary)",
+   "date": "2026.12.15",
+   "url": "https://www.tikr.com/blog/veradermics-soars-12-as-rival-absci-sinks-37-on-hair-loss-data-it-says-exceeded-our-expectations"
+  },
+  {
+   "name": "Investing.com: a broker's peak US sales of about $2B (secondary, as used in the Absci record)",
+   "date": "2026.03.02",
+   "url": "https://uk.investing.com/news/analyst-ratings/jefferies-initiates-veradermics-stock-with-buy-rating-on-phase-3-prospects-93CH-4533494"
+  },
+  {
+   "name": "Study 302 Part A, month 6: release (8-K exhibit)",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000162828026027354/exhibit991-8xk.htm"
+  },
+  {
+   "name": "Study 302 Part B, month 12: release (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm"
+  },
+  {
+   "name": "Study 302 Part B: call slides (surveys of men not on prescription treatment)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/study302partbcallslides-.htm"
+  },
+  {
+   "name": "Study 304 result: call slides (8-K exhibit)",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/a304acallslidesfinal130a.htm"
+  },
+  {
+   "name": "Study 207 in women: release (8-K exhibit)",
+   "date": "2026.07.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000023/exhibit991datarelease1.htm"
+  },
+  {
+   "name": "Study 207 in women: call slides",
+   "date": "2026.07.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000023/a207_resultscallxfinal71.htm"
+  },
+  {
+   "name": "Transcript of the Study 304 call (third party): dose and filing undecided, price benchmarks",
+   "date": "2026.10.19",
+   "url": "https://stockanalysis.com/stocks/mane/transcripts/774663-study-result/"
+  },
+  {
+   "name": "Transcript of the Study 302 Part B call (third party)",
+   "date": "2026.11.09",
+   "url": "https://stockanalysis.com/stocks/mane/transcripts/797173-study-result/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06724614 (Study 302, men)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06724614"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06972264 (Study 304, men)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06972264"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07146022 (Study 306, women)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07146022"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06527365 (Study 207)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06527365"
+  },
+  {
+   "name": "Loniten (oral minoxidil) US label",
+   "date": "2023.09.01",
+   "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=2199"
+  },
+  {
+   "name": "Merck 10-K for 2011 (Propecia sales, as used in the tracker's Absci record)",
+   "date": "2011.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/d274705d10k.htm"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and slides, third-party call transcripts and ClinicalTrials.gov, plus my own reading of parts of the 10-K, the 19 Oct call transcript and daily share prices. A separate source check the same day opened the main figures again (cash, shares, options, costs, trial data, registry entries, patents, contracts) and confirmed them; its corrections are taken in. It did not cover rivals, comparator prices, surveys or the share price. Market size: the company's $9 billion a year is the US and its $30 billion by 2028 is worldwide; neither is used here. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $153.34): men $367.0M (present value of profits $479.4M, of development $40.5M), women $152.6M ($280.6M and $43.8M), plus cash $798.4M = equity $1,318M; $27.93 per diluted share (-82%). After costs $18.54 (-88%; spending with a present value of $443.0M, no raise). Stress test $21.53 (-86%); stress test after costs $12.14 (-92%). Modelled sales: $127M in 2030, $511M in 2032, $985M in 2035. What the market pays for. The diluted shares are worth $7,236M; less the cash, the drug is priced at $6,438M, against $519.6M in the model, $675.7M with both approvals certain, and $443.0M of spending left out. The price equals the model value at about $10,800M of peak sales in both uses together, about 13 million patient-years at $840, or 71% of everyone I expect to be on treatment; after costs it takes about $11,500M, and with approval certain $8,600M. With women left as they are, men alone would have to reach about $9,300M. On the kindest reading tested (approval certain, patents holding to 2043.5 and a 50% margin) it still needs about $4,700M. No hair-loss or cash-pay prescription brand in the sources read has sold that much; Botox Cosmetic, at $2.6B in 2022, is the largest. Sensitivities (value per share, then after costs): approval in men certain $29.45 and $20.06, refused in men only $19.29 and $9.91, refused in both $15.13 and $5.74 (spending unchanged, though it would be cut); women's use worth nothing, costs not spent, $24.69 and $15.31; women's trial fails $23.77 and $14.38; women's approval certain $29.71 and $20.32; every approval certain $31.24 and $21.85; net price or share of treated patients halved $21.53 and $12.14, doubled $40.73 and $31.34 (the two do the same thing in the model; a halved price would also cut the margin); half the price with a 34% margin $20.31 and $10.92; the first draft's peak sales ($800M and $500M) $31.85 and $22.46; sales doubled and approval certain $47.34 and $37.95; $2,500M of peak sales, the middle of brokers' range, split 1,500 and 1,000, $47.13 and $37.74; exclusivity five years earlier (2032.5) $18.74 and $9.35, ending in 2033 $19.58 and $10.19, at the first draft's 2038.5 $29.39 and $20.00, to 2043.5 $34.65 and $25.26; launches a year later (spending to 2031.75) $25.20 and $13.97; the first draft's launch dates (2028.5 and 2029.0, spending to 2030.5) $28.58 and $19.69; men's launch at 2028.0 (spending to 2030.0) $29.26 and $21.39; peak in five years, not seven, $30.72 and $21.34; margin 34% $25.49 and $16.10, 50% $30.37 and $20.98; men's odds 75% $26.91 and $17.52; development costs doubled $26.14 and $16.75; discount rate 10.5% (also the commercial-stage rate) $29.35 and $19.73, 13.5% $26.68 and $17.52; yearly spending 20% higher $16.66 after costs, 20% lower $20.42, $200M a year $14.71, the first draft's $85M a year (selling after launch left wholly to the margin) $22.31; launch costs of $300M a year, not $250M, $17.21, and of $200M $19.82. What drives the result: peak sales (patients who will pay, times price), then the year cheap copies arrive, then the margin. The cash is $16.92 of the $27.93. The odds matter little now. Which dose. Both doses met the main endpoints. The twice-daily dose kept improving to month 12 and the once-daily dose did not. Management will choose after longer data and has said a second dose option would be useful. I assume both are filed and most patients take it twice a day. That favours the hair count and hurts convenience, and it uses twice the tablets for the same monthly price. Safety labelling. The 10-K says the company does not know whether the FDA will require a boxed warning, and names restricted distribution as a risk. The FDA required one on immediate-release oral minoxidil for blood pressure. A box would not stop approval, but it must appear in advertising to consumers (general knowledge), and this plan rests on such advertising. Development cost, my estimate because no budget is given. VDPHL01 cost $13.2M outside staff in Q3 2026. Men $45M: the end of Study 304 and closing both trials about $12M, clinical pharmacology $5M, making and validating launch batches $16M, the filing and its fee $12M. Women $50M: the rest of Study 306 to January 2028 about $27M, the 4.5 mg tablet $8M, the filing $7M, follow-up studies $8M. The contract research budget was about $95M in all, with about $29M left at the end of 2025 and $14.9M of that paid in the first half of 2026. How double counting was avoided: men and women are separate patients; the trials and launch batches are in development only and staff in the yearly spending only; a boxed warning is in the sales and not in the odds; the generic threat after launch is in the end date, today's generics in the share; the May placement's warrants are in the share count and its money in the cash; selling in the two years after launch is in the yearly spending only for the part that the stepped margin does not pay for, and after that in the margin only. Differences from the tracker. Absci record: it expects 4 million people to be spending $1,000 a year or more by the mid-2030s and calls that the pool for this drug's price; the 1.20 million patient-years here are 30% of it. It also has this drug on sale about 2028, a cheap copy possible from 2033, and a 34% US margin for its own antibody; this record uses 42% for a cheap pill at larger sales. It reads the 10-K as about 15 million people in treatment; this record takes 20% of the 80 million patients, 10 million men and 6 million women. Its fullest text predates Absci's interim data of 15 Dec 2026. First-pass row (unchecked): $1,200M in men and $800M in women, 50% margin, exclusivity to 2040, 75% and 60% odds and $300M of development. In full, on this record's cash and shares, that row gives $50.96. This record has lower sales, because no cash-pay hair-loss brand has come near $2B; a lower margin, because advertising has to carry the product; an earlier end date, because the patents cover use only; higher odds, because both men's trials are in; and lower development cost, because the trials are nearly paid for. Shares in 2026: IPO at $17.00, first close $37.75 on 4 Feb; low close $37.03 on 9 Feb; up 47.6% to $100.10 on 27 Apr, the day of the first pivotal result; a follow-on sale at $100.00 in May; up 12.4% on 19 Oct (Study 304); a high close of $156.56 on 11 Nov and down 13.6% the next day, when a holder's sale of 500,000 shares had just been made (no cause confirmed); $119.52 on 20 Nov; up 14.3% to $147.17 on 15 Dec, the day of Absci's data; $153.34 on 23 Dec. Could not be confirmed from a primary source: \"early 2027\" as the filing date (secondary sites only), rivals' prices through telehealth, analyst figures, broker peak sales, and the daily share prices. Not found: any FDA feedback, the average option price at 30 Sep 2026, cost of goods, the manufacturer's name and terms, and results of the Samson and Cantabria minoxidil trials. The survey figure that 21% of patients spend more than $80 a month is carried from the tracker's Absci record; it was not in the part of the 10-K opened for the second check. The end of the Q3 10-Q was not read, so an at-the-market programme named only there would have been missed. People are referred to by role. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the 46 figures an independent checker opened again at the source that day, the engine's code and part of the 10-K). Four things changed. (1) Launch dates: men 2028.5 to 2028.75 and women 2029.0 to 2029.25. The draft took the early end of two routes that cannot both happen, and its date for men needed an application in the spring of 2027, which no company document supports. (2) Exclusivity: 2038.5 to 2037.5. The draft's three cases and weights are kept, but the year entered is now the one that gives their weighted value, not their average date. (3) Share of treated patients: 8% to 6% in men and 10% to 8% in women, so peak sales fall from $800M and $500M to $600M and $400M. The draft gave one branded pill more paying users than Nutrafol has (1.5 million by the 10-K) and, in men alone, twice today's whole use of oral minoxidil; the women's count now rests on the 10-K and not on the slides. (4) Yearly spending: $85M to 2030.5 becomes $142M to 2030.75, because the draft charged the launch nowhere beyond what the first sales pay for; the budget behind it is in the spending block. Two catalyst entries were reworded to match the new dates and the month 12 data. With these changes: model value $34.61 to $27.93 a share; after costs $29.29 to $18.54; stress test $24.86 to $21.53; stress test after costs $19.53 to $12.14. Each draft input put back alone: the launch dates give $28.58, the exclusivity year $29.39, the peak sales $31.85, and the spending $22.31 after costs. Kept after checking: cash of $798.35M at 30 Sep 2026 with nothing raised since, no debt, 47.19M diluted shares (the $14.95 average option price is an estimate; a higher true average would lower the count a little), both lines at Phase 3, odds of 85% and 70%, the $840 net price, the 42% margin, seven years to peak, development of $45M and $50M, no other assets, and the verdict. Not confirmed from a primary source: any date for the application or the launch; any FDA view on the safety data, the route or a boxed warning; the price; the average option price; and the end of the Q3 10-Q, which the page tool did not serve. The launch budget ($95M a year before launch, $250M a year after) is the check's own estimate, set against the company's runway.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are far above it. They were sold at $17.00 in the February 2026 IPO and closed at $153.34 on 23 Dec, after two clean pivotal results. The market pays about $6,438M for the pill; the model finds $519.6M. What supports the price is a very large number of people with hair loss, brokers' peak sales of $2B to $3B, and the example of consumer brands such as Nutrafol and Botox Cosmetic.",
+  "marketFears": [
+   "Patients stay with cheap generic tablets",
+   "A boxed warning",
+   "A miss in women",
+   "Weak patents on an old drug",
+   "A longer-lasting rival"
+  ],
+  "closesGap": [
+   {
+    "event": "Filing plan and dose for the US application (my estimate)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Study 306 in women (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA decision and label in men (my estimate)",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Even with every approval certain and twice the sales, the model gives $47.34 a share, 31% of the price.",
+   "If both uses were refused the model value is $15.13 a share.",
+   "If cheap copies arrive about 2032.5 or in 2033 the value is $18.74 or $19.58.",
+   "The launch is charged at $250M a year for two years, less what the first sales pay for. The company's runway suggests it may plan more: at $300M a year the value after costs is $17.21, and with $200M a year of spending in all $14.71.",
+   "Early holders have registered about 40.6% of the shares for resale and have begun to sell."
+  ],
+  "financing": "Cash $798.4M, no debt, guided \"into 2030\". On this record's launch budget and sales about $174M is left at 2030.75 if the drug is approved, so no share sale is counted. The margin is thin: the model's sales would not yet pay for the costs then, and about $211M more goes out by 2032. The two company statements differ: its April 2026 prospectus did not expect the money then in hand and raised to carry VDPHL01 through approval, while the November release says into 2030, through a possible launch. A sale of shares while the price is high remains possible.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $27.93 a share against $153.34 (-82%), of which $16.92 is cash. After $142M a year of other spending it is $18.54 (-88%); the stress test gives $21.53 (-86%), and $12.14 (-92%) with the costs as well. The drug works; approval is likely and already counted. The price needs about $10,800M of yearly sales from a branded form of a drug that costs about $15 a month, protected by use patents. No single input closes the gap."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "VDPHL01, extended-release oral minoxidil, pattern hair loss",
+  "reason": "Two clean controlled trials in men and full ownership, but three clear weaknesses: it is the only active drug, it is not yet filed or priced, and its ingredient is a cheap generic protected only by method-of-use patents. An approval in both sexes with a clean label and an issued formulation patent would support Solid.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "Generic companies challenge the two method-of-use patents; three-year exclusivity ends about 2031",
+   "Ordinary minoxidil tablets at about $15 a month and compounded versions",
+   "Longer-lasting or topical rivals: ABS-201, PP405, clascoterone"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 142,
+  "annualBasis": "Rebuilt by the second check of 23 Dec 2026 as a launch budget less what the drug lines' margin pays for, as in the tracker's Mineralys and Apnimed records; the first draft charged $85M a year and left all selling after launch to the margin. Today's rate, from the Q3 2026 accounts times four: general and administrative cost $12.7M a quarter, $51M a year (it already holds the first launch preparation); research staff $2.9M, $11M; other research under $0.1M. Together about $62.5M. Before launch, 1.85 years to 2028.75: $95M a year on average (my estimate: general cost rose by about $1.9M a quarter through 2026 as commercial staff were hired, and the first representatives join before approval) = $176M. After launch, if approved: $250M a year for two years (my estimate; no budget is published): 100 to 150 representatives and their managers about $45M, advertising to consumers and telehealth and pharmacy programmes about $100M, medical, safety and research staff about $25M, overhead about $80M = $500M, less the $61M that the engine's stepped margin leaves for such costs on the model's first $112M of sales, after 15% of sales for making and delivering the tablets: $615M in all. If the FDA refuses (15%): $60M a year after the decision, $296M in all. Weighted by the odds: $567M, a present value of $444M, the same as a level $142.4M a year to 2030.75; $142M is entered. Stock compensation of $4.1M a quarter ($16.4M a year) is in it. Not in it: outside trial and manufacturing cost of VDPHL01 ($13.2M in Q3), which the two lines charge as development; and selling after 2030.75, which is left to the margin although the model's sales would not yet pay for it (about $211M more to 2032 if approved, about $2.24 a share at the odds). Interest ($5.1M in Q3) is not credited. Cross-check with the company's runway: with a launch at the start of 2028 and no sales, this budget (without stock compensation) and the development would use about $777M of the $798.4M by mid-2030, which fits \"into 2030\"; the company gives no launch date, so the timetable in that check is my assumption. At $300M a year after launch the yearly figure is $162M and the value after costs $17.21; at $200M, $123M and $19.82. With selling after launch left wholly to the margin, the first draft's reading ($85M a year), the value after costs is $22.31; at $200M a year in all, $14.71.",
+  "untilYear": 2030.75,
+  "untilBasis": "The launch in men, the lead use, is modelled at 2028.75; the tracker charges these costs to two years after it: 2030.75, 3.85 years from the valuation date. On the model's sales the company would not yet cover its costs then; the yearly basis says what is left out.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. Cash schedule if the drug is approved, from 30 Sep 2026 to 2030.75 (4.00 years), stock compensation left out. Out: costs before launch $157M, costs after launch $467M, development $95M, making and delivering the tablets $17M: $736M. In: the model's sales with the women's use at its odds, $112M. Left: about $174M of the $798.4M, before interest. With no sales at all about $79M would be left. The costs that sales do not cover in the two years after that, about $211M, are about as large as what is left, so no raise is counted but the margin is thin. If the FDA refuses, far less is spent. The company guides \"into 2030\".",
+  "_checkNote": "Changed by the second check of 23 Dec 2026: the yearly figure from $85M to $142M and the end year from 2030.5 to 2030.75; the raise, none, is kept. The Q3 2026 cost lines behind today's rate were confirmed at the source by an independent checker (12.704 + 2.862 + 0.051 + 0.006 = 15.623 a quarter, $62.5M a year, with 4.091 of stock compensation in it). The first draft added $23M a year of preparation and left all selling after launch to the margin. But the engine's stepped margin leaves only about $61M for selling in the two years after launch on the model's first sales, while the company plans 100 to 150 representatives and advertising to consumers, and says its $798.4M lasts only \"into 2030\". So the launch is charged once: what the margin pays for stays in the margin and the rest is here, weighted by the 85% odds of approval. The $95M and $250M a year are the check's own estimates; no budget is published. The end year moved with the men's launch (2028.5 to 2028.75). The cash schedule was rebuilt and shows no shortfall to 2030.75. Cross-check on the day of the check: the tracker's calculator for companies with sales, run on today's whole cost base of $115.1M a year with no sales, gives $95M a year for five years (to 2031.9), a present value of $364M and $20.21 a share after costs. It follows no drug in Phase 3, so it has no launch in it and is not used."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "vdphl01-men",
+  "drug": "VDPHL01 (extended-release oral minoxidil)",
+  "indication": "Pattern hair loss in men",
+  "evidence": "Two randomised, double-blind, placebo-controlled trials in 519 and 536 men met both main endpoints at both doses (p<0.0001). At month 6 the twice-daily dose added 33.0 and 36.4 hairs per square centimetre against 7.3 and 6.6 on placebo. Proven in men; women have only an open-label trial of 28.",
+  "vsStandard": "No comparison with generic minoxidil tablets, topical minoxidil or finasteride. The case that slow release is safer or better than a $15 tablet rests on the design and on separate trials.",
+  "mechanism": "Fully proven: minoxidil has been used on the scalp for decades and as an off-label tablet more recently.",
+  "path": "A US application through the 505(b)(2) route, with no date; men first or both sexes together after the women's data in the first half of 2027.",
+  "risk": "The label (a boxed warning) and the sale, not the effect.",
+  "provesIt": {
+   "event": "Study 306 topline in women (guided first half of 2027)",
+   "date": "2027-06-30"
+  }
+ }
+}

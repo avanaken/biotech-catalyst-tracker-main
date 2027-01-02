@@ -1,0 +1,1480 @@
+{
+ "ticker": "VRTX",
+ "name": "Vertex Pharmaceuticals Incorporated",
+ "exchange": "NasdaqGS",
+ "hq": "Boston, Massachusetts, USA",
+ "website": "https://www.vrtx.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found. Vertex is a buyer: Crinetics closed on 1 Sep 2026 at $85.00 a share, about $10.0B. A new chief financial officer starts on 1 Jan 2027; the present one stays as chief operating officer. The executive chairman's term was extended to 31 Mar 2030.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Vertex sells five medicines that treat the cause of cystic fibrosis ($3,273.2M in Q3 2026), the gene-editing therapy Casgevy, the pain pill Journavx and, since September 2026, Palsonify for acromegaly. Its kidney drug povetacicept has an FDA date of 28 Feb 2027 at the latest.",
+ "whyOnList": "Added on request on 24 Dec 2026; there was no first-pass row. At $525.41 the market value is $135.5B on 257.902M diluted shares, $130.2B without net cash. The model values the products and drugs at $92.9B, 79% of it cystic fibrosis, and the shares at $380.90 (-27.5%), or $295.52 after research and overhead that the drug lines do not charge.",
+ "therapeuticAreas": [
+  "Cystic fibrosis",
+  "Nephrology",
+  "Pain",
+  "Endocrinology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 525.41,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 133211.2,
+  "sharesBasicM": 253.538,
+  "sharesDilutedM": 257.902,
+  "sharesNote": "Basic: 253,537,674 shares at 31 Oct 2026 (10-Q cover). Diluted at $525.41: 1.154M options at $170.54 add 0.779M; 2.546M restricted units and 0.728M performance units count in full; so do 0.299M performance units at target granted to the executive chairman and the chief executive on 15 Dec 2026 (they pay 25% to 125% of what is earned, on goals to 2031) and about 0.011M shares for a $6.0M vested award the same day (8-K of 17 Dec 2026): 257.902M. The other award counts date from 31 Dec 2025, the latest found; Vertex's own diluted average for Q3 2026 was 255.2M. Performance units can pay from 0% to 200%. No warrants, convertibles or preferred shares were seen. Buybacks: $921.3M for 2.0M shares in nine months of 2026, all in the basic count; none known since. $2.5B of authority is left and is not counted.",
+  "cashUSDm": 9821.2,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $4,979.3M, current securities $1,324.0M and long-term securities $3,517.9M at 30 Sep 2026 (10-Q) = $9,821.2M. The $10.0B for Crinetics is already out. No financing or deal payment since was found in the filing list.",
+  "debtUSDm": 4500,
+  "debtNote": "Term loan at face value, drawn on 1 Sep 2026 for Crinetics: $1.0B due 31 Aug 2027, $1.0B due 1 Sep 2028, $2.5B due 31 Aug 2029. Left out: leases ($1,923.8M operating at the end of 2025), contingent payments for a gene therapy bought in 2019 (fair value $76.1M), any back royalty on Alyftrek, and an unused $500.0M credit line.",
+  "quarterlyOpexUSDm": 1662.7,
+  "runwayGuidance": "Profitable: $3,196.6M of operating cash flow in nine months of 2026, so no runway. The 10-Q says funds should be enough for at least the next twelve months (third-party copy). 2026 guidance (2 Nov 2026): revenue $13.15B to $13.25B; research, acquired research and selling and administration $7.15B to $7.2B as reported, about $6.0B before stock pay and Crinetics costs. No 2027 guidance.",
+  "ltmRevenueUSDm": 12951.6,
+  "consensusPriceTargetUSD": 598.14,
+  "analystRatingSummary": "32 analysts (stockanalysis.com, updated 22 Dec 2026, secondary): mean target $598.14, median $619.50, range $350 to $725. Revenue estimates: $13.3B for 2026 and $14.67B for 2027. Trailing revenue is Q4 2025 ($3,190.0M) plus nine months of 2026 ($9,761.6M)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Not valued: net deferred tax assets of $1,952.9M (this includes tax credits and timing differences; the tracker does not value them), private holdings of $88.0M, milestones and royalties from Zai Lab and Ono (no sizes in the filings), and the stake in Radionetics. Tax: the engine takes 21%. Vertex's reported rate was 18.8% in nine months of 2026 and 16.6% in the third quarter (19.6% and 18.0% on its adjusted measure), and it guides to an adjusted rate of 19.5% to 20.5% for 2026; at 20% the value is $385.55.",
+ "thesis": {
+  "bull": [
+   "Nearly three quarters of cystic fibrosis patients in its main markets take a Vertex medicine: sales up 8% in Q3 2026, patents to 2037 and 2039, and the nearest rival failed in August 2026.",
+   "Povetacicept cut urine protein by 49.8% relative to placebo and could be approved by 28 Feb 2027.",
+   "Three late-stage results in 2027: inaxaplin, suzetrigine in nerve pain and atumelnant.",
+   "$3,196.6M of operating cash flow in nine months, and more cash than debt after paying $10.0B for Crinetics."
+  ],
+  "bear": [
+   "Cystic fibrosis is 79% of the model value and its patents end in 2037 and 2039.",
+   "Journavx brings in only about $78 a prescription.",
+   "The three newest products together sold $167.6M in Q3 2026 (Casgevy, Journavx, one month of Palsonify): 5% of revenue.",
+   "Accelerated approval of inaxaplin needs a gain in kidney function, not only less protein in the urine.",
+   "Research and overhead outside the drug lines are worth $85.39 a share."
+  ],
+  "keyDebate": "How much are the new drugs worth beyond cystic fibrosis? The price needs $23.7B of cystic fibrosis sales in 2030, against $15.4B here, or every other product and drug at 2.9 times the sales in this model."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-11",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (my estimate from last year's date)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "alyftrek",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Revenue guided near the $14.7B analysts expect for 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000034/ex-991_q42025.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "No later than 28 Feb 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on povetacicept in IgA nephropathy",
+   "assetId": "povetacicept-igan",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Accelerated approval with no antibody monitoring beyond the class.",
+   "sourceUrl": "https://finviz.com/news/427447/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "AMPLITUDE interim: inaxaplin in APOL1 kidney disease",
+   "assetId": "inaxaplin",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A significant gain in the slope of kidney function, not only lower urine protein.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "Atumelnant adult Phase 3 completes enrolment",
+   "assetId": "atumelnant-cah",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "150 patients enrolled on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Povetacicept Phase 2 in myasthenia gravis (34 patients)",
+   "assetId": null,
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "A deep fall in total IgG by week 12. No value is given to this use.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Two Phase 3 trials of suzetrigine in diabetic nerve pain",
+   "assetId": "suzetrigine-dpn",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Both trials beat placebo.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "About mid-2027 (secondary reports only)",
+   "certainty": "estimated",
+   "event": "Ruling in the Alyftrek royalty arbitration",
+   "assetId": "alyftrek",
+   "type": "Legal",
+   "importance": "medium",
+   "winLooksLike": "The rate stays at 4%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R21.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "31 Aug 2027",
+   "certainty": "fixed",
+   "event": "$1.0B of the term loan falls due",
+   "assetId": null,
+   "type": "Financing",
+   "importance": "low",
+   "winLooksLike": "Paid from cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R21.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion August 2027 (registry)",
+   "certainty": "estimated",
+   "event": "CAREFNDR: paltusotine in carcinoid syndrome",
+   "assetId": null,
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Fewer flushing episodes than placebo at week 12. No value is given to this use.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07087054"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "About late 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "CALM-CAH: atumelnant in adults",
+   "assetId": "atumelnant-cah",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 78,
+   "winLooksLike": "Normal androgens on a normal steroid dose in most patients.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07144163"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (call; secondary)",
+   "certainty": "guided",
+   "event": "AGLOW: VX-407 in polycystic kidney disease",
+   "assetId": null,
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Kidney volume falls. No value is given to this drug.",
+   "sourceUrl": "https://fool.com/earnings/call-transcripts/2026/11/03/vertex-vrtx-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (call; secondary)",
+   "certainty": "guided",
+   "event": "VX-581 and VX-272 data and the choice of the next cystic fibrosis combination",
+   "assetId": "alyftrek",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "A combination clearly better than Trikafta on sweat chloride.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262265452-"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "VX-670 update in myotonic dystrophy at 12 mg/kg",
+   "assetId": null,
+   "type": "Clinical update",
+   "importance": "low",
+   "winLooksLike": "The splicing effect holds in more patients. No value is given to this drug.",
+   "sourceUrl": "https://finviz.com/news/435732/vertex-provides-update-on-phase-12-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1"
+  },
+  {
+   "date": "2028-01-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Primary completion 30 Jan 2028 (registry)",
+   "certainty": "estimated",
+   "event": "RAINIER two-year kidney function result",
+   "assetId": "povetacicept-igan",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "A significant gain in eGFR slope, which full approval needs.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06564142"
+  }
+ ],
+ "assets": [
+  {
+   "id": "trikafta-older-cf",
+   "drug": "elexacaftor/tezacaftor/ivacaftor, with the three older cystic fibrosis medicines",
+   "brand": "Trikafta, Kaftrio; Kalydeco, Orkambi, Symdeko",
+   "codes": "VX-445 combination",
+   "indication": "Cystic fibrosis in people with a responsive CFTR mutation",
+   "modality": "oral small molecule",
+   "target": "CFTR protein",
+   "mechanism": "Two parts help the faulty CFTR protein reach the cell surface and the third holds its channel open (label).",
+   "stage": "Approved",
+   "stageDetail": "Trikafta was approved in the US on 21 Oct 2019 (FDA). The US labels of Trikafta and Alyftrek were widened about 1 Apr 2026 to about 95% of US patients. Filings for ages 1 to under 2 have begun; no decision was found.",
+   "designations": "Basic patents 2037 (US and Europe). The cystic fibrosis drugs are at present left out of Medicare price negotiation (10-K).",
+   "rights": "Vertex owns it and owes a royalty, now held by Royalty Pharma: 9.33% on Trikafta (read in a third-party copy of the 10-Q; Royalty Pharma says slightly over 9%).",
+   "econType": "owned",
+   "netMarginPct": 80,
+   "econNote": "My estimate, 80%: 100 less making 5, royalty 9.4 and selling and patient support about 5.5. Behind it: royalty cost was $268.9M in Q3 2026; 9.33% on Trikafta, 4% on Alyftrek and about 10% on the older drugs rebuild it to within $1M. Product cost without amortisation and step-up was about $231M for the whole company; Casgevy takes a large part. Research and head office are in the spending block.",
+   "peakSalesUSDm": 5250,
+   "peakSalesBasis": "Franchise first. Q3 2026 cystic fibrosis sales were $3,273.2M, $13,093M a year, up 8%. Patients: about 97,000 in the US, Europe, Australia and Canada, nearly three quarters on a Vertex medicine (10-K), and about 112,000 in all its markets: more than 75,000 treated, about $175,000 each a year. I take the franchise to $15,100M in 2031, 2.9% a year: about 7,000 more patients (ages 1 to 5, rarer mutations, newer markets at lower prices) at about $120,000, $0.8B, and 1.7% a year from price, mix and longer use, $1.2B. It is then flat to the patents. Split: Trikafta and the older drugs fall from $10,270M (Q3 x 4: $2,436.9M + $130.5M) to $5,250M in 2031 as patients move. Path from 2027: $9266M, $8262M, $7258M, $6254M, $5250M, $5250M, $5250M, $5250M, $5250M, $5250M. \"Peak\" here is the level reached after the fall. The engine draws a straight fall here and an S-shaped rise on Alyftrek, so the two together read $12.8B, $13.6B, $14.6B, $15.4B, $15.1B from 2027 to 2031: too low in 2027, too high in 2030, $71.5B in five years against $71.4B on steady growth.",
+   "currentAnnualSalesUSDm": 10270,
+   "launchYear": 2019.8,
+   "yearsToPeak": 11.2,
+   "loeYear": 2037.5,
+   "loeBasis": "2037.5: the 10-K gives 2037 for the basic patents in the US and Europe and no month, so I take mid-year. Extensions are generally not in that table and none was looked up. The older drugs lose patents from 2027 to 2033; they are 5% of this line today and are inside the fall. Two years earlier on both cystic fibrosis lines: $352.36 a share; two years later: $404.93. A copy made in Bangladesh sells for $12,750 a year (search extract) but not in the main markets.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $50M is the work in the youngest ages, my estimate.",
+   "keyTrial": "Long-term studies NCT06460506 (from 12 months of age) and NCT05331183.",
+   "efficacy": "The standard of care since 2019; the class leader against which Alyftrek was tested.",
+   "safety": "Boxed warning for liver injury and liver failure (label).",
+   "evidenceGaps": "Net price, patients by drug and generic challenges were not found.",
+   "nextCatalyst": "2027 guidance with full-year results, expected in February 2027.",
+   "competition": "Alyftrek, from Vertex itself. Sionna's add-on failed in August 2026; its next pair starts Phase 2 in March 2027. No rival modulator was found in Phase 3.",
+   "categoryName": "Cystic fibrosis",
+   "categoryArea": "Respiratory and rare disease",
+   "categoryComparators": "Alyftrek; SION-451 with SION-2222 (Sionna); ARCT-032 (Arcturus) for people modulators cannot help.",
+   "risks": [
+    "US price policy: most-favoured-nation pricing is named as a risk in the 10-K",
+    "Generic entry before 2037",
+    "Copies imported by patients"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 10-Q, note on collaborations and the cystic fibrosis royalty",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R10.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 10-Q (third-party copy: royalty burden, liquidity, buybacks)",
+     "date": "2026.11.03",
+     "url": "https://www.boardroomalpha.com/sec/vrtx-10-q-2026-11-03-0000875320-26-000291"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "Royalty Pharma Form 10-K for 2025 (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Fierce Pharma: Alyftrek approval and list price December 2024 (trade press; search extract; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.fiercepharma.com/pharma/vertex-snags-fda-nod-once-daily-cystic-fibrosis-triplet-alyftrek-switch-trikafta-kicks"
+    },
+    {
+     "name": "Sionna release: SION-719 Phase 2a (search extract)",
+     "date": "2026.08.10",
+     "url": "https://www.globenewswire.com/news-release/2026/08/10/3341683/0/en/sionna-therapeutics-reports-topline-data-from-two-development-programs-in-cystic-fibrosis-and-provides-corporate-update.html"
+    },
+    {
+     "name": "openFDA approval dates and labels: Trikafta, Kalydeco, Journavx, Palsonify (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    }
+   ]
+  },
+  {
+   "id": "alyftrek",
+   "drug": "vanzacaftor/tezacaftor/deutivacaftor",
+   "brand": "Alyftrek",
+   "codes": "VX-121 combination",
+   "indication": "Cystic fibrosis from age 6 in people with a responsive CFTR mutation",
+   "modality": "oral small molecule",
+   "target": "CFTR protein",
+   "mechanism": "The next three-part CFTR combination, taken once a day.",
+   "stage": "Approved",
+   "stageDetail": "Approved for age 6 and over in the US (December 2024), the UK, the EU and elsewhere; paid for in 32 countries. A study at ages 2 to 5 is done and filings have started; no decision was found.",
+   "designations": "Basic patents 2039 (US and Europe).",
+   "rights": "Vertex owns it. It pays Royalty Pharma 4%. Royalty Pharma claims about 8%, saying deutivacaftor is ivacaftor for this purpose; arbitration began on 10 Oct 2025. Vertex has booked no material loss.",
+   "econType": "owned",
+   "netMarginPct": 86,
+   "econNote": "My estimate, 86%: 100 less making 5, royalty 4 (what Vertex pays) and selling about 5. At the claimed 8% the margin is 82% and the value $372.96 a share. A loss would also bring back royalties: 4 points on $2.5B sold since launch is about $100M, about $200M by mid-2027 on this record's sales (my arithmetic, before interest and costs), $0.78 a share, $372.19 in all.",
+   "peakSalesUSDm": 9850,
+   "peakSalesBasis": "The other part of the franchise figure set out on the Trikafta line. Q3 2026 sales were $705.8M against $247.0M a year earlier, $2,823M a year; more than 18,000 patients (call; secondary). I take $9,850M in 2031, 65% of the franchise. Alyftrek has added about $130M a quarter to its rate; held for five years that would pass this figure, so the pace is assumed to slow, because lung function is no better than on Trikafta and countries pay for it one by one. Its share of the franchise by year from 2027: 28%, 39%, 50%, 59%, 65%. Path from 2027: $3554M, $5297M, $7376M, $9119M, $9850M, $9850M, $9850M, $9850M, $9850M, $9850M. A patient who moves leaves the Trikafta line, so nobody is in both.",
+   "currentAnnualSalesUSDm": 2823,
+   "launchYear": 2024.97,
+   "yearsToPeak": 6.03,
+   "loeYear": 2039.5,
+   "loeBasis": "2039.5: basic patent year 2039 in the US and Europe (10-K), mid-year because no month is given. One risk is not in the date: once generic Trikafta arrives in 2037, payers may push patients back to it, since the two did equally well on lung function. If Alyftrek fell away in 2037.5 too: $362.94 a share.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The arbitration is in the margin and the text, not in the odds. The $150M is studies in children and long-term follow-up, my estimate.",
+   "keyTrial": "SKYLINE 102 (n=398) and 103 (n=573), against Trikafta over 52 weeks.",
+   "efficacy": "Lung function no worse than on Trikafta (difference 0.2 points in each trial); lower sweat chloride; once a day instead of twice.",
+   "safety": "Boxed warning for liver injury and liver failure (label; search extract).",
+   "evidenceGaps": "No gain in lung function over Trikafta. Net price not disclosed.",
+   "nextCatalyst": "The arbitration ruling, about mid-2027 on secondary reports only.",
+   "competition": "Trikafta; Sionna's pair, in Phase 2 from March 2027. Vertex's own next combinations (VX-828, VX-581, VX-272) are in Phase 1.",
+   "categoryName": "Cystic fibrosis",
+   "categoryArea": "Respiratory and rare disease",
+   "categoryComparators": "Trikafta; SION-451 with SION-2222.",
+   "risks": [
+    "Losing the royalty arbitration",
+    "Payers steering to generic Trikafta from 2037",
+    "US price policy"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 10-Q, note on loans and the Royalty Pharma arbitration",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R21.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 10-Q, note on collaborations and the cystic fibrosis royalty",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R10.htm"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "Royalty Pharma Form 10-K for 2025 (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Lancet Respiratory Medicine: SKYLINE 102 and 103, March 2025 (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://doi.org/10.1016/S2213-2600(24)00411-9"
+    },
+    {
+     "name": "Fierce Pharma: Alyftrek approval and list price December 2024 (trade press; search extract; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.fiercepharma.com/pharma/vertex-snags-fda-nod-once-daily-cystic-fibrosis-triplet-alyftrek-switch-trikafta-kicks"
+    },
+    {
+     "name": "Vertex Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://fool.com/earnings/call-transcripts/2026/11/03/vertex-vrtx-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05422222 (ages 1 to 11; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05422222"
+    }
+   ]
+  },
+  {
+   "id": "casgevy",
+   "drug": "exagamglogene autotemcel (exa-cel)",
+   "brand": "Casgevy",
+   "codes": "CTX001",
+   "indication": "Sickle cell disease with recurrent crises and transfusion-dependent beta-thalassemia",
+   "modality": "ex vivo gene editing, cell therapy",
+   "target": "BCL11A enhancer (raises fetal hemoglobin)",
+   "mechanism": "The patient's own blood stem cells are edited once with CRISPR so that they make fetal hemoglobin.",
+   "stage": "Approved",
+   "stageDetail": "US label from age 2 since 1 Jul 2026 (from age 12 since 2023). More than 750 patients started and about 200 infused since launch (call; secondary). Countries: 36 on Vertex's Q3 release, 39 on its Q2 release and CRISPR's; not explained.",
+   "designations": "US exclusivity to 2035, Europe 2034 (10-K).",
+   "rights": "Vertex leads and books the sales. Profit or loss is shared 60% Vertex, 40% CRISPR Therapeutics.",
+   "econType": "owned",
+   "netMarginPct": 27,
+   "econNote": "27% = 60% of a 45% operating margin at maturity, the other side of the 18% (40% of 45%) in the CRISPR record. Today the programme loses money: CRISPR's 40% was $37.0M in Q3 2026 ($23.8M in cost of sales, $13.2M in research), so the whole loss is about $92M on $99.2M of sales. If 35% of sales is variable cost (my assumption) the rest is about $630M a year, and the programme breaks even near $970M of sales, during 2028 or 2029 on this path, and reaches about 44% at $3,000M. The line credits the mature margin from now; the loss of today is in the spending block, which starts from Vertex's reported costs. The CRISPR record credits its 18% from now in the same way, names no year for break-even and has no spending block.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "Exactly the CRISPR record: $3,000M, about 1,650 infusions a year at about $1.8M against more than 60,000 eligible people. Q3 2026 sales were $99.2M, $397M a year. My figure for sales per infusion in 2026 is about $1.7M ($218.5M over about 128). Path from 2027: $523M, $854M, $1313M, $1828M, $2325M, $2729M, $2967M, $3000M, $3000M, $2700M. With no value for Casgevy: $367.97 a share.",
+   "currentAnnualSalesUSDm": 397,
+   "launchYear": 2024.5,
+   "yearsToPeak": 9,
+   "loeYear": 2036,
+   "loeBasis": "2036, as in the CRISPR record: twelve years of US biologic exclusivity end in December 2035 (10-K table: 2035).",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $60M is Vertex's share of follow-up and the studies in children, my estimate.",
+   "keyTrial": "CLIMB-111 and CLIMB-121, finished; studies at ages 2 to 11 continue.",
+   "efficacy": "Age 12 and over: 29 of 31 with sickle cell disease free of severe crises for a year, 32 of 35 with thalassemia free of transfusions (label, as held in the tracker's comparison). Ages 5 to under 12: 8 of 8 and 8 of 9 (FDA).",
+   "safety": "Needs high-dose chemotherapy first. One secondary summary reports the death of a treated child with thalassemia; not confirmed.",
+   "evidenceGaps": "Quarterly infusions and the programme's full cost are not published.",
+   "nextCatalyst": "Q4 2026 sales in February 2027.",
+   "competition": "Lyfgenia; Beam's risto-cel, which met its main goal on 10 Nov 2026 and may be filed about the end of 2026.",
+   "categoryName": "Sickle cell disease and beta-thalassemia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Lyfgenia, Zynteglo, risto-cel, mitapivat.",
+   "risks": [
+    "Slow infusions",
+    "Risto-cel",
+    "ToolGen's patent suits over manufacture"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 10-Q, note on collaborations and the cystic fibrosis royalty",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R10.htm"
+    },
+    {
+     "name": "FDA: Casgevy approved from age 2",
+     "date": "2026.07.01",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "CRISPR Therapeutics Q3 2026 results release (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001674416/000119312526443644/crsp-ex99_1.htm"
+    },
+    {
+     "name": "Beam Therapeutics Q3 2026 results release (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://fool.com/earnings/call-transcripts/2026/11/03/vertex-vrtx-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "journavx-acute",
+   "drug": "suzetrigine",
+   "brand": "Journavx",
+   "codes": "VX-548",
+   "indication": "Moderate to severe acute pain in adults (US)",
+   "modality": "oral small molecule",
+   "target": "NaV1.8 sodium channel",
+   "mechanism": "Blocks a sodium channel that carries pain signals in nerves outside the brain, so it does not act like an opioid (label).",
+   "stage": "Approved",
+   "stageDetail": "Approved on 30 Jan 2025 (FDA), launched in March 2025. A Canadian filing is under review.",
+   "designations": "Basic patent 2040 (US and Europe).",
+   "rights": "Vertex owns it; no royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: 100 less making 10 and selling 30, a field force for hospitals and pharmacies. Below the usual 65% because each prescription is worth little.",
+   "peakSalesUSDm": 1250,
+   "peakSalesBasis": "Prescriptions times net price. Q3 2026: more than 750,000 prescriptions and $58.3M, about $78 each, after $83 in Q1 and $93 in Q2. The Q3 price took a one-time reset for new Medicare rebates (call; secondary). Management expects the gap between list and net to settle at about 50% to 60% once its support programme ends by mid-2027. At a gap of 76% to 78% now (Latigo record), $78 net means about $340 at list; at 55% that is about $155. Volume: 8 million prescriptions a year in 2033, against 3 million at the Q3 rate and 80 million people prescribed something for acute pain each year. 8M x $155 = $1,240M, entered as $1,250M, almost all US. Path from 2027: $286M, $425M, $616M, $826M, $1023M, $1175M, $1248M, $1250M, $1250M, $1250M. Half: $374.58 a share; double: $393.55. With onzotrigine at $800M in the Latigo record, the class is about $2.0B.",
+   "currentAnnualSalesUSDm": 233,
+   "launchYear": 2025.2,
+   "yearsToPeak": 8,
+   "loeYear": 2040.5,
+   "loeBasis": "2040.5: basic patent 2040 (10-K), mid-year. As a small molecule approved in 2025 it could be picked for Medicare negotiation in the 2030s; no cut is modelled.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. No cost: the nerve pain trials are on their own line.",
+   "keyTrial": "NCT05558410 (abdominoplasty, n=1,118) and NCT05553366 (bunionectomy, n=1,073).",
+   "efficacy": "Pain relief over 48 hours beat placebo by 48.4 and 29.3 points. Neither trial beat hydrocodone with acetaminophen.",
+   "safety": "Itching, muscle spasm, raised creatine kinase and rash are the most common effects; no boxed warning (label).",
+   "evidenceGaps": "The net price after the support programme ends is management's expectation, not a result.",
+   "nextCatalyst": "Net price in the first quarters of 2027.",
+   "competition": "Cheap generic opioids and anti-inflammatories. Latigo's onzotrigine, the same target, is in Phase 3 with first results in the second half of 2027.",
+   "categoryName": "Acute pain, non-opioid",
+   "categoryArea": "Pain",
+   "categoryComparators": "Onzotrigine, Exparel, generic opioids and NSAIDs.",
+   "risks": [
+    "Net price stays under $100",
+    "Onzotrigine proves stronger",
+    "Low refill and short use"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Q2 2026 results release",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000256/ex-991_q22026.htm"
+    },
+    {
+     "name": "Vertex Q1 2026 results release",
+     "date": "2026.05.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000171/ex-991_q12026.htm"
+    },
+    {
+     "name": "Vertex Q4 and full-year 2025 results release",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000034/ex-991_q42025.htm"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://fool.com/earnings/call-transcripts/2026/11/03/vertex-vrtx-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Anesthesiology: suzetrigine Phase 3 in acute pain, June 2025 (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://doi.org/10.1097/ALN.0000000000005460"
+    },
+    {
+     "name": "ICER report on suzetrigine of March 2025 (list price; search extract; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://icer.org/wp-content/uploads/2025/03/Acute-Pain_RAAG_March-2025.pdf"
+    },
+    {
+     "name": "New England Journal of Medicine: onzotrigine Phase 2b",
+     "date": "2026.07.30",
+     "url": "https://doi.org/10.1056/NEJMoa2602910"
+    },
+    {
+     "name": "openFDA approval dates and labels: Trikafta, Kalydeco, Journavx, Palsonify (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    }
+   ]
+  },
+  {
+   "id": "palsonify",
+   "drug": "paltusotine",
+   "brand": "Palsonify",
+   "codes": "CRN00808",
+   "indication": "Acromegaly in adults after surgery, or where surgery is not an option",
+   "modality": "oral small molecule",
+   "target": "Somatostatin receptor 2",
+   "mechanism": "A once-daily pill that acts like the hormone somatostatin and lowers growth hormone and IGF-1 (label).",
+   "stage": "Approved",
+   "stageDetail": "US approval 25 Sep 2025 (FDA); EU approval April 2026, launches from the second half of 2027; filed in Japan. A Phase 3 in carcinoid syndrome (141 patients) finishes in August 2027: not in this line.",
+   "designations": "US orphan designation; seven years would end in September 2032.",
+   "rights": "Bought with Crinetics on 1 Sep 2026. Sanwa has Japan. No royalty owed was found.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "My estimate, 65%, the tracker's middle for an owned specialty drug: making 8, selling and patient support 27.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "About 20,000 US patients (call) and 11,500 actively managed (Crinetics 10-K). 3,800 on Palsonify by 2033, a third of those managed, at $230,000 net (list is about $290,000 to $348,000 a year; search extracts) and 90% paid for the year = $790M, plus about $110M elsewhere = $900M. My estimate. Today: about $24M in all of Q3 2026, of which Vertex booked $10.1M for September; entered as $120M a year, inside the $40M to $50M guided for four months. Path from 2027: $163M, $275M, $427M, $593M, $745M, $857M, $900M, $900M, $900M, $900M. At $1,500M: $387.20 a share.",
+   "currentAnnualSalesUSDm": 120,
+   "launchYear": 2025.8,
+   "yearsToPeak": 7.2,
+   "loeYear": 2039.5,
+   "loeBasis": "My estimate, 2039.5. Composition patents run to 2037 before extension and others from 2039 to 2046 (Crinetics 10-K). Vertex writes the drug off over about 16 years, to about 2042, which it ties to its exclusive rights. I take the middle. At 2042: $382.19.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $30M is follow-up work. The carcinoid trial's cost is in the spending block.",
+   "keyTrial": "PATHFNDR-1 (n=58) and PATHFNDR-2 (n=111).",
+   "efficacy": "Both trials met their main goal on IGF-1; levels held to week 96 in the extension.",
+   "safety": "Label warnings include gallstones, blood sugar and heart rhythm.",
+   "evidenceGaps": "Net price and patients on drug are not published.",
+   "nextCatalyst": "First full quarter under Vertex, reported in February 2027.",
+   "competition": "Octreotide and lanreotide injections, with generics; pasireotide; oral octreotide; pegvisomant.",
+   "categoryName": "Acromegaly",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Octreotide, lanreotide, Mycapssa, Signifor, Somavert.",
+   "risks": [
+    "Payers ask for generic injections first",
+    "Slow switching from injections"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Form 10-Q for Q3 2026 (balance sheet, notes, Crinetics purchase)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm"
+    },
+    {
+     "name": "Crinetics Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1658247/000165824726000032/crnx-20251231x10k.htm"
+    },
+    {
+     "name": "Crinetics 10-K for 2025 (third-party copy: patent years, patient counts)",
+     "date": "2026.02.26",
+     "url": "https://www.boardroomalpha.com/sec/crnx-10-k-2026-02-26-0001658247-26-000012"
+    },
+    {
+     "name": "Crinetics Q2 2026 results release",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1658247/000165824726000052/crnxq226earningspr.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://fool.com/earnings/call-transcripts/2026/11/03/vertex-vrtx-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "openFDA approval dates and labels: Trikafta, Kalydeco, Journavx, Palsonify (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07087054 (carcinoid syndrome; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07087054"
+    }
+   ]
+  },
+  {
+   "id": "povetacicept-igan",
+   "drug": "povetacicept",
+   "brand": "none yet",
+   "codes": "ALPN-303",
+   "indication": "IgA nephropathy",
+   "modality": "Fc fusion protein",
+   "target": "BAFF and APRIL",
+   "mechanism": "Traps two signals that keep antibody-making B cells alive, and so lowers the faulty IgA that harms the kidney. One injection under the skin every four weeks.",
+   "stage": "Filed",
+   "stageDetail": "Filed for US accelerated approval with a priority review voucher. The FDA date moved from 30 Nov 2026 to no later than 28 Feb 2027 after a late reply was classed as a major amendment. RAINIER (605 patients) stays blinded to week 104; primary completion 30 Jan 2028.",
+   "designations": "Breakthrough Therapy.",
+   "rights": "Owned through Alpine (2024). Zai Lab has Greater China and Singapore, Ono has Japan and South Korea; both owe milestones and tiered royalties of undisclosed size.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "My estimate, 65%: the middle of the tracker's range for an owned specialty drug, and no royalty was found. Vera's 46% is lower because it owes Ares about 14 points and is a small company.",
+   "peakSalesUSDm": 1925,
+   "peakSalesBasis": "The Vera record's market. US: 24,900 patients on an injected B-cell drug at the peak; that record leaves a fifth to later drugs and gives atacicept, a weekly drug, 21%, by weighing it at 0.7 beside two four-weekly drugs of equal weight. On the same weights povetacicept and Voyxact have 29.6% each, and the four shares add to 100%: 7,370 patients x 85% paid x $275,000 net = $1,723M. Elsewhere $200M (Europe after the two-year result, and royalties from Zai and Ono). Total $1,923M, entered as $1,925M (the draft had about 30% and $1,950M). Consensus was put at $1.3B in 2030 and $4.3B at a 2039 peak (S&P, April 2026; search extract); the class in the tracker is smaller. At $4,300M: $403.52 a share. Path from 2027: $12M, $200M, $553M, $985M, $1413M, $1752M, $1920M, $1925M, $1925M, $1925M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.2,
+   "yearsToPeak": 6.5,
+   "loeYear": 2039.2,
+   "loeBasis": "2039.2: twelve years of US biologic exclusivity from an approval by February 2027. No patent year was found.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 90,
+   "posBaseRatePct": 90,
+   "posRationale": "90%, the base rate for a filed drug. For it: a controlled trial with a large effect, and two drugs of the same kind already approved on the same measure. Against it: the FDA has not said what the delay is about, and a citizen petition asks for antibody monitoring. The two roughly cancel. The $250M is RAINIER, the 605-patient extension and filings abroad, my estimate. If refused: $362.57 a share; if approved for certain: $382.94.",
+   "keyTrial": "RAINIER (NCT06564142).",
+   "efficacy": "Week 36, 199 patients: urine protein down 52.0% against 4.3% on placebo, a 49.8% reduction relative to placebo (95% interval 39.2 to 58.6). Below 0.5 g/g in 42% against 6% (conference press).",
+   "safety": "Serious events 3% against 4%; infections 46% against 41% (conference press). Severely low antibodies were seen in 1 of 21 at this dose in an earlier trial.",
+   "evidenceGaps": "No kidney function result by arm; no Phase 3 count of low antibodies.",
+   "nextCatalyst": "FDA decision by 28 Feb 2027.",
+   "competition": "Voyxact (Otsuka, every four weeks), Trutakna (Vera, weekly), Filspari, Vanrafia, Fabhalta, Tarpeyo.",
+   "categoryName": "IgA nephropathy",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Voyxact, Trutakna, Filspari, Fabhalta, Vanrafia.",
+   "risks": [
+    "A label with antibody monitoring",
+    "Third into a crowded class",
+    "The week 104 result misses"
+   ],
+   "sources": [
+    {
+     "name": "Vertex release: povetacicept FDA date moved (repost)",
+     "date": "2026.11.25",
+     "url": "https://finviz.com/news/427447/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy"
+    },
+    {
+     "name": "BioSpace: povetacicept delay and the antibody-monitoring petition (trade press; search extract)",
+     "date": "2026.11.25",
+     "url": "https://biospace.com/drug-development/vertexs-kidney-era-delayed-as-fda-extends-povetacicept-review-by-3-months"
+    },
+    {
+     "name": "New England Journal of Medicine: RAINIER week 36 (abstract)",
+     "date": "2026.10.23",
+     "url": "https://doi.org/10.1056/NEJMoa2608682"
+    },
+    {
+     "name": "HCPLive: RAINIER results at Kidney Week (trade press)",
+     "date": "2026.10.23",
+     "url": "https://www.hcplive.com/view/rainier-povetacicept-cuts-proteinuria-gd-iga1-in-iga-nephropathy"
+    },
+    {
+     "name": "Kidney International Reports, 2025: RUBY-3 week 48 (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799581"
+    },
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "S&P Global: povetacicept consensus of 16 Apr 2026 (search extract; the page refused access)",
+     "date": "2026.04.16",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/04/vertex-s-igan-drug-outlook-strengthens-on-positive-phase-3-data"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06564142 (RAINIER; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06564142"
+    }
+   ]
+  },
+  {
+   "id": "povetacicept-pmn",
+   "drug": "povetacicept",
+   "brand": "none yet",
+   "codes": "ALPN-303",
+   "indication": "Primary membranous nephropathy",
+   "modality": "Fc fusion protein",
+   "target": "BAFF and APRIL",
+   "mechanism": "Lowers the antibodies that attack the kidney's filter.",
+   "stage": "Phase 3",
+   "stageDetail": "OLYMPUS, a Phase 2b/3 against tacrolimus, is in its Phase 3 part: 176 patients planned, main goal complete remission at week 104, primary completion 27 Jun 2029.",
+   "designations": "Fast Track and Orphan Drug (FDA), PRIME (EMA).",
+   "rights": "As for IgA nephropathy; Zai Lab takes part in China.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "As for IgA nephropathy: 65%, my estimate.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "The Vera record's market: about 12,500 US patients with active, antibody-positive disease. 17% on povetacicept, 2,125, x 85% paid x $275,000 = $497M, plus $50M elsewhere: $550M. Vera has 6% there, with no Phase 3 running. Path from 2027: $0M, $0M, $0M, $2M, $67M, $194M, $342M, $472M, $545M, $550M. A new indication: none of these patients has IgA nephropathy. Without the line: $379.46 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.3,
+   "yearsToPeak": 5.5,
+   "loeYear": 2039.2,
+   "loeBasis": "2039.2: the same twelve years from first approval; a new use adds none.",
+   "remainingDevCostUSDm": 130,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 48,
+   "posBaseRatePct": 60,
+   "posRationale": "48% against a base rate of 60% for Phase 3. For it: 5 of 5 measured patients in remission at week 48, and Gazyva won the same comparison (37% against 6%). Down because that rests on ten patients with no control arm, two of whom stopped for side effects, and no Phase 2b figures were given. The $130M is the trial and filing, my estimate.",
+   "keyTrial": "OLYMPUS (NCT07204275).",
+   "efficacy": "RUBY-3, ten patients: urine protein down 82% at week 48.",
+   "safety": "Two of ten stopped for side effects.",
+   "evidenceGaps": "No controlled data.",
+   "nextCatalyst": "Enrolment; the result is not expected before mid-2029.",
+   "competition": "Gazyva, approved on 13 Nov 2026; rituximab off label; felzartamab in Phase 3.",
+   "categoryName": "Membranous nephropathy",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Gazyva, rituximab, tacrolimus, felzartamab, atacicept.",
+   "risks": [
+    "Gazyva becomes standard before launch",
+    "Remission does not beat tacrolimus"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Q2 2026 results release",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000256/ex-991_q22026.htm"
+    },
+    {
+     "name": "Kidney International Reports, 2025: RUBY-3 week 48 (read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799581"
+    },
+    {
+     "name": "AJMC: Gazyva approved in membranous nephropathy (search extract)",
+     "date": "2026.11.18",
+     "url": "https://www.ajmc.com/view/fda-approves-obinutuzumab-as-first-therapy-for-membranous-nephropathy"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07204275 (OLYMPUS; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07204275"
+    }
+   ]
+  },
+  {
+   "id": "inaxaplin",
+   "drug": "inaxaplin",
+   "brand": "none yet",
+   "codes": "VX-147",
+   "indication": "APOL1-mediated kidney disease with protein in the urine",
+   "modality": "oral small molecule",
+   "target": "APOL1",
+   "mechanism": "A daily pill that blocks the APOL1 protein, whose risk variants damage the kidney.",
+   "stage": "Phase 3",
+   "stageDetail": "AMPLITUDE, a Phase 2/3 against placebo on top of standard care, is fully enrolled (522). The interim analysis, after 48 weeks, is due early in 2027; the final one has a primary completion date of 2 Jun 2028.",
+   "designations": "Breakthrough Therapy (FDA), PRIME (EMA).",
+   "rights": "No licensor was named in the part of the 10-K that could be read.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "My estimate, 70%: making 5, selling and genetic testing 25. The Maze record has 58% for a small company in the same market.",
+   "peakSalesUSDm": 2050,
+   "peakSalesBasis": "The Maze record's market: 200,000 US patients with protein in the urine, of whom 44,000 take an APOL1 drug by 2038; inaxaplin has about 62%, 27,500, x $70,000 net = $1,925M. Elsewhere $125M. Total $2,050M. Vertex counts about 150,000 in the US and Europe, plus about 100,000 with other illness such as diabetes (10-K). A higher price is possible for the first drug: at $4,100M $391.47 a share. Path from 2027: $0M, $1M, $106M, $350M, $685M, $1063M, $1437M, $1758M, $1978M, $2050M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.4,
+   "yearsToPeak": 8,
+   "loeYear": 2041.4,
+   "loeBasis": "2041.4: thirteen years from launch, the tracker's default. No patent year was found in the filings read; the search for one failed. At 2039: $379.08.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 72,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 60,
+   "posRationale": "58%, against a base rate of 60%. 50% that the interim gives a significant gain in the slope of kidney function (eGFR), which management says is what accelerated approval needs, not lower urine protein alone (call transcripts only); then 95% for approval: 47.5%. Another 22% that it misses that bar but points the right way and the trial goes on; then about 48% for a win at the final analysis and approval: 10.5%. The next-event figure, 72%, is the two together. For the drug: a genetic cause and urine protein down 47.6% in the first trial. Against it: no controlled data, and slope in under a year is a hard test. Launch 2028.4 weighs early 2028 after a win at the interim and mid-2029 after the final. Failure: $370.34 a share; certain: $388.55. The $200M is the rest of the trial and filing.",
+   "keyTrial": "AMPLITUDE (NCT05312879).",
+   "efficacy": "Phase 2a in FSGS: urine protein down 47.6% at week 13. AMPLIFIED (Phase 2b, open label): down 44.7% with modest proteinuria (n=18) and 25.4% with type 2 diabetes (n=14), where the interval crosses zero.",
+   "safety": "No related serious events in AMPLIFIED; five patients had passing rises in liver enzymes.",
+   "evidenceGaps": "No placebo-controlled result and no kidney function data.",
+   "nextCatalyst": "AMPLITUDE interim, early 2027.",
+   "competition": "MZE829 (Maze) in Phase 2, pivotal start planned for the first half of 2027.",
+   "categoryName": "APOL1 kidney disease",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "MZE829, AZD2373.",
+   "risks": [
+    "Slope misses at the interim",
+    "Few patients are tested for APOL1",
+    "Weaker effect with diabetes"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 call transcript, second copy (secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.tradingkey.com/news/transcripts/262265452-"
+    },
+    {
+     "name": "HCPLive: AMPLIFIED, inaxaplin in broader APOL1 kidney disease (trade press)",
+     "date": "2026.09.23",
+     "url": "https://www.hcplive.com/view/inaxaplin-cuts-proteinuria-in-broader-apol1-kidney-disease-population"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05312879 (AMPLITUDE; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05312879"
+    }
+   ]
+  },
+  {
+   "id": "suzetrigine-dpn",
+   "drug": "suzetrigine",
+   "brand": "Journavx (acute pain)",
+   "codes": "VX-548",
+   "indication": "Pain from diabetic peripheral neuropathy",
+   "modality": "oral small molecule",
+   "target": "NaV1.8 sodium channel",
+   "mechanism": "The same pain-signal blocker as Journavx, taken long term.",
+   "stage": "Phase 3",
+   "stageDetail": "Two 12-week Phase 3 trials: NCT07231419 against placebo (770, full) and NCT06628908 against placebo with a pregabalin arm (1,100 planned). Results are guided for mid-2027.",
+   "designations": "Breakthrough Therapy in this use.",
+   "rights": "Vertex owns it.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "My estimate, 62%: making 8 and selling 30, partly shared with acute pain.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate; no company figure was found. The pool is the Lexicon record's: about 5.5 million people on a narrow count. 5%, 275,000, at 80% of the year and $3,000 net a year = $660M, plus about $105M elsewhere = $765M, entered as $750M. $3,000 is the price the Lexicon record uses for this pain and the Latigo record for long-term use of a drug of this kind. The draft had $5,100 and $1,300M: 55% off the list price of $15.50 a tablet, taken twice a day. The Phase 2 trial in this pain gave one tablet a day, of 23 mg to 69 mg (registry, NCT05660538). The Phase 3 record gives no dose and no price for this use is set; one tablet a day at that list price would be about $2,550, so the lower figure is used. Pregabalin and duloxetine are generic, so payers will ask for them first; many patients are on Medicare. These are chronic patients, not the short courses in the Journavx line. Path from 2027: $0M, $0M, $36M, $162M, $338M, $521M, $672M, $748M, $750M, $750M. At the draft's $1,300M: $382.93 a share; at $1,500M, double: $383.66.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.7,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "2040.5: the same basic patent.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "45%: 50% that both trials beat placebo x 90% for approval; base rate 60%. Down because the Phase 2 had no placebo arm (pain down 2.18 points against 2.09 on pregabalin; search extract), and in sciatica-type pain the drug did no better than placebo (2.02 against 1.98). Up because the trials are large and the first one matched pregabalin. The $220M is both trials, the safety study and filing. Failure: $378.15; certain: $384.27.",
+   "keyTrial": "NCT06628908 and NCT07231419.",
+   "efficacy": "Phase 2 (194 patients): a fall like pregabalin's, with no placebo to compare.",
+   "safety": "No long-term results yet; a 455-patient safety study ends in January 2027.",
+   "evidenceGaps": "No placebo-controlled result in this pain. The Phase 3 dose is not in the registry and no price for this use is set.",
+   "nextCatalyst": "Phase 3 results, mid-2027.",
+   "competition": "Generic pregabalin and duloxetine; pilavapadin (Lexicon) needs a partner. Vertex's VX-993 is in Phase 2 with results in mid-2027.",
+   "categoryName": "Diabetic nerve pain",
+   "categoryArea": "Pain",
+   "categoryComparators": "Pregabalin, duloxetine, pilavapadin, VX-993.",
+   "risks": [
+    "High placebo response, as in sciatica-type pain",
+    "Payers require generics first",
+    "A failure would hurt the view of the whole class"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "Pharmaphorum: suzetrigine in sciatica-type pain (trade press)",
+     "date": "2024.12.19",
+     "url": "https://pharmaphorum.com/news/vertex-weakens-after-neuropathic-pain-trial-reads-out"
+    },
+    {
+     "name": "ICER report on suzetrigine of March 2025 (list price; search extract; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://icer.org/wp-content/uploads/2025/03/Acute-Pain_RAAG_March-2025.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06628908 (with pregabalin arm; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06628908"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07231419 (against placebo; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07231419"
+    }
+   ]
+  },
+  {
+   "id": "atumelnant-cah",
+   "drug": "atumelnant",
+   "brand": "none yet",
+   "codes": "CRN04894",
+   "indication": "Classic congenital adrenal hyperplasia (adults first, then children)",
+   "modality": "oral small molecule",
+   "target": "ACTH receptor (MC2R)",
+   "mechanism": "A once-daily pill that blocks the signal telling the adrenal glands to make excess androgens, so that steroid doses can come down.",
+   "stage": "Phase 3",
+   "stageDetail": "CALM-CAH, Phase 3 in adults, 150 planned, 32 weeks against placebo; enrolment is guided to finish in Q1 2027. A Phase 2/3 in children runs to March 2030. A Phase 2/3 in ACTH-dependent Cushing's syndrome has started and is not in this line.",
+   "designations": "Orphan Drug (FDA, EMA, Japan).",
+   "rights": "Bought with Crinetics; carried at $5,116.0M on the balance sheet. No royalty owed was found.",
+   "econType": "owned",
+   "netMarginPct": 68,
+   "econNote": "My estimate, 68%: making 6, selling 26, one team with Palsonify.",
+   "peakSalesUSDm": 1600,
+   "peakSalesBasis": "One count of patients and one price with the tracker's Neurocrine record, written the same day. That record takes at least 20,000 US patients (Neurocrine's 10-K; Vertex says about 17,000: 12,000 adults and 5,000 children) and puts 8,000 of them on a drug of this kind at the peak, half on each of the two drugs, at $360,000 net a year. The price is that record's estimate: Crenessity sold $210.8M in Q3 2026 and has been prescribed to more than 15% of diagnosed patients in under two years. Atumelnant's half: 4,000 x $360,000 = $1,440M, plus $175M elsewhere = $1,615M, entered as $1,600M. Crenessity's half is the $1,450M a year in that record. The draft had 5,100 patients at $270,000 and $1,550M: much the same sales on another count. Vertex speaks of more than $5B for this drug and Palsonify together, mostly this one (search extract); at $3,500M $390.88 a share. Path from 2027: $0M, $0M, $27M, $216M, $528M, $892M, $1239M, $1498M, $1600M, $1600M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 6.5,
+   "loeYear": 2039.5,
+   "loeBasis": "2039.5: composition patents to 2039 before any extension (Crinetics 10-K, read in a third-party copy). None is applied for yet, so none is counted.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 78,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "70% against a base rate of 60%: 78% for the trial x 90% for approval. Up because androgens fell 58% to 80% by dose, 7 of 8 patients who finished reached a normal steroid dose, and Crenessity shows the path works. Held back because the Phase 2 was open label, with 38 patients. The registry says May 2027, but enrolment to Q1 2027 plus 32 weeks means August to November 2027; filing in the first half of 2028 and launch about 2029.0. The $280M covers both CAH trials and filing. Failure: $372.50; certain: $384.51.",
+   "keyTrial": "CALM-CAH (NCT07144163).",
+   "efficacy": "Phase 2: androstenedione down 58%, 70% and 80% at 40, 80 and 120 mg.",
+   "safety": "No related severe or serious events in Phase 2.",
+   "evidenceGaps": "No placebo-controlled result.",
+   "nextCatalyst": "Enrolment complete in Q1 2027; result about late 2027 (my estimate).",
+   "competition": "Crenessity (Neurocrine), taken twice a day and on the market since December 2024.",
+   "categoryName": "Congenital adrenal hyperplasia",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Crenessity.",
+   "risks": [
+    "Crenessity holds patients who are doing well",
+    "Adrenal insufficiency from too strong a block",
+    "Later in children than Crenessity"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Form 10-Q for Q3 2026 (balance sheet, notes, Crinetics purchase)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm"
+    },
+    {
+     "name": "Crinetics release: atumelnant Phase 2, June 2026 (repost; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.biospace.com/press-releases/crinetics-presents-full-results-from-phase-2-trial-of-atumelnant-in-congenital-adrenal-hyperplasia-cah-in-oral-presentation-at-endo-2026"
+    },
+    {
+     "name": "Crinetics 10-K for 2025 (third-party copy: patent years, patient counts)",
+     "date": "2026.02.26",
+     "url": "https://www.boardroomalpha.com/sec/crnx-10-k-2026-02-26-0001658247-26-000012"
+    },
+    {
+     "name": "Fierce Pharma: Vertex buys Crinetics, $5B combined peak (trade press; search extract; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://www.fiercepharma.com/pharma/vertex-acquires-endocrine-disease-specialist-crinetics-10b"
+    },
+    {
+     "name": "Phase 3 of crinecerfont (Crenessity) in adults (search extract)",
+     "date": "2026.12.24",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/11309900"
+    },
+    {
+     "name": "Neurocrine Form 10-Q for Q3 2026 (Crenessity sales, as read for the tracker's Neurocrine record)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07144163 (CALM-CAH; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07144163"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07159841 (children; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07159841"
+    }
+   ]
+  },
+  {
+   "id": "vx-017-t1d",
+   "drug": "VX-017, with zimislecel (VX-880) behind it",
+   "brand": "none yet",
+   "codes": "VX-017; VX-880",
+   "indication": "Type 1 diabetes with severe low blood sugar",
+   "modality": "allogeneic cell therapy",
+   "target": "Replacement of insulin-making islet cells",
+   "mechanism": "Islet cells grown from stem cells and given once. Both drugs need lasting immune suppression.",
+   "stage": "Phase 2",
+   "stageDetail": "One line for one product. VX-017 carries it: Vertex now puts it first because it suits any blood type, while zimislecel suits only types A and AB. VX-017 has begun Phase 1/2 dosing; pivotal work is guided for 2027. Entered as Phase 2.",
+   "designations": "Fast Track (VX-017).",
+   "rights": "Owned through Semma (2019). CRISPR Therapeutics has a licence from 2023 with up to $125.0M of milestones left and a royalty of undisclosed rate; whether VX-017 uses it was not found.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "My estimate, 42%: a cell therapy at 45%, as for Casgevy as a whole, less 3 for a possible royalty.",
+   "peakSalesUSDm": 1250,
+   "peakSalesBasis": "My estimate. About 120,000 people in the US and Europe could be eligible (call; secondary). About 1% a year, 1,250, at $1,000,000 net = $1,250M. Path from 2027: $0M, $0M, $0M, $0M, $0M, $54M, $195M, $396M, $625M, $854M. Double: $382.50 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 8,
+   "loeYear": 2043.5,
+   "loeBasis": "2043.5: twelve years of US biologic exclusivity from a launch in 2031.5.",
+   "remainingDevCostUSDm": 700,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 28,
+   "posBaseRatePct": 25,
+   "posRationale": "28% against a base rate of 25%. Up because 10 of 12 patients on zimislecel came off insulin at a year. Held back because VX-017 itself has no results, zimislecel dosing was paused over manufacturing, and immune suppression narrows the use. The $700M is trials and manufacturing scale-up. The line is worth almost nothing at these costs: certain, it adds $3.47 a share.",
+   "keyTrial": "NCT04786262 (both drugs).",
+   "efficacy": "Zimislecel: 10 of 12 off insulin with at least a year of follow-up (trade press). VX-017: none yet.",
+   "safety": "Two deaths earlier in the zimislecel programme, which Vertex called unrelated.",
+   "evidenceGaps": "No VX-017 data.",
+   "nextCatalyst": "VX-017 enters pivotal development in 2027.",
+   "competition": "Sana works on cells that need no immune suppression.",
+   "categoryName": "Type 1 diabetes, cell therapy",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Zimislecel, SC451 (Sana), donor islets.",
+   "risks": [
+    "Immune suppression",
+    "Manufacturing",
+    "A cell that hides from the immune system arrives first"
+   ],
+   "sources": [
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://fool.com/earnings/call-transcripts/2026/11/03/vertex-vrtx-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "MedCity News: zimislecel one-year data, June 2025 (trade press; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://medcitynews.com/2025/06/vertex-pharmaceuticals-type-1-diabetes-cell-therapy-zimislecel-insulin-vrtx/"
+    },
+    {
+     "name": "Vertex 2025 10-K, collaborations note",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/R11.htm"
+    },
+    {
+     "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04786262 (VX-880 and VX-017; read 24 Dec 2026)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT04786262"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Vertex Q3 2026 results release",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+  },
+  {
+   "name": "Vertex Form 10-Q for Q3 2026 (balance sheet, notes, Crinetics purchase)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm"
+  },
+  {
+   "name": "Vertex Q3 2026 10-Q, note on loans and the Royalty Pharma arbitration",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R21.htm"
+  },
+  {
+   "name": "Vertex Q3 2026 10-Q, note on collaborations and the cystic fibrosis royalty",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R10.htm"
+  },
+  {
+   "name": "Vertex Q3 2026 10-Q (third-party copy: royalty burden, liquidity, buybacks)",
+   "date": "2026.11.03",
+   "url": "https://www.boardroomalpha.com/sec/vrtx-10-q-2026-11-03-0000875320-26-000291"
+  },
+  {
+   "name": "Vertex Form 10-K for 2025 (patents, patients, rights; read in part)",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+  },
+  {
+   "name": "Vertex 2025 10-K, share awards note",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/R22.htm"
+  },
+  {
+   "name": "Vertex 2025 10-K, collaborations note",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/R11.htm"
+  },
+  {
+   "name": "Vertex Q2 2026 results release",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000256/ex-991_q22026.htm"
+  },
+  {
+   "name": "Vertex Q1 2026 results release",
+   "date": "2026.05.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000171/ex-991_q12026.htm"
+  },
+  {
+   "name": "Vertex Q4 and full-year 2025 results release",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000034/ex-991_q42025.htm"
+  },
+  {
+   "name": "Vertex 8-K: Crinetics merger terms",
+   "date": "2026.07.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000119312526296710/d113650d8k.htm"
+  },
+  {
+   "name": "Vertex 8-K: finance chief change",
+   "date": "2026.09.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000264/vrtx-20260827.htm"
+  },
+  {
+   "name": "Vertex 8-K: performance awards of 15 Dec 2026 and the executive chairman's term",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05660538: Phase 2 of suzetrigine in diabetic nerve pain (one tablet a day), read 24 Dec 2026",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT05660538"
+  },
+  {
+   "name": "Vertex Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.11.02",
+   "url": "https://fool.com/earnings/call-transcripts/2026/11/03/vertex-vrtx-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Vertex Q3 2026 call transcript, second copy (secondary)",
+   "date": "2026.11.02",
+   "url": "https://www.tradingkey.com/news/transcripts/262265452-"
+  },
+  {
+   "name": "Vertex release: povetacicept FDA date moved (repost)",
+   "date": "2026.11.25",
+   "url": "https://finviz.com/news/427447/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy"
+  },
+  {
+   "name": "BioSpace: povetacicept delay and the antibody-monitoring petition (trade press; search extract)",
+   "date": "2026.11.25",
+   "url": "https://biospace.com/drug-development/vertexs-kidney-era-delayed-as-fda-extends-povetacicept-review-by-3-months"
+  },
+  {
+   "name": "New England Journal of Medicine: RAINIER week 36 (abstract)",
+   "date": "2026.10.23",
+   "url": "https://doi.org/10.1056/NEJMoa2608682"
+  },
+  {
+   "name": "HCPLive: RAINIER results at Kidney Week (trade press)",
+   "date": "2026.10.23",
+   "url": "https://www.hcplive.com/view/rainier-povetacicept-cuts-proteinuria-gd-iga1-in-iga-nephropathy"
+  },
+  {
+   "name": "Kidney International Reports, 2025: RUBY-3 week 48 (read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799581"
+  },
+  {
+   "name": "HCPLive: AMPLIFIED, inaxaplin in broader APOL1 kidney disease (trade press)",
+   "date": "2026.09.23",
+   "url": "https://www.hcplive.com/view/inaxaplin-cuts-proteinuria-in-broader-apol1-kidney-disease-population"
+  },
+  {
+   "name": "Vertex release: VX-670 update (repost)",
+   "date": "2026.12.21",
+   "url": "https://finviz.com/news/435732/vertex-provides-update-on-phase-12-galileo-study-of-vx-670-in-myotonic-dystrophy-type-1"
+  },
+  {
+   "name": "FDA: Casgevy approved from age 2",
+   "date": "2026.07.01",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease"
+  },
+  {
+   "name": "CRISPR Therapeutics Q3 2026 results release (read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001674416/000119312526443644/crsp-ex99_1.htm"
+  },
+  {
+   "name": "Beam Therapeutics Q3 2026 results release (read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm"
+  },
+  {
+   "name": "Crinetics Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658247/000165824726000032/crnx-20251231x10k.htm"
+  },
+  {
+   "name": "Crinetics 10-K for 2025 (third-party copy: patent years, patient counts)",
+   "date": "2026.02.26",
+   "url": "https://www.boardroomalpha.com/sec/crnx-10-k-2026-02-26-0001658247-26-000012"
+  },
+  {
+   "name": "Crinetics Q2 2026 results release",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658247/000165824726000052/crnxq226earningspr.htm"
+  },
+  {
+   "name": "Crinetics release: atumelnant Phase 2, June 2026 (repost; read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://www.biospace.com/press-releases/crinetics-presents-full-results-from-phase-2-trial-of-atumelnant-in-congenital-adrenal-hyperplasia-cah-in-oral-presentation-at-endo-2026"
+  },
+  {
+   "name": "Fierce Pharma: Vertex buys Crinetics, $5B combined peak (trade press; search extract; read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://www.fiercepharma.com/pharma/vertex-acquires-endocrine-disease-specialist-crinetics-10b"
+  },
+  {
+   "name": "Royalty Pharma Form 10-K for 2025 (read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+  },
+  {
+   "name": "Lancet Respiratory Medicine: SKYLINE 102 and 103, March 2025 (read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://doi.org/10.1016/S2213-2600(24)00411-9"
+  },
+  {
+   "name": "Fierce Pharma: Alyftrek approval and list price December 2024 (trade press; search extract; read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://www.fiercepharma.com/pharma/vertex-snags-fda-nod-once-daily-cystic-fibrosis-triplet-alyftrek-switch-trikafta-kicks"
+  },
+  {
+   "name": "Sionna release: SION-719 Phase 2a (search extract)",
+   "date": "2026.08.10",
+   "url": "https://www.globenewswire.com/news-release/2026/08/10/3341683/0/en/sionna-therapeutics-reports-topline-data-from-two-development-programs-in-cystic-fibrosis-and-provides-corporate-update.html"
+  },
+  {
+   "name": "Anesthesiology: suzetrigine Phase 3 in acute pain, June 2025 (read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://doi.org/10.1097/ALN.0000000000005460"
+  },
+  {
+   "name": "ICER report on suzetrigine of March 2025 (list price; search extract; read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://icer.org/wp-content/uploads/2025/03/Acute-Pain_RAAG_March-2025.pdf"
+  },
+  {
+   "name": "New England Journal of Medicine: onzotrigine Phase 2b",
+   "date": "2026.07.30",
+   "url": "https://doi.org/10.1056/NEJMoa2602910"
+  },
+  {
+   "name": "Pharmaphorum: suzetrigine in sciatica-type pain (trade press)",
+   "date": "2024.12.19",
+   "url": "https://pharmaphorum.com/news/vertex-weakens-after-neuropathic-pain-trial-reads-out"
+  },
+  {
+   "name": "MedCity News: zimislecel one-year data, June 2025 (trade press; read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://medcitynews.com/2025/06/vertex-pharmaceuticals-type-1-diabetes-cell-therapy-zimislecel-insulin-vrtx/"
+  },
+  {
+   "name": "AJMC: Gazyva approved in membranous nephropathy (search extract)",
+   "date": "2026.11.18",
+   "url": "https://www.ajmc.com/view/fda-approves-obinutuzumab-as-first-therapy-for-membranous-nephropathy"
+  },
+  {
+   "name": "S&P Global: povetacicept consensus of 16 Apr 2026 (search extract; the page refused access)",
+   "date": "2026.04.16",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/04/vertex-s-igan-drug-outlook-strengthens-on-positive-phase-3-data"
+  },
+  {
+   "name": "Benzinga: Vertex shares after the povetacicept delay (search extract; read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://www.benzinga.com/node/63682799"
+  },
+  {
+   "name": "Neurocrine Form 10-Q for Q3 2026 (Crenessity sales, as read for the tracker's Neurocrine record)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+  },
+  {
+   "name": "stockanalysis.com: Vertex analyst targets and estimates (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/vrtx/forecast/"
+  },
+  {
+   "name": "Phase 3 of crinecerfont (Crenessity) in adults (search extract)",
+   "date": "2026.12.24",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/11309900"
+  },
+  {
+   "name": "openFDA approval dates and labels: Trikafta, Kalydeco, Journavx, Palsonify (read 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://api.fda.gov/drug/drugsfda.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts, and long filings are cut off; some figures come from third-party copies or reposts and are marked. What the market pays: 257.902M diluted shares x $525.41 = $135,504M, less $5,321M of net cash = $130,183M for the business. Against that the model has $92,915M of products and drugs (cystic fibrosis $73,673M; other approved products $9.4B; not yet approved $9,814M) less $22,021M of spending outside them: $70,894M. So the market pays $59.3B more than the model finds. In the past year the shares ranged from $412.27 to $571.75; the events were the RAINIER result in March, the Crinetics purchase in July, and the povetacicept delay in November, on which the shares fell about 5% to 7% (press reports differ).\n\nModel check (valuation date 2026.9, 9%, tax 21%): Trikafta and older cystic fibrosis drugs $29,797M ($115.53); Alyftrek $43,876M ($170.13); Casgevy $3,335M ($12.93); Journavx $3,537M ($13.72); Palsonify $2,557M ($9.91); povetacicept in IgA nephropathy $4,483M ($17.38); povetacicept in membranous nephropathy $373M ($1.44); inaxaplin $2,537M ($9.84); suzetrigine in nerve pain $508M ($1.97); atumelnant $1,912M ($7.41); VX-017 $2M ($0.01). Products and drugs $92,915M, net cash $5,321M: $98,236M, $380.90 a share (-27.5%). After costs $295.52 (-43.8%); stress test $279.10 (-46.9%); stress test after costs $192.12 (-63.4%). Modelled revenue, new drugs at their odds, is $13.8B, $15.3B, $17.6B, $19.9B, $21.4B from 2027 to 2031. Analysts expect $14.67B for 2027 (secondary); the model is lower that year mainly because of the engine's curve for Alyftrek.\n\nCystic fibrosis path, for comparison with the Royalty Pharma record: about $12.6B in 2026 ($13.1B at the Q3 rate), $15.1B from 2031, flat to the patents; Alyftrek's share 28%, 39%, 50%, 59%, 65% from 2027 to 2031 and 65% after; Trikafta ends in 2037.5 and Alyftrek in 2039.5; royalty 9.33% and 4%.\n\nSensitivities, value a share (after costs in brackets). Cystic fibrosis patents two years earlier $352.36 ($266.97), two years later $404.93 ($319.54). Alyftrek royalty at the claimed 8% $372.96 ($287.58), with about $200M of back royalty $372.19. Povetacicept in IgA nephropathy refused $362.57 ($277.19), certain $382.94 ($297.56), at the $4.3B consensus peak $403.52. Inaxaplin failing $370.34 ($284.96), certain $388.55. Suzetrigine in nerve pain failing $378.15 ($292.76), certain $384.27, at the draft's $1,300M $382.93. Journavx peak halved $374.58 ($289.19), doubled $393.55 ($308.17). Atumelnant failing $372.50 ($287.11), certain $384.51. Casgevy worth nothing $367.97 ($282.59). Every approval certain $403.07 ($317.68); approved products only $342.85. A bad run (patents two years shorter, inaxaplin and nerve pain failing, Journavx halved) $332.71 ($247.33). A generous set (patents two years longer, every approval certain, povetacicept $4.3B, inaxaplin $4.1B, Journavx $2.5B, nerve pain $2.6B, atumelnant $3.5B, Palsonify $1.5B) $518.76 ($433.37). Discount rate 10.5% $352.48 ($269.74), 7.5% $413.27 ($325.07). Yearly spending 20% higher $278.44, 20% lower $312.60 after costs.\n\nSales the price needs. The model value equals the price if cystic fibrosis sells $23.7B in 2030, 54% more than the $15.4B here ($24.7B from 2031). After costs it takes $28.6B, 86% more. Longer patents alone cannot do it: it would take 35.3 years more on both cystic fibrosis lines. Cystic fibrosis sales 10% above this path at the peak give $403.52 ($318.13). What else could close the gap: every other product and drug at 2.9 times the sales here, at today's odds, which means Casgevy $8.6B, Journavx $3.6B, Palsonify $2.6B, povetacicept in IgA nephropathy $5.5B, povetacicept in membranous nephropathy $1.6B, inaxaplin $5.9B, suzetrigine in nerve pain $2.1B, atumelnant $4.6B, VX-017 $3.6B. Or certainty: the generous set above, with every approval certain and most of those lines at about twice their sales, gives $518.76, still under the price. No single line can do it.\n\nNamed but not valued, with the value each would add on my rough inputs: the next cystic fibrosis combination (VX-828, VX-581, VX-272; Phase 1; 10% odds of holding about $7.0B of sales from 2040 to 2048) $928M; atumelnant in Cushing's syndrome (Phase 2/3; $450M at 35%) $100M; paltusotine in carcinoid syndrome (Phase 3; $500M at 60%) $570M; VX-407 in polycystic kidney disease (Phase 2; $900M at 18%) $176M; VX-670 in myotonic dystrophy (Phase 1/2; the Entrada record's $900M at 8%) about nothing after trial costs. All five together would add $1,765M and give $387.75 a share ($302.36). None reaches 1% of the value. Also in trials: povetacicept in myasthenia gravis (Phase 2), VX-993 in nerve pain (Phase 2), VX-433 in narcolepsy (Phase 1) and CRN09682 (Phase 1/2). Their cost is in the spending block.\n\nCrinetics: a price paid is not a value. Vertex paid $10.0B, $9.0B without the cash that came with it, and carries atumelnant at $5,116.0M and Palsonify at $3,010.0M. This model has $1,912M and $2,557M, $4,469M together, and $5,138M with rough lines for Cushing's and carcinoid syndrome. Side by side: the model values the two drugs at 50% of the $9.0B paid net of cash, and the $5,116.0M carried for atumelnant is 2.7 times this model's value for it. The gap is peak sales: Vertex speaks of more than $5B for the two, this record has $2.5B.\n\nProfile: profitable_commercial (9%). Operating income for nine months of 2026 was $3,097.9M, after $502.0M of Crinetics costs in the third quarter.\n\nNo double counting. A patient who moves from Trikafta to Alyftrek leaves one line and enters the other. Casgevy is 60% of the profit pool whose other 40% is in the CRISPR record. Acute pain and nerve pain are separate patients. The two povetacicept lines are separate diseases. The loan is debt and the Crinetics price is already out of cash. Royalties owed are in the margins only. Zimislecel and VX-017 share one line.\n\nAgainst other records. Royalty Pharma (a draft written the same day): the same end years, 2037.5 and 2039.5; its franchise is $15.0B from 2031 with two thirds Alyftrek, against $15.1B and 65% here; it applies 9.15% to Trikafta (\"slightly over 9%\"), where this record uses the 9.33% read in a copy of Vertex's 10-Q. Neurocrine (a draft written the same day): one count for the two adrenal drugs, 8,000 US patients at $360,000, half each; Crenessity is $1,450M a year to 2037.6 there, atumelnant $1,440M in the US at its peak here; that record has atumelnant on sale from late 2028, this one from 2029.0. CRISPR: the same Casgevy sales, dates and 45% margin pool; that record names no break-even year. Entrada: the same reading of VX-670 (no effect up to 8 mg/kg; 24.5% in four people and 38.6% in three at 12 mg/kg). Vertex would owe up to $335.0M more of milestones and a royalty from mid to high single digits; with no line here nothing is charged. Vera: the same US class, patients and price; the shares add to 100% (atacicept 21%, povetacicept and Voyxact 29.6% each, later drugs a fifth), and in membranous nephropathy the two records place 23% of the 12,500 patients. Maze: the same patients and price for inaxaplin (62% of the 44,000 treated here, 25% for MZE829 there, the rest for later drugs); Maze's 32% odds assume a 70% chance that the interim supports the target, close to the 72% here; the 50% for a significant slope is the harder test. Travere values Filspari at about $110,000 a year and is not affected. Latigo: Journavx here is $1,250M against $800M for onzotrigine. Lexicon and Latigo: $3,000 a year for long-term pain treatment, the price now used for suzetrigine in nerve pain; suzetrigine and pilavapadin together take about a tenth of the 5.5 million patients. The Dyne and PepGen records give myotonic dystrophy larger sales to earlier drugs. Stale elsewhere, noted and not edited: the myotonic dystrophy comparison still shows the VX-670 result as pending, the Corcept record names Crinetics as atumelnant's owner, and one entry in the acute-pain comparison gives the sizes of the opioid arms as the sizes of the Phase 3 trials.\n\nNot found or unsure: net prices, the arbitration date in a filing, the month in which the cystic fibrosis patents end, patent years for povetacicept and inaxaplin, what the FDA asked for, suzetrigine's Phase 3 dose and its price in nerve pain, the 10-Q's management discussion, options and units at 30 Sep 2026, and 2027 guidance. Margins by product are my estimates; they matter less after costs, because the spending block is the gap between them and reported profit.\n\nSecond check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the source checker's table, the engine's code, the tracker's cost calculator and the tracker's records that share these markets, among them the Neurocrine and Royalty Pharma drafts written the same day; the reviewer also opened, that day, Crinetics' release for the second quarter of 2026, Vertex's third-quarter release, its 8-K of 17 Dec 2026 and the registry records of the Phase 2 and one Phase 3 nerve pain trial). Five inputs changed. (1) The cost base. The draft took the third quarter x 4 and, because that quarter holds one month of Crinetics, set a third of atumelnant's trial cost against it. But the model credits Palsonify with a full year of sales and charges all of atumelnant's trials, and the carcinoid and Cushing's trials are paid from the same spending. The base is now the middle of the 2026 guidance, as in the tracker's other large records, with Crinetics for a full year: $6,575M, plus eight more months at the $157.5M a quarter Crinetics spent on its own, $420M, plus $1,999M of cost of sales, and atumelnant charged in full. Yearly spending moved from $5,108M to $5,421M. (2) Suzetrigine in nerve pain: net price $5,100 to $3,000 a year and peak sales $1,300M to $750M. The draft's price assumed two tablets a day at the acute-pain list price, but the Phase 2 trial in this pain gave one tablet a day (registry); the Phase 3 dose is not given and no price for this use is set, and the Lexicon and Latigo records use $3,000 for the same kind of treatment. (3) Atumelnant: $1,550M to $1,600M, rebuilt on the Neurocrine record's count and price, so that the two drugs share 8,000 US patients at $360,000. (4) Povetacicept in IgA nephropathy: $1,950M to $1,925M, 29.6% of the class in place of about 30%, so that the shares add to 100% with the Vera record. (5) Shares: 257.591M to 257.902M, with the awards of 15 Dec 2026. One figure in the text changed: the back royalty that a lost arbitration would bring by mid-2027 is about $200M on this record's sales, not $185M. Per share: model value $383.36 to $380.90; after costs $302.81 to $295.52; stress test $280.43 to $279.10; stress test after costs $198.29 to $192.12. Kept after checking: cash ($9,821.2M; nothing filed since) and the loan at face value; the cystic fibrosis path, rebuilt from patients and price, and its split between the two lines; the margins of 80% and 86% (the quarter's royalty cost rebuilds to within $1M); the mid-year patent dates; Casgevy as the other side of the CRISPR record; the odds on every line (inaxaplin's 58% is 47.5 plus 10.5); the launch years against the trial dates; one line for the diabetes cell therapy, carried by VX-017 as Phase 2; every dated event; the grades and the read. Not confirmed from a primary source: the month in which the cystic fibrosis patents end; net prices; the timing of the arbitration (press only); that accelerated approval of inaxaplin needs a gain in the slope of kidney function (call transcripts only); suzetrigine's Phase 3 dose and its price in nerve pain; award counts after 31 Dec 2025; and what Crinetics costs inside Vertex. Its own last quarter is used; Vertex raised its guidance by about $75M a month before stock pay, which would give $5,607M a year and $292.59 after costs. The fourth quarter that the guidance implies, the first with Crinetics for all three months, runs higher still, $5,983M a year and $286.67 after costs; the results due in February 2027 will show which base holds.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $130.2B for the business without its net cash. The model has $92.9B: cystic fibrosis $73.7B, other approved products $9.4B, and $9.8B for drugs not yet approved. That is $380.90 a share (-27.5%), and $295.52 (-43.8%) after $22.0B of spending outside the drug lines. The market pays for longer or larger cystic fibrosis sales, or for much more from the new drugs, than the model counts.",
+  "marketFears": [
+   "The FDA asking for more on povetacicept",
+   "Inaxaplin missing on kidney function",
+   "Suzetrigine failing against placebo in nerve pain",
+   "Journavx staying a low-price product",
+   "US price policy on cystic fibrosis drugs"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision on povetacicept in IgA nephropathy (no later than)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Inaxaplin interim analysis (early 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Suzetrigine Phase 3 results in diabetic nerve pain (mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Atumelnant Phase 3 result (my estimate)",
+    "date": "2027-11-30"
+   }
+  ],
+  "trapRisks": [
+   "Cystic fibrosis patents two years shorter: $352.36 a share, $266.97 after costs.",
+   "Povetacicept refused: $362.57.",
+   "Inaxaplin failing: $370.34.",
+   "Alyftrek royalty at 8%: $372.96.",
+   "Spending outside the drug lines running ten years, not five: $240.02 after costs."
+  ],
+  "financing": "No need for new shares. $9,821.2M of cash and securities against a $4.5B loan, of which $1.0B falls due on 31 Aug 2027, and $3,196.6M of operating cash flow in nine months.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $380.90 a share against $525.41 (-27.5%), $295.52 after costs (-43.8%), $279.10 under the stress test (-46.9%) and $192.12 with both (-63.4%). With every approval certain the value is $403.07. The business is strong and growing, but the price already counts more than its cystic fibrosis drugs and this view of the pipeline support."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Franchise",
+  "anchorAsset": "Trikafta and Alyftrek, cystic fibrosis",
+  "reason": "Nearly three quarters of patients in the main markets take a Vertex cystic fibrosis medicine, $13.1B a year at the Q3 2026 rate and growing. It owns them, owes 4% to 9.33%, and has basic patents to 2037 and 2039. The nearest rival failed in August 2026 and no rival modulator was found in Phase 3. Casgevy, Journavx and povetacicept widen the base but are small so far.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "US price policy",
+   "Generic Trikafta from 2037",
+   "Sionna's pair of CFTR drugs",
+   "Next combinations failing to improve on Trikafta"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 5421,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, with the middle of the 2026 guidance as the cost base, as in the tracker's other large records, and Crinetics counted for a full year. Cost base $8,994M. Research, acquired research and selling and administration are guided at $7.15B to $7.2B, middle $7,175M; without about $500M of one-off Crinetics costs and about $100M of acquired research that is $6,575M, stock pay of about $675M included. That year holds four months of Crinetics, but the model credits Palsonify with a full year of sales and charges all of atumelnant's trials. Crinetics spent $157.5M in its last quarter on its own (research $99.9M, selling and administration $57.6M, Q2 2026), so eight more months add $420M: $6,995M. Cost of sales at the Q3 rate: $526.1M less $20.9M of amortisation of bought rights and $5.4M of inventory step-up, x 4 = $1,999M. Revenue base $13,843M: today's sales of the lines. Operating result $4,849M. The model credits $10,375M of profit at today's sales and charges $1,076M of development in the next 12 months. The gap from 2026 to 2031: $3,910M, $5,066M, $5,443M, $5,417M, $5,211M, $5,034M (present value $21,155M) with costs flat; $3,910M, $5,172M, $5,730M, $5,889M, $5,874M, $5,885M (present value $22,886M) with costs growing 3% a year. The midpoint equals $5,421M a year, $85.39 a share. It pays for head office, launch teams ahead of sales, today's Casgevy loss, and research with no line here. Other bases, with the yearly figure and the value after costs. The third quarter x 4, which is what the rule's wording asks for, with Crinetics for the whole quarter ($6,651M + $420M + $1,999M): $5,499M and $294.29. The guided year as it stands, with four months of Crinetics and a third of atumelnant's trial cost set against it: $5,031M and $301.66. The third quarter x 4 as it stands, the first draft's base: $5,110M and $300.42. Crinetics at the $75M a month by which Vertex raised its own guidance: $5,607M and $292.59. The fourth quarter that the guidance implies, the first with Crinetics for all three months (about $7,540M a year before cost of sales): $5,983M and $286.67. Without stock pay $4,722M ($306.53). 20% higher $278.44, 20% lower $312.60. The charge is before tax, as the rule has it.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit. The gap does not close in either case, and the largest drugs keep their patents past that date. In 2031 the gap is still $5,034M a year with costs flat and $5,885M with costs growing 3%, and nothing is charged after that. Charged at the same figure to 2036.9 the value after costs would be $240.02.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. $9,821.2M of cash and securities at 30 Sep 2026. A simple check, before tax and interest: modelled revenue less the cost base gives $4.8B, $6.0B, $7.9B, $9.9B, $11.0B from 2027 to 2031 with costs flat, $39.6B in all, and $4.6B, $5.6B, $7.3B, $9.0B, $9.9B with costs growing 3% a year, $36.3B in all. That covers the $4.5B loan. Purchases and buybacks are left out.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line, royalties owed included: Trikafta and older 14.4%, Alyftrek 9%, Casgevy 61% (35% variable cost, and 40% of what is left goes to CRISPR), Journavx 10%, Palsonify 8%, povetacicept 10%; at today's sales they add to $2,008M, against $1,999M in the base. Atumelnant's development is charged in full; the first draft set it at $93M inside the calculator.",
+  "_checkNote": "Second check, 24 Dec 2026. The method and the five-year end are kept; the cost base changed and the yearly figure moved from $5,108M to $5,421M. The draft used the third quarter x 4 ($8,650M), which holds one month of Crinetics, and set a third of atumelnant's trial cost against it. The rule asks that the period contain what the model charges. The model credits Palsonify with a full year of sales and charges all of atumelnant's trials, and the record places the carcinoid and Cushing's trials in this spending, so the base must hold Crinetics for a full year. It is now the 2026 guidance midpoint without one-off Crinetics costs and acquired research ($6,575M, four months of Crinetics), plus eight more months at the rate Crinetics last reported on its own ($157.5M a quarter, release of 4 Aug 2026: $420M), plus cost of sales at the Q3 rate ($1,999M): $8,994M, with atumelnant's $280M charged in full. Rebuilt from the accounts: revenue less this base is $4,849M a year; the nine months as reported, before one-off Crinetics costs, acquired research and the amortisation of bought rights, run at about $4.9B a year (($3,097.9M + $502.0M + $62.5M + about $26M) x 4/3). The lines' costs of sales add to $2,008M against $1,999M reported. The guided year is used, not the latest quarter, to follow the tracker's other large records whose companies guide their costs; on the latest quarter with Crinetics for all of it the figure is $5,499M. Nothing is charged twice: each line's margin carries its cost of sales, royalties and selling, and the lines charge their own trials. No raise: the cash schedule in the raise basis was worked again on the new base."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "povetacicept-igan",
+  "drug": "povetacicept",
+  "indication": "IgA nephropathy",
+  "evidence": "RAINIER, week 36, 199 patients: urine protein down 52.0% against 4.3% on placebo (relative reduction 49.8%, 95% interval 39.2 to 58.6). Published in the New England Journal of Medicine on 23 Oct 2026.",
+  "vsStandard": "Similar in size to the two approved drugs of its kind, Voyxact and Trutakna; no head-to-head trial has reported. A dose every four weeks matches Voyxact and is easier than Trutakna's weekly one.",
+  "mechanism": "Lowers the faulty IgA (down 77.4%) by blocking BAFF and APRIL.",
+  "path": "FDA decision no later than 28 Feb 2027; two-year kidney function result from January 2028.",
+  "risk": "The FDA has not said what caused the delay; low antibodies; no kidney function result yet.",
+  "provesIt": {
+   "event": "FDA decision (no later than)",
+   "date": "2027-02-28"
+  },
+  "_note": "Chosen as the unapproved line with the most value ($4,483M)."
+ }
+}

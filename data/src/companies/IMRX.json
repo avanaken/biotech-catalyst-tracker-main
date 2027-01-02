@@ -5,115 +5,116 @@
  "hq": "Cambridge, Massachusetts",
  "website": "https://www.immuneering.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. The only 8-K after the 10-Q (filed 2026-10-29) is an Item 5.02 board appointment on 2026-11-09 (SEC filing list checked 2026-11-26); the company news list runs through 2026-11-24 with no deal.",
+ "statusNote": "Independent. The SEC filing list, read on 25 Dec 2026, shows no merger, tender offer, financing or Nasdaq notice since the 10-Q of 29 Oct 2026: only an 8-K of 9 Nov on a new director, insider forms and a holder's report of 7 Dec (8.8%).",
  "profile": "clinical_stage",
- "oneLiner": "Immuneering is a clinical-stage oncology company developing atebimetinib, an oral MEK inhibitor given in a pulsed (\"deep cyclic\") way, now in a 570-patient Phase 3 in first-line metastatic pancreatic cancer.",
- "whyOnList": "The stock trades at $4.06 with $2.56 a share of cash, so the market values atebimetinib at about $97M of enterprise value ahead of a mid-2028 Phase 3 topline. The nearest events are an updated 55-patient Phase 2a survival readout in 1H 2027 (the last two survival releases were followed by one-day falls of 43% on 2026-01-08 and 22% on 2026-06-01) and Revolution Medicines' first-line RASolute 303 data, which could set the first-line bar before MAPKeeper 301 reads out. It screens cheap because 63% of the market cap is cash, but the competitor explains much of the gap.",
+ "oneLiner": "Immuneering is a clinical-stage cancer company developing atebimetinib, an oral MEK inhibitor given in pulses (\"deep cyclic\"), now in a Phase 3 of about 570 patients in first-line metastatic pancreatic cancer.",
+ "whyOnList": "At $3.02 (24 Dec 2026 close) the diluted market value is $199.0M, of which $166.1M is cash, so the market pays about $32.9M for the drug. The model gives the drug lines $77.2M, or $3.69 a share in all (+22%). Costs the lines leave out, the company's own staff among them, have a present value of $225M; after them and a raise of $230M the value is $1.75 (-42%). One Phase 3 result, guided for mid-2028, decides the company, and a rival RAS inhibitor is due to report first.",
  "therapeuticAreas": [
   "Oncology",
   "Pancreatic cancer",
   "MAPK pathway"
  ],
  "market": {
-  "price": 4.06,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 262.9,
+  "price": 3.02,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 195.6,
   "sharesBasicM": 64.763,
-  "sharesDilutedM": 66.8,
-  "sharesNote": "Basic = 64,763,155 Class A shares at 2026-10-23 (10-Q cover); no Class B. Diluted adds about 2.0M net shares from in-the-money options by the treasury method at $4.06 (estimate, unverified: 11,693,330 options outstanding at a weighted-average strike of $4.16, 6,982,192 vested at $4.23; the strike distribution is not disclosed, so only older low-strike grants are assumed in the money). 2,848,096 warrants at $5.50 (expire 2030-09-08) are out of the money and excluded; no pre-funded warrants remain (all 1,077,764 exercised by Oct 2025); no RSU disclosure found. Cash is the 2026-09-30 balance; no financing since (no ATM sales in 2026; no S-3 or 424B filings after 2026-10-29).",
+  "sharesDilutedM": 65.9,
+  "sharesNote": "Basic 64,763,155 Class A shares on 23 Oct 2026 (10-Q cover); no Class B. Diluted 65.9M: plus about 1.1M net shares for options by the treasury-stock method, my estimate. 11,693,330 options average $4.16 and no table of exercise prices was found, but the SEC data file gives their value in the money at each quarter end: $5.1M on 30 Jun 2025, when the shares closed at $3.37, and $9.0M on 30 Sep 2026 at $4.10. Options granted since June 2025 were nearly all above $3.02. Stepping the $5.1M down to $3.02 leaves about $3.4M, or 1.1M shares. The 2,848,096 warrants at $5.50 (to 8 Sep 2030) are above the price and left out. No pre-funded warrants or stock units were found. With 67.4M shares the model value would be $3.61.",
   "cashUSDm": 166.1,
   "cashDate": "2026-09-30",
+  "cashNote": "Cash $58.2M, current securities $87.2M and longer-dated securities $20.7M at 30 Sep 2026 (10-Q): $166,117,703. No financing since was found; sales under the at-the-market programme since then would first show in the 10-K. Cash used since September is not deducted, as in every record; operations used $16.8M in Q3.",
   "debtUSDm": 0,
-  "debtNote": "No borrowings. Lease liabilities of $3.5M (stockanalysis.com shows these as total debt) are excluded. No convertible notes or royalty financing.",
+  "debtNote": "No loans, convertible notes or royalty financing on the balance sheet. Left out: leases of $3.5M.",
   "quarterlyOpexUSDm": 25.8,
-  "runwayGuidance": "Cash, equivalents and marketable securities expected to fund operations into the fourth quarter of 2028 (Q3 release and 10-Q, 2026-10-29); the previous guidance was into 2029. The 10-Q states no substantial doubt about going concern for at least 12 months.",
+  "runwayGuidance": "29 Oct 2026: cash funds operations \"into the fourth quarter of 2028\"; until then the guidance was into 2029. The reasons given are a longer Phase 2 follow-up, a larger and faster Phase 3 and preparing for sale. The thyroid trial was announced two weeks later, with no cost given.",
   "ltmRevenueUSDm": 0,
   "consensusPriceTargetUSD": 17,
-  "analystRatingSummary": "7 analysts: 5 Strong Buy, 2 Buy, 0 Hold; mean target $17, median $15.50, range $11-$30 (stockanalysis.com, updated 2026-11-18). Finviz shows 8 Buy, 2 Hold, 1 Sell across 11 analysts, same $17 mean (2026-11-25)."
+  "analystRatingSummary": "Data site, not a primary source (18 Nov 2026): seven analysts, all positive; average target $17, median $15.50, range $11 to $30. Not read again since the fall in December. Short interest is 13.5M shares, about 26% of the float (Finviz, 24 Dec 2026)."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. No royalty interests, equity stakes or priority review vouchers. The 10-K FY2025 states Immuneering has not in-licensed external drugs, so no licensor royalties are expected (full licensing section not reviewed).",
+ "otherAssetsNote": "Zero. No royalty stake, listed holding, voucher or contracted payment was found; the Regeneron, Lilly and Astellas agreements disclose no payment to the company. Not valued: the lung cancer trial, the paused second MEK inhibitor envometinib and the next pulsed inhibitor. The company pays no income tax; the engine taxes profit at 21%. Tax losses are not valued: at 31 Dec 2025 deferred tax assets were $40.1M for operating losses and $13.4M for research credits, fully reserved.",
  "thesis": {
   "bull": [
-   "MAPKeeper 301 (570 patients, 1:1, overall survival primary) repeats the Phase 2a signal: 17.3-month median overall survival in 55 patients against 8.5 months for gemcitabine/nab-paclitaxel in the older MPACT trial.",
-   "Fast Track and Orphan designations plus end-of-Phase 2 alignment with FDA and EMA on the trial design (Dec 2025) support a quick filing and review after a mid-2028 topline, possibly sooner because enrollment is ahead of schedule.",
-   "Cash of $166M covers 63% of the market cap; enterprise value near $97M prices atebimetinib at a fraction of a first-line pancreatic launch.",
-   "Atebimetinib is tolerable (no atebimetinib-related Grade 4 or 5 events; one drug-only discontinuation) and can combine with other agents, including the Astellas CLDN18.2 studies announced 2026-11-12.",
-   "The 1H 2027 survival update with longer follow-up showing a stable or longer median would test the market's doubts before the Phase 3."
+   "In a single-arm trial 55 first-line patients lived a median of 17.3 months (95% CI 11.2 to not reached). Chemotherapy alone gave 8.5 and 9.2 months in two large older trials.",
+   "It is easy to add to chemotherapy: grade 3 or worse anaemia in 16% and neutropenia in 18%, no grade 4 event tied to the drug and no treatment-related death, and one patient who stopped it.",
+   "It does not need a RAS mutation, and RAS inhibitors cause rash in most patients.",
+   "The Phase 3 is recruiting ahead of schedule at 89 sites, and survival is the only primary goal.",
+   "The company owns all rights, owes no royalty that was found, and has no debt."
   ],
   "bear": [
-   "Daraxonrasib (RASONQUE, Revolution Medicines) was approved by FDA on 2026-08-26 second-line and by the European Commission on 2026-11-16, has FDA Breakthrough Therapy designation first-line (2026-09-14), and showed 60.7% response and 12.8-month median progression-free survival with chemotherapy in 61 first-line patients, against 36% and 8.3 months for atebimetinib. Its 900-patient first-line Phase 3 has primary completion estimated April 2028, ahead of MAPKeeper 301.",
-   "If RAS(ON) plus chemotherapy becomes first-line standard, a win over gemcitabine/nab-paclitaxel alone may not translate into use, and atebimetinib's market shrinks to niche or combination roles.",
-   "The Phase 2a is single-arm and cross-trial: modern gemcitabine/nab-paclitaxel control arms often exceed the 8.5-month MPACT figure, MEK inhibitors have a history of failure in pancreatic cancer, and MAPKeeper 301 is open-label.",
-   "Cash lasts only into Q4 2028, before any launch. A raise at $4 would be heavily dilutive, and short interest is 22.5% of shares.",
-   "Single late-stage asset: a Phase 3 miss leaves cash of about $2.56 a share minus what is spent by then."
+   "No controlled data. Response was 36% (18 of 50), the same as chemotherapy alone reached in NAPOLI 3. On its own, in later treatment, the drug shrank one tumour in 21 patients.",
+   "Two older MEK inhibitors added to gemcitabine did nothing for survival in randomized trials.",
+   "Daraxonrasib with the same chemotherapy gave 61% response and 12.8 months without progression, against 36% and 8.3. Its first-line Phase 3 is due at least two months earlier.",
+   "Patients in the Phase 3 control group can now get daraxonrasib later, which can narrow a survival gap.",
+   "Cash ends in the fourth quarter of 2028 by the company's count, before any launch, and $230M at $3.02 is 116% more shares."
   ],
-  "keyDebate": "Can atebimetinib plus chemotherapy still earn a place in first-line pancreatic cancer if a RAS(ON) inhibitor with a higher response rate and longer progression-free survival reaches first-line first?"
+  "keyDebate": "Will adding a MEK inhibitor to chemotherapy lengthen survival in a controlled trial, and if it does, who will still be treated without a RAS inhibitor by 2030?"
  },
  "catalysts": [
   {
    "date": "2026-12-31",
    "windowEnd": "2026-12-31",
-   "dateLabel": "Year-end 2026",
+   "dateLabel": "By the end of 2026",
    "certainty": "guided",
-   "event": "IND submission to FDA for the potentially registrational Phase 2 of atebimetinib plus chemotherapy in anaplastic thyroid cancer",
+   "event": "Trial application (IND) to the FDA for atebimetinib with chemotherapy in anaplastic thyroid cancer; no filing confirmed by 25 Dec 2026",
    "assetId": "atebimetinib-anaplastic-thyroid",
    "type": "Regulatory submission",
    "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "IND submitted by year-end and cleared (30-day review) with no clinical hold; any FDA comment confirming a single-arm registrational path.",
+   "posPct": 75,
+   "winLooksLike": "Application filed and cleared after 30 days, with FDA comments that a 60-patient trial can support approval.",
    "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-announces-new-potentially-registrational-phase-2-trial-a6v8xuohssu3.html"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-31",
    "windowEnd": "2026-12-31",
    "dateLabel": "Q4 2026",
    "certainty": "guided",
-   "event": "First patient dosed in Phase 2 of atebimetinib plus cemiplimab (Libtayo) in advanced or metastatic non-small cell lung cancer (company guidance: 4Q 2026)",
+   "event": "First patient in the lung cancer Phase 2 of atebimetinib with cemiplimab (100 planned); the registry shows it recruiting, a first dose is not confirmed",
    "assetId": "",
    "type": "Other",
    "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "First patient dosed by year-end (ClinicalTrials.gov NCT07946848, n=100, lists a December 2026 start).",
-   "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+   "posPct": 75,
+   "winLooksLike": "First dose reported by year-end.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07946848"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
    "dateLabel": "1H 2027",
    "certainty": "guided",
-   "event": "Updated Phase 2a survival data for atebimetinib plus modified gemcitabine/nab-paclitaxel in first-line pancreatic cancer (55 patients, longer follow-up)",
+   "event": "Longer follow-up of the 55 first-line pancreatic cancer patients in the Phase 2a",
    "assetId": "atebimetinib-first-line-pancreatic",
    "type": "Phase 2 readout",
    "importance": "high",
-   "posPct": 65,
-   "winLooksLike": "Median overall survival holds at 17 months or better with a lower confidence bound above 12 months (currently 11.2), progression-free survival near 8 months or better, and no new safety signal. A decline toward 14 months would hurt.",
-   "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+   "posPct": 50,
+   "winLooksLike": "Median survival of 16 months or more with the lower bound above 12 months (now 11.2). There is still no control group.",
+   "sourceUrl": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
    "dateLabel": "1H 2027",
    "certainty": "guided",
-   "event": "Revolution Medicines expects to complete global enrollment of RASolute 303 (daraxonrasib, alone or with chemotherapy, first-line pancreatic cancer, 900 patients); U.S. enrollment is already complete",
+   "event": "Rival: Revolution Medicines completes enrolment of RASolute 303 (daraxonrasib, first line, 900 patients)",
    "assetId": "atebimetinib-first-line-pancreatic",
    "type": "Other",
    "importance": "medium",
    "posPct": 90,
-   "winLooksLike": "Third-party event; posPct is the chance enrollment completes on schedule. On schedule keeps the RAS(ON) first-line readout ahead of or level with MAPKeeper 301; slower enrollment or a design change would delay it.",
-   "sourceUrl": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+   "winLooksLike": "A rival event; posPct is the chance it happens on time. On time keeps the rival result ahead of MAPKeeper 301.",
+   "sourceUrl": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
   },
   {
    "date": "2027-07-15",
    "windowEnd": "2027-08-31",
    "dateLabel": "Mid-2027",
    "certainty": "guided",
-   "event": "First patient dosed in the anaplastic thyroid cancer Phase 2 (subject to IND clearance)",
+   "event": "First patient in the anaplastic thyroid cancer Phase 2, if the FDA clears it",
    "assetId": "atebimetinib-anaplastic-thyroid",
    "type": "Other",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "Dosing starts by mid-2027, which keeps topline (12-18 months after first dosing) in 2H 2028 or early 2029.",
+   "posPct": 70,
+   "winLooksLike": "Dosing by mid-2027, for a result in the second half of 2028.",
    "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-announces-new-potentially-registrational-phase-2-trial-a6v8xuohssu3.html"
   },
   {
@@ -121,39 +122,39 @@
    "windowEnd": "2027-12-31",
    "dateLabel": "Late 2027",
    "certainty": "guided",
-   "event": "Preliminary Phase 2 data for atebimetinib plus cemiplimab in non-small cell lung cancer (company guidance: late 2027; primary endpoints are pharmacokinetics and response rate)",
+   "event": "First data from the lung cancer Phase 2 (drug levels and response rate)",
    "assetId": "",
    "type": "Phase 2 readout",
    "importance": "low",
    "posPct": 25,
-   "winLooksLike": "Response rate clearly above what a PD-1 inhibitor with or without chemotherapy delivers; no benchmark has been guided.",
-   "sourceUrl": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+   "winLooksLike": "Response clearly above a PD-1 inhibitor with chemotherapy.",
+   "sourceUrl": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
   },
   {
-   "date": "2028-07-15",
+   "date": "2028-05-15",
    "windowEnd": "2028-09-30",
-   "dateLabel": "Mid-2028 (est.)",
+   "dateLabel": "Around Q2 2028 (est.)",
    "certainty": "estimated",
-   "event": "Revolution Medicines RASolute 303 topline (daraxonrasib with or without chemotherapy versus gemcitabine/nab-paclitaxel, first-line metastatic pancreatic cancer; dual primary endpoints PFS and OS for chemotherapy combination versus control); ClinicalTrials.gov lists primary completion April 2028; company has not guided a readout date",
+   "event": "Rival: RASolute 303 result (daraxonrasib alone or with chemotherapy, first line); registry primary completion April 2028, no date guided",
    "assetId": "atebimetinib-first-line-pancreatic",
    "type": "Other",
    "importance": "high",
-   "posPct": 80,
-   "winLooksLike": "posPct is the chance RASolute 303 succeeds. A positive result is a negative for IMRX because it makes RAS(ON) plus chemotherapy the first-line comparator; a failed or marginal result would help atebimetinib.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+   "posPct": 78,
+   "winLooksLike": "posPct is the rival's chance of success and the window is an estimate from the registry date, both as in the tracker's Revolution Medicines record. Success there is bad for atebimetinib: it would set a new first-line standard.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07491445"
   },
   {
    "date": "2028-06-30",
    "windowEnd": "2028-08-31",
    "dateLabel": "Mid-2028",
    "certainty": "guided",
-   "event": "MAPKeeper 301 Phase 3 topline overall survival (atebimetinib plus modified gemcitabine/nab-paclitaxel versus gemcitabine/nab-paclitaxel); guided mid-2028, may be accelerated; ClinicalTrials.gov lists primary completion 2028-06; just beyond the 31 May 2028 window and listed because it is the stock's decisive event",
+   "event": "MAPKeeper 301 survival result: atebimetinib with modified gemcitabine and nab-paclitaxel against standard gemcitabine and nab-paclitaxel; registry primary completion June 2028",
    "assetId": "atebimetinib-first-line-pancreatic",
    "type": "Phase 3 readout",
    "importance": "high",
-   "posPct": 40,
-   "winLooksLike": "Statistically significant overall survival gain with a hazard ratio near 0.75 or better (about a 3-month median gain over a 10-12 month control), with manageable toxicity.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07562152"
+   "posPct": 33,
+   "winLooksLike": "A significant survival gain, with a hazard ratio of about 0.75 or better. The model value would be about $9.22 a share on a win and $0.97 on a miss.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07562152"
   }
  ],
  "assets": [
@@ -167,95 +168,131 @@
    "target": "MEK1/2",
    "mechanism": "Oral once-daily MEK1/2 inhibitor dosed to pulse the MAPK pathway (deep cyclic inhibition), intended to keep tumor control while sparing healthy tissue.",
    "stage": "Phase 3",
-   "stageDetail": "MAPKeeper 301 (NCT07562152) began dosing 2026-06-05, is recruiting at 80 listed sites in 10 countries, target raised from 510 to about 570 patients in Oct 2026 with enrollment ahead of schedule; topline guided mid-2028 and possibly sooner (ClinicalTrials.gov primary completion 2028-06, estimated).",
-   "designations": "FDA Orphan Drug (Oct 2024, pancreatic cancer); FDA Fast Track (first-line pancreatic cancer, Jul 2024; previously treated pancreatic cancer, Feb 2024).",
-   "rights": "Wholly owned worldwide. The 10-K FY2025 states no external drugs were in-licensed. Clinical supply agreements with Regeneron (cemiplimab), Lilly (olomorasib) and Astellas (CLDN18.2 studies, no financial terms disclosed); Immuneering keeps all atebimetinib rights.",
+   "stageDetail": "MAPKeeper 301 (NCT07562152): recruiting since 5 Jun 2026, about 570 patients (raised from 510 in October), 89 sites in 12 countries, survival the only primary endpoint. Registry primary completion June 2028; the company guides to a result in mid-2028, possibly sooner. How many have enrolled is not disclosed. Launch 2029.9: a result in mid-2028, about six months to file, then eight to twelve months of review; 2029.7 is the earliest and gives $3.75 a share. Development left, $115M from 30 Sep 2026 (my estimate; no budget is published). It is outside cost only: the company's own staff are in the yearly spending. $84M for the Phase 3 (about 570 patients at $170,000 = $97M, less about $13M already spent) and $31M for the rest: following the Phase 2a patients to mid-2028, making the drug for registration, the smaller studies an application needs and the filing. Two cross-checks. Outside cost on atebimetinib was $13.55M in Q3 2026 ($54M a year), of which the Phase 3 added $8.5M on a year earlier; that rate, held to the result and halved after it, would cost about $135M. The company's runway statement leaves about $90M for all outside work on atebimetinib to late 2028 if its other costs stay at the Q3 rate, against $94M here by then for pancreatic cancer alone. So the estimate is at or above what the company's plan implies and below what the Q3 rate would cost. With $20M more the value is $3.44 a share. With the research staff to launch counted here as well ($177M), as the old record's $200M did, it is $2.90.",
+   "designations": "FDA Orphan Drug (October 2024, pancreatic cancer) and Fast Track (February and July 2024, later and first line). No Breakthrough designation was found.",
+   "rights": "Wholly owned worldwide; the 10-K says no outside drug was licensed in. Regeneron, Lilly and Astellas have supply or trial agreements with no payment disclosed, and Immuneering keeps its rights.",
    "econType": "owned",
-   "netMarginPct": 55,
-   "econNote": "Wholly owned oncology benchmark is 55-65%. Used 55% because a first-time launcher needs a US sales force and likely partners or distributors ex-US. No licensor royalties. 55% of worldwide end-market sales.",
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "Own estimate, cut from the draft's $800M: about 35k US first-line treated metastatic patients x 12% share x $100k net per course = $420M, plus about 55k in the EU, UK and Japan x 6% x $50k = $165M, about $585M. Shares blend an assumed 80% chance that RASolute 303 succeeds and makes daraxonrasib plus chemotherapy the standard before launch (about 8% US share) with a 20% chance it fails (about 25%). Consensus revenue is behind a stockanalysis.com paywall (first pass cited $645M for 2032, probability-weighted; unverified).",
+   "netMarginPct": 50,
+   "econNote": "50% of end-market sales, before tax. US, three quarters of sales: about 57%, after cost of goods and a sales force that is large for sales of this size. Elsewhere, a quarter: about 30%, because the 10-K says a partner may sell in some regions. No royalty is owed that was found. The company has no sales force today. My estimate; at the old 55% the value is $3.96 a share.",
+   "peakSalesUSDm": 460,
+   "peakSalesBasis": "My estimate: $460M worldwide. US: about 30,000 people start first-line treatment a year, the count in the tracker's Revolution Medicines and Erasca records, x 8% = 2,400 patients x 8 months (median time without progression was 8.3) x $18,000 net a month = $346M. Elsewhere a third of that, $115M, the same proportion as those records. Why 8%: the Revolution record gives daraxonrasib 73% odds in first line and, if approved, 60% of patients, with more for the G12D drugs. If that happens I leave 5% (1,500) for a MEK inhibitor with chemotherapy: people without a RAS mutation and those who cannot take a RAS inhibitor. If it fails I use 17%. 0.73 x 5% + 0.27 x 17% = 8%. At 5% throughout ($290M) the value is $2.67 a share; at 17% ($980M) $6.76. Price: $18,000 is 45% of Rasonque's $39,800 list price for 30 days and close to a retail quote for Mekinist, an older MEK inhibitor ($16,693). At the $29,000 net of the Revolution record, sales are $740M and the value $5.36. The first count here, 67,530 US cases x 51% metastatic x 74% treated = 25,600, leaves out patients who relapse after surgery. The old record had 35,000 patients, with no source, and 12%.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029.7,
+   "launchYear": 2029.9,
    "yearsToPeak": 5,
-   "loeYear": 2043,
-   "loeBasis": "10-K FY2025: one issued US atebimetinib patent; patents from pending families expected to expire between Jan 2041 and Sep 2045 before extensions. Assumes approval in 2029 and patent term extension, capped at 14 years after approval (about 2043.7); not verified. New-chemical-entity exclusivity would end about 2034.7.",
-   "remainingDevCostUSDm": 200,
+   "loeYear": 2042.2,
+   "loeBasis": "2042.2, a blend. The US composition patent (12,351,566) runs to August 2042, counting patent-office delay; the 10-K says protection lasts into at least 2041 elsewhere, a quarter of sales. A patent extension could add about a year in the US (14-year limit from approval), but none can be asked for before approval, so none is counted. The old record's 2043 assumed one. A year more gives $3.82 a share.",
+   "remainingDevCostUSDm": 115,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 40,
-   "posApprovalPct": 36,
-   "posBaseRatePct": 45,
-   "posRationale": "Oncology Phase 3 base rate is about 45%. Starting point 40-50% for an open-label randomized Phase 3 after a single-arm Phase 2. Kept at 40% for the readout because MEK inhibitors have failed in pancreatic cancer before, the 55-patient benchmark is cross-trial against an 8.5-month MPACT control, and FDA and EMA agreed on the design. Approval is 90% of a positive readout. Competition from RAS(ON) inhibitors is handled in peak sales, not in the probability.",
-   "keyTrial": "MAPKeeper 301, Phase 3, n about 570, global, randomized 1:1, open-label, stratified by geography, liver metastases, ECOG status and newly diagnosed versus recurrent disease; atebimetinib 320 mg daily plus modified gemcitabine 1,000 mg/m2 and nab-paclitaxel 125 mg/m2 (days 1 and 15 of 28-day cycles) versus standard gemcitabine/nab-paclitaxel (3 weeks on, 1 off); primary endpoint overall survival.",
-   "efficacy": "Phase 2a (single arm, n=55, cutoff 2026-04-24): median overall survival 17.3 months (95% CI 11.2 to not reached) versus 8.5 months for MPACT historical control (cross-trial); median progression-free survival 8.3 months (95% CI 5.9 to 9.6); confirmed response rate 36%; disease control 82%; median follow-up 11.6 months. In the first 34 patients (cutoff 2025-12-15), 12-month overall survival was 64% versus 35% historical.",
-   "safety": "Grade 3 or worse anemia 16% and neutropenia 18%, both chemotherapy-related and the only Grade 3 or worse treatment-related events in 10% or more of patients; no atebimetinib-related Grade 4 or 5 events; one patient stopped atebimetinib and continued chemotherapy (overall discontinuation rate not reported); 84% of patients with data kept or gained weight at three months. No clinical hold disclosed.",
-   "evidenceGaps": "No randomized data. Small single-arm cohort with a wide confidence interval and short follow-up. Control arm not matched to MPACT-era patients. Sample size rationale, hazard ratio, power and interim analyses not disclosed. No data in combination with RAS(ON) inhibitors.",
-   "nextCatalyst": "Updated 55-patient Phase 2a survival data, 1H 2027; Phase 3 topline mid-2028.",
-   "competition": "Daraxonrasib (Revolution Medicines) was approved by FDA on 2026-08-26 and by the European Commission on 2026-11-16 for previously treated disease (median overall survival 13.2 vs 6.7 months), and has FDA Breakthrough designation first-line, where it showed 60.7% response and 12.8-month median progression-free survival with gemcitabine/nab-paclitaxel in 61 patients. Revolution is running first-line Phase 3 trials RASolute 303, 305 and 309, and holds $3.7B in cash. Atebimetinib's cross-trial numbers are lower on response and progression-free survival, though its survival data are more mature in a smaller group.",
+   "posNextCatalystPct": 33,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 48,
+   "posRationale": "The written base rate for Phase 3 is about 60%; for cancer drugs about 48%, which many of the tracker's cancer records use. I take 18 points off. For: survival of 17.3 months has a lower bound (11.2) above what chemotherapy gave in MPACT (8.5) and NAPOLI 3 (9.2), and the company says the FDA and the European agency accept the design. Against: one arm, 55 patients, 11.6 months of follow-up, so the median is not settled. Response, 36%, is no better than the 36% of chemotherapy alone in NAPOLI 3, though time without progression is longer (8.3 against 5.6 months). Alone, atebimetinib gave one partial response in 21 second-line patients (10-K). Trametinib and pimasertib, both MEK inhibitors, added nothing to gemcitabine in randomized trials (survival hazard ratio 0.98 for the first, 7.3 against 7.6 months for the second); pulsed dosing is the answer to that and is untested in a controlled trial. The test arm gets chemotherapy every two weeks against three weeks in four, so the drug must also make up for less chemotherapy. And control patients can now take daraxonrasib later. 33% for the result x 90% for the filing = 30%. Competition is in the sales, not here. Next event: the 1H 2027 follow-up, then the result in mid-2028. At 48%: $5.33 a share; at 60%: $6.42; at 20%: $2.78.",
+   "keyTrial": "MAPKeeper 301 (NCT07562152), Phase 3, randomized, open-label, about 570 patients: atebimetinib 320 mg daily with gemcitabine and nab-paclitaxel every two weeks, against the same chemotherapy in three weeks of four. Primary endpoint: overall survival. The assumed effect, power and any interim look are not disclosed.",
+   "efficacy": "Phase 2a, one arm, 55 patients, cutoff 24 Apr 2026: median survival 17.3 months (95% CI 11.2 to not reached), median time without progression 8.3 months (5.9 to 9.6), confirmed response 36% (18 of 50 who could be assessed; 33% of all 55), disease control 82% (41 of 50), median follow-up 11.6 months. In the first 34 patients, followed for 17.0 months, the median was also 17.3; 64% were alive at one year at an earlier cut. With the other standard chemotherapy, mFOLFIRINOX, 3 of 6 patients responded, one not confirmed. Alone, in second line, 1 of 21 responded and 11 of 21 had their disease held.",
+   "safety": "Grade 3 or worse anaemia 16%, neutropenia 18% and rash 5% (the 8-K counts all events during treatment; the releases call the first two treatment-related and put them down to chemotherapy). No grade 4 event tied to atebimetinib and no treatment-related death; one patient stopped it and stayed on chemotherapy. No clinical hold was found.",
+   "evidenceGaps": "No randomized data. Survival at one year for all 55 patients, the number enrolled in Phase 3 and its statistical plan are not published. No data with or after a RAS inhibitor.",
+   "nextCatalyst": "Longer follow-up of the 55 patients, 1H 2027; Phase 3 result, mid-2028.",
+   "competition": "Daraxonrasib (Rasonque, Revolution Medicines) was approved in the US on 26 Aug 2026 after one treatment, or for patients who cannot have combination chemotherapy, so it already reaches some first-line patients. It sold $197.6M in its first five weeks or so. With gemcitabine and nab-paclitaxel in 61 first-line patients it gave 60.7% response and 12.8 months without progression, with grade 3 or worse side effects in about 75% (search extract). Its Phase 3 lists April 2028 and has two primary endpoints, time without progression and survival, so a first result could come sooner. At least four more first-line Phase 3 trials test drugs for the G12D mutation. Atebimetinib has the lowest response of the reported combinations; its case is that it is easier to take and needs no particular mutation.",
    "categoryName": "First-line metastatic pancreatic cancer",
    "categoryArea": "Oncology",
    "categoryComparators": "gemcitabine/nab-paclitaxel (Abraxane, Bristol Myers Squibb), FOLFIRINOX (generic), NALIRIFOX (Onivyde, Ipsen), daraxonrasib (RASONQUE, Revolution Medicines), zoldonrasib (Revolution Medicines, Phase 3 in RAS G12D disease)",
    "risks": [
-    "RAS(ON) inhibitor plus chemotherapy reaches first-line standard first, making a gemcitabine/nab-paclitaxel comparator less relevant.",
-    "Randomized survival gain smaller than the single-arm Phase 2a implies.",
-    "Cash runs out in Q4 2028, near filing, forcing a dilutive raise.",
-    "Open-label design and a modified chemotherapy schedule in the experimental arm invite regulatory scrutiny."
+    "The survival seen in one arm shrinks against a control group",
+    "A RAS inhibitor with chemotherapy becomes the first-line standard before launch",
+    "Control patients live longer on daraxonrasib, hiding a benefit",
+    "The Phase 3 is open-label and uses less chemotherapy in the test arm",
+    "The company must raise money near the result"
    ],
    "sources": [
     {
-     "name": "Immuneering Q3 2026 results and business update (Stock Titan)",
-     "date": "2026.10.29",
-     "url": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+     "name": "ClinicalTrials.gov NCT07562152, MAPKeeper 301 (read 25 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07562152"
     },
     {
-     "name": "ClinicalTrials.gov NCT07562152 (MAPKeeper 301), last update posted",
-     "date": "2026.11.23",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07562152"
+     "name": "ClinicalTrials.gov NCT05585320, Phase 1/2a (read 25 Dec 2026)",
+     "date": "2026.10",
+     "url": "https://clinicaltrials.gov/study/NCT05585320"
     },
     {
-     "name": "Immuneering ESMO 2026 MAPKeeper 301 design release (Stock Titan)",
-     "date": "2026.10.26",
-     "url": "https://www.stocktitan.net/news/IMRX/immuneering-presents-design-and-methodology-of-ongoing-phase-3-map-gypuzeb0ttp3.html"
-    },
-    {
-     "name": "Immuneering ASCO 2026 17.3-month survival release (Stock Titan)",
+     "name": "Immuneering 8-K with the 55-patient data",
      "date": "2026.06.01",
-     "url": "https://www.stocktitan.net/news/IMRX/immuneering-presents-compelling-17-3-month-median-overall-survival-1uyxu09yvms9.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000059/imrx-20260601.htm"
     },
     {
-     "name": "Immuneering 64% 12-month survival release (SEC 8-K)",
-     "date": "2026.01.07",
-     "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000006/imrx-20260107.htm"
+     "name": "Immuneering ASCO 2026 release, 55-patient survival data (BioSpace copy)",
+     "date": "2026.06.01",
+     "url": "https://www.biospace.com/press-releases/immuneering-presents-compelling-17-3-month-median-overall-survival-and-favorable-tolerability-with-atebimetinib-chemotherapy-in-first-line-pancreatic-cancer-patients-at-asco"
     },
     {
-     "name": "Immuneering FDA/EMA alignment on Phase 3 release (Stock Titan)",
-     "date": "2025.12.17",
-     "url": "https://www.stocktitan.net/news/IMRX/immuneering-advances-towards-dosing-first-patient-in-phase-3-nxeqq127p6qx.html"
+     "name": "Immuneering Q3 2026 results release (BioSpace copy)",
+     "date": "2026.10.29",
+     "url": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
     },
     {
-     "name": "Immuneering Form 10-K FY2025 (designations, patents, no in-licensed drugs)",
+     "name": "Immuneering Form 10-Q for 30 Sep 2026 (balance sheet, shares, options, costs, runway)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000097/imrx-20260930.htm"
+    },
+    {
+     "name": "Immuneering Form 10-K for 2025 (patents, rights, designations)",
      "date": "2026.03.06",
      "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000042/imrx-20251231.htm"
     },
     {
-     "name": "Revolution Medicines ENA 2026 first-line daraxonrasib data (Stock Titan)",
-     "date": "2026.11.19",
-     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-presents-updated-phase-1-2-data-for-rasonque-e3r3gax7hr6x.html"
+     "name": "Immuneering release on US patent 12,351,566 (Finviz copy)",
+     "date": "2025.07.09",
+     "url": "https://finviz.com/news/98948/immuneering-granted-us-composition-of-matter-patent-for-highly-differentiated-cancer-drug-candidate-atebimetinib"
     },
     {
-     "name": "Revolution Medicines Q3 2026 results (RASolute 303 enrollment, launch, cash)",
+     "name": "PubMed: trametinib plus gemcitabine, randomized Phase 2, Eur J Cancer 2014",
+     "date": "2014.08",
+     "url": "https://doi.org/10.1016/j.ejca.2014.04.024"
+    },
+    {
+     "name": "PubMed: pimasertib plus gemcitabine, Phase 1/2, Int J Cancer 2018",
+     "date": "2018.10",
+     "url": "https://doi.org/10.1002/ijc.31603"
+    },
+    {
+     "name": "PubMed: NAPOLI 3, Lancet 2023",
+     "date": "2023.10",
+     "url": "https://doi.org/10.1016/S0140-6736(23)01366-1"
+    },
+    {
+     "name": "FDA approval of daraxonrasib",
+     "date": "2026.08.26",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+     "name": "OncLive: daraxonrasib plus chemotherapy, first line",
+     "date": "2026.11.20",
+     "url": "https://onclive.com/view/daraxonrasib-plus-gemcitabine-nab-paclitaxel-generates-durable-responses-in-first-line-metastatic-pdac"
+    },
+    {
+     "name": "Revolution Medicines Q3 2026 results (Finviz copy)",
      "date": "2026.11.04",
-     "url": "https://www.stocktitan.net/news/RVMD/revolution-medicines-reports-third-quarter-2026-financial-results-i7oe494slqyu.html"
+     "url": "https://finviz.com/news/415773/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
     },
     {
-     "name": "Revolution Medicines headline list (EC approval 2026-11-16, Breakthrough designation 2026-09-14, RASolute 302 survival)",
-     "date": "2026.11.19",
-     "url": "https://www.stocktitan.net/news/RVMD/"
+     "name": "ClinicalTrials.gov NCT07491445, RASolute 303 (read 25 Dec 2026)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07491445"
     },
     {
-     "name": "ClinicalTrials.gov NCT07491445 (RASolute 303), last update posted",
-     "date": "2026.11.16",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07491445"
+     "name": "SEER pancreatic cancer facts, 2026 estimates",
+     "date": "2026",
+     "url": "https://www.seer.cancer.gov/statfacts/html/pancreas.html"
+    },
+    {
+     "name": "Share of US metastatic patients treated, Cancer Medicine 2020",
+     "date": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666752"
+    },
+    {
+     "name": "Newsweek on the Rasonque list price (press)",
+     "date": "2026.08",
+     "url": "https://www.newsweek.com/rasonque-fda-approval-pancreatic-cancer-cost-availability-12371530"
     }
    ]
   },
@@ -269,186 +306,196 @@
    "target": "MEK1/2",
    "mechanism": "Oral MEK1/2 inhibitor dosed in pulses, added to carboplatin/pemetrexed-type chemotherapy to block the MAPK pathway that drives most anaplastic thyroid tumors.",
    "stage": "Preclinical",
-   "stageDetail": "Potentially registrational Phase 2 (about 60 patients, preliminary plan) announced 2026-11-12; IND planned by year-end 2026, first patient mid-2027, topline 12-18 months after first dosing; only preclinical data in this indication.",
-   "designations": "None in this indication (Orphan and Fast Track are for pancreatic cancer; a separate Fast Track covers NRAS-mutant melanoma).",
+   "stageDetail": "A Phase 2 of about 60 patients that could support approval, \"pending discussion with regulators\", was announced on 12 Nov 2026. The trial application was due by the end of 2026, the first patient in mid-2027 and a result 12 to 18 months later. By 25 Dec 2026 no filing and no registry entry were found. The stage stays Preclinical because nothing has been tested in patients with this cancer. Launch 2030.5: a result by early 2029, filing late that year. Development left, $25M (my estimate): 60 patients at about $300,000 in a very rare cancer, and a share of the filing.",
+   "designations": "None in this use.",
    "rights": "Wholly owned worldwide.",
    "econType": "owned",
-   "netMarginPct": 60,
-   "econNote": "Wholly owned orphan oncology, within the 55-65% oncology guide; 60% of worldwide end-market sales; no licensor royalties.",
-   "peakSalesUSDm": 75,
-   "peakSalesBasis": "Own estimate, cut from the draft's $150M: 1-2 cases per million a year (company, citing NCI) across about 900M people in the US, EU, UK and Japan gives about 900-1,800 cases; assume 1,300, of which 50% reach a post-progression line = 650 patients x 40% share x about $250k net per course = $65M, rounded to $75M. Company gives no market figure; first pass used $250M.",
+   "netMarginPct": 50,
+   "econNote": "50%, as for pancreatic cancer: the same pill and the same sales force.",
+   "peakSalesUSDm": 12,
+   "peakSalesBasis": "My estimate: $12M. The company counts one to two cases per million a year, 340 to 680 in the US; the US cancer registry's rate gives about 260. I take 400 x 50% who live to a second treatment x 40% share = 80 patients x 6 months x $18,000 net a month (one pill has one price) = $9M, and a third more elsewhere. Half of patients in the registry study were followed for four months or less. The old $75M rested on 650 patients worldwide at $250,000 each. The line is worth less than nothing because the trial costs more than such sales return; its possible use is a faster first approval, which I do not count.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030.3,
-   "yearsToPeak": 4.5,
-   "loeYear": 2043,
-   "loeBasis": "Same patent family as the pancreatic line; pending families expire Jan 2041 to Sep 2045 before extensions; assumed 2043 with extension; not verified.",
-   "remainingDevCostUSDm": 40,
+   "launchYear": 2030.5,
+   "yearsToPeak": 4,
+   "loeYear": 2042.2,
+   "loeBasis": "2042.2, as for pancreatic cancer: the same patents.",
+   "remainingDevCostUSDm": 25,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 25,
-   "posApprovalPct": 10,
-   "posBaseRatePct": 10,
-   "posRationale": "Oncology Phase 1 base rate is about 5%, doubled to about 10% for a rare, biomarker-enriched setting. No human efficacy data in this indication and no IND yet; support is nine cell lines (six sensitive) and one ongoing xenograft. MAPK pathway alteration in about 78% of tumors (GENIE, n=379) offsets the lack of data. FDA acceptance of a 60-patient single-arm study as registrational is unconfirmed.",
-   "keyTrial": "Planned Phase 2, about 60 patients with disease that progressed on standard of care, all-comers plus BRAF V600E cohort, atebimetinib plus chemotherapy; not yet started.",
-   "efficacy": "No clinical results. Preclinical: six of nine anaplastic thyroid cell lines sensitive below clinical free drug levels; in a BRAF V600E xenograft (study ongoing), better tumor control than chemotherapy alone or dabrafenib plus trametinib, including after prior dabrafenib plus trametinib.",
-   "safety": "No data in this indication. In pancreatic cancer, Grade 3 or worse anemia 16% and neutropenia 18% (chemotherapy-related), no atebimetinib-related Grade 4 or 5 events.",
-   "evidenceGaps": "No human efficacy data; control arm and endpoint not set; FDA agreement on a registrational single-arm path not yet obtained; xenograft still ongoing.",
-   "nextCatalyst": "IND submission by year-end 2026; first patient mid-2027.",
-   "competition": "BRAF V600E disease already has an approved BRAF/MEK combination (dabrafenib plus trametinib, Novartis); non-BRAF patients rely on chemotherapy such as carboplatin and paclitaxel. Five-year survival is under 10%, so unmet need is high but the market is small.",
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate before the clinic about 5%. Raised to 8% because the dose and safety are known from other patients and because blocking this pathway works in part of the disease: dabrafenib with trametinib, a MEK inhibitor, gave 56% response in 36 patients with BRAF V600E. Held there because those patients will already have had that pair, the rest have no such proof, the support is nine cell lines and one mouse study still running, and the FDA has not agreed that the trial can support approval. Next event: trial clearance, then a first look at response, 20%.",
+   "keyTrial": "Planned Phase 2, about 60 patients whose cancer grew on standard treatment: one group of all comers, one with BRAF V600E, each on atebimetinib with chemotherapy. Not started.",
+   "efficacy": "No results in patients. All nine cell lines were inhibited, six at drug levels reached in people. In one BRAF V600E mouse model, still running, it did better than chemotherapy or dabrafenib with trametinib.",
+   "safety": "No data in this cancer; see pancreatic cancer.",
+   "evidenceGaps": "No patient data, no agreed path with the FDA, no confirmed trial application.",
+   "nextCatalyst": "Trial application, due by the end of 2026; first patient in mid-2027.",
+   "competition": "Dabrafenib with trametinib (Novartis) is the standard for BRAF V600E: response 56%, median survival 14.5 months. In Phase 2: zanzalintinib with cemiplimab, sacituzumab govitecan, lenvatinib with pembrolizumab, and avutometinib with defactinib, which also blocks MEK.",
    "categoryName": "Anaplastic thyroid cancer",
    "categoryArea": "Oncology",
    "categoryComparators": "dabrafenib plus trametinib (Tafinlar/Mekinist, Novartis), carboplatin/paclitaxel chemotherapy (generic), pemetrexed (generic)",
    "risks": [
-    "No human data; Phase 2 may not show activity.",
-    "FDA may not accept a single-arm 60-patient trial for approval.",
-    "Small market limits value even if approved."
+    "No response in patients",
+    "The FDA asks for a controlled trial",
+    "So few patients that the trial fills slowly"
    ],
    "sources": [
     {
-     "name": "Immuneering announces potentially registrational Phase 2 in anaplastic thyroid cancer (Stock Titan)",
+     "name": "Immuneering thyroid cancer trial release (Stock Titan copy)",
      "date": "2026.11.12",
      "url": "https://www.stocktitan.net/news/IMRX/immuneering-announces-new-potentially-registrational-phase-2-trial-a6v8xuohssu3.html"
     },
     {
-     "name": "Immuneering ATC preclinical data at EORTC-NCI-AACR (Stock Titan)",
+     "name": "Immuneering thyroid cancer laboratory data (Stock Titan copy)",
      "date": "2026.11.18",
      "url": "https://www.stocktitan.net/news/IMRX/immuneering-presents-data-that-supports-expanding-the-clinical-6b8uatp4bvq4.html"
+    },
+    {
+     "name": "Anaplastic thyroid cancer in SEER, Frontiers in Endocrinology 2025",
+     "date": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12173906/"
+    },
+    {
+     "name": "PubMed: dabrafenib plus trametinib in anaplastic thyroid cancer, Annals of Oncology 2022",
+     "date": "2022",
+     "url": "https://doi.org/10.1016/j.annonc.2021.12.014"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Immuneering Form 10-Q for the quarter ended 2026-09-30",
+   "name": "Immuneering Form 10-Q for 30 Sep 2026 (balance sheet, shares, options, costs, runway)",
    "date": "2026.10.29",
    "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000097/imrx-20260930.htm"
   },
   {
-   "name": "Immuneering Q3 2026 results and business update (Stock Titan)",
+   "name": "Same 10-Q, discussion section (Stock Titan copy)",
    "date": "2026.10.29",
-   "url": "https://www.stocktitan.net/news/IMRX/immuneering-reports-third-quarter-2026-financial-results-and-v528tgeh3rq0.html"
+   "url": "https://www.stocktitan.net/sec-filings/IMRX/10-q-immuneering-corp-quarterly-earnings-report-aa17c7116af2.html"
   },
   {
-   "name": "Immuneering Form 10-K FY2025",
+   "name": "Immuneering Q3 2026 results release (BioSpace copy)",
+   "date": "2026.10.29",
+   "url": "https://biospace.com/press-releases/immuneering-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Immuneering Form 10-K for 2025 (patents, rights, designations)",
    "date": "2026.03.06",
    "url": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000042/imrx-20251231.htm"
   },
   {
-   "name": "SEC filing list for Immuneering (CIK 1790340)",
-   "date": "2026.11.26",
+   "name": "SEC data file for Immuneering (option values by quarter, tax assets)",
+   "date": "2026.12.25",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001790340.json"
+  },
+  {
+   "name": "SEC filing list for Immuneering",
+   "date": "2026.12.25",
    "url": "https://data.sec.gov/submissions/CIK0001790340.json"
   },
   {
-   "name": "StockAnalysis IMRX statistics",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/imrx/statistics/"
-  },
-  {
-   "name": "StockAnalysis IMRX forecast (analyst targets)",
-   "date": "2026.11.18",
-   "url": "https://stockanalysis.com/stocks/imrx/forecast/"
-  },
-  {
-   "name": "Finviz IMRX quote and headline list",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=IMRX"
-  },
-  {
-   "name": "Immuneering and Astellas CLDN18.2 collaboration (Stock Titan)",
+   "name": "Astellas collaboration release (Stock Titan copy)",
    "date": "2026.11.12",
    "url": "https://www.stocktitan.net/news/IMRX/immuneering-to-collaborate-with-astellas-on-clinical-studies-of-gym6oqwfdo95.html"
   },
   {
-   "name": "Immuneering comment on FDA second-line pancreatic approval (Stock Titan)",
-   "date": "2026.08.26",
-   "url": "https://www.stocktitan.net/news/IMRX/immuneering-comments-on-today-s-fda-approval-in-second-line-7dybnljpx2pv.html"
+   "name": "ClinicalTrials.gov NCT07946848, lung Phase 2 (read 25 Dec 2026)",
+   "date": "2026.12",
+   "url": "https://clinicaltrials.gov/study/NCT07946848"
   },
   {
-   "name": "Immuneering 64% 12-month survival release with 2026-01-08 price reaction (Stock Titan)",
-   "date": "2026.01.07",
-   "url": "https://www.stocktitan.net/news/IMRX/immuneering-announces-exceptional-64-overall-survival-at-12-months-1ge04eoub2qb.html"
+   "name": "Yahoo Finance daily closes for IMRX (data site)",
+   "date": "2026.12.24",
+   "url": "https://finance.yahoo.com/quote/IMRX/history"
+  },
+  {
+   "name": "Finviz quote page (short interest; data site)",
+   "date": "2026.12.24",
+   "url": "https://finviz.com/quote.ashx?t=IMRX"
+  },
+  {
+   "name": "StockAnalysis analyst targets (data site)",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/imrx/forecast/"
   }
  ],
- "researchNotes": "Model check after my changes (scaling the draft read-out; I did not rerun the model): pancreatic value if approved falls from about $1,051M to about $790M with peak sales $600M; x 36% = about $284M, less about $109M risk-weighted development cost = about $175M. Anaplastic thyroid line at $75M peak is worth about $1M. Pipeline about $176M + cash $166M = about $342M, or about $5.1 per diluted share (66.8M), 26% above the $4.06 price; analyst mean target is $17. The model charges only asset-line development cost; corporate G&A (about $20M a year, Q3 G&A $5.1M), the lung program and discovery work are not in the asset lines. Net of about $50M for those, value is about $290M, or about $4.3 a share, close to the price. The draft's own notes quoted $320M and $4.80 per share, which did not match its model read-out of $450M and $6.74; that mismatch is fixed. The draft's peak sales ($800M) did not reflect the first-line competitive risk its own bear case describes, so I cut it to $600M. First-pass numbers ($12.26 per share, $1.5B peak, 40% approval) were too generous.\nUnverified or estimated: option treasury-method share count (strike distribution not disclosed); patent expiry and LOE (extension assumed; the date of the issued US patent and its expiry are not stated in the part of the 10-K I read); consensus revenue (paywalled; first-pass $645M for 2032 not confirmed); MAPKeeper 301 hazard ratio, power and interim analyses (not disclosed); 10-K shelf size (draft's $300M not confirmed; ATM capacity of $98.7M remaining is from the 10-Q); RASolute 303 readout date (not guided; ClinicalTrials.gov primary completion April 2028, enrollment 900, global enrollment completion guided 1H 2027); my 80% estimate that RASolute 303 succeeds.\nConflicts: runway guidance moved from into 2029 (Dec 2025 release and Q2 2026) to into Q4 2028 (Q3 2026); the more recent 10-Q statement is used. Enterprise value differs by source (stockanalysis $100.4M including leases, Finviz higher); I use cash $166.1M and no debt. Analyst counts differ (stockanalysis 7 Buy; Finviz 8 Buy, 2 Hold, 1 Sell); same $17 mean. Price reaction on 2026-01-08: Stock Titan shows a 43.22% lower close; press and RTTNews reports of about 23% to 27% describe overnight or premarket moves, so I use the Stock Titan close. The 2026-06-01 close was 22.10% lower (Stock Titan). The investor site ir.immuneering.com returns 403, so no corporate deck is cited.\nLeft out: lung cancer program as an asset line (Phase 2, n=100, first dosing Dec 2026, primary completion May 2029, no data; kept as catalysts), NRAS melanoma (Fast Track Dec 2024, no active trial found), Astellas CLDN18.2 combination studies (no start dates or financial terms), second deep cyclic inhibitor (IND-enabling work mid-2027), the 2026-11-09 board appointment, and the Piper Sandler presentation on 2026-12-02. The MAPKeeper 301 topline (mid-2028) and RASolute 303 topline (est. mid-2028) fall after the 31 May 2028 window but are listed as the decisive events.",
+ "researchNotes": "Full review of 25 Dec 2026, replacing a record written in November 2026, from two fact files compiled that day. SEC filings were read through a page-fetch tool as extracts, not raw text; the end of the 10-Q and of the 10-K were not read. Company releases were read as copies on other sites. A separate check opened the main figures again at the source the same day; cash, shares, costs, runway and the trial entries matched, and its corrections are in this text (response to the drug alone, the rival trial's two endpoints, the wording on side effects).\n\nModel check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $3.02): pancreatic cancer $82.5M, thyroid cancer -$5.3M, cash $166.1M, no debt = $243.3M; $3.69 a share (+22%). After costs $1.75 (-42%). Stress test $2.41 (-20%); stress test after costs $1.11 (-63%), which also takes off $6.5M of thyroid development.\n\nWhat the market is paying for: $199.0M of diluted market value less $166.1M of cash is $32.9M for the drug ($29.5M on basic shares). The model has $77.2M for the two lines and $225M (present value) of spending they leave out, so the drugs less those costs come to -$148M. The price is above the value after costs and below the model value.\n\nSensitivities (model value, then after costs). Pancreatic sales halved $2.33 and $0.96, doubled $6.42 and $3.01; launch a year later, with spending a year longer and $280M raised, $3.35 and $1.54; odds at the cancer base rate of 48% $5.33 and $2.50, at the plain 60% $6.42 and $3.01, at the old 36% $4.24 and $2.00, at 20% $2.78 and $1.27. Every approval certain $10.05 and $4.69. Discount rate 10.5% (a company selling at a loss) $4.04 and $1.86; 13.5% $3.39 and $1.65. Development $20M higher $3.44 and $1.63, $20M lower $3.95 and $1.86; with the research staff to launch on the line as well ($177M) the model value is $2.90. Thyroid line left out $3.77 and $1.78. Yearly spending 20% higher $1.43 after costs, 20% lower $2.06, with the raise unchanged. Raise at half the share price $1.14 after costs. The model value equals the price with pancreatic sales of about $350M or odds of 23%; the value after costs does at about $920M or 60%.\n\nSales path if approved: $18M in 2030, $111M in 2031, $244M in 2032, $460M in 2035. The first-pass row quotes a consensus of $645M for 2032, weighted for risk and not confirmed; nothing in the facts supports it against a RAS inhibitor in first line.\n\nCounted once. The rival is in the sales and not in the odds; its use by control patients after progression is in the odds only. The money shortage is in the raise only. The outside costs of the pancreatic and thyroid trials are on the two lines; the company's own staff, the lung trial, other research and overhead are in the yearly spending, and nothing is in both. Selling after launch is left to the drug's margin and is counted in cash only in the raise. No patent extension is counted.\n\nThe share price in 2026: $6.58 at the end of 2025; $8.33 on 7 Jan after a 24% rise, then $4.73 on 8 Jan (-43%) after one-year survival of 64% was released; $4.50 on 1 Jun (-22%) on the 55-patient data; $4.10 at the end of September; $3.75 on 30 Oct, the day after the runway was cut; $3.39 on 11 Dec (-12%), cause not found; $3.02 on 24 Dec. That is down 54% in the year (closes from a data site).\n\nDifferences from the tracker's other records. Revolution Medicines and Erasca: the same 30,000 US first-line patients; the old 35,000 is dropped. With 18,000 on daraxonrasib, 6,600 on zoldonrasib and 2,400 on INCB161734 in those records and Incyte's, about 3,000 of the 30,000 are left before Verastem's and Erasca's drugs, so 2,400 here is a blend across outcomes and not a count to add to theirs. Net price is $18,000 a month against $29,000 and $25,000, because a MEK inhibitor has shown less. Odds of 30% compare with 48% for INCB161734 (Phase 3, a proven kind of drug) and 30% for VS-7375. The first-pass row had $1,500M, $250M and 40%; today's facts do not support them.\n\nNo line: atebimetinib with cemiplimab in RAS-mutant lung cancer (100 patients planned, registry completion May 2029, mouse data only); two Astellas studies in CLDN18.2-positive pancreatic cancer (Astellas pays for them, no start date); atebimetinib with olomorasib (no trial found, not in the last two milestone lists); envometinib (paused in April 2025, partner sought); the next inhibitor (studies for a trial application from mid-2027).\n\nNot found: patients enrolled in MAPKeeper 301, its assumed effect and any interim look; the cost of the thyroid and lung trials; exercise prices of the options; use of the at-the-market programme since September ($98.7M left); the reason for the December fall.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's records of the same cancer; the SEC's tagged data were read again for the third-quarter costs, stock pay and option values, and they match). Three inputs changed, all on the cost side. First, development left on the pancreatic line went from $140M to $115M. The draft's $140M was $109M of outside cost and $31M for the company's own research staff, $10M a year. With the $3M a year it put in the yearly spending, that covered $13M of the $19.7M a year that research staff and their overhead cost at the third-quarter rate, so about $6.7M a year was in neither place. The accounts give staff cost for the whole company, not by drug, so the line now holds outside cost only and all the staff are in the yearly spending, as in the tracker's other reviewed records of companies without sales (Voyager, enGene, Erasca). The outside cost itself went from $109M to $115M: the draft allowed $25M for everything but the Phase 3, and that work ran at about $4M a quarter in early 2026, before the Phase 3 began enrolling (the split of cost by drug in the first two quarters is from the fact file and was not opened again). Second, the yearly spending went from $42M to $59M: the third-quarter costs less atebimetinib's outside cost, $48.9M a year, plus the draft's two estimates. Third, the raise went from $130M to $230M: more spending in cash, no credit for interest, and the first sales set against the cost of selling after launch, where the draft took the model's $46M of early profit as cash. With those changes: model value $3.37 to $3.69 a share; after costs $1.76 to $1.75; stress test $2.09 to $2.41; stress test after costs $0.93 to $1.11. The model value and the stress test rose only because staff cost moved off the drug's line into the spending, which those two readings do not charge. The two readings with costs are the like-for-like ones. The value after costs hardly moved although more cost is charged, and the stress test after costs rose, because the larger raise is counted at the share price, above what a share is worth after the spending ($0.27): with the draft's $130M raise and the new spending the value after costs would be $1.36. With the research staff kept on the line to launch ($177M) the model value would be $2.90, below the price; the old record's $200M stood on that footing. The read is unchanged. Kept after a rebuild: cash of $166.1M at 30 Sep 2026 and no debt, with no financing filed since; 64.763M shares and 65.9M diluted (the option estimate may be 0.1M to 0.4M shares light, $0.02 a share at most); Phase 3 as the stage; odds of 30%, 18 points under the cancer base rate, level with VS-7375 (30%, Phase 2) and under ERAS-0015 (35%) and INCB161734 (48%); all three block RAS itself, the kind of drug that has won a Phase 3 in this cancer, while MEK inhibitors have failed in it twice; peak sales of $460M, tested against the Revolution Medicines and Erasca records: if RAS inhibitors take first line, those records and Incyte's leave about 3,000 of the 30,000 US patients, and the 1,500 used for that case is half of them, while $18,000 a month is at the cautious end for price; launch at 2029.9; exclusivity to 2042.2 with no extension; 50% kept; the thyroid line, which is worth less than nothing (-$5.3M); other assets at zero; spending to 2031.9; both grades. Corrected in the text: the rival's Phase 3 result now carries the date of the Revolution Medicines record (around the second quarter of 2028, estimated from the registry, with a window to the end of September), which puts it before MAPKeeper 301's, as the text already said; and 48% is the base rate of many of the tracker's cancer records, not all (others start from 60%). Not confirmed from a primary source: how many patients MAPKeeper 301 has enrolled, its assumed effect and any interim look; any budget for the trial or split of staff by drug, so the development left and the selling costs are estimates; shares sold under the at-the-market programme since 30 Sep 2026; the thyroid trial application and the first lung dose; the results of the earlier arms, the rival's first-line data and the prices (search extracts and press); the price history, short interest and analyst targets (data sites). SEC filings were read through a page tool as extracts, and Part II of the 10-Q and most of the 10-K were not read.",
  "valueCase": {
-  "whyCheap": "Cash is $166M of a $263M market cap, so the market values atebimetinib at about $97M. The reason is competition: Revolution Medicines' daraxonrasib was approved second-line on 2026-08-26 ($197.6M of sales in its first five weeks) and in the EU on 2026-11-16, has Breakthrough designation first-line, and showed 61% response and 12.8-month median progression-free survival with chemotherapy in 61 first-line patients. Its 900-patient first-line Phase 3 has primary completion estimated April 2028, ahead of MAPKeeper 301. The stock is down 45% over a year with 22.5% of shares sold short, and the survival releases of January and June 2026 drew one-day falls of 43% and 22%.",
+  "whyCheap": "The shares are down 54% in 2026, from $6.58 to $3.02, and 83% of the diluted market value is cash. The market pays about $32.9M for the drug, and the model has $77.2M before $225M of the company's running costs. No filing explains the fall in December. What changed in the year is on record: a RAS inhibitor was approved in August, its first-line data in November were stronger, and in October the company cut its runway by some months.",
   "marketFears": [
-   "RAS(ON) plus chemotherapy becomes first-line standard in 2028-29 and makes a win over gemcitabine/nab-paclitaxel alone commercially small.",
-   "The single-arm 17.3-month median survival (n=55, wide interval) regresses in a randomized, open-label trial.",
-   "A dilutive raise before launch because cash lasts only into Q4 2028.",
-   "Single-asset risk: a failed Phase 3 leaves little besides cash."
+   "A RAS inhibitor with chemotherapy becomes the first-line standard before atebimetinib arrives",
+   "The 17.3-month survival does not hold against a control group",
+   "A large share sale before or around the mid-2028 result",
+   "One drug: a failed Phase 3 leaves little"
   ],
   "closesGap": [
    {
-    "event": "Updated 55-patient Phase 2a survival data",
+    "event": "Longer follow-up of the 55 Phase 2a patients",
     "date": "2027-04-01"
    },
    {
-    "event": "Revolution Medicines completes global enrollment in RASolute 303 (first-line)",
+    "event": "RASolute 303 enrolment complete (rival)",
     "date": "2027-04-01"
    },
    {
-    "event": "Q4 2026 and Q1 2027 earnings and any equity raise (ATM or follow-on)",
-    "date": "2027-03-15"
+    "event": "RASolute 303 result (rival; date estimated from the registry)",
+    "date": "2028-05-15"
    },
    {
-    "event": "RASolute 303 topline (estimated; primary completion April 2028)",
-    "date": "2028-07-15"
-   },
-   {
-    "event": "MAPKeeper 301 Phase 3 topline overall survival",
+    "event": "MAPKeeper 301 survival result",
     "date": "2028-06-30"
    }
   ],
   "trapRisks": [
-   "A positive RASolute 303 makes daraxonrasib plus chemotherapy the control arm for any follow-on study and cuts atebimetinib's addressable share below the $600M peak used here.",
-   "Capital needs of about $150-200M for launch at $4 a share would add 55-75% to the share count, taking much of the value from today's holders.",
-   "Cash is spent on lung, thyroid and a second discovery program rather than the pancreatic trial, shortening runway.",
-   "A positive Phase 3 may be priced as a niche combination or a take-under by a larger holder of RAS-pathway assets."
+   "The cash is not free: the Phase 3 and overhead use nearly all of it by the time of the result. On a miss the model has $0.97 a share before overhead.",
+   "Even with approval certain the value after costs is $4.69, because so much has to be raised.",
+   "If the rival wins first, sales of $290M put the model value at $2.67.",
+   "New trials in thyroid and lung cancer spend money the pancreatic trial needs."
   ],
-  "financing": "Cash of $166.1M at 2026-09-30 is down $50.9M from $217.0M at year-end 2025 (about $17M a quarter), but Q3 operating expenses of $25.8M (less $1.2M interest income and some non-cash stock compensation) point to a rising burn. That gives about 8 quarters, matching guidance into Q4 2028. The next raise is probably after the 1H 2027 data or before the mid-2028 topline; a $150M raise at $4.06 would issue about 37M shares (57% of basic). Capacity exists: about $98.7M remaining on the 2025 ATM program (no sales in 2026; shelf size not verified), and 2.85M warrants at $5.50 would add $16M if exercised.",
+  "financing": "$166.1M at 30 Sep 2026, against $217.0M at the end of 2025; operations used $16.8M in Q3, with costs of $25.8M. The company says the cash lasts into the fourth quarter of 2028; my schedule, with the thyroid trial in it, reaches about Jun 2028. At $3.02 a raise of $230M is 76.2M new shares, 116% more; the charter's 200M Class A shares leave room for them. $98.7M is left under the at-the-market programme, and none was sold in the first nine months. The warrants at $5.50 would bring $15.7M.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "On my inputs (peak $600M, 36% approval, 2029.7 launch) asset value plus cash is about $325M, or about $275M after corporate costs the model omits, against a $263M market cap. The low price reflects a real competitor with better first-line response and progression-free survival data and an earlier Phase 3 readout."
+  "verdictReason": "The model gives $3.69 a share against $3.02 (+22%), of which $2.52 is cash. After $59M a year of other spending to 2031.9 and a $230M raise it is $1.75 (-42%); the stress test gives $2.41, and $1.11 with costs. The model value is above the price only before the company's own costs: with the research staff counted on the drug it is $2.90. The old record had $4.87 and $3.11: it gave the drug more patients, higher odds and too little overhead. What could change the read: a failed first-line trial of daraxonrasib, or survival in the 55 patients that holds with longer follow-up."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Unproven",
-  "anchorAsset": "atebimetinib (IMM-1-104, oral pulsed MEK1/2 inhibitor) with gemcitabine/nab-paclitaxel in first-line metastatic pancreatic cancer",
-  "reason": "The value rests on a single-arm 55-patient Phase 2a (17.3-month median overall survival, 36% response, 8.3-month PFS, cross-trial against the 8.5-month MPACT control) and an open-label Phase 3 (MAPKeeper 301, about 570 patients, topline mid-2028, 36% estimated approval probability) in a pathway where MEK inhibitors have failed in pancreatic cancer, and the only other indication (anaplastic thyroid) is preclinical. The company keeps about 55% of an estimated $600M peak (wholly owned, no licensor), and exclusivity to about 2043 depends on an unverified patent term extension (new-chemical-entity exclusivity alone ends about 2034.7), while Revolution Medicines' approved RAS(ON) inhibitor daraxonrasib already shows a higher first-line response rate (60.7% vs 36%) and longer PFS (12.8 vs 8.3 months) with an earlier Phase 3 readout.",
-  "exclusivityThrough": "2043",
+  "anchorAsset": "atebimetinib, a pulsed oral MEK inhibitor, in first-line pancreatic cancer",
+  "reason": "One drug with no controlled data. Its kind has failed twice in this cancer. The company owns it outright and the US patent runs to August 2042, nearly 13 years after launch. But a stronger kind of drug is already approved and is due to reach first line earlier, so lasting value needs either a clear survival gain or patients whom RAS inhibitors do not serve.",
+  "exclusivityThrough": "2042",
   "threats": [
-   "A positive RASolute 303 first-line readout (daraxonrasib plus chemotherapy, 900 patients, primary completion about April 2028, ahead of MAPKeeper 301) would make RAS(ON) plus chemotherapy the first-line standard and shrink atebimetinib to a niche or combination role",
-   "The single-arm 17.3-month survival regresses in the randomized, open-label Phase 3 (modern control arms often beat the 8.5-month MPACT figure and MEK inhibitors have failed in pancreatic cancer before), leaving a single late-stage asset with only cash as fallback",
-   "Cash of $166M lasts only into Q4 2028, before any launch, so a dilutive raise of $150-200M (55-75% added to the share count at $4) would hand much of the long-term value to new holders, and the 2043 exclusivity date rests on an unverified patent term extension"
+   "RAS inhibitors as the first-line standard",
+   "No survival gain against a control group",
+   "A raise that gives much of any success to new holders"
   ],
   "checked": true
  },
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-25",
   "checked": true,
-  "annualUSDm": 30,
-  "annualBasis": "G&A is $20.4M a year (Q3 G&A $5.1M x 4, the research notes), leaving R&D of about $83M a year out of $103M opex; the model's $83.2M a year of development charge (pancreatic $71.4M + thyroid $11.8M) already matches that R&D, so the uncharged research is only what sits outside both drug lines: the lung Phase 2 (n=100, first dosing Dec 2026), discovery/second deep cyclic inhibitor, and early NRAS work. The record does not split R&D by program, so I assume about $10M a year for these (up from $5M, because the lung trial starts now and Q3 opex points to a rising burn); no pre-launch selling is being spent yet and no revenue, royalty or partner income is supported.",
-  "untilYear": 2031.7,
-  "untilBasis": "Modelled launch of atebimetinib is 2029.7 plus two years; the stepped launch margins (about $26M in year 1, $79M in year 2 on a linear ramp to $600M) do not cover about $95M a year of R&D and G&A until after that, and the record gives no partner or other income sooner.",
-  "raiseUSDm": 200,
-  "raiseBasis": "Guidance of cash into Q4 2028 (about 2.05 years from $166.1M) implies about $81M a year net burn; at about $85M a year to the 2029.7 launch (2.95 years) that is about $251M, plus about $30M pre-launch commercial build, plus about $85M net of two launch years ($190M R&D and G&A less about $105M of stepped margins) = about $366M, less $166.1M cash = about $200M (about 49M shares, 76% of basic, at $4.06). Cross-check: no debt falls due, and the cash-out point at Q4 2028 followed by about $190M to 2031.7 matches the record's $150-200M raise estimate; no partner payments are supported.",
-  "_checkNote": "Raised annual uncharged cost from $25M to $30M: G&A of $20.4M checks out, but the $5M for non-drug R&D (lung Phase 2 starting Dec 2026, discovery) looked low against a rising Q3 burn, so I used $10M. The 2031.7 end year and the $200M raise recompute and match guidance into Q4 2028, so I left them unchanged."
+  "annualUSDm": 59,
+  "annualBasis": "The company sells nothing, so the rule for companies without sales applies. From the Q3 2026 accounts: research and development $20.72M and general and administrative $5.06M, $25.78M in all, less atebimetinib's outside cost of $13.55M, which the two lines charge as development = $12.23M a quarter, $48.9M a year. That covers administration ($20.2M a year), the company's own research staff and their overhead ($19.7M) and other programmes ($9.0M). The accounts give staff cost for the whole company, not by drug, so all of it is here and none is on the lines. Added, my estimates: $5M a year for the 100-patient lung trial and what follows it, and $5M a year, $26M in all, for getting ready to sell. Together $58.9M, entered as $59M. Stock pay is in it, $8.2M a year; without it $50.8M. Interest ($1.2M in Q3) is not counted, as elsewhere in the tracker. Not in it: the outside development of atebimetinib in pancreatic and thyroid cancer, which is on the lines, and selling after launch, which is left to the drug's margin. Q3 research was $20.7M against $14.0M in Q2; the rise is the Phase 3. The old record had $30M and put all research staff on the drug lines. The first draft had $42M, with $10M a year of research staff on the pancreatic line and $3M here, which left about $6.7M a year in neither place.",
+  "untilYear": 2031.9,
+  "untilBasis": "Pancreatic cancer carries all the positive value, so the charge runs to its launch at 2029.9 plus two years. The company is not self-funding before that: the model has $111M of sales in 2031.",
+  "raiseUSDm": 230,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2031.9 (5.15 years), on the path where the drug is approved. Out: $261M of the spending above without stock pay ($50.8M a year); $115M and $25M of development, not weighted by odds; and selling after launch, which the yearly figure leaves to the drug's margin: about $50M a year for two years, $100M (my estimate). In: gross profit on the first sales, 88% of the model's $118M to 2031.9 (12% taken for making the drug, my estimate), $104M. Need $397M, less $166.1M in hand: $231M, entered as $230M. Interest on the cash is left out, as elsewhere in the tracker. Against the company's words: \"into the fourth quarter of 2028\" means about $83M a year. Costs without stock pay ran at $95M a year in Q3 2026, before the thyroid and lung trials (the cash used was lower, $16.8M in the quarter, helped by interest and working capital). My schedule has $104M a year of costs to that date and, with interest counted, ends about Jun 2028, some months before the company's date: it holds the Q3 cost base, adds the lung trial and the preparation for selling, and adds the thyroid trial ($8M a year), which was announced after the guidance. Either the quarter held one-off costs of starting the Phase 3 or the company plans to spend less than this; it has not said. The money must be raised before approval, probably around the result. At $3.02 it is 76.2M new shares, 116% more: a convention, not a forecast. The convention is kind to the value after costs, because each new share is counted at $3.02 when a share is worth $0.27 after the spending: with the first draft's $130M the value after costs would be $1.36, and with the raise priced at half the share price $1.14.",
+  "_checkNote": "Changed by the review of 25 Dec 2026: the yearly figure went from $42M to $59M and the raise from $130M to $230M; the end year is kept at 2031.9. The yearly figure was rebuilt from the third-quarter research and general costs, which an independent checker confirmed at the source the same day and the review matched again to the SEC's tagged data (20.721 + 5.059 - 13.551 = 12.229 a quarter, $48.9M a year, plus $5M and $5M). Atebimetinib's outside cost is out, because the lines charge it. The company's own research staff are in, in full, because the accounts do not split them by drug; the draft had $10M a year of them on the pancreatic line and $3M here, which left about $6.7M a year in neither place. Stock pay ($8.2M) is in the yearly figure and out of the raise. The end year follows the tracker's rule: the lead drug's modelled launch, 2029.9, plus two years. The cash schedule from the balance sheet of 30 Sep 2026 ($50.8M x 5.15 = $261M, plus $115M and $25M of development and $100M of selling after launch, less $104M of gross profit on first sales and $166.1M of cash) gives a shortfall of $231M. The draft credited $10M of interest and the model's $46M of profit on first sales; the tracker's other records count no interest, and I count no profit in the first two years on sale, so the first sales are set against the cost of selling. The engine charges the yearly spending from 25 Nov 2026, so the 56 days between the balance sheet and that date are in the raise but are taken off neither the cash nor the value, as in the tracker's other records. Not supported by a filing: the $5M a year for the lung trial, the $5M a year for getting ready to sell, the $50M a year of selling after launch and the split of the development left."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-25",
   "checked": true,
   "grade": "Early signal",
   "assetId": "atebimetinib-first-line-pancreatic",
   "drug": "atebimetinib",
   "indication": "First-line metastatic pancreatic ductal adenocarcinoma, with modified gemcitabine/nab-paclitaxel",
-  "evidence": "There is no randomized evidence. The only efficacy data is the single-arm Phase 2a (n=55, cutoff 2026-04-24): median overall survival 17.3 months (95% CI 11.2 to not reached), median PFS 8.3 months (95% CI 5.9 to 9.6), confirmed response rate 36%, disease control 82%, median follow-up 11.6 months.",
-  "vsStandard": "The 17.3-month median survival compares with 8.5 months for gemcitabine/nab-paclitaxel in the older MPACT trial, but the comparison is cross-trial and the control is not matched. Daraxonrasib (approved second-line 2026-08-26) shows 60.7% response and 12.8-month PFS with chemotherapy first-line (n=61) against 36% and 8.3 months for atebimetinib.",
-  "mechanism": "Not validated for MEK inhibition in pancreatic cancer, where MEK inhibitors have failed before; the RAS pathway is validated only by the RAS(ON) inhibitor daraxonrasib, a different mechanism, and the record cites no human-genetics validation of pulsed MEK inhibition.",
-  "path": "Phase 3 MAPKeeper 301 (NCT07562152, n about 570, open-label, overall survival primary) is running with a design the record says FDA and EMA aligned on at end-of-Phase 2 (Dec 2025), with Fast Track and Orphan Drug designations; hazard ratio, power and interim analyses are not disclosed and nothing is filed.",
-  "risk": "The single-arm survival gain shrinks in the open-label randomized trial, or daraxonrasib plus chemotherapy (RASolute 303, primary completion about April 2028) becomes the first-line standard first and makes the gemcitabine/nab-paclitaxel comparator less relevant.",
+  "evidence": "One arm of 55 patients: median survival 17.3 months (95% CI 11.2 to not reached), 8.3 months without progression, response in 18 of 50, at 11.6 months of follow-up. No control group.",
+  "vsStandard": "Chemotherapy alone gave 8.5 months of survival in MPACT and 9.2 in NAPOLI 3, where its response rate was also 36%. Daraxonrasib with chemotherapy gave 61% response and 12.8 months without progression in 61 patients. All are separate trials.",
+  "mechanism": "Not proven here: two older MEK inhibitors failed in randomized trials with gemcitabine. RAS inhibitors, which act higher in the same pathway, do prolong life.",
+  "path": "One Phase 3 of about 570 patients, recruiting, with survival as the primary endpoint; the company says the FDA and the European agency accept the design. Filing about the end of 2028.",
+  "risk": "The survival gain shrinks against a control group that can take daraxonrasib later, or the rival becomes the standard first.",
   "provesIt": {
-   "event": "MAPKeeper 301 Phase 3 topline overall survival, guided mid-2028 and possibly sooner: a statistically significant result (the record's win case is a hazard ratio near 0.75 or better) would support a filing and move the grade toward proven once filed, while a miss would move it to contested. The 1H 2027 updated 55-patient Phase 2a survival data comes first but would not change the grade on its own.",
+   "event": "MAPKeeper 301 survival result",
    "date": "2028-06-30"
-  },
-  "_checkNote": "Early signal holds: the evidence is a single-arm n=55 Phase 2a, the MEK mechanism is unvalidated in pancreatic cancer, and the Phase 3 is unread. I added the PFS interval and noted the undisclosed hazard ratio and power, and said a positive Phase 3 would reach proven only on filing; every number checked against the record."
+  }
  }
 }

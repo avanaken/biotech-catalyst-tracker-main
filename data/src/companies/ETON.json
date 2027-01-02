@@ -1,0 +1,1279 @@
+{
+ "ticker": "ETON",
+ "name": "Eton Pharmaceuticals, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "Deer Park, Illinois, US",
+ "website": "https://etonpharma.com",
+ "status": "independent",
+ "statusNote": "No offer or strategic review was found. Eton is a buyer of products: Hemangeol, Impavido, ASN-001 and Libervant all came in 2026.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Eton buys and sells medicines for rare diseases, mostly in children. Sales were $57.9M in Q3 2026, up 158%, led by Hemangeol, which it relaunched in May 2026 at a much higher net price and whose patents end in October 2028.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $69.28 the market value is $2,376M on 34.298M diluted shares. The model values the products on sale at $730M and those not yet approved at $244M, or $28.72 a share (-58.5%); after $211M of overhead and other costs it is $22.56 (-67.4%).",
+ "therapeuticAreas": [
+  "Rare disease",
+  "Endocrinology",
+  "Dermatology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 69.28,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1998.2,
+  "sharesBasicM": 28.842215,
+  "sharesDilutedM": 34.298,
+  "sharesNote": "Basic: 28,842,215 shares at 2 Nov 2026 (10-Q cover). Diluted at $69.28: 4,975,240 options at $7.36 add 4.447M; 421,892 restricted units in full; and 587,570 performance units in full: 34.298M. The performance units vest only if the closing price reaches $72.36 or more on one trading day by 31 Jul 2029 and after two years of service from the grant on 31 Jul 2026 (10-Q, share-award note). The shares closed at $74.02 on 18 Dec 2026, the only close above the trigger, on two price sites (secondary; the exchange's own record was not opened), so I count them. Without them $29.22 a share. No warrants are left.",
+  "cashUSDm": 45.6,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $55.628M at 30 Sep 2026, no securities, less the $10.0M paid for Libervant in October 2026: $45.6M. Cash earned in Q4 is not counted because it is not reported; Q3 brought in about $35.2M from operations. The $3.0M loan payment due in November lowers cash and debt equally and is not adjusted.",
+  "debtUSDm": 34.1,
+  "debtNote": "Loan principal $22.0M (SOFR plus 6.55%, due 17 Dec 2027), its 5% exit fee of about $1.5M (my estimate of the base), and fixed sums owed for products: Increlex $2.5M due December 2026, Impavido $4.125M to 2030, and the $4.0M Alkindi sales milestone that management says will be booked in Q4 2026 (call; secondary). Whether the November loan payment and the December Increlex payment were made is not confirmed; either way the net is the same. Left out: $5.0M still owed to Ipsen for Increlex stock (its cost is in that line's margin), leases ($1.3M), and payments that depend on events, which are in the drug lines.",
+  "quarterlyOpexUSDm": 31.4,
+  "runwayGuidance": "Profitable: $49.9M of operating cash flow in nine months of 2026. The 10-K of 19 Mar 2026 says resources cover at least the next twelve months. 2026 guidance, raised three times: revenue above $175M and an adjusted EBITDA margin above 40% (5 Nov 2026). No 2027 guidance.",
+  "ltmRevenueUSDm": 141.1,
+  "consensusPriceTargetUSD": 80.75,
+  "analystRatingSummary": "4 analysts (stockanalysis.com, updated 23 Nov 2026, secondary): mean target $80.75, median $80.50, range $80 to $82. Revenue estimate for 2026: $179.9M. Trailing revenue is Q4 2025 ($21.3M) plus nine months of 2026 ($119.8M)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Not valued: tax losses ($49.7M federal and $52.4M state at 31 Dec 2025, much of it probably used in 2026) and the $14.7M deferred tax asset; up to $2.25M from the sale of DS-200; Esteve's option on Increlex outside the US (up to EUR 6.0M). Tax: the engine takes 21%. Q3 showed a $12.9M tax benefit from releasing a reserve, which is not a normal rate; state tax would come on top of 21%.",
+ "thesis": {
+  "bull": [
+   "Sales rose 158% in Q3 2026, and guidance was raised three times in the year.",
+   "The business is profitable: $23.0M of operating income in Q3 after a one-off $3.0M payment.",
+   "Three FDA decisions and two filings are due by the end of 2027, with Libervant first in March.",
+   "Desmoda, Khindivi and ASN-001 have patents into the 2040s."
+  ],
+  "bear": [
+   "Hemangeol, about two fifths of sales on my split, loses its patents in October 2028.",
+   "The company does not say what any product sells.",
+   "ASN-001, meant to be the largest product, rests on one trial done only in China.",
+   "Galzin and Impavido have no listed patent, and three smaller products are generics.",
+   "It takes every peak doubled and every approval certain ($67.14) to bring the model near the price."
+  ],
+  "keyDebate": "Can Eton replace Hemangeol before 2029 and go on growing towards its $500M sales goal for 2030? The model has $265M of risk-weighted sales in 2030 ($294M if everything is approved)."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-27",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "End of 2026 or early 2027 (release); no filing found by 26 Dec 2026",
+   "certainty": "guided",
+   "event": "Glyburide application filed with the FDA",
+   "assetId": "glyburide",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "winLooksLike": "Filed and accepted with a priority review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "January 2027 (release)",
+   "certainty": "guided",
+   "event": "First patient dosed in the blood-level study of ASN-001",
+   "assetId": "asn-001",
+   "type": "Trial start",
+   "importance": "low",
+   "winLooksLike": "Dosing starts on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-25",
+   "dateLabel": "Mid to late March 2027 (my estimate from last year's date, 19 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "hemangeol",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "2027 revenue guided well above the $232M yearly rate of Q3 2026, and any figure for Hemangeol.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009060/ex_889836.htm"
+  },
+  {
+   "date": "2027-03-23",
+   "windowEnd": "2027-03-23",
+   "dateLabel": "23 Mar 2027 (goal date; Aquestive)",
+   "certainty": "fixed",
+   "event": "FDA decision on Libervant from age 12",
+   "assetId": "libervant",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Full approval, with no new exclusivity claim.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001398733/000139873326000073/q32026-ex991earningsrelease.htm"
+  },
+  {
+   "date": "2027-03-29",
+   "windowEnd": "2027-03-29",
+   "dateLabel": "29 Mar 2027 (goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on Libervant for ages 6 to 11",
+   "assetId": "libervant",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Approval, and a launch in April 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+  },
+  {
+   "date": "2027-05-28",
+   "windowEnd": "2027-05-28",
+   "dateLabel": "28 May 2027 (goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on Khindivi under age 5",
+   "assetId": "khindivi-under-5",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Approval with no lower age limit.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (release of 5 Nov 2026); second half of 2027 in the release of 5 Aug 2026; mid-2027 on the call (secondary)",
+   "certainty": "guided",
+   "event": "ASN-001 application filed with the FDA",
+   "assetId": "asn-001",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "winLooksLike": "The FDA accepts a filing that rests on one trial done in China.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "hemangeol",
+   "drug": "propranolol oral solution",
+   "brand": "Hemangeol",
+   "codes": "",
+   "indication": "Infantile hemangioma that needs treatment by mouth (US)",
+   "modality": "oral small molecule (propranolol solution)",
+   "target": "Beta-adrenergic receptors (blocker)",
+   "mechanism": "A beta blocker that shrinks a common blood-vessel growth of infancy.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in March 2014, the launch year used here, so no launch-phase margin applies. Eton has sold it since 1 May 2026.",
+   "designations": "Two listed patents, both ending on 16 Oct 2028; no exclusivity is listed (FDA Orange Book, read 26 Dec 2026).",
+   "rights": "US licence from Pierre Fabre: $14.0M paid; 8% royalty until the patents end.",
+   "econType": "owned",
+   "netMarginPct": 81,
+   "econNote": "My estimate, 81%: 100 less product cost 6, royalty owed 8 and direct selling cost 5. The royalty stops with the patents; I do not add it back in the small tail after 2028. Selling cost was put at about $3.5M a year (call; secondary).",
+   "peakSalesUSDm": 105,
+   "peakSalesBasis": "US net sales. Eton publishes no sales by product, so this is my split of the third quarter. At $24M it is 41% of the $57.9M. Two checks: 8,000 courses a year at $10,000 is $20M a quarter, and management said both volume and price ran at or above those figures (call; secondary), so about 9,000 at $10,500 gives $23.6M; and company sales rose by $33.7M from Q1 to Q3, more than the older products had been adding. Under its former owner it sold only $11.7M in the whole of 2025 (IQVIA, in Eton's 8-K), so nearly all of today's sales come from a much higher net price. Peak $105M in 2028: 10,000 courses, management's aim, at $10,500. Path: 2027 $100M, 2028 $91M, 2029 $38M, 2030 $19M, 2031 $9M, 2032 $5M, 2033 $3M, 2034 $2M. Peak halved $27.16 a share, doubled $31.90 (today's sales kept).",
+   "currentAnnualSalesUSDm": 96,
+   "launchYear": 2014.2,
+   "yearsToPeak": 14.13,
+   "loeYear": 2028.79,
+   "loeBasis": "2028.79: both patents end on 16 Oct 2028. Rubicon's generic filing was settled in January 2026 on terms that are not public, so an earlier licensed entry cannot be ruled out; a second filer, Annora, accepted a consent judgment in 2024 (search summary only). The FDA's data show no approved copy at this strength on 22 Dec 2026; two other makers sell propranolol liquids at other strengths, used off label. Entry at the start of 2028: $27.46 a share. Two years later than the patents: $31.59.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The risk of a generic is in the end date.",
+   "keyTrial": "Pivotal placebo-controlled trial behind the 2014 approval; not re-read.",
+   "efficacy": "Approved on a controlled trial; figures not re-read.",
+   "safety": "Slow heart rate, low blood pressure, low blood sugar and wheezing are the known risks of the class (general knowledge).",
+   "evidenceGaps": "Actual sales, the share of courses that are paid for, and the Rubicon entry date.",
+   "nextCatalyst": "2027 guidance, about March 2027.",
+   "competition": "Off-label generic propranolol liquids; off-label timolol eye drops for milder cases; from 2028 its own generics and perhaps ASN-001.",
+   "categoryName": "Infantile hemangioma",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Generic propranolol, off-label timolol, ASN-001.",
+   "risks": [
+    "A licensed generic before October 2028",
+    "60% to 65% of volume brings in almost nothing (call; secondary)",
+    "Payers resist a price far above that of older liquids"
+   ],
+   "sources": [
+    {
+     "name": "Eton 8-K: US licence for Hemangeol",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926006209/eton20260223c_8k.htm"
+    },
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Hemangeol",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=205410&Appl_type=N"
+    },
+    {
+     "name": "FDA Drugs@FDA data (openFDA): propranolol oral solutions",
+     "date": "2026.12.22",
+     "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PROPRANOLOL+HYDROCHLORIDE%22+AND+products.dosage_form:SOLUTION&limit=50"
+    },
+    {
+     "name": "Robins Kaplan bulletin: generic litigation settlements, Q1 2026 (Rubicon and Hemangeol; secondary)",
+     "date": "2026",
+     "url": "https://www.robinskaplan.com/newsroom/insights/generically-speaking-hatch-waxman-bulletin-2026-q1-anda-litigation-settlements"
+    },
+    {
+     "name": "Eton Q3 2026 call, transcript (secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/eton-pharma-eton-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q2 2026 call, automated transcript (secondary)",
+     "date": "2026.08.14",
+     "url": "https://www.tradingkey.com/news/transcripts/262105731-tradingkey"
+    },
+    {
+     "name": "Eton Q1 2026 call, transcript (secondary)",
+     "date": "2026.05.15",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/15/eton-eton-q1-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "hydrocortisone",
+   "drug": "hydrocortisone granules and oral solution",
+   "brand": "Alkindi Sprinkle and Khindivi",
+   "codes": "",
+   "indication": "Adrenal insufficiency in children (US)",
+   "modality": "oral small molecule",
+   "target": "Glucocorticoid receptor (agonist)",
+   "mechanism": "Replaces the missing hormone cortisol in small, exact doses.",
+   "stage": "Approved",
+   "stageDetail": "Alkindi Sprinkle approved in September 2020; Khindivi in May 2025 from age 5.",
+   "designations": "Alkindi: patents end on 19 Nov 2032, 10 Jan 2033 and 12 May 2034. Khindivi: two end on 23 Feb 2043. No exclusivity is listed for either, so the orphan exclusivity the 10-K expected for Alkindi does not appear (FDA Orange Book, read 26 Dec 2026).",
+   "rights": "Licensed from Diurnal: royalty 11% to 17%; up to $44.0M of sales milestones.",
+   "econType": "owned",
+   "netMarginPct": 67,
+   "econNote": "My estimate, 67%: 100 less product cost 10, royalty owed 13 and direct selling cost 10. The $4.0M milestone expected in Q4 2026 is in debt. Later sales milestones have no published levels and are left out, which flatters this line.",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "US net sales. Eton publishes no sales by product, so this is my split of the third quarter. At $9M it is $36M a year, about 700 children at $51,000. More than 600 were on treatment in August; the goal is 1,000. The company puts the two at $50M or more at peak (call; secondary), which I take as the peak without the under-5 use of Khindivi. Path: 2027 $38M, 2028 $42M, 2029 $47M, 2030 $50M, 2031 $50M, 2032 $50M, 2033 $50M, 2034 $50M, 2035 $50M, 2036 $20M, 2037 $10M, 2038 $5M, 2039 $3M, 2040 $2M, 2041 $1M.",
+   "currentAnnualSalesUSDm": 36,
+   "launchYear": 2020.8,
+   "yearsToPeak": 9.5,
+   "loeYear": 2036,
+   "loeBasis": "2036, a blended date: half the value on Alkindi's last patent (12 May 2034), a third on a Khindivi generic at the start of 2036 and a sixth on Khindivi's patents (23 Feb 2043). The first draft split the Khindivi half evenly (2036.5).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The risk of a generic is in the end date.",
+   "keyTrial": "None running.",
+   "efficacy": "Approved; the trials were not re-read.",
+   "safety": "Known effects of steroid replacement; adrenal crisis if underdosed.",
+   "evidenceGaps": "Net price, patients by product, the sales levels of the milestones.",
+   "nextCatalyst": "FDA decision on under-5 use, 28 May 2027.",
+   "competition": "Generic hydrocortisone tablets, split or crushed, and pharmacy-made liquids. Crenessity lowers the steroid dose in one cause of the disease and is used with it.",
+   "categoryName": "Adrenal insufficiency",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Generic hydrocortisone, Cortef, compounded liquids.",
+   "risks": [
+    "Cheap tablets remain the default",
+    "A generic of the granules before 2034"
+   ],
+   "sources": [
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "Eton Q2 2026 results release",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000143774926027672/ex_974033.htm"
+    },
+    {
+     "name": "Eton Form 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/eton20251231_10k.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Alkindi Sprinkle",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213876&Appl_type=N"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Khindivi",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=218980&Appl_type=N"
+    },
+    {
+     "name": "Eton Q4 2025 call, transcript (secondary)",
+     "date": "2026.03.19",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/19/eton-pharma-eton-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q2 2026 call, automated transcript (secondary)",
+     "date": "2026.08.14",
+     "url": "https://www.tradingkey.com/news/transcripts/262105731-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "increlex",
+   "drug": "mecasermin (recombinant IGF-1)",
+   "brand": "Increlex",
+   "codes": "",
+   "indication": "Severe primary IGF-1 deficiency in children, present label (US)",
+   "modality": "recombinant protein (mecasermin, injection)",
+   "target": "IGF-1 receptor (agonist)",
+   "mechanism": "Replaces a growth factor that these children lack.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in August 2005. Bought from Ipsen in December 2024.",
+   "designations": "No patent or live exclusivity was found.",
+   "rights": "Owned in the US; Esteve sells it elsewhere for up to ten years.",
+   "econType": "owned",
+   "netMarginPct": 76,
+   "econNote": "My estimate, 76%: 100 less product cost 16, royalty owed 0 and direct selling cost 8. Product cost is set high because it is a protein made for few patients. Sales abroad lose money at the gross line and have no value here.",
+   "peakSalesUSDm": 35,
+   "peakSalesBasis": "US net sales. Eton publishes no sales by product, so this is my split of the third quarter. At $7.5M it is $30M a year, about 120 children at $250,000. Over 100 were on treatment in March 2026, with a goal of 120 by the end of the year; about 200 US children fit the label. Peak $35M: 140 children. The price is my estimate from a list-price site and is not confirmed. Path: 2027 $31M, 2028 $34M, 2029 $35M, 2030 $35M, 2031 $35M, 2032 $35M, 2033 $35M, 2034 $35M, 2035 $35M, 2036 $35M, 2037 $28M, 2038 $22M, 2039 $17M, 2040 $13M, 2041 $11M, 2042 $8M.",
+   "currentAnnualSalesUSDm": 30,
+   "launchYear": 2005.7,
+   "yearsToPeak": 23.3,
+   "loeYear": 2037,
+   "loeBasis": "2037: my assumption, not a legal date. With no patent, a copy could come at any time, but it is a protein for a few hundred patients and none is known to be in development (thin search). I allow ten years and then a slow fall. The only dated terms are supply contracts: the maker of the drug substance is contracted to December 2032 and the filler to November 2027, first term (10-Q). If both Increlex lines began to fall at the start of 2033: $27.07 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The risk of a generic is in the end date.",
+   "keyTrial": "None running.",
+   "efficacy": "Raises growth in children with the deficiency; older trials not re-read.",
+   "safety": "Low blood sugar; the label warns of tumours. A safety registry runs to 2027.",
+   "evidenceGaps": "Net price and present patient count.",
+   "nextCatalyst": "First patient in the label study, early 2027.",
+   "competition": "Growth hormone, which works poorly in this group.",
+   "categoryName": "Growth disorders",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Growth hormone products, vosoritide (other growth disorders).",
+   "risks": [
+    "A supply failure: one maker each for substance and filling",
+    "A price challenge by payers"
+   ],
+   "sources": [
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+    },
+    {
+     "name": "Eton Form 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/eton20251231_10k.htm"
+    },
+    {
+     "name": "Eton Q4 2025 call, transcript (secondary)",
+     "date": "2026.03.19",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/19/eton-pharma-eton-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "galzin",
+   "drug": "zinc acetate",
+   "brand": "Galzin",
+   "codes": "",
+   "indication": "Wilson disease, maintenance after copper removal (US)",
+   "modality": "oral small molecule",
+   "target": "Copper uptake in the gut",
+   "mechanism": "Zinc makes gut cells hold copper, which then leaves the body with them.",
+   "stage": "Approved",
+   "stageDetail": "On the US market for decades; sold by Eton since March 2025.",
+   "designations": "No patent and no exclusivity is listed (FDA Orange Book, read 26 Dec 2026).",
+   "rights": "Bought from Teva; 10% royalty for ten years.",
+   "econType": "owned",
+   "netMarginPct": 72,
+   "econNote": "My estimate, 72%: 100 less product cost 8, royalty owed 10 and direct selling cost 10. ",
+   "peakSalesUSDm": 25,
+   "peakSalesBasis": "US net sales. Eton publishes no sales by product, so this is my split of the third quarter. At $4M it is $16M a year, about 400 patients at $40,000; over 300 were on it in March 2026. At least 800 US patients take some form of zinc (call; secondary). Peak $25M: about 625 patients. Path: 2027 $17M, 2028 $21M, 2029 $24M, 2030 $25M, 2031 $10M, 2032 $5M, 2033 $3M, 2034 $1M.",
+   "currentAnnualSalesUSDm": 16,
+   "launchYear": 2025.2,
+   "yearsToPeak": 4.8,
+   "loeYear": 2031,
+   "loeBasis": "2031: my assumption. Nothing protects it, and a much higher price invites a copy; four years is about what a filer needs.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The risk of a generic is in the end date.",
+   "keyTrial": "None running.",
+   "efficacy": "Accepted maintenance treatment; not compared with Eton's newer form for outcome.",
+   "safety": "Stomach upset: 8 of 12 volunteers had treatment-related side effects in the company's November 2026 study.",
+   "evidenceGaps": "Net price and present patient count.",
+   "nextCatalyst": "None dated.",
+   "competition": "Shop-bought zinc, penicillamine, trientine, Cuvrior.",
+   "categoryName": "Wilson disease",
+   "categoryArea": "Rare disease",
+   "categoryComparators": "Cuvrior, generic trientine and penicillamine, other zinc salts.",
+   "risks": [
+    "A generic at any time",
+    "Patients stay on cheap zinc"
+   ],
+   "sources": [
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Galzin",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=020458&Appl_type=N"
+    },
+    {
+     "name": "Eton Q4 2025 call, transcript (secondary)",
+     "date": "2026.03.19",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/19/eton-pharma-eton-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q2 2026 call, automated transcript (secondary)",
+     "date": "2026.08.14",
+     "url": "https://www.tradingkey.com/news/transcripts/262105731-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "desmoda",
+   "drug": "desmopressin oral solution",
+   "brand": "Desmoda",
+   "codes": "ET-600",
+   "indication": "Central diabetes insipidus (US)",
+   "modality": "oral small molecule",
+   "target": "Vasopressin V2 receptor (agonist)",
+   "mechanism": "Replaces the hormone that lets the kidneys hold water; the liquid allows small doses.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA on 25 Feb 2026; on sale since 9 March 2026.",
+   "designations": "Two listed patents, both ending on 3 Apr 2044; no exclusivity is listed (FDA Orange Book, read 26 Dec 2026).",
+   "rights": "From Tulex: royalty 12.5% to 17%.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "My estimate, 66%: 100 less product cost 8, royalty owed 14 and direct selling cost 12. ",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "US net sales. Eton publishes no sales by product, so this is my split of the third quarter. At $4M it is $16M a year, about 200 patients at the $80,000 management expects (call; secondary). Peak $40M, the middle of the company's $30M to $50M: 500 patients out of 3,000 to 4,000 US children. Path: 2027 $18M, 2028 $24M, 2029 $31M, 2030 $37M, 2031 $40M, 2032 $40M, 2033 $40M, 2034 $40M, 2035 $40M, 2036 $40M, 2037 $40M, 2038 $21M, 2039 $10M, 2040 $5M, 2041 $2M, 2042 $1M.",
+   "currentAnnualSalesUSDm": 16,
+   "launchYear": 2026.19,
+   "yearsToPeak": 5,
+   "loeYear": 2038.2,
+   "loeBasis": "2038.2, a blended date. Two thirds of the odds on a generic at the start of 2036 (a challenge that ends in a settlement or a loss; the drug itself is old, only the liquid is patented, and the claims were not read), one third on the patents (3 Apr 2044). The first draft gave the patents even odds; the second check cut them to one in three, because they are untested, no exclusivity is listed, and Hemangeol drew two generic filers when it sold only $11.7M a year. With even odds the date was 2039.4. On the patents alone, with the same change for Khindivi and ASN-001: $32.89 a share; with no weight on those patents: $27.24.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The risk of a generic is in the end date.",
+   "keyTrial": "A 75-person blood-level study (search summary).",
+   "efficacy": "Same blood levels as the older product; no outcome trial was needed.",
+   "safety": "Low blood sodium is the main risk of the drug.",
+   "evidenceGaps": "Patient count and net price after the launch period.",
+   "nextCatalyst": "None dated.",
+   "competition": "Generic desmopressin tablets and nasal spray.",
+   "categoryName": "Central diabetes insipidus",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "DDAVP and generics.",
+   "risks": [
+    "Payers ask for generic tablets first",
+    "A generic filing: no exclusivity stands in the way"
+   ],
+   "sources": [
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "Eton 2025 results release",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009060/ex_889836.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Desmoda",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219873&Appl_type=N"
+    },
+    {
+     "name": "Eton Q4 2025 call, transcript (secondary)",
+     "date": "2026.03.19",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/19/eton-pharma-eton-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q2 2026 call, automated transcript (secondary)",
+     "date": "2026.08.14",
+     "url": "https://www.tradingkey.com/news/transcripts/262105731-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "other-products",
+   "drug": "carglumic acid, betaine, nitisinone and PKU Golike",
+   "brand": "Smaller products",
+   "codes": "",
+   "indication": "Rare metabolic diseases (US)",
+   "modality": "generic medicines and a medical food",
+   "target": "Several",
+   "mechanism": "Three generic medicines for inborn errors of metabolism and one medical food.",
+   "stage": "Approved",
+   "stageDetail": "On the market: carglumic acid (2021), betaine (2023), nitisinone (2024), PKU Golike (US rights 2024).",
+   "designations": "None: three are themselves generics.",
+   "rights": "PKU Golike pays 30% of sales after product cost; royalties on the generics were not found.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "My estimate, 66%: 100 less product cost 27, royalty owed 3 and direct selling cost 4. Costs are set well above the branded products; the figure itself is not published.",
+   "peakSalesUSDm": 30,
+   "peakSalesBasis": "US net sales. This is what is left of Q3 sales once the other lines and $1.2M of sales abroad are taken off: $8.2M, or $33M a year. It carries all the error in my other splits. I let it slip to $30M. Path: 2027 $32M, 2028 $31M, 2029 $31M, 2030 $24M, 2031 $19M, 2032 $14M, 2033 $11M, 2034 $9M, 2035 $7M.",
+   "currentAnnualSalesUSDm": 32.9,
+   "launchYear": 2021.9,
+   "yearsToPeak": 8,
+   "loeYear": 2030,
+   "loeBasis": "2030: my assumption for when rivals start to take these sales. They fade more slowly than a brand that meets its first generic, so I use the slower of the engine's curves.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The risk of a generic is in the end date.",
+   "keyTrial": "None running.",
+   "efficacy": "Copies of approved drugs.",
+   "safety": "As for the original drugs.",
+   "evidenceGaps": "Sales of each product.",
+   "nextCatalyst": "None dated.",
+   "competition": "Carbaglu and at least one other generic; Cystadane; Orfadin and generics.",
+   "categoryName": "Metabolic disease generics",
+   "categoryArea": "Rare disease",
+   "categoryComparators": "Carbaglu, Cystadane, Orfadin.",
+   "risks": [
+    "More generic makers",
+    "Loss of the single pharmacy channel"
+   ],
+   "sources": [
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "Eton Form 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/eton20251231_10k.htm"
+    }
+   ]
+  },
+  {
+   "id": "impavido",
+   "drug": "miltefosine",
+   "brand": "Impavido",
+   "codes": "",
+   "indication": "Leishmaniasis from age 12 (US)",
+   "modality": "oral small molecule",
+   "target": "Parasite membranes",
+   "mechanism": "A medicine taken by mouth that kills the parasite.",
+   "stage": "Approved",
+   "stageDetail": "On the US market since 2016; sold by Eton since 26 Sep 2026.",
+   "designations": "No patent and no exclusivity is listed (FDA Orange Book, read 26 Dec 2026).",
+   "rights": "Licensed from Knight to 31 Mar 2032 with yearly renewals. Knight takes 55% of the first $7.0M a year and 50% above, and bears the product cost.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, 35%: 100 less product cost 0, royalty owed 53 and direct selling cost 12. The $4.1M of fixed fees still owed is in debt. Up to $4.0M falls due at cumulative sales of $50M to $200M, beyond this path for years.",
+   "peakSalesUSDm": 10,
+   "peakSalesBasis": "US net sales. \"Multiple millions\" a year by management's account (call; secondary); past sales were not found. $10M is my reading. Today's sales are entered as zero because Q3 held only its first few days.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.74,
+   "yearsToPeak": 3,
+   "loeYear": 2032.25,
+   "loeBasis": "2032.25: the end of the first term. A generic could come sooner.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The risk of a generic is in the end date.",
+   "keyTrial": "None running.",
+   "efficacy": "Approved; not re-read.",
+   "safety": "Harms the unborn child (boxed warning; general knowledge).",
+   "evidenceGaps": "Past US sales and price.",
+   "nextCatalyst": "None dated.",
+   "competition": "Amphotericin B by infusion.",
+   "categoryName": "Leishmaniasis",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "AmBisome.",
+   "risks": [
+    "Very few US cases"
+   ],
+   "sources": [
+    {
+     "name": "Eton release: Impavido licence",
+     "date": "2026.05.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926017799/ex_964501.htm"
+    },
+    {
+     "name": "Eton Form 10-Q for Q2 2026",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926027684/eton20260630_10q.htm"
+    },
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Impavido",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=204684&Appl_type=N"
+    }
+   ]
+  },
+  {
+   "id": "libervant",
+   "drug": "diazepam buccal film",
+   "brand": "Libervant",
+   "codes": "",
+   "indication": "Seizure clusters in epilepsy (US)",
+   "modality": "small molecule (diazepam film for the cheek)",
+   "target": "GABA-A receptor",
+   "mechanism": "A film placed inside the cheek that releases a rescue dose of diazepam.",
+   "stage": "Filed",
+   "stageDetail": "Under FDA review. Age 12 and over: tentative approval since August 2022, goal date 23 Mar 2027. Ages 6 to 11: 29 Mar 2027. Ages 2 to 5: approved in April 2024, then set aside by a court in February 2025; no date.",
+   "designations": "Patents into 2038 (company); 2036 to 2037 before any extension (Aquestive). Orphan designation; whether Libervant itself holds any exclusivity is not settled.",
+   "rights": "US licence from Aquestive, 13 Oct 2026: $10.0M paid; up to $47.5M more; mid-teens royalty; Aquestive supplies it for 20 years.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate, 55%: 100 less product cost 15, royalty owed 15 and direct selling cost 15. The supply price is not published. A new team of under 20 people will call on about 2,000 child neurologists (call; secondary).",
+   "peakSalesUSDm": 60,
+   "peakSalesBasis": "US net sales, $60M, my estimate. The rescue market is above $450M a year and nearly half of it sits with child neurologists (company), about $220M; a quarter of that is $55M, plus a little from adults. Valtoco, the nasal spray that leads, sold $295M to $300M in 2025. In a survey 71% chose the film if it worked as well, but no trial compares them. A generic of Valtoco, whose last listed patent ends in October 2032, would press the price. Management declined to give a sales figure. Peak halved $27.27 a share, doubled $31.62. Path before odds: 2028 $7M, 2029 $23M, 2030 $41M, 2031 $55M, 2032 $60M, 2033 $60M, 2034 $60M, 2035 $60M, 2036 $60M, 2037 $24M, 2038 $12M, 2039 $6M, 2040 $3M, 2041 $2M, 2042 $1M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 5,
+   "loeYear": 2037,
+   "loeBasis": "2037: the middle of Aquestive's 2036 to 2037 and Eton's \"into 2038\".",
+   "remainingDevCostUSDm": 15.4,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 88,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug 90%, cut to 88%. For: tentative approval means the FDA has found it approvable, and Valtoco's orphan exclusivity ends on 10 Jan 2027. Against: a court has already undone one approval, and Valtoco was itself approved for ages 2 to 5 in April 2025, so another claim is possible. Next event 90%. The $15.4M: $10.0M at first sale, $2.5M on the 6 to 11 approval, and $5.0M as my allowance for the $35.0M of sales milestones, whose levels are not published, times 88%. The first-sale payment halves if ages 2 to 5 lack full approval; I use the full one.",
+   "keyTrial": "NCT03428360, open-label safety, ages 2 to 65, 149 patients; blood-level studies against rectal gel.",
+   "efficacy": "Judged on matching blood levels. No controlled trial of seizure outcome is listed.",
+   "safety": "Sleepiness; boxed warnings of the class.",
+   "evidenceGaps": "Price, supply cost, standing of ages 2 to 5, outcome of the FDA's appeal.",
+   "nextCatalyst": "FDA decisions, 23 and 29 Mar 2027.",
+   "competition": "Valtoco, Nayzilam, rectal diazepam.",
+   "categoryName": "Seizure rescue",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Valtoco, Nayzilam, Diastat.",
+   "risks": [
+    "A new exclusivity fight with the maker of Valtoco",
+    "Two nasal sprays are well established",
+    "A new sales force in a new field"
+   ],
+   "sources": [
+    {
+     "name": "Eton 8-K: Libervant licence and supply agreement",
+     "date": "2026.10.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000143774926032600/eton20261013_8k.htm"
+    },
+    {
+     "name": "Eton and Aquestive joint release on Libervant",
+     "date": "2026.10.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926032600/ex_1025429.htm"
+    },
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "Aquestive Q3 2026 results release",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001398733/000139873326000073/q32026-ex991earningsrelease.htm"
+    },
+    {
+     "name": "Aquestive Form 10-K for 2025 (Libervant history)",
+     "date": "2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000018/aqst-20251231.htm"
+    },
+    {
+     "name": "Neurelis release: Valtoco sales in 2025",
+     "date": "2026.01.12",
+     "url": "https://www.prnewswire.com/news-releases/neurelis-provides-business-update-highlighting-transformational-2025-results-302658103.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03428360: Libervant, open-label safety",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT03428360"
+    },
+    {
+     "name": "Eton Q3 2026 call, transcript (secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/eton-pharma-eton-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "khindivi-under-5",
+   "drug": "hydrocortisone oral solution, new formulation",
+   "brand": "Khindivi",
+   "codes": "",
+   "indication": "Adrenal insufficiency under age 5 (US), sales added to the line above",
+   "modality": "oral small molecule",
+   "target": "Glucocorticoid receptor (agonist)",
+   "mechanism": "As above, in a formula suited to infants.",
+   "stage": "Filed",
+   "stageDetail": "Supplement under FDA review; goal date 28 May 2027.",
+   "designations": "Khindivi's two patents end on 23 Feb 2043; whether they cover the new formula is not known.",
+   "rights": "Diurnal terms: 11% to 17%.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "My estimate, 70%: 100 less product cost 10, royalty owed 15 and direct selling cost 5. ",
+   "peakSalesUSDm": 15,
+   "peakSalesBasis": "$15M a year on top of the main line: about 300 more children at $50,000. The company spoke of more than $20M (call; wording unclear). I take less because many of these children would move over from Alkindi Sprinkle, which Eton already sells.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.5,
+   "yearsToPeak": 4,
+   "loeYear": 2037.9,
+   "loeBasis": "2037.9: two thirds on the start of 2036, one third on 23 Feb 2043 (the first draft: even odds, 2039).",
+   "remainingDevCostUSDm": 0.5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 90,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate 90%, kept: a study showed the same blood levels as Alkindi Sprinkle, and the drug is already approved from age 5.",
+   "keyTrial": "Blood-level comparison with Alkindi Sprinkle (size not found).",
+   "efficacy": "Same blood levels as Alkindi Sprinkle (company).",
+   "safety": "As above.",
+   "evidenceGaps": "Study size; number of children under 5.",
+   "nextCatalyst": "FDA decision, 28 May 2027.",
+   "competition": "Alkindi Sprinkle, crushed tablets, pharmacy-made liquids.",
+   "categoryName": "Adrenal insufficiency",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Alkindi Sprinkle, compounded hydrocortisone.",
+   "risks": [
+    "It mainly replaces Alkindi Sprinkle"
+   ],
+   "sources": [
+    {
+     "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Khindivi",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=218980&Appl_type=N"
+    },
+    {
+     "name": "Eton Q3 2026 call, transcript (secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/eton-pharma-eton-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q4 2025 call, transcript (secondary)",
+     "date": "2026.03.19",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/19/eton-pharma-eton-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "glyburide",
+   "drug": "glyburide oral suspension",
+   "brand": "Amglidia (Europe)",
+   "codes": "",
+   "indication": "Neonatal diabetes (US)",
+   "modality": "oral small molecule",
+   "target": "Potassium channel of the insulin-making cell",
+   "mechanism": "Closes a channel that a gene fault holds open, so the cell releases insulin again.",
+   "stage": "Phase 3",
+   "stageDetail": "Entered as Phase 3: the studies are complete and the application is planned for the end of 2026 or early 2027. No filing was found by 26 Dec 2026. Approved in Europe in 2018.",
+   "designations": "Orphan designation and Fast Track.",
+   "rights": "US rights from AMMTeK: up to $1.85M more; 14% royalty.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "My estimate, 66%: 100 less product cost 10, royalty owed 14 and direct selling cost 10. ",
+   "peakSalesUSDm": 10,
+   "peakSalesBasis": "$10M: about 300 US patients (10-K), two thirds treated, $50,000 each, my price.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 3,
+   "loeYear": 2035,
+   "loeBasis": "2035: seven years of orphan exclusivity from approval.",
+   "remainingDevCostUSDm": 2.5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 75%: approved in Europe since 2018, the active drug is old, and the blood-level study is done. Below the filed rate because the FDA has not accepted a filing.",
+   "keyTrial": "NCT02375828, 10 patients, completed 2016.",
+   "efficacy": "Small open studies in Europe; figures not found.",
+   "safety": "Low blood sugar.",
+   "evidenceGaps": "Filing date, results of the bridging study.",
+   "nextCatalyst": "Filing, by early 2027.",
+   "competition": "Crushed or pharmacy-made glyburide; insulin.",
+   "categoryName": "Neonatal diabetes",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Off-label glyburide tablets.",
+   "risks": [
+    "A very small market",
+    "Families stay on crushed tablets"
+   ],
+   "sources": [
+    {
+     "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+    },
+    {
+     "name": "Eton Form 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/eton20251231_10k.htm"
+    },
+    {
+     "name": "Eton Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT02375828: glyburide suspension in neonatal diabetes",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT02375828"
+    }
+   ]
+  },
+  {
+   "id": "asn-001",
+   "drug": "timolol 0.5% gel for the skin",
+   "brand": "",
+   "codes": "ASN-001",
+   "indication": "Superficial infantile hemangioma (US)",
+   "modality": "small molecule (timolol gel for the skin)",
+   "target": "Beta-adrenergic receptors (blocker)",
+   "mechanism": "The same kind of drug as Hemangeol, put on the skin.",
+   "stage": "Phase 3",
+   "stageDetail": "Entered as Phase 3: a placebo-controlled Phase 2/3 trial in 168 infants is complete. A 24-patient blood-level study starts dosing in January 2027. Filing: second half of 2027 (release of 5 Aug 2026), \"2027\" (release of 5 Nov 2026), mid-2027 on the call (secondary). Launch 2028.8 here: a filing about October 2027 and a ten-month review; the company plans a launch in 2028. The first draft had 2028.6.",
+   "designations": "Patents to 2044 (company). Orphan status not found.",
+   "rights": "US licence from Auson, 31 Jul 2026: $3.0M paid; $5.0M at first sale; up to $28.5M as yearly sales pass $20M to $280M; royalty 10% to $200M of lifetime sales, 13% to $400M, then 15%.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "My estimate, 66%: 100 less product cost 8, royalty owed 12 and direct selling cost 14. A small extra sales team for child skin doctors is being considered.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "US net sales, $120M: 10,000 infants at $12,000. The company says over 10,000 a year already get off-label timolol eye drops. It gives 20,000 to 30,000 a year as the market in its release, but on the August call that range included Hemangeol. Management expects it to become the largest product and to net more per course than Hemangeol; it gives no figure. Cheap generic timolol drops are the real rival, which is why I stop at 10,000. Peak halved $27.51 a share, doubled $31.13. Path before odds: 2029 $6M, 2030 $32M, 2031 $67M, 2032 $100M, 2033 $119M, 2034 $120M, 2035 $120M, 2036 $120M, 2037 $120M, 2038 $55M, 2039 $26M, 2040 $13M, 2041 $7M, 2042 $4M, 2043 $3M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2038.1,
+   "loeBasis": "2038.1, a blended date. Two thirds of the odds on a generic at the start of 2036 (a challenge that ends in a settlement or a loss; the drug itself is old, only the gel is patented, and the claims were not read), one third on the patents (2044 by the company's account; the product is not yet in the FDA's list). The first draft gave them even odds (2039.3).",
+   "remainingDevCostUSDm": 13.2,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 60%, cut to 35%. The trial result was clear: 56% clear or nearly clear at week 24 on two doses a day and 42% on three, against 15% on placebo. But all eight sites were in China, the trial was entered in the US registry only in November 2024, more than two years after it ended, no results are posted there, the higher dose did worse, and no p-values or safety figures were in the release. US rules allow approval on foreign data alone only if the data apply to US patients and practice, the investigators are of recognised competence and the FDA can rely on the data. What the FDA has said, as far as found: nothing in a release or a filing. The release of 5 Aug 2026 mentions no FDA agreement and no trial site; it says only that Eton will run a bridging study and file when it is done. On calls (third-party transcripts) management said that the FDA had reviewed the protocol of that study, that it is the only study needed before filing, and that the earlier owner met the FDA many times in ten years. So the FDA's view of the Chinese trial is known only from management's account, and the second check cut the odds from the first draft's 40%. 85% that the blood-level study succeeds, then about 41% for filing and approval. At half these odds (17.5%): $27.51 a share; at the draft's 40%: $29.06; at 60%: $30.44; at certain approval $33.20; at zero $26.31. The $13.2M: $4.0M for the study, about $4.5M for the filing fee (my estimate), and $4.7M for the $5.0M at first sale and the first three sales milestones ($8.5M), times 35%.",
+   "keyTrial": "NCT06677853, Phase 2/3, randomised, double-blind, 168 infants aged 35 to 150 days, eight sites in China, completed June 2022.",
+   "efficacy": "Week 24, clear or nearly clear: 56% twice a day, 42% three times a day, 15% placebo (company release; no p-values).",
+   "safety": "Not in the release. Absorbed timolol can slow the heart in infants.",
+   "evidenceGaps": "P-values, safety table, full paper, any FDA minutes on foreign data.",
+   "nextCatalyst": "First dosing in the blood-level study, January 2027.",
+   "competition": "Off-label timolol eye drops; Hemangeol and its generics from 2028; waiting, since most of these growths fade.",
+   "categoryName": "Infantile hemangioma",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Hemangeol, off-label timolol and propranolol.",
+   "risks": [
+    "The FDA asks for a US trial",
+    "Payers require generic timolol drops first",
+    "It arrives as Hemangeol goes generic, so it replaces sales as much as it adds them"
+   ],
+   "sources": [
+    {
+     "name": "Eton 8-K: ASN-001 licence",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926025781/eton20260803_8k.htm"
+    },
+    {
+     "name": "Eton release: ASN-001, with trial results",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000143774926025781/ex_997306.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06677853: timolol gel Phase 2/3",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT06677853"
+    },
+    {
+     "name": "US regulation 21 CFR 314.106: approval on foreign data alone",
+     "date": "2026.12.26",
+     "url": "https://www.law.cornell.edu/cfr/text/21/314.106"
+    },
+    {
+     "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+    },
+    {
+     "name": "Eton Q3 2026 call, transcript (secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/eton-pharma-eton-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q2 2026 call, automated transcript (secondary)",
+     "date": "2026.08.14",
+     "url": "https://www.tradingkey.com/news/transcripts/262105731-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "increlex-wider",
+   "drug": "mecasermin (recombinant IGF-1)",
+   "brand": "Increlex",
+   "codes": "",
+   "indication": "IGF-1 deficiency under the wider European definition (US), sales added to the line above",
+   "modality": "recombinant protein (mecasermin, injection)",
+   "target": "IGF-1 receptor (agonist)",
+   "mechanism": "As above.",
+   "stage": "Phase 3",
+   "stageDetail": "Entered as Phase 3: a label study of about 30 children cleared by the FDA; first dosing \"in the coming months\" (5 Nov 2026), after two delays in 2026. Main measure: growth speed at 12 months (call; secondary).",
+   "designations": "None found.",
+   "rights": "Owned in the US.",
+   "econType": "owned",
+   "netMarginPct": 74,
+   "econNote": "My estimate, 74%: 100 less product cost 16, royalty owed 0 and direct selling cost 10. ",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "$50M: the company says the wider label raises the group from about 200 children to about 1,000; a quarter of the added 800 is 200 children at $250,000. Management speaks of more than $100M (call; secondary).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.3,
+   "yearsToPeak": 4,
+   "loeYear": 2037,
+   "loeBasis": "2037: the same date as the main line, since it is the same product.",
+   "remainingDevCostUSDm": 8,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, cut to 50%: Europe already uses this definition, but the study is small, has started late, and must show growth that doctors would not see with growth hormone. Launch 2030.3: about a year to enrol, a year of follow-up, then filing and review.",
+   "keyTrial": "No registry entry found.",
+   "efficacy": "None yet in this group for the US.",
+   "safety": "As above.",
+   "evidenceGaps": "Design, comparator, registry entry.",
+   "nextCatalyst": "First dosing, early 2027.",
+   "competition": "Growth hormone.",
+   "categoryName": "Growth disorders",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Growth hormone products.",
+   "risks": [
+    "Slow enrolment",
+    "Payers hold to the old definition"
+   ],
+   "sources": [
+    {
+     "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+    },
+    {
+     "name": "Eton Q2 2026 results release",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000143774926027672/ex_974033.htm"
+    },
+    {
+     "name": "Eton Q4 2025 call, transcript (secondary)",
+     "date": "2026.03.19",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/19/eton-pharma-eton-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q1 2026 call, transcript (secondary)",
+     "date": "2026.05.15",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/15/eton-eton-q1-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Eton Q3 2026 call, transcript (secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/eton-pharma-eton-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Eton Form 10-Q for Q3 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000009/eton-20260930.htm"
+  },
+  {
+   "name": "Eton Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000171034026000006/eton-2026q332026xexx991.htm"
+  },
+  {
+   "name": "Eton Form 10-Q for Q2 2026",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926027684/eton20260630_10q.htm"
+  },
+  {
+   "name": "Eton Q2 2026 results release",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000143774926027672/ex_974033.htm"
+  },
+  {
+   "name": "Eton Form 10-K for 2025",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/eton20251231_10k.htm"
+  },
+  {
+   "name": "Eton 10-K for 2025, tax note (loss carryforwards)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/R65.htm"
+  },
+  {
+   "name": "Eton 2025 results release",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009060/ex_889836.htm"
+  },
+  {
+   "name": "Sixth amendment to the Eton loan agreement",
+   "date": "2026.04.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926012381/ex_943959.htm"
+  },
+  {
+   "name": "Eton 8-K: US licence for Hemangeol",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926006209/eton20260223c_8k.htm"
+  },
+  {
+   "name": "Eton 8-K: ASN-001 licence",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926025781/eton20260803_8k.htm"
+  },
+  {
+   "name": "Eton release: ASN-001, with trial results",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000143774926025781/ex_997306.htm"
+  },
+  {
+   "name": "Eton 8-K: Libervant licence and supply agreement",
+   "date": "2026.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001710340/000143774926032600/eton20261013_8k.htm"
+  },
+  {
+   "name": "Eton and Aquestive joint release on Libervant",
+   "date": "2026.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926032600/ex_1025429.htm"
+  },
+  {
+   "name": "Aquestive Q3 2026 results release",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001398733/000139873326000073/q32026-ex991earningsrelease.htm"
+  },
+  {
+   "name": "Aquestive Form 10-K for 2025 (Libervant history)",
+   "date": "2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000018/aqst-20251231.htm"
+  },
+  {
+   "name": "Eton release: Impavido licence",
+   "date": "2026.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926017799/ex_964501.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06677853: timolol gel Phase 2/3",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT06677853"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03428360: Libervant, open-label safety",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT03428360"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02375828: glyburide suspension in neonatal diabetes",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT02375828"
+  },
+  {
+   "name": "US regulation 21 CFR 314.106: approval on foreign data alone",
+   "date": "2026.12.26",
+   "url": "https://www.law.cornell.edu/cfr/text/21/314.106"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Hemangeol",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=205410&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Alkindi Sprinkle",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213876&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Khindivi",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=218980&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Desmoda",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219873&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Galzin",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=020458&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Impavido",
+   "date": "2026.12.26",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=204684&Appl_type=N"
+  },
+  {
+   "name": "FDA Drugs@FDA data (openFDA): propranolol oral solutions",
+   "date": "2026.12.22",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PROPRANOLOL+HYDROCHLORIDE%22+AND+products.dosage_form:SOLUTION&limit=50"
+  },
+  {
+   "name": "Robins Kaplan bulletin: generic litigation settlements, Q1 2026 (Rubicon and Hemangeol; secondary)",
+   "date": "2026",
+   "url": "https://www.robinskaplan.com/newsroom/insights/generically-speaking-hatch-waxman-bulletin-2026-q1-anda-litigation-settlements"
+  },
+  {
+   "name": "Eton Q3 2026 call, transcript (secondary)",
+   "date": "2026.11.06",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/eton-pharma-eton-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Eton Q2 2026 call, automated transcript (secondary)",
+   "date": "2026.08.14",
+   "url": "https://www.tradingkey.com/news/transcripts/262105731-tradingkey"
+  },
+  {
+   "name": "Eton Q1 2026 call, transcript (secondary)",
+   "date": "2026.05.15",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/15/eton-eton-q1-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Eton Q4 2025 call, transcript (secondary)",
+   "date": "2026.03.19",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/03/19/eton-pharma-eton-earnings-call-transcript/"
+  },
+  {
+   "name": "Neurelis release: Valtoco sales in 2025",
+   "date": "2026.01.12",
+   "url": "https://www.prnewswire.com/news-releases/neurelis-provides-business-update-highlighting-transformational-2025-results-302658103.html"
+  },
+  {
+   "name": "stockanalysis.com: ETON daily closes (secondary)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/eton/history/"
+  },
+  {
+   "name": "stockanalysis.com: ETON analyst forecasts (secondary)",
+   "date": "2026.11.23",
+   "url": "https://stockanalysis.com/stocks/eton/forecast/"
+  },
+  {
+   "name": "Yahoo Finance chart data: ETON daily closes, 25 Nov to 24 Dec 2026 (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ETON?range=1mo&interval=1d"
+  },
+  {
+   "name": "SEC EDGAR: list of Eton filings, 6 Nov to 26 Dec 2026",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001710340&type=&dateb=&owner=include&count=40"
+  },
+  {
+   "name": "finviz.com: ETON news list and insider filings (secondary)",
+   "date": "2026.12.26",
+   "url": "https://finviz.com/quote.ashx?t=ETON&p=d"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. What the market pays: 34.298M diluted shares x $69.28 = $2,376M, plus $34.1M of debt less $45.6M of cash = $2,365M. Against that the model has $730M of products on sale and $244M of products not yet approved, less $211M of costs outside the product lines: $762M. So $1,602M of the price rests on sales the model does not have. The shares rose from a 52-week low of $14.27. They closed at $47.15 on 5 Nov 2026, the day of third-quarter results, $56.46 the next day and $64.35 on 9 Nov. They fell 14.7% on 7 Dec, from $72.16 to $61.54 (the day's high was $72.50 and its low $60.44); no reason was found: the SEC list shows only insider forms from the company between 6 Nov and 26 Dec, it issued no release, and a news list has no item for that day. The high close was $74.02 on 18 Dec.\n\nModel check (valuation date 2026.9, 9%, tax 21%): Hemangeol $153M ($4.46); Alkindi Sprinkle and Khindivi $164M ($4.77); Increlex $159M ($4.64); Galzin $46M ($1.35); Desmoda $125M ($3.66); smaller products $73M ($2.12); Impavido $9M ($0.27); Libervant $84M ($2.46); Khindivi under 5 $36M ($1.06); glyburide $11M ($0.33); ASN-001 $71M ($2.06); Increlex wider label $41M ($1.20). Sum $974M, plus cash $45.6M, less debt $34.1M = $985M, $28.72 a share. After costs $22.56, stress test $19.31, both $13.15. With every approval certain $35.25 ($29.09 after costs); with nothing unapproved counted $21.61 ($15.45 after costs).\n\nHow the lines tie to reported sales. Q3 2026 sales were $57.925M with no split. My split, in $M: Hemangeol 24, Alkindi Sprinkle and Khindivi 9, Increlex 7.5, Galzin 4, Desmoda 4, smaller products 8.2, and 1.2 of Increlex and Galzin abroad (reported). Cost of sales on my margins is $10.7M a quarter plus about $2.4M for the sales abroad, which cost about twice what they bring in, against $13.2M reported without the stock step-up. If Hemangeol sold $20M in the quarter, a lower reading of the same facts, and the $4M moved to the hydrocortisone products and Desmoda with higher peaks: $30.01 ($23.85 after costs). The split is the tracker's estimate, not a company figure. With Hemangeol a quarter larger ($30M of the quarter) and the other five products scaled down to fit, peaks included: $26.80 ($20.64 after costs); a quarter smaller ($18M), the others scaled up: $30.64 ($24.48 after costs).\n\nSensitivities, value a share, with the value after costs in brackets (the cost figure is held the same in each). Hemangeol's peak halved: $27.16 ($21.00 after costs); doubled: $31.90 ($25.74 after costs). Its generic at the start of 2028: $27.46 ($21.30 after costs); two years after the patents: $31.59 ($25.43 after costs). Every product's protection ending two years earlier: $21.15 ($15.00 after costs); two years later: $35.48 ($29.32 after costs). The two products under FDA review at zero: $24.74 ($18.59 after costs); at certain approval: $29.24 ($23.08 after costs). ASN-001 at zero: $26.31 ($20.15 after costs); at half its odds (17.5%): $27.51 ($21.36 after costs); at certain approval: $33.20 ($27.04 after costs). The patents on Desmoda, Khindivi and ASN-001 at even odds, as in the first draft: $29.47 ($23.31 after costs); with no weight (a generic at the start of 2036): $27.24 ($21.08 after costs); certain to hold: $32.89 ($26.73 after costs). Every margin five points lower: $26.57 ($20.41 after costs). All operating costs 10% higher (run again in the calculator: $65M a year outside the lines): $21.02 after costs. Spending outside the lines 20% higher: $21.33; 20% lower: $23.79 after costs. Discount rate 7.5%: $30.84 ($24.47 after costs); 10.5%, the rate for a company that sells at a loss: $26.83 ($20.87 after costs).\n\nWhat the price needs. The peaks of all lines add to $550M before odds. The model value equals $69.28 only if every peak is 2.6 times as high, $1,429M in all, or 2.8 times, $1,563M, after costs. The lead input: with everything else unchanged, ASN-001 would have to be certain of approval and peak at $749M a year, about 62,000 courses at $12,000, more than the 20,000 to 30,000 patients the company counts. No end date for Hemangeol reaches the price. With all peaks doubled and every approval certain the value is $67.14 ($60.99 after costs). The company's own goal of $500M of sales in 2030 compares with $294M here if everything is approved.\n\nCounted once: royalties are in the margins; the $10.0M for Libervant is off cash; fixed sums owed are in debt; payments that depend on approval or sales are in the cost of Libervant, ASN-001 and glyburide; the under-5 and wider-label lines hold only added sales; Hemangeol's generic is in 2028, before ASN-001 reaches $6M of sales in 2029, so few infants are in both lines.\n\nText only, no value. ET-700, a slower-release zinc for Wilson disease, gave a weak result in November 2026: it cut copper uptake by 12% against 46% for Galzin (placebo rose 11%), though side effects fell to 1 of 12 volunteers from 8 of 12. It is being reformulated, with new study arms in 2027. ET-900 (mecasermin in infant spasms) has animal data only; a trial of up to 20 patients starts in early 2027. ET-800 and the Zeneo autoinjector, both forms of hydrocortisone, have no dates. An unnamed product was bought for $1.0M in January 2026. Their cost is in the yearly spending.\n\nNot confirmed: sales of any product; Rubicon's entry date for Hemangeol; the outcome of the FDA's appeal on Libervant; any FDA statement on ASN-001's Chinese trial; p-values and safety for ASN-001; why the shares fell on 7 Dec 2026; whether glyburide has been filed. Call remarks come from third-party transcripts. The web search limit was reached during the writing and again during the second check, which ran one search, so news of late December rests on that search, the SEC filing list and news lists. They show nothing from the company after 5 Nov 2026 except insider sale notices (among them 200,000 shares by one officer on 21 Dec, secondary). One specialty pharmacy handled 93.8% of nine-month sales.\n\nAgainst the tracker. The first-pass row (rough, not checked) gave $27.49 a share. It had one line of $232M of sales rising to $320M with protection to 2034; here that is split, because Hemangeol ends in 2028. It had ET-600 as filed at 88% with a peak of $80M; it was approved in February 2026 as Desmoda and the company's own peak is $30M to $50M. It had debt of $12M (the short-term part only; principal is $22.0M), trailing sales of $150M ($141.1M reported) and 28.8M basic shares (34.298M diluted here). It left out Libervant, ASN-001 and the rest of the pipeline. Monopar's record puts treated Wilson disease at 5,000 US patients at most, which fits the \"fewer than 5,000\" in Eton's 10-K; its price of $145,000 or more is for a new drug and is not a guide to zinc. Neurocrine's record covers Crenessity, which is used with hydrocortisone and is not counted against these lines. Aquestive's first-pass row still shows Libervant as approved and its own; the US rights went to Eton in October 2026.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source, the engine's code, the release of 5 Aug 2026 on ASN-001, the share-award note of the third-quarter 10-Q, the FDA's approval data and a second price site). Changed: (1) ASN-001's odds, from 40% to 35%. The release mentions no FDA agreement and no trial site; that one more blood-level study is enough is known only from management's remarks in third-party transcripts; and the trial was entered in the US registry more than two years after it ended, with no results posted. Its launch moved from 2028.6 to 2028.8, because the company's dated statements put the filing in the second half of 2027, and the payments it would trigger are weighted at the new odds (cost left $14.0M to $13.2M). (2) The patents on Desmoda, Khindivi and ASN-001 cover a liquid or a gel of an old drug, are untested and were not read: they now carry one third of the odds, not half, with a generic at the start of 2036 otherwise. Blended end dates: Desmoda 2039.4 to 2038.2, Alkindi Sprinkle and Khindivi 2036.5 to 2036, Khindivi under 5 2039 to 2037.9, ASN-001 2039.3 to 2038.1. The cost calculator, run again on the changed lines, gives the same $52M a year to 2031.9 as in the draft. Model value $29.91 to $28.72 a share; after costs $23.75 to $22.56; stress test $19.99 to $19.31; with both $13.83 to $13.15. The read is unchanged. Libervant is now the largest unapproved line ($84M against $71M for ASN-001, which led in the draft with $95M), so the evidence grade is now given for Libervant; it is Strong signal, as it was for ASN-001. Kept after checking: cash, debt and the share count (the 10-Q sets the performance units' trigger at one close of $72.36 or more, and two price sites show a close of $74.02 on 18 Dec 2026, the only one above it); Hemangeol's end at the expiry of its patents on 16 Oct 2028 (the generic maker's settlement of January 2026 concerns Hemangeol alone, its entry date is not public, and FDA data updated on 22 Dec 2026 list no approved copy of the 4.28 mg/mL solution); the split of third-quarter sales by product, which is an estimate made here and not a company figure (the cases are above); the peaks, the margins and the other end dates; the five-year cost charge; and no raise. Set beside the accounts, the model does not count profit twice: for 2027 it has $238M of sales and $98M before tax after the cost charge and development, 41% of sales, or about 49% with stock pay and amortisation added back, against the 49% adjusted margin the company reported for the third quarter ($28.5M on $57.9M) and its guidance of above 40% for 2026. The cash sketch leaves $76M after tax in 2027, against $49.9M of operating cash flow in nine months of 2026, $35.2M of it in the third quarter. Not confirmed from a primary source: sales by product; the entry date in the Hemangeol settlement; what the FDA has told the company about ASN-001's Chinese trial, and that trial's p-values and safety; the daily closes, which come from two price sites and not from the exchange; whether the $4.0M Alkindi milestone, the November loan payment and the December Increlex payment were made; management's remarks on calls; and the cause of the 14.7% fall on 7 Dec 2026.",
+ "valueCase": {
+  "whyCheap": "They are not cheap on this model. The market pays $2,365M for the business, about 10.2 times Q3 sales at a yearly rate. The model has $974M: Hemangeol $153M ($4.46); Alkindi Sprinkle and Khindivi $164M ($4.77); Increlex $159M ($4.64); Galzin $46M ($1.35); Desmoda $125M ($3.66); smaller products $73M ($2.12); Impavido $9M ($0.27); Libervant $84M ($2.46); Khindivi under 5 $36M ($1.06); glyburide $11M ($0.33); ASN-001 $71M ($2.06); Increlex wider label $41M ($1.20). The price assumes that sales go on growing well past 2028; the model has the largest product losing its patents then.",
+  "marketFears": [
+   "A Hemangeol generic in October 2028, or sooner under the undisclosed settlement",
+   "Payers pushing back on high prices for old drugs",
+   "The FDA asking for a US trial of ASN-001",
+   "A new exclusivity fight over Libervant",
+   "One pharmacy handles nearly all sales"
+  ],
+  "closesGap": [
+   {
+    "event": "2027 guidance (my estimate of the date)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "Libervant decision, ages 6 to 11",
+    "date": "2027-03-29"
+   },
+   {
+    "event": "Khindivi decision, under 5",
+    "date": "2027-05-28"
+   },
+   {
+    "event": "ASN-001 filing accepted (my estimate: two months after a filing in the second half of 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Hemangeol's generic at the start of 2028: $27.46 ($21.30 after costs).",
+   "Protection ending two years earlier on every product: $21.15 ($15.00 after costs).",
+   "ASN-001 refused: $26.31 ($20.15 after costs).",
+   "A large purchase, which management says it can now afford, paid for with debt or shares."
+  ],
+  "financing": "No new shares are needed. My sketch, after overhead, development and tax, leaves $76M, $95M, $85M, $94M, $102M a year from 2027 to 2031 against $19.0M of loan repayments in 2027. That cash could buy more products; the model gives no value to purchases not yet made.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $28.72 a share against $69.28 (-58.5%), $22.56 after costs (-67.4%), $19.31 under the stress test (-72.1%) and $13.15 with both (-81.0%). The gap is too wide for any single plausible input to close. Every approval certain gives $35.25; protection two years longer on every product $35.48; only every peak doubled and every approval certain together come near the price, at $67.14. The model gives nothing for products Eton has yet to buy, and its record in 2026 is that it buys well: Hemangeol cost $14.0M. That is what the price seems to pay for, and it cannot be checked."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Hemangeol (propranolol oral solution), infantile hemangioma, US",
+  "reason": "The largest product loses its patents in October 2028. What follows is a set of small products: Desmoda and Khindivi have patents into the 2040s, but on liquid forms of old drugs, with no exclusivity listed; Alkindi's patents end in 2034; Increlex, Galzin and Impavido have none that was found. ASN-001 could take Hemangeol's place if the FDA accepts a trial done in China.",
+  "exclusivityThrough": "2028 (Hemangeol); 2034 (Alkindi); 2043 to 2044 (Khindivi, Desmoda)",
+  "threats": [
+   "Generic Hemangeol in 2028",
+   "Generic filings on Desmoda and Khindivi, which no exclusivity blocks",
+   "Cheap generic or pharmacy-made versions of the same old drugs"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 52,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $126M, Q3 2026 at a yearly rate: cost of sales $13.6M less $0.5M of stock step-up, x 4 = $53M; research $5.3M less the one-off $3.0M for ASN-001, x 4 = $9M; general, administrative and selling $16.0M x 4 = $64M. Stock pay of $13M is counted. Revenue $232M, so the operating result is $106M. The model credits $158M at today's sales, after about $16M of direct selling cost and with Desmoda at the lower margin the engine gives a drug in its first two years. The model also charges some development, so the gap runs $42M, $44M, $47M, $51M, $54M, $54M from 2026 to 2031 with costs flat and $42M, $46M, $51M, $57M, $62M, $65M with costs growing 3% a year; the middle is $52M a year, present value $211M. It pays for head office, FDA fees, stock pay and the early programmes. The costs include $1.4M a quarter of amortisation of product rights (10-Q), which stays in as the rule keeps amortisation of licensed rights; with none of it $46M a year, $23.27 after costs. Without stock pay: $38M a year, $24.22 after costs.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit, set by hand. Left alone, the calculator stops at the end of the largest marketed drug's protection, Hemangeol in October 2028 ($46M a year to 2028.8): $26.37 a share after costs. That end is not used because head office costs do not stop when Hemangeol fades; the Collegium and Exelixis records made the same choice. In 2031 the gap is $54M with costs flat and $65M with costs growing.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Sketch from $55.6M less $10.0M for Libervant, $3.0M of loan repayment, $2.5M for Increlex and $4.0M for Alkindi, leaving out Q4 earnings: modelled profit less the spending above, development, interest and 21% tax gives 2027 $76M, 2028 $95M, 2029 $85M, 2030 $94M, 2031 $102M. After the loan ($19.0M and the exit fee) in 2027 and the Impavido fees, year-end cash is $90M, $184M, $268M, $361M, $463M.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set by hand. Cost of sales by line, royalties included: hemangeol 14%, hydrocortisone 23%, increlex 16%, galzin 18%, desmoda 22%, other-products 30%, impavido 53%, libervant 30%, khindivi-under-5 25%. Payments owed on Libervant and ASN-001 are not in the company's cost base and are left out of the calculator. Impavido is treated as having no sales today, which is right for Q3.",
+  "_checkNote": "Second check, 26 Dec 2026. The calculator was run again on the built record after the review's changes to the lines: $52M a year to 2031.9, the same as in the draft. Rebuilt and kept: costs at the third-quarter rate, $126M ((13.624 - 0.470) + (5.271 - 3.000) + 16.017 = 31.442, x 4; research and administrative costs, revenue and operating income were confirmed at the source by the checker, cost of sales follows from them by subtraction, and the $0.470M step-up is from the release), with stock pay in; revenue $232M, the reported quarter x 4, which the lines and $4.8M of sales abroad add up to; royalties once, inside each line's cost of sales; the end year set by hand at five years, as in the tracker's other records of companies with sales. At the third-quarter rate the lines credit $158M before tax and the model charges $10M of development in twelve months, so the gap to the operating result of $106M is $42M today; it widens as costs grow and as development charges end. Three things inside the charge. The costs hold $1.4M a quarter of amortisation of product rights (10-Q; at least part of it is in cost of sales), kept as the rule keeps amortisation of licensed rights, because the sales milestones of up to $44.0M on Alkindi and Khindivi are in no line beyond the $4.0M in debt; the part that belongs to the Increlex purchase, which the rule would take out, is not reported apart, and with none of it the charge is $46M a year and the value after costs $23.27. Stock pay in the quarter includes $1.9M for two months of the performance units, which are also in the share count; if that grant is not repeated the charge is too high, and without it the charge is $44M a year and the value after costs $23.51. The quarter does not yet hold the ASN-001 study or its filing fee, which the model charges to that line. No raise: rebuilt from the reported balance, the cash sketch stays positive in every year, and with a quarter off every line's profit year-end cash is still $57M in 2027."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "libervant",
+  "drug": "Diazepam buccal film (Libervant)",
+  "indication": "Seizure clusters in epilepsy",
+  "evidence": "Judged on blood levels matched to the approved rectal gel, with an open-label safety study in 149 patients aged 2 to 65 (NCT03428360). The FDA found it approvable: tentative approval from age 12 in August 2022, and full approval for ages 2 to 5 in April 2024, which a court set aside in February 2025 because of a rival's orphan exclusivity, not because of safety or efficacy. Not graded Proven: no controlled trial of seizure outcome is listed.",
+  "vsStandard": "Valtoco, a nasal spray, leads the market ($295M to $300M in 2025), with Nayzilam and rectal diazepam. No trial compares the film with them; in a company survey of 101 patients 71% chose the film if it worked as well.",
+  "mechanism": "Diazepam, long approved for seizure clusters as a rectal gel and a nasal spray.",
+  "path": "FDA decisions on 23 Mar 2027 (age 12 and over) and 29 Mar 2027 (ages 6 to 11), after the rival's exclusivity ends on 10 Jan 2027; launch planned for April 2027.",
+  "risk": "A new exclusivity claim by the maker of Valtoco; two established nasal sprays; a new sales team in a new field.",
+  "provesIt": {
+   "event": "FDA decision from age 12 (goal date)",
+   "date": "2027-03-23"
+  },
+  "_note": "Chosen as the largest unapproved line ($84M against $71M for ASN-001, which was the larger in the first draft, before the second check cut its odds). ASN-001 would also grade Strong signal at most: one placebo-controlled trial in 168 infants, 56% and 42% clear or nearly clear against 15% on placebo, all at sites in China, with no p-values, safety figures or FDA statement published."
+ }
+}

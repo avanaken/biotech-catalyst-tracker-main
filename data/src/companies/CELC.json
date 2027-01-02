@@ -5,88 +5,77 @@
  "hq": "Minneapolis, Minnesota",
  "website": "https://www.celcuity.com",
  "status": "independent",
- "statusNote": "No merger, tender offer or acquisition filing appears on EDGAR through 25 Nov 2026; the only filings after the 5 Nov 2026 10-Q are two Schedule 13G/A amendments dated 16 Nov 2026. The 10-Q reports no subsequent events. Cantor's 22 Oct 2026 initiation mentions possible strategic interest, which is analyst speculation.",
+ "statusNote": "Independent. The SEC filing list to 22 Dec 2026 shows no merger, tender offer or strategic review, and no financing after 30 Sep 2026; since the 10-Q of 5 Nov 2026 only two Schedule 13G/A filings and two insider forms appear.",
  "profile": "commercial_stage",
- "oneLiner": "Celcuity is a single-product oncology company whose intravenous pan-PI3K/mTOR inhibitor REVTORPYK (gedatolisib) won FDA approval on 14 Jul 2026 for second-line HR+/HER2- advanced breast cancer without a PIK3CA mutation and began shipping on 30 Sep 2026.",
- "whyOnList": "The next 18 months hold the first REVTORPYK sales print (Q4 2026 flash guided for mid-January 2027), VIKTORIA-1 overall survival data in H1 2027, and an FDA decision on 25 Jun 2027 that would extend the label to PIK3CA-mutant patients and cover the whole second-line population. The stock sits 52% below its 52-week high of $151.02 with about 21% of shares sold short, so launch numbers against a 2027 revenue consensus of about $284M can move it sharply either way.",
+ "oneLiner": "Celcuity sells one drug, REVTORPYK (gedatolisib), a weekly infusion licensed from Pfizer that blocks PI3K and mTOR; it was approved on 14 Jul 2026 for second-line breast cancer without a PIK3CA mutation and first shipped on 30 Sep 2026.",
+ "whyOnList": "At $58.55 the shares are 61% below their 52-week high of $151.02. The market value is $2,876.3M ($3,488M on diluted shares). Adding $776.3M of notes and taking off $642.7M of cash, the market pays about $3,622M for the drug on diluted shares. The model gives it $2,251.5M: $1,801.2M in the approved use, $618.6M in PIK3CA-mutant disease, -$95.7M in first line and -$72.6M in prostate cancer. That is $35.55 a share (-39%). The costs left out of those lines have a present value of $207.8M; after them the value is $32.06 (-45%). The first sales figure comes in mid-January 2027 and the FDA decides on mutant disease on 25 Jun 2027.",
  "therapeuticAreas": [
   "Breast cancer",
   "Prostate cancer"
  ],
  "market": {
-  "price": 71.74,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 3524.3,
+  "price": 58.55,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 2876.3,
   "sharesBasicM": 49.126,
-  "sharesDilutedM": 63.85,
-  "sharesNote": "Basic = 49,126,314 common shares outstanding at 29 Oct 2026 (10-Q cover). Diluted adds 6,147,787 pre-funded warrants ($0.001 exercise), 3,923,002 shares from the in-the-money 2.75% 2031 convertible notes ($201.25M at $51.30), about 3.74M net shares from 5,274,943 options (weighted average exercise price $20.93, treasury method at $71.74), 738,736 restricted stock awards and units (this count includes 140,000 performance units granted August 2026) and about 0.18M net shares from 225,705 other warrants (about $13.53 average strike, derived from the 10-Q warrant table). Excluded: the out-of-the-money 2032 notes (4,617,361 shares at $124.53). No equity or debt financing since 30 Sep 2026: EDGAR shows no 424B, S-3 or financing 8-K after the 10-Q.",
+  "sharesDilutedM": 59.58,
+  "sharesNote": "Basic: 49,126,314 common shares at 29 Oct 2026 (10-Q cover). Diluted by the treasury-stock method at $58.55: 6,147,787 pre-funded warrants at $0.001 count as shares; 5,274,943 options at an average $20.93 add 3.389M; 225,705 other warrants at about $13.53 (average derived from the 10-Q table) add 0.174M; 738,736 restricted awards and units add 0.739M, and that count already includes 140,000 performance units that vest only at four undisclosed share-price levels (without them $35.63 a share). The 10-Q shows share awards and units in one table; any share awards already inside the 49.126M would make this count too high, by 1.2% at most. 49.126 + 6.148 + 3.389 + 0.174 + 0.739 = 59.58M. Each convertible note is counted once. Both are in debt here, so none of their shares are in this count. The 2031 notes ($201.25M, 3,923,002 shares) convert above $51.30. The share price is above that, but every reading of this model is below it ($35.55 a share), and at such a value the holders would be repaid and would not convert, so the notes are debt. Counted as shares instead (63.50M shares, debt $575.0M) the model value would be $36.52 a share and $33.25 after costs, which is higher, so debt is also the cautious treatment. The 2032 notes (4,617,361 shares) convert above $124.53. No capped call was found. No reverse split was seen.",
   "cashUSDm": 642.7,
   "cashDate": "2026-09-30",
-  "debtUSDm": 575,
-  "debtNote": "$575.0M of 0.25% convertible senior notes due 1 Aug 2032 (conversion price $124.53, out of the money) at face value. The $201.25M 2.75% convertible notes due 1 Aug 2031 (conversion price $51.30) are in the money and counted in diluted shares, so they are left out of debt. The term loan was prepaid in full ($137.4M) on 8 Jun 2026. Balance-sheet carrying value of all convertible notes is $754.0M.",
+  "cashNote": "Cash and equivalents $178.2M plus US Treasury securities due within a year, $464.5M, at 30 Sep 2026 (10-Q). Nothing is added or taken off: no financing or fixed payment since then was found. The $50.0M approval payment to Pfizer left in September. The company sold no shares under its $400.0M at-the-market programme in the nine months; any sales since will show in the annual report.",
+  "debtUSDm": 776.25,
+  "debtNote": "Convertible notes at face value: $201.25M at 2.75% due 1 Aug 2031 (conversion $51.30) and $575.0M at 0.25% due 1 Aug 2032 (conversion $124.53) = $776.25M. The old record had only the $575.0M, with the 2031 notes in the share count. The bank loan was repaid in June 2026 ($137.4M). Left out: Pfizer milestones (in the drug lines), leases of $1.1M, and firm purchase commitments of $5.5M.",
   "quarterlyOpexUSDm": 77.3,
-  "runwayGuidance": "Management expects current cash, cash equivalents and short-term investments ($642.7M at 30 Sep 2026) to finance operations through 2029. On 10 Nov 2026 the CEO said outside cash needs should not be significant but the company might raise capital again.",
+  "runwayGuidance": "5 Nov 2026, release and 10-Q: current cash and investments are expected to finance operations \"through 2029\", on the current business plan. The sales assumed are not given. On 10 Nov 2026 the chief executive did not rule out raising money.",
   "ltmRevenueUSDm": 0,
   "consensusPriceTargetUSD": 150.85,
-  "analystRatingSummary": "13 analysts: 10 Strong Buy, 3 Buy, 0 Hold, 0 Sell; mean target $150.85 (low $130, high $177) per stockanalysis.com, Nov 2026. Finviz shows 14 Buy ratings and the same mean target."
+  "analystRatingSummary": "StockAnalysis (secondary, data of 15 Dec 2026): 13 analysts, average target $150.85, no hold or sell ratings; average sales forecast $13.6M for 2026 and $283.8M for 2027. The company has given no sales guidance."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. Celcuity holds no royalty interests, listed equity stakes or priority review vouchers. It owes Pfizer up to $280M of remaining milestones ($100M development, $180M commercial) plus low to mid-teens royalties, both reflected in the margin assumption.",
+ "otherAssetsNote": "None. No royalty income, partner payment, voucher or stake was found. The engine taxes profit at 21%; the company pays no tax now. Its reported tax losses are small beside its $653.9M accumulated deficit: $83.3M federal and $4.8M state at 31 Dec 2025, plus $6.3M of research credits, with a full valuation allowance. The tracker does not value them.",
  "thesis": {
   "bull": [
-   "REVTORPYK is the only PI3K inhibitor approved for patients without a PIK3CA mutation (about 60% of second line). The label shows a progression hazard ratio of 0.24 versus fulvestrant, and NCCN listed both regimens as preferred Category 1 on 30 Jul 2026.",
-   "Early access metrics: 91% of commercial and Medicare lives covered, 78% of the top 36 accounts ordered within about a month, and 3 of the 4 largest provider pathways include the drug.",
-   "The PIK3CA-mutant sNDA (PDUFA 25 Jun 2027) rests on a win over alpelisib (hazard ratio 0.50, p<0.0001) with 5% versus 19% discontinuation. A peer-reviewed publication guided for Q4 2026 could bring an NCCN listing and reimbursed use before approval.",
-   "Management assumes about $24,000 net per cycle ($30,000 list, about 20% gross-to-net) and about 10 cycles per patient, which sizes the 37,000-patient US second-line market at about $9B; a 25% to 30% share supports $2B to $2.7B of sales.",
-   "Cash of $642.7M is guided to fund operations through 2029, and the permanent J-code (active 1 Apr 2027) should open accounts that are waiting for it."
+   "Strong effect: time without progression was 9.3 months against 2.0 on fulvestrant (hazard ratio 0.24), and NCCN lists the drug as preferred, Category 1.",
+   "About two-thirds of its approved group have no other new targeted drug.",
+   "In mutant disease it beat an approved drug, alpelisib, head to head (hazard ratio 0.50), with an FDA date of 25 Jun 2027.",
+   "Patients in the trial averaged 9.0 to 9.7 cycles, or 10.0 to 11.3 in mutant disease, at $24,000 net a cycle; the first accounts are ordering (78% of the top 36 by early November).",
+   "Cash of $642.7M, said to last through 2029, and no debt due before August 2031.",
+   "A listed formulation patent runs to January 2041. If it held against a challenge the model value would be $63.86 a share."
   ],
   "bear": [
-   "Weekly intravenous dosing, stomatitis in 72% of triplet patients (Grade 3 in 22%), Grade 3 or higher neutropenia in about 60% of triplet patients and 41% dose reductions could slow community uptake against oral options such as capivasertib, everolimus, elacestrant, imlunestrant and camizestrant.",
-   "No revenue was booked in Q3 2026. Buy-and-bill distribution gives little demand visibility, some community hospitals are waiting for the permanent J-code, and a second supplier is not expected until mid-2027.",
-   "In PIK3CA-mutant patients the triplet matched the doublet overall (11.1 versus 11.3 months) and the doublet carried no alpha, so the FDA may approve the triplet only. First-line inavolisib use also shrinks the PI3K-naive second-line pool.",
-   "About 60% of fulvestrant-arm patients crossed over to gedatolisib, so the H1 2027 overall survival data may show no clear benefit. Ex-US filings are uncertain because management fears most-favored-nation pricing would pull down the US price.",
-   "First-line VIKTORIA-2 must beat ribociclib regimens with palbociclib as the CDK4/6 partner and reads out around 2029 or later. The company carries $776M face value of convertible notes, pays Pfizer low to mid-teens royalties, and the CEO said it might raise capital again."
+   "No sales have been reported. The second-line peak here, $1,800M, needs about 7,800 US patients a year on a weekly infusion that causes mouth sores in 72% (grade 3 in 22%).",
+   "Firm protection ends in December 2034, and only if a five-year patent extension is granted; the compound patents end in 2029 without it. Anything later rests on one formulation patent that has never been tested and is not counted here.",
+   "The FDA says the dose is not optimised and requires a trial of a lower one, due in 2030.",
+   "Two oral-based rivals were approved in September and November 2026, and Relay's drug is in Phase 3.",
+   "Everything is one molecule, and $776.3M of convertible notes stand ahead of the shares."
   ],
-  "keyDebate": "Will oncologists adopt a weekly infusion with a heavy stomatitis burden fast enough to put REVTORPYK on a path to the roughly $2.5B second-line peak that Cantor ($2.7B) and this model assume, or will uptake stall near or below the roughly $284M 2027 revenue consensus?"
+  "keyDebate": "How many patients take it, for how many cycles, and above all for how many years before generics? The market pays about $3,622M for the drug and the model gives $2,251.5M. With exclusivity to the end of 2034 the price needs about $2,790M of second-line peak sales, or about $2,940M once the costs outside the drug lines are charged, against $1,800M here and up to $2.5 billion in the company's own annual report. On the sales modelled here it needs exclusivity to about 2039.6."
  },
  "catalysts": [
   {
-   "date": "2026-12-10",
-   "windowEnd": "2026-12-11",
-   "dateLabel": "8-11 Dec 2026",
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "due by 31 Dec 2026; not found by 22 Dec",
    "certainty": "guided",
-   "event": "Further VIKTORIA-1 updates at the San Antonio Breast Cancer Symposium (planned per the Q3 call; abstracts not yet announced by press release)",
-   "assetId": "gedatolisib-2l-pik3ca-wt",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "Longer follow-up that holds the progression-free survival benefit in both cohorts, with stomatitis data showing Grade 3 events confined to the first cycle and no new safety signal.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
-  },
-  {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
-   "certainty": "guided",
-   "event": "Peer-reviewed publication of the VIKTORIA-1 PIK3CA-mutant cohort, the trigger for an NCCN submission",
+   "event": "Journal paper of the PIK3CA-mutant cohort, which NCCN needs before it can list the drug for this group",
    "assetId": "gedatolisib-2l-pik3ca-mutant",
    "type": "Other",
    "importance": "low",
-   "posPct": 75,
-   "winLooksLike": "Publication in a major oncology journal before year-end 2026, followed promptly by an NCCN submission covering both the triplet and the doublet.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/795487-3rd-annual-guggenheim-healthcare-innovation-conference/"
+   "posPct": null,
+   "winLooksLike": "Publication in a major cancer journal, then an NCCN submission covering both regimens.",
+   "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
   },
   {
    "date": "2027-01-13",
    "windowEnd": "2027-01-20",
-   "dateLabel": "mid-Jan 2027",
+   "dateLabel": "mid-January 2027",
    "certainty": "guided",
-   "event": "Flash report of Q4 2026 REVTORPYK sales and vials shipped, the first full quarter of launch",
+   "event": "First REVTORPYK sales figure (fourth quarter of 2026), with vials sold",
    "assetId": "gedatolisib-2l-pik3ca-wt",
    "type": "Commercial update",
    "importance": "high",
-   "posPct": 50,
-   "winLooksLike": "Q4 net product revenue at or above $15M (2026 consensus averages $14.1M, range $6.5M to $20M, all of it Q4) with repeat orders across the top 36 accounts and no supply limits.",
+   "posPct": null,
+   "winLooksLike": "Sales at or above the $13.6M average forecast (range $6.5M to $20.0M) with repeat orders. Sites order one to three vials at a time, so little of it should be stock.",
    "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
   },
   {
@@ -94,38 +83,25 @@
    "windowEnd": "2027-03-31",
    "dateLabel": "late 2026 or early 2027",
    "certainty": "guided",
-   "event": "Submission of VIKTORIA-1 wild-type and PIK3CA-mutant data to regulators outside the US",
+   "event": "Filings outside the US",
    "assetId": "gedatolisib-2l-pik3ca-wt",
    "type": "Regulatory submission",
    "importance": "low",
-   "posPct": 55,
-   "winLooksLike": "A European marketing application filed and validated for both cohorts, with a stated ex-US commercial plan that does not expose the US price to most-favored-nation referencing.",
-   "sourceUrl": "https://www.stocktitan.net/news/CELC/celcuity-inc-reports-third-quarter-2026-financial-results-and-crzztf0upkwl.html"
-  },
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027 (estimate)",
-   "certainty": "estimated",
-   "event": "Possible NCCN guideline listing for REVTORPYK in PIK3CA-mutant disease ahead of the FDA decision",
-   "assetId": "gedatolisib-2l-pik3ca-mutant",
-   "type": "Other",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "A Category 1 or 2A listing for both regimens in mutant patients, which management says generally leads to reimbursement before label expansion. The wild-type listing came about two weeks after approval.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/795545-jefferies-global-healthcare-conference/"
+   "posPct": null,
+   "winLooksLike": "A European filing for both groups, with a plan that protects the US price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
   },
   {
    "date": "2027-02-25",
    "windowEnd": "2027-03-01",
-   "dateLabel": "late Feb 2027 (estimate)",
-   "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results with the first full launch commentary",
-   "assetId": "gedatolisib-2l-pik3ca-wt",
+   "dateLabel": "February 2027 (likely, company)",
+   "certainty": "guided",
+   "event": "Full-year 2026 results: cash, spending plans for 2027, any shares sold since September",
+   "assetId": "",
    "type": "Commercial update",
    "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Early Q1 2027 demand that supports the roughly $284M 2027 revenue consensus, gross-to-net holding near 20% and site-level ordering breadth beyond the top 36 accounts.",
+   "posPct": null,
+   "winLooksLike": "Cash still said to last through 2029, and a first view of early 2027 demand.",
    "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/795545-jefferies-global-healthcare-conference/"
   },
   {
@@ -133,156 +109,78 @@
    "windowEnd": "2027-04-01",
    "dateLabel": "1 Apr 2027",
    "certainty": "guided",
-   "event": "Permanent J-code for REVTORPYK becomes active (code assigned 1 Jan 2027)",
+   "event": "Permanent billing code (J-code) takes effect",
    "assetId": "gedatolisib-2l-pik3ca-wt",
    "type": "Other",
    "importance": "low",
-   "posPct": 95,
-   "winLooksLike": "Code active on schedule, so not-for-profit community hospitals that held back under the temporary code begin ordering in Q2 2027.",
+   "posPct": null,
+   "winLooksLike": "In force on time, so community clinics that waited for it start to order.",
    "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
+   "dateLabel": "first half of 2027 (driven by events)",
    "certainty": "guided",
-   "event": "VIKTORIA-1 overall survival data (event-driven; management gave no separate timing for the wild-type and mutant cohorts)",
+   "event": "VIKTORIA-1 overall survival; the final report on the wild-type group is due to the FDA in March 2027",
    "assetId": "gedatolisib-2l-pik3ca-wt",
    "type": "Phase 3 readout",
    "importance": "medium",
    "posPct": 60,
-   "winLooksLike": "Overall survival hazard ratio point estimate below 0.90 for the triplet with no detriment in the doublet or the mutant cohort, despite about 60% crossover from the fulvestrant arm; statistical significance would be upside.",
+   "winLooksLike": "A hazard ratio below about 0.90 for the three-drug regimen and no harm on two drugs, despite patients crossing over.",
    "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
+   "dateLabel": "first half of 2027",
    "certainty": "guided",
-   "event": "Start of randomized Phase 2 of gedatolisib plus darolutamide in metastatic castration-resistant prostate cancer",
+   "event": "Randomised Phase 2 in castration-resistant prostate cancer starts",
    "assetId": "gedatolisib-mcrpc",
    "type": "Other",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "First patient dosed in H1 2027 in a design that separates prior-abiraterone and prior-enzalutamide groups and can select a Phase 3 dose.",
-   "sourceUrl": "https://www.stocktitan.net/news/CELC/celcuity-presents-updated-data-from-a-phase-1b-2-study-evaluating-to7uh3a5ires.html"
-  },
-  {
-   "date": "2027-05-06",
-   "windowEnd": "2027-05-10",
-   "dateLabel": "early May 2027 (estimate)",
-   "certainty": "estimated",
-   "event": "Q1 2027 results: second full quarter of REVTORPYK sales",
-   "assetId": "gedatolisib-2l-pik3ca-wt",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Sequential net sales growth above 50% and vial volumes that imply patients staying on therapy beyond four cycles.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/forecast/"
+   "posPct": null,
+   "winLooksLike": "First patient treated, with separate groups by prior drug.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
   },
   {
    "date": "2027-06-25",
    "windowEnd": "2027-06-25",
    "dateLabel": "25 Jun 2027",
    "certainty": "fixed",
-   "event": "FDA decision (PDUFA goal date) on the sNDA for REVTORPYK in HR+/HER2-, PIK3CA-mutant advanced breast cancer",
+   "event": "FDA decision on REVTORPYK in PIK3CA-mutant breast cancer",
    "assetId": "gedatolisib-2l-pik3ca-mutant",
    "type": "FDA decision",
    "importance": "high",
    "posPct": 92,
-   "winLooksLike": "Approval on or before the goal date covering both the triplet and the doublet, with no new boxed warning. Approval of the triplet alone is still a pass.",
+   "winLooksLike": "Approval by the goal date. Three drugs only is still a pass; both regimens is better.",
    "sourceUrl": "https://www.stocktitan.net/news/CELC/celcuity-announces-fda-acceptance-of-s-nda-for-revtorpyktm-aqro7lxzfbcd.html"
   },
   {
    "date": "2027-06-30",
    "windowEnd": "2027-08-31",
-   "dateLabel": "mid-2027",
+   "dateLabel": "about mid-2027",
    "certainty": "guided",
-   "event": "FDA approval of a second REVTORPYK supplier",
+   "event": "Second US supplier cleared; its capacity is needed in 2028",
    "assetId": "gedatolisib-2l-pik3ca-wt",
    "type": "Other",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "Second supplier approved without an inspection finding, adding redundancy and the capacity management expects to need in 2028.",
+   "posPct": null,
+   "winLooksLike": "Cleared without inspection findings.",
    "sourceUrl": "https://stockanalysis.com/stocks/celc/transcripts/795500-stifel-2026-healthcare-conference-2026/"
   },
   {
-   "date": "2027-07-15",
+   "date": "2027-09-30",
    "windowEnd": "2027-09-30",
-   "dateLabel": "Q3 2027 (estimate)",
-   "certainty": "estimated",
-   "event": "US promotion of REVTORPYK in PIK3CA-mutant patients, if approved",
-   "assetId": "gedatolisib-2l-pik3ca-mutant",
-   "type": "Launch",
-   "importance": "medium",
-   "posPct": 88,
-   "winLooksLike": "Promotion to mutant patients starts within weeks of approval using the existing 88 oncology sales specialists and existing payer coverage.",
-   "sourceUrl": "https://www.stocktitan.net/news/CELC/celcuity-announces-fda-acceptance-of-s-nda-for-revtorpyktm-aqro7lxzfbcd.html"
-  },
-  {
-   "date": "2027-08-05",
-   "windowEnd": "2027-08-09",
-   "dateLabel": "early Aug 2027 (estimate)",
-   "certainty": "estimated",
-   "event": "Q2 2027 results: first quarter with the permanent J-code active",
+   "dateLabel": "September 2027",
+   "certainty": "fixed",
+   "event": "Final protocol for the FDA-required lower-dose trial",
    "assetId": "gedatolisib-2l-pik3ca-wt",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Quarterly net sales on track for about $284M in 2027 and broader community-practice ordering after the J-code.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/forecast/"
-  },
-  {
-   "date": "2027-11-04",
-   "windowEnd": "2027-11-09",
-   "dateLabel": "early Nov 2027 (estimate)",
-   "certainty": "estimated",
-   "event": "Q3 2027 results: first quarter including PIK3CA-mutant label sales, if approved",
-   "assetId": "gedatolisib-2l-pik3ca-mutant",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Visible step-up in vial volumes after label expansion, with quarterly net sales above $100M.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/forecast/"
-  },
-  {
-   "date": "2028-01-12",
-   "windowEnd": "2028-01-19",
-   "dateLabel": "mid-Jan 2028 (estimate)",
-   "certainty": "estimated",
-   "event": "Preliminary Q4 and full-year 2027 REVTORPYK net sales, assuming the company repeats its January flash report",
-   "assetId": "gedatolisib-2l-pik3ca-wt",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Full-year 2027 net sales at or above consensus (about $284M today) and first formal revenue guidance for 2028.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/forecast/"
-  },
-  {
-   "date": "2028-02-24",
-   "windowEnd": "2028-02-29",
-   "dateLabel": "late Feb 2028 (estimate)",
-   "certainty": "estimated",
-   "event": "Full-year 2027 results and progress toward operating breakeven",
-   "assetId": "",
-   "type": "Commercial update",
+   "type": "Other",
    "importance": "low",
-   "posPct": 50,
-   "winLooksLike": "Operating loss narrowing quarter on quarter with year-end 2027 cash above $500M and no new equity raised.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/forecast/"
-  },
-  {
-   "date": "2028-05-04",
-   "windowEnd": "2028-05-10",
-   "dateLabel": "early May 2028 (estimate)",
-   "certainty": "estimated",
-   "event": "Q1 2028 results: third quarter of sales across both PIK3CA groups, if the mutant label is approved",
-   "assetId": "gedatolisib-2l-pik3ca-wt",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 50,
-   "winLooksLike": "Annualized net sales run-rate above $600M, consistent with a five-year climb toward the modelled second-line peak.",
-   "sourceUrl": "https://stockanalysis.com/stocks/celc/forecast/"
+   "posPct": null,
+   "winLooksLike": "A modest trial that does not disturb sales at the approved dose.",
+   "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219908Orig1s000ltr.pdf"
   }
  ],
  "assets": [
@@ -296,85 +194,156 @@
    "target": "Class I PI3K isoforms (alpha, beta, gamma, delta), mTORC1 and mTORC2",
    "mechanism": "Intravenous kinase inhibitor that blocks all four class I PI3K isoforms and both mTOR complexes, shutting down the PI3K/AKT/mTOR pathway that drives resistance to endocrine and CDK4/6 therapy.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 14 Jul 2026 with fulvestrant, with or without palbociclib; NCCN preferred Category 1 listing announced 30 Jul 2026; US shipments began 30 Sep 2026, so Q3 2026 revenue was zero and Q4 2026 is the first sales quarter.",
-   "designations": "Breakthrough Therapy and Fast Track (company releases); Priority Review for the original NDA (PDUFA 17 Jul 2026). Real-Time Oncology Review: unverified this session.",
-   "rights": "Celcuity holds exclusive worldwide rights under an April 2021 license from Pfizer and has no commercial partner. Ex-US strategy is undecided; management is weighing selective self-launch or distributors because of most-favored-nation pricing risk.",
+   "stageDetail": "FDA approved on 14 Jul 2026 (NDA 219908, priority review), with fulvestrant, with or without palbociclib, for adults with no PIK3CA mutation detected after at least one line of endocrine therapy for metastatic disease. NCCN lists it as preferred, Category 1. Shipments began on 30 Sep 2026; nothing had been delivered by that date, so third-quarter revenue was zero and no sales figure exists yet. The FDA called the dose \"approvable, but it is not optimized\" and requires a randomised trial of a lower dose (draft protocol March 2027, final September 2027, completion June 2030, report December 2030). Development left, $60M (my estimate; the FDA letter gives the trials and dates, not costs): the lower-dose trial, about 200 patients at $150,000 = $30M; the liver and drug-interaction trials $5M; the companion test $5M; follow-up of VIKTORIA-1 $5M; and $14M for two Pfizer events outside the US at even odds. Pfizer is still owed up to $100.0M for seven development events that are not named. I take a seventh each, $14.3M, and guess the events: this label's mutant approval, two filings or approvals outside the US, two for first-line use, two for another tumour. Only the odds-weighted part is charged. The engine spreads an approved drug's cost over six months, which is sooner than it will be spent.",
+   "designations": "Fast Track (13 Jan 2022) and Breakthrough Therapy (18 Jul 2022) for disease after a CDK4/6 inhibitor; priority review and Real-Time Oncology Review for the first application.",
+   "rights": "Exclusive worldwide licence from Pfizer (April 2021), all diseases. No partner. Filings outside the US are planned for late 2026 or early 2027; none was found by 22 Dec 2026, and the company is weighing direct sales in a few countries, distributors or a licence.",
    "econType": "owned",
    "netMarginPct": 46,
-   "econNote": "Wholly owned oncology steady-state margin 60% minus Pfizer tiered royalty of low to mid-teens (about 13% assumed) minus about 1 point for up to $280M of remaining Pfizer milestones = 46% of worldwide sales.",
-   "peakSalesUSDm": 1600,
-   "peakSalesBasis": "US: 37,000 second-line patients a year (company figure) x 60% without a PIK3CA mutation = 22,200; 30% peak share = about 6,700 patients x 8 cycles x $24,000 net per cycle ($30,000 list less about 20% gross-to-net) = about $1.3B; plus about 20% for ex-US = $1.6B. Management assumes about 10 cycles and sizes all of second line at about $9B. Cross-check: Cantor models about $2.7B for all second-line use, against $2.45B for this line plus the mutant line.",
+   "econNote": "My estimate; the company has given no cost of sales and no margin. US sales: 100, less about 7 for making the drug, 13 for Pfizer's royalty (\"low to mid-teens\", tiers not disclosed), 1.4 for Pfizer's sales milestones (up to $180.0M against about $13.0 billion of modelled sales, after odds, over the drug's life) and 32 for selling, medical support and a share of overhead and later research = about 47. Outside the US, about a tenth of sales, about 33 through distributors. Blended 45 to 46; 46 is kept, the figure in the old record and the one the tracker's other records quote for this drug. The 32 points are wide on purpose: at the modelled second-line peak of about $1.8 billion they are nearly $580M a year against $159M of selling and overhead cost at the third-quarter 2026 rate, because once the yearly charge in the spending estimate stops nothing else in the model pays for overhead and new research. At 41%: $30.70 a share; at 51%: $40.40; at 56%: $45.25. The engine credits 40%, 60% and 80% of the margin in the first three calendar years.",
+   "peakSalesUSDm": 1250,
+   "peakSalesBasis": "Patients: the company estimates about 37,000 people a year on second-line treatment in the US (10-Q); about 60% have no PIK3CA mutation = 22,200. Share, my estimate, 25% = about 5,550 patients a year. It is built in two parts. Two-thirds of the group (14,800) have neither a PIK3CA nor an ESR1 mutation and no other new targeted drug: 30%. One-third (7,400) have an ESR1 mutation, where two oral-based pairs were approved in September and November 2026: 15%. Check: Truqap sells about $600M a year in the US (nine months $450M) at what AstraZeneca calls its peak share, which at about $187,000 net a year of treatment (the figure in the tracker's Relay record) is about 3,200 patient-years, or, at about eight months each, roughly a quarter of some 18,500 second-line patients with a mutation it treats (my arithmetic, taking half of the 37,000). Paid cycles: 8.5. In the trial patients averaged 9.0 cycles on the three-drug regimen and 9.7 on the two-drug one at 2 Aug 2026, with 12% of each still on treatment, so the averages can rise. Doses given were 92% and 100% of plan, and a reduced dose still uses one whole 180 mg vial, so few vials are lost. Against that, the median time on drug was only 6.2 and 5.7 months, and routine practice usually falls short of a trial; I take about a tenth off. Price: $30,000 list a cycle, 80% kept = $24,000, the company's own assumption. US: 5,550 x 8.5 x $24,000 = $1,132M. Outside the US: 10% on top, because there is no filing, no partner and no price, and management is wary of low European prices pulling down the US price = $1,245M, entered as $1,250M. That is about 6,100 patients worldwide at US-equivalent prices. Published: the 10-K said second line as a whole could reach \"up to $2.5 billion\"; Cantor has about $2.7 billion. This line and the mutant line come to $1,800M. At 8 paid cycles on both lines the model value is $32.03 a share; at 10, $41.62; at the trial averages, $39.59.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2026.75,
-   "yearsToPeak": 5,
-   "loeYear": 2041,
-   "loeBasis": "US cyclodextrin formulation patent expires January 2041; breast cancer method-of-use patent August 2042 (10-K). The composition patent expires December 2029 and could reach December 2034 with the five-year extension the company says it intends to seek; new chemical entity exclusivity runs to July 2031. A successful challenge to the formulation patent would pull exclusivity toward 2034, and Medicare price negotiation could apply from about 2036.",
-   "remainingDevCostUSDm": 0,
+   "yearsToPeak": 4,
+   "loeYear": 2034.96,
+   "loeBasis": "17 December 2034 (2034.96), for every use, because all sales come from one vial: a generic copy would take them all at once. That is the end of the last compound patent (US 8,039,469, 17 Dec 2029) with the full five-year extension that the company says it will seek. The extension has not been given yet, and the 10-Q warns that it may be refused or be shorter. Without it the barriers left would be new-chemical exclusivity, to 14 July 2031, and, if a generic filed in July 2030 and were sued on a listed patent, a stay of its approval to about January 2034 (my reading of the law). The draft of this review used 2038, the middle of this date and 2 January 2041, when the one listed patent on the formulation ends (US 12,109,308). A midpoint is not a date that any document supports, and the second check does not count the formulation patent. The vial holds the drug with hydroxypropyl beta-cyclodextrin and lactic acid (label). The patent's first claim covers the drug in water with an acid and a beta- or gamma-cyclodextrin at 6 mg/ml or more (read on Google Patents on 22 Dec 2026 through a page-reading tool, so in paraphrase). A generic for injection must have the same inactive ingredients (21 CFR 314.94), so an exact copy would have to defeat the patent. My judgement is that it is open to attack: the patent itself describes Pfizer's earlier solutions of the drug in lactic acid without cyclodextrin, published in 2016 and clear below about 6 mg/ml, and a cyclodextrin is a common way to dissolve more of a drug. A product filed with its own data could also leave the cyclodextrin out, though two US patents that Google Patents links to those earlier solutions (10,172,942 and 10,660,959; owner and status not checked) would run to about December 2035 if in force. It is one patent, never tested in court, and a challenge can be filed from July 2030. Medicare price-setting could reach the drug in 2036 at the earliest (selection seven years after approval; my reading of the law). That is after the date used here; it would take part of the gain if the formulation patent held. The patent to 31 August 2042 is listed for the three-drug regimen in this group only, and a generic label can leave that use out. If the formulation patent held to 2041 on every line the model value would be $63.86 a share ($60.37 after costs); at the draft's 2038, $51.69 ($48.20); with no extension and generics in January 2034, $30.16 ($26.67).",
+   "remainingDevCostUSDm": 60,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved. Residual risk is commercial uptake and the H1 2027 overall survival update, not regulatory.",
-   "keyTrial": "VIKTORIA-1 Study 1 (NCT05501886), Phase 3, open-label, n=392 randomized 1:1:1 to gedatolisib + palbociclib + fulvestrant (131), gedatolisib + fulvestrant (130) or fulvestrant alone (131) after a CDK4/6 inhibitor and an aromatase inhibitor.",
-   "efficacy": "Median progression-free survival by blinded central review 9.3 months (triplet) and 7.4 months (doublet) versus 2.0 months with fulvestrant; hazard ratios 0.24 (95% CI 0.17-0.35) and 0.33 (0.24-0.48), both p<0.0001. Label response rate 32% and 28% versus 1%; median duration of response 17.5 and 12.0 months.",
-   "safety": "Label warnings: stomatitis (72% triplet, 58% doublet; Grade 3 22% and 12%), dermatologic reactions (rash 30% and 40%), hyperglycemia (raised fasting glucose 46% and 57%, Grade 3 under 2%) and embryo-fetal toxicity. Permanent discontinuation for adverse reactions 12% and 9%; dose reductions 41% and 22%; serious adverse reactions 25% and 19%; fatal adverse reactions 2.3% in each arm. Grade 3 or higher neutropenia 62% with the triplet (palbociclib). Steroid mouthwash prophylaxis is required. No boxed warning or clinical hold.",
-   "evidenceGaps": "Overall survival was immature at approval (25% deaths) and about 60% of fulvestrant-arm patients crossed over to gedatolisib, mostly to the triplet. The control arm was fulvestrant alone, not an active second-line combination. No real-world persistence data yet.",
-   "nextCatalyst": "VIKTORIA-1 updates at the San Antonio Breast Cancer Symposium, 8-11 Dec 2026; Q4 2026 sales flash in mid-January 2027; overall survival data in H1 2027.",
-   "competition": "No other PI3K inhibitor is approved for patients without a PIK3CA mutation. Alternatives are everolimus plus exemestane, capivasertib for AKT1- or PTEN-altered tumors, oral estrogen receptor degraders (elacestrant, imlunestrant, camizestrant) for ESR1-mutant tumors (about 20% of second line), chemotherapy and antibody-drug conjugates. The 76% reduction in progression risk is the largest reported after a CDK4/6 inhibitor, but the control was fulvestrant alone and the drug is a weekly infusion with more stomatitis while most rivals are oral.",
+   "posRationale": "Approved, so the engine counts it as certain. The risks sit in the sales: a quarter of patients, not more; 8.5 cycles; exclusivity to the end of 2034, not 2041. Withdrawal is not modelled: the interim survival figures favour the drug (three-drug hazard ratio 0.69, 95% CI 0.43 to 1.12; two-drug 0.74, 0.46 to 1.19) and the FDA saw no harm. With this line at half its peak the value is $19.94 a share.",
+   "keyTrial": "VIKTORIA-1 Study 1 (NCT05501886), Phase 3, open-label, 392 patients after a CDK4/6 inhibitor and an aromatase inhibitor: gedatolisib with palbociclib and fulvestrant (131), gedatolisib with fulvestrant (130) or fulvestrant alone (131).",
+   "efficacy": "Median time without progression 9.3 months (three drugs) and 7.4 (two drugs) against 2.0 on fulvestrant; hazard ratios 0.24 (95% CI 0.17 to 0.35) and 0.33 (0.24 to 0.48), both p<0.0001. Response 32% and 28% against 1%; median duration 17.5 and 12.0 months. Interim survival (cut 30 May 2025, 48% of the planned information): 23.7 against 18.5 months, hazard ratio 0.69, p=0.133.",
+   "safety": "Label, three drugs and two drugs: mouth inflammation (stomatitis) 72% and 58%, grade 3 in 22% and 12%; stopped for side effects 12% and 9%; doses interrupted 64% and 37%, reduced 41% and 22%; serious events 25% and 19%; fatal events 2.3% in each. The company's own 2.3% and 3.1% stopping rates count only events tied to treatment. A steroid mouthwash is required. No boxed warning. At San Antonio on 10 Dec 2026 the company said 99% of grade 3 stomatitis improved, in a median of 8 to 9 days.",
+   "evidenceGaps": "No sales, repeat-order, patient or vial count. Survival is not final (report due to the FDA in March 2027) and 63 fulvestrant patients had crossed over. The control was fulvestrant alone. The best dose is not settled. No cost of goods. Not disclosed: exact royalty tiers and sales-milestone thresholds.",
+   "nextCatalyst": "First sales figure (fourth quarter of 2026), mid-January 2027.",
+   "competition": "In tumours with neither mutation (about two-thirds of this group) the alternatives are everolimus with exemestane, chemotherapy and antibody-drug conjugates. In ESR1-mutated tumours: elacestrant, imlunestrant with abemaciclib (approved 18 Sep 2026; 11.1 against 5.5 months) and giredestrant with everolimus (approved 16 Nov 2026; 10.0 against 5.5 months), both mainly pills. A company-run indirect comparison of 10 Dec 2026 put the three-drug regimen ahead of giredestrant with everolimus (hazard ratio 0.729, 95% CI 0.534 to 0.996); it has no common control arm and the company calls it hypothesis-generating, so it changes no input.",
    "categoryName": "HR+/HER2- advanced breast cancer: second-line after CDK4/6 inhibitor",
    "categoryArea": "Oncology",
-   "categoryComparators": "everolimus (Afinitor, Novartis), capivasertib (Truqap, AstraZeneca), alpelisib (Piqray, Novartis), inavolisib (Itovebi, Roche), elacestrant (Orserdu, Menarini Stemline), imlunestrant (Inluriyo, Eli Lilly), camizestrant (Etcamah, AstraZeneca), vepdegestrant (Veppanu, Arvinas), RLY-2608 (Relay Therapeutics), trastuzumab deruxtecan (Enhertu, AstraZeneca/Daiichi Sankyo)",
+   "categoryComparators": "everolimus (Afinitor, Novartis), capivasertib (Truqap, AstraZeneca), alpelisib (Piqray, Novartis), inavolisib (Itovebi, Roche), elacestrant (Orserdu, Menarini Stemline), imlunestrant (Inluriyo, Eli Lilly), camizestrant (Etcamah, AstraZeneca), vepdegestrant (Veppanu, Arvinas), RLY-2608 (Relay Therapeutics), trastuzumab deruxtecan (Enhertu, AstraZeneca/Daiichi Sankyo), giredestrant (Wilserdly, Roche)",
    "risks": [
-    "Slow uptake because of weekly infusion and stomatitis management",
-    "Single supplier until about mid-2027 and temporary J-code until 1 Apr 2027",
-    "Overall survival readout clouded by about 60% crossover",
-    "Formulation patent challenge could shorten exclusivity to about 2034; ex-US sales may not materialize"
+    "A weekly infusion with frequent mouth sores loses to pills",
+    "Paid cycles fall short of the trial average",
+    "The patent extension is refused or cut short and generics arrive before December 2034",
+    "The lower-dose trial leads to a changed label",
+    "One main maker of the ingredient until a second US supplier is cleared, about mid-2027"
    ],
    "sources": [
     {
-     "name": "REVTORPYK prescribing information (DailyMed; label revised 7/2026)",
+     "name": "Celcuity Form 10-Q for the quarter ended 30 Sep 2026 (balance sheet, shares, notes, Pfizer licence, market section, trial timing, results, runway)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
+    },
+    {
+     "name": "REVTORPYK label (openFDA copy, effective 19 Aug 2026)",
      "date": "2026.08.19",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=959d73ef-831f-4005-956c-210702270bda"
+     "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:gedatolisib"
     },
     {
-     "name": "Celcuity press release: FDA approval of REVTORPYK",
+     "name": "FDA approval letter, NDA 219908 (required trials and commitments)",
      "date": "2026.07.14",
-     "url": "https://finviz.com/news/368207/celcuity-announces-fda-approval-of-revtorpyk-gedatolisib-for-the-treatment-of-hrher2-pik3ca-wild-type-locally-advanced-or-metastatic-breast-cancer"
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219908Orig1s000ltr.pdf"
     },
     {
-     "name": "Celcuity Q3 2026 results press release",
+     "name": "FDA multidisciplinary review, NDA 219908 (dose, exposure, survival)",
+     "date": "2026.08.01",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf"
+    },
+    {
+     "name": "FDA Orange Book, NDA 219908: listed patents and exclusivity (read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219908&Appl_type=N"
+    },
+    {
+     "name": "Google Patents: US 12,109,308, aqueous formulation of gedatolisib with an acid and a cyclodextrin (Pfizer; claims and description read 22 Dec 2026 through a page-reading tool)",
+     "date": "2024.10.08",
+     "url": "https://patents.google.com/patent/US12109308B2/en"
+    },
+    {
+     "name": "Google Patents: WO 2016/097949, Pfizer, earlier lactic acid solutions of gedatolisib (read 22 Dec 2026 through a page-reading tool)",
+     "date": "2016.06.23",
+     "url": "https://patents.google.com/patent/WO2016097949A1/en"
+    },
+    {
+     "name": "Google Patents: US 8,039,469, the compound patent (Wyeth LLC; expiry shown as 17 Dec 2029; read 22 Dec 2026 through a page-reading tool)",
+     "date": "2011.10.18",
+     "url": "https://patents.google.com/patent/US8039469B2/en"
+    },
+    {
+     "name": "21 CFR 314.94(a)(9)(iii): a generic for injection must have the same inactive ingredients (read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://www.law.cornell.edu/cfr/text/21/314.94"
+    },
+    {
+     "name": "Celcuity Q2 2026 results release (8-K Exhibit 99.1; mean treatment cycles)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526349227/celc-ex99_1.htm"
+    },
+    {
+     "name": "10-Q note: Pfizer licence (royalties and milestones)",
      "date": "2026.11.05",
-     "url": "https://www.stocktitan.net/news/CELC/celcuity-inc-reports-third-quarter-2026-financial-results-and-crzztf0upkwl.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/R20.htm"
     },
     {
-     "name": "Celcuity Q3 2026 earnings call transcript (Q4 flash, overall survival timing, J-code, supply, price, 10 cycles, $9B market)",
-     "date": "2026.11.05",
-     "url": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
-    },
-    {
-     "name": "Celcuity at Jefferies Global Healthcare Conference transcript (crossover, ex-US strategy)",
-     "date": "2026.11.18",
-     "url": "https://stockanalysis.com/stocks/celc/transcripts/795545-jefferies-global-healthcare-conference/"
-    },
-    {
-     "name": "Hurvitz et al., J Clin Oncol 2026: VIKTORIA-1 PIK3CA wild-type cohort (PubMed 41802242)",
-     "date": "2026.04.20",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42909819,42888943,42832391,42831391,42241670,41802242"
-    },
-    {
-     "name": "Celcuity 10-K for 2025 (patents, Pfizer license, extension and exclusivity statements)",
+     "name": "Celcuity Form 10-K for fiscal 2025 (patents, licence, up to $2.5 billion peak, at-the-market programme, tax losses)",
      "date": "2026.03.26",
      "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226012801/form10-k.htm"
     },
     {
-     "name": "Cantor initiation summary ($2.7B second-line peak, $140 target)",
+     "name": "J Clin Oncol 2026;44:1108-1119, VIKTORIA-1 PIK3CA wild-type cohort",
+     "date": "2026.03.09",
+     "url": "https://ascopubs.org/doi/10.1200/JCO-25-02643"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05501886, VIKTORIA-1 (read 22 Dec 2026)",
+     "date": "2026.02.06",
+     "url": "https://clinicaltrials.gov/study/NCT05501886"
+    },
+    {
+     "name": "Celcuity release: further safety analysis, San Antonio (StockTitan copy)",
+     "date": "2026.12.10",
+     "url": "https://www.stocktitan.net/news/CELC/celcuity-presents-additional-safety-analysis-from-the-phase-3-5q0nww75wxqx.html"
+    },
+    {
+     "name": "Celcuity release: matching-adjusted indirect comparison, San Antonio (StockTitan copy)",
+     "date": "2026.12.10",
+     "url": "https://www.stocktitan.net/news/CELC/celcuity-announces-presentation-of-results-of-a-matching-adjusted-w14re8lf2p30.html"
+    },
+    {
+     "name": "AstraZeneca nine-month 2026 results (Truqap sales; US peak share)",
+     "date": "2026.10.30",
+     "url": "https://www.investegate.co.uk/index.php/announcement/rns/astrazeneca--azn/3rd-quarter-results/9849221"
+    },
+    {
+     "name": "OncLive: FDA approves giredestrant plus everolimus, ESR1-mutated",
+     "date": "2026.11.16",
+     "url": "https://www.onclive.com/view/fda-approves-giredestrant-plus-everolimus-for-er-her2-esr1-mutated-metastatic-breast-cancer"
+    },
+    {
+     "name": "FDA: imlunestrant with abemaciclib, ESR1-mutated",
+     "date": "2026.09.18",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-imlunestrant-combination-abemaciclib-er-positive-her2-negative-esr1-mutated-advanced-or"
+    },
+    {
+     "name": "Celcuity Q3 2026 call transcript (secondary)",
+     "date": "2026.11.05",
+     "url": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
+    },
+    {
+     "name": "Celcuity at the Jefferies conference, transcript (secondary)",
+     "date": "2026.11.18",
+     "url": "https://stockanalysis.com/stocks/celc/transcripts/795545-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "Cantor initiation summary ($2.7 billion second-line peak; press)",
      "date": "2026.10.22",
      "url": "https://finance.yahoo.com/healthcare/articles/cantor-sees-credible-path-multi-151423973.html"
     },
     {
-     "name": "Celcuity press release: NCCN preferred Category 1 listing",
-     "date": "2026.07.30",
-     "url": "https://finviz.com/news/374998/newly-fda-approved-revtorpyk-gedatolisib-included-in-the-national-comprehensive-cancer-network-nccn-clinical-practice-guidelines-for-hrher2-locally-advanced-or-metastatic-breast-cancer"
+     "name": "Covington: CMS finalises the GLOBE model for Medicare Part B",
+     "date": "2026.10.15",
+     "url": "https://www.cov.com/news-and-insights/insights/2026/10/cms-finalizes-mfn-pricing-in-medicare-part-b-through-globe-model"
     }
    ]
   },
@@ -388,31 +357,31 @@
    "target": "Class I PI3K isoforms and mTORC1/mTORC2",
    "mechanism": "Intravenous pan-PI3K and mTOR kinase inhibitor that blocks the pathway at more nodes than PI3K-alpha-only or AKT inhibitors.",
    "stage": "Filed",
-   "stageDetail": "sNDA covering the triplet and the doublet was submitted in August 2026 (announced 26 Aug) and its acceptance was announced 9 Nov 2026 under a standard review with a PDUFA goal date of 25 Jun 2027; a peer-reviewed publication is guided for Q4 2026.",
-   "designations": "Breakthrough Therapy and Fast Track for gedatolisib (company release, 9 Nov 2026); standard review for this sNDA",
+   "stageDetail": "Supplemental application for both regimens submitted on 26 Aug 2026; acceptance announced on 9 Nov 2026, standard review, goal date 25 Jun 2027. It rests on Study 2 of VIKTORIA-1. The journal paper was guided for the fourth quarter of 2026 and had not been found by 22 Dec 2026; NCCN needs it before it can consider this group. Development left, $18M: $5M for the review and follow-up, and $13M for one Pfizer event at 92% (my guess at the trigger; see the first line).",
+   "designations": "Breakthrough Therapy and Fast Track for the drug; standard review of this application.",
    "rights": "Celcuity holds exclusive worldwide rights under the Pfizer license; no partner.",
    "econType": "owned",
    "netMarginPct": 46,
-   "econNote": "Wholly owned oncology 60% minus about 13% Pfizer royalty minus about 1 point for remaining Pfizer milestones = 46% of worldwide sales.",
-   "peakSalesUSDm": 850,
-   "peakSalesBasis": "US: 37,000 second-line patients x 40% PIK3CA-mutant = 14,800; 20% peak share (capivasertib, alpelisib and first-line inavolisib compete) = about 3,000 patients x 10 cycles x $24,000 net = about $0.7B; plus about 20% ex-US = $850M. Does not overlap the wild-type line.",
+   "econNote": "The same 46% and the same reasoning as the approved use.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "Patients: 37,000 x 40% with a PIK3CA mutation = 14,800 in the US (company split). Share, my estimate, 15% = about 2,220 patients a year. It beat alpelisib head to head, but capivasertib (Truqap) already holds this group as a pill, first-line inavolisib uses up part of it, and Relay's zovegalisib is in Phase 3 against capivasertib with enrolment due to complete in mid-2027. Paid cycles 9.5: the trial averages were 10.0 (three drugs, 22% still on treatment) and 11.3 (two drugs, 19%), less about a tenth for routine practice. Price $24,000 a cycle. US: 2,220 x 9.5 x $24,000 = $506M; 10% more outside the US = $557M, entered as $550M. The old record's $850M put about $0.7 billion in the US, more than Truqap sells there now (about $600M a year at what its maker calls peak share). No patient is in both lines. At $850M the model value is $41.37 a share.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2027.5,
-   "yearsToPeak": 5,
-   "loeYear": 2041,
-   "loeBasis": "Same patents as the approved indication: formulation patent January 2041, method-of-use August 2042; composition patent December 2029 before any extension (10-K).",
-   "remainingDevCostUSDm": 5,
+   "yearsToPeak": 4,
+   "loeYear": 2034.96,
+   "loeBasis": "17 December 2034 (2034.96), as for the approved use and for the reasons given there: all sales come from one vial, the last compound patent with the extension the company says it will seek ends then, and the formulation patent to 2 January 2041 is not counted. No patent use code listed today covers this group. If the formulation patent held to 2041 on every line the model value would be $63.86 a share ($60.37 after costs); at the draft's 2038, $51.69 ($48.20); with no extension and generics in January 2034, $30.16 ($26.67).",
+   "remainingDevCostUSDm": 18,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 92,
    "posApprovalPct": 92,
    "posBaseRatePct": 90,
-   "posRationale": "Filed-stage base rate is about 90%. The drug is already approved, and the Phase 3 cohort beat an active comparator on the primary endpoint (hazard ratio 0.50, p<0.0001) with fewer discontinuations, which supports the top of the 85-95 range. The open question is label breadth: the doublet comparison carried no alpha and management says the FDA may approve the triplet alone.",
-   "keyTrial": "VIKTORIA-1 Study 2 (NCT05501886), Phase 3, open-label, 350 PIK3CA-mutant patients per company releases, randomized 3:3:1 to gedatolisib + palbociclib + fulvestrant, alpelisib + fulvestrant or gedatolisib + fulvestrant. Subgroup tables at ESMO 2026 sum to 362 patients (155, 155 and 52).",
-   "efficacy": "Triplet median progression-free survival 11.1 versus 5.6 months with alpelisib plus fulvestrant, hazard ratio 0.50 (95% CI 0.37-0.68), p<0.0001; doublet 11.3 months, hazard ratio 0.51 (0.33-0.79), descriptive p=0.0013. Response rate 49%, 36% and 26% at the primary analysis; 59%, 43% and 33% in evaluable patients at ESMO 2026, with median duration of response 19.4, 27.8 and 7.5 months. Without liver metastases the triplet reached 21.5 months versus 9.1 (hazard ratio 0.46) while the doublet was not significant (11.5 months, hazard ratio 0.71, p=0.16).",
-   "safety": "Discontinuation for adverse events 5% (triplet) and 4% (doublet) versus 19% with alpelisib. Grade 3 or higher treatment-related events, triplet / doublet / alpelisib: neutropenia 59% / 0% / 1%, stomatitis 16% / 6% / 5%, hyperglycemia 3% / 0% / 15%, rash 7% / 6% / 15%. One treatment-related death in the triplet arm (attributed to palbociclib) and two in the alpelisib arm.",
-   "evidenceGaps": "Overall survival is immature, with only a favorable trend described. The triplet showed no overall progression-free survival gain over the doublet, and the doublet arm was small and carried no alpha. Patients were PI3K-inhibitor naive, so activity after first-line inavolisib is untested. No peer-reviewed publication yet.",
-   "nextCatalyst": "Peer-reviewed publication guided for Q4 2026, then a possible NCCN listing; FDA decision on 25 Jun 2027.",
-   "competition": "Capivasertib (AstraZeneca) and alpelisib (Novartis) are approved in second line for PIK3CA-altered tumors, and inavolisib (Roche) is approved in first-line endocrine-resistant mutant disease. Gedatolisib beat alpelisib head to head with about a quarter of the discontinuations and little hyperglycemia, but it is intravenous, and mutant-selective oral drugs such as RLY-2608 are in Phase 3.",
+   "posRationale": "Base rate for a filed drug about 90%. Up: the drug is approved in the sister cohort of the same trial, and this cohort beat an active drug (hazard ratio 0.50, p<0.0001) with fewer patients stopping. Down: the two-drug comparison had no share of the statistical test, so the label may be for three drugs only; the FDA is not satisfied with the dose; survival is immature. 92%, unchanged. The next event is the decision itself. At the plain 90% the model value is $35.32 a share.",
+   "keyTrial": "VIKTORIA-1 Study 2 (NCT05501886), Phase 3, open-label: 362 patients randomised 3:3:1 to gedatolisib with palbociclib and fulvestrant (155), alpelisib with fulvestrant (155) or gedatolisib with fulvestrant (52). The plan was up to 350.",
+   "efficacy": "Median time without progression 11.1 months (three drugs) against 5.6 on alpelisib, hazard ratio 0.50 (95% CI 0.37 to 0.68), p<0.0001; two drugs 11.3 months, 0.51 (0.33 to 0.79), descriptive p=0.0013. Confirmed response 48.9%, 35.7% and 26.0% (ASCO); 59%, 43% and 33% at ESMO, which adds unconfirmed responses and is not an improvement on the same measure. Median duration at ESMO 19.4, 27.8 and 7.5 months.",
+   "safety": "Stopped for side effects 5.2% (three drugs) and 3.8% (two drugs) against 19.1% on alpelisib. Grade 3 or higher stomatitis 16.3%, 5.8% and 5.3%. Neutropenia is frequent with palbociclib; high blood sugar is rare next to alpelisib.",
+   "evidenceGaps": "No journal paper found. No survival figures (the company says immature, with promising trends). Three drugs did no better than two overall, and the two-drug arm was small. No data after a first-line PI3K drug.",
+   "nextCatalyst": "FDA decision, 25 Jun 2027.",
+   "competition": "Capivasertib and alpelisib (pills) are approved in second line; inavolisib in first line. Relay's zovegalisib had 11.1 months in a single-arm Phase 1/2 and is in Phase 3 against capivasertib. The company's indirect comparison of 10 Dec 2026 gives 0.53 against capivasertib (95% credible interval 0.31 to 0.90); it is hypothesis-generating.",
    "categoryName": "HR+/HER2- advanced breast cancer: PIK3CA-mutant, PI3K/AKT pathway inhibitors",
    "categoryArea": "Oncology",
    "categoryComparators": "alpelisib (Piqray, Novartis), capivasertib (Truqap, AstraZeneca), inavolisib (Itovebi, Roche), everolimus (Afinitor, Novartis), RLY-2608 (Relay Therapeutics), elacestrant (Orserdu, Menarini Stemline), imlunestrant (Inluriyo, Eli Lilly), camizestrant (Etcamah, AstraZeneca)",
@@ -424,34 +393,59 @@
    ],
    "sources": [
     {
-     "name": "Celcuity press release: FDA acceptance of sNDA, PDUFA 25 Jun 2027",
+     "name": "Celcuity Form 10-Q for the quarter ended 30 Sep 2026 (balance sheet, shares, notes, Pfizer licence, market section, trial timing, results, runway)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
+    },
+    {
+     "name": "Celcuity release: FDA accepts the PIK3CA-mutant application, goal date 25 Jun 2027 (StockTitan copy)",
      "date": "2026.11.09",
      "url": "https://www.stocktitan.net/news/CELC/celcuity-announces-fda-acceptance-of-s-nda-for-revtorpyktm-aqro7lxzfbcd.html"
     },
     {
-     "name": "Celcuity press release: sNDA submission (350 patients, 3:3:1)",
-     "date": "2026.08.26",
-     "url": "https://finviz.com/news/385703/celcuity-submits-snda-to-fda-for-revtorpyk-gedatolisib-for-hrher2-pik3ca-mutant-locally-advanced-or-metastatic-breast-cancer"
-    },
-    {
-     "name": "Celcuity press release (8-K exhibit 99.1): PIK3CA-mutant cohort primary analysis at ASCO 2026",
+     "name": "Celcuity release (8-K Exhibit 99.1): PIK3CA-mutant cohort at ASCO 2026",
      "date": "2026.06.02",
      "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226026761/ex99-1.htm"
     },
     {
-     "name": "Celcuity press release: updated PIK3CA-mutant cohort results at ESMO 2026",
+     "name": "Celcuity release: updated PIK3CA-mutant results at ESMO 2026 (StockTitan copy)",
      "date": "2026.10.24",
      "url": "https://www.stocktitan.net/news/CELC/celcuity-presents-updated-results-from-the-pik3ca-mt-cohort-of-the-o7y5whwtg4p3.html"
     },
     {
-     "name": "Celcuity at Stifel 2026 Healthcare Conference transcript (standard review, label question, publication timing)",
+     "name": "Celcuity Q2 2026 results release (8-K Exhibit 99.1; mean treatment cycles)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526349227/celc-ex99_1.htm"
+    },
+    {
+     "name": "Celcuity release: matching-adjusted indirect comparison, San Antonio (StockTitan copy)",
+     "date": "2026.12.10",
+     "url": "https://www.stocktitan.net/news/CELC/celcuity-announces-presentation-of-results-of-a-matching-adjusted-w14re8lf2p30.html"
+    },
+    {
+     "name": "Celcuity at the Stifel conference, transcript (secondary)",
      "date": "2026.11.11",
      "url": "https://stockanalysis.com/stocks/celc/transcripts/795500-stifel-2026-healthcare-conference-2026/"
     },
     {
-     "name": "BioPharma Dive: Celcuity breast cancer drug misses lofty expectations",
-     "date": "2026.06.02",
-     "url": "https://finance.yahoo.com/m/c4f25e1b-0f3c-306f-a8d4-995bad9020a5/celcuity-breast-cancer-drug.html"
+     "name": "AstraZeneca nine-month 2026 results (Truqap sales; US peak share)",
+     "date": "2026.10.30",
+     "url": "https://www.investegate.co.uk/index.php/announcement/rns/astrazeneca--azn/3rd-quarter-results/9849221"
+    },
+    {
+     "name": "Relay Q3 2026 release (zovegalisib Phase 3 enrolment)",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/relay-therapeutics-reports-third-quarter-2026-financial-results-and-corporate-updates"
+    },
+    {
+     "name": "FDA Orange Book, NDA 219908: listed patents and exclusivity (read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219908&Appl_type=N"
+    },
+    {
+     "name": "FDA approval letter, NDA 219908 (required trials and commitments)",
+     "date": "2026.07.14",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219908Orig1s000ltr.pdf"
     }
    ]
   },
@@ -465,60 +459,75 @@
    "target": "Class I PI3K isoforms and mTORC1/mTORC2",
    "mechanism": "Adds pan-PI3K/mTOR blockade to CDK4/6 inhibition and endocrine therapy to delay first-line resistance.",
    "stage": "Phase 3",
-   "stageDetail": "VIKTORIA-2 (NCT06757634) started on 24 Jul 2025 and was expanded in May 2026 to about 1,180 patients across two studies; it is recruiting, and ClinicalTrials.gov lists primary completion on 31 Mar 2029. The company has guided no readout date.",
+   "stageDetail": "VIKTORIA-2 (NCT06757634), Phase 3, recruiting since 24 Jul 2025, about 1,180 patients in two studies with separate statistics. The company expects topline data from Study 1 (about 440 patients whose cancer returned on or soon after hormone treatment) by the end of 2028 or the first half of 2029, and from Study 2 (about 740 patients still sensitive to it) in 2030. The registry lists primary completion on 31 Mar 2029. How many have enrolled is not disclosed. Launch 2031.4 is a blend: Study 1 in time for a launch in early 2030 with about a quarter of the sales, Study 2 in late 2031 (data in mid-2030, six months to file, ten to review) with the rest. Development left, $320M (my estimate; no cost is disclosed): about 1,180 patients at $275,000 = $325M, less about $25M already spent, $9M to file, and $11M for two Pfizer events at 40%.",
    "designations": "",
    "rights": "Celcuity holds exclusive worldwide rights under the Pfizer license; no partner.",
    "econType": "owned",
    "netMarginPct": 46,
-   "econNote": "Wholly owned oncology 60% minus about 13% Pfizer royalty minus about 1 point for remaining Pfizer milestones = 46% of worldwide sales.",
-   "peakSalesUSDm": 2000,
-   "peakSalesBasis": "Own estimate: about 45,000 US first-line patients a year x 8% peak share = 3,600 patients x about 18 cycles x $24,000 net = about $1.6B, plus about 25% ex-US = $2.0B. The company cites about 90,000 US women a year with late-stage disease (about 60,000 endocrine-sensitive) and a market above $10B; no published consensus found for this line, so treat as low confidence.",
+   "econNote": "The same 46% as the approved use, and the same sales force. An under-the-skin form is in development for long treatment; its cost is in the yearly spending.",
+   "peakSalesUSDm": 1700,
+   "peakSalesBasis": "My estimate; no published figure for this use alone was found. The company counts about 90,000 US patients diagnosed with late-stage disease a year, two-thirds of them hormone-sensitive. I use 45,000 starting first-line treatment, the count in the tracker's Relay record, because 37,000 reaching second line fits it. Study 1 group: 15,000 x 10% = 1,500 patients x 13 paid cycles. Study 2 group: 30,000 x 7% = 2,100 x 26 cycles; the company assumes a mean of 36 months, about 39 cycles, from a single-arm study, but two years of weekly infusions is already demanding. At $24,000 a cycle = $468M + $1,310M = $1,778M. Less about $131M of second-line sales these 3,600 patients would otherwise have brought = $1,647M; 10% more outside the US = about $1,810M, cut to $1,700M because two-year treatments will not all have built up before exclusivity ends. At half: $34.21 a share; at twice: $38.23.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031,
+   "launchYear": 2031.4,
    "yearsToPeak": 6,
-   "loeYear": 2041,
-   "loeBasis": "Formulation patent January 2041 and method-of-use patent August 2042, leaving about 10 years of exclusivity after launch.",
+   "loeYear": 2034.96,
+   "loeBasis": "17 December 2034 (2034.96), as for the approved use and for the reasons given there: all sales come from one vial, the last compound patent with the extension the company says it will seek ends then, and the formulation patent to 2 January 2041 is not counted. That leaves this use about three and a half protected years after a launch in 2031, and fewer if Study 2 is late, which is why the line is worth less than nothing here (-$95.7M): the trial is paid for in full and little of its sales fits in. If the formulation patent held to 2041 on every line the model value would be $63.86 a share ($60.37 after costs); at the draft's 2038, $51.69 ($48.20); with no extension and generics in January 2034, $30.16 ($26.67). An under-the-skin form could carry its own patents; none is counted.",
    "remainingDevCostUSDm": 320,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 45,
    "posApprovalPct": 40,
    "posBaseRatePct": 48,
-   "posRationale": "Oncology Phase 3 base rate is about 48%. Second-line Phase 3 success and approval validate the mechanism and there are two studies, but the first-line evidence is an uncontrolled 41-patient Phase 1b and the trial must beat ribociclib regimens with palbociclib as the CDK4/6 partner over years of weekly infusions, so the estimate sits slightly below base.",
-   "keyTrial": "VIKTORIA-2 (NCT06757634), Phase 3, open-label, about 1,180 patients: Study 1 (about 440, endocrine-resistant) gedatolisib + palbociclib + fulvestrant versus ribociclib + fulvestrant; Study 2 (about 740, endocrine-sensitive) gedatolisib + palbociclib + letrozole versus ribociclib + letrozole; primary endpoint progression-free survival by blinded central review in each study.",
-   "efficacy": "No randomized first-line data yet. In an uncontrolled Phase 1b cohort (n=41, gedatolisib + palbociclib + letrozole) the company reports median progression-free survival of 48.6 months, response rate 79% and median overall survival 77.3 months, against a historical 25 months and 53% for ribociclib plus letrozole.",
+   "posRationale": "The rule's base rate for Phase 3 is about 60%; for cancer drugs it is about 48%, which the tracker's cancer records use. Up: the drug has won twice in second line, once against an active drug, and either study can support a label. Down: the control is ribociclib, which prolongs life, while the test arm uses palbociclib, which has not shown that; the only first-line data are 41 patients with no control (median 48.6 months), and the 31-patient group behind much of it was dosed every week without the week off used in Phase 3; rivals are pills. 40%, unchanged. The next event is Study 1 by the first half of 2029, 45%. At 48%: $36.08 a share; at the plain 60%: $36.89.",
+   "keyTrial": "VIKTORIA-2 (NCT06757634), Phase 3, open-label. Study 1: gedatolisib with palbociclib and fulvestrant against ribociclib and fulvestrant. Study 2: gedatolisib with palbociclib and letrozole against ribociclib and letrozole. Primary endpoint in each: time without progression by central review, in all patients whatever their PIK3CA status.",
+   "efficacy": "No randomised first-line data. In a single-arm Phase 1b (41 patients) the median was 48.6 months and response 79%, which the company sets against about 25 months for ribociclib with letrozole in past trials.",
    "safety": "Expected to match the label: stomatitis 72% (Grade 3 22%) and 41% dose reductions with the triplet. First-line treatment lasting two years or more raises the tolerability bar; a subcutaneous formulation is in development for long-duration use.",
-   "evidenceGaps": "No controlled first-line efficacy data, no readout date guided by the company, and an active comparator (ribociclib) with a proven survival benefit. The endocrine-sensitive study was added only in May 2026 and will read out later than the endocrine-resistant study.",
-   "nextCatalyst": "Enrollment updates only; primary completion listed as March 2029, outside the 18-month window.",
-   "competition": "First line is dominated by oral CDK4/6 inhibitors plus endocrine therapy (ribociclib, abemaciclib, palbociclib), with inavolisib added for PIK3CA-mutant endocrine-resistant disease and oral estrogen receptor degrader combinations in late-stage trials. A weekly infusion given for two years or more needs a large progression-free survival gain to displace all-oral regimens.",
+   "evidenceGaps": "No controlled first-line data; enrolment not disclosed; no cost disclosed; the comparator has a proven survival benefit.",
+   "nextCatalyst": "Study 1 topline data, by the end of 2028 or the first half of 2029.",
+   "competition": "CDK4/6 pills with hormone treatment, led by ribociclib. Camizestrant won accelerated approval on 4 Sep 2026 for ESR1 mutations that appear on treatment (its upfront trial missed); giredestrant with palbociclib missed in first line; atirmociclib is in Phase 3; inavolisib holds mutant, hormone-resistant disease.",
    "categoryName": "HR+/HER2- advanced breast cancer: first-line",
    "categoryArea": "Oncology",
    "categoryComparators": "ribociclib (Kisqali, Novartis), abemaciclib (Verzenio, Eli Lilly), palbociclib (Ibrance, Pfizer), inavolisib (Itovebi, Roche), camizestrant (Etcamah, AstraZeneca), giredestrant (Roche), atirmociclib (Pfizer), imlunestrant (Inluriyo, Eli Lilly)",
    "risks": [
-    "Trial fails to beat ribociclib-based control",
-    "Tolerability of long-duration weekly infusion",
-    "First readout not before 2029; endocrine-sensitive study later",
-    "Oral combinations change the standard of care before launch"
+    "VIKTORIA-2 fails against ribociclib",
+    "Patients do not stay on a weekly infusion for years",
+    "Study 2 slips beyond 2030, leaving few protected years",
+    "All-pill combinations improve first"
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov NCT06757634 (VIKTORIA-2 design, status and dates; last update posted)",
-     "date": "2026.10.09",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06757634"
+     "name": "Celcuity Form 10-Q for the quarter ended 30 Sep 2026 (balance sheet, shares, notes, Pfizer licence, market section, trial timing, results, runway)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
     },
     {
-     "name": "Celcuity press release: VIKTORIA-2 expanding to endocrine-sensitive patients (Phase 1b figures)",
-     "date": "2026.05.14",
-     "url": "https://finviz.com/news/354333/celcuitys-phase-3-viktoria-2-trial-of-gedatolisib-as-a-first-line-treatment-for-hrher2-advanced-breast-cancer-expanding-to-include-endocrine-sensitive-patients"
+     "name": "ClinicalTrials.gov NCT06757634, VIKTORIA-2 (read 22 Dec 2026)",
+     "date": "2026.10.08",
+     "url": "https://clinicaltrials.gov/study/NCT06757634"
     },
     {
-     "name": "Celcuity Q3 2026 earnings call transcript (n=41 Phase 1b, market size)",
+     "name": "Celcuity Q3 2026 call transcript (secondary)",
      "date": "2026.11.05",
      "url": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
     },
     {
-     "name": "Celcuity at Guggenheim Healthcare Innovation Conference transcript (enrollment on track)",
-     "date": "2026.11.10",
-     "url": "https://stockanalysis.com/stocks/celc/transcripts/795487-3rd-annual-guggenheim-healthcare-innovation-conference/"
+     "name": "Celcuity at the Stifel conference, transcript (secondary)",
+     "date": "2026.11.11",
+     "url": "https://stockanalysis.com/stocks/celc/transcripts/795500-stifel-2026-healthcare-conference-2026/"
+    },
+    {
+     "name": "Celcuity at the Jefferies conference, transcript (secondary)",
+     "date": "2026.11.18",
+     "url": "https://stockanalysis.com/stocks/celc/transcripts/795545-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "FDA Orange Book, NDA 219908: listed patents and exclusivity (read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219908&Appl_type=N"
+    },
+    {
+     "name": "Celcuity Form 10-K for fiscal 2025 (patents, licence, up to $2.5 billion peak, at-the-market programme, tax losses)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226012801/form10-k.htm"
     }
    ]
   },
@@ -532,314 +541,381 @@
    "target": "Class I PI3K isoforms and mTORC1/mTORC2",
    "mechanism": "Blocks PI3K/mTOR signaling that compensates for androgen receptor inhibition, with the aim of restoring sensitivity to darolutamide.",
    "stage": "Phase 2",
-   "stageDetail": "Phase 1b/2 study CELC-G-201 (NCT06190899) reported 45 patients at ESMO on 23 Oct 2026 (data cutoff 14 Aug 2026); enrollment at 240 mg continues and a randomized Phase 2 to pick the Phase 3 dose is expected to start in H1 2027.",
+   "stageDetail": "Phase 1b/2 (CELC-G-201, NCT06190899) with darolutamide, recruiting; 45 patients reported at ESMO on 23 Oct 2026. The 10-Q says up to 210 patients (the registry still says 54). A randomised Phase 2 to choose the Phase 3 dose, in two groups by prior drug, is due to start in the first half of 2027. No pivotal trial has been announced. Launch 2033.5 is my estimate: Phase 2 data in early 2029, Phase 3 from mid-2029 to 2032, then filing and review. Development left, $210M (my estimate): 165 more patients at $150,000 = $25M, a Phase 3 of about 750 at $240,000 = $180M, filing $2M and two Pfizer events at 12% = $3M.",
    "designations": "",
    "rights": "Celcuity holds exclusive worldwide rights under the Pfizer license; darolutamide is a Bayer product used as the combination partner.",
    "econType": "owned",
    "netMarginPct": 46,
-   "econNote": "Wholly owned oncology 60% minus about 13% Pfizer royalty minus about 1 point for remaining Pfizer milestones = 46% of worldwide sales.",
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "Own estimate: about 40,000 US patients a year progressing on an androgen receptor inhibitor x 10% share = 4,000 x 9 cycles x $24,000 net = about $0.85B, plus ex-US = $1.0B. No published consensus found.",
+   "econNote": "The same 46% as the approved use.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate; no published figure and no company patient count was found. US prostate cancer deaths, about 35,770 a year, stand in for the number of patients who reach this stage; I take 30,000 treated after a hormone-pathway pill, 8% on gedatolisib = 2,400, 10 paid cycles (time without progression was 9.1 to 15.7 months) at $24,000 = $576M, plus 10% outside the US, entered as $600M.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2032.5,
+   "launchYear": 2033.5,
    "yearsToPeak": 6,
-   "loeYear": 2041,
-   "loeBasis": "Formulation patent January 2041; the August 2042 method-of-use patent covers breast cancer only. Prostate-specific patents not verified.",
-   "remainingDevCostUSDm": 220,
+   "loeYear": 2034.96,
+   "loeBasis": "17 December 2034 (2034.96), as for the approved use and for the reasons given there: all sales come from one vial, the last compound patent with the extension the company says it will seek ends then, and the formulation patent to 2 January 2041 is not counted. No prostate patent is listed. If the formulation patent held to 2041 on every line the model value would be $63.86 a share ($60.37 after costs); at the draft's 2038, $51.69 ($48.20); with no extension and generics in January 2034, $30.16 ($26.67).",
+   "remainingDevCostUSDm": 210,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 40,
    "posApprovalPct": 12,
    "posBaseRatePct": 11,
-   "posRationale": "Oncology Phase 2 base rate is about 11%. Dose-dependent PSA responses and 15.7-month radiographic progression-free survival after abiraterone are encouraging, but the data are uncontrolled in 45 patients, and earlier PI3K/AKT drugs have not won approval in castration-resistant prostate cancer, so the estimate stays near base.",
-   "keyTrial": "CELC-G-201 (NCT06190899), Phase 1b/2, open-label, n=45 reported (54 planned on ClinicalTrials.gov): gedatolisib 120 mg (19), 180 mg (19) or 240 mg (7) weekly for three weeks of each 28-day cycle plus darolutamide 600 mg twice daily; no control arm.",
+   "posRationale": "Base rate for Phase 2 about 25% across medicine and about 11% for cancer drugs. Up: 15.7 months after abiraterone, and the drug class now has a US prostate approval (capivasertib, June 2026, in hormone-sensitive disease). Down: 45 patients and no control; only 9.1 months after enzalutamide; in the August 2025 cut the low dose did better on scans than the middle dose; the rising PSA response rests on 7 patients at the top dose; no drug of this class has won approval in castration-resistant disease. 12%, unchanged. The next event is the randomised Phase 2, 40%. The line is worth less than nothing here (-$72.6M): a launch in 2033.5 leaves about a year and a half of protected sales, so nearly all of it is the cost of trials, which the engine charges at about half weight for a Phase 2 drug. The second check kept the stage (a Phase 1b/2 study with repeated dosing; no trial meant to support approval has been announced) and kept the cost, because the sales cannot be had without a Phase 3, although only about $28M of it, the Phase 2 work and Pfizer's share, belongs to trials already announced. Charged for that alone the model value would be $36.66 a share; without the line $36.77; at 25% odds $35.19.",
+   "keyTrial": "CELC-G-201 (NCT06190899), Phase 1b/2, open-label, no control: 120 mg (19 patients), 180 mg (19) or 240 mg (7), three weeks of four, with darolutamide 600 mg twice daily.",
    "efficacy": "Median radiographic progression-free survival 15.7 months after prior abiraterone (n=22; 82% progression-free at six months) and 9.1 months after prior enzalutamide (n=18; 63%); PSA50 response 36%, 47% and 67% at 120, 180 and 240 mg.",
    "safety": "Grade 3 treatment-related events in 9 of 45 patients (20%), mainly rash (4) and pruritus (2); one dose-limiting Grade 3 rash, no Grade 4 or 5 treatment-related events and no treatment-related discontinuations. All patients received stomatitis prophylaxis.",
-   "evidenceGaps": "No randomized data, no recommended Phase 2 dose, small cohorts (7 patients at 240 mg), and no data above 240 mg reported.",
-   "nextCatalyst": "Randomized Phase 2 start in H1 2027.",
-   "competition": "After an androgen receptor inhibitor, patients receive docetaxel, cabazitaxel, lutetium-177 PSMA radioligand therapy or PARP inhibitors for BRCA-mutant tumors; capivasertib is being developed for PTEN-deficient disease. Management's own bar is a three to four month progression-free survival advantage over standard of care, or results comparable to Pluvicto.",
+   "evidenceGaps": "No randomised data; no chosen dose (the August release mentioned 300 mg, November comments point to 240 mg); 7 patients at the highest dose reported.",
+   "nextCatalyst": "Start of the randomised Phase 2, first half of 2027.",
+   "competition": "Docetaxel, cabazitaxel, lutetium-177 PSMA therapy (Pluvicto) and PARP inhibitors for BRCA-mutated tumours. Capivasertib with abiraterone was approved in the US in June 2026 for PTEN-deficient hormone-sensitive disease (33.2 against 25.7 months, hazard ratio 0.81).",
    "categoryName": "Metastatic castration-resistant prostate cancer: post androgen receptor inhibitor",
    "categoryArea": "Oncology",
    "categoryComparators": "lutetium-177 vipivotide tetraxetan (Pluvicto, Novartis), docetaxel (generic), cabazitaxel (Jevtana, Sanofi), olaparib (Lynparza, AstraZeneca/Merck), talazoparib (Talzenna, Pfizer), capivasertib (Truqap, AstraZeneca), darolutamide (Nubeqa, Bayer), enzalutamide (Xtandi, Astellas/Pfizer)",
    "risks": [
-    "Uncontrolled early data may not replicate in a randomized trial",
-    "PI3K/AKT class has a poor record in castration-resistant prostate cancer",
-    "Launch not before 2032, leaving under 9 years of patent life"
+    "Uncontrolled data fail to hold in a randomised trial",
+    "A launch in about 2033 leaves few protected years",
+    "The class has no approval in this stage of disease"
    ],
    "sources": [
     {
-     "name": "Celcuity press release: gedatolisib plus darolutamide Phase 1b/2 data at ESMO 2026",
+     "name": "Celcuity release: prostate cancer data at ESMO 2026 (StockTitan copy)",
      "date": "2026.10.23",
      "url": "https://www.stocktitan.net/news/CELC/celcuity-presents-updated-data-from-a-phase-1b-2-study-evaluating-to7uh3a5ires.html"
     },
     {
-     "name": "ClinicalTrials.gov NCT06190899 (last update posted)",
-     "date": "2026.04.13",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06190899"
+     "name": "ClinicalTrials.gov NCT06190899, CELC-G-201 (read 22 Dec 2026)",
+     "date": "2026.04.07",
+     "url": "https://clinicaltrials.gov/study/NCT06190899"
     },
     {
-     "name": "Celcuity at Stifel 2026 Healthcare Conference transcript (240 mg next dose, Phase 2 plans)",
-     "date": "2026.11.11",
-     "url": "https://stockanalysis.com/stocks/celc/transcripts/795500-stifel-2026-healthcare-conference-2026/"
+     "name": "Celcuity Form 10-Q for the quarter ended 30 Sep 2026 (balance sheet, shares, notes, Pfizer licence, market section, trial timing, results, runway)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
+    },
+    {
+     "name": "Celcuity Form 10-K for fiscal 2025 (patents, licence, up to $2.5 billion peak, at-the-market programme, tax losses)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226012801/form10-k.htm"
+    },
+    {
+     "name": "AstraZeneca: Truqap approved in the US for PTEN-deficient hormone-sensitive prostate cancer",
+     "date": "2026.06.12",
+     "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/truqap-approved-in-us-for-prostate-cancer.html"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Celcuity 10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet)",
+   "name": "Celcuity Form 10-Q for the quarter ended 30 Sep 2026 (balance sheet, shares, notes, Pfizer licence, market section, trial timing, results, runway)",
    "date": "2026.11.05",
    "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
   },
   {
-   "name": "10-Q note: net loss per share (pre-funded warrants, convertible shares, options, units)",
-   "date": "2026.11.05",
-   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/R12.htm"
-  },
-  {
-   "name": "10-Q note: stockholders' equity (warrant table)",
+   "name": "10-Q note: warrants",
    "date": "2026.11.05",
    "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/R17.htm"
   },
   {
-   "name": "10-Q note: stock-based compensation (options, units, performance units)",
+   "name": "10-Q note: options, restricted units, performance units",
    "date": "2026.11.05",
    "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/R18.htm"
   },
   {
-   "name": "10-Q note: debt (2031 and 2032 convertible notes, term loan prepayment)",
+   "name": "10-Q note: debt (2031 and 2032 notes, loan prepayment)",
    "date": "2026.11.05",
    "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/R19.htm"
   },
   {
-   "name": "10-Q note: Pfizer license (royalties and milestones)",
+   "name": "10-Q note: Pfizer licence (royalties and milestones)",
    "date": "2026.11.05",
    "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/R20.htm"
   },
   {
-   "name": "10-Q note: subsequent events (none)",
+   "name": "Celcuity Q3 2026 results release (8-K Exhibit 99.1)",
    "date": "2026.11.05",
-   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/R21.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526449757/celc-ex99_1.htm"
   },
   {
-   "name": "Celcuity Q3 2026 results press release",
-   "date": "2026.11.05",
-   "url": "https://www.stocktitan.net/news/CELC/celcuity-inc-reports-third-quarter-2026-financial-results-and-crzztf0upkwl.html"
-  },
-  {
-   "name": "Celcuity Q3 2026 earnings call transcript",
-   "date": "2026.11.05",
-   "url": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
-  },
-  {
-   "name": "Celcuity at Guggenheim Healthcare Innovation Conference transcript",
-   "date": "2026.11.10",
-   "url": "https://stockanalysis.com/stocks/celc/transcripts/795487-3rd-annual-guggenheim-healthcare-innovation-conference/"
-  },
-  {
-   "name": "Celcuity at Stifel 2026 Healthcare Conference transcript",
-   "date": "2026.11.11",
-   "url": "https://stockanalysis.com/stocks/celc/transcripts/795500-stifel-2026-healthcare-conference-2026/"
-  },
-  {
-   "name": "Celcuity at Jefferies Global Healthcare Conference transcript",
-   "date": "2026.11.18",
-   "url": "https://stockanalysis.com/stocks/celc/transcripts/795545-jefferies-global-healthcare-conference/"
-  },
-  {
-   "name": "SEC EDGAR filing index for Celcuity (no deal or financing filings after 5 Nov 2026)",
-   "date": "2026.11.25",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001603454&type=&dateb=&owner=include&count=40"
-  },
-  {
-   "name": "Earnings Whispers Q3 2026 analysis (hosted on Finviz)",
-   "date": "2026.11.05",
-   "url": "https://finviz.com/news/418037/celcuity-beats-on-loss-but-books-no-revenue-as-revtorpyk-launch-begins-with-strong-access-and-a-rising-burn"
-  },
-  {
-   "name": "Celcuity press release: pricing of 0.250% convertible senior notes due 2032",
-   "date": "2026.06.03",
-   "url": "https://finviz.com/news/359485/celcuity-inc-announces-pricing-of-upsized-public-offering-of-0250-convertible-senior-notes-due-2032"
-  },
-  {
-   "name": "Celcuity Q2 2026 results press release",
+   "name": "Celcuity Q2 2026 results release (8-K Exhibit 99.1; mean treatment cycles)",
    "date": "2026.08.13",
-   "url": "https://finviz.com/news/382078/celcuity-inc-reports-release-of-second-quarter-2026-financial-results-and-provides-corporate-update"
+   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000119312526349227/celc-ex99_1.htm"
   },
   {
-   "name": "Q2 2026 earnings call highlights (price, gross-to-net, 37,000 patients)",
-   "date": "2026.08.14",
-   "url": "https://finance.yahoo.com/healthcare/articles/celcuity-inc-celc-q2-2026-050242788.html"
-  },
-  {
-   "name": "Celcuity 10-K for fiscal 2025",
+   "name": "Celcuity Form 10-K for fiscal 2025 (patents, licence, up to $2.5 billion peak, at-the-market programme, tax losses)",
    "date": "2026.03.26",
    "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226012801/form10-k.htm"
   },
   {
-   "name": "stockanalysis.com CELC analyst forecast",
-   "date": "2026.11.25",
+   "name": "Form 8-K: 2032 convertible notes and loan prepayment",
+   "date": "2026.06.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226027717/form8-k.htm"
+  },
+  {
+   "name": "SEC filing list for Celcuity (read 22 Dec 2026: no financing filed after 30 Sep 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001603454.json"
+  },
+  {
+   "name": "Celcuity release (8-K Exhibit 99.1): PIK3CA-mutant cohort at ASCO 2026",
+   "date": "2026.06.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226026761/ex99-1.htm"
+  },
+  {
+   "name": "Celcuity release (8-K Exhibit 99.1): FDA approval of REVTORPYK",
+   "date": "2026.07.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1603454/000149315226033223/ex99-1.htm"
+  },
+  {
+   "name": "FDA approval letter, NDA 219908 (required trials and commitments)",
+   "date": "2026.07.14",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219908Orig1s000ltr.pdf"
+  },
+  {
+   "name": "FDA multidisciplinary review, NDA 219908 (dose, exposure, survival)",
+   "date": "2026.08.01",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf"
+  },
+  {
+   "name": "REVTORPYK label (openFDA copy, effective 19 Aug 2026)",
+   "date": "2026.08.19",
+   "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:gedatolisib"
+  },
+  {
+   "name": "FDA Orange Book, NDA 219908: listed patents and exclusivity (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=219908&Appl_type=N"
+  },
+  {
+   "name": "Google Patents: US 12,109,308, aqueous formulation of gedatolisib with an acid and a cyclodextrin (Pfizer; claims and description read 22 Dec 2026 through a page-reading tool)",
+   "date": "2024.10.08",
+   "url": "https://patents.google.com/patent/US12109308B2/en"
+  },
+  {
+   "name": "Google Patents: WO 2016/097949, Pfizer, earlier lactic acid solutions of gedatolisib (read 22 Dec 2026 through a page-reading tool)",
+   "date": "2016.06.23",
+   "url": "https://patents.google.com/patent/WO2016097949A1/en"
+  },
+  {
+   "name": "Google Patents: US 8,039,469, the compound patent (Wyeth LLC; expiry shown as 17 Dec 2029; read 22 Dec 2026 through a page-reading tool)",
+   "date": "2011.10.18",
+   "url": "https://patents.google.com/patent/US8039469B2/en"
+  },
+  {
+   "name": "21 CFR 314.94(a)(9)(iii): a generic for injection must have the same inactive ingredients (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://www.law.cornell.edu/cfr/text/21/314.94"
+  },
+  {
+   "name": "J Clin Oncol 2026;44:1108-1119, VIKTORIA-1 PIK3CA wild-type cohort",
+   "date": "2026.03.09",
+   "url": "https://ascopubs.org/doi/10.1200/JCO-25-02643"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05501886, VIKTORIA-1 (read 22 Dec 2026)",
+   "date": "2026.02.06",
+   "url": "https://clinicaltrials.gov/study/NCT05501886"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06757634, VIKTORIA-2 (read 22 Dec 2026)",
+   "date": "2026.10.08",
+   "url": "https://clinicaltrials.gov/study/NCT06757634"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06190899, CELC-G-201 (read 22 Dec 2026)",
+   "date": "2026.04.07",
+   "url": "https://clinicaltrials.gov/study/NCT06190899"
+  },
+  {
+   "name": "Celcuity release: FDA accepts the PIK3CA-mutant application, goal date 25 Jun 2027 (StockTitan copy)",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/CELC/celcuity-announces-fda-acceptance-of-s-nda-for-revtorpyktm-aqro7lxzfbcd.html"
+  },
+  {
+   "name": "Celcuity release: updated PIK3CA-mutant results at ESMO 2026 (StockTitan copy)",
+   "date": "2026.10.24",
+   "url": "https://www.stocktitan.net/news/CELC/celcuity-presents-updated-results-from-the-pik3ca-mt-cohort-of-the-o7y5whwtg4p3.html"
+  },
+  {
+   "name": "Celcuity release: further safety analysis, San Antonio (StockTitan copy)",
+   "date": "2026.12.10",
+   "url": "https://www.stocktitan.net/news/CELC/celcuity-presents-additional-safety-analysis-from-the-phase-3-5q0nww75wxqx.html"
+  },
+  {
+   "name": "Celcuity release: matching-adjusted indirect comparison, San Antonio (StockTitan copy)",
+   "date": "2026.12.10",
+   "url": "https://www.stocktitan.net/news/CELC/celcuity-announces-presentation-of-results-of-a-matching-adjusted-w14re8lf2p30.html"
+  },
+  {
+   "name": "Celcuity release: prostate cancer data at ESMO 2026 (StockTitan copy)",
+   "date": "2026.10.23",
+   "url": "https://www.stocktitan.net/news/CELC/celcuity-presents-updated-data-from-a-phase-1b-2-study-evaluating-to7uh3a5ires.html"
+  },
+  {
+   "name": "AstraZeneca nine-month 2026 results (Truqap sales; US peak share)",
+   "date": "2026.10.30",
+   "url": "https://www.investegate.co.uk/index.php/announcement/rns/astrazeneca--azn/3rd-quarter-results/9849221"
+  },
+  {
+   "name": "AstraZeneca: Truqap approved in the US for PTEN-deficient hormone-sensitive prostate cancer",
+   "date": "2026.06.12",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/truqap-approved-in-us-for-prostate-cancer.html"
+  },
+  {
+   "name": "OncLive: FDA approves giredestrant plus everolimus, ESR1-mutated",
+   "date": "2026.11.16",
+   "url": "https://www.onclive.com/view/fda-approves-giredestrant-plus-everolimus-for-er-her2-esr1-mutated-metastatic-breast-cancer"
+  },
+  {
+   "name": "FDA: imlunestrant with abemaciclib, ESR1-mutated",
+   "date": "2026.09.18",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-imlunestrant-combination-abemaciclib-er-positive-her2-negative-esr1-mutated-advanced-or"
+  },
+  {
+   "name": "Relay Q3 2026 release (zovegalisib Phase 3 enrolment)",
+   "date": "2026.11.04",
+   "url": "https://biospace.com/press-releases/relay-therapeutics-reports-third-quarter-2026-financial-results-and-corporate-updates"
+  },
+  {
+   "name": "Celcuity Q3 2026 call transcript (secondary)",
+   "date": "2026.11.05",
+   "url": "https://stockanalysis.com/stocks/celc/transcripts/732798-q3-2026/"
+  },
+  {
+   "name": "Celcuity at the Guggenheim conference, transcript (secondary)",
+   "date": "2026.11.10",
+   "url": "https://stockanalysis.com/stocks/celc/transcripts/795487-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  },
+  {
+   "name": "Celcuity at the Stifel conference, transcript (secondary)",
+   "date": "2026.11.11",
+   "url": "https://stockanalysis.com/stocks/celc/transcripts/795500-stifel-2026-healthcare-conference-2026/"
+  },
+  {
+   "name": "Celcuity at the Jefferies conference, transcript (secondary)",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/celc/transcripts/795545-jefferies-global-healthcare-conference/"
+  },
+  {
+   "name": "StockAnalysis: consensus and targets (data of 15 Dec 2026; secondary)",
+   "date": "2026.12.15",
    "url": "https://stockanalysis.com/stocks/celc/forecast/"
   },
   {
-   "name": "stockanalysis.com CELC statistics (short interest, shares)",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/celc/statistics/"
+   "name": "Cantor initiation summary ($2.7 billion second-line peak; press)",
+   "date": "2026.10.22",
+   "url": "https://finance.yahoo.com/healthcare/articles/cantor-sees-credible-path-multi-151423973.html"
   },
   {
-   "name": "Finviz CELC quote page (52-week range, headlines)",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=CELC"
+   "name": "S&P Global: analyst forecasts at approval (search extract; page refused)",
+   "date": "2026.07.23",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/07/celcuity-s-revtorpyk-approval-fuels-blockbuster-expectations"
   },
   {
-   "name": "Reuters: Celcuity shares fall as delayed launch eclipses first FDA approval",
+   "name": "Covington: CMS finalises the GLOBE model for Medicare Part B",
+   "date": "2026.10.15",
+   "url": "https://www.cov.com/news-and-insights/insights/2026/10/cms-finalizes-mfn-pricing-in-medicare-part-b-through-globe-model"
+  },
+  {
+   "name": "BioPharma Dive: mutant-cohort data miss expectations, shares down more than 20%",
+   "date": "2026.06.02",
+   "url": "https://finance.yahoo.com/m/c4f25e1b-0f3c-306f-a8d4-995bad9020a5/celcuity-breast-cancer-drug.html"
+  },
+  {
+   "name": "Reuters: shares fall as delayed launch eclipses first approval",
    "date": "2026.07.15",
    "url": "https://finance.yahoo.com/healthcare/articles/celcuity-shares-fall-delayed-breast-124344986.html"
   },
   {
-   "name": "San Antonio Breast Cancer Symposium 2026 dates (8-11 Dec 2026)",
-   "date": "2026.11.25",
-   "url": "https://www.sabcs.org/"
-  },
-  {
-   "name": "Celcuity press release list (StockTitan; newest item 9 Nov 2026, no financing, offering or SABCS release after it)",
-   "date": "2026-11-28",
-   "url": "https://www.stocktitan.net/news/CELC/"
-  },
-  {
-   "name": "BioPharma Dive: Celcuity breast cancer drug misses lofty expectations (shares down more than 20%)",
-   "date": "2026-06-02",
-   "url": "https://finance.yahoo.com/m/c4f25e1b-0f3c-306f-a8d4-995bad9020a5/celcuity-breast-cancer-drug.html"
-  },
-  {
-   "name": "stockanalysis.com CELC quote page (price $70.93 on 27 Nov, range $53.20 to $151.02)",
-   "date": "2026-11-27",
-   "url": "https://stockanalysis.com/stocks/celc/"
+   "name": "RTTNews: shares fall 4.91% to $66.45 on 10 Dec 2026",
+   "date": "2026.12.10",
+   "url": "https://www.rttnews.com/3722481/celcuity-reports-additional-revtorpyk-safety-data-ahead-of-june-2027-fda-decision-on-label-expansion.aspx"
   }
  ],
- "researchNotes": "Verified against the 5 Nov 2026 call transcript and three November conference transcripts (stockanalysis.com): Q4 sales flash in mid-January 2027, overall survival data in H1 2027 (event-driven, wide window), permanent J-code assigned 1 Jan and active 1 Apr 2027, second supplier around mid-2027, further VIKTORIA-1 updates at the San Antonio symposium (8-11 Dec 2026), mutant-cohort publication in Q4 2026, 88 sales specialists, about 10 cycles per patient and a $9B second-line market. Transcripts were read through page summaries, not line by line. Not obtained: corporate presentation (ir.celcuity.com returned 403) and the 10-Q management discussion (the EDGAR main document rendered only the financial statements; notes were read from the XBRL R pages). Conflicts: (1) Mutant cohort size: company releases say 350 randomized 3:3:1, while the ESMO subgroup tables sum to 362 (155/155/52); the company figure is used with the discrepancy noted. (2) The Q3 release shows weighted shares of 54,143,356 in the income statement and 55,143,356 in the reconciliation; 55.14M matches the $1.33 loss per share and 49.1M shares plus 6.15M pre-funded warrants, so the income-statement figure looks like a typo. (3) The Q2 call summary and an October preview tied launch to FDA clearance of a second manufacturing site, but on the Q3 call and at Stifel management said the current supplier covers 2027 demand, a second supplier is expected mid-2027 and a third is being set up in Europe; the later first-hand statements are used. (4) Gross-to-net: one article says 80%, meaning Celcuity keeps about 80% of the $30,000 list price per cycle. (5) Label discontinuation rates (12% and 9%, any adverse reaction) exceed the treatment-related rates in the journal paper (2.3% and 3.1%); the label is the reference. (6) Response rates in the mutant cohort differ between ASCO (49/36/26%, all patients) and ESMO (59/43/33%, evaluable patients). (7) stockanalysis.com lists 13 analysts and Finviz 14. (8) ClinicalTrials.gov shows only 120 and 180 mg prostate arms; the company reports a 240 mg arm, and the 300 mg evaluation mentioned in August 2026 did not appear in the October data. Unverified: Real-Time Oncology Review for the original NDA; Cantor's geography for the $2.7B figure; interim overall survival numbers (management describes only a favorable trend); the approval status of vepdegestrant beyond a Veppanu label on DailyMed (camizestrant is listed as Etcamah, AstraZeneca); the stockanalysis.com 2027 EPS figure of -$0.01, which looks inconsistent with $284M of revenue and current spending and is not used. Earnings dates are estimates: the CEO said Q4 results would come potentially in February 2027, and I infer large accelerated filer deadlines (10-K within 60 days, 10-Q within 40 days) from the market value even though the latest 10-Q cover still shows non-accelerated status. The European opinion catalyst in the draft was removed because no filing date is committed and management is reconsidering ex-US strategy over most-favored-nation pricing; a Japan regulatory study is expected to start by year-end 2026 (not listed, low impact). Peak sales for first-line and prostate are my own estimates with no published consensus. Loss of exclusivity uses the January 2041 formulation patent; the composition patent with a full extension ends December 2034 and Medicare price negotiation could cut the US price from about 2036, so 2041 is the optimistic end. Programs left out: endometrial cancer (investigator-sponsored Phase 2, company plans pending), a subcutaneous formulation in development, and the legacy CELsignia diagnostic. Model check: the draft inputs gave $83.93 per diluted share; moving the first-line launch to 2031.0 and raising its development cost to $320M trims that to roughly $83 by my estimate, about 16% above the $71.74 share price and well below the $150.85 mean analyst target. The gap to the price is within tolerance and reflects market doubt about launch pace (about 21% of shares sold short); the gap to analyst targets likely reflects their higher first-line value and second-line share. Inputs were not adjusted to close either gap.",
+ "researchNotes": "Full review of 22 Dec 2026, written by one model and then checked input by input by a second (the last paragraph says what the check changed). It rests on two fact files compiled that day (finances; drug, trials and markets) and a source check that opened 49 figures again. The 10-Q, 10-K, FDA letter, FDA review and label were read in full text. Conference and call transcripts, and the November and December releases, were read as copies on data sites. It replaces the record of 28 Nov 2026.\n\nModel check (valuation date 2026.9, discount rate 10.5%, tax 21%, price $58.55, the close of 21 Dec 2026): approved use $1,801.2M, mutant disease $618.6M, first line -$95.7M, prostate cancer -$72.6M; drug lines $2,251.5M, plus cash $642.7M less debt $776.3M = $2,118.0M, $35.55 a share (-39%). After costs $32.06 (-45%); stress test $22.28 (-62%); both $17.51 (-70%), which also takes off $76.4M of prostate development.\n\nWhat the market is paying for. On diluted shares $3,488M of market value plus $776.3M of notes less $642.7M of cash = $3,622M for the drug; on basic shares, as the site shows it, $3,010M; with the 2031 notes as shares $3,650M. The model's lines are worth $2,251.5M, or $2,044M after the $207.8M of spending the lines leave out. So the price asks for about $1,370M more than the lines before those costs. Exclusivity to 2041 would add $1,687M to the lines, so on the sales modelled here the price already counts on most of what the formulation patent could add.\n\nThe shares in 2026. They fell more than 20% on 2 Jun, when the mutant cohort showed 11.1 months on three drugs and 11.3 on two, below what the market hoped. They fell again after the approval of 14 Jul, because the launch slipped to 30 Sep. They closed at $66.45 on 10 Dec, down 4.91% that day, and at $58.55 on 21 Dec; no filing or release explains the later fall. The 52-week range is $53.20 to $151.02.\n\nSales path, both second-line groups together if the mutant label is approved: $115M in 2027, $594M in 2028, $1,235M in 2029, $1,700M in 2030 and $1,800M in 2031. The 2027 figure is below the $283.8M consensus because the engine starts every launch slowly; analysts at approval had more than $1 billion by 2029 (search extract), close to the model. Management speaks of 30 to 42 months to peak; I use four years. At five years $31.83 a share ($28.34 after costs), at three $39.22 ($35.73).\n\nLength of treatment, and the owner's separate valuation (dated 13 Dec 2026; $40.37 a share at its base). That case uses eight paid cycles, $192,000 a course, about 26% of wild-type patients and 17% of mutant patients at 80% odds, for $1,500M of peak sales, against management's ten cycles; it says ten would give $1,875M. The facts support neither end. Trial patients averaged 9.0 and 9.7 cycles in wild-type disease and 10.0 and 11.3 in mutant disease, with 12% to 22% still on treatment, so eight is low; doses given were 92% to 100% of plan, so few vials are lost. But ten is an average across both groups under trial conditions, and the median time on drug was about six months. I use 8.5 and 9.5. Uptake: its shares and mine are close (26% and 17% against 25% and 15%). Price: the same $24,000 a cycle, which is the company's assumption and no more than that. Stomatitis (grade 3 in 22%) supports a modest share and is why I add no patients for the effect size; it stopped treatment in only 3.8% of three-drug patients. The indirect comparison of 10 Dec has no common control arm and moves nothing. Debt is the same (both notes, $776.25M) and so, nearly, are the shares (59.75M there). Other differences: it charges $310M to $335M a year of operating cost against a 72% margin where I have 46% and a separate charge; it takes $75M off cash for the fourth quarter, which the tracker's rule does not; it discounts at 11%; and it puts $200M on first line and other markets together, where the two lines here come to -$168.3M. The largest difference now runs the other way. Its base case lets exclusivity run to 2040 and its low case to 2035; this record, after the second check, stops at the end of 2034, which puts its model value ($35.55) below that valuation's base case. With 2040 on every line and the rest as here this model gives $60.20 a share ($56.71 after costs). On what each side assumes, the evidence supports more than eight paid cycles and more than 80% for the mutant label, and on exclusivity it supports the low case, not the base case. With its peak sales at eight cycles for both groups ($1,108M and $483M in the US, nothing elsewhere) this model gives $30.70 a share and $27.21 after costs.\n\nExclusivity is the input that decides the value. The old record used 2041 on every line and the draft of this review 2038. The second check set 17 December 2034 on every line: the compound patent with the extension the company says it will seek, and not the formulation patent (the reasons are in the first line's exclusivity note). If the formulation patent held to 2041 on every line the model value would be $63.86 a share ($60.37 after costs); at the draft's 2038, $51.69 ($48.20); with no extension and generics in January 2034, $30.16 ($26.67). At 2036: $41.43 ($37.95). With new-chemical exclusivity alone, to July 2031: $14.88 ($11.39). A court would settle the formulation patent one way or the other, so a weighted figure is given beside the model value: if the patent had one chance in three of holding to 2041 the weighted value would be $44.98 a share ($41.50 after costs), and at even odds $49.70 ($46.22). The value equals the price at exclusivity to 2039.6, and after costs at 2040.5. The tracker's records do not follow one rule here: some count a patent extension and some do not; the Alkermes, Praxis and BridgeBio records use a date between a compound patent and later patents; the Ardelyx and BioMarin records leave later formulation patents out, as this one now does.\n\nLower-dose trial. The FDA requires it because of side effects at the approved dose. Its cost is in the first line. The other risk is the label: list price is per 180 mg vial, so a lower dose would still use a vial, and gentler treatment could last longer; a new vial at a lower price would cut sales. Neither is counted.\n\nPfizer. The royalty and the sales milestones are in the margin; the development milestones are in each line's costs at the odds ($14M, $13M, $11M and $3M of the $100.0M). The triggers are not disclosed. With all $100.0M certain and paid soon: $34.59 a share; with none: $36.15. The licence allows deductions from the royalty once patents lapse; none is counted.\n\nSpending rule. The company launched three months ago and has reported no sales, so both of the tracker's rules can be argued. I use the rule for a company without sales: overhead and research on no modelled drug, $123M a year to two years after the lead drug's launch (2028.75), a present value of $207.8M. The rule for companies with drugs on the market, run with the calculator, gives $168M a year to 2028.0, $175M, and $32.61 a share after costs. The calculator starts from the whole cost base, launch selling included, but stops after about a year because the model's own 2028 sales, which nothing yet supports, are enough to close the gap. The rule used is the harsher of the two by a small margin and does not lean on those sales. The second check traced the difference ($33M of present value): the rule used charges overhead and research in 2028 that the margin by then also covers (on the model's 2028 sales the margin leaves about $154M above the selling cost), and it leaves about $42M of 2027 selling cost uncharged; the calculator nets the two. The larger figure is kept as the cautious one. If the charge ran to 2029.5, two years after the mutant launch: $30.82; for five years: $27.42.\n\nProfile. Commercial stage, 10.5%: it has sold its own product since the fourth quarter of 2026, at a loss. At 9% the model value is $38.72 a share ($35.19 after costs); at 12%, the rate for a company without products, $32.69 ($29.24).\n\nSensitivities, model value and value after costs. Approved use: peak halved $19.94 ($16.45); the whole sales curve a year later $29.58 ($26.09); at the old $1,600M $44.29 ($40.80). Mutant use: refused $24.87 ($21.38); certain $36.48 ($32.99); a year later $33.33 ($29.84); peak halved $30.21 ($26.72); base-rate odds $35.32 ($31.83). Both at 8 paid cycles $32.03 ($28.54); at 10 $41.62 ($38.14); at the trial averages $39.59 ($36.10). No sales outside the US $31.75 ($28.26); 20% on top, as the old record had, $39.37 ($35.88). Second-line peak of $2.5 billion, the 10-K's upper figure, $51.84 ($48.35); Cantor's $2.7 billion $56.49 ($53.01). Margin 41% $30.70 ($27.21); 51% $40.40 ($36.91); 56% $45.25 ($41.76). First line: left out $37.15 ($33.67); Study 1 fails and the use is dropped $32.86; certain $39.57 ($36.09); launch at the old 2031.0 $36.00 ($32.51); a year later $34.47 ($30.98). Prostate left out $36.77 ($33.28); charged only for the trials announced $36.66 ($33.17); certain $34.76 ($31.28). Second line alone $38.37 ($34.89); the approved use alone $27.99 ($24.50). Every approval certain $39.72 ($36.23). The FDA-required work at nothing $36.53; at $45M more $34.81. Yearly spending 20% higher $31.36 after costs, 20% lower $32.76. No raise is assumed; if $200M were raised at half the share price (6.8M new shares) the value after costs would be $31.77. The old peaks and the old 2041 on every line, with the rest as here: $85.63 ($82.14). The value equals the price at an approved-use peak of about $2,170M (a 43% share on the same cycles and price), and after costs at $2,310M (46%).\n\nNothing counted twice. No patient is in both second-line groups; first-line sales are net of the second-line sales they replace; the 2031 notes are debt and not shares; the royalty is in the margin only; the lower-dose trial and the milestones are in the lines and not in the yearly spending; VIKTORIA-2 is taken out of the yearly spending at the rate the model charges it. One overlap is known and kept: in 2028 the yearly spending and the margin both pay for overhead, by about $33M of present value (see the spending rule).\n\nAgainst the rest of the tracker. Relay: the same 37,000 and 45,000 US patients; its record gives its own drug 40% of about 5,200 US patients a year on this class in mutant disease, at 48% odds. My 2,220 there and its 2,100 cannot both be reached without most of the class or a larger one, so mine is on the high side if Relay's drug wins. The Relay record runs exclusivity to 2042.5. Avenzo and others quote 46% for Celcuity's margin; it is unchanged. The breast cancer comparison file still describes the mutant cohort as about 350 patients (362) and has no first-line dates. The records that quote gedatolisib's 92%, 40% and 12% odds as a peer still hold. No first-pass row and no Candidates record exists for the company. Other records and comparison files that quote this record's old value or its 2041 were not refreshed.\n\nCorrected from the old record. First-line timing: it said no date had been guided; the 10-Q gives one. Debt: $776.25M, not $575M. Diluted shares: 63.85M was right at $71.74 and is out of date. Development left on the approved use: $0 before. The mutant cohort: 362 patients. Exclusivity: 2041 on every line, resting on the formulation patent.\n\nNot found or not confirmed. Whether the patent extension was applied for within 60 days of approval, and any award of it; the standing of the formulation patent beyond its listing (its claims were read in paraphrase, and no challenge was seen); any sales, vial or patient count; cost of goods; the triggers and thresholds of Pfizer's milestones and the royalty tiers; the cost of any trial; the mutant-cohort paper; a filing outside the US; a CMS document for the billing codes (the January and April dates rest on a transcript and a third-party page); whether the company has joined the Medicaid pricing model that would exempt it from Medicare's new Part B reference-price rebates (GLOBE, from 1 Jan 2027, for drugs above $100M of Part B spending a year). REVTORPYK would pass that level in the model; no cut is made for it, and management has said reference pricing could reduce its US market by 20% to 30% if European prices are low.\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the 49 figures an independent checker opened again at the source that day, the saved text of the 10-K, the 10-Q and the label, the engine's code, and the formulation patent, read that day on Google Patents). One input changed, on all four lines: exclusivity ends on 17 December 2034 (2034.96) in place of 2038. The draft's 2038 was the middle of two outcomes and not a date that any document supports. Of the two, the facts support the earlier: the last compound patent with the five-year extension the company says it will seek (not yet given; counted, as several of the tracker's records count one). The later date, 2 January 2041, rests on one formulation patent, listed as covering the vial. Its first claim needs an acid and a beta- or gamma-cyclodextrin at 6 mg/ml or more, so an exact generic copy would have to defeat it; but the patent itself describes Pfizer's earlier solutions of the drug in lactic acid without cyclodextrin, which leaves the step to a common solubiliser open to attack (my judgement) and shows that a product filed with its own data could avoid the claim. The patent to 2042 covers one regimen in one group, which a generic label can leave out. With the change the model value moved from $51.69 to $35.55 a share, the value after costs from $48.20 to $32.06, the stress test from $32.29 to $22.28 and the stress test after costs from $27.52 to $17.51. The approved use moved from $2,296.9M to $1,801.2M, the mutant use from $819.3M to $618.6M, first line from $152.9M to -$95.7M and prostate cancer from -$56.1M to -$72.6M; the last two launches now leave about three and a half and one and a half protected years. The other cases are in the record: $63.86 a share ($60.37 after costs) if the formulation patent held to 2041, which is above the price; $44.98 at one chance in three; $30.16 with no extension. Kept: cash of $642.7M; both notes as debt, $776.25M, with 59.58M shares (every reading is below the $51.30 conversion price of the 2031 notes, and counted as shares they would give a higher value, $36.52); the approved use at $1,250M of peak sales (22,200 patients, a 25% share, 8.5 paid cycles, $24,000 a cycle and a tenth more outside the US), rebuilt and found to add up, with the share set against Truqap's sales and the cycles against the trial averages; the mutant use at 92% and $550M; first line at 40%, $1,700M and a launch in 2031.4; prostate cancer as Phase 2 at 12%, with the cost of a Phase 3 left in because its sales cannot be had without one; the 46% margin, which the tracker's other records quote for this drug; the catalysts, each of which is in the facts; $123M a year of spending to 2028.75 and no raise (the cash schedule was rebuilt and agrees); the read and both grades. On spending the check found one overlap and left it: the rule used charges 2028 overhead that the margin also covers, $33M of present value more than the tracker's calculator gives, and the larger figure is the cautious one. On the owner's separate valuation ($40.37 a share): the evidence supports more than its eight paid cycles (trial averages of 9.0 to 11.3 with patients still on treatment) and more than its 80% for the mutant label, and on exclusivity it supports that valuation's low case (2035), not its base case (2040). Not confirmed from a primary source: that the extension was applied for within 60 days of approval (the 10-Q says only that a patent may be eligible and that an extension may be refused or shortened; the compound patent's page on Google Patents, read on 22 Dec 2026, showed an expiry of 17 Dec 2029, Wyeth LLC, a Pfizer company, as owner, and no entry for an extension, but the tool could not read the page's table of legal events); the formulation patent's claims, read in paraphrase through a page-reading tool and not at the patent office, and the owner and status of two older formulation patents; how many of the 738,736 restricted awards are share awards already inside the 49.126M shares; the triggers of Pfizer's milestones; any sales figure; and the five dates that the checker could trace only to a call transcript.",
  "_verified": true,
  "valueCase": {
-  "whyCheap": "The market is pricing an expectations reset, not neglect. The stock fell more than 20% on 2 Jun 2026 when the PIK3CA-mutant cohort showed the triplet (11.1 months) no better than the doublet (11.3 months) against a 14.6-month early signal. It fell again after the 14 Jul approval because the launch slipped to 30 Sep, the label carries stomatitis in 72% of triplet patients and Q3 revenue was zero. Spending is also ramping fast (SG&A $39.8M in Q3 versus $12.4M a year earlier, net loss $73.3M) and $776M face of convertible notes now sits behind the equity. I found no going-concern language, covenant problem or financing since the 5 Nov 10-Q, so this is a launch-risk discount, not distress, and the stock is 53% below its $151.02 high at $70.93 (27 Nov) against a $150.85 mean target.",
+  "whyCheap": "It is not cheap on this model: $35.55 a share against $58.55, and $32.06 after costs. The shares are 61% below their high because the mutant cohort disappointed in June, the launch slipped by two and a half months, and no sales have been seen. The old record showed a gap because it ran exclusivity to 2041 and peak sales to $2,450M in second line. With 2041 and the lower peaks used here the model value would be $63.86, so whether the shares are cheap turns on one formulation patent.",
   "marketFears": [
-   "Slow community uptake of a weekly IV with stomatitis in 72% of triplet patients (Grade 3 in 22%), 41% dose reductions and Grade 3 or higher neutropenia in 62%, against oral options (capivasertib, everolimus, elacestrant, imlunestrant, camizestrant), with no sales yet to show otherwise",
-   "H1 2027 overall survival data blurred by about 60% crossover; the CEO says only 'we're measured in our optimism' and 'a favorable trend in the interim setting'",
-   "A narrow or capped label and peak: the FDA may approve only the triplet in PIK3CA-mutant patients (the triplet showed no gain over the doublet), first-line inavolisib shrinks the PI3K-naive pool, and management says most-favored-nation pricing could cut the US served market 20% to 30% if ex-US pricing is mishandled",
-   "Balance-sheet and spending creep: $575M of 2032 notes plus $201M of 2031 notes against $642.7M of cash, a $400M ATM and a WKSI shelf available, and a CEO who says he would rather fund opportunities worth $2B to $5B of revenue than reach profitability a year sooner"
+   "Doctors prefer pills to a weekly infusion with mouth sores in 72% of patients",
+   "The first sales figures disappoint; none exists yet",
+   "Generics well before 2041, since the compound patents end in 2029 before any extension",
+   "A label for three drugs only in mutant disease, or survival data blurred by patients who crossed over",
+   "Reference pricing in Medicare, and low European prices"
   ],
   "closesGap": [
    {
-    "event": "Further VIKTORIA-1 updates at the San Antonio Breast Cancer Symposium (8-11 Dec; planned per Q3 call; no 2026 abstract found)",
-    "date": "2026-12-10"
-   },
-   {
-    "event": "Peer-reviewed publication of the PIK3CA-mutant cohort and NCCN submission (guided for Q4 2026 on the 10 Nov Guggenheim call)",
-    "date": "2026-12-15"
-   },
-   {
-    "event": "Q4 2026 REVTORPYK sales flash (gross and net sales, vials, access metrics): first revenue; consensus about $14M",
+    "event": "First sales figure, fourth quarter of 2026",
     "date": "2027-01-13"
    },
    {
-    "event": "Possible NCCN listing for PIK3CA-mutant disease ahead of the FDA decision (management: NCCN may instead wait for the label)",
-    "date": "2027-02-15"
-   },
-   {
-    "event": "Q4 and full-year 2026 results: first full launch commentary, 2027 spending and cash",
+    "event": "Full-year results: cash, spending, early demand",
     "date": "2027-02-25"
    },
    {
-    "event": "Permanent J-code active, unlocking community hospitals that are waiting for it",
+    "event": "Permanent billing code in force",
     "date": "2027-04-01"
    },
    {
-    "event": "Q1 2027 results: second sales quarter; sequential growth and persistence beyond four cycles",
-    "date": "2027-05-06"
+    "event": "Overall survival (window to 30 Jun 2027)",
+    "date": "2027-04-01"
    },
    {
-    "event": "VIKTORIA-1 overall survival data (event-driven, H1 2027 window, crossover-confounded; mid-window date)",
-    "date": "2027-05-15"
-   },
-   {
-    "event": "FDA decision (PDUFA) on the PIK3CA-mutant sNDA, triplet alone or triplet plus doublet",
+    "event": "FDA decision in PIK3CA-mutant disease",
     "date": "2027-06-25"
-   },
-   {
-    "event": "Second REVTORPYK supplier approval (guided mid-2027); capacity is needed in 2028",
-    "date": "2027-07-31"
-   },
-   {
-    "event": "Q2 2027 results: first quarter with the permanent J-code; tests the roughly $284M 2027 revenue consensus",
-    "date": "2027-08-05"
-   },
-   {
-    "event": "Q3 2027 results: first quarter with PIK3CA-mutant label sales, if approved; quarterly net sales above $100M is the marker",
-    "date": "2027-11-04"
-   },
-   {
-    "event": "Preliminary full-year 2027 sales and first 2028 guidance",
-    "date": "2028-01-12"
-   },
-   {
-    "event": "Full-year 2027 results: year-end cash, 2028 spending and whether any capital raise has been needed",
-    "date": "2028-02-24"
-   },
-   {
-    "event": "Q1 2028 results: run-rate against the roughly $600M annualized marker, and cash after Phase 3 spending",
-    "date": "2028-05-04"
    }
   ],
   "trapRisks": [
-   "Launch stalls near or below consensus: the model's $1.6B wild-type peak rests on 30% share, 8 cycles, 20% gross-to-net and 20% ex-US sales, while the ex-US plan is undecided because of most-favored-nation pricing",
-   "Pipeline legs are uncontrolled: first-line VIKTORIA-2 (primary completion March 2029) must beat ribociclib regimens and carries a 40% success probability in the model, and prostate rests on 45 uncontrolled patients with a 12% probability",
-   "Cash goes to trials rather than shareholders: the CEO said he would rather invest in $2B to $5B revenue opportunities than be profitable a year earlier, and the two VIKTORIA-2 Phase 3 studies (about 1,180 patients) and a possible prostate Phase 3 keep spending high",
-   "Formulation-patent challenge or loss of the 2041 date would pull exclusivity toward 2034 (composition patent only with a granted extension); new chemical entity exclusivity ends July 2031 and Medicare negotiation could apply from about 2036",
-   "Equity-like claims already in the stock: $201M of 2031 notes convert at $51.30 (counted in the diluted shares) and $575M of 2032 notes exceed the cash left after launch spending, so net cash after them is only about $68M and any shortfall must be funded with equity or new debt"
+   "No patent extension, and generics from January 2034: $30.16 a share, $26.67 after costs.",
+   "The approved use reaches half its modelled peak: $19.94 a share.",
+   "Refusal in mutant disease: $24.87 a share.",
+   "First line does not rescue the case: certain success there gives $39.57, failure $32.86, and its sales would start about 2031.",
+   "The notes: $776.3M falls due in 2031 and 2032 if the shares are below the conversion prices."
   ],
-  "financing": "Cash and investments were $642.7M at 30 Sep 2026 against $77.3M of Q3 operating expense ($37.5M R&D plus $39.8M SG&A) and $66.2M of operating cash use, which is about 8 quarters at GAAP opex or about 10 at the cash burn with no revenue. The $50M Pfizer approval payment was paid in September as investing activity, so it is not in the $66.2M and is already out of the $642.7M. Management says cash finances operations through 2029 (about 13 quarters) but gave no revenue assumption for it and no opex guidance, and opex is rising. The CEO says external needs should not be significant but 'it does not mean we would never raise capital again'. Net of the $575M 2032 notes (0.25%, due 1 Aug 2032) cash is only about $68M; the notes carry no maintenance covenant in the debt note, the company reports covenant compliance, and holders can put them at par on a fundamental change. A $400M Jefferies ATM (raised from $50M on 9 Jan 2026, all available at the 10-K) and WKSI status make a quick raise possible; the 10-Q equity note shows no 2026 ATM or equity sales, and no equity or debt filing appeared after 5 Nov. The likely next need is 2028 if sales lag or Phase 3 spending expands. A $300M raise at $72 would issue about 4.2M shares (6.5% of 63.9M diluted); at $50 about 6.0M (9.4%).",
+  "financing": "Cash and investments $642.7M at 30 Sep 2026; convertible notes $776.3M, none due before 1 Aug 2031; no bank debt. Operations used $66.2M in the third quarter. On the model's sales, after odds, cash falls to about $345M at the end of 2027, its low, and is $385M at the end of 2028. At half those sales it is about $151M at the end of 2028 and $249M a year later; with no sales at all it runs out late in 2028. That fits the company's statement that cash lasts through 2029, which needs some sales. A $400.0M at-the-market programme is unused as far as filings show.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "The model's $82.4 is 15% above $71.74 (about $680M of equity value), but it charges no overhead or early research. Carrying $50M to $120M a year of unmodelled spending for about four years until the company is self-funding (undiscounted, funded with equity at about $72) leaves $74.6 to $79.0 a share, only 4% to 10% above the price and inside tolerance, so the screen gap does not clearly survive."
+  "verdictReason": "The price of $58.55 is above the model value ($35.55), the value after costs ($32.06), the stress test ($22.28) and both together ($17.51). With exclusivity to the end of 2034 it needs about $2,790M of second-line peak sales, or about $2,940M after costs, against $1,800M here; on the sales modelled here it needs exclusivity to about 2039.6. So the price already counts on the formulation patent, which this record does not: if that patent held to 2041 the model value would be $63.86 and the value after costs $60.37. No challenge to it can be filed before July 2030, so the events of 2027 (the first sales figures and the mutant label) test the sales and not the patent."
  },
  "longTermAssets": {
   "grade": "Solid",
-  "anchorAsset": "REVTORPYK (gedatolisib) in second-line HR+/HER2- breast cancer, PIK3CA wild-type",
-  "reason": "It has a positive randomized Phase 3 (VIKTORIA-1, progression hazard ratio 0.24 versus fulvestrant), FDA approval on 14 Jul 2026, an NCCN preferred Category 1 listing, no other PI3K inhibitor in this 60% of second line, worldwide rights owned outright and only low-to-mid-teens royalties plus up to $280M of milestones owed to Pfizer. It is not a Franchise because every leg is one molecule given as a weekly infusion with heavy stomatitis, survival data are immature and crossover-confounded, exclusivity past 2034 rests on an untested 2041 formulation patent (composition patent December 2029, December 2034 only with an extension, NCE exclusivity July 2031), and the first-line and prostate legs have no controlled data.",
-  "exclusivityThrough": "2041",
+  "anchorAsset": "REVTORPYK (gedatolisib), second-line HR+/HER2- breast cancer",
+  "reason": "Approved on a randomised Phase 3 with a large effect, preferred by NCCN, owned worldwide for a low to mid-teens royalty, with a second positive Phase 3 under review. Not a Franchise: it is one molecule given as a weekly infusion, firm protection ends in December 2034 and anything longer rests on one untested formulation patent, survival data are not final, the FDA wants a lower dose tested, and the wider uses have no controlled data.",
+  "exclusivityThrough": "2034",
   "threats": [
-   "Oral competitors and earlier-line use: camizestrant, imlunestrant, vepdegestrant and capivasertib in second line, RLY-2608 in Phase 3, and inavolisib or oral degrader combinations in first line could shrink or bypass a weekly-infusion niche",
-   "Patent erosion: a successful challenge to the January 2041 cyclodextrin formulation patent pulls exclusivity toward 2034 at best, with NCE exclusivity ending July 2031",
-   "Pricing and a weak survival readout: H1 2027 overall survival may show no clear benefit after about 60% crossover, most-favored-nation pressure threatens US net price and Medicare negotiation could apply from about 2036"
+   "A refused patent extension, which would end firm protection between July 2031 and January 2034; a shortened one would cut it by less",
+   "Generic copies from December 2034 if the formulation patent to 2041 falls or is avoided",
+   "Pills in the same patients: capivasertib, zovegalisib, and ESR1 drugs in combinations",
+   "Reference pricing in Medicare once a lower price exists abroad"
   ],
   "checked": true
  },
- "_valueCaseDate": "2026-11-28",
+ "_valueCaseDate": "2026-12-22",
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-22",
   "checked": true,
-  "annualUSDm": 90,
-  "annualBasis": "Q3 2026 opex was $77.3M ($37.5M R&D plus $39.8M SG&A, about $309M a year); the record does not split G&A from selling, so I keep the assumption of about $50M G&A (SG&A was $12.4M a quarter, about $50M a year, before the launch, and that included some pre-launch build, so $50M is not low for a larger public company), about $25M of R&D above the $126M a year the model charges for the listed drugs ($150M less $126M = $24M, consistent with the excluded SC formulation, endometrial, CELsignia and Japan work), and about $15M of launch build beyond the stepped margins. The $15M is a judgment with little record support (mutant promotion uses the existing 88 specialists); the rest of SG&A (about $110M) is selling cost that the 40/60/80% stepped margins on REVTORPYK sales cover, which I checked roughly against the $14M Q4 and $284M 2027 consensus.",
-  "untilYear": 2029.5,
-  "untilBasis": "The lead unapproved drug (PIK3CA-mutant) is modelled to launch in 2027.5, plus two years gives 2029.5; sales do not yet cover costs (LTM revenue $0), management guides cash through 2029, and the record's likely next cash need is 2028 only if sales lag or Phase 3 spending grows.",
+  "annualUSDm": 123,
+  "annualBasis": "Third-quarter 2026 costs at an annual rate: research $150.1M, selling and overhead $159.2M, $309.3M in all, of which $40.1M is stock pay. (1) Overhead, $58M: the quarter's $39.8M less the $25.3M that the company ties to its commercial build = $14.5M x 4. It is an upper figure, since some launch cost was already in the year-earlier base. (2) Research on no modelled drug, $65M: $150.1M less what the model charges a year for first line ($69M, without Pfizer's payments) and for prostate cancer ($16M, after its risk weight). It covers the company's own scientists, manufacturing development, the under-the-skin form and the tail of VIKTORIA-1. Total $123M. Left out by the rule: about $101M a year of selling cost, which is left to the drug's margin; in 2027 the margin allows only about $59M for it on the model's sales, so the figure is light by about $42M that year. The FDA-required trials are in the approved line, not here. Cross-check by the rule for companies with drugs on the market (the tracker's calculator, whole cost base $309.3M, no sales today, 21% of sales for goods and royalties): the gap is $220M a year today after $90M of modelled development, then with costs flat 2026: 216  2027: 161  2028: -31  2029: -199  2030: -324  2031: -317, and growing 3% a year 2026: 216  2027: 165  2028: -20  2029: -182  2030: -300  2031: -285 (USD millions, negative once the gap has closed). That is $168M a year to 2028.0, a present value of $175M, against $207.8M here; without stock pay $128M a year. If the cost base were a tenth higher: $112M a year to 2029.0, $213M. The old record had $90M a year to 2029.5.",
+  "untilYear": 2028.75,
+  "untilBasis": "The lead drug is REVTORPYK in its approved use, which carries the most value ($1,801.2M of $2,251.5M); launched 2026.75, plus two years = 2028.75. On the calculator's reading the company covers its costs from 2028, so the rule's end date is not early. If it took until 2029.5 the value after costs would be $30.82 a share.",
   "raiseUSDm": 0,
-  "raiseBasis": "Cash opex from Q4 2026 to mid-2029 is about $1,045M (rising from $309M a year to about $400M) against about $1,200M of sales (Q4 2026 $14M, 2027 $284M consensus, then about the $600M run-rate marker) of which about 79% is kept after royalty and cost of goods (an assumption), so net burn is about $97M; adding the $100M Pfizer development milestone gives about $200M against $643M of cash (about $380M if all $180M of commercial milestones were also paid), and the 2031 ($201M, in the money and counted as shares) and 2032 ($575M) notes fall due after 2029.5. Downside: at half of those sales the need is about $670M (1,045 less 474 plus 100), which exceeds cash by about $30M, so a small raise from the $400M ATM becomes likely only if the launch runs at half of consensus or Phase 3 spending grows; the base case, management's 'through 2029' guidance and the CEO's 'not significant' remark are all consistent with no raise.",
-  "_checkNote": "The figures hold up against the record: G&A of $50M, about $25M of other R&D and the 2029.5 date all fit the brief's $50M to $120M range, and cash covers the base-case need to 2029.5. I changed only the raise explanation, because the downside case comes to about $670M rather than $620M and slightly exceeds cash."
+  "raiseBasis": "No raise. Cash schedule from 30 Sep 2026. Out, in cash without stock pay: $67M in the fourth quarter of 2026, $285M in 2027, $305M in 2028 and $315M in 2029, plus the FDA-required trials and a fuller prostate programme ($5M, $20M and $20M) and three Pfizer events ($14M in 2027, $29M in 2028). In: the model's sales after odds, less 21% for goods and royalties and 15% of each year's growth tied up in unpaid bills and stock. Year-end cash: $576M in 2026, $345M in 2027, $385M in 2028 and $914M in 2029. At half the sales: $308M, $151M and $249M. With no sales: $271M, -$82M and -$417M. Interest earned and the notes' coupons (about $7M a year) are left out; the first is larger. So the company's \"through 2029\" holds on about half the model's sales and fails with none: its plan must assume some. Neither note is due before August 2031. Repaying the $201.3M then needs sales near the model's; if they fall far short, new shares or new debt would follow.",
+  "_method": "README, \"Pipeline promise and spending\" (lead drug's launch plus two years), because no sales have been reported; cross-checked with the calculator for companies with drugs on the market (costgap.js on calc-inputs.json).",
+  "_checkNote": "Confirmed by the second check of 22 Dec 2026: $123M a year to 2028.75 and no raise, all three unchanged. The third-quarter cost lines behind the yearly figure were confirmed at the source by an independent checker that day (research $37.5M, selling and overhead $39.8M). The company has sold its drug since 30 Sep 2026 but has reported no sales, so the rule for a company with no sales was kept (the lead use launched at 2026.75, plus two years), and the calculator for companies with drugs on the market was run beside it: $168M a year to 2028.0, a present value of $175M against $207.8M. The check traced the difference of $33M: the rule used charges overhead and research in 2028 that the 46% margin by then also covers (on the model's 2028 sales the margin leaves about $154M above the selling cost), and leaves about $42M of 2027 selling cost uncharged; the calculator nets the two. The larger figure is kept as the cautious one: a cost base a tenth higher on the calculator gives $213M, and the fourth quarter, the first with the sales force selling, is likely to have cost more than the third. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026 and agrees: on the model's sales the low point is $345M at the end of 2027; at half those sales cash is still $249M at the end of 2029; with no sales it runs out late in 2028, so the statement that cash lasts through 2029 assumes some sales, as the model does. Neither note falls due before August 2031. Moving exclusivity to December 2034 does not change the schedule, which ends in 2029."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-22",
   "checked": true,
   "grade": "Proven in a controlled trial",
   "assetId": "gedatolisib-2l-pik3ca-mutant",
   "drug": "gedatolisib",
   "indication": "HR+/HER2-, PIK3CA-mutant locally advanced or metastatic breast cancer after progression on or after at least one line of endocrine therapy in the metastatic setting",
-  "evidence": "VIKTORIA-1 Study 2 (NCT05501886), a randomized open-label Phase 3 in about 350 PIK3CA-mutant patients (3:3:1), met its primary endpoint: gedatolisib + palbociclib + fulvestrant had median progression-free survival 11.1 vs 5.6 months with alpelisib + fulvestrant (hazard ratio 0.50, 95% CI 0.37-0.68, p<0.0001); the doublet reached 11.3 months (hazard ratio 0.51, descriptive p=0.0013, no alpha).",
-  "vsStandard": "It beat the approved PI3K-alpha inhibitor alpelisib head to head, with a response rate of 49% vs 26% and discontinuation for adverse events of 5% (triplet) and 4% (doublet) vs 19% with alpelisib, but it is a weekly infusion with grade 3 or higher neutropenia in 59% of triplet patients and stomatitis in 16%, while rivals (alpelisib, capivasertib) are oral.",
-  "mechanism": "PI3K pathway inhibition in PIK3CA-mutant breast cancer is validated by approved drugs (alpelisib, capivasertib, and inavolisib in first line), and gedatolisib itself was approved on 14 Jul 2026 in the wild-type cohort of the same trial program.",
-  "path": "Filed: the sNDA for the triplet and the doublet was accepted on 9 Nov 2026 under standard review with a PDUFA goal date of 25 Jun 2027, and gedatolisib holds Breakthrough Therapy and Fast Track designations.",
-  "risk": "The label may be limited to the triplet because the doublet comparison carried no alpha, and the triplet showed no gain over the doublet (11.1 vs 11.3 months), with immature overall survival and about 60% crossover from the fulvestrant arm (wild-type cohort) clouding the survival readout.",
+  "evidence": "VIKTORIA-1 Study 2, a randomised open-label Phase 3 in 362 patients (3:3:1), met its primary endpoint: 11.1 months without progression on three drugs against 5.6 on alpelisib with fulvestrant (hazard ratio 0.50, 95% CI 0.37 to 0.68, p<0.0001). Two drugs reached 11.3 months (0.51, descriptive).",
+  "vsStandard": "It beat an approved PI3K drug head to head: confirmed response 48.9% against 26.0%, stopped for side effects 5.2% against 19.1%. It is a weekly infusion with grade 3 or higher stomatitis in 16.3%; the rivals are pills, and capivasertib, the market leader, was not the control.",
+  "mechanism": "Blocking PI3K in PIK3CA-mutant breast cancer is proven by alpelisib, capivasertib and inavolisib, and gedatolisib is approved in the sister cohort of the same trial.",
+  "path": "Application accepted; standard review; FDA goal date 25 Jun 2027.",
+  "risk": "A label for three drugs only, since the two-drug arm was small and not formally tested; survival is immature; the FDA considers the dose not optimised.",
   "provesIt": {
-   "event": "FDA decision (PDUFA goal date) on the sNDA for REVTORPYK in HR+/HER2-, PIK3CA-mutant advanced breast cancer; the guided peer-reviewed publication in Q4 2026 comes first (2026-12-15)",
+   "event": "FDA decision in PIK3CA-mutant disease",
    "date": "2027-06-25"
-  },
-  "_checkNote": "The grade holds: the randomized Phase 3 beat an approved active comparator on the primary endpoint (hazard ratio 0.50, p<0.0001, 11.1 vs 5.6 months), the sNDA is filed and accepted, and the same drug was approved in the sister cohort of the same trial. The doublet's missing alpha and the triplet showing no gain over the doublet are label risks, not a missed endpoint, so they do not lower the grade. I made two small wording fixes (designations belong to gedatolisib as a whole; the 60% crossover is from the fulvestrant arm, which exists only in the wild-type cohort), and no numbers changed."
+  }
  },
  "gapCase": {
   "date": "2026-11-29",
@@ -913,7 +989,7 @@
   "dilutionPct": 0,
   "resolved12Pct": 30,
   "resolved24Pct": 45,
-  "newsSince": "None found as of 29 Nov 2026. The company release list's newest item is 9 Nov 2026 (sNDA acceptance, PDUFA 25 Jun 2027), with no SABCS, financing, NCCN, publication or sales release since 25 Nov; the EDGAR index's newest filing is a 16 Nov Schedule 13G/A, with no 8-K, S-3 or prospectus after the 5 Nov 10-Q. The quote page shows $70.93 on 27 Nov and no news after 25 Nov. No event date has changed and none has yet happened; SABCS (8 to 11 Dec 2026) is still ahead, and the Q2 2027 results date remains an estimate.",
+  "newsSince": "Full review, 22 Dec 2026: the model value moved from $82.40 to $35.55 a share and the value after costs from $79.17 to $32.06, at a share price of $58.55; the figures in this case predate the review. None found as of 29 Nov 2026. The company release list's newest item is 9 Nov 2026 (sNDA acceptance, PDUFA 25 Jun 2027), with no SABCS, financing, NCCN, publication or sales release since 25 Nov; the EDGAR index's newest filing is a 16 Nov Schedule 13G/A, with no 8-K, S-3 or prospectus after the 5 Nov 10-Q. The quote page shows $70.93 on 27 Nov and no news after 25 Nov. No event date has changed and none has yet happened; SABCS (8 to 11 Dec 2026) is still ahead, and the Q2 2027 results date remains an estimate.",
   "objection": "After costs the gap is only about 7%, small enough that it could be explained by assumptions no dated event settles, such as the 20% ex-US share in the $1.6B peak under most-favored-nation pricing, or a higher discount rate for a one-drug company with no revenue. The only near-certain event, the FDA decision, is already expected and worth about $2 a share, so the events that matter are three roughly coin-flip launch tests with estimated dates.",
   "sources": [
    {

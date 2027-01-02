@@ -1,0 +1,444 @@
+{
+ "ticker": "SEPN",
+ "name": "Septerna, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "South San Francisco, California",
+ "website": "https://septerna.com",
+ "status": "independent",
+ "statusNote": "Listed in October 2024 at $18.00. No takeover approach, merger, strategic review, job cuts or listing notice was found in the SEC filing list to 23 Dec 2026. Two funds of one venture firm report about 13.0% and 9.0% of the shares (data site, November 2026). Insider sales in the fourth quarter (data site summaries of SEC forms, not checked at the SEC): a director sold 81,820 shares on 11 Nov and 18,180 more by 4 Dec 2026; the chief executive sold 44,000 in two lots after exercising options; the chief financial officer sold 5,750; and a venture holder filed notice on 12 Nov to sell 306,645 shares, about $14.9M. A new chief medical officer started on 24 Aug 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Septerna designs pills that act on G protein-coupled receptors; its lead drug, SEP-479, is a once-daily pill meant to replace injected parathyroid hormone, in a Phase 1 trial in healthy volunteers with results due in the first quarter of 2027, and Novo Nordisk pays for its work on obesity pills.",
+ "whyOnList": "Added on request on 23 Dec 2026. At $54.13 the market value is $2,574M on 47.55M shares, or $2,809M on the 51.89M diluted shares used here. Less cash of $565.2M, the market pays about $2,244M for the pipeline, none of which has been given to a patient. The model values SEP-479 at $88.1M (12% odds, $1,250M of peak sales, launch in 2033), so with the cash the shares come to $12.59 (-77%). After the overhead and early research that the drug line leaves out (present value $689.0M) and a $535M raise, the value is $5.29 (-90%). The price would need SEP-479 to sell about $18,900M a year at these odds, or $2,400M if approval were certain; or most of it has to come from Novo's obesity pills, the thyroid drug SEP-204 and whatever else the company's method produces, which the model does not count. The next data are the SEP-479 results in volunteers, guided for the first quarter of 2027.",
+ "therapeuticAreas": [
+  "Endocrinology",
+  "Rare disease",
+  "Obesity (partnered)"
+ ],
+ "market": {
+  "price": 54.13,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 2574,
+  "sharesBasicM": 47.549,
+  "sharesDilutedM": 51.89,
+  "sharesNote": "Basic: 47,549,223 common shares at 4 Nov 2026 (cover of the Q3 10-Q). Diluted 51.89M: the basic count plus 4.34M net new shares for 6,211,653 options at an average $16.30 (30 Sep 2026) by the treasury-stock method at $54.13: 6.212M x (1 - 16.30 / 54.13) = 4.34M. No warrants, pre-funded warrants, preferred stock, convertible notes or stock units were found. Left out: 108,819 shares issuable under the employee purchase plan (0.2%). The share count rose by 138,415 between 30 Sep and 4 Nov 2026; if that came from option exercises, those options are counted twice here, by about 0.1M shares.",
+  "cashUSDm": 565.2,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $167.124M, current marketable securities $311.477M and non-current marketable securities $86.587M at 30 Sep 2026 = $565.188M (mostly US Treasuries, commercial paper and company bonds). Left out: restricted cash of $0.9M, and $18.9M owed by Novo Nordisk for work done and milestones, which roughly matches the $26.4M the company owes suppliers and others. No financing since 30 Sep 2026 was found, but sales under the at-the-market programme (about $75M unused at that date, my arithmetic) would not be reported before the annual report. Cash used since then is not deducted; it counts in the raise. Operations used $13.8M of cash in Q3 2026 and $61.6M in nine months, held down by Novo's payments and by interest. The programme brought in $74.8M net in nine months: 1,931,790 shares at an average $38.82.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note, convertible or royalty financing is on the balance sheet. Left out, as in the other records: operating leases of $22.0M (headquarters to July 2032). Deferred revenue of $141.5M is Novo's money already received or billed, to be booked as the work is done; it is not debt, and it will not bring new cash.",
+  "quarterlyOpexUSDm": 46.1,
+  "runwayGuidance": "9 Nov 2026 (Q3 release): existing cash is expected to fund operations at least into mid-2029; on 10 Aug 2026 it was at least into 2029. That covers the SEP-479 Phase 1 and probably a Phase 2, but not a Phase 3 or a launch.",
+  "ltmRevenueUSDm": 96.3,
+  "consensusPriceTargetUSD": 59.56,
+  "analystRatingSummary": "Average target $59.56 (a data service, read for the first-pass screen between 25 Nov and 7 Dec 2026; not checked). A secondary report on 1 Dec 2026 gave a high target of $72. No published peak-sales estimate for SEP-479 was found. Revenue of $96.3M in the twelve months to 30 Sep 2026 is all but about $0.1M from Novo: the upfront payment booked over time, repaid costs, and milestones. There are no product sales."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Novo Nordisk (agreement of 13 May 2025) pays for oral obesity and metabolic drugs against five receptors, up to four programmes at a time. The $195.0M upfront is in the cash, with whatever had been paid of the $13.0M of milestones earned so far. Still possible: up to about $498.0M of milestones for each programme and royalties in the mid to high single digits. The filings do not split the $498.0M by trigger or give a date for any payment, no programme has been in a person, and the first candidate handed over has only just entered the animal safety studies needed before a trial, so nothing is counted. The tracker counts a milestone only where a filing gives its size and what it depends on; here a filing gives only the ceiling for a programme. The second check kept the zero: the nine milestones earned so far came to $13.0M, between $1M and $2M each on average, so the early ones are small and most of the ceiling must sit in later trials, approvals and sales (my inference); and the tracker's Generate Biomedicines record leaves research-stage milestones of this kind out as well. As a guide to scale, my own split for four programmes at a time (a quarter for research and development at 15% about 2030, a quarter for approvals at 5% about 2034, half for sales at 2.5% about 2038, discounted at 12%) gives $17.0M a programme, $68M for four and $54M after 21% tax: $13.62 a share, and $6.06 after costs. The first-pass row carried $250M for this item without having the terms: $17.41 a share. Novo can end the agreement at any time. The company may instead share profit on one product, giving up its milestones and royalties; using that option means repaying costs Novo has covered, at a set multiple, and the company judges it improbable. Vertex, which bought a programme in 2023, owes nothing more. Tax losses are not valued: at 31 Dec 2025 they were $45.8M federal and $77.9M state, with $8.9M of credits, and part was used in 2026. The company does pay tax now ($5.9M in nine months of 2026, on Novo's payments); the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "The target is proven: injected forms of parathyroid hormone work, and the first modern one, Yorvipath, sold EUR 291M in Q3 2026, up 103%. A pill that does the same job would have an obvious use.",
+   "SEP-479's half-life in people is three to four days, long enough for one pill a day, and management reported no safety signal by 1 Dec 2026 (secondary report, no data).",
+   "Novo Nordisk paid $195.0M upfront, repays all the cost of its programmes and has taken a first obesity candidate into safety studies; up to about $498.0M of milestones a programme could follow.",
+   "Cash of $565.2M with no debt is guided to last at least into mid-2029.",
+   "The method has produced several drug candidates against receptors that are hard to reach with pills: SEP-479, SEP-631, SEP-204 for Graves' disease, and Novo's first."
+  ],
+  "bear": [
+   "The market pays about $2,244M for a pipeline with no result in a single patient; the model finds $88.1M.",
+   "The first drug for the same target was stopped in February 2025 for raised bilirubin that animal studies had not predicted.",
+   "SEP-479 would arrive about 2033, behind Yorvipath, a weekly injection and another pill, and a few years before cheap copies of Yorvipath.",
+   "SEP-631's Phase 2b in urticaria was dropped from guidance by August 2026, weeks after another company's drug for the same target failed there; that drug failed in atopic dermatitis too in September. SEP-631 has no trial or date now.",
+   "Overhead and early research cost about $130M a year net of what Novo repays, with a present value of $689.0M to 2035, about 7.8 times the value of SEP-479."
+  ],
+  "keyDebate": "Is Septerna a Phase 1 company with $565.2M in cash, or a drug discovery engine that will keep producing pills for targets others reach only by injection? The one drug the model can value is worth $88.1M at 12% odds and $1,112.0M if approval were certain; the market pays $2,244M for the pipeline. So most of the price rests on Novo's obesity programmes, on SEP-204 and on drugs not yet named. The first test is whether SEP-479 raises calcium safely in volunteers, in the first quarter of 2027."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "SEP-479 Phase 1 results: single and multiple rising doses in healthy volunteers",
+   "assetId": "sep-479-hypoparathyroidism",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Blood calcium up by 0.5 to 1 mg/dL and the body's own parathyroid hormone down by half or more over 14 days, no bilirubin or liver signal, no lasting high calcium, and a dated Phase 2.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453547/sepn-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "SEP-204 enters Phase 1 (104 healthy volunteers planned) for Graves' disease and thyroid eye disease",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "First volunteers dosed on time; data are then possible in the second half of 2027 (secondary report of a conference talk).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07963007"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 9 March)",
+   "certainty": "estimated",
+   "event": "Annual report and full-year 2026 results: cash, share sales in the fourth quarter, runway, patents by drug",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cash of about $545M or more before any share sales (operations used $13.8M of cash in the third quarter and $20.5M a quarter over nine months), the runway still at least into mid-2029, and a plan for SEP-631.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526098507/sepn-20251231.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (registry completion September 2027; readout not guided in a release)",
+   "certainty": "estimated",
+   "event": "SEP-204 Phase 1 results in healthy volunteers",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Thyroid hormone falls with dose, a half-life that allows one pill a day, and no safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07963007"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028 (registry completion January 2028; readout my estimate)",
+   "certainty": "estimated",
+   "event": "First results of rivals' Phase 3 trials in hypoparathyroidism: BridgeBio's pill encaleret (guided early 2028) and MBX's weekly injection canvuparatide",
+   "assetId": "sep-479-hypoparathyroidism",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "For Septerna the better outcome is a failure or a weak result for encaleret, the other pill. The 50% is the tracker's odds of a good encaleret result, which would be bad for SEP-479.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07699471"
+  }
+ ],
+ "assets": [
+  {
+   "id": "sep-479-hypoparathyroidism",
+   "drug": "SEP-479",
+   "brand": "none yet",
+   "codes": "SEP-479",
+   "indication": "Hypoparathyroidism in adults",
+   "modality": "small molecule, oral",
+   "target": "Parathyroid hormone 1 receptor (PTH1R)",
+   "mechanism": "A pill that switches on the PTH1 receptor, the receptor that the missing parathyroid hormone would act on. The approved treatment, Yorvipath, is an injected form of the hormone that acts on the same receptor. SEP-479 is meant to do the same job by mouth: raise blood calcium, and let patients stop active vitamin D and large doses of calcium. No drug of this kind has been approved as a pill.",
+   "stage": "Phase 1",
+   "stageDetail": "Healthy volunteers only: no patient has been dosed. NCT07433179 is a randomised, masked Phase 1 of single and multiple rising doses with a food-effect arm, at one site in Melbourne, planned at 150 people, recruiting, with a registry start of 4 Mar 2026 and an estimated primary completion of February 2027. The company announced the first dosing on 13 Apr 2026. Multiple dosing was lengthened to 14 days. Results are guided for the first quarter of 2027 (the April 2026 guidance was late 2026 or early 2027). No Phase 2 design or date has been given. The tracker normally gives a line only to a drug that has been in patients and is in, or about to start, a trial meant to support approval. SEP-479 does not meet that rule; it has a line all the same, because without one the record would value the company at its cash alone.",
+   "designations": "None found. The 10-K says hypoparathyroidism, with about 70,000 US patients, may qualify as a rare disease, and reports no designation. The trial is in Australia and no US trial application was found.",
+   "rights": "Described as wholly owned worldwide. No partner, licence or royalty owed was found in the parts of the 10-K that could be read.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "My estimate; the company has published no price, cost of goods or sales plan, and has no sales organisation. US sales (80% of the total) at 67%: the tracker's range for an owned specialty drug is 60% to 70%, a pill costs little to make and no royalty was found, but the drug needs its own endocrinology sales force against three rivals. Other countries (20%) at 42%, through a partner or a small organisation at much lower prices: 0.80 x 67 + 0.20 x 42 = 62%. The Ascendis record uses 64% for Yorvipath and the BridgeBio record 58% for encaleret in the same disease (63% before a licence royalty). At 50%: $12.02 a share; at 70%: $12.97.",
+   "peakSalesUSDm": 1250,
+   "peakSalesBasis": "My estimate, from patients, for about 2039; no published forecast was found. Pool: about 70,000 US patients (10-K; Ascendis counts 70,000 to 90,000) and about 140,000 in Europe (10-K). The tracker's Ascendis record has about 20,800 US patients on any targeted drug once the market is mature: about 13,800 on Yorvipath, 4,000 on encaleret (a pill) and 3,000 on a weekly injection or eneboparatide, 23% to 30% of the company's patient range. SEP-479: about 5,000 US patients, 22% of those on a targeted drug. I read that as about 3,000 who would otherwise be on one of those drugs and about 2,000 who take a pill but would not start an injection, so the pool grows to about 22,800. Shares on that one count (US patients on any targeted drug about 2039 with every drug named approved, 25% to 33% of the 70,000 to 90,000 US patients; my estimate): Yorvipath about 11,800 (52%), encaleret about 3,400 (15%), a weekly injection and eneboparatide about 2,600 (11%), SEP-479 5,000 (22%), together 22,800 (100%). Where the other records would give way: the 3,000 are taken in proportion, so the Ascendis record's Yorvipath falls from about 13,800 to about 11,800 US patients and its allowance for a weekly injection and eneboparatide from 3,000 to about 2,600, and the BridgeBio record's encaleret from 4,000 to about 3,400. Those records are not changed, because at 12% odds the 3,000 weigh about 360 patients. For a larger share: a daily pill against injections, and it acts on the hormone's own receptor, which encaleret does not. Against: it would arrive last, about eight years after Yorvipath and three to four after the weekly injection and encaleret; stable patients have to be switched; the drug stays in the blood for days, so a dose that is too high is slow to correct; and Yorvipath loses exclusivity in 2037 in the tracker's Ascendis record, so payers could ask for a cheap copy first during SEP-479's best years. Net US price: about $200,000 a year, the figure the BridgeBio record uses for an oral drug in this disease; the Ascendis record estimates $228,000 net for Yorvipath on a list price of about $308,000 (secondary source, not confirmed). US: 5,000 x $200,000 = $1,000M. Elsewhere: about 3,100 patients at $80,000, the BridgeBio record's price, = about $250M; on the same split that is 29% of about 10,600 patients on a targeted drug outside the US (the Ascendis record has about 6,850 on Yorvipath with Japan and the BridgeBio record 2,500 on encaleret, which would fall to about 5,500 and 2,000). Total $1,250M. Checks: Yorvipath sold EUR 291M in Q3 2026, about $1,320M a year, in its second full year in the US; the tracker gives canvuparatide $1,500M and encaleret $1,000M in this disease. Range $625M to $2,500M: $11.12 and $15.53 a share. At the MBX record's and the first-pass row's $1,500M: $13.18.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "A judgement: the company does not split its patent years by drug. The 10-K gives two issued patents that expire in 2044 to 2045, without saying which programme they cover, and 135 pending applications that would expire in 2043 to 2046. I take 2045 for SEP-479. No patent-term extension is counted; one of up to five years, capped at 14 years from approval, could reach 2047 on a launch in 2033 ($12.89 a share). At 2043, the start of the range: $12.21. With only the seven years of US orphan exclusivity, if a designation were granted: 2040, $11.46. After expiry the engine erodes a pill quickly. Medicare price negotiation is not modelled: a drug whose only use is a designated rare disease is left out of it, but SEP-479 has no designation yet, and without one a pill could be negotiated from the seventh year after approval, about 2040.",
+   "remainingDevCostUSDm": 225,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1 about 10%. Up, 5 points: injected hormones prove the target (Yorvipath 68.9% against 4.8% on placebo; canvuparatide and eneboparatide also beat placebo); the measure used for approval is blood calcium and freedom from supplements, which a trial can read in weeks in about 160 patients; the company's first compound raised calcium and lowered the body's own hormone in people, though no figures were given; and SEP-479's measured half-life of three to four days supports one pill a day. Down, 3 points: that first compound, SEP-786, was stopped on 18 Feb 2025 after two severe rises in bilirubin that a 28-day animal study had not predicted; the side effect that limited the dose of SEP-479 in rats, dogs and monkeys was high calcium, and a drug that lasts for days makes that harder to correct; no calcium, hormone or safety figure has been published for SEP-479 in people; and it has not been in a patient. Result 12%. The first draft had 15% (up 8 points), reasoning that a good Phase 1 would leave 25%, the Phase 2 base rate. The second check cut it: after a good result in volunteers the drug would still not have been in a patient, and the tracker's checked records give such drugs 15% to 20% where the target is proven and volunteer results are out (Agios's AG-236 20%, Viridian's VRDN-008 15%, Harmony's BP-205 15%) and 8% to a pill on a proven target with no human results disclosed (Madrigal's MGL-2086). SEP-479 has published a half-life and nothing else. Next: the Phase 1 result, guided for the first quarter of 2027, 60% (my estimate) that it shows a calcium rise of at least 0.5 mg/dL, a clear fall in the body's own hormone and clean liver tests. That would leave 20%, the top of that range, because here the marker is what approval is measured on; 60% of 20% is 12%. At 5%: $11.33 a share; at two thirds of the odds used, 8%: $11.87, and $4.76 after costs; 10%: $12.23; 15%: $13.13; 20%: $14.03; 25%: $14.93.",
+   "keyTrial": "NCT07433179, Phase 1: single and multiple rising doses and food effect, capsule, healthy adults aged 21 to 60, planned at 150, one site in Melbourne. Primary endpoint: adverse events. Secondary: blood levels, half-life. The company also measures calcium and the body's own parathyroid hormone. It has said that a rise in calcium of about 0.5 to 1 mg/dL in healthy people translated into an effect in patients with earlier hormone drugs (April 2026 presentation). At a conference on 1 Dec 2026 (secondary report) it said it hopes for a fall of 50% to 75% in the body's own hormone, and that the first patients in later studies would be people not on Yorvipath, followed by a study of switching from it.",
+   "efficacy": "No data in patients, and no calcium or hormone figures in volunteers. The one human result is a half-life of about three to four days (10 Aug 2026), at or above the top of the projected range. Animals: in rats without parathyroid glands, 0.15 mg/kg once a day for 28 days kept blood calcium and phosphate normal; in monkeys 0.5 to 3 mg/kg for seven days raised calcium and lowered the hormone in step with the dose.",
+   "safety": "No figures released in people. At a conference on 1 Dec 2026 management said that there had been no safety signal so far (secondary report, no data). In 28-day studies in rats, dogs and monkeys the limiting effect was high calcium from the drug's own action. The company reports no meaningful block of UGT1A1, the enzyme behind the bilirubin rises seen with SEP-786, and no raised bilirubin in animals; but the animal work on SEP-786 had not warned of it either. Six-month rat and nine-month monkey studies are under way (secondary report).",
+   "evidenceGaps": "Not found: doses tested, calcium, hormone or safety figures; a Phase 2 design or date; an FDA designation or US trial application; the patent year of SEP-479 itself; its outside cost (the company does not split research cost by programme in the pages read); a price or sales plan; a primary source for Yorvipath's US price; an analyst sales forecast. SEP-786's registry record and the size of its trial were not found. Filings were read through a page-reading tool, so quoted wording should be checked before it is repeated.",
+   "nextCatalyst": "Phase 1 single and multiple dose results, guided for the first quarter of 2027.",
+   "competition": "Yorvipath (Ascendis, daily injection), approved in the US in August 2024: 68.9% against 4.8% at week 26, EUR 740M of sales in nine months of 2026. Eneboparatide (AstraZeneca, daily injection): Phase 3 met its goal, 31.1% against 5.9% at week 24, no filing date. Canvuparatide (MBX, weekly injection): 63% against 31% at week 12 in Phase 2; Phase 3 since August 2026, primary completion January 2028. Encaleret (BridgeBio), the other pill: Phase 3 since August 2026, first results early 2028; it acts on the calcium sensor and does not replace the hormone. EXT608 (Extend, long-acting injection): Phase 2. The trials used different definitions, so the rates are not a ranking. No other oral drug on the PTH1 receptor was found in trials (one web search and one registry query).",
+   "categoryName": "Hypoparathyroidism and autosomal dominant hypocalcemia type 1",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "palopegteriparatide/Yorvipath (Ascendis), eneboparatide (AstraZeneca), canvuparatide (MBX), encaleret (BridgeBio), calcium and active vitamin D",
+   "risks": [
+    "A liver, bilirubin or other safety finding, as with the company's first compound for this target",
+    "Calcium overshoots and is slow to correct because the drug lasts for days",
+    "The Phase 1 shows too small a rise in calcium at doses people can take",
+    "Encaleret and weekly injections take the patients who want fewer injections before SEP-479 arrives",
+    "Cheap copies of Yorvipath from about 2037 hold down price and access"
+   ],
+   "sources": [
+    {
+     "name": "Septerna Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453547/sepn-ex99_1.htm"
+    },
+    {
+     "name": "Septerna Q2 2026 results release (8-K Exhibit 99.1; SEP-479 half-life, SEP-631 plan changed)",
+     "date": "2026.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526342328/sepn-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07433179 (SEP-479 Phase 1; read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07433179"
+    },
+    {
+     "name": "Septerna 2025 Form 10-K (market, patents, SEP-786, Novo terms; read in extracts)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526098507/sepn-20251231.htm"
+    },
+    {
+     "name": "Septerna corporate presentation (8-K Exhibit 99.2)",
+     "date": "2026.04.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526152045/d57504dex992.htm"
+    },
+    {
+     "name": "Investing.com report on a company conference talk (secondary; SEP-479 trial plans)",
+     "date": "2026.12.01",
+     "url": "https://www.investing.com/news/transcripts/septerna-at-evercore-isi-healthconx-2027-pipeline-catalysts-build-93CH-5058591"
+    },
+    {
+     "name": "Yorvipath US label (DailyMed; cited through the tracker comparison)",
+     "date": "2026.12.03",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
+    },
+    {
+     "name": "AstraZeneca release: eneboparatide CALYPSO Phase 3 (cited through the tracker comparison)",
+     "date": "2026.05.12",
+     "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/eneboparatide-normalised-serum-calcium-and-achieved-independence-from-supplements-in-31-1-percent-of-adults-with-HypoPT-in-CALYPSO-Phase-iii-trial.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05158335 (canvuparatide Phase 1; read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05158335"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06465108 (canvuparatide Phase 2; read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06465108"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07699471 (canvuparatide Phase 3; read 23 Dec 2026)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07699471"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Septerna Q3 2026 Form 10-Q (balance sheet, income statement, cover share count)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001984086/000119312526453564/sepn-20260930.htm"
+  },
+  {
+   "name": "Septerna Q3 2026 Form 10-Q, note on the Novo Nordisk and Vertex agreements",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453564/R11.htm"
+  },
+  {
+   "name": "Septerna Q3 2026 Form 10-Q, note on share sales",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453564/R14.htm"
+  },
+  {
+   "name": "Septerna Q3 2026 Form 10-Q, note on options and stock compensation",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453564/R15.htm"
+  },
+  {
+   "name": "Septerna Q3 2026 Form 10-Q, segment note (outside research cost)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453564/R18.htm"
+  },
+  {
+   "name": "Septerna Q3 2026 Form 10-Q, note on income tax",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453564/R19.htm"
+  },
+  {
+   "name": "Septerna Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526453547/sepn-ex99_1.htm"
+  },
+  {
+   "name": "Septerna Q2 2026 results release (8-K Exhibit 99.1; SEP-479 half-life, SEP-631 plan changed)",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526342328/sepn-ex99_1.htm"
+  },
+  {
+   "name": "Septerna 2025 Form 10-K (market, patents, SEP-786, Novo terms; read in extracts)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526098507/sepn-20251231.htm"
+  },
+  {
+   "name": "Septerna 2025 Form 10-K, tax note (tax losses)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526098507/R22.htm"
+  },
+  {
+   "name": "Septerna corporate presentation (8-K Exhibit 99.2)",
+   "date": "2026.04.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312526152045/d57504dex992.htm"
+  },
+  {
+   "name": "Septerna release: Novo Nordisk collaboration (8-K Exhibit 99.1)",
+   "date": "2025.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984086/000119312525119386/d940594dex991.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07433179 (SEP-479 Phase 1; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07433179"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07963007 (SEP-204 Phase 1; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07963007"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07069036 (SEP-631 Phase 1; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07069036"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05158335 (canvuparatide Phase 1; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT05158335"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06465108 (canvuparatide Phase 2; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06465108"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07699471 (canvuparatide Phase 3; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07699471"
+  },
+  {
+   "name": "Septerna release: SEP-204 chosen as development candidate (Finviz copy; secondary)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415336/septerna-announces-selection-of-sep-204-as-development-candidate-for-graves-disease-and-ted-and-reports-preclinical-data-at-the-2026-american-thyroid-association-annual-meeting"
+  },
+  {
+   "name": "Evommune release copy: EVO756 fails in chronic spontaneous urticaria (secondary; read as a search extract)",
+   "date": "2026.06.29",
+   "url": "https://lasvegassun.com/news/2026/jun/29/evommune-announces-top-line-results-from-evo756-ph/"
+  },
+  {
+   "name": "Evommune Q3 2026 results release (BioSpace copy; EVO756 stopped in atopic dermatitis, migraine data second half of 2027)",
+   "date": "2026.11.13",
+   "url": "https://biospace.com/press-releases/evommune-reports-third-quarter-2026-financial-results-and-provides-business-highlights"
+  },
+  {
+   "name": "Investing.com report on a company conference talk (secondary; SEP-479 trial plans)",
+   "date": "2026.12.01",
+   "url": "https://www.investing.com/news/transcripts/septerna-at-evercore-isi-healthconx-2027-pipeline-catalysts-build-93CH-5058591"
+  },
+  {
+   "name": "TS2: shares rise 23% on the SEP-479 half-life (secondary; read as a search extract)",
+   "date": "2026.08.11",
+   "url": "https://ts2.tech/en/septerna-stock-sepn-jumps-23-as-sep-479-signal-lifts-shares-above-consensus/"
+  },
+  {
+   "name": "StockTitan list of the company's SEC forms (secondary; insider sales, holders)",
+   "date": "2026.12.04",
+   "url": "https://www.stocktitan.net/sec-filings/SEPN/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for SEPN (secondary; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SEPN?range=1y&interval=1d"
+  },
+  {
+   "name": "Yorvipath US label (DailyMed; cited through the tracker comparison)",
+   "date": "2026.12.03",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
+  },
+  {
+   "name": "AstraZeneca release: eneboparatide CALYPSO Phase 3 (cited through the tracker comparison)",
+   "date": "2026.05.12",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/eneboparatide-normalised-serum-calcium-and-achieved-independence-from-supplements-in-31-1-percent-of-adults-with-HypoPT-in-CALYPSO-Phase-iii-trial.html"
+  },
+  {
+   "name": "SEC EDGAR filing list for Septerna, CIK 1984086 (read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001984086&type=&dateb=&owner=exclude&count=40"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov, and from a few pages opened by the writer. A separate source check the same day opened the main figures again; its corrections are taken in here. A second check followed that day and is set out in the last paragraph. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $54.13, the 23 Dec 2026 close): SEP-479 $88.1M ($1,112.0M if approval were certain; present value of profits $1,271.3M, of development $159.2M, or $64.5M at the model's weight), plus cash $565.2M = equity $653.3M; $12.59 per diluted share (-77%). After costs $5.29 (-90%; spending with a present value of $689.0M, and the $535M raise counted as 42.5M new shares at $12.59, the model value, because the price is above it). Stress test $10.89 (-80%), which is the cash alone, because that test gives nothing for a drug before Phase 3; stress test after costs $3.67 (-93%). What the market pays for. At $54.13 the diluted shares are worth $2,809M; less $565.2M of cash the pipeline is priced at $2,244M ($2,009M on basic shares). The model puts $88.1M on SEP-479, which leaves $2,156M for everything else, and $1,132M if SEP-479's approval were certain. The spending the model leaves out has a present value of $689.0M, which a holder also pays for. Read as SEP-479 alone, the price needs peak sales of about $18,900M at 12% odds, 15 times the figure used and about 76,000 US patients at $200,000, more than the 70,000 the 10-K counts; $11,500M at the 20% that a good Phase 1 would support; $24,600M at 12% after costs; and $2,400M with approval certain, 1.9 times the figure used and about 9,000 US patients. No odds alone close the gap: at $1,250M of peak sales, certain approval gives $32.32, 60% of the price. What the price rests on that the model does not count. First, Novo's obesity and metabolic programmes, up to four at a time: to fill the gap from milestones alone they would need a present value of $2,156M, more than the full face value of four programmes ($1,992M, 4 x $498M, which with the $195.0M upfront matches the release's total of about $2.2B). Royalties in the mid to high single digits on a large obesity pill could be worth more, but no programme has a named target, a trial or a date. Second, SEP-204 for Graves' disease and thyroid eye disease, which has only animal data and starts Phase 1 in the first quarter of 2027. Third, SEP-631, an osteoporosis programme and later products of the platform. The tracker's rules give these no value until they are in patients, while their cost is in the yearly spending. So the gap measures what the rules leave out as well as what the market hopes for. Each $100M of value found outside the model adds about $1.93 a share. Sensitivities (value per share, then after costs): SEP-479 certain $32.32 and $22.26; failing, with its development spent at the model's weight, $9.65 and $3.23; odds 5% $11.33 and $4.38, 8% (two thirds of the odds used) $11.87 and $4.76, 10% $12.23 and $5.03, 15% (the first draft) $13.13 and $5.69, 20% $14.03 and $6.37, 25% $14.93 and $7.07; with the stress test's cuts applied to the line and not the line dropped (odds 8%, sales value down a quarter) $11.38 and $4.41; peak sales halved $11.12 and $4.23, doubled $15.53 and $7.55, doubled with approval certain $56.82 and $45.24; launch two years later (2035, spending to 2037, raise $750M, exclusivity unchanged) $11.83 and $5.04, two years earlier (2031, the first-pass date; raise $325M) $13.56 and $6.02; exclusivity to 2043 $12.21 and $5.01, to 2047 $12.89 and $5.51; margin 50% $12.02 and $4.87, 70% $12.97 and $5.57; development $150M $13.00 and $5.60, $325M $12.04 and $4.88 (raise unchanged); Novo's milestones counted on my split $13.62 and $6.06, not counted $12.59 and $5.29; discount rate 10.5% (the commercial-stage rate) $13.11 and $5.32, 13.5% $12.17 and $5.30; yearly spending 20% higher ($156M, raise $750M) $5.17 after costs, 20% lower ($104M, raise $320M) $5.46; no raise -$0.69; twice the raise $7.56. If the Phase 1 succeeds (odds 20%) the model value is $14.03; if it fails and the later trials are never run, $10.43. What drives the result: the cash ($10.89 of the $12.59 a share), the yearly spending with the raise, then SEP-479's odds and peak sales. The value after costs moves in an unusual way: because the new shares are counted at the model value, which is above what a share is worth after the spending, a larger raise lifts the figure. Shares in 2026 (daily closes): $27.98 on 2 Jan, a low of $23.09 on 10 Apr, $38.85 on 10 Aug and $47.76 on 11 Aug (up 23% the day after the company gave SEP-479's half-life), a low since then of $35.67 on 6 Oct, $52.34 on 10 Nov after the Q3 report, $41.86 on 12 Nov (down 14% that day, with sales by a director on 11 Nov and a venture holder's notice to sell on 12 Nov; no company news was found and the cause is not established), $38.61 on 20 Nov and $54.13 on 23 Dec. No company news was found to explain the rise from 20 Nov, about 40%. The second check searched again on 23 Dec 2026 and found no company announcement after 9 Nov either; this record does not guess at a reason. How double counting was avoided: Novo's upfront payment and the milestones it has paid are in the cash and nowhere else; the costs Novo repays are taken out of the yearly spending; SEP-479's outside costs are in its development and not in the spending, while the company's own staff are in the spending; deferred revenue is neither an asset nor a debt. Development cost, my estimate because the company gives none: the rest of the Phase 1 $8M; a Phase 2 of about 60 to 80 patients with an extension $40M; a Phase 3 of about 160 to 200 patients over 26 weeks with a long extension $110M; long-term animal, drug interaction, kidney and liver studies $25M; manufacturing $30M; filing $12M = $225M. Launch: the company gives no date after Phase 1. Canvuparatide, for the same disease, took 4.6 years from the end of its Phase 1 (20 Jun 2023) to the planned end of its Phase 3 (January 2028), through a Phase 2 that started 14 months after the Phase 1 (ClinicalTrials.gov, read 23 Dec 2026). The same from February 2027 gives a Phase 3 result about September 2031; about 15 months for the filing and a standard review gives approval at the end of 2032, and the launch is entered at 2033.0. The first-pass row's 2031 would need a single trial to serve as Phase 2 and Phase 3. Lines: only SEP-479. Text only: SEP-631, an oral blocker of the MRGPRX2 receptor on mast cells: a clean Phase 1 in 120 volunteers (no severe or serious events; skin wheals blocked, fully or nearly so at the higher doses), but the Phase 2b in urticaria planned for the second half of 2026 was replaced by August with unspecified small studies, after EVO756, aimed at the same target, failed in urticaria on 29 Jun 2026 (that this was the reason is my inference). EVO756 then also missed its main goal in atopic dermatitis and was stopped there in September 2026; that disease was on Septerna's own list of other uses. EVO756's migraine result is due in the second half of 2027. SEP-204: animal data only; a planned Phase 1 of 104 volunteers from January 2027. SEP-786: stopped. Differences from the tracker. First-pass row (25 Nov to 7 Dec 2026, one unchecked pass): $1,500M of SEP-479 sales, 12% odds, launch 2031, exclusivity to 2043, 60% margin and $250M of development; with that line in this record the value would be $13.63. This record uses lower sales (the pool of the Ascendis record), the same odds since the second check and a later launch. The row also carried $250M for collaborations before the terms were known, a preclinical line for SEP-204 at $1,000M and 5%, and a line for SEP-631 at $800M and 8% based on urticaria, a use the company has stepped back from; none is counted here. Its unchecked consensus revenue of $423.1M for 2032 cannot come from SEP-479 on these dates. Its basic share count leaves out the options. Ascendis, BridgeBio and MBX records: this record uses the Ascendis record's pool of US patients and the BridgeBio record's prices ($200,000 in the US, $80,000 elsewhere). Neither record leaves room for SEP-479: the Ascendis record counts about 20,800 US patients on any targeted drug at maturity (Yorvipath about 13,800, encaleret 4,000, a weekly injection and eneboparatide 3,000) and holds Yorvipath there to 2037. One count, with SEP-479 approved: about 22,800 US patients, of whom Yorvipath about 11,800 (52%), encaleret about 3,400 (15%), a weekly injection and eneboparatide about 2,600 (11%) and SEP-479 5,000 (22%), which adds to 100%. So if SEP-479 reached the market, the Ascendis record's Yorvipath count would have to fall by about 2,000 US patients (about $450M a year at its $228,000) and the BridgeBio record's encaleret by about 600 (about $120M at $200,000) in the years after 2033. They are left as they are: at 12% odds the 3,000 patients weigh about 360, under 2% of the count. The MBX record, which has had no second check, carries $1,500M for canvuparatide: about 5,300 US patients at the Ascendis price if four fifths of its sales were American (my arithmetic), more than the 3,000 that the Ascendis record allows for it and eneboparatide together. This record follows the Ascendis count, and the MBX figure is the one that would have to give way first. The Ascendis and BridgeBio records describe SEP-479 correctly. The hypoparathyroidism comparison file agrees with this record on the trial, the half-life and the guidance. Could not be confirmed from a primary source: Yorvipath's US price, the conference statements of 1 Dec 2026, the insider sales, the EVO756 urticaria result by dose and the analyst targets. Not found and material: the 10-Q's management discussion, research cost by programme, SEP-479's doses and calcium figures, its patent years, the split of Novo's milestones, and any share sales since 30 Sep 2026. The filings were read through a page-reading tool that extracts text. People are referred to by role. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's Ascendis, BridgeBio and MBX records). One input changed. SEP-479's odds fell from 15% to 12%. The base rate for Phase 1 is about 10%, and the drug has no result in a patient and no published effect on calcium in anyone. The draft reasoned that a good Phase 1 (60%) would leave 25%, the Phase 2 base rate; but after a good result in volunteers the drug would still not have been in a patient, and the tracker's checked records give such drugs 15% to 20% where the target is proven and volunteer results are out (AG-236 at Agios, VRDN-008 at Viridian, BP-205 at Harmony) and 8% to a pill on a proven target with no human results disclosed (MGL-2086 at Madrigal). The top of that range, 20%, at 60% gives 12%, which is also the first-pass figure. Values, draft to now: model $13.13 to $12.59 a share; after costs $5.69 to $5.29; stress test $10.89, unchanged, because that test gives nothing to a drug before Phase 3; stress test after costs $3.63 to $3.67 (a little higher, because at lower odds less of the drug's development is charged). At two thirds of the odds now used (8%) the model value is $11.87, and $4.76 after costs; at two thirds of the base rate (6.7%) $11.63 and $4.59; with the stress test's cuts applied to the line and not the line dropped, $11.38. Wording changed: the market for SEP-479 is now set out on one count with shares that add to 100%, with the places where the Ascendis and BridgeBio records would give way; on the record's schedule the cash lasts to about September 2030, where the draft said the start of 2031; the annual-report event no longer looks for cash near $560M, which nothing supported; and the rise in the shares since 20 Nov is stated plainly, with no reason offered. Kept: cash $565.2M, no debt and 51.89M diluted shares (balance sheet, cover count and options confirmed at the source; the treasury method at $54.13 gives 4.34M net shares; no warrant, stock unit or split since the listing); peak sales of $1,250M on 5,000 US patients at $200,000 and 3,100 elsewhere at $80,000; launch at 2033.0; exclusivity to 2045; 62% kept; $225M of development; the 60% for the Phase 1; spending of $130M a year to 2035.0 and the $535M raise (rebuilt in the spending note: the costs Novo repays are not charged, and the end year is the launch plus two); both grades; and the read. Novo's milestones stay at zero, not the $54M of the draft's what-if. The tracker counts a milestone only where a filing gives its size and what it depends on, and the filings give only a ceiling of about $498.0M for a programme, with no split by trigger, no date and no named programme, while Novo may end the agreement without cause; the Generate Biomedicines record treats research-stage milestones the same way. Counted on the draft's split they would add $1.03 a share. Could not be confirmed from a primary source: any share sales since 30 Sep 2026 (the 10-Q's management discussion could not be opened by the checker or by this review; had the unused $75M of the programme been sold at today's price, the model value would be $13.67); SEP-479's share of outside research cost; the split of Novo's milestones; the patent year of SEP-479; Yorvipath's US price; the statements at the 1 Dec conference; the insider sales; and the close of $54.13 itself, which comes from the lead's price file. A search on 23 Dec 2026 found no company announcement after 9 Nov.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are 4.3 times it. They have more than doubled from $23.09 on 10 Apr 2026: by 23% on 11 Aug, the day after the company gave SEP-479's half-life, and by about 40% from $38.61 on 20 Nov to $54.13 on 23 Dec. No company announcement or filing was found that explains the rise since 20 Nov, and this record does not guess at one. At $54.13 the market pays about $2,244M for the pipeline on top of $565.2M of cash. The model finds $88.1M of that in SEP-479. For the price to rest on SEP-479 alone, the drug would have to sell about $18,900M a year at these odds, 15 times the figure used, or $2,400M with approval certain. Otherwise the rest of the price rests on things the model does not count: Novo's obesity pills, which have no target, trial or date in public; the thyroid drug SEP-204, not yet in people; and a discovery method that has produced several candidates. What supports the price is a target proven by an approved injection, the pull of a pill in that market, a large partner that pays its own way, and cash into 2029.",
+  "marketFears": [
+   "SEP-479 repeats the liver finding of the first compound",
+   "Calcium rises too little, or too much and for too long",
+   "The other pill, encaleret, and a weekly injection get there first",
+   "Novo changes its plans, as it may at any time",
+   "More shares are sold after the rise"
+  ],
+  "closesGap": [
+   {
+    "event": "SEP-479 Phase 1 results (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "SEP-204 Phase 1 results (possible in the second half of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Rival encaleret and canvuparatide Phase 3 results (early to mid 2028)",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "If SEP-479 fails, the model value is $9.65 a share before costs and $3.23 after them; $10.89 a share is cash.",
+   "It takes approval certain and nearly twice the sales used here ($2,400M a year) for SEP-479 alone to reach the price; approval certain at the sales used gives $32.32, 60% of it.",
+   "The result due in early 2027 is in volunteers. A good one lifts the model value only to $14.03, so it would not by itself support the price.",
+   "No drug of the company's own has been tested in a patient, one has been stopped and another has lost its planned trial.",
+   "Spending outside SEP-479 and Novo's programmes has a present value of $689.0M to 2035, more than the cash."
+  ],
+  "financing": "Cash $565.2M, no debt, guided at least into mid-2029. On this record's schedule the company needs about $1,100M from 30 Sep 2026 to 2035 and is short by about $537M, entered as $535M; the money would run out about September 2030, before a Phase 3 result. It has an at-the-market programme of $150.0M, about half used by 30 Sep 2026 at an average $38.82. The model counts the new shares at its own value per share, which makes 42.5M of them; at the share price the same raise would take 9.9M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $12.59 a share against $54.13 (-77%), of which $10.89 is cash and $1.70 is SEP-479. After $130M a year of other spending and a $535M raise it is $5.29 (-90%); the stress test gives $10.89 (-80%), and $3.67 with the costs as well. SEP-479 with approval certain gives $32.32, still short of the price. The price needs large value in Novo's programmes or in drugs not yet in people. Calcium and safety figures for SEP-479, a named and dated Novo trial, or a sized milestone would give the model something to add."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "SEP-479, oral PTH1 receptor agonist, hypoparathyroidism",
+  "reason": "No drug has been in a patient. If SEP-479 works it would be the first pill to replace parathyroid hormone, wholly owned, in a lifelong disease with proven demand, and with patents to about 2045. But the first compound for the target was stopped, and rivals are years ahead. Novo's programmes belong to Novo, with single-digit royalties to Septerna. Graded Unproven until there are patient data.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "A safety finding like that of SEP-786",
+   "Weekly injections, encaleret and later copies of Yorvipath",
+   "No patent year is published for SEP-479 itself"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 130,
+  "annualBasis": "From the Q3 2026 accounts. Research and development was $36.556M. Novo repaid $11.0M of it. SEP-479's outside cost, which the drug line charges, is not published; I take $5.0M a quarter of the $20.3M of outside research cost (my estimate). That leaves $20.6M a quarter, about $82M a year: the company's own staff, SEP-204, SEP-631, the osteoporosis work and discovery. General and administrative cost was $9.554M a quarter, about $38M a year. Selling and medical preparation before a 2033 launch: about $80M over the period (my estimate), $10M a year. Total about $130M a year. Stock compensation of $5.9M a quarter ($23.7M a year) is in it; without it the value after costs is $6.62. Interest on the cash ($5.3M in Q3) is not credited and tax on Novo's payments ($4.6M in Q3) is not charged. The company's guidance of cash at least into mid-2029 implies faster spending than this, up to about $205M a year on the same footing if it means mid-2029 exactly; at that rate, with a raise of $1,155M, the value after costs is $5.02. Costs would rise if SEP-204 or SEP-631 moved into patients; that is not included, and neither is their value.",
+  "untilYear": 2035.0,
+  "untilBasis": "SEP-479 is modelled to launch at 2033.0, and the tracker charges these costs to two years after the lead drug's launch: 2035.0, 8.1 years from the valuation date.",
+  "raiseUSDm": 535,
+  "raiseBasis": "From 30 Sep 2026 to 2035.0 is 8.25 years. Yearly spending in cash $106.3M ($130M less $23.7M of stock compensation) x 8.25 = about $877M, plus $225M of SEP-479 development not weighted by odds = about $1,102M, against $565.2M of cash: short by about $537M, entered as $535M. On an even spread (about $36M a year of development to 2033) the cash lasts 3.97 years, to about September 2030. Not credited: Novo's future milestones, which have no dates; product profit in the first two years on sale; and interest. The new shares are counted at $12.59, the model value, because the price is above it: 42.5M of them. At the share price the same raise would take 9.9M shares.",
+  "_checkNote": "Checked on 23 Dec 2026 (second check) and kept: $130M a year to 2035.0 and a raise of $535M. The yearly figure was rebuilt from the third-quarter lines that an independent checker confirmed at the source the same day: (36.556 - 11.0 - 5.0 + 9.554) x 4 = $120.4M, plus $10M a year of selling preparation = $130.4M. The costs Novo repays ($11.0M in the quarter, booked as revenue) are taken out, so they are not charged. SEP-479's outside cost is taken out because the drug line charges it; the $5.0M a quarter stays the writer's estimate, since the filing's split by programme could not be read, and each $1M a quarter either way is $4M a year, well inside the 20% range quoted in the research notes. Stock compensation of $23.7M a year is in the yearly figure and out of the raise; interest is not credited. The $10M a year of selling preparation is an estimate of the kind the tracker's other checked records carry (Avalo, Black Diamond). End year: SEP-479 is the only line, its modelled launch is 2033.0, and the rule adds two years. Raise: (130 - 23.7) x 8.25 years = $877M, plus $225M, less $565.2M = $536.8M, entered as $535M. One sentence was corrected: on this schedule the cash lasts to about September 2030 ($565.2M / ($106.3M + $36.0M a year) = 3.97 years from 30 Sep 2026), not to the start of 2031. The lower odds for SEP-479 change none of the three inputs; they lower the price at which the new shares are counted, from $13.13 to $12.59. The engine charges the yearly spending from 25 Nov 2026, so the 56 days from the balance sheet to that date are in the raise but taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "sep-479-hypoparathyroidism",
+  "drug": "SEP-479",
+  "indication": "Hypoparathyroidism",
+  "evidence": "No patient data. In volunteers the only published result is a half-life of three to four days. In rats without parathyroid glands a daily dose kept calcium normal for 28 days. The grade is the lowest of the four that fits; it rests on a target proven by other drugs, not on results for this one.",
+  "vsStandard": "Yorvipath, a daily injection, met its goal in 68.9% of patients against 4.8% on placebo. Nothing comparable exists for SEP-479. Its possible edge is that it is a pill.",
+  "mechanism": "Replacing the hormone at the PTH1 receptor is proven by an approved injection. Whether a small molecule can do it safely for years is not: the company's first one was stopped for raised bilirubin.",
+  "path": "Phase 1 results in the first quarter of 2027, then a Phase 2 with no date, then a placebo-controlled Phase 3 of about 160 to 200 patients over 26 weeks (my reading of the rivals' trials).",
+  "risk": "A liver or bilirubin finding, or high calcium that lasts because the drug does.",
+  "provesIt": {
+   "event": "A first controlled trial in patients (no date; about 2028 to 2029, my estimate)",
+   "date": "2029-06-30"
+  }
+ }
+}

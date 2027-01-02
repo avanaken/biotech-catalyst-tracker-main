@@ -1,0 +1,115 @@
+{
+  "ticker": "7827",
+  "name": "HanchorBio",
+  "exchange": "TWSE",
+  "country": "Taiwan",
+  "businessType": "clinical-stage developer",
+  "profitable": false,
+  "reviewed": "2026-12-14",
+  "review": {
+    "summary": "HCB101 blocks CD47, a target on which larger companies' drugs have failed in late trials. HanchorBio has an uncontrolled response rate in 16 patients and plans a randomized trial for 2027. Valued as a royalty from a partner it has not yet found, this use is worth slightly less than nothing to HanchorBio today: 5% odds of a US$200M drug do not cover the US$60M trial it must first pay for. The line covers second-line gastric cancer outside the Henlius territories and nothing else the company owns.",
+    "range": "Peak sales US$80M to US$450M. Odds 3% to 8%: about 10% if the randomized trial shows patients living longer before their cancer grows, 2% to 3% if it repeats the result of the nearest rival. At US$450M and 10% the line is about level. The engine counts only part of an early drug's trial cost, in step with its odds, as it does for every early line in the tracker; with the whole US$60M counted the line is about minus US$37M.",
+    "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check changed the line from a drug HanchorBio sells itself to a royalty from a partner and cut peak sales from US$320M to US$200M."
+  },
+  "balanceSheetDate": "2026-09-30",
+  "cashUSDm": 43.5,
+  "debtUSDm": 6.5,
+  "sharesBasicM": 140.98,
+  "quarterlyBurnUSDm": 11,
+  "local": {
+    "currency": "TWD",
+    "price": 85.9,
+    "perUSD": 33.054,
+    "cashM": 1438,
+    "debtM": 216,
+    "operatingCashUseQ3M": 373
+  },
+  "price": 2.6,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 366.4,
+  "priceNote": "HanchorBio closed at NT$85.90 on 14 Dec 2026 in Taiwan, which is US$2.60 at NT$33.05 to the dollar that day. Its 140.98M shares give a market value of about US$366M. Only this use of this drug is valued, so the page gives no rNPV per share for the company.",
+  "otherValueUSDm": 0,
+  "otherValueNote": "Left out: HCB101 in other cancers and its royalties from Henlius in Greater China; HCB301 (Phase 1, reported by the press to be on clinical hold in the US), HCB303 and HCB206.",
+  "confidence": "low",
+  "unverified": "Cash of NT$1,438M, borrowings of NT$216M and third-quarter operating cash use of NT$373M come from a broker's data page with units inferred, not from the company's quarterly filing, which could not be opened. Press reports of NT$2.58B of bank credit lines, a planned US listing in 2027 and a hoped-for signing payment of at least US$500M are unconfirmed. Henlius's royalty rates and the split of its milestones. That HanchorBio fully owns the registry sponsor FBD Biologics is from press reports. Korean and European patient counts. The patent claims were not read. The share count is basic.",
+  "assets": [
+    {
+      "name": "HCB101",
+      "indication": "Second-line gastric or gastroesophageal junction cancer, with ramucirumab and paclitaxel",
+      "stage": "Phase 2",
+      "modality": "biologic",
+      "economics": "HanchorBio holds the rights outside Greater China, parts of Southeast Asia and the Middle East and North Africa, which it licensed to Henlius in 2025. With about US$44M of cash it cannot pay for a survival trial and says it wants a global license. The line therefore assumes a partner sells the drug and pays HanchorBio a royalty of 20%, the middle of a usual 15% to 25%. No partner has signed.",
+      "netMarginPct": 20,
+      "peakSalesUSDm": 200,
+      "peakSalesBasis": "Sales outside the Henlius territories. Patients are counted from deaths, since most patients with advanced disease die of it: about 45% reach a second line and about 80% of those suit ramucirumab and paclitaxel. United States: about 14,000 deaths including junction cancers gives about 5,000 patients; a 15% share at US$80,000 a course is about US$60M. Japan: 43,807 deaths gives about 15,800 patients; 12% at US$35,000 is about US$66M. Europe: about 58,000 deaths gives about 21,000; 12% at US$35,000 is about US$87M. Korea about US$8M. Total about US$220M, less about 10% for patients who take newer second-line drugs, is about US$200M. The European and Korean counts are rough. For scale, ramucirumab itself sells roughly US$1.05B a year across four cancers and all regions (one quarter's sales times four, from a press summary).",
+      "launchYear": 2034,
+      "yearsToPeak": 6,
+      "loeYear": 2045,
+      "launchBasis": "A randomized Phase 2b of about 150 patients is due to start in early 2027. A Phase 3 must then show longer survival, because the regimen it is added to was approved on survival and this class has failed on it; that reads out in 2032 or 2033 at the earliest. Protection to 2045: the main patent family was filed in December 2022, and US biologic exclusivity from a 2034 approval runs to 2046.",
+      "posApprovalPct": 5,
+      "posBaseRatePct": 11,
+      "posReason": "Base rate: about 11% for a cancer drug in Phase 2 (BIO, 2011 to 2020, from secondary summaries). Halved for the record of drugs that block CD47. In the nearest trial, a rival added to trastuzumab, ramucirumab and paclitaxel in 127 patients with HER2-positive gastric cancer raised the response rate from 26.6% to 40.3% but not the time before the cancer grew (7.5 against 7.4 months) or survival (hazard ratio 1.07); those patients and that combination are close to HCB101's but not the same. All three Phase 3 trials of magrolimab, the first drug of this kind, were stopped for futility in blood cancers, with more deaths on the drug. HCB101's own result, 10 of 16 patients responding, is uncontrolled, has no survival or safety figures, and was higher in earlier, smaller counts.",
+      "remainingDevCostUSDm": 60,
+      "devCostBasis": "HanchorBio's own cost to the end of the Phase 2b and manufacturing work to about 2029, about US$60M (estimate; the company gives no figure). A partner is assumed to pay for the Phase 3.",
+      "milestonesUSDm": 25,
+      "milestonesBasis": "Henlius may pay up to US$192M in development and regulatory milestones across all cancers in its territories. The split is not disclosed and no Henlius trial of HCB101 was found on ClinicalTrials.gov, so US$25M, about 13%, is counted for this use. Nothing is counted for a future partner's signing payment."
+    }
+  ],
+  "sources": [
+    {
+      "name": "HanchorBio release on its registration plan and FDA meeting",
+      "url": "https://www.hanchorbio.com/en/news/hanchorbio-advances-hcb101-toward-global-registrational-development-following-sab-review-and-fda-alignment/",
+      "date": "2026.10.19"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06771622, the Phase 1b/2a trial",
+      "url": "https://clinicaltrials.gov/study/NCT06771622",
+      "date": "2026.12.14"
+    },
+    {
+      "name": "HanchorBio and Henlius license (copy of the release)",
+      "url": "https://www.outsourcedpharma.com/doc/hanchorbio-and-henlius-sign-major-licensing-deal-expand-immuno-oncology-reach-0001",
+      "date": "2025.07.01"
+    },
+    {
+      "name": "The nearest rival's randomized trial in gastric cancer (trade press)",
+      "url": "https://www.cancernetwork.com/view/evorpacept-plus-trp-improves-orr-in-pretreated-her2-gastric-cancer",
+      "date": "2026.09.28"
+    },
+    {
+      "name": "Gilead statement on stopping the magrolimab Phase 3 trials",
+      "url": "https://www.gilead.com/company/company-statements/2024/gilead-statement-on-discontinuation-of-phase-3-enhance-3-study-in-aml",
+      "date": "2024.02.07"
+    },
+    {
+      "name": "Stomach cancer deaths by country (WCRF, from GLOBOCAN 2022)",
+      "url": "https://www.wcrf.org/cancer-trends/stomach-cancer-statistics/",
+      "date": "2026.12.14"
+    },
+    {
+      "name": "Taiwanese press on cash, credit lines and the planned trial",
+      "url": "https://finance.technews.tw/2026/12/07/hcb101/",
+      "date": "2026.12.07"
+    },
+    {
+      "name": "Broker data page: balance sheet",
+      "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zcp/zcpa/zcpa_7827.djhtm",
+      "date": "2026.12.14"
+    },
+    {
+      "name": "Broker data page: cash flow",
+      "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zc3/zc3_7827.djhtm",
+      "date": "2026.12.14"
+    },
+    {
+      "name": "Share price in Taiwan",
+      "url": "https://tw.stock.yahoo.com/quote/7827",
+      "date": "2026.12.14"
+    },
+    {
+      "name": "HanchorBio release on simulated patients for trial design",
+      "url": "https://www.hanchorbio.com/en/news/hanchorbio-partners-with-insilicotrials-to-advance-ai-driven-clinical-development-for-hcb101/",
+      "date": "2026.09.16"
+    }
+  ]
+}

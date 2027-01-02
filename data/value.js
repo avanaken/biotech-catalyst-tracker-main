@@ -1813,7 +1813,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ino/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 61,
     "picked": false,
@@ -1899,7 +1899,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/alt/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 48,
     "picked": false,
@@ -1991,7 +1991,7 @@ window.BT.value = {
      "url": "https://app.artemis.xyz"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 62,
     "picked": false,
@@ -2965,7 +2965,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/aapg/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 66,
     "picked": false,
@@ -3471,7 +3471,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ebs/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 70,
     "picked": false,
@@ -4230,7 +4230,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/plx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 73,
     "picked": false,
@@ -4520,7 +4520,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/srpt/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 75,
     "picked": false,
@@ -4868,7 +4868,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/quote/asx/CUV/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 16,
     "picked": false,
@@ -5219,7 +5219,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/aciu/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 78,
     "picked": false,
@@ -5303,7 +5303,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/prta/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 40,
     "picked": false,
@@ -6119,7 +6119,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/bioa/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 20,
     "picked": false,
@@ -6804,7 +6804,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ikt/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 50,
     "picked": false,
@@ -7331,7 +7331,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/kmda/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 89,
     "picked": false,
@@ -7506,7 +7506,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ocs/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 91,
     "picked": false,
@@ -7691,7 +7691,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/agmb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 47,
     "picked": false,
@@ -7886,7 +7886,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/coll/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 51,
     "picked": false,
@@ -8121,7 +8121,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/nvax/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 93,
     "picked": false,
@@ -8375,7 +8375,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/qttb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 95,
     "picked": false,
@@ -8471,6 +8471,113 @@ window.BT.value = {
    "addedOn": null
   },
   {
+   "ticker": "LKFT",
+   "name": "Lakefront Biotherapeutics",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 31.98,
+   "marketCapUSDm": 2044,
+   "cashUSDm": 2452,
+   "debtUSDm": 3.3,
+   "evUSDm": -405,
+   "netCashPct": 1.1981113611899403,
+   "quarterlyBurnUSDm": 47,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 40.6435788473892,
+   "gap": 0.27090615532799256,
+   "pipelineUSDm": -111,
+   "otherUSDm": 260,
+   "drugs": [
+    {
+     "drug": "Gamgertamig (other autoimmune diseases)",
+     "indication": "Sjogren's disease, inflammatory muscle disease and pemphigus",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 300,
+     "approvalPct": 7,
+     "rNPVUSDm": -1,
+     "share": 0,
+     "peakSalesBasis": "A placeholder with no sourced patient count. These diseases are larger than ITP but crowded with B-cell and FcRn drugs, and a drug with this infection rate would be kept for patients who have failed others."
+    },
+    {
+     "drug": "Gamgertamig (wAIHA)",
+     "indication": "Warm autoimmune hemolytic anemia, relapsed or refractory",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 260,
+     "approvalPct": 15,
+     "rNPVUSDm": -8,
+     "share": 0,
+     "peakSalesBasis": "United States: 40,000 to 50,000 people with autoimmune hemolytic anemia, about 80% of them the warm kind (company figures), half relapsed after steroids is 18,000; 5% treated a year is 900 courses at $200,000, or $180M. Europe and Japan: a pool 1.3 times the US one, 4% a year at $90,000, or about $84M. Total about $260M."
+    },
+    {
+     "drug": "Gamgertamig (ITP)",
+     "indication": "Immune thrombocytopenia, relapsed or refractory",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 700,
+     "approvalPct": 25,
+     "rNPVUSDm": -101,
+     "share": 0,
+     "peakSalesBasis": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch."
+    }
+   ],
+   "analystTargetUSD": 30.65,
+   "thesis": "The former Galapagos holds about $2.45B of cash and has one drug in trials, gamgertamig, on which Gilead will pay it a royalty that nets to about 16% of sales. On sober inputs the drug costs Lakefront more than it returns: the early trials, half the registration trials and its share of milestones outweigh the royalty unless sales in ITP alone approach $1.9B a year. The value here is the cash and what is done with it.",
+   "whyCheap": "The shares trade below cash. A likely reason is that the cash is being spent: running costs were about $47M in the third quarter before investment income, which is about $190M a year or close to $3 a share each year, and none of that is deducted in the quick value. Lakefront also says at least EUR 1.6B will be left for acquisitions and licenses after it has paid for its drugs up to the first approval of gamgertamig.",
+   "keyRisk": "Responses to gamgertamig fade, or infections weigh too heavily, once it is tested against a comparison group. Gilead can probably end the collaboration with notice. The remaining cash goes into acquisitions that earn less than they cost. Employees hold 14.2M subscription rights, about 22% of the share count, at exercise prices that were not found.",
+   "nextCatalyst": "Full-year 2026 results; registration trials of gamgertamig are expected to start in 2027",
+   "nextCatalystDate": "2027-02-24",
+   "confidence": "medium",
+   "unverified": "The royalty tier thresholds; what triggers the milestones Lakefront pays, and when; whether Gilead's right to end the collaboration is in the final agreement; what the equity investments are; the exercise prices of the subscription rights; shares bought back since 18 Nov 2026. Trial costs, peak sales and prices are estimates. The analyst target and consensus revenue are from the 26 Nov screen and were not rechecked. The quick read of 28 Nov shown with this row was made on the earlier record, which treated gamgertamig as wholly owned at a 60% margin.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "Lakefront results to 30 Sep 2026",
+     "date": "2026.11.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326007363/exh_991.htm"
+    },
+    {
+     "name": "Lakefront half-year report: the Ouro and Gilead agreements",
+     "date": "2026.08",
+     "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+    },
+    {
+     "name": "Gilead quarterly report: note on Ouro and Lakefront",
+     "date": "2026.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
+    },
+    {
+     "name": "Lakefront release on the ASH 2026 data",
+     "date": "2026.12.13",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+    }
+   ],
+   "deep": true,
+   "triage": {
+    "rank": 29,
+    "picked": false,
+    "assets": {
+     "score": 2,
+     "reason": "Gamgertamig T-cell engager Phase 1 in autoimmune cytopenias; value is $2.55B cash, not assets."
+    },
+    "discount": {
+     "score": 3,
+     "reason": "Price about 92% of $2.55B cash with buybacks; the EUR 740M Ouro purchase may not be netted."
+    },
+    "staying": {
+     "score": 5,
+     "reason": "$2.55B cash vs $7M debt with buybacks; unlimited runway for one early bispecific."
+    },
+    "problems": [
+     "rNPV is essentially the cash balance with 0% credited to drugs; apparent discount ignores burn, and company name/identity unverified.",
+     "Pipeline carries 0% of value, so rNPV is just cash; shows a gap with the tiny premium rather than an asset-based value.",
+     "EUR 740M Ouro acquisition may not be deducted from the $2.55B cash; $70M quarterly burn."
+    ]
+   },
+   "priceDate": "2026-12-14",
+   "addedOn": null
+  },
+  {
    "ticker": "BHVN",
    "name": "Biohaven Ltd.",
    "businessType": "clinical-stage developer",
@@ -8552,7 +8659,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/bhvn/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 97,
     "picked": false,
@@ -9160,7 +9267,7 @@ window.BT.value = {
      "url": "https://sec.gov/cgi-bin/browse-edgar?action=getcompany&company=harrow"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 103,
     "picked": false,
@@ -9266,7 +9373,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lxrx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 104,
     "picked": false,
@@ -9351,7 +9458,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lbrx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 105,
     "picked": false,
@@ -9688,7 +9795,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pepg/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 108,
     "picked": false,
@@ -11197,98 +11304,6 @@ window.BT.value = {
    "addedOn": null
   },
   {
-   "ticker": "LKFT",
-   "name": "Lakefront Biotherapeutics",
-   "businessType": "clinical-stage developer",
-   "profile": "clinical_stage",
-   "price": 35.57,
-   "marketCapUSDm": 2344,
-   "cashUSDm": 2550,
-   "debtUSDm": 7,
-   "evUSDm": -199,
-   "netCashPct": 1.0848976109215016,
-   "quarterlyBurnUSDm": 70,
-   "balanceSheetDate": "2026-09-30",
-   "perShare": 38.205877513463584,
-   "gap": 0.07410395033633921,
-   "pipelineUSDm": -33,
-   "otherUSDm": 0,
-   "drugs": [
-    {
-     "drug": "Gamgertamig",
-     "indication": "Pemphigus (orphan designation)",
-     "stage": "Phase 1",
-     "peakSalesUSDm": 500,
-     "approvalPct": 10,
-     "rNPVUSDm": -13,
-     "share": 0,
-     "peakSalesBasis": "Small orphan indication; patients times price"
-    },
-    {
-     "drug": "Gamgertamig (T-cell engager)",
-     "indication": "Autoimmune cytopenias (ITP / wAIHA)",
-     "stage": "Phase 1",
-     "peakSalesUSDm": 1200,
-     "approvalPct": 12,
-     "rNPVUSDm": -20,
-     "share": 0,
-     "peakSalesBasis": "Analog: autoimmune cytopenia market and B-cell-depleting bispecific early data; patients times price, conservative"
-    }
-   ],
-   "analystTargetUSD": 30.65,
-   "thesis": "The former Galapagos is essentially a cash shell with one early asset: ~$2.55B cash against a $2.34B market cap, with buybacks under way; the pipeline is a free option.",
-   "whyCheap": "Trades below net cash because of cash burn and capital allocation worries and a thin early pipeline.",
-   "keyRisk": "Cash gets spent on early bispecific development or acquisitions that destroy value.",
-   "nextCatalyst": "Gamgertamig patient data at ASH",
-   "nextCatalystDate": "2026-12-07",
-   "confidence": "medium",
-   "unverified": "Cash converted from EUR 2.2B; Q3 burn approximate (inferred); TTM revenue on stockanalysis (1.13B) looks like one-off Gilead deferred income, replaced with ~EUR 26M 9M figure; share count from stockanalysis; warehouse has no market cap row.",
-   "flags": [
-    "basic shares used (no diluted count found)"
-   ],
-   "sources": [
-    {
-     "name": "Panabee Q3 2026 summary",
-     "date": "",
-     "url": "https://www.panabee.com/news/lakefront-biotherapeutics-earnings-q3-2026"
-    },
-    {
-     "name": "MFN nine-months 2026 release",
-     "date": "",
-     "url": "https://mfn.se/all/a/lakefront-biotherapeutics/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update-a05ed52c"
-    },
-    {
-     "name": "stockanalysis LKFT statistics",
-     "date": "",
-     "url": "https://stockanalysis.com/stocks/lkft/statistics/"
-    }
-   ],
-   "deep": true,
-   "triage": {
-    "rank": 29,
-    "picked": false,
-    "assets": {
-     "score": 2,
-     "reason": "Gamgertamig T-cell engager Phase 1 in autoimmune cytopenias; value is $2.55B cash, not assets."
-    },
-    "discount": {
-     "score": 3,
-     "reason": "Price about 92% of $2.55B cash with buybacks; the EUR 740M Ouro purchase may not be netted."
-    },
-    "staying": {
-     "score": 5,
-     "reason": "$2.55B cash vs $7M debt with buybacks; unlimited runway for one early bispecific."
-    },
-    "problems": [
-     "rNPV is essentially the cash balance with 0% credited to drugs; apparent discount ignores burn, and company name/identity unverified.",
-     "Pipeline carries 0% of value, so rNPV is just cash; shows a gap with the tiny premium rather than an asset-based value.",
-     "EUR 740M Ouro acquisition may not be deducted from the $2.55B cash; $70M quarterly burn."
-    ]
-   },
-   "priceDate": null,
-   "addedOn": null
-  },
-  {
    "ticker": "ARQT",
    "name": "Arcutis Biotherapeutics Inc.",
    "businessType": "commercial-stage biotech",
@@ -11987,7 +12002,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/297117/replimune-reports-fiscal-third-quarter-2026-financial-results-and-provides-corporate-update"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 120,
     "picked": false,
@@ -12330,7 +12345,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/svra/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 123,
     "picked": false,
@@ -12674,7 +12689,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/anab/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 125,
     "picked": false,
@@ -13314,7 +13329,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/cort/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13458,7 +13473,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/iron/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13968,7 +13983,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/entx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14259,7 +14274,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/irla/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14820,7 +14835,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/brve/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15104,7 +15119,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/zk2634571.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -15393,7 +15408,7 @@ window.BT.value = {
      "url": "https://app.artemisanalytics.com"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15576,7 +15591,7 @@ window.BT.value = {
    "nextCatalyst": "FDA decision on obexelimab in IgG4-RD (PDUFA)",
    "nextCatalystDate": "2027-05-27",
    "confidence": "medium",
-   "unverified": "Xencor and InnoCare royalty rates; cause of the $301M debt (may include synthetic royalty financing); exact balance sheet date; SLE trial phase.",
+   "unverified": "Xencor and InnoCare royalty rates; cause of the $301M debt (may include synthetic royalty financing); exact balance sheet date; SLE trial phase. Out of date as of 13 Dec 2026: Zenas reported in November 2026 that SunStone, the Phase 2 lupus trial, missed its main goal (read in a copy of the company's release). The quick value still counts lupus at its earlier odds.",
    "flags": [
     "basic shares used (no diluted count found)"
    ],
@@ -15592,7 +15607,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/zbio/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15654,7 +15669,7 @@ window.BT.value = {
      "url": "https://sec.gov/cgi-bin/browse-edgar?action=getcompany&company=amylyx"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15788,7 +15803,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/atto/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15932,7 +15947,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/wwb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16085,7 +16100,7 @@ window.BT.value = {
    "nextCatalyst": "Volixibat PBC VANTAGE Phase 2b topline",
    "nextCatalystDate": "2027-03-31",
    "confidence": "medium",
-   "unverified": "Segment split of sales (Livmarli versus bile acids) is estimated; cash and debt are from stockanalysis, not the 10-Q; diluted shares estimated.",
+   "unverified": "Segment split of sales (Livmarli versus bile acids) is estimated; cash and debt are from stockanalysis, not the 10-Q; diluted shares estimated. Out of date as of 13 Dec 2026: this quick record leaves out Atebrioz (zilurgisertib), approved for fibrodysplasia ossificans progressiva on 25 Sep 2026, and brelovitug, which had two positive Phase 3 trials in hepatitis delta (reported 28 Sep and 10 Nov 2026). The quick value counts neither.",
    "flags": [
     "share count 10% away from the market cap"
    ],
@@ -16695,7 +16710,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/415760/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16772,7 +16787,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/kard/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16854,7 +16869,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/tyra/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16973,7 +16988,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/coag/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17294,7 +17309,7 @@ window.BT.value = {
      "url": "https://www.ophthalmologytimes.com/view/fda-grants-priority-review-to-tinlarebant-nda-for-stargardt-disease-type-1"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17523,7 +17538,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ghrs/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17600,7 +17615,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/trvi/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17723,8 +17738,8 @@ window.BT.value = {
    "thesis": "IMCIVREE is a fast-growing wholly owned MC4R franchise (Q3 sales $92M, +29% q/q) after the March 2026 US approval in acquired hypothalamic obesity, with bivamelagon and RM-718 adding Prader-Willi and congenital HO optionality. Most of the base value is already in the stock, so the upside depends on the pipeline.",
    "whyCheap": "Not obviously cheap: the market is already paying for HO launch success; consensus 2032 revenue of about $2.4B is well ahead of my risk-adjusted view.",
    "keyRisk": "Hypothalamic obesity uptake may plateau after the initial patient backlog is cleared (a two-week prescription limit runs to Nov 2027), and bivamelagon pivotal trials may fail or be outcompeted in Prader-Willi.",
-   "nextCatalyst": "Start of pivotal Phase 3 of bivamelagon in acquired HO (guided by year-end 2026)",
-   "nextCatalystDate": "2026-12-31",
+   "nextCatalyst": "Start of pivotal Phase 3 of bivamelagon in acquired HO (guided by year-end 2026; the trial's registry record, NCT07989774, gives 25 Jan 2027)",
+   "nextCatalystDate": "2027-01-25",
    "confidence": "high",
    "unverified": "Cash and debt are pro forma for the 2 Nov 2026 events: $320.9M at 30 Sep plus $250M term loan draw less $70M paid to LG Chem; debt is $102.7M deferred royalty obligation plus $250M loan plus about $280M remaining fixed LG Chem payments (my treatment). Diluted shares, options and warrants not checked.",
    "flags": [
@@ -17747,7 +17762,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/rytm/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17804,7 +17819,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/maze/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17894,7 +17909,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ptgx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18048,7 +18063,7 @@ window.BT.value = {
      "url": "https://clinicaltrials.gov/study/NCT07218783"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -18341,7 +18356,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/avln/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18413,7 +18428,7 @@ window.BT.value = {
      "url": "https://www.businesswire.com/news/home/20260330204835/en"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18490,7 +18505,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sepn/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18562,7 +18577,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ewtx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18843,7 +18858,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lgnd/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18905,7 +18920,7 @@ window.BT.value = {
      "url": "https://sec.gov/cgi-bin/browse-edgar?action=getcompany&company=eton"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19290,7 +19305,7 @@ window.BT.value = {
      "url": "https://app.artemis.xyz"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19794,7 +19809,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/obx/company/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19861,7 +19876,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/elvn/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19943,7 +19958,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/trax/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20149,7 +20164,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pbls/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20221,7 +20236,7 @@ window.BT.value = {
      "url": "https://www.renaissancecapital.com/IPO-Center/News/122315/Allergy-and-autoimmune-biotech-Lycia-Therapeutics-sets-terms-for-$250-milli"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20512,7 +20527,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/cty/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20589,7 +20604,7 @@ window.BT.value = {
      "url": "https://clinicaltrials.gov/study/NCT07657182"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -20728,7 +20743,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/eras/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20796,7 +20811,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/cbio/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -21271,7 +21286,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/nbtx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -21405,7 +21420,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/vcre/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

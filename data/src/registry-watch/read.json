@@ -1,0 +1,883 @@
+{
+ "reviewed": "2026-12-13",
+ "baseline": "2026-12-09",
+ "today": "2026-12-13",
+ "notes": [
+  {
+   "nct": "NCT05090891",
+   "kind": "lead sponsor",
+   "trial": "PROGRESS: randomised, double-blind, placebo-controlled Phase 2 of zilurgisertib (INCB000928) in FOP, about 98 patients, primary endpoint new heterotopic ossification at week 24",
+   "change": "Lead sponsor changed from Incyte to Mirum",
+   "announced": "yes",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260506520552/en/",
+    "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000049/mirm-20260925.htm"
+   ],
+   "meaning": "Housekeeping: Mirum in-licensed zilurgisertib from Incyte in spring 2026 (exclusive worldwide licence; a third-party copy of the release gives 16 million dollars upfront plus milestones and royalties, not checked against the original) and the FDA approved it as Atebrioz for FOP age 12 and up in late September 2026; the registry is catching up. Paediatric cohorts of PROGRESS continue. It does not touch the volixibat catalyst in the tracker.",
+   "weight": "low",
+   "record": "Mirum's first-pass record should list Atebrioz (zilurgisertib, FOP) as approved Sep 2026; company guides revenue potential above 200 million dollars a year."
+  },
+  {
+   "nct": "NCT06907290",
+   "kind": "primary completion earlier",
+   "trial": "AZURE-1: randomised Phase 2b/3 of brelovitug 300 mg weekly or 900 mg every 4 weeks vs delayed treatment in chronic hepatitis D, 153 patients (2:2:1), primary endpoint combined virologic response and ALT normalisation at week 24",
+   "change": "Primary completion moved from an estimated May 2029 to an actual 18 Aug 2026",
+   "announced": "yes",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000049/mirm-20260925.htm"
+   ],
+   "meaning": "Housekeeping: the date now records when the week-24 primary endpoint was reached. Mirum reported AZURE-1 positive on 28 Sep 2026 (56% and 45% vs 0%), and the second pivotal trial AZURE-4 was also positive (10 Nov 2026). BLA planned first half 2027, possible US launch Q4 2027; AZURE-2 and -3 (EU) topline second half 2027.",
+   "weight": "low",
+   "record": "Mirum's first-pass record lacks brelovitug: both US pivotal trials are positive; BLA H1 2027, potential launch Q4 2027 (company estimates revenue potential above 1 billion dollars)."
+  },
+  {
+   "nct": "NCT07298330",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "AZURE-4: randomised Phase 3 of brelovitug 300 mg weekly or 900 mg every 4 weeks vs 12-week delayed treatment in chronic hepatitis D, 113 patients (2:1:1; record still says 80 estimated), primary endpoint combined response at week 24",
+   "change": "Primary completion reached 14 Sep 2026, no results posted on the registry",
+   "announced": "yes",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000064/mirm-20261110.htm"
+   ],
+   "meaning": "Already announced: AZURE-4 met its primary endpoint (59% on 300 mg weekly, 44% on 900 mg monthly, 0% delayed). This completes the US registration package; BLA H1 2027.",
+   "weight": "low",
+   "record": "Same as AZURE-1: add brelovitug with both pivotal trials positive and BLA H1 2027."
+  },
+  {
+   "nct": "NCT07128550",
+   "kind": "primary completion later",
+   "trial": "ECLIPSE 2: open-label randomised Phase 3 of tobevibart + elebsiran vs continuing bulevirtide then switching, in hepatitis D patients not suppressed on bulevirtide, about 150 patients; primary outcomes listed are HDV RNA undetectable at week 24 and 24 weeks after end of treatment (treatment up to 240 weeks)",
+   "change": "Estimated primary completion moved from Dec 2026 to Aug 2029",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070148/a20261104-q3ex991earningsr.htm"
+   ],
+   "meaning": "Most likely a change in what the date measures, not a delay of the main readout: on 4 Nov 2026 Vir still guided ECLIPSE 2 and ECLIPSE 3 topline in Q1 2027, the week-24 endpoint fits that, and the record lists a second primary outcome measured 24 weeks after the end of up to 240 weeks of treatment, which would push the last primary measure years out. I could not see the old record to confirm whether that outcome was added in this update, and Vir has said nothing after 4 Nov about ECLIPSE 2 timing (the 9 Nov ECLIPSE 1 results 8-K and the 16 Nov share-sale 8-K give no timeline). Treat Q1 2027 as the guided date but watch for a restatement at the Q4 call.",
+   "weight": "medium",
+   "record": "Keep ECLIPSE 2/3 topline at Q1 2027 per Vir's 4 Nov guidance; flag that the registry now shows primary completion Aug 2029."
+  },
+  {
+   "nct": "NCT06903338",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "ECLIPSE 1: open-label randomised Phase 3 of monthly tobevibart + elebsiran vs delayed treatment in chronic hepatitis D, 124 patients (2:1), primary endpoint undetectable HDV RNA plus ALT normalisation at week 48 vs week 12",
+   "change": "Primary completion reached 30 Sep 2026, no results posted on the registry",
+   "announced": "yes",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1706431/000162828026071908/vir-20261108.htm"
+   ],
+   "meaning": "Already announced: ECLIPSE 1 met its primary endpoint (44% vs 0%; undetectable HDV RNA 79% vs 0%), ahead of the earlier Q1 2027 guidance. Vir then raised about 140 million dollars in a share sale (12 Nov). Note the combined response (44%) is lower than Mirum's brelovitug in AZURE-1/4 (56-59% on weekly dosing), though endpoints and timepoints differ (week 48 vs week 24).",
+   "weight": "medium",
+   "record": "ECLIPSE 1 read out positive Nov 2026; next HDV catalysts are ECLIPSE 2 and 3 topline Q1 2027."
+  },
+  {
+   "nct": "NCT04756726",
+   "kind": "primary completion later",
+   "trial": "First-in-human Phase 1/2 dose-escalation of cemsidomide (CFT7455) alone or with dexamethasone in myeloma and NHL, single-arm, about 224 patients, primary endpoint safety",
+   "change": "Estimated primary completion moved from 30 Sep 2026 to 31 Jan 2027",
+   "announced": "partly",
+   "sources": [
+    "https://biospace.com/press-releases/c4-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
+   ],
+   "meaning": "Housekeeping on the old Phase 1 safety study; the pivotal-path work is now the separate Phase 2 MOMENTUM trial, which C4 says completes enrolment Q1 2027 with initial response data in the second half of 2027, and Phase 1b elranatamab combination data mid-2027. Does not move the tracker's mid-2027 catalyst.",
+   "weight": "low",
+   "record": "Optionally refine: MOMENTUM initial ORR 2H 2027; elranatamab combo data mid-2027."
+  },
+  {
+   "nct": "NCT04830137",
+   "kind": "status",
+   "trial": "Phase 1 dose-escalation/expansion of NX-2127 (BTK degrader with IMiD activity) in B-cell cancers, single-arm, safety primary",
+   "change": "Recruiting changed to active, not recruiting",
+   "announced": "yes",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm"
+   ],
+   "meaning": "Nurix discontinued NX-2127 development in October 2026 as a portfolio prioritisation; patients on drug may continue. The record now reflects the stop.",
+   "weight": "low",
+   "record": "If NX-2127 is still listed, mark it discontinued (Oct 2026)."
+  },
+  {
+   "nct": "NCT04830137",
+   "kind": "patient target",
+   "trial": "Phase 1 of NX-2127 in B-cell cancers",
+   "change": "Enrolment target 248 replaced by 74 actual (-70%)",
+   "announced": "yes",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm"
+   ],
+   "meaning": "Final enrolment after the programme was dropped; same news as the status change.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT04830137",
+   "kind": "primary completion later",
+   "trial": "Phase 1 of NX-2127 in B-cell cancers",
+   "change": "Estimated primary completion moved from May 2026 to Jun 2028",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm"
+   ],
+   "meaning": "Follow-up of the remaining patients on a discontinued drug; no readout expected. Housekeeping.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT05107674",
+   "kind": "patient target",
+   "trial": "Phase 1a/1b of NX-1607 (oral CBL-B inhibitor) alone or with paclitaxel, pembrolizumab or docetaxel in advanced solid tumours, single-arm, safety primary",
+   "change": "Target enrolment raised from 345 to 620 (+80%)",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm"
+   ],
+   "meaning": "Matches the expansion Nurix announced in October: Phase 1b monotherapy cohorts of about 30 patients each in MSS colorectal, NSCLC, prostate and melanoma, plus a pembrolizumab combination cohort, first patients Sep 2026. A sign Nurix is investing more in NX-1607, but still early.",
+   "weight": "medium",
+   "record": "NX-1607 now in Phase 1b expansion (4 tumour types) and a pembrolizumab combination; no data date given."
+  },
+  {
+   "nct": "NCT05107674",
+   "kind": "primary completion later",
+   "trial": "Phase 1a/1b of NX-1607 in solid tumours",
+   "change": "Estimated primary completion moved from 31 Aug 2026 to Sep 2028",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm"
+   ],
+   "meaning": "Follows from the added expansion cohorts; full safety completion now 2028. Interim data could still come earlier; Nurix gave no date.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07516093",
+   "kind": "collaborators",
+   "trial": "DAYBreak CLL-306: randomised open-label Phase 3 of bexobrutideg vs pirtobrutinib in relapsed/refractory CLL/SLL after a covalent BTK inhibitor, about 620 patients, primary endpoints IRC-assessed PFS and response",
+   "change": "Hoffmann-La Roche added as collaborator",
+   "announced": "yes",
+   "sources": [
+    "https://www.roche.com/media/releases/med-cor-2026-06-08"
+   ],
+   "meaning": "Housekeeping: the June 2026 Roche deal (700 million dollars upfront, 60/40 cost share, US profit split) now shows on the registry. No change in design or timing.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT06881784",
+   "kind": "status",
+   "trial": "RASolve 301: randomised open-label Phase 3 of daraxonrasib vs docetaxel in previously treated RAS-mutant NSCLC, 635 patients enrolled, primary endpoints PFS (BICR) and OS in RAS G12X population",
+   "change": "Recruiting changed to active, not recruiting; actual enrolment 635",
+   "announced": "yes",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447193/rvmd-ex99_1.htm"
+   ],
+   "meaning": "Enrolment closed as guided (all sites to stop by end of November 2026). Revolution guides an initial readout in 2027; registry primary completion estimate is 1 Dec 2027. Confirms timing rather than changing it.",
+   "weight": "medium",
+   "record": "RASolve 301 enrolment complete (635 patients); initial readout guided 2027 (registry PCD Dec 2027)."
+  },
+  {
+   "nct": "NCT07989293",
+   "kind": "new trial",
+   "trial": "RASonate 312 (sponsored by BeOne): randomised Phase 3 of zoldonrasib + cetuximab + FOLFOX/FOLFIRI vs chemotherapy in first-line RAS G12D metastatic colorectal cancer, 520 patients, primary endpoints PFS and ORR",
+   "change": "New Phase 3 trial registered 11 Dec 2026, not yet recruiting, primary completion Sep 2029",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447193/rvmd-ex99_1.htm"
+   ],
+   "meaning": "Revolution announced in November that BeOne would fund and run this trial; the registry entry now gives size (520) and timing (PCD Sep 2029). Adds a fourth zoldonrasib Phase 3 at no cost to Revolution; data far off.",
+   "weight": "medium",
+   "record": "Zoldonrasib colorectal Phase 3 (RASonate 312, BeOne-run, 520 patients) registered; PCD Sep 2029; earlier-phase CRC data plus design update guided 1H 2027."
+  },
+  {
+   "nct": "NCT07986290",
+   "kind": "new trial",
+   "trial": "HARMONi-10: randomised open-label Phase 3 of ivonescimab vs durvalumab consolidation after chemoradiation in unresectable stage III NSCLC, 830 patients, primary endpoint PFS",
+   "change": "New Phase 3 trial registered 10 Dec 2026, not yet recruiting, primary completion end 2030",
+   "announced": "yes",
+   "sources": [
+    "https://oncodaily.com/societies/summit-therapeutics-lung-cancer-636097"
+   ],
+   "meaning": "Already announced on 18 Nov 2026, two days after an FDA complete response letter on ivonescimab in previously treated advanced NSCLC. A long-dated new indication (data around 2030); no near-term catalyst.",
+   "weight": "low",
+   "record": "Note the 16 Nov 2026 CRL if not already in the record; HARMONi-10 readout ~2030+."
+  },
+  {
+   "nct": "NCT07593092",
+   "kind": "patient target",
+   "trial": "Phase 1 dose-escalation of XmAb541 (CLDN6 x CD3) with XmAb808 (B7-H3 x CD28) in advanced ovarian cancer, single-arm, safety primary",
+   "change": "Target enrolment raised from 90 to 170 (+89%)",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Nearly doubling the combination study suggests Xencor plans expansion cohorts; the last guidance I found (Q2 2026, Aug) said the combination would reach its target dose range in 2027. I did not find a later company statement explaining the increase. Early-stage, does not touch the XmAb942 catalyst.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07549698",
+   "kind": "phase",
+   "trial": "Single-arm ascending-dose trial of allogeneic CD19 CAR-T zugo-cel (CTX112) in relapsed/refractory ITP and warm AIHA, about 60 patients, safety primary",
+   "change": "Phase changed from Phase 1/2 to Phase 1",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443644/crsp-ex99_1.htm"
+   ],
+   "meaning": "Registry correction: CRISPR's Q3 release already calls the haematology basket a Phase 1 with enrolment continuing globally. No data timing given for this basket. Housekeeping.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07743723",
+   "kind": "status",
+   "trial": "Phase 1/2 open-label multi-cohort basket of IOV-5001 (IL-12-tethered TIL, no IL-2) in previously treated solid tumours, about 106 patients, primary endpoints safety then ORR",
+   "change": "Not yet recruiting changed to recruiting (start 12 Oct 2026)",
+   "announced": "partly",
+   "sources": [
+    "https://ir.iovance.com/news-releases/news-release-details/iovance-biotherapeutics-announces-clearance-investigational-new"
+   ],
+   "meaning": "Iovance said in June it would begin enrolment in the second half of 2026; the registry now shows it open. I found no first-patient release. Early-stage; does not affect the lung sBLA catalyst.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07897734",
+   "kind": "status",
+   "trial": "TNG462-C103: Phase 1/2 open-label dose-escalation/expansion of vopimetostat with Erasca's pan-RAS glue ERAS-0015 in MTAP-null RAS-mutant pancreatic cancer or NSCLC, about 188 patients, primary endpoints MTD and response",
+   "change": "Not yet recruiting changed to recruiting (start 23 Nov 2026)",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/415405/tango-and-erasca-initiate-phase-12-study-of-oral-prmt5-inhibitor-vopimetostat-in-combination-with-pan-ras-molecular-glue-eras-0015"
+   ],
+   "meaning": "Already announced: the combination trial is open. A second RAS-inhibitor partner for vopimetostat alongside the daraxonrasib combination; data likely well beyond 2027 (PCD Nov 2031). Does not move the January 2027 monotherapy update.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07986108",
+   "kind": "new trial",
+   "trial": "Phase 1 single-dose hepatic impairment PK study of rinzimetostat, 16 participants",
+   "change": "New trial registered 10 Dec 2026, primary completion May 2027",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Standard clinical pharmacology study needed for a future NDA label; consistent with the drug being in Phase 3 but tells nothing about efficacy or timing. Housekeeping.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07989137",
+   "kind": "new trial",
+   "trial": "CHRYSALIS: open-label study of zorevunersen in infants and toddlers under 24 months with Dravet syndrome, about 40 patients, primary endpoints safety and exposure (plasma and CSF) through week 104",
+   "change": "New trial registered 11 Dec 2026, already recruiting, primary completion Jan 2031",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Extends zorevunersen to children below the age 2 floor of the Phase 3 EMPEROR study; a label-broadening step, not a catalyst. I found no Stoke release on it. EMPEROR data remain guided for Q3 2027 with the NDA completed in 2H 2027 (Q3 release).",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07989774",
+   "kind": "new trial",
+   "trial": "Randomised double-blind placebo-controlled Phase 3 of oral bivamelagon in acquired hypothalamic obesity, ages 4 and up, about 150 patients, primary endpoint percent change in BMI at week 55",
+   "change": "New Phase 3 trial registered 11 Dec 2026, not yet recruiting, estimated start 25 Jan 2027, primary completion 26 Feb 2029",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/q32026earningspr.htm"
+   ],
+   "meaning": "Rhythm guided starting the pivotal Phase 3 by year-end 2026; the registry shows a planned first patient in late January 2027 (call commentary also pointed to January dosing). So the tracker catalyst 'start of Phase 3 by year-end 2026' is met on paper only if first sites open in December; dosing slips about a month. Topline would come around 2029.",
+   "weight": "medium",
+   "record": "Move 'start of bivamelagon Phase 3' from 31 Dec 2026 to late Jan 2027 (registry start 25 Jan 2027); primary completion Feb 2029."
+  },
+  {
+   "nct": "NCT04704921",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "ATMOSPHERE (AbbVie-sponsored): randomised double-masked pivotal trial of subretinal sura-vec (ABBV-RGX-314) vs ranibizumab in wet AMD, 671 patients, primary endpoint BCVA change at week 54 (non-inferiority)",
+   "change": "Primary completion reached 26 Oct 2026, no results posted",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448559/rgnx-ex99_1.htm"
+   ],
+   "meaning": "Last patient reached week 54 in late October, consistent with REGENXBIO and AbbVie's guidance of topline from ATMOSPHERE and ASCENT in Q4 2026 (global filings 2027). No topline found yet as of 13 Dec; with both trials past primary completion the readout is due within weeks and fits the tracker's mid-December date. Any slip past year-end would be a miss of guidance.",
+   "weight": "high",
+   "record": "Keep the sura-vec pivotal topline at Q4 2026 (tracker 15 Dec); both pivotal trials passed primary completion in Oct 2026, so it is imminent."
+  },
+  {
+   "nct": "NCT05407636",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "ASCENT (AbbVie-sponsored): randomised double-masked pivotal trial of subretinal sura-vec (two doses) vs aflibercept in wet AMD, 735 patients, primary endpoint BCVA change at week 54",
+   "change": "Primary completion reached 20 Oct 2026, no results posted",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448559/rgnx-ex99_1.htm"
+   ],
+   "meaning": "Same as ATMOSPHERE: both pivotal trials have reached their primary endpoint dates, so the Q4 2026 joint topline is due; no announcement found yet.",
+   "weight": "high",
+   "record": "As for ATMOSPHERE."
+  },
+  {
+   "nct": "NCT04514653",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "AAVIATE (AbbVie-sponsored): randomised Phase 2 of suprachoroidal sura-vec vs ranibizumab in wet AMD, 146 patients, primary endpoint BCVA change at week 40",
+   "change": "Primary completion reached 13 Oct 2026, no results posted",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Late cohorts of the in-office suprachoroidal wet AMD Phase 2 reached their primary timepoint; REGENXBIO's Q3 release did not mention it, so no readout is guided. Supportive rather than pivotal.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT05693142",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "AFFINITY DUCHENNE: open-label Phase 1/2/3 of RGX-202 gene therapy in Duchenne, about 65 patients, primary endpoints safety (part 1) and microdystrophin expression at week 12 (parts 2-3)",
+   "change": "Primary completion reached 21 Sep 2026, no results posted",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448559/rgnx-ex99_1.htm"
+   ],
+   "meaning": "Fits the plan: pivotal expression data in hand, pre-BLA meeting with the FDA guided for Q4 2026 and BLA under accelerated approval in Q1 2027 (possible approval 2H 2027). Nothing new.",
+   "weight": "low",
+   "record": "RGX-202 BLA Q1 2027 (accelerated approval), pre-BLA meeting Q4 2026."
+  },
+  {
+   "nct": "NCT05607550",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "FURVENT: randomised open-label Phase 3 of firmonertinib 160 mg or 240 mg vs platinum chemotherapy in first-line EGFR exon 20 NSCLC, 398 patients, primary endpoint PFS by BICR",
+   "change": "Primary completion reached 6 Oct 2026, no results posted",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/399193/arrivent-announces-program-update-from-the-phase-3-furvent-trial-of-firmonertinib-in-first-line-egfr-exon-20-insertion-mutant-nsclc"
+   ],
+   "meaning": "Already announced: FURVENT missed its primary PFS endpoint (240 mg 11.0 vs 9.5 months; 160 mg HR 0.91 per trade reports), with some benefit on secondary endpoints; ArriVent is reviewing the path forward. A negative pivotal result already public.",
+   "weight": "low",
+   "record": "Make sure the record reflects that FURVENT failed its primary endpoint (Oct 2026)."
+  },
+  {
+   "nct": "NCT07211633",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Randomised Phase 3 PK/PD study of subcutaneous vs IV ublituximab in relapsing MS, about 360 patients, primary endpoint AUC to week 24",
+   "change": "Primary completion reached 17 Sep 2026, no results posted",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/q3-26earningsprxexx991.htm"
+   ],
+   "meaning": "Primary data collection ended in September; TG guides topline around year-end 2026 or Q1 2027 and a possible subcutaneous launch in 2028. A PK-bridging trial, so success odds are high; it confirms the readout is near.",
+   "weight": "medium",
+   "record": "Subcutaneous ublituximab Phase 3 topline due year-end 2026/Q1 2027."
+  },
+  {
+   "nct": "NCT06768671",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Open-label single-arm Phase 3 PK and safety study of sonelokimab in adolescents with hidradenitis suppurativa, 35 patients",
+   "change": "Primary completion reached 28 Sep 2026 and trial completed, no results posted",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1821586/000121390026124907/ea0313962-8k_moonlake.htm"
+   ],
+   "meaning": "Supporting study for the adolescent part of the label: the BLA (submitted 30 Sep 2026, accepted 30 Nov 2026) asks for adults and children 12 and up. MoonLake expected review-timeline details in mid-December. Housekeeping.",
+   "weight": "low",
+   "record": "Sonelokimab HS BLA accepted 30 Nov 2026 (adults and 12+); PDUFA date to come."
+  },
+  {
+   "nct": "NCT07365826",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "OPUS-2: randomised double-blind Phase 3 of VAX-31 given with or one month apart from seasonal flu vaccine, 1,390 adults, primary endpoints immune responses",
+   "change": "Primary completion reached 21 Oct 2026 and trial completed",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000051/pcvx-20261104xexx991.htm"
+   ],
+   "meaning": "Trial completed in October; Vaxcyte still guides topline in the first half of 2027 (BLA first half 2028). With the last visit done, data could come early in 2027, before the tracker's 1 Apr 2027 placeholder. Lower-stakes than OPUS-1 (already positive, Oct 2026).",
+   "weight": "medium",
+   "record": "OPUS-2 and OPUS-3 both completed Oct 2026; topline guided 1H 2027, could be early in the window."
+  },
+  {
+   "nct": "NCT07425392",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "OPUS-3: randomised double-blind Phase 3 of VAX-31 vs Prevnar 20 in 752 adults 50+ previously vaccinated with lower-valency pneumococcal vaccines, primary endpoints OPA titres",
+   "change": "Primary completion reached 25 Oct 2026 and trial completed",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1649094/000164909426000051/pcvx-20261104xexx991.htm"
+   ],
+   "meaning": "As for OPUS-2: completed, topline guided 1H 2027.",
+   "weight": "medium",
+   "record": "As for OPUS-2."
+  },
+  {
+   "nct": "NCT07446439",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Study 3601: randomised double-blind Phase 3 of tradipitant vs placebo for vomiting after a single 1 mg semaglutide dose, 376 participants, primary endpoint share with any vomiting",
+   "change": "Primary completion reached 15 Sep 2026 and trial completed",
+   "announced": "yes",
+   "sources": [
+    "https://www.biospace.com/press-releases/vanda-pharmaceuticals-reports-positive-results-for-tradipitant-in-preventing-glp-1-induced-nausea-and-vomiting"
+   ],
+   "meaning": "Already announced as positive (vomiting 43% vs 58.5%, a 27% relative reduction); Vanda plans an FDA meeting in 2027 before an sNDA. Separately, on 10 Dec 2026 Vanda rejected a 7 dollar a share Bausch Health proposal and adopted a rights plan (8-K 11 Dec).",
+   "weight": "low",
+   "record": "Note Bausch Health's rejected 7 dollar proposal and the rights plan (Dec 2026) if not already in the record."
+  },
+  {
+   "nct": "NCT06559163",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "SunStone: randomised double-blind placebo-controlled Phase 2 of weekly subcutaneous obexelimab in moderate-to-severe SLE, 190 patients, primary endpoint BICLA response at week 24",
+   "change": "Primary completion reached 23 Sep 2026, no results posted",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/427749/zenas-biopharma-announces-topline-results-from-phase-2-sunstone-trial-of-obexelimab-in-systemic-lupus-erythematosus"
+   ],
+   "meaning": "Already announced: SunStone missed its primary BICLA endpoint, with numerical trends on SRI-4; Zenas says further analysis will decide any future SLE work, so lupus is effectively on hold. Does not touch the IgG4-RD PDUFA (27 May 2027).",
+   "weight": "medium",
+   "record": "Mark obexelimab SLE as failed Phase 2 (Nov 2026) / under review; IgG4-RD PDUFA unchanged."
+  },
+  {
+   "nct": "NCT07290569",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "EVERLAST-B: randomised double-blind dose-ranging Phase 2b of ORKA-001 (IL-23p19, twice-yearly or less) vs placebo in plaque psoriasis, 187 patients, primary endpoint PASI 100 at week 16",
+   "change": "Primary completion reached 21 Oct 2026, no results posted",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/407561/oruka-therapeutics-announces-positive-week-16-results-for-orka-001-from-the-ongoing-everlast-b-trial-in-moderate-to-severe-psoriasis"
+   ],
+   "meaning": "Already announced as positive: 61% PASI 100 and 86% PASI 90 on 600 mg, matching EVERLAST-A. Oruka plans Phase 3 with 600 mg in 1H 2027, 52-week EVERLAST-A data in December 2026, and 52-week EVERLAST-B in 2H 2027.",
+   "weight": "low",
+   "record": "Next ORKA-001 catalysts: EVERLAST-A 52-week data Dec 2026; Phase 3 start 1H 2027."
+  },
+  {
+   "nct": "NCT07011706",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "ADMIRATION: randomised double-blind placebo-controlled Phase 2 of bosakitug (ATI-045, anti-TSLP) in moderate-to-severe atopic dermatitis, 110 patients, primary endpoint percent change in EASI at week 24",
+   "change": "Primary completion reached 21 Sep 2026, trial completed 24 Nov 2026",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/422894/aclaris-therapeutics-announces-top-line-phase-2-results-for-its-anti-tslp-monoclonal-antibody-bosakitug-ati-045-in-atopic-dermatitis-ad"
+   ],
+   "meaning": "Already announced: the trial missed its primary and secondary endpoints; Aclaris is focusing on ATI-052 (TSLP/IL-4R bispecific; EoE Phase 2b planned Q1 2027) and its kinase inhibitors. Bosakitug in AD is effectively dropped.",
+   "weight": "medium",
+   "record": "Record bosakitug AD failure (16 Nov 2026); no further AD development announced."
+  },
+  {
+   "nct": "NCT07482657",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "LOTUS: randomised triple-blind placebo-controlled Phase 2b of zelicapavir in children 28 days to 36 months with RSV, 150 patients, primary endpoint time to resolution of RSV signs (RESOLVE-P) through day 14",
+   "change": "Primary completion reached 29 Oct 2026, trial completed 19 Nov 2026",
+   "announced": "partly",
+   "sources": [
+    "https://finviz.com/news/423506/enanta-pharmaceuticals-reports-financial-results-for-its-fiscal-fourth-quarter-and-year-ended-september-30-2026"
+   ],
+   "meaning": "Trial finished in November; Enanta guides LOTUS topline in Q1 2027, consistent with the tracker's 31 Mar 2027 date. The registry shows the last patient visit is done, so the readout could come early in the quarter.",
+   "weight": "medium",
+   "record": "LOTUS topline Q1 2027 confirmed; trial completed 19 Nov 2026."
+  },
+  {
+   "nct": "NCT07023731",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Phase 1/2 dose-escalation of ARV-806 (KRAS G12D degrader) in advanced solid tumours, single-arm, 76 patients, primary endpoints DLTs and adverse events",
+   "change": "Primary completion and study completion both 30 Oct 2026 (status completed, 76 enrolled)",
+   "announced": "partly",
+   "sources": [
+    "https://finviz.com/news/414061/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+   ],
+   "meaning": "Closing the whole trial, not just the primary endpoint, fits reports from the Q3 call that further ARV-806 development depends on out-licensing (third-party call summary; I could not read Arvinas's own release text). In effect Arvinas is not funding ARV-806 further itself. Not tied to the ARV-393 December data catalyst.",
+   "weight": "medium",
+   "record": "ARV-806: trial closed Oct 2026; further development only via a partner (per Q3 call summaries; unconfirmed in a company document)."
+  },
+  {
+   "nct": "NCT05887492",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Phase 1/2 of TNG260 (CoREST inhibitor) with pembrolizumab in STK11-mutant solid tumours, single-arm, about 126 patients, primary endpoints MTD and RECIST response",
+   "change": "Primary completion reached 22 Sep 2026, study completion estimated Nov 2026",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613d8k.htm"
+   ],
+   "meaning": "On 22 Oct 2026 Tango's board narrowed the company to PRMT5 programmes (vopimetostat, TNG456) and cut staff about 14%; TNG260 is not named in that filing but is outside the new focus, and a third-party summary says it was deprioritised. The trial winding up fits that. No effect on the January 2027 catalysts.",
+   "weight": "low",
+   "record": "Treat TNG260 as deprioritised (Oct 2026 refocus on PRMT5)."
+  },
+  {
+   "nct": "NCT07020923",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Open-label randomised Phase 2 of monthly vs weekly subcutaneous atacicept in IgAN, about 90 patients, primary endpoint change in Gd-IgA1 to week 24",
+   "change": "Primary completion reached 22 Sep 2026, no results posted",
+   "announced": "partly",
+   "sources": [
+    "https://finviz.com/news/417571/vera-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results"
+   ],
+   "meaning": "Week-24 biomarker data are in hand; a third-party call summary says de novo monthly-dosing data are expected late Q4 2026 and switch-cohort data in Q2 2027 (not confirmed in the company's text). A lifecycle question (monthly dosing for Trutakna), not efficacy risk.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT04067336",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "KOMET-001: first-in-human Phase 1/2 of ziftomenib in relapsed/refractory AML, 263 patients, primary endpoints MTD and CR/CRh",
+   "change": "Primary completion reached 14 Oct 2026, no results posted",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping: the registrational Phase 2 data from this trial already supported ziftomenib's approval; the primary completion just records the last primary assessment. Long-term follow-up runs to 2028.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT06109181",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "HEROIC-PKP2: open-label Phase 1/2 of LX2020 gene therapy in PKP2 arrhythmogenic cardiomyopathy, 10 patients, primary endpoint adverse events at 12 months",
+   "change": "Primary completion and completion reached 19 Oct 2026",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/422991/lexeo-therapeutics-announces-positive-interim-phase-iii-data-and-regulatory-update-for-lx2020-in-pkp2-arrhythmogenic-cardiomyopathy-and-reports-third-quarter-2026-financial-results"
+   ],
+   "meaning": "Lexeo reported positive interim data (cutoff 15 Oct 2026, nine patients at 12 months) and plans a pivotal study for accelerated approval in 2H 2027. The record closing is consistent; patients presumably move to long-term follow-up.",
+   "weight": "low",
+   "record": "LX2020 pivotal study start 2H 2027."
+  },
+  {
+   "nct": "NCT03368742",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "IGNITE DMD: open-label Phase 1/2 of the older gene therapy SGT-001 in Duchenne, 12 patients, safety primary up to 5 years",
+   "change": "Primary and study completion 3 Nov 2026 (completed)",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping: end of 5-year follow-up for Solid's superseded first-generation product; the company's focus is SGT-003. No effect on the SGT-003 FDA meeting catalyst.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT06772597",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Open-label Phase 2 of setmelanotide in Prader-Willi syndrome, 18 patients, primary endpoint adverse events to week 52",
+   "change": "Primary completion reached 3 Nov 2026, no results posted",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Small safety study; Rhythm said in its Q3 release it would use bivamelagon rather than this route for a 2027 PWS hyperphagia study. Low interest unless Rhythm presents the data.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07303907",
+   "kind": "primary completion reached in the last 90 days, no results posted",
+   "trial": "Open-label Phase 2a of DT402 (R-MDMA) in autism spectrum disorder, 5 participants, primary endpoint NRS scores",
+   "change": "Primary and study completion 16 Sep 2026",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Tiny exploratory study; not a catalyst. Does not affect the DT120 pre-NDA timing.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT06775379",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "X-NOVA2: randomised double-blind placebo-controlled Phase 3 of azetukalner in major depressive disorder, 357 enrolled, primary endpoint HAM-D17 change at week 6",
+   "change": "Status terminated (enrolment stopped early at 357, about 80% of target); primary completion 28 Oct 2026; record cites Xenon's 17 Sep and 9 Nov 2026 releases",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/393312/xenon-announces-azetukalner-nda-submission-to-fda-for-focal-seizures-and-provides-update-on-psychiatry-clinical-program",
+    "https://www.sec.gov/Archives/edgar/data/1582313/000119312526453521/xene-ex99_1.htm"
+   ],
+   "meaning": "Not a failure: Xenon paused new enrolment in its MDD and bipolar Phase 3 trials in September after psychosis-type adverse events (with its DSMB), then stopped X-NOVA2 early, judging the 357-360 patients enough (reported 90% power for a 2.5-point HAM-D difference). Topline was pulled forward from 1H 2027 to December 2026, so a pivotal result is due within weeks. The safety signal and dose changes still weigh on the psychiatry programme; the epilepsy NDA was filed Sep 2026.",
+   "weight": "high",
+   "record": "X-NOVA2 topline December 2026 (was 1H 2027); note the September enrolment pause for neuropsychiatric events and the early stop at ~357 patients."
+  },
+  {
+   "nct": "NCT06668805",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "Randomised triple-blind Phase 2 of vosoritide in children with Noonan syndrome after growth hormone, 18 enrolled, primary endpoint annualised growth velocity at 6 months",
+   "change": "Terminated; reason given as feasibility and treatment landscape, not safety or efficacy",
+   "announced": "yes",
+   "sources": [
+    "https://www.fiercepharma.com/pharma/biomarin-cuts-voxzogo-studies-children-noonan-syndrome-amid-growing-competition"
+   ],
+   "meaning": "BioMarin has dropped Voxzogo in Noonan syndrome, after pausing Turner, SHOX and ACAN trials in March 2026 over slipped capital femoral epiphysis events. Narrows Voxzogo's expansion beyond achondroplasia; does not touch the achondroplasia full-approval PDUFA (Feb 2027).",
+   "weight": "medium",
+   "record": "Remove Noonan syndrome from Voxzogo label-expansion value if present."
+  },
+  {
+   "nct": "NCT03403205",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "Randomised Phase 3 (Alexion-run) of ALXN1840 vs standard care in Wilson disease, 214 enrolled, primary endpoint copper AUEC to week 48; ended June 2023",
+   "change": "Record (now under Monopar) shows terminated, updated 11 Dec 2026",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping: this trial ended in 2023 under Alexion; Monopar, which licensed ALXN1840, is tidying the record while it completes a rolling NDA. The data are the basis of that NDA, so nothing new; does not move the January 2027 NDA catalyst.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT05047523",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "Randomised Phase 3 (Alexion-run) of ALXN1840 vs standard care in paediatric Wilson disease, 40 enrolled; ended June 2023",
+   "change": "Record shows terminated, updated 10 Dec 2026",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping, as for the adult trial.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT03149549",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "PROCLAIM-CX-2009: Phase 1/2 of the CD166 probody CX-2009 in solid tumours, 99 enrolled; ended 2020",
+   "change": "Record shows terminated (Covid; Phase 2 moved to a new study), updated 10 Dec 2026",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping on a 2020 trial of a deprioritised drug; no bearing on CX-2051.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT04819373",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "Phase 2 of BDB001 (TLR7/8 agonist) in PD-(L)1-refractory solid tumours, 1 patient enrolled; ended 2023",
+   "change": "Record shows terminated by sponsor decision, updated 11 Dec 2026",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping on an old one-patient trial of an inherited asset.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT05288855",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "VOCAL: randomised double-blind Phase 3 of voclosporin in adolescent and paediatric lupus nephritis, 9 enrolled; ended July 2025",
+   "change": "Terminated, sponsor decision not related to safety (record updated 27 Nov 2026)",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping: a paediatric study that enrolled only 9 patients ended in 2025. Could matter only if it was meant to earn paediatric exclusivity for Lupkynis; I found no Aurinia statement on it.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT05962788",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "VOCAL-EXT: open-label extension of VOCAL, 4 enrolled; ended July 2025",
+   "change": "Terminated, sponsor decision not related to safety",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping, as for VOCAL.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT05740007",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "Randomised double-blind Phase 2 of IW-3300 rectal foam vs placebo for bladder pain in interstitial cystitis, 98 enrolled; ended early 2025",
+   "change": "Record shows terminated for business reasons, updated 9 Dec 2026",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping on a trial that ended in early 2025; IW-3300 is not part of Ironwood's current story.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT05741346",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "Long-term safety extension of BCX9930 in PNH, 28 enrolled; ended Jan 2025",
+   "change": "Terminated, sponsor decision (record updated 18 Nov 2026)",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Housekeeping: BCX9930 was dropped years ago; this closes the record.",
+   "weight": "low",
+   "record": null
+  },
+  {
+   "nct": "NCT07578558",
+   "kind": "stopped (record changed in the last 30 days)",
+   "trial": "Randomised Phase 2 of N-803 (nogapendekin alfa inbakicept) in sepsis with persistent lymphopenia; never enrolled",
+   "change": "Withdrawn before enrolment, sponsor decision",
+   "announced": "no",
+   "sources": [],
+   "meaning": "A side project dropped before it started; no bearing on the bladder cancer sBLA.",
+   "weight": "low",
+   "record": null
+  }
+ ],
+ "picks": [
+  {
+   "nct": "NCT06479135",
+   "sponsor": "Kartos Therapeutics, now an Ipsen company",
+   "listed": "Ipsen: IPN on Euronext Paris (Kartos itself was private)",
+   "kind": "lead sponsor (plus status, patient target, primary completion later)",
+   "change": "Sponsor renamed to 'Kartos Therapeutics, an Ipsen company'; POIESIS (randomised Phase 3 of navtemadlin vs placebo added to ruxolitinib in myelofibrosis, primary endpoint spleen volume response at week 24) closed enrolment at 748 vs 600 planned; primary completion moved from Dec 2026 to Sep 2027",
+   "announced": "yes",
+   "sources": [
+    "https://www.ipsen.com/?p=110640"
+   ],
+   "meaning": "The sponsor change is the already-announced takeover. The new information is the trial: enrolment overshot by 25% and primary completion slipped about nine months to Sep 2027; Ipsen has only guided topline 'in 2027', so a late-2027 readout now looks likely. Relevant to anyone holding Incyte (Jakafi add-on competition).",
+   "weight": "medium"
+  },
+  {
+   "nct": "NCT05426733",
+   "sponsor": "Albireo, an Ipsen company",
+   "listed": "Ipsen: IPN on Euronext Paris",
+   "kind": "stopped (record changed in the last 30 days)",
+   "change": "BOLD-EXT, the open-label extension of the BOLD Phase 3 of odevixibat (Bylvay) in biliary atresia after Kasai surgery, 108 enrolled, terminated 'due to BOLD top-line results'",
+   "announced": "yes",
+   "sources": [
+    "https://www.biospace.com/press-releases/ipsen-provides-update-on-phase-iii-bold-trial-in-biliary-atresia"
+   ],
+   "meaning": "Confirms Ipsen has given up on odevixibat in biliary atresia after BOLD (254 infants) missed native liver survival in July. A read-across for IBAT inhibitors in biliary atresia, including Mirum's maralixibat if the tracker credits that indication.",
+   "weight": "medium"
+  },
+  {
+   "nct": "NCT07797283",
+   "sponsor": "Incyte Corporation",
+   "listed": "INCY on Nasdaq",
+   "kind": "stopped (record changed in the last 30 days)",
+   "change": "MAESTRA 3, a planned Phase 3 of the CDK2 inhibitor INCB123667 plus bevacizumab vs bevacizumab as first-line maintenance in ovarian cancer (PFS primary), withdrawn before enrolling: 'business decision; no safety concerns'",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Incyte has dropped one of two planned Phase 3s for its CDK2 inhibitor; MAESTRA 2 (platinum-resistant, cyclin E1-high, about 466 patients) appears to continue. I found no Incyte statement explaining it; it narrows the drug's commercial ceiling to later-line disease for now.",
+   "weight": "medium"
+  },
+  {
+   "nct": "NCT07989449",
+   "sponsor": "Incyte Corporation",
+   "listed": "INCY on Nasdaq",
+   "kind": "new trial",
+   "change": "EXCALIBUR-MF2: randomised Phase 3 of INCA033989 (mutant-CALR antibody) vs best available therapy in CALR-mutant myelofibrosis after JAK inhibitors, about 406 patients, primary endpoint spleen volume reduction at week 36, not yet recruiting, primary completion Jan 2031",
+   "announced": "partly",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/879169/000087916926000026/incy-20260331.htm"
+   ],
+   "meaning": "The pivotal myelofibrosis trial for Incyte's most important new drug is now registered, as guided; data are years away (2031). Adds competitive context for other MF drugs (navtemadlin, pelabresib-type add-ons).",
+   "weight": "medium"
+  },
+  {
+   "nct": "NCT07638566",
+   "sponsor": "argenx",
+   "listed": "ARGX on Nasdaq and Euronext Brussels",
+   "kind": "stopped (record changed in the last 30 days)",
+   "change": "Phase 2/3 'emlight' of empasiprubart in adolescents with CIDP (PK-driven dose study) withdrawn before enrolment: 'an alternative study design is under consideration'",
+   "announced": "no",
+   "sources": [],
+   "meaning": "A paediatric design change, not a programme cut: argenx's adult CIDP Phase 3s (EMVIGORATE, EMNERGIZE) are not affected as far as I found, and empasiprubart just beat IVIg in the Phase 3 EMPASSION trial in MMN (2 Dec 2026). Housekeeping.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT07816289",
+   "sponsor": "Ollin Biosciences",
+   "listed": "private",
+   "kind": "status",
+   "change": "SAHARA, a randomised Phase 3 of intravitreal OLN324 (bispecific from Innovent) vs ranibizumab in wet AMD, about 400 patients, primary endpoint BCVA change at week 36, moved to recruiting; the sister wet AMD trial vs aflibercept (NCT07816315) and the DME trial (NCT07842016) also started recruiting",
+   "announced": "yes",
+   "sources": [
+    "https://secure.businesswire.com/news/home/20260923475938/en/Ollin-Biosciences-Announces-Presentations-and-Symposium-at-EURETINA-2026"
+   ],
+   "meaning": "A well-funded private challenger in wet AMD and DME (after a head-to-head Phase 1b vs Vabysmo) is now in Phase 3, with wet AMD primary completion around Dec 2028. Competitive context for REGENXBIO's sura-vec and other retina names.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT07548632",
+   "sponsor": "Oculis",
+   "listed": "OCS on Nasdaq",
+   "kind": "left the active list",
+   "change": "PREDICT-1, a randomised double-masked registrational trial of licaminlimab (anti-TNF eye drop) vs vehicle in genotype-selected dry eye disease, 176 patients, primary endpoint ocular discomfort at day 29, completed (primary completion 27 Oct 2026)",
+   "announced": "partly",
+   "sources": [
+    "https://finviz.com/news/403748/oculis-completes-randomization-in-predict-1-registrational-trial-of-licaminlimab-for-tnfr1-mediated-dry-eye-disease"
+   ],
+   "meaning": "The trial is finished, so the year-end 2026 topline Oculis guided is imminent. A binary near-term readout for a small listed company.",
+   "weight": "high"
+  },
+  {
+   "nct": "NCT06850805",
+   "sponsor": "Optinose US (Paratek listed as collaborator)",
+   "listed": "not confirmed (Optinose appears to be under Paratek; I did not confirm a listing)",
+   "kind": "patient target (plus primary completion earlier, status)",
+   "change": "Re-Open 3, a randomised placebo-controlled Phase 3 of XHANCE (OPN-375) in adolescents with chronic sinusitis without polyps: enrolment closed at 48 vs 84 planned (-43%) and primary completion pulled from Mar 2028 to 11 Dec 2026",
+   "announced": "no",
+   "sources": [],
+   "meaning": "Enrolment was cut short, most likely to end a slow paediatric study (probably for a label or paediatric requirement) rather than for efficacy; a 48-patient trial has less power. No company statement found.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT06450886",
+   "sponsor": "Abcuro",
+   "listed": "private",
+   "kind": "stopped (record changed in the last 30 days)",
+   "change": "Long-term extension of ulviprubart (ABC008) in inclusion body myositis, 275 enrolled, terminated: sponsor decision unrelated to safety (primary completion Jul 2026)",
+   "announced": "partly",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260224660866/en"
+   ],
+   "meaning": "Ending the extension suggests Abcuro is not pursuing ulviprubart further in IBM after MUSCLE failed (it had planned to discuss a mild-moderate subgroup with the FDA); I found no explicit statement. Negative read for the IBM field.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT05696717",
+   "sponsor": "Theravance Biopharma",
+   "listed": "TBPH on Nasdaq",
+   "kind": "stopped (record changed in the last 30 days)",
+   "change": "CYPRESS Phase 3 of ampreloxetine in MSA-related neurogenic orthostatic hypotension: long-term extension terminated early after the randomised-withdrawal primary result",
+   "announced": "yes",
+   "sources": [
+    "https://finviz.com/news/328121/theravance-biopharma-reports-phase-3-cypress-study-did-not-meet-primary-endpoint-board-accelerates-strategic-review-and-announces-cost-reduction-actions"
+   ],
+   "meaning": "Housekeeping after the March 2026 failure; Theravance has wound down ampreloxetine and is in a strategic review.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT05924594",
+   "sponsor": "Cingulate Therapeutics",
+   "listed": "CING on Nasdaq",
+   "kind": "stopped (record changed in the last 30 days)",
+   "change": "Phase 3 paediatric classroom study of CTx-1301 (dexmethylphenidate) in ADHD suspended at 45 patients: not needed for the 505(b)(2) NDA",
+   "announced": "partly",
+   "sources": [
+    "https://www.psychiatrictimes.com/view/updates-on-ctx-1301-nda-resubmission-after-fda-complete-response-letter"
+   ],
+   "meaning": "Cost-saving for a cash-tight company: CTx-1301 got a CMC-only complete response letter in June 2026 and Cingulate plans to resubmit the NDA in December 2026 or January 2027. The suspension does not change that path.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT05838066",
+   "sponsor": "Shanghai JMT-Bio",
+   "listed": "not confirmed",
+   "kind": "primary completion later",
+   "change": "Randomised Phase 3 of KN026 (HER2 bispecific) plus HB1801 in first-line HER2-positive breast cancer (or related; about 880 patients, PFS by BIRC): enrolment closed and primary completion moved from Jul 2025 to Dec 2027 (+29 months)",
+   "announced": "no",
+   "sources": [],
+   "meaning": "A long event-driven delay for a China-focused Phase 3; KN026 originates at Alphamab (listed in Hong Kong, not confirmed here). Mainly a timing note for anyone tracking HER2 bispecifics.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT07987382",
+   "sponsor": "Insmed Incorporated",
+   "listed": "INSM on Nasdaq",
+   "kind": "new trial",
+   "change": "Open-label extension of treprostinil palmitil inhalation powder (TPIP) in pulmonary arterial hypertension, about 344 patients, safety primary, primary completion Dec 2030",
+   "announced": "no",
+   "sources": [],
+   "meaning": "An extension to accompany TPIP's Phase 3 programme in PAH; confirms the programme is moving but carries no efficacy information.",
+   "weight": "low"
+  },
+  {
+   "nct": "NCT05964413",
+   "sponsor": "InflaRx",
+   "listed": "IFRX on Nasdaq",
+   "kind": "stopped (record changed in the last 30 days)",
+   "change": "Phase 3 of vilobelimab in pyoderma gangrenosum, 55 enrolled, record updated to terminated for futility",
+   "announced": "yes",
+   "sources": [
+    "https://www.biospace.com/press-releases/inflarx-announces-outcome-of-interim-analysis-for-vilobelimab-phase-3-trial-in-pyoderma-gangrenosum"
+   ],
+   "meaning": "Housekeeping: the futility stop was announced in May 2025; InflaRx's focus is the oral C5aR inhibitor izicopan (INF904).",
+   "weight": "low"
+  }
+ ],
+ "notConfirmed": [
+  "NCT07128550 (Vir ECLIPSE 2): I could not see the 9 Dec copy of the record or the registry's change history (the history page refused a script), so whether the post-treatment primary outcome was newly added is inferred, not confirmed.",
+  "NCT07023731 (Arvinas ARV-806): that further development depends on a partner comes from third-party summaries of the Q3 call, not a company document I read.",
+  "NCT05887492 (Tango TNG260): Tango's 22 Oct 2026 refocus 8-K does not name TNG260; 'deprioritised' is from a third-party summary.",
+  "NCT07020923 (Vera monthly dosing): data timing (late Q4 2026 de novo, Q2 2027 switch) is from a third-party call summary.",
+  "NCT06668805 (BioMarin Noonan): taken from trade press and the registry reason; BioMarin's own release was not read.",
+  "NCT07986290 (Summit HARMONi-10) and the 16 Nov 2026 complete response letter: from trade press, not Summit's own release.",
+  "NCT05838066 (JMT-Bio): indication and partner details are from the registry title only; listing not confirmed."
+ ],
+ "notFound": [
+  "NCT04704921 / NCT05407636 (REGENXBIO-AbbVie sura-vec pivotal trials): no topline announcement found as of 13 Dec 2026 despite Q4 2026 guidance",
+  "NCT06775379 (Xenon X-NOVA2): topline guided for December 2026, not yet found",
+  "NCT07548632 (Oculis PREDICT-1): topline guided around year-end 2026, not yet found",
+  "NCT07128550 (Vir ECLIPSE 2): no Vir statement after 4 Nov 2026 on timing; the earlier copy of the record and the registry's change history were not available to me",
+  "NCT07593092 (Xencor XmAb541+XmAb808): no company statement explaining the enrolment increase",
+  "NCT07989137 (Stoke CHRYSALIS) and NCT07986108 (ORIC hepatic study): no company releases found",
+  "Arvinas Q3 2026 release text: only third-party call summaries were read for the ARV-806 out-licensing point",
+  "Mirum's own releases on Business Wire refused the page-fetch tool (403); Mirum facts are from its SEC 8-Ks; the Incyte licence upfront figure comes from a third-party copy"
+ ]
+}

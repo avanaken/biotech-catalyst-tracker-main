@@ -2,262 +2,691 @@
  "ticker": "LYEL",
  "name": "Lyell Immunopharma Inc.",
  "exchange": "NasdaqGS",
- "hq": "United States",
+ "hq": "South San Francisco, California",
+ "website": "https://www.lyell.com",
  "status": "independent",
+ "statusNote": "No merger, strategic review, wind-down or Nasdaq deficiency notice was found in the EDGAR filing list from 1 Sep to 22 Dec 2026. No change of officers or directors was found since 22 Jun 2026; a new chief financial and business officer started on 9 Mar 2026. A 1-for-20 reverse split took effect on 30 May 2025. The company makes its cells at its own plant in Bothell, Washington.",
  "profile": "clinical_stage",
- "oneLiner": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
- "whyOnList": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
+ "oneLiner": "Lyell makes CAR-T cell therapies, a patient's own immune cells re-armed against cancer. Its lead, ronde-cel, aims at two lymphoma targets at once: 79% of 75 patients in third line or later had a complete response, and pivotal data are due in mid-2027. A colon cancer CAR-T, LYL273, is in Phase 1.",
+ "whyOnList": "Reviewed in full on 22 Dec 2026, replacing a quick single-pass record that had the wrong cash and share count. At $14.92 the diluted market value is $485.6M. Net of $268.4M of cash less debt, the market pays $217M for the drugs; the model has them at $199M, or $14.37 a share in all (-4%). But overhead, own research and preparing the launch cost about $110M a year on top, with a present value of $332M. After them and a raise of $375M the value is $8.70 (-42%).",
  "therapeuticAreas": [
-  "3L+ large B-cell lymphoma (PiNACLE pivotal)"
+  "Large B-cell lymphoma",
+  "Colorectal cancer",
+  "Cell therapy"
  ],
  "market": {
-  "price": 13.12,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 420.21,
-  "sharesBasicM": 32.03,
-  "sharesDilutedM": 39.43,
-  "sharesNote": "Diluted estimate from the underlying research. November private placement of 7.428M shares. Assume $75M net on $80M gross.",
-  "cashUSDm": 213,
+  "price": 14.92,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 477.7,
+  "sharesBasicM": 32.016,
+  "sharesDilutedM": 32.544,
+  "sharesNote": "Basic 32.016M: 32,015,715 shares on 6 Nov 2026 (S-3), which already include the 7,428,040 shares of the November placement. Diluted 32.544M: plus 495,475 unvested stock units, 7,280 performance units and about 26,000 net shares, by the treasury-stock method, for 98,868 performance options at $11.07. The other 3,100,819 options have an average price of $35.97 and are left out; some recent grants may be below $14.92, but no split was found. No warrants or pre-funded warrants were found. Also left out: up to 0.75M shares that could still go to the LYL273 licensor on a milestone (counting them, the model value is $14.04). The old record had 39.43M diluted, which is the 32.03M basic count plus the placement a second time (my reading of the arithmetic).",
+  "cashUSDm": 289.1,
   "cashDate": "2026-09-30",
-  "debtUSDm": 0,
-  "debtNote": "November private placement of 7.428M shares. Assume $75M net on $80M gross.",
+  "cashNote": "$194.0M of cash, equivalents and marketable securities at 30 Sep 2026 (10-Q: 92.1 + 85.1 + 16.9), plus $75.2M from the placement that closed on 4 Nov 2026 ($80.0M gross less 6% costs; the net figure is not disclosed and the 6% is my estimate: the 8-K gives only the gross figure \"before expenses\" and names no placement agent, and the 10-Q's note on events after the quarter gives no net figure; with no costs at all the model value would be $14.51), plus $19.9M from the first loan draw ($20.0M less a 0.5% fee). The company said the draw was expected to be funded on about 10 Dec 2026; no document confirms it, so it is counted on both sides, in cash and in debt, and changes the value by only $0.8M. Not counted as cash: $19.0M of stakes in private companies, which the old record's $213M appears to have included. Nothing is taken off for ordinary spending since September.",
+  "debtUSDm": 20.7,
+  "debtNote": "The first Oxford Finance draw, $20.0M (expected about 10 Dec 2026, not confirmed), plus its 3.5% final payment of $0.7M. The facility allows up to $175M: $10M more at the company's choice to 30 Jun 2027, $45M after pivotal data good enough to file, $50M after approval in third line and $50M at the lender's discretion. Only the first draw is counted. Interest is the higher of 8.85% and one-month SOFR plus 5.35%, interest-only to February 2030, due December 2031. Above the first draw a minimum-cash rule can apply before approval (75% of the loan, waived at a market value of $700M or more). Left out: lease payments of $52.2M still to come, which are in the yearly spending, and success payments of up to $200M each to Fred Hutch and Stanford, which need a share price above $365.",
+  "quarterlyOpexUSDm": 50.2,
   "ltmRevenueUSDm": 0,
-  "runwayGuidance": "Estimated net use of $35M per quarter before new funding. This is a scenario input."
+  "runwayGuidance": "4 Nov 2026: cash with the placement is expected to last \"into 2028\"; repeated in December with the first $20M of the loan. The 10-Q says at least the next 12 months and that more capital will be needed.",
+  "consensusPriceTargetUSD": 37.88,
+  "analystRatingSummary": "Data sites, not a primary source (read 22 Dec 2026): an average target of about $37.88 (Investing.com, seven positive ratings and one negative). Lucid Capital Markets, when it began coverage on 26 Sep 2025 (a news report on Investing.com), had peak ronde-cel sales of about $2.2 billion by 2039 before any weighting for risk, with odds of 55% in third line and 35% in second line. A consensus of $1.1 billion of revenue in 2032 is in the tracker's first-pass screen; its source could not be checked."
  },
- "otherAssetsUSDm": 75,
- "otherAssetsNote": "November private placement of 7.428M shares. Assume $75M net on $80M gross.",
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. The $75M that the old record put here, the November placement, is now in cash. Not valued: $19.0M of stakes in private companies (book value, after $23.0M of write-downs; no sale is planned or dated), the undrawn loan, and one undisclosed solid-tumour CAR-T that has not reached patients. The company pays no income tax; the engine taxes the drugs' profit at 21%. Tax losses are not valued: at 31 Dec 2025 $868.6M federal (no expiry), $876.5M state (from 2038) and $48.6M of tax credits, fully reserved and open to ownership-change limits (10-K figures read in a search extract).",
  "thesis": {
   "bull": [
-   "Analog CAR-Ts in 3L+ LBCL (Yescarta, Breyanzi) with a share haircut"
+   "In 75 patients in third line or later, 79% had a complete response and 64% were free of progression at 12 months. Yescarta and Breyanzi had complete responses of 51% and 54% in their own trials in this setting (different trials and patients).",
+   "The FDA gave ronde-cel Breakthrough Therapy status, announced on 1 Dec 2026. The approved CAR-Ts won their third-line approvals on single-arm trials like this one.",
+   "The closest large rival, Gilead's KITE-753, which hits the same two targets, has been on partial clinical hold since October 2026.",
+   "The cash covers the pivotal data in mid-2027 and the filing in the second half of 2027. Net cash is $8.25 a share."
   ],
   "bear": [
-   "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T."
+   "Severe neurotoxicity rose from 9% (5 of 58) to 13% (11 of 82) in the latest cut. That is better than Yescarta but no clear gain on Breyanzi, at about 10%.",
+   "The company spends about $201M a year before it has a sales force, so it will have to raise far more than it has: $375M on my schedule.",
+   "The big market is second line, where ronde-cel must beat Yescarta and Breyanzi head to head. The trial's main result is not due before about 2030.",
+   "Yescarta sales are falling and bispecific antibodies are spreading, so the third-line market for CAR-T may shrink."
   ],
-  "keyDebate": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T."
+  "keyDebate": "Can one more CAR-T earn enough to pay for its own company? Third-line approval looks likely (70% in this record), but that market supports about $300M of sales on my count. The company needs second line too, and that rests on a head-to-head win that no data yet support."
  },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "By the end of 2026 (guided; my window allows a short slip)",
+   "certainty": "guided",
+   "event": "PiNACLE pivotal cohort fully enrolled, about 100 patients",
+   "assetId": "ronde-cel-3l-large-b-cell-lymp-1",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "winLooksLike": "A company statement that enrolment is complete. None was found by 22 Dec 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526482987/d352261d8k.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid-March 2027 (my estimate; last year 12 March)",
+   "certainty": "estimated",
+   "event": "Annual report: year-end cash, whether the first loan part was drawn, spending in 2027 and any progress on the head-to-head trial",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "Cash of about $244M at the end of 2026 and an enrolment count for the head-to-head trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026017244/lyel-20260312x8kexx991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Pivotal PiNACLE data for ronde-cel in third line or later, about 100 patients",
+   "assetId": "ronde-cel-3l-large-b-cell-lymp-1",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Complete response of 70% or more, at least 60% free of progression at 12 months, and severe neurotoxicity no higher than 13%. Good data also open $45M of the loan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070161/lyel-20261104x8kexx991.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Application to the FDA for ronde-cel in third line or later",
+   "assetId": "ronde-cel-3l-large-b-cell-lymp-1",
+   "type": "Regulatory filing",
+   "importance": "high",
+   "winLooksLike": "Submission by the end of 2027 with a request for priority review.",
+   "sourceUrl": "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-o1udytml48tp.html"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (guided; moved from the second half of 2026)",
+   "certainty": "guided",
+   "event": "LYL273: new data in colorectal cancer and the End-of-Phase 1 meeting with the FDA",
+   "assetId": "lyl273-metastatic-colorecta-3",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Responses in at least 40% of patients treated with the new-process product, no further treatment-related deaths, and an FDA path to a single-arm pivotal trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526387890/d278670dex991.htm"
+  },
+  {
+   "date": "2028-08-08",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "About August 2028 (my estimate: filing late in 2027 and a priority review)",
+   "certainty": "estimated",
+   "event": "FDA decision on ronde-cel in third line or later",
+   "assetId": "ronde-cel-3l-large-b-cell-lymp-1",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 82,
+   "winLooksLike": "Approval with a label that shows the complete response rate and no unusual limits on where it is given. Approval also opens $50M of the loan.",
+   "sourceUrl": "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-o1udytml48tp.html"
+  },
+  {
+   "date": "2030-03-31",
+   "windowEnd": "2030-12-31",
+   "dateLabel": "During 2030 (my estimate; the registry has primary completion in December 2029)",
+   "certainty": "estimated",
+   "event": "PiNACLE-H2H: ronde-cel against Yescarta or Breyanzi in second line",
+   "assetId": "ronde-cel-2l-large-b-cell-lymp-2",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Longer event-free survival than the approved CAR-Ts, with no more severe neurotoxicity.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07188558"
+  }
+ ],
  "assets": [
   {
    "id": "ronde-cel-3l-large-b-cell-lymp-1",
    "drug": "Ronde-cel (LYL314, CD19/CD20 CAR-T)",
+   "brand": "none yet",
+   "codes": "LYL314; IMPT-314; rondecabtagene autoleucel",
    "indication": "3L+ large B-cell lymphoma (PiNACLE pivotal)",
-   "modality": "cell or gene therapy",
-   "target": "CD19 × CD20 CAR-T",
-   "mechanism": "CD19 × CD20 CAR-T",
+   "modality": "autologous CAR-T cell therapy",
+   "target": "CD19 and CD20",
+   "mechanism": "A patient's own T cells are collected, given a receptor that recognises either CD19 or CD20 on the lymphoma cell, grown and infused once. Two targets make it harder for the tumour to escape by losing one of them. The cells are also made to keep more of the young, long-lived type.",
    "stage": "Phase 3",
-   "stageDetail": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
-   "rights": "Wholly owned; RMAT and Fast Track",
+   "stageDetail": "Pivotal, one arm, no control group: the PiNACLE cohort is the Phase 2 part of a Phase 1/2 trial (NCT05826535), recruiting. It is staged as Phase 3 by the tracker's convention for a single-arm trial meant to support approval that is under way. About 100 patients are planned; 82 had been treated by 10 Nov 2026, and enrolment is due to finish by the end of 2026. Not a randomized Phase 3.",
+   "designations": "Breakthrough Therapy (announced 1 Dec 2026, for adults with relapsed or refractory large B-cell lymphoma); RMAT and Fast Track in third line or later. Orphan status covers only a narrow subtype.",
+   "rights": "Owned worldwide through the 2024 purchase of ImmPACT. Royalties are owed: low to mid single digits of worldwide sales to UCLA, and a low single digit of US sales to former ImmPACT holders. UCLA milestones are a few million dollars.",
    "econType": "owned",
-   "econNote": "Wholly owned; RMAT and Fast Track",
-   "netMarginPct": 55,
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "Analog CAR-Ts in 3L+ LBCL (Yescarta, Breyanzi) with a share haircut",
+   "netMarginPct": 35,
+   "econNote": "My estimate at peak: making and delivering the cells about 35% of sales, selling to transplant centres and marketing 19%, medical and safety work 5%, royalties 6% (UCLA about 4, former ImmPACT holders about 2; the filings give only ranges). That leaves 35%. No cost figure for ronde-cel has been published. For scale, Autolus's cost of sales and delivery were 79% of its CAR-T sales of $41M a quarter; the tracker has 45% before royalties for other cell therapies at larger scale. The old record had 55% and named no royalty. At 45% the model value is $16.52 a share, at 25% $12.22.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate; the second check cut it from $350M. The company counts 6,000 to 7,000 US patients a year in third line or later. I assume 1,500 of 6,500 (23%) receive a CAR-T: many are too frail, live far from a centre, take a bispecific antibody, or have already had a CAR-T in second line. That is a little under today's count, on my estimate: Breyanzi sold $359M in the US in the third quarter of 2026 for all its uses, and Yescarta about $294M worldwide (secondary); taking about 60% of the first and half of the second as US large B-cell lymphoma gives roughly 3,300 patients a year in all lines, and I take about half of them to be in third line or later (no source gives the split). The first draft had 1,800, which that count does not allow in a setting where Gilead's cell therapy sales fell 18% in the third quarter of 2026. Ronde-cel takes 40% of them, 600 patients. The share assumes that the gap in complete responses holds, and that a newer product can take the lead here: Breyanzi's sales for all its uses grew 46% in the same quarter and are now larger than Gilead's. At $450,000 net (list prices in 2025 were $503,580 for Yescarta and $531,350 for Breyanzi; less about 15% for discounts, my estimate) that is $270M. Add $30M elsewhere, where the company has no plan yet: $300M. The old record had $600M, which needs about 1,300 patients, a fifth of everyone in this setting. At half the peak the model value is $10.60, at the first draft's $350M $15.62, at $600M $21.90. With a share of 30%, 450 patients, the peak is about $235M and the model value $12.74.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
+   "launchYear": 2028.6,
    "yearsToPeak": 5,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 150,
+   "loeYear": 2040.6,
+   "loeBasis": "US biologic exclusivity: 12 years from an approval in about August 2028. This rests on the law, not on a patent. The one patent found that matches the two-target receptor (US 12,233,090) is expected to expire in December 2035; no filing says that it covers ronde-cel, and the 10-K gives no expiry year in the parts read. Exclusivity stops copies, not rival CAR-Ts.",
+   "remainingDevCostUSDm": 60,
    "milestonesUSDm": 0,
-   "posApprovalPct": 55,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 55,
-   "posRationale": "Single-arm pivotal trial in a validated CAR-T setting; BLA timing not confirmed",
-   "keyTrial": "",
-   "efficacy": "Single-arm pivotal trial in a validated CAR-T setting; BLA timing not confirmed",
-   "safety": "",
-   "evidenceGaps": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
-   "nextCatalyst": "PiNACLE pivotal data or BLA plans (approximate)",
-   "competition": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60% for a drug in its pivotal trial. Up about 20 points: 79% complete response in 75 patients, with the lower end of the range at 68%, against 51% to 54% for the approved CAR-Ts in their own trials; most of the pivotal patients are already in this figure; the approved CAR-Ts won this use on single-arm trials; and Breakthrough and RMAT status bring early FDA advice. Down about 10: severe neurotoxicity went from 5 of 58 to 11 of 82, so 6 more cases came with 24 more patients; a rival with the same two targets looked clean in Phase 1 and was then put on partial hold for this; several drugs are now approved here, so a single-arm trial has more to prove; no FDA agreement on about 100 patients has been published; and it would be the company's first inspection of its own plant. Result 70%. The next event is the mid-2027 pivotal data, 85%. At the plain base rate of 60% the model value is $13.29.",
+   "keyTrial": "PiNACLE, within NCT05826535: open label, one arm, third line or later. Primary endpoint in the registry: response rate by independent review (the 10-Q says best overall response; the December release adds duration of response). The whole trial plans 270 patients, with primary completion on 31 Dec 2028; the pivotal cohort is about 100.",
+   "efficacy": "Cut-off 10 Nov 2026, 82 treated and 75 evaluable: response 92% (69 of 75), complete response 79% (59 of 75; 95% range 68% to 87%). Of the complete responses 84% were kept at 6 months and 71% at 12. Free of progression: 75% at 6 months, 64% at 12. At the June 2026 cut, with 44 evaluable: 91%, 77% and 63% at 12 months.",
+   "safety": "In 82 treated: no severe cytokine release; severe neurotoxicity 13% (11 of 82), or 10% (5 of 52) with preventive dexamethasone; severe infection 10%; a severe inflammatory syndrome (IEC-HS) in 2 patients, resolved. The release says nothing on deaths in this cut.",
+   "evidenceGaps": "No control group. Results are given for patients treated and evaluable, not for everyone whose cells were collected; for Breyanzi that wider count cut the complete response from 54% to 43%. Median follow-up was 12 months for progression. By my arithmetic severe neurotoxicity was 20% (6 of 30) in patients without preventive dexamethasone.",
+   "nextCatalyst": "Pivotal data on about 100 patients, mid-2027.",
+   "competition": "Separate trials, so not a direct comparison. Yescarta: complete response 51%, severe neurotoxicity 31%. Breyanzi: 54%, about 10% pooled. Zamto-cel (Miltenyi, same two targets): 63.6% of 110, 52% free of progression at 12 months, severe neurotoxicity 1.8%. KITE-753 (Gilead, same two targets): 11 of 14 at the top dose in Phase 1, now on partial hold. Bispecific antibodies Epkinly and Columvi are approved in third line and come off the shelf.",
+   "categoryName": "Relapsed or refractory large B-cell lymphoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Yescarta (Gilead), Breyanzi (Bristol Myers Squibb), Kymriah (Novartis), zamto-cel (Miltenyi), KITE-753 (Gilead), Epkinly (Genmab and AbbVie), Columvi (Roche)",
    "risks": [
-    "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T."
+    "Severe neurotoxicity keeps rising as more patients are treated",
+    "The FDA asks for more than one single-arm trial",
+    "CAR-T moves to second line and bispecific antibodies take third line",
+    "Making cells for each patient costs more than assumed",
+    "Zamto-cel or a cleared KITE-753 arrives with less neurotoxicity"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.lyell.com",
-     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+     "name": "Lyell 8-K: ASH 2026 data for ronde-cel",
+     "date": "2026.12.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526496741/d199330d8k.htm"
     },
     {
-     "name": "2026 product or financial update · www.sec.gov",
+     "name": "Lyell release: third-line PiNACLE data (copy on StockTitan)",
+     "date": "2026.12.14",
+     "url": "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-o1udytml48tp.html"
+    },
+    {
+     "name": "Lyell 8-K: Breakthrough Therapy designation",
+     "date": "2026.12.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526482987/d352261d8k.htm"
+    },
+    {
+     "name": "Lyell 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
      "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
     },
     {
-     "name": "Q3 2026 results · ir.lyell.com",
-     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+     "name": "Lyell third-quarter 2026 release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070161/lyel-20261104x8kexx991.htm"
     },
     {
-     "name": "Lyell pipeline",
-     "url": "https://www.lyell.com/pipeline/"
+     "name": "Lyell 10-K for 2025",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm"
     },
     {
-     "name": "Stockanalysis LYEL balance sheet",
-     "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+     "name": "ClinicalTrials.gov NCT05826535 (ronde-cel Phase 1/2, includes PiNACLE)",
+     "date": "2026.08.25",
+     "url": "https://clinicaltrials.gov/study/NCT05826535"
+    },
+    {
+     "name": "Yescarta US label (DailyMed)",
+     "date": "2026.08",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b70606e-b99c-4272-a0f1-b5523cce0c59"
+    },
+    {
+     "name": "Breyanzi US label (DailyMed)",
+     "date": "2026.11",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=594bb413-af3b-4b97-afb3-bfe2b174f2ed"
+    },
+    {
+     "name": "ASH 2026 abstract 616: zamto-cel",
+     "date": "2026.11.04",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691190"
+    },
+    {
+     "name": "CancerNetwork: partial clinical hold on KITE-753 (news)",
+     "date": "2026.11.02",
+     "url": "https://www.cancernetwork.com/view/kite-753-trials-in-r-r-dlbcl-placed-on-partial-clinical-hold-for-icans"
+    },
+    {
+     "name": "Bristol Myers Squibb third-quarter 2026 release (8-K exhibit)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm"
+    },
+    {
+     "name": "Gilead third-quarter 2026 release (copy on BioSpace)",
+     "date": "2026.10",
+     "url": "https://biospace.com/press-releases/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "CAR-T list prices (Health Management, Policy and Innovation; secondary)",
+     "date": "2026.02.18",
+     "url": "https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/"
+    },
+    {
+     "name": "US patent 12,233,090 (Google Patents)",
+     "date": "2025.02.25",
+     "url": "https://patents.google.com/patent/US12233090B2/en"
     }
    ]
   },
   {
    "id": "ronde-cel-2l-large-b-cell-lymp-2",
    "drug": "Ronde-cel (LYL314)",
+   "brand": "none yet",
+   "codes": "LYL314; IMPT-314; rondecabtagene autoleucel",
    "indication": "2L large B-cell lymphoma (PiNACLE-H2H, randomized)",
-   "modality": "cell or gene therapy",
-   "target": "CD19 × CD20 CAR-T",
-   "mechanism": "CD19 × CD20 CAR-T",
+   "modality": "autologous CAR-T cell therapy",
+   "target": "CD19 and CD20",
+   "mechanism": "The same product as in third line, given one step earlier: after the first chemotherapy has failed or the lymphoma has come back within a year.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned",
+   "stageDetail": "PiNACLE-H2H (NCT07188558), recruiting at 44 sites: 400 patients, 1 to 1, open label, against the doctor's choice of Yescarta or Breyanzi. First patient dosed in February 2026. It has reported nothing; the second-line data shown so far come from a single-arm cohort of the Phase 1/2 trial.",
+   "designations": "RMAT in second line; the Breakthrough wording is not limited by line.",
+   "rights": "As in third line: owned worldwide, with royalties to UCLA and to former ImmPACT holders.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 55,
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "Incremental 2L market vs liso-cel or axi-cel; consensus 2032 revenue $1.1bn",
+   "netMarginPct": 42,
+   "econNote": "My estimate at peak: making and delivering the cells 33%, selling 15%, medical and safety 4%, royalties 6%. That leaves 42%, more than in third line because the plant and the centres are already paid for. The old record had 55% with no royalty. At 50% the model value is $15.28.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, on top of third line and only if the head-to-head trial is won. The company counts 12,000 to 15,000 US patients a year in second line. I assume 2,600 of 13,500 (19%) receive a CAR-T in second line by the mid-2030s, against about 1,650 today on my count, and that ronde-cel, having beaten both leaders, takes 38% of them, 980 patients, at $450,000 net: $441M. Add $59M elsewhere: $500M. The first draft reached the same 980 patients as 28% of 3,500; the second check kept the figure and changed the split, because 3,500 is more than twice today's count and 28% is low for a product that has won such a trial. Each patient is counted in one line only. With third line that is 1,580 US patients a year, 39% of the 4,100 assumed to receive a CAR-T in this disease by then, and about half of today's 3,300. The owner's separate valuation has $748M for the two together (2,200 infusions at $340,000). At half the peak the model value is $11.97, at twice $19.15.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031,
+   "launchYear": 2031.5,
    "yearsToPeak": 5,
-   "loeYear": 2042,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 200,
+   "loeYear": 2040.6,
+   "loeBasis": "The same product, so the same 12 years from its first approval, about August 2040. A second approval does not normally start a new 12 years, so the old record's 2042 is not supported.",
+   "remainingDevCostUSDm": 170,
    "milestonesUSDm": 0,
-   "posApprovalPct": 30,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 30,
-   "posRationale": "Head-to-head versus approved CAR-Ts raises the bar; earlier-stage enrolment No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
-   "safety": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60% for a Phase 3 trial. Down 25 points, because this one must show longer event-free survival than drugs that already work. The early data do not show that it will: complete response 73% (29 of 40, range 56% to 85%) against 65% for Yescarta and 66% for Breyanzi in their randomized trials. In its favour, 86% of Lyell's patients had not responded to first treatment, a harder group, and 63% were free of progression at 12 months. A secondary report says the trial aims for superiority with 90% power and has an interim look; no date is given. Result 35%; the readout itself 40%. At the plain base rate of 60% the model value is $17.79. If the trial fails this line loses its development cost and the third-line use may suffer too, which is not modelled.",
+   "keyTrial": "PiNACLE-H2H (NCT07188558): 400 patients, event-free survival, primary completion December 2029 (estimate in the registry). US, Canada and Australia.",
+   "efficacy": "Single-arm cohort, cut-off 10 Nov 2026, 43 treated and 40 evaluable: response 93%, complete response 73% (29 of 40). Of the complete responses 96% were kept at 6 months and 79% at 12. Free of progression: 79% at 6 months, 63% at 12.",
+   "safety": "In 43 treated: no severe cytokine release; severe neurotoxicity 9% (4 of 43), or 7% (2 of 28) with preventive dexamethasone; severe infection 7%; no fatal side effects reported.",
+   "evidenceGaps": "Nothing from the randomized trial. The company promised a progress update in the second half of 2026 and none was found. No enrolment count has been given.",
+   "nextCatalyst": "An enrolment update; the main result about 2030.",
+   "competition": "Yescarta (event-free survival 8.3 months against 2.0 for older care) and Breyanzi (10.1 against 2.3) are approved here. KITE-753 has its own 550-patient trial against Yescarta, with primary completion in May 2031, now on partial hold. Zamto-cel beat chemotherapy in Europe (6.2 against 2.5 months; trade reports).",
+   "categoryName": "Relapsed or refractory large B-cell lymphoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Yescarta (Gilead), Breyanzi (Bristol Myers Squibb), KITE-753 (Gilead), zamto-cel (Miltenyi)",
    "risks": [
-    "Head-to-head versus approved CAR-Ts raises the bar; earlier-stage enrolment"
+    "Ronde-cel is as good as the approved CAR-Ts but not better",
+    "Enrolment is slow because the comparators can be had without a trial",
+    "First-line drugs cure more patients and shrink the pool",
+    "The company cannot fund the trial to its end"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.lyell.com",
-     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+     "name": "Lyell 8-K: ASH 2026 data for ronde-cel",
+     "date": "2026.12.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526496741/d199330d8k.htm"
     },
     {
-     "name": "2026 product or financial update · www.sec.gov",
+     "name": "Lyell release: second-line data (copy on StockTitan)",
+     "date": "2026.12.12",
+     "url": "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-6vb2hncndzcs.html"
+    },
+    {
+     "name": "Lyell 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
      "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
     },
     {
-     "name": "Q3 2026 results · ir.lyell.com",
-     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+     "name": "Lyell third-quarter 2026 release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070161/lyel-20261104x8kexx991.htm"
     },
     {
-     "name": "Lyell pipeline",
-     "url": "https://www.lyell.com/pipeline/"
+     "name": "ClinicalTrials.gov NCT07188558 (PiNACLE-H2H)",
+     "date": "2026.11.04",
+     "url": "https://clinicaltrials.gov/study/NCT07188558"
     },
     {
-     "name": "Stockanalysis LYEL balance sheet",
-     "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+     "name": "Yescarta US label (DailyMed)",
+     "date": "2026.08",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b70606e-b99c-4272-a0f1-b5523cce0c59"
+    },
+    {
+     "name": "Breyanzi US label (DailyMed)",
+     "date": "2026.11",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=594bb413-af3b-4b97-afb3-bfe2b174f2ed"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07479797 (KITE-753 Phase 3)",
+     "date": "2026.10.26",
+     "url": "https://clinicaltrials.gov/study/NCT07479797"
+    },
+    {
+     "name": "CancerNetwork: partial clinical hold on KITE-753 (news)",
+     "date": "2026.11.02",
+     "url": "https://www.cancernetwork.com/view/kite-753-trials-in-r-r-dlbcl-placed-on-partial-clinical-hold-for-icans"
+    },
+    {
+     "name": "Bristol Myers Squibb third-quarter 2026 release (8-K exhibit)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm"
+    },
+    {
+     "name": "Gilead third-quarter 2026 release (copy on BioSpace)",
+     "date": "2026.10",
+     "url": "https://biospace.com/press-releases/gilead-sciences-announces-third-quarter-2026-financial-results"
     }
    ]
   },
   {
    "id": "lyl273-metastatic-colorecta-3",
    "drug": "LYL273 (GCC CAR-T)",
+   "brand": "none yet",
+   "codes": "LYL273",
    "indication": "Metastatic colorectal cancer",
-   "modality": "cell or gene therapy",
-   "target": "GCC CAR-T",
-   "mechanism": "GCC CAR-T",
+   "modality": "autologous CAR-T cell therapy",
+   "target": "GCC (guanylyl cyclase C)",
+   "mechanism": "A patient's own T cells are armed against GCC, a protein found on colorectal tumours and on the lining of the gut. The gut is where the main side effects come from.",
    "stage": "Phase 1",
-   "stageDetail": "",
-   "rights": "Wholly owned; Fast Track",
+   "stageDetail": "CARABINER (NCT05319314) was amended in June 2026 to a Phase 1/2 trial of 155 patients at 5 US sites, recruiting. It is kept at Phase 1 here: the dose is still being raised, to 4 million cells per kg, and the End-of-Phase 1 meeting with the FDA has not been held.",
+   "designations": "Fast Track.",
+   "rights": "Licensed in November 2025 from Innovative Cellular Therapeutics, worldwide except mainland China, Hong Kong, Macau and Taiwan. Paid so far: $40M and 3.0M shares. Still possible: $30M on a clinical milestone, up to $115M for late-stage regulatory steps, up to $675M on sales and up to 0.75M shares. Royalties: mid single digits up to 10% in the US, less elsewhere.",
    "econType": "owned",
-   "econNote": "Wholly owned; Fast Track",
-   "netMarginPct": 55,
-   "peakSalesUSDm": 500,
-   "peakSalesBasis": "Placeholder; solid-tumour CAR-T unproven",
+   "netMarginPct": 33,
+   "econNote": "My estimate at peak: making and delivering the cells 35%, selling and medical 18%, royalties 8%, and 6% to cover milestones owed from approval onwards (the $115M regulatory part and about $150M of the sales part, spread over some $4 billion of sales). That leaves 33%. The $30M clinical milestone is in the development cost, once. The old record had 55% and no milestones.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, with weak support. About 53,000 Americans die of colorectal cancer each year (10-K). No count of those treated in third line was found; I assume about 20,000. About 4.5% of them, 890 patients, at $450,000 net is $400M. The share is small because the gut side effects need a specialist centre. The old record had $500M as a placeholder. At twice the peak the model value is $15.02.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2032,
+   "launchYear": 2032.5,
    "yearsToPeak": 6,
-   "loeYear": 2044,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 200,
+   "loeYear": 2044.5,
+   "loeBasis": "My estimate: 12 years of US biologic exclusivity from an approval in mid-2032. No patent expiry was found.",
+   "remainingDevCostUSDm": 160,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
    "posApprovalPct": 8,
    "posBaseRatePct": 10,
-   "posNextCatalystPct": 8,
-   "posRationale": "Solid-tumour cell therapy Phase 1; below base rate No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Solid-tumour cell therapy Phase 1; below base rate",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Base rate 10% for Phase 1. Up: 4 of 6 patients responded at the higher dose, where approved third-line drugs manage 6% or less, and a study in China had 40% of 15. Down: no CAR-T is approved in this kind of solid tumour; one patient died of a fungal infection after severe gut toxicity; the data and the FDA meeting slipped from late 2026 to 2027 with no reason given; and the product now comes from a new process. Result 8%; the 2027 data 40%. At 15% the model value is $14.40. The line is worth less than zero because the engine charges a weighted part of the full plan; the company could stop after the 2027 data. With the line at zero and no cost the model value is $14.86.",
+   "keyTrial": "CARABINER (NCT05319314): Phase 1/2, one arm, 155 planned, primary completion June 2028 (estimate). The Phase 2 part could support approval if the FDA agrees.",
+   "efficacy": "Cut-off 28 Oct 2025, 12 patients: response 50%; at the higher dose 67% (4 of 6), with a median of 7.8 months free of progression. No new response data were given in 2026. China study, 15 patients: response 40%, median survival 22.8 months.",
+   "safety": "One death at the higher dose, a fungal infection 48 days after infusion that followed severe diarrhoea and bowel inflammation. By May 2026, with 19 enrolled, diarrhoea or colitis of grade 2 or worse fell from 55% (9 patients) to 10% (10 patients) with preventive gut drugs.",
+   "evidenceGaps": "Six patients at the dose that matters. No response data from the new manufacturing process or with the preventive drugs, one of which suppresses the immune system.",
+   "nextCatalyst": "New data and the FDA meeting during 2027.",
+   "competition": "Approved third-line drugs (Lonsurf with bevacizumab, Fruzaqla, Stivarga) help little. Zanzalintinib with atezolizumab lengthened survival to 10.9 months from 9.4; FDA date 3 Mar 2027. Two earlier GCC drugs from large companies were stopped.",
+   "categoryName": "Metastatic colorectal cancer, third line or later",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Lonsurf with bevacizumab, Fruzaqla, Stivarga, zanzalintinib",
    "risks": [
-    "Solid-tumour cell therapy Phase 1; below base rate"
+    "Gut toxicity limits the dose",
+    "Responses do not repeat with the new process",
+    "The company cannot afford a pivotal trial of a second drug"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.lyell.com",
-     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+     "name": "Lyell release: LYL273 licence and first data (copy on Finviz)",
+     "date": "2025.11.10",
+     "url": "https://finviz.com/news/224363/lyell-immunopharma-acquires-exclusive-global-rights-to-a-next-generation-car-t-cell-product-candidate-in-clinical-development-for-metastatic-colorectal-cancer"
     },
     {
-     "name": "2026 product or financial update · www.sec.gov",
+     "name": "Lyell release: LYL273 safety update and new trial design (copy on BioSpace)",
+     "date": "2026.06.08",
+     "url": "https://www.biospace.com/press-releases/lyell-immunopharma-provides-update-on-safety-profile-of-lyl273-in-relapsed-or-refractory-metastatic-colorectal-cancer-and-amends-phase-1-trial-to-phase-1-2-expansion"
+    },
+    {
+     "name": "Lyell release: LYL273 manufacturing transfer and new timeline (8-K exhibit)",
+     "date": "2026.09.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526387890/d278670dex991.htm"
+    },
+    {
+     "name": "Lyell 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
      "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
     },
     {
-     "name": "Q3 2026 results · ir.lyell.com",
-     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+     "name": "Lyell 10-K for 2025",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm"
     },
     {
-     "name": "Lyell pipeline",
-     "url": "https://www.lyell.com/pipeline/"
+     "name": "ClinicalTrials.gov NCT05319314 (LYL273)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT05319314"
     },
     {
-     "name": "Stockanalysis LYEL balance sheet",
-     "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+     "name": "China study of the GCC CAR-T, JAMA Oncology (search extract)",
+     "date": "2024.09.19",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11413756/"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-06-30",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "2027-06 estimate",
-   "certainty": "estimated",
-   "event": "PiNACLE pivotal data or BLA plans (approximate)",
-   "assetId": "ronde-cel-3l-large-b-cell-lymp-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 55,
-   "winLooksLike": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
-   "sourceUrl": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 35,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $35M per quarter.",
-  "untilYear": 2030,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 146,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "2026 product or financial update · ir.lyell.com",
-   "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
-  },
-  {
-   "name": "2026 product or financial update · www.sec.gov",
+   "name": "Lyell 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
    "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
   },
   {
-   "name": "Q3 2026 results · ir.lyell.com",
-   "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+   "name": "Lyell third-quarter 2026 release (8-K exhibit)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070161/lyel-20261104x8kexx991.htm"
   },
   {
-   "name": "Lyell pipeline",
-   "url": "https://www.lyell.com/pipeline/"
+   "name": "Lyell 8-K: private placement",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526446317/d158628d8k.htm"
   },
   {
-   "name": "Stockanalysis LYEL balance sheet",
-   "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+   "name": "Lyell S-3: resale registration and share count",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm"
+  },
+  {
+   "name": "Lyell 8-K: Oxford Finance loan facility",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm"
+  },
+  {
+   "name": "Oxford Finance loan agreement (8-K exhibit)",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954dex101.htm"
+  },
+  {
+   "name": "Lyell release on the loan (copy on StockTitan)",
+   "date": "2026.12.10",
+   "url": "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-secures-up-to-175-million-in-non-dilutive-lqr7otbqpf09.html"
+  },
+  {
+   "name": "Lyell 8-K: ASH 2026 data for ronde-cel",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526496741/d199330d8k.htm"
+  },
+  {
+   "name": "Lyell release: third-line PiNACLE data (copy on StockTitan)",
+   "date": "2026.12.14",
+   "url": "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-o1udytml48tp.html"
+  },
+  {
+   "name": "Lyell release: second-line data (copy on StockTitan)",
+   "date": "2026.12.12",
+   "url": "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-6vb2hncndzcs.html"
+  },
+  {
+   "name": "Lyell 8-K: Breakthrough Therapy designation",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526482987/d352261d8k.htm"
+  },
+  {
+   "name": "Lyell release: LYL273 manufacturing transfer and new timeline (8-K exhibit)",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526387890/d278670dex991.htm"
+  },
+  {
+   "name": "Lyell 10-K for 2025",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm"
+  },
+  {
+   "name": "Lyell full-year 2025 release (8-K exhibit)",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026017244/lyel-20260312x8kexx991.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05826535 (ronde-cel Phase 1/2, includes PiNACLE)",
+   "date": "2026.08.25",
+   "url": "https://clinicaltrials.gov/study/NCT05826535"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07188558 (PiNACLE-H2H)",
+   "date": "2026.11.04",
+   "url": "https://clinicaltrials.gov/study/NCT07188558"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05319314 (LYL273)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05319314"
+  },
+  {
+   "name": "CancerNetwork: partial clinical hold on KITE-753 (news)",
+   "date": "2026.11.02",
+   "url": "https://www.cancernetwork.com/view/kite-753-trials-in-r-r-dlbcl-placed-on-partial-clinical-hold-for-icans"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07479797 (KITE-753 Phase 3)",
+   "date": "2026.10.26",
+   "url": "https://clinicaltrials.gov/study/NCT07479797"
+  },
+  {
+   "name": "ASH 2026 abstract 616: zamto-cel",
+   "date": "2026.11.04",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691190"
+  },
+  {
+   "name": "Yescarta US label (DailyMed)",
+   "date": "2026.08",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b70606e-b99c-4272-a0f1-b5523cce0c59"
+  },
+  {
+   "name": "Breyanzi US label (DailyMed)",
+   "date": "2026.11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=594bb413-af3b-4b97-afb3-bfe2b174f2ed"
+  },
+  {
+   "name": "Bristol Myers Squibb third-quarter 2026 release (8-K exhibit)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm"
+  },
+  {
+   "name": "Gilead third-quarter 2026 release (copy on BioSpace)",
+   "date": "2026.10",
+   "url": "https://biospace.com/press-releases/gilead-sciences-announces-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "CAR-T list prices (Health Management, Policy and Innovation; secondary)",
+   "date": "2026.02.18",
+   "url": "https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/"
+  },
+  {
+   "name": "US patent 12,233,090 (Google Patents)",
+   "date": "2025.02.25",
+   "url": "https://patents.google.com/patent/US12233090B2/en"
+  },
+  {
+   "name": "OncLive: Epkinly misses overall survival (search extract)",
+   "date": "2026.07.24",
+   "url": "https://www.onclive.com/view/epcoritamab-misses-sole-us-primary-end-point-of-overall-survival-in-r-r-dlbcl"
+  },
+  {
+   "name": "Lyell release: LYL273 licence and first data (copy on Finviz)",
+   "date": "2025.11.10",
+   "url": "https://finviz.com/news/224363/lyell-immunopharma-acquires-exclusive-global-rights-to-a-next-generation-car-t-cell-product-candidate-in-clinical-development-for-metastatic-colorectal-cancer"
+  },
+  {
+   "name": "Lyell release: LYL273 safety update and new trial design (copy on BioSpace)",
+   "date": "2026.06.08",
+   "url": "https://www.biospace.com/press-releases/lyell-immunopharma-provides-update-on-safety-profile-of-lyl273-in-relapsed-or-refractory-metastatic-colorectal-cancer-and-amends-phase-1-trial-to-phase-1-2-expansion"
+  },
+  {
+   "name": "China study of the GCC CAR-T, JAMA Oncology (search extract)",
+   "date": "2024.09.19",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11413756/"
+  },
+  {
+   "name": "Investing.com: Lucid Capital Markets starts coverage of Lyell (news report)",
+   "date": "2025.09.26",
+   "url": "https://ng.investing.com/news/analyst-ratings/lucid-capital-markets-initiates-lyell-immunopharma-stock-with-buy-rating-93CH-2121016"
+  },
+  {
+   "name": "LYEL daily closing prices (Yahoo Finance)",
+   "date": "2026.12.22",
+   "url": "https://finance.yahoo.com/quote/LYEL/history/"
   }
  ],
- "_verified": false
+ "researchNotes": "Researched on 22 Dec 2026 to replace a single-pass record of 15 Dec, from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. sec.gov documents were read through a page-reading tool, not as raw text. The company's own site refused automated reading, so several releases were read as copies on StockTitan, BioSpace or Finviz. Model check (valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $14.92): ronde-cel third line $190.5M ($295.5M if approval were certain), second line $24.8M ($314.1M), LYL273 -$16.1M ($147.9M); drugs $199.2M, plus cash $289.1M less debt $20.7M = equity $467.6M, $14.37 a share (-4%). After costs $8.70 (-42%; spending with a present value of $332.4M, and the $375M raise as 26.1M new shares at $14.37, the model value per share, because it is below the share price). Stress test $8.71 (-42%); stress test after costs $4.92 (-67%; it also takes off $37.3M of LYL273 development). Sensitivities (model value a share, then after costs). Third line: peak sales at half $10.60 and $5.71; launch, exclusivity and the end of the yearly spending a year later, with a raise $85M larger, $13.89 and $7.79; odds at the plain base rate of 60% $13.29 and $7.82; certain $17.59 and $10.66; failing, with its cost spent, $6.84 and $3.03. Second line: odds 60% $17.79 and $10.77, zero with no cost $13.61 and $8.07. LYL273 at zero with no cost $14.86 and $9.11. Net price a third lower on all lines $10.05 and $5.29. Every approval certain $31.52 and $18.52. Discount rate 10.5% (the rate for a company with sales) $16.11 and $9.69, 13.5% $12.92 and $7.64. Yearly spending 20% higher $7.56 after costs, 20% lower $9.83, with the raise unchanged. The raise at half the share price $6.16; no raise $4.15, which means the plan cannot be paid for from present cash alone. The loan left out on both sides $14.39 and $8.72. The third-line peak at which the model value equals the price is about $320M; for the value after costs it is about $730M. Main judgment calls, in order. (1) Peak sales: $300M and $500M, against $600M and $700M before, from patients who can reach a CAR-T. (2) What Lyell keeps: 35% and 42%, not 55%, because each dose is made for one patient and two royalties are owed. (3) Yearly spending of $110M, not $35M; the split of technical operations between the drugs' lines and the yearly figure is an assumption, since the filing does not divide that line. (4) Odds of 70% in third line, up from 55%, because 75 of about 100 pivotal patients are already reported. (5) Exclusivity to 2040.6 on both lines. Counted once: the placement is in cash and in the share count, and no longer also in other assets. The loan is in cash and in debt. Each lymphoma patient is in one line. The $30M LYL273 milestone is in its development cost, and later milestones and royalties are in its margin. Rent is in the yearly spending, not in debt. Trial costs are on the drug lines and not in the yearly spending. Selling after launch is in the margin and, as cash only, in the schedule behind the raise. Development cost, my estimates, since the filings read give none by trial. Third line $60M: about 18 more patients, follow-up to 2028, plant validation and the filing. Second line $170M: 400 patients at about $290,000 on average, including part of the comparator's price, plus sites and the filing (a little over $50M). LYL273 $160M: about 136 more patients, a pivotal part, plant work and the $30M milestone. The engine charges the first two in full and LYL273 at a weight of 32%. The owner's separate valuation (data/src/independent/LYEL.json, 15 Dec 2026) has $4.01 a share, against $8.70 after costs here. Both are below the price; the second check went through each difference. Patients and price: it has $748M at peak for ronde-cel in all lines, 2,200 infusions a year at $340,000; this record has $800M if both uses are approved, 1,580 US patients at $450,000. The evidence supports the higher price (list prices above $500,000 and Medicare outpatient payments above $560,000; $340,000 is close to Medicare's base payment to a hospital for an inpatient stay, $314,231 in fiscal 2026, which is not what the maker receives; the Medicare figures are search extracts) and the lower count (2,200 would be two thirds of today's use in all lines on my estimate). Odds: 42% there for one launch of the whole franchise, against 70% in third line and 35% in second here. The evidence supports more than 42% for a third-line approval (79% complete response in 75 of about 100 pivotal patients, Breakthrough status, and the single-arm route the approved CAR-Ts took), but most of the owner's $748M needs second line, where the 35% here is below its 42%. Weighted by the odds, peak sales are about $314M there and $385M here. Launch: 2029 there, August 2028 here; the guided filing in the second half of 2027 supports 2028 if nothing slips, and a first inspection of the company's own plant is a reason for the owner's caution (a year later the model value here is $13.89). Money to be raised: $223M there, on the path where the drug launches, sold a fifth below the lower of the price and the value; $375M here, at $14.37. The figure here is larger because it pays for the head-to-head trial and LYL273 in full; the company's own statement that its cash lasts only into 2028 supports a raise of at least the owner's size before any sales. Costs, the largest difference: it charges $158M to $172M a year of fixed cost for the life of the drug on a 52% margin, and spends $196M of the cash if the drug fails; this record charges $110M a year to 2030.6, then relies on margins of 35% and 42%, and keeps the cash whatever happens. The company's cost base of about $201M a year supports the owner's caution: charged to 2033.5 the value after costs here is $5.65. Cash and shares: it starts from $213M, adds $75M and $20M, takes off $36M of spending to the end of 2026 and $20M of debt, and divides by 39.43M shares. The filings support $194.0M (the $213M includes $19.0M of stakes in private companies) and about 32.544M shares (the 39.43M counts the placement twice); this record takes nothing off for spending since September, by the tracker's rule. The two errors nearly cancel: the owner's own arithmetic on the filed cash and share count gives about $4.25 (my rerun; its file is not changed). Consistency with the tracker. The first-pass row (28 Nov 2026) has $213M of cash, 32M diluted shares, $600M, $700M and $500M of peak sales and a 55% margin: the old record's inputs, replaced here for the reasons above. The ASH 2026 brief counted severe neurotoxicity no higher than 9% as part of a good result; it came in at 13%, while complete response (79%) and 12-month progression-free survival (64%) met its good case. Allogene's record has cema-cel at about $380,000 net and 28% after about 17% of royalties, and CRISPR's has an off-the-shelf CAR-T at $400,000: ronde-cel is higher because it would sit beside list prices above $500,000, with a net price close to the 90% of list in the Autolus record. Allogene's cema-cel, given after first treatment, would shrink the pool here if it works. Genmab's record has about 25,000 new US cases a year where Lyell says about 30,000 patients; the counts by line used here are Lyell's. Not confirmed from a primary source: that the $20M loan was funded; the placement's net proceeds; Yescarta's sales in the third quarter ($294M; another report has $249M); list prices; net prices; cost per dose; how many PiNACLE patients had cells collected but were not infused; deaths in the third-line cohort; the patent position; the head-to-head trial's statistical plan; the trigger of the $30M LYL273 milestone. The 10-Q's liquidity and risk sections could not be read. The company said its plant can make more than 3,000 doses a year in November 2026, up from more than 1,200 in September, without explaining the change; neither figure limits this model. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the saved ClinicalTrials.gov records; read again for this check: the placement 8-K, notes 14 and 15 and the start of the discussion section of the third-quarter 10-Q, the owner's valuation with its arithmetic, the daily closing prices, and the EDGAR filing list, which shows nothing filed after 15 Dec 2026 and no prospectus supplement since the placement). One input changed, and the raise with it. Third-line peak sales fell from $350M to $300M. The draft had 1,800 US patients a year receiving a CAR-T in third line or later. Its own count from Breyanzi and Yescarta sales is about 3,300 a year in all lines today; about half of them are in third line or later on the second check's estimate, and the record itself expects that setting to shrink as CAR-T moves to second line and bispecific antibodies spread. 1,500 is used, and ronde-cel's 40% of them is 600 patients, not 720. The raise, on the same cash schedule with less gross profit from the first sales, moved from $370M to $375M. Model value $15.62 to $14.37 a share; value after costs $9.52 to $8.70; stress test $9.33 to $8.71; stress test after costs $5.30 to $4.92. The model value is now below the price, so the engine counts the new shares at the model value and not at the price. Text changed: the second-line count keeps its 980 patients and $500M but is now 38% of 2,600, not 28% of 3,500; the yearly spending is set out on the 10-Q's segment note, which the draft had not used; the note on the owner's valuation now covers its raise, its cash bridge and what its own arithmetic gives on the filed figures; the Lucid Capital Markets figures are dated and sourced; the share price at the start of 2026 is given as the last close of 2025. Kept: cash of $289.1M (the reported $194.0M, the placement at $80.0M less an assumed 6%, and the first loan draw, which is in the debt as well), debt of $20.7M and 32.544M shares; yearly spending of $110M to 2030.6; the stages, with the single-arm PiNACLE cohort entered as Phase 3 because it is the trial meant to support approval and the registry shows it recruiting, and LYL273 at Phase 1 because the dose is still being raised and each patient is treated once; odds of 70%, 35% and 8%; second-line peak sales of $500M and LYL273's $400M; margins of 35%, 42% and 33%; launches in 2028.6, 2031.5 and 2032.5; exclusivity to 2040.6 and 2044.5; development of $60M, $170M and $160M; no milestones to be received; other assets at zero; the seven catalysts; the read and both grades. Judged and left. (1) The margins are 41% and 48% before royalties, inside the 35% to 50% the tracker uses for cell therapies. The Autolus record, built on reported costs, has 17% for a first CAR-T at $220M of sales, so the third-line figure is not cautious (at 25% the model value is $12.22); the second-line figure is low for added sales through a plant already paid for (at 50%, $15.28). (2) The 40% share in third line rests on single-arm results; at 30% the model value is $12.74. (3) The third-line launch in 2028.6 is the middle of the window that a filing in the second half of 2027 allows (March to December 2028), and it needs a first inspection of the company's own plant to pass without delay. (4) Half of technical operations stays in the yearly spending; with all of it on the drug lines the model value would be $13.04 and the value after costs $8.57. (5) LYL273's plan is in the raise in full though the model weights its cost at 32%. (6) Options: the 1.38M not yet exercisable have an average price of about $20.96 (my arithmetic from the 10-Q's totals), so some are probably below $14.92; 0.3M more shares would take $0.13 off the model value. Not confirmed from a primary source, beyond the list above: the cost of the placement (the 8-K and the 10-Q give only the gross figure); any sale of shares at the market since September; the trigger that starts the loan's minimum-cash rule (in one extract of the agreement and not in the other); the split of today's CAR-T use between second and third line; the 10-Q's liquidity section, which the reading tool again did not reach. Analyst figures and share prices come from data sites. Words quoted from SEC filings were read through a page-reading tool, not as raw text.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares ended 2025 at $30.78, fell to $7.51 on 13 Oct 2026, and rose 43% on 4 Nov, from $10.77 to $15.43, when the company gave new ronde-cel data and sold $80M of shares. They reached $17.99 on 1 Dec with the Breakthrough news. On 14 Dec, the day the third-line data came out, they fell 16% to $13.12; no reason was stated, and the rise in severe neurotoxicity to 13% is my reading. They closed at $14.92 on 22 Dec. The diluted market value of $485.6M, plus $20.7M of debt and less $289.1M of cash, is $217M for the drugs. The model has third-line ronde-cel at $191M, second-line at $25M and LYL273 at -$16M, $199M together. The spending the model leaves out has a present value of $332M, more than all three.",
+  "marketFears": [
+   "Severe neurotoxicity rises further as more patients are treated",
+   "Third-line CAR-T is a shrinking market as bispecific antibodies spread",
+   "Beating Yescarta and Breyanzi head to head is unproven and years away",
+   "Large share sales are needed before any profit",
+   "LYL273 has slipped a year and has one treatment-linked death"
+  ],
+  "closesGap": [
+   {
+    "event": "Pivotal PiNACLE data (guided mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "LYL273 data and FDA meeting (guided 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "FDA decision in third line (my estimate)",
+    "date": "2028-08-08"
+   },
+   {
+    "event": "Head-to-head result in second line (my estimate)",
+    "date": "2030-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Third-line approval alone does not pay for the company: with approval certain and nothing else changed, the value after costs is $10.66.",
+   "My schedule uses about $179M in 2027, $5.50 a share, before any FDA decision.",
+   "A raise of $375M is 77% of today's market value.",
+   "The loan is secured on almost everything except the patents, and larger draws bring a minimum-cash rule.",
+   "The head-to-head trial can end with ronde-cel equal to its rivals, which would close the larger market."
+  ],
+  "financing": "Cash and securities $194.0M at 30 Sep 2026; $289.1M with the placement and the first loan draw. Operating cash use was $107.0M in nine months of 2026: $38.5M, $33.9M and $34.6M by quarter. The company has raised about $132M from share sales in 2026: $50M at $25.61 in March, $1.7M at the market, and $80M at $10.77 in November. It says its cash lasts into 2028, which covers the pivotal data and the filing but probably not the FDA decision I expect in August 2028. A sale of shares after the mid-2027 data is the likely next step (my view).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $467.6M, $14.37 a diluted share against $14.92 (-4%): close to the price. $8.25 of it is cash less debt. After $110M a year of spending to 2030.6 and a $375M raise it is $8.70 (-42%). The stress test gives $8.71 (-42%), and $4.92 with the costs as well (-67%). The old record's $22.89 rested on $1,300M of ronde-cel sales at a 55% margin and only $35M a year of other spending. To bring the value after costs up to the price, third-line sales would have to peak at about $730M. What could change the read: a partner that shares the cost, a clean pivotal result with neurotoxicity back under 10%, or an early win in the head-to-head trial."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Ronde-cel, one-time CD19/CD20 CAR-T for large B-cell lymphoma",
+  "reason": "Good early results and Breakthrough status, but no approval, no controlled data and strong rivals with the same or similar targets. Approval would bring 12 years of US biologic exclusivity, which stops copies and not better CAR-Ts. The one matching patent found ends in 2035. The company's own plant is an asset only if there is a product to fill it. Graded Unproven.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "CAR-Ts with the same two targets and less neurotoxicity",
+   "Bispecific antibodies and CAR-Ts made inside the body, which need no cell collection",
+   "New shares before the first profit"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 110,
+  "annualBasis": "From the third-quarter 2026 accounts. Research cost was $40.9M and administration $9.3M, $50.2M together. The 10-Q's segment note splits that total by function, before stock pay and depreciation: clinical development $16.3M, technical operations $12.8M (the cell plant and its staff), support functions $4.6M, lease costs $3.7M, operations management $2.8M and research activities $3.2M. The drugs' own lines carry clinical development and half of technical operations (an assumption: the filing does not say how much of the plant's cost is cells for the trials and work for the filing). The yearly figure holds the rest: the four overhead and research lines, $14.4M; the other half of technical operations, $6.4M; stock pay, $4.5M; and depreciation, about $2.1M (the remainder); less $1.9M of other operating income from subleases: $25.5M a quarter, $102M a year. Add about $30M of selling cost before launch (my estimate; no sales force exists yet), $8M a year when spread over the period: $110.2M, entered as $110M. Stock pay is in ($18M a year); without it the figure is $92M and the value after costs $9.63. Check: with the drugs' own lines, about $96M in 2027, the total is $206M, against $201M at the third quarter's rate, and the company expects its research costs to rise. The old record had $35M a year, which is one quarter's cash use and less than administration alone ($37M a year). With all of technical operations on the drugs' lines instead, the yearly figure would be $85M, the third-line development cost $48M higher (the plant to its launch) and the raise $325M: a model value of $13.04 and a value after costs of $8.57. The split moves the model value, not the value after costs.",
+  "untilYear": 2030.6,
+  "untilBasis": "Two years after the modelled launch of ronde-cel in third line (2028.6), the lead drug because it carries almost all of the value: 2030.6, 3.7 years from the valuation date. The model has about $97M of sales in 2030, which would not yet cover this cost base, so the charge is on the light side. Charged to 2033.5, two years after the second-line launch, with the same raise, the value after costs would be $5.65.",
+  "raiseUSDm": 375,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to 2030.6, 3.85 years. Yearly spending in cash $83M ($110M less $18M of stock pay and $9M of depreciation) = $320M. Development, not weighted by odds, as far as it falls in the period: third line $60M, head-to-head trial $138M, LYL273 $107M. Selling after launch $90M ($45M a year), less gross profit of $49M on about $84M of first sales. Need $666M against $289.1M of cash: a shortfall of $376M, entered as $375M. Loan interest is taken to cancel against interest earned, and the loan is taken as extended past 2030, as the agreement allows. On this schedule cash is about $244M at the end of 2026 and $65M at the end of 2027, and runs out in the first half of 2028, in line with the company's \"into 2028\". LYL273's plan is in the schedule in full, as in the tracker's other records, although the model weights its cost at 32%; weighted the same way the shortfall would be about $73M smaller. The new shares are counted at $14.37, the model value per share, which the engine uses when it is below the share price: 26.1M new shares, 80% more. Up to $105M of further loan would open on good data and approval ($10M at choice, $45M and $50M); it is not counted, because it adds debt as well as cash. At half the share price the value after costs is $6.16.",
+  "_checkNote": "Checked on 22 Dec 2026 by a second model. The yearly figure is kept at $110M and the end year at 2030.6; the raise moved from $370M to $375M. The yearly figure was rebuilt from the segment note of the third-quarter 10-Q, read again for this check ($M a quarter): support functions 4.644, lease costs 3.727, operations management 2.830 and research activities 3.227 are 14.428; with half of technical operations (6.421), stock pay (4.514) and depreciation (2.065, the remainder of the reported research and administration cost of 50.195), less 1.897 of sublease income, that is 25.532, $102.1M a year, plus $8.1M a year of selling before launch. Clinical development (16.345) and the other half of technical operations are left to the drug lines, which charge about $96M in 2027, with the LYL273 milestone spread in, against $91M a year at the third quarter's rate for those two items: nothing is counted twice and nothing is left out. The half-and-half split of technical operations is the writer's assumption. It is kept because the model's total for 2027 then matches the reported rate, and because the value after costs hardly depends on it: with all of it on the drug lines the value after costs is $8.57, though the model value is $13.04. Rent is in the figure once (the lease costs line, $14.9M a year, against $12.9M a year paid in cash) and not in debt. The end year follows the rule: third-line ronde-cel carries almost all of the drug value and its modelled launch is 2028.6. The raise was rebuilt on the writer's cash schedule ($320M of spending in cash, $305M of development not weighted by odds, $90M of selling after launch less $49M of gross profit, against $289.1M of cash); it rose by $5M because the lower third-line peak brings less gross profit before 2030.6. On the schedule the cash runs out in the first half of 2028, which agrees with the company's \"into 2028\". Not counted: interest earned, the undrawn loan, and any saving if LYL273 is stopped or partnered."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "ronde-cel-3l-large-b-cell-lymp-1",
+  "drug": "Ronde-cel",
+  "indication": "Large B-cell lymphoma, third line or later",
+  "evidence": "Single-arm pivotal cohort: complete response in 59 of 75 (79%), 64% free of progression at 12 months, severe neurotoxicity in 11 of 82 (13%).",
+  "vsStandard": "Complete responses above Yescarta (51%) and Breyanzi (54%) in separate trials. Neurotoxicity is below Yescarta's and no better than Breyanzi's.",
+  "mechanism": "CD19 CAR-T is proven in this disease. Adding CD20 is meant to stop escape; a head-to-head trial will show whether it does.",
+  "path": "Pivotal data mid-2027, filing in the second half of 2027, decision about August 2028 (my estimate). A 400-patient trial against the approved CAR-Ts runs to about 2030.",
+  "risk": "Neurotoxicity rises with more patients, or the benefit over approved CAR-Ts turns out to be patient selection.",
+  "provesIt": {
+   "event": "Pivotal PiNACLE data",
+   "date": "2027-06-30"
+  }
+ }
 }

@@ -2,247 +2,551 @@
  "ticker": "MGTX",
  "name": "MeiraGTx Holdings plc",
  "exchange": "NasdaqGS",
- "hq": "United States",
+ "hq": "New York, New York (and London)",
+ "website": "https://meiragtx.com",
  "status": "independent",
+ "statusNote": "No merger, strategic review, job cuts or listing notice was found in the 2026 8-K list, whose newest entry as read was 17 Nov 2026. Johnson & Johnson's venture arm, which holds over 5%, agreed not to sell for twelve months from 15 Apr 2026.",
  "profile": "clinical_stage",
- "oneLiner": "Roughly $0.9B market cap supports about $0.1B of net debt plus a gene-therapy pipeline whose nearest value is bota-vec filings and the xerostomia asset.",
- "whyOnList": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
+ "oneLiner": "MeiraGTx makes one-time gene therapies. AAV-hAQP1 for dry mouth after radiation has pivotal data due in mid-2027. Bota-vec for an inherited blindness is filed in Europe although its Phase 3 missed the primary endpoint. A 39% stake in a venture holds its Parkinson's drug.",
+ "whyOnList": "Full review on request on 22 Dec 2026, replacing the single-pass record of 15 Dec 2026. At $7.81 (22 Dec 2026 close) the market value is $763.3M. Add the $125.0M of royalty notes and take off $184.7M of cash and the market is paying $703.6M for the drugs. The model gives them $397.4M: AAV-hAQP1 $299.7M, bota-vec $33.9M and AAV-GAD $63.8M. With cash added and the notes taken off, the shares come to $4.30 (-45%). The plant, staff and overhead the drug lines leave out have a present value of $441.3M; after them, and a $370M raise, the value is $2.01 (-74%).",
  "therapeuticAreas": [
-  "X-linked retinitis pigmentosa"
+  "Ophthalmology",
+  "Gene therapy",
+  "Neurology"
  ],
  "market": {
-  "price": 8.72,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 851.94,
-  "sharesBasicM": 97.7,
-  "sharesDilutedM": 97.7,
-  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
-  "cashUSDm": 221,
+  "price": 7.81,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 763.3,
+  "sharesBasicM": 97.73054,
+  "sharesDilutedM": 106.217,
+  "sharesNote": "Basic: 97,730,540 ordinary shares at 4 Nov 2026 (10-Q cover). Diluted 106.217M: plus 7,763,744 unvested restricted units, all tied to service only, and 722,500 vested units whose shares directors have deferred, both at 30 Sep 2026. The 7,487,813 options (average exercise price $12.52) and the 700,000 warrants at $8.00 are out of the money at $7.81 and add nothing. Some older options are in the money, but no price table was found to size them; their whole intrinsic value was $12.4M at 30 Sep, at a higher share price, so they would add about 1% at most. A right for the noteholder to buy $15.0M more shares at the market price is not counted. The old record used basic shares alone.",
+  "cashUSDm": 184.65,
   "cashDate": "2026-09-30",
-  "debtUSDm": 134,
-  "debtNote": "",
-  "ltmRevenueUSDm": 25,
-  "runwayGuidance": "Estimated net use of $40M per quarter before new funding. This is a scenario input."
+  "cashNote": "As reported: cash and cash equivalents of $184.650M at 30 Sep 2026. Restricted cash of $2.102M is left out. The $35.0M that Oberland paid on 17 July ($25.0M of notes and $10.0M of shares) is already inside it. The old record's $221M also held $36M of private stakes in Reogen, Hologen and Visiogene, which are not cash. No financing since was found; share sales after 4 Nov would not yet be visible. Nothing is taken off for cash used since, as in the tracker's other records.",
+  "debtUSDm": 125,
+  "debtNote": "Oberland royalty notes at the $125.0M funded; they stand in the accounts at a fair value of $121.9M. They are repaid from 1.95% of worldwide sales of bota-vec, AAV-hAQP1 and AAV-AIPL1 up to an undisclosed cap, fall due on 30 Jun 2036 and are secured. The rate may rise if receipts have not reached the funded amount by 31 Dec 2031. Because the notes are deducted here, the 1.95% is not taken from the drugs' margins. The cap is a multiple of the amount funded and a further payment falls due on the first approval; both sizes are blacked out in the filing, so more than face value is likely to be repaid in the end. Repaid at maturity in mid-2036, though, even twice the amount funded would be worth about $84.2M today at the model's 12%, so face value is not a light figure. Left out: leases of $12.0M, which sit in yearly spending, and the $50.0M that may be owed to Johnson & Johnson, which is in bota-vec's margin.",
+  "quarterlyOpexUSDm": 51.3,
+  "runwayGuidance": "12 Nov 2026 release: cash, with the $95.0M still due from Hologen and related reimbursements, funds operations and capital spending into the second half of 2028. The 10-Q says the cash in hand lasts at least twelve months without that $95.0M. My schedule: about $115M a year in cash plus about $34M a year on the two owned drugs lasts to about August 2028 with the $95.0M, in line with the company, and to about the end of 2027 without it.",
+  "ltmRevenueUSDm": 401.9,
+  "consensusPriceTargetUSD": 27.63,
+  "analystRatingSummary": "StockAnalysis (secondary source, 15 Dec 2026): 8 analysts, average $27.63, range $16 to $50. Revenue is the twelve months to 30 Sep 2026 and nearly all one-off: $204.6M of licence revenue from Reogen, $75.0M from Lilly and $66.8M released when the Johnson & Johnson agreements ended. Third-quarter revenue was $4.8M. There are no product sales."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "AAV-AIPL1 (LCA4) rights reportedly licensed to Lilly; status not confirmed so not valued.",
+ "otherAssetsNote": "Zero, by the rule that only items with a filed size and date count. Left out: (1) $95.0M still owed by Hologen, with no due date, and Hologen has undertaken to pay it from funds it raises. If it were paid in full, with the Reogen share at 30%, the model value would be $5.07 a share; Hologen would then also hold more of the manufacturing unit, which that figure does not price. (2) The Lilly licence for AAV-AIPL1 (a childhood blindness, 11 of 11 children treated with meaningful responses): confirmed, signed 7 Nov 2025, $75.0M received. Up to $135.0M of near-term payments and over $400M in all are possible, but neither the amount per trigger, the dates nor the royalty rates are disclosed, and no application by Lilly was found. At even odds, after tax and paid in mid-2028, the $135.0M would be worth about $45.0M, or $0.42 a share. (3) The stakes in Reogen ($22.4M, whose value is in the AAV-GAD line), Hologen ($6.8M) and Visiogene ($5.1M): private and hard to sell. (4) The factories, and Hologen's minority stake in them, whose size is blacked out. Tax losses at 31 Dec 2025 are not valued: US federal $163.5M, UK $196.0M, Ireland $118.1M. The company pays almost no income tax; the engine taxes each line's profit at 21%.",
  "thesis": {
   "bull": [
-   "Small ultra-rare population times gene therapy price; conservative"
+   "AAV-hAQP1's placebo-controlled trial is fully enrolled at 290 and reads out in mid-2027. If it succeeds the model value is $8.37 a share before costs and $5.33 after them.",
+   "The FDA gave AAV-hAQP1 Breakthrough status in March 2026, and the gains in the first study were reported as held for three years.",
+   "Bota-vec improved several measures of sight, and 40% of treated patients improved on two or more against none of the controls.",
+   "Hologen and Lilly have paid $180.0M between them, and Hologen owes $95.0M more."
   ],
   "bear": [
-   "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
-   "Regulatory acceptance of bota-vec and financing needs with $134M of debt."
+   "Bota-vec's Phase 3 missed its primary endpoint, while a rival for the same gene met its own.",
+   "AAV-hAQP1 has never been compared with placebo, and its endpoint is a questionnaire.",
+   "Plant, staff and overhead outside the two owned drugs run at about $140M a year.",
+   "The stated cash life into the second half of 2028 rests on money Hologen has yet to raise.",
+   "Bota-vec's sales would carry a mid-teens royalty from July 2029."
   ],
-  "keyDebate": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies."
+  "keyDebate": "Is a factory-owning gene therapy company worth $703.6M before its drugs have a controlled success? The model says $397.4M. The mid-2027 readout decides it: $8.37 a share if it succeeds, $0.97 if it fails, before costs."
  },
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Full US application for bota-vec",
+   "assetId": "bota-vec-x-linked-retinitis-p-1",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "winLooksLike": "A complete application, with the FDA's view of the missed primary endpoint made public.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Reogen starts the AAV-GAD Phase 3 in Parkinson's disease",
+   "assetId": "aav-gad-parkinson-s-disease-3",
+   "type": "Trial start",
+   "importance": "medium",
+   "winLooksLike": "A sham-controlled trial on the registry, funded by Hologen.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "AAV-hAQP1 pivotal twelve-month data (AQUAx2, 290 patients)",
+   "assetId": "aav-haqp1-radiation-induced-xe-2",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A clear gain over placebo on the dry mouth questionnaire, backed by more saliva.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By the end of 2027 (guided, if the data are positive)",
+   "certainty": "guided",
+   "event": "US application for AAV-hAQP1",
+   "assetId": "aav-haqp1-radiation-induced-xe-2",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "winLooksLike": "Filed on time with a request for priority review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "About January 2028 (my estimate: standard review of a filing at the end of March 2027)",
+   "certainty": "estimated",
+   "event": "FDA decision on bota-vec, if the application is accepted",
+   "assetId": "bota-vec-x-linked-retinitis-p-1",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Approval on the secondary endpoints. Priority review would bring the date to about November 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+  }
+ ],
  "assets": [
   {
    "id": "bota-vec-x-linked-retinitis-p-1",
    "drug": "Bota-vec",
-   "indication": "X-linked retinitis pigmentosa",
-   "modality": "cell or gene therapy",
-   "target": "RPGR gene replacement",
-   "mechanism": "RPGR gene replacement",
+   "brand": "none yet",
+   "codes": "botaretigene sparoparvovec, AAV5-hRKp.RPGR",
+   "indication": "X-linked retinitis pigmentosa (RPGR gene)",
+   "modality": "AAV gene therapy (one injection under the retina of each eye)",
+   "target": "RPGR",
+   "mechanism": "A modified virus (AAV5) carries a working RPGR gene into the light-sensing cells of men and boys whose own copy is faulty. It replaces the missing gene and cannot bring back cells already lost.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned since May 2026 reacquisition from J&J; MAA planned Dec 2026, BLA Q1 2027",
+   "stageDetail": "The Phase 3 trial (LUMEOS, NCT04671433) is complete and missed its primary endpoint, a vision-guided maze at week 52. The European application was submitted (announced 2 Dec 2026); acceptance has not been reported. The full US application is guided for the first quarter of 2027. The line is staged Phase 3, not Filed, because the US application, which carries most of the value, has not been submitted; the tracker treats Annexon's tanruprubart the same way.",
+   "designations": "FDA Fast Track and orphan; EMA PRIME, advanced therapy and orphan.",
+   "rights": "Owned by MeiraGTx since 15 Apr 2026, when it paid Johnson & Johnson $25.0M. It still owes $50.0M once, when US approval is held and cumulative US sales pass $250.0M, and a mid-teens royalty on worldwide sales from 1 Jul 2029. The milestones that Johnson & Johnson used to owe MeiraGTx have ended.",
    "econType": "owned",
-   "econNote": "Wholly owned since May 2026 reacquisition from J&J; MAA planned Dec 2026, BLA Q1 2027",
-   "netMarginPct": 65,
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "Small ultra-rare population times gene therapy price; conservative",
+   "netMarginPct": 38,
+   "econNote": "Built on end-market sales: 100, less about 12 for making it, 25 for a specialist sales and medical team on small sales, 5 for access and distribution, 15 for the Johnson & Johnson royalty, 3 for University College London's licence (rate not found; an assumption) and 2 for the $50.0M payment spread over the drug's life = 38%. The cost shares are my estimates; no price or cost of goods is published. The 1.95% that goes to the royalty notes is not taken here, because the notes are deducted at face value. The old record kept 65% and left out all of these payments. At $150M of sales the 25 points for selling come to about $38M a year, the low end for a team that covers the US and Europe; at 30 points the share kept would be 33% and the model value $4.23 a share.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate of a yearly average, because a one-time treatment uses up its patients. US: about 165 patients a year at about $600,000 net for both eyes = $99M. Europe and elsewhere: about 170 at about $300,000 = $51M. Total about $150M and 335 patients a year. Yardstick: Luxturna, the one approved gene therapy for an inherited retinal disease. It listed at $850,000 for both eyes. An estimated 1,000 to 2,000 people in the US have its gene fault (university release at its approval, 19 Dec 2017). A trade list puts its 2025 sales, in its eighth year, at CHF 41M ($51.8M) and does not say where they were made; the tracker's Ocugen record has a lower figure for 2024 (CHF 18M). If all $51.8M were sold in the US at the list price, that is about 60 patients a year, 3% to 6% of the US patients each year. The company counts more than 20,000 RPGR patients in the US and EU. Split by population, about 8,500 are in the US (my estimate), and 3% to 6% of them is about 260 to 520 a year for every RPGR gene therapy together. Beacon's rival met its primary endpoint and may arrive at about the same time, so I give bota-vec less than half of the middle of that range. The model holds the peak to 2040 and lets it fade slowly afterwards, about 13.6 peak years in all, so the figure treats about 4,550 patients over the drug's life, 23% of the 20,000. How many are diagnosed and treatable was not found. The first draft of this review had $250M: 560 patients a year and about 7,600 over the drug's life, 38% of all patients, for the one of two rival drugs whose main trial missed. That would give $4.69 a share. The old record's $700M needs about 1,560 patients a year on these prices. At $380M, the base case of the tracker owner's separate valuation, the model value is $5.19 a share.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
-   "yearsToPeak": 5,
+   "launchYear": 2028.3,
+   "yearsToPeak": 4,
    "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 60,
+   "remainingDevCostUSDm": 30,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
    "posApprovalPct": 30,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 65,
-   "posRationale": "Pivotal trial reportedly missed primary endpoint under J&J (from memory), filing relies on secondary evidence; cut well below the 65 base",
-   "keyTrial": "Bota-vec US application submission",
-   "efficacy": "Pivotal trial reportedly missed primary endpoint under J&J (from memory), filing relies on secondary evidence; cut well below the 65 base",
-   "safety": "",
-   "evidenceGaps": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
-   "nextCatalyst": "Bota-vec US application submission",
-   "competition": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
+   "posBaseRatePct": 60,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in early 2028 = 2040. No patent expiry for bota-vec was found. Exclusivity bars copies, not Beacon's drug. If sales began to fade in 2036, as the pool of patients is used up, the value would be $4.21 a share.",
+   "posRationale": "Base rate for Phase 3 about 60%. I use 30%, half of it: about 75% that both applications are accepted for review x about 40% that an approval follows. Down: LUMEOS missed its primary endpoint, so the secondary p-values are supportive only and no correction for multiple tests was given; no FDA view on filing after the miss was found in any release; Johnson & Johnson gave the drug up for $25.0M; and laru-zova met its own primary endpoint in September 2026 (31.0% and 24.1% of patients gained 15 letters in low light against none), so regulators can wait for a cleaner file. Up: several secondary measures favoured treatment (low-light vision p=0.003, retinal sensitivity p=0.001 and p=0.004); 40% of treated patients improved on two or more measures against 0% of controls; laru-zova's win on low-light vision supports the same idea; no drug is approved for the disease. Orphan exclusivity is a further point: if laru-zova is approved first it would block bota-vec only if the FDA judged the two the same drug. A law-firm summary of the FDA's 2021 guidance says vectors as different as AAV2 and AAV5 count as different where the differences matter, for example in which cells they reach, so I do not cut the odds for it. At 20%: $4.11 a share; at 42%, the owner's base case: $4.53; at the plain base rate of 60%: $4.88.",
+   "keyTrial": "LUMEOS, NCT04671433: 95 randomised by the company's count (the registry says 105 enrolled; the gap is not explained), immediate against deferred treatment, single-masked. 55 treated and 30 controls were analysed at week 52.",
+   "efficacy": "Primary endpoint, the maze at week 52: not statistically significant; treated patients were 2.4 times as likely to respond (no p-value given). Secondary: low-light visual acuity p=0.003, with 45% gaining more than 10 letters and 20% more than 15; mean retinal sensitivity p=0.001 in the centre and p=0.004 across the field; 22 of 55 (40%) improved on two or more measures against none of the controls.",
+   "safety": "Described by the company as expected and manageable. Every treated patient had at least one side effect, mostly mild or moderate (patient foundation report).",
+   "evidenceGaps": "The primary endpoint's p-value; what the FDA thinks of the package; whether Europe has accepted the application; diagnosed and treatable patients; price; the rate of the University College London royalty.",
+   "nextCatalyst": "Full US application, guided for the first quarter of 2027; the FDA then has about 60 days to accept it.",
+   "competition": "Laru-zova (Beacon), same gene: pivotal trial won in September 2026, US application planned to begin in 2026; no report that it has. OCU400 (Ocugen), any gene: Phase 3 results due in the first quarter of 2027.",
+   "categoryName": "Retinitis pigmentosa: gene therapies",
+   "categoryArea": "Ophthalmology (rare genetic)",
+   "categoryComparators": "Laru-zova (Beacon), OCU400 (Ocugen), Luxturna (Roche).",
    "risks": [
-    "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies."
+    "Regulators refuse a file whose main trial missed",
+    "Laru-zova is approved first with cleaner data",
+    "Few centres can do the surgery, so patients come slowly",
+    "A mid-teens royalty from July 2029 on top of high selling costs"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · investors.meiragtx.com",
-     "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+     "name": "MeiraGTx release on the bota-vec purchase, with Phase 3 results",
+     "date": "2026.04.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926044028/mgtx-20260415xex99d1.htm"
     },
     {
-     "name": "Q3 2026 results · www.sec.gov",
+     "name": "MeiraGTx 8-K: bota-vec bought back from Johnson & Johnson",
+     "date": "2026.04.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926044028/mgtx-20260415x8k.htm"
+    },
+    {
+     "name": "MeiraGTx release: European application submitted for bota-vec (Finviz copy)",
+     "date": "2026.12.02",
+     "url": "https://finviz.com/news/429080/meiragtx-announces-submission-of-marketing-authorisation-application-maa-to-the-european-medicines-agency-ema-for-botaretigene-sparoparvovec-bota-vec-for-the-treatment-of-x-linked-retinitis-pigmentosa"
+    },
+    {
+     "name": "MeiraGTx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.12",
      "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
     },
     {
-     "name": "StockAnalysis MGTX",
-     "url": "https://stockanalysis.com/stocks/mgtx/"
+     "name": "Foundation Fighting Blindness: LUMEOS missed its primary endpoint",
+     "date": "2025.05.15",
+     "url": "https://www.fightingblindness.org/news/arvo-2025-highlight-j-j-s-xlrp-gene-therapy-didn-t-meet-primary-endpoint-in-phase-3-clinical-trial-2290"
     },
     {
-     "name": "MeiraGTx Q3 2026 results (Finviz)",
-     "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+     "name": "Ophthalmology Times: laru-zova meets its primary endpoint in VISTA",
+     "date": "2026.09.21",
+     "url": "https://www.ophthalmologytimes.com/view/laru-zova-meets-primary-endpoint-in-pivotal-vista-trial-for-x-linked-retinitis-pigmentosa"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04671433 (LUMEOS Phase 3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT04671433"
+    },
+    {
+     "name": "American Academy of Ophthalmology: Luxturna list price $850,000 (search extract)",
+     "date": "2018.01.05",
+     "url": "https://www.aao.org/headline/spark-unveils-850-000-price-tag-luxturna"
+    },
+    {
+     "name": "GEN: best-selling gene therapies (Luxturna 2025 sales $51.8M)",
+     "date": "2026.05.01",
+     "url": "https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/"
+    },
+    {
+     "name": "University of Pennsylvania release on the FDA approval of Luxturna (an estimated 1,000 to 2,000 US patients)",
+     "date": "2017.12.19",
+     "url": "https://www.pennmedicine.org/news/fda-approves-gene-therapy-for-inherited-blindness-developed-by-university-of-pennsylvania-and-chop"
+    },
+    {
+     "name": "Law-firm summary (hlc.com) of the FDA guidance on when two gene therapies are the same drug",
+     "date": "2021.09",
+     "url": "https://www.hlc.com/en/publications/fda-finalizes-guidance-on-orphan-drug-sameness-of-gene-therapies"
     }
    ]
   },
   {
    "id": "aav-haqp1-radiation-induced-xe-2",
    "drug": "AAV-hAQP1",
-   "indication": "Radiation-induced xerostomia",
-   "modality": "cell or gene therapy",
+   "brand": "none yet",
+   "codes": "AAV2-hAQP1",
+   "indication": "Grade 2 or 3 dry mouth after radiation for head and neck cancer",
+   "modality": "AAV gene therapy (one infusion into the salivary glands)",
    "target": "Aquaporin-1",
-   "mechanism": "Aquaporin-1",
-   "stage": "Phase 2",
-   "stageDetail": "",
-   "rights": "Wholly owned; FDA Breakthrough designation",
+   "mechanism": "Radiation destroys the cells that make saliva and leaves duct cells that let little water through. The virus gives those duct cells a water channel, aquaporin-1, so that fluid can reach the mouth again.",
+   "stage": "Phase 3",
+   "stageDetail": "AQUAx2 (NCT05926765) is labelled Phase 2 but the company runs it as the pivotal trial, so it is entered as Phase 3 by the tracker's rule for trials meant to support approval. It is randomised, masked and placebo-controlled, fully enrolled at 290, and no longer recruiting. Twelve-month data are guided for mid-2027 (registry primary completion June 2027).",
+   "designations": "FDA Breakthrough Therapy (March 2026), RMAT (December 2024) and orphan drug.",
+   "rights": "Wholly owned. A licence from the US National Institutes of Health carries a royalty whose rate was not found.",
    "econType": "owned",
-   "econNote": "Wholly owned; FDA Breakthrough designation",
-   "netMarginPct": 65,
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "Head and neck cancer survivors with xerostomia times price; estimate",
+   "netMarginPct": 55,
+   "econNote": "100, less about 12 for making it, 25 for selling, 5 for access and distribution and 3 for the NIH licence (rate not found; an assumption) = 55%. My estimates. The 1.95% that goes to the royalty notes is not taken here, because the notes are deducted at face value.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate. The 10-K counts about 170,000 US patients with lasting grade 2 or 3 disease and about 15,000 new ones a year. I assume 3,500 US patients a year at about $150,000 net = $525M, and 1,200 elsewhere at about $60,000 = $72M: about $600M. 3,500 is about 2% of the US total each year, or a quarter of the new cases' number. Over the drug's life in the model (about 12.9 peak years) that is about 45,000 US patients, about a tenth of the 170,000 and eighteen years of new cases together. Price and patients trade off: 7,000 patients a year at $75,000 give the same sales. No price has been given; $150,000 is well below eye gene therapies because the disease is far more common and does not threaten life or sight. Today's drugs are cheap saliva stimulants. The old record had $1,000M without a patient count; that would give $6.52 a share. Half: $2.64.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030,
+   "launchYear": 2028.8,
    "yearsToPeak": 6,
-   "loeYear": 2042,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 150,
+   "loeYear": 2040.8,
+   "remainingDevCostUSDm": 60,
    "milestonesUSDm": 0,
-   "posApprovalPct": 25,
-   "posBaseRatePct": 20,
-   "posNextCatalystPct": 25,
-   "posRationale": "Phase 2 with 12-month data mid-2027; Breakthrough designation No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 2 with 12-month data mid-2027; Breakthrough designation",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in the second half of 2028 = 2040.8. The licensed patent family for this use is pending in every country and would run to August 2042 if granted.",
+   "posRationale": "Base rate for Phase 3 about 60%. I use 35% = about 45% that AQUAx2 meets its endpoint x about 78% that an approval follows. Down: the only patient data come from 24 people in an open-label study without placebo, and the endpoint is a questionnaire that patients fill in themselves, where people given placebo often report gains; AQUAx2 is the first controlled test. Up: symptoms and unstimulated saliva flow, an objective measure, were reported as held for three years; about two-thirds of patients improved by eight points or more at twelve months (16 or 17 of 24, depending on the document; search extract); 290 patients is a large trial for the question; the FDA granted Breakthrough status in March 2026 (announced before the three-year results were published in April). The tracker has a similar case, Ocugen's OCU400, at 30%; masking, a placebo and an objective secondary measure support a little more here. The decisive event is the twelve-month readout in mid-2027. At 25%: $3.35 a share; at 45%: $5.25; at the plain base rate of 60%: $6.68.",
+   "keyTrial": "AQUAx2, NCT05926765: 290 people, placebo-controlled. Primary endpoint: change in the xerostomia questionnaire total (0 to 80) at month 12. Saliva flow is secondary.",
+   "efficacy": "Phase 1 (AQUAx, 24 patients, open-label): symptom and saliva gains reported as kept to three years; the release gives no figures. At twelve months 9 of 12 patients treated on both sides improved by eight points or more (search extract).",
+   "safety": "No dose-limiting toxicity and no treatment-related serious side effect in Phase 1 (10-K).",
+   "evidenceGaps": "Any comparison with placebo; how big a gain the FDA will want; price and whether insurers would pay it; the NIH royalty; treatment capacity.",
+   "nextCatalyst": "AQUAx2 twelve-month data, guided for mid-2027.",
+   "competition": "Pilocarpine and cevimeline tablets, which stimulate what gland tissue is left. Rival trial data were not found.",
+   "categoryName": "Dry mouth after radiation",
+   "categoryArea": "Oncology supportive care",
+   "categoryComparators": "Pilocarpine, cevimeline.",
    "risks": [
-    "Phase 2 with 12-month data mid-2027; Breakthrough designation"
+    "The placebo group improves too and the trial misses",
+    "Insurers resist a high one-time price for a condition that is not life-threatening",
+    "The company has to fund a second launch from new shares",
+    "The key patents are not granted"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · investors.meiragtx.com",
-     "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
-    },
-    {
-     "name": "Q3 2026 results · www.sec.gov",
+     "name": "MeiraGTx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.12",
      "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
     },
     {
-     "name": "StockAnalysis MGTX",
-     "url": "https://stockanalysis.com/stocks/mgtx/"
+     "name": "MeiraGTx 2025 Form 10-K (patients, patents, trial data, tax losses)",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm"
     },
     {
-     "name": "MeiraGTx Q3 2026 results (Finviz)",
-     "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+     "name": "ClinicalTrials.gov NCT05926765 (AQUAx2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05926765"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04043104 (AQUAx Phase 1)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT04043104"
+    },
+    {
+     "name": "MeiraGTx release: three-year AQUAx data (Finviz copy)",
+     "date": "2026.04.16",
+     "url": "https://finviz.com/news/345059/meiragtx-announces-positive-three-year-data-from-the-phase-1-aquax-clinical-study-of-aav-haqp1-for-the-treatment-of-grade-23-late-radiation-induced-xerostomia"
+    },
+    {
+     "name": "MeiraGTx release: twelve-month AQUAx data (search extract)",
+     "date": "2023.06.27",
+     "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-announces-positive-clinical-data-aquax-phase-1-0"
     }
    ]
   },
   {
    "id": "aav-gad-parkinson-s-disease-3",
-   "drug": "AAV-GAD (Reogen JV with Hologen)",
+   "drug": "AAV-GAD (Reogen venture with Hologen)",
+   "brand": "none yet",
+   "codes": "AAV-GAD",
    "indication": "Parkinson's disease",
-   "modality": "cell or gene therapy",
-   "target": "GAD gene transfer",
-   "mechanism": "GAD gene transfer",
+   "modality": "AAV gene therapy (one infusion into the subthalamic nucleus)",
+   "target": "GAD (glutamic acid decarboxylase)",
+   "mechanism": "The virus gives an overactive movement centre in the brain the enzyme that makes GABA, a calming signal. The aim is to quiet the same spot that deep brain stimulation targets, without an implant.",
    "stage": "Phase 2",
-   "stageDetail": "",
-   "rights": "Held via JV; MGTX share of profits uncertain, assumed about 30% of a 65% margin",
+   "stageDetail": "A Phase 3 is guided to start in the first quarter of 2027, run by Reogen. No Phase 3 entry was found on the registry, and in March the company had said the start was months away, so the line stays at Phase 2.",
+   "designations": "FDA RMAT (May 2025).",
+   "rights": "Held by Reogen. MeiraGTx owns 39% today, falling to 30% once Hologen pays the last $95.0M. Reogen pays for development, with up to $230.0M committed by Hologen; MeiraGTx has the exclusive right to make supply. No royalty or milestone from Reogen to MeiraGTx was found.",
    "econType": "mixed",
-   "econNote": "Held via JV; MGTX share of profits uncertain, assumed about 30% of a 65% margin",
-   "netMarginPct": 20,
-   "peakSalesUSDm": 2000,
-   "peakSalesBasis": "Parkinson's gene therapy analog, estimate",
+   "netMarginPct": 19,
+   "econNote": "The venture's profit is taken as 50% of sales (my estimate), and MeiraGTx's part is today's 39%: 39% x 50% = 19.5%, entered as 19%. The share and the $95.0M go together: with the money paid the share is 30%, which gives 15% and adds the cash, $5.07 a share in all. Supply profit is not counted, as no price was found.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate: about 4,000 to 5,000 patients a year at about $175,000 = $800M. Yardstick: US hospitals recorded more than 5,500 deep brain stimulation admissions a year in a study to 2017, about two-thirds for Parkinson's disease (about 3,700; my arithmetic on a search extract). So the figure needs as many patients as that surgery treats in the US, worldwide. The old record had $2,000M with no patient count.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031,
+   "launchYear": 2032,
    "yearsToPeak": 6,
-   "loeYear": 2043,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 100,
+   "loeYear": 2044,
+   "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
-   "posApprovalPct": 25,
-   "posBaseRatePct": 20,
-   "posNextCatalystPct": 25,
-   "posRationale": "Phase 3 planned Q1 2027, treated as Phase 2 for base rate (CNS) No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 3 planned Q1 2027, treated as Phase 2 for base rate (CNS)",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 28,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval at the start of 2032. No patent expiry was found.",
+   "posRationale": "Base rate for Phase 2 about 25%. I use 20%. Up: a sham-controlled Phase 2 in 45 patients met its endpoint (8.1 points better against 4.7, p=0.04). Down: the gap of 3.4 points is small; that trial ended in 2010 and the original developer stopped; in the 14-patient bridging study the high dose improved 18 points from the start (p=0.03), but in five patients, and against sham it was only a trend; the Phase 3 start has slipped. Whether Hologen can fund the venture is not in the odds. At 10%: $4.00 a share; at 25%: $4.45.",
+   "keyTrial": "Phase 2, NCT00643890 (sham-controlled, 2008 to 2010); bridging study, NCT05603312 (14 patients, complete). Phase 3 not started.",
+   "efficacy": "Phase 2 at six months, movement score off medication: 8.1 points better against 4.7 with sham (p=0.04). Bridging study at week 26: 18 points better than at the start with the high dose (n=5, p=0.03); no significant change with sham (n=4) or the low dose (n=5).",
+   "safety": "No treatment-related serious side effect in the bridging study (10-K).",
+   "evidenceGaps": "The Phase 3 design; how lasting the effect is; whether Hologen has the money; the split of profit inside Reogen beyond the share stakes.",
+   "nextCatalyst": "Phase 3 start, guided for the first quarter of 2027.",
+   "competition": "Deep brain stimulation; other gene therapies in trials (the 10-K names Voyager and Lilly).",
+   "categoryName": "Parkinson's disease: gene therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Deep brain stimulation, Voyager, Lilly.",
    "risks": [
-    "Phase 3 planned Q1 2027, treated as Phase 2 for base rate (CNS)"
+    "Hologen does not pay and the venture runs short of money",
+    "Sham surgery produces a strong response, as in earlier trials",
+    "MeiraGTx's stake falls to 30%"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · investors.meiragtx.com",
-     "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+     "name": "MeiraGTx 2025 Form 10-K (patients, patents, trial data, tax losses)",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm"
     },
     {
-     "name": "Q3 2026 results · www.sec.gov",
+     "name": "MeiraGTx Q3 2026 Form 10-Q: agreements with Hologen, Reogen and Lilly",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R7.htm"
+    },
+    {
+     "name": "Reogen licence agreement (8-K Exhibit 10.3)",
+     "date": "2026.04.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926048196/mgtx-20260420xex10d3.htm"
+    },
+    {
+     "name": "MeiraGTx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.12",
      "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
     },
     {
-     "name": "StockAnalysis MGTX",
-     "url": "https://stockanalysis.com/stocks/mgtx/"
+     "name": "ClinicalTrials.gov NCT00643890 (AAV-GAD Phase 2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT00643890"
     },
     {
-     "name": "MeiraGTx Q3 2026 results (Finviz)",
-     "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+     "name": "ClinicalTrials.gov NCT05603312 (AAV-GAD bridging study)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05603312"
+    },
+    {
+     "name": "US deep brain stimulation admissions, 1993 to 2017 (PMC10593574, search extract)",
+     "date": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593574"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "Bota-vec US application submission",
-   "assetId": "bota-vec-x-linked-retinitis-p-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 65,
-   "winLooksLike": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
-   "sourceUrl": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 38,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $40M per quarter.",
-  "untilYear": 2030,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 275,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "2026 product or financial update · investors.meiragtx.com",
-   "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+   "name": "MeiraGTx Q3 2026 Form 10-Q (balance sheet, share count)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/mgtx-20260930x10q.htm"
   },
   {
-   "name": "Q3 2026 results · www.sec.gov",
+   "name": "MeiraGTx Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.12",
    "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
   },
   {
-   "name": "StockAnalysis MGTX",
-   "url": "https://stockanalysis.com/stocks/mgtx/"
+   "name": "MeiraGTx Q3 2026 Form 10-Q: income statement",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R4.htm"
   },
   {
-   "name": "MeiraGTx Q3 2026 results (Finviz)",
-   "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+   "name": "MeiraGTx Q3 2026 Form 10-Q: cash flow statement",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R6.htm"
+  },
+  {
+   "name": "MeiraGTx Q3 2026 Form 10-Q: options and restricted units",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R12.htm"
+  },
+  {
+   "name": "MeiraGTx Q3 2026 Form 10-Q: fair values and spending by programme",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R8.htm"
+  },
+  {
+   "name": "MeiraGTx Q3 2026 Form 10-Q: agreements with Hologen, Reogen and Lilly",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R7.htm"
+  },
+  {
+   "name": "MeiraGTx Q3 2026 Form 10-Q: related parties (billings to Reogen)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R16.htm"
+  },
+  {
+   "name": "MeiraGTx Q3 2026 Form 10-Q: royalty notes and warrants",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/R18.htm"
+  },
+  {
+   "name": "MeiraGTx 2025 Form 10-K (patients, patents, trial data, tax losses)",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm"
+  },
+  {
+   "name": "MeiraGTx 8-K: bota-vec bought back from Johnson & Johnson",
+   "date": "2026.04.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926044028/mgtx-20260415x8k.htm"
+  },
+  {
+   "name": "MeiraGTx release on the bota-vec purchase, with Phase 3 results",
+   "date": "2026.04.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926044028/mgtx-20260415xex99d1.htm"
+  },
+  {
+   "name": "MeiraGTx 8-K: Hologen closing (Reogen and manufacturing)",
+   "date": "2026.04.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926048196/mgtx-20260420x8k.htm"
+  },
+  {
+   "name": "MeiraGTx 8-K: Oberland royalty notes",
+   "date": "2026.07.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926080949/mgtx-20260630x8k.htm"
+  },
+  {
+   "name": "MeiraGTx 8-K: Lilly licence for AAV-AIPL1",
+   "date": "2025.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465925108804/mgtx-20251107x8k.htm"
+  },
+  {
+   "name": "MeiraGTx Form S-3 (new $100M at-the-market programme)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125974/tm2629540-1_s3asr.htm"
+  },
+  {
+   "name": "MeiraGTx release: European application submitted for bota-vec (Finviz copy)",
+   "date": "2026.12.02",
+   "url": "https://finviz.com/news/429080/meiragtx-announces-submission-of-marketing-authorisation-application-maa-to-the-european-medicines-agency-ema-for-botaretigene-sparoparvovec-bota-vec-for-the-treatment-of-x-linked-retinitis-pigmentosa"
+  },
+  {
+   "name": "Ophthalmology Times: laru-zova meets its primary endpoint in VISTA",
+   "date": "2026.09.21",
+   "url": "https://www.ophthalmologytimes.com/view/laru-zova-meets-primary-endpoint-in-pivotal-vista-trial-for-x-linked-retinitis-pigmentosa"
+  },
+  {
+   "name": "StockAnalysis: MGTX price history (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/mgtx/history/"
+  },
+  {
+   "name": "StockAnalysis: MGTX analyst forecasts (secondary source)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/mgtx/forecast/"
   }
  ],
- "_verified": false
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC filings were read through a page-reading tool, not as raw text; the 10-Q's discussion section could not be opened. A second model reviewed the draft the same day; what it changed is in the last paragraph. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $7.81): AAV-hAQP1 $299.7M ($956.4M if approval were certain), bota-vec $33.9M ($177.6M), AAV-GAD $63.8M ($318.8M), drugs $397.4M, plus cash $184.7M less notes $125.0M = equity $457.0M; $4.30 per diluted share (-45%). After costs $2.01 (-74%; spending with a present value of $441.3M and 86M new shares). Stress test $1.75 (-78%), which drops AAV-GAD because it is in Phase 2; stress test after costs $0.59 (-92%). Sensitivities (model value per share, then after costs, with the raise unchanged): AAV-hAQP1, the lead drug: peak sales at half $2.64 and $0.85; launch and exclusivity a year later $3.97 and $1.76; odds at the plain base rate of 60% $6.68 and $3.95; no value at all, with its development cost still paid, $0.97 and $0.07. Bota-vec: peak sales at $700M $6.43 and $3.73; odds 60% $4.88 and $2.46. AAV-GAD left out $3.70 and $1.56. Every approval certain $14.24 and $9.38. Discount rate 10.5% (also the rate for a company that sells products at a loss) $4.95 and $2.45; 13.5% $3.76 and $1.65. Yearly spending a fifth higher $1.55 after costs, a fifth lower $2.47. The raise at half the share price $1.92. The model value equals the price at AAV-hAQP1 peak sales of $1,232M, or at odds of 72% on $600M. Development costs, my estimates: bota-vec $30M = about $12M at the third quarter's pace to launch, $6M of filing work and $12M of follow-up to 2030; AAV-hAQP1 $60M = $18M to the readout, $8M of filing work, $22M to prove the manufacturing process and $12M of follow-up to 2032. AAV-GAD zero, because Reogen pays. Launch dates: bota-vec 2028.3 (a filing at the end of March 2027 and a standard review end in January 2028; the company says late 2027, which needs priority review). AAV-hAQP1 2028.8 (filing by the end of 2027, eight months of priority review, a few weeks to launch); the old record had 2030. AAV-GAD 2032.0 (Phase 3 from early 2027, about four years to data and filing, a year of review). Nothing is counted twice: the notes are deducted at face value and their 1.95% is not in the margins; the $50.0M to Johnson & Johnson is in the margin and not in costs; the three drugs' own spending is out of the yearly figure; the Reogen stake is valued once, as the AAV-GAD line. Against the owner's separate valuation (mid-December 2026, base case $1.33 a share on 97.7M shares). It values bota-vec alone and gives everything else $180M: $60M for Hologen's payment, $40M for Lilly's and $80M for all other drugs. Each difference, and the side today's facts support. Odds: 42% there, 30% here. The filings show no FDA view after the missed endpoint, the former owner gave the drug up for $25.0M and the rival met its own endpoint: the lower figure. Sales and patients: $380M there (about 800 patients a year at $475,000, fading from 2036), $150M here (335 patients at about $450,000 on average, held to 2040). The prices agree. The patient counts do not: the one approved eye gene therapy treats about 60 patients a year in the US, and a rival will share this market, which supports the lower count. Launch: 2028 in both. Share kept: 56% there before fixed costs, 38% here after the royalty, the selling costs and the $50.0M payment. AAV-hAQP1: inside the $80M there, a line of its own here worth $299.7M, because its trial is masked, fully enrolled at 290 and about six months from data. The owner's own note asks for it to be looked at separately, and the facts support a line. Hologen and Lilly: $100M there, nothing here, because neither payment has a date; counted the owner's way they would add about $0.94 a share. Cash and debt: the same $184.65M of cash, less $37M of spending to the year end there, which this record leaves to the yearly charge; debt of $121.9M as carried there and $125.0M as funded here. Costs and the raise: fixed costs of $143M in 2027 falling to $84M there, $140M a year to 2030.8 here, and a raise of $370M here, where the owner's file gives no figure. Rate: 13% there, 12% here. Result: $1.33 there; $4.30 here before costs and $2.01 after them. Both now say the shares cost more than the drugs and the cash are worth. The old record's $9.10 after costs rested on $38M a year of spending, $700M of sales for bota-vec and no royalty. Against the tracker's first-pass row: it has the old record's figures ($221M of cash, $134M of debt, 97.7M shares, $1,000M for AAV-hAQP1, $2,000M for AAV-GAD), and the same reasons apply. Its published revenue estimates for the whole company ($817M in 2030 and $1,623M in 2032) are far above this model. Ocugen's record uses the same net prices for an eye gene therapy ($600,000 in the US, $300,000 in Europe) and keeps 55% on its own sales with 6 points of royalty; bota-vec carries 20 points and smaller sales. Not confirmed from a primary source: Hologen's ability to pay and any due date; the cap and approval payment on the notes; the amount per Lilly milestone; the University College London and NIH royalty rates; twelve-month AQUAx figures; laru-zova's results beyond trade press and whether its application has begun; whether Europe has accepted bota-vec's application; any share sales under the at-the-market programme since 4 Nov 2026 (no filing later than 17 Nov 2026 was on EDGAR on 22 Dec); the price history and analyst targets, which come from a data site. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day and the engine's code; opened again for this check: the third-quarter income statement, the table of costs by programme, the related-party note, the note on the Hologen, Reogen and Lilly agreements, the EDGAR filing list and the release of the three-year dry mouth results). One input changed. Bota-vec's peak sales fell from $250M to $150M a year. The draft's figure needed 560 patients a year. Held to 2040 and faded afterwards, as the engine does, that is about 7,600 patients, 38% of everyone the company counts in the US and EU, for a drug whose main trial missed while its rival's did not. The one approved gene therapy for an inherited retinal disease sells about $50M a year in its eighth year, at most about 60 patients a year in the US, where 1,000 to 2,000 people have its gene fault. The same pace on the RPGR patients, with under half going to bota-vec, gives about 335 patients a year. The price at which Johnson & Johnson gave the drug up, $25.0M in cash plus a later $50.0M and a royalty, is also nearer the new value of the line ($33.9M) than the draft's ($74.9M). With that change: model value $4.69 to $4.30 a share; value after costs $2.31 to $2.01; stress test $1.94 to $1.75; stress test after costs $0.73 to $0.59. Kept: cash of $184.65M (the July notes and shares are inside it, and no filing later than 17 Nov 2026 was on EDGAR when it was read on 22 Dec); debt at the $125.0M funded, with the 1.95% out of the margins; 106.217M shares, with restricted units counted in full as in the tracker's other records; $140M a year of spending to 2030.8 and a raise of $370M (the costs by programme add to the reported total, and the schedule fits the company's own cash statement); bota-vec at Phase 3 with 30% odds, 38% kept and launch in 2028.3; AAV-hAQP1 at Phase 3 with 35%, $600M, 55% kept and launch in 2028.8; AAV-GAD at Phase 2 with 20%, $800M and 19% kept; other assets at zero and no line for AAV-AIPL1; the read and both grades. Judged and left. AAV-hAQP1's $150,000 price has no company figure behind it, but the sales need only about a tenth of the patients over the drug's life, so a lower price with more patients gives the same figure. Its launch in 2028.8 is the company's own path with a priority review and no slack; a year later is in the sensitivities. Its 35% sits between the base rates for Phase 2 and Phase 3, because the pivotal trial is also the drug's first controlled test. Hologen's $95.0M stays out and the Reogen share stays at 39%: the money is owed but has no date, $17.2M of work for Reogen had not been billed at 30 Sep 2026, and the paid case is $5.07 a share. Text corrected: the Breakthrough designation of March 2026 came before the three-year results were published in April, so the record no longer says it was granted on them; the yearly spending counts a profit only on Lilly's contract work and not on Reogen's repayments, with the same result; the read gives the value if the mid-2027 trial succeeds after costs ($5.33) as well as before them ($8.37); the note on debt says what repayment at maturity would be worth today. Not confirmed from a primary source for this check: the FDA's own count of Luxturna patients (a university release and a news agency give it; the FDA page did not open); where Luxturna's 2025 sales were made; how much cash Reogen has paid for AAV-GAD's cost; the discussion section of the third-quarter 10-Q, which could not be opened. Not re-checked: the tax losses, the patent dates, the price history and the analyst figures. Words quoted from SEC filings were read through a page-reading tool, not as raw text.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares touched $15.35 in the past year, the company sold shares at about $13.52 on average in the third quarter (my arithmetic), and they closed at $7.81 on 22 Dec 2026. They fell 9% on 12 Nov, the day of the third-quarter results, and 7% on 18 Dec; no source found gives a cause for the second. At the start of the year they stood near today's price: the company bought back stock at $7.91 on 5 Jan. At $7.81 (22 Dec 2026 close) the market value is $763.3M. Add the $125.0M of royalty notes and take off $184.7M of cash and the market is paying $703.6M for the drugs. The model gives them $397.4M: AAV-hAQP1 $299.7M, bota-vec $33.9M and AAV-GAD $63.8M.",
+  "marketFears": [
+   "The FDA turns away an application built on a missed trial",
+   "Beacon's rival reaches patients first",
+   "AQUAx2 fails against placebo",
+   "Hologen never pays the $95.0M",
+   "New shares at a low price: a $100M at-the-market programme opened on 12 Nov 2026"
+  ],
+  "closesGap": [
+   {
+    "event": "Full US application for bota-vec",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "AAV-hAQP1 pivotal data (AQUAx2)",
+    "date": "2027-06-30"
+   }
+  ],
+  "trapRisks": [
+   "If AQUAx2 fails the model value is $0.97 a share before costs, and the factories and staff still have to be paid for.",
+   "The notes are secured, and their cap and approval payment are undisclosed.",
+   "Two launches at once would need more selling money than the margins here allow in the first years.",
+   "Hologen both owes the money and controls the Parkinson's venture."
+  ],
+  "financing": "Cash $184.7M at 30 Sep 2026 against $125.0M of notes. Operations used $24.5M in the third quarter and $45.3M in nine months, helped by $55.0M received in the first quarter. In 2026 the company raised $93.2M net from an April offering, $60.8M gross at the market and $135.0M from Oberland, and repaid $75.0M. Oberland will add $50M each on good AQUAx2 data, a bota-vec approval and an AAV-hAQP1 approval, at the company's option. To 2030.8 the model needs $554M against that cash, a shortfall of about $370M, if neither Hologen, Lilly nor Oberland pays more.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $457.0M, $4.30 per diluted share against $7.81 (-45%). After costs it is $2.01 (-74%), under the stress test $1.75 (-78%) and with both $0.59 (-92%). Counting everything the rules leave out for want of a date, Hologen's $95.0M and Lilly's near-term payments at even odds, gives $5.49 before costs, still below the price. The price would need AAV-hAQP1 to reach $1,232M of sales or odds of 72%. Most of the value rides on the mid-2027 readout: if it succeeds the model value is $8.37 a share before costs and $5.33 after them."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "AAV-hAQP1, gene therapy for dry mouth after radiation",
+  "reason": "No drug here has met the primary endpoint of a pivotal trial. AAV-hAQP1 has only open-label data and pending patents; bota-vec missed; AAV-GAD's controlled result is old and small. Approvals would bring twelve years of US exclusivity against copies, but a one-time treatment uses up its patients. The factories have real use, since the company makes its own supply and some of its partners'.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "AQUAx2 fails against placebo",
+   "Beacon's laru-zova takes the X-linked market",
+   "Patents for the dry mouth use are not granted"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 140,
+  "annualBasis": "The rule for companies with no product sales. From the accounts, research and general costs less the three modelled drugs' own spending. Third quarter: $39.3M of research less bota-vec $2.3M, AAV-hAQP1 $6.1M and AAV-GAD $4.6M, plus $12.0M of general costs = $38.2M, or $153M a year. Nine months on the same basis (bota-vec's spending there includes the $27.7M purchase, so that is out too): $139M a year. Midpoint $146M. Less depreciation $11.6M, plus equipment $5.4M, less gross profit on contract work for Lilly $3.8M, plus $5.1M for getting ready to sell bota-vec ($40M over the period, my estimate, counted at half because it depends on the applications) = $141M, entered as $140M. The largest part is the factories, $12.4M in the third quarter. AAV-GAD's cost is left out and charged nowhere, because Reogen is billed for it. Those billings are service revenue: $3.2M in the third quarter, against $2.8M of service cost and $4.6M of AAV-GAD research, and $41.1M in nine months, against $8.8M and $8.6M, because the second quarter caught up on earlier work. No profit is counted on that work. $17.2M of it had not been billed at 30 Sep 2026, and the cash received from Reogen is not disclosed. If MeiraGTx had to carry AAV-GAD's research itself, about $15M a year, the figure would be $155M, the raise $430M and the value after costs $1.93. Stock compensation is included, about $25M a year; without it the value after costs is $2.42. The old record charged $38M a year, which is about one quarter of these costs.",
+  "untilYear": 2030.8,
+  "untilBasis": "Two years after the modelled launch of AAV-hAQP1 (2028.8), the lead drug, which carries the most value: to 2030.8, 3.9 years from the valuation date.",
+  "raiseUSDm": 370,
+  "raiseBasis": "From 30 Sep 2026 to 2030.8 is 4.05 years. Cash spending of $114.6M a year (without stock compensation) = $464M; development of the two owned drugs, not weighted by odds, $90M; total $554M against $184.7M of cash. Shortfall $370M, entered as $370M. Not counted: Hologen's $95.0M, Lilly's milestones, later Oberland notes and first sales. Against the company's statement: with the $95.0M this schedule runs out in about August 2028, inside its \"second half of 2028\". At the model value of $4.30, which is below the price, the raise is 86M new shares. At half the share price it gives $1.92 after costs. If Hologen paid in full and the raise were $95M smaller the value after costs would be $2.32.",
+  "_checkNote": "Checked in the review of 22 Dec 2026 and kept: $140M a year to 2030.8 and a raise of $370M. The third-quarter costs by programme were read again at the source and add to the reported total of $54.7M. The income statement has no separate line for the purchase of bota-vec, so it sits inside research and inside the drug's nine-month line, as the estimate assumes. One part of the arithmetic changed and the result did not: the draft took off the gross profit on all service work ($5.6M a year), part of which is Reogen's repayment of AAV-GAD's cost, which the estimate already leaves out; only the profit on Lilly's contract work ($3.8M) is taken off now, and the sum is $141M, still entered as $140M. Whether Reogen repays all of AAV-GAD's cost could not be confirmed: the related-party note gives the billings, not the cash received, and the third quarter's billings were smaller than the cost. The figure with that cost carried by MeiraGTx is in the basis sentence. The end year follows the rule: the lead drug, AAV-hAQP1, launches in 2028.8. The cash schedule was rebuilt: $114.6M a year without stock compensation x 4.05 years = $464M, plus $90M of development, less $184.7M of cash = $370M. With Hologen's $95.0M the same schedule, with the two owned drugs' trial costs at the third-quarter rate, runs out in about August 2028, inside the company's own \"second half of 2028\"."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "aav-haqp1-radiation-induced-xe-2",
+  "drug": "AAV-hAQP1",
+  "indication": "Dry mouth after radiation",
+  "evidence": "Open-label Phase 1 in 24 patients: symptoms and unstimulated saliva flow better and reported as held for three years. No comparison with placebo yet.",
+  "vsStandard": "Saliva-stimulating tablets help only where gland tissue survives; nothing restores lost flow for good.",
+  "mechanism": "A water channel in the surviving duct cells is a direct answer to the lost flow, and saliva flow measures it. Whether it beats placebo on symptoms is untested.",
+  "path": "One masked, placebo-controlled trial of 290 patients meant to support approval; US application by the end of 2027 if positive.",
+  "risk": "The main endpoint is a questionnaire, and placebo groups often improve on those.",
+  "provesIt": {
+   "event": "AQUAx2 twelve-month data (guided)",
+   "date": "2027-06-30"
+  }
+ }
 }

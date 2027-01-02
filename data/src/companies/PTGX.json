@@ -1,0 +1,834 @@
+{
+ "ticker": "PTGX",
+ "name": "Protagonist Therapeutics, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "Newark, California",
+ "website": "https://www.protagonist-inc.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger agreement, strategic review or activist filing was found in the SEC filing list to 21 Dec 2026. J&J, its partner on Icotyde, can end the licence without cause, and its co-detailing option may lapse on some changes of control.",
+ "profile": "commercial_stage",
+ "oneLiner": "Protagonist discovered two drugs approved in 2026, J&J's psoriasis pill Icotyde and Takeda's Mimrylo for polycythemia vera, and now lives on royalties from both; its own next drug, an oral IL-17 blocker, enters Phase 2b in early 2027.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $147.39 the diluted market value is $10.77B. Less $1,105M of cash and no debt, the market pays $9.66B for the royalties and the research. The model gives $4,521M: Icotyde in psoriasis $2,276M, Mimrylo $1,335M, Icotyde in colitis $471M, in Crohn's disease $285M and in psoriatic arthritis $153M. Spending the lines leave out has a present value of $897M. The shares come to $77.03 (-48%), and $64.74 after those costs (-56%). The price needs every Icotyde line at 2.5 times the record's figure: $27.6B of peak sales in all uses before odds, $23.2B after them. With every use approved for certain it needs $24.1B.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Haematology"
+ ],
+ "market": {
+  "price": 147.39,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 9620.2,
+  "sharesBasicM": 65.27,
+  "sharesDilutedM": 73.04,
+  "sharesNote": "Basic: 65,270,114 shares at 31 Oct 2026 (10-Q cover). Diluted 73.04M = 65.270M + 1.500M pre-funded warrants at $0.001 + about 6.27M for awards by the treasury-stock method at $147.39. The last full award count found is for 31 Dec 2025: 7,669,240 options at an average $21.99, 1,288,853 restricted units; 122,100 performance units at 30 Sep 2026. Nine months of 2026 issued 2,678,255 shares under the plans for $48.4M; I take about 0.40M of them as vested units and the rest as options, which leaves 5.39M options at about $22.31. They net to 5.39 x (1 - 22.31 / 147.39) = 4.57M, plus 1.01M units. Awards granted in 2026 were not found; I add 0.80M options at about $85 (0.34M net) and 0.35M units (my estimates). Check: the company's own third-quarter dilution was 5.37M, a method that also counts unearned stock pay as proceeds and so gives less. At 72.1M shares, the fact file's simpler sum, the value would be $78.03. Second check: the SEC's data show 65,215,592 shares at 30 Sep 2026, so the count rose by 54,522 in October; that does not show whether any were bought back after September. The company left 0.9M awards out of its own third-quarter count as anti-dilutive, about the size of the 2026 grants assumed here, and the share closed between about $80 and $92 in January and February 2026 (Yahoo), the basis for the $85.",
+  "cashUSDm": 1105.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and securities $834.621M at 30 Sep 2026 (498.298 + 301.766 + 34.557), plus $275.0M received from Takeda in October 2026 ($200.0M opt-out fee and $75.0M approval milestone; a receivable at quarter end, so not in the $834.6M), less $4.218M of income tax payable at 30 Sep 2026, the only tax the filing sizes = $1,105M. Not added: $8.8M of other partner receivables and $5.0M of option proceeds the 10-Q notes call unpaid (its cash flow page shows $1.4M). Not deducted: ordinary spending since, and any buyback since (up to $294.2M remains authorised; $5.8M was spent in September).",
+  "debtUSDm": 0,
+  "debtNote": "No loan, note, convertible or royalty-sale liability at 30 Sep 2026. Leases of $8.6M, which data sites show as debt, are left out as running costs. Deferred revenue $16.3M is work owed to partners, not debt.",
+  "quarterlyOpexUSDm": 55,
+  "runwayGuidance": "10-Q of 6 Nov 2026: enough for at least the next twelve months, with no near-term need for more. 5 May 2026: \"cash runway through at least 2028\", before the October payment. August deck: no equity raise expected in the foreseeable future.",
+  "ltmRevenueUSDm": 551.7,
+  "consensusPriceTargetUSD": 182,
+  "analystRatingSummary": "The first-pass screen (26 Nov 2026, data service, not checked) had an average target of $182, 23% above the 21 Dec close, and consensus revenue of $528M in 2028, $1,053M in 2030 and $1,862M in 2032. Trailing revenue of $551.7M is nearly all one-off partner payments."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing added. Partner milestones are on the drug lines: $425M of sales and $155M of approval payments from J&J, the full $580M left, and $350M of the $800M left from Takeda, less the $51.65M Protagonist owes Zealand out of them ($298M entered). Tax losses are not valued: federal losses of $238.1M and state losses of $240.0M at 31 Dec 2025, with $52.0M of credits, limited by past ownership changes; 2026 profits will have used some. The company's tax rate was 1.9% for nine months of 2026; the engine charges 21%. PN-881, PN-477, PN-458 and PN-8047 have no line: none has been given to patients. Their cost is in the yearly spending.",
+ "thesis": {
+  "bull": [
+   "Two drugs approved in one year, both sold and paid for by large partners; no debt, and about $1.1B of cash.",
+   "Icotyde is the first pill to block IL-23, beat Sotyktu head to head, and had over 20,000 US patients started by October 2026.",
+   "The royalty rises to 10% above $4B of sales and 29% above $1.5B for Mimrylo, so good news adds more than its share: at twice the modelled Icotyde peaks the value is $122.83.",
+   "J&J sees more than $15B a year at peak and is running Phase 3 trials in three more diseases at its own cost."
+  ],
+  "bear": [
+   "The price needs every Icotyde line at 2.5 times the record's figure: $27.6B of peak sales in all uses before odds, $23.2B after them. With every use approved for certain it needs $24.1B.",
+   "Protagonist keeps 6 to 10 cents of each Icotyde dollar and controls neither price nor promotion; J&J also sells Tremfya.",
+   "No partner has published sales, and no royalty income is broken out. Revenue outside Takeda's payments was $7.8M in Q3 2026.",
+   "Icotyde failed to beat injected Stelara, its higher dose missed in psoriatic arthritis, and Crohn's placebo rates were high.",
+   "Mimrylo's listed patents end in March 2034 unless extended.",
+   "Between milestones the company loses money: about $55M a quarter of costs, rising."
+  ],
+  "keyDebate": "Will Icotyde become one of the largest drugs in immunology? The model has $10.9B of peak sales over four uses and gives $77.03 a share; the price needs $27.6B. J&J's first sales figures in 2027 are the first real test."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late February 2027 (estimated; the 2025 annual report was filed on 25 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter 2026 results: the first full quarter of Mimrylo royalties and any spending guidance",
+   "assetId": "rusfertide-polycythemia-vera",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "Royalty income shown as its own line and rising, and a spending guide for 2027.",
+   "sourceUrl": "https://www.biospace.com/press-releases/protagonist-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "PN-881, the wholly owned oral IL-17 blocker, starts a Phase 2b dose-ranging trial in plaque psoriasis",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "medium",
+   "winLooksLike": "First patient dosed by March 2027, with the Phase 1 figures published.",
+   "sourceUrl": "https://www.biospace.com/press-releases/protagonist-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided by Takeda)",
+   "certainty": "guided",
+   "event": "US decision on rival pill zasocitinib in psoriasis",
+   "assetId": "icotrokinra-psoriasis",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "winLooksLike": "A delay, or a label with class warnings that Icotyde does not carry.",
+   "sourceUrl": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-04-20",
+   "dateLabel": "Mid-April 2027 (estimated; J&J expects to report Icotyde sales in 2027)",
+   "certainty": "estimated",
+   "event": "J&J first-quarter 2027 results, the likely first report of Icotyde sales",
+   "assetId": "icotrokinra-psoriasis",
+   "type": "Commercial update",
+   "importance": "high",
+   "winLooksLike": "Sales at or above $161M a quarter, the model's average for 2027.",
+   "sourceUrl": "https://stockanalysis.com/stocks/jnj/transcripts/682030-q3-2026/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mid-2027 to early 2028 (trade press: first half of 2027; registry: primary completion 23 Nov 2027)",
+   "certainty": "estimated",
+   "event": "ICONIC-PsA 2 Phase 3 results in psoriatic arthritis",
+   "assetId": "icotrokinra-psoriatic-arthritis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "ACR20 clearly above placebo at 200 mg, and a filing.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06807424"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Fiscal 2027 (guided by Takeda; April 2027 to March 2028 by my reading)",
+   "certainty": "guided",
+   "event": "EU decision on Mimrylo in polycythemia vera",
+   "assetId": "rusfertide-polycythemia-vera",
+   "type": "Regulatory decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Approval; the $15M milestone follows only after approval and pricing in three European countries.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+  },
+  {
+   "date": "2028-01-14",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Primary completion 14 Jan 2028 (registry); results about spring 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "ICONIC-UC Phase 3 results in ulcerative colitis",
+   "assetId": "icotrokinra-ulcerative-colitis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Remission about 15 points or more above placebo after induction and maintained; it opens $25M on filing and $45M on approval.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07196748"
+  },
+  {
+   "date": "2028-09-19",
+   "windowEnd": "2029-03-31",
+   "dateLabel": "Primary completion 19 Sep 2028 (registry); results early 2029 (my estimate)",
+   "certainty": "estimated",
+   "event": "ICONIC-CD Phase 3 results in Crohn's disease",
+   "assetId": "icotrokinra-crohns-disease",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Endoscopic response near the 27-point gain of Phase 2b.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07196722"
+  }
+ ],
+ "assets": [
+  {
+   "id": "icotrokinra-psoriasis",
+   "drug": "Icotrokinra",
+   "brand": "Icotyde",
+   "codes": "JNJ-2113, JNJ-77242113, PN-235",
+   "indication": "Moderate-to-severe plaque psoriasis, adults and patients 12 and older weighing at least 40 kg",
+   "modality": "oral IL-23 receptor blocker, regulated as a small-molecule drug (new drug application)",
+   "target": "IL-23 receptor",
+   "mechanism": "A small cyclic peptide taken by mouth that blocks the interleukin-23 receptor, the same pathway as the injected antibodies Skyrizi and Tremfya.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval 17 Mar 2026 (announced 18 Mar). EU approval announced 21 Sep 2026; Japan and China in the third quarter of 2026; UK 23 Oct 2026 (search extract). 200 mg once a day on an empty stomach.",
+   "designations": "None material; new chemical entity.",
+   "rights": "J&J (Janssen Biotech) holds worldwide rights, pays all development and makes and sells the drug. Protagonist earns 6% to 10% of net sales, about 7.25% on average over the first $4.0B a year and 10% above it (10-Q). It has no profit share. An option to supply up to 30% of US sales calls in bowel disease, paid at cost, is in the 2021 agreement; the November 2024 amendment was not read. J&J may end the agreement without cause.",
+   "econType": "royalty",
+   "netMarginPct": 7.8,
+   "econNote": "Tiered royalty. The bands below $4.0B are redacted. I use a marginal rate that rises in a straight line from 6% to 8.5% over the first $4.0B, which averages exactly the 7.25% the company gives, then 10%. That is $63M on $1B, $133M on $2B, $290M on $4B and $490M (8.2%) on $6B. Weighted by present value along the modelled psoriasis sales the rate is 7.8%. Early years pay less than that and the peak years more. At 7.25% on all icotrokinra lines the model value is $71.92; at 10% on all, $84.92. Milestones: the four sales milestones left ($70M at $1B a year, $95M at $2B, $160M at $3B, $100M at $5B, $425M in all), each due once on sales of the drug in every use, are entered here only. The odds-weighted sales of all uses reach $9.2B at peak, so all four are counted. The engine pays half now and half at peak. On the model's own dates ($1B in 2028, $2B in 2029, $3B in 2030, $5B in 2031, each paid at the end of that year) the present value is $231M against the engine's $264M, so this line is about $32M too high on timing. The amounts are entered as the 10-Q sizes them, as in the tracker's other records.",
+   "peakSalesUSDm": 6000,
+   "peakSalesBasis": "My estimate, worldwide J&J sales in psoriasis alone. United States: over 8 million people with plaque psoriasis, nearly a quarter moderate to severe (J&J), about 2.0M. About half on a biologic or targeted pill by the early 2030s, 1.0M patient-years (my estimate; the tracker's Oruka record uses 0.8M and gives 0.8M to 1.0M; about 60% of Icotyde's first patients were new to systemic drugs, so the pill widens the pool). Icotyde at 16% of them: 160,000 patient-years. Net price about $30,000 a year (my estimate: no list or net price was found; pharmacy quotes near $8,400 to $11,000 for 30 tablets are not list prices; the Oruka record uses $33,000 to $35,000 for an injected antibody, and Oregon's review put Tremfya at $7,066 a claim net, about $46,000 a year at 6.5 doses). 160,000 x $30,000 = $4.8B. Outside the US, a quarter more: $1.2B. Total $6.0B, about 15% of the $39B the 10-K expects for all psoriasis drugs in 2030. Why 16%: superior to Sotyktu, level with injected Stelara, clean safety and first-line use; against it, Skyrizi clears more skin across trials, zasocitinib (decision due Q1 2027) is a rival pill, and the drug must be taken fasting. The model gives $1.6B for all uses in 2028 and $2.8B in 2029, against a forecast of about $1.6B for 2028 (S&P Global, in the Alumis record) and about $5B for 2029 from J&J's finance chief (press). J&J says more than $15B at peak for all uses, not risk-adjusted; analysts' peak was about $9B (Leerink, search extract). My four lines add to $10.9B, or $9.2B after odds. For scale, Skyrizi sold $17.6B in 2025 over all its uses. Starting sales $280M a year are my estimate: J&J reports no figure; its Other Immunology line, which also holds Imaavy, was $147M in Q3 2026 against $46M in Q1.",
+   "currentAnnualSalesUSDm": 280,
+   "launchYear": 2026.21,
+   "yearsToPeak": 6.3,
+   "loeYear": 2041,
+   "loeBasis": "US patents in the Orange Book: 12 Jul 2039, 14 Jan 2041 (US 11,845,808, the substance) and 19 Nov 2041 (US 11,939,361, the product); new-chemical-entity exclusivity to 17 Mar 2031. The royalty runs, by country, to the latest of ten years from first sale (about 2036), the last valid composition claim of a Protagonist patent right, or the end of regulatory exclusivity. Both 2041 patents are assigned to Janssen and Protagonist together (Google Patents), and the agreement counts Protagonist's interest in joint patents, so I run the royalty to 2041.0, the substance patent. If only the 2039 patent counted the model value would be $73.89. The first-pass row had 2038. The drug is chemically a peptide but was approved as a small-molecule drug under a new drug application, so generics follow quickly and the royalty itself falls or stops; I enter it so that the engine uses its small-molecule decline, not the slower one for biologics.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 425,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US, EU, Japan, China and the UK, so 100% by the engine. The risk is in the sales, not in approval.",
+   "keyTrial": "ICONIC-LEAD (684), ICONIC-TOTAL (311), ICONIC-ADVANCE 1 (774) and 2 (731), all Phase 3; ICONIC-ASCEND (752) against ustekinumab.",
+   "efficacy": "Label, Week 16: clear or almost clear skin 68% v 11% and 71% v 9%; PASI 90 55% v 4% and 58% v 1%. Superior to Sotyktu at Weeks 16 and 24 (label, Week 16: clear or almost clear 68% v 50% and 71% v 55%; PASI 90 55% v 30% and 58% v 34%). ICONIC-ASCEND: not inferior to injected ustekinumab, but superiority at Week 28 was not shown (6 Nov 2026). Responses held through Week 112.",
+   "safety": "Close to placebo to Week 16: headache 4.1% v 3.3%, nausea 1.2% v 0.5%, serious infections 0.2% v 0.4%. One fatal upper gastrointestinal bleed, cause not established. Warnings on infection, tuberculosis and live vaccines; the label also asks for monitoring in moderate or worse kidney impairment.",
+   "evidenceGaps": "J&J has not published sales; it expects to from 2027. Not found: list price, net price, paid prescriptions and royalty income. The 20,000 patients are starts, some on free drug.",
+   "nextCatalyst": "First reported Icotyde sales, expected in 2027.",
+   "competition": "Pills: Sotyktu (beaten head to head), zasocitinib (Takeda, US decision Q1 2027; Week 16 PASI 90 61% and 52% in separate trials), envudeucitinib (Alumis, filed December 2026), Otezla. Injections: Skyrizi, Tremfya, Cosentyx, Taltz, Bimzelx. J&J also sells Tremfya.",
+   "categoryName": "Oral medicines for psoriasis and bowel disease",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Skyrizi, Tremfya, Sotyktu, zasocitinib, envudeucitinib",
+   "risks": [
+    "J&J controls price, spending and rebates, and also sells Tremfya",
+    "Zasocitinib arrives in 2027 with no fasting rule to match against (its label is not known)",
+    "Net price falls faster than volume grows",
+    "Icotyde may be picked for Medicare price negotiation about seven years after approval, with a set price from about 2036 (my reading of the law, not confirmed). The model does not cut sales for it."
+   ],
+   "sources": [
+    {
+     "name": "Icotyde US label (DailyMed)",
+     "date": "2026.12.22",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee3c963-edc0-4252-8769-cdf6c7cdc21a"
+    },
+    {
+     "name": "J&J release: ICONIC-ASCEND against ustekinumab",
+     "date": "2026.11.06",
+     "url": "https://www.jnj.com/media-center/press-releases/new-icotyde-icotrokinra-data-reinforces-first-line-systemic-use-in-plaque-psoriasis-with-powerful-skin-clearance-and-consistent-safety-profile"
+    },
+    {
+     "name": "J&J Q3 2026 prepared remarks (over 20,000 patients started)",
+     "date": "2026.10.13",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-q3-2026-earnings-ceo-and-cfo-prepared-remarks/"
+    },
+    {
+     "name": "J&J Q3 2026 sales supplement (Other Immunology)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "J&J Enterprise Business Review release (Icotyde above $15B at peak, not risk-adjusted)",
+     "date": "2026.12.08",
+     "url": "https://www.jnj.com/media-center/press-releases/enterprise-business-review-2026"
+    },
+    {
+     "name": "Reuters report: J&J chief financial officer on about $5B of Icotyde sales in 2029 (secondary)",
+     "date": "2026.12.08",
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-08-jj-expects-double-digit-sales-growth-by-2029/"
+    },
+    {
+     "name": "Restated licence with Janssen Biotech (10-Q exhibit; royalty term and tiers, parts redacted)",
+     "date": "2021.11.03",
+     "url": "https://sec.gov/Archives/edgar/data/1377121/000155837021014338/ptgx-20210930xex10d1.htm"
+    },
+    {
+     "name": "Protagonist Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, agreement and milestone terms; read through page extracts)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/ptgx-20260930x10q.htm"
+    },
+    {
+     "name": "FDA Orange Book: Icotyde patents and exclusivity",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220149&Appl_type=N"
+    },
+    {
+     "name": "Google Patents: US 11,845,808 (substance; co-assigned to Janssen and Protagonist)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US11845808B2/en"
+    },
+    {
+     "name": "Takeda release: zasocitinib priority review",
+     "date": "2026.09.14",
+     "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+    }
+   ]
+  },
+  {
+   "id": "rusfertide-polycythemia-vera",
+   "drug": "Rusfertide",
+   "brand": "Mimrylo",
+   "codes": "PTG-300, TAK-121",
+   "indication": "Erythrocytosis (too many red cells) in adults with polycythemia vera",
+   "modality": "injected hepcidin mimetic, regulated as a small-molecule drug (new drug application)",
+   "target": "Ferroportin (hepcidin pathway)",
+   "mechanism": "A weekly injected copy of the hormone hepcidin. It limits the iron that reaches the bone marrow, so fewer red cells are made and fewer phlebotomies are needed.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval 28 Aug 2026; US launch that month. United Arab Emirates 30 Sep 2026. The EU application is accepted, with a decision expected in Takeda fiscal 2027 (April 2027 to March 2028 by my reading); Japan and China filings are planned in fiscal 2028 to 2029.",
+   "designations": "Orphan Drug (US and EU), Fast Track, Breakthrough Therapy (August 2025). No orphan exclusivity is listed yet in the Orange Book.",
+   "rights": "Takeda holds worldwide rights. Protagonist gave up its 50% share of US profit on 28 Apr 2026 and now earns a royalty of 14% to 29% of worldwide net sales, about 21% on average at $1.5B and 29% above it. Takeda paid $200M in the second quarter of 2026 and $275M ($200M opt-out and $75M approval) in October 2026. Takeda pays costs after 27 Jul 2026. Protagonist owes 1% of sales under its old Zealand agreement; Zealand sold most of that right to Royalty Pharma for $100M in August 2026, which does not change what Protagonist pays.",
+   "econType": "royalty",
+   "netMarginPct": 19.4,
+   "econNote": "Tiered royalty, not profit share. The bands below $1.5B are redacted; I use a marginal rate rising in a straight line from 14% to 28% over the first $1.5B, which averages the 21% the company gives, then 29%. That is $82M on $500M, $187M on $1.0B, $315M on $1.5B and $373M (21.9%) on $1.7B. Less the 1% of sales that Protagonist owes under the Zealand agreement (10-Q), taken off once here. Weighted by present value along the modelled sales: 19.4%. Milestones: $800M is still possible by the 10-Q's table (6 Nov 2026), which adds up; the release of the day before says $875M, probably with the $75M already paid still in it, so I use the filing. At $1.7B of peak sales the thresholds of $250M, $500M, $1.0B and $1.5B are passed ($25M + $50M + $100M + $150M = $325M) and the $2.0B and $2.5B ones ($450M) are not; with $15M for Europe and $10M for Japan, $350M. Taken off, once and only here: what Protagonist owes Zealand out of them, sales milestones of up to $50M in all (Form 8-K of 10 Aug 2021; the 10-Q says they are still owed, on yearly sales in set regions, and gives no amount or threshold, so the whole $50M is taken, the cautious reading) and up to $1.65M of development milestones (10-Q). Entered: $298M. With nothing taken off for Zealand the model value would be $77.46. The engine pays half at once, which is early: on the model's own dates ($250M in 2028, $500M in 2029, $1B in 2030, $1.5B in 2032, each paid at the end of that year) this line's milestones are worth $152M against the engine's $181M, about $29M too high. US royalty rates fall by a redacted amount if the drug is picked for Medicare negotiation; a drug with only orphan uses may be exempt.",
+   "peakSalesUSDm": 1700,
+   "peakSalesBasis": "My estimate, worldwide Takeda sales. United States: Takeda counts about 90,000 diagnosed and 81,000 treated (December 2026); the 10-K has 155,000 and 78,000, so the treated counts agree and I start there. The label is broad and about 78% have uncontrolled blood counts on current care (Takeda), about 63,000. I take 13% of the 81,000 on Mimrylo at peak, about 10,500 patients, one in six of the uncontrolled. List price $4,200 a vial (press), about $218,000 a year; net of discounts 70%, and 85% of the year on drug, gives about $130,000 a patient. 10,500 x $130,000 = about $1.37B. Outside the US: about $330M, at lower prices and later (EU review under way, Japan and China filings in fiscal 2028 to 2029). Total $1.7B. Why not more: a weekly injection, blood counts every 2 to 4 weeks, injection-site reactions in 56%, high platelets, and rivals dosed monthly (sapablursen) or every 12 weeks (divesiran) from about 2030. Beside it: Takeda now says under $3B, not probability-adjusted; both companies earlier said $1B to $2B; Jefferies $2B. At 28 Nov 2026 Takeda counted 2,170 demand units since launch and 300 prescribers, about $9M at list price if a unit is a vial. Starting sales of $40M a year are my estimate from that. A market marker: in August 2026, before approval, Royalty Pharma agreed to pay Zealand $100M for most of the 1% royalty that Protagonist owes, with its milestones (company releases, read as search extracts). One per cent of the sales modelled here is worth about $75M before tax at 10.5% and $88M at 8%, so that price is in line with this sales path.",
+   "currentAnnualSalesUSDm": 40,
+   "launchYear": 2026.66,
+   "yearsToPeak": 6.5,
+   "loeYear": 2038.2,
+   "loeBasis": "All six Orange Book patents end 17 Mar 2034. The 10-K says the patent is eligible for up to five more years, so 17 Mar 2039 at most; none is granted yet. The law (35 U.S.C. 156) gives half the testing time plus the review time, five years at most and never past 14 years from approval (28 Aug 2040, which does not bind here). An application has to be made within 60 days of approval; whether one was made was not checked. The Phase 2 in this disease began in October 2019 and trials in other diseases before it, so I count testing from about 2019 to a filing near the start of 2026: half is about 3.5 years, plus about 0.65 for the review: about four years, to 2038.2 (my estimate). With no extension (2034.2) the model value is $71.15; with all five years (2039.2) $78.14. New-chemical-entity exclusivity ends 28 Aug 2031 and orphan exclusivity, if listed, 2033. Takeda's royalty has a redacted minimum number of years and falls when generics enter. The first-pass row had 2040, which the patents do not support. Approved under a new drug application, so the engine's small-molecule decline is used.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 298,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US, so 100%. Approval in Europe and Japan is not certain; their sales are kept small.",
+   "keyTrial": "VERIFY (NCT05210790), Phase 3, 293 patients who needed phlebotomy, against placebo on top of current care, 32 weeks.",
+   "efficacy": "Label: response 76.9% v 32.9%; mean phlebotomies 0.53 v 1.82; haematocrit kept below 45% in 62.6% v 14.4%; less fatigue. 61.9% kept a durable response at Week 52 (search extract).",
+   "safety": "Injection-site reactions 56% v 33%, anaemia 16% v 4.1%, thrombocytosis 8% v 0.7%; platelets above 1,000 in 6%. Second cancers 3 on drug v 8 on placebo in the first part.",
+   "evidenceGaps": "No sales figure. Net price, share of free drug not found. No trial shows fewer clots against a control.",
+   "nextCatalyst": "First Mimrylo sales from Takeda, expected with its quarterly results in early 2027 (my estimate).",
+   "competition": "Phlebotomy and hydroxyurea (cheap, first), Jakafi, Besremi. In trials: divesiran (Silence; Phase 3 from 1H 2027), sapablursen (Ono; Phase 3, 250 patients, to September 2028), bomedemstat (Merck), givinostat.",
+   "categoryName": "Polycythemia vera",
+   "categoryArea": "Haematology",
+   "categoryComparators": "Jakafi, Besremi, divesiran, sapablursen",
+   "risks": [
+    "No patent term extension: exclusivity ends in March 2034",
+    "Longer-acting rivals",
+    "Payers require hydroxyurea first",
+    "Royalty cuts on Medicare negotiation or generic entry, sizes redacted"
+   ],
+   "sources": [
+    {
+     "name": "Mimrylo US label (DailyMed)",
+     "date": "2026.08.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=101aff01-31ed-4841-a8b6-0a5a8503189b"
+    },
+    {
+     "name": "FDA release: Mimrylo approval",
+     "date": "2026.08.28",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder"
+    },
+    {
+     "name": "Takeda capital markets day deck (Mimrylo demand, peak under $3B)",
+     "date": "2026.12.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+    },
+    {
+     "name": "BioPharma Dive: Mimrylo approval and list price (secondary; search extract)",
+     "date": "2026.08.31",
+     "url": "https://www.biopharmadive.com/news/fda-approve-mimrylo-takeda-protagonist-polycythemia-vera/829153/"
+    },
+    {
+     "name": "FDA Orange Book: Mimrylo patents and exclusivity",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220605&Appl_type=N"
+    },
+    {
+     "name": "Licence with Takeda (10-Q exhibit; royalty term and tiers, parts redacted)",
+     "date": "2024.01.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000155837024007081/ptgx-20240331xex10d1.htm"
+    },
+    {
+     "name": "Protagonist Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, agreement and milestone terms; read through page extracts)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/ptgx-20260930x10q.htm"
+    },
+    {
+     "name": "Protagonist Q3 2026 results release (BioSpace copy)",
+     "date": "2026.11.05",
+     "url": "https://www.biospace.com/press-releases/protagonist-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "Royalty Pharma: rusfertide funding agreement with Zealand, $100M (search extract)",
+     "date": "2026.08.12",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/"
+    },
+    {
+     "name": "Protagonist Form 8-K: arbitration resolution with Zealand (sales milestones of up to $50M in all)",
+     "date": "2021.08.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465921102543/tm2124650d1_8k.htm"
+    }
+   ]
+  },
+  {
+   "id": "icotrokinra-ulcerative-colitis",
+   "drug": "Icotrokinra",
+   "brand": "Icotyde",
+   "codes": "JNJ-2113, JNJ-77242113, PN-235",
+   "indication": "Moderately to severely active ulcerative colitis",
+   "modality": "oral IL-23 receptor blocker, regulated as a small-molecule drug (new drug application)",
+   "target": "IL-23 receptor",
+   "mechanism": "A small cyclic peptide taken by mouth that blocks the interleukin-23 receptor, the same pathway as the injected antibodies Skyrizi and Tremfya.",
+   "stage": "Phase 3",
+   "stageDetail": "ICONIC-UC (NCT07196748), Phase 3, 903 patients, fully enrolled; primary completion 14 Jan 2028 (registry).",
+   "designations": "None found.",
+   "rights": "J&J (Janssen Biotech) holds worldwide rights, pays all development and makes and sells the drug. Protagonist earns 6% to 10% of net sales, about 7.25% on average over the first $4.0B a year and 10% above it (10-Q). It has no profit share. An option to supply up to 30% of US sales calls in bowel disease, paid at cost, is in the 2021 agreement; the November 2024 amendment was not read. J&J may end the agreement without cause.",
+   "econType": "royalty",
+   "netMarginPct": 9.9,
+   "econNote": "Royalty at the marginal tier: these sales come on top of the psoriasis sales, which use up the lower bands first. Total royalty on all uses less the royalty on psoriasis alone, divided by the sales of the three further uses and weighted by present value along the modelled sales, is 9.9%. This gives no band twice. It assumes the tiers run on worldwide sales of the drug in all uses together (10-Q wording: annual net sales). No development cost and no cost of sales fall on Protagonist; the engine applies no margin ramp to a royalty. Milestones: the payments for a second use, $25M when the FDA accepts the filing and $45M on approval, are put on this line because it has the best odds of the three; if psoriatic arthritis is approved first the money is the same and is not counted again. Counted this way, the second-use payments at this line's odds and the third-use payments at the Crohn's line's odds, the two lines hold $100M of the $155M after odds; if the three uses succeeded or failed independently of each other it would be about $126M. The engine pays these half at launch and half at the peak year, later than a filing and an approval fall, which understates the two lines by about $15M in all.",
+   "peakSalesUSDm": 2300,
+   "peakSalesBasis": "My estimate, worldwide. About 315,000 US patients on advanced therapy for colitis in the early 2030s (the tracker's Spyre record, from its Abivax record). Icotrokinra at 12%: 38,000 patient-years x $45,000 net a year (Spyre record's price; the trial dose of 400 mg is twice the psoriasis dose) = $1.7B; a third more outside the US = $2.3B. That is about 11% of the $21.2B worldwide market for 2032 cited in the Abivax record, against 19% there for obefazimod, which is ahead in time. Rivals: Entyvio, Skyrizi, Tremfya, Rinvoq, Omvoh, obefazimod and the TL1A antibodies.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.4,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "As in psoriasis, 2041.0: the same patents cover the drug in every use.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 70,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base about 60%. Up about 15 points: a controlled Phase 2b with a clear effect at Week 12, held at Week 28, and a target proven in this disease by Skyrizi, Tremfya and Omvoh. Down about 5: 252 patients over several doses, a Phase 2 effect smaller than the leading TL1A drugs showed, and no Phase 3 maintenance data. Result 70%.",
+   "keyTrial": "ANTHEM-UC (NCT06049017), Phase 2b, 252 patients; ICONIC-UC, Phase 3, 903 patients.",
+   "efficacy": "ANTHEM-UC, 400 mg: Week 12 response 63.5% v 27%, remission 30.2% v 11.1%; Week 28 remission 31.7% v 9.5%, endoscopic improvement 38.1% v 11.1%. Published in NEJM, October 2026. Week 76 figures (remission 56% to 59%) come from patients who stayed on drug and are not comparable.",
+   "safety": "Company releases describe a favourable profile; rates by dose were not in the facts.",
+   "evidenceGaps": "No Phase 3 data; no head-to-head trial; induction and maintenance split of the Phase 3 not read.",
+   "nextCatalyst": "ICONIC-UC primary completion 14 Jan 2028; results about spring 2028 (my estimate).",
+   "competition": "Entyvio, Skyrizi, Tremfya, Omvoh, Rinvoq, Zeposia, Velsipity; obefazimod, tulisokibart and duvakitug in or after Phase 3.",
+   "categoryName": "Oral medicines for psoriasis and bowel disease",
+   "categoryArea": "Gastroenterology",
+   "categoryComparators": "Skyrizi, Tremfya, Rinvoq, obefazimod",
+   "risks": [
+    "The Phase 3 effect shrinks from the small Phase 2b",
+    "Obefazimod and TL1A antibodies arrive first",
+    "J&J steers patients to Tremfya"
+   ],
+   "sources": [
+    {
+     "name": "J&J release: ANTHEM-UC through 28 weeks",
+     "date": "2025.10.27",
+     "url": "https://www.jnj.com/media-center/press-releases/icotrokinra-maintains-standout-combination-of-therapeutic-benefit-and-a-favorable-safety-profile-in-once-daily-pill-through-28-weeks-in-ulcerative-colitis"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07196748 (ICONIC-UC)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07196748"
+    },
+    {
+     "name": "Protagonist Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, agreement and milestone terms; read through page extracts)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/ptgx-20260930x10q.htm"
+    },
+    {
+     "name": "Restated licence with Janssen Biotech (10-Q exhibit; royalty term and tiers, parts redacted)",
+     "date": "2021.11.03",
+     "url": "https://sec.gov/Archives/edgar/data/1377121/000155837021014338/ptgx-20210930xex10d1.htm"
+    },
+    {
+     "name": "FDA Orange Book: Icotyde patents and exclusivity",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220149&Appl_type=N"
+    },
+    {
+     "name": "J&J Enterprise Business Review release (Icotyde above $15B at peak, not risk-adjusted)",
+     "date": "2026.12.08",
+     "url": "https://www.jnj.com/media-center/press-releases/enterprise-business-review-2026"
+    }
+   ]
+  },
+  {
+   "id": "icotrokinra-crohns-disease",
+   "drug": "Icotrokinra",
+   "brand": "Icotyde",
+   "codes": "JNJ-2113, JNJ-77242113, PN-235",
+   "indication": "Moderately to severely active Crohn's disease",
+   "modality": "oral IL-23 receptor blocker, regulated as a small-molecule drug (new drug application)",
+   "target": "IL-23 receptor",
+   "mechanism": "A small cyclic peptide taken by mouth that blocks the interleukin-23 receptor, the same pathway as the injected antibodies Skyrizi and Tremfya.",
+   "stage": "Phase 3",
+   "stageDetail": "ICONIC-CD (NCT07196722), one Phase 2b/3 study, 1,092 planned. The Phase 2b part met its primary endpoint (1 Dec 2026) and the Phase 3 part is enrolling; primary completion 19 Sep 2028 (registry).",
+   "designations": "None found.",
+   "rights": "J&J (Janssen Biotech) holds worldwide rights, pays all development and makes and sells the drug. Protagonist earns 6% to 10% of net sales, about 7.25% on average over the first $4.0B a year and 10% above it (10-Q). It has no profit share. An option to supply up to 30% of US sales calls in bowel disease, paid at cost, is in the 2021 agreement; the November 2024 amendment was not read. J&J may end the agreement without cause.",
+   "econType": "royalty",
+   "netMarginPct": 9.9,
+   "econNote": "Royalty at the marginal tier: these sales come on top of the psoriasis sales, which use up the lower bands first. Total royalty on all uses less the royalty on psoriasis alone, divided by the sales of the three further uses and weighted by present value along the modelled sales, is 9.9%. This gives no band twice. It assumes the tiers run on worldwide sales of the drug in all uses together (10-Q wording: annual net sales). No development cost and no cost of sales fall on Protagonist; the engine applies no margin ramp to a royalty. Milestones: the payments for a third use, $35M on filing and $50M on approval.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "My estimate, worldwide. About 300,000 US patients on advanced therapy (my assumption, about the same as colitis; the tracker puts bowel disease at 2.4 to 3 million US adults, half each, unverified; J&J's three million for Crohn's alone looks like the figure for both). Icotrokinra at 10%: 30,000 x $45,000 = $1.35B; a third more outside the US = $1.8B. Share below colitis because it arrives later and Skyrizi and Rinvoq are stronger here.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.2,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "As in psoriasis, 2041.0.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 85,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base about 60%. Up about 10: the class works in Crohn's and the endoscopic response, the harder measure, was 34.9% v 7.6%. Down about 10: placebo rates were very high (47.0% response, 39.4% remission), so the clinical gains were 23 and 18 points, for the best dose only; doses, patient numbers and lower-dose results were not released. Result 60%.",
+   "keyTrial": "ICONIC-CD (NCT07196722), Phase 2b/3.",
+   "efficacy": "Highest dose, Week 12: clinical response 69.8% v 47.0% (primary); remission 57.1% v 39.4%; endoscopic response 34.9% v 7.6%.",
+   "safety": "\"No new safety signals identified, to date\" (J&J, 1 Dec 2026).",
+   "evidenceGaps": "Full Phase 2b data, doses and patient numbers.",
+   "nextCatalyst": "Full Phase 2b data at a meeting (no date); primary completion 19 Sep 2028.",
+   "competition": "Skyrizi, Tremfya, Rinvoq, Entyvio, Omvoh, Stelara and its copies; TL1A antibodies in Phase 3.",
+   "categoryName": "Oral medicines for psoriasis and bowel disease",
+   "categoryArea": "Gastroenterology",
+   "categoryComparators": "Skyrizi, Tremfya, Rinvoq",
+   "risks": [
+    "High placebo rates hide the effect in Phase 3",
+    "Late entry into a crowded field"
+   ],
+   "sources": [
+    {
+     "name": "J&J release: ICONIC-CD Phase 2b met its primary endpoint",
+     "date": "2026.12.01",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07196722 (ICONIC-CD)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07196722"
+    },
+    {
+     "name": "Protagonist Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, agreement and milestone terms; read through page extracts)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/ptgx-20260930x10q.htm"
+    },
+    {
+     "name": "Restated licence with Janssen Biotech (10-Q exhibit; royalty term and tiers, parts redacted)",
+     "date": "2021.11.03",
+     "url": "https://sec.gov/Archives/edgar/data/1377121/000155837021014338/ptgx-20210930xex10d1.htm"
+    },
+    {
+     "name": "FDA Orange Book: Icotyde patents and exclusivity",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220149&Appl_type=N"
+    }
+   ]
+  },
+  {
+   "id": "icotrokinra-psoriatic-arthritis",
+   "drug": "Icotrokinra",
+   "brand": "Icotyde",
+   "codes": "JNJ-2113, JNJ-77242113, PN-235",
+   "indication": "Active psoriatic arthritis",
+   "modality": "oral IL-23 receptor blocker, regulated as a small-molecule drug (new drug application)",
+   "target": "IL-23 receptor",
+   "mechanism": "A small cyclic peptide taken by mouth that blocks the interleukin-23 receptor, the same pathway as the injected antibodies Skyrizi and Tremfya.",
+   "stage": "Phase 3",
+   "stageDetail": "ICONIC-PsA 1 (552 patients) reported in November 2026: the 200 mg dose met the primary endpoint, 400 mg missed. ICONIC-PsA 2 (NCT06807424, 818 patients) is fully enrolled; primary completion 23 Nov 2027 by the registry (the trade press expects results in the first half of 2027; no company source). Its primary endpoint is also the ACR20 response at Week 16, in patients with and without an earlier biologic (J&J medical page).",
+   "designations": "None found.",
+   "rights": "J&J (Janssen Biotech) holds worldwide rights, pays all development and makes and sells the drug. Protagonist earns 6% to 10% of net sales, about 7.25% on average over the first $4.0B a year and 10% above it (10-Q). It has no profit share. An option to supply up to 30% of US sales calls in bowel disease, paid at cost, is in the 2021 agreement; the November 2024 amendment was not read. J&J may end the agreement without cause.",
+   "econType": "royalty",
+   "netMarginPct": 9.9,
+   "econNote": "Royalty at the marginal tier: these sales come on top of the psoriasis sales, which use up the lower bands first. Total royalty on all uses less the royalty on psoriasis alone, divided by the sales of the three further uses and weighted by present value along the modelled sales, is 9.9%. This gives no band twice. It assumes the tiers run on worldwide sales of the drug in all uses together (10-Q wording: annual net sales). No development cost and no cost of sales fall on Protagonist; the engine applies no margin ramp to a royalty. No milestone is entered here: the payments for a second and third use sit on the bowel-disease lines.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate, worldwide, on top of the psoriasis line. The 10-K puts the market at about $7.1B in 2024 and over $10.0B in 2034; 8% of that is $800M. Many of these patients also have psoriasis and are already in that line, so the share is kept low. At $30,000 net it is about 27,000 patient-years.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "As in psoriasis, 2041.0.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base about 60%. Up about 10: one Phase 3 dose met its goal (58% v 41%, p=0.002) and the class is approved here. Down about 10: the higher dose missed (52%, p=0.052), so there is no dose response and the gain is modest (17 points); and the trial's testing order required significance in both dose groups before the next endpoint was looked at (J&J medical page, 4 Dec 2026), so by my reading the ranked secondary endpoints could not be formally tested. Result 60%. J&J's medical pages say there is no guarantee that this use will be filed or approved; that is standard wording and is not counted as evidence.",
+   "keyTrial": "ICONIC-PsA 1 (NCT06878404) and ICONIC-PsA 2 (NCT06807424).",
+   "efficacy": "PsA 1, Week 16: ACR20 58% (200 mg) and 52% (400 mg) v 41%; ACR50 29% and 23% v 16%; ACR70 13% and 10% v 5%.",
+   "safety": "Any adverse event to Week 16: 44% and 52% v 41%.",
+   "evidenceGaps": "Joint damage on X-ray; results in patients who failed a biologic (PsA 2); any filing plan.",
+   "nextCatalyst": "ICONIC-PsA 2 results, mid-2027 to early 2028.",
+   "competition": "TNF drugs and copies, Cosentyx, Taltz, Bimzelx, Skyrizi, Tremfya, Rinvoq; oral TYK2 drugs.",
+   "categoryName": "Oral medicines for psoriasis and bowel disease",
+   "categoryArea": "Rheumatology",
+   "categoryComparators": "Tremfya, Taltz, Rinvoq",
+   "risks": [
+    "PsA 2 misses and J&J does not file",
+    "Weak joint effect limits use to patients whose main problem is skin"
+   ],
+   "sources": [
+    {
+     "name": "J&J medical page: ICONIC-PsA 1 results",
+     "date": "2026.12.04",
+     "url": "https://www.jnjmedicalconnect.com/products/icotyde/medical-content/icotyde-treatment-of-psoriatic-arthritis-iconic-psa-program"
+    },
+    {
+     "name": "J&J medical page: Icotyde in psoriasis with self-reported psoriatic arthritis (standard wording on filing)",
+     "date": "2026.11.30",
+     "url": "https://www.jnjmedicalconnect.com/products/icotyde/medical-content/icotyde-use-in-patients-with-plaque-psoriasis-and-self-reported-psoriatic-arthritis"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06807424 (ICONIC-PsA 2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06807424"
+    },
+    {
+     "name": "Fierce Pharma: ICONIC-PsA 1 and the timing of PsA 2 (secondary; search extract)",
+     "date": "2026.11.01",
+     "url": "https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss"
+    },
+    {
+     "name": "Protagonist 2025 Form 10-K",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926019696/ptgx-20251231x10k.htm"
+    },
+    {
+     "name": "Protagonist Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, agreement and milestone terms; read through page extracts)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/ptgx-20260930x10q.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Protagonist Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, agreement and milestone terms; read through page extracts)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/ptgx-20260930x10q.htm"
+  },
+  {
+   "name": "Protagonist Q3 2026 results release (BioSpace copy)",
+   "date": "2026.11.05",
+   "url": "https://www.biospace.com/press-releases/protagonist-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "Protagonist 2025 Form 10-K",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926019696/ptgx-20251231x10k.htm"
+  },
+  {
+   "name": "Restated licence with Janssen Biotech (10-Q exhibit; royalty term and tiers, parts redacted)",
+   "date": "2021.11.03",
+   "url": "https://sec.gov/Archives/edgar/data/1377121/000155837021014338/ptgx-20210930xex10d1.htm"
+  },
+  {
+   "name": "Licence with Takeda (10-Q exhibit; royalty term and tiers, parts redacted)",
+   "date": "2024.01.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377121/000155837024007081/ptgx-20240331xex10d1.htm"
+  },
+  {
+   "name": "J&J Enterprise Business Review release (Icotyde above $15B at peak, not risk-adjusted)",
+   "date": "2026.12.08",
+   "url": "https://www.jnj.com/media-center/press-releases/enterprise-business-review-2026"
+  },
+  {
+   "name": "Takeda capital markets day deck (Mimrylo demand, peak under $3B)",
+   "date": "2026.12.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+  },
+  {
+   "name": "Icotyde US label (DailyMed)",
+   "date": "2026.12.22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee3c963-edc0-4252-8769-cdf6c7cdc21a"
+  },
+  {
+   "name": "J&J release: ICONIC-ASCEND against ustekinumab",
+   "date": "2026.11.06",
+   "url": "https://www.jnj.com/media-center/press-releases/new-icotyde-icotrokinra-data-reinforces-first-line-systemic-use-in-plaque-psoriasis-with-powerful-skin-clearance-and-consistent-safety-profile"
+  },
+  {
+   "name": "J&J Q3 2026 prepared remarks (over 20,000 patients started)",
+   "date": "2026.10.13",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-q3-2026-earnings-ceo-and-cfo-prepared-remarks/"
+  },
+  {
+   "name": "J&J Q3 2026 sales supplement (Other Immunology)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit992.htm"
+  },
+  {
+   "name": "FDA Orange Book: Icotyde patents and exclusivity",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220149&Appl_type=N"
+  },
+  {
+   "name": "Google Patents: US 11,845,808 (substance; co-assigned to Janssen and Protagonist)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US11845808B2/en"
+  },
+  {
+   "name": "J&J release: ANTHEM-UC through 28 weeks",
+   "date": "2025.10.27",
+   "url": "https://www.jnj.com/media-center/press-releases/icotrokinra-maintains-standout-combination-of-therapeutic-benefit-and-a-favorable-safety-profile-in-once-daily-pill-through-28-weeks-in-ulcerative-colitis"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07196748 (ICONIC-UC)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07196748"
+  },
+  {
+   "name": "J&J release: ICONIC-CD Phase 2b met its primary endpoint",
+   "date": "2026.12.01",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07196722 (ICONIC-CD)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07196722"
+  },
+  {
+   "name": "J&J medical page: ICONIC-PsA 1 results",
+   "date": "2026.12.04",
+   "url": "https://www.jnjmedicalconnect.com/products/icotyde/medical-content/icotyde-treatment-of-psoriatic-arthritis-iconic-psa-program"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06807424 (ICONIC-PsA 2)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06807424"
+  },
+  {
+   "name": "Fierce Pharma: ICONIC-PsA 1 and the timing of PsA 2 (secondary; search extract)",
+   "date": "2026.11.01",
+   "url": "https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss"
+  },
+  {
+   "name": "Mimrylo US label (DailyMed)",
+   "date": "2026.08.28",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=101aff01-31ed-4841-a8b6-0a5a8503189b"
+  },
+  {
+   "name": "FDA Orange Book: Mimrylo patents and exclusivity",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220605&Appl_type=N"
+  },
+  {
+   "name": "BioPharma Dive: Mimrylo approval and list price (secondary; search extract)",
+   "date": "2026.08.31",
+   "url": "https://www.biopharmadive.com/news/fda-approve-mimrylo-takeda-protagonist-polycythemia-vera/829153/"
+  },
+  {
+   "name": "FDA release: Mimrylo approval",
+   "date": "2026.08.28",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder"
+  },
+  {
+   "name": "Royalty Pharma: rusfertide funding agreement with Zealand, $100M (search extract)",
+   "date": "2026.08.12",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/"
+  },
+  {
+   "name": "Takeda release: zasocitinib priority review",
+   "date": "2026.09.14",
+   "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for PTGX (secondary)",
+   "date": "2026.12.21",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/PTGX?range=1y&interval=1d"
+  },
+  {
+   "name": "10-Q equity note (pre-funded warrants)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926123620/R14.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07153146 (PN-881 Phase 1)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07153146"
+  },
+  {
+   "name": "Protagonist January 2026 deck (royalty illustrations; oral IL-17)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465926002724/tm262863d1_ex99-1.htm"
+  },
+  {
+   "name": "Reuters report: J&J chief financial officer on about $5B of Icotyde sales in 2029 (secondary)",
+   "date": "2026.12.08",
+   "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-08-jj-expects-double-digit-sales-growth-by-2029/"
+  },
+  {
+   "name": "Protagonist Form 8-K: arbitration resolution with Zealand (sales milestones of up to $50M in all)",
+   "date": "2021.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377121/000110465921102543/tm2124650d1_8k.htm"
+  },
+  {
+   "name": "J&J medical page: Icotyde in psoriasis with self-reported psoriatic arthritis (standard wording on filing)",
+   "date": "2026.11.30",
+   "url": "https://www.jnjmedicalconnect.com/products/icotyde/medical-content/icotyde-use-in-patients-with-plaque-psoriasis-and-self-reported-psoriatic-arthritis"
+  },
+  {
+   "name": "SEC company facts for Protagonist (shares at 30 Sep 2026; awards left out of diluted shares)",
+   "date": "2026.11.06",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001377121.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files (finances and deals; drugs, trials and markets). SEC filings were read through page extracts made by a small model, with the main statements checked against SEC data; milestone tables and contract terms rest on those extracts. Items marked \"search extract\" were not opened at the source. A separate source check of 22 Dec 2026 confirmed the main figures, and its corrections are in: the EU review of Mimrylo, Protagonist as payer of the Zealand royalty, the Icotyde label and the $800M of Takeda milestones. Reviewed on 22 Dec 2026: see the last paragraph. Model check (valuation date 2026.9, 10.5%, tax 21%, price $147.39): psoriasis $2,276M, Mimrylo $1,335M, colitis $471M, Crohn's $285M, psoriatic arthritis $153M; lines $4,521M plus cash $1,105M = $5,626M, $77.03 a share (-48%). After costs $64.74 (-56%), stress test $58.44 (-60%), both $46.16 (-69%). Icotrokinra sales at which the model value equals the price: every line at 2.53 times, $27.6B at peak before odds ($23.2B after); psoriasis alone, the other lines unchanged, $18.3B; with every approval certain $24.1B; for the value after costs $30.5B. The royalty rate is worked out again at each level. Sensitivities, model value and value after costs. Royalty one tier lower on icotrokinra (7.25% on every line, the average below $4B) $71.92 ($59.63 after costs); one tier higher (10% on every line) $84.92 ($72.63 after costs). Both bowel-disease uses certain $82.39 ($70.11 after costs); failing $66.68 ($54.39 after costs). Mimrylo at half its peak $65.84 ($53.55 after costs); at twice $102.01 ($89.72 after costs). PN-881 worth nothing: no change, since it has no line. As a line (12% odds, $1.0B peak, 55% margin, launch 2032.5, $300M of development, all my guesses) it would be worth $41M, $0.56 a share, and part of its cost would move out of the yearly spending. All icotrokinra peaks at half $54.37 ($42.09 after costs); at twice $122.83 ($110.55 after costs); scaled to analysts' $9B after odds $76.31 ($64.02 after costs). J&J's $15B for all uses at the record's odds $94.04 ($81.76 after costs); with every approval certain $103.23 ($90.94 after costs); with Mimrylo at $3B as well $123.16 ($110.88 after costs). Every approval certain at the record's peaks $83.79 ($71.51 after costs). Psoriatic arthritis failing $74.93 ($62.64 after costs). All milestones left out $70.32 ($58.03 after costs). Icotrokinra royalty ending in 2039.5 $73.89 ($61.60 after costs). Mimrylo to 2034.2 $71.15 ($58.86 after costs), to 2039.2 $78.14 ($65.85 after costs). Discount rate 9% $83.35 ($70.67 after costs), 12% $71.44 ($59.53 after costs). Yearly spending 20% higher $62.28 after costs, 20% lower $67.20. Without stock pay in the costs: $168M a year, $67.98 after costs. Added by the second check. Mimrylo at $1.4B, about 8,200 US patients at the same price, which also loses the $150M milestone due at $1.5B: $72.23 ($59.94 after costs). Psoriasis reaching its peak a year sooner ($3.5B in 2029 against $2.8B here; J&J says its own 2029 figure is 40% above analysts' models, and the press puts it near $5B): $79.31 ($67.02 after costs). On the slower decline the engine uses for peptides and antibodies: $82.09 ($69.80 after costs); the record keeps the small-molecule decline because both royalties end, country by country, when the patents and exclusivities do. Nothing taken off for Zealand's milestones: $77.46 ($65.17 after costs). Milestone timing: against the model's own dates the engine's rule (half at launch, or at once for an approved drug, and half at the peak year) counts about $32M too much on the psoriasis line and $29M on Mimrylo, and about $15M too little on the two bowel-disease lines: $0.64 a share too much in all. Profile. Commercial stage, 10.5%. Before one-off partner payments 2026 is a loss: third-quarter revenue outside Takeda's payments was $7.8M against $55.0M of research and general cost, so the profitable rate (9%) does not fit. It books no product sales, which read literally points to 12%, but its value rests on two drugs on the market, and the tracker's other companies that live on royalties from approved drugs and lose money without one-off payments (Zymeworks, Enanta) use 10.5%; the research lead chose to follow them. At 12% the model value is $71.44 and the value after costs $59.53; at 9%, $83.35 and $70.67. No double counting. Icotyde's tiers: psoriasis uses the low bands and the further uses only what comes on top. Sales milestones sit on one line, approval milestones on two. Zealand's 1% is out of the Mimrylo rate and nowhere else; its milestones are off that line's milestones and nowhere else. Takeda's $275M is in cash and not among the milestones. Joint patients with psoriasis are kept in the psoriasis line. No development is charged to the partnered lines because the partners pay it. Where the partners' figures and mine differ: J&J more than $15B at peak against my $10.9B ($9.2B after odds); its figure is not risk-adjusted. Takeda under $3B against my $1.7B. The company's January deck shows about $0.4B, $0.9B and $1.4B of Icotyde royalty at $5B, $10B and $15B; my schedule gives $390M, $890M and $1,390M. For Mimrylo the deck has about $0.2B, $0.3B and $0.6B at $1.0B, $1.5B and $2.5B; mine $187M, $315M and $605M, before Zealand. Against the first-pass row (26 Nov 2026): cash $834.6M there, with a note that Takeda's $275M was already in it (it was not); 70M shares, here 73.04M; icotrokinra at a flat 8%, $3.5B in psoriasis and $1.5B in bowel disease to 2038, here tiered, $6.0B, $4.1B and $0.8B to 2041; rusfertide 20% on $2.0B to 2040, here 19.4% on $1.7B to 2038.2; no milestones there; PN-881 as a line there, text only here; current Icotyde sales of $300M there without a source, $280M here as a stated estimate. Against other tracker records. The Oruka record has 0.8M US psoriasis patient-years on advanced drugs and $33,000 net; I use 1.0M because a safe pill brings in new patients, and $30,000. The Alumis record quotes $243M (2026) and about $1.6B (2028) for Icotyde; the model follows close to that. It also uses a $12B psoriasis market, far below the 10-K's $25.4B for 2024 that I use. Colitis patients and price follow the Spyre and Abivax records. The polycythemia vera comparison has 100,000 to 160,000 US patients (unverified) and the Prelude record 100,000; I use Takeda's later 90,000 diagnosed and 81,000 treated. The Agios record takes about 100,000 US patients, about a third of them still needing phlebotomy (its assumption), and gives its own drug, a later entrant, 4,000 patients at about $90,000 net; here Mimrylo, the first of the group, has 10,500 at about $130,000, a price that starts from the $4,200 list price of a vial, and a count that is about a third of that narrower pool. That comparison calls Mimrylo a peptide, which is right chemically; here it is entered by its approval route so that sales fall as they do after generic entry. Medicare: Icotyde may be picked for Medicare price negotiation about seven years after approval, with a set price from about 2036 (my reading of the law, not confirmed). The model does not cut sales for it. If Medicare were 15% of US psoriasis sales and the price fell by 40%, sales would be about 5% lower from 2036. Earlier programmes, text only. PN-881 (oral IL-17): Phase 1 complete in 146 healthy volunteers; the company reports good blood levels and no serious side effects but has published no figures; Phase 2b due early Q1 2027, later than first planned. Lilly's simepdekinra is ahead in Phase 2, with no results published. PN-477 (GLP-1/GIP/glucagon): the injected form had a single-dose Phase 1; the oral form enters Phase 1 in 1H 2027. PN-458 (oral GLP-1/GIP): Phase 1 in 2H 2027. PN-8047 (oral hepcidin mimetic): Phase 1 in Q1 2027. Management expects to seek partners for PN-881 and the obesity drugs (conference transcripts). Rusfertide in other diseases is paused. Not found: sales of either drug, royalty income, the royalty bands below the top tier, the size of royalty cuts, Icotyde's list or net price, award counts at 30 Sep 2026, the thresholds of Zealand's sales milestones, a granted patent extension, buybacks since September. Unsure and material: Icotyde's share and net price; whether Mimrylo's patent is extended; whether psoriasis starts turn into paid use. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the SEC's data for the share counts, the engine's code, and five documents opened at the source and read, like the filings, through page extracts: the 10-Q's passage on Zealand, the Form 8-K of 10 Aug 2021, the restated J&J licence and two J&J medical pages). One input changed. Mimrylo's milestones are entered at $298M, not $350M: Protagonist owes Zealand sales milestones of up to $50M in all (the 8-K sizes them; the draft had the figure from a search extract and left it out) and up to $1.65M of development milestones (10-Q). The thresholds are not disclosed, so all of it is taken off, once, on that line. Model value $77.46 to $77.03 a share; after costs $65.17 to $64.74; stress test $58.77 to $58.44; stress test after costs $46.48 to $46.16. The read stays Not cheap on closer look. Text corrected. The psoriatic arthritis odds no longer lean on the sentence that a filing is not guaranteed: read on J&J's page of 30 Nov 2026 it is standard wording. What the trial page does show is a testing order that required significance in both dose groups before the next endpoint, so by my reading the ranked secondary endpoints could not be formally tested; the odds stay at 60%. The precedent for the discount rate is Zymeworks and Enanta (Ionis, named in the draft, sells its own drugs). The effect of the engine's milestone timing is now worked out ($0.64 a share too much in all), where the draft called it about the same. The Agios record, which the draft did not compare, is set beside the Mimrylo figures. Kept after a rebuild: cash ($834.6M, plus Takeda's $275.0M, less $4.2M of tax payable); 73.04M shares (65,215,592 at 30 Sep 2026 and 65,270,114 at 31 Oct in the SEC's data; the awards outstanding at 30 Sep 2026 are an estimate rolled forward from the year-end table); both royalty schedules, which reproduce the company's own illustrations at $5B, $10B and $15B of Icotyde sales and at $1.0B, $1.5B and $2.5B of Mimrylo sales; every peak, launch year, end of exclusivity and odds figure (the J&J licence, sections 1.97 and 1.110, does run the royalty to the last composition claim of a Protagonist patent right and counts Protagonist's interest in joint patents as one, which is what carries the Icotyde lines to 2041); the stage of each further use (each has a trial meant to support approval enrolling or enrolled); and the spending of $228M a year to 2031.9 with no raise. Points to weigh. Mimrylo's $1.7B is in the upper half of what three months of launch support (about 350 patients by late November 2026, by my arithmetic from Takeda's 2,170 units and 300 prescribers): 10,500 US patients would need about 2,500 new patients a year to 2032 with about 15% a year stopping, through the arrival of rivals dosed monthly or less often (my arithmetic). At $1.4B the model value is $72.23. Against that, Royalty Pharma's price for Zealand's 1% fits the modelled sales. The four years of patent term extension assumed for Mimrylo are not granted ($71.15 without them). Icotyde reaches its peak later here than analysts or J&J expect ($79.31 a year sooner). Not confirmed from a primary source: sales of either drug and royalty income (neither partner reports them yet); the royalty bands below the top tier and the size of royalty cuts (redacted); Icotyde's list and net price; award counts at 30 Sep 2026; any buyback after September; the thresholds of Zealand's sales milestones; the Royalty Pharma terms (search extracts); and the 2029 sales figure attributed to J&J's finance chief (press).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $87.18 on 2 Jan 2026 and $147.39 on 21 Dec 2026, up 69%, after Icotyde's approval (17 Mar), the Mimrylo opt-out (28 Apr), a climb through July and August to a high close of $158.62 on 17 Aug, Mimrylo's approval (28 Aug) and J&J's $15B figure (8 Dec) (closes from Yahoo). At $147.39 the diluted market value is $10.77B. Less $1,105M of cash and no debt, the market pays $9.66B for the royalties and the research. The model gives $4,521M: Icotyde in psoriasis $2,276M, Mimrylo $1,335M, Icotyde in colitis $471M, in Crohn's disease $285M and in psoriatic arthritis $153M. Spending the lines leave out has a present value of $897M, before tax.",
+  "marketFears": [
+   "Icotyde sales disappoint when J&J first reports them in 2027",
+   "Takeda's own pill, zasocitinib, wins approval in Q1 2027",
+   "Bowel-disease Phase 3 trials fall short",
+   "Mimrylo gets no patent extension or loses patients to longer-acting drugs",
+   "Cash goes into early obesity and IL-17 drugs"
+  ],
+  "closesGap": [
+   {
+    "event": "US decision on zasocitinib",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First Icotyde sales figure from J&J (estimated)",
+    "date": "2027-04-15"
+   },
+   {
+    "event": "ICONIC-PsA 2 results (earliest)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "ICONIC-UC primary completion",
+    "date": "2028-01-14"
+   },
+   {
+    "event": "ICONIC-CD primary completion",
+    "date": "2028-09-19"
+   }
+  ],
+  "trapRisks": [
+   "Icotyde reaches half the modelled peaks: $54.37 a share.",
+   "Both bowel-disease uses fail: $66.68.",
+   "Mimrylo reaches half its peak: $65.84; no patent extension: $71.15.",
+   "Launch counts mislead: starts include free drug, and the 10-Q warns that royalty revenue may lag in the near term."
+  ],
+  "financing": "Cash $1,105M after Takeda's October payment, no debt. Costs run near $220M a year against small royalties today, so cash covers more than four years even with no royalty at all; no raise is assumed. A buyback of up to $300M was announced on 8 Sep 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $5,626M, $77.03 a diluted share against $147.39 (-48%). After the spending the lines leave out it is $64.74 (-56%); the stress test gives $58.44 (-60%) and the two together $46.16 (-69%). The price needs every Icotyde line at 2.5 times the record's figure: $27.6B of peak sales in all uses before odds, $23.2B after them. With every use approved for certain it needs $24.1B, and to equal the value after costs $30.5B before odds. J&J's own figure, above $15B for all uses, entered with every approval certain gives $103.23; adding Takeda's upper bound of $3B for Mimrylo gives $123.16. So even the partners' own peak figures, taken without risk, do not reach the price on these rules. The assets are good; the price is well ahead of what the tracker's method gives them."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Icotrokinra (Icotyde), oral IL-23 receptor blocker, psoriasis",
+  "reason": "The grade follows the rule's ownership test, not the length of protection. Icotyde has controlled Phase 3 proof, first place in its class and patents to 2041, and Mimrylo is a first-in-class drug with patents to 2034 or, if extended, about 2038. But both mostly belong to partners: Protagonist keeps 6% to 10% of one and 14% to 29% of the other and controls neither. The tracker grades Zymeworks and Genmab, whose main assets are royalties, the same way. What it owns outright has no patient data. A reader who weighs duration over ownership would say Solid.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Partner decisions on price, promotion and Tremfya",
+   "Rival pills in psoriasis",
+   "Mimrylo patents end in 2034 without an extension"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by the review of 22 Dec 2026. Both approved drugs belong mostly to partners, who pay Protagonist 6% to 10% and 14% to 29% of sales and control price and promotion: that is the rule's test, and the tracker grades Zymeworks, Genmab and Innoviva the same way. What Protagonist owns outright has not been given to a patient. On the length of protection alone (2041 for Icotyde) the grade would be Solid."
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "_method": "README, \"Cost estimates for companies with drugs on the market\", worked with costgap.js on calc-inputs.json.",
+  "annualUSDm": 228,
+  "annualBasis": "Costs at the third-quarter 2026 rate: research $41.274M and general $13.704M, $54.978M x 4 = $219.9M a year, stock pay of $57.5M a year included; the one-off $1.1M Zealand milestone is left out. Revenue on the lines' own basis: $280M x 7.8% + $40M x 19.4% = $29.6M a year of royalties (my estimate; services income of the wind-down is left out). The matching cost is in the base: $3.2M of the quarter's research was Mimrylo work, which Takeda repays after 27 Jul 2026 and which ends when the extension study is handed over, about $12.8M a year. It stays in because the rule holds the cost base where it is and the company says research costs will rise; without it the figure would be about $215M a year and the value after costs $65.44. The model credits the same royalties, and charges no development because the partners pay it, so the whole cost base is uncharged: about $220M a year. More royalties do not close the gap, since the model already credits them in full. With costs flat it stays at $220M; with 3% growth a year it rises to about $255M in 2031. The midpoint has a present value of $896M, $12.27 a share, or $228M a year. What it buys: PN-881 ($10.4M in Q3), the obesity drugs, PN-8047, discovery ($27.6M in Q3) and overhead. More likely low than high: the company says research costs will rise with the PN-881 Phase 2b. None of these drugs has value in the model.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the rule's limit. The gap never closes on the rule, because the company's research is not tied to the royalty drugs. After 2031 the company could stop this research and still collect its royalties.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. $1,105M of cash against about $853M of cash costs over five years ($228M less $57.5M of stock pay, x 5), before any royalty or milestone. With the model's own royalties and milestones, before tax and interest, the lowest year-end balance is about $955M (end of 2027). Using all $294.2M of the buyback still authorised at 30 Sep 2026 would leave about $661M at that point: still no raise.",
+  "_checkNote": "Kept by the review of 22 Dec 2026: $228M a year to 2031.9, no raise. The cost base was set against the 10-Q figures that an independent checker opened again that day (research 41.274 + general 13.704 = 54.978 a quarter; stock compensation 14.363), and the calculator was run again on the reviewed lines, with the same result (present value $896M). The estimate follows the tracker's rule for companies with drugs on the market as the Zymeworks record applies it: the model credits the royalties in full and a royalty has no cost of sales, so the gap stays at the whole cost base for the five years the rule allows. One sentence was added: about $12.8M a year of the base is Mimrylo work that Takeda repays and that ends in early 2027; it stays in under the rule, and without it the figure would be about $215M. More likely low than high, because the Phase 2b trial of PN-881 starts in early 2027. The cash schedule was rebuilt on the model's own royalties and milestones: the lowest year-end balance is about $955M, so no raise is needed even if the whole buyback is used."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "icotrokinra-ulcerative-colitis",
+  "drug": "Icotrokinra",
+  "indication": "Ulcerative colitis",
+  "evidence": "Controlled Phase 2b, 252 patients: remission at Week 12 30.2% v 11.1% and at Week 28 31.7% v 9.5% on placebo.",
+  "vsStandard": "Similar in size to the injected IL-23 antibodies across trials, as a pill; the TL1A antibodies and Rinvoq have shown larger Phase 2 or Phase 3 gains.",
+  "mechanism": "IL-23 is proven in colitis by Skyrizi, Tremfya and Omvoh, and the same drug is approved in psoriasis.",
+  "path": "One fully enrolled Phase 3 (903 patients), primary completion 14 Jan 2028, run and paid for by J&J.",
+  "risk": "The effect may shrink in the larger trial, and rivals will be on the market first. Protagonist earns only a royalty.",
+  "provesIt": {
+   "event": "ICONIC-UC Phase 3 results",
+   "date": "2028-06-30"
+  }
+ }
+}

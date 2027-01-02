@@ -5,65 +5,55 @@
  "hq": "Palo Alto, California",
  "website": "https://www.bridgebio.com",
  "status": "independent",
- "statusNote": "Independent and listed on the Nasdaq Global Select Market. EDGAR shows no merger, tender-offer or proxy filing through 25 Nov 2026 (the latest 8-K, filed 23 Nov, reports the Welgemda approval) and the finviz headline feed through 25 Nov shows no deal. A change of control would let royalty purchasers require buy-outs up to their caps and would price the Series A preferred at 120% or more of its issue price.",
+ "statusNote": "Independent and listed on Nasdaq. No merger, tender offer or strategic review was found in the 2026 filing list (read 26 Dec 2026; the last 8-K is of 23 Nov). A change of control would let the royalty buyers and the preferred holders ask for early payment on set terms, which adds to what a buyer would pay.",
  "profile": "commercial_stage",
- "oneLiner": "BridgeBio is a genetic-disease drug company with two FDA-approved products, Attruby (acoramidis) for transthyretin amyloid cardiomyopathy and Welgemda (ribitol) for limb-girdle muscular dystrophy type 2I/R9, and two more drugs under FDA priority review.",
- "whyOnList": "Two FDA decisions on positive Phase 3 data fall inside six months: oral infigratinib for achondroplasia on 4 Feb 2027 and encaleret for autosomal dominant hypocalcemia type 1 (ADH1) on 8 May 2027, after the Welgemda approval on 23 Nov 2026. The stock still trades mainly on Attruby, where US sales reached $253.2M in Q3 2026 but the quarterly dollar add fell from $41.8M to $30.8M, so the Q4 2026 and 2027 sales prints can move the shares as much as the approvals. Phase 3 data for encaleret in chronic hypoparathyroidism (early 2028) is the main pipeline readout in the window.",
+ "oneLiner": "BridgeBio sells Attruby (acoramidis) for transthyretin amyloid cardiomyopathy and, since late 2026, Welgemda (ribitol) for limb-girdle muscular dystrophy type 2I/R9, and has two more drugs under FDA priority review: infigratinib for achondroplasia and encaleret for ADH1.",
+ "whyOnList": "Two FDA decisions on positive Phase 3 data are dated: infigratinib in achondroplasia on 4 Feb 2027 and encaleret in ADH1 on 8 May 2027. Welgemda was approved on 23 Nov 2026 and its first sales are due with the 2026 results. Most of the value is Attruby: US sales were $253.2M in Q3 2026, up 14% on the quarter, and the added sales fell from $41.8M to $30.8M. The next dated Phase 3 result is encaleret in chronic hypoparathyroidism in early 2028. At $89.45 the shares are above the model value of $35.06 and the $24.23 left after costs.",
  "therapeuticAreas": [
   "Cardiovascular (ATTR-CM)",
   "Rare genetic disease",
   "Endocrine"
  ],
  "market": {
-  "price": 89.79,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 17491,
-  "sharesBasicM": 194.8,
-  "sharesDilutedM": 227.4,
-  "sharesNote": "Basic: 194,800,782 common shares outstanding at 22 Oct 2026 (10-Q cover). Diluted estimate 227.4M = basic 194.80M + 3.97M net shares for the 2027 convertible notes + 11.54M for the 2031 notes ($49.81 conversion) + 8.00M unvested restricted stock units + 0.29M performance units + 1.74M estimated milestone-award shares + 0.04M ESPP + about 7.06M from 9.78M options by the treasury method (exercise price assumed $25; the weighted average was not readable this session). 2027 notes: the 10-Q sets default settlement at $1,000 cash per $1,000 principal with shares only for the excess, so of 12.88M underlying shares ($42.71 conversion) 6.13M are covered by the $550M cash principal, leaving 6.75M, less about 2.78M offset by the capped call (cap $62.12). The 2029 notes ($97.04), 2033 notes ($110.58) and Series A preferred ($137.79, 6.78M shares) are out of the money and excluded. Cash is cash and equivalents of $1,533.4M plus marketable securities of $5.5M at 30 Sep 2026. No financing has closed since; the August 2026 offering was a secondary sale by KKR with no proceeds to the company. Not adjusted: the $16.3M preferred dividend paid 15 Oct 2026, any Q4 buybacks under the $500M programme ($175M used by 30 Sep), and the Bayer milestone still in receivables ($94.2M Bayer receivable at 30 Sep).",
-  "cashUSDm": 1538.9,
+  "price": 89.45,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 17424.9,
+  "sharesBasicM": 194.801,
+  "sharesDilutedM": 220.917,
+  "sharesNote": "Basic: 194,800,782 at 22 Oct 2026 (10-Q cover). Diluted at $89.45: 9.779M options at an average $25.36 (30 Jun 2026) add 7.007M; stock units 7.998M, performance units 0.286M, milestone awards 1.735M and the staff plan 0.039M in full. 2027 and 2031 convertible notes: both pay their principal in cash and only the excess in shares by default, so the principal is in debt and only the excess is here. 2027 notes ($42.71): 6.729M, less 2.794M bought back through the capped call (cap $62.12) = 3.935M. 2031 notes ($49.81): 5.116M. Total 220.917M. Left out, being above the price: 2029 notes ($97.04), 2033 notes ($110.58), preferred stock ($137.79). The old record had 227.4M because it counted all 11.544M shares of the 2031 notes and left their $575.0M out of debt; that way gives $36.60 ($26.07) after costs in brackets. The excess shares are worth something only while the share price is above the conversion prices: at the model value they would not be issued, which gives $36.56 ($25.26).",
+  "cashUSDm": 1412.6,
   "cashDate": "2026-09-30",
-  "debtUSDm": 3777.8,
-  "debtNote": "Face values: 2027 convertible notes $550.0M (2.50%, mature 15 Mar 2027, principal payable in cash under the default settlement method) + 2029 convertible notes $747.5M (2.25%, conversion $97.04) + 2033 convertible notes $632.5M (0.75%, conversion $110.58) + deferred royalty obligations at carrying value $913.9M (Funding Agreement $605.4M: 5% of global acoramidis net sales, rising to as much as 10% in 2027 if sales conditions are not met, capped at $950M, 22.2% effective interest; EU royalty sale $308.5M: hard cap 145% of the $300M price) + Series A convertible preferred at its $933.9M issue price (7% cash dividend, conversion $137.79; liquidation preference $1,134.4M, which is 120% of issue price plus accrued dividends). The 2031 notes ($575M, conversion $49.81) are in the money, sit in the diluted share count and are left out of debt, as is the conversion premium on the 2027 notes. Because the royalty financings are counted here, the asset margins do not deduct those payments. stockanalysis.com shows total debt of $3.38B, which excludes the preferred.",
+  "debtUSDm": 3625.7,
+  "debtNote": "Face values: convertible notes $550.0M (2.50%, due 15 Mar 2027), $747.5M (2.25%, 2029), $575.0M (1.75%, 2031) and $632.5M (0.75%, 2033) = $2,505.0M; and the 7% preferred stock at $1,120.7M. The preferred was sold for $933.9M. Holders cannot demand repayment, and it converts only at $137.79. $1,120.7M (120%) is the least the company can redeem it for, and only after 1 Jul 2029; the price is the greatest of several tests and rises to 140%. It is not a sum owed today. It is used because it also stands for the dividends ($65.4M a year), which are charged nowhere else, and because the dividend rate steps up by five points at year 7 and to at most 17% later, which makes a redemption before then likely. As a check (second check, my arithmetic), the dividends to mid-2029 and $1,120.7M paid then are worth about $1,014M today at 10.5%, and the dividends to mid-2033 and 140% paid then about $993M; on the first figure the value is $35.54 ($24.71). At $933.9M the value is $35.91 ($25.07), at 140% $34.22 ($23.38). Left out: the two royalty financings, $920.1M on the balance sheet at 30 Sep 2026 ($884.1M long term, $36.1M current). Their payments are taken out of the Attruby margins up to their caps, so counting them here too would charge them twice. As debt instead of margin: $34.31 ($23.48). Leases of $16.6M are left out.",
   "quarterlyOpexUSDm": 364.8,
-  "runwayGuidance": "Q3 2026 release: $1.5B of cash at 30 Sep 2026 fully funds the three launches and expansion indications. The 10-Q liquidity wording was not readable this session (page truncated).",
-  "ltmRevenueUSDm": 945.5,
+  "runwayGuidance": "Q3 2026 release: $1.5B of cash is \"fully funding all three launches and expansion indications\". Management is reported to aim for operating breakeven in late 2027 to early 2028 (third-party summary of a 2 Dec 2026 conference). The liquidity section of the 10-Q could not be opened.",
+  "ltmRevenueUSDm": 945.6,
   "consensusPriceTargetUSD": 108.95,
-  "analystRatingSummary": "22 analysts: 14 Strong Buy, 5 Buy, 3 Hold, 0 Sell; mean target $108.95, median $110, range $80 to $156 per stockanalysis.com, 25 Nov 2026 (finviz shows $111.61 from 17 analysts)."
+  "analystRatingSummary": "22 analysts, mean target $108.95, range $80 to $156 (stockanalysis.com, 25 Nov 2026; not refreshed). Analysts expect Attruby sales of about $998M in 2026 and $1.5B in 2027, with a peak of $3.6B by 2035 (Visible Alpha, 8 Dec 2026, search extract). Trailing revenue includes a one-time $75.0M from Bayer.",
+  "cashNote": "$1,538.9M of cash and securities at 30 Sep 2026 (10-Q), less $16.3M of preferred dividend paid on 15 Oct, $5.0M of September buybacks not yet paid, $25.0M paid to OMERS (21 Dec) and about $80M for shares bought back in October = $1412.6M. The $80M is an estimate: the share count fell by 1,204,060 between 30 Sep and 22 Oct, at $63 to $71 a share; no filing gives the amount. It is taken off because the lower share count is used. No financing since was found.",
+  "week52High": 93.415,
+  "week52Low": 62.5
  },
- "otherAssetsUSDm": 206,
- "otherAssetsNote": "Rare Pediatric Disease Priority Review Voucher issued with the Welgemda approval on 23 Nov 2026, valued at $175M (Ascendis booked EUR 158M of net proceeds from a voucher sale in 2026), plus the 18.2% equity stake in BridgeBio Oncology Therapeutics (BBOT) worth about $31M at BBOT's $170.9M market cap on 25 Nov 2026 (carrying value $47.5M at 30 Sep). The GondolaBio stake is carried at zero and not valued.",
+ "otherAssetsUSDm": 93.6,
+ "otherAssetsNote": "$93.6M: the $75.0M sales milestone that Bayer owed at 30 Sep 2026 (earned, unbilled; 10-Q), less the $4.5M share of Stanford, and the 18.2% stake in BridgeBio Oncology Therapeutics at $23.1M (company value $126.8M at $1.58 on 24 Dec 2026). Not counted: the priority review voucher that came with Welgemda. No sale has been reported; two vouchers were sold for $210M and $203M in October 2026, and at $206M the value would be $35.99 ($25.16). The 13.1% stake in GondolaBio is carried at zero. Tax losses are not valued: about $1.7B federal, $462.2M state and $543.0M foreign at the end of 2025, with $141.3M of federal credits.",
  "thesis": {
   "bull": [
-   "Attruby keeps adding $25-30M or more of US revenue each quarter and reaches the $3-4B US peak that Jefferies and William Blair publish, helped by real-world data versus tafamidis (Epic COSMOS composite HR 0.82).",
-   "Infigratinib is approved on 4 Feb 2027 with a clean label and becomes the first oral achondroplasia drug in a market where Voxzogo is guided to about $1B in 2026.",
-   "Welgemda holds its $983,500 list price with payers and the company converts the 500 identified US patients on its own schedule (100 by end-2027, 300 by end-2028, 500 by end-2029).",
-   "Encaleret is approved for ADH1 in May 2027 and RECLAIM-HP succeeds in early 2028, opening a hypoparathyroidism market where Yorvipath sold EUR 291M in Q3 2026.",
-   "Operating leverage arrives: the Q3 2026 operating loss was $11.6M (helped by a $75M Bayer milestone) and four products share one commercial base; Jefferies expects profitability in Q3 2027."
+   "Attruby reaches the $3.6B that analysts expect: $46.96 ($36.13); the company's $4B: $51.29 ($40.46).",
+   "The later Attruby patents hold to February 2038: $37.44 ($26.60).",
+   "Welgemda is the first drug for its disease and more than 500 US patients are already found.",
+   "Infigratinib would be the first pill for achondroplasia (FDA date 4 Feb 2027).",
+   "Cash use fell from $197.3M in Q1 to $44.2M in Q3 2026."
   ],
   "bear": [
-   "Attruby's quarterly dollar add keeps shrinking ($41.8M in Q2, $30.8M in Q3 2026) as the tafamidis switch pool empties, Alnylam and Pfizer compete for first-line starts and UnitedHealth prefers Vyndamax.",
-   "Generic tafamidis resets net price and formulary position for all stabilizers: the Orange Book lists tafamidis compound patents to 19 Dec 2027, and only a crystalline-form patent (Aug 2035) stands behind them.",
-   "Senior claims are heavy: $3.8B of convertible notes, royalty obligations and preferred stock sit ahead of common equity, with 22.2% effective interest on the main royalty financing and $550M of notes due in cash on 15 Mar 2027.",
-   "The new launches are small-population drugs with thin exclusivity: infigratinib's protection ends about 2034 unless pending patents issue, and encaleret's compound patents have expired.",
-   "Payers resist a near-$1M price for ribitol, a simple sugar alcohol, or the FDA attaches monitoring burdens to a kinase inhibitor for chronic use in children."
+   "Added Attruby sales per quarter fell from $41.8M to $30.8M.",
+   "Generic tafamidis arrives on 1 Jun 2031. If Attruby's own protection ended that year too: $21.26 ($10.42).",
+   "$2,505.0M of notes and at least $1,120.7M of preferred stock stand ahead of the shares, and royalty funds take 5% or more of Attruby sales.",
+   "Research, selling and head office cost $1,377M a year; the part no line covers is worth $10.83 a share.",
+   "Infigratinib and encaleret rest on about seven years of orphan protection; the encaleret compound patents have expired."
   ],
-  "keyDebate": "Does Attruby keep growing through tafamidis generic entry to $3B or more of US sales, or does it flatten near $2B, leaving three small rare-disease launches to justify a $17.5B market value on top of $3.8B of senior claims?"
+  "keyDebate": "How large does Attruby get before generic tafamidis, and how long does it last? The model has $2,500M in the US to 2036.8. The share price needs $7,530M, or $8,530M after costs, with everything else unchanged."
  },
  "catalysts": [
-  {
-   "date": "2026-12-14",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Dec 2026",
-   "certainty": "guided",
-   "event": "Welgemda (ribitol) US commercial launch: first prescriptions and shipments after approval on 23 Nov 2026 (company expects an immediate launch)",
-   "assetId": "ribitol-lgmd2i-r9",
-   "type": "Launch",
-   "importance": "low",
-   "posPct": 95,
-   "winLooksLike": "Product in channel in December, first payer approvals at the $983,500 list price and early start forms from the 500 identified US patients.",
-   "sourceUrl": "https://finviz.com/news/426473/welgemda-bbp-418-ribitol-receives-traditional-approval-as-the-first-and-only-treatment-for-individuals-living-with-lgmd2ir9"
-  },
   {
    "date": "2027-01-11",
    "windowEnd": "2027-01-15",
@@ -126,8 +116,21 @@
    "type": "Other",
    "importance": "low",
    "posPct": 95,
-   "winLooksLike": "The company pays the $550M principal in cash from its $1.5B balance (default settlement), delivers about 6.8M shares for the conversion premium and recovers about $250M of value from the capped call (cap $62.12).",
+   "winLooksLike": "The company pays $550.0M in cash, gives about 6.7M shares for the excess at today's price, and gets back about $250M through the capped call.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000034/R17.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Start of Welgemda studies in children under 12 or under 30 kg",
+   "assetId": "ribitol-lgmd2i-r9",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First pediatric study dosing by mid-2027, opening a path to a label covering younger and lighter children.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000050/bbiowelgemdapdufa-ex991.htm"
   },
   {
    "date": "2027-05-06",
@@ -167,32 +170,6 @@
    "posPct": 88,
    "winLooksLike": "Launch within weeks of approval and conversion of the 600-plus genetically confirmed US patients into prescriptions.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001743881/000174388126000033/bbio-20260930xex991.htm"
-  },
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "1H 2027",
-   "certainty": "guided",
-   "event": "Start of Welgemda studies in children under 12 or under 30 kg",
-   "assetId": "ribitol-lgmd2i-r9",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "First pediatric study dosing by mid-2027, opening a path to a label covering younger and lighter children.",
-   "sourceUrl": "https://finviz.com/news/426473/welgemda-bbp-418-ribitol-receives-traditional-approval-as-the-first-and-only-treatment-for-individuals-living-with-lgmd2ir9"
-  },
-  {
-   "date": "2027-06-30",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "2027 (no current guidance; was 2H 2026)",
-   "certainty": "estimated",
-   "event": "Phase 2 update for infigratinib in hypochondroplasia (ACCEL 2/3) after adding higher-dose cohorts",
-   "assetId": "infigratinib-hypochondroplasia",
-   "type": "Phase 2 readout",
-   "importance": "low",
-   "posPct": 30,
-   "winLooksLike": "A tolerated dose that raises annualized height velocity by about 1.5 cm per year or more, supporting a Phase 3 start.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06873035"
   },
   {
    "date": "2027-06-30",
@@ -251,13 +228,13 @@
    "windowEnd": "2027-11-05",
    "dateLabel": "Late Oct 2027 (estimated)",
    "certainty": "estimated",
-   "event": "Q3 2027 results: four products on the market; Jefferies expects overall profitability in this quarter",
+   "event": "Q3 2027 results: four products on the market if all are approved; breakeven is aimed for in late 2027 to early 2028",
    "assetId": "acoramidis-attr-cm",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
    "winLooksLike": "Positive operating income without one-time milestones and Attruby still adding $25M or more per quarter.",
-   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/jefferies-highlights-three-biotech-stocks-193206515.html"
+   "sourceUrl": "https://quartr.com/events/bridgebio-pharma-inc-bbio-piper-sandler-38th-annual-healthcare-conference_3PPZL6Ih"
   },
   {
    "date": "2027-12-31",
@@ -270,7 +247,7 @@
    "importance": "medium",
    "posPct": 80,
    "winLooksLike": "The 12-month functional benefit (2.6 points on the North Star scale, 0.27 m/s on the 100-meter test) holds or widens at 36 months with no new safety findings.",
-   "sourceUrl": "https://finviz.com/news/426473/welgemda-bbp-418-ribitol-receives-traditional-approval-as-the-first-and-only-treatment-for-individuals-living-with-lgmd2ir9"
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000050/bbiowelgemdapdufa-ex991.htm"
   },
   {
    "date": "2028-02-15",
@@ -295,7 +272,7 @@
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "2027 total revenue at or above the $1.67B consensus and Attruby exiting 2027 near a $1.5B US annual run-rate.",
+   "winLooksLike": "Attruby near $1.4B to $1.5B in the US for 2027 and close to operating breakeven.",
    "sourceUrl": "https://stockanalysis.com/stocks/bbio/forecast/"
   },
   {
@@ -309,19 +286,19 @@
    "importance": "low",
    "posPct": 75,
    "winLooksLike": "EU filing submitted in 1H 2028, pointing to a 2029 European launch.",
-   "sourceUrl": "https://finviz.com/news/426473/welgemda-bbp-418-ribitol-receives-traditional-approval-as-the-first-and-only-treatment-for-individuals-living-with-lgmd2ir9"
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000050/bbiowelgemdapdufa-ex991.htm"
   },
   {
    "date": "2028-05-04",
    "windowEnd": "2028-05-11",
    "dateLabel": "Early May 2028 (estimated)",
    "certainty": "estimated",
-   "event": "Q1 2028 results: Attruby after the December 2027 expiry of tafamidis compound patents, plus one year of infigratinib and Welgemda sales",
+   "event": "Q1 2028 results: Attruby growth, and one year of infigratinib and Welgemda sales",
    "assetId": "acoramidis-attr-cm",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "Attruby still adding $25M or more per quarter with stable net price, and the three new products on plan.",
+   "winLooksLike": "Attruby still adding $25M or more per quarter at a stable net price, and the new products on plan.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001743881/000174388126000033/bbio-20260930xex991.htm"
   }
  ],
@@ -329,46 +306,47 @@
   {
    "id": "acoramidis-attr-cm",
    "drug": "acoramidis",
-   "brand": "Attruby (US); Beyonttra (EU, Japan and other markets)",
+   "brand": "Attruby",
    "codes": "AG10",
-   "indication": "Transthyretin amyloid cardiomyopathy (ATTR-CM), wild-type or variant, in adults",
+   "indication": "Transthyretin amyloid cardiomyopathy (ATTR-CM) in adults, US sales",
    "modality": "small molecule",
    "target": "Transthyretin (TTR) tetramer",
    "mechanism": "Oral stabilizer that binds the TTR tetramer and stops it splitting into the monomers that form amyloid in the heart.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 22 Nov 2024; also approved in the EU, Japan, Switzerland, the UK, Brazil, Australia and Singapore. Q3 2026 US net product revenue was $253.2M, up 134% year on year and $30.8M (14%) on Q2's $222.4M.",
+   "stageDetail": "Approved in the US on 22 Nov 2024. US sales $253.2M in Q3 2026, up 134% on the year and 14% on the quarter. Sales by partners abroad are in the next line.",
    "designations": "Orphan Drug (FDA Orange Book: orphan exclusivity to 22 Nov 2031, new-chemical-entity exclusivity to 22 Nov 2029).",
-   "rights": "BridgeBio (through Eidos) owns the US and most other markets. Bayer holds Europe and pays tiered royalties starting in the low-30s percent, with up to $450M of further sales milestones; Alexion (AstraZeneca) holds Japan and pays low-teens royalties. Stanford University is the licensor (low single-digit royalty; $8.4M accrued in Q3 2026, about 3% of product revenue).",
-   "econType": "mixed",
-   "netMarginPct": 47,
-   "econNote": "US (about 79% of peak sales): 55% operating margin, the top of the range for a cardiology drug with a large field force and consumer advertising, less about 3% Stanford royalty = 52%. Ex-US (about 21%): Bayer royalty about 32% and Japan about 13%, less Stanford, about 28% blended. 0.79 x 52 + 0.21 x 28 = 47. The 5% royalty financing and the EU royalty sale are counted as debt, not deducted here.",
-   "peakSalesUSDm": 4200,
-   "peakSalesBasis": "US $3.3B plus ex-US partner sales $0.9B. Published US peaks: William Blair $3.4B in 2035 (Mar 2026) and Jefferies $3-4B (Sep 2026). The draft's $2.8B US sat below both; $3.3B is where a steady $28M quarterly add gets to in about 2031. Ex-US end-market sales run near $255M a year (inferred from $20.5M of Q3 royalties at an assumed 32% rate). Consensus total company revenue is $1.67B for 2027 and $2.59B for 2028.",
-   "currentAnnualSalesUSDm": 1270,
+   "rights": "BridgeBio (through Eidos) sells it in the US. Stanford is the likely licensor behind a low single-digit royalty on worldwide sales ($8.4M in Q3 2026, about 2.5%). Two funds that paid $500.0M in December 2024 take 5% of worldwide sales until they have received $950.0M; the rate may rise to at most 10% in 2027 on sales conditions that are not published. From 1 Oct 2026 the licence royalty goes to OMERS until $440M is paid; BridgeBio paid OMERS $25M for what is due after that, a little over 0.5% of sales.",
+   "econType": "owned",
+   "netMarginPct": 61.5,
+   "econNote": "61.5%. 100 less manufacturing 2.5, licence royalty 2.5, and selling and medical costs 30 = 65; less 3.4 for the 5% royalty financing, spread over the life of the line because it stops at its $950.0M cap, about 2033 on these sales. Reported cost of goods was 4.9% of product sales in Q3 2026 and probably already holds the US licence royalty (inference), so the two parts add to 5. The 30 is my estimate: about $750M a year at the peak, near all of today's selling and head-office costs ($803M a year), which also carry three other launches. The tracker has 35 for Madrigal and 15 for Alnylam. Ten points lower: $30.08 ($19.25); ten higher: $40.04 ($29.21). If the financing rate went to 10% from now the cap would come sooner: $34.79 ($23.96). Check on the 30 (second check): it does not load the company with more cost than it has. Even with it, the cost test finds that in 2031 the lines together carry $189M to $376M a year less cost than today's cost base, held flat or growing 3% a year.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "$2,500M is the level with the same present value as this yearly path: 2027 $1,390M, 2028 $1,810M, 2029 $2,190M, 2030 $2,500M, 2031 $2,650M, 2032 $2,500M, 2033 $2,400M, 2034 $2,300M, 2035 $2,200M, 2036 $2,100M. Today: $253.2M x 4 = $1,013M. At a net price of about $168,000 (list $257,977 a year since January 2026, less 35%; management gives 30% to 40%) that is about 6,000 paid patient-years, some 15% of the 40,000 Americans treated in the tracker's Alnylam record. 2027 follows the $25M to $30M a quarter that management is reported to expect (third-party transcript; the releases give no guidance). After that added sales slow. 2031: 75,000 treated (the Alnylam record's pool), 24.5% on Attruby, about 18,400 patients, at about $144,000 net (3% lower each year) = $2,650M. With Amvuttra at 28% in that record, tafamidis and later drugs keep the rest. Generic tafamidis can launch in the US on 1 Jun 2031 under settlements with three makers. It is a drug of the same kind, so I cut Attruby's sales by about 5% a year from then, through price and share. No Medicare price is assumed: drugs with only orphan uses are exempt. Published peaks are higher: Visible Alpha $3.6B ($46.96 ($36.13)), William Blair $3.4B ($44.80 ($33.96)), the company $4B ($51.29 ($40.46)). At $2,000M: $29.65 ($18.82). The engine cannot follow a yearly path: on the level figure its curve gives $1,205M in 2027 and $1,644M in 2028, below the path, and more than the path from 2033; the present value of sales to the end of exclusivity is about the same (second check).",
+   "currentAnnualSalesUSDm": 1013,
    "launchYear": 2024.95,
-   "yearsToPeak": 7,
-   "loeYear": 2037.5,
-   "loeBasis": "FDA Orange Book: Stanford compound and use patents expire 5 May 2031 before any patent term extension (applications filed, not granted; the statutory maximum would reach May 2036); a company-owned drug-substance patent expires 16 Feb 2038 and use and formulation patents on 22 Mar and 16 Aug 2039. Generic filers can challenge from Nov 2028. I use 2037.5, between the extended compound patent and the 2038-2039 patents. Estimate, not a company-stated date.",
+   "yearsToPeak": 5.5,
+   "loeYear": 2036.8,
+   "loeBasis": "2036.8, the midpoint of two dates. Compound and use patents end on 5 May 2031; the most extension asked for is 1,504 days, to about 17 Jun 2035 (Federal Register, 13 Feb 2026; not granted; one patent only). A company-owned patent listed for the drug substance ends on 16 Feb 2038, and patents on form, dose and use in March and August 2039. A generic must beat or avoid these later patents, and challenges can be filed from 22 Nov 2028. None was found. A check on the midpoint (second check): Pfizer's settlements let generic tafamidis in on 1 Jun 2031, a little before the midpoint of Vyndamax's listed patents of December 2027 and August 2035 (crystal form). Orphan exclusivity ends on 22 Nov 2031. The old record had 2037.5 and an extension to May 2036, more than was asked for. Ends: 2031 without extension $21.26 ($10.42); 2035 $32.32 ($21.49); February 2038 $37.44 ($26.60); August 2039 $39.71 ($28.87).",
    "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 450,
+   "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved in the US since November 2024, so regulatory risk is nil. The remaining risk is commercial: share against tafamidis and vutrisiran and net price after tafamidis generics.",
+   "posRationale": "Approved. The risk is commercial and sits in the sales path: rivals, price and generic tafamidis.",
    "keyTrial": "ATTRibute-CM, Phase 3, n=632, randomized 2:1 double-blind, acoramidis 800 mg twice daily versus placebo for 30 months; primary endpoint a four-step hierarchy of all-cause death, cardiovascular hospitalization, NT-proBNP change and six-minute walk distance.",
-   "efficacy": "Primary endpoint met: win ratio 1.8 (95% CI 1.4-2.2; p<0.001), with 63.7% of pairwise comparisons favouring acoramidis. First heart-failure event through Month 30: HR 0.55 (95% CI 0.44-0.69; p<0.001). In the open-label extension through Month 54, all-cause mortality was 44.7% lower and cardiovascular mortality 49.3% lower than placebo-to-acoramidis (both p<0.0001). Real-world Epic COSMOS data (910 acoramidis versus 1,774 matched tafamidis patients): composite HR 0.82 (95% CI 0.73-0.93; p<0.01); death alone was not significant (HR 0.85; p=0.34).",
-   "safety": "Diarrhea 11.6% versus 7.6% on placebo and upper abdominal pain 5.5% versus 1.4%; discontinuation for adverse events 9.3% versus 8.5%. Overall adverse events in ATTRibute-CM were 98.1% versus 97.6%. The current label was not re-read this session.",
-   "evidenceGaps": "No randomized head-to-head trial against tafamidis or vutrisiran; the comparative evidence is observational and sponsor-reported. No outcome data yet in pre-symptomatic carriers (ACT-EARLY, completion date not re-checked).",
-   "nextCatalyst": "Q4 2026 sales: possible preliminary figure around 11 Jan 2027 (estimated), full results about 23 Feb 2027 (estimated).",
-   "competition": "Pfizer's tafamidis (Vyndaqel/Vyndamax) is the incumbent stabilizer at roughly $6B of annualized sales. Alnylam's Amvuttra (vutrisiran) sold $1.13B in Q3 2026 with new-to-brand share above 30%, though Alnylam now guides 2026 TTR revenue to the low end of $4.2-4.5B. Ionis and AstraZeneca's eplontersen missed its ATTR-CM outcomes trial (CARDIO-TTRansform, 1,432 patients) and added nothing in patients already on a stabilizer; Attruby is gaining first-line starts but its dollar growth slowed in Q3 2026.",
+   "efficacy": "Label: deaths 19% against 26% on placebo and cardiovascular hospital stays 27% against 43% over 30 months; death or first such stay, hazard ratio 0.645 (95% CI 0.500 to 0.832); primary measure p=0.018. Through month 54, deaths were 44.7% lower than in patients who started late after placebo. Against tafamidis only observational data: Epic COSMOS, 2,684 patients, hazard ratio 0.82 for a combined measure.",
+   "safety": "Label: diarrhoea 11.6% against 7.6% on placebo, upper abdominal pain 5.5% against 1.4%. Stopped for adverse events 9.3% against 8.5%.",
+   "evidenceGaps": "No randomised comparison with tafamidis or vutrisiran. No patient count since February 2026. No outcome data in carriers without symptoms (ACT-EARLY, primary completion October 2031).",
+   "nextCatalyst": "Q4 2026 sales: a preliminary figure in mid-January is possible, full results in late February 2027 (both dates estimated).",
+   "competition": "Tafamidis (Pfizer), $3.8B of US sales in 2025; Amvuttra (Alnylam), $1,130.4M worldwide in Q3 2026. Eplontersen missed its heart trial in 2026. In Phase 3: nucresiran, Intellia's one-time gene editing, and the amyloid-clearing antibodies ALXN2220 (primary completion December 2027) and coramitug.",
    "categoryName": "ATTR cardiomyopathy: stabilizers and silencers",
    "categoryArea": "Cardiovascular",
    "categoryComparators": "tafamidis (Vyndaqel/Vyndamax, Pfizer), vutrisiran (Amvuttra, Alnylam), eplontersen (Wainua, Ionis/AstraZeneca), nucresiran (Alnylam), nexiguran ziclumeran (Intellia), ALXN2220 (AstraZeneca), coramitug (Novo Nordisk)",
    "risks": [
-    "Generic tafamidis: the Orange Book lists compound patents to 19 Dec 2027 and a crystalline-form patent to 31 Aug 2035; William Blair saw some risk of US entry in late 2028. Timing unresolved.",
-    "Quarterly dollar add fell from $41.8M in Q2 to $30.8M in Q3 2026; management now frames $25-30M",
-    "Payer and policy pressure: UnitedHealth's Vyndamax preference, a confidential agreement with the US government on Medicaid access (Aug 2026) and proposed Medicare reference-pricing models",
-    "Patent term extension not yet granted; the 2038-2039 patents are open to challenge from Nov 2028"
+    "Added sales per quarter fell from $41.8M to $30.8M",
+    "US generic tafamidis from 1 Jun 2031, sooner if a maker that has not settled wins",
+    "Patent extension not granted; later patents open to challenge from November 2028",
+    "The 5% financing rate may rise to 10% in 2027",
+    "Proposed Medicare model tied to foreign prices from 2027 (final status not found)"
    ],
    "sources": [
     {
@@ -417,24 +395,135 @@
      "url": "https://finviz.com/news/335769/bridgebios-rare-disease-pipeline-sparks-growth-buzz"
     },
     {
-     "name": "Investing.com via Yahoo: Jefferies on BridgeBio ($3-4B US peak, profitability in Q3 2027)",
-     "date": "2026.09.30",
-     "url": "https://finance.yahoo.com/healthcare/articles/jefferies-highlights-three-biotech-stocks-193206515.html"
+     "name": "BridgeBio press release: agreement with the US government",
+     "date": "2026.08.31",
+     "url": "https://finviz.com/news/387014/bridgebio-announces-agreement-with-us-government-to-improve-affordability-and-access-to-critical-medicines-for-americans"
     },
     {
-     "name": "Earnings Whispers: BridgeBio Q3 review (slowing Attruby adds)",
+     "name": "BridgeBio Form 10-K for 2025 (patents, licences)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
+    },
+    {
+     "name": "Attruby US label (DailyMed)",
+     "date": "2026.07.03",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=913552ef-875d-4cb7-bf05-a7d20a394c38"
+    },
+    {
+     "name": "Federal Register: Attruby patent extension review period",
+     "date": "2026.02.13",
+     "url": "https://www.federalregister.gov/documents/2026/02/13/2026-02971/determination-of-regulatory-review-period-for-purposes-of-patent-extension-attruby"
+    },
+    {
+     "name": "BioSpace: Pfizer settlements on generic Vyndamax",
+     "date": "2026.04.29",
+     "url": "https://www.biospace.com/business/pfizer-settles-with-generic-drugmakers-to-protect-blockbuster-drug-until-2031"
+    },
+    {
+     "name": "BridgeBio release: OMERS royalty transaction (repost)",
+     "date": "2026.12.21",
+     "url": "https://www.biospace.com/press-releases/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty"
+    },
+    {
+     "name": "Q3 2026 call, third-party transcript",
      "date": "2026.10.29",
-     "url": "https://finviz.com/news/412333/bridgebio-beats-as-bayer-milestone-flatters-the-quarter-but-slowing-attruby-adds-become-the-debate-ahead-of-three-pdufas"
+     "url": "https://www.earningswhispers.com/transcript/BBIO/Q32026"
     },
     {
-     "name": "Earnings Whispers: Alnylam Q3 2026 review",
+     "name": "Q2 2026 call, third-party transcript (gross-to-net)",
+     "date": "2026.08.10",
+     "url": "https://www.webull.com/news/15429676653257728"
+    }
+   ]
+  },
+  {
+   "id": "acoramidis-partner-royalties",
+   "drug": "acoramidis",
+   "brand": "Beyonttra",
+   "codes": "AG10",
+   "indication": "Transthyretin amyloid cardiomyopathy in adults, partner sales in Europe and Japan (royalties)",
+   "modality": "small molecule",
+   "target": "Transthyretin (TTR) tetramer",
+   "mechanism": "Oral stabilizer that binds the TTR tetramer and stops it splitting into the monomers that form amyloid in the heart.",
+   "stage": "Approved",
+   "stageDetail": "Sold by Bayer in Europe (authorised 10 Feb 2025) and Alexion in Japan. Royalty revenue was $20.5M in Q3 2026, against $15.4M in Q2 and $4.3M a year before.",
+   "designations": "",
+   "rights": "Bayer pays royalties from the low thirties percent and up to $450.0M of further sales milestones, and may leave on 270 days' notice. Alexion pays a low-teens royalty. Two funds that paid $300.0M in June 2025 take 60% of Bayer's royalties on its first $500M of yearly sales, up to $435M.",
+   "econType": "royalty",
+   "netMarginPct": 13.5,
+   "econNote": "13.5% of partners' sales. Royalties: about 32% from Bayer on 77.5% of sales and 13% from Alexion on the rest = 27.7%. Less the licence royalty 2.5, the 5% financing (3.8 over the life of the line) and the European royalty sale (7.9; it reaches its $435M cap about 2031 on these sales). What the funds take after that first cap was not found; I assume nothing. The 32 and 13 are my reading of \"low thirties\" and \"low teens\". Check: on this basis the funds received about $65M in nine months of 2026; the cash flow statement shows $62.5M.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "$800M. Today about $307M a year, inferred: $17.7M of Bayer royalties in Q3 at 32% is $55M, and $2.8M from Alexion at 13% is $21M. Sales have risen by about $16M a quarter; that pace would pass $1B in 2029. I take less because generic tafamidis can reach most European patients from February 2030 and one with a narrower label was backed by the EMA committee in July 2026. The old record had $900M.",
+   "currentAnnualSalesUSDm": 307,
+   "launchYear": 2025.1,
+   "yearsToPeak": 5,
+   "loeYear": 2035.1,
+   "loeBasis": "2035.1: ten years of European data and market protection from February 2025 (the standard rule; my derivation). Later European patents were not checked. Milestones: $105M is entered, about a quarter of the $450.0M after Stanford's 6% share, because the triggers are secret and the sales here are modest. With none $34.74 ($23.90); with all $450M $36.13 ($25.29).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 105,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. The risk is in the sales path.",
+   "keyTrial": "ATTRibute-CM, Phase 3, n=632, randomized 2:1 double-blind, acoramidis 800 mg twice daily versus placebo for 30 months; primary endpoint a four-step hierarchy of all-cause death, cardiovascular hospitalization, NT-proBNP change and six-minute walk distance.",
+   "efficacy": "Label: deaths 19% against 26% on placebo and cardiovascular hospital stays 27% against 43% over 30 months; death or first such stay, hazard ratio 0.645 (95% CI 0.500 to 0.832); primary measure p=0.018. Through month 54, deaths were 44.7% lower than in patients who started late after placebo. Against tafamidis only observational data: Epic COSMOS, 2,684 patients, hazard ratio 0.82 for a combined measure.",
+   "safety": "Label: diarrhoea 11.6% against 7.6% on placebo, upper abdominal pain 5.5% against 1.4%. Stopped for adverse events 9.3% against 8.5%.",
+   "evidenceGaps": "No randomised comparison with tafamidis or vutrisiran. No patient count since February 2026. No outcome data in carriers without symptoms (ACT-EARLY, primary completion October 2031).",
+   "nextCatalyst": "Royalty revenue with the Q4 2026 results, late February 2027 (estimated).",
+   "competition": "Tafamidis (Pfizer), $3.8B of US sales in 2025; Amvuttra (Alnylam), $1,130.4M worldwide in Q3 2026. Eplontersen missed its heart trial in 2026. In Phase 3: nucresiran, Intellia's one-time gene editing, and the amyloid-clearing antibodies ALXN2220 (primary completion December 2027) and coramitug.",
+   "categoryName": "ATTR cardiomyopathy: stabilizers and silencers",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "tafamidis (Vyndaqel/Vyndamax, Pfizer), vutrisiran (Amvuttra, Alnylam), eplontersen (Wainua, Ionis/AstraZeneca), nucresiran (Alnylam), nexiguran ziclumeran (Intellia), ALXN2220 (AstraZeneca), coramitug (Novo Nordisk)",
+   "risks": [
+    "Generic tafamidis in Europe from 2030",
+    "Bayer can leave on 270 days' notice",
+    "Milestone triggers are not published"
+   ],
+   "sources": [
+    {
+     "name": "BridgeBio Q3 2026 results press release (SEC exhibit 99.1)",
      "date": "2026.10.29",
-     "url": "https://finviz.com/news/411688/alnylams-tax-fueled-eps-blowout-masks-a-slowing-amvuttra-launch-and-ttr-guidance-pinned-to-the-low-end"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001743881/000174388126000033/bbio-20260930xex991.htm"
     },
     {
-     "name": "Stocktwits via Yahoo: full data from the failed CARDIO-TTRansform trial",
-     "date": "2026.08.28",
-     "url": "https://finance.yahoo.com/m/d5301e6f-b01e-3aaa-9ab9-4587080d83ae/ions%2C-azn-stocks-fall-on-full.html"
+     "name": "FDA Orange Book: Attruby (NDA 216540) patents and exclusivity",
+     "date": "2026.11.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216540&Appl_type=N"
+    },
+    {
+     "name": "FDA Orange Book: Vyndamax (NDA 212161) patents and exclusivity",
+     "date": "2026.11.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=212161&Appl_type=N"
+    },
+    {
+     "name": "NEJM 2024: Efficacy and Safety of Acoramidis in ATTR-CM (PubMed 38197816)",
+     "date": "2024.01.11",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=38197816"
+    },
+    {
+     "name": "BridgeBio press release: acoramidis heart failure and real-world data",
+     "date": "2026.11.17",
+     "url": "https://finviz.com/news/423892/acoramidis-was-associated-with-lower-risk-of-worsening-heart-failure-versus-tafamidis-in-real-world-study-and-reduced-heart-failure-events-within-one-month-in-attribute-cm"
+    },
+    {
+     "name": "BridgeBio press release: Epic COSMOS real-world study versus tafamidis",
+     "date": "2026.10.11",
+     "url": "https://finviz.com/news/401056/acoramidis-associated-with-significantly-improved-clinical-outcomes-versus-tafamidis-in-attr-cm-in-an-independent-real-world-study-of-us-electronic-health-records"
+    },
+    {
+     "name": "BridgeBio press release: mortality through Month 54 in the open-label extension",
+     "date": "2026.03.30",
+     "url": "https://finviz.com/news/340929/acoramidis-significantly-reduces-the-risk-of-all-cause-and-cardiovascular-mortality-in-patients-with-attr-cm-through-month-54"
+    },
+    {
+     "name": "BridgeBio 10-Q, Q3 2026: licence and collaboration details (XBRL R66) and Stanford royalties (R67)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000034/R66.htm"
+    },
+    {
+     "name": "Benzinga: William Blair initiation ($3.4B US Attruby sales in 2035)",
+     "date": "2026.03.10",
+     "url": "https://finviz.com/news/335769/bridgebios-rare-disease-pipeline-sparks-growth-buzz"
     },
     {
      "name": "BridgeBio press release: agreement with the US government",
@@ -445,6 +534,36 @@
      "name": "BridgeBio Form 10-K for 2025 (patents, licences)",
      "date": "2026.02.24",
      "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
+    },
+    {
+     "name": "Attruby US label (DailyMed)",
+     "date": "2026.07.03",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=913552ef-875d-4cb7-bf05-a7d20a394c38"
+    },
+    {
+     "name": "Federal Register: Attruby patent extension review period",
+     "date": "2026.02.13",
+     "url": "https://www.federalregister.gov/documents/2026/02/13/2026-02971/determination-of-regulatory-review-period-for-purposes-of-patent-extension-attruby"
+    },
+    {
+     "name": "BioSpace: Pfizer settlements on generic Vyndamax",
+     "date": "2026.04.29",
+     "url": "https://www.biospace.com/business/pfizer-settles-with-generic-drugmakers-to-protect-blockbuster-drug-until-2031"
+    },
+    {
+     "name": "BridgeBio release: OMERS royalty transaction (repost)",
+     "date": "2026.12.21",
+     "url": "https://www.biospace.com/press-releases/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty"
+    },
+    {
+     "name": "Q3 2026 call, third-party transcript",
+     "date": "2026.10.29",
+     "url": "https://www.earningswhispers.com/transcript/BBIO/Q32026"
+    },
+    {
+     "name": "Q2 2026 call, third-party transcript (gross-to-net)",
+     "date": "2026.08.10",
+     "url": "https://www.webull.com/news/15429676653257728"
     }
    ]
   },
@@ -458,39 +577,39 @@
    "target": "FKRP glycosylation pathway (alpha-dystroglycan)",
    "mechanism": "Oral ribitol supplies substrate to drive residual activity of the mutant FKRP enzyme and restore glycosylation of alpha-dystroglycan in muscle; BioPharma Dive reports the FDA describes the mechanism as not fully known.",
    "stage": "Approved",
-   "stageDetail": "FDA granted traditional approval on 23 Nov 2026, four days before the 27 Nov PDUFA date, with a Rare Pediatric Disease Priority Review Voucher. The company expects an immediate US launch; BioPharma Dive reports an annual list price of $983,500.",
-   "designations": "Priority Review and Rare Pediatric Disease (voucher issued) confirmed; Orphan Drug (FDA and EMA) and Fast Track per the draft, not re-checked.",
+   "stageDetail": "FDA gave full approval on 23 Nov 2026 for adults and children of at least 30 kg, with a priority review voucher. List price $983,500 a year (trade press). It was described as launched in early December. No sales reported yet.",
+   "designations": "Orphan drug; priority review; rare pediatric disease (voucher issued).",
    "rights": "BridgeBio through subsidiary ML Bio Solutions, worldwide; eight issued US patents licensed from Atrium Health (Charlotte-Mecklenburg Hospital Authority). Royalty terms and any minority interest in ML Bio are not disclosed in the pages opened.",
    "econType": "owned",
    "netMarginPct": 62,
-   "econNote": "67% for a wholly owned ultra-rare drug with a small neuromuscular field team, less about 5 points assumed for the undisclosed Atrium Health royalty and any minority holders in ML Bio = 62.",
-   "peakSalesUSDm": 900,
-   "peakSalesBasis": "US: about 800 treated patients at roughly $800K net = $640M (500 genetically confirmed patients identified; management estimates 2,000-3,000 more undiagnosed). Europe from about 2029: about 750 patients at $350K = $260M. Published estimates run higher (Jefferies: more than $1B worldwide looks achievable; TD Cowen: up to $1.5B). I stay at $900M because the company's own plan reaches 100 US patients by end-2027, 300 by end-2028 and 500 by end-2029, and management's combined peak for Welgemda, infigratinib and encaleret is about $4B.",
+   "econNote": "62%, my estimate, kept from the old record after a check: 71 for an ultra-rare drug before royalties (sugar alcohol, small field team, about 150 muscle centres), less 4 for supply, less 5 for the undisclosed royalty to Atrium Health and any minority holders in the subsidiary. The filings read give no rate.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "$650M. US: 2,000 to 3,000 patients in all (management, on calls), more than 500 found so far. I take 620 on treatment at $800,000 net = $496M (list less 15% to 20%, reported). The company aims for 100 patients by the end of 2027, 300 by the end of 2028 and 500 by the end of 2029, so this is its own pace plus a fifth, slowed by insurers and by patients who are too light or stop. Europe from about 2029: 450 patients at $330,000 = $149M (filing planned for the first half of 2028). Analysts have $50M in 2027 and $183M in 2028; the line has $22M and $149M. The old $900M counted 800 US and 750 European patients. Management is reported to see more than $1B: $38.69 ($27.85). At half: $31.70 ($20.86).",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2026.95,
-   "yearsToPeak": 6,
-   "loeYear": 2040,
-   "loeBasis": "Eight issued US patents on methods of treatment, dosing and compositions, licensed from Atrium Health, expire in 2037 or 2040 before any extension (10-K); orphan exclusivity would run to November 2033. I use the later patent date; method patents on a natural sugar alcohol could be challenged.",
+   "yearsToPeak": 5,
+   "loeYear": 2037.95,
+   "loeBasis": "2037.95. All four patents that FDA lists end on 14 Dec 2037 and cover a method of use. The 10-K says some licensed patents run to 2040, but none of those is listed. Orphan exclusivity ends in November 2033 (seven years from approval). The drug is a natural sugar alcohol, so everything after 2033 rests on use patents: if they fail, $32.84 ($22.01). Peak is reached in five years, not six, to fit the company's goals and the analysts' 2028 figure.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved with traditional (not accelerated) approval, so there is no confirmatory-trial condition. The FORTIFY 36-month analysis (about 80% chance of holding the 12-month effect) matters for the EU filing and payer confidence, not for US approval.",
+   "posRationale": "Approved in full, so 100%. The 36-month result matters for Europe and for insurers.",
    "keyTrial": "FORTIFY (NCT05775848), Phase 3, n=112, randomized 2:1 double-blind versus placebo; approval rests on the planned 12-month interim analysis; the primary endpoint is the North Star Assessment for limb-girdle dystrophies at 36 months.",
-   "efficacy": "At 12 months versus placebo: 100-meter timed test 0.27 m/s faster (p<0.0001); forced vital capacity about 5 percentage points better (p=0.0071); North Star score 2.6 points better (nominal p=0.0001); glycosylated alpha-dystroglycan up 1.8-fold at 3 months (p<0.0001); creatine kinase down 82% (p<0.0001).",
-   "safety": "Diarrhea was the most common adverse reaction, with no serious cases; other listed reactions are stomach pain, nausea, joint pain, indigestion, flu and flatulence (rates not given). No discontinuations for adverse reactions and no treatment-related serious adverse events. The label was not on DailyMed on 25 Nov 2026, so warnings are unverified.",
-   "evidenceGaps": "Only 12 months of controlled data; the 36-month final analysis is due late 2027 or early 2028. No data in children under 12 or under 30 kg (studies planned for 1H 2027). Payer coverage at about $1M a year is untested.",
-   "nextCatalyst": "First sales print with Q4 2026 results, about 23 Feb 2027 (estimated).",
+   "efficacy": "Label, 12-month interim on 73 of 112 patients: 100-metre test 0.27 m/s faster than placebo (99% CI 0.15 to 0.38, p<0.0001); forced vital capacity 4.89 points better (99% CI 0.21 to 9.57, p=0.0071); North Star score 2.6 points better, an exploratory result.",
+   "safety": "Label: diarrhoea, abdominal pain, nausea, joint pain, dyspepsia, influenza and flatulence in 10% or more. No one stopped because of a drug reaction.",
+   "evidenceGaps": "Twelve months of controlled data; the 36-month result is due in late 2027 or early 2028. No data under 12 years or 30 kg. Trial patients in the US move to free open-label drug, so some of those already found will not pay at first.",
+   "nextCatalyst": "First launch figures with the Q4 2026 results, late February 2027 (estimated).",
    "competition": "No other drug is approved for any limb-girdle muscular dystrophy; care is supportive. FKRP gene therapies are in early development (named in the draft, not re-verified this session).",
    "categoryName": "Limb-girdle muscular dystrophy 2I/R9",
    "categoryArea": "Neuromuscular",
    "categoryComparators": "supportive care (no approved alternative), ATA-100 (Atamyo, FKRP gene therapy), LION-101 (AskBio/Bayer, FKRP gene therapy), bidridistrogene xeboparvovec (Sarepta, LGMD2E/R4), corticosteroids (off-label)",
    "risks": [
-    "Payer pushback on a $983,500 annual price for a simple sugar alcohol",
-    "Substitution with non-pharmaceutical ribitol or ribose",
-    "Small confirmed pool: 500 identified US patients against a $900M peak that needs new diagnoses and Europe",
-    "36-month FORTIFY data could show a fading effect"
+    "Insurers may refuse at first for 6 to 12 months (management, reported)",
+    "Patients could turn to unbranded ribitol",
+    "About 500 US patients found against the 620 in the model",
+    "The 36-month result could fade"
    ],
    "sources": [
     {
@@ -509,11 +628,6 @@
      "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-bridgebio-muscular-dystrophy-163600936.html"
     },
     {
-     "name": "Stocktwits via Yahoo: analyst reactions to the Welgemda approval",
-     "date": "2026.11.24",
-     "url": "https://finance.yahoo.com/healthcare/articles/bbio-stock-gains-fda-welgemda-173618822.html"
-    },
-    {
      "name": "ClinicalTrials.gov: FORTIFY (NCT05775848)",
      "date": "2026.09.09",
      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05775848"
@@ -524,9 +638,19 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
     },
     {
-     "name": "DailyMed search for ribitol (no label posted)",
-     "date": "2026.11.25",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ribitol"
+     "name": "Welgemda US label (DailyMed)",
+     "date": "2026.11.27",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50260739-5e9d-4a53-b245-6ca348d49fbf"
+    },
+    {
+     "name": "FDA Orange Book: Welgemda patents",
+     "date": "2026.12.26",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220905&Appl_type=N"
+    },
+    {
+     "name": "Citi conference, third-party summary (net price, patients)",
+     "date": "2026.12.01",
+     "url": "https://quartr.com/events/bridgebio-pharma-inc-bbio-citi-annual-global-healthcare-conference-2026_3PPZL6IB"
     }
    ]
   },
@@ -542,29 +666,29 @@
    "stage": "Filed",
    "stageDetail": "FDA accepted the New Drug Application with Priority Review (announced 6 Oct 2026); PDUFA date 4 Feb 2027. The 29 Oct 2026 release lists the European application as under review, with EU approval guided for 2H 2027.",
    "designations": "Breakthrough Therapy, Fast Track, Orphan Drug (FDA and EMA), Rare Pediatric Disease, Priority Review",
-   "rights": "BridgeBio (through QED) holds worldwide rights under a Novartis licence (tiered low double-digit royalty; up to $40M of regulatory and $35M of sales milestones still payable). Kyowa Kirin holds Japan (royalty up to 25%; up to $81.4M of milestones receivable). Method patents are licensed from Inserm and AP-HP.",
+   "rights": "Worldwide rights under a Novartis licence: tiered low double-digit royalty, $60.0M of regulatory milestones (of which $20.0M may have been paid in 2021; the filing does not say) and $35.0M of sales milestones. Kyowa Kirin has Japan: royalty up to the mid-twenties percent and up to $81.4M of milestones. Method patents licensed from Inserm.",
    "econType": "mixed",
    "netMarginPct": 50,
-   "econNote": "US and Europe (about 92% of sales): 65% rare-disease margin less about 11% Novartis royalty = 54%. Japan (about 8%): royalty up to 25% from Kyowa Kirin less the Novartis royalty, about 12% net. 0.92 x 54 + 0.08 x 12 = 51, rounded to 50 for the undisclosed Inserm royalty.",
-   "peakSalesUSDm": 1400,
-   "peakSalesBasis": "Up to 10,000 children with open growth plates in the US and EU. Voxzogo is guided to $975M-1,025M in 2026 across 58 countries. I assume infigratinib takes roughly 45% of treated children and expands treatment through oral dosing: about 1,900 US patients at $330K net ($630M) plus about 3,800 ex-US at $200K ($770M). Hypochondroplasia is a separate line.",
+   "econNote": "50%, kept after a check. US and Europe (about 94% of sales): 65 for a rare-disease drug, less about 11 to Novartis and 2 for Inserm and spare = 52. Japan about 12 after the Novartis royalty. The mix is 50. BridgeBio has no European partner and must build there or sign one.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "$500M, against $1,400M in the old record, which treated more children than exist. US: 850 children at $340,000 net = $289M. The Ascendis record counts about 2,600 US children with open growth plates and has 600 on weekly Yuviwel; the BioMarin record has 400 on Voxzogo. With 850 on the pill that is 1,850 treated, 71% of all, against 1,650 in those records: I allow a pill to widen treatment. Elsewhere: 1,150 children at about $183,000 = $210M, on top of about 3,975 on Voxzogo and 900 on Yuviwel. Against more: the label will start at age three, and most new US Voxzogo patients are under two; the published growth gain (1.74 cm a year) is close to the injections (1.57 and 1.49). GlobalData has $598M in 2031 (as quoted in the Ascendis record). The company speaks of more than $3B (search extract). At $1,400M: $39.64 ($28.81). At half: $33.79 ($22.96). On the counts those two records leave it (660 US children and about 700 elsewhere, about $350M): $34.30 ($23.46) (second check). No price has been announced.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2027.2,
    "yearsToPeak": 5,
    "loeYear": 2034.6,
-   "loeBasis": "No new-chemical-entity exclusivity: infigratinib was first approved in May 2021 as Truseltiq. The compound patent runs to 19 Oct 2033 if the 1,516-day extension is granted (25 Aug 2029 otherwise); Inserm method patents expire in 2032; Truseltiq formulation patents listed to 11 Dec 2034 may not cover the pediatric product. Orphan exclusivity for achondroplasia would run to February 2034, plus six months if pediatric exclusivity is earned. Pending dosing patents (2041-2044) are not counted.",
-   "remainingDevCostUSDm": 40,
-   "milestonesUSDm": 81,
+   "loeBasis": "2034.6, kept: between the end of orphan exclusivity (about February 2034 if approved on time) and two product patents of 11 Dec 2034, which belong to the old cancer capsule and may not cover the children's product. The compound patent ends in August 2029, or 19 Oct 2033 if the extension asked for is granted. Pending dosing patents (2041 to 2044) are not counted. Infigratinib was approved before, so it gets no new-drug exclusivity. Costs and milestones: $80M to launch is $40M for trials and $40M for regulatory payments that may still be owed to Novartis (the 10-K gives $60.0M in all and $20.0M paid in 2021 without saying whether the one is part of the other, so $40M to $60M may remain, and it does not say what triggers them); the $35.0M of sales milestones is not counted. In: $40M, half of Kyowa Kirin's $81.4M, whose triggers are not published. No voucher is assumed, because the drug was approved before.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 40,
    "posNextCatalystPct": 90,
    "posApprovalPct": 90,
    "posBaseRatePct": 90,
-   "posRationale": "Filed base rate is about 90%. Supporting: PROPEL 3 hit its primary endpoint at p<0.001, FGFR3 biology is validated by approved CNP drugs, and the FDA granted Breakthrough status and Priority Review. Against: a single 52-week pivotal trial of 114 children, a kinase inhibitor with FGFR1-2 activity for chronic pediatric use, and a citizen petition on safety (docket FDA-2026-P-12082: filed by a law firm and received on 5 Oct 2026, denied by FDA letter of 16 Nov 2026; the grounds were not read). Net: 90%.",
+   "posRationale": "Filed base rate 90%, kept. For: a controlled trial of 114 children met its main goal (p<0.001), a known target, and Breakthrough status. Against: one 52-week trial, no significant gain in body proportions over the whole group, and lifelong safety questions for a drug that also blocks FGFR1 and FGFR2. A citizen petition on safety was denied by FDA on 16 Nov 2026 (docket FDA-2026-P-12082, tracker check of 9 Dec 2026; the grounds were not read). Decision date 4 Feb 2027.",
    "keyTrial": "PROPEL 3, Phase 3, n=114 (75 infigratinib, 39 placebo; ages 3 to 17), randomized 2:1 double-blind, infigratinib 0.25 mg/kg once daily versus placebo for 52 weeks; primary endpoint change in annualized height velocity.",
    "efficacy": "Annualized height velocity improved by 1.74 cm per year versus placebo (95% CI 1.31-2.17; p<0.001); height z-score difference 0.32 (96% CI 0.23-0.41; p<0.001). The upper-to-lower body segment ratio difference was -0.02 (96% CI -0.06 to 0.01), not significant; an exploratory analysis in children under 8 showed -0.05 (p<0.05). Arm span z-score improved by 0.37 (p<0.0001, company release).",
    "safety": "Adverse events 96% versus 95% on placebo; serious adverse events 5% (4 of 74) versus 3% (1 of 39), none judged drug-related; no drug-related discontinuations. Hyperphosphatemia in 3 patients (4%), mild and transient; no retinal or corneal events reported (company release).",
    "evidenceGaps": "One 52-week pivotal trial; no final adult height data; body proportionality reached significance only in an exploratory subgroup under 8; long-term safety of FGFR inhibition in growing children; no data under age 3 (infant and toddler study under way).",
    "nextCatalyst": "FDA decision on 4 Feb 2027.",
-   "competition": "BioMarin's Voxzogo (daily injection) sold $245M in Q3 2026 and has a full-approval decision due 28 Feb 2027. Ascendis's Yuviwel (weekly injection) had about 340 US enrollments by 31 Oct 2026 and EUR 16M of Q3 revenue, with a European Commission decision expected in Q4 2026. Infigratinib would be the first oral option; Ascendis is also running a Phase 3 trial of Yuviwel combined with growth hormone.",
+   "competition": "Voxzogo (BioMarin, daily injection): $245M in Q3 2026, FDA decision on full approval 28 Feb 2027. Yuviwel (Ascendis, weekly injection): US approval February 2026, about 340 US enrolments by 31 Oct 2026. Behind: BioMarin's BMN 333 (June 2029) and Tyra's pill dabogratinib (first six-month data in 2027).",
    "categoryName": "Achondroplasia",
    "categoryArea": "Rare genetic disease",
    "categoryComparators": "vosoritide (Voxzogo, BioMarin), navepegritide (Yuviwel/TransCon CNP, Ascendis), TransCon CNP plus TransCon hGH (Ascendis), TYRA-300 (Tyra Biosciences), RBM-007 (Ribomic)",
@@ -609,11 +733,6 @@
      "name": "Ascendis Pharma Q3 2026 results press release (Yuviwel uptake)",
      "date": "2026.11.12",
      "url": "https://finviz.com/news/421573/ascendis-pharma-reports-third-quarter-2026-financial-results"
-    },
-    {
-     "name": "Earnings Whispers: BridgeBio Q3 review (citizen petition mention)",
-     "date": "2026.10.29",
-     "url": "https://finviz.com/news/412333/bridgebio-beats-as-bayer-milestone-flatters-the-quarter-but-slowing-attruby-adds-become-the-debate-ahead-of-three-pdufas"
     }
    ]
   },
@@ -632,24 +751,24 @@
    "rights": "BridgeBio through subsidiary Calcilytix, worldwide. Compound patents licensed from Japan Tobacco expired in 2024-2025; any continuing royalty is not disclosed.",
    "econType": "owned",
    "netMarginPct": 60,
-   "econNote": "65% for a wholly owned rare endocrine drug, less about 5 points assumed for undisclosed licensor royalties (Japan Tobacco, co-owned patents) = 60.",
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "More than 2,200 US patients carry the ADH diagnosis code and more than 600 are genetically confirmed. I assume about 2,000 US patients at $280K net ($560M) and 1,000 ex-US at $140K ($140M). No price has been announced.",
+   "econNote": "60%, kept: 69 for a rare endocrine drug sold by the company, less 4 for supply and 5 set aside for licensors. The licensed Japan Tobacco patents have expired and no royalty was found, so the 5 is a caution, not a fact. No development cost is entered: what still runs is in the company's yearly costs.",
+   "peakSalesUSDm": 420,
+   "peakSalesBasis": "$420M. US: 1,300 patients at $260,000 net = $338M. More than 2,200 people carry the diagnosis code, about 70 are added a month, and more than 600 are confirmed by gene test; the old record had 2,000 patients. Elsewhere: 700 at $120,000 = $84M. No price has been announced; the tracker's Ascendis record puts Yorvipath at about $228,000 net, and this is a rarer disease. The company says more than $1B (search extract). At half: $33.87 ($23.04).",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2027.45,
    "yearsToPeak": 5,
-   "loeYear": 2037,
-   "loeBasis": "Regulatory floor is orphan exclusivity to May 2034 (new-chemical-entity exclusivity to May 2032). Calcilytix owns or co-owns one issued US patent (expiry not disclosed) and three pending applications that would expire in 2041-2044. I use 2037, roughly midway between the floor and the earliest pending-patent expiry. Estimate.",
+   "loeYear": 2034.4,
+   "loeBasis": "2034.4: seven years of orphan exclusivity from an approval in May 2027. New-drug protection ends in 2032. The compound patents have expired. The company has one issued US patent, whose expiry and claims it does not state, and three applications that would run to 2041 to 2044. The second check looked for a granted patent on this use and found none: the US application on treating ADH1 with encaleret (17/477,198, filed 16 Sep 2021, co-owned with the US Department of Health and Human Services) is shown as abandoned after an office action, and a continuation (19/455,678, filed 21 Jan 2026) is pending (Google Patents, read 26 Dec 2026; its status lines are not legal findings). So no patent is counted. The old 2037 had no support. If a patent holds the whole drug to 2037: $36.47 ($25.64); to 2041.7: $38.23 ($27.40). Europe gives ten years of orphan protection, to about 2037, on a fifth of sales; not counted.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 90,
    "posApprovalPct": 90,
    "posBaseRatePct": 90,
-   "posRationale": "Filed base rate is about 90%. CALIBRATE showed a large effect on an objective biochemical endpoint (76% versus 4%, p<0.0001), there is no approved alternative, and the FDA granted Priority Review and plans no advisory committee. Offsets: open-label design, a within-patient primary comparison and a safety database of 67 patients. Net: 90%.",
+   "posRationale": "Filed base rate 90%, kept. For: a large effect on calcium in blood and urine, no approved drug, priority review, no advisory committee planned. Against: open-label, 67 patients, and a main comparison with the same patients earlier. Decision date 8 May 2027.",
    "keyTrial": "CALIBRATE (NCT05680818), Phase 3, n=67, randomized open-label versus standard of care (calcium and/or active vitamin D), 24 weeks; primary endpoint the share of patients with both blood calcium and 24-hour urine calcium in target range.",
    "efficacy": "76% of patients on encaleret had both calcium measures in range at Week 24 versus 4% of the same patients on conventional therapy at Week 4 (primary, p<0.0001); the May 2026 release also cites 19% in the randomized standard-of-care arm at Week 24 (p<0.0001). Parathyroid hormone reached the normal range in 91% on encaleret versus 0% on standard of care at Week 24 (2026 releases; the 10-K cites 7% on conventional therapy).",
-   "safety": "No discontinuations in the encaleret arm; serious adverse events were few and similar between arms (company release). A detailed adverse-event table was not in the sources opened.",
-   "evidenceGaps": "Open-label design; no long-term kidney outcome data; full Phase 3 paper not found; children under 12 still being studied (CALIBRATE-PEDS). The draft's kidney-function (eGFR) figure could not be confirmed and was removed.",
+   "safety": "No drug-related discontinuations. High blood calcium in 22.2% (10 of 45) and headache in 20% (company slides, search extract, not confirmed).",
+   "evidenceGaps": "Open-label design; no long-term kidney outcomes; children under 12 still in a trial.",
    "nextCatalyst": "FDA decision on 8 May 2027 (a Saturday, so action is likely by 7 May).",
    "competition": "No therapy is approved for ADH1; patients use calcium and active vitamin D, which worsen urine calcium. Encaleret would be the first targeted drug.",
    "categoryName": "Autosomal dominant hypocalcemia type 1",
@@ -695,6 +814,11 @@
      "name": "BridgeBio Form 10-K for 2025 (CALIBRATE topline, patents)",
      "date": "2026.02.24",
      "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
+    },
+    {
+     "name": "Google Patents: US 2022/0087961 A1, treatment methods of triphenyl calcilytic compounds (family and status)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US20220087961A1/en"
     }
    ]
   },
@@ -708,25 +832,25 @@
    "target": "Calcium-sensing receptor (CaSR)",
    "mechanism": "Blocks the kidney calcium-sensing receptor so the kidney retains calcium, raising blood calcium and lowering urine calcium without relying on parathyroid hormone.",
    "stage": "Phase 3",
-   "stageDetail": "RECLAIM-HP Phase 3 started 31 Aug 2026 and dosed its first participant (announced 11 Oct 2026); about 160 patients, primary completion January 2028 on ClinicalTrials.gov, topline guided for early 2028 (the August guidance was late 2027 or early 2028).",
-   "designations": "Orphan designation for hypoparathyroidism in the EU and Japan per the draft; unverified for this indication.",
+   "stageDetail": "RECLAIM-HP, about 160 patients, 3:1 against placebo, 24 weeks. First patient dosed in October 2026; result early 2028 (August guidance was late 2027 or early 2028).",
+   "designations": "Orphan in the EU and Japan (10-K). None listed in the US.",
    "rights": "BridgeBio through Calcilytix, worldwide.",
    "econType": "owned",
    "netMarginPct": 58,
-   "econNote": "63% for a wholly owned specialty endocrine drug needing a larger field force than ADH1, less about 5 points assumed for undisclosed licensor royalties = 58.",
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "About 200,000 patients in the US and EU (company). Yorvipath sold EUR 291M in Q3 2026, up 103%, which shows demand for alternatives to calcium and vitamin D. I assume an oral option reaches about 4,000 US patients at $200K net ($800M) and 2,500 ex-US at $80K ($200M).",
+   "econNote": "58%, kept: two points less than in ADH1 for a larger sales force.",
+   "peakSalesUSDm": 620,
+   "peakSalesBasis": "$620M, against $1,000M before. US: 2,500 patients at $200,000 = $500M; elsewhere 1,500 at $80,000 = $120M. The company counts about 200,000 patients in the US and Europe. The trial takes only patients with high urine calcium, about half (management), and freedom from supplements is only a secondary goal, so the label may be narrower than for the hormone drugs. The weekly hormone canvuparatide reports at the same time. The Ascendis and Septerna records had 4,000 and 3,400 US patients on encaleret, taken from the old record.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2029.5,
    "yearsToPeak": 5,
-   "loeYear": 2037,
-   "loeBasis": "Same product-level estimate as ADH1 (2037); a US orphan designation for hypoparathyroidism, if granted, would give seven years from a 2029 approval. Pending applications would expire in 2041-2044.",
+   "loeYear": 2034.4,
+   "loeBasis": "2034.4, the same as ADH1. The company lists no US orphan status for this use, so the protection here is weaker than for ADH1: three years for a new use, and ADH1's orphan term keeps a generic off that label only. Any patent that issues would help: to 2037, both uses, $36.47 ($25.64). With launch in 2029.5 this leaves about five years. A copy labelled for this use alone could in law be approved from about mid-2032, when the three years end, unless the company first wins US orphan status for this use: $34.58 ($23.75) (second check).",
    "remainingDevCostUSDm": 90,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 50,
    "posApprovalPct": 45,
-   "posBaseRatePct": 55,
-   "posRationale": "Phase 3 base rate is about 55%. The drug's calcium effects are proven in ADH1 and RECLAIM-HP uses the same composite endpoint, but the only hypoparathyroidism data are a 5-day open-label study in 10 patients, so durability over 24 weeks without parathyroid hormone is untested. I set 50% for the readout and 45% for approval.",
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%; I use 50% for the result and 45% for approval, kept. The goal (calcium in blood and urine) is one the drug moves well in ADH1. But the only data in this disease are 10 adults for up to five days, open-label. Result due in early 2028.",
    "keyTrial": "RECLAIM-HP (NCT07805356), Phase 3, about 160 patients, randomized 3:1 double-blind versus placebo for 24 weeks; primary endpoint the share with both blood and 24-hour urine calcium in target range at Week 24.",
    "efficacy": "Phase 2 open-label study in 10 adults with post-surgical hypoparathyroidism over 5 days: urine calcium fell from 405 to 180 mg/day (p=0.0005), blood calcium rose from 8.5 to 9.2 mg/dL at 48 hours (p=0.002) and fractional calcium excretion fell 39% (p=0.002). The 10-K reports that 80% of participants normalized both blood and urine calcium within 5 days.",
    "safety": "No serious adverse events in the Phase 2 study; one participant had transient mild hypercalcemia and headache.",
@@ -742,11 +866,6 @@
     "Launch not before mid-2029"
    ],
    "sources": [
-    {
-     "name": "Research Square preprint (PubMed 42183375): encaleret Phase 2 in post-surgical hypoparathyroidism",
-     "date": "2026.05.11",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=42183375"
-    },
     {
      "name": "BridgeBio press release with RECLAIM-HP design",
      "date": "2026.10.11",
@@ -771,6 +890,11 @@
      "name": "BridgeBio Form 10-K for 2025 (Phase 2 responder rate)",
      "date": "2026.02.24",
      "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
+    },
+    {
+     "name": "Bone Research: encaleret in post-surgical hypoparathyroidism (PubMed 43228721)",
+     "date": "2026.12.22",
+     "url": "https://doi.org/10.1038/s41413-026-00601-w"
     }
    ]
   },
@@ -784,30 +908,30 @@
    "target": "FGFR3 (inhibits FGFR1-3)",
    "mechanism": "Same low-dose oral FGFR inhibitor as in achondroplasia, aimed at the FGFR3 variants (mainly N540K) that cause hypochondroplasia.",
    "stage": "Phase 2",
-   "stageDetail": "The Phase 2 part of ACCEL 2/3 (24 children planned at 0.128 and 0.25 mg/kg/day; primary completion January 2027 on ClinicalTrials.gov, last updated July 2026; the registry labels the study Phase 2/Phase 3, with 24 children, enrolling by invitation) is adding higher doses to find the optimal dose (Q3 2026 release). The update guided for 2H 2026 in August now has no date.",
+   "stageDetail": "Phase 2, still looking for the dose. Data promised for the second half of 2026 were replaced on 29 Oct 2026 by a move to higher doses, which had not started. No result and no new date.",
    "designations": "Fast Track and Orphan Drug (FDA) for hypochondroplasia per the draft; not re-checked.",
    "rights": "Same as achondroplasia: BridgeBio worldwide under the Novartis licence, Kyowa Kirin in Japan.",
    "econType": "mixed",
    "netMarginPct": 50,
-   "econNote": "Same arithmetic as the achondroplasia line: 54% in the US and Europe after the Novartis royalty, about 12% net in Japan, blended to 50.",
-   "peakSalesUSDm": 400,
-   "peakSalesBasis": "Hypochondroplasia is less often diagnosed and milder than achondroplasia; I assume about 1,600 treated children worldwide at $250K. BioMarin's Voxzogo is likely to reach the market first.",
+   "econNote": "Same as in achondroplasia, 50%.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "$150M, against $400M before. US: about 200 children (27% of 750 treated, what the BioMarin and Ascendis records leave) at $330,000 = $66M; elsewhere about 450 at $185,000 = $83M. Voxzogo has a positive Phase 3 and an FDA date of 30 May 2027; Yuviwel is in Phase 3.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031,
+   "launchYear": 2031.8,
    "yearsToPeak": 5,
-   "loeYear": 2038,
-   "loeBasis": "Seven years of orphan exclusivity from an assumed 2031 approval; pending dosing patents (2041-2044) not counted.",
+   "loeYear": 2034.6,
+   "loeBasis": "2034.6, the same as in achondroplasia (second check; the draft had 2038.8, seven years of orphan exclusivity from a launch in 2031.8). It is the same molecule, and orphan exclusivity for this use would keep a copy off this label only: once copies of the achondroplasia product can be sold, they can be supplied for this use too. That leaves under three years of sales. The pending dosing patents (2041 to 2044) would lengthen both lines and are not counted. On the draft's 2038.8: $35.11 ($24.27). Launch: dose choice in 2027, a 52-week trial in 2028 to 2030, then filing. Cost $100M is my estimate.",
    "remainingDevCostUSDm": 100,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 30,
-   "posApprovalPct": 20,
-   "posBaseRatePct": 30,
-   "posRationale": "Phase 2 base rate is about 15%, doubled to 30% for a rare genetic disease. FGFR3 inhibition works in achondroplasia, but a 2026 letter in the Journal of Bone and Mineral Research argues infigratinib is a weak inhibitor of the N540K mutant (the original authors, one a BridgeBio employee, replied), the company is still escalating dose and no efficacy data are public. I set 20%.",
+   "posNextCatalystPct": 22,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 25,
+   "posRationale": "Phase 2 base rate 25%; I use 12%. The promised data did not come, higher doses are needed, a journal letter argues that the drug is weak against the usual mutation (N540K), and two rivals are ahead. 22% for the next result.",
    "keyTrial": "ACCEL 2/3 (NCT06873035), Phase 2/3, 24 children in the open-label Phase 2 dose-finding part; primary endpoint change in annualized height velocity at 26 weeks; a randomized placebo-controlled Phase 3 part follows.",
    "efficacy": "No efficacy data disclosed.",
    "safety": "No hypochondroplasia safety data disclosed; higher doses raise the risk of FGFR1-2 effects such as hyperphosphatemia.",
    "evidenceGaps": "No human proof of concept in hypochondroplasia; optimal dose unknown; Phase 3 part not started.",
-   "nextCatalyst": "Phase 2 dose-finding update, timing not guided (estimated 2027).",
+   "nextCatalyst": "Dosing in the added groups, then data. No date given.",
    "competition": "BioMarin's Voxzogo has a supplemental application for hypochondroplasia with an FDA decision date of 30 May 2027, so it should be first to market. Ascendis planned to start a Phase 3 trial of TransCon CNP in hypochondroplasia in Q4 2026.",
    "categoryName": "Hypochondroplasia",
    "categoryArea": "Rare genetic disease",
@@ -903,11 +1027,6 @@
    "url": "https://finviz.com/news/426473/welgemda-bbp-418-ribitol-receives-traditional-approval-as-the-first-and-only-treatment-for-individuals-living-with-lgmd2ir9"
   },
   {
-   "name": "BridgeBio press release: November and December investor conferences",
-   "date": "2026.11.09",
-   "url": "https://finviz.com/news/418957/bridgebio-to-participate-in-november-and-december-investor-conferences"
-  },
-  {
    "name": "stockanalysis.com: BBIO analyst forecast",
    "date": "2026.11.25",
    "url": "https://stockanalysis.com/stocks/bbio/forecast/"
@@ -919,32 +1038,134 @@
   },
   {
    "name": "stockanalysis.com: BBOT quote (market cap for the equity stake)",
-   "date": "2026.11.25",
+   "date": "2026.12.24",
    "url": "https://stockanalysis.com/stocks/bbot/"
   },
   {
-   "name": "finviz: BBIO quote and headline list",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=BBIO"
+   "name": "OMERS royalty transaction (company release, repost)",
+   "date": "2026.12.21",
+   "url": "https://www.biospace.com/press-releases/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty"
   },
   {
-   "name": "TIKR via Yahoo: Barclays target and revenue consensus ($2.59B for 2028)",
-   "date": "2026.10.12",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bridgebio-pharma-lost-28-since-054906849.html"
+   "name": "Preferred stock terms (8-K)",
+   "date": "2026.07.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000114036126027445/ef20077282_8k.htm"
+  },
+  {
+   "name": "Prospectus supplement (average option price)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000114036126032934/ny20080134x1_424b7.htm"
+  },
+  {
+   "name": "10-Q, Q3 2026: income statement",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000034/R4.htm"
+  },
+  {
+   "name": "10-Q, Q3 2026: licences and collaborations",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000034/R19.htm"
+  },
+  {
+   "name": "BioMarin Q3 2026 results",
+   "date": "2026.11.02",
+   "url": "https://biospace.com/press-releases/biomarin-reports-third-quarter-2026-financial-and-operating-results"
+  },
+  {
+   "name": "Ascendis Q3 2026 results",
+   "date": "2026.11.12",
+   "url": "https://biospace.com/press-releases/ascendis-pharma-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Piper Sandler conference, third-party summary (breakeven, $4B peak)",
+   "date": "2026.12.02",
+   "url": "https://quartr.com/events/bridgebio-pharma-inc-bbio-piper-sandler-38th-annual-healthcare-conference_3PPZL6Ih"
   }
  ],
- "researchNotes": "MODEL CHECK. On the revised inputs I estimate risk-weighted asset value of about $13.8B (Attruby about $8.4B, Welgemda $2.2B, infigratinib achondroplasia $1.6B, encaleret ADH1 $1.2B, encaleret hypoparathyroidism $0.45B, hypochondroplasia near zero). Adding $1.54B cash and $0.21B other assets and subtracting $3.78B of senior claims gives about $11.7B, or roughly $52 per diluted share (227.4M) against $89.79, a gap of about 42%. The draft's $50 used the same assets with a lower Attruby peak; moving the 2027 notes into debt and trimming the share count roughly cancel. The gap survives the check and I did not close it. Rough sensitivities: Attruby alone would need a worldwide peak near $8B at these margins to reach the share price; a 9% discount rate adds about $5 per share; exclusivity to the last Orange Book patent (Aug 2039) adds about $4. Likely reasons for the gap: analysts use lower discount rates and longer exclusivity for infigratinib and encaleret than the regulatory floors used here, give value to tax losses, partner milestones (up to $450M from Bayer, $81M from Kyowa Kirin) and programs left out, and the sector carried takeover interest that week (Sanofi agreed to buy Insmed for $41B on 24 Nov 2026).\n\nLEFT OUT. ACT-EARLY (acoramidis prevention trial in variant carriers), ASCEND-ATTR (Phase 3b/4, first participant dosed Aug 2026), BBP-717 (IND planned 2027), pediatric and other dystroglycanopathy studies for ribitol, the infigratinib infant and toddler study, CALIBRATE-PEDS, federal tax losses and the GondolaBio stake. Not listed as catalysts: fireside chats at Evercore (30 Nov), Citi (1 Dec) and Piper Sandler (2 Dec 2026), and competitor decisions (Voxzogo full approval 28 Feb 2027 and hypochondroplasia 30 May 2027; Yuviwel EU decision in Q4 2026).\n\nUNVERIFIED. (1) Now verified (9 Dec 2026): the citizen petition on infigratinib safety is on regulations.gov (docket FDA-2026-P-12082: filed by a law firm, received 5 Oct 2026, denied by FDA letter of 16 Nov 2026; grounds not read); the Ascendis and BioMarin Q3 releases do not mention it. (2) US generic tafamidis timing: the Orange Book lists compound patents to 19 Dec 2027 and a crystalline-form patent to 31 Aug 2035; William Blair (Mar 2026) saw some risk of entry in late 2028. I could not open the 10 Mar 2026 Investor's Business Daily article on a Pfizer patent development or any Pfizer filing. (3) Loss-of-exclusivity years for Attruby (2037.5) and encaleret (2037) are estimates. (4) Ex-US acoramidis sales of about $255M annualized are inferred from royalties at an assumed 32% rate. (5) Pipeline competitor names (gene therapies, hypoparathyroidism agonists, ATTR depleters) come from the draft and were not re-checked. (6) Welgemda net price, licensor royalty rates for Welgemda and encaleret, and the option exercise price ($25) are assumptions. (7) The voucher value ($175M) rests on one 2026 comparable. (8) Whether infigratinib qualifies for a voucher is unclear because the molecule was approved in 2021 as Truseltiq; the company says it may qualify; no value assigned. (9) The 10-Q page truncates after Note 1, so liquidity wording and any subsequent-events note were not read; balance-sheet, debt, royalty, preferred and dilution details came from the filing's XBRL pages. (10) The Welgemda label was not on DailyMed. (11) The corporate presentation was not retrieved.\n\nCONFLICTS. Press releases call the July 2026 preferred financing $1 billion; the 10-Q shows 933,900 shares sold for $933.9M (10-Q used). An Earnings Whispers preview cited cash of about $1.7B; the 10-Q shows $1.54B (10-Q used). The 31 Aug 2026 release gives the encaleret PDUFA date as 7 May 2027 while the Q2 and Q3 results releases and the October release say 8 May 2027, a Saturday (8 May used). The 6 Oct 2026 release said the EU infigratinib filing was planned for Q4 2026 while the 29 Oct results release lists it as under review. finviz shows a $111.61 mean target from 17 analysts and 196.0M shares versus $108.95 from 22 analysts and 194.8M shares on stockanalysis.com (stockanalysis and the 10-Q cover used). CALIBRATE parathyroid hormone comparator: 7% on conventional therapy in the 10-K versus 0% on standard of care in 2026 releases; these are different comparisons. The NEJM abstract reports a 0.32 height z-score difference while a company release cites +0.41 on the treatment arm; different statistics. The 10-K lists a $30M Alexion milestone as received in June 2025 while the 10-Q XBRL tags a $30M remaining regulatory milestone; I count only the Bayer $450M.\n\nOTHER. Earnings dates are inferred from the 2026 pattern (24 Feb, 7 May, 10 Aug, 29 Oct). The company has not confirmed a January 2027 pre-announcement. The model's steep launch curve understates Attruby sales for 2026-2028 and overstates them for 2029-2030 relative to a steady $28M quarterly add; the two roughly offset. Corrected on 9 Dec 2026 from the Ascendis research (text only; no input changed): the citizen petition, the two rival parathyroid hormone agonists and the registry entry for the hypochondroplasia trial. Flagged, not changed: the achondroplasia peak assumes about 1,900 US children at $330K net, but published birth prevalence (4.6 per 100,000, https://doi.org/10.1002/ajmg.a.61787) on about 3.6M US births a year gives roughly 2,500 to 2,700 US children under 16 in all, so 1,900 would be about 73% of all US children against this record's own 45% of treated children; the peak needs a second look.",
+ "researchNotes": "Full review on 26 Dec 2026 of a record from the tracker's first build, from three fact files gathered that day (finances; products on sale; drugs in trials) and a separate check of the main figures. A second model checked it the same day (last paragraph). SEC pages were read through a tool that returns extracts, and the management discussion in the 10-Q, with its liquidity wording, could not be opened. Call statements come from third-party transcripts and summaries.\n\nWhat the market pays. 220.917M diluted shares x $89.45 = $19,761M; plus $3,626M of notes and preferred, less $1,413M of cash and $94M of other assets = $21,881M. The model has $9,865M: Attruby $7,261M with its royalties abroad, Welgemda $1,487M, drugs not yet approved $1,117M; less $2,393M of costs outside the lines.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): acoramidis-attr-cm $6,764M ($30.62); acoramidis-partner-royalties $497M ($2.25); ribitol-lgmd2i-r9 $1,487M ($6.73); infigratinib-achondroplasia $506M ($2.29); encaleret-adh1 $524M ($2.37); encaleret-chronic-hypoparathyroidism $122M ($0.55); infigratinib-hypochondroplasia -$36M (-$0.16). Net debt $2,213M, other assets $94M. Model value $35.06 a share (-60.8%), $24.23 after costs (-72.9%), $22.36 under the stress test (-75.0%) and $11.35 with both (-87.3%).\n\nFrom the old value to the new, one change at a time: $51.89; cash, notes, preferred and shares $48.88; Attruby, with the royalty financings moved from debt to the margins, $47.64; Welgemda $44.60; infigratinib in achondroplasia $39.74; encaleret in ADH1 $36.79; in hypoparathyroidism $35.29; hypochondroplasia $35.06. The old record had no cost test.\n\nSensitivities, model value and in brackets value after costs with the yearly spending held. Attruby in the US: sales halved $21.54 ($10.71); it is on sale, so a later launch and base-rate odds do not apply. The model value equals the price at $7,530M of US sales, the value after costs at $8,530M. Infigratinib in achondroplasia: refused $32.42 ($21.58), certain $35.36 ($24.52), a year later $34.49 ($23.66). Encaleret in ADH1: refused $32.69 ($21.86), certain $35.32 ($24.49), a year later $34.50 ($23.66). In hypoparathyroidism: failed $34.15 ($23.32), at the 60% base rate $35.36 ($24.53), certain $36.17 ($25.34). Hypochondroplasia: failed $35.10 ($24.27), at the 25% base rate $35.02 ($24.19). Every approval certain $36.69 ($25.85); approved products only $30.01 ($19.17). Discount rate 9% $38.47 ($27.29), 12% $32.00 ($21.49). Yearly spending 20% higher $22.06 after costs, 20% lower $26.39. The company's figures, as listed in the verdict, at 9%: $77.56 ($66.38).\n\nCapital structure, each claim once. Notes: all four at face in debt; the shares counted for the 2027 and 2031 notes are only what is due above that face value. Preferred: in debt, not in shares. Royalty financings: in the Attruby margins, not in debt. OMERS: the $25.0M is out of cash; the licence royalty stays in the margin in full. The late payments it bought are left out: a little over 0.5% of sales once $440M has been paid, about 2033 on these sales, worth roughly $21M before tax.\n\nOther double counts avoided. US and partner sales are two lines. Bayer's earned $75.0M is in other assets, the later milestones in the partner line. The Stanford royalty is charged once, in the margin. Trials: hypoparathyroidism and hypochondroplasia costs are in their lines and the calculator takes them off the yearly spending; Attruby, Welgemda and ADH1 follow-up trials are only in the yearly spending.\n\nProfile: commercial_stage (10.5%). The operating loss was $224.7M in nine months of 2026, and about $82M in the third quarter without Bayer's $75.0M and Stanford's share of it. The company pays almost no tax on losses; the engine taxes every line at 21%.\n\nAgainst the tracker's other records. Alnylam: same 75,000 treated US patients in 2031, but it gives Attruby's list price as about $244,000; the 10-K has $19,790 for 28 days since January 2026, about $257,977 a year. BioMarin, Ascendis and Tyra: their notes quote this record's old 1,900 US and 3,800 other children on infigratinib and find it too high; it is now 850 and 1,150. Ascendis and Septerna quote 4,000 US patients on encaleret in hypoparathyroidism; it is now 2,500. The LGMD comparison says 2,000 to 3,000 more US patients are yet to be found; management gives that range as the total. The company has no row in the first-pass screen and no separate valuation by the tracker's owner. The Alnylam record has a generic tafamidis for hereditary disease authorised in the EU in September 2026; the facts gathered for this record reach only its backing by the EMA committee in July.\n\nCorrected from the old record. Generic tafamidis in the US: 1 June 2031, not from 2028. Attruby's longest extension: June 2035, not May 2036. Welgemda patents: December 2037, not 2040. Encaleret to 2037: no support found. The preferred can be redeemed for $1,120.7M at the least, not $933.9M. BBOT stake $23M, not $31M. The voucher is no longer valued, as no sale is agreed.\n\nLeft out, text only: ACT-EARLY and ASCEND-ATTR, BBP-717 (an amyloid-clearing antibody, US trial application planned for 2027), infigratinib under age three, encaleret in children, ribitol in related dystrophies, BBP-812 in Canavan disease (recruiting per the registry but absent from recent releases). BBP-631 appears to have ended.\n\nNot found or not confirmed. The trigger for the 5% to 10% step-up; sums already paid to the royalty funds (I use $61M and $27M, worked out from sales and royalties); October buybacks in dollars; Attruby patients since February 2026; the $25M to $30M quarterly pace, the $4B peak, the breakeven date and the 30% to 40% discount, which rest on third-party transcripts; prices for infigratinib and encaleret; royalty rates to Atrium Health, Inserm and Japan Tobacco; the European decision on generic tafamidis; the claims and expiry of the one issued US encaleret patent (the second check found only an abandoned US application on the ADH1 use and a pending continuation). The Welgemda list price is from trade press. FDA's patent list was read once and refused a second reading.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the cost calculator and the tracker's Alnylam, BioMarin, Ascendis and Tyra records). One input changed and one dated event was removed. Infigratinib in hypochondroplasia now ends in 2034.6, not 2038.8: it is the same molecule as in achondroplasia, and once copies of that product can be sold they can be supplied for this use too, so an orphan term on this label alone would not protect its sales. The event removed was a Phase 2 update in hypochondroplasia dated to the second half of 2027: the company gives no date, so the window had no source. With that: model value $35.11 to $35.06 a share; value after costs $24.27 to $24.23; stress test unchanged at $22.36; stress test after costs unchanged at $11.35. The price is about two and a half times the model value, so the check looked first for inputs that could be too low. Attruby in the US, kept. The path fits a plain count (my arithmetic): about 4,000 new patients a year, a quarter of the 16,000 or more new diagnoses reported for 2026, with 13% of patients leaving each year (deaths of 19% and stops for side effects of 9.3% over 30 months in the trial, plus other stops), takes about 6,000 patients today to between 17,400 and 18,400 at the end of 2031 (the lower figure if new patients also leave in their first year); the path has about 18,400. That is about 35% of the patients the Alnylam record adds to the treated pool by 2031, against a share of over 25% of new prescriptions, so the path is not low. The 30 points for selling and the 2036.8 end of exclusivity were kept, each with a check written beside the input. Infigratinib in achondroplasia, kept at $500M, which is not low: the BioMarin and Ascendis records leave it about 660 US children and about 700 elsewhere, fewer than the 850 and 1,150 here (on their counts: $34.30 ($23.46)), and a published estimate has $598M in 2031. The engine's five-year climb is slow beside Yuviwel's start (about 340 US enrolments in its first seven months, in the Ascendis record); four years for infigratinib and for encaleret in ADH1 would give $35.58 ($24.74), so the point is noted and the inputs left. Encaleret, kept at 2034.4: a search found no granted US patent on its use (details beside the input). Welgemda, kept at $650M: it follows the company's own patient goals to 2029 and ends at about 1,070 patients against the company's more than 1,000, at a lower price abroad; no sale has been reported yet, so it is the least tested figure in the record. Capital structure, each claim traced once: the four notes at face value, with only the excess shares of the 2027 and 2031 notes counted (9.051M); the preferred in debt at its redemption floor, about $107M more than the present value of its dividends and a 2029 redemption ($35.54 ($24.71) on that figure); the royalty financings in the two Attruby margins up to their caps and not in debt (on this basis the funds were due about $65M for the first nine months of 2026; the cash flow statement shows $62.5M paid); the Stanford royalty once; Bayer's earned $75.0M in other assets and its later milestones in the partner line. Cash was rebuilt: 1,538.9 - 16.3 - 5.0 - 25.0 - 80 = 1,412.6; the $80M is an estimate that goes with the lower share count of 22 Oct. Spending and the raise: the calculator and the cash schedule were both run again (note in the spending block); no raise is needed. Both grades were confirmed. Not confirmed from a primary source: the 10-Q's liquidity wording; FDA's patent lists (read once by the researcher; the checker was refused); the CALIBRATE percentages (a repost of the company release); the $25M to $30M quarterly pace, the 30% to 40% discount, the breakeven aim, the $4B peak and the count of new diagnoses (third-party transcripts and summaries); the dollars spent on buybacks in October; the sums paid so far to the royalty funds; what triggers the step-up from 5% to 10% and the milestones of Bayer and Novartis; the patent status lines, which come from Google Patents and not from the patent office.",
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",
   "anchorAsset": "Attruby (acoramidis) for ATTR-CM",
-  "reason": "Attruby is approved (US Nov 2024) on a positive randomized Phase 3 (ATTRibute-CM, win ratio 1.8, p<0.001) in a large market with published US peaks of $3-4B and $253.2M of US sales in Q3 2026, but it fights tafamidis (about $6B) and Amvuttra ($1.13B in Q3) with no head-to-head trial, and its quarterly dollar add slowed from $41.8M to $30.8M. Exclusivity is an estimate of about 2037 (Stanford compound patents May 2031 before an ungranted extension, orphan exclusivity Nov 2031, company patents 2038-2039 open to challenge from Nov 2028); BridgeBio owns the US (about 79% of peak sales) and keeps about 47% blended after costs and the Stanford royalty, receiving low-30s royalties from Bayer and low-teens from Alexion ex-US, and its second leg Welgemda (approved on 12-month Phase 3 data, peak about $900M) is real but small, with infigratinib and encaleret still awaiting 2027 FDA decisions on thin exclusivity.",
-  "exclusivityThrough": "2037",
+  "reason": "Attruby is approved on a placebo-controlled trial with fewer deaths and hospital stays and sells about $1.0B a year in the US. It is not graded higher because growth is slowing, no trial compares it with its rivals, generic tafamidis comes in June 2031, and its own later patents are untested. Welgemda is a second approved drug, with patents to December 2037, but a small one.",
+  "exclusivityThrough": "2036 on this model (compound patent May 2031, or June 2035 with the extension asked for; later patents to 2038 and 2039)",
   "threats": [
-   "Generic tafamidis entry (Orange Book compound patents to 19 Dec 2027, crystalline-form patent to Aug 2035, William Blair sees possible US entry in late 2028) resets net price and formulary position for all stabilizers, while Amvuttra (new-to-brand share above 30%) and next-generation silencers or depleters take first-line ATTR-CM starts",
-   "Exclusivity is unproven: Attruby's patent term extension is not yet granted, the Stanford compound patents expire May 2031 without it, the 2038-2039 patents can be challenged from Nov 2028, and infigratinib (about 2034) and encaleret (compound patents expired) rest on orphan status and thin patents",
-   "Payer and government price pressure (UnitedHealth preferring Vyndamax, the Medicaid agreement and proposed Medicare reference pricing, a near-$1M Welgemda price) plus a royalty financing that takes 5% of global acoramidis sales, rising to as much as 10% in 2027, erode the share of sales the company keeps"
+   "US generic tafamidis from 1 Jun 2031, in Europe from 2030",
+   "Amvuttra and the drugs behind it taking new patients",
+   "Attruby patent challenges from November 2028 and an extension not yet granted",
+   "Insurers and government price rules"
   ],
   "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 608,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator on Q3 2026 x 4. That rule is used, not the launch-plus-two-years rule, because Attruby sells $1.0B a year. Costs $1,512M: research $143.5M, selling and head office $200.9M, cost of goods $12.3M and cost of licence revenue $8.1M a quarter, stock pay included, without the one-off $4.5M to Stanford; plus $70M a year for the royalty financings, which are not in reported costs but are in the lines' margins. Revenue $1,113M: product $253.3M, royalties $20.5M and other licence income $4.3M a quarter, without Bayer's $75.0M. Operating result -$399M. At today's sales the lines credit $540M of profit and charge $85M of development in the next 12 months (the possible $40M to Novartis is left out, as it is not in today's costs). The gap by year with costs flat: 2026 $814M, 2027 $914M, 2028 $706M, 2029 $464M, 2030 $292M, 2031 $189M (present value $2,213M). Costs growing 3% a year: 2026 $814M, 2027 $937M, 2028 $768M, 2029 $568M, 2030 $438M, 2031 $376M ($2,577M). The midpoint is $2,395M, $10.83 a share, or $608M a year. It narrows as sales rise, because the margins already hold selling costs for each drug at its peak. What it pays for: launch teams ahead of sales, head office, and trials no line carries, such as ACT-EARLY and the Welgemda follow-up. Other bases: nine-month rate $522M a year; research and selling 10% higher $751M; without stock pay ($159M a year) $443M. 20% higher $22.06 after costs, 20% lower $26.39.",
+  "untilYear": 2031.9,
+  "untilBasis": "The rule's five-year limit. In 2031 the gap is still open in both cases, as the yearly figures show. Charged at the same amount to 2036.9: $17.65 after costs.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Start: $1,413M plus $70.5M net from Bayer. In: modelled sales at their odds. Out: today's costs without stock pay, actual payments to the royalty funds, note interest, preferred dividends of $65.4M a year, $40M to Novartis, and the notes repaid in cash: $550.0M in 2027, $747.5M in 2029, $575.0M in 2031. Year-end cash 2027 to 2031 with costs flat: $693M, $1,139M, $1,663M, $3,648M, $5,457M; with costs growing 3%: $672M, $1,058M, $1,485M, $3,333M, $4,965M. Before tax. The low point is $672M at the end of 2027. This fits the company's statement that its cash funds the launches and its reported aim of breakeven in late 2027 to early 2028. New buybacks (about $325M was left on the programme at 30 Sep 2026) would lower it. With costs 10% higher as well as growing 3% a year the lowest year-end balance is $535M (second check).",
+  "_method": "Tracker cost calculator (costgap.js) on the built record; inputs in cost.json. Share of sales booked and cost of sales by line: Attruby 1 and 8.4%, partner royalties 0.277 and 51.3%, Welgemda 1 and 9%, infigratinib 0.94 and 15%, encaleret 1 and 9%. The calculator treats Welgemda as having no sales today, which is right.",
+  "_checkNote": "Checked on 26 Dec 2026 (second check). Kept: $608M a year to 2031.9 and no raise. The calculator was run again on the built record after the review's one change and gave the same figures (present value $2,393M). The cost base was rebuilt from the 10-Q figures that an independent checker confirmed at the source: 12.317 + 8.133 + 143.506 + 200.854 = 364.810 a quarter, less the one-off 4.5 to Stanford, x 4 = 1,441.2, plus 70.4 a year of payments to the royalty funds at today's sales, which the margins take off and reported operating costs do not hold = 1,511.6. Revenue: (253.346 + 20.511 + 4.314) x 4 = 1,112.7, without Bayer's one-off 75.0. Each share of sales booked and each cost of sales in the calculator matches the line's margin note, so the gap closes only by the selling cost that the margins hold. Development: the calculator takes off what the engine charges for infigratinib (40 of the 80; the other 40 is a possible payment to Novartis that is not in today's costs), for encaleret in hypoparathyroidism and for hypochondroplasia, so no trial is charged twice. End year: the rule's five-year limit; Attruby keeps exclusivity past it and the gap is still open in 2031 in both cases ($189M and $376M a year). Stock pay ($159M a year) is in the costs, as the rule has it, and out of the cash schedule. The raise: the cash schedule was rebuilt year by year (start 1,412.6 + 70.5; in, the engine's sales at their odds less cost of sales; out, costs without stock pay, payments to the royalty funds as they fall due, note coupons, preferred dividends, 40 to Novartis, and the notes due in 2027, 2029 and 2031 in cash). The lowest year-end balance is $672M, in 2027, or $535M with costs 10% higher. Both are cautious: the engine's 2027 Attruby sales are below the pace management is reported to expect, and about $250M due back from the capped call on the 2027 notes is not counted. Not confirmed: the 10-Q's own liquidity wording, which could not be opened; the aim of breakeven in late 2027 to early 2028 rests on a third-party summary. Limit: Q3 x 4 may be low, because management is reported to expect higher costs in Q4; research and selling 10% higher gives $751M a year."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "encaleret-adh1",
+  "drug": "encaleret",
+  "indication": "Autosomal dominant hypocalcemia type 1 (ADH1)",
+  "evidence": "CALIBRATE, 67 patients, randomised but open-label: calcium in blood and urine both in range in 76% (34 of 45) at week 24, against 4% of the same patients on standard care earlier. The May 2026 release gives 19% for the standard-care arm at week 24.",
+  "vsStandard": "Standard care is calcium and vitamin D, which can raise urine calcium. No targeted drug is approved.",
+  "mechanism": "Blocks the calcium-sensing receptor that is overactive in ADH1, so it treats the cause.",
+  "path": "FDA decision 8 May 2027 with priority review; European approval possible in the second half of 2027.",
+  "risk": "A lab measure in an open-label trial, few diagnosed patients, and no compound patent.",
+  "provesIt": {
+   "event": "FDA decision",
+   "date": "2027-05-08"
+  },
+  "_note": "Chosen as the unapproved line with the most value ($524M); infigratinib in achondroplasia is close behind ($506M) and has a placebo-controlled Phase 3."
+ },
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. At $89.45 the market value is $19,761M on 220.917M diluted shares. With $3,626M of notes and preferred stock added and $1,506M of cash and other assets taken off, the market pays $21,881M for the business. The model has Attruby at $6,764M in the US and $497M abroad, Welgemda at $1,487M and the drugs not yet approved at $1,117M: $9,865M, before $2,393M of costs outside the lines. That leaves $12,015M unexplained. The shares are near the top of their 52-week range of $62.50 to $93.42.",
+  "marketFears": [
+   "Attruby keeps adding less each quarter",
+   "Generic tafamidis from June 2031 sets the price for the class",
+   "Insurers resist a $983,500 yearly price for Welgemda",
+   "A label limit or safety monitoring for infigratinib in children",
+   "Heavy claims ahead of the shares"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision on infigratinib in achondroplasia",
+    "date": "2027-02-04"
+   },
+   {
+    "event": "2026 results: Attruby sales and first Welgemda figures (date estimated)",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "FDA decision on encaleret in ADH1",
+    "date": "2027-05-08"
+   },
+   {
+    "event": "Welgemda 36-month result (end of the guided window)",
+    "date": "2028-03-31"
+   },
+   {
+    "event": "Encaleret Phase 3 in hypoparathyroidism (end of the guided window)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Attruby levels off at $2,000M in the US: $29.65 ($18.82).",
+   "Attruby loses protection in 2031: $21.26 ($10.42).",
+   "Infigratinib refused: $32.42 ($21.58); encaleret refused in ADH1: $32.69 ($21.86).",
+   "The yearly spending charge runs for ten years, not five: $17.65 after costs."
+  ],
+  "financing": "No raise is modelled. $550.0M of notes fall due on 15 Mar 2027 against $1,413M of cash, and the lowest year-end balance is $672M, in 2027. A $500.0M share-sale programme is unused. $500M sold at half the share price would give $25.22 after costs, a little more than now, because even that price is above the model value.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $35.06 a share (-60.8%), $24.23 after costs (-72.9%), $22.36 under the stress test (-75.0%) and $11.35 with both (-87.3%). The price is above all four. Every approval certain gives $36.69 ($25.85). With the company's own peak figures or my reading of them ($4.0B for Attruby in the US to February 2038, $1.0B each for Welgemda and encaleret in each use, $1.4B for infigratinib, longer protection for encaleret, $1.2B abroad) it is $70.81 ($59.97), still below the price."
  }
 }

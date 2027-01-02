@@ -5,154 +5,155 @@
  "hq": "Carlsbad, California",
  "website": "https://www.ionis.com",
  "status": "independent",
- "statusNote": "Independent and listed on Nasdaq. No acquisition, merger or tender offer found in the Q3 10-Q (filed 2026.11.09), the SEC 8-K list (latest 2026.11.09) or the stocktitan.net and finviz.com headline lists (latest 2026.11.17 company release; finviz page checked 2026.11.28). Roche ended its Huntington's disease collaboration (October 2026) and its Alzheimer's collaboration (November 2026).",
+ "statusNote": "Independent, listed on Nasdaq. No bid, merger or strategic review was found in the SEC filing list read on 22 Dec 2026. A shelf registration for common stock, with no stated amount, was filed on 27 Nov 2026; no sale under it was found. The bylaws were restated on 8 Dec 2026. Roche ended two brain-disease collaborations in October and November 2026.",
  "profile": "commercial_stage",
- "oneLiner": "Ionis is a Carlsbad-based RNA-targeted (antisense) drug developer that sells TRYNGOLZA, DAWNZERA and ZANVASTRO itself and earns royalties on SPINRAZA, WAINUA and HIBSAGO from partners.",
- "whyOnList": "The stock is down about 65% from its 52-week high of $86.74 after a halved 2026 TRYNGOLZA sales guide, the pelacarsen outcomes-trial failure and the WAINUA heart-failure (ATTR-CM) miss, and it trades at less than half the $67.83 mean analyst target. Over the next 18 months it turns on paid-prescription growth for TRYNGOLZA in severe hypertriglyceridemia, the Arrowhead plozasiran FDA decision (about Q2 2027), the obudanersen Angelman Phase 3 readout (2H 2027), and the sefaxersen and ulefnersen filings and approvals.",
+ "oneLiner": "Ionis makes RNA-targeted (antisense) medicines: it sells TRYNGOLZA, DAWNZERA and ZANVASTRO itself in the US and is paid royalties on SPINRAZA, HIBSAGO, WAINUA and QALSODY by partners.",
+ "whyOnList": "Full review of 22 Dec 2026. At $26.73 the market pays $4,225M for the drugs once cash, debt and other assets are counted. The model gives them $6,487M, or $39.89 a share (+49.2%), but $15.77 (-41.0%) after research, selling and head-office costs that the drug lines do not carry (present value $4,267M). TRYNGOLZA, 30% of the drugs' value, sold $9.3M in the third quarter of 2026, and the 2026 guide was halved to about $50M. What to watch: 2027 guidance in February, the FDA's decision on Arrowhead's rival drug by 2 May 2027, and the Phase 3 result in Angelman syndrome in the second half of 2027.",
  "therapeuticAreas": [
   "Cardiometabolic",
   "Neurology",
   "Rare disease"
  ],
  "market": {
-  "price": 29.96,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 4989.7,
+  "price": 26.73,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 4451.7,
   "sharesBasicM": 166.545,
-  "sharesDilutedM": 171.5,
-  "sharesNote": "Basic: 166,545,100 shares on the 10-Q cover as of 2026-11-03 (29.96 x 166.545 = $4,989.7M). Diluted is an estimate: the 10-Q gives no option or RSU counts (only unrecognized cost of $47.6M for options, $138.7M for RSUs and $20.6M for performance units); I add about 4.5M for unvested RSUs and performance units and about 0.5M net for in-the-money options at $29.96. The 2028 notes (conversion $53.73, about 10.7M shares) and 2030 notes (conversion $98.10, about 7.8M shares) are out of the money, so no shares are added and both stay in debt. No pre-funded warrants disclosed. The 2026 notes warrants expired in September 2026. Cash has no post-quarter financing adjustment (no financing found after 2026-09-30).",
+  "sharesDilutedM": 171.8,
+  "sharesNote": "Basic: 166,545,100 shares at 3 Nov 2026 (10-Q cover) x $26.73 = $4,451.7M. Diluted 171.8M = basic + 4.744M restricted units + 0.473M performance units unvested at 31 Dec 2025 (10-K), 171.76M. The 10.312M options had an average price of $45.93, so they count as zero; the price bands were not found. No split of the awards after December was found: the November shelf leaves about 9.7M shares for all awards together (my subtraction), so the units are about right. The 2028 notes convert at $53.73 (10.7M shares) and the 2030 notes at $98.10 (7.8M), both far above the price and the model value, so they are debt here.",
   "cashUSDm": 1883.9,
   "cashDate": "2026-09-30",
-  "debtUSDm": 1911,
-  "debtNote": "$770.0M 0% convertible notes due Dec 2030 plus $575.0M 1.75% convertible notes due June 2028 (principal; both out of the money) plus $566.0M Royalty Pharma royalty-sale liability (carrying value; no face amount disclosed; 10.0% effective rate). Excludes $262M long-term lease liabilities. stockanalysis.com shows total debt of $2.17B because it adds leases and uses net carrying values. The 10-Q says SPINRAZA royalties revert to Ionis after Royalty Pharma payments reach an estimated $550M, of which about $178M is paid; the $566M carrying value therefore may overstate the cash still owed (unresolved).",
+  "debtUSDm": 1717.0,
+  "debtNote": "$1,717M = $575.0M of 1.75% notes due June 2028 + $770.0M of 0% notes due December 2030, both at face value, + $372M still payable to Royalty Pharma. That last figure is $550M, the total at which its share of SPINRAZA royalties ends by Ionis's September 2026 estimate, less about $178.0M paid. It is a ceiling with no discounting: it is paid only out of SPINRAZA royalties (25% to 2027, 45% from 2028). The SPINRAZA line counts the whole royalty, so the sold part is charged once, here. The earlier record used the $566.0M carrying value; with it the model value would be $38.76, and at my estimate of present value, $295M, $40.34. Taking the sold share out of the royalties instead of counting debt gives $40.70. Left out: leases ($484.8M of payments not discounted, inside operating costs) and a $9.1M mortgage.",
   "quarterlyOpexUSDm": 373.4,
-  "runwayGuidance": "FY2026 guidance (2026.11.09): year-end cash, equivalents and short-term investments above $1.6B and a non-GAAP operating loss of $425-475M. The Q3 release states a goal of sustained positive cash flow but gives no date; the Q2 release (2026.07.29) said cash-flow breakeven in 2028, and a third-party summary of the Q3 call (Earnings Whispers) says it moved to 2029.",
+  "runwayGuidance": "9 Nov 2026: 2026 revenue $875M to $900M, non-GAAP operating loss $425M to $475M, year-end cash and investments above $1.6B. TRYNGOLZA about $50M (was $100M to $110M), DAWNZERA $110M to $120M. On the call the finance chief moved the start of sustained positive cash flow from 2028 to 2029 (transcript, secondary). No 2027 guidance until February.",
   "ltmRevenueUSDm": 960.1,
   "consensusPriceTargetUSD": 67.83,
-  "analystRatingSummary": "13 Strong Buy, 8 Buy, 4 Hold, 0 Sell (25 analysts); mean target $67.83, median $68, range $41-105, per stockanalysis.com, 18 Nov 2026."
+  "analystRatingSummary": "25 analysts, mean target $67.83, median $68, range $41 to $105 (stockanalysis.com, 18 Nov 2026, secondary; not read again for this review).",
+  "cashNote": "Cash $296.3M plus short-term investments $1,587.6M = $1,883.9M (10-Q). No financing or deal has closed since. Two HIBSAGO milestones earned after that date are in other assets, not here. Ordinary spending since September is not taken off; the company guides to more than $1.6B at the end of 2026."
  },
- "otherAssetsUSDm": 400,
- "otherAssetsNote": "$200M for the rare pediatric disease priority review voucher earned with the ZANVASTRO approval (BioPharma Dive via Yahoo, 2026.09.04; Ultragenyx sold two vouchers for $210M and $203M gross in October 2026, about $350M net combined, per its 2026.11.03 release; Ionis has not said whether it sold or kept the voucher, so unverified). $200M, my estimate, for the risk-adjusted royalty and ownership value of ZANVASTRO (Alexander disease, $2M Q3 sales), salanersen (SMA, Biogen, Phase 3), sapablursen (polycythemia vera, Ono, Phase 3) and diranersen (Alzheimer's, Biogen, Phase 3 start expected 2027). Pelacarsen is valued at zero (Ionis set its royalty estimate to zero in the 10-Q).",
+ "otherAssetsUSDm": 200,
+ "otherAssetsNote": "$200M, two items. (1) About $150M for the priority review voucher that came with ZANVASTRO's approval on 3 Sep 2026: Ultragenyx sold two for $210M and $203M gross in October and November 2026; $200M less 21% tax, less 5% for the chance it is lost or used badly. The FDA letter lets it be sold and lets the FDA take it back if the drug is not on sale within a year. Ionis has not said whether it will sell or use it. (2) About $51M for two HIBSAGO milestones earned after 30 Sep 2026: $30M on US approval (October) and up to $35M on China's approval (26 Nov 2026), after 21% tax; receipt was not confirmed. Without both items the model value is $38.73. The earlier record's $200M for ZANVASTRO, salanersen, sapablursen and diranersen is gone: each now has its own line. Pelacarsen is worth nothing here. Tax losses are not valued: Ionis pays little or no income tax while the model taxes every line at 21%; the size of its losses was not in the pages read.",
  "thesis": {
   "bull": [
-   "TRYNGOLZA's weak launch is an access problem (medical exceptions, 33% of commercial lives covered at label, expanded free-drug Quick Start) that formulary wins can fix, and CORE/CORE2 showed an 85% pooled reduction in acute pancreatitis events, a payer-relevant endpoint.",
-   "DAWNZERA reached $37M in Q3 (Q2: $26M) and the $110-120M 2026 guide was reaffirmed, with a 95% attack-rate reduction at two years in the open-label extension, so Ionis has one working launch.",
-   "Sefaxersen (IgAN) and ulefnersen (FUS-ALS) hit their Phase 3 primary endpoints in September 2026 and are guided to US filings and approvals in 2027; bepirovirsen (HIBSAGO) won US approval on 2026.10.20 and has EU and China decisions due in 2027.",
-   "If REVEAL (n=156) reads out positive in 2H 2027, obudanersen would be a wholly owned rare-disease product with a modelled peak of $1.2B.",
-   "SPINRAZA royalties of $69M in Q3 (up from $56M) and $1.9B of cash fund the pipeline into 2028."
+   "Royalties and products on sale are worth $4,844M in the model before the uncharged costs, against $4,225M that the market pays for every drug.",
+   "DAWNZERA is a launch that works: $16M, $26M and $37M in the three quarters of 2026, with guidance kept.",
+   "TRYNGOLZA has the only US label in severe hypertriglyceridemia that includes acute pancreatitis: 85% fewer events against placebo in two controlled trials.",
+   "Partners' drugs met their main goals in 2026 in IgA nephropathy and FUS-ALS, at royalties of high teens to 20% and up to 30%.",
+   "Royalty Pharma's claim is smaller than the balance sheet shows: at most about $372M, not $566M."
   ],
   "bear": [
-   "TRYNGOLZA Q3 sales were $9M against $32M a year earlier, the 2026 guide was cut to about $50M from $100-110M, and about 24% of roughly 1,500 prescribers have written repeat scripts (call summary); management's more-than-$3B peak ambition looks out of reach.",
-   "Arrowhead's plozasiran has submitted its sHTG supplemental application under the FDA STAR pilot (6-month priority review) with a Q2 2027 launch plan and a 78% pooled acute pancreatitis reduction.",
-   "Two large partnered programs failed in 2026 (pelacarsen HORIZON, WAINUA ATTR-CM), and Ultragenyx's same-mechanism Angelman Phase 3 miss in September raises the bar for obudanersen.",
-   "Ionis guides to a $425-475M non-GAAP operating loss in 2026, owes $575M of convertible notes in June 2028 and $770M in 2030, and the CFO acknowledged possible financing needs; equity raised near $30 would be heavily dilutive.",
-   "A large share of modelled value rests on TRYNGOLZA, whose 2026 guide was halved, and on undisclosed partner royalty rates."
+   "The drug lines leave out costs worth $4,267M, $24.84 a share. After them the value is $15.77.",
+   "TRYNGOLZA sold $9.3M in its first full quarter in the large market, only a third of commercially insured people had cover, and Arrowhead's quarterly rival has an FDA date of 2 May 2027.",
+   "Operations used $407M of cash in nine months of 2026, and $575M of notes fall due in June 2028, before its own date for positive cash flow.",
+   "Three late-stage results missed in 2026 or are gone: WAINUA in heart disease, pelacarsen and tominersen. The rival with obudanersen's mechanism failed too.",
+   "SPINRAZA, the largest source of royalties, faces two generic makers; the patent they do not appear to contest ends in December 2030."
   ],
-  "keyDebate": "Can TRYNGOLZA convert from free-drug and medical-exception prescriptions into paid, repeat sHTG volume before plozasiran launches and before Ionis must raise capital?"
+  "keyDebate": "Can TRYNGOLZA grow fast enough to carry a cost base of about $1.5B a year? The model has it at $89M in 2027 and $622M in 2030, on the way to $1,100M. That gives $39.89 a share before the uncharged costs and $15.77 after them. For the value after costs to equal the price it would have to peak at $2,228M; management says more than $3B in the US alone."
  },
  "catalysts": [
   {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (BioCryst; search extract)",
+   "certainty": "estimated",
+   "event": "Phase 3 results of navenibart, an injection every three or six months for hereditary angioedema",
+   "assetId": "donidalorsen-hae",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Best for Ionis: fewer attacks prevented than the 81% on DAWNZERA.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06842823"
+  },
+  {
    "date": "2027-02-24",
    "windowEnd": "2027-02-26",
-   "dateLabel": "late Feb 2027",
+   "dateLabel": "Late February 2027 (my estimate; 25 Feb in 2026)",
    "certainty": "estimated",
-   "event": "Q4 and FY2026 results with 2027 guidance (TRYNGOLZA Q4 sales vs the implied roughly $9M, DAWNZERA full-year vs $110-120M, 2027 product-sales and cash guide)",
+   "event": "Q4 2026 results and first 2027 guidance",
    "assetId": "olezarsen-shtg",
    "type": "Commercial update",
    "importance": "high",
    "posPct": 45,
-   "winLooksLike": "TRYNGOLZA Q4 sales above $12M with rising paid scripts and a 2027 TRYNGOLZA guide of $150M or more; DAWNZERA at or above $120M for 2026; no new financing need flagged.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+   "winLooksLike": "TRYNGOLZA above the $9M that guidance implies for the fourth quarter and a 2027 guide at or above the $89M in this model; costs guided no higher than 2026.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/09/ionis-ions-q3-2026-earnings-call-transcript/"
   },
   {
-   "date": "2027-03-31",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
-   "certainty": "estimated",
-   "event": "Otsuka and Ionis ulefnersen (FUS-ALS) US NDA submission",
-   "assetId": "ulefnersen-fus-als",
-   "type": "Regulatory submission",
-   "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "NDA submitted and accepted with priority review on the strength of FUSION (p=0.0005, n=73) and Fast Track status.",
-   "sourceUrl": "https://finviz.com/news/394221/ionis-announces-positive-topline-results-from-phase-3-fusion-study-of-ulefnersen-marking-significant-milestone-in-advancing-first-potential-disease-modifying-treatment-for-fus-als"
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-10",
+   "dateLabel": "10 Mar 2027 (FDA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on Intellia's lonvo-z, a one-time rival in hereditary angioedema",
+   "assetId": "donidalorsen-hae",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Best for Ionis: a delay, or a label that keeps it for patients who fail other drugs.",
+   "sourceUrl": "https://www.hcplive.com/view/lonvo-z-bla-accepted-fda-priority-review-hae"
   },
   {
    "date": "2027-03-31",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2027",
+   "dateLabel": "2027 (Ionis's table; Otsuka gives no date)",
    "certainty": "guided",
-   "event": "Sobi launch of TRYNGOLZA in the EU for sHTG (EC approval announced 2026.11.17, fasting triglycerides of 880 mg/dL or more)",
-   "assetId": "olezarsen-shtg",
-   "type": "Launch",
+   "event": "US filing for ulefnersen in FUS-ALS",
+   "assetId": "ulefnersen-fus-als",
+   "type": "Regulatory submission",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "First national launches and reimbursement in major EU countries during 2027; ex-US revenue to Ionis is small before 2028.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/tryngolzatm-olezarsen-approved-in-the-eu-for-severe-sf6yqv1zms3e.html"
+   "posPct": 90,
+   "winLooksLike": "Filed with priority review in the first half of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
   },
   {
-   "date": "2027-04-01",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
-   "certainty": "estimated",
-   "event": "HIBSAGO (bepirovirsen) China approval decision (GSK; Breakthrough and Priority Review; up to $35M milestone to Ionis). Company guides China approval in 2027",
-   "assetId": "bepirovirsen-chb",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "Approval in China, which triggers a milestone of up to $35M (China sales carry no royalty to Ionis).",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
-  },
-  {
-   "date": "2027-04-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
-   "certainty": "estimated",
-   "event": "HIBSAGO EU approval decision (GSK; MAA milestone earned Q1 2026; company guides EU approval in 2027)",
-   "assetId": "bepirovirsen-chb",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "EC approval with a label near the US one (nucleoside-analogue background, HBsAg of 3,000 IU/mL or less), unlocking ex-China royalties of 10-12%.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
-  },
-  {
-   "date": "2027-04-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
-   "certainty": "estimated",
-   "event": "Roche US NDA submission and FDA acceptance for sefaxersen in IgA nephropathy ($15M milestone to Ionis on acceptance); company guides US submission and approval in 2027",
+   "date": "2027-03-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (Ionis's table; Roche gives no date)",
+   "certainty": "guided",
+   "event": "US filing for sefaxersen in IgA nephropathy; $15M to Ionis when the FDA accepts it",
    "assetId": "sefaxersen-igan",
    "type": "Regulatory submission",
    "importance": "medium",
-   "posPct": 90,
-   "winLooksLike": "NDA accepted on the 43.1% proteinuria reduction at week 37 (p<0.0001, n=459) with a review clock that puts a decision in late 2027 or early 2028.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-partner-roche-announces-new-phase-3-data-showing-sefaxersen-wvcvrg57xshr.html"
+   "posPct": 88,
+   "winLooksLike": "Accepted by mid-2027 on the week-37 protein result, without a request to wait for the kidney-function data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
   },
   {
-   "date": "2027-04-29",
+   "date": "2027-04-23",
+   "windowEnd": "2027-04-23",
+   "dateLabel": "23 Apr 2027 (FDA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on deucrictibant for treating attacks (Pharvaris); the daily pill for prevention is to be filed in the first half of 2027",
+   "assetId": "donidalorsen-hae",
+   "type": "Competitor",
+   "importance": "low",
+   "posPct": 88,
+   "winLooksLike": "Best for Ionis: a delay that also holds back the preventive pill.",
+   "sourceUrl": "https://www.healio.com/news/allergy-asthma/20260922/oral-deucrictibant-for-prophylaxis-lowers-hereditary-angioedema-attack-rate-by-83"
+  },
+  {
+   "date": "2027-04-28",
    "windowEnd": "2027-05-06",
-   "dateLabel": "late Apr 2027",
+   "dateLabel": "Late April 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q1 2027 results (TRYNGOLZA paid scripts and payer coverage against the 33% of commercial lives at label reported on the Q3 call; DAWNZERA run-rate)",
+   "event": "Q1 2027 results: paid TRYNGOLZA prescriptions and insurance cover",
    "assetId": "olezarsen-shtg",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "TRYNGOLZA sales above $20M, commercial lives covered at label rising above 50%, repeat prescribers above 35%.",
-   "sourceUrl": "https://finviz.com/news/419338/ionis-crushes-estimates-on-partner-revenue-but-a-halved-tryngolza-outlook-and-delayed-breakeven-reset-the-story"
+   "winLooksLike": "TRYNGOLZA near $20M in the quarter, and cover for sHTG well above the 33% of commercial lives reported for September.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/09/ionis-ions-q3-2026-earnings-call-transcript/"
   },
   {
    "date": "2027-05-02",
    "windowEnd": "2027-05-02",
-   "dateLabel": "2 May 2027 (PDUFA goal date)",
+   "dateLabel": "2 May 2027 (FDA goal date)",
    "certainty": "fixed",
-   "event": "FDA decision on Arrowhead's plozasiran (REDEMPLO) for sHTG (supplemental application accepted with priority review, goal date 2 May 2027, per Arrowhead 2026.12.18; FDA STAR pilot, so an earlier action is possible; Arrowhead plans a Q2 2027 launch). A competitor event that can reset the TRYNGOLZA outlook",
+   "event": "FDA decision on Arrowhead's plozasiran (Redemplo) in severe hypertriglyceridemia",
    "assetId": "olezarsen-shtg",
-   "type": "Other",
-   "importance": "medium",
-   "posPct": 85,
-   "winLooksLike": "For Ionis a good outcome is a plozasiran label narrower than TRYNGOLZA's (no pancreatitis claim) or a delay; an on-time broad approval (probability shown) is a negative for TRYNGOLZA share.",
+   "type": "Competitor",
+   "importance": "high",
+   "posPct": 93,
+   "winLooksLike": "Best for Ionis: a delay, or a label without pancreatitis. The figure is the chance that it is approved.",
    "sourceUrl": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
   },
   {
@@ -160,156 +161,115 @@
    "windowEnd": "2027-12-31",
    "dateLabel": "2027",
    "certainty": "guided",
-   "event": "Biogen starts the diranersen (MAPT) Phase 3 in early Alzheimer's disease (Ionis Q3 milestone table lists Phase 3 initiation in 2027)",
-   "assetId": "",
-   "type": "Other",
+   "event": "EU decision on HIBSAGO in chronic hepatitis B (GSK)",
+   "assetId": "bepirovirsen-chb",
+   "type": "EU decision",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "Phase 3 initiated, which keeps a royalty stream alive; two-year Phase 2 data showed 38% CDR-SB slowing at 60 mg (n=60) but the Week 96 comparison is against open-label extension participants, not a concurrent randomized control.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-renzvefnqnxf.html"
+   "posPct": 88,
+   "winLooksLike": "Approval on terms close to the US label; royalties of 10% to 12% apply.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
   },
   {
    "date": "2027-06-30",
    "windowEnd": "2027-12-31",
    "dateLabel": "2027",
-   "certainty": "estimated",
-   "event": "Otsuka DAWNZERA EU reimbursement approval in three of five major European countries ($20M milestone)",
-   "assetId": "donidalorsen-hae",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 70,
-   "winLooksLike": "Reimbursement in three of the EU5 countries, triggering the $20M payment and supporting ex-US royalties.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
-  },
-  {
-   "date": "2027-07-29",
-   "windowEnd": "2027-08-05",
-   "dateLabel": "late Jul 2027",
-   "certainty": "estimated",
-   "event": "Q2 2027 results (TRYNGOLZA ramp with plozasiran possibly on the market; DAWNZERA run-rate)",
-   "assetId": "olezarsen-shtg",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "TRYNGOLZA quarterly sales above $35M and DAWNZERA above $55M, with 2027 guidance held or raised.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
-  },
-  {
-   "date": "2027-09-30",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "2H 2027",
    "certainty": "guided",
-   "event": "Obudanersen REVEAL Phase 3 topline in Angelman syndrome (n=156, Bayley-4 expressive communication at Week 52; primary completion Aug 2027)",
+   "event": "Biogen starts Phase 3 of diranersen in early Alzheimer's disease",
+   "assetId": "diranersen-alzheimers",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "A registered trial using the low dose that did best in Phase 2.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "REVEAL, Phase 3 of obudanersen in Angelman syndrome: first results",
    "assetId": "obudanersen-angelman",
    "type": "Phase 3 readout",
    "importance": "high",
    "posPct": 32,
-   "winLooksLike": "Statistically significant improvement in Bayley-4 expressive communication raw score over placebo at Week 52 with a favorable safety profile, after Ultragenyx's apazunersen (GTX-102) Phase 3 missed its cognitive endpoint on 2026.09.02.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=ION582&pageSize=10"
+   "winLooksLike": "A clear gain over control in expressive communication (Bayley-4) at week 52. With approval certain the model value would be $47.88; with the drug gone and its cost still paid, $36.79.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
   },
   {
-   "date": "2027-10-01",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "2027",
-   "certainty": "guided",
-   "event": "Full IMAgINATION Phase 3 data for sefaxersen (eGFR change at week 105; Ionis milestone table lists IMAgINATION data in 2027)",
-   "assetId": "sefaxersen-igan",
-   "type": "Phase 3 readout",
-   "importance": "medium",
-   "posPct": 75,
-   "winLooksLike": "eGFR slope favoring sefaxersen over placebo at week 105, supporting full approval and a competitive label against iptacopan and sibeprenlimab.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
-  },
-  {
-   "date": "2027-09-30",
+   "date": "2027-09-01",
    "windowEnd": "2028-05-31",
-   "dateLabel": "2027 to May 2028",
+   "dateLabel": "Late 2027 to May 2028 (my estimate)",
    "certainty": "estimated",
-   "event": "Financing: refinance or retire the $575M 1.75% convertible notes due June 2028 (conversion $53.73), or raise equity",
+   "event": "Refinancing or repayment plan for the $575M of notes due June 2028",
    "assetId": "",
-   "type": "Other",
+   "type": "Financing",
    "importance": "high",
-   "posPct": 60,
-   "winLooksLike": "Notes refinanced or extended at 0-2% coupon, or equity raised at a price above $40 with under 10% dilution; a deep-discount equity raise near $30 would be a negative.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
-  },
-  {
-   "date": "2027-11-04",
-   "windowEnd": "2027-11-10",
-   "dateLabel": "early Nov 2027",
-   "certainty": "estimated",
-   "event": "Q3 2027 results (TRYNGOLZA and DAWNZERA run-rate, 2027 guidance check, cash against the June 2028 maturity)",
-   "assetId": "olezarsen-shtg",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "TRYNGOLZA quarterly sales above $45M, DAWNZERA above $65M, 2027 cash guidance met and a financing plan for the 2028 notes.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+   "winLooksLike": "New notes on terms close to the old ones, or a voucher sale and partner cash that make a share sale unnecessary.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R20.htm"
   },
   {
    "date": "2027-11-15",
-   "windowEnd": "2028-02-29",
-   "dateLabel": "late 2027",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (Ionis says 2027)",
    "certainty": "estimated",
-   "event": "FDA decision on ulefnersen for FUS-ALS (company guides US approval in 2027; Otsuka is the filer)",
+   "event": "FDA decision on ulefnersen",
    "assetId": "ulefnersen-fus-als",
    "type": "FDA decision",
    "importance": "low",
    "posPct": 85,
-   "winLooksLike": "Approval as the first therapy targeting FUS-ALS; royalty revenue is small (about 0.6% of ALS cases).",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+   "winLooksLike": "Approval as the first drug for this form of ALS.",
+   "sourceUrl": "https://www.otsuka-us.com/news/otsuka-announces-us-fda-breakthrough-therapy-designation-ulefnersen-fus-als"
   },
   {
    "date": "2027-12-01",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "late 2027 to Q1 2028",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (Ionis says 2027)",
    "certainty": "estimated",
-   "event": "FDA decision on sefaxersen for IgA nephropathy (company lists US approval in 2027; my inference puts it at the edge of 2027 and Q1 2028 given a Q2 2027 filing)",
+   "event": "FDA decision on sefaxersen",
    "assetId": "sefaxersen-igan",
    "type": "FDA decision",
    "importance": "medium",
-   "posPct": 80,
-   "winLooksLike": "Accelerated approval on proteinuria with a once-monthly self-injection label; royalty income begins in 2028.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-partner-roche-announces-new-phase-3-data-showing-sefaxersen-wvcvrg57xshr.html"
+   "posPct": 75,
+   "winLooksLike": "Accelerated approval with no liver warning beyond routine tests.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
   },
   {
-   "date": "2028-02-24",
-   "windowEnd": "2028-02-28",
-   "dateLabel": "late Feb 2028",
+   "date": "2028-05-25",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Primary completion 25 May 2028 (registry); Ionis's table says 2027",
    "certainty": "estimated",
-   "event": "Q4 and FY2027 results with 2028 guidance (first full year of TRYNGOLZA sHTG; progress to cash-flow breakeven)",
-   "assetId": "olezarsen-shtg",
-   "type": "Commercial update",
+   "event": "IMAgINATION: kidney function (eGFR) at week 105",
+   "assetId": "sefaxersen-igan",
+   "type": "Phase 3 readout",
    "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "FY2027 TRYNGOLZA sales above $120M, 2028 operating loss guided under $250M, and a funded path to breakeven.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+   "posPct": 70,
+   "winLooksLike": "A slower fall in kidney function than on placebo, in line with Fabhalta's.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05797610"
   },
   {
-   "date": "2028-03-31",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "H1 2028",
-   "certainty": "estimated",
-   "event": "Obudanersen US NDA submission (only if REVEAL is positive)",
-   "assetId": "obudanersen-angelman",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 32,
-   "winLooksLike": "NDA submitted within about six months of a positive REVEAL readout; CHAMPION (n=30, primary completion May 2028) supports label breadth.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=ION582&pageSize=10"
+   "date": "2028-06-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "June 2028",
+   "certainty": "fixed",
+   "event": "The $575.0M of 1.75% convertible notes fall due",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "winLooksLike": "Repaid or replaced without a large share sale.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R20.htm"
   },
   {
-   "date": "2028-04-29",
-   "windowEnd": "2028-05-05",
-   "dateLabel": "late Apr 2028",
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Primary completion June 2028 (registry)",
    "certainty": "estimated",
-   "event": "Q1 2028 results (TRYNGOLZA, DAWNZERA and sefaxersen launch-readiness; cash and refinancing status ahead of the June 2028 notes)",
-   "assetId": "olezarsen-shtg",
-   "type": "Commercial update",
+   "event": "First Phase 3 of salanersen, once a year, in people aged 15 to 60 with spinal muscular atrophy",
+   "assetId": "salanersen-sma",
+   "type": "Phase 3 readout",
    "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "TRYNGOLZA quarterly sales above $60M, the 2028 notes refinanced or covered, and first royalty or approval milestones from sefaxersen and ulefnersen booked.",
-   "sourceUrl": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+   "posPct": 72,
+   "winLooksLike": "Motor function at least held on one dose a year.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07444476"
   }
  ],
  "assets": [
@@ -323,80 +283,90 @@
    "target": "Apolipoprotein C-III (APOC3) mRNA",
    "mechanism": "A liver-targeted antisense drug that lowers apoC-III production, which raises triglyceride clearance and cuts triglycerides.",
    "stage": "Approved",
-   "stageDetail": "FDA approved for FCS on 2024.12.19 and for sHTG in June 2026 (label revised 6/2026); EC approval for sHTG (880 mg/dL or more) announced 2026.11.17 after a CHMP opinion on 2026.10.16. US sales: Q1 2026 $27M, Q2 $5M (net price reduced effective 2026.04.01), Q3 $9M, against $32M in Q3 2025; 2026 guide cut to about $50M from $100-110M.",
-   "designations": "Orphan drug (FCS)",
-   "rights": "Ionis owns the US. Sobi holds exclusive commercial rights outside the US except Canada and China (financial terms not disclosed in sources I opened).",
+   "stageDetail": "FDA approved for familial chylomicronemia syndrome (FCS) on 19 Dec 2024 and for severe hypertriglyceridemia (sHTG, 500 mg/dL or more) on 24 Jun 2026; the EU approved it in sHTG, announced 17 Nov 2026, only at 880 mg/dL or more. US sales by quarter: $50M (Q4 2025), $27M, $5M and $9.3M. List price fell from $595,000 to about $40,000 a year on 1 Apr 2026. 2026 guidance: about $50M.",
+   "designations": "Orphan (FCS) to 19 Dec 2031; new-use exclusivity in sHTG to 24 Jun 2029 (Orange Book).",
+   "rights": "Ionis sells in the US. Sobi sells elsewhere except Canada (Theratechnologies) and China, and pays a tiered royalty up to the mid-20% range (company release, seen as a search extract). No royalty owed by Ionis was found.",
    "econType": "mixed",
-   "netMarginPct": 42,
-   "econNote": "US about 73% of sales at 50% operating margin (wholly owned, large primary-care-style salesforce) plus ex-US about 27% at an assumed 20% Sobi royalty: 0.73 x 50 + 0.27 x 20 = 41.9, rounded to 42. Sobi royalty rate is unverified. No third-party royalties owed.",
-   "peakSalesUSDm": 1500,
-   "peakSalesBasis": "My estimate: about $1.1B in the US (company cites about 3M US sHTG patients; a minority treated at a net price near $20K a year, price unverified) plus about $0.4B ex-US (the EU label starts at 880 mg/dL, and 43% of trial participants were at or above that level). The first-pass record used $1.8B; I cut it to $1.5B because the 2026 guide was halved, Q3 sales fell from $32M a year earlier, and plozasiran launches in Q2 2027. Management says more than $3B; no consensus found.",
-   "currentAnnualSalesUSDm": 36,
+   "netMarginPct": 48,
+   "econNote": "48% = US $900M of the $1,100M at 54% + the rest at 20%, my average of a royalty tiered to the mid-20% range. US 54%: 100 less about 6.5 for cost of sales (reported: $9.0M on $122M in nine months of 2026, which is flattered by stock expensed earlier), less about 40 for a field force of a couple of hundred, patient support and marketing at peak. It is close to the 55% the tracker's Arrowhead record gives its rival. $20M of development is left (the extension trial and the children's trial).",
+   "peakSalesUSDm": 1100,
+   "peakSalesBasis": "My estimate, $1,100M worldwide in about 2033. US $900M: 45,000 paid patients at $20,000 net a year. Ionis counts more than 3 million US adults with sHTG and about 1 million at high risk, so that is 1.5% and 4.5%. The $20,000 is Ionis's planning figure from February 2026, half the list price; no actual net price has been published, and some patients now get free drug. Outside the US $200M: about 15,000 patients at $13,000, against 700,000 people at 880 mg/dL or more in the five large EU countries; Sobi speaks of more than $1B. The tracker's Arrowhead record has 70,000 US patients on plozasiran at $32,000; I use fewer because Arrowhead's quarterly dosing should win more of the later starts, and the lower price because it is Ionis's own. Together that is 115,000 patients on both, about 4% of the 3 million. Management says more than $3B in the US ($59.56 a share at $3,000M). Why less than the earlier record's $1,500M: the first full quarter brought $9.3M, guidance was halved, about 1,500 doctors had prescribed since approval and 24% of them more than once. The path here is $89M in 2027, $223M in 2028 and $622M in 2030; an analyst on the Q3 call put the 2027 consensus at about $370M, without saying for which product.",
+   "currentAnnualSalesUSDm": 37,
    "launchYear": 2026.5,
-   "yearsToPeak": 8,
-   "loeYear": 2038.9,
-   "loeBasis": "Estimate: US NCE approved 2024.12.19; patent term extension caps total exclusivity at 14 years from approval (Dec 2038). Not verified against the Orange Book.",
-   "remainingDevCostUSDm": 0,
+   "yearsToPeak": 7,
+   "loeYear": 2038.1,
+   "loeBasis": "Composition patent 9,163,239 ends on 1 May 2034. Ionis has asked for 1,390 more days, to 19 Feb 2038. The FDA set the review period at 2,534 days, of which 2,289 were testing; half of that plus the other 245 days gives the 1,390, so the request follows the legal formula. No grant was found. I count it, because the request is on file and the FDA has done its part; without it the model value is $37.08. The earlier record's 2038.9 was the legal ceiling. The engine wears down RNA medicines as slowly as biologics; copies could move faster, as the two generic filings on SPINRAZA show.",
+   "remainingDevCostUSDm": 20,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved in the US (FCS and sHTG) and EU (sHTG). The open question is commercial uptake, not regulatory risk. Sobi milestones unverified so set to 0.",
-   "keyTrial": "CORE (NCT05079919, n=617) and CORE2 (NCT05552326, n=444 in the primary analysis; 446 enrolled per the company), Phase 3, randomized, double-blind, placebo-controlled, olezarsen 50 mg or 80 mg monthly vs placebo for 12 months in sHTG; primary endpoint placebo-adjusted triglyceride change at 6 months.",
-   "efficacy": "Triglycerides fell a placebo-adjusted 62.9% (50 mg) and 72.2% (80 mg) in CORE and 49.2% and 54.5% in CORE2 at 6 months (p<0.001 all); pooled acute pancreatitis rate ratio 0.15 (95% CI 0.05-0.40, p<0.001), described by the company as an 85% reduction. NEJM 2026.01.29 print issue (online 2025.11.08).",
-   "safety": "No boxed warning. Pooled sHTG label data (50 mg n=354, 80 mg n=351, placebo n=356): injection-site reactions 12% (50 mg), 18% (80 mg) and 2% (placebo); liver enzyme rises of 3x the upper limit or more in 3%, 7% and 3%; discontinuation for adverse reactions 5% vs 2%. Warnings for hypersensitivity and liver enzyme abnormalities; hepatic fat fraction rises dose-dependently; platelets under 100,000/uL were more common at 80 mg in NEJM, and the FCS trial showed decreased platelets in 12% vs 4%.",
-   "evidenceGaps": "No cardiovascular outcomes data; long-term liver fat and platelet monitoring burden; real-world paid persistence unknown (about 24% of roughly 1,500 prescribers had written repeat scripts, per a third-party summary of the Q3 call).",
-   "nextCatalyst": "Q4 and FY2026 results with 2027 guidance, about 2027-02-24; Arrowhead plozasiran sHTG FDA decision about Q2 2027.",
-   "competition": "Arrowhead's plozasiran (REDEMPLO, approved for FCS) submitted its sHTG supplemental application under the FDA STAR pilot (6-month priority review) with a Q2 2027 launch plan, and showed a 78% pooled acute pancreatitis reduction in SHASTA-3/4. Fibrates, omega-3s (Vascepa) and pegozafermin (Roche, background knowledge, not re-verified) are the other options; TRYNGOLZA dosing is monthly, plozasiran's is quarterly (quarterly dosing from background knowledge).",
+   "posRationale": "Approved, so 100%. The risk is in sales.",
+   "keyTrial": "CORE (NCT05079919, 617 patients) and CORE2 (NCT05552326, 446), Phase 3, double-blind against placebo in sHTG; main goal triglycerides at six months. The extension (NCT05681351, 885) runs to March 2027.",
+   "efficacy": "Against placebo at six months triglycerides fell 63% (50 mg) and 72% (80 mg) in CORE and 49% and 55% in CORE2. Acute pancreatitis: 7 events in 705 treated patients against 22 in 356 on placebo, rate ratio 0.15 (0.05 to 0.40). Of the 29 events 25 were in 141 high-risk patients.",
+   "safety": "No boxed warning. Injection-site reactions 12% and 18% against 2%; liver enzymes at three times normal 3% and 7% against 3%; liver fat up 2 and 4 points at a year against none; LDL cholesterol rises; 5% against 2% stopped.",
+   "evidenceGaps": "Net price, share of patients on free drug, prescription counts and Medicare cover are not published. No heart-outcome data. In CORE2 alone the pancreatitis result was not conclusive (3 events against 3).",
+   "nextCatalyst": "Fourth-quarter sales and 2027 guidance in late February 2027; the FDA's decision on plozasiran by 2 May 2027.",
+   "competition": "Plozasiran (Redemplo, Arrowhead), approved in FCS: every three months, list price $45,000, pancreatitis down 78%. Fibrates, omega-3s and statins. Pegozafermin (Roche) has finished a Phase 3; its result was not looked up. Ionis's own ION775, once or twice a year, is in Phase 2 to September 2027 and would replace TRYNGOLZA over time. Ionis sued Arrowhead on 11 Sep 2025 over patent 9,593,333 (10-Q); the tracker's Arrowhead record gives a trial date of 11 Jul 2028. The patent concerns FCS, so it is not assumed to hold plozasiran back in sHTG, and no value is counted for the case.",
    "categoryName": "Severe hypertriglyceridemia: RNA-targeted APOC3 therapies",
    "categoryArea": "Metabolic and endocrine",
    "categoryComparators": "Plozasiran (REDEMPLO, Arrowhead), pegozafermin (Roche), icosapent ethyl (Vascepa, Amarin), fenofibrate (generic), volanesorsen (Waylivra, Sobi, FCS only)",
    "risks": [
-    "Launch stalls on payer access and free-drug conversion; 2026 guide already cut about 50%",
-    "Plozasiran takes share from Q2 2027",
-    "Liver and platelet monitoring at 80 mg slows primary-care uptake",
-    "Net price already reduced on 2026.04.01"
+    "Paid use grows slowly while free drug fills the gap",
+    "Plozasiran wins on quarterly dosing from mid-2027",
+    "The net price settles below $20,000",
+    "The patent extension is refused or cut"
    ],
    "sources": [
     {
-     "name": "Ionis Q3 2026 results press release",
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.09",
-     "url": "https://finviz.com/news/418933/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs"
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
     },
     {
-     "name": "Ionis Q2 2026 results (8-K exhibit 99.1; price reduction, H1 sales)",
-     "date": "2026.07.29",
-     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126029960/ef20078953_ex99-1.htm"
+     "name": "FDA label, TRYNGOLZA (revised 06/2026)",
+     "date": "2026.06.24",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218614s004lbl.pdf"
     },
     {
-     "name": "NEJM CORE/CORE2 abstract via PubMed (PMID 41211918)",
-     "date": "2025.11.08",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=41211918"
+     "name": "Federal Register: review period for the TRYNGOLZA patent extension",
+     "date": "2026.02.26",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-26/html/2026-03850.htm"
     },
     {
-     "name": "Ionis EU approval release for sHTG",
+     "name": "FDA Orange Book, patents and exclusivity (NDA 218614, 219407, 217388, 209531)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm"
+    },
+    {
+     "name": "Sobi release: EU approval in sHTG",
      "date": "2026.11.17",
-     "url": "https://www.stocktitan.net/news/IONS/tryngolzatm-olezarsen-approved-in-the-eu-for-severe-sf6yqv1zms3e.html"
+     "url": "https://mb.cision.com/Main/14266/4425320/4375388.pdf"
     },
     {
-     "name": "Ionis CHMP opinion release",
-     "date": "2026.10.16",
-     "url": "https://www.stocktitan.net/news/IONS/tryngolza-olezarsen-recommended-for-approval-in-the-eu-by-chmp-for-ifeeus63apcq.html"
-    },
-    {
-     "name": "DailyMed TRYNGOLZA label",
-     "date": "2026.07.06",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f51aa8e-8475-8cf9-e063-6394a90a6848"
-    },
-    {
-     "name": "Earnings Whispers on Q3 call (coverage, repeat scripts, breakeven)",
+     "name": "Q3 2026 call transcript (secondary)",
      "date": "2026.11.09",
-     "url": "https://finviz.com/news/419338/ionis-crushes-estimates-on-partner-revenue-but-a-halved-tryngolza-outlook-and-delayed-breakeven-reset-the-story"
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/ionis-ions-q3-2026-earnings-call-transcript/"
     },
     {
-     "name": "Arrowhead news list (plozasiran sNDA, STAR program)",
-     "date": "2026.11.12",
-     "url": "https://www.stocktitan.net/news/ARWR/"
+     "name": "Q4 2025 call transcript: $20,000 net planning price (secondary)",
+     "date": "2026.02.25",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/ionis-ions-q4-2025-earnings-transcript/"
+    },
+    {
+     "name": "UBS conference transcript: peak sales, Sobi's estimate (secondary)",
+     "date": "2026.11.30",
+     "url": "https://stockanalysis.com/stocks/ions/transcripts/799294-ubs-global-biopharma-conference-2026/"
+    },
+    {
+     "name": "Arrowhead release: plozasiran FDA date and data",
+     "date": "2026.12.18",
+     "url": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
+    },
+    {
+     "name": "Release on the Sobi licence (read as a search extract)",
+     "date": "2025.03.26",
+     "url": "https://www.businesswire.com/news/home/20250326716212/en"
     }
    ]
   },
@@ -410,70 +380,74 @@
    "target": "Prekallikrein (PKK) mRNA",
    "mechanism": "A liver-targeted antisense drug that lowers plasma prekallikrein, which reduces bradykinin-driven HAE attacks.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 2025.08.21 (marketing start); EU and Canada approvals reported in the Q3 2026 release; Q3 2026 US sales $37M (Q2 $26M), nine-month $79M; full-year guide $110-120M reaffirmed.",
-   "designations": "Orphan drug",
-   "rights": "Ionis owns and sells in the US; Otsuka holds ex-US rights under a licence (royalty terms not disclosed; $15M EU approval milestone received Q1 2026, next $20M on reimbursement in three of five major EU countries).",
+   "stageDetail": "FDA approved 21 Aug 2025; EU 19 Jan 2026; Canada in 2026. US sales in 2026: $16M, $26M and $36.8M by quarter; guidance of $110M to $120M was kept.",
+   "designations": "US orphan exclusivity to 21 Aug 2032.",
+   "rights": "Ionis sells in the US. Otsuka sells in Europe and Asia-Pacific and pays a tiered royalty of up to 30% (10-K).",
    "econType": "mixed",
-   "netMarginPct": 48,
-   "econNote": "US about 70% of sales at 62% margin (wholly owned specialty drug with a small salesforce) plus ex-US about 30% at an assumed 20% royalty from Otsuka: 0.70 x 62 + 0.30 x 20 = 49.4; I use 48 to allow for royalties on ex-US launch costs. Otsuka royalty rate is unverified.",
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "My estimate: about 7,000 US HAE patients (company figure), roughly 60% on prophylaxis, 15-20% share at about $400K net gives $350-450M in the US, plus about $150-200M ex-US. Run-rate is $148M after five quarters. No published consensus found.",
-   "currentAnnualSalesUSDm": 148,
+   "netMarginPct": 54,
+   "econNote": "54% = US $420M of the $500M at 60% + the rest at 25%, my average of a royalty tiered up to 30% (press reports say 20% to 30%). US 60%: 100 less about 6.5 for cost of sales, less about 33 for selling and patient support in a rare disease; the tracker's rival records use 54% to 62%.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, $500M in 2030. US $420M: about 7,000 patients (Ionis), 70% on preventive treatment = 4,900, 20% of them on DAWNZERA = 980, at $430,000 net. List price is about $57,000 a dose: $747,000 a year every four weeks and half that every eight weeks, so $430,000 allows for a mix of the two and about a quarter off. The tracker's Pharvaris, Intellia and BioCryst records use 5,000 to 6,000 patients on prevention and $350,000 to $550,000. Outside the US $80M. Ionis says more than $500M. Lower than the earlier record's $600M because a one-time treatment (FDA date 10 Mar 2027), a daily pill (filing in the first half of 2027) and an injection every three or six months (results early 2027) all come before the peak. At $600M the model value is $41.12.",
+   "currentAnnualSalesUSDm": 147,
    "launchYear": 2025.6,
    "yearsToPeak": 5,
-   "loeYear": 2039.5,
-   "loeBasis": "Estimate: 14-year cap from the 2025.08.21 approval (Aug 2039) under patent term extension; not verified against the Orange Book.",
-   "remainingDevCostUSDm": 0,
+   "loeYear": 2035.3,
+   "loeBasis": "Composition patent 10,294,477 ends on 1 May 2035 (Orange Book), before any extension; the 10-K says its dates leave extensions out. A search of the Federal Register on 22 Dec 2026 found no extension notice for this drug, 16 months after approval. That shows little: TRYNGOLZA's notice came at 14 months and SPINRAZA's almost five years after approval. No request is on record, so none is counted, as for every drug here. The law would allow up to August 2039: that gives $41.35. The earlier record used that ceiling.",
+   "remainingDevCostUSDm": 10,
    "milestonesUSDm": 20,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Marketed in the US and approved in the EU and Canada. Milestones: the $20M EU5 reimbursement payment only; other Otsuka milestones undisclosed.",
-   "keyTrial": "OASIS-HAE (pivotal Phase 3, randomized, double-blind, placebo-controlled; sample size not verified) and the OASISplus open-label extension (n=83) and switch cohort (n=64).",
-   "efficacy": "Two-year extension: 95% reduction in overall attack rate from baseline (n=83, 84% retained); in patients switched from lanadelumab, C1-esterase inhibitor or berotralstat, a 71% reduction (n=64, 80% retained). Post hoc, every-8-week dosing kept a 95% reduction over two years.",
-   "safety": "No new safety signals; most adverse events mild or moderate; no serious events related to the drug; most common adverse reactions (5% or more) are injection-site reactions, upper respiratory and urinary tract infections and abdominal discomfort (incidences not given in the release).",
-   "evidenceGaps": "Extension and switch data are open-label; no head-to-head against Takhzyro; pivotal-trial numbers not verified.",
-   "nextCatalyst": "FY2026 DAWNZERA sales vs $110-120M guide, with Q4 results about 2027-02-24.",
-   "competition": "Takhzyro (lanadelumab, Takeda), Orladeyo (berotralstat, BioCryst), Cinryze and Haegarda (CSL) and Andembry (garadacimab, CSL) are on the market (background knowledge, not re-verified). Pharvaris reported its Phase 3 CHAPTER-3 oral deucrictibant prophylaxis win (83% attack reduction, p<0.0001) on 2026.09.08 and plans a US prophylaxis application in H1 2027; its on-demand NDA has an FDA action date of 2027.04.23. DAWNZERA offers every 4 or 8 week dosing.",
+   "posRationale": "Approved, so 100%. The one milestone counted is the $20M due when three of the five large EU countries agree to pay; the others are not sized in a filing.",
+   "keyTrial": "OASIS-HAE (NCT05139810), Phase 3 against placebo, 91 patients. Extension NCT05392114, 154 patients, to December 2027.",
+   "efficacy": "Attacks 81% lower than on placebo over 24 weeks when given every four weeks, 87% from the second dose. In the extension 94% below baseline at a year; patients who switched from other drugs had 62% fewer attacks over 16 weeks (open label).",
+   "safety": "Mostly mild injection-site reactions, colds, urinary infections and abdominal discomfort; no boxed warning.",
+   "evidenceGaps": "No trial against a rival; patients, share and insurance cover are not published.",
+   "nextCatalyst": "FDA decision on Intellia's one-time treatment by 10 Mar 2027.",
+   "competition": "Takhzyro, Orladeyo, Andembry, Haegarda and Cinryze are on sale. Coming: lonvo-z (Intellia), deucrictibant (Pharvaris; 83% fewer attacks in Phase 3) and navenibart (BioCryst).",
    "categoryName": "HAE prophylaxis",
    "categoryArea": "Immunology and inflammation",
    "categoryComparators": "Lanadelumab (Takhzyro, Takeda), berotralstat (Orladeyo, BioCryst), garadacimab (Andembry, CSL), C1-esterase inhibitors (Cinryze and Haegarda, CSL), deucrictibant (Pharvaris), navenibart (Astria)",
    "risks": [
-    "Oral deucrictibant prophylaxis filing in H1 2027",
-    "Mature market with entrenched Takhzyro",
-    "Launch spend is shared with TRYNGOLZA and ZANVASTRO",
-    "Otsuka royalty rate undisclosed"
+    "A pill or a one-time treatment takes new patients from 2027 or 2028",
+    "No patent extension: exclusivity ends in 2035",
+    "Growth so far comes partly from switches, which run out"
    ],
    "sources": [
     {
-     "name": "ACAAI 2026 DAWNZERA long-term data release",
-     "date": "2026.11.12",
-     "url": "https://www.stocktitan.net/news/IONS/ionis-presents-new-long-term-data-supporting-durable-efficacy-and-71wh7abs2oqj.html"
-    },
-    {
-     "name": "Ionis Q3 2026 results press release",
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.09",
-     "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
     },
     {
-     "name": "ClinicalTrials.gov donidalorsen records (codes)",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=donidalorsen&pageSize=3"
+     "name": "Ionis release: US approval of DAWNZERA",
+     "date": "2025.08.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036125032176/ef20054334_ex99-1.htm"
     },
     {
-     "name": "Ionis 10-Q collaboration note (Otsuka milestones)",
+     "name": "FDA Orange Book, patents and exclusivity (NDA 218614, 219407, 217388, 209531)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+    },
+    {
+     "name": "10-Q note: collaborations, royalties and next milestones",
      "date": "2026.11.09",
      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
     },
     {
-     "name": "DailyMed DAWNZERA label",
-     "date": "2026.10.12",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ff501e0-f75f-07da-e063-6294a90a0cb7"
+     "name": "Healio: deucrictibant Phase 3 (secondary)",
+     "date": "2026.09.22",
+     "url": "https://www.healio.com/news/allergy-asthma/20260922/oral-deucrictibant-for-prophylaxis-lowers-hereditary-angioedema-attack-rate-by-83"
     },
     {
-     "name": "Pharvaris news list (CHAPTER-3, PDUFA 2027.04.23 for on-demand)",
-     "date": "2026.11.12",
-     "url": "https://www.stocktitan.net/news/PHVS/"
+     "name": "ClinicalTrials.gov NCT05139810 (OASIS-HAE)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05139810"
     }
    ]
   },
@@ -487,55 +461,74 @@
    "target": "SMN2 pre-mRNA (exon 7 splicing)",
    "mechanism": "An intrathecal antisense drug that makes SMN2 produce more full-length SMN protein.",
    "stage": "Approved",
-   "stageDetail": "Marketed since Dec 2016 by Biogen; high-dose regimen US and EU approvals achieved in 2026; Q3 2026 global sales $461M (up 23%), royalties to Ionis $69M (Q3 2025: $56M).",
-   "designations": "Orphan drug",
-   "rights": "Biogen sells worldwide; Ionis receives a tiered royalty (Q3 effective rate about 15%). Royalty Pharma receives 25% of SPINRAZA royalties through 2027 and 45% from 2028 on up to $1.5B annual sales; the royalty reverts to Ionis once Royalty Pharma payments reach an estimated $550M (about $178M paid).",
+   "stageDetail": "On sale since December 2016 (Biogen). The high dose was approved in the EU in January and the US in March 2026. World sales: $356M, $374M, $402M and $461M in the last four quarters, $1,593M in all; royalties to Ionis $221M.",
+   "designations": "Orphan exclusivity has ended; none is listed in the Orange Book.",
+   "rights": "Biogen sells it and pays Ionis 11% to 15%. Royalty Pharma takes 25% of that to 2027 and 45% from 2028, on up to $1.5B of sales, until it has had $550M (about $178.0M so far).",
    "econType": "royalty",
-   "netMarginPct": 15,
-   "econNote": "Q3 royalty $69.4M / $461M = 15.1% (Q2: $54M / $402M = 13.4%). Gross rate used; the Royalty Pharma share is captured through the $566M royalty-sale liability in debt, so it is not subtracted here.",
-   "peakSalesUSDm": 1950,
-   "peakSalesBasis": "Q3 2026 annualised ($1,844M) with a small further lift from high-dose conversion; competition from Evrysdi and gene therapy limits growth.",
-   "currentAnnualSalesUSDm": 1844,
+   "netMarginPct": 13.6,
+   "econNote": "13.6% of end-market sales: the royalty averaged 13.7% in 2025 and 13.5% in nine months of 2026. The 15.1% of the third quarter is the top of the scale, reached late in the year. This is the whole royalty; the part owed to Royalty Pharma is in debt, so it is not taken off here too.",
+   "peakSalesUSDm": 1600,
+   "peakSalesBasis": "About level: $1,593M over the last four quarters, $1,600M held. The third quarter's $461M was lifted by one-time starting doses of the high dose and by stocking; Biogen expects it to settle (search extract of its 10-Q). The earlier record annualised that quarter and used $1,950M. At $1,850M the model value is $40.57. Biogen's own yearly drug, salanersen, could take patients before 2031; its line counts only the sales it adds.",
+   "currentAnnualSalesUSDm": 1593,
    "launchYear": 2016.95,
-   "yearsToPeak": 1,
-   "loeYear": 2030.5,
-   "loeBasis": "Unverified. Generic ANDAs from Somerset (notice 2026.06.01) and Cipla are in a consolidated Delaware suit (filed 2026.06.22); the 10-Q gives no patent numbers, expiry dates, stay or trial date. Seed assumed 2030.",
+   "yearsToPeak": 11,
+   "loeYear": 2031.0,
+   "loeBasis": "Patent 8,361,977 ends on 23 Dec 2030, its extension included. Later patents on methods (January 2034, September 2035, March 2036) are being challenged by Somerset and Cipla; the court case began on 22 Jun 2026 and no trial date was found. In Europe Ionis says at least 2030, in the US at least 2035. I use the end of 2030 for both, the way the tracker's Agios and Celcuity records treat later patents under challenge. If the US half of sales held to September 2035 the model value would be $40.86 ($16.68 after costs).",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Marketed. Ionis is eligible for up to $625M of milestones under the Royalty Pharma deal, but the triggers are tied to pelacarsen in what I read and the pelacarsen royalty estimate is now zero, so none are counted.",
-   "keyTrial": "Not re-verified this session (registrational ENDEAR and CHERISH; DEVOTE for the high-dose regimen).",
-   "efficacy": "Commercial evidence only this session: global sales $461M in Q3 2026, up 23% year on year.",
-   "safety": "Not re-verified this session; established marketed safety profile.",
-   "evidenceGaps": "Patent expiry and generic entry timing; share loss to oral Evrysdi and gene therapy.",
-   "nextCatalyst": "Q4 2026 Biogen and Ionis results (Feb 2027) for royalty run-rate; Delaware ANDA case (no trial date found).",
-   "competition": "Roche's Evrysdi (risdiplam, oral) and Novartis's Zolgensma and its intrathecal gene therapy are the main alternatives; Scholar Rock's apitegromab is an add-on (background knowledge, not re-verified). Biogen's own salanersen is in Phase 3, which could cannibalise SPINRAZA later.",
+   "posRationale": "On sale, so 100%.",
+   "keyTrial": "DEVOTE (NCT04089566), the high dose, 145 patients, complete. After risdiplam: NCT05067790, 45, to September 2027.",
+   "efficacy": "Approved on controlled trials in babies and children; the high dose was approved in 2026. Not studied again for this review.",
+   "safety": "Given into the spinal canal. No new finding in the fact files.",
+   "evidenceGaps": "No date for the generic trial; the split of sales between the two doses.",
+   "nextCatalyst": "Biogen's fourth-quarter sales, early 2027, the first without the one-time lift.",
+   "competition": "Evrysdi (a daily medicine by mouth, Roche), Zolgensma and Itvisma (gene therapy, Novartis); salanersen later.",
    "categoryName": "Spinal muscular atrophy",
    "categoryArea": "Neuromuscular",
    "categoryComparators": "Risdiplam (Evrysdi, Roche), onasemnogene abeparvovec (Zolgensma, Novartis), nusinersen high dose (Biogen), salanersen (Biogen), apitegromab (Scholar Rock)",
    "risks": [
-    "Generic entry after patent litigation",
-    "Royalty Pharma share rises to 45% in 2028",
-    "Share loss to Evrysdi and gene therapy",
-    "Salanersen cannibalisation"
+    "Generics from 2031 in the US",
+    "Patients move to Evrysdi, gene therapy or salanersen",
+    "The high-dose lift fades"
    ],
    "sources": [
     {
-     "name": "Ionis 10-Q for Q3 2026 (royalty liability, ANDA suits)",
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+    },
+    {
+     "name": "Ionis Form 10-Q for Q3 2026 (read through page extracts; the liquidity and risk sections could not be opened)",
      "date": "2026.11.09",
      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
     },
     {
-     "name": "Ionis Q3 2026 results press release",
+     "name": "10-Q note: sale of royalties to Royalty Pharma",
      "date": "2026.11.09",
-     "url": "https://finviz.com/news/418933/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs"
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R19.htm"
     },
     {
-     "name": "Ionis Q2 2026 results (8-K exhibit 99.1)",
-     "date": "2026.07.29",
-     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126029960/ef20078953_ex99-1.htm"
+     "name": "10-Q note: legal proceedings",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R21.htm"
+    },
+    {
+     "name": "FDA Orange Book, patents and exclusivity (NDA 218614, 219407, 217388, 209531)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+    },
+    {
+     "name": "Federal Register: review period for the SPINRAZA patent extension",
+     "date": "2021.11.01",
+     "url": "https://www.federalregister.gov/documents/2021/11/01/2021-23719/determination-of-regulatory-review-period-for-purposes-of-patent-extension-spinraza"
     }
    ]
   },
@@ -549,55 +542,69 @@
    "target": "Hepatitis B virus RNA",
    "mechanism": "A subcutaneous antisense drug that degrades all HBV RNA, aiming to clear HBsAg for a functional cure.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 2026.10.20 (Ionis earned a $30M milestone); approved in Japan and launched there in 2026 ($35M milestone in Q3); EU (MAA milestone Q1 2026) and China decisions guided for 2027. Canada approval unverified.",
+   "stageDetail": "Approved in Japan (August 2026), the US (20 Oct 2026), Canada (Q3 release) and China (news wires of 26 Nov 2026; Ionis confirmed it on 1 Dec). The EU decides in 2027. No sales have been reported yet.",
    "designations": "US Breakthrough Therapy and Priority Review; China Breakthrough Therapy and Priority Review; Japan SENKU",
-   "rights": "GSK holds worldwide rights and sells; Ionis gets tiered royalties of 10-12% on worldwide net sales excluding China, Hong Kong and Macau, plus milestones.",
+   "rights": "GSK sells it worldwide and pays Ionis 10% to 12% outside China, Hong Kong and Macau. No royalty on China sales was found, so none is counted.",
    "econType": "royalty",
    "netMarginPct": 8,
-   "econNote": "Royalty 10-12% (midpoint 11%) on ex-China sales; assuming about 25% of worldwide sales are China, the effective rate on worldwide end-market sales is about 0.75 x 11 = 8.",
+   "econNote": "8% of world sales = 11%, the middle of 10% to 12%, on about 72% of sales outside China (my assumption).",
    "peakSalesUSDm": 1500,
-   "peakSalesBasis": "My estimate; GSK has given no sales forecast in the release I opened. Functional cure was 19% overall (26% at HBsAg of 1,000 IU/mL or less) and the label carries a boxed warning for hepatic flares and thrombocytopenia with weekly platelet monitoring, which limits uptake to selected patients.",
+   "peakSalesBasis": "My estimate, $1,500M worldwide in 2033, China included. GSK says about 2 billion pounds a year in time (about $2.6B, $41.10 a share here); GlobalData has $926M in 2034 ($39.26). I sit between. The cure rate is 19%, patients need weekly blood counts, and the label carries a boxed warning for liver flares and low platelets.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2027,
    "yearsToPeak": 6,
-   "loeYear": 2040.8,
-   "loeBasis": "Estimate: 14-year cap from the Oct 2026 US approval; not verified against the Orange Book.",
+   "loeYear": 2032.5,
+   "loeBasis": "Mid-2032. The main patents end in 2032 (10-K, year only, extensions left out; US 8,642,752 and EP 3505528). No extension is counted, because none is on record: a US request had to be made within 60 days of the approval of 20 Oct 2026, and the fact files hold no record of one. The law allows up to five more years, to about 2037, and Europe has a similar right. On this date the line's sales top out at $1,323M in 2032, a year before the $1,500M peak would be reached. With four of the five years, as in the first draft, the model value is $40.70. The earlier record's 2040.8 cannot be reached.",
    "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 155,
+   "milestonesUSDm": 120,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved in the US and Japan. Milestones counted: up to $35M on China approval plus up to $120M of sales milestones. The 10-Q shows more than $510M eligible in total and more than $135M received, so roughly $190-220M of further regulatory milestones may remain; their triggers are undisclosed and they are excluded.",
+   "posRationale": "Approved in its largest markets, so 100%. Milestones: $120M tied to sales. The US and China approval payments are in other assets. About $190M of further regulatory milestones may be left, but the filing does not say what triggers them, so they are not counted.",
    "keyTrial": "B-Well 1 and B-Well 2, Phase 3, randomized, double-blind, placebo-controlled, 29 countries, pooled n=1,834 (1,220 bepirovirsen, 614 placebo) in CHB with HBV DNA suppressed on nucleos(t)ide analogues.",
-   "efficacy": "Functional cure 19% (233/1,220) vs 0% (0/614) placebo overall at HBsAg of 3,000 IU/mL or less; 26% (200/768 vs 0/393) at HBsAg of 1,000 IU/mL or less; both trials met the primary endpoint (per-trial p-values not given in the release).",
+   "efficacy": "Pooled Phase 3: functional cure in 233 of 1,220 (19%) against none on placebo; 200 of 768 (26%) in patients starting at 1,000 IU/mL or less.",
    "safety": "Boxed warning for on-treatment hepatic flares (ALT above 20-40x upper limit, mostly in the first 12 weeks; not for cirrhosis or acute hepatic impairment) and for thrombocytopenia (contraindicated under 100 x 10^9/L; weekly monitoring; stop under 50). Other warnings: eGFR decline and one omental infarction tied to improper injection. Common reactions: injection-site reactions, fever, fatigue, headache.",
-   "evidenceGaps": "Durability of functional cure beyond 24 weeks off therapy; real-world flare management; US price and uptake unknown.",
-   "nextCatalyst": "China and EU approval decisions in 2027 (guided; H1 2027 estimated).",
-   "competition": "No approved functional-cure therapy exists; standard care is lifelong nucleos(t)ide analogues (entecavir, tenofovir) with under 1% functional cure in a year (background knowledge). Roche, Vir and others have siRNA and antibody programs in earlier or hepatitis D-focused development (background knowledge, not re-verified).",
+   "evidenceGaps": "US price, first sales, and whether China pays Ionis anything beyond the milestone.",
+   "nextCatalyst": "EU decision in 2027.",
+   "competition": "Lifelong antiviral pills, which rarely cure. AHB-137 (AusperBio) is in Phase 3 in China; several drugs are in Phase 2.",
    "categoryName": "Chronic hepatitis B: functional cure",
    "categoryArea": "Infectious disease and vaccines",
    "categoryComparators": "Entecavir (generic), tenofovir (Vemlidy, Gilead), xalnesiran (Roche), tobevibart plus elebsiran (Vir, hepatitis D), peginterferon alfa (generic)",
    "risks": [
-    "Boxed warning and monitoring burden limit uptake",
-    "China sales earn no royalty",
-    "Modest 19% cure rate vs expectations",
-    "Royalty only; GSK controls launch pace"
+    "The boxed warning and weekly tests limit use",
+    "Only about one treated patient in five is cured",
+    "No royalty in China, about a third of patients worldwide"
    ],
    "sources": [
     {
-     "name": "GSK/Ionis HIBSAGO US approval release",
+     "name": "Ionis release: US approval of HIBSAGO",
      "date": "2026.10.20",
-     "url": "https://finviz.com/news/404971/ionis-partner-gsk-announces-hibsago-bepirovirsen-approved-in-the-us-for-the-treatment-of-chronic-hepatitis-b-chb"
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126040388/ef20084189_ex99-1.htm"
     },
     {
-     "name": "Ionis 10-Q collaboration note (GSK terms, milestones received)",
+     "name": "10-Q note: collaborations, royalties and next milestones",
      "date": "2026.11.09",
      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
     },
     {
-     "name": "Ionis Q3 2026 results press release (launch and approval table)",
+     "name": "News wire: China approval (secondary)",
+     "date": "2026.11.26",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70238155-gsk-s-hibsago-gets-china-approval-to-treat-chronic-hepatitis-b-020.htm"
+    },
+    {
+     "name": "Pharmaphorum: GSK's sales expectation (secondary)",
+     "date": "2026.11.26",
+     "url": "https://pharmaphorum.com/news/gsk-picks-key-chinese-approval-hbv-drug-hibsago"
+    },
+    {
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.09",
-     "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
     }
    ]
   },
@@ -611,60 +618,74 @@
    "target": "UBE3A antisense transcript (UBE3A-ATS)",
    "mechanism": "An intrathecal antisense drug that silences the paternal UBE3A-ATS transcript to switch on the silenced paternal UBE3A gene.",
    "stage": "Phase 3",
-   "stageDetail": "REVEAL Phase 3 (NCT06914609, n=156) fully enrolled with primary completion Aug 2027 and data guided for 2H 2027; CHAMPION Phase 3 (NCT07782827, n=30) recruiting, primary completion May 2028.",
-   "designations": "Unverified",
-   "rights": "Wholly owned by Ionis (sponsor on both Phase 3 registrations).",
+   "stageDetail": "REVEAL (NCT06914609) is full: 156 people, 136 of them children in the group that decides the result; primary completion August 2027, results in the second half of 2027. CHAMPION (NCT07782827, 30 planned, other genetic causes) is recruiting to May 2028.",
+   "designations": "FDA Breakthrough Therapy, Fast Track, Rare Pediatric Disease; orphan in the US and EU.",
+   "rights": "Wholly owned, worldwide. No royalty owed was found.",
    "econType": "owned",
-   "netMarginPct": 60,
-   "econNote": "Wholly owned ultra-rare neurology drug sold through a small specialty salesforce: 60% operating margin (rare-disease guide 60-70, low end for a small patient base). No licensor royalties found.",
-   "peakSalesUSDm": 1200,
-   "peakSalesBasis": "My estimate: about 20,000 US and 40,000 EU/Japan patients (1 in 15,000 births, unverified), 8-10% treated at about $350K net a year, with a conservative haircut after the Ultragenyx Phase 3 failure; no consensus found.",
+   "netMarginPct": 59,
+   "econNote": "59% = US 70% of sales at 65% + the rest at 45%. It would be sold by the small team now launching ZANVASTRO. My estimate; the tracker's rare-disease records sit between 55% and 65%. $125M of development is left: $10.6M was spent in Q3 2026, about $42M a year to 2029, two trials and the filing.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, $1,000M. US $700M: about 18,000 people have the syndrome (between 13,900 and 22,800, from published birth rates of 1 in 24,580 and 1 in 15,000), and 2,000 are treated at $350,000 net. That net price is what the tracker's Stoke record uses for a drug given the same way; Ionis's ZANVASTRO lists at $1.14M a year for a far rarer disease. Elsewhere $300M: 1,500 at $200,000. Ionis speaks of about 100,000 people in the main markets. No published forecast was found. The earlier record had $1,200M ($40.51), built on 3,400 patients at the US price everywhere.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029.5,
+   "launchYear": 2029.3,
    "yearsToPeak": 5,
-   "loeYear": 2043.5,
-   "loeBasis": "Estimate: 14-year cap from an assumed 2029 approval; not verified.",
-   "remainingDevCostUSDm": 250,
+   "loeYear": 2040.5,
+   "loeBasis": "Composition patents end in 2040 (10-K, no month given; mid-year used), extensions left out. An approval in 2029 could add about three years, to 2043, the earlier record's date; too early to count.",
+   "remainingDevCostUSDm": 125,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 32,
    "posApprovalPct": 28,
-   "posBaseRatePct": 50,
-   "posRationale": "Phase 3 base rate about 50%, cut for three reasons: I did not retrieve the Phase 1/2 HALOS efficacy data; the same-mechanism Ultragenyx apazunersen (GTX-102) Phase 3 missed its Bayley-4 cognitive primary endpoint and key secondary on 2026.09.02 (the program is now being wound down); and Angelman endpoints are noisy. REVEAL uses expressive communication rather than cognition, which keeps some chance alive.",
-   "keyTrial": "REVEAL, Phase 3, n=156 actual, randomized and placebo-controlled, obudanersen 80 mg intrathecal every 12 weeks vs placebo in two cohorts; primary endpoint change in Bayley-4 expressive communication raw score without caregiver input at Week 52 (Cohort 1).",
-   "efficacy": "Phase 3 data not yet available. Phase 1/2 HALOS (NCT05127226, n=71) efficacy results not retrieved this session: unverified.",
-   "safety": "Not retrieved this session: unverified. Intrathecal antisense class carries lumbar-puncture and procedure-related risks.",
-   "evidenceGaps": "No Phase 3 efficacy data; functional endpoint choice vs regulator expectations; GTX-102 failure may signal a class or endpoint problem.",
-   "nextCatalyst": "REVEAL Phase 3 topline, 2H 2027 (estimated 2027-09-30).",
-   "competition": "Ultragenyx's apazunersen (GTX-102, same UBE3A-ATS mechanism) failed its Phase 3 Aspire on 2026.09.02 and Ultragenyx is winding down its studies; no approved disease-modifying therapy exists. Other programs (for example Roche's rugonersen) are earlier-stage from background knowledge and not re-verified.",
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 60%, cut to 28% (32% for a positive trial x 88% for approval). Against: Ultragenyx's drug with the same mechanism missed on cognition and on its combined index in 129 patients on 2 Sep 2026, and Ionis itself calls REVEAL the first test of the idea. HALOS had no control group, so its gains cannot be told from growing up. For: REVEAL tests expressive communication, where 69% of patients improved in HALOS, not cognition, and Ionis says its dose is five to six times stronger. At 60% the model value is $43.44; at zero $36.79.",
+   "keyTrial": "REVEAL, Phase 3: 80 mg into the spinal canal every 12 weeks against control; main goal expressive communication on the Bayley-4 scale, scored without the caregiver, at week 52, ages 2 to under 18.",
+   "efficacy": "HALOS (Phase 1/2, open label, 51 patients in the dose-rising part) at six months, two higher doses: improved in cognition 67%, receptive communication 67%, expressive communication 69%, fine motor 72%, gross motor 46%. No controlled result yet.",
+   "safety": "In HALOS 98% completed dosing and no event was judged drug-related; fever and vomiting in 19.6% each. No leg weakness was reported.",
+   "evidenceGaps": "No controlled data; the company does not say how large an effect REVEAL can detect; the 12- and 18-month figures were not found.",
+   "nextCatalyst": "REVEAL results, second half of 2027.",
+   "competition": "Nothing approved. Apazunersen (Ultragenyx) failed and is being wound down. Rugonersen (Oak Hill Bio) is in Phase 3 to March 2029; alogabat (Roche) and NNZ-2591 (Neuren) are in Phase 2.",
    "categoryName": "Angelman syndrome: UBE3A-ATS antisense",
    "categoryArea": "Neurology",
    "categoryComparators": "Apazunersen (GTX-102, Ultragenyx, Phase 3 failed), rugonersen (Roche), obudanersen (Ionis), gene-therapy programs in preclinical or Phase 1",
    "risks": [
-    "REVEAL misses the Bayley-4 expressive communication endpoint",
-    "Class readthrough from the GTX-102 failure",
-    "About $250M of remaining spend before first approval",
-    "Regulatory acceptance of a communication endpoint"
+    "REVEAL misses, as the rival did",
+    "The endpoint is new to regulators",
+    "Few families accept spinal injections four times a year"
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov API for ION582 studies",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ION582&pageSize=10"
+     "name": "ClinicalTrials.gov NCT06914609 (REVEAL)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06914609"
     },
     {
-     "name": "Ultragenyx Phase 3 Aspire results (stocktitan RARE)",
+     "name": "ClinicalTrials.gov NCT07782827 (CHAMPION)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07782827"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05127226 (HALOS; the six-month figures are from Ionis slides at a 2024 foundation meeting on ionis.com)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05127226"
+    },
+    {
+     "name": "Ultragenyx release: Aspire results",
      "date": "2026.09.02",
-     "url": "https://www.stocktitan.net/news/RARE/ultragenyx-announces-phase-3-aspire-results-in-angelman-d7ui28cm5jue.html"
+     "url": "https://finviz.com/news/388245/ultragenyx-announces-phase-3-aspire-results-in-angelman-syndrome"
     },
     {
-     "name": "Ultragenyx Q3 2026 results (GTX-102 wind-down, voucher sales)",
-     "date": "2026.11.03",
-     "url": "https://www.stocktitan.net/news/RARE/ultragenyx-reports-third-quarter-2026-financial-results-announces-unk9bfhaka6w.html"
+     "name": "Citi conference transcript: first test, 100,000 people (secondary)",
+     "date": "2026.12.01",
+     "url": "https://stockanalysis.com/stocks/ions/transcripts/799342-citi-annual-global-healthcare-conference-2026/"
     },
     {
-     "name": "Ionis Q3 2026 results press release",
+     "name": "Ionis Form 10-Q for Q3 2026 (read through page extracts; the liquidity and risk sections could not be opened)",
      "date": "2026.11.09",
-     "url": "https://finviz.com/news/418933/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs"
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
     }
    ]
   },
@@ -678,55 +699,69 @@
    "target": "Complement factor B (alternative pathway)",
    "mechanism": "A liver-directed antisense drug that lowers complement factor B production and so dampens alternative-pathway activation in IgAN.",
    "stage": "Phase 3",
-   "stageDetail": "IMAgINATION Phase 3 (NCT05797610) met its week-37 proteinuria primary endpoint (announced September 2026, presented at ASN 2026.10.23); full eGFR data at week 105 still blinded; Roche to share data with regulators, and Ionis guides US submission and approval in 2027.",
+   "stageDetail": "IMAgINATION (NCT05797610, 459 patients) met its main goal at week 37. Kidney function at week 105 is still blinded; primary completion is 25 May 2028 in the registry, while Ionis's table lists the data for 2027. Not filed yet: Roche gives no date, Ionis lists US approval in 2027.",
    "designations": "None stated in the Roche release (2026.10.23)",
-   "rights": "Roche holds worldwide rights; Ionis receives regulatory and sales milestones and tiered royalties (rates undisclosed). Ionis earned $23.5M in Q3 2026 and gets $15M on FDA acceptance of an NDA.",
+   "rights": "Roche holds it worldwide and pays a tiered royalty of high teens to 20% (10-K). Ionis earned $23.5M in Q3 2026; $15M more is due when the FDA accepts the application.",
    "econType": "royalty",
-   "netMarginPct": 12,
-   "econNote": "Royalty rate not disclosed. I assume a 12% average tiered royalty, the middle of the 8-25 guide range. Unverified.",
+   "netMarginPct": 18,
+   "econNote": "18%, my average of the disclosed range, high teens to 20%. The earlier record assumed 12% ($39.00 a share). A royalty has no selling cost.",
    "peakSalesUSDm": 1200,
-   "peakSalesBasis": "My estimate: IgAN is a roughly $3-5B class (unverified); once-monthly self-injection with 43% proteinuria reduction would win a minority share against iptacopan, sibeprenlimab and others. No consensus found.",
+   "peakSalesBasis": "$1,200M worldwide, about the bottom of Roche's own range of CHF 1B to 2B (trade press, search extract). I stay at the bottom because Fabhalta hits the same target as a pill and won full approval on kidney function in July 2026, and because the tracker's Vera record has injected B-cell drugs at about $5.8B in the US alone. At about $90,000 net a year it means about 13,000 patients; ICER called $61,000 to $81,000 fair for another drug in this disease.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2028.2,
    "yearsToPeak": 5,
-   "loeYear": 2041.5,
-   "loeBasis": "Estimate: 14-year cap from an assumed late-2027 or early-2028 approval; not verified.",
+   "loeYear": 2035.5,
+   "loeBasis": "Mid-2035. The main patents end in 2035 (10-K, year only, extensions left out; US 10,280,423 and EP 3137596). An extension can be asked for only after approval, so none exists and none is counted. An approval in 2028 would allow up to five more years, to about 2040; with four of them, as in the first draft, the model value is $40.70. The earlier record had 2041.5.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 15,
-   "posNextCatalystPct": 90,
-   "posApprovalPct": 80,
-   "posBaseRatePct": 55,
-   "posRationale": "Phase 3 base rate 50-58%; raised because the pivotal trial hit a prespecified proteinuria endpoint (p<0.0001, n=459) that the FDA has accepted for accelerated approval in IgAN, and effect is consistent across subgroups. Held under 85 because eGFR data are pending and sibling complement drugs set a high bar. Only the $15M acceptance milestone is counted.",
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 75%: the placebo-controlled trial met a goal the FDA has accepted for early approval of other drugs in this disease. Held there because no application is in, kidney function is not known, and liver tests were abnormal in 38 patients against 5. At 60% the model value is $39.35; if it fails $37.17.",
    "keyTrial": "IMAgINATION, Phase 3, n=459 adults with high-risk primary IgAN, 1:1 sefaxersen vs placebo for 105 weeks, double-blind; primary endpoint 24-hour UPCR change at week 37.",
-   "efficacy": "43.1% proteinuria reduction vs placebo at week 37 (95% CI 32.5-52.0, p<0.0001), consistent across prespecified subgroups; more patients with baseline hematuria had resolution at week 37 (no figures). eGFR at week 105 pending.",
-   "safety": "Well tolerated, consistent with Phase 2; no new safety signals; no adverse event rates released.",
-   "evidenceGaps": "No eGFR data; no adverse event numbers; royalty and milestone terms undisclosed.",
-   "nextCatalyst": "NDA submission and FDA acceptance, estimated H1 2027; full eGFR data 2027.",
-   "competition": "Approved IgAN drugs include Fabhalta (iptacopan, Novartis, complement factor B), Voyxact (sibeprenlimab, Otsuka), Filspari (sparsentan, Travere), Vanrafia (atrasentan, Novartis) and Tarpeyo (budesonide), with atacicept (Vera) near market (background knowledge, not re-verified). Sefaxersen's edge is monthly home self-injection; iptacopan is oral.",
+   "efficacy": "Protein in urine 43.1% lower than on placebo at week 37 (32.5% to 52.0%, p<0.0001). Blood in urine cleared in 56.3% against 11.9%.",
+   "safety": "Liver enzymes at three to five times normal in 8.8% and five to eight times in 2.5%; seven patients stopped. Most of these were reported as transient (trade press). Roche's release says no new safety signals and does not mention them.",
+   "evidenceGaps": "Kidney function; the filing date; the tiers of the royalty.",
+   "nextCatalyst": "US filing and acceptance in 2027.",
+   "competition": "Fabhalta (same target, a pill), Voyxact, Trutakna, Ultomiris, Filspari, Vanrafia and Tarpeyo are approved; povetacicept (Vertex) has a decision due about February 2027.",
    "categoryName": "IgA nephropathy: complement and BAFF/APRIL inhibitors",
    "categoryArea": "Nephrology",
    "categoryComparators": "Iptacopan (Fabhalta, Novartis), sibeprenlimab (Voyxact, Otsuka), sparsentan (Filspari, Travere), atrasentan (Vanrafia, Novartis), atacicept (Vera Therapeutics), budesonide (Tarpeyo, Calliditas)",
    "risks": [
-    "eGFR at week 105 disappoints",
-    "Crowded IgAN market with oral options",
-    "Undisclosed royalty rate could be below my 12%",
-    "Roche timing of filing"
+    "Kidney function at week 105 disappoints",
+    "A liver warning",
+    "A pill against the same target got there first"
    ],
    "sources": [
     {
-     "name": "Roche/Ionis IMAgINATION Phase 3 data release",
+     "name": "Roche release: IMAgINATION at ASN",
      "date": "2026.10.23",
-     "url": "https://www.stocktitan.net/news/IONS/ionis-partner-roche-announces-new-phase-3-data-showing-sefaxersen-wvcvrg57xshr.html"
+     "url": "https://www.roche.com/media/releases/med-cor-2026-10-23"
     },
     {
-     "name": "Ionis Q3 2026 results press release",
-     "date": "2026.11.09",
-     "url": "https://finviz.com/news/418933/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs"
+     "name": "Healio: details from the meeting (secondary)",
+     "date": "2026.11.12",
+     "url": "https://www.healio.com/news/nephrology/20261112/sefaxersen-reduces-proteinuria-hematuria-at-9-months-in-iga-nephropathy"
     },
     {
-     "name": "Ionis 10-Q collaboration note (Roche terms)",
+     "name": "ClinicalTrials.gov NCT05797610 (IMAgINATION)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05797610"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+    },
+    {
+     "name": "10-Q note: collaborations, royalties and next milestones",
      "date": "2026.11.09",
      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
+    },
+    {
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
     }
    ]
   },
@@ -740,60 +775,64 @@
    "target": "Transthyretin (TTR) mRNA",
    "mechanism": "A liver-targeted antisense drug, given monthly, that lowers TTR production.",
    "stage": "Approved",
-   "stageDetail": "Approved for hATTR-PN (Dec 2023 US; over 20 countries per the earlier record, not re-verified); Q3 2026 global sales $68M (Q2: $70M); CARDIO-TTRansform in ATTR-CM missed its primary endpoint (topline 2026.07.09, full data ESC Aug 2026); Ionis opted out of shared costs effective 2026.08.01.",
+   "stageDetail": "Sold for hereditary ATTR nerve disease only; first US approval 21 Dec 2023. World sales $69M, $51M, $70M and $68M in the last four quarters. The heart trial, CARDIO-TTRansform, missed (announced July 2026). Ionis stopped sharing US costs from 1 Aug 2026.",
    "designations": "Orphan drug (hATTR-PN)",
-   "rights": "AstraZeneca sells worldwide and now bears 100% of costs; Ionis receives royalties (Q3: $7M on $68M, about 10%; Q2: $16M on $70M, about 23%).",
+   "rights": "AstraZeneca sells it worldwide and since 1 Aug 2026 pays all costs. The royalty before that was up to the mid-20% range in the US and the high teens elsewhere; the rate since is not disclosed.",
    "econType": "royalty",
-   "netMarginPct": 10,
-   "econNote": "Post-opt-out royalty rate is not disclosed in the 10-Q. The latest quarter shows $6.8M on $68M, about 10%, so I use 10 (the first-pass record used 12; Q3 includes one pre-opt-out month, so the rate is unverified).",
-   "peakSalesUSDm": 500,
-   "peakSalesBasis": "Q3 run-rate $272M annualised, flat Q2 to Q3; I assume hATTR-PN only, with Amvuttra taking share, so peak of about $500M. The seed's $2,000M assumed ATTR-CM success, which did not occur.",
+   "netMarginPct": 7,
+   "econNote": "7%, my estimate. Royalties were 22% to 23% of sales until June 2026 and 10% in the third quarter ($6.8M on $68M), which had one month on the old terms. If July paid the old rate, August and September paid about 4%; the filing does not explain the fall. 7% is the middle of 4% and 10%. At 10% the model value is $40.15, at 4% $39.63.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "$300M, a little above today's $272M (Q3 x 4). Sales were level from Q2 to Q3, and Amvuttra, which covers both nerve and heart disease, wins patients who have both. The earlier record had $500M. The tracker's Alnylam record also treats it as a nerve-disease drug only.",
    "currentAnnualSalesUSDm": 272,
    "launchYear": 2024,
-   "yearsToPeak": 7,
-   "loeYear": 2037.9,
-   "loeBasis": "Estimate: 14-year cap from the Dec 2023 US approval; not verified.",
+   "yearsToPeak": 6,
+   "loeYear": 2034.65,
+   "loeBasis": "Composition patent 10,683,499 ends on 25 Aug 2034 (Orange Book). No extension notice was found in the Federal Register three years after approval; SPINRAZA's took almost five, so one may still come. None is on record, so none is counted; the legal ceiling, December 2037, would give $39.99.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Marketed for hATTR-PN. The ATTR-CM indication is valued at zero (primary endpoint missed; monotherapy subgroup HR 0.71 only nominally significant).",
-   "keyTrial": "CARDIO-TTRansform, Phase 3 in ATTR-CM, n=1,432 (130 sites, 20 countries), eplontersen 45 mg every 4 weeks vs placebo to week 140 on usual care; primary composite of cardiovascular death and recurrent cardiovascular events.",
-   "efficacy": "Primary endpoint missed. Prespecified monotherapy subgroup (no stabilizer at baseline) HR 0.71, nominal significance only; no effect in patients on a stabilizer (57% of each arm at baseline, another 24% started one). Event counts (381 in 210 eplontersen patients vs 392 in 231 placebo patients) come from a Yahoo/Stocktwits article and are unverified.",
-   "safety": "Favorable and consistent with prior results per the company; large, sustained TTR reduction.",
-   "evidenceGaps": "No ATTR-CM path to approval; hATTR-PN neuropathy data not re-verified; post-opt-out royalty terms unknown.",
-   "nextCatalyst": "No dated event; royalty prints in each quarterly report.",
-   "competition": "Alnylam's Amvuttra (vutrisiran) leads TTR silencers across PN and CM (TRITON-CM pending), and Onpattro, Tegsedi and stabilizers (Vyndaqel, Attruby) compete (background knowledge). Jefferies called the CARDIO-TTRansform read-through neutral to negative for Alnylam (secondhand).",
+   "posRationale": "Approved in nerve disease, so 100%. Nothing for heart disease.",
+   "keyTrial": "CARDIO-TTRansform (NCT04136171), 1,432 patients with heart disease.",
+   "efficacy": "Heart trial: 381 events in 210 patients against 392 in 231 on placebo, rate ratio 0.89 (0.73 to 1.09), p=0.277. The gain in patients on no other drug was only nominally significant.",
+   "safety": "In line with earlier trials.",
+   "evidenceGaps": "The royalty rate from August 2026.",
+   "nextCatalyst": "Fourth-quarter royalties in late February 2027, the first full quarter on the new terms.",
+   "competition": "Amvuttra and Onpattro (Alnylam); nex-z (Intellia), one-time, in Phase 3.",
    "categoryName": "Hereditary ATTR polyneuropathy: TTR silencers",
    "categoryArea": "Rare genetic disease",
    "categoryComparators": "Vutrisiran (Amvuttra, Alnylam), patisiran (Onpattro, Alnylam), inotersen (Tegsedi, Sobi), eplontersen (Wainua, AstraZeneca), tafamidis (Vyndaqel, Pfizer), acoramidis (Attruby, BridgeBio)",
    "risks": [
-    "Sales flat at about $70M a quarter",
-    "Royalty rate after opt-out undisclosed",
-    "Amvuttra share gains",
-    "No ATTR-CM expansion"
+    "The new royalty rate is nearer 4% than 10%",
+    "Amvuttra takes share",
+    "No patent extension"
    ],
    "sources": [
     {
-     "name": "Ionis CARDIO-TTRansform topline (8-K exhibit 99.1)",
-     "date": "2026.07.09",
-     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126028092/ef20077664_ex99-1.htm"
-    },
-    {
-     "name": "Stocktwits/Yahoo on full ESC data and Jefferies view",
-     "date": "2026.08.28",
-     "url": "https://finance.yahoo.com/m/d5301e6f-b01e-3aaa-9ab9-4587080d83ae/ions%2C-azn-stocks-fall-on-full.html"
-    },
-    {
-     "name": "Ionis 10-Q for Q3 2026 (opt-out, royalty line)",
+     "name": "10-Q note: revenue by product and the WAINUA terms",
      "date": "2026.11.09",
-     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R13.htm"
     },
     {
-     "name": "Ionis Q2 2026 results (WAINUA Q2 royalty)",
-     "date": "2026.07.29",
-     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126029960/ef20078953_ex99-1.htm"
+     "name": "ESC release: CARDIO-TTRansform",
+     "date": "2026.08.28",
+     "url": "https://www.escardio.org/news/press/press-releases/eplontersen-trial-did-not-meet-its-primary-endpoint-in-transthyretin-mediated-amyloid-cardiomyopathy/"
+    },
+    {
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+    },
+    {
+     "name": "FDA Orange Book, patents and exclusivity (NDA 218614, 219407, 217388, 209531)",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
     }
    ]
   },
@@ -807,69 +846,638 @@
    "target": "FUS mRNA",
    "mechanism": "An intrathecal antisense drug that lowers production of mutant FUS protein.",
    "stage": "Phase 3",
-   "stageDetail": "FUSION Phase 1-3 met its primary endpoint (p=0.0005, n=73), announced 2026.09.22; Otsuka plans to discuss expedited submission with the FDA; Ionis lists US submission and approval in 2027.",
-   "designations": "FDA Fast Track; orphan designation from FDA, EMA and Swissmedic",
-   "rights": "Otsuka licensed it in 2024; Ionis eligible for regulatory and sales milestones and tiered royalties (terms undisclosed).",
+   "stageDetail": "FUSION (NCT04768972, 89 enrolled, 73 analysed) met its main goal; full figures on 9 Dec 2026. FDA Breakthrough Therapy designation on 14 Dec 2026. Not filed; Ionis lists US filing and approval in 2027, Otsuka gives no date.",
+   "designations": "FDA Breakthrough Therapy (14 Dec 2026) and Fast Track; orphan in the US, EU and Switzerland.",
+   "rights": "Otsuka holds it worldwide and pays a tiered royalty of up to 30% (one sentence in the 10-K covers both Otsuka licences).",
    "econType": "royalty",
-   "netMarginPct": 15,
-   "econNote": "Royalty rate undisclosed; I assume 15%, within the 8-25 guide. Unverified.",
-   "peakSalesUSDm": 250,
-   "peakSalesBasis": "My estimate: FUS-ALS is about 0.6% of ALS cases (hundreds of US patients; unverified) at an ultra-rare drug price of $400-500K; no consensus found.",
+   "netMarginPct": 20,
+   "econNote": "20%, my average: the ceiling is 30% but small sales sit in the lower tiers. The earlier record assumed 15%. Ionis still pays for the running trial; $15M is left, my estimate.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "$150M worldwide, my estimate. FUS mutations cause about 0.6% of ALS: about 180 people in the US, on my unsourced figure of 30,000 living with ALS, and perhaps twice that elsewhere. About 350 treated at $430,000. The one published peak found is $129M (search extract). For scale, QALSODY, for a commoner genetic ALS, runs at $150M a year. The earlier record had $250M.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2028,
    "yearsToPeak": 4,
-   "loeYear": 2041,
-   "loeBasis": "Estimate: 14-year cap from an assumed 2027 approval; not verified.",
-   "remainingDevCostUSDm": 0,
+   "loeYear": 2040.5,
+   "loeBasis": "Patents to 2040 (10-K; the US one is still pending), mid-year used, no extension counted.",
+   "remainingDevCostUSDm": 15,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 90,
+   "posNextCatalystPct": 92,
    "posApprovalPct": 85,
-   "posBaseRatePct": 55,
-   "posRationale": "Phase 3 base rate about 50-58%, raised because the controlled pivotal trial hit its primary endpoint and its NfL and survival-type secondaries and no approved FUS-targeted drug exists. Held at 85 because effect size was not disclosed and n=73. Milestones undisclosed so set to 0.",
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 85%: a controlled trial met its main goal with a large effect on survival-type events, there is no other drug, and the FDA has given Breakthrough status. Held there because only 73 patients were analysed and no application is in.",
    "keyTrial": "FUSION, global randomized double-blind placebo-controlled Phase 1-3, n=73 in the primary analysis, 72-week double-blind period then open-label extension; joint rank primary endpoint of time to death or permanent ventilation, time to rescue and ALSFRS-R change to Day 505.",
-   "efficacy": "Primary endpoint met, p=0.0005; statistically significant improvement in serum neurofilament light and in time to death, permanent ventilation, rescue or withdrawal due to progression (no p-values or effect sizes disclosed).",
-   "safety": "Favorable safety and tolerability per the company; most adverse events mild or moderate; no rates given.",
-   "evidenceGaps": "No effect sizes released; small n; detailed data to come at a congress.",
-   "nextCatalyst": "Otsuka NDA submission, estimated H1 2027; FDA decision late 2027.",
+   "efficacy": "Joint-rank difference 28.7 (p=0.0005). Risk of death, permanent ventilation, rescue or withdrawal for progression 72% lower (HR 0.28, p=0.0022). Nerve-damage marker NfL down 50%.",
+   "safety": "Serious adverse events in 28.6% against 53.6% on placebo.",
+   "evidenceGaps": "Survival alone and the function score alone are not in the release; milestone sums are not disclosed.",
+   "nextCatalyst": "US filing by Otsuka, 2027.",
    "competition": "No approved therapy targets FUS-ALS. Qalsody (tofersen, Biogen) treats SOD1-ALS, a different genotype; riluzole and edaravone are non-genetic standards (background knowledge).",
    "categoryName": "Genetic ALS: gene-targeted antisense",
    "categoryArea": "Neuromuscular",
    "categoryComparators": "Tofersen (Qalsody, Biogen, SOD1-ALS), edaravone (Radicava, Mitsubishi Tanabe), riluzole (generic), ulefnersen (Otsuka/Ionis)",
    "risks": [
-    "Tiny market limits royalty value",
-    "Effect size unknown until the full data",
-    "Undisclosed royalty rate",
-    "Regulatory acceptance of joint-rank endpoint"
+    "A very small market",
+    "The royalty on low sales is below 20%",
+    "The FDA questions a small trial"
    ],
    "sources": [
     {
-     "name": "Ionis FUSION Phase 3 topline release",
-     "date": "2026.09.22",
-     "url": "https://finviz.com/news/394221/ionis-announces-positive-topline-results-from-phase-3-fusion-study-of-ulefnersen-marking-significant-milestone-in-advancing-first-potential-disease-modifying-treatment-for-fus-als"
+     "name": "Ionis release: full FUSION data",
+     "date": "2026.12.09",
+     "url": "https://finviz.com/news/431583/ionis-presents-positive-phase-3-data-for-ulefnersen-in-fus-als-at-the-international-symposium-on-alsmnd"
     },
     {
-     "name": "Ionis Q3 2026 results press release",
+     "name": "Otsuka release: Breakthrough designation",
+     "date": "2026.12.14",
+     "url": "https://www.otsuka-us.com/news/otsuka-announces-us-fda-breakthrough-therapy-designation-ulefnersen-fus-als"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04768972 (FUSION)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT04768972"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+    },
+    {
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.09",
-     "url": "https://finviz.com/news/418933/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs"
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "zilganersen-alexander",
+   "drug": "zilganersen",
+   "brand": "ZANVASTRO",
+   "codes": "ION373",
+   "indication": "Alexander disease, all ages",
+   "modality": "antisense oligonucleotide",
+   "target": "GFAP mRNA",
+   "mechanism": "A spinal antisense drug that lowers GFAP, the protein whose build-up damages the brain in Alexander disease.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved 3 Sep 2026; given into the spine every three months. First sales $2.2M in Q3 2026. EU and Japan filings by the partner are planned for 2027.",
+   "designations": "Orphan; the approval came with a priority review voucher (in other assets).",
+   "rights": "Ionis sells in the US. Recordati has the rest since June 2026: $30M received, up to $75M in all, royalties up to the mid-20% range.",
+   "econType": "mixed",
+   "netMarginPct": 52,
+   "econNote": "52% = US $95M of the $120M at 60% + the rest at 20%. US: 6.5 points for cost of sales and the rest for a small neurology team, support and medical staff.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "$120M, my estimate. US $95M: Ionis counts about 300 US patients, half of them found in claims data; about 110 treated at $860,000 net, three-quarters of the $1.14M list price. Ionis says more than $100M in the US. Elsewhere $25M through Recordati.",
+   "currentAnnualSalesUSDm": 9,
+   "launchYear": 2026.7,
+   "yearsToPeak": 5,
+   "loeYear": 2041.5,
+   "loeBasis": "Ionis says at least 2041 (10-K); mid-year used.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 15,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so 100%. Milestones: $15M of regulatory payments from Recordati (up to $10M on the first approval abroad).",
+   "keyTrial": "NCT04849741, 54 enrolled, controlled.",
+   "efficacy": "Better walking speed at 61 weeks in patients aged 5 and over (FDA).",
+   "safety": "Not studied for this review beyond the FDA notice.",
+   "evidenceGaps": "How many patients can be found; net price.",
+   "nextCatalyst": "Fourth-quarter sales, late February 2027.",
+   "competition": "None approved.",
+   "categoryName": "Alexander disease",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Supportive care only",
+   "risks": [
+    "Few patients are found",
+    "Payers resist a $1.14M list price"
+   ],
+   "sources": [
+    {
+     "name": "FDA notice: approval of ZANVASTRO",
+     "date": "2026.09.03",
+     "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/42852df"
+    },
+    {
+     "name": "MedCity News: price and voucher (secondary)",
+     "date": "2026.09.04",
+     "url": "https://medcitynews.com/2026/09/ionis-fda-approval-zilganersen-zanvastro-alexander-disease-ultra-rare-disease-neurology-aso-ions/"
+    },
+    {
+     "name": "10-Q note: collaborations, royalties and next milestones",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (secondary)",
+     "date": "2026.11.09",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/ionis-ions-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "UBS conference transcript: US peak above $100M (secondary)",
+     "date": "2026.11.30",
+     "url": "https://stockanalysis.com/stocks/ions/transcripts/799294-ubs-global-biopharma-conference-2026/"
+    }
+   ]
+  },
+  {
+   "id": "tofersen-sod1-als",
+   "drug": "tofersen",
+   "brand": "QALSODY",
+   "codes": "BIIB067",
+   "indication": "ALS with a SOD1 mutation",
+   "modality": "antisense oligonucleotide",
+   "target": "SOD1 mRNA",
+   "mechanism": "A spinal antisense drug that lowers the mutant SOD1 protein.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval in April 2023, on a blood marker; full approval may need a confirmatory trial. Biogen's Q3 2026 sales about $37.5M, up 42% (search extract of its 10-Q).",
+   "designations": "Orphan.",
+   "rights": "Biogen sells it and pays 11% to 15%.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "12%, near the bottom of the 11% to 15% scale because sales are small.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "$200M, a third above today's $150M a year. About 2% of people with ALS have the mutation (10-K). The first-year list price was about $199,200 in 2023. My estimate allows for slower growth and for a small chance that approval is withdrawn if the ATLAS trial fails.",
+   "currentAnnualSalesUSDm": 150,
+   "launchYear": 2023.3,
+   "yearsToPeak": 7,
+   "loeYear": 2035.5,
+   "loeBasis": "Patent 10,385,341 ends in 2035 (10-K, year only); mid-year used.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On sale, so 100%; the risk of accelerated approval is in the sales figure.",
+   "keyTrial": "ATLAS (NCT04856982), 158 carriers without symptoms, primary completion 25 May 2028.",
+   "efficacy": "Lowers neurofilament, the marker behind its approval.",
+   "safety": "Not studied for this review.",
+   "evidenceGaps": "A confirmed clinical benefit.",
+   "nextCatalyst": "ATLAS primary completion, May 2028.",
+   "competition": "AP-101 in Phase 2.",
+   "categoryName": "Genetic ALS: gene-targeted antisense",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "AP-101; riluzole and edaravone",
+   "risks": [
+    "ATLAS fails and approval is questioned"
+   ],
+   "sources": [
+    {
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04856982 (ATLAS)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT04856982"
+    }
+   ]
+  },
+  {
+   "id": "salanersen-sma",
+   "drug": "salanersen",
+   "brand": "none yet",
+   "codes": "BIIB115, ION306",
+   "indication": "Spinal muscular atrophy, one dose a year",
+   "modality": "antisense oligonucleotide",
+   "target": "SMN2 pre-mRNA",
+   "mechanism": "The same target as SPINRAZA with a newer chemistry, meant to work for a year from one spinal dose.",
+   "stage": "Phase 3",
+   "stageDetail": "Three small Phase 3 trials: ages 15 to 60 (NCT07444476, 90 planned, June 2028), babies before symptoms (NCT07221669, 30, November 2028) and babies after gene therapy (NCT07444450, 42, July 2029).",
+   "designations": "FDA Breakthrough Therapy, June 2026 (search extract).",
+   "rights": "Biogen sells it, pays all costs and pays a tiered royalty of mid-teens to the mid-20% range (10-K); $55M is due on approval in a major market.",
+   "econType": "royalty",
+   "netMarginPct": 20,
+   "econNote": "20%, the middle of the disclosed range.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "$1,000M, my estimate of the sales it adds to the SPINRAZA line, not its total. That line loses copies' share from 2031; I take total sales of about $1,500M in 2034 for a drug given once a year, in a class where SPINRAZA alone sells $1.6B, and leave out about a third as patients the SPINRAZA line still counts. Cross-check: with salanersen approved, the two lines together sell $1,548M in 2031, $1,598M in 2034 and $1,000M in 2037, against $1,593M for SPINRAZA alone over the last four quarters. So the $1,000M stands for keeping the business, not for growing it.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 5,
+   "loeYear": 2040.5,
+   "loeBasis": "My estimate, mid-2040: no patent date was found. I use the same date as Ionis's other drugs with patents to 2040.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 55,
+   "posNextCatalystPct": 72,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 65%: the target is proven by SPINRAZA, but the public data are 24 children, open label. 72% for the trials x 90% for approval.",
+   "keyTrial": "NCT07444476.",
+   "efficacy": "Phase 1b, 24 children after gene therapy: nerve-damage marker down 75% at six months in those who started high (search extract).",
+   "safety": "Not found in detail.",
+   "evidenceGaps": "No controlled data; patents; the split between new patients and SPINRAZA patients.",
+   "nextCatalyst": "First primary completion, June 2028.",
+   "competition": "SPINRAZA high dose, Evrysdi, gene therapy.",
+   "categoryName": "Spinal muscular atrophy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Nusinersen, risdiplam (Evrysdi), onasemnogene (Zolgensma)",
+   "risks": [
+    "It replaces SPINRAZA early and adds less",
+    "One dose a year does not hold for all",
+    "Cheap copies of SPINRAZA from 2031 compete with it"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07444476 (ages 15 to 60)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07444476"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07221669 (before symptoms)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07221669"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07444450 (after gene therapy)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07444450"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+    },
+    {
+     "name": "10-Q note: collaborations, royalties and next milestones",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
+    }
+   ]
+  },
+  {
+   "id": "sapablursen-pv",
+   "drug": "sapablursen",
+   "brand": "none yet",
+   "codes": "ION-TMPRSS6-LRx",
+   "indication": "Polycythemia vera",
+   "modality": "antisense oligonucleotide",
+   "target": "TMPRSS6 mRNA",
+   "mechanism": "Raises hepcidin, which holds iron back from the bone marrow and so slows red cell production.",
+   "stage": "Phase 3",
+   "stageDetail": "INTREPID, Phase 3 (NCT07429266, 250 planned), recruiting since May 2026; primary completion September 2028.",
+   "designations": "Orphan in the US, EU and Japan.",
+   "rights": "Ono holds it worldwide since 2025 ($280M upfront) and pays a mid-teens royalty; $15M is due when the FDA accepts an application.",
+   "econType": "royalty",
+   "netMarginPct": 15,
+   "econNote": "15%, the disclosed mid-teens rate.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "$600M worldwide, my estimate on the market of the tracker's Protagonist record: 81,000 treated US patients at $130,000 net. About 3,600 on sapablursen in the US (4.4%) = $470M, plus $130M elsewhere. Rusfertide (Mimrylo), weekly, has 13% and $1,700M in that record; sapablursen comes three to four years later with one injection a month.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "My estimate, mid-2040: no patent date was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 15,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 63,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, raised to 63% (70% x 90%): rusfertide has proven the mechanism in Phase 3, but this drug's Phase 2 was open label in 50 patients.",
+   "keyTrial": "INTREPID; main goal no need for blood removal in weeks 20 to 32.",
+   "efficacy": "Phase 2 (IMPRSSION, 50 patients, open label): blood removals fell from 7.8 to 2.6 a year on the higher dose (search extract).",
+   "safety": "Not found in detail.",
+   "evidenceGaps": "No controlled data; patents; total milestones.",
+   "nextCatalyst": "Primary completion, September 2028.",
+   "competition": "Mimrylo (rusfertide, Takeda), approved 28 Aug 2026; divesiran (Silence); DISC-3405; AG-236.",
+   "categoryName": "Polycythemia vera",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Rusfertide (Mimrylo), ruxolitinib, interferon",
+   "risks": [
+    "Mimrylo is well settled by the time it arrives",
+    "Rivals dosed less often"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07429266 (INTREPID)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07429266"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05143957 (IMPRSSION)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05143957"
+    },
+    {
+     "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+    },
+    {
+     "name": "10-Q note: collaborations, royalties and next milestones",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
+    }
+   ]
+  },
+  {
+   "id": "diranersen-alzheimers",
+   "drug": "diranersen",
+   "brand": "none yet",
+   "codes": "BIIB080, IONIS-MAPT-Rx",
+   "indication": "Early Alzheimer's disease",
+   "modality": "antisense oligonucleotide",
+   "target": "Tau (MAPT) mRNA",
+   "mechanism": "A spinal antisense drug that lowers production of tau protein.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 (CELIA, NCT05399888, 416 patients) missed its main goal, a dose response, in May 2026. The lowest dose did best. Biogen plans Phase 3 in 2027; none is registered yet, so the stage stays Phase 2.",
+   "designations": "FDA Fast Track, 2025.",
+   "rights": "Biogen holds it. Its own royalty was not found; Biogen's neurology deals pay up to the 20% range (10-K).",
+   "econType": "royalty",
+   "netMarginPct": 15,
+   "econNote": "15%, my assumption under a ceiling in the 20% range.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "$3,000M, my estimate: 150,000 patients at $20,000 net, the same build as the tracker's Arrowhead record for its tau drug. Very uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 7,
+   "loeYear": 2041.5,
+   "loeBasis": "My estimate, mid-2041: no patent date was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 14,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 25%, cut to 10%: the trial missed its main goal, the best result was in one dose picked afterwards, and the two-year gain compares with an open-label group. The Arrowhead record gives its earlier tau drug 8%.",
+   "keyTrial": "CELIA.",
+   "efficacy": "60 mg twice a year: decline 26% slower at 18 months on the CDR-SB scale (search extract) and 38% at two years, the second not against a randomised control group.",
+   "safety": "Not found in detail.",
+   "evidenceGaps": "The Phase 3 design, the royalty and patents.",
+   "nextCatalyst": "Phase 3 start, 2027.",
+   "competition": "Leqembi and Kisunla (against amyloid); other tau drugs in earlier trials.",
+   "categoryName": "Alzheimer's disease",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Lecanemab, donanemab; tau antibodies and siRNA",
+   "risks": [
+    "The low-dose result was chance",
+    "Phase 3 does not start"
+   ],
+   "sources": [
+    {
+     "name": "Release: CELIA topline (search extract)",
+     "date": "2026.05.14",
+     "url": "https://www.biospace.com/press-releases/topline-results-from-phase-2-celia-study-of-diranersen-biib080-first-study-to-show-reduction-in-tau-pathology-and-cognitive-benefit-in-patients-with-early-alzheimers-disease"
+    },
+    {
+     "name": "Ionis release: two-year data",
+     "date": "2026.12.02",
+     "url": "https://www.stocktitan.net/news/IONS/diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-renzvefnqnxf.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05399888 (CELIA)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05399888"
+    },
+    {
+     "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Ionis 10-Q for the quarter ended 2026.09.30",
+   "name": "Ionis Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm"
+  },
+  {
+   "name": "FDA label, TRYNGOLZA (revised 06/2026)",
+   "date": "2026.06.24",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218614s004lbl.pdf"
+  },
+  {
+   "name": "Federal Register: review period for the TRYNGOLZA patent extension",
+   "date": "2026.02.26",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-26/html/2026-03850.htm"
+  },
+  {
+   "name": "FDA Orange Book, patents and exclusivity (NDA 218614, 219407, 217388, 209531)",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm"
+  },
+  {
+   "name": "Sobi release: EU approval in sHTG",
+   "date": "2026.11.17",
+   "url": "https://mb.cision.com/Main/14266/4425320/4375388.pdf"
+  },
+  {
+   "name": "Q3 2026 call transcript (secondary)",
+   "date": "2026.11.09",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/ionis-ions-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Q4 2025 call transcript: $20,000 net planning price (secondary)",
+   "date": "2026.02.25",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/ionis-ions-q4-2025-earnings-transcript/"
+  },
+  {
+   "name": "UBS conference transcript: peak sales, Sobi's estimate (secondary)",
+   "date": "2026.11.30",
+   "url": "https://stockanalysis.com/stocks/ions/transcripts/799294-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "name": "Arrowhead release: plozasiran FDA date and data",
+   "date": "2026.12.18",
+   "url": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
+  },
+  {
+   "name": "Release on the Sobi licence (read as a search extract)",
+   "date": "2025.03.26",
+   "url": "https://www.businesswire.com/news/home/20250326716212/en"
+  },
+  {
+   "name": "Ionis release: US approval of DAWNZERA",
+   "date": "2025.08.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036125032176/ef20054334_ex99-1.htm"
+  },
+  {
+   "name": "Ionis Form 10-K for 2025 (patents, royalty rates; read through page extracts)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm"
+  },
+  {
+   "name": "10-Q note: collaborations, royalties and next milestones",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
+  },
+  {
+   "name": "Healio: deucrictibant Phase 3 (secondary)",
+   "date": "2026.09.22",
+   "url": "https://www.healio.com/news/allergy-asthma/20260922/oral-deucrictibant-for-prophylaxis-lowers-hereditary-angioedema-attack-rate-by-83"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05139810 (OASIS-HAE)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05139810"
+  },
+  {
+   "name": "Ionis Form 10-Q for Q3 2026 (read through page extracts; the liquidity and risk sections could not be opened)",
    "date": "2026.11.09",
    "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
   },
   {
-   "name": "Ionis Q3 2026 financial results press release",
+   "name": "10-Q note: sale of royalties to Royalty Pharma",
    "date": "2026.11.09",
-   "url": "https://www.stocktitan.net/news/IONS/ionis-reports-third-quarter-2026-financial-results-and-highlights-4drp6r6qfox4.html"
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R19.htm"
   },
   {
-   "name": "Ionis 10-Q collaboration note (XBRL R14)",
+   "name": "10-Q note: legal proceedings",
    "date": "2026.11.09",
-   "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R14.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R21.htm"
+  },
+  {
+   "name": "Federal Register: review period for the SPINRAZA patent extension",
+   "date": "2021.11.01",
+   "url": "https://www.federalregister.gov/documents/2021/11/01/2021-23719/determination-of-regulatory-review-period-for-purposes-of-patent-extension-spinraza"
+  },
+  {
+   "name": "Ionis release: US approval of HIBSAGO",
+   "date": "2026.10.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126040388/ef20084189_ex99-1.htm"
+  },
+  {
+   "name": "News wire: China approval (secondary)",
+   "date": "2026.11.26",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70238155-gsk-s-hibsago-gets-china-approval-to-treat-chronic-hepatitis-b-020.htm"
+  },
+  {
+   "name": "Pharmaphorum: GSK's sales expectation (secondary)",
+   "date": "2026.11.26",
+   "url": "https://pharmaphorum.com/news/gsk-picks-key-chinese-approval-hbv-drug-hibsago"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06914609 (REVEAL)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06914609"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07782827 (CHAMPION)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07782827"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05127226 (HALOS; the six-month figures are from Ionis slides at a 2024 foundation meeting on ionis.com)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05127226"
+  },
+  {
+   "name": "Ultragenyx release: Aspire results",
+   "date": "2026.09.02",
+   "url": "https://finviz.com/news/388245/ultragenyx-announces-phase-3-aspire-results-in-angelman-syndrome"
+  },
+  {
+   "name": "Citi conference transcript: first test, 100,000 people (secondary)",
+   "date": "2026.12.01",
+   "url": "https://stockanalysis.com/stocks/ions/transcripts/799342-citi-annual-global-healthcare-conference-2026/"
+  },
+  {
+   "name": "Roche release: IMAgINATION at ASN",
+   "date": "2026.10.23",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-10-23"
+  },
+  {
+   "name": "Healio: details from the meeting (secondary)",
+   "date": "2026.11.12",
+   "url": "https://www.healio.com/news/nephrology/20261112/sefaxersen-reduces-proteinuria-hematuria-at-9-months-in-iga-nephropathy"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05797610 (IMAgINATION)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05797610"
+  },
+  {
+   "name": "10-Q note: revenue by product and the WAINUA terms",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R13.htm"
+  },
+  {
+   "name": "ESC release: CARDIO-TTRansform",
+   "date": "2026.08.28",
+   "url": "https://www.escardio.org/news/press/press-releases/eplontersen-trial-did-not-meet-its-primary-endpoint-in-transthyretin-mediated-amyloid-cardiomyopathy/"
+  },
+  {
+   "name": "Ionis release: full FUSION data",
+   "date": "2026.12.09",
+   "url": "https://finviz.com/news/431583/ionis-presents-positive-phase-3-data-for-ulefnersen-in-fus-als-at-the-international-symposium-on-alsmnd"
+  },
+  {
+   "name": "Otsuka release: Breakthrough designation",
+   "date": "2026.12.14",
+   "url": "https://www.otsuka-us.com/news/otsuka-announces-us-fda-breakthrough-therapy-designation-ulefnersen-fus-als"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04768972 (FUSION)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT04768972"
+  },
+  {
+   "name": "FDA notice: approval of ZANVASTRO",
+   "date": "2026.09.03",
+   "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/42852df"
+  },
+  {
+   "name": "MedCity News: price and voucher (secondary)",
+   "date": "2026.09.04",
+   "url": "https://medcitynews.com/2026/09/ionis-fda-approval-zilganersen-zanvastro-alexander-disease-ultra-rare-disease-neurology-aso-ions/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04856982 (ATLAS)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT04856982"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07444476 (ages 15 to 60)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07444476"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07221669 (before symptoms)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07221669"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07444450 (after gene therapy)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07444450"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07429266 (INTREPID)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07429266"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05143957 (IMPRSSION)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05143957"
+  },
+  {
+   "name": "Release: CELIA topline (search extract)",
+   "date": "2026.05.14",
+   "url": "https://www.biospace.com/press-releases/topline-results-from-phase-2-celia-study-of-diranersen-biib080-first-study-to-show-reduction-in-tau-pathology-and-cognitive-benefit-in-patients-with-early-alzheimers-disease"
+  },
+  {
+   "name": "Ionis release: two-year data",
+   "date": "2026.12.02",
+   "url": "https://www.stocktitan.net/news/IONS/diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-renzvefnqnxf.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05399888 (CELIA)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05399888"
+  },
+  {
+   "name": "10-Q note: convertible notes",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/R20.htm"
+  },
+  {
+   "name": "Shelf registration (S-3ASR)",
+   "date": "2026.11.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126045863/ny20086432x1_s3asr.htm"
   },
   {
    "name": "Ionis Q2 2026 results (8-K exhibit 99.1)",
@@ -877,113 +1485,92 @@
    "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126029960/ef20078953_ex99-1.htm"
   },
   {
-   "name": "stockanalysis.com IONS statistics",
-   "date": "2026.11.28",
-   "url": "https://stockanalysis.com/stocks/ions/statistics/"
-  },
-  {
-   "name": "stockanalysis.com IONS forecast (analyst targets, as of Nov 18 2026)",
+   "name": "stockanalysis.com: analyst targets (18 Nov 2026, secondary)",
    "date": "2026.11.18",
    "url": "https://stockanalysis.com/stocks/ions/forecast/"
-  },
-  {
-   "name": "stockanalysis.com IONS quarterly balance sheet",
-   "date": "2026.11.09",
-   "url": "https://stockanalysis.com/stocks/ions/financials/balance-sheet/?p=quarterly"
-  },
-  {
-   "name": "Finviz IONS quote and news list",
-   "date": "2026.11.27",
-   "url": "https://finviz.com/quote.ashx?t=IONS"
-  },
-  {
-   "name": "SEC EDGAR 8-K filing list for Ionis (CIK 874015)",
-   "date": "2026.11.28",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=IONS&type=8-K&dateb=&owner=include&count=10"
-  },
-  {
-   "name": "Earnings Whispers review of Q3 call",
-   "date": "2026.11.09",
-   "url": "https://finviz.com/news/419338/ionis-crushes-estimates-on-partner-revenue-but-a-halved-tryngolza-outlook-and-delayed-breakeven-reset-the-story"
-  },
-  {
-   "name": "Ionis diranersen two-year Phase 2 data",
-   "date": "2026.11.17",
-   "url": "https://www.stocktitan.net/news/IONS/diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-renzvefnqnxf.html"
-  },
-  {
-   "name": "BioPharma Dive via Yahoo on ZANVASTRO approval and priority review voucher",
-   "date": "2026.09.04",
-   "url": "https://finance.yahoo.com/m/b8e3a2fd-6f88-32dd-88a2-d14e54284c02/ionis%E2%80%99-rare-neurology-drug.html"
-  },
-  {
-   "name": "Arrowhead: FDA accepts the plozasiran sHTG supplement, priority review, goal date 2 May 2027 (company release)",
-   "date": "2026.12.18",
-   "url": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
   }
  ],
- "researchNotes": "VALUATION READ-OUT: The draft inputs gave $46.16 per diluted share (+54% vs $29.96) and $7,916M equity value. I changed two inputs: TRYNGOLZA peak $1.8B to $1.5B with 8 years to peak, and WAINUA royalty rate 12% to 10%. Scaling the model's own line values, TRYNGOLZA falls from about $2.9B to about $2.3-2.4B and WAINUA from $312M to about $260M, which puts equity value near $7.3B, about $42 per diluted share (+40%). I could not rerun the model, so treat this as an estimate. The remaining gap is inside the error band of TRYNGOLZA (each $0.5B of peak sales is worth roughly $0.4B of value, about $2.5 a share) and the model charges no corporate cost: Ionis guides to a $425-475M non-GAAP operating loss in 2026 (9M GAAP R&D was $643M and SG&A $455M), and three years of a roughly $400M loss would take about $6 a share off. I did not force the model toward the price or the $67.83 mean target; the target looks to rest on TRYNGOLZA near the company's more-than-$3B ambition and on revenue far above the 2026 consensus of $925M.\n\nPRIOR-RECORD CORRECTIONS: (1) Donidalorsen code ION-682884 was wrong; ION-682884 is eplontersen (ClinicalTrials.gov NCT05667493) and donidalorsen is ISIS 721744 / IONIS-PKK-LRx. (2) CORE2 n was 446; the NEJM primary analysis has 444 (446 is the enrolled figure in the company release). (3) TRYNGOLZA safety lacked label numbers; added injection-site, liver enzyme and discontinuation rates. (4) HIBSAGO Canada approval and an August 2026 Japan launch date are not in any page I opened; the Q3 release table does show a Japan launch as achieved. HIBSAGO US launch is listed by Ionis as a 2027 event, so launchYear moved from 2026.7 to 2027.0. (5) China and EU approval decisions were typed as FDA decisions; retyped as Other. (6) Q1 2027 catalyst text called it the first full sHTG quarter; it is not (Q3 and Q4 2026 are full quarters). (7) Missing catalysts added: Q3 2027 results and Q1 2028 results. (8) The draft said TRYNGOLZA missed guidance twice; only one cut is documented (Q3 2026). The draft also omitted that TRYNGOLZA Q3 sales fell from $32M in Q3 2025 and from $27M in Q1 2026, after a net price cut on 2026.04.01 (Q2 release). (9) Draft financing text used $145M a quarter of burn; the observed Q3 decline in cash was $171M. (10) Seed notes' first-pass TRYNGOLZA peak was $1.5B; the draft raised it to $1.8B after the guide was halved, which I reversed.\n\nCONFLICTS AND GAPS: Q3 release text says the olezarsen EU decision is expected in Q4 2026, while its milestone table lists 2027; the EC approval announced 2026.11.17 resolves it (EU launch is 2027). Cash: press release and 10-Q give $1,883.9M (cash $296.3M plus short-term investments $1,587.6M); stockanalysis.com shows $1.94B (adds long-term investments and higher short-term investments); I use the 10-Q. Earnings Whispers says cash-flow breakeven moved from 2028 to 2029; the Q2 release said 2028 and the Q3 release is silent, so 2029 is secondhand. stockanalysis.com targets (mean $67.83, 25 analysts) differ from finviz ($67.24, 15 analysts); I use stockanalysis.com. Last close was $29.16 on 2026-11-27 (finviz); the tracker price of $29.96 (2026-11-25) is used unchanged. The Q3 release milestone table and text conflict on Q4 2026 versus 2027 for the EU decision, as above.\n\nUNVERIFIED: Sobi ex-US royalty rate and milestones for olezarsen; Otsuka royalty on donidalorsen and ulefnersen; Roche royalty on sefaxersen; post-opt-out eplontersen royalty rate; patent expiry dates and any Orange Book data for all LOE years (all estimates); option and RSU counts (diluted shares estimated); OASIS-HAE sample size; obudanersen HALOS data and designations; HIBSAGO Canada approval; whether Ionis kept or sold the priority review voucher; Ionis's 2027 guidance (not yet given); the 10-Q liquidity section (truncated in my fetch), so shelf, at-the-market and going-concern language are unchecked; whether the $566M royalty liability (carrying value) exceeds the cash still owed to Royalty Pharma given the $550M reversion estimate and $178M paid. Competitor statuses marked as background knowledge (Takhzyro, Orladeyo, Andembry, IgAN approvals, Amvuttra) were not re-verified.\n\nNO DECEMBER 2026 CATALYSTS: Ionis guides no dated data or regulatory events for December 2026; the Q3 press release list shows investor conference appearances on 2026-12-01 and 2026-12-02 only.\n\nPROGRAMS LEFT OUT OF ASSET LINES: ZANVASTRO (zilganersen, Alexander disease; approved about 2026.09.03; Q3 sales $2M; Recordati ex-US with $30M upfront paid, up to $10M on non-US approval and tiered royalties up to the mid-20% range), salanersen (SMA, Biogen Phase 3; $45M milestone Q2 2026, $55M next on major-market approval), sapablursen (polycythemia vera, Ono Phase 3; $280M upfront received 2025; $15M on NDA acceptance), diranersen (Alzheimer's, Biogen; Fast Track; Phase 3 start expected 2027; two-year data compare against open-label extension participants), pelacarsen (Novartis; HORIZON missed its primary endpoint 2026.09.04; royalty estimate set to zero; US submission not achieved), ION775, tominersen and other Roche-terminated programs. These are covered only in otherAssetsUSDm ($200M for the four risk-adjusted lines, excluding the $200M voucher). Daily update 19 Dec 2026: the FDA set a goal date of 2 May 2027 for Arrowhead's competing plozasiran in sHTG; the competitor catalyst was dated accordingly and no input changed (Arrowhead release, 18 Dec 2026).",
+ "researchNotes": "Full review of 22 Dec 2026, from three fact files compiled that day (finances; products on the market; drugs in trials) and a separate check of the main figures at the source. It replaces a record of the tracker's first build that no second model had reviewed. SEC pages were read through a tool that returns extracts, so wording is paraphrased; the liquidity, risk and insider sections of the Q3 10-Q could not be opened. A second model checked the draft the same day; what it changed is in the last paragraph.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%, price $26.73): TRYNGOLZA $1,967M, DAWNZERA $1,153M, SPINRAZA $836M, HIBSAGO $356M, obudanersen $423M, sefaxersen $468M, WAINUA $105M, ulefnersen $94M, ZANVASTRO $307M, QALSODY $120M, salanersen $416M, sapablursen $161M, diranersen $81M; $6,487M in all. Plus $1,883.9M of cash, less $1,717M of debt, plus $200M of other assets = $6,854M, $39.89 a share (+49.2%). After costs $15.77 (-41.0%); stress test $27.41 (+2.6%); stress test after costs $4.06 (-84.8%).\n\nExclusivity. The 10-K's patent dates leave extensions out, so one rule is followed: an extension counts only where a request for it is on record. That is TRYNGOLZA alone, to February 2038: the FDA has set the review period and no grant was found; without it the model value is $37.08 ($13.13 after costs). Every other drug ends with the patents the filings give: WAINUA in August 2034, DAWNZERA in May 2035, HIBSAGO in 2032, sefaxersen and QALSODY in 2035, obudanersen and ulefnersen in 2040, ZANVASTRO in 2041. SPINRAZA ends in December 2030, because its later patents are under challenge. The first draft also counted four of five possible extension years for HIBSAGO and sefaxersen, for which no request exists ($41.50, and $17.29 after costs), while it refused DAWNZERA and WAINUA an extension because no Federal Register notice had appeared. SPINRAZA's notice came almost five years after its approval, so a missing notice shows little, and the second check put all four on the same rule; the tracker's Arrowhead record treats the rival drug the same way. On the later dates of the earlier record, with everything else as here, the model value is $44.50 ($20.10 after costs); with every extension the law could allow, $43.79 ($19.43). No patent date was found for salanersen, sapablursen or diranersen; their end dates, 2040 and 2041, are estimates, and three years earlier for all three gives $39.17.\n\nSensitivities (model value a share, then after costs with the yearly spending unchanged). TRYNGOLZA: peak halved $34.20 and $10.43; a year later $38.41 and $14.38; at the earlier record's $1,500M $44.03 and $19.66; at $3,000M $59.56 and $34.23. With TRYNGOLZA worth nothing the model value would still be $28.51, above the price, so no peak brings it down to the price; the value after costs equals the price at a peak of $2,228M. DAWNZERA halved $36.82 and $12.89. Obudanersen: peak halved $38.34 and $14.32; a year later $39.49 and $15.39; at the 60% base rate $43.44 and $19.10; certain $47.88 and $23.27; failed $36.79 and $12.86. Sefaxersen certain $40.80, failed $37.17. The five lines the earlier record lacked left out: $33.57. Every approval certain $55.00 and $29.96; every unapproved drug failing, with its cost paid, $29.60 and $6.11. Discount rate 9% $43.69 and $18.60; 12% $36.58 and $13.37. Yearly spending 20% higher $11.11, 20% lower $20.44. The raise priced at half the share price $14.86; no raise $15.06.\n\nProfile: commercial_stage, 10.5%. Ionis sells its own products at an operating loss ($350.4M in nine months of 2026). The 9% above is the rate for a profitable company.\n\nCounted once. The SPINRAZA line holds the whole royalty and debt holds what Royalty Pharma is still owed. FCS sales are inside TRYNGOLZA. Salanersen counts only what it adds to SPINRAZA. HIBSAGO's two earned milestones are in other assets and not in its line. The voucher is in other assets and not in ZANVASTRO. Milestones on modelled drugs are in the lines and are kept out of the revenue used for the spending estimate.\n\nText only, no value. ION775 (a longer-acting follow-on to TRYNGOLZA, Phase 2 to September 2027), ION717 (prion disease), ION440 (MECP2 duplication), ION337 (Dravet syndrome), ION356 (Pelizaeus-Merzbacher disease), ION464 (multiple system atrophy) and opemalirsen (kidney disease, AstraZeneca, Phase 2 to October 2027). Their cost is in the yearly spending. Stopped: pelacarsen (its outcome trial showed no benefit, HR 1.02), tominersen, eplontersen in heart disease, AZD2693, ION269 and BIIB105.\n\nAgainst the owner's separate valuation (base case $27.90 a share, dated 13 Dec 2026; this record gives $39.89 before the uncharged costs and $15.77 after them). The second check settled each difference. TRYNGOLZA: the owner has 70,000 paid US patients at $20,000, $1,400M in the US alone; this record has 45,000 at the same price. Launch sales support neither count yet: the third quarter's $9.3M is about 1,900 patients at that price, and the two paths are close in 2027 (about $105M against $89M). The lower count is kept because a rival dosed four times a year is due by 2 May 2027; with the owner's count, a peak of $1,600M, this record gives $45.07 and $20.63 after costs. DAWNZERA: $575M against $500M. The evidence does not separate them, and $500M is kept because three rivals arrive before the peak ($16.93 after costs at $600M). Exclusivity: the owner winds the portfolio down from 2039. The patents on record end in 2035 for DAWNZERA and, with the requested extension, in 2038 for TRYNGOLZA, so the evidence supports this record. Partner income: the owner starts at about $425M a year outside SPINRAZA. The filings support about $135M a year as repeating, because about $293M of the $394M booked in nine months of 2026 was milestones on drugs valued here line by line, one-time payments and shared WAINUA costs that have ended. The evidence supports this record, though the split is the writer's own. Costs: the owner lets fixed costs fall through 2033 as trials end, to $960M a year in its base case. The company has guided to no fall, and its guidance implies a fourth quarter of 2026 dearer than the third; this record holds today's costs for five years, as the tracker's rule asks. This is the largest difference. The evidence supports this record for 2027 and neither side beyond it; the first 2027 guidance comes in February. Cash: the owner takes off $184M for the fourth quarter, and this record keeps the reported balance, as the tracker's other records do. The owner's treatment is the more complete here: guidance of more than $1.6B at the year end allows a fall of up to about $280M in the quarter. Royalty Pharma: $358M after the fourth quarter against $372M, the same claim. Voucher and earned milestones: the owner counts none; this record counts about $150M for the voucher, which the FDA's letter grants and two recent sales price, and about $51M for two HIBSAGO approvals after 30 Sep. The evidence supports counting them, at a discount while no sale is announced. Money to raise: the owner sets aside $1,125M of cash for losses after the 2028 notes; this record's cash schedule shows a shortfall of $300M. The owner's value sits near the price because costs fall and TRYNGOLZA reaches 70,000 patients; neither has been shown yet.\n\nAgainst the rest of the tracker. Arrowhead: 3.5 million US adults with sHTG against Ionis's 3 million; its plozasiran has $2,500M of peak sales against $1,100M here. Vera: its text quotes $1,200M for sefaxersen, unchanged. Alnylam: consistent on WAINUA. Agios, Disc Medicine and Protagonist: the same patient pool for polycythemia vera; sapablursen at $600M sits between rusfertide ($1,700M) and the two later drugs (about $300M). Stoke: the same net price for a spinal antisense drug. The first-pass row for Ionis has WAINUA at $2,000M with the heart use, TRYNGOLZA at $1,500M and $2,170M of debt that includes leases; all three are out of date.\n\nThe share price. The shares fell 21.4% on 9 Nov 2026, the day of the results and the halved TRYNGOLZA guide (press report cited in the case of 29 Nov). They closed at $26.73 on 22 Dec, near the 52-week low of $26.52 and 69% below the high of $86.74 (the tracker's price feed). WAINUA's miss came in July and pelacarsen's in September.\n\nNot found or not confirmed at a primary source, and material: TRYNGOLZA's net price, prescriptions and share on free drug; WAINUA's royalty since August; Sobi's exact tiers; receipt of the China milestone; patents on salanersen, sapablursen and diranersen; Biogen's sales by product (search extracts); a trial date in the SPINRAZA case; any plan for the 2028 notes; option prices by band; the breakeven date and the 33% cover (call transcript only).\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the table of figures a separate checker opened again at the source, the cost calculator and the engine's own sales schedules). Four inputs changed. First and second, the exclusivity of HIBSAGO, 2036.5 to 2032.5, and of sefaxersen, 2039.5 to 2035.5: the draft counted four of five possible years of patent extension though no request exists for either, while it refused DAWNZERA and WAINUA an extension because no notice had been published. The notice for SPINRAZA came almost five years after approval, so that test does not hold, and one rule now covers every drug: an extension counts only where a request is on record, which is TRYNGOLZA. Third, the yearly spending, $1,076M to $1,084M: the booked share of DAWNZERA's and ZANVASTRO's sales growth was corrected in the calculator (88% to 83%, 78% to 82%). Fourth, the raise, $370M to $300M: the cash schedule now starts from today's product sales booked in full, as the calculator does. Result: model value $41.50 to $39.89 a share, value after costs $17.59 to $15.77, stress test $28.42 to $27.41, stress test after costs $5.48 to $4.06. Kept after testing: cash of $1,883.9M; debt of $1,717M, the notes at face because both convert far above the price, and the $372M ceiling for Royalty Pharma counted once; 171.8M shares; other assets of $200M; every peak, share kept, launch date and probability; the stage labels; the catalyst dates; the Solid grade and the grade of sefaxersen; the verdict. The spending block was tested line by line: it follows the rule, charges nothing twice and squares with guidance as its basis explains. The five-year end is kept; on the calculator's own end, 2031.0, the value after costs is $18.92. Salanersen's $1,000M was kept after a cross-check: with it the SPINRAZA business never sells more than it does today. HIBSAGO's $120M of sales milestones stay in its line although their thresholds are not disclosed, and about $190M of further regulatory milestones stay out because their triggers are not: the first choice leans high and the second low. Added to the text: Ionis's patent case against Arrowhead, which the tracker's Arrowhead record cites. Not confirmed from a primary source: the split of partner revenue behind the $135M a year; WAINUA's royalty since August 2026; receipt of the two HIBSAGO payments in other assets; any plan to sell the voucher; patent dates for salanersen, sapablursen and diranersen; the trial date in the Arrowhead case; the 2029 breakeven date, the 33% insurance cover and the $40,000 list price (call transcript and press); Biogen's sales by product (search extracts). The liquidity and risk sections of the Q3 10-Q were not opened, and SEC pages were read through extracts.",
  "valueCase": {
-  "whyCheap": "The stock fell about 65% from its 52-week high of $86.74 because 2026 brought three hits: TRYNGOLZA sales fell instead of ramping (Q1 $27M, Q2 $5M after a net price cut effective 2026.04.01, Q3 $9M against $32M in Q3 2025; 2026 guide cut to about $50M from $100-110M; 33% of commercial lives covered at label), pelacarsen's Phase 3 failed (2026.09.04) and WAINUA missed in ATTR-CM. On top of that, Ionis guides to a $425-475M non-GAAP operating loss, a call summary says cash-flow breakeven moved from 2028 to 2029, and it owes $1,345M of convertible notes ($575M in June 2028).",
+  "whyCheap": "What the market pays for: $26.73 x 171.8M diluted shares = $4,592M, plus $1,717M of debt, less $1,884M of cash and $200M of other assets = $4,225M for the drugs, net of running costs. The model gives products and royalties on sale $4,844M ($3,427M for the three drugs Ionis sells, $1,417M for royalties) and drugs not yet approved $1,643M: $6,487M in all. The costs left out are worth $4,267M, which leaves $2,220M, $2,005M less than the market pays. So the price already assumes that costs fall or that TRYNGOLZA does better than here. The shares fell because 2026 brought three blows: WAINUA missed in heart disease (July), pelacarsen failed (September), and TRYNGOLZA's guide was halved on 9 Nov, when they fell 21.4% in a day.",
   "marketFears": [
-   "TRYNGOLZA never reaches the more-than-$3B peak management cites; paid repeat prescriptions stay low and plozasiran takes share from Q2 2027",
-   "Ionis must raise equity or refinance the $575M June 2028 notes at a depressed price",
-   "Clinical readthrough: Ultragenyx's GTX-102 Angelman miss (2026.09.02) and the pelacarsen and ATTR-CM failures lower confidence in obudanersen and the wider cardiovascular pipeline",
-   "Heavy opex growth (low-teens percent in 2026) while TRYNGOLZA guidance was halved"
+   "TRYNGOLZA stays small: $9.3M in Q3 2026, much free drug, and a quarterly rival from mid-2027",
+   "New shares or dear debt before the $575M of notes fall due in June 2028",
+   "Obudanersen fails as the rival with the same mechanism did",
+   "Costs of about $1.5B a year do not fall while SPINRAZA nears generics"
   ],
   "closesGap": [
    {
-    "event": "Q4 and FY2026 results with 2027 guidance (TRYNGOLZA and DAWNZERA run-rate)",
+    "event": "Q4 2026 results and first 2027 guidance (my date)",
     "date": "2027-02-24"
    },
    {
-    "event": "Roche sefaxersen NDA submission and acceptance (US approval guided for 2027)",
-    "date": "2027-04-15"
+    "event": "FDA decision on Arrowhead's plozasiran in sHTG",
+    "date": "2027-05-02"
    },
    {
-    "event": "Q1 2027 results: payer coverage and repeat scripts",
-    "date": "2027-04-29"
+    "event": "REVEAL Phase 3 in Angelman syndrome (end of the guided window)",
+    "date": "2027-12-31"
    },
    {
-    "event": "Arrowhead plozasiran sHTG FDA decision (competitor launch)",
-    "date": "2027-05-15"
-   },
-   {
-    "event": "Obudanersen REVEAL Phase 3 topline (Angelman)",
-    "date": "2027-09-30"
-   },
-   {
-    "event": "Financing or refinancing of the $575M 2028 convertible notes",
-    "date": "2027-09-30"
-   },
-   {
-    "event": "FDA decisions on ulefnersen and sefaxersen",
-    "date": "2027-12-01"
+    "event": "$575M of notes fall due",
+    "date": "2028-06-01"
    }
   ],
   "trapRisks": [
-   "TRYNGOLZA peak is $1B or less: that alone removes about $1B of model value and erases most of the discount to the model",
-   "Equity raised near $30 to cover burn and the 2028 notes would issue about 15-20M shares (roughly 10%) and hand the upside to new holders",
-   "Royalty and partnered value is overstated if undisclosed rates (Sobi, Otsuka, Roche, AstraZeneca) are below my assumptions",
-   "Royalty Pharma's share of SPINRAZA royalties rises to 45% in 2028 and generic entry could come around 2030",
-   "Cash spent on new late-stage programs (Phase 3s for obudanersen, salanersen, sapablursen) delays breakeven beyond 2029; the model carries no corporate cost for the roughly $400M annual operating loss"
+   "The model value of $39.89 leaves out most running costs; after them it is $15.77.",
+   "TRYNGOLZA at half this peak: $34.20 before costs and $10.43 after.",
+   "TRYNGOLZA's patent extension, asked for but not yet granted, is refused: $37.08 before costs and $13.13 after.",
+   "If partners' research payments stop, the value after costs is $12.89."
   ],
-  "financing": "Cash of $1,884M (2026-09-30) fell $171M in Q3 (from $2,055M); the first nine months used about $360M excluding the $432.5M note repayment. At about $170M a quarter, cash lasts about 11 quarters and would be near $0.7B by June 2028, when $575M falls due, so a refinancing or equity raise is likely by early 2028 (management guides year-end 2026 cash above $1.6B). The CFO acknowledged possible financing needs. At $29.96, a $500M equity raise would issue about 16.7M shares (10% of the 166.5M basic count); a refinancing of the 2028 notes is the likelier first step. No shelf, at-the-market or going-concern language found, but the 10-Q liquidity section was not readable in my fetch.",
-  "verdict": "Cheap for a reason",
-  "verdictReason": "My model value is about 40% above the price, but that gap sits inside the error band of one asset (TRYNGOLZA, whose 2026 sales fell and whose guide was halved) and ignores the roughly $400M annual operating loss. The company must also fund a $575M maturity in 2028, so only paid-script data over the next two or three quarters can show whether the model or the price is right."
+  "financing": "Cash schedule from $1,884M on the model's own sales (unapproved drugs at their odds; revenue booked as in the cost calculator, today's product sales in full), before interest earned: cash costs $1,325M a year without stock pay and cost of sales, cost of sales on top, about $60M a year of equipment and $10M of coupon, Royalty Pharma's share, $163M a year of partner and other income with no line, the milestones named in filings, and $200M for the voucher in 2027. The 2028 notes are repaid; the 2030 notes are assumed replaced by new ones. Year-end cash with costs flat: 2026 (fourth quarter) $1,702M, 2027 $1,206M, 2028 $50M, 2029 -$164M, 2030 -$50M, 2031 $438M. With costs growing 3% a year: 2026 (fourth quarter) $1,702M, 2027 $1,170M, 2028 -$62M, 2029 -$394M, 2030 -$443M, 2031 -$161M. The low points are -$164M and -$443M; the middle, $303M, rounded to $300M, is the raise entered. If the 2028 notes were replaced too, the low points would be $411M and $132M. If both had to be repaid from cash, they would be -$820M and -$1,213M. Against the company's statements: the schedule ends 2026 at about the guided level (above $1.6B), but cash flow turns positive in 2030 with costs flat, a year later than the 2029 it gave on the call; it must expect lower costs, more partner cash or a faster TRYNGOLZA. A shelf for new shares was filed on 27 Nov 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $39.89 a share, +49.2% against $26.73, and the stress test gives $27.41 (+2.6%). But the value after costs is $15.77 (-41.0%), and $4.06 with the stress test as well. To bring it up to the price, uncharged costs would have to be about $575M a year in place of $1,084M, or TRYNGOLZA would have to peak at $2,228M in place of $1,100M. Neither is shown yet."
  },
+ "_valueCaseDate": "2026-12-22",
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",
   "anchorAsset": "olezarsen (TRYNGOLZA)",
-  "reason": "Olezarsen is approved in the US and EU for FCS and sHTG with exclusivity to about 2038.9 and Ionis keeps roughly 42% of sales as pre-tax profit, and it is backed by approved donidalorsen (HAE, 2039.5), approved bepirovirsen (US/Japan, 2040.8, but only about an 8% royalty) and a positive Phase 3 sefaxersen IgAN trial (12% assumed royalty). The one clear weakness is commercial: TRYNGOLZA sales fell to $9M in Q3 against $32M a year earlier, the 2026 guide was cut to about $50M from $100-110M, and Arrowhead's plozasiran has filed for sHTG with a Q2 2027 launch, so the large-market leg is unproven in paid, repeat use.",
+  "reason": "The largest asset is owned in the US, approved in both of its uses on controlled trials, and protected to February 2038 if the requested patent extension is granted (May 2034 if not). Behind it stand DAWNZERA (owned in the US, May 2035), ZANVASTRO (2041) and royalties on four partnered drugs on sale. It is not more than Solid because TRYNGOLZA's market is unproven in paid use and because $1,417M of the value on sale is royalties that partners control, led by SPINRAZA, which may face generics from the end of 2030. The tracker grades Arrowhead's rival drug the same way.",
   "exclusivityThrough": "2038",
   "threats": [
-   "Arrowhead's plozasiran (78% pooled acute pancreatitis reduction, Q2 2027 launch plan) takes sHTG share before TRYNGOLZA moves from free-drug to paid, repeat prescriptions",
-   "Most of the current revenue base is partner-held and thin for Ionis (SPINRAZA at a 15% royalty with exclusivity to 2030.5; WAINUA at about 10%), and pelacarsen and WAINUA ATTR-CM failed in 2026, leaving the pipeline thinner",
-   "A $425-475M non-GAAP operating loss with $1.9B debt against $1.9B cash may force dilutive capital raising, and obudanersen's Angelman Phase 3 faces a same-mechanism failure by Ultragenyx"
+   "Arrowhead's quarterly plozasiran",
+   "The extension on TRYNGOLZA is not granted",
+   "Generic SPINRAZA from 2031",
+   "New drugs for hereditary angioedema from 2027"
   ],
   "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 1084,
+  "annualBasis": "$1,084M a year, from the tracker's cost calculator on this record's lines. Costs, $1,514M a year, on 2026 guidance: revenue of $887.5M (middle) plus a non-GAAP operating loss of $450M (middle) = $1,338M, plus $176M of stock pay (nine months $132.3M x 4/3). Cost of sales is inside. The third quarter at a yearly rate is $1,494M, almost the same. Revenue on the lines' own basis, $610M: TRYNGOLZA $37M, DAWNZERA $147M and ZANVASTRO $9M (Q3 x 4), SPINRAZA royalty $217M, WAINUA $19M, QALSODY $18M, $28M of other commercial income, and $135M a year of partner income with no line. That last figure is my estimate: of $394M of research revenue in nine months I leave out $38M of shared WAINUA costs that have ended, $168M of GSK, Roche, Biogen, Otsuka and Ono milestones on drugs that have lines here, $50M from Roche for a programme it has since ended, $22M from Recordati, mostly its upfront, and $15M from Biogen for licensing one programme; about $101M is left, mostly Biogen, AstraZeneca and Otsuka, $135M a year. Operating result -$904M. At today's sales the model credits $310M of profit before tax and charges $101M of development in the next twelve months, so $1,114M a year is not charged. Followed along the model's sales: with costs flat 2026 $1,079M, 2027 $1,096M, 2028 $1,082M, 2029 $1,051M, 2030 $975M, 2031 $902M (present value $4,068M); growing 3% a year 2026 $1,079M, 2027 $1,121M, 2028 $1,150M, 2029 $1,163M, 2030 $1,132M, 2031 $1,104M ($4,462M). The middle, $4,265M, is $1,084M a year after rounding, $24.84 a share. The figure is too high if trials end and are not replaced, and too low if partner income dries up. Nine months of 2026 still held $80M of WAINUA costs that ended on 1 Aug; they stay in, because guidance implies a dearer fourth quarter without them. Other cases, after costs a share: without those $80M $17.56; costs $100M lower $18.01; the Q3 rate $16.23; no partner income without a line $12.89; that income ending after 2028 $14.27; partner income at 2026's whole level for five years $20.48; stock pay left out $19.71. Against the company's guidance: the guided 2026 loss of $450M is before $176M of stock pay and after $278M of revenue that will not repeat or is counted elsewhere in this record (milestones on drugs with lines, upfront payments, shared WAINUA costs). On repeating revenue the loss is $904M a year, and the lines also credit $310M of profit on today's sales that the company in fact spends. Reaching breakeven does not close the gap: in 2029, the year the company expects to stop using cash, the approved drugs' lines credit $756M of profit before tax and charge $16M of development, while on the same sales and flat costs the operating result is -$311M, a gap of $1,051M.",
+  "untilYear": 2031.9,
+  "untilBasis": "To 2031.9: five years, the rule's limit, set by hand. Left alone the calculator stops at 2031.0, when SPINRAZA, the line that earns the most today, loses exclusivity, and gives $18.92 a share after costs. The facts give a reason not to stop there. SPINRAZA is sold by Biogen and none of Ionis's costs belong to it, so the end of its patents takes income away and no cost with it. The drugs the costs do support, TRYNGOLZA and DAWNZERA, are protected to 2038 and 2035. TRYNGOLZA is the largest line by value, and on the model's own sales each of the two earns more than the SPINRAZA royalty by 2030 ($298M and $261M against $218M before tax). The gap has not closed by the end either: $902M a year with costs flat and $1,104M with costs growing. The tracker's Incyte, Alkermes and Protagonist records end at five years on the same reasoning. Which end the rule means when the line that earns most today is a partner's royalty is the owner's choice of convention. Nothing is charged after 2031.9; at the same rate to 2036.9 the value after costs would be $1.62.",
+  "raiseUSDm": 300,
+  "raiseBasis": "$300M: the middle of the two shortfalls, -$164M and -$443M, in the cash schedule in the value case, with the 2028 notes repaid, the 2030 notes replaced and the voucher sold. Stock pay is left out of it because it uses no cash. At $26.73 that is 11.2M new shares. It flatters a little: with no raise the value after costs is $15.06, because new shares are counted at the share price, above the value after costs. At half the price it would take 22.4M shares and give $14.86.",
+  "_method": "Worked out on 2026-12-22 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market), with the tracker's calculator: the gap between what the company spends, stock pay counted, and what the model charges, followed along the model's own sales with costs flat and growing 3% a year, middle taken, for five years (CAP=2031.9). Cost of sales 6.5% on the three drugs Ionis sells (nine months of 2026: $9.0M on $122M, 7.4%), none on royalties. Booked share of each line's sales growth: TRYNGOLZA 85%, DAWNZERA 83%, ZANVASTRO 82% (US sales in full plus the partner's royalty abroad, measured on the growth from today's sales, which are booked in full), and the royalty rate on partners' drugs. It replaces the value after costs of the hand-built case of 29 Nov 2026.",
+  "_checkNote": "Second check, 22 Dec 2026. Tested line by line against the README's rule and kept on it. Of $1,514M of yearly costs, the lines charge $137M through their margins at today's sales and $101M as development in the next twelve months, $163M is paid by partner and other income that has no line, and the rest, $1,114M, is charged nowhere else. Nothing is charged twice: the calculator takes off the lines' margins and development, royalties carry no cost on either side, and milestones on modelled drugs are left out of the revenue because the lines and other assets hold them. Two corrections. The calculator adds a share of each line's sales growth to today's revenue, and today's sales of the three own drugs are US sales booked in full, so the share has to be that of the growth: DAWNZERA 83%, not 88% (at the peak US $420M plus 25% of $80M abroad is $440M, of which $147M is booked today), and ZANVASTRO 82%, not 78%. That moved the yearly figure from $1,076M to $1,084M. The cash schedule now starts from the same booked sales, about $32M a year more than the draft's schedule had, and the raise moved from $370M to $300M. Kept: the cost base of $1,514M, because the fourth quarter that guidance implies runs at about $1,476M to $1,776M a year with the WAINUA costs already gone; partner income of $135M a year with no line, the writer's split of nine months of revenue, which could not be confirmed line by line at the source; and the five-year end, for the reasons in untilBasis (the calculator's own end, 2031.0, gives $18.92 after costs). The engine charges the spending from the valuation date, so about two months of costs between the balance sheet of 30 Sep 2026 and that date are counted nowhere, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "sefaxersen-igan",
+  "drug": "sefaxersen",
+  "indication": "IgA nephropathy",
+  "evidence": "Placebo-controlled Phase 3: protein in urine 43.1% lower at week 37 (32.5% to 52.0%, p<0.0001) in the pre-planned analysis; blood in urine cleared in 56.3% against 11.9%.",
+  "vsStandard": "Given on top of standard care. No comparison with other new drugs. Fabhalta, a pill against the same target, already has full approval.",
+  "mechanism": "Validated: Fabhalta blocks the same protein and slowed the loss of kidney function.",
+  "path": "US filing in 2027 on the protein result; full approval needs kidney function at week 105 (registry: May 2028).",
+  "risk": "Kidney function is unknown, and liver tests were abnormal in 38 patients against 5, mostly for a short time.",
+  "provesIt": {
+   "event": "Kidney function at week 105, primary completion",
+   "date": "2028-05-25"
+  },
+  "_note": "Chosen as the largest line not yet approved. Roche owns it; Ionis's own lead, obudanersen in Angelman syndrome, would grade Early signal: open-label data only, and a rival with the same mechanism failed."
  },
  "gapCase": {
   "date": "2026-11-29",
@@ -1051,7 +1638,7 @@
   "dilutionPct": 0,
   "resolved12Pct": 27,
   "resolved24Pct": 38,
-  "newsSince": "none found. The latest Ionis 8-K on the EDGAR list (opened 2026-11-29) is dated 2026-11-09 (Q3 results), Arrowhead's latest is 2026-11-12, no Q4 call date or pre-announcement exists, and no company press release dated after 25 Nov could be read. The EU approval of TRYNGOLZA for sHTG (2026-11-17) and the analyst target cuts of 10-18 Nov came before the 25 Nov close and are already in the price.",
+  "newsSince": "Full review, 22 Dec 2026: the model value went from $41.99 to $39.89 a share and the value after costs from $34.60 to $15.77; the figures in this case predate the review. none found. The latest Ionis 8-K on the EDGAR list (opened 2026-11-29) is dated 2026-11-09 (Q3 results), Arrowhead's latest is 2026-11-12, no Q4 call date or pre-announcement exists, and no company press release dated after 25 Nov could be read. The EU approval of TRYNGOLZA for sHTG (2026-11-17) and the analyst target cuts of 10-18 Nov came before the 25 Nov close and are already in the price.",
   "objection": "Even if the model is right, only about $4.6 a share of the discount (15% of the price) is something events can settle, and no print before July 2027 tests TRYNGOLZA against plozasiran, so the gap closes only if sales rise several-fold from $9M a quarter while a rival launches. The company must also raise or refinance for the June 2028 notes, likely issuing into any rally, and the market already prices a TRYNGOLZA peak near $1B against management's more than $3B.",
   "sources": [
    {

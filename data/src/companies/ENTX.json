@@ -1,0 +1,559 @@
+{
+  "ticker": "ENTX",
+  "name": "Entera Bio Ltd.",
+  "exchange": "NasdaqCM",
+  "hq": "Jerusalem, Israel",
+  "website": "https://enterabio.com",
+  "status": "independent",
+  "statusNote": "Independent. The SEC filing list, read on 31 Dec 2026, shows no takeover filing, offering or strategic review after the 24 Nov 2026 shareholder vote; web searches found no pending bid. An Israeli company that files US domestic forms. BVF Partners, which led both 2026 placements, held 9.99% in October 2026 and may name two directors. Two new directors took their seats on 1 Dec 2026, and the going-concern doubt stated in the 2025 annual report was lifted after the July placement.",
+  "profile": "clinical_stage",
+  "oneLiner": "Entera is developing EB613, a once-daily tablet of teriparatide, the bone-building hormone that is sold today only as an injection, for osteoporosis after menopause. One Phase 3 trial of about 900 women is to enrol from early 2027.",
+  "whyOnList": "Added on request on 31 Dec 2026. At $3.15 the market value is $602.9M with pre-funded warrants. Less $272.4M of cash, the market pays about $330M for one drug, EB613, whose Phase 3 has not enrolled anyone. On this model the trial costs more than the drug returns after its odds and a partner's share: EB613 comes to -$41.8M, so the shares come to $1.09 (-66%), below the cash of $1.28 a share, and $0.59 (-81%) after overhead. With approval certain the value would be $1.51, still below the price.",
+  "therapeuticAreas": [
+    "Endocrine",
+    "Osteoporosis",
+    "Hypoparathyroidism"
+  ],
+  "market": {
+    "price": 3.15,
+    "priceDate": "2026-12-31",
+    "marketCapUSDm": 602.9,
+    "sharesBasicM": 191.383,
+    "sharesDilutedM": 212.29,
+    "sharesNote": "Entered as basic: 174,137,771 ordinary shares at 2 Nov 2026 (10-Q cover) plus 17,245,484 pre-funded warrants at $0.000025 from April (5,402,789) and July 2026 (11,842,695) = 191,383,255. Diluted 212.29M by the treasury-stock method at $3.15: 11,741,683 warrants at $1.24 add 7.12M; the 2023 warrants at $1.00 add 4.97M; 11,218,029 options at an average $1.92 add 4.38M; 574,544 stock units; and the executive awards approved on 24 Nov 2026, 8,438,729 options at $2.96 (0.51M) and 3,351,790 units (3.35M). The number of 2023 warrants is not confirmed: no filing read gives it. I use 7.28M, from a 10-Q count of dilutive shares; the cash the company says all warrants would bring gives about 7.24M. That the 11.2M options leave out the executive awards is also my reading. Large holders' caps (4.99% to 19.99%) delay some exercises but do not cancel them. Without the warrants, options and units the value would be $1.21 before costs and $0.65 after.",
+    "cashUSDm": 272.4,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash and equivalents $265.883M and restricted cash $6.536M at 30 Sep 2026 = $272.419M (10-Q). The July 2026 placement ($275.0M gross, $260.9M net) is already in it, and no later raise was found. The restricted sum is the company's own money, which the 10-Q says \"has been designated to fund collaboration activities with OPKO\"; the $8.0M OPKO paid for shares in 2025 carried the same condition, and the balance was $7.775M at the end of 2025. It is counted here, unlike in most records, because that same work is charged in the yearly spending ($0.655M in the third quarter, net) and will use it up in about two and a half years; leaving it out takes $0.03 off each share. The second check kept it. Spending since September is not deducted. Operations used about $7.4M in the third quarter (derived) and $14.0M in nine months.",
+    "debtUSDm": 0,
+    "debtNote": "No loans, notes or convertibles. Total liabilities are $2.8M, mostly payables and a small lease. Left out: up to about $1.5M of royalty to the Israel Innovation Authority, paid only from sales.",
+    "quarterlyOpexUSDm": 7.3,
+    "runwayGuidance": "6 Nov 2026: cash is expected to fund operations into 2030, and the EB613 Phase 3 through its result and the filing. No dollar budget for the trial was found.",
+    "ltmRevenueUSDm": 0,
+    "consensusPriceTargetUSD": 9.75,
+    "analystRatingSummary": "The $9.75 average target comes from the data service behind the tracker's first-pass screen and was not confirmed; the number of analysts was not found. The same service shows no sales forecast to 2032."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is counted. No partner owes Entera a sized payment. Not valued: EB612 (half with OPKO), EB618 (40% Entera) and an oral GLP-2 tablet, all before the clinic in their present form, whose cost is in the yearly spending; and tax losses of $102.9M in Israel and $0.2M in the US at 30 Sep 2026, because the tracker does not value tax losses. The company pays no income tax now; the model taxes future profit at 21% (Israel's rate is 23%).",
+  "thesis": {
+    "bull": [
+      "The hormone in the tablet is proven: injected teriparatide has built bone and cut spine fractures for over twenty years.",
+      "In a placebo-controlled Phase 2, six months of the 2.5 mg tablet raised total hip density by 1.8 points more than placebo in the women who finished on protocol, and the Phase 3 uses the same measure.",
+      "Cash of $272M covers the Phase 3 and the filing, by the company's account.",
+      "Only about one treated US patient in twenty receives a bone-building drug (commercial claims, 2003 to 2021), and the three on sale are all injections.",
+      "Entera holds worldwide rights and owes only about 3% of sales."
+    ],
+    "bear": [
+      "The market pays about $330M beyond cash, where the model finds less than nothing (-$41.8M): the trial costs more than the odds-weighted profit.",
+      "The FDA qualified hip density at 24 months; the 12-month measure rests on the company's account of FDA feedback.",
+      "The Phase 2 hip result rests on the 21 women who finished on 2.5 mg, and 7 of the 19 who started on the full dose stopped the tablets for side effects.",
+      "The US patents found that are granted end in 2036 and 2037; the one that reads like the single tablet is still an application.",
+      "Bone-formation markers were back to their starting level by month 6, and nobody has taken the tablet for a year in the trials found.",
+      "Generic teriparatide has been sold in the US since late 2023, which limits the price of a tablet of the same hormone.",
+      "Entera has no sales force and plans to use partners, so it would keep a minority of the profit."
+    ],
+    "keyDebate": "Is a tablet of an old, generic hormone worth the $330M the market pays beyond cash? The model says no: after a partner's share and $165M of trial cost it comes to -$41.8M, less than nothing. The price would need EB613 to head for a peak of about $4,450M a year at 50% odds, or about $2,200M if approval were certain, against the $750M used here. The trial result in the second half of 2028 settles the science; a partner's terms would settle the economics."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "1Q 2027 (guided)",
+      "certainty": "guided",
+      "event": "First women screened and enrolled in the EB613 Phase 3",
+      "assetId": "eb613-postmenopausal-osteoporosis",
+      "type": "Trial start",
+      "importance": "medium",
+      "winLooksLike": "First patient dosed in the quarter, with a registry entry that shows the dose, the size of about 900 and the share of women treated before.",
+      "sourceUrl": "https://www.biospace.com/press-releases/entera-announces-initiation-of-global-phase-3-registrational-program-for-eb613-oral-pth1-34-in-postmenopausal-women-with-osteoporosis"
+    },
+    {
+      "date": "2027-03-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "By about 31 Mar 2027 (my estimate; last year's was filed on 27 March)",
+      "certainty": "estimated",
+      "event": "Annual report for 2026: cash, runway wording and patents",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "low",
+      "winLooksLike": "Cash near $255M to $260M, the runway still into 2030, and a Phase 3 budget or the expiry of the single-tablet patents.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326001797/zk2634461.htm"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2027 (guided; no quarter)",
+      "certainty": "guided",
+      "event": "EB612 first trial in people in its present long-acting form, with OPKO (single rising doses)",
+      "assetId": "",
+      "type": "Trial start",
+      "importance": "low",
+      "winLooksLike": "Drug levels in blood that support one tablet a day.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005057/zk2636291.htm"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2027 (guided by Angitia)",
+      "certainty": "guided",
+      "event": "Rival: AGA2118 Phase 2 (ARTEMIS) result in osteoporosis, 379 women, injected antibody",
+      "assetId": "eb613-postmenopausal-osteoporosis",
+      "type": "Competitor readout",
+      "importance": "low",
+      "winLooksLike": "For Entera, density gains no better than those of Evenity.",
+      "sourceUrl": "https://www.biospace.com/press-releases/angitia-biopharmaceuticals-completes-enrollment-of-phase-2-artemis-trial-evaluating-aga2118-for-the-treatment-of-osteoporosis"
+    },
+    {
+      "date": "2027-10-01",
+      "windowEnd": "2028-03-31",
+      "dateLabel": "By about the end of 2027 (my arithmetic: 12 months of treatment before a second-half 2028 result)",
+      "certainty": "estimated",
+      "event": "EB613 Phase 3 fully enrolled",
+      "assetId": "eb613-postmenopausal-osteoporosis",
+      "type": "Pipeline",
+      "importance": "medium",
+      "winLooksLike": "About 900 women enrolled by the end of 2027, which keeps the result in 2028.",
+      "sourceUrl": "https://www.biospace.com/press-releases/entera-announces-initiation-of-global-phase-3-registrational-program-for-eb613-oral-pth1-34-in-postmenopausal-women-with-osteoporosis"
+    },
+    {
+      "date": "2028-07-01",
+      "windowEnd": "2028-12-31",
+      "dateLabel": "2H 2028 (guided)",
+      "certainty": "guided",
+      "event": "EB613 Phase 3 topline: total hip bone density at month 12 against placebo",
+      "assetId": "eb613-postmenopausal-osteoporosis",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 70,
+      "winLooksLike": "A gain over placebo of 2 points or more at the hip, a larger one at the spine, no excess of high blood calcium, and few women stopping.",
+      "sourceUrl": "https://www.biospace.com/press-releases/entera-announces-initiation-of-global-phase-3-registrational-program-for-eb613-oral-pth1-34-in-postmenopausal-women-with-osteoporosis"
+    }
+  ],
+  "assets": [
+    {
+      "id": "eb613-postmenopausal-osteoporosis",
+      "drug": "EB613",
+      "brand": "none yet",
+      "codes": "EB613; oral PTH(1-34), teriparatide",
+      "indication": "Osteoporosis after menopause, women at high risk of fracture",
+      "modality": "oral hormone tablet, regulated as a small-molecule drug (new drug application)",
+      "target": "Parathyroid hormone receptor (PTH1R)",
+      "mechanism": "A tablet of teriparatide, the first 34 building blocks of parathyroid hormone. A helper molecule and enzyme blockers let some of the hormone cross the gut wall. A short daily pulse makes bone-building cells work harder; most osteoporosis drugs only slow bone loss.",
+      "stage": "Phase 3",
+      "stageDetail": "Phase 3 by the tracker's rule, because the company announced the start of its registrational trial on 22 Dec 2026. What had happened by then is the first site visit; no woman is enrolled. The company says it is \"on track to commence screening and enrolling patients in Q1 2027\". One global, double-blind, placebo-controlled trial: about 900 women aged 50 to 90 with a T-score of -2.5 or lower, 2:1 (about 600 on EB613, 300 on placebo). The June 2026 plan was about 750; no reason for the change was found. Main measure: total hip density at month 12, then an extension to month 24. Result guided for the second half of 2028. No registry entry, dose or budget was found. The second check kept the label: the drug has been given to patients, the trial is meant to support approval, it is funded and its start has been announced. That nobody is enrolled is carried by the odds and the launch year, and the stress test keeps the line with its cost.",
+      "designations": "None found for EB613. Route: a 505(b)(2) application that leans on the Forteo file.",
+      "rights": "Entera holds worldwide rights. Owed: 3% of net revenue to the successor of Oramed on patents assigned in 2011 (whether EB613 falls under them was not established; it is charged), and 3%, or 5% above $70M of yearly sales, to the Israel Innovation Authority up to a cap of about $1.5M. EB613 is outside the OPKO agreement. No partner has been announced.",
+      "econType": "royalty",
+      "netMarginPct": 22,
+      "econNote": "My estimate; there is no partner and no stated plan for terms. The 10-K says Entera intends to get the most from EB613 \"with strong partners that have the requisite commercial infrastructure\", so the base case is a partner who makes, sells and pays for the product. I give Entera 25% of sales in all, upfront and milestones included as if they were royalty, which is high for a royalty because Entera would bring a finished Phase 3, less 3 points for Oramed: 22%. No separate milestone is counted. At a plain 15% royalty (12% after Oramed): $0.90 before costs and $0.40 after. Sold alone: 42% (about 12% for making a tablet that holds 125 times the injected dose, 33% for selling, which is about $250M a year at peak, 3% for follow-up work, 3% to Oramed and about 7% for overhead). That case charges a field force in three ways: the 33%; the lower margin the engine gives the first three years of a launch; and yearly spending of $45M in place of $24M, for the people hired before sales begin, which leaves $130M to raise. The result: $1.43 before costs and $0.78 after. For scale, Radius spent $130.5M on selling and overhead in 2021 on $219.0M of Tymlos sales, 60% (search summary), so 42% needs far larger sales than a daily injection of this kind has reached. The second check kept the partner as the base case, because the annual report plans on one, and kept the 22%.",
+      "peakSalesUSDm": 750,
+      "peakSalesBasis": "My estimate, built from patients. No forecast was found. What is sold now: Medicare's drug plans paid for Forteo for 11,433 people, generic teriparatide for 15,831 and Tymlos for 16,530 in 2024 (CMS), about 43,800 in all with some counted twice, up from about 29,700 in 2021. Gross spending, before rebates, was $212.6M on the generic ($13,400 a person), $257.6M on Tymlos ($15,600) and $266.4M on Forteo ($23,300), $736.6M together, for about five or six monthly fills a year. Tymlos listed at $19,500 a year at its 2017 launch and Evenity at $21,900 a course in 2019 (Amgen record); today's list and net prices were not confirmed. Evenity, a monthly injection for one year, sold $557M in the US in the third quarter of 2026 alone. For EB613: about two million US women are treated (10 million with osteoporosis, by the foundation the company quotes; 20.6% treated in the claims study). If 5% of them take the tablet, 100,000 women, for seven months of a year at $900 net a month, that is $630M; the rest of the world adds $120M. Total $750M. So the tablet would reach more than twice the Medicare patients who inject this class now, and its US sales would be about 85% of what Medicare's plans spent on those three injections in 2024 before rebates. The price: in 2024 those plans paid $2,622 a fill for generic teriparatide and $2,909 for Tymlos before rebates (CMS); one secondary source projects the generic's net price at $200 to $400 a month as more copies arrive. $900 sits between. The 5%, the seven months and the $900 are the writer's. The second check confirmed the Medicare figures and the claims study at the source and kept $750M, as a full-success case and not a cautious one: the tablet will have no fracture result, and the three injections do. Modelled sales reach $661M in 2036, the last full year before exclusivity ends, short of that peak. Net price at half ($450 a month, $375M): $0.88 before costs and $0.38 after. At double ($1,500M): $1.51 before costs and $1.01 after.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2031,
+      "yearsToPeak": 7,
+      "loeYear": 2037.6,
+      "loeBasis": "Set at the second check: August 2037 (2037.6), the end of the last US patent found that is granted. The draft had 2040, the middle of a range. The 10-K gives EB613's 51 issued and 79 pending patents one range, 2029 to 2044, and does not say which cover the new single tablet. The molecule is old and generic, so only patents on the tablet and its use protect it. Google Patents, whose dates and statuses are its own, shows four layers. The first family, from 2008, ends about 2029, before launch. US 10,583,177, granted in March 2020, ends on 9 Feb 2036; it describes a core of the hormone and the helper molecule inside a layer that holds an antacid or an enzyme blocker (its claims were not read). US 12,239,691, granted on 4 March 2025, ends on 17 Aug 2037; its claims need at least three tablets or units, bound together or swallowed together, which fits the five tablets of Phase 2 and may not fit one tablet. A family filed in February 2023, on tablets with a polymer that neutralises stomach acid, reads most like the single tablet and would run to February 2043, but its US application is listed as pending; other applications reach 2044. So no granted US patent was found whose claims clearly cover the single tablet, and applications are not counted until they are granted. Which protection decides is therefore open: the 2037 patent if the tablet is built of bound units, the 2036 one if it has that core and layer, and otherwise the application. In Europe the 2016 family's patent on treating hypoparathyroidism is listed as revoked in the database; the company says only that it was opposed in December 2025 and covers an older product. New trials can also earn three years of US exclusivity, to about 2034, which adds nothing here. Ending in February 2036: $0.96 before costs and $0.46 after. At the draft's 2040: $1.26 before costs and $0.77 after. In February 2043, if the application is granted and holds: $1.43 before costs and $0.93 after. In 2044: $1.47 before costs and $0.97 after. After the end sales fall fast, as for a pill, because copies can use the short generic route. On the slower fall the engine gives injected peptides: $1.23 before costs and $0.73 after. Medicare price-setting could come nine years after approval, about 2040, after this end, so no cut is modelled.",
+      "remainingDevCostUSDm": 165,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 70,
+      "posApprovalPct": 50,
+      "posBaseRatePct": 60,
+      "posRationale": "Base rate for Phase 3 about 60%; the second check takes 50%, where the draft had 55%. For: the hormone is proven; in the placebo-controlled Phase 2 the hip, the measure the Phase 3 uses, gained 1.84 points more than placebo in six months on 2.5 mg (95% interval 0.37 to 3.31), the spine and the femoral neck moved the same way, and the hip also gained on 1.5 mg; and 900 women is plenty to show a difference of that size. Against: that result is from the women who finished on protocol, 21 of the 36 given 2.5 mg and 38 of the 43 on placebo, with p values not adjusted for the number of comparisons; 7 of the 19 women who started on the full dose stopped the tablets for side effects, which is why that trial switched to stepped dosing part-way; the trial's own main measure, a formation marker at three months, was met only with the two 2.5 mg groups pooled (P below .04); formation markers were back to baseline at month 6, so the second six months may add little; the Phase 3 uses a new single tablet at a dose not disclosed, linked to the old ones by drug levels in 15 volunteers; and women switched from bisphosphonates lost 0.6% at the hip over a year on injected teriparatide (Lancet 2017), so the mix of women matters: the Phase 2 kept out women with recent osteoporosis treatment, and how many treated women the Phase 3 will take was not found. An earlier attempt to replace the needle missed: the abaloparatide patch gained 1.97% at the hip against 3.70% for the injection, and failed its comparison at the spine. The regulator: the FDA qualified hip density \"at 24 months\". That it accepts 12 months for this trial is the company's statement of June 2026, repeated in its quarterly report; the FDA's own words were not found, and the company lists how it reads that feedback among its risks. The chain: 70% that the trial meets its measure when every woman randomised is counted over twelve months, about 71% that approval then follows (one trial, a 12-month measure, no fracture data, and a tablet to be made at scale with about 125 times the hormone of an injection) = 50%. So ten points come off the base rate: five for a Phase 2 result that rests on 21 women and five for the endpoint. At the draft's 55%: $1.13 before costs and $0.63 after. Ten points lower: $1.00 before costs and $0.50 after. Ten points higher: $1.17 before costs and $0.67 after. Certain: $1.51 before costs and $1.01 after.",
+      "keyTrial": "Phase 3 (no registry number found): about 900 women, 2:1 against placebo, total hip density at month 12, extension to month 24, with a bridging analysis to Forteo and a bone biopsy group. Evidence so far: Phase 2, NCT04003467, 161 women, six months, four centres in Israel; 134 completed.",
+      "efficacy": "Phase 2 (J Bone Miner Res 2024; the paper was read at the second check). 161 women: placebo 43, 0.5 mg 25, 1.0 mg 29, 1.5 mg 28 and 2.5 mg 36, of whom 19 started on the full dose and 17 were stepped up from 1.5 mg over two months. Bone density at six months was analysed in the women who finished on protocol: 21 on 2.5 mg and 38 on placebo. The total hip rose 1.34% on 2.5 mg and fell 0.50% on placebo, a difference of 1.84 points (95% interval 0.37 to 3.31); the spine difference was 2.73 points (0.64 to 4.82) and the femoral neck 2.76 (1.14 to 4.38), all p at or below .01 and not adjusted for the number of comparisons. On 1.5 mg (21 women) the hip rose 1.10% and the spine 1.87%. The trial's main measure was a bone-formation marker at three months, not density: +10.3% on 2.5 mg against +1.8% on placebo with the two 2.5 mg groups pooled (P below .04), and neither group alone reached significance. That marker rose 32% in the first month on the full dose and 18.5% with stepped dosing and was back to baseline at month 6; the breakdown marker was about 21% below baseline. The two lowest doses did almost nothing to the markers. No fracture result exists. For scale, injected teriparatide raised hip density by 2.2% from baseline in 12 months in a small trial (Climacteric 2016).",
+      "safety": "No drug-related serious side effect in Phase 2. Of 161 women, 134 (83.2%) completed six months; 16 withdrew consent and 6 left the study for a side effect. Nineteen stopped the tablets for side effects: 7 of the 19 who started on the full 2.5 mg (four judged drug-related), 2 of the 17 with stepped dosing, 3 of 28 on 1.5 mg and 3 of 43 on placebo. Side effects judged drug-related: 73.7% on the full dose, 47.1% with stepped dosing, 23.3% on placebo. Nausea: 7 of 19, 5 of 17 and 1 of 43. Headache and dizziness were the other common ones, and some women felt faint on standing, which is why the dose was stepped. Blood calcium above the normal range at any visit was seen in 4 of 43 on placebo and no more often on the tablet except at 1.5 mg (5 of 28); it passed. The top dose was five tablets, taken in the morning after a night's fast, with no food for an hour.",
+      "evidenceGaps": "Any treatment beyond six months; fractures; the Phase 3 dose; a result that counts every woman randomised; drug levels in figures for the single tablet; the FDA's own words on month 12; a granted patent that clearly covers the single tablet; cost of making it.",
+      "nextCatalyst": "First women enrolled, first quarter of 2027 (guided); result in the second half of 2028 (guided).",
+      "competition": "Injected bone builders: Evenity (Amgen, $751M in Q3 2026, +39%), Tymlos (Radius, private; $219.0M in 2021, later sales not found) and Forteo with its generics (peak $1.7B a year, before 2018). Cheap bisphosphonate pills and Prolia with its copies come first for most women. AGA2118 (Angitia), an injected antibody, reports Phase 2 in 2027. Septerna's SEP-479, a pill that acts on the same receptor, is in a Phase 1 trial in healthy volunteers with results due in the first quarter of 2027 (the tracker's Septerna record); it is aimed at hypoparathyroidism, EB612's market, not osteoporosis. No other oral PTH tablet in trials for osteoporosis was found.",
+      "categoryName": "Osteoporosis: bone builders",
+      "categoryArea": "Endocrine",
+      "categoryComparators": "Evenity (romosozumab), Tymlos (abaloparatide), Forteo and generic teriparatide; AGA2118 (Phase 2)",
+      "risks": [
+        "The hip gain fades between months 6 and 12",
+        "The FDA wants 24-month data or fracture data before approval",
+        "Payers ask for generic teriparatide or a bisphosphonate first",
+        "No partner comes on good terms",
+        "Tablet patents fall or are avoided",
+        "Enrolling 900 women who may receive placebo takes longer than about nine months"
+      ],
+      "sources": [
+        {
+          "name": "Entera release: Phase 3 of EB613 initiated (repost at BioSpace)",
+          "date": "2026.12.22",
+          "url": "https://www.biospace.com/press-releases/entera-announces-initiation-of-global-phase-3-registrational-program-for-eb613-oral-pth1-34-in-postmenopausal-women-with-osteoporosis"
+        },
+        {
+          "name": "Entera Q3 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.11.06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005056/exhibit_99-1.htm"
+        },
+        {
+          "name": "Entera Q3 2026 Form 10-Q (balance sheet, shares at 2 Nov 2026, warrants, costs, OPKO, royalties)",
+          "date": "2026.11.06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005057/zk2636291.htm"
+        },
+        {
+          "name": "Entera Form 10-K for 2025 (patents, competition, commercial plan)",
+          "date": "2026.03.27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326001797/zk2634461.htm"
+        },
+        {
+          "name": "Entera release: FDA feedback on the 12-month Phase 3 (repost at Investing News)",
+          "date": "2026.06.22",
+          "url": "https://investingnews.com/entera-bio-receives-positive-fda-feedback-on-12-month-registrational-phase-3-study-for-eb613-the-first-oral-anabolic-tablet-in-development-for-postmenopausal-women-with-osteoporosis/"
+        },
+        {
+          "name": "Entera release: 12-month Phase 3 protocol submitted (repost at BioSpace)",
+          "date": "2026.03.04",
+          "url": "https://www.biospace.com/press-releases/entera-bio-submits-streamlined-phase-3-protocol-to-initiate-registrational-program-for-eb613-in-postmenopausal-women-with-osteoporosis"
+        },
+        {
+          "name": "Entera release: single-tablet drug levels at ENDO 2026 (repost at BioSpace)",
+          "date": "2026.06.15",
+          "url": "https://www.biospace.com/press-releases/endo-2026-oral-presentation-highlights-comparative-clinical-data-for-enteras-breakthrough-single-tablet-eb613-first-in-class-oral-pth1-34-anabolic-for-osteoporosis"
+        },
+        {
+          "name": "FDA: total hip bone density qualified as a surrogate endpoint (at 24 months)",
+          "date": "2025.12.19",
+          "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-qualifies-total-hip-bone-mineral-density-bmd-surrogate-endpoint-osteoporosis-drug-development"
+        },
+        {
+          "name": "EB613 Phase 2, J Bone Miner Res 2024;39(6):672-682 (PubMed 38578978; the full paper was read on the journal's page at the second check)",
+          "date": "2024.07.23",
+          "url": "https://doi.org/10.1093/jbmr/zjae057"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT04003467 (EB613 Phase 2)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT04003467"
+        },
+        {
+          "name": "Abaloparatide patch Phase 3, J Bone Miner Res 2023 (PubMed 37417725)",
+          "date": "2023.07.27",
+          "url": "https://doi.org/10.1002/jbmr.4877"
+        },
+        {
+          "name": "Romosozumab against teriparatide after bisphosphonates, Lancet 2017 (PubMed)",
+          "date": "2017",
+          "url": "https://doi.org/10.1016/S0140-6736(17)31613-6"
+        },
+        {
+          "name": "Teriparatide or placebo for 12 months, Climacteric 2016 (PubMed 26744910)",
+          "date": "2016.01.08",
+          "url": "https://doi.org/10.3109/13697137.2015.1126576"
+        },
+        {
+          "name": "Bone-building and other osteoporosis treatment in US claims, JBMR Plus 2023 (PubMed)",
+          "date": "2023",
+          "url": "https://doi.org/10.1002/jbm4.10800"
+        },
+        {
+          "name": "CMS Medicare Part D Spending by Drug, 2024 data (Forteo, teriparatide, Tymlos, Evenity)",
+          "date": "2026.06.25",
+          "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data?filter%5BBrnd_Name%5D=Tymlos"
+        },
+        {
+          "name": "Amgen Q3 2026 results release (Evenity, Prolia)",
+          "date": "2026.11.03",
+          "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+        },
+        {
+          "name": "Radius Health full-year 2021 results (Tymlos sales and selling costs; read as a search summary)",
+          "date": "2022.02.24",
+          "url": "https://www.biospace.com/radius-health-inc-fourth-quarter-and-full-year-2021-results"
+        },
+        {
+          "name": "BioPharma Dive: Tymlos launch price (search summary)",
+          "date": "2017.05.01",
+          "url": "https://www.biopharmadive.com/news/Radius-Health-Tymlos-fda-approval-price/441584/"
+        },
+        {
+          "name": "DrugPatentWatch: projected net price of generic teriparatide (secondary; search summary)",
+          "date": "2026.06.25",
+          "url": "https://www.drugpatentwatch.com/p/drug-price/drugname/TERIPARATIDE"
+        },
+        {
+          "name": "Angitia release: AGA2118 Phase 2 fully enrolled, topline in 2027",
+          "date": "2026.01.05",
+          "url": "https://www.biospace.com/press-releases/angitia-biopharmaceuticals-completes-enrollment-of-phase-2-artemis-trial-evaluating-aga2118-for-the-treatment-of-osteoporosis"
+        },
+        {
+          "name": "Google Patents: EP3256113B1 (filed 9 Feb 2016; expiry and status are the database's own)",
+          "date": "2026.12.31",
+          "url": "https://patents.google.com/patent/EP3256113B1/en"
+        },
+        {
+          "name": "Google Patents: US 10,583,177 B2, granted 10 Mar 2020 (filed 9 Feb 2016; expiry and status are the database's own; claims not read)",
+          "date": "2026.12.31",
+          "url": "https://patents.google.com/patent/US10583177B2/en"
+        },
+        {
+          "name": "Google Patents: US 12,239,691 B2, granted 4 Mar 2025 (filed 17 Aug 2017; claims read; expiry and status are the database's own)",
+          "date": "2026.12.31",
+          "url": "https://patents.google.com/patent/US12239691B2/en"
+        },
+        {
+          "name": "Google Patents: US 2025/0186559 A1, application filed 23 Feb 2023 on tablets with an acid-neutralising polymer (status is the database's own)",
+          "date": "2026.12.31",
+          "url": "https://patents.google.com/patent/US20250186559A1/en"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Entera Q3 2026 Form 10-Q (balance sheet, shares at 2 Nov 2026, warrants, costs, OPKO, royalties)",
+      "date": "2026.11.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005057/zk2636291.htm"
+    },
+    {
+      "name": "Entera Q3 2026 results release (8-K Exhibit 99.1)",
+      "date": "2026.11.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005056/exhibit_99-1.htm"
+    },
+    {
+      "name": "Entera Form 10-K for 2025 (patents, competition, commercial plan)",
+      "date": "2026.03.27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326001797/zk2634461.htm"
+    },
+    {
+      "name": "Entera 8-K on the July 2026 placement ($275.0M at $2.04)",
+      "date": "2026.07.28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326003617/zk2635734.htm"
+    },
+    {
+      "name": "Entera 8-K on the April 2026 placement ($10.0M, with warrants at $1.24)",
+      "date": "2026.04.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326002001/zk2634965.htm"
+    },
+    {
+      "name": "Entera resale prospectus (424B3)",
+      "date": "2026.08.28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326004301/zk2636026.htm"
+    },
+    {
+      "name": "Entera proxy statement (executive awards)",
+      "date": "2026.10.14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326004771/zk2636187.htm"
+    },
+    {
+      "name": "Entera 8-K: shareholders approve the executive awards",
+      "date": "2026.11.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005345/zk2636467.htm"
+    },
+    {
+      "name": "Entera and OPKO agreement (8-K Exhibit 10.1)",
+      "date": "2026.02.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326000300/exhibit_10-1.htm"
+    },
+    {
+      "name": "BVF Partners Schedule 13D",
+      "date": "2026.08.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1638097/000092189526001957/primary_doc.xml"
+    },
+    {
+      "name": "Entera release: Phase 3 of EB613 initiated (repost at BioSpace)",
+      "date": "2026.12.22",
+      "url": "https://www.biospace.com/press-releases/entera-announces-initiation-of-global-phase-3-registrational-program-for-eb613-oral-pth1-34-in-postmenopausal-women-with-osteoporosis"
+    },
+    {
+      "name": "Entera release: FDA feedback on the 12-month Phase 3 (repost at Investing News)",
+      "date": "2026.06.22",
+      "url": "https://investingnews.com/entera-bio-receives-positive-fda-feedback-on-12-month-registrational-phase-3-study-for-eb613-the-first-oral-anabolic-tablet-in-development-for-postmenopausal-women-with-osteoporosis/"
+    },
+    {
+      "name": "Entera release: 12-month Phase 3 protocol submitted (repost at BioSpace)",
+      "date": "2026.03.04",
+      "url": "https://www.biospace.com/press-releases/entera-bio-submits-streamlined-phase-3-protocol-to-initiate-registrational-program-for-eb613-in-postmenopausal-women-with-osteoporosis"
+    },
+    {
+      "name": "Entera release: single-tablet drug levels at ENDO 2026 (repost at BioSpace)",
+      "date": "2026.06.15",
+      "url": "https://www.biospace.com/press-releases/endo-2026-oral-presentation-highlights-comparative-clinical-data-for-enteras-breakthrough-single-tablet-eb613-first-in-class-oral-pth1-34-anabolic-for-osteoporosis"
+    },
+    {
+      "name": "FDA: total hip bone density qualified as a surrogate endpoint (at 24 months)",
+      "date": "2025.12.19",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-qualifies-total-hip-bone-mineral-density-bmd-surrogate-endpoint-osteoporosis-drug-development"
+    },
+    {
+      "name": "EB613 Phase 2, J Bone Miner Res 2024;39(6):672-682 (PubMed 38578978; the full paper was read on the journal's page at the second check)",
+      "date": "2024.07.23",
+      "url": "https://doi.org/10.1093/jbmr/zjae057"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT04003467 (EB613 Phase 2)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT04003467"
+    },
+    {
+      "name": "Abaloparatide patch Phase 3, J Bone Miner Res 2023 (PubMed 37417725)",
+      "date": "2023.07.27",
+      "url": "https://doi.org/10.1002/jbmr.4877"
+    },
+    {
+      "name": "Romosozumab against teriparatide after bisphosphonates, Lancet 2017 (PubMed)",
+      "date": "2017",
+      "url": "https://doi.org/10.1016/S0140-6736(17)31613-6"
+    },
+    {
+      "name": "Teriparatide or placebo for 12 months, Climacteric 2016 (PubMed 26744910)",
+      "date": "2016.01.08",
+      "url": "https://doi.org/10.3109/13697137.2015.1126576"
+    },
+    {
+      "name": "ORACAL: oral calcitonin Phase 3, J Bone Miner Res 2012 (PubMed 22437792)",
+      "date": "2012",
+      "url": "https://doi.org/10.1002/jbmr.1602"
+    },
+    {
+      "name": "Bone-building and other osteoporosis treatment in US claims, JBMR Plus 2023 (PubMed)",
+      "date": "2023",
+      "url": "https://doi.org/10.1002/jbm4.10800"
+    },
+    {
+      "name": "CMS Medicare Part D Spending by Drug, 2024 data (Forteo, teriparatide, Tymlos, Evenity)",
+      "date": "2026.06.25",
+      "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data?filter%5BBrnd_Name%5D=Tymlos"
+    },
+    {
+      "name": "CDC data brief 405: osteoporosis in US adults, 2017-2018",
+      "date": "2021",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db405.htm"
+    },
+    {
+      "name": "Amgen Q3 2026 results release (Evenity, Prolia)",
+      "date": "2026.11.03",
+      "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "name": "Radius Health full-year 2021 results (Tymlos sales and selling costs; read as a search summary)",
+      "date": "2022.02.24",
+      "url": "https://www.biospace.com/radius-health-inc-fourth-quarter-and-full-year-2021-results"
+    },
+    {
+      "name": "BioPharma Dive: Tymlos launch price (search summary)",
+      "date": "2017.05.01",
+      "url": "https://www.biopharmadive.com/news/Radius-Health-Tymlos-fda-approval-price/441584/"
+    },
+    {
+      "name": "DrugPatentWatch: projected net price of generic teriparatide (secondary; search summary)",
+      "date": "2026.06.25",
+      "url": "https://www.drugpatentwatch.com/p/drug-price/drugname/TERIPARATIDE"
+    },
+    {
+      "name": "Angitia release: AGA2118 Phase 2 fully enrolled, topline in 2027",
+      "date": "2026.01.05",
+      "url": "https://www.biospace.com/press-releases/angitia-biopharmaceuticals-completes-enrollment-of-phase-2-artemis-trial-evaluating-aga2118-for-the-treatment-of-osteoporosis"
+    },
+    {
+      "name": "OPKO Q3 2026 results (repost at Finviz; OPK-88006)",
+      "date": "2026.11.04",
+      "url": "https://finviz.com/news/416062/opko-health-reports-third-quarter-2026-business-highlights-and-financial-results"
+    },
+    {
+      "name": "Google Patents: EP3256113B1 (filed 9 Feb 2016; expiry and status are the database's own)",
+      "date": "2026.12.31",
+      "url": "https://patents.google.com/patent/EP3256113B1/en"
+    },
+    {
+      "name": "Google Patents: US 10,583,177 B2, granted 10 Mar 2020 (filed 9 Feb 2016; expiry and status are the database's own; claims not read)",
+      "date": "2026.12.31",
+      "url": "https://patents.google.com/patent/US10583177B2/en"
+    },
+    {
+      "name": "Google Patents: US 12,239,691 B2, granted 4 Mar 2025 (filed 17 Aug 2017; claims read; expiry and status are the database's own)",
+      "date": "2026.12.31",
+      "url": "https://patents.google.com/patent/US12239691B2/en"
+    },
+    {
+      "name": "Google Patents: US 2025/0186559 A1, application filed 23 Feb 2023 on tablets with an acid-neutralising polymer (status is the database's own)",
+      "date": "2026.12.31",
+      "url": "https://patents.google.com/patent/US20250186559A1/en"
+    },
+    {
+      "name": "SEC EDGAR filing list for Entera, CIK 1638097",
+      "date": "2026.12.31",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001638097&type=&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Yahoo Finance daily price history for ENTX (secondary source)",
+      "date": "2026.12.31",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ENTX?range=1y&interval=1d"
+    }
+  ],
+  "researchNotes": "Researched on request on 31 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source, with a few market figures added from CMS and PubMed. SEC pages were read through a page tool that cuts long documents. The December and June 2026 company releases and OPKO's results were read only as reposts. Second check, 31 Dec 2026 (a review of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the annual and quarterly reports, the Phase 2 paper on the journal's page, ClinicalTrials.gov, Google Patents and CMS data). Three things changed. Exclusivity ends in August 2037, not 2040: the draft's year was the middle of a filed range, while the US patents found that are granted end in February 2036 and August 2037, and the family that reads like the single tablet (filed in 2023, to 2043) is still an application. The odds are 50%, not 55%: the paper shows that the hip result comes from the 21 of 36 women on 2.5 mg who finished on protocol, that 7 of the 19 who started on the full dose stopped the tablets for side effects, and that the trial's own main measure, a formation marker at three months, was met only with the two 2.5 mg groups pooled. The lead drug's grade is Early signal, not Strong signal, for the same reason and because the Phase 3 has not enrolled and its 12-month design is agreed only by the company's account. Together these took the model value from $1.32 to $1.09 a share and the value after costs from $0.83 to $0.59; the read, Not cheap on closer look, is the same. Also corrected: Septerna's pill on the same receptor is in Phase 1, as the tracker's Septerna record says, not at the discovery stage; and generic teriparatide cost Medicare $2,622 a fill in 2024, far above the $200 to $400 that one secondary source projects. Kept after checking: the Phase 3 label (the start of the registrational trial has been announced), cash of $272.4M with the $6.5M set aside for the OPKO work that the yearly spending charges, the share count (the treasury-stock arithmetic was redone at $3.15), peak sales of $750M (a full-success case), the 22% share under a partner, launch at the start of 2031, $165M of development, $24M a year to 2033 and no raise. The Medicare figures and the claims study that the writer added were confirmed at the source. Not confirmed from a primary source: the FDA's own acceptance of a 12-month measure; the Phase 3 budget, dose and registry number; the number of 2023 warrants; which patent covers the single tablet (patent dates and statuses are a database's, and the claims of the 2036 patent were not read); today's net prices and the sales of Tymlos and Forteo. The Phase 2 paper and the filings were read through a page tool, so their figures should be checked against the page before they are quoted elsewhere. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $3.15, the 31 Dec 2026 close): EB613 -$41.8M ($47.3M if approval were certain), plus cash $272.4M = equity $230.6M, $1.09 per diluted share (-66%). After costs $0.59 (-81%). Stress test $0.88 (-72%). Stress test after costs $0.38 (-88%). What the market pays for. Market value $602.9M on shares and pre-funded warrants, no debt, less $272.4M of cash = $330.5M ($396.3M on diluted shares). Against that the model has -$41.8M for EB613: $89.0M of profit weighted by the odds less $130.8M of trial cost. A further $105.7M of overhead and early research is outside the drug line. If the trial succeeds the value is about $1.27 a share before costs; if it fails, about $0.67, before any overhead. The share price. The shares closed at $1.00 on 30 March 2026, the low close of the year. They rose from $1.21 to $1.48 on 22 June, when the company reported the FDA's feedback, and from $2.05 to $3.92 on 27 July, when it announced the $275.0M placement at $2.04, on 83 million shares traded. The high close was $3.93 on 2 December, after two days of gains for which no reason was found. The year's range is $0.91 to $4.29. So the price now is about 54% above what the July buyers paid. Sensitivities. On the draft's inputs (exclusivity to 2040, odds 55%): $1.32 before costs and $0.83 after. Odds ten points lower: $1.00 before costs and $0.50 after; higher: $1.17 before costs and $0.67 after. Approval certain: $1.51 before costs and $1.01 after. Exclusivity to February 2036: $0.96 before costs and $0.46 after; to 2044: $1.47 before costs and $0.97 after. Net price at half (peak $375M): $0.88 before costs and $0.38 after; at double ($1,500M): $1.51 before costs and $1.01 after. A plain 15% royalty: $0.90 before costs and $0.40 after. Sold alone: $1.43 before costs and $0.78 after. Phase 3 programme 30% dearer ($214.5M, $46M to raise): $0.90 before costs and $0.50 after. Launch a year later (2032, spending to 2034, $14M to raise, same patent end): $1.00 before costs and $0.48 after. Cash alone, with no value and no cost for EB613: $1.28 a share. Discount rate 10.5%, the rate for a company with sales: $1.12 before costs and $0.61 after; 13.5%: $1.06 before costs and $0.58 after. Yearly spending 20% higher ($28.8M): $0.55 after costs, with $27M to raise; 20% lower ($19.2M): $0.69. Everything favourable at once (sold alone at $1,500M, 60% odds, protected to 2044): $4.27 before costs and $3.30 after. Peak sales at which the model value equals the price: about $4,450M at 50% odds, $2,200M if approval were certain, and $2,450M if sold alone at 50% odds. Launch year, my estimate. For a result by the end of 2028 after 12 months of treatment, all 900 women must be enrolled by about the end of 2027, about nine months from the first. That is quick for a year on possible placebo with a T-score of -2.5 or lower. From the company's result date, with no filing date guided: a filing about mid 2029 and, with a ten-month review, approval about the second quarter of 2030. I add about half a year for enrolment and partnering: start of 2031. The second check kept it. Development cost still to pay, my estimate, because no budget was found: about $112M for 900 women at $125,000 each (a global trial with repeated scans, a biopsy group and an extension to two years), about $35M for peptide, tablets and commercial-scale manufacturing, and about $18M for the link to Forteo, other studies and the filing = $165M. Cross-check: $272M of cash, less about $17M a year of other spending to mid 2030, leaves about $210M for the programme, so $165M fits the company's statement that it is fully funded and its cash lasts into 2030. EB613 outside costs were only $2.8M in the third quarter of 2026. Nothing is counted twice. Outside EB613 costs are in the drug line; staff, overhead and the early programmes are in the yearly spending; the royalty to Oramed is in the margin; the partner pays for selling, so no launch cost is charged; the 12-month question is in the odds and the slower enrolment in the launch year. The executive awards are in the share count and not in the yearly spending. The programmes without a line. EB612 (hypoparathyroidism): the present long-acting form has not been in people; the FDA filing to start, expected in late 2026, slipped to a first trial in 2027. Costs and proceeds are split equally with OPKO. Older trials used a short-acting form. EB618 (obesity): oral tablet before the clinic, 40% Entera and 60% OPKO; after the first study Entera can pay its share or step back to 15%. OPKO is testing the injected peptide in a Phase 1/2a: it reported favourable safety at three single doses in 24 people on 4 Nov 2026 and is enrolling a multiple-dose part. That its OPK-88006 is the same peptide is an inference. An oral GLP-2 tablet for short bowel syndrome is before the clinic and looking for a partner. An older warning. Oral calcitonin, another hormone in a tablet, met its bone density goal in a Phase 3 of 565 women in 2012 (ORACAL). To my knowledge it was never approved in the US; that was not checked today. Density alone did not make a product there. Against the tracker's first-pass row. It had EB613 in Phase 2; the company has since announced Phase 3. It used 174.1M shares, which leaves out 17.2M pre-funded warrants and all other dilution (212.3M here). Peak $1,000M against $750M on counted patients; margin 35% against 22%, because the 10-K plans on partners; launch 2029 against 2031, because the result is due only in late 2028; odds 30% against 50%, because the Phase 3 is funded, announced and, by the company's account, agreed; development $150M against $165M for a larger trial; exclusivity 2040 against August 2037, the end of the last granted US patent found. It called EB613 a biologic; it is filed as a drug. Against other records. Evenity's sales match the Amgen record. The tracker's hypoparathyroidism comparison lists EB612 as an older Phase 2 of the short-acting form, and its best-in-class file says EB612 is not in active development as far as it knows; that is out of date, because a long-acting form is being prepared for a first trial in 2027. The tracker's Septerna record has SEP-479, a pill on the same receptor, in Phase 1 for hypoparathyroidism; it bears on EB612 and not on EB613. None of this changes the model, which gives EB612 no value. Not found and material: the Phase 3 budget, dose and registry number; the FDA's letter on the 12-month measure; the exact number of 2023 warrants; a granted patent that clearly covers the single tablet; current sales of Tymlos and Forteo; net prices. People are referred to by role.",
+  "valueCase": {
+    "whyCheap": "It is not cheap on this model. The shares have more than tripled from their March 2026 low of $1.00 on FDA feedback and a $275.0M placement, and trade about 54% above the placement price. The market pays $330M beyond the cash, where the model finds less than nothing (-$41.8M), because the trial costs more than the odds-weighted share of the profit.",
+    "marketFears": [
+      "The bone gain fades after six months",
+      "The FDA asks for 24-month data",
+      "Generic teriparatide holds down the price of a tablet",
+      "No partner has signed",
+      "134.8 million shares from the July placement are registered for resale"
+    ],
+    "closesGap": [
+      {
+        "event": "First women screened and enrolled in the EB613 Phase 3 (1Q 2027 (guided))",
+        "date": "2027-01-01"
+      },
+      {
+        "event": "EB613 Phase 3 fully enrolled (By about the end of 2027 (my arithmetic: 12 months of treatment before a second-half 2028 result))",
+        "date": "2027-10-01"
+      },
+      {
+        "event": "EB613 Phase 3 topline: total hip bone density at month 12 against placebo (2H 2028 (guided))",
+        "date": "2028-07-01"
+      }
+    ],
+    "trapRisks": [
+      "If the Phase 3 fails, most of the $165M programme will have been spent and the value is about $0.67 a share before overhead.",
+      "Even with approval certain the value is $1.51 before costs and $1.01 after.",
+      "No efficacy result for EB613 is due before the second half of 2028.",
+      "A win on bone density does not by itself bring payers, a price or a partner."
+    ],
+    "financing": "Cash of $272.4M at 30 Sep 2026 and no debt. The company says it lasts into 2030 and pays for the Phase 3 and the filing. On this model it covers the spending to 2033.0 with almost nothing to spare, so no raise is charged; selling the drug alone would need about $130M more. The last raise was the July 2026 placement at $2.04. An at-the-market programme for up to 30 million more shares is open and unused in 2026.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model value is $1.09 a share against $3.15 (-66%), $0.59 after costs (-81%), $0.88 under the stress test (-72%) and $0.38 with both (-88%). No reading reaches the price, and certain approval does not either. All four are below the cash of $1.28 a share, because on these inputs the trial costs more than the drug returns. Double the sales ($1.51), selling alone ($1.43) or a patent to 2044 ($1.47) is not enough by itself. The read would change with a partner on much better terms, evidence of a price well above $900 a month, or a granted patent on the single tablet into the 2040s together with larger sales."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Unproven",
+    "anchorAsset": "EB613, oral teriparatide tablet, osteoporosis after menopause",
+    "reason": "EB613 would be the first bone-building tablet, but it has six months of data, with the bone density result resting on 21 women at the working dose, its Phase 3 has not enrolled, and the hormone itself is generic. Protection rests on tablet patents: the US ones found that are granted end in 2036 and 2037, and the family that reads like the single tablet is still an application. The other programmes have not been in people in their present form. Graded Unproven; the second check agreed.",
+    "exclusivityThrough": "August 2037 (the last granted US patent found; applications would reach 2043 to 2044 if granted)",
+    "threats": [
+      "The 2028 result misses or is small",
+      "Generic teriparatide and Evenity",
+      "Tablet patents that fail, are designed around or are never granted for the single tablet"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-31",
+    "checked": true,
+    "annualUSDm": 24,
+    "annualBasis": "From the Q3 2026 accounts. Research $4.925M less EB613's outside costs of $2.827M, which the drug line carries, = $2.098M (OPKO work $0.655M, pay $0.627M, stock pay $0.641M, rent and other $0.175M); overhead $2.340M; together $4.438M, about $17.8M a year. I add about $6M a year: a chief medical officer and three other senior medical hires since August that the quarter holds only in part, the first EB612 trial at a half share, and medical work before launch. Total about $24M. Stock compensation is in it, $1.819M in Q3 or about $7.3M a year; without it the value after costs is $0.74. The executive awards of November 2026 will add to reported stock pay but are already in the share count. Selling costs are not charged, because the base case has a partner. Interest income is not credited.",
+    "untilYear": 2033,
+    "untilBasis": "EB613 is the only modelled drug, with launch at the start of 2031; the tracker charges these costs to two years after launch: 2033.0, 6.1 years from the valuation date.",
+    "raiseUSDm": 0,
+    "raiseBasis": "From 30 Sep 2026 to 2033.0 is 6.25 years. Spending in cash: $16.7M a year ($24M less $7.3M of stock pay) = $104M. Development, not weighted by odds: $165M. Need $269M against $272.4M of cash: about $3M to spare, so no raise is entered. The margin is thin: a trial 30% dearer would leave a gap of about $46M, and a year's delay one of about $14M. Not credited: interest, a partner's upfront payment, and about $21.8M if all warrants are exercised for cash, because the share count already uses it.",
+    "_checkNote": "Confirmed by the second check of 31 Dec 2026 and not changed: $24M a year to 2033.0 and no raise. The yearly figure was rebuilt from the third-quarter costs, which an independent checker confirmed at the source the same day: research 4.925 less EB613's outside costs 2.827 = 2.098, plus overhead 2.340 = 4.438 a quarter, $17.75M a year, plus about $6M for the medical hires since August, half of EB612's first trial and medical work before launch. EB613's trial and filing costs are only in the drug line ($165M), so nothing is charged twice. The end year follows the rule: launch at the start of 2031 plus two years. The cash schedule was redone: 6.25 years at $16.7M in cash is $104M, plus $165M of development, is $269M against $272.4M, so nothing need be raised on these inputs; the margin is about $3M, and the interest on the cash, which is not credited, is more than that. The $6.5M of cash set aside for the OPKO work stays in the cash because that work is in the yearly figure. Not confirmed: the Phase 3 budget, which is the writer's estimate; the company's statement that its cash lasts into 2030 fits it."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-31",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "eb613-postmenopausal-osteoporosis",
+    "drug": "EB613",
+    "indication": "Osteoporosis after menopause",
+    "evidence": "Placebo-controlled Phase 2, 161 women, six months. In the women who finished on protocol, 21 of 36 on 2.5 mg and 38 of 43 on placebo, the total hip gained 1.84 points more than placebo (95% interval 0.37 to 3.31), the spine 2.73 and the femoral neck 2.76, all p at or below .01 and unadjusted. The hip is the Phase 3 measure. Limits: 21 women at the working dose; 7 of the 19 who started on the full dose stopped the tablets for side effects; formation markers back to baseline at month 6; the trial's own main measure, a marker at three months, met only with the two 2.5 mg groups pooled. Graded Early signal at the second check, where the draft had Strong signal: the mechanism is proven by the injection, but the case rests on small data, the Phase 3 has not enrolled and its 12-month design is agreed only by the company's account.",
+    "vsStandard": "Never compared with the injection on bone density. Injected teriparatide, Tymlos and Evenity have fracture data; EB613 has none.",
+    "mechanism": "Proven: the same hormone by injection is an approved bone builder.",
+    "path": "One placebo-controlled Phase 3 of about 900 women on total hip density at month 12, accepted by the FDA by the company's account; the FDA's public qualification is for 24 months. Enrolment from the first quarter of 2027.",
+    "risk": "The gain may not grow between months 6 and 12, fewer women may stay on the tablet for a year than finished six months, and the FDA may want longer data.",
+    "provesIt": {
+      "event": "Phase 3 result on total hip density at month 12 (guided for 2H 2028)",
+      "date": "2028-07-01"
+    }
+  }
+}

@@ -1,0 +1,743 @@
+{
+ "ticker": "VALN",
+ "name": "Valneva SE",
+ "exchange": "NasdaqGS",
+ "hq": "Lyon, France",
+ "website": "https://valneva.com",
+ "status": "independent",
+ "statusNote": "No offer, strategic review or listing notice was found in the filings and releases opened. The Pharmakon loan must be repaid in full on a change of control.",
+ "profile": "commercial_stage",
+ "oneLiner": "Valneva sells three travel vaccines at a loss and holds a royalty of 14% to 22% on Pfizer's Lyme disease vaccine, which missed the main goal of its Phase 3 and is under review in Europe and Canada.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $4.90 the diluted market value is $477M. With $226.6M of debt, $97.7M of cash and $12.8M of provisions, the market pays $619M for the vaccines. The model has $458M. That is $3.24 a share (-34%), and $1.45 after costs and new shares.",
+ "therapeuticAreas": [
+  "Infectious disease"
+ ],
+ "market": {
+  "price": 4.9,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 466.4,
+  "sharesBasicM": 95.189721,
+  "sharesDilutedM": 97.427,
+  "sharesNote": "All counts are in American depositary shares (ADS); one ADS is two ordinary shares. Basic: 190,379,441 ordinary shares at 30 Nov 2026 / 2 = 95.19M ADS. Diluted: plus 4,475,040 free shares (31 Dec 2025) / 2 = 2.24M, giving 97.43M. 3,401,001 of the free shares need performance goals; I count them all. Left out because they are above the price: 15,893,817 warrants at EUR 2.96 a share ($6.33 an ADS; EUR 47.0M if all are used) and 11,526,206 options at EUR 2.49 or more. The warrants end 30 days after a US approval of the Lyme vaccine, and otherwise in late March 2028; that moves to 30 Sep 2028 only if the FDA has accepted the filing and not approved by 1 Mar 2028. The same-day Paris close of EUR 2.315 x 2 x 1.0695 is $4.95, against $4.90 in New York. Only about 6% of the shares trade as ADS. The 205.2M often quoted is votes, not shares.",
+  "cashUSDm": 97.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "EUR 85.2M at 30 Sep 2026 plus EUR 6.2M received in October for the former Nantes site = EUR 91.4M x 1.0695 (European Central Bank, 24 Dec 2026) = $97.7M. All euro figures in this record use that rate. No later share sale or loan was found.",
+  "debtUSDm": 226.6,
+  "debtNote": "$215.0M Pharmakon loan at face value (carried at $205.2M): 9.00% fixed, interest only, due October 2030, secured on nearly all assets, no financial covenants. Plus EUR 4.0M of small loans at 30 Jun 2026 ($4.3M) and EUR 6.8M due to GSK in 2027 from an ended alliance ($7.3M). Left out: leases of EUR 25.0M, the 2% exit fee on the loan ($4.3M, in the cash schedule), and a EUR 9.7M Pfizer refund liability that the company expects to turn into revenue without paying cash. At the loan's carrying value the model value is $3.35; with the Pfizer refund liability counted as debt it is $3.14.",
+  "quarterlyOpexUSDm": 22,
+  "runwayGuidance": "\"Valneva continues to believe its current cash resources will be sufficient to support operations until the first potential Lyme disease vaccine milestone payments\" (24 Nov 2026). That is an event and not a date: the payment comes on a first sale, which the company assumes for autumn 2027. In August it said at least 12 months. Operations used EUR 44.4M in nine months of 2026, EUR 30.7M of it in the third quarter (derived). Quarterly costs shown are third-quarter research, selling and administration, EUR 21.0M.",
+  "ltmRevenueUSDm": 140.9,
+  "consensusPriceTargetUSD": 10.94,
+  "analystRatingSummary": "4 analysts, average target $10.94, median $12, from $4.75 to $15 (stockanalysis.com, 26 Dec 2026; secondary). Trailing revenue is EUR 131.7M (derived)."
+ },
+ "otherAssetsUSDm": -12.8,
+ "otherAssetsNote": "-$12.8M: provisions, about EUR 12.0M at 30 Sep 2026. The half-year note itemises EUR 14.7M at 30 Jun 2026: EUR 5.2M for a court case over the old Intercell merger, about EUR 8.3M for IXCHIQ plant and packaging commitments, and the rest. The balance sheet line for all provisions was EUR 20.8M then; the EUR 6.1M that the note does not itemise is left to the yearly spending. The September accounts have no notes, but the line fell to EUR 18.1M in the third quarter, when the company says it paid IXCHIQ cancellation fees. Taking that fall off gives 14.7 - (20.8 - 18.1) = 12.0, so that what was paid in the quarter is not taken off cash and again here. The split is my estimate: the fall could lie in the part not itemised. The first draft used the June figure. They are here because the yearly spending leaves out the one-off charges behind them. Without them the value is $3.38. Tax: the group pays almost none and reported EUR 899.6M of tax losses at the end of 2025. The tracker does not value them. With no tax at all the value would be $4.49, so this matters more here than for most companies; French rules limit use to EUR 1.0M a year plus half of the profit above that.",
+ "thesis": {
+  "bull": [
+   "The Lyme vaccine cut cases by 73% to 75% in Phase 3 and is under review in Europe and Canada. No rival has reached Phase 3.",
+   "Pfizer pays for and sells it. Up to $243M of payments and a 14% to 22% royalty would come with little cost to Valneva.",
+   "IXIARO is the only Japanese encephalitis vaccine approved in the US, with a new military contract of $53M to $75M over 18 months.",
+   "Research, selling and administration fell to EUR 21.0M in the third quarter from EUR 46.1M a year before (derived)."
+  ],
+  "bear": [
+   "The Lyme trial missed its primary endpoint, and no US filing was found by 26 Dec 2026.",
+   "Debt of $227M stands against $98M of cash, and the main loan falls due in October 2030.",
+   "Product sales fell 32% in nine months of 2026, to EUR 81.4M.",
+   "The gross margin on IXIARO fell to 54% and on DUKORAL to 24%.",
+   "IXCHIQ has lost its US and UK licences and costs more than it earns."
+  ],
+  "keyDebate": "Will the FDA accept a vaccine whose one trial missed, and will people take four doses? The model gives approval 58%. The model value reaches the price at odds of 93%, or at $1,350M of peak sales at the present odds."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Guided for the fourth quarter of 2026; acceptance in early 2027 (press report)",
+   "certainty": "guided",
+   "event": "Pfizer's update on the US filing of the Lyme vaccine, and FDA acceptance",
+   "assetId": "lb6v-lyme-vaccine",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "The filing is accepted for review with no request for another trial.",
+   "sourceUrl": "https://mfn.se/all/a/valneva/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates-945bb3f5"
+  },
+  {
+   "date": "2027-02-18",
+   "windowEnd": "2027-03-20",
+   "dateLabel": "February to March 2027 (my estimate from last year)",
+   "certainty": "estimated",
+   "event": "2026 sales, cash and 2027 guidance",
+   "assetId": "ixiaro-japanese-encephalitis",
+   "type": "Earnings",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "Product sales of EUR 135M or more, with the December military shipments paid for.",
+   "sourceUrl": "https://mfn.se/all/a/valneva/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates-945bb3f5"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-12-21",
+   "dateLabel": "Autumn 2027 (company assumption, from a call transcript)",
+   "certainty": "estimated",
+   "event": "European decision on the Lyme vaccine",
+   "assetId": "lb6v-lyme-vaccine",
+   "type": "EMA decision",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Approval from age 5 with no demand for a second efficacy trial.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/24/valneva-valn-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "From autumn 2027 (after a European approval)",
+   "certainty": "estimated",
+   "event": "First European sale and the first part of the $143M",
+   "assetId": "lb6v-lyme-vaccine",
+   "type": "Financial",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "Pfizer launches in Germany or France in 2027 and the first payment arrives before cash runs short.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/24/valneva-valn-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Around the turn of 2027/28 (my estimate: acceptance in early 2027 plus a standard review)",
+   "certainty": "estimated",
+   "event": "FDA decision on the Lyme vaccine",
+   "assetId": "lb6v-lyme-vaccine",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Approval in time for the 2028 season, followed by a CDC recommendation.",
+   "sourceUrl": "https://au.investing.com/news/stock-market-news/valneva-at-jefferies-global-healthcare-conference-lyme-vaccine-drives-focus-93CH-4774146"
+  },
+  {
+   "date": "2028-05-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "About end of May 2028 (18 months from 30 Nov 2026)",
+   "certainty": "estimated",
+   "event": "US Defense Department contract for IXIARO ends",
+   "assetId": "ixiaro-japanese-encephalitis",
+   "type": "Commercial",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "A follow-on contract of at least $35M a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026076154/a2026_11x30xixiaroxnewxdod.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lb6v-lyme-vaccine",
+   "drug": "Lyme disease vaccine (LB6V)",
+   "brand": "",
+   "codes": "VLA15, PF-07307405",
+   "indication": "Prevention of Lyme disease, age 5 and over",
+   "modality": "protein vaccine",
+   "target": "Outer surface protein A (OspA) of Borrelia, six serotypes",
+   "mechanism": "Antibodies against OspA, taken up by a feeding tick, are meant to stop the bacteria before they pass to the person.",
+   "stage": "Filed",
+   "stageDetail": "Filed in Europe (EMA validation announced 14 Aug 2026) and in Canada. \"Filed\" refers to those two. In the US there is no filing in the sources read: on 24 Nov 2026 it was still planned. The one Phase 3 efficacy trial missed its first planned analysis and met the second.",
+   "designations": "FDA Fast Track (July 2017)",
+   "rights": "Pfizer files, makes and sells it. Valneva receives tiered royalties of 14% to 22%, $143M on first commercial sales (three triggers across the US and Europe) and up to $100M on cumulative sales. \"There are no milestones upon approval\" (call of 24 Nov 2026, third-party transcript). Nothing of this is owed yet.",
+   "econType": "royalty",
+   "netMarginPct": 16,
+   "econNote": "16% of Pfizer's sales. The filing gives 14% to 22% but not the sales levels at which the rate rises; at $750M of peak sales I assume mostly the lower steps, and the original 2020 terms allowed offsets. At 14% the value is $2.99, at 19% $3.63, at 22% $4.02. Milestones: $143M is entered in the launch year and half of the $100M at peak, because the sales levels are not disclosed. The engine pays half of any sum at launch and half at peak, so I enter $220M: its present value before tax and odds ($143M) is close to that of the real timing ($146M). After tax and odds the milestones are worth $66M of the line and the royalty $201M. With the $143M alone the value is $3.14; with all $243M, $3.35.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "$750M, my estimate. US $440M: about 80M people live in high-risk areas (company); 0.8M start a course each year (1%) x 4 doses x $110 net, plus 0.8M yearly boosters at $110. Europe and Canada $308M: about 200M people in high-risk areas; 1.1M start a year x 4 doses x $55, plus 1.2M boosters. The sum is rounded. So the figure needs 1.9M new people every year. No price is known: Ticovac, Pfizer's tick-borne encephalitis vaccine, has a US cash price of about $320 a dose (search summary), and I take about a third of that as net. Published estimates run from about $525M (one bank, search summary) through \"above $1 billion\" (Pfizer, as Valneva quotes it) to $3B. I stay under $1B because the vaccine needs four doses over about 18 months, protection fell without a booster (press report), an earlier vaccine, LYMErix, was withdrawn in 2002 on low uptake, and US demand hangs on a CDC committee recommendation. At $525M the value is $2.63, at $1,000M $3.93, at $3,000M $9.44. Path from 2028: $2M, $59M, $176M, $327M, $486M, $627M, $723M, $750M, $750M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 7,
+   "loeYear": 2038,
+   "loeBasis": "2038.0. How long Pfizer pays was not found. Search extracts of the filings give patents to 2033 and 2035 and a newer family to 2038; the tables could not be opened. EU market protection of ten years from 2027 ends about 2037, twelve years of US exclusivity about 2040. With 2035 the value is $2.74, with 2040.3 $3.54.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 220,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 90,
+   "posRationale": "58%, against 90% for a plain filed drug and 60% for a Phase 3 trial not yet read. It is the chance of approval weighted by the sales behind it: Europe and Canada 70% ($308M of the peak, 41%) and the US 50% ($440M, 59%). What was missed: the first planned analysis of the one efficacy trial gave 73.2% with a lower bound of 15.8, and the bar the trial set itself was above 20. The result rests on few cases (a press report gives 4 against 15), and the second planned analysis cleared the bar after one more placebo case (company, press report). In February 2023 Pfizer dropped a large share of the US participants after breaches of good clinical practice at sites run by a third party (20-F); an application built on one trial has to answer for that. What is filed: Europe, where validation on 14 Aug 2026 says the file is complete and nothing about its merit, and Canada. Nothing is filed in the US: Pfizer guided to an update in the fourth quarter of 2026 and none was found by 26 Dec. What regulators have said: nothing in public. The company reports that the FDA wants post-marketing duties settled before it takes the file, that an advisory committee is expected and that no further trial is expected (press report, second-hand). For approval: the estimate is above 70% on both analyses, the second passed, antibody levels tracked with risk, safety looked clean and no vaccine exists. So Europe and Canada stand 20 points under a plain filed drug, and the US, with no file and a committee ahead, at even odds. The blend is below the rate for an unread Phase 3 because the result fell short of its own bar. At 25% the value is $1.69, at 40% $2.40, at 50% $2.87, at the first draft's 63% $3.48, at the plain 90% $4.76. The US committee's recommendation on use is in the sales figure and not here.",
+   "keyTrial": "VALOR (NCT05477524), age 5 and over, placebo-controlled, completed 7 Jan 2026. The registry gives 12,546 enrolled; the 20-F gives 9,437, probably because many US participants were dropped in 2023 over trial conduct at some sites (my reading).",
+   "efficacy": "First planned analysis (from 28 days after dose 4, second season): 73.2% fewer cases, 95% interval 15.8 to 93.5; the lower bound had to exceed 20, so it missed. Second planned analysis (from one day after dose 4): 74.8%, 21.7 to 93.9, met. Press, not confirmed: 4 cases against 15; 44.3% after three doses in season one; 18.6% in season three without a booster.",
+   "safety": "No safety concern identified at the analysis. In the trial of ages 5 to 17 serious events were 1.6% on vaccine and on placebo (42 of 2,648 and 14 of 885).",
+   "evidenceGaps": "Season-by-season results with intervals, how often boosters are needed, price, the royalty steps and term, the size of each first-sale payment, and any US filing.",
+   "nextCatalyst": "Word from Pfizer on the US filing, guided for the fourth quarter of 2026 and not found as of 26 Dec 2026; EMA decision, which the company assumes for autumn 2027.",
+   "competition": "No approved vaccine. Moderna mRNA-1982 is in Phase 2, Tarsus TP-05 (a pill) in Phase 2 and Tonix TNX-4800 (an antibody) before Phase 2. None has published efficacy in people. Antibiotics and tick avoidance are the present choice.",
+   "categoryName": "Lyme disease prevention",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "mRNA-1982 (Moderna), TP-05 (Tarsus), TNX-4800 (Tonix)",
+   "risks": [
+    "The FDA asks for another trial or refuses",
+    "A narrow or no CDC recommendation",
+    "Yearly boosters put people off",
+    "Pfizer decides timing, price and effort",
+    "Royalty offsets and term are not disclosed"
+   ],
+   "sources": [
+    {
+     "name": "Pfizer and Valneva: Phase 3 VALOR result (Form 6-K)",
+     "date": "2026.03.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026020495/lymephase3readoutpressrele.htm"
+    },
+    {
+     "name": "Valneva: EMA validates the Lyme vaccine filing",
+     "date": "2026.08.14",
+     "url": "https://valneva.com/press-release/pfizer-and-valnevas-lyme-disease-vaccine-candidate-marketing-authorization-application-validated-by-european-medicines-agency/"
+    },
+    {
+     "name": "Valneva nine-month 2026 results release",
+     "date": "2026.11.24",
+     "url": "https://mfn.se/all/a/valneva/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates-945bb3f5"
+    },
+    {
+     "name": "Valneva Form 20-F for 2025 (read in part)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/valn-20251231.htm"
+    },
+    {
+     "name": "Valneva Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.24",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/valneva-valn-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Investing.com report of a November 2026 conference (secondary)",
+     "date": "2026.11.17",
+     "url": "https://au.investing.com/news/stock-market-news/valneva-at-jefferies-global-healthcare-conference-lyme-vaccine-drives-focus-93CH-4774146"
+    },
+    {
+     "name": "European Biotechnology: $143M of Lyme payments awaited (secondary)",
+     "date": "2026.11.25",
+     "url": "https://european-biotechnology.com/latest-news/valneva-delays-next-shigella-trial-as-it-awaits-143m-in-lyme-vaccine-payments-from-pfizer/"
+    },
+    {
+     "name": "Healio: fuller VALOR results at IDWeek (secondary)",
+     "date": "2026.10.24",
+     "url": "https://www.healio.com/news/infectious-disease/20261024/lyme-disease-vaccine-shows-meaningful-efficacy-in-trial"
+    },
+    {
+     "name": "Medscape: VALOR results (search summary only; page not opened)",
+     "date": "2026.10",
+     "url": "https://www.medscape.com/viewarticle/investigational-lyme-disease-vaccine-shows-73-efficacy-good-2026a10019fe"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05477524: VALOR, Phase 3",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05477524"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07500506: fifth dose, Phase 3",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07500506"
+    },
+    {
+     "name": "Drugs.com: Ticovac cash price (search summary)",
+     "date": "2026.12.26",
+     "url": "https://www.drugs.com/price-guide/ticovac"
+    },
+    {
+     "name": "Valneva half-year 2024 release (Lyme contributions completed; LimmaTech terms)",
+     "date": "2024.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828024036881/h12024resultspressrelease.htm"
+    }
+   ]
+  },
+  {
+   "id": "ixiaro-japanese-encephalitis",
+   "drug": "IXIARO / JESPECT (Japanese encephalitis vaccine)",
+   "brand": "IXIARO, JESPECT",
+   "codes": "IC51",
+   "indication": "Prevention of Japanese encephalitis in travellers and the military, from two months of age",
+   "modality": "inactivated vaccine",
+   "target": "Japanese encephalitis virus",
+   "mechanism": "Killed virus with an aluminium adjuvant, two doses.",
+   "stage": "Approved",
+   "stageDetail": "On sale in the US, EU, Canada, the UK and elsewhere. The only such vaccine approved in the US. After an inspection in February 2026 the FDA refused to approve the new Almeida plant (complete response letter); the older Manson plant stays licensed for the US.",
+   "designations": "",
+   "rights": "Owned. Sold by Valneva itself for about three quarters of sales in 2025; CSL Seqirus sells it in Germany from January 2026.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "35% of sales before tax: gross margin 57% less about 22% for selling. The reported gross margin was 54.0% in nine months of 2026 and 59.6% in 2025; the third quarter alone was about 44% (derived). Marketing and distribution was 24% of product sales over four quarters, IXCHIQ's costs included, so I use a little less. Idle plant cost and head office are in the yearly spending. At 25% the value is $2.77, at 45% $3.72.",
+   "peakSalesUSDm": 95,
+   "peakSalesBasis": "$95M, level: midway between 2025 (EUR 98.4M) and the four quarters to September 2026 (EUR 78.9M, or $84M). Third-quarter sales were EUR 10.8M (derived), down from EUR 19.6M. The company's 2026 guidance needs EUR 53.6M to 68.6M of product sales in the fourth quarter, against EUR 38.5M a year before. That rests on December shipments to the US Defense Department, which I do not annualise. The contract of 30 Nov 2026 is worth $53M to $75M over 18 months, or $35M to $50M a year, against $32.8M for the 12 months before, so the military part looks steady and the travel part is falling. At $84M the value is $3.07, at $105M $3.40.",
+   "currentAnnualSalesUSDm": 84,
+   "launchYear": 2009.3,
+   "yearsToPeak": 19,
+   "loeYear": 2034,
+   "loeBasis": "2034.0. The US and European patents found run to 2032 (Google Patents) and cover the formulation. A copy would need its own trials and plant, so I add about two years. IMOJEV, now with Substipharm, could enter travel markets (20-F). With 2032.3 the value is $3.05, with 2036 $3.43.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. The plant problem is a supply risk, not a licence risk: the 20-F note expects no material US shortage, while its risk section is reported to say one may occur.",
+   "keyTrial": "No active company trial.",
+   "efficacy": "Licensed on antibody levels; the trial data were not opened for this record.",
+   "safety": "No new safety finding in the sources read.",
+   "evidenceGaps": "The military share of sales, doses and price per dose; when the FDA will look at Almeida again.",
+   "nextCatalyst": "Fourth-quarter sales, which show whether the December shipments went out.",
+   "competition": "None approved in the US, EU or Canada. IMOJEV shares Australia; local vaccines in Asia.",
+   "categoryName": "Japanese encephalitis vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "IMOJEV (Substipharm); Asian vaccines",
+   "risks": [
+    "Travel demand keeps falling",
+    "The military orders less or later",
+    "Plant findings at Livingston limit supply",
+    "Vaccine is made at one site"
+   ],
+   "sources": [
+    {
+     "name": "Valneva nine-month 2026 results release",
+     "date": "2026.11.24",
+     "url": "https://mfn.se/all/a/valneva/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates-945bb3f5"
+    },
+    {
+     "name": "Valneva: US Defense Department contract (Form 6-K)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026076154/a2026_11x30xixiaroxnewxdod.htm"
+    },
+    {
+     "name": "Valneva Form 20-F for 2025 (read in part)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/valn-20251231.htm"
+    },
+    {
+     "name": "Form 20-F for 2025: events after year-end (Almeida, IXCHIQ)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/R43.htm"
+    },
+    {
+     "name": "Valneva half-year 2026 report (Form 6-K)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026056525/valn-20260630.htm"
+    },
+    {
+     "name": "CDC: Japanese encephalitis vaccine",
+     "date": "2026.12.26",
+     "url": "https://www.cdc.gov/japanese-encephalitis/hcp/vaccine/index.html"
+    },
+    {
+     "name": "Google Patents: US 9,884,115 (IXIARO composition)",
+     "date": "2026.12.26",
+     "url": "https://patents.google.com/patent/US9884115B2/en"
+    }
+   ]
+  },
+  {
+   "id": "dukoral-cholera",
+   "drug": "DUKORAL (cholera and travellers' diarrhoea vaccine)",
+   "brand": "DUKORAL",
+   "codes": "",
+   "indication": "Prevention of cholera; in Canada and some other countries also diarrhoea from ETEC bacteria",
+   "modality": "inactivated vaccine",
+   "target": "Vibrio cholerae and its toxin",
+   "mechanism": "Killed bacteria with a toxin fragment, taken by mouth.",
+   "stage": "Approved",
+   "stageDetail": "On sale in Canada, Europe, Australia and elsewhere, not in the US. EU approval 2004.",
+   "designations": "",
+   "rights": "Owned; made in Solna, Sweden. CSL Seqirus sells it in Germany.",
+   "econType": "owned",
+   "netMarginPct": 18,
+   "econNote": "18% of sales before tax: gross margin 40% less about 22% for selling. The reported gross margin fell to 24.3% in nine months of 2026 (33.3% in 2025, 52.3% in nine months of 2025) on failed batches and stock revaluation. I assume part of that is repaired. The yearly spending carries the gap to today's margin.",
+   "peakSalesUSDm": 32,
+   "peakSalesBasis": "$32M, level with the last four quarters (EUR 30.2M). Sales were EUR 32.3M in 2024 and EUR 31.9M in 2025.",
+   "currentAnnualSalesUSDm": 32,
+   "launchYear": 2004.3,
+   "yearsToPeak": 23,
+   "loeYear": 2034,
+   "loeBasis": "2034.0. No patent was found. The vaccine dates from 1991 and is protected by know-how and a small market; I use the same year as IXIARO.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved.",
+   "keyTrial": "Field trial in Bangladesh, 89,596 people.",
+   "efficacy": "85% against cholera at six months and 57% in the second year; 67% against LT-ETEC for three months and none after (20-F).",
+   "safety": "No new finding in the sources read.",
+   "evidenceGaps": "How soon the plant returns to its old margin.",
+   "nextCatalyst": "Margin in the 2026 results.",
+   "competition": "Vaxchora (Bavarian Nordic), cholera only.",
+   "categoryName": "Cholera vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Vaxchora; Shancol and Euvichol in endemic markets",
+   "risks": [
+    "Batches fail again",
+    "Canada is over half of sales",
+    "Vaxchora takes share"
+   ],
+   "sources": [
+    {
+     "name": "Valneva nine-month 2026 results release",
+     "date": "2026.11.24",
+     "url": "https://mfn.se/all/a/valneva/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates-945bb3f5"
+    },
+    {
+     "name": "Valneva Form 20-F for 2025 (read in part)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/valn-20251231.htm"
+    },
+    {
+     "name": "Valneva 2025 results release",
+     "date": "2026.03.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026019159/a2026_03x18xfyx2025xresult.htm"
+    }
+   ]
+  },
+  {
+   "id": "ixchiq-chikungunya",
+   "drug": "IXCHIQ (chikungunya vaccine)",
+   "brand": "IXCHIQ",
+   "codes": "VLA1553",
+   "indication": "Prevention of chikungunya",
+   "modality": "live-attenuated vaccine",
+   "target": "Chikungunya virus",
+   "mechanism": "One dose of a weakened live virus.",
+   "stage": "Approved",
+   "stageDetail": "Licensed in the EU and Canada (12 and over, with restrictions) and Brazil (18 to 59). US licence suspended 22 Aug 2025 and withdrawn in January 2026. UK licence revoked, announced 7 Oct 2026.",
+   "designations": "",
+   "rights": "Owned. Instituto Butantan fills and sells it in Brazil; terms not found. The Serum Institute licence ended on 31 Dec 2025.",
+   "econType": "owned",
+   "netMarginPct": 5,
+   "econNote": "5%: close to nothing. The gross margin was negative in 2026: EUR 15.3M lost in nine months, of which EUR 14.5M was cancellation fees and stock written down.",
+   "peakSalesUSDm": 10,
+   "peakSalesBasis": "$10M, already cut for the risk that more licences go: about $20M if the EU, Canadian and Brazilian licences last, at even odds. Sales were EUR 8.4M in 2025, EUR 4.4M in nine months of 2026 and about nil in the third quarter (derived). Brazil would buy at a low price; up to 500,000 doses there are donated. At $20M the value is $3.26; with the product gone, $3.22.",
+   "currentAnnualSalesUSDm": 5.6,
+   "launchYear": 2024.2,
+   "yearsToPeak": 6,
+   "loeYear": 2034,
+   "loeBasis": "2034.0. Process patents run to 2038 (Google Patents), but a safer rival is already on sale.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved where stated. The risk of losing more licences is in the sales figure, because the engine treats an approved drug as certain.",
+   "keyTrial": "NCT04546724, 4,128 adults.",
+   "efficacy": "98.9% (263 of 266) reached the antibody threshold at day 28; no efficacy against disease has been measured.",
+   "safety": "A company review of about 55,900 doses to August 2025 lists 35 serious events and three deaths, one with vaccine-strain encephalitis. The EU added aseptic meningitis in healthy young adults in March 2026.",
+   "evidenceGaps": "Brazil price and volume; outcome of the EU six-monthly safety review (only the company's word that the licence was kept).",
+   "nextCatalyst": "Company decision on the product's future; no date.",
+   "competition": "Vimkunya (Bavarian Nordic), not live, licensed in the US, EU and Canada.",
+   "categoryName": "Chikungunya vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Vimkunya (Bavarian Nordic)",
+   "risks": [
+    "More licences restricted or withdrawn",
+    "Further plant and stock charges",
+    "Claims over harm"
+   ],
+   "sources": [
+    {
+     "name": "Valneva: UK licence for IXCHIQ revoked",
+     "date": "2026.10.07",
+     "url": "https://mfn.se/all/a/valneva/valneva-provides-update-on-ixchiq-r-in-the-united-kingdom-0577f710"
+    },
+    {
+     "name": "Valneva: US licence and trial permit for IXCHIQ withdrawn",
+     "date": "2026.01.19",
+     "url": "https://valneva.com/press-release/valneva-provides-update-on-chikungunya-vaccine-ixchiq/"
+    },
+    {
+     "name": "Valneva nine-month 2026 results release",
+     "date": "2026.11.24",
+     "url": "https://mfn.se/all/a/valneva/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates-945bb3f5"
+    },
+    {
+     "name": "Valneva Form 20-F for 2025 (read in part)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/valn-20251231.htm"
+    },
+    {
+     "name": "Lancet: IXCHIQ Phase 3",
+     "date": "2023.06.24",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37321235/"
+    },
+    {
+     "name": "Vaccine: IXCHIQ safety review (company authors)",
+     "date": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41863914/"
+    },
+    {
+     "name": "Agencia Brasil: local filling of the chikungunya vaccine",
+     "date": "2026.05.05",
+     "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2026-05/brazil-produce-chikungunya-vaccine"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Valneva nine-month 2026 results release",
+   "date": "2026.11.24",
+   "url": "https://mfn.se/all/a/valneva/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates-945bb3f5"
+  },
+  {
+   "name": "Valneva statements at 30 Sep 2026 (Form 6-K, no notes)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026075913/val-20260930.htm"
+  },
+  {
+   "name": "Valneva half-year 2026 report (Form 6-K)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026056525/valn-20260630.htm"
+  },
+  {
+   "name": "Half-year 2026 report: borrowings note",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026056525/R22.htm"
+  },
+  {
+   "name": "Half-year 2026 report: refund liabilities note",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026056525/R25.htm"
+  },
+  {
+   "name": "Half-year 2026 report: provisions note",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026056525/R26.htm"
+  },
+  {
+   "name": "Half-year 2026 report: balance sheet",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026056525/R4.htm"
+  },
+  {
+   "name": "Valneva Q1 2026 results release (guidance cut)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026034662/q126resultspr.htm"
+  },
+  {
+   "name": "Valneva 2025 results release",
+   "date": "2026.03.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026019159/a2026_03x18xfyx2025xresult.htm"
+  },
+  {
+   "name": "Valneva Form 20-F for 2025 (read in part)",
+   "date": "2026.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/valn-20251231.htm"
+  },
+  {
+   "name": "Form 20-F for 2025: options and free shares",
+   "date": "2026.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/R31.htm"
+  },
+  {
+   "name": "Valneva 6-K: Pharmakon loan agreement",
+   "date": "2025.10.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828025044260/a6-kpharmakonloanagreement.htm"
+  },
+  {
+   "name": "Valneva prospectus: warrants (424B3)",
+   "date": "2026.06.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000199937126012935/valn-424b3_061626.htm"
+  },
+  {
+   "name": "Valneva release: reserved offering",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026029000/projectvistapr.htm"
+  },
+  {
+   "name": "Valneva: shareholder structure at 30 Nov 2026",
+   "date": "2026.11.30",
+   "url": "https://valneva.com/investors/shareholder-structure/"
+  },
+  {
+   "name": "European Central Bank: euro reference rates",
+   "date": "2026.12.24",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "name": "Pfizer and Valneva: Phase 3 VALOR result (Form 6-K)",
+   "date": "2026.03.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026020495/lymephase3readoutpressrele.htm"
+  },
+  {
+   "name": "Valneva: EMA validates the Lyme vaccine filing",
+   "date": "2026.08.14",
+   "url": "https://valneva.com/press-release/pfizer-and-valnevas-lyme-disease-vaccine-candidate-marketing-authorization-application-validated-by-european-medicines-agency/"
+  },
+  {
+   "name": "Valneva Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.11.24",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/valneva-valn-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Investing.com report of a November 2026 conference (secondary)",
+   "date": "2026.11.17",
+   "url": "https://au.investing.com/news/stock-market-news/valneva-at-jefferies-global-healthcare-conference-lyme-vaccine-drives-focus-93CH-4774146"
+  },
+  {
+   "name": "European Biotechnology: $143M of Lyme payments awaited (secondary)",
+   "date": "2026.11.25",
+   "url": "https://european-biotechnology.com/latest-news/valneva-delays-next-shigella-trial-as-it-awaits-143m-in-lyme-vaccine-payments-from-pfizer/"
+  },
+  {
+   "name": "Healio: fuller VALOR results at IDWeek (secondary)",
+   "date": "2026.10.24",
+   "url": "https://www.healio.com/news/infectious-disease/20261024/lyme-disease-vaccine-shows-meaningful-efficacy-in-trial"
+  },
+  {
+   "name": "Medscape: VALOR results (search summary only; page not opened)",
+   "date": "2026.10",
+   "url": "https://www.medscape.com/viewarticle/investigational-lyme-disease-vaccine-shows-73-efficacy-good-2026a10019fe"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05477524: VALOR, Phase 3",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05477524"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07500506: fifth dose, Phase 3",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07500506"
+  },
+  {
+   "name": "Drugs.com: Ticovac cash price (search summary)",
+   "date": "2026.12.26",
+   "url": "https://www.drugs.com/price-guide/ticovac"
+  },
+  {
+   "name": "Valneva half-year 2024 release (Lyme contributions completed; LimmaTech terms)",
+   "date": "2024.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828024036881/h12024resultspressrelease.htm"
+  },
+  {
+   "name": "Valneva: US Defense Department contract (Form 6-K)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026076154/a2026_11x30xixiaroxnewxdod.htm"
+  },
+  {
+   "name": "Form 20-F for 2025: events after year-end (Almeida, IXCHIQ)",
+   "date": "2026.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/R43.htm"
+  },
+  {
+   "name": "Google Patents: US 9,884,115 (IXIARO composition)",
+   "date": "2026.12.26",
+   "url": "https://patents.google.com/patent/US9884115B2/en"
+  },
+  {
+   "name": "CDC: Japanese encephalitis vaccine",
+   "date": "2026.12.26",
+   "url": "https://www.cdc.gov/japanese-encephalitis/hcp/vaccine/index.html"
+  },
+  {
+   "name": "Valneva: UK licence for IXCHIQ revoked",
+   "date": "2026.10.07",
+   "url": "https://mfn.se/all/a/valneva/valneva-provides-update-on-ixchiq-r-in-the-united-kingdom-0577f710"
+  },
+  {
+   "name": "Valneva: US licence and trial permit for IXCHIQ withdrawn",
+   "date": "2026.01.19",
+   "url": "https://valneva.com/press-release/valneva-provides-update-on-chikungunya-vaccine-ixchiq/"
+  },
+  {
+   "name": "Lancet: IXCHIQ Phase 3",
+   "date": "2023.06.24",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37321235/"
+  },
+  {
+   "name": "Vaccine: IXCHIQ safety review (company authors)",
+   "date": "2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41863914/"
+  },
+  {
+   "name": "Agencia Brasil: local filling of the chikungunya vaccine",
+   "date": "2026.05.05",
+   "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2026-05/brazil-produce-chikungunya-vaccine"
+  },
+  {
+   "name": "Valneva: Shigella vaccine Phase 2 results (Form 6-K)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026073616/a2026_11x09xs4v2xinfant-ch.htm"
+  },
+  {
+   "name": "Yahoo Finance chart data: VALN daily closes (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/VALN?range=1y&interval=1d"
+  },
+  {
+   "name": "stockanalysis.com: analyst targets (secondary)",
+   "date": "2026.12.26",
+   "url": "https://stockanalysis.com/stocks/valn/forecast/"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from three fact files (finance, marketed vaccines, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts, and the 20-F's contracts and patent sections could not be reached. Euros are converted at 1.0695, the European Central Bank rate of 24 Dec 2026.\n\nWhat the market pays: 97.43M diluted ADS x $4.90 = $477M, plus $226.6M of debt less $97.7M of cash = $606M, plus $12.8M of provisions = $619M for the vaccines. The model has $458M: Lyme $267M, IXIARO $161M, DUKORAL $28M, IXCHIQ $2M. The spending the lines leave out has a present value of $327M. With the travel vaccines at model value, the price holds $428M for the Lyme vaccine, before any charge for that spending.\n\nThe share price in 2026. The ADS ended 2025 at $8.82 and closed at $11.39 on 10 Mar. They fell 37.1% on 23 Mar 2026, from $10.32 to $6.49, the day the Lyme result was published. They rose 26.2% on 14 Aug, to $7.13, the day the European filing was validated. The low of $4.55 was on 21 Dec, and the last close is $4.90. Closes are from a data site (secondary). This says what each move followed, not why.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): vaccines $458M, cash less debt -$129M, provisions -$13M: $316M, $3.24 a share (-34%). After costs $1.45 (-70%); stress test $1.39 (-72%); stress test after costs $0.46 (-91%).\n\nSensitivities, value a share (after costs in brackets, the yearly spending and the raise held). Lyme odds 25% $1.69 ($0.43), 40% $2.40 ($0.86), 50% $2.87 ($1.18), the first draft's 63% $3.48 ($1.63), the plain 90% for a filed drug $4.76 ($2.65); certain, which is also every approval certain, $5.23 ($2.98); failed everywhere $0.51 ($0.00). Lyme peak sales halved $2.21 ($0.74), doubled $5.31 ($3.03). Split into two lines with Europe from late 2027 and the US from early 2028 $3.38 ($1.55); the same with the US two years after Europe $3.09 ($1.34); the US refused $2.05 ($0.64). Launch of the single line a year later $2.85 ($1.16). IXIARO and DUKORAL sales 20% lower $2.86 ($1.17). Discount rate 9% $3.66 ($1.70), 12% $2.88 ($1.24). Yearly spending 20% higher $1.09 after costs, 20% lower $1.81. The raise priced at half the share price ($2.45) $1.26 after costs. Lyme certain with its sales doubled $8.79 ($5.24).\n\nWhat the price needs. At the present sales figure the model value equals $4.90 at Lyme odds of 93%. At 58% it needs $1,350M of peak sales; with approval certain, $680M. After costs, even with approval certain, it needs $1,390M.\n\nOne Lyme line. The stage is Europe and Canada's; the launch year (2028.3) follows the US, where I place 59% of sales. A US review that starts in early 2027 ends around the turn of the year, and the CDC committee must then act. Europe would come some months earlier; the split run above shows that costs little. The first payment from Pfizer matters most for cash, and the whole $143M is weighted by the odds of approval and placed in 2028.\n\nNo line for earlier work. The Shigella vaccine S4V2 met its goal in a trial that infected volunteers on purpose (97 in the registry, about 120 in the release), against one strain of four; no efficacy figure was published. It needs at least one more Phase 2-type study, which waits for the Lyme outcome, so it is not near a trial meant to support approval. The company puts its market above $500M a year. The licence costs up to EUR 40M of milestones and a low double-digit royalty. Zika waits for outside money, Epstein-Barr is before the clinic, and the C. difficile vaccine was licensed out in March 2026. Third-party vaccines (EUR 2.4M in nine months) are ending and are left out.\n\nNo double counting. The $143M and half of the $100M are in the Lyme line only. The refund liability to Pfizer is in neither debt nor revenue. Idle plant cost and head office are in the yearly spending, not in the margins. One-off IXCHIQ charges are in provisions, at the September balance so that fees paid in the third quarter are not taken off twice, and not in the yearly spending. The loan is debt at face value, and its interest is only in the cash schedule behind the raise. The warrants' EUR 47.0M is not counted, because they are above the price.\n\nAgainst other records. The Tarsus record gives the same VALOR figures. For its pill it takes about 3M high-risk US adults, 15% of whom use it each season. I start from the 80M who live in high-risk areas, children included, because a vaccine is offered more widely; 0.8M starts and 0.8M boosters a year is about 2% of them, against its 0.45M users. If the vaccine were held to Tarsus's group, sales would be far lower. The Tarsus record gives no date for the European decision; the company's assumption is autumn 2027.\n\nAgainst the first-pass row. It had Lyme peak sales of $2,000M at 65% odds, a 2027 launch and 17% kept, a Phase 3 not yet read out, cash of $190M and debt of $110M, IXCHIQ at $100M and travel vaccines at $160M. Its Lyme inputs alone in this record give $10.45. The odds are lower here (58% against 65%), for a reason the row could not know: the trial has since missed its first goal. The gap comes from peak sales, cash ($98M), debt ($227M) and IXCHIQ (sales near nil).\n\nNot confirmed from a primary source: that nothing is paid on approval, and the autumn 2027 timing (transcript and press); the US filing timing (press); the 4 against 15 cases and the results by season (search summary); the royalty steps, offsets and term; patent years for the Lyme vaccine; the size of each first-sale payment. A search on 26 Dec 2026 found no US filing; the company's release list and the SEC's list of its filings both end on 30 Nov 2026, and Pfizer's own site could not be opened. The final budget of the VALOR trial is not settled (transcript); Valneva's agreed contributions ended in 2024, so no cost is entered.\n\nSecond check, 26 Dec 2026 (a review of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source, the nine-month release, the balance sheets of 30 Jun and 30 Sep 2026 and the half-year provisions note opened at the SEC, and the Tarsus and Novavax records). Two inputs changed, and the raise with them. (1) Lyme odds are 58%, where the draft had 63% (Europe and Canada 70% from 75%, the US 50% from 55%). The draft counted the European validation as a point in favour, and validation only says the file is complete. Its reasons left out the US participants Pfizer dropped in 2023 after breaches of good clinical practice at some sites. And the update on the US filing that Pfizer guided for the fourth quarter of 2026 had not come by 26 Dec, nine months after the result. A trial that fell short of its own bar should not leave the odds above the 60% the tracker gives a Phase 3 not yet read; the draft's 63% did. (2) Provisions are $12.8M, where the draft had $15.7M: the draft took the June figure, and the balance sheet line fell by EUR 2.7M in the third quarter, when IXCHIQ cancellation fees were paid out of the cash the model counts. (3) The raise, rebuilt on the same cash schedule, is $275M, where the draft had $265M: less of the $143M and of the royalty arrives at the lower odds. The model value moved from $3.45 to $3.24 a share, the value after costs from $1.58 to $1.45, the stress test from $1.47 to $1.39 and the stress test after costs from $0.47 to $0.46. Checked and kept: cash (EUR 85.2M plus the Nantes proceeds; no release or SEC filing after 30 Nov 2026); debt at the loan's face value with the GSK payment, and the Pfizer refund liability left out because the company expects to settle it as revenue; the ADS count, with warrants and options above the price; peak sales of $750M, between the lowest published estimate and Pfizer's own, on a US price that no source gives; the 16% royalty; the $143M weighted by the odds and placed in the launch year with half of the $100M; the three travel vaccine lines; yearly spending of $83M for five years, rebuilt by hand from the third-quarter cost lines (operating result -$45M, model profit $35M); the cash schedule behind the raise, rebuilt year by year, with the loan repaid in October 2030 as in the tracker's other checked records with debt due inside the period; the grades and the read. The three corrections of the source check are in the record: the warrant extension needs an accepted FDA filing, the $143M is due on first sales and not on approval, and no continuing share of Lyme costs is charged. The value after costs rests on the tracker's rule for new shares: with no new money the spending leaves -$0.11 an ADS, and the $1.45 exists only because 84.7M new ADS are counted at $3.24 each. Not confirmed from a primary source: as listed above; also what the provisions of 30 Sep 2026 consist of (the accounts at that date have no notes), and any news after 30 Nov 2026 beyond the two lists read.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $619M for the vaccines and the model has $458M. The shares fell 37% in a day when the Lyme trial missed its goal, and debt is more than twice cash. The value is $3.24 a share, and $1.45 after costs and new shares.",
+  "marketFears": [
+   "The FDA does not accept one trial that missed",
+   "Cash runs short before Pfizer's first payment",
+   "Travel vaccine sales keep falling",
+   "Low uptake of a four-dose vaccine"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA accepts the Lyme filing (early 2027, press report)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "European decision (company assumption)",
+    "date": "2027-12-21"
+   },
+   {
+    "event": "FDA decision (my estimate)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "Lyme fails everywhere: $0.51 a share before costs, $0.00 after.",
+   "The US refuses and Europe approves: $2.05.",
+   "Lyme sales half my figure: $2.21.",
+   "Travel vaccines 20% lower: $2.86."
+  ],
+  "financing": "The company says cash lasts until the first Lyme payment. On the third-quarter cost rate and the model's odds, year-end cash runs: $83M at the end of 2026, $2M at the end of 2027, $32M at the end of 2028, -$15M at the end of 2029, -$267M at the end of 2030, -$270M at the end of 2031. So cash is about gone at the end of 2027 without a payment from Pfizer, and the $215.0M loan cannot be repaid in October 2030 from the model's income. The model counts $275M of new money; with the loan refinanced it would be $75M. If the Lyme vaccine failed, $51M would be missing by the end of 2028 even with the loan left in place. The warrants bring EUR 47.0M only above EUR 2.96 a share. What today's holders keep: on the model the spending uses up what the ADS are worth (-$0.11 an ADS with no new money), and after a raise of $275M at the model value they would hold 53% of the company.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $3.24 a share against $4.90 (-34%), $1.45 after costs (-70%), $1.39 under the stress test and $0.46 with both. Even a certain approval gives $5.23 before costs and $2.98 after. At the model's odds the value reaches the price only with about $1,350M of Lyme sales a year, against $750M here."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Royalty on Pfizer's Lyme disease vaccine",
+  "reason": "The grade follows the ownership test: the asset that matters most belongs to a partner, who sets price, timing and effort, and pays 14% to 22%. It is not approved and its trial missed the first goal. The vaccines Valneva owns are small; IXIARO's patents end in 2032 and its sales and margin are falling. If the Lyme vaccine is approved and recommended in the US, a royalty into the late 2030s would support a better grade.",
+  "exclusivityThrough": "about 2038 (Lyme, estimate); 2032 (IXIARO patents)",
+  "threats": [
+   "US refusal or a weak recommendation",
+   "Pfizer's choices",
+   "Rival travel vaccines",
+   "The secured loan"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "_method": "README, \"Cost estimates for companies with drugs on the market\", worked with costmodel2.js on gen/inputs.js: revenue 130.4, costs 175.7, stock pay 5.8. Sales are the last four quarters and not the third quarter x 4, because military orders make single quarters lumpy; research, selling and administration are the third quarter x 4.",
+  "annualUSDm": 83,
+  "annualBasis": "$83M a year, from the tracker's cost calculator. Costs $176M: research, selling and administration at the third-quarter rate (EUR 7.6M + 6.5M + 6.9M = EUR 21.0M, x 4 = $90M); cost of sales at nine-month 2026 margins ($68M); idle plant and other unallocated making cost (EUR 12.2M in nine months, $17M a year). Revenue $130M: the three vaccines over the last four quarters, plus research tax credits and grants and small royalties. The operating result on that footing is -$45M, while the model credits $35M of profit, so $81M a year is not charged. With costs flat the gap is $81M in 2026, $80M in 2027, $79M in 2028, $79M in 2029, $79M in 2030, $79M in 2031; with 3% growth $81M in 2026, $82M in 2027, $84M in 2028, $87M in 2029, $91M in 2030, $94M in 2031. The midpoint has a present value of $327M. Left out: cancellation fees, stock write-downs and other one-off IXCHIQ items. Restructuring (EUR 3.2M in nine months) could not be placed by quarter, so any part in the third quarter stays in. Interest is not here, because the loan is counted at face value. Stock pay of $6M is inside; without it $77M a year and $1.58 after costs. If gross margins recover to the levels the lines use, $75M a year and $1.62; if the idle plant is filled as well, $57M and $2.01. The third quarter was the cheapest of the year: research, selling and administration cost EUR 30.4M, 28.7M and 21.0M in the three quarters (derived), and research alone fell from EUR 15.0M to 7.6M. If the rate settled at EUR 25M a quarter, the charge would be $101M a year and the value after costs $1.06. The company guides to lower cash use from the fourth quarter but gave no 2027 cost figure. What it buys: head office, plants, Shigella and early research.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the limit the rule sets. The gap does not close: the model already credits the royalty in full, and in 2031 the gap is still $79M with costs flat. Costs charged for three years only give $2.06.",
+  "raiseUSDm": 275,
+  "raiseBasis": "The shortfall of a cash schedule to the end of 2031. It starts from $97.7M; adds the model's profit on the three vaccines, 58% of the Lyme royalty and 58% of the $143M in 2028; takes off the uncharged costs less stock pay, 9% interest on the loan ($19.4M a year), the provisions, the GSK payment and the small loans in 2027, and the $215.0M loan with its $4.3M exit fee in October 2030. Taxes and interest earned are left out. Year-end cash: $83M at the end of 2026, $2M at the end of 2027, $32M at the end of 2028, -$15M at the end of 2029, -$267M at the end of 2030, -$270M at the end of 2031. The largest shortfall, $270.5M, is entered as $275M, the next $5M up. Repaying debt that falls due inside the period is the practice of the tracker's checked records (Novavax, Inhibrx, Mesoblast); new borrowing in 2030 is not contracted. With the loan refinanced on the same terms the raise is $75M and the value after costs $0.53. How the value after costs arises: equity on the model is $316M and the spending has a present value of $327M, which leaves -$11M, or -$0.11 an ADS with no new money. On the model the spending uses up what today's ADS are worth. The tracker's rule then adds the $275M raised and counts the new ADS at $3.24, the lower of the price and the model value: 84.7M new ADS beside 97.4M, so today's holders keep 53% of $264M, which is $1.45 an ADS. That figure exists only because the buyers pay $3.24 for ADS that the same sum values at $1.45, so a larger raise lifts it. It is the tracker's convention, not a forecast; at half the share price the figure is $1.26.",
+  "_checkNote": "Second check, 26 Dec 2026. Kept: $83M a year to 2031.9. Rebuilt by hand: revenue $130M on the lines' own starting sales; costs $176M (third-quarter research, selling and administration of EUR 21.0M x 4, read again in the nine-month release; cost of sales at nine-month margins; idle plant); operating result -$45M; profit the model credits $35M; gap $81M. Interest, one-off IXCHIQ charges and third-party vaccines are out; stock pay is in. The five-year end stands with the gap still open, because the royalty is credited in full on both sides. Added: the third quarter was the cheapest of the year, with the charge at EUR 25M a quarter beside it. Changed: the raise, from $265M to $275M, on the same schedule at Lyme odds of 58% in place of 63% and provisions of $12.8M in place of $15.7M. The schedule was rebuilt year by year; it repays the $215.0M loan and its exit fee in October 2030, as the tracker's checked records do. The basis now shows how the value after costs arises and what today's holders keep. Not in the schedule: taxes, interest earned, capital spending, the EUR 47.0M from warrants (above the price) and the up to $100M of sales payments."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "lb6v-lyme-vaccine",
+  "drug": "LB6V (VLA15, PF-07307405)",
+  "indication": "Prevention of Lyme disease",
+  "evidence": "One placebo-controlled Phase 3: 73.2% fewer cases (15.8 to 93.5), short of the planned lower bound of 20; the second planned analysis gave 74.8% (21.7 to 93.9) and passed.",
+  "vsStandard": "No vaccine is approved. LYMErix, on the same target, was sold from 1998 to 2002.",
+  "mechanism": "Antibodies to OspA were already the basis of a licensed vaccine, and higher antibody levels went with lower risk in this trial.",
+  "path": "Under review in Europe and Canada; US filing planned, with an advisory committee expected (press report).",
+  "risk": "The trial missed its first goal on few cases, protection seems to need boosters, and the FDA has not accepted a filing.",
+  "provesIt": {
+   "event": "FDA decision (my estimate)",
+   "date": "2028-04-30"
+  }
+ }
+}

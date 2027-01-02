@@ -1,0 +1,715 @@
+{
+ "ticker": "DNTH",
+ "name": "Dianthus Therapeutics, Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "New York, New York, and Waltham, Massachusetts",
+ "website": "https://dianthustx.com",
+ "status": "independent",
+ "statusNote": "Independent. The SEC filing list to 22 Dec 2026 shows no merger, tender offer or change of control. On 6 Dec 2026 the board changed the severance terms of the chief executive, the head of research and development and the finance chief: 2.0 or 1.5 times salary and bonus, with all equity vesting, if they are dismissed around a sale of the company. No arrival or departure of a senior officer was filed in the last six months. One officer filed notices of proposed sale for 58,067 shares (21 Dec) and 96,284 shares (22 Dec). The company came to the market in September 2023 through a merger with Magenta Therapeutics and a 1-for-16 reverse split.",
+ "profile": "clinical_stage",
+ "oneLiner": "Dianthus has one drug that carries its value, claseprubart, an antibody injected at home that blocks the start of the complement cascade. It is in Phase 3 in myasthenia gravis and CIDP and heading for Phase 3 in multifocal motor neuropathy.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $100 the market value is $6,213.2M ($6,641.9M on diluted shares). Less $1,620.0M of cash and with no debt, the market pays about $4,593M to $5,022M for the drugs. The model puts them at $1,480.0M: myasthenia gravis $936.6M, CIDP $378.8M and multifocal motor neuropathy $164.6M. That is $46.67 a share (-53%). The spending those lines leave out has a present value of $829.2M; after it the value is $34.19 (-66%). For the model value to equal the price, sales across the three uses would have to peak at about $6,350M a year, 2.9 times the $2,155M used here. No controlled Phase 3 result is due before the second half of 2028.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Immunology and inflammation"
+ ],
+ "market": {
+  "price": 100,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 6213.2,
+  "sharesBasicM": 62.132,
+  "sharesDilutedM": 66.419,
+  "sharesNote": "Basic 62.132M: 56,312,712 on the third-quarter 10-Q cover (2 Nov 2026), plus 4,472,222 sold in December 2026, plus 1,346,922 pre-funded warrants (exercise price $0.001, no expiry), counted as shares. Diluted 66.419M by the treasury-stock method at $100: 6,679,269 options at an average $35.84 add 4.285M, and 90,000 granted later at $98.33 add 0.002M. No stock units, other warrants or convertible securities are reported. The prospectus gives 60,767,448 common shares after the sale, counted from 30 Sep; the cover count is 17,486 higher, a difference of 0.03%. Nothing had been sold under the $500.0M at-the-market programme by 10 Dec 2026.",
+  "cashUSDm": 1620,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $55.686M, short-term investments $782.097M and long-term investments $406.040M at 30 Sep 2026 = $1,243.823M, plus about $376.2M net from the December share sale (4,472,222 shares at $90.00, $402.5M gross) = $1,620.0M. The company announced on 14 Dec 2026 that the sale had closed (read as a copy of its release; the 8-K of that day says closing was expected). The new shares are in the count and the money is in the cash, so both are on the same footing. Without either the value would be $43.97 and $30.58 a share after costs. Nothing is taken off for spending since 30 September, about $50M a quarter, as in the tracker's other records.",
+  "debtUSDm": 0,
+  "debtNote": "No loan, note, convertible or royalty financing at 30 Sep 2026. Left out: operating leases of $1.2M, and a new Waltham lease of about $2.4M that starts in February 2027. The $8.0M due to Leads when Dianthus starts its own trial of DNTH212 is in the yearly spending. Later payments on DNTH212, up to $962.0M, depend on its success and are not counted, as the drug has no line.",
+  "quarterlyOpexUSDm": 59.7,
+  "runwayGuidance": "10 Dec 2026: with the share sale, cash funds the current plans \"into 2031\". Before the sale, on 4 Nov 2026, it was \"into 2030\". No going-concern doubt.",
+  "ltmRevenueUSDm": 2.7,
+  "consensusPriceTargetUSD": 153.35,
+  "analystRatingSummary": "StockAnalysis (data site, read 22 Dec 2026): 19 analysts, average target $153.35, range $122 to $200, updated 21 Dec 2026. Several raised their targets after the December result. Revenue is licence income from Tenacia only."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Up to about $8.0M of development milestones may be left from Tenacia ($15.0M in all, $7.0M achieved), but the trigger and date are not known; paid in full it would be worth about $0.10 a share after tax. Royalties from Greater China are not modelled, and Chinese patients are not in the sales. DNTH212 (a two-target fusion protein from Leads, for lupus and Sjogren's disease) has no patient data and no trial meant to support approval, so it is text only and its cost is in the yearly spending; DNTH312 has not reached people. The company pays no income tax and the engine taxes each line at 21%. Tax losses are not valued: $475.9M federal and $419.0M state at 31 Dec 2025, with about $26.4M of federal credits, and use is expected to be limited by ownership changes.",
+ "thesis": {
+  "bull": [
+   "Claseprubart has beaten placebo in two randomised Phase 2 trials, in myasthenia gravis (65 patients) and in multifocal motor neuropathy (46).",
+   "In multifocal motor neuropathy grip strength was 20.7 kPa better than placebo at the dose going forward, and none of 15 patients got worse against 9 of 15 on placebo.",
+   "30 of the first 40 CIDP patients (75%) responded in the open-label part of the Phase 3.",
+   "One autoinjector for three diseases treated by the same specialists, every two weeks or perhaps every four.",
+   "$1,620.0M of cash after the December sale, no debt, and money into 2031 on the company's account: past the myasthenia gravis and CIDP Phase 3 results."
+  ],
+  "bear": [
+   "The price needs about $6,350M of peak sales in crowded diseases, or about $7,350M after the company's other spending.",
+   "Sanofi stopped a Phase 3 of another antibody against the same target in CIDP, for likely lack of effect.",
+   "No controlled Phase 3 result is due before the second half of 2028, and launch is modelled in mid-2030.",
+   "In multifocal motor neuropathy argenx has finished its Phase 3 and Dianthus has not started.",
+   "In myasthenia gravis two more drugs were approved in November 2026, and at the dose going forward claseprubart was 1.8 points better than placebo, no more than drugs already sold.",
+   "WuXi Biologics is the only manufacturer, and the 10-K says the BIOSECURE Act could force a change."
+  ],
+  "keyDebate": "How large can a late entrant be in three diseases that argenx already leads? The market pays about $4,593M or more for claseprubart. The model has $1,480.0M on about 6,300 US patients at $280,000. The company assumes $400,000 to $700,000. At its prices with the same patients the value is $66.13; the price then needs 1.7 times the patients as well."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "First human data for DNTH212, in healthy volunteers",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Clear falls in antibody levels and B-cell markers at a dose that can be injected rarely, with no serious infection.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000039/dnth-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-09",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 9 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash after the December sale and the first spending plan for 2027",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Cash of about $1,570M or more and a runway still into 2031.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000006/dnth-20251231.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (my estimate; registry primary completion 15 Dec 2026)",
+   "certainty": "estimated",
+   "event": "Nipocalimab Phase 3 result in CIDP (Johnson & Johnson)",
+   "assetId": "claseprubart-cidp",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "For Dianthus: a miss or a weak result leaves more room; a win adds another FcRn rival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05327114"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "April 2027 primary completion; result about mid-2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Iptacopan Phase 3 result in myasthenia gravis (Novartis, a complement pill)",
+   "assetId": "claseprubart-myasthenia-gravis",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "For Dianthus: no better than existing drugs. A strong pill would take patients from injections.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06517758"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, no quarter)",
+   "certainty": "guided",
+   "event": "Phase 3 in multifocal motor neuropathy agreed with the FDA and started",
+   "assetId": "claseprubart-mmn",
+   "type": "Trial milestone",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "A trial of about 150 patients against immunoglobulin with grip strength as the main measure, started by the autumn.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_2.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (registry primary completion 9 Jul 2027)",
+   "certainty": "estimated",
+   "event": "VITALIZE: riliprubart, against the same target, compared with immunoglobulin in CIDP (Sanofi)",
+   "assetId": "claseprubart-cidp",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A positive result would support the target in patients like those in CAPTIVATE; a miss or a stop would cut the CIDP odds.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06290141"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (argenx guidance)",
+   "certainty": "guided",
+   "event": "Two Phase 3 results for empasiprubart in CIDP (argenx)",
+   "assetId": "claseprubart-cidp",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Proof that blocking complement works in CIDP would raise the odds here and also put a rival ahead (the odds are those of the tracker's argenx record).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06920004"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By the end of 2027 (guided)",
+   "certainty": "guided",
+   "event": "CAPTIVATE Part A: full open-label response in CIDP, and the update on EMERGE timing",
+   "assetId": "claseprubart-cidp",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "About 70% or more responding, 128 responders found from fewer than 200 patients, and Part B still on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+  },
+  {
+   "date": "2028-11-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Second half of 2028 (guided; registry December 2028)",
+   "certainty": "guided",
+   "event": "EMERGE Phase 3 topline in myasthenia gravis",
+   "assetId": "claseprubart-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 76,
+   "winLooksLike": "MG-ADL at least 2 points better than placebo, and a similar result with a dose every four weeks.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+  },
+  {
+   "date": "2028-12-31",
+   "windowEnd": "2029-03-31",
+   "dateLabel": "By the end of 2028 (guided; the window allows a slip)",
+   "certainty": "guided",
+   "event": "CAPTIVATE Part B: relapse against placebo in CIDP",
+   "assetId": "claseprubart-cidp",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 58,
+   "winLooksLike": "Risk of relapse cut by half or more against placebo.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "claseprubart-myasthenia-gravis",
+   "drug": "claseprubart",
+   "brand": "none yet",
+   "codes": "DNTH103",
+   "modality": "Monoclonal antibody (subcutaneous)",
+   "target": "Active C1s (classical complement pathway)",
+   "econType": "owned",
+   "currentAnnualSalesUSDm": 0,
+   "milestonesUSDm": 0,
+   "mechanism": "An antibody that blocks only the active form of C1s, the enzyme that starts the classical complement pathway. That pathway damages nerve or muscle when autoantibodies set it off. The lectin and alternative pathways are left working, which the company hopes will spare patients the boxed infection warning that C5 blockers carry. It is given as one intravenous loading dose and then 300 mg under the skin from an autoinjector every two weeks (every four weeks is also being tested in myasthenia gravis).",
+   "rights": "Owned worldwide outside Greater China, where Tenacia has the rights, pays local trial costs and owes up to $15.0M of development milestones ($7.0M achieved by 30 Sep 2026) and royalties from mid-single digits to low teens. What Dianthus owes is small: a fraction of a single-digit percentage to WuXi Biologics, only if another maker supplies all the bulk drug, and technology milestones to Alloy (up to $1.8M development, $11.0M commercial) and IONTAS (about $4.1M and $3.0M).",
+   "loeBasis": "The 10-K expects the claseprubart patents to expire \"no earlier than 2043\", before any extension. US biologic exclusivity runs 12 years from the first approval, modelled at mid-2030, so to mid-2042. The later date, 2043.0, is used for all three uses because they are one product. A patent extension could add time and is not counted; two more years would give $48.64 and $36.16 a share after costs. The first-pass row used 2041. Medicare: a biologic approved in 2030 could first have a negotiated price in about 2044 (general rule, 11 years after approval plus the selection period), after the patents, and drugs with only orphan uses are exempt; orphan status is on record for myasthenia gravis only. No price cut is modelled.",
+   "indication": "Generalized myasthenia gravis (AChR antibody positive)",
+   "stage": "Phase 3",
+   "stageDetail": "EMERGE (NCT07647510) is recruiting: 195 patients planned, 65 an arm, placebo-controlled, 300 mg every two weeks or every four weeks, primary endpoint MG-ADL at week 17. It started on 29 Jun 2026; registry primary completion is December 2028; the company guides topline to the second half of 2028 and an update on timing by the end of 2027. The two dates leave little slack. An End-of-Phase-2 meeting was held in Q1 2026.",
+   "designations": "FDA orphan designation for myasthenia gravis (May 2026).",
+   "netMarginPct": 61,
+   "econNote": "My estimate; no cost of goods is disclosed. US (about 82% of sales) at 65%: 100 less about 10 for making and supplying the antibody and injector and about 25 for selling, medical and patient support. Outside the US at about 40%: lower prices, the same cost per dose and distributors. Weighted 61%. That is below the 71% US margin in the tracker's argenx record, because argenx spreads its field force over far more sales, and above the 50% in the Immunovant record, which owes HanAll about 10%. At 55% in all three uses: $44.09 and $31.61 a share after costs; at 66%: $49.06 and $36.57.",
+   "peakSalesUSDm": 1020,
+   "peakSalesBasis": "US 3,000 patients x $280,000 = $840M; elsewhere outside China 1,300 x $140,000 = $182M (the argenx record's price abroad); about $1,020M, 4,300 patients in all. The pool is the argenx record's: about 105,000 Americans with generalised disease, about 42,000 of them on a targeted drug at peak. (The company counts about 100,000 AChR-positive patients, about 12,000 on biologics today and about 50,000 by 2035; the tracker's comparison file has a lower count, 60,000 to 80,000 diagnosed.) Of the 42,000 the tracker already gives Vyvgart 20,000, IMVT-1402 3,500, Descartes-08 2,800 and miv-cel 900. That leaves about 14,800 for claseprubart and every other rival: Ultomiris and Soliris, Zilbrysq, Rystiggo, Imaavy, Uplizna, the two C5 drugs approved in November 2026 (Klygefa, weekly, and Livsayis, every three months), and iptacopan and telitacicept in Phase 3. Claseprubart gets 3,000, about 7% of patients on a targeted drug and a fifth of what is left; the ten drugs just named would share about 11,800, about 1,200 each. That puts it between the tracker's two other late entrants, Descartes-08 (2,800) and IMVT-1402 (3,500), which is in the class that treats most patients and is modelled to launch first; with the price, the line comes to about the $1.0B the Immunovant record gives IMVT-1402. The first draft had 3,500 US and 1,500 other patients, a quarter of what is left: with those patients at today's price the value would be $49.36 and $36.88 a share after costs. One product at one 300 mg dose will have one price per injector, so one US net price is used for all three uses: $280,000 a patient-year. That is the price the tracker's argenx record gives empasiprubart, its own new complement drug, in CIDP and multifocal motor neuropathy, a little below the $300,000 it derives for Vyvgart (list $17,066.64 a syringe, about 21% of deductions, about 22 doses a year). The Immunovant record prices IMVT-1402 lower, at $230,000 to $250,000. The first draft used $300,000, the leader's figure; the second check moved it to the price the tracker gives the complement drug that will be on sale first in the two nerve diseases. What earns the 7%: a home injection every two or four weeks, and no boxed infection warning if the label allows. What holds it there: at least nine branded drugs will be ahead of it, and at the dose going forward it was 1.8 points better than placebo, about the same as gefurulimab's 1.6. If the dose every four weeks is approved, a patient would use half the injectors, and at one price per injector the revenue from each patient who takes it would halve; that is not in the figure, and the value at half the sales is given below. The company assumes about $400,000 net and a complement market of more than $8B in 2035, for all complement drugs together. With $400,000 here alone: $52.40 and $39.91. Share (or sales) $38.61 and $26.13 at half, $62.80 and $50.32 at twice.",
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "remainingDevCostUSDm": 165,
+   "posNextCatalystPct": 76,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. Up: complement is a proven target in this disease (several C5 drugs are approved), and claseprubart beat placebo in a 65-patient randomised Phase 2, with 1.8 points on MG-ADL at 300 mg (one-sided P=0.0113) and 2.6 at 600 mg (0.0006), backed by QMG. The Phase 3 is three times that size and uses the endpoint on which the approved drugs were cleared. Down: the P values are one-sided and the Phase 2's primary endpoint was safety; the trial aims for more than 2 points, which leans on a post-hoc subgroup with worse disease (3.0 points) while all patients gave 1.8; the four-weekly arm has never been tested against placebo; and no blocker of C1s has been approved in any nerve or muscle disease. Topline 76%, approval after a good topline about 92%: 70%. The tracker has IMVT-1402 at 75% here, on a class with three approved drugs. Certain: $53.58 and $41.10 a share after costs; failing with the trial paid for: $30.55 and $18.06.",
+   "keyTrial": "EMERGE, NCT07647510: randomised, double-blind, placebo-controlled, 195 planned. Loading dose into a vein on day 1, injections from day 8. Entry MG-ADL 6 or more and QMG 10 or more.",
+   "efficacy": "MaGic Phase 2, week 13 (22 on placebo, 21 on 300 mg, 22 on 600 mg). MG-ADL -2.8, -4.6, -5.4 (better than placebo by 1.8 and 2.6; one-sided P 0.0113 and 0.0006). QMG better by 2.4 and 2.5 (0.0144 and 0.0111). Minimal symptoms in 14%, 37% and 27%. Extension data at a September 2026 meeting were described as sustained, with no figures in the release.",
+   "safety": "MaGic, placebo / 300 mg / 600 mg: infections 45.5% / 23.8% / 27.3%; injection-site reactions 0 / 9.5% / 9.1%; newly ANA-positive 0 / 1 / 8 patients. A lack of C1s activity from birth can cause lupus, so ANA was tracked. In March 2026 the FDA agreed in writing to drop ANA testing from all the trials; the company reports no case of lupus. The 600 mg dose is not going forward.",
+   "evidenceGaps": "No Phase 3 data; no power calculation published; how well a dose every four weeks works; whether the label will escape the infection warning; the price.",
+   "nextCatalyst": "EMERGE topline, second half of 2028; an update on timing by the end of 2027.",
+   "competition": "FcRn blockers: Vyvgart (all adults since May 2026), Rystiggo, Imaavy; IMVT-1402 in Phase 3. C5: Soliris and its copies, Ultomiris, Zilbrysq, and from November 2026 Klygefa and Livsayis. CD19: Uplizna. In Phase 3: iptacopan (April 2027), telitacicept (March 2027), Descartes-08 (end of 2026), cladribine (2028).",
+   "categoryName": "Myasthenia gravis (generalized and ocular)",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Vyvgart, Rystiggo, Imaavy, Ultomiris, Zilbrysq, Klygefa, Livsayis, Uplizna, IMVT-1402, iptacopan, telitacicept, Descartes-08.",
+   "risks": [
+    "At least nine branded drugs are on the market before it",
+    "The effect at 300 mg may not reach the 2 points the trial aims for",
+    "A lupus-like reaction or a serious infection",
+    "Registry completion in December 2028 leaves no room for a slip inside the guidance",
+    "One contract manufacturer, WuXi Biologics, which the BIOSECURE Act may affect"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07647510 (EMERGE)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07647510"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06282159 (MaGic)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06282159"
+    },
+    {
+     "name": "Dianthus 2025 Form 10-K (MaGic data, patents, manufacturing, tax losses)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000006/dnth-20251231.htm"
+    },
+    {
+     "name": "Dianthus investor deck: markets, net price assumptions, CAPTIVATE and EMERGE (8-K Exhibit 99.1)",
+     "date": "2026.06.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000029/dnth-ex99_1.htm"
+    },
+    {
+     "name": "Dianthus Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000039/dnth-ex99_1.htm"
+    },
+    {
+     "name": "Dianthus 8-K: FDA agrees to drop ANA testing in the claseprubart trials",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000010/dnth-20260326.htm"
+    },
+    {
+     "name": "AJMC: FDA approves Klygefa (gefurulimab) for gMG (trade press)",
+     "date": "2026.11.16",
+     "url": "https://www.ajmc.com/view/fda-approves-weekly-gefurulimab-for-generalized-myasthenia-gravis"
+    },
+    {
+     "name": "Healio: FDA approves Livsayis (cemdisiran) for gMG (trade press)",
+     "date": "2026.11.20",
+     "url": "https://www.healio.com/news/neurology/20261120/fda-approves-livsayis-first-small-interfering-rna-drug-for-generalized-myasthenia-gravis"
+    },
+    {
+     "name": "argenx US list prices for Vyvgart",
+     "date": "2026.10.01",
+     "url": "https://argenx.com/regulations"
+    }
+   ]
+  },
+  {
+   "id": "claseprubart-cidp",
+   "drug": "claseprubart",
+   "brand": "none yet",
+   "codes": "DNTH103",
+   "modality": "Monoclonal antibody (subcutaneous)",
+   "target": "Active C1s (classical complement pathway)",
+   "econType": "owned",
+   "currentAnnualSalesUSDm": 0,
+   "milestonesUSDm": 0,
+   "mechanism": "An antibody that blocks only the active form of C1s, the enzyme that starts the classical complement pathway. That pathway damages nerve or muscle when autoantibodies set it off. The lectin and alternative pathways are left working, which the company hopes will spare patients the boxed infection warning that C5 blockers carry. It is given as one intravenous loading dose and then 300 mg under the skin from an autoinjector every two weeks (every four weeks is also being tested in myasthenia gravis).",
+   "rights": "Owned worldwide outside Greater China, where Tenacia has the rights, pays local trial costs and owes up to $15.0M of development milestones ($7.0M achieved by 30 Sep 2026) and royalties from mid-single digits to low teens. What Dianthus owes is small: a fraction of a single-digit percentage to WuXi Biologics, only if another maker supplies all the bulk drug, and technology milestones to Alloy (up to $1.8M development, $11.0M commercial) and IONTAS (about $4.1M and $3.0M).",
+   "loeBasis": "The 10-K expects the claseprubart patents to expire \"no earlier than 2043\", before any extension. US biologic exclusivity runs 12 years from the first approval, modelled at mid-2030, so to mid-2042. The later date, 2043.0, is used for all three uses because they are one product. A patent extension could add time and is not counted; two more years would give $48.64 and $36.16 a share after costs. The first-pass row used 2041. Medicare: a biologic approved in 2030 could first have a negotiated price in about 2044 (general rule, 11 years after approval plus the selection period), after the patents, and drugs with only orphan uses are exempt; orphan status is on record for myasthenia gravis only. No price cut is modelled.",
+   "indication": "Chronic inflammatory demyelinating polyneuropathy (CIDP)",
+   "stage": "Phase 3",
+   "stageDetail": "CAPTIVATE (NCT06858579) is recruiting. Part A is open label for up to 13 weeks; responders enter Part B, randomised against placebo for up to 52 weeks (128 responders, primary endpoint time to relapse). Part A may enrol up to 256; the company now expects to need fewer than 200. Part A results are guided for the end of 2027 and Part B for the end of 2028 (registry primary completion 31 Dec 2028). The company believes this one trial can support approval; no FDA statement to that effect was found.",
+   "designations": "None found for this use.",
+   "netMarginPct": 61,
+   "econNote": "As for myasthenia gravis: 65% in the US (about 84% of sales) and 40% elsewhere, weighted 61%. The same neurologists and the same field force.",
+   "peakSalesUSDm": 770,
+   "peakSalesBasis": "US 2,300 patients x $280,000 = $644M; elsewhere outside China 900 x $140,000 = $126M; about $770M. The pool is the argenx record's, about 24,000 treated Americans of 42,000 diagnosed (the company says about 40,000, with about 19,000 on immunoglobulin and more than 2,000 on an FcRn drug; the Immunovant record uses 58,000 and the tracker's comparison derives about 17,000, unverified). The tracker gives Vyvgart 7,500 of them, empasiprubart 3,000 and IMVT-1402 2,300. Claseprubart gets as many as IMVT-1402, just under 10% of treated patients, because it would launch at about the same time; that makes 15,100 of 24,000 on the four drugs. Riliprubart and nipocalimab would come out of the rest. One product at one 300 mg dose will have one price per injector, so one US net price is used for all three uses: $280,000 a patient-year. That is the price the tracker's argenx record gives empasiprubart, its own new complement drug, in CIDP and multifocal motor neuropathy, a little below the $300,000 it derives for Vyvgart (list $17,066.64 a syringe, about 21% of deductions, about 22 doses a year). The Immunovant record prices IMVT-1402 lower, at $230,000 to $250,000. The first draft used $300,000, the leader's figure; the second check moved it to the price the tracker gives the complement drug that will be on sale first in the two nerve diseases. The price is the main doubt here. Vyvgart is given every week in CIDP, 52 syringes at list are about $887,000, and the company assumes about $700,000 net. At that price, with the same patients, the value is $56.10 and $43.61 a share. I do not use it: the argenx record's average across all its patients is about $300,000, it prices empasiprubart in CIDP at $280,000, and immunoglobulin costs about $150,000. Sales $42.92 and $30.43 at half, $54.19 and $41.70 at twice.",
+   "launchYear": 2030.8,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "remainingDevCostUSDm": 150,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. The main reason to go lower is in the open: Sanofi stopped MOBILIZE, a Phase 3 of riliprubart, the other antibody against C1s, on 10 Jun 2026 because it was \"unlikely to provide sufficient efficacy\" in CIDP patients who had failed standard treatment (109 enrolled on the registry; no safety signal). It is the same target in the same disease. I take 15 points off in all. Why not more: those were patients who had failed immunoglobulin, about 23% of CAPTIVATE's first 40 against about 68% on standard care; Sanofi's second trial, VITALIZE, against immunoglobulin, is still recruiting; and CAPTIVATE randomises only those who responded in Part A, a design that worked for Vyvgart. For it: 30 of the first 40 (75%) responded and 5 relapsed, against 66% in the open stage of Vyvgart's trial. Against it: that is open label, some patients improve or stay stable without a new drug, and no C1s blocker has beaten placebo in CIDP. 45% sits below the tracker's 50% for empasiprubart and 52% for IMVT-1402 in this disease. Next event, Part A at the end of 2027: 85% that it supports going on, which would lift the odds to about 53%; Part B decides (about 58% that it shows a difference, then about 92% from a good result to approval on one trial). At 30%: $44.17 and $31.68 a share after costs; certain: $55.86 and $43.37; failing with the trial paid for: $39.16 and $26.68.",
+   "keyTrial": "CAPTIVATE, NCT06858579: open-label Part A, then randomised withdrawal in Part B. Loading dose into a vein, then injections every two weeks. A 600 mg arm was to be removed.",
+   "efficacy": "First 40 patients to finish Part A (12 Jun 2026): 30 confirmed responders (75%), 5 stable, 5 relapsed. Before the trial about 68% were on standard care, 23% had failed it and 10% were untreated. No controlled data.",
+   "safety": "Company statement of 4 Nov 2026: no related serious infection, no related serious event, no lupus symptoms. No rates were given.",
+   "evidenceGaps": "No placebo comparison; whether blocking C1s does more than hold patients steady; the results by earlier treatment; agreement from the FDA that one trial is enough.",
+   "nextCatalyst": "Part A topline by the end of 2027; Sanofi's VITALIZE (July 2027) and argenx's two empasiprubart trials (second half of 2027) come first.",
+   "competition": "Immunoglobulin, into a vein or under the skin, and Vyvgart Hytrulo (weekly). In Phase 3: empasiprubart (C2; two trials due in the second half of 2027), riliprubart (C1s; one trial stopped, one recruiting), nipocalimab (primary completion December 2026, no result found) and IMVT-1402 (2028).",
+   "categoryName": "Chronic inflammatory demyelinating polyneuropathy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Immunoglobulin, Vyvgart Hytrulo, empasiprubart, riliprubart, nipocalimab, IMVT-1402.",
+   "risks": [
+    "The target fails, as it did for riliprubart in refractory patients",
+    "Empasiprubart, also a complement drug, reports a year earlier and launches first",
+    "Part B needs enough relapses on placebo to show a difference",
+    "The FDA asks for a second trial",
+    "The price settles nearer immunoglobulin than Vyvgart"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06858579 (CAPTIVATE)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06858579"
+    },
+    {
+     "name": "Dianthus release: early go decision in CAPTIVATE (BioSpace copy)",
+     "date": "2026.03.09",
+     "url": "https://www.biospace.com/press-releases/dianthus-therapeutics-announces-early-go-decision-following-interim-responder-analysis-in-phase-3-captivate-trial-of-claseprubart-in-chronic-inflammatory-demyelinating-polyneuropathy-cidp"
+    },
+    {
+     "name": "Dianthus investor deck: markets, net price assumptions, CAPTIVATE and EMERGE (8-K Exhibit 99.1)",
+     "date": "2026.06.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000029/dnth-ex99_1.htm"
+    },
+    {
+     "name": "Dianthus Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000039/dnth-ex99_1.htm"
+    },
+    {
+     "name": "Sanofi release: riliprubart MOBILIZE stopped",
+     "date": "2026.06.10",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06290141 (VITALIZE, riliprubart against immunoglobulin)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06290141"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06920004 (EMVIGORATE, empasiprubart in CIDP)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06920004"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05327114 (nipocalimab in CIDP)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05327114"
+    },
+    {
+     "name": "argenx US list prices for Vyvgart",
+     "date": "2026.10.01",
+     "url": "https://argenx.com/regulations"
+    }
+   ]
+  },
+  {
+   "id": "claseprubart-mmn",
+   "drug": "claseprubart",
+   "brand": "none yet",
+   "codes": "DNTH103",
+   "modality": "Monoclonal antibody (subcutaneous)",
+   "target": "Active C1s (classical complement pathway)",
+   "econType": "owned",
+   "currentAnnualSalesUSDm": 0,
+   "milestonesUSDm": 0,
+   "mechanism": "An antibody that blocks only the active form of C1s, the enzyme that starts the classical complement pathway. That pathway damages nerve or muscle when autoantibodies set it off. The lectin and alternative pathways are left working, which the company hopes will spare patients the boxed infection warning that C5 blockers carry. It is given as one intravenous loading dose and then 300 mg under the skin from an autoinjector every two weeks (every four weeks is also being tested in myasthenia gravis).",
+   "rights": "Owned worldwide outside Greater China, where Tenacia has the rights, pays local trial costs and owes up to $15.0M of development milestones ($7.0M achieved by 30 Sep 2026) and royalties from mid-single digits to low teens. What Dianthus owes is small: a fraction of a single-digit percentage to WuXi Biologics, only if another maker supplies all the bulk drug, and technology milestones to Alloy (up to $1.8M development, $11.0M commercial) and IONTAS (about $4.1M and $3.0M).",
+   "loeBasis": "The 10-K expects the claseprubart patents to expire \"no earlier than 2043\", before any extension. US biologic exclusivity runs 12 years from the first approval, modelled at mid-2030, so to mid-2042. The later date, 2043.0, is used for all three uses because they are one product. A patent extension could add time and is not counted; two more years would give $48.64 and $36.16 a share after costs. The first-pass row used 2041. Medicare: a biologic approved in 2030 could first have a negotiated price in about 2044 (general rule, 11 years after approval plus the selection period), after the patents, and drugs with only orphan uses are exempt; orphan status is on record for myasthenia gravis only. No price cut is modelled.",
+   "indication": "Multifocal motor neuropathy (MMN)",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 complete, Phase 3 planned to start in 2027. The outline shown on 9 Dec 2026 is claseprubart 300 mg every two weeks against immunoglobulin, each with a dummy of the other, \"pending regulatory feedback\". No size, length or readout date is given. Entered as Phase 2 because the Phase 3 is neither agreed nor started, so the stress test gives this line nothing.",
+   "designations": "None found for this use.",
+   "netMarginPct": 59,
+   "econNote": "As for the other uses: 65% in the US (about 77% of sales) and 40% elsewhere, weighted 59%.",
+   "peakSalesUSDm": 365,
+   "peakSalesBasis": "US 1,000 patients x $280,000 = $280M; elsewhere outside China 700 x $120,000 = $84M (the argenx record's MMN price abroad); about $365M. The pool is the argenx record's: about 5,000 Americans and 7,000 elsewhere, about 85% treated, nearly all with immunoglobulin. The company says about 10,000 in the US, about twice as many; argenx's own rate of 1 to 2 per 100,000 gives 3,400 to 6,800. In that record empasiprubart takes 40% of treated US patients, 1,700. I give claseprubart 1,000, about 24%: together nearly two thirds of treated patients leave immunoglobulin. Claseprubart would arrive about three years later into a small disease where the first drug has already matched immunoglobulin in Phase 3, with a larger mean gain in grip and patients who are stable have little reason to change. What it offers is injection at home, against a drip every four weeks, and argenx has begun testing an injected form of its own. One product at one 300 mg dose will have one price per injector, so one US net price is used for all three uses: $280,000 a patient-year. That is the price the tracker's argenx record gives empasiprubart, its own new complement drug, in CIDP and multifocal motor neuropathy, a little below the $300,000 it derives for Vyvgart (list $17,066.64 a syringe, about 21% of deductions, about 22 doses a year). The Immunovant record prices IMVT-1402 lower, at $230,000 to $250,000. The first draft used $300,000, the leader's figure; the second check moved it to the price the tracker gives the complement drug that will be on sale first in the two nerve diseases. The company assumes about $700,000 and a complement market of about $4B in 2035. At $700,000 for the same patients: $50.98 and $38.50. Sales $44.80 and $32.31 at half, $50.43 and $37.94 at twice.",
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "remainingDevCostUSDm": 110,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 about 25%, raised a long way because the Phase 2 was randomised and the result large: grip strength 20.7 kPa better than placebo at 300 mg and 27.1 at 600 mg (both P<0.0001), and clinical deterioration in 0 of 15 and 1 of 16 against 9 of 15. A rival gives strong support for the pathway: empasiprubart, which blocks C2, the next step down, met non-inferiority to immunoglobulin in a 154-patient Phase 3 with an 18.82 kPa greater mean gain (95% CI 14.32 to 23.33). Held back because: 46 patients with safety as the primary endpoint; the arms were unbalanced (men 53%, 67% and 94%; disease for 6.5, 5.1 and 1.9 years on placebo, 300 mg and 600 mg), which favours the drug; the next trial must match an active treatment, not placebo; its design is not agreed; and it must recruit from a small pool as empasiprubart reaches the market. Phase 3 agreed and started 90%, then about 61% to approval: 55%. The argenx record gives empasiprubart 87% after its Phase 3. At 40%: $45.82 and $33.33; certain: $49.75 and $37.26; failing with the trial paid for: $43.75 and $31.26.",
+   "keyTrial": "MoMeNtum, NCT06537999: randomised, double-blind, placebo-controlled Phase 2, 46 patients, 300 mg or 600 mg every two weeks, 17 weeks, then an extension to March 2028.",
+   "efficacy": "Week 17, placebo (15) / 300 mg (15) / 600 mg (16). Grip strength in the most affected hand: -6.9, +13.9, +20.2 kPa. Improved by 8 kPa or more: 0, 10 and 12 patients. Deteriorated: 9, 0 and 1. Muscle score (MRC-10) one-sided P 0.0004 and 0.0059; disability score (MMN-RODS) 0.0474 and 0.0401. These figures are against placebo and cannot be set beside empasiprubart's, which are against immunoglobulin.",
+   "safety": "Any adverse event 67% / 80% / 81%; serious 1 / 0 / 0; infections 33% / 13% / 6%. Infusion or injection-site reactions were the only events of special interest (0 / 2 / 1).",
+   "evidenceGaps": "No comparison with immunoglobulin; the size, length and endpoint of the Phase 3; how long the effect lasts; how many patients there are.",
+   "nextCatalyst": "End-of-Phase-2 meeting (no date) and the start of Phase 3 in 2027.",
+   "competition": "Immunoglobulin (Gammagard Liquid is the only approved drug) and empasiprubart (argenx), whose Phase 3 is done; no filing date was given.",
+   "categoryName": "Multifocal motor neuropathy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Immunoglobulin, empasiprubart.",
+   "risks": [
+    "Empasiprubart is approved years earlier and treats the patients who want to change",
+    "Phase 3 recruitment is slow once a rival is on sale",
+    "The advantage over immunoglobulin is smaller than over placebo",
+    "Fewer patients than the company counts"
+   ],
+   "sources": [
+    {
+     "name": "Dianthus release: MoMeNtum Phase 2 results in MMN (8-K Exhibit 99.1)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+    },
+    {
+     "name": "Dianthus investor deck: MoMeNtum, Phase 3 plan, milestones (8-K Exhibit 99.2)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06537999 (MoMeNtum)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06537999"
+    },
+    {
+     "name": "argenx release: EMPASSION Phase 3 of empasiprubart in MMN",
+     "date": "2026.12.02",
+     "url": "https://argenx.com/news/2026/press-release-3413643"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06742190 (EMPASSION: start 18 Dec 2024, primary completion 22 Oct 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06742190"
+    },
+    {
+     "name": "Dianthus Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000039/dnth-ex99_1.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dianthus Q3 2026 Form 10-Q (balance sheet, cover share count, statements)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000040/dnth-20260930.htm"
+  },
+  {
+   "name": "Dianthus Q3 2026 Form 10-Q, Note 3: research cost by programme",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000040/R12.htm"
+  },
+  {
+   "name": "Dianthus Q3 2026 Form 10-Q, Note 10: shares and pre-funded warrants",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000040/R19.htm"
+  },
+  {
+   "name": "Dianthus Q3 2026 Form 10-Q, Note 11: options and stock compensation",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000040/R20.htm"
+  },
+  {
+   "name": "Dianthus Q3 2026 Form 10-Q, Note 12: Tenacia licence for Greater China",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000040/R21.htm"
+  },
+  {
+   "name": "Dianthus Q3 2026 Form 10-Q, Note 14: licences taken in (Leads, Alloy, IONTAS)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000040/R23.htm"
+  },
+  {
+   "name": "Dianthus Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000039/dnth-ex99_1.htm"
+  },
+  {
+   "name": "Dianthus prospectus supplement: December 2026 share sale, runway into 2031 (424B5)",
+   "date": "2026.12.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000119312526494479/d156858d424b5.htm"
+  },
+  {
+   "name": "Dianthus 8-K: underwriting agreement, option exercised, net proceeds of about $376.2M",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000119312526495213/d176741d8k.htm"
+  },
+  {
+   "name": "Dianthus release: closing of the $402.5M offering (Finviz copy of the company release)",
+   "date": "2026.12.14",
+   "url": "https://finviz.com/news/433344/dianthus-therapeutics-inc-announces-closing-of-its-upsized-4025-million-underwritten-public-offering-including-full-exercise-of-underwriters-option-to-purchase-additional-shares"
+  },
+  {
+   "name": "Dianthus release: MoMeNtum Phase 2 results in MMN (8-K Exhibit 99.1)",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+  },
+  {
+   "name": "Dianthus investor deck: MoMeNtum, Phase 3 plan, milestones (8-K Exhibit 99.2)",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_2.htm"
+  },
+  {
+   "name": "Dianthus investor deck: markets, net price assumptions, CAPTIVATE and EMERGE (8-K Exhibit 99.1)",
+   "date": "2026.06.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000029/dnth-ex99_1.htm"
+  },
+  {
+   "name": "Dianthus 2025 Form 10-K (MaGic data, patents, manufacturing, tax losses)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000006/dnth-20251231.htm"
+  },
+  {
+   "name": "Dianthus 8-K: FDA agrees to drop ANA testing in the claseprubart trials",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000010/dnth-20260326.htm"
+  },
+  {
+   "name": "Dianthus release: early go decision in CAPTIVATE (BioSpace copy)",
+   "date": "2026.03.09",
+   "url": "https://www.biospace.com/press-releases/dianthus-therapeutics-announces-early-go-decision-following-interim-responder-analysis-in-phase-3-captivate-trial-of-claseprubart-in-chronic-inflammatory-demyelinating-polyneuropathy-cidp"
+  },
+  {
+   "name": "Dianthus 8-K: severance terms of three senior officers",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000044/dnth-20261206.htm"
+  },
+  {
+   "name": "Form 144: notice of proposed sale by an officer",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000195004726012613/xsl144X01/primary_doc.xml"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07647510 (EMERGE)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07647510"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06282159 (MaGic)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06282159"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06858579 (CAPTIVATE)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06858579"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06537999 (MoMeNtum)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06537999"
+  },
+  {
+   "name": "argenx release: EMPASSION Phase 3 of empasiprubart in MMN",
+   "date": "2026.12.02",
+   "url": "https://argenx.com/news/2026/press-release-3413643"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06742190 (EMPASSION: start 18 Dec 2024, primary completion 22 Oct 2026)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06742190"
+  },
+  {
+   "name": "Sanofi release: riliprubart MOBILIZE stopped",
+   "date": "2026.06.10",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06290141 (VITALIZE, riliprubart against immunoglobulin)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06290141"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05327114 (nipocalimab in CIDP)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05327114"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06920004 (EMVIGORATE, empasiprubart in CIDP)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06920004"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06517758 (iptacopan in gMG)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06517758"
+  },
+  {
+   "name": "argenx US list prices for Vyvgart",
+   "date": "2026.10.01",
+   "url": "https://argenx.com/regulations"
+  },
+  {
+   "name": "argenx Q3 2026 results release (Vyvgart sales)",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "name": "AJMC: FDA approves Klygefa (gefurulimab) for gMG (trade press)",
+   "date": "2026.11.16",
+   "url": "https://www.ajmc.com/view/fda-approves-weekly-gefurulimab-for-generalized-myasthenia-gravis"
+  },
+  {
+   "name": "Healio: FDA approves Livsayis (cemdisiran) for gMG (trade press)",
+   "date": "2026.11.20",
+   "url": "https://www.healio.com/news/neurology/20261120/fda-approves-livsayis-first-small-interfering-rna-drug-for-generalized-myasthenia-gravis"
+  },
+  {
+   "name": "StockAnalysis: DNTH daily closes (data site)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/dnth/history/"
+  },
+  {
+   "name": "StockAnalysis: DNTH analyst targets (data site)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/dnth/forecast/"
+  },
+  {
+   "name": "SEC filing list for Dianthus, CIK 1690585",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001690585.json"
+  }
+ ],
+ "researchNotes": "Researched on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov, with the main figures opened again at the source by a second researcher; its three corrections are applied (the December sale closed; one share base; empasiprubart's primary test was non-inferiority). SEC pages were read through a tool that returns extracts, so wording should be checked before it is quoted. Reviewed by a second model the same day (the second check below). Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $100, the close of 22 Dec 2026): myasthenia gravis $936.6M, CIDP $378.8M, multifocal motor neuropathy $164.6M; drugs $1,480.0M, plus cash $1,620.0M = $3,100.0M, $46.67 per diluted share (-53%). After costs $34.19 (-66%); stress test $32.37 (-68%); both $18.61 (-81%).\n\nSecond check, 22 Dec 2026 (a review by a second model of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's argenx and Immunovant records). Two sales inputs changed. (1) The US net price moved from $300,000 to $280,000 a patient-year in all three uses. $300,000 is what the argenx record derives for Vyvgart, the market leader; the same record prices its own new complement drug, empasiprubart, at $280,000 in CIDP and multifocal motor neuropathy, and the Immunovant record prices IMVT-1402 at $230,000 to $250,000. The draft gave the later drug the leader's price without a reason. (2) US patients in myasthenia gravis moved from 3,500 to 3,000, and those elsewhere from 1,500 to 1,300. The draft's 3,500 was a quarter of the patients the tracker has not already given to a modelled drug, for a drug that at least nine branded drugs will precede, and equal to IMVT-1402, which is in the class that treats most patients and is modelled to launch first; 3,000 is a fifth, between the tracker's Descartes-08 and IMVT-1402. Peak sales moved from $1,260M to $1,020M in myasthenia gravis, from $815M to $770M in CIDP and from $385M to $365M in multifocal motor neuropathy, whose margin moved from 60% to 59% with the mix; the Immunovant record has $1,000M and $700M for IMVT-1402 in the first two diseases. One event figure changed: CAPTIVATE Part B from 52% to 58%, so that 85% for Part A, 58% for Part B and about 92% from a good result to approval give the 45% on the line. Result per share: model value $51.18 to $46.67; after costs $38.70 to $34.19; stress test $34.49 to $32.37; both $20.73 to $18.61. With the price change alone the model value would be $49.36. The read does not change: the share price is about twice the model value either way. Kept: cash of $1,620.0M (the balance of 30 Sep 2026 plus the net proceeds of the December sale) with 66.419M diluted shares, so that the sale is in both; no debt; odds of 70%, 45% and 55%; launches at 2030.5, 2030.8 and 2031.5; exclusivity to 2043.0; the 61% margin; development of $425M; other assets at zero; multifocal motor neuropathy as a Phase 2 line until its Phase 3 is agreed and started; the read and both grades. The yearly spending was rebuilt and kept at $200M to 2032.5 with no raise: it follows the rule and is light against the company's own statement on its cash, and the spending basis gives the value at the company's pace ($28.88 after costs). Judged and left: the 70% in myasthenia gravis rests on 21 patients at the dose going forward and a one-sided test, and 65% would give $45.52 and $33.04 after costs; development may be light by $50M to $100M for making the drug at commercial scale (the value with half as much again is under the sensitivities); the lines and the yearly figure together spend about $530M less by early 2031 than the company's statement implies. Opened again by the review, and as the record has them: the 10-Q's table of research cost by programme (claseprubart's $22.644M and the other lines) and, on the data site, the daily closes from 20 Nov to 22 Dec 2026 and the analyst targets. Not confirmed from a primary source: the closing of the December sale (a copy of the company's release; the 8-K of 14 Dec 2026 says only that closing was expected, and no later filing gives the share count); net prices, patients abroad and Phase 3 budgets, which are estimates; the November 2026 approvals of two rival drugs (trade press).\n\nWHAT THE MARKET PAYS FOR. Market value $6,213.2M on basic shares and pre-funded warrants, $6,641.9M diluted; no debt; less cash $1,620.0M = $4,593M to $5,022M for the drugs, against $1,480.0M in the model and $829.2M of other spending to come. The 52-week range is $35.84 to $117.88. The company sold shares at $81.00 in March 2026, after the early go decision in CIDP, and at $90.00 in December. The shares fell 9.5% to $89.00 on 2 Dec, the day argenx reported its Phase 3 in multifocal motor neuropathy, and rose 21% to $98.09 on 9 Dec, the day of Dianthus's own result. They also rose 8% and 10% on 23 and 24 Nov; no company news was found for that.\n\nWHAT SALES THE PRICE IMPLIES. Scaling all three uses together, the model value reaches $100 at combined peak sales of about $6,350M a year (against $2,155M here), and the value after costs at about $7,350M. With every approval certain the price needs about $3,750M. On one use alone, the others unchanged, it needs $4,400M in myasthenia gravis, $6,250M in CIDP or $5,550M in multifocal motor neuropathy. At $280,000 a year and the same mix abroad, $6,350M is about 18,550 US patients, against 6,300 here and about 19,000 people on Vyvgart worldwide at the start of 2026. At the company's own prices it is about $6,700M from about 10,850 US patients. Vyvgart's sales in all uses were $4,534M in the first nine months of 2026.\n\nSENSITIVITIES (model value per share, then after costs). Each use certain: myasthenia gravis $53.58 and $41.10; CIDP $55.86 and $43.37; multifocal motor neuropathy $49.75 and $37.26; all three $65.84 and $53.36. Each failing with its development paid for: $30.55 and $18.06; $39.16 and $26.68; $43.75 and $31.26. Peak sales or market share (the same thing here) at half and twice: myasthenia gravis $38.61 and $26.13 at half, $62.80 and $50.32 at twice; CIDP $42.92 and $30.43 at half, $54.19 and $41.70 at twice; multifocal motor neuropathy $44.80 and $32.31 at half, $50.43 and $37.94 at twice; all three $32.98 and $20.49 at half and $74.07 and $61.58 at twice. The company's net prices ($400,000, $700,000 and $700,000 in the US) with the same patients: $66.13 and $53.65; with twice the patients as well: $112.99 and $100.50. Every launch a year later, exclusivity unchanged and spending a year longer: $42.98 and $28.99. Discount rate 10.5%, which is also the tracker's rate for a company selling at a loss: $51.13 and $38.21; 13.5%: $42.98 and $30.90. Yearly spending 20% higher $31.69 after costs, 20% lower $36.69. Development of $638M in place of $425M: $44.12 and $31.63.\n\nCORRELATED RISKS. The three lines are one molecule. A lupus-like reaction, a manufacturing failure or a problem at WuXi Biologics would hit all of them, and the model adds them as if they were separate. If every use failed with its trials paid for the value would be $20.11 and $7.62.\n\nTHE STOPPED TRIAL AGAINST THE SAME TARGET. Sanofi stopped MOBILIZE, a Phase 3 of riliprubart, the other antibody against C1s, on 10 Jun 2026 because it was \"unlikely to provide sufficient efficacy\" in CIDP patients who had failed standard treatment (109 enrolled on the registry; no safety signal). It bears on CIDP: 45% here against a base rate of 60%. It does not lower the odds in myasthenia gravis or multifocal motor neuropathy, where claseprubart has its own placebo-controlled data. If VITALIZE also fails, CIDP at 30% gives $44.17 and $31.68.\n\nTIMING. Myasthenia gravis: topline late 2028, filing in the second quarter of 2029, a standard twelve-month review of a new biologic, launch 2030.5. CIDP: Part B at the end of 2028, filed a little later, 2030.8. Multifocal motor neuropathy: argenx's Phase 3 took 22 months from its start (18 Dec 2024) to primary completion (22 Oct 2026) for 154 patients; a start in mid-2027 at the same pace gives a result about mid-2029, a filing as a supplement once the first approval is in hand in mid-2030, and launch at 2031.5. The company has given no filing or launch date.\n\nDEVELOPMENT, $425M IN ALL, my estimate because no budget is disclosed. Myasthenia gravis $165M: EMERGE about $100M (195 patients), its extension $20M, making the drug at commercial scale and the filing $39M, and $6M of technology milestones to Alloy and IONTAS in full (which drug each covers is not stated). CIDP $150M: the rest of CAPTIVATE $110M, extension $20M, filing and supply $20M. Multifocal motor neuropathy $110M: a Phase 3 of about 150 patients against immunoglobulin $80M, extension $15M, filing and other $15M. Outside costs on claseprubart were $22.6M in Q3 2026, about $91M a year; $425M over about four years is a little more, as EMERGE fills and a third trial starts. Tenacia's share of central Phase 3 costs, by patients enrolled in China, is not counted.\n\nNOTHING COUNTED TWICE. Patients: Vyvgart, empasiprubart and IMVT-1402 keep the patients the argenx and Immunovant records give them, and claseprubart's come from what is left. Greater China is out of the sales. Outside costs of the three trials are in the lines; the company's own staff, DNTH212 and DNTH312 are in the yearly spending only. Selling is in the yearly spending before launch and in the margin after it. The $8.0M to Leads is in the yearly spending only. Technology milestones on sales ($14.0M) are left out as too small to matter.\n\nCONSISTENCY WITH THE TRACKER. Same as the argenx record: 105,000 US patients with generalised myasthenia gravis and 42,000 on targeted drugs, 24,000 treated in CIDP, 5,000 US and 7,000 other patients in multifocal motor neuropathy, $140,000 abroad, and $280,000 for a new complement drug (its price for empasiprubart; it derives $300,000 for Vyvgart). Patients: in myasthenia gravis 3,000, between the tracker's 2,800 for Descartes-08 and 3,500 for IMVT-1402; in CIDP 2,300, as many as IMVT-1402 and fewer than empasiprubart's 3,000; in multifocal motor neuropathy 1,000 against empasiprubart's 1,700. Peak sales: $1,020M and $770M against the Immunovant record's $1,000M and $700M for IMVT-1402 in the same two diseases, and $365M against the argenx record's $700M for empasiprubart. Different: the Immunovant record prices IMVT-1402 at $230,000 to $250,000; claseprubart has one price in all uses because it is one product at one dose. At $250,000 in all three uses the value is $44.29 and $31.81; at the first draft's $300,000, $48.30 and $35.81. The CIDP comparison lists MoMeNtum as still to come and cash of about $1.2 billion; both are out of date, and it does not have argenx's result of 2 Dec. The myasthenia gravis comparison's figures for claseprubart agree with these; its lower patient count (60,000 to 80,000 diagnosed) is noted beside the input.\n\nDIFFERENCES FROM THE FIRST-PASS ROW (written before the December result and sale, never checked). With its drug inputs on today's cash and shares the value would be $55.00. Sales: $1,020M against $1,500M, $770M against $1,200M and $365M against $500M, because patients already given to rivals in the tracker are taken out first. Odds: 70% against 62% (the pathway is proven in this disease), 45% against 50% (the stopped trial), 55% against 25% (the Phase 2 has since worked). Launches 2030.5, 2030.8 and 2031.5 against 2029, 2030 and 2030. Exclusivity 2043 against 2041. Development $425M against $750M: the row's figure is far above today's outside cost of about $91M a year. Cash $1,620.0M against $1,240M and 66.4M diluted shares against 56.3M, after the December sale and with warrants and options. The $1M of debt was a lease. The row's consensus revenue for 2032, $1,851.5M, could not be checked; this model has $442M in that year before odds.\n\nNOT FOUND. Phase 3 budgets; the size and readout date of the multifocal motor neuropathy Phase 3; cost of goods; the price; patients outside the US from the company; net prices of rivals; the dollar amount of manufacturing commitments with WuXi; the trigger of the remaining Tenacia milestones; an SEC filing that states the December closing. The management discussion in the third-quarter 10-Q could not be read, and the 10-K and prospectus were read in part. No headquarters is named on the pages read; company releases are datelined New York and Waltham. The nipocalimab CIDP result had not appeared. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: $46.67 a share against $100, and $34.19 after costs. The price has nearly trebled from its 52-week low of $35.84 on good results in 2026 and rests on net prices of $400,000 to $700,000 and a larger share of three diseases than a late entrant usually gets.",
+  "marketFears": [
+   "argenx leads all three diseases and its complement drug is ahead in the two nerve diseases",
+   "The same target failed in one CIDP trial at Sanofi",
+   "A wait of two years for controlled Phase 3 data",
+   "More share sales: about $1.2 billion was raised in 2026"
+  ],
+  "closesGap": [
+   {
+    "event": "Phase 3 in multifocal motor neuropathy agreed and started",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "VITALIZE and empasiprubart Phase 3 results in CIDP",
+    "date": "2027-11-30"
+   },
+   {
+    "event": "CAPTIVATE Part A in CIDP",
+    "date": "2027-12-15"
+   },
+   {
+    "event": "EMERGE topline in myasthenia gravis",
+    "date": "2028-11-30"
+   },
+   {
+    "event": "CAPTIVATE Part B in CIDP",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Success alone does not close the gap: with all three approvals certain the value is $65.84, $53.36 after costs.",
+   "Failure in myasthenia gravis, with the trial paid for, leaves $30.55, $18.06 after costs.",
+   "A second failure of riliprubart in 2027 would cut the CIDP odds before Dianthus has its own controlled data.",
+   "About $24.39 a share is cash; the rest of the price depends on sales that begin in mid-2030."
+  ],
+  "financing": "$1,620.0M after the December sale, no debt. Operations used $128.2M in nine months of 2026, about $50.3M of it in the third quarter. Raised in 2026: about $676M in March, $156.8M through the at-the-market programme and $376.2M in December. The company says cash lasts into 2031. On the model's inputs no further sale of shares is needed before the drug can pay for itself; a new $500.0M at-the-market programme is open.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The price of $100 is above the model value ($46.67), the value after costs ($34.19), the stress test ($32.37) and both together ($18.61). It stays above the model value with every approval certain ($65.84). It takes sales of about $6,350M a year, 2.9 times those used here, or the company's much higher prices together with 1.7 times the patients."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "claseprubart, myasthenia gravis, CIDP and multifocal motor neuropathy",
+  "reason": "Claseprubart has two positive placebo-controlled Phase 2 trials, patents to at least 2043 and full rights outside Greater China, so it would last if approved. But no Phase 3 has read out, it would be a late entrant in each disease, the same target has failed once in CIDP, and the rest of the pipeline has no patient data.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "argenx, with Vyvgart and empasiprubart",
+   "Longer-acting or oral complement drugs",
+   "A single manufacturer in China's supply chain"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 200,
+  "untilYear": 2032.5,
+  "raiseUSDm": 0,
+  "annualBasis": "From the Q3 2026 accounts at that quarter's rate. (1) Research not on a modelled drug: $45.6M less $22.644M of outside costs on claseprubart = $23.0M a quarter, $92M a year. It holds discovery work ($4.7M a quarter, mostly DNTH212 and DNTH312), all research staff, including those on claseprubart ($9.8M), their stock pay ($6.3M) and other costs. (2) General and administrative cost: $14.082M a quarter, $56M a year. (3) First trials of DNTH212 run by Dianthus from Q2 2027 and of DNTH312 from 2028: about $20M a year more (my estimate). (4) The $8.0M owed to Leads when the first of those starts: about $1.4M a year. (5) Getting ready to sell: about $170M in all (medical teams from 2027, a neurology field force hired in 2029 and 2030; my estimate), $30M a year over 5.6 years. Total $200M. Stock pay, $51M a year, is a cost here; without it the value after costs is $37.36. Interest on the cash ($12.1M in Q3) is not credited, as in the other records. The figure follows the tracker's rule, today's rate plus the additions named, and it is light against the company's own plan. The company says $1,620.0M lasts into 2031. On this record's schedule about $1,090M of it would be spent by early 2031 and about $530M would be left, before interest. If all of it were spent by then, with development as entered here, the yearly figure would be about $315M with stock pay (my arithmetic; the company gives no yearly figure). At that rate the value after costs is $27.01, or $28.88 with the $325M raise it would then need. The company's plan also holds things this figure leaves out by rule: selling after the launch in 2030, which the drug's margin covers; any development above the $425M entered; and later trials of DNTH212, whose value is not counted either.",
+  "untilBasis": "Myasthenia gravis carries the most value and is modelled to launch at 2030.5; the tracker charges these costs for two years after that, to 2032.5, 5.6 years from the valuation date.",
+  "raiseBasis": "None. From 30 Sep 2026 to 2032.5 is 5.75 years. Yearly spending in cash $149M ($200M less $51M of stock pay) x 5.75 = $857M, plus $425M of development not weighted by odds = $1,282M, against $1,620.0M of cash: about $338M left, before interest and before any sales. That also leaves room for selling costs above the margin in the first two years on the market. The company's own statement, into 2031, is shorter than this schedule and would leave a gap of about $325M to 2032.5; it probably includes a larger launch and later trials of DNTH212. The value with that raise is in the yearly basis above.",
+  "_checkNote": "Checked in the review of 22 Dec 2026; all three inputs are kept. The yearly figure was rebuilt from the third-quarter table of research cost by programme, which the review opened again at the source (10-Q Note 3): research and development 45.600 less claseprubart's outside costs of 22.644 = 22.956, plus general and administrative 14.082 = 37.038 a quarter, $148.2M a year; plus $20M for the first trials of DNTH212 and DNTH312, $1.4M for the payment to Leads and $30.4M for selling before launch = $200M. Nothing sits in two places: the drug lines hold outside costs only, the company's own staff are here, and selling after launch is left to the margin. The end year follows the rule: the modelled launch of the line that carries the most value (2030.5) plus two years. The cash schedule was rebuilt from the balance sheet date: $149M a year in cash x 5.75 years = $857M, plus $425M of development = $1,282M, against $1,620.0M, so no raise. The figure is lighter than the company's statement that the cash lasts into 2031: on that pace the yearly figure would be about $315M and the raise $325M, which gives $28.88 after costs. It is kept at the rule's figure, as the Parabilis and Atrium records keep theirs where guidance implies faster spending; the read is the same on either."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "claseprubart-myasthenia-gravis",
+  "drug": "claseprubart",
+  "indication": "Generalized myasthenia gravis",
+  "evidence": "A randomised, placebo-controlled Phase 2 in 65 patients: MG-ADL 1.8 points better at 300 mg (one-sided P=0.0113) and 2.6 at 600 mg (0.0006), with QMG in agreement. Efficacy was not the primary endpoint. A second placebo-controlled Phase 2, in multifocal motor neuropathy, was strongly positive.",
+  "vsStandard": "About the same gain over placebo as gefurulimab, a C5 drug approved in November 2026 (1.6 points at week 26), in a separate trial. The case is convenience and a cleaner label, not a larger effect.",
+  "mechanism": "Blocking complement is proven in this disease at C5. Blocking it earlier, at C1s, is not yet proven in a Phase 3, and the same target failed in one CIDP trial.",
+  "path": "EMERGE topline in the second half of 2028, filing in 2029, launch modelled in mid-2030.",
+  "risk": "Whether 300 mg reaches the 2 points the trial aims for, and how many patients are left for a late entrant.",
+  "provesIt": {
+   "event": "EMERGE Phase 3 topline",
+   "date": "2028-11-30"
+  }
+ }
+}

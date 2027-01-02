@@ -1,0 +1,29 @@
+/* Sales pace, Trial record changes and Owners tabs */
+.ck .ck-r, .ck th.ck-r { text-align: right; }
+.ck .ck-sub { font-size: 11px; line-height: 1.35; font-family: var(--sans); }
+.ck .lede { color: var(--ink-3); max-width: 900px; margin-bottom: 10px; }
+.ck-facts { margin: 6px 0 8px; }
+.ck-list { margin: 8px 0 0 18px; max-width: 900px; }
+.ck-list li { margin: 3px 0; }
+.ck-company > h2 a { color: inherit; }
+.ck-bars rect { fill: var(--link); }
+.ck-bars rect.ck-derived { opacity: 0.55; }
+.ck-meter { width: 120px; height: 6px; background: var(--bg-3); border-radius: 3px; margin: 4px 0 3px; overflow: hidden; }
+.ck-meter > span { display: block; height: 100%; background: var(--link); }
+.chip.ck-good { color: var(--pos); border-color: var(--pos); }
+.chip.ck-weak { color: var(--neg); border-color: var(--neg); }
+.ck-details { margin-top: 8px; }
+.ck-details summary { cursor: pointer; color: var(--link); font-size: 12px; }
+.ck td .ck-what { max-width: 520px; }
+.ck .ck-wide { min-width: 260px; }
+.ck-filter { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 8px 0; }
+.ck-filter label { color: var(--ink-3); font-size: 12px; }
+.ck th.ck-sort { cursor: pointer; white-space: nowrap; }
+.ck th.ck-sort[aria-sort] { color: var(--link); }
+.ck-note { border-top: 1px solid var(--rule); padding: 12px 0 10px; max-width: 980px; }
+.ck-note:first-of-type { border-top: 0; }
+.ck-note-head { font-weight: 600; margin-bottom: 6px; }
+.ck-note p { margin: 4px 0; }
+.ck-note .table-wrap { margin-top: 8px; }
+.ck-filter select { font: inherit; padding: 3px 6px; }
+.ck .section > h2 + .lede { margin-top: 0; }

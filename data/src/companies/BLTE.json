@@ -1,0 +1,647 @@
+{
+ "ticker": "BLTE",
+ "name": "Belite Bio, Inc",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://belitebio.com",
+ "status": "independent",
+ "statusNote": "Independent. Lin Bioscience International, owned by Lin BioScience, Inc. of Taiwan, held about 42.8% of the ordinary shares on 28 Feb 2026, and the filings call the parent the ultimate controlling shareholder, so no sale of the company could happen without it. No merger, tender offer or strategic review was found to 22 Dec 2026. The company files with the SEC as a foreign issuer (20-F and 6-K); the 6-Ks have no cash-flow statement. One American depositary share (ADS) is one ordinary share. The listing moved to the Nasdaq Global Select Market on 19 Oct 2026. The company believes it was a passive foreign investment company for 2025, a tax point for US holders.",
+ "profile": "clinical_stage",
+ "oneLiner": "Belite Bio has one drug, tinlarebant, a daily pill: it slowed lesion growth in Stargardt disease by 35.7% in Phase 3 without a gain in vision, the FDA is due to decide by 12 May 2027, and a Phase 3 in geographic atrophy is running.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $129.65 (21 Dec 2026 close) the market value is $5,265.6M, or $5,960M with options and warrants. Less $774.0M of cash and Treasuries and with no debt, the market pays $4,491.6M ($5,186M diluted) for one drug in two diseases. The model gives Stargardt disease $1,830.9M and geographic atrophy $233.1M, $2,064.0M in all, and $63.56 a share with the cash and $84M for a risk-weighted priority review voucher (-51%); $60.13 after the overhead and launch costs the drug lines leave out (present value $157.6M). With both approvals certain it is $93.84, still below the price. The price needs Stargardt peak sales of about $3,000M at the model's odds, against $1,150M here.",
+ "therapeuticAreas": [
+  "Ophthalmology",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 129.65,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 5265.6,
+  "sharesBasicM": 40.61,
+  "sharesDilutedM": 45.97,
+  "sharesNote": "One ADS is one ordinary share, so every count is also in ADSs. Basic: 40,614,160 shares outstanding at 30 Sep 2026 (6-K of 12 Nov 2026; a 6-K has no cover-page count and none later was found). Diluted 45.97M, by the treasury-stock method at $129.65 on the last filed table, counted whole: 5,459,876 options at an average $27.14 and 1,855,157 warrants at an average $68.24 at 31 Dec 2025. That is 7.315M with $274.8M to pay, which buys back 2.119M shares. Add 158,466 restricted units (28 Feb 2026) in full. In the first nine months of 2026 the share count rose by 1,274,200 with no offering announced, and the equity accounts imply that about $60.2M came in, which points to options and warrants being exercised. No filing says so (the 6-K of 12 Nov 2026 reports the higher count without saying where the shares came from), so the second check left the table whole; the first draft had taken those shares out of it. If all of them were exercises the count would be 45.16M and the value $64.70 a share, so up to 0.81M shares (1.8%) may be counted twice here. The option count rose by 692,834 to 6,152,710 by 28 Feb 2026 on new grants whose price was not found; the shares closed between $149.61 and $190.30 in January and February 2026, so those grants should be out of the money and add nothing. The number by warrant series is not disclosed after 2025, except the $18.00 series: 203,699 were left on 17 Nov 2026, against about 204,195 at the end of 2025 (derived from the 20-F), so almost none of that series was exercised. Adding every option, unit and warrant with no proceeds gives 48.78M; the value would then be $59.90.",
+  "cashUSDm": 774,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $271.3M plus US Treasury bills and notes $502.7M = $774.0M at 30 Sep 2026 (6-K of 12 Nov 2026, unaudited). No offering or debt was found since; the prospectus supplement of 17 Nov 2026 only re-registers old warrants. Cash used since is not deducted, as in every record. The 6-Ks give no cash flow; I estimate about $24.7M used in Q3 2026 and $58.8M in nine months, net of interest received (change in cash and Treasuries less the implied inflow from exercises). Reported operating cash use was $37.0M in 2025.",
+  "debtUSDm": 0,
+  "debtNote": "No loan, note, convertible or royalty financing was found; total liabilities were $18.7M at 30 Sep 2026, not split in the 6-K. Leases were $0.4M at 31 Dec 2025. Left out: what Columbia University is owed. Its milestones are contingent and sit in the Stargardt line's development cost; its royalty is in the margins.",
+  "quarterlyOpexUSDm": 36.9,
+  "runwayGuidance": "12 Nov 2026 (Q3 call, third-party transcript): the finance chief called the runway \"sufficient to support the potential commercialization\" of tinlarebant, with no end date. The release gives no runway or guidance. Early in 2026 management put three-year spending at about $150M for research and $150M to $200M for launch (call summary).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 228.89,
+  "analystRatingSummary": "Yahoo Finance (search excerpt, about mid-October 2026, before the review was extended; secondary source): average target $228.89, range $185 to $303. Other data sites gave averages of about $210 to $245 in the autumn. No target dated after 20 Nov 2026 was found. Revenue consensus, from the tracker's first-pass data service and not checked: $420M in 2028, $1,628M in 2030 and $2,142M in 2032."
+ },
+ "otherAssetsUSDm": 84,
+ "otherAssetsNote": "$84M, one item: a rare pediatric disease priority review voucher, risk-weighted. Tinlarebant has held the designation since 2018 (company release; the 20-F and the 6-Ks repeat it), the 20-F says it may be eligible for a voucher, the FDA is due to decide by 12 May 2027, and the programme, renewed on 3 Feb 2026, runs to 30 Sep 2029 (trade press, search excerpt). Size: $139M, the middle price of the last three years as the 20-F gives it (one 2026 sale was $180M) x 85% odds of approval x 90% that it is awarded and sold (no filing promises one, and the company has not said that it asked for one) x 88% left after Columbia's share (a \"low double-digit\" percentage, which I read as 12%) = $93.6M, less a year at 12% = $84M, $1.83 a share. No tax is taken off, as with the other vouchers the tracker counts; at 21% it would be $66M. The first draft left the voucher out; the second check counted it, because filings give the designation, a size and the date of the decision, and other checked records count one on the same footing. Without it the model value is $61.74. Not valued: LBS-009, an earlier RBP4 blocker for liver disease and diabetes, which is preclinical. Tax losses are not valued, and the amount was not found (the fetched 20-F text stops early). The engine taxes profit at 21%; the company pays almost no tax now ($0.07M in nine months), and it planned to move the licence to a Swiss unit taxed at about 12.5%, a benefit not counted.",
+ "thesis": {
+  "bull": [
+   "First in line for a disease with no approved treatment: the FDA granted Breakthrough status and priority review, plans no advisory committee and is due to decide by 12 May 2027.",
+   "The evidence is a randomised, double-masked, placebo-controlled trial over two years: lesion growth 35.7% slower (p=0.0033), and 33.6% slower in the other eye (p=0.041).",
+   "A daily pill with a small, concentrated launch: about 11,000 US patients already have a genetic diagnosis, and the company plans a team of only 25 to 30.",
+   "Cash and Treasuries of $774.0M and no debt cover the launch and the geographic atrophy trial on this record's schedule without a share sale.",
+   "The geographic atrophy trial (530 patients enrolled) is a second chance in a market of about 1.0 to 1.6 million Americans, where both approved drugs are eye injections."
+  ],
+  "bear": [
+   "Vision did not differ: study-eye means moved from 39.9 to 39.7 letters on drug and from 39.4 to 40 on placebo over two years. Payers and patients are asked to pay for a slower lesion.",
+   "With both approvals certain the model gives $93.84 a share against $129.65.",
+   "The issued patents end in 2034 to 2035; protection to 2039 in this record already assumes a long patent term extension.",
+   "The same 5 mg pill is being tested in geographic atrophy, where the approved drugs cost roughly $13,000 to $26,000 a year for an eye at launch prices. One pill cannot carry a rare-disease price and a common-disease price, so a second approval would either sell to few patients at the Stargardt price, as modelled here, or pull that price down.",
+   "Tinlarebant has no efficacy data in geographic atrophy, and an earlier visual-cycle drug, emixustat, failed there.",
+   "The FDA extended its review by three months on 20 Nov 2026 to study information the company sent, and nobody outside knows what it was."
+  ],
+  "keyDebate": "How much will payers pay, and for how many people, for a pill that slows the damage but has not been shown to save sight? The model takes about 3,800 US patient-years at $250,000 net, and the shares need about 2.6 times those sales at the same odds. Management has talked of far more: a third of 53,000 patients at $400,000 or more, about $7B; that case gives $277.79 a share. The price therefore rests on a volume and price that no launch has yet tested, plus some value for geographic atrophy."
+ },
+ "catalysts": [
+  {
+   "date": "2027-04-12",
+   "windowEnd": "2027-04-12",
+   "dateLabel": "By 12 Apr 2027 (FDA plan, if no major deficiencies)",
+   "certainty": "guided",
+   "event": "FDA sends labelling comments and any post-marketing requests on tinlarebant in Stargardt disease",
+   "assetId": "tinlarebant-stargardt-disease",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The company confirms that label talks have started, with no major deficiency raised.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926130425/tm2630348d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "12 May 2027 (FDA action date; moved from 12 Feb 2027)",
+   "certainty": "fixed",
+   "event": "FDA decision on tinlarebant in Stargardt disease type 1",
+   "assetId": "tinlarebant-stargardt-disease",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Approval for all ages or from adolescence up, with no limit to DRAGON's ages of 12 to 20, and a list price near the $350,000 management has cited.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926130425/tm2630348d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided by Ocugen)",
+   "certainty": "guided",
+   "event": "Rival readout: OCU410ST, a one-time gene therapy for Stargardt disease (Phase 2/3, 63 dosed)",
+   "assetId": "tinlarebant-stargardt-disease",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 8,
+   "winLooksLike": "For Belite, a miss keeps a one-time rival away. In September 2026 its monitoring committee noted an effect in the negative direction in 26 patients (the tracker's Ocugen record).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001372299/000110465926122401/tm2628896d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion 30 Jun 2027 (registry estimate); topline by about the end of 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "PHOENIX Phase 3 of tinlarebant in geographic atrophy: two-year lesion growth. An interim look is expected, but has no date or design",
+   "assetId": "tinlarebant-geographic-atrophy",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 30,
+   "winLooksLike": "Lesion growth at least 20% slower than placebo with p<0.05, no loss of vision against placebo, and few patients stopping for dark-adaptation problems.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05949593"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027 (guided by Annexon)",
+   "certainty": "guided",
+   "event": "Rival readout: vonaprument Month 24 data in geographic atrophy, on vision",
+   "assetId": "tinlarebant-geographic-atrophy",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 33,
+   "winLooksLike": "For Belite, a miss: a drug that protects vision would raise the bar for one that only slows lesions.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
+  },
+  {
+   "date": "2028-02-28",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "February 2028 (registry estimate)",
+   "certainty": "estimated",
+   "event": "DRAGON II primary completion in Stargardt disease (Phase 2/3)",
+   "assetId": "tinlarebant-stargardt-disease",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A second controlled trial showing slower lesion growth, which would help in Japan and Europe and with payers.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06388083"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tinlarebant-stargardt-disease",
+   "drug": "Tinlarebant",
+   "brand": "none yet",
+   "codes": "LBS-008",
+   "indication": "Stargardt disease type 1 (STGD1)",
+   "modality": "small molecule (oral, once daily)",
+   "target": "RBP4 (retinol binding protein 4)",
+   "mechanism": "Blocks RBP4, the protein that carries vitamin A from the liver to the eye. Less vitamin A reaches the retina, so fewer toxic by-products (bisretinoids) build up in patients whose ABCA4 gene cannot clear them. RBP4 fell by about 80% in DRAGON and was back to 84% of its starting level one to three months after stopping, so the pill has to be taken for years.",
+   "stage": "Filed",
+   "stageDetail": "US application accepted with priority review in August 2026. The action date moved from 12 Feb to 12 May 2027 on 20 Nov 2026: \"The extension provides the FDA with additional time to review information provided in support of the NDA.\" The company did not say what was sent and did not call it a major amendment. Labelling requests are planned by 12 Apr 2027 if no major deficiencies are found; no advisory committee. Also filed in Japan (September 2026) and in the UK, Switzerland and Singapore (October 2026). An EU filing should follow the FDA decision. China has agreed to accept a filing; no filing was found.",
+   "designations": "Breakthrough Therapy (May 2025), Fast Track (May 2022), orphan (2017) and rare pediatric disease (2018) in the US; orphan in Europe, Japan, Switzerland and Australia (17 Dec 2026); Sakigake in Japan.",
+   "rights": "Worldwide exclusive licence from Columbia University (2016). Owed: a single-digit royalty (rate redacted), minimum royalties of $2.5M a year from the second to fourth anniversaries of first sale and $5M after, up to $20M of development and regulatory milestones ($4.0M paid to the end of 2025, more in Q2 2026, amount not disclosed), up to $25M on cumulative sales, and a low-double-digit share of any voucher sale. No partner; the company means to sell in Japan itself.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate. US (82% of modelled sales) about 64%: 100 less about 5 for making a small pill (cost of goods was not found), 25 for selling, patient support and overhead tied to the product, and 6 for Columbia's single-digit royalty (rate redacted, so 6 is my reading). Outside the US (18%) about 45% after the royalty, on lower prices. 0.82 x 64 + 0.18 x 45 = about 60%. The tracker's Tarsus record also uses 60% for its Stargardt pill. Minimum royalties are credited against the earned royalty, so they add nothing. The royalty is taken here and nowhere else. At 70%: $70.47 a share.",
+   "peakSalesUSDm": 1150,
+   "peakSalesBasis": "My estimate, from patients. The company counts about 53,000 US patients (47,000 to 59,000), about 20,000 diagnosed and about 11,000 confirmed by a genetic test (company talks; no independent count was found). Other companies count differently: Ocugen puts about 100,000 patients in the US and Europe together, and Tarsus counts up to 86,000 in the US with more than 36,000 diagnosed (the tracker's Ocugen and Tarsus records). I use Belite's count, because it alone gives the genetically confirmed number that a label and a health plan are likely to ask for. I let the confirmed group grow to 15,000 as testing spreads. About 70% (10,500) are old enough and still have macula worth protecting. About 45% of those (4,725) take the drug at peak: nothing else is approved, but vision was not improved, eye side effects hit 77% of treated patients against 23% on placebo, and Tarsus's rival pill could arrive about 2030. About 80% of them are paid for a full year (stopping, gaps, free supply) = about 3,780 patient-years: about a third of today's confirmed patients, one in five of the 20,000 diagnosed and, on Tarsus's count of diagnosed patients, about one in ten. Net price $250,000: management has cited about $350,000 as an average rare-disease list price; I take off nearly 30% for rebates and because the benefit is a slower lesion, not better sight. The same price is used on the geographic atrophy line, because it is the same 5 mg pill. US about $945M. Outside the US about 2,700 patient-years at $75,000 = about $200M (placeholder; diagnosed counts were not found). That part is the least sure: no European filing has been made, and in 2024 the European agency refused Syfovre for geographic atrophy because slower lesion growth had not been shown to help patients in daily life (EMA). Total $1,150M. How long a patient stays on is unknown: the damage is lifelong and the effect fades within months of stopping, but each year on drug must be justified without a visible gain. Range: management's talk of a third of 53,000 patients at $400,000 or more (about $7B, $277.79 a share) at the top; at the bottom an analyst figure of about $421M of company revenue in 2029 (secondary). Half the patients: $42.86 a share. Price a third lower $49.76, a third higher $77.37.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.5,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "loeBasis": "My estimate, and it leans on a patent term extension, which can be applied for only after approval. The issued patents covering tinlarebant expire between 2034 and 2035 before any extension (seen only as a search excerpt of the 20-F; neither the source check nor the second check could reach that part of the filing, and which of the two years covers tinlarebant itself was not found). What US law adds: orphan exclusivity for seven years from approval, to about May 2034, in Stargardt disease only, which ends before the patents; five years for a new chemical entity, to 2032, if the drug qualifies; and one extension of one patent, equal to half the testing time plus the review time, of at most five years and ending no later than 14 years after approval (May 2041). The arithmetic: the FDA cleared the first US application to test the drug in April 2019 (company release) and the marketing application was complete about June 2026 (my estimate: eight months before the first action date), so about 7.1 years of testing count for half, 3.6 years, plus about 0.9 years of review to 12 May 2027: about 4.5 years, if the patent office finds no delay by the company. A patent ending in 2034 would then run to about 2038.5 and one ending in 2035 to about 2039.5. I use 2039, as the first draft did; earlier filings also gave 2039 as the last expiry. Pending applications could run to 2038 to 2046 but are not granted. With no extension (2035) on both lines: $48.94 a share; at 2038.5: $62.03; at 2040: $66.30. Outside the US, orphan protection runs ten years from approval in Europe and up to ten in Japan. Orphan-only drugs are outside Medicare negotiation; an approval in geographic atrophy would end that.",
+   "remainingDevCostUSDm": 75,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug about 90%; the tracker's rule after a positive pivotal trial with no safety signal that threatens approval is 85% to 92%. For: a randomised, double-masked trial that met its planned primary endpoint (p=0.0033) with support from the other eye, Breakthrough status, priority review, no advisory committee, and a precedent, since the FDA approved both geographic atrophy drugs on slower lesion growth. Against, 5 points: one trial of 104 patients aged 12 to 20 (96 in the primary analysis); no difference in vision; a first application from a company that has never sold a drug and relies on contract makers; and a review extended by three months to study information whose content is not known. Eight days before the extension management said the mid-cycle review was complete (call transcript), and an extension usually means the file is still being worked on, so I do not go below the floor of the rule. Result 85%. The first draft had 87%; the second check took off two more points for the single small trial and the unexplained extension together. Each point is worth about $0.51 a share. At 95%: $68.44 a share; at 75%: $58.69; certain: $70.87; refused, with no voucher: $20.33.",
+   "keyTrial": "DRAGON (NCT05244304): Phase 3, 104 patients aged 12 to 20, randomised 2:1 to 5 mg a day or placebo, double-masked, 24 months. Primary endpoint: growth of definitely decreased autofluorescence (dead retina). DRAGON II (NCT06388083): Phase 2/3, about 60 on the registry (73 by the company), primary completion February 2028.",
+   "efficacy": "Lesion growth 35.7% slower than placebo (p=0.0033), 0.38 against 0.59 mm2 a year. Other eye 33.6% slower (p=0.041). The wider area of damaged retina grew 33.7% slower (p=0.027). Vision did not separate: 39.9 to 39.7 letters on drug, 39.4 to 40 on placebo. What this means: the label can claim slower growth of atrophy, not saved sight; payers may ask for a genetic test, a visible lesion and proof each year; and patients will not feel a benefit. Approved geographic atrophy drugs with the same gap have grown, but at eye-injection prices.",
+   "safety": "Four of 69 patients on drug (5.8%) stopped for drug-related effects in the eye, none on placebo. The commonest were yellow-tinted vision and slow dark adaptation, mostly mild. Side effects in the eye affected 76.8% on drug against 22.9% on placebo in DRAGON (71.0% against 22.9% judged drug-related; severe in two patients against none). The two were not split out; in the earlier 13-patient trial they affected 77% and 69%. Six serious events, two on drug and four on placebo, none in the eye and none judged drug-related.",
+   "evidenceGaps": "What was sent to the FDA before the extension; DRAGON's rates of yellow vision and slow dark adaptation taken singly, and a peer-reviewed paper; any visual-function benefit; data in adults over 20 and children under 12; how long patients stay on treatment; the price; the exact royalty; cost of goods; independent patient counts; whether regulators outside the US accept slower lesion growth without a gain in function.",
+   "nextCatalyst": "FDA action date 12 May 2027; labelling comments planned by 12 Apr 2027.",
+   "competition": "Nothing is approved. Gildeuretinol (Tarsus, a pill) is in a Phase 3 of 230 patients, with data in 2029; its Phase 2 showed 21.6% slower growth against an enlarged control group. OCU410ST (Ocugen, one-time gene therapy) reports in Q2 2027 after a weak interim look. CITY-RBP4 (injected, same target) and several gene or RNA therapies are in Phase 1 or 1/2. Emixustat, which acts on another step of the visual cycle, did not slow atrophy in its Phase 3 (1.28 against 1.31 mm2 a year, registry results), which shows that not every drug in this pathway works.",
+   "categoryName": "Stargardt disease",
+   "categoryArea": "Ophthalmology (rare genetic)",
+   "categoryComparators": "gildeuretinol (Tarsus), OCU410ST (Ocugen), CITY-RBP4 (City Therapeutics), AAVB-039, SB-007, ACDN-01, VG801; none approved.",
+   "risks": [
+    "The FDA asks for another trial, or limits the label by age",
+    "Payers resist a rare-disease price for a drug with no vision benefit",
+    "Fewer diagnosed patients start, or stay on, a pill that tints vision and brings no felt gain",
+    "No long patent extension, so generics arrive about 2035",
+    "A geographic atrophy approval forces one lower price on the same pill"
+   ],
+   "sources": [
+    {
+     "name": "Belite Bio release: FDA extends the tinlarebant review to 12 May 2027 (6-K exhibit)",
+     "date": "2026.11.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926130425/tm2630348d1_ex99-1.htm"
+    },
+    {
+     "name": "Belite Bio Q3 2026 results (6-K exhibit 99.1; cash, shares, costs, pipeline)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926125573/tm2629321d1_ex99-1.htm"
+    },
+    {
+     "name": "Belite Bio 6-K: DRAGON topline release and slides (lesion growth, vision, side-effect rates)",
+     "date": "2025.12.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117048/0001104659-25-117048.txt"
+    },
+    {
+     "name": "DRAGON Phase 3 topline release (StockTitan copy; secondary source)",
+     "date": "2025.12.01",
+     "url": "https://www.stocktitan.net/news/BLTE/new-hope-for-people-living-with-a-disease-once-deemed-untreatable-zdi4haaqh01t.html"
+    },
+    {
+     "name": "News summary of a company talk: DRAGON vision and lesion rates (Yahoo Finance; secondary source)",
+     "date": "2026.04.28",
+     "url": "https://finance.yahoo.com/sectors/healthcare/articles/belite-bio-shares-tinlarebant-phase-152907690.html"
+    },
+    {
+     "name": "Belite Bio discussion for the nine months to 30 Sep 2025 (minimum royalties, voucher share)",
+     "date": "2025.12.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117358/tm2532416d2_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05244304 (DRAGON, Phase 3, Stargardt disease)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05244304"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06388083 (DRAGON II, Phase 1b and 2/3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06388083"
+    },
+    {
+     "name": "Belite Bio Form 20-F for 2025 (read as extracts; the fetched text stops in Item 4.B, and patent dates come from search excerpts of it)",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926037374/blte-20251231x20f.htm"
+    },
+    {
+     "name": "Belite Bio Form 20-F for 2024 (filing date not checked; Phase 1b/2 data, fenretinide evidence, prevalence)",
+     "date": "2025.03.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000141057825000356/blte-20241231x20f.htm"
+    },
+    {
+     "name": "Form 20-F for 2025, commitments note (Columbia licence, trial contracts)",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926037374/R26.htm"
+    },
+    {
+     "name": "Columbia University licence (F-1 exhibit 10.7, redacted)",
+     "date": "2022.04.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465922042710/tm2132809d11_ex10-7.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (EarningsWhispers; third party, with errors)",
+     "date": "2026.11.12",
+     "url": "https://www.earningswhispers.com/transcript/BLTE/Q32026"
+    },
+    {
+     "name": "Q4 2025 call summary: price reference, team size, three-year spending (Yahoo Finance; secondary source)",
+     "date": "2026.03.02",
+     "url": "https://finance.yahoo.com/news/belite-bio-q4-earnings-call-232723945.html"
+    },
+    {
+     "name": "Company talk, September 2026: US patient counts (Investing.com summary; secondary source)",
+     "date": "2026.09.11",
+     "url": "https://ca.investing.com/news/stock-market-news/belite-bio-at-cantor-healthcare-conference-tinlarebant-advances-93CH-4836877"
+    },
+    {
+     "name": "Finance chief on price and peak sales (Ticker Report; search excerpt only)",
+     "date": "2026.03.01",
+     "url": "https://www.tickerreport.com/?p=13441709"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03772665 (emixustat Phase 3 in Stargardt disease; posted results)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT03772665"
+    },
+    {
+     "name": "Ocugen Q3 2026 results (OCU410ST topline Q2 2027)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001372299/000110465926122401/tm2628896d1_ex99-1.htm"
+    },
+    {
+     "name": "Australian orphan designation (GlobeNewswire copy on Finviz)",
+     "date": "2026.12.17",
+     "url": "https://finviz.com/news/435013/belite-bio-receives-orphan-drug-status-for-tinlarebant-in-stargardt-disease-in-australia"
+    },
+    {
+     "name": "Belite Bio release: the FDA clears the first US application to test LBS-008, for a Phase 1 trial in the US; rare pediatric disease designation granted in 2018 (BioSpace copy; the company's own page refused automated reading)",
+     "date": "2019.04.24",
+     "url": "https://www.biospace.com/belite-bio-announces-fda-approval-of-investigational-new-drug-ind-for-phase-1-clinical-trial-of-lbs-008-to-treat-macular-degeneration-and-stargardt-disease"
+    },
+    {
+     "name": "European Medicines Agency: Syfovre (pegcetacoplan), marketing authorisation for geographic atrophy refused",
+     "date": "2024.12.16",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/syfovre"
+    }
+   ]
+  },
+  {
+   "id": "tinlarebant-geographic-atrophy",
+   "drug": "Tinlarebant",
+   "brand": "none yet",
+   "codes": "LBS-008",
+   "indication": "Geographic atrophy (advanced dry age-related macular degeneration)",
+   "modality": "small molecule (oral, once daily)",
+   "target": "RBP4 (retinol binding protein 4)",
+   "mechanism": "The same 5 mg pill. The idea is that vitamin A by-products also help kill retina in geographic atrophy. The ABCA4 gene is not the cause here, complement and age are thought to matter more, and the by-products' part is not proven.",
+   "stage": "Phase 3",
+   "stageDetail": "PHOENIX (NCT05949593), a randomised, double-masked, placebo-controlled Phase 3, 2:1, ages 60 to 85, 24 months. Enrolment is complete at 530 (company filings); the registry's 429 is an older estimate. Primary completion 30 Jun 2027 (registry estimate). An interim look is expected but has no design or date: in November 2026 management said work would start only after the FDA decision date, then February. No other efficacy trial in this disease.",
+   "designations": "None found for this use.",
+   "rights": "As for Stargardt disease: the Columbia licence and its single-digit royalty cover both uses. Milestones owed are charged once, to the Stargardt line.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate: 60%. It is the same pill at the same price as in Stargardt disease, where the US share kept is about 64% (about 5 points for making it, 25 for selling, patient support and overhead tied to the product, 6 for Columbia's royalty); I take off 4 more for a larger team calling on retina doctors and for the work of getting each patient paid for. The first draft used 48%, for a low-priced product with a national field force, consumer marketing and Medicare rebates. At 48%: $62.27 a share. The Annexon record uses 50% for its injected drug in this disease.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, on one price for the pill. PHOENIX uses the same 5 mg tablet as the Stargardt trials (registry), so the pill cannot be sold at $250,000 a year for one disease and at a tenth of that for another: health plans would have every Stargardt prescription filled with the cheaper pack, and no other strength or form has been tested. The first draft priced this use at about $16,000 a year (75,000 US patient-years, $1,200M, plus $300M abroad). The second check put it on the Stargardt price, $250,000 net, which is set first, in 2027; on the draft's own figures a cut to a common-disease price would cost the Stargardt line more than this use would add (see researchNotes). At that price few people with geographic atrophy would be paid for: the approved injections cost about $13,000 to $26,000 a year for an eye at launch list prices ($2,190 a vial for Syfovre, $2,100 for Izervay, six to twelve doses a year), neither has shown a clear gain in vision, and most patients are of Medicare age. I take 4,000 US patient-years, about 0.3% of the 1.0 to 1.6 million Americans with the disease (review articles, search excerpts) and about as many as in Stargardt disease: people who cannot have injections or have given them up, and whose health plans agree to pay. 4,000 x $250,000 = $1,000M. Nothing is counted outside the US: each country would also set one price for the pill, and in 2024 the European agency refused Syfovre because slower lesion growth had not been shown to help patients in daily life (EMA). Today's market, for scale: Syfovre earned $191.3M in Q3 2026 and Izervay 27.2 billion yen in April to June 2026, about $1.5 billion a year together; the tracker's Annexon record puts its drug at $1,200M and the Ocugen record its own at $600M. How many patients would be paid for at this price is a guess with a wide range: 2,000 gives $60.32 a share and 8,000 $70.04. It could be several times higher if Medicare drug plans prove unable to refuse an approved use; even 16,000, four times the figure used, would give $83.00, still below the share price. On the first draft's footing ($1,500M at a 48% margin) the value would be $64.86.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "loeBasis": "The same molecule and the same patents as Stargardt disease: issued patents to 2034 to 2035 (search excerpt, not confirmed) and an extension of about 4.5 years on one of them, which would cover every approved use of the drug: 2039, as on the Stargardt line. No orphan protection was found for this use. An approval here would end the orphan exemption from Medicare negotiation and start the seven-year clock for a pill (my reading of the 2025 law, from a search excerpt), so a negotiated price would come about 2038 at the earliest, a year before this date, and is not modelled apart; at the Stargardt price this use would be a likely choice for negotiation. The first-pass row's 2042 has no source.",
+   "remainingDevCostUSDm": 75,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%, which assumes a Phase 2 in the disease; there was none here. I use 22% = 30% that PHOENIX meets its endpoint x about 75% that one trial is enough and accepted. So the 22% already carries the one-trial question, and nothing else in the line does: the cost holds no second trial and the launch date assumes none. The FDA approved each of the two injected drugs on two trials; here the support for a single trial would be DRAGON, a trial in another disease, and an approval already granted in that disease. If the FDA asked for a second trial the launch would move by several years. For: the pill slowed atrophy by 36% in Stargardt disease, 530 patients over two years is a fair size, and the FDA has approved two drugs on lesion growth. Against: tinlarebant has no efficacy data in this disease; the support is a subgroup of an older drug's Phase 2 (fenretinide: 1.70 against 2.03 mm2 a year, about 16%, only in patients who reached low RBP4); emixustat, a visual-cycle drug, failed to slow it in a two-year trial; Tarsus's vitamin A pill missed in it (p=0.075, the tracker's Tarsus record); older people already struggle with dark adaptation; and both approved drugs had two large trials each. The first-pass row used 40%: $68.87 a share. At 12%: $60.62; certain: $86.54; failed: $57.08.",
+   "keyTrial": "PHOENIX (NCT05949593): 5 mg a day or placebo, 2:1, 24 months. Primary endpoint: growth rate of the atrophy. Secondary: visual acuity and photoreceptor area. How large an effect it can detect was not found.",
+   "efficacy": "None in this disease. A 15-person study in healthy older adults tested the dose only.",
+   "safety": "No published data in patients of this age. In Stargardt disease: yellow-tinted vision and slow dark adaptation, mostly mild, which may matter more to people over 60 who drive or fall.",
+   "evidenceGaps": "Any efficacy signal in geographic atrophy; the trial's power; the interim look's design and date; whether the FDA would accept one trial; how the company would price one pill for two diseases (this record assumes the Stargardt price for both).",
+   "nextCatalyst": "PHOENIX primary completion 30 Jun 2027 (registry), topline about the end of 2027 (my estimate); undated interim look.",
+   "competition": "Syfovre (Biogen) and Izervay (Astellas), both injected into the eye, slow lesion growth by about 14% to 22% over two years without a clear vision gain. In Phase 3: vonaprument (Annexon, did not reach its Month 15 threshold, Month 24 data in Q3 2027), pozelimab with cemdisiran (Regeneron, July 2028), elamipretide (Stealth, August 2027) and OCU410 (Ocugen, July 2028). No pill is approved.",
+   "categoryName": "Geographic atrophy",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Syfovre (Biogen), Izervay (Astellas), vonaprument (Annexon), pozelimab/cemdisiran (Regeneron), elamipretide (Stealth), OCU410 (Ocugen).",
+   "risks": [
+    "PHOENIX misses: no trial has shown this drug, or its target alone, working in the disease",
+    "The FDA wants a second trial",
+    "Health plans refuse a rare-disease price for a common disease, or the company cuts the price of the pill for both uses",
+    "Older patients stop because of poor night vision"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05949593 (PHOENIX, Phase 3, geographic atrophy; 5 mg dose, 2:1)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05949593"
+    },
+    {
+     "name": "Belite Bio Q3 2026 results (6-K exhibit 99.1; cash, shares, costs, pipeline)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926125573/tm2629321d1_ex99-1.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (EarningsWhispers; third party, with errors)",
+     "date": "2026.11.12",
+     "url": "https://www.earningswhispers.com/transcript/BLTE/Q32026"
+    },
+    {
+     "name": "Belite Bio Form 20-F for 2024 (filing date not checked; Phase 1b/2 data, fenretinide evidence, prevalence)",
+     "date": "2025.03.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889109/000141057825000356/blte-20241231x20f.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 results (Syfovre revenue $191.3M)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "BioPharma Dive: Izervay approval and launch list prices (secondary source)",
+     "date": "2023.08.05",
+     "url": "https://www.biopharmadive.com/news/astellas-iveric-fda-approval-geographic-atrophy-izervay/690052/"
+    },
+    {
+     "name": "Annexon release: ARCHER II continues to its Month 24 endpoint (StockTitan copy, the address the tracker's Annexon record uses; the Finviz address first given returned an error)",
+     "date": "2026.12.15",
+     "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
+    },
+    {
+     "name": "American Academy of Ophthalmology: emixustat fails in geographic atrophy (search excerpt; not opened)",
+     "date": "2026.12.22",
+     "url": "https://www.aao.org/headline/emixustat-fails-to-demonstrate-improvement-in-geog"
+    },
+    {
+     "name": "Health Affairs: Medicare negotiation guidance for 2028, orphan exclusion (search excerpt)",
+     "date": "2025.10.01",
+     "url": "https://www.healthaffairs.org/content/forefront/administration-releases-medicare-drug-price-negotiation-program-final-guidance-2028"
+    },
+    {
+     "name": "European Medicines Agency: Syfovre (pegcetacoplan), marketing authorisation for geographic atrophy refused",
+     "date": "2024.12.16",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/syfovre"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Belite Bio Q3 2026 results (6-K exhibit 99.1; cash, shares, costs, pipeline)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926125573/tm2629321d1_ex99-1.htm"
+  },
+  {
+   "name": "Belite Bio release: FDA extends the tinlarebant review to 12 May 2027 (6-K exhibit)",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926130425/tm2630348d1_ex99-1.htm"
+  },
+  {
+   "name": "Belite Bio Form 20-F for 2025 (read as extracts; the fetched text stops in Item 4.B, and patent dates come from search excerpts of it)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926037374/blte-20251231x20f.htm"
+  },
+  {
+   "name": "Form 20-F for 2025, option note (5,459,876 options at $27.14)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926037374/R67.htm"
+  },
+  {
+   "name": "Form 20-F for 2025, warrant note (1,855,157 warrants at $68.24)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926037374/R93.htm"
+  },
+  {
+   "name": "Form 20-F for 2025, commitments note (Columbia licence, trial contracts)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926037374/R26.htm"
+  },
+  {
+   "name": "Belite Bio Form 20-F for 2024 (filing date not checked; Phase 1b/2 data, fenretinide evidence, prevalence)",
+   "date": "2025.03.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000141057825000356/blte-20241231x20f.htm"
+  },
+  {
+   "name": "Columbia University licence (F-1 exhibit 10.7, redacted)",
+   "date": "2022.04.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465922042710/tm2132809d11_ex10-7.htm"
+  },
+  {
+   "name": "Belite Bio discussion for the nine months to 30 Sep 2025 (minimum royalties, voucher share)",
+   "date": "2025.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117358/tm2532416d2_ex99-2.htm"
+  },
+  {
+   "name": "Belite Bio prospectus supplement: re-registers 203,699 warrants at $18.00, not a raise",
+   "date": "2026.11.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926129048/tm2629715-1_424b5.htm"
+  },
+  {
+   "name": "Belite Bio Q2 2026 results (6-K exhibit)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926095218/tm2623018d1_ex99-1.htm"
+  },
+  {
+   "name": "Belite Bio Q1 2026 results (6-K)",
+   "date": "2026.05.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465926064049/0001104659-26-064049.txt"
+  },
+  {
+   "name": "Belite Bio 6-K: DRAGON topline release and slides (lesion growth, vision, side-effect rates)",
+   "date": "2025.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889109/000110465925117048/0001104659-25-117048.txt"
+  },
+  {
+   "name": "DRAGON Phase 3 topline release (StockTitan copy; secondary source)",
+   "date": "2025.12.01",
+   "url": "https://www.stocktitan.net/news/BLTE/new-hope-for-people-living-with-a-disease-once-deemed-untreatable-zdi4haaqh01t.html"
+  },
+  {
+   "name": "News summary of a company talk: DRAGON vision and lesion rates (Yahoo Finance; secondary source)",
+   "date": "2026.04.28",
+   "url": "https://finance.yahoo.com/sectors/healthcare/articles/belite-bio-shares-tinlarebant-phase-152907690.html"
+  },
+  {
+   "name": "Q3 2026 call transcript (EarningsWhispers; third party, with errors)",
+   "date": "2026.11.12",
+   "url": "https://www.earningswhispers.com/transcript/BLTE/Q32026"
+  },
+  {
+   "name": "Q4 2025 call summary: price reference, team size, three-year spending (Yahoo Finance; secondary source)",
+   "date": "2026.03.02",
+   "url": "https://finance.yahoo.com/news/belite-bio-q4-earnings-call-232723945.html"
+  },
+  {
+   "name": "Company talk, September 2026: US patient counts (Investing.com summary; secondary source)",
+   "date": "2026.09.11",
+   "url": "https://ca.investing.com/news/stock-market-news/belite-bio-at-cantor-healthcare-conference-tinlarebant-advances-93CH-4836877"
+  },
+  {
+   "name": "Finance chief on price and peak sales (Ticker Report; search excerpt only)",
+   "date": "2026.03.01",
+   "url": "https://www.tickerreport.com/?p=13441709"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05244304 (DRAGON, Phase 3, Stargardt disease)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05244304"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06388083 (DRAGON II, Phase 1b and 2/3)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06388083"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05949593 (PHOENIX, Phase 3, geographic atrophy; 5 mg dose, 2:1)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05949593"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03772665 (emixustat Phase 3 in Stargardt disease; posted results)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT03772665"
+  },
+  {
+   "name": "American Academy of Ophthalmology: emixustat fails in geographic atrophy (search excerpt; not opened)",
+   "date": "2026.12.22",
+   "url": "https://www.aao.org/headline/emixustat-fails-to-demonstrate-improvement-in-geog"
+  },
+  {
+   "name": "Biogen Q3 2026 results (Syfovre revenue $191.3M)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "name": "BioPharma Dive: Izervay approval and launch list prices (secondary source)",
+   "date": "2023.08.05",
+   "url": "https://www.biopharmadive.com/news/astellas-iveric-fda-approval-geographic-atrophy-izervay/690052/"
+  },
+  {
+   "name": "Annexon release: ARCHER II continues to its Month 24 endpoint (StockTitan copy, the address the tracker's Annexon record uses; the Finviz address first given returned an error)",
+   "date": "2026.12.15",
+   "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
+  },
+  {
+   "name": "Belite Bio release: the FDA clears the first US application to test LBS-008, for a Phase 1 trial in the US; rare pediatric disease designation granted in 2018 (BioSpace copy; the company's own page refused automated reading)",
+   "date": "2019.04.24",
+   "url": "https://www.biospace.com/belite-bio-announces-fda-approval-of-investigational-new-drug-ind-for-phase-1-clinical-trial-of-lbs-008-to-treat-macular-degeneration-and-stargardt-disease"
+  },
+  {
+   "name": "Fierce Pharma: the rare pediatric disease voucher programme renewed to September 2029 (February 2026; search excerpt)",
+   "date": "2026.02.01",
+   "url": "https://www.fiercepharma.com/pharma/fdas-rare-pediatric-disease-voucher-program-revived-2026-government-funding-bill"
+  },
+  {
+   "name": "European Medicines Agency: Syfovre (pegcetacoplan), marketing authorisation for geographic atrophy refused",
+   "date": "2024.12.16",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/syfovre"
+  },
+  {
+   "name": "Ocugen Q3 2026 results (OCU410ST topline Q2 2027)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001372299/000110465926122401/tm2628896d1_ex99-1.htm"
+  },
+  {
+   "name": "Health Affairs: Medicare negotiation guidance for 2028, orphan exclusion (search excerpt)",
+   "date": "2025.10.01",
+   "url": "https://www.healthaffairs.org/content/forefront/administration-releases-medicare-drug-price-negotiation-program-final-guidance-2028"
+  },
+  {
+   "name": "Fierce Pharma: a priority review voucher sold for $180M (search excerpt)",
+   "date": "2026.04.01",
+   "url": "https://www.fiercepharma.com/pharma/rocket-lands-priority-review-voucher-sale-180m-back-gene-therapy-kresladis-approval"
+  },
+  {
+   "name": "Australian orphan designation (GlobeNewswire copy on Finviz)",
+   "date": "2026.12.17",
+   "url": "https://finviz.com/news/435013/belite-bio-receives-orphan-drug-status-for-tinlarebant-in-stargardt-disease-in-australia"
+  },
+  {
+   "name": "Yahoo Finance: analyst target average and range (search excerpt of Oct 2026; secondary source)",
+   "date": "2026.10.15",
+   "url": "https://ca.finance.yahoo.com/quote/BLTE/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for BLTE (secondary source; read 22 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/BLTE?range=14mo&interval=1d"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day (finances and deals; drug, trials and markets). SEC pages were read through a page-fetch tool as extracts, and the fetched 20-F stops early, so the patent years rest on search excerpts of it. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $129.65): Stargardt disease $1,830.9M ($2,166.8M if approval were certain), geographic atrophy $233.1M ($1,289.1M), together $2,064.0M, plus cash of $774.0M and $84M for the voucher, with no debt = equity $2,922.0M; $63.56 per diluted ADS (-51%). After costs $60.13 (-54%; spending with a present value of $157.6M, no raise). Stress test $39.62 (-69%); stress test after costs $36.19 (-72%). What the market is paying for: $5,265.6M of market value less $774.0M of cash is $4,491.6M ($5,186M on diluted shares), against $2,064.0M for both lines and $157.6M of spending the lines leave out. Sensitivities (model value, then after costs): Stargardt approval certain $70.87 and $67.44, refused $20.33 and $16.90 (with the voucher gone, here and where both fail; in the other what-ifs it stays at $84M, as the site's calculator holds it); geographic atrophy certain $86.54 and $83.11, failed $57.08 and $53.66; both certain $93.84 and $90.41; both failed $13.85 and $10.42; Stargardt price a third lower $49.76 and $46.33, a third higher $77.37 and $73.94; half the Stargardt patients $42.86 and $39.43, half the patients on both lines $39.62 and $36.19; Stargardt sales doubled $104.97 and $101.54; Stargardt margin 70% $70.47 and $67.04; Stargardt launch a year later (and spending to 2030.5) $56.99 and $52.48; geographic atrophy launch a year later $62.45 and $59.02; exclusivity on both lines to 2035 $48.94 and $45.52, 2040 $66.30 and $62.87, 2042 $70.91 and $67.48; discount rate 10.5% (the commercial-stage rate) $68.49 and $65.00, 13.5% $59.22 and $55.85; yearly spending 20% higher $59.45 after costs, 20% lower $60.82; none of the selling cost left to the margin ($111M a year) $58.13. Where the model equals the price: Stargardt peak sales of about $3,000M at 85% odds ($2,550M with approval certain, $3,100M after costs), about 9,800 US patient-years at $250,000 with the same split between regions; geographic atrophy alone would need about $11,200M at 22%; or, with both approvals certain, both peaks at 1.5 times the record's. Against consensus (first-pass data service, not checked): the model's sales before odds are $120M in 2028, $849M in 2030 and $1,798M in 2032, against $420M, $1,628M and $2,142M. One pill, one price. The registry says PHOENIX uses 5 mg, the Stargardt dose, and no other strength or form has been tested, so the two uses cannot carry different prices: health plans would have Stargardt prescriptions filled with whichever pack is cheaper. The first draft priced the pill at $250,000 a year in Stargardt disease and about $16,000 in geographic atrophy and set the conflict out here, outside the headline. The second check put both lines on the Stargardt price. That price is set first, in 2027, and a later cut would not pay on the draft's own figures: if a geographic atrophy approval in 2029.5 brought the Stargardt price down as a generic would, the Stargardt line would lose about $1,977M of present value if approved, more than the $1,560M the second use would add at the low price; weighted by both odds the model value would be about $56.82, below the $57.08 with PHOENIX failed. A company that won the second approval would therefore do better to keep the price and sell to the few patients whom health plans will pay for. The line now holds that: 4,000 US patient-years at $250,000, $1,000M at a 60% margin, in place of $1,500M at 48%; on the draft's footing for this line the value would be $64.86. A price between the two is possible and is not modelled, and the company has not said how it would price the two uses. Main judgement calls. Profile: clinical stage, 12%, because nothing is sold. Lines: one for each disease, no patient in both. Royalty in the margins, milestones in the Stargardt development cost, the voucher in other assets after Columbia's share. Stargardt development $75M: DRAGON II, the paediatric study and foreign filings about $45M (my estimate), about $10M of regulatory milestones to Columbia (the $20M cap less $4.0M paid and about $6.0M expected in the near term at the end of 2025, part or all of which may be what was booked in Q2 2026; no filing links the two) and about $20M for the $25M sales milestone, reduced because it falls years after launch. Geographic atrophy development $75M: the rest of PHOENIX about $45M, the filing about $10M, longer follow-up and manufacturing about $20M (my estimates; a second Phase 3 is not in it). The $120M of trial and filing cost compares with about $104M left of management's three-year $150M after about $46M spent without stock compensation in nine months. Launch: mid-2027 for Stargardt; PHOENIX ends in mid-2027, a filing in mid-2028 and a standard review give mid-2029. Consistency with the tracker. Tarsus: its record takes 36,000 diagnosed US patients and $110,000 net for gildeuretinol; Belite says 20,000 diagnosed and I use $250,000 net. The higher price and fewer patients give a US figure of $945M against about $1.3 billion if its other 75% of treated patients took tinlarebant at its price; both are guesses until a price is set. Ocugen: its record notes that the monitoring committee saw an effect in the negative direction for OCU410ST in September 2026, which the fact file had missed. It counts about 100,000 Stargardt patients in the US and Europe together, from Ocugen's filings; this record uses Belite's US count of about 53,000, of whom about 11,000 are genetically confirmed, and says so on the line. Annexon: the same view of today's geographic atrophy market, but this record no longer takes a share of it at a common-disease price. First-pass row (26 Nov 2026): Stargardt $700M at 65% margin to 2040, geographic atrophy $1,500M at 55%, 40% odds, to 2042, development $190M. On those inputs the model value is $66.24. I use more Stargardt sales at a lower margin (the row called the drug wholly owned; Columbia is owed a royalty), lower odds and fewer, dearer sales in geographic atrophy, and 2039, because nothing supports 2042. Price: the shares closed 2025 at $159.96, reached a high close of $193.61 on 4 Sep 2026, and fell from $151.02 to $127.38 (-16%) on 20 Nov 2026, the day the extension was announced; they are down 19% in 2026. The chief executive and the finance chief sold about 168,000 ADSs on 4 and 8 Sep 2026 at $180 to $198 under pre-set plans. A separate source check the same day confirmed the cash, shares, options, warrants, trial results and dates; it could not confirm the patent years, and its corrections (side-effect rates, the 5 mg dose in PHOENIX, 530 patients) are in this record. Not found and material: the royalty rate, the date the marketing application was completed, a price, the trial's power, 2026 cash flow, the current options and warrants. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the saved registry entries; opened again for this check: the Q3 2026 6-K, the 20-F as far as the page tool reaches, a copy of the company's April 2019 release and the European agency's page on Syfovre). Four things changed. (1) Shares: 45.16M to 45.97M diluted. The draft took the 1,274,200 shares issued in 2026 out of the options and warrants; no filing says they were exercises, so the last filed table is counted whole ($65.15 to $64.01 a share). (2) Stargardt odds: 87% to 85%, the floor of the tracker's rule after a positive pivotal trial: one trial of 104 patients, no vision benefit, a first product, and an extension whose cause is not known ($64.01 to $63.03). (3) One price for the pill: the geographic atrophy line went from $1,500M at a 48% margin, on about $16,000 a year, to $1,000M at 60%, on the Stargardt price of $250,000 and 4,000 US patient-years, because both uses are the same 5 mg tablet and a cut to a low price would lose more in Stargardt disease than it gained ($63.03 to $61.74). (4) The priority review voucher, left out of the draft, is counted at $84M after odds, Columbia's share and a year's discount: the 20-F gives the designation and a size, and the 6-K of 20 Nov 2026 the date of the decision ($61.74 to $63.56). Together: model value $65.15 to $63.56 a share, value after costs $61.66 to $60.13, stress test $39.63 to $39.62, stress test after costs $36.14 to $36.19. The read (Not cheap on closer look) and both grades stay. Kept: cash of $774.0M at 30 Sep 2026 with nothing added or taken off, and no debt; Stargardt peak sales of $1,150M (rebuilt another way: one in five of the 20,000 diagnosed US patients at $250,000 is $1,000M, plus $200M abroad), its 60% margin with Columbia's royalty in it once, the launch in mid-2027 and the $75M of cost, which holds Columbia's milestones once; exclusivity to 2039 on both lines, now with its arithmetic (first US clearance to test in April 2019, about 4.5 years of extension, so 2038.5 or 2039.5 depending on which patent is extended); geographic atrophy at 22%, which is 30% for the trial times 75% that one trial is enough, so the one-trial question is in the odds and nowhere else; spending of $70M a year to 2029.5 (rebuilt at about $60M a year with selling after launch left to the margin; the draft's figure is the more cautious) and no raise (about $390M needed against $774.0M). Not confirmed from a primary source: the patent years (the 20-F's patent section lies beyond what the page tool returns); the date the marketing application was completed; whether the shares issued in 2026 were exercises; the runway statement and the timing of the interim look (third-party transcript); the patient counts; and every price. For the owner: each year of exclusivity is worth about $3.70 a share; the number of geographic atrophy patients at the Stargardt price is a guess (2,000 gives $60.32, 8,000 $70.04, 16,000 $83.00); and the price still needs about 2.6 times the Stargardt sales modelled here.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares are down 19% in 2026, most of it on 20 Nov 2026, when the FDA took three more months and they fell 16% in a day. At $129.65 the market still pays $4,491.6M for the drug after the cash, against $2,064.0M here. The model gives $63.56 a share and $60.13 after costs.",
+  "marketFears": [
+   "The extension hides a problem in the file",
+   "A lesion benefit without a vision benefit will not carry a rare-disease price",
+   "Geographic atrophy has defeated earlier drugs of this kind",
+   "Patents end in 2034 to 2035 before extension"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA labelling comments (planned, if no major deficiencies)",
+    "date": "2027-04-12"
+   },
+   {
+    "event": "FDA decision in Stargardt disease, then the price",
+    "date": "2027-05-12"
+   },
+   {
+    "event": "PHOENIX primary completion, topline to follow",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Second full year of sales begins: the first real count of patients on drug (my estimate)",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Refusal in Stargardt disease leaves $20.33 a share, mostly cash of $16.84.",
+   "Approval is already in the price: with it certain the model value is $70.87.",
+   "Success in geographic atrophy is worth less than it looks, because it is the same 5 mg pill: it either sells to few patients at the Stargardt price, as modelled here, or forces one low price, at which the Stargardt line would lose more than the second use adds.",
+   "With no patent extension the value is $48.94."
+  ],
+  "financing": "$774.0M of cash and Treasuries at 30 Sep 2026, no debt. About $25M was used in Q3 2026 and launch costs are rising. On this record's schedule about $390M is needed to mid-2029 even with no sales, so no raise is modelled. An automatic shelf (October 2025) lets the company sell shares quickly, and it raised about $402M gross at $154.00 in December 2025.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $63.56 a share (-51%), $60.13 after costs (-54%), $39.62 in the stress test and $36.19 with both. No single approval closes the gap: Stargardt certain gives $70.87, both certain $93.84. The price needs about 2.6 times the Stargardt sales modelled here. The read would change if the launch shows a net price well above $250,000 with most confirmed patients starting and staying on, or if PHOENIX succeeds and health plans pay the Stargardt price for many more than the 4,000 geographic atrophy patients assumed here."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Tinlarebant, oral RBP4 blocker, Stargardt disease type 1",
+  "reason": "One molecule carries everything. It has a positive controlled Phase 3 and would be the first drug for its disease, but it is not approved, has shown no vision benefit, and its issued patents end in 2034 to 2035 before an extension that is assumed, not granted. The second use is untested. A good launch and an extension to 2039 or 2040 would support a higher grade.",
+  "exclusivityThrough": "2039 (with an assumed patent extension; 2034 to 2035 without)",
+  "threats": [
+   "No or short patent extension",
+   "Payers limit use because vision did not improve",
+   "A rival pill or one-time gene therapy from about 2030",
+   "One price across two diseases"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 70,
+  "annualBasis": "From the Q3 2026 accounts. Selling, general and administrative cost was $21.4M in the quarter, about $86M a year; it holds overhead and the launch build-up, and $5.2M of stock compensation a quarter. Add about $5M a year for research tied to neither line (LBS-009, research stock compensation of $0.8M a quarter) and about $20M a year on average for the larger sales effort from mid-2027 (my estimate; no launch budget was found): about $111M a year. Take off what the drug's margin already pays for after launch: on the model's own sales the 60% margin, as the engine phases it in, leaves room for about $127M of selling cost to mid-2029, about $42M a year after 85% odds. That leaves about $69M a year; $70M is entered. All other research ($15.5M in Q3) is tinlarebant's and sits in the two lines' development cost. Cross-check: management's $150M to $200M for launch over three years. Stock compensation in overhead and research was about $24M a year at the Q3 rate. Interest income ($6.7M in Q3) is not counted.",
+  "untilYear": 2029.5,
+  "untilBasis": "Two years after the modelled launch in Stargardt disease (mid-2027), the line with the most value: mid-2029, 2.6 years from the valuation date.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. From 30 Sep 2026 to mid-2029 is 2.75 years. Spending in cash before any help from sales: $111M less $24M of stock compensation = $87M a year, about $240M. Development of both lines, not weighted by odds: $150M. Need about $390M against $774.0M, so about $384M is left with no sales, no voucher and no option money.",
+  "_checkNote": "Checked on 22 Dec 2026 and kept: $70M a year to 2029.5, no raise. Rebuilt from the Q3 2026 accounts, which an independent checker confirmed at the source. Selling, general and administrative cost was $21.428M in the quarter ($86M a year, of which $5.168M a quarter is stock compensation); with about $5M a year of research on no modelled drug that is about $91M a year until the launch in mid-2027. After launch the tracker leaves selling to the drug's margin. What remains is overhead of about $45M a year (cash cost was $4.2M to $5.7M a quarter before the launch build-up, plus about $21M a year of stock compensation, with some growth) and the $5M of research. (0.6 x 91 + 2.0 x 50) / 2.6 = about $60M a year. The draft reaches $70M by adding a larger sales effort and taking off only what the margin has room for; that is the more cautious figure and it is kept. The end year is the Stargardt line's modelled launch (2027.5) plus two years, the tracker's rule; that line carries the most value. No raise: $87M a year in cash for 2.75 years is $240M, plus $150M of development on both lines, is $390M against $774.0M. Tinlarebant's own research ($15.5M in Q3) is in the two lines' development cost and not here; interest on the cash is not counted. A fifth more or less moves the value after costs by about $0.69 a share."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "tinlarebant-stargardt-disease",
+  "drug": "Tinlarebant",
+  "indication": "Stargardt disease type 1",
+  "evidence": "DRAGON, a double-masked, placebo-controlled Phase 3 of 104 patients over two years: lesion growth 35.7% slower (p=0.0033), the other eye 33.6% slower (p=0.041). Vision did not differ. The grade covers this disease and the lesion endpoint only.",
+  "vsStandard": "No treatment is approved. Tarsus's rival pill showed 21.6% in a Phase 2 with an enlarged control group; no head-to-head trial exists.",
+  "mechanism": "Cuts the vitamin A supply that feeds toxic by-products in the retina; RBP4 fell about 80%. Emixustat, which acts at another step, failed in this disease, so the result supports this target, not the whole pathway.",
+  "path": "FDA action date 12 May 2027; filed in Japan, the UK, Switzerland and Singapore; EU after the FDA decision.",
+  "risk": "One trial in patients aged 12 to 20, no vision benefit, and an extended review whose cause is not known.",
+  "provesIt": {
+   "event": "FDA decision in Stargardt disease",
+   "date": "2027-05-12"
+  }
+ }
+}

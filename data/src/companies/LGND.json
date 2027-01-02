@@ -1,0 +1,2171 @@
+{
+ "ticker": "LGND",
+ "name": "Ligand Pharmaceuticals Incorporated",
+ "exchange": "NasdaqGM",
+ "hq": "Jupiter, Florida, USA",
+ "website": "https://www.ligand.com",
+ "status": "independent",
+ "statusNote": "No offer for the company was found in the filings read. Ligand bought XOMA Royalty on 14 Jul 2026 for net assets of $887.0M.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Ligand collects royalties on other companies' drugs: 9% on Filspari, 3% on Ohtuvayre and smaller shares of about 20 more, plus sales of Captisol, an ingredient; it adds to them by buying royalties, last with XOMA Royalty in July 2026.",
+ "whyOnList": "Added on request on 23 Dec 2026, in place of a rough first-pass row. At $289.43 the market value is $6.3B on 21.747M diluted shares, $7.0B with net debt. The royalties and Captisol are worth $2,172M in the model, so the shares are worth $70.79 (-75.5%), or $49.31 after the costs that the lines do not carry. The price pays for sales near the top of the published range, for royalties that last longer than the contracts read here show, and for deals not yet made.",
+ "therapeuticAreas": [
+  "Nephrology",
+  "Respiratory",
+  "Oncology",
+  "Rare disease",
+  "Royalties"
+ ],
+ "market": {
+  "price": 289.43,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 5789.5,
+  "sharesBasicM": 20.003,
+  "sharesDilutedM": 21.747,
+  "sharesNote": "Basic: 20,002,986 at 27 Oct 2026 (10-Q cover). Diluted, treasury-stock method at $289.43: 2,073,834 options at an average $106.56 add 1.310M net; 433,699 restricted and performance shares count in full: 21.747M. The 2030 notes convert at $194.79 and are in the money. Their $460M principal must be paid in cash and is in debt; the excess is worth 0.772M shares, and the company holds a hedge at the same price that delivers as many, so none are added. Without the hedge the count is 22.519M and the value $68.37. If the notes were turned wholly into shares and left out of debt: $82.94. The 2031 notes ($334.27) and the warrants ($294.02 and $524.34) are out of the money; above $294.02 the first warrants begin to dilute. The company guides to 21.7M shares for 2026.",
+  "cashUSDm": 447.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $56.0M plus short-term investments $391.4M at 30 Sep 2026 (10-Q). The $74.8M of listed shares (Viking, Palvella, Orchestra, Agenus and others) is inside and is counted once, here. They stand at their fair value of 30 Sep 2026, the last filed carrying value: the number of shares held in each company was not found in the filings, so they are not set at a later close. Left out: $47.4M of restricted cash, held against a lease and payments to former HilleVax and LAVA holders. No financing since was found.",
+  "debtUSDm": 1193.8,
+  "debtNote": "Convertible notes at face: $460.0M at 0.75% due 1 Oct 2030 (converts at $194.79) and $700.0M at 0% due 15 Sep 2031 (converts at $334.27). Plus about $33.8M owed for Pelthos preferred shares and warrants, agreed 30 Oct 2026 and due by the end of Q1 2027; what Ligand gets for it is in other assets. The $125M credit line is undrawn. Holders of the 2030 notes may convert until 31 Dec 2026; conversions after 30 September are not known. Leases ($26.0M) are left out.",
+  "quarterlyOpexUSDm": 38.8,
+  "runwayGuidance": "Profitable. The 10-Q says cash, cash flow and the credit line cover at least twelve months. 2026 guidance (8 Dec 2026): royalties $235M to $250M, revenue $285M to $300M. 2027: royalties $300M to $335M, revenue $330M to $385M. Q3 2026 operating costs were $38.8M without amortization and $39.2M of one-off items, nearly all from the XOMA purchase.",
+  "ltmRevenueUSDm": 253.8,
+  "consensusPriceTargetUSD": 302.92,
+  "analystRatingSummary": "Mean target $302.92, range $140 to $402 (9 Nov 2026, from a search summary; the page was not opened). The first-pass row had $361."
+ },
+ "otherAssetsUSDm": 113.9,
+ "otherAssetsNote": "Pelthos stake $32.6M: the $103.5M in the 10-Q (Series A preferred $72.0M, common shares $31.5M) was struck at $21.01 a share. The shares closed at $6.62 on 23 Dec 2026 (a quoted close, from the tracker's price feed; they fell from $16.54 to $9.40 on 30 Oct 2026, the day the Castle Creek purchase was announced), and I scale both classes by that. New Pelthos Series B preferred shares and warrants, to be received for $33.8M (the payment is in debt): $11.4M, the 33,750 shares turned into common shares at their $19.67 conversion price (1.716M shares) and taken at the same close; the warrants on 291,688 shares count for nothing because their price was not found. As a preferred claim the Series B could be worth up to its $33.75M face. Private holdings, loans and warrants at their filed value of 30 Sep 2026: $70.4M (RemainCo $13.7M, Orchestra warrant $10.3M, Primrose $10.1M, Agenus warrants $10.1M, AvenCell $6.4M, Pelthos loan $6.1M and its conversion option $1.5M, Castle Creek warrants $5.7M, InvIOs $4.5M and others; warrants in LeonaBio, which states substantial doubt that it can continue, are in at $0.2M). Less $0.5M of contingent payments (CyDex and other). Total $113.9M. The other contingent liabilities, $38.3M, are not taken off: $21.3M owed to former HilleVax and LAVA holders is matched by restricted cash, which is left out of cash (my reconciliation: the $47.4M of restricted cash equals these two and the $26.0M lease liability); $10.4M owed to former Pulmokine and Kinnate holders is paid only out of receipts that the lines do not count or count net; $3.3M is the $10.0M due to BioInvent, which the mezagitamab line already takes off; $3.3M is the Metabasis holders' share of Viking receipts, valued at nothing here. The Pelthos stake is shares; the 13% royalty on Zelsuvmi is a separate contract and has its own line. At zero for all of this: $65.55 a share. With Pelthos at its September price: $74.05. Not valued: tax losses that came with XOMA ($50.7M of deferred tax assets); the Viking licence; and the royalties in the purchase accounts that have no line here: REC-4881 at $30.7M, an anti-TL1A antibody at $16.4M and unnamed others at $79.9M, part of which is in my lines (seralutinib, D-Fi, Ixinity). With all $127.0M of them: $76.63.",
+ "thesis": {
+  "bull": [
+   "Royalties grow without research bills: guided up from $235M to $250M in 2026 to $300M to $335M in 2027.",
+   "Filspari US sales nearly doubled within 2026, from $105.2M in Q1 to $200.2M in Q3, after approval in FSGS.",
+   "Many events in 2027: QTORIN on 28 February, then BACKBEAT, Ojemda, seralutinib, ELAINE-3 and osavampator.",
+   "Overhead is small: about $53M of core cash costs in 2026."
+  ],
+  "bear": [
+   "The largest royalty, $585M of $2,172M, rests on a contract and patent that end in 2032 or 2033.",
+   "At the price the business costs $7.0B; the model finds $2,172M.",
+   "Reported royalties include accounting income. Ojemda is guided at $15M to $16M for 2026 and up about 130% in 2027, but its cash rate is about 5% of sales, which gives about $13.4M in 2027.",
+   "Net debt of $746M after the XOMA purchase, and several payers short of cash: Pelthos, LeonaBio, Agenus, Castle Creek."
+  ],
+  "keyDebate": "How long the royalties last and how much credit to give deals not yet made. Ligand shows cash receipts of about $660M in 2031, at its own odds and with some new deals inside. My lines give $500M of royalties that year, then $374M in 2033 and $277M in 2035 as Filspari and others end."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "31 Dec 2026",
+   "certainty": "fixed",
+   "event": "The window in which holders may convert the 2030 notes this quarter closes; the test is run again each quarter",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "winLooksLike": "Few conversions; the principal, up to $460M, must be paid in cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+  },
+  {
+   "date": "2027-05-26",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "From 17 Feb 2027",
+   "certainty": "estimated",
+   "event": "A generic maker may give notice of a patent challenge to Filspari: such filings are allowed from 17 Feb 2027, four years after approval. The window is the Travere record's; an inference, not company guidance",
+   "assetId": "filspari-us",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "No notice, or a challenge that leaves the extended patent standing to January 2033.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+  },
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027",
+   "certainty": "guided",
+   "event": "FDA meeting on filing ersodetug in congenital hyperinsulinism",
+   "assetId": "ersodetug-congenital",
+   "type": "Regulatory meeting",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Leave to file on the data in hand.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-2.htm"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "26 Feb 2027",
+   "certainty": "fixed",
+   "event": "Court hearing in Ligand against Viking over VK2809 and VK0214",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "winLooksLike": "The claims go forward. No value is in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "28 Feb 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on QTORIN rapamycin in microcystic lymphatic malformations",
+   "assetId": "qtorin-mlm",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Approval with a broad age range.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-01",
+   "dateLabel": "Late February 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter 2026 results",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "2026 royalties at or above $250M and 2027 guidance kept at $300M to $335M.",
+   "sourceUrl": "https://s206.q4cdn.com/221775662/files/doc_news/Ligand-Highlights-Strong-Royalty-Revenue-Growth-Introduces-2027-Guidance-and-Updates-Five-Year-Outlook-at-2026-Investor-Day-2026.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "VANTAGE Phase 2b results: volixibat in primary biliary cholangitis",
+   "assetId": "volixibat-pbc",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A clear itch benefit that the FDA accepts without a further trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000044/mirm-20260805xexx991.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By the end of Q1 2027",
+   "certainty": "guided",
+   "event": "Pelthos buys Castle Creek; Ligand pays about $33.8M for new preferred shares and warrants",
+   "assetId": "d-fi",
+   "type": "Financing",
+   "importance": "medium",
+   "winLooksLike": "The deal closes and funds the Phase 3 of D-Fi.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001919246/000110465926120457/tm2628523d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Mirum files volixibat for itch in primary sclerosing cholangitis",
+   "assetId": "volixibat-psc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "The FDA accepts the filing without a Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000044/mirm-20260805xexx991.htm"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027",
+   "certainty": "guided",
+   "event": "BACKBEAT results: AVIM therapy for high blood pressure",
+   "assetId": "avim",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A fall in 24-hour systolic pressure near the 8 mmHg of the pilot.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06059638"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "July 2027",
+   "certainty": "guided",
+   "event": "Rezolute files ersodetug in the congenital use, if the FDA agrees",
+   "assetId": "ersodetug-congenital",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "The filing goes in.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-2.htm"
+  },
+  {
+   "date": "2027-09-17",
+   "windowEnd": "2027-09-17",
+   "dateLabel": "17 Sep 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on seralutinib in pulmonary arterial hypertension",
+   "assetId": "seralutinib",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "Approval in spite of the missed main goal.",
+   "sourceUrl": "https://finviz.com/news/428061/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "Rezolute files ersodetug for low blood sugar from tumors",
+   "assetId": "ersodetug-tumor",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The FDA accepts one single-arm trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-2.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "ELAINE-3 results: lasofoxifene in ESR1-mutated breast cancer",
+   "assetId": "lasofoxifene",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Longer time without progression than fulvestrant, both with abemaciclib.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526463483/lona-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "LOGGIC/FIREFLY-2 results: Ojemda as a first treatment",
+   "assetId": "ojemda-frontline",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A better result than chemotherapy.",
+   "sourceUrl": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (registry: July)",
+   "certainty": "guided",
+   "event": "Osavampator Phase 3 results in major depression",
+   "assetId": "osavampator",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Two trials positive at the 1 mg dose.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06786624"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "March to September 2028 (registry)",
+   "certainty": "estimated",
+   "event": "Mezagitamab Phase 3 trials reach primary completion",
+   "assetId": "mezagitamab",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Platelet responses close to the Phase 2.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06963827"
+  }
+ ],
+ "assets": [
+  {
+   "id": "filspari-us",
+   "drug": "sparsentan (royalty, United States)",
+   "brand": "Filspari",
+   "codes": "RE-021",
+   "indication": "IgA nephropathy and focal segmental glomerulosclerosis (FSGS), United States",
+   "modality": "oral small molecule",
+   "target": "Endothelin A and angiotensin II type 1 receptors",
+   "mechanism": "One pill blocks two receptors that raise pressure and protein leak in the kidney filter. Travere sells it; Ligand is paid a share of sales.",
+   "stage": "Approved",
+   "stageDetail": "Full approval in IgA nephropathy in September 2024; FSGS approved 13 Apr 2026, the first drug for it. US sales: $105.2M, $141.1M and $200.2M in the first three quarters of 2026.",
+   "designations": "Orphan status in both diseases.",
+   "rights": "Licensed by Ligand to Travere in 2012. Travere pays 15% to 17% in total to Ligand and Bristol-Myers Squibb; Ligand keeps 9%.",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "Ligand keeps 9.0% of net sales (10-Q, effective rate in every period shown). No cost against it. Q3 income of $16.8M was an estimate on about $170M of US sales plus $17M in Europe; Travere then reported $200.2M, so about $2.7M more should follow in Q4 (my arithmetic).",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "US net sales. The Travere record has $1,300M in IgA nephropathy and $700M in FSGS; I use the same $2,000M. The path is within 1% of that record in every year to 2032. Start: Q3 2026 x 4 = $800M, which includes some pharmacy stocking. Travere speaks of $3B or more; at that peak Ligand would earn about $270M a year. My 2027 royalty with Europe is $91M; Ligand guides to about $99M (up about 60% from $62M). At $3B-plus peaks see the model check.",
+   "currentAnnualSalesUSDm": 800,
+   "launchYear": 2023.1,
+   "yearsToPeak": 7.7,
+   "loeYear": 2032.25,
+   "loeBasis": "No year is given for the end of the royalty. The sublicence is filed with Ligand's 10-K for 2019, but its royalty term (section 8.3.2, three limbs) is blacked out; section 13.1 says only that the agreement runs until neither side owes payments. Travere's 10-K expects that to take approximately 10 to 20 years from February 2012 in one place and up to 20 years in another, so perhaps to February 2032. The licensed patent ('461) was granted an extension to 17 Jan 2033 in a final determination of September 2026. I let the royalty stop at 2033.05, the Travere record's date for loss of exclusivity. The input is 2032.25 because the engine keeps some sales after its end date; that gives $519M, against $525M for a dead stop at 2033.05. The Travere record keeps the engine's tail, because Travere still sells after generics; a royalty tied to a patent ends. My estimate. Travere's own 2037 patents are another family; whether they extend the royalty was not found. With the end three years later the line is worth $742M, three years earlier $244M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open point is how long and how much, not approval.",
+   "keyTrial": "PROTECT (IgA nephropathy) and DUPLEX (FSGS), complete.",
+   "efficacy": "FSGS rests on lower urine protein; DUPLEX missed its kidney-function endpoint (Travere record).",
+   "safety": "Boxed warning for liver injury, with monitoring; the FSGS label excludes nephrotic syndrome (Travere record).",
+   "evidenceGaps": "The royalty end date; net price; how much of Q3 was stocking.",
+   "nextCatalyst": "Q4 2026 sales, about 18 Feb 2027 (my estimate).",
+   "competition": "Tarpeyo, Fabhalta, Vanrafia, Voyxact and Trutakna (approved 7 Jul 2026); povetacicept has an FDA date in early 2027. No rival is approved in FSGS.",
+   "categoryName": "IgA nephropathy and FSGS",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Tarpeyo (budesonide), Fabhalta (iptacopan), Vanrafia (atrasentan), Voyxact (sibeprenlimab), Trutakna (atacicept)",
+   "risks": [
+    "Royalty ends in 2032, not 2033",
+    "Crowded IgA nephropathy market",
+    "Generic challenge from 2027"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "Travere 10-K for 2025 (royalty term)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+    },
+    {
+     "name": "Ligand and Retrophin sublicence of 2012, as filed with Ligand's 10-K for 2019 (exhibit 10.42; royalty term redacted)",
+     "date": "2020",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616320000025/lgnd123119exhibit1042n.htm"
+    }
+   ]
+  },
+  {
+   "id": "filspari-ex-us",
+   "drug": "sparsentan (royalty, outside the United States)",
+   "brand": "Filspari",
+   "codes": "RE-021",
+   "indication": "IgA nephropathy, Europe, Japan and other countries",
+   "modality": "oral small molecule",
+   "target": "Endothelin A and angiotensin II type 1 receptors",
+   "mechanism": "The same pill, sold by CSL Vifor in Europe and to be sold by Chugai in Japan.",
+   "stage": "Approved",
+   "stageDetail": "Conditional approval in Europe in 2024; Chugai filed in Japan in June 2026 (Ligand deck).",
+   "designations": "Orphan status in Europe (Travere record).",
+   "rights": "The same licence: 9% of worldwide sales.",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "Ligand keeps 9%. No cost against it.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate; the Travere record does not model these sales. Start: about $17M in Europe in Q3 2026, x 4 = $68M. Peak $250M, one eighth of the US figure, because European prices are far lower and Japan is still under review.",
+   "currentAnnualSalesUSDm": 68,
+   "launchYear": 2024.4,
+   "yearsToPeak": 7.5,
+   "loeYear": 2033.3,
+   "loeBasis": "Ten years of European orphan exclusivity from the 2024 approval points to about 2034. Input 2033.3 so that the engine's tail stands for a stop about 2034.1 ($66M on a dead stop). My estimate; no end date is published.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. Japan is not approved; its risk is in the peak.",
+   "keyTrial": "Phase 3 in Japanese patients, positive (10-K).",
+   "efficacy": "As in the US.",
+   "safety": "As in the US.",
+   "evidenceGaps": "Sales by country; the end of the royalty.",
+   "nextCatalyst": "Japanese decision, 2027 (not dated).",
+   "competition": "Tarpeyo/Kinpeygo and Fabhalta in Europe.",
+   "categoryName": "IgA nephropathy and FSGS",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Kinpeygo (budesonide), Fabhalta (iptacopan)",
+   "risks": [
+    "Low European prices",
+    "Japan delayed"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "ohtuvayre",
+   "drug": "ensifentrine (royalty)",
+   "brand": "Ohtuvayre",
+   "codes": "RPL554",
+   "indication": "Maintenance treatment of chronic obstructive pulmonary disease (COPD)",
+   "modality": "inhaled small molecule",
+   "target": "Phosphodiesterase 3 and 4",
+   "mechanism": "An inhaled drug that opens the airways and calms inflammation. Merck sells it; Ligand is paid a share of sales.",
+   "stage": "Approved",
+   "stageDetail": "Approved 26 Jun 2024. Sales $131M, $204M and $184M in the first three quarters of 2026. Merck started a Phase 3 on flare-ups in November 2026.",
+   "designations": "None found.",
+   "rights": "Merck, after buying Verona in October 2025. Nuance disputes the return of Greater China rights.",
+   "econType": "royalty",
+   "netMarginPct": 3,
+   "econNote": "Ligand keeps a flat 3%: 2% from Vernalis and 1% bought from the inventors. The amendment filed in 2022 has the seller pay 3% of net sales on a product that no programme patent covered at first sale. Reported income is higher ($7.0M in Q3 against $5.5M at 3% of $184M) because the bought part is booked as a financial asset. I use the cash rate. The first-pass row had 9%, which is wrong.",
+   "peakSalesUSDm": 2200,
+   "peakSalesBasis": "End-market sales. Start: $184M x 4 = $736M; Ligand cites about $700M of US sales for 2026. Peak $2,200M in 2031. Price is about $35,400 a year at list (secondary); at about $25,000 net this needs about 88,000 patients, 1% of the 8.6 million on treatment and 2% of those with symptoms. Analysts gave $3B to $4B in mid-2025 (secondary); sales fell from Q2 to Q3 2026 and Medicare payment changes hurt Q1, so I stay below. At $4B the value is $79.68 a share.",
+   "currentAnnualSalesUSDm": 736,
+   "launchYear": 2024.6,
+   "yearsToPeak": 6.4,
+   "loeYear": 2035.5,
+   "loeBasis": "Merck's 10-K gives 2035 for the US, on a patent for the crystal form, with an extension pending. The 2022 amendment pays the royalty during the applicable royalty term and ends the agreement on 24 Mar 2042 at the latest. The term is defined in the 2005 agreement, which was not found; a secondary source gives the later of a set number of years from first sale or the last valid Ligand patent, by country, without the number. I use 2035.5, my estimate. Orange Book patents run to 2031, 2035 and 2044 (secondary); generic filings can start in June 2028. Ending in 2032 gives $66.42 a share, in 2040 $74.80. With the end three years later the line is worth $331M, three years earlier $189M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. New uses (bronchiectasis, flare-ups) add no value of their own.",
+   "keyTrial": "ENHANCE-1 and ENHANCE-2; ENHANCE-3 (NCT07874815) in 2,136 patients, primary completion April 2029.",
+   "efficacy": "Average lung function up 87 ml and 94 ml against placebo (both p<0.001); flare-up rate ratios 0.64 (p=0.050) and 0.57 (p=0.009).",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The royalty term; net price; the Chinese decision.",
+   "nextCatalyst": "Merck Q4 results, early February 2027.",
+   "competition": "Dupixent and Nucala in COPD with raised eosinophils; triple inhalers.",
+   "categoryName": "COPD maintenance",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Dupixent (dupilumab), Nucala (mepolizumab), Trelegy, Breztri",
+   "risks": [
+    "Early generic challenge",
+    "Slower growth under Merck",
+    "Medicare payment rules"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "Merck 10-K for 2025",
+     "date": "2026.02",
+     "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/05/MRK-12.31.2025-10K-FINAL.pdf"
+    },
+    {
+     "name": "Merck Q3 2026 financial disclosures",
+     "date": "2026.10",
+     "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/10/3Q26-Merck-Other-Financial-Disclosures.pdf"
+    },
+    {
+     "name": "ENHANCE-3, NCT07874815 (registry)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07874815"
+    },
+    {
+     "name": "Verona and Ligand amendment to the ensifentrine licence (Verona 8-K exhibit 10.1)",
+     "date": "2022",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657312/000110465922040140/tm2210807d1_ex10-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "kyprolis",
+   "drug": "carfilzomib (royalty)",
+   "brand": "Kyprolis",
+   "codes": "PR-171",
+   "indication": "Relapsed multiple myeloma",
+   "modality": "small molecule",
+   "target": "Proteasome",
+   "mechanism": "A cancer infusion that uses Ligand's Captisol to dissolve. Amgen, Ono and BeOne sell it.",
+   "stage": "Approved",
+   "stageDetail": "Marketed since 2012. Amgen's sales were $330M in Q3 2026, $209M of it in the US; Ligand counts $350.8M with partners.",
+   "designations": "None that matters now.",
+   "rights": "Amgen owes the royalty until four years after the last Captisol patent, so to about 2037; US sales will have gone long before.",
+   "econType": "royalty",
+   "netMarginPct": 2.25,
+   "econNote": "Tiered by yearly sales: 1.5% to $250M, 2.0% to $500M, 2.5% to $750M, 3.0% above (secondary for the steps). On $1,250M the average is 2.4%; at lower sales it falls. I use 2.25%.",
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "End-market sales, falling. Start $1,400M (nine months $1,045.8M plus about $350M). Ligand guides its royalty down about 15% in 2027; I have $1,218M of sales in 2027.",
+   "currentAnnualSalesUSDm": 1400,
+   "launchYear": 2012.6,
+   "yearsToPeak": 14.5,
+   "loeYear": 2028.5,
+   "loeBasis": "A settled US generic may launch on a confidential date in 2027 or sooner. A 15% guided fall implies that most 2027 sales are kept, and about a third of sales are outside the US. I use 2028.5. My estimate.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None that matters for value.",
+   "efficacy": "Established drug.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The generic launch date.",
+   "nextCatalyst": "Generic launch, 2027 or sooner.",
+   "competition": "Darzalex combinations, CAR-T and bispecific antibodies; generics.",
+   "categoryName": "Relapsed multiple myeloma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Darzalex (daratumumab), Velcade generics, Carvykti",
+   "risks": [
+    "Generic earlier in 2027"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    },
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "Amgen Q3 2026 results release",
+     "date": "2026.11",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    }
+   ]
+  },
+  {
+   "id": "qarziba",
+   "drug": "dinutuximab beta (royalty)",
+   "brand": "Qarziba",
+   "codes": "APN311",
+   "indication": "High-risk neuroblastoma, outside the United States",
+   "modality": "monoclonal antibody",
+   "target": "GD2",
+   "mechanism": "An antibody that marks nerve-cell tumors for the immune system. Recordati sells it.",
+   "stage": "Approved",
+   "stageDetail": "EU approval in 2017. Sales about EUR 41.8M in Q3 2026 (from half-year and nine-month reports).",
+   "designations": "EU orphan status.",
+   "rights": "Bought with Apeiron in July 2024; over $25M of milestones possible, not counted. BeOne sells it in mainland China.",
+   "econType": "royalty",
+   "netMarginPct": 16,
+   "econNote": "A tiered royalty in the mid-teens. I use 16%. Cash received was $33.7M in 2025 on about EUR 159M, which is higher, but timing and tiers are not published. Reported income ($5.95M in Q3) is lower than cash because part repays the asset.",
+   "peakSalesUSDm": 220,
+   "peakSalesBasis": "End-market sales, converted at $1.07 per euro (European Central Bank rate of 18 Dec 2026, from a search summary). Start EUR 167M = $179M. Peak $220M: growth of 7% in 2026 slowing. No US sales are counted; the trial that would support a US filing reads out in 2028.",
+   "currentAnnualSalesUSDm": 179,
+   "launchYear": 2017.4,
+   "yearsToPeak": 13.0,
+   "loeYear": 2031.0,
+   "loeBasis": "EU orphan exclusivity ends about May 2027 by my count; patents run from 2032 to 2034 (company documents). I use 2031.0 with the engine's slow decline for antibodies ($133M; a dead stop in 2034 without decline gives $139M). My estimate; no royalty end date was found in Ligand's filings. With the end three years later the line is worth $174M, three years earlier $81M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "BEACON-2, results in 2028.",
+   "efficacy": "Not gathered.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Tiers, the royalty end date, price.",
+   "nextCatalyst": "Recordati full-year results, February 2027.",
+   "competition": "Danyelza (naxitamab) and Unituxin (US).",
+   "categoryName": "Neuroblastoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Unituxin (dinutuximab), Danyelza (naxitamab)",
+   "risks": [
+    "Biosimilar after 2027"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    },
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "capvaxive",
+   "drug": "pneumococcal 21-valent conjugate vaccine (royalty)",
+   "brand": "Capvaxive",
+   "codes": "V116",
+   "indication": "Prevention of pneumococcal disease in adults",
+   "modality": "conjugate vaccine",
+   "target": "21 pneumococcal serotypes",
+   "mechanism": "A vaccine whose carrier protein is made with Ligand's Pelican technology. Merck sells it.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US in June 2024. Sales $142M, $184M and $263M in the first three quarters of 2026.",
+   "designations": "None that matters now.",
+   "rights": "Low single digit royalty from Merck.",
+   "econType": "royalty",
+   "netMarginPct": 1.25,
+   "econNote": "Effective rate 1.2% to 1.3% (10-Q). I use 1.25%.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "End-market sales. Start: the last four quarters, $868M; the product is seasonal. Peak $1,300M. Published forecasts run from $1.2B to $1.8B (secondary, 2024). US sales fell 13% in Q3 on lower vaccination rates, and VAX-31 could be filed in 2028.",
+   "currentAnnualSalesUSDm": 868,
+   "launchYear": 2024.5,
+   "yearsToPeak": 7.0,
+   "loeYear": 2034.5,
+   "loeBasis": "Merck's patents run to 2038, but the end of the royalty was not found. I assume ten years from first sale, 2034.5, followed by the engine's slow decline. My estimate.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Complete.",
+   "efficacy": "Covers serotypes behind about 85% of invasive disease from age 50 (10-K).",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The royalty term.",
+   "nextCatalyst": "Merck Q4 results, early February 2027.",
+   "competition": "Prevnar 20 (Pfizer); VAX-31 (Vaxcyte).",
+   "categoryName": "Adult pneumococcal vaccines",
+   "categoryArea": "Infectious disease and vaccines",
+   "categoryComparators": "Prevnar 20 (Pfizer), VAX-31 (Vaxcyte)",
+   "risks": [
+    "VAX-31",
+    "Lower vaccination rates"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Merck Q3 2026 financial disclosures",
+     "date": "2026.10",
+     "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/10/3Q26-Merck-Other-Financial-Disclosures.pdf"
+    },
+    {
+     "name": "Merck 10-K for 2025",
+     "date": "2026.02",
+     "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/05/MRK-12.31.2025-10K-FINAL.pdf"
+    },
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "rylaze",
+   "drug": "asparaginase erwinia chrysanthemi (royalty)",
+   "brand": "Rylaze, Enrylaze",
+   "codes": "JZP-458",
+   "indication": "Acute lymphoblastic leukemia after allergy to E. coli asparaginase",
+   "modality": "recombinant enzyme (biologic)",
+   "target": "Asparagine",
+   "mechanism": "An enzyme that starves leukemia cells. Jazz sells it.",
+   "stage": "Approved",
+   "stageDetail": "US launch July 2021. Sales $106.3M in Q3 2026.",
+   "designations": "Orphan status.",
+   "rights": "Licensed from Pfenex, now Ligand.",
+   "econType": "royalty",
+   "netMarginPct": 3.4,
+   "econNote": "Tiered low single digit: 3.5% in Q3 and 3.3% in nine months of 2026. I use 3.4%.",
+   "peakSalesUSDm": 420,
+   "peakSalesBasis": "End-market sales, $106.3M x 4 = $425M, nearly flat for two years. The draft Jazz record written the same day has a $420M peak and the same end year, 2033.5, and I match it; that record had not been reviewed when it was read.",
+   "currentAnnualSalesUSDm": 425,
+   "launchYear": 2021.5,
+   "yearsToPeak": 8.0,
+   "loeYear": 2033.5,
+   "loeBasis": "Process patents end in 2026 and 2038 (secondary). Twelve years of US exclusivity for a biologic from June 2021 would end in mid-2033; I use 2033.5. No royalty end date was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Complete.",
+   "efficacy": "Enzyme activity held in 91% to 96% by simulation (label, from the Jazz fact file).",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The royalty term.",
+   "nextCatalyst": "Jazz Q4 results, February 2027.",
+   "competition": "Erwinase outside the US.",
+   "categoryName": "Acute lymphoblastic leukemia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Erwinase, Oncaspar",
+   "risks": [
+    "Supply: a finishing contract ends in 2026"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "zelsuvmi",
+   "drug": "berdazimer gel (royalty)",
+   "brand": "Zelsuvmi",
+   "codes": "SB206",
+   "indication": "Molluscum contagiosum",
+   "modality": "topical small molecule",
+   "target": "Nitric oxide release",
+   "mechanism": "A gel used at home that releases nitric oxide on the skin lesions. Pelthos sells it.",
+   "stage": "Approved",
+   "stageDetail": "Launched July 2025. Sales $15.4M in Q2 and $15.2M in Q3 2026.",
+   "designations": "None found.",
+   "rights": "Ligand built the business and spun it into Pelthos in July 2025. It keeps a 13% royalty, up to $5M of sales milestones and a stake (in other assets, counted once there).",
+   "econType": "royalty",
+   "netMarginPct": 13,
+   "econNote": "13% of worldwide net sales. No cost against it.",
+   "peakSalesUSDm": 130,
+   "peakSalesBasis": "End-market sales. Start $15.2M x 4 = $61M. Peak $130M: about 145,000 prescriptions a year at about $900 net, against more than 390,000 patients seen a year; the 12,384 units of Q3 brought about $1,230 each. Sales slipped 1% in Q3 while units rose 4%.",
+   "currentAnnualSalesUSDm": 61,
+   "launchYear": 2025.5,
+   "yearsToPeak": 6.0,
+   "loeYear": 2034.2,
+   "loeBasis": "The composition patent ends on 27 Feb 2034 and could reach August 2037 with an extension not yet granted. I use 2034.2.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 5,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. Pelthos is short of cash; a royalty should pass to any later seller.",
+   "keyTrial": "B-SIMPLE4, 891 patients, met its endpoints.",
+   "efficacy": "Not gathered in figures.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Net price; the royalty term.",
+   "nextCatalyst": "Pelthos Q4 results, March 2027.",
+   "competition": "Ycanth (cantharidin), scraping, off-label creams.",
+   "categoryName": "Molluscum contagiosum",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Ycanth (cantharidin)",
+   "risks": [
+    "Seller short of cash",
+    "Sales already flat in Q3"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    },
+    {
+     "name": "Pelthos Q3 2026 results release",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001919246/000191924626000134/pths-pressreleasex20261112.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "smaller-royalties",
+   "drug": "Smaller royalties, taken together",
+   "brand": "Vaxneuvance, teriparatide, Nexterone, Pneumosil, Evomela, Tzield, Ixinity and others",
+   "codes": "Several",
+   "indication": "Several approved uses",
+   "modality": "vaccines, peptides and small molecules (mixed)",
+   "target": "Several",
+   "mechanism": "A group of small payments from partners' products. None of them is counted in another line.",
+   "stage": "Approved",
+   "stageDetail": "All marketed. Q3 2026: teriparatide $1.3M and Vaxneuvance $1.1M; the rest is not split out.",
+   "designations": "None.",
+   "rights": "Rates run from under 1% (Tzield) to 20% (Evomela); teriparatide pays 25% to 40% of quarterly profit.",
+   "econType": "royalty",
+   "netMarginPct": 2.5,
+   "econNote": "Average 2.5% of end-market sales, my estimate, set against reported income. Vaxneuvance, teriparatide, the other royalties without Zelsuvmi and the other financial royalties brought $20.8M in nine months of 2026, $27.7M at a yearly rate, and $8.5M in Q3, $33.9M at a yearly rate, with XOMA's small royalties for 78 days only. 2.5% of $1,150M is $28.8M. Vaxneuvance is about $5.4M a year and teriparatide $5.5M; the rest (Nexterone, Pneumosil, Evomela, Tzield, Ixinity, Duavee and others) is not split out. At 2.9%, the Q3 rate, the value is $71.58 a share.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "End-market sales of about $1,150M: Vaxneuvance $685M in the last four quarters, the rest about $465M (partly 2025 figures). Falling to $900M by 2030: Vaxneuvance is shrinking and a generic of Evomela was allowed from June 2026.",
+   "currentAnnualSalesUSDm": 1150,
+   "launchYear": 2010.0,
+   "yearsToPeak": 20.0,
+   "loeYear": 2032.0,
+   "loeBasis": "A blend: Vaxneuvance US patent 2031, Tzield 1 Dec 2032, Nexterone early 2033, Ixinity early 2035. I use 2032.0 ($107M; a dead stop at 2033 gives $91M).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None that matters for value.",
+   "efficacy": "Not gathered.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Sales and rates by product.",
+   "nextCatalyst": "Ligand Q4 results, late February 2027.",
+   "competition": "Differs by product.",
+   "categoryName": "Royalty portfolio (small items)",
+   "categoryArea": "Other",
+   "categoryComparators": "None",
+   "risks": [
+    "Faster loss of Vaxneuvance and Evomela"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    },
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Merck Q3 2026 financial disclosures",
+     "date": "2026.10",
+     "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/10/3Q26-Merck-Other-Financial-Disclosures.pdf"
+    },
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    }
+   ]
+  },
+  {
+   "id": "ryjunea",
+   "drug": "low-dose atropine (royalty)",
+   "brand": "Ryjunea",
+   "codes": "SYD-101",
+   "indication": "Short sight that worsens in children, Europe, Middle East and Africa",
+   "modality": "eye drop, small molecule",
+   "target": "Muscarinic receptors",
+   "mechanism": "Eye drops that slow the growth of the eye. Santen sells them.",
+   "stage": "Approved",
+   "stageDetail": "EU approval June 2025, UK October 2025. Early sales; none published.",
+   "designations": "None found.",
+   "rights": "Bought from Sydnexis in September 2026 for $23.0M.",
+   "econType": "royalty",
+   "netMarginPct": 13,
+   "econNote": "Tiered low double digit to high teens. I use 13%, near the low end, since sales stay small. Ligand paid $23.0M for the royalty in September 2026; the line is worth $35M here, at a 9% discount rate and with no sales yet published.",
+   "peakSalesUSDm": 85,
+   "peakSalesBasis": "Santen aims at about $110M at peak (May 2025 plan, quoted by Ligand); I use $85M. Today's $5M is my placeholder.",
+   "currentAnnualSalesUSDm": 5,
+   "launchYear": 2025.6,
+   "yearsToPeak": 7.0,
+   "loeYear": 2035.5,
+   "loeBasis": "Ten years of EU market protection from the June 2025 approval. No end date was found for the royalty.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "STAR, complete.",
+   "efficacy": "Not gathered.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Sales; the royalty term.",
+   "nextCatalyst": "First sales figures from Santen.",
+   "competition": "Compounded atropine; special lenses.",
+   "categoryName": "Pediatric myopia",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Compounded atropine, MiSight lenses",
+   "risks": [
+    "Payers do not cover it"
+   ],
+   "sources": [
+    {
+     "name": "Ligand release on the Ryjunea royalty",
+     "date": "2026.09.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000050/lgnd_sydnexisreleasexfinal.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ojemda-relapsed",
+   "drug": "tovorafenib (royalty, relapsed disease)",
+   "brand": "Ojemda",
+   "codes": "DAY101",
+   "indication": "Relapsed or refractory pediatric low-grade glioma with a BRAF change",
+   "modality": "oral small molecule",
+   "target": "RAF kinases",
+   "mechanism": "A weekly pill that blocks the growth signal in a childhood brain tumor. Servier sells it in the US and Ipsen elsewhere.",
+   "stage": "Approved",
+   "stageDetail": "US approval April 2024, EU April 2026, Japan September 2026.",
+   "designations": "Orphan status; accelerated approval in the US.",
+   "rights": "Bought with XOMA Royalty on 14 Jul 2026.",
+   "econType": "royalty",
+   "netMarginPct": 5,
+   "econNote": "Mid single digit: XOMA earned $7.7M on US sales of $155.4M in 2025, 5.0%, and received $6.4M in cash that year. The $7.0M Ligand booked for 78 days of Q3 is not cash: it is interest on an asset carried at $240M. At purchase XOMA's next quarterly receipt was put at $3.0M. So the guided rise of 130% in 2027 is mostly an accounting effect, and I value the cash.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "End-market sales. Start $240M, the middle of the former owner's 2026 US guidance of $225M to $250M. Peak $450M with Europe and Japan, before use as a first treatment (own line). My estimate.",
+   "currentAnnualSalesUSDm": 240,
+   "launchYear": 2024.3,
+   "yearsToPeak": 6.0,
+   "loeYear": 2037.0,
+   "loeBasis": "No royalty end date was found in XOMA's or Ligand's filings. The former owner spoke of patents into the 2040s (secondary); orphan exclusivity in the US ends in 2031. I use 2037.0, my estimate. With the end three years later the line is worth $130M, three years earlier $88M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "FIREFLY-1, complete.",
+   "efficacy": "Not gathered.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "2026 sales; the end date; whether the rate is the same outside the US.",
+   "nextCatalyst": "Ligand Q4 results, late February 2027.",
+   "competition": "Mekinist plus Tafinlar (V600E only); mirdametinib in trials.",
+   "categoryName": "Pediatric low-grade glioma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Mekinist plus Tafinlar (Novartis), Koselugo",
+   "risks": [
+    "Generic before 2037",
+    "Rival MEK drugs"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    },
+    {
+     "name": "Day One 8-K exhibit: 2025 sales and 2026 guidance for Ojemda",
+     "date": "2026.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1845337/000119312526009834/d57290dex991.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vabysmo",
+   "drug": "faricimab (royalty)",
+   "brand": "Vabysmo",
+   "codes": "RG7716",
+   "indication": "Wet macular degeneration, diabetic macular edema and retinal vein occlusion",
+   "modality": "bispecific antibody",
+   "target": "VEGF-A and angiopoietin-2",
+   "mechanism": "An eye injection that blocks two signals behind leaking vessels. Roche sells it.",
+   "stage": "Approved",
+   "stageDetail": "First approved in January 2022.",
+   "designations": "None that matters.",
+   "rights": "Bought with XOMA Royalty. Roche pays every half-year.",
+   "econType": "royalty",
+   "netMarginPct": 1,
+   "econNote": "0.5% of net sales. The tracker does not take a rate below 1%, so the line is entered as 1% of half the sales, which gives the same money. XOMA received $22.5M during 2025 and $11.9M in February 2026 for the second half of 2025. Reported income ($3.6M in Q3) is lower than cash because part repays the asset.",
+   "peakSalesUSDm": 3250,
+   "peakSalesBasis": "Half of end-market sales (see the rate). Sales start at $11.9M / 0.5% x 2 = $4,760M, entered as $2,380M, and peak at $6,500M by 2030, entered as $3,250M. Roche guides to low double-digit growth in 2026; growth stalled earlier in the year (secondary).",
+   "currentAnnualSalesUSDm": 2380,
+   "launchYear": 2022.1,
+   "yearsToPeak": 8.0,
+   "loeYear": 2029.7,
+   "loeBasis": "Fixed by contract (XOMA 10-K): ten years from first sale in each country. That is 2032 in the US and later, 2032 to 2034, elsewhere; the dates of first sale are my reading. I treat it as a stop at mid-2032. The input is 2029.7 because the engine lets antibody sales fade for six years: $100M, against $104M for a dead stop at 2032.5.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "Complete.",
+   "efficacy": "Not gathered.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Sales by country and first-sale dates.",
+   "nextCatalyst": "Roche full-year results, late January 2027.",
+   "competition": "Eylea and Eylea HD; biosimilars of Eylea.",
+   "categoryName": "Retinal vascular disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea HD (aflibercept), Susvimo",
+   "risks": [
+    "Biosimilars of Eylea press prices"
+   ],
+   "sources": [
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    },
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "miplyffa",
+   "drug": "arimoclomol (royalty)",
+   "brand": "Miplyffa",
+   "codes": "",
+   "indication": "Niemann-Pick disease type C",
+   "modality": "oral small molecule",
+   "target": "Heat shock response",
+   "mechanism": "A capsule that helps cells clear faulty protein. Zevra sells it.",
+   "stage": "Approved",
+   "stageDetail": "US approval September 2024. Sales $34.0M in Q3 2026. European regulators gave negative opinions in July and November 2026.",
+   "designations": "Orphan status.",
+   "rights": "Bought with XOMA Royalty.",
+   "econType": "royalty",
+   "netMarginPct": 4,
+   "econNote": "XOMA's 10-K calls the rate mid single digit in one place and low single digit in another. I use 4%, the bottom of mid single digit, not 5%: XOMA received $2.9M in cash in 2025, and at 5% the line would be worth more than the $39.7M Ligand put on this royalty in July 2026. At 3% it would be worth $25M. Zevra's 10-Q also sizes a $5.0M payment once yearly sales reach $100.0M (Zevra record); whether it is due to Ligand, and net of what, was not confirmed, so it is left out.",
+   "peakSalesUSDm": 225,
+   "peakSalesBasis": "The Zevra record's inputs: start $136M, peak $225M in the US.",
+   "currentAnnualSalesUSDm": 136,
+   "launchYear": 2024.8,
+   "yearsToPeak": 5.0,
+   "loeYear": 2033.0,
+   "loeBasis": "The Zevra record uses 2033; orphan exclusivity ends in September 2031 and a patent extension is sought.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "NPC-002, complete.",
+   "efficacy": "Not gathered here; see the Zevra record.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The exact rate and term.",
+   "nextCatalyst": "Zevra Q4 results, March 2027.",
+   "competition": "Aqneursa (levacetylleucine).",
+   "categoryName": "Niemann-Pick disease type C",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Aqneursa (levacetylleucine)",
+   "risks": [
+    "Few new patients"
+   ],
+   "sources": [
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    },
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Zevra 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "captisol",
+   "drug": "Captisol (sulfobutylether beta-cyclodextrin), material sales",
+   "brand": "Captisol",
+   "codes": "SBE-beta-CD",
+   "indication": "Ingredient that dissolves partners' injectable drugs",
+   "modality": "small molecule (modified cyclodextrin)",
+   "target": "None",
+   "mechanism": "A modified sugar that keeps poorly soluble drugs in solution. Ligand sells it to partners.",
+   "stage": "Approved",
+   "stageDetail": "Sales $24.6M in nine months of 2026; about $35M guided for 2026 and $20M to $30M for 2027.",
+   "designations": "None.",
+   "rights": "Owned. Made only by Hovione.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Ligand books the sales. Cost was 37% of sales in nine months and 33% in Q3. I keep 60% after a little for technical staff.",
+   "peakSalesUSDm": 20,
+   "peakSalesBasis": "Reported sales, falling from $35M to $20M by 2028; the company pencils in $20M for 2031.",
+   "currentAnnualSalesUSDm": 35,
+   "launchYear": 2006.0,
+   "yearsToPeak": 22.5,
+   "loeYear": 2033.8,
+   "loeBasis": "Listed patents run from 2029 to October 2033; 2033.8.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None.",
+   "efficacy": "Not applicable.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "Orders by customer.",
+   "nextCatalyst": "Ligand Q4 results, late February 2027.",
+   "competition": "Generic cyclodextrins after the patents.",
+   "categoryName": "Drug formulation ingredients",
+   "categoryArea": "Other",
+   "categoryComparators": "None",
+   "risks": [
+    "One supplier",
+    "Kyprolis generics cut orders"
+   ],
+   "sources": [
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "qtorin-mlm",
+   "drug": "rapamycin 3.9% gel (royalty, first use)",
+   "brand": "QTORIN rapamycin",
+   "codes": "PTX-022",
+   "indication": "Microcystic lymphatic malformations",
+   "modality": "topical small molecule",
+   "target": "mTOR",
+   "mechanism": "A gel that carries rapamycin into the skin and slows abnormal vessel growth. Palvella owns it.",
+   "stage": "Filed",
+   "stageDetail": "FDA accepted the application with priority review; decision due 28 Feb 2027.",
+   "designations": "Breakthrough, Fast Track and Orphan.",
+   "rights": "Ligand paid $15M under a 2018 agreement. The royalty runs by country to the latest of patent, exclusivity or 15 years from first sale.",
+   "econType": "royalty",
+   "netMarginPct": 9.5,
+   "econNote": "Tiers of 8.0% to 9.8%; thresholds are redacted. I use 9.5%, the figure the Palvella record deducts. Milestones: $5M, the sum that record says is still owed on regulatory events (up to $8M in the 2018 agreement); the sum still due was not confirmed in a filing read for this record.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "The Palvella record's figure, $450M, built on 15,000 treated US patients. Ligand's deck uses more than $1B (consensus). At the deck's figures see the model check.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.25,
+   "yearsToPeak": 6.0,
+   "loeYear": 2038.0,
+   "loeBasis": "2038.0 as in the Palvella record (formulation patents to January 2038). The filed agreement pays by country to the latest of the last patent, exclusivity or 15 years from first sale, so the royalty itself could run to 2042. With the end three years later the line is worth $161M, three years earlier $98M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 5,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug about 90%. The Palvella record has 85%: strong results, but one trial with no control group. I keep it.",
+   "keyTrial": "SELVA (NCT06239480), one arm, 51 enrolled.",
+   "efficacy": "Mean gain of 2.13 points in the 49 patients aged 6 and up (p<0.001); 41 of 43 completers improved, 37 much or very much.",
+   "safety": "No drug-related serious events; 17 of 50 had drug-related events, mild or moderate.",
+   "evidenceGaps": "Tier thresholds; price.",
+   "nextCatalyst": "FDA decision, 28 Feb 2027.",
+   "competition": "Oral or compounded sirolimus, off label; TARA-002.",
+   "categoryName": "Vascular malformations (topical)",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Oral sirolimus (off label), TARA-002 (Protara)",
+   "risks": [
+    "Refusal for lack of a control group",
+    "A smaller market than consensus"
+   ],
+   "sources": [
+    {
+     "name": "Palvella release: FDA accepts the QTORIN application",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "Ligand and Palvella agreement, amended",
+     "date": "2023.11.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616324000009/ligand-ex1045xpalvellaxame.htm"
+    }
+   ]
+  },
+  {
+   "id": "qtorin-cvm",
+   "drug": "rapamycin 3.9% gel (royalty, second use)",
+   "brand": "QTORIN rapamycin",
+   "codes": "PTX-022",
+   "indication": "Cutaneous venous malformations",
+   "modality": "topical small molecule",
+   "target": "mTOR",
+   "mechanism": "The same gel in a second vessel disease.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 VIRTA, one arm, about 40 patients; first patient treated 15 Dec 2026.",
+   "designations": "Fast Track. Breakthrough status was declined in July 2026.",
+   "rights": "The same royalty covers all uses.",
+   "econType": "royalty",
+   "netMarginPct": 9.5,
+   "econNote": "9.5%, as in the first use. No milestones are counted here.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "The Palvella record's figure, $300M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6.0,
+   "loeYear": 2038.0,
+   "loeBasis": "2038.0, as in the Palvella record.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "The Palvella record's 60%, the Phase 3 base rate.",
+   "keyTrial": "VIRTA; before it TOIVA (NCT06653842).",
+   "efficacy": "TOIVA: 11 of 15 (73%) improved at week 12.",
+   "safety": "As in the first use.",
+   "evidenceGaps": "No control group; few patients.",
+   "nextCatalyst": "VIRTA results, about 2028 (not dated).",
+   "competition": "Alpelisib and sirolimus by mouth.",
+   "categoryName": "Vascular malformations (topical)",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Oral sirolimus (off label), alpelisib",
+   "risks": [
+    "Small trial with no control"
+   ],
+   "sources": [
+    {
+     "name": "Palvella release: FDA accepts the QTORIN application",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella 8-K exhibit 99.1, VIRTA",
+     "date": "2026.12.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ersodetug-tumor",
+   "drug": "ersodetug (royalty, tumor use)",
+   "brand": "None yet",
+   "codes": "RZ358",
+   "indication": "Low blood sugar caused by insulin-producing tumors",
+   "modality": "monoclonal antibody",
+   "target": "Insulin receptor",
+   "mechanism": "An antibody that turns down the insulin receptor. Rezolute owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 upLIFT has read out; filing planned for H2 2027.",
+   "designations": "Breakthrough and Orphan (Rezolute record).",
+   "rights": "Out-licensed by XOMA in 2017.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "High single digit to mid-teens. I use 10% at these sales, as the Rezolute record does. Milestones: $25M on the first approval in either use, put here once. XOMA's table says on first filing; Ligand's December deck says on approval, likely 2028. Up to $185M on sales is left out.",
+   "peakSalesUSDm": 195,
+   "peakSalesBasis": "The Rezolute record's figure, $195M. Ligand's deck uses $400M (consensus).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5.0,
+   "loeYear": 2040.7,
+   "loeBasis": "2040.7, as in the Rezolute record.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 25,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 60,
+   "posRationale": "The Rezolute record's 80%: the trial beat its bar by a wide margin, but it had 16 patients and no control.",
+   "keyTrial": "upLIFT (NCT06881992), one arm, 16 patients.",
+   "efficacy": "14 of 16 (88%, 95% interval 62% to 98%) cut intravenous sugar by at least half.",
+   "safety": "Four patients died, all from their cancer (company).",
+   "evidenceGaps": "Patient numbers; royalty tiers.",
+   "nextCatalyst": "FDA meeting request, Q2 2027.",
+   "competition": "Diazoxide, octreotide, everolimus.",
+   "categoryName": "Hyperinsulinism",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Diazoxide, dasiglucagon",
+   "risks": [
+    "Few patients",
+    "No control group"
+   ],
+   "sources": [
+    {
+     "name": "Rezolute release: upLIFT (8-K exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-1.htm"
+    },
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ersodetug-congenital",
+   "drug": "ersodetug (royalty, congenital use)",
+   "brand": "None yet",
+   "codes": "RZ358",
+   "indication": "Congenital hyperinsulinism",
+   "modality": "monoclonal antibody",
+   "target": "Insulin receptor",
+   "mechanism": "The same antibody in children born with too much insulin.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 sunRIZE missed its main goals in December 2025. The FDA has since recommended a pre-filing meeting, set for February 2027.",
+   "designations": "Breakthrough, Orphan and Rare Pediatric Disease (Rezolute record).",
+   "rights": "The same licence.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "10%, as in the tumor use. The $25M milestone is counted once, in the tumor line.",
+   "peakSalesUSDm": 180,
+   "peakSalesBasis": "The Rezolute record's figure, $180M. Ligand's deck uses $400M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5.0,
+   "loeYear": 2040.5,
+   "loeBasis": "2040.5, as in the Rezolute record.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 60,
+   "posRationale": "The Rezolute record's 25%: the trial failed, and the case rests on other measures.",
+   "keyTrial": "sunRIZE (NCT06208215).",
+   "efficacy": "Events fell about 45% on the higher dose and 40% on placebo.",
+   "safety": "See the Rezolute record.",
+   "evidenceGaps": "Whether the FDA will accept a filing.",
+   "nextCatalyst": "FDA meeting, February 2027.",
+   "competition": "Diazoxide; dasiglucagon.",
+   "categoryName": "Hyperinsulinism",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Diazoxide, dasiglucagon",
+   "risks": [
+    "FDA asks for a new trial"
+   ],
+   "sources": [
+    {
+     "name": "Rezolute presentation (8-K exhibit 99.2)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-2.htm"
+    },
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ojemda-frontline",
+   "drug": "tovorafenib (royalty, first treatment)",
+   "brand": "Ojemda",
+   "codes": "DAY101",
+   "indication": "Pediatric low-grade glioma, first treatment",
+   "modality": "oral small molecule",
+   "target": "RAF kinases",
+   "mechanism": "The same pill in place of chemotherapy.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 LOGGIC/FIREFLY-2, fully enrolled at 418; results 2027.",
+   "designations": "Orphan status.",
+   "rights": "The same royalty.",
+   "econType": "royalty",
+   "netMarginPct": 5,
+   "econNote": "5%, as in the first line.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "$400M, a fifth below the former owner's $500M. Separate patients from the relapsed line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 5.0,
+   "loeYear": 2037.0,
+   "loeBasis": "2037.0, as in the relapsed line.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%. The drug is active in relapsed disease, but the trial is against chemotherapy.",
+   "keyTrial": "LOGGIC/FIREFLY-2 (NCT05566795), against chemotherapy.",
+   "efficacy": "None yet in this use.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Size and timing of the filing.",
+   "nextCatalyst": "Phase 3 results, 2027.",
+   "competition": "Chemotherapy; Mekinist plus Tafinlar in V600E disease; selumetinib.",
+   "categoryName": "Pediatric low-grade glioma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Mekinist plus Tafinlar (Novartis), chemotherapy",
+   "risks": [
+    "Trial fails against chemotherapy"
+   ],
+   "sources": [
+    {
+     "name": "LOGGIC/FIREFLY-2, NCT05566795 (registry)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05566795"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "lasofoxifene",
+   "drug": "lasofoxifene (royalty)",
+   "brand": "None yet",
+   "codes": "",
+   "indication": "Breast cancer with an ESR1 mutation, with abemaciclib",
+   "modality": "oral small molecule",
+   "target": "Estrogen receptor",
+   "mechanism": "A pill that blocks normal and mutated estrogen receptors. LeonaBio owns it outside Asia.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 ELAINE-3, recruiting to about 600.",
+   "designations": "Fast Track not checked.",
+   "rights": "Tiered 6% to 10%; LeonaBio's filing says mid single to low double digit.",
+   "econType": "royalty",
+   "netMarginPct": 7,
+   "econNote": "I use 7%, low in the range, because sales would sit in the first tiers. Milestones: $4M, for up to $4.25M on approval events; $10.5M on sales is left out.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, $400M; LeonaBio says more than $1B in the US. At about $180,000 a year net that is about 2,200 patient-years. Four pills for the same mutation were approved from 2023 to November 2026, two of them with partner drugs.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.0,
+   "yearsToPeak": 5.0,
+   "loeYear": 2039.0,
+   "loeBasis": "Issued patents 2037 to 2042; 2039.0.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 4,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Cut from 60% to 35%. The only controlled trial, a Phase 2, showed 5.6 months against 3.7 without progression and was not large enough to prove it; the longer results came without a control. LeonaBio had $32.3M at 30 Sep 2026 and states substantial doubt that it can continue. That is a risk to this royalty, so it is in the odds here.",
+   "keyTrial": "ELAINE-3 (NCT05696626), against fulvestrant plus abemaciclib.",
+   "efficacy": "ELAINE-1: 5.6 against 3.7 months; response 13.3% against 2.9%. ELAINE-2, one arm: about 13 months; response 56%.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Enrolment completion was not confirmed.",
+   "nextCatalyst": "ELAINE-3 results, H2 2027.",
+   "competition": "Elacestrant, imlunestrant, camizestrant, giredestrant.",
+   "categoryName": "HR-positive breast cancer: ESR1-mutated",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Orserdu (elacestrant), Inluriyo (imlunestrant), camizestrant, giredestrant",
+   "risks": [
+    "Owner runs out of cash",
+    "Crowded class"
+   ],
+   "sources": [
+    {
+     "name": "LeonaBio Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526463483/lona-ex99_1.htm"
+    },
+    {
+     "name": "LeonaBio 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-20260930.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "volixibat-psc",
+   "drug": "volixibat (royalty, primary sclerosing cholangitis)",
+   "brand": "None yet",
+   "codes": "SHP626",
+   "indication": "Itch in primary sclerosing cholangitis",
+   "modality": "oral small molecule",
+   "target": "Ileal bile acid transporter",
+   "mechanism": "A pill that keeps bile acids in the gut so that less reaches the skin. Mirum owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "VISTAS, a controlled Phase 2b meant to support approval, met its goal in May 2026. Entered as Phase 3 for that reason; the Mirum record has Phase 2.",
+   "designations": "Breakthrough and Orphan.",
+   "rights": "Through Takeda's share, bought with XOMA Royalty.",
+   "econType": "royalty",
+   "netMarginPct": 4,
+   "econNote": "Low to mid single digit. I use 4%; the deck's $35M on $800M is 4.4%.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "The Mirum record's $600M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.0,
+   "yearsToPeak": 6.0,
+   "loeYear": 2040.0,
+   "loeBasis": "2040.0, as in the Mirum record.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "The Mirum record has 45% and a 2028 launch. I use 35% and 2029: at the pre-filing meeting the FDA recommended a Phase 3 study, and that record does not mention it.",
+   "keyTrial": "VISTAS (NCT04663308), 182 enrolled.",
+   "efficacy": "Itch score down 2.72 against 1.08 on placebo (p<0.0001) (secondary).",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The exact rate; whether the FDA will take the filing.",
+   "nextCatalyst": "Filing decision, H1 2027.",
+   "competition": "No approved drug seen; off-label rifampicin and bezafibrate.",
+   "categoryName": "Cholestatic itch",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Lynavoy (linerixibat), Livmarli (maralixibat)",
+   "risks": [
+    "FDA insists on a Phase 3"
+   ],
+   "sources": [
+    {
+     "name": "Mirum Q2 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000044/mirm-20260805xexx991.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    },
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    }
+   ]
+  },
+  {
+   "id": "volixibat-pbc",
+   "drug": "volixibat (royalty, primary biliary cholangitis)",
+   "brand": "None yet",
+   "codes": "SHP626",
+   "indication": "Itch in primary biliary cholangitis",
+   "modality": "oral small molecule",
+   "target": "Ileal bile acid transporter",
+   "mechanism": "The same pill in a second liver disease.",
+   "stage": "Phase 3",
+   "stageDetail": "VANTAGE, a controlled Phase 2b in 333 patients, reads out in Q1 2027. Entered as Phase 3 because Ligand calls it potentially pivotal.",
+   "designations": "Breakthrough status not checked for this use.",
+   "rights": "The same royalty.",
+   "econType": "royalty",
+   "netMarginPct": 4,
+   "econNote": "4%, as in the first use.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "The Mirum record's $400M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.0,
+   "yearsToPeak": 6.0,
+   "loeYear": 2040.0,
+   "loeBasis": "2040.0, as in the Mirum record.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 60,
+   "posRationale": "The Mirum record's 20%. The class works here: linerixibat was approved in March 2026. It also means a rival is first.",
+   "keyTrial": "VANTAGE (NCT05050136).",
+   "efficacy": "Final results pending.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Whether one Phase 2b is enough.",
+   "nextCatalyst": "VANTAGE results, Q1 2027.",
+   "competition": "Lynavoy (linerixibat), approved 17 Mar 2026.",
+   "categoryName": "Cholestatic itch",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Lynavoy (linerixibat)",
+   "risks": [
+    "Second to market"
+   ],
+   "sources": [
+    {
+     "name": "Mirum Q2 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000044/mirm-20260805xexx991.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "seralutinib",
+   "drug": "seralutinib (royalty)",
+   "brand": "None yet",
+   "codes": "GB002",
+   "indication": "Pulmonary arterial hypertension",
+   "modality": "inhaled small molecule",
+   "target": "PDGFR, CSF1R and c-KIT",
+   "mechanism": "An inhaled drug meant to slow the thickening of lung vessels. Gossamer owns it.",
+   "stage": "Filed",
+   "stageDetail": "Under standard FDA review; decision due 17 Sep 2027.",
+   "designations": "Orphan status not checked.",
+   "rights": "Bought by XOMA with Pulmokine; part goes to Pulmokine's former holders.",
+   "econType": "royalty",
+   "netMarginPct": 3,
+   "econNote": "Low to mid single digit, net. I use 3%. Up to $26.5M of milestones, shared, is left out.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "$350M, below the deck's $500M: a small walking gain in a field with Winrevair.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.9,
+   "yearsToPeak": 6.0,
+   "loeYear": 2037.0,
+   "loeBasis": "2037.0, my estimate; no patent date was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 90,
+   "posRationale": "Cut from 90% to 35%. The only Phase 3 missed its preset bar (p=0.0320 against 0.0257).",
+   "keyTrial": "PROSERA (NCT05934526), 390 patients.",
+   "efficacy": "Six-minute walk 13.3 m better than placebo at week 24.",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Why the FDA accepted the filing; patent dates.",
+   "nextCatalyst": "FDA decision, 17 Sep 2027.",
+   "competition": "Winrevair (sotatercept), Yutrepia, Tyvaso, Uptravi.",
+   "categoryName": "Pulmonary arterial hypertension",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Winrevair (sotatercept), Uptravi (selexipag), Yutrepia (treprostinil)",
+   "risks": [
+    "Refusal"
+   ],
+   "sources": [
+    {
+     "name": "Gossamer release: FDA accepts the seralutinib application (repost)",
+     "date": "2026.11.30",
+     "url": "https://finviz.com/news/428061/"
+    },
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "osavampator",
+   "drug": "osavampator (royalty)",
+   "brand": "None yet",
+   "codes": "NBI-1065845",
+   "indication": "Major depression, added to an antidepressant",
+   "modality": "oral small molecule",
+   "target": "AMPA receptor",
+   "mechanism": "A pill that strengthens a fast signal between brain cells. Neurocrine develops it; Takeda in Japan.",
+   "stage": "Phase 3",
+   "stageDetail": "Three Phase 3 trials of 200 patients each; primary completion July 2027.",
+   "designations": "None found.",
+   "rights": "Through Takeda's share, bought with XOMA Royalty.",
+   "econType": "royalty",
+   "netMarginPct": 3.3,
+   "econNote": "Low to mid single digit. I use 3.3%, the deck's $20M on $600M.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "$600M, the consensus Ligand quotes.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.0,
+   "yearsToPeak": 6.0,
+   "loeYear": 2040.0,
+   "loeBasis": "2040.0, my estimate; no patent date was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "45%: depression trials often fail on placebo response, and in Phase 2 the higher dose did not work.",
+   "keyTrial": "NCT06786624, NCT06911112 and NCT06963021.",
+   "efficacy": "Phase 2: 7.5 points better than placebo at 1 mg (p=0.0016); 3.6 at 3 mg (not significant) (secondary).",
+   "safety": "Not gathered for this record: Ligand is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Royalty rate; patents.",
+   "nextCatalyst": "Phase 3 results, 2027.",
+   "competition": "Caplyta, Rexulti, Vraylar, Spravato, Auvelity.",
+   "categoryName": "Major depression, add-on treatment",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Caplyta (lumateperone), Rexulti (brexpiprazole), Spravato (esketamine)",
+   "risks": [
+    "Placebo response",
+    "The dose response is inverted"
+   ],
+   "sources": [
+    {
+     "name": "Osavampator Phase 3, NCT06786624 (registry)",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/study/NCT06786624"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mezagitamab",
+   "drug": "mezagitamab (royalty)",
+   "brand": "None yet",
+   "codes": "TAK-079",
+   "indication": "Immune thrombocytopenia and IgA nephropathy",
+   "modality": "monoclonal antibody",
+   "target": "CD38",
+   "mechanism": "An antibody that removes the cells that make harmful antibodies. Takeda owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials, primary completion March and September 2028.",
+   "designations": "Not checked.",
+   "rights": "XOMA's old contract, cut in December 2025.",
+   "econType": "royalty",
+   "netMarginPct": 2,
+   "econNote": "2% for ten years, then 0.5%. Up to $13.0M of milestones, less $10.0M owed to BioInvent on FDA approval: $3M net.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "$700M for both uses; Takeda says more than $1B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.3,
+   "yearsToPeak": 6.0,
+   "loeYear": 2037.5,
+   "loeBasis": "The 2% rate stops ten years after a 2029 launch. The input is 2037.5 because the engine lets antibody sales fade: $23M, against $20M for a dead stop at 2039.3 at the same odds.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 3,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "55%: a 91% platelet response in a small controlled Phase 2, but the kidney use rests on 17 patients.",
+   "keyTrial": "NCT06722235 (171 patients) and NCT06963827 (347).",
+   "efficacy": "Platelet response 10 of 11 at 600 mg against 3 of 13 on placebo (class comparison file).",
+   "safety": "Any adverse event 68% against 69% on placebo (class comparison file).",
+   "evidenceGaps": "Kidney data with a control.",
+   "nextCatalyst": "Phase 3 in thrombocytopenia, March 2028 on the registry.",
+   "competition": "Wayrilz, Tavalisse, ianalumab; the kidney drugs listed under Filspari.",
+   "categoryName": "Immune thrombocytopenia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Wayrilz (rilzabrutinib), Tavalisse (fostamatinib), ianalumab",
+   "risks": [
+    "A late entrant in IgA nephropathy"
+   ],
+   "sources": [
+    {
+     "name": "Mezagitamab in IgA nephropathy, NCT06963827 (registry)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06963827"
+    },
+    {
+     "name": "XOMA Royalty 10-K for 2025",
+     "date": "2026.03.18",
+     "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "avim",
+   "drug": "AVIM therapy (share of revenue)",
+   "brand": "None yet",
+   "codes": "",
+   "indication": "High blood pressure in patients with a pacemaker",
+   "modality": "pacemaker software (device)",
+   "target": "Atrioventricular interval",
+   "mechanism": "Software in a pacemaker that changes the timing of heartbeats to lower blood pressure. A device, not a drug. Orchestra BioMed owns it and Medtronic would sell it.",
+   "stage": "Phase 3",
+   "stageDetail": "BACKBEAT pivotal trial, 349 patients; results in May 2027. Entered as Phase 3.",
+   "designations": "Two Breakthrough Device designations.",
+   "rights": "Ligand paid $35M in two steps for a share of Orchestra's revenue.",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "A share of Orchestra's revenue, not of device sales. Ligand's filings disagree on the first $100M of yearly revenue: the 10-Q says low double digit, the December deck high teens, and the 10-K has both; all say mid single digit above. I use the lower. On $150M: 11% x 100 plus 5% x 50 = 9%. With high teens it would be 13% and the line worth $31M.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Peak is Orchestra's revenue: $150M, or about 150,000 devices at $1,000 (Orchestra expects $500 to $1,600 each). The deck uses $250M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 6.0,
+   "loeYear": 2038.0,
+   "loeBasis": "2038.0, my estimate; no patent date was found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "45%, below the base rate: one controlled pilot of 47 patients.",
+   "keyTrial": "BACKBEAT (NCT06059638).",
+   "efficacy": "Pilot: 24-hour systolic pressure 8.1 mmHg lower than control at six months (p=0.012) (secondary).",
+   "safety": "Not gathered.",
+   "evidenceGaps": "The rate; revenue per device.",
+   "nextCatalyst": "BACKBEAT results, May 2027.",
+   "competition": "Drugs; renal denervation (Symplicity, Paradise).",
+   "categoryName": "High blood pressure: device therapy",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Symplicity Spyral (Medtronic), Paradise (Recor)",
+   "risks": [
+    "Pilot result not repeated"
+   ],
+   "sources": [
+    {
+     "name": "Orchestra BioMed 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001814114/000110465926125148/obio-20260930x10q.htm"
+    },
+    {
+     "name": "BACKBEAT, NCT06059638 (registry)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06059638"
+    },
+    {
+     "name": "Ligand investor day presentation",
+     "date": "2026.12.08",
+     "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "d-fi",
+   "drug": "dabocemagene autoficel (royalty)",
+   "brand": "None yet",
+   "codes": "FCX-007",
+   "indication": "Dystrophic epidermolysis bullosa",
+   "modality": "gene-modified cell therapy",
+   "target": "Type VII collagen",
+   "mechanism": "The patient's own skin cells, given a working collagen gene and injected into wounds. Castle Creek owns it; Pelthos has agreed to buy the company.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT06892639), 32 patients planned, primary completion September 2027.",
+   "designations": "Orphan, Fast Track, RMAT and Rare Pediatric Disease.",
+   "rights": "Ligand paid $50M of a $75M group financing; XOMA's small share came with it.",
+   "econType": "royalty",
+   "netMarginPct": 5.5,
+   "econNote": "Mid single digit plus XOMA's share of under 1%. I use 5.5%.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "$100M. Vyjuvek sells about $500M a year; Zevaskyn, also made from the patient's cells, sold $13.5M in Q3 2026.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.0,
+   "yearsToPeak": 5.0,
+   "loeYear": 2039.0,
+   "loeBasis": "2039.0, my estimate.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "40%: an earlier Phase 3 stopped at six patients, and the owner depends on new money.",
+   "keyTrial": "NCT06892639.",
+   "efficacy": "Not gathered.",
+   "safety": "Not gathered.",
+   "evidenceGaps": "Enrolment and readout date.",
+   "nextCatalyst": "Pelthos and Castle Creek deal closes, by end of March 2027.",
+   "competition": "Vyjuvek (Krystal), Zevaskyn (Abeona).",
+   "categoryName": "Dystrophic epidermolysis bullosa",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Vyjuvek (beremagene geperpavec), Zevaskyn (prademagene zamikeracel)",
+   "risks": [
+    "Owner short of cash",
+    "Two approved rivals"
+   ],
+   "sources": [
+    {
+     "name": "D-Fi Phase 3, NCT06892639 (registry)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06892639"
+    },
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    },
+    {
+     "name": "Pelthos and Castle Creek release (8-K exhibit 99.1)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001919246/000110465926120457/tm2628523d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "bot-bal",
+   "drug": "botensilimab plus balstilimab (royalty)",
+   "brand": "None yet",
+   "codes": "AGEN1181, AGEN2034",
+   "indication": "Colon cancer before surgery",
+   "modality": "monoclonal antibodies",
+   "target": "CTLA-4 and PD-1",
+   "mechanism": "Two antibodies that wake the immune system against the tumor. Agenus owns them.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 ROBBIN (NCT07958080), 850 patients, due to start in January 2027. Its forerunner BATTMAN was stopped in July 2026.",
+   "designations": "Fast Track in a related use (Agenus record).",
+   "rights": "Ligand paid $75M in May 2024 for this and other rights; the others are written off.",
+   "econType": "royalty",
+   "netMarginPct": 2.625,
+   "econNote": "2.625% of net sales. It can rise by a point and halves after a return hurdle.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "The Agenus record's $800M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6.0,
+   "loeYear": 2045.0,
+   "loeBasis": "2045.0, as in the Agenus record.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 60,
+   "posRationale": "The Agenus record's 30%. The late-stage use, at 6% there, is left out as too small.",
+   "keyTrial": "ROBBIN.",
+   "efficacy": "Phase 2 UNICORN: major response in 36% of 14 patients per group.",
+   "safety": "See the Agenus record.",
+   "evidenceGaps": "No controlled data.",
+   "nextCatalyst": "First patient, Q1 2027.",
+   "competition": "Surgery and chemotherapy.",
+   "categoryName": "Colorectal cancer (microsatellite stable)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "FOLFOX chemotherapy, Fruzaqla",
+   "risks": [
+    "Agenus cannot fund the trial"
+   ],
+   "sources": [
+    {
+     "name": "ROBBIN, NCT07958080 (registry)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/study/NCT07958080"
+    },
+    {
+     "name": "Agenus 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.htm"
+    },
+    {
+     "name": "Ligand 10-K for 2025",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ligand 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000060/lgnd-20260930.htm"
+  },
+  {
+   "name": "Ligand 10-K for 2025",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm"
+  },
+  {
+   "name": "Ligand Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000886163/000088616326000058/q32026earningsrelease_ex991.htm"
+  },
+  {
+   "name": "Ligand investor day presentation",
+   "date": "2026.12.08",
+   "url": "https://s206.q4cdn.com/221775662/files/doc_events/2026/Dec/08/Ligand-2026-Investor-Day-Presentation_Final.pdf"
+  },
+  {
+   "name": "Ligand investor day release (2027 guidance; read from saved text)",
+   "date": "2026.12.08",
+   "url": "https://s206.q4cdn.com/221775662/files/doc_news/Ligand-Highlights-Strong-Royalty-Revenue-Growth-Introduces-2027-Guidance-and-Updates-Five-Year-Outlook-at-2026-Investor-Day-2026.pdf"
+  },
+  {
+   "name": "XOMA Royalty 10-K for 2025",
+   "date": "2026.03.18",
+   "url": "https://investors.xoma.com/sec-filings/all-sec-filings/content/0001104659-26-030872/xoma-20251231x10k.htm"
+  },
+  {
+   "name": "Travere 10-K for 2025 (royalty term)",
+   "date": "2026.02.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm"
+  },
+  {
+   "name": "Travere 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm"
+  },
+  {
+   "name": "Ligand and Retrophin sublicence of 2012, as filed with Ligand's 10-K for 2019 (exhibit 10.42; royalty term redacted)",
+   "date": "2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616320000025/lgnd123119exhibit1042n.htm"
+  },
+  {
+   "name": "Verona and Ligand amendment to the ensifentrine licence (Verona 8-K exhibit 10.1)",
+   "date": "2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657312/000110465922040140/tm2210807d1_ex10-1.htm"
+  },
+  {
+   "name": "Merck 10-K for 2025",
+   "date": "2026.02",
+   "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/05/MRK-12.31.2025-10K-FINAL.pdf"
+  },
+  {
+   "name": "Merck Q3 2026 financial disclosures",
+   "date": "2026.10",
+   "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/10/3Q26-Merck-Other-Financial-Disclosures.pdf"
+  },
+  {
+   "name": "Day One 8-K exhibit: 2025 sales and 2026 guidance for Ojemda",
+   "date": "2026.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1845337/000119312526009834/d57290dex991.htm"
+  },
+  {
+   "name": "Pelthos Q3 2026 results release",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001919246/000191924626000134/pths-pressreleasex20261112.htm"
+  },
+  {
+   "name": "Pelthos share price, close of 23 Dec 2026 (Yahoo Finance, the tracker's price feed)",
+   "date": "2026.12.23",
+   "url": "https://finance.yahoo.com/quote/PTHS/"
+  },
+  {
+   "name": "Pelthos and Castle Creek release (8-K exhibit 99.1)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001919246/000110465926120457/tm2628523d1_ex99-1.htm"
+  },
+  {
+   "name": "Palvella release: FDA accepts the QTORIN application",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Ligand and Palvella agreement, amended",
+   "date": "2023.11.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616324000009/ligand-ex1045xpalvellaxame.htm"
+  },
+  {
+   "name": "Rezolute release: upLIFT (8-K exhibit 99.1)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-1.htm"
+  },
+  {
+   "name": "Rezolute presentation (8-K exhibit 99.2)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-2.htm"
+  },
+  {
+   "name": "LeonaBio Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001620463/000119312526463483/lona-ex99_1.htm"
+  },
+  {
+   "name": "LeonaBio 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-20260930.htm"
+  },
+  {
+   "name": "Mirum Q2 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000044/mirm-20260805xexx991.htm"
+  },
+  {
+   "name": "Gossamer release: FDA accepts the seralutinib application (repost)",
+   "date": "2026.11.30",
+   "url": "https://finviz.com/news/428061/"
+  },
+  {
+   "name": "Ligand 8-K on the end of the Viking licence",
+   "date": "2026.04.30",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000886163/b1b728cb-83d1-4e78-a5b2-c9bc7950bcc6.pdf"
+  },
+  {
+   "name": "Ligand release on the Ryjunea royalty",
+   "date": "2026.09.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000050/lgnd_sydnexisreleasexfinal.htm"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from three fact files (finance, marketed products, pipeline), a separate source check and the filing text. What the market pays: 21.747M diluted shares x $289.43 = $6,294M, plus $746M of net debt = $7,041M. Against that the model has $2,172M: marketed royalties and Captisol $1,696M, drugs not yet approved $476M. The spending outside the lines takes off $467M. Model check (valuation date 2026.9, 9%, tax 21%): Filspari US $519M ($23.88); Filspari elsewhere $66M ($3.02); Ohtuvayre $269M ($12.37); Kyprolis $46M ($2.09); Qarziba $133M ($6.12); Capvaxive $78M ($3.60); Rylaze $72M ($3.30); Zelsuvmi $66M ($3.03); Ryjunea $35M ($1.63); smaller royalties $107M ($4.93); Ojemda relapsed $112M ($5.15); Vabysmo $100M ($4.62); Miplyffa $33M ($1.51); Captisol $59M ($2.71); QTORIN first use $134M ($6.15); QTORIN second use $37M ($1.69); ersodetug tumor $75M ($3.43); ersodetug congenital $19M ($0.87); Ojemda first treatment $36M ($1.64); lasofoxifene $32M ($1.46); volixibat PSC $27M ($1.22); volixibat PBC $10M ($0.47); seralutinib $11M ($0.50); osavampator $28M ($1.30); mezagitamab $23M ($1.05); AVIM $21M ($0.98); D-Fi $8M ($0.39); botensilimab and balstilimab $17M ($0.77). Less net debt, plus $113.9M of other assets: $70.79 a share (-75.5%). After costs $49.31 (-83.0%); stress test $40.35 (-86.1%); stress test after costs $18.86 (-93.5%). Sensitivities, each with the value after costs in brackets. The three largest royalties (Filspari everywhere, Ohtuvayre, QTORIN rapamycin) each halved: Filspari $57.34, Ohtuvayre $64.61, QTORIN rapamycin $67.78, all three $48.14 ($26.66). Unapproved lines at nothing $48.88 ($27.40). Captisol at zero $68.08 ($46.60). Every estimated end date three years earlier $37.46 ($15.98) and three years later $98.21 ($76.73). XOMA royalties at half $60.19 ($38.71). Every approval certain $91.36 ($69.88). Discount rate 7.5% $77.75 ($55.57), 10.5% $64.56 ($43.74). Yearly spending 20% higher $45.01, 20% lower $53.61 after costs. Tax at 10% $84.70, at zero $97.34: Ligand's guided rate is about 21.5%, but it expects to pay only about 5% in cash in 2027 to 2029. The price equals the model value if Filspari's US sales peak at $24.8B, all else equal, or $27.0B after costs, against $2.0B here and $3B or more in Travere's outlook. Or if every royalty rate were 3.3 times as high. Filspari's end date: February 2032 $66.23; with the engine's slow fade after 2033.05, as in the Travere record, $73.81; 2037 $85.91. A generous set, with Filspari at Travere's $3.0B, Ohtuvayre at $3.5B (middle of the analysts' range) and the drugs in trials at the peaks in Ligand's December deck (QTORIN $1.0B, lasofoxifene $1.0B, ersodetug $400M in each use, mezagitamab $1.0B and others): $102.15; with every approval certain as well $133.76; with Filspari paying to 2037 on top $156.44 ($134.96). The rest of the price has to come from longer royalties, higher sales still, or new deals. Check against reported income (second check). At today's sales the royalty lines pay $264.2M a year: Filspari $78.1M, Ohtuvayre $22.1M, Kyprolis $31.5M, Ojemda $12.0M, Vabysmo $23.8M and all the others $96.7M; Captisol's sales are about $35M a year. Ligand reported $161.3M of royalties for nine months of 2026: Filspari $41.7M, Ohtuvayre $20.4M, Kyprolis $24.3M, Ojemda $7.0M and Vabysmo $3.6M for the 78 days it owned them, others $64.3M; Captisol $24.6M. It guides to $235M to $250M for the year: Filspari $60M to $64M, Ohtuvayre $28M to $30M, Kyprolis $33M to $35M, Ojemda $15M to $16M, Vabysmo $8M to $9M, others $90M to $96M; Captisol about $35M. The model's figure is a yearly rate at the latest sales, with XOMA's royalties for twelve months, so it should stand above the 2026 total, and it does. No reported royalty is without a line. Line by line: Filspari is higher because Q3 sales ran well above the year's average; Ojemda is lower because the books accrue about $33M a year on an asset of $240M while cash is about 5% of sales; Ohtuvayre is lower by the accounting income on the 1% bought from the inventors; Vabysmo is higher because cash runs above booked income; Kyprolis is a little lower because the line uses one average rate for tiers that rise through each year. The others ran at about $103M a year in Q3 as booked (my arithmetic, with Miplyffa for a full quarter). The model has less, because Capvaxive's Q3 is seasonal, Miplyffa is taken at cash, and the rise in other royalties from $4.3M in Q2 to $6.7M in Q3, which the filing does not explain, is followed only in part: this check raised the smaller royalties from 2.2% to 2.5% of sales for that reason. For 2027 the lines give $283M, against guidance of $300M to $335M booked and $327M of receipts, which the deck defines as revenue plus the amortization of bought royalties. By product, against the guided 2026 midpoint times the guided growth: Filspari $91.5M against about $99M, Ohtuvayre $26.6M against about $41M, Kyprolis $27.4M against about $29M, Ojemda $13.4M against about $36M, Vabysmo $25.1M against about $17M, others $98.7M against about $107M. The shortfall is Ojemda's accounting income first, then Ohtuvayre (the booked income on the inventors' 1%, and a slower year on the engine's curve), then Filspari and the others. For 2031 I have $500M, $73M of it from drugs not yet approved, against about $660M in the deck, which includes new deals; the deck puts 23 of its 25 points of yearly growth on products already owned, about $600M by my arithmetic. Royalty end dates (second check). Most are estimates, and the filed agreements were read for the five largest lines. Filspari: the royalty term in the filed sublicence is blacked out, and Travere's 10-K gives only an expectation of up to 20 years from 2012. Ohtuvayre: the 2022 amendment confirms 3% and ends the agreement by 24 Mar 2042; the royalty term sits in a 2005 agreement that was not found. QTORIN: the latest of the last patent, exclusivity or 15 years from first sale, by country, as filed. Qarziba and Ojemda: nothing found. Vabysmo (ten years from first sale in each country) and mezagitamab (2% for ten years) are fixed by contract, and Captisol by listed patents. With every other end date three years later the value is $98.21 ($76.73 after costs); three years earlier, $37.46 ($15.98). The XOMA royalties: my lines come to $473M after tax, against $578.6M of financial royalty assets at the purchase date, a sum that leaves out some of my lines and holds others I do not value. With that sum in place of my lines: $75.65. QTORIN's first use and Qarziba are level as the third-largest line, and either gives about the same result. Royalties that stop: the engine lets sales fade for six years after the end date (more slowly for antibodies). Where a contract simply ends, I set the date early so that the present value is about that of a dead stop, and give both figures in the line. Profile: profitable_commercial (9%). Nine months of 2026 show a net profit of $6.7M after $39.2M of one-off costs in Q3 alone; without them the company earns an operating profit. The neighbouring rate is 10.5%. Nothing is counted twice: Filspari is split by country; Ojemda by line of treatment; the ersodetug milestone sits in one line; listed shares are in cash; royalty assets on the balance sheet are not added to the lines; Kyprolis and Evomela pay royalties and also buy Captisol, which are two payments. Partners' records in the tracker: Filspari US follows the two Travere lines together; QTORIN, ersodetug, Miplyffa and botensilimab use the partners' sales, timing and odds. Volixibat differs: I use 35% and a 2029 launch in the first use against 45% and 2028 there, because the FDA recommended a Phase 3 study. The Travere record puts the total royalty at 17%; Ligand's part is 9%. Rylaze matches the draft Jazz record of the same day. I found nothing on Ligand in the comparison files beyond the old Viking terms (mash.json); the class file for pulmonary arterial hypertension predates the acceptance of the seralutinib filing. Viking: Ligand gave notice on 24 Apr 2026 ending the licence to VK2809 and VK0214 and sued on 19 May; Viking cross-complained on 2 Jul. No court or contract fixes a sum, so the value here is nothing. The Viking record still deducts the royalty and does not mention the dispute. Against the first-pass row: Ohtuvayre at 3% and $2.2B, not 9% and $4.0B; Filspari at $2.0B in the US, not $1.5B; Captisol falling to $20M, not $80M; debt $1,193.8M, not $1,150M; diluted shares, not 20M; and the $600M put down for other royalties is now a set of lines. Text only, no value: REC-4881, the anti-TL1A antibody, rilvegostomig, cetrelimab, ficlatuzumab, OHB-607, the Virtue balloon, QTORIN in angiokeratoma (Phase 2) and botensilimab in late-stage disease. Future royalty purchases are not valued: they cost what they are worth when bought. Not found: end dates for most royalties, the tiers for QTORIN, Qarziba and ersodetug, first-sale dates for Vabysmo, sales by product inside the smaller royalties, and conversions of the 2030 notes since September. From secondary sources only: analysts' peak sales, some trial figures (marked), and the exchange rate. What the price needs. At $289.43 the business costs $7.0B with net debt: 3.2 times the $2,172M in the lines, about 21 times the $331M of cash the company illustrates for 2027 and about 12 times the $598M it illustrates for 2031, a figure that already counts drugs still in trials at the company's own odds and some deals not yet made. The generous set above, with every approval certain and Filspari paid to 2037, reaches 54% of the price. The rest must come from what the model leaves out by rule and puts no value on: royalties the company has not bought yet (they are paid for from its cash flow, and its 2031 outlook draws 2 of its 25 points of yearly growth from them); royalties on drugs before Phase 3 (the company counts 29 programmes in Phase 2 and 25 in Phase 1); milestones that no filing sizes (the company's own count for 2027 to 2031 is about $170M after its odds and $600M before them); new uses of drugs already sold; cash taxes below the 21% the engine charges; and the Viking claim. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the saved filing text, two filed agreements, the engine's code and the partners' records in the tracker). Changed: (1) AVIM's rate from 13% to 9%: Ligand's own filings give both low double digit and high teens on the first $100M of Orchestra's revenue, and the lower is used. (2) Miplyffa's rate from 5% to 4%: XOMA's 10-K gives both mid and low single digit, its cash receipts were $2.9M in 2025, and at 5% the line was worth more than Ligand put on the royalty when it bought it. (3) The smaller royalties from 2.2% to 2.5% of sales, after the lines were set beside reported income. (4) Rylaze's peak from $440M to $420M, to match the draft Jazz record. (5) Other assets from $111.5M to $113.9M: Pelthos at the quoted close of 23 Dec 2026, $6.62, not about $6.82 from a search summary; the Series B shares at their value if converted at $19.67, a price the fact file held and the draft said was not found ($11.4M, was $16.9M); and $0.5M of contingent payments taken off, not $9.5M, because the draft also took off the BioInvent payment, which the mezagitamab line already nets, and payments to former Kinnate holders, which are made only out of receipts the model does not count. (6) Text: the check against reported income, the end-date findings with the value three years either way, what the price needs and what is left out by rule, a possible patent challenge to Filspari among the events, which holdings stand at a quoted close (Pelthos) and which at their filed value of 30 Sep 2026 (the listed shares inside cash, the private holdings and the warrants), and the royalties in the purchase accounts that have no line, rebuilt as $127.0M (was about $100.6M). Together these moved the value from $71.03 to $70.79 a share, and after costs from $49.55 to $49.31. Kept: cash, debt and the share count (the 2030 notes convert at $194.79, or 5.1338 shares per $1,000; the principal is debt, the hedge covers the shares above it, and the warrants at $294.02 are out of the money at the close; the treasury method at $289.43 gives 21.747M shares); the $125M cost base, which holds no royalty purchases; the partners' sales, odds and dates for Filspari, QTORIN, ersodetug, Miplyffa and botensilimab, and the reasoned difference from the Mirum record; the 9% rate; no value for the Viking licence. Could not be confirmed from a primary source: the royalty terms of Filspari (blacked out in the filed agreement), Ohtuvayre (in a 2005 agreement that was not found), Qarziba, Ojemda, Capvaxive, Rylaze and Zelsuvmi; the QTORIN milestones still owed; conversions of the 2030 notes since 30 September; whether Zevra's $5.0M sales payment is due to Ligand; sales by product inside the smaller royalties; and the final inputs of the Jazz record.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $289.43, inside a 52-week range of $175.89 to $326.63. The market pays $7.0B for the business with net debt. The model has $2,172M: Filspari $585M, the other marketed royalties and Captisol the rest of $1,696M, and unapproved drugs $476M. That leaves $70.79 a share (-75.5%), $49.31 after costs. Even with the partners' and analysts' peak sales and every approval certain, the model gives $133.76.",
+  "marketFears": [
+   "Filspari's royalty ends in 2032 or 2033 and generics can challenge it from 2027.",
+   "Kyprolis falls once a generic arrives, in 2027 or sooner.",
+   "Growth depends on buying more royalties, with $746M of net debt already.",
+   "Several payers are short of cash."
+  ],
+  "closesGap": [
+   {
+    "event": "QTORIN approval and first sales, which would test a peak above $1B",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Q4 results, with cash receipts shown apart from accounting income",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Ojemda, ELAINE-3 and osavampator results",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "The headline multiple rests on adjusted earnings that include accounting income on purchased royalties and leave out stock pay ($42.4M in nine months).",
+   "Royalties run down: from $500M in 2031 to $277M in 2035 in the model."
+  ],
+  "financing": "$447.4M of cash and investments against $1,160.0M of convertible notes. The 2030 notes can be called for in cash while the shares trade well above $194.79. No raise is modelled: the company earns cash and has a $125M credit line. A share sale programme of $100.0M was unused at 30 September.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value of $70.79 is far below $289.43, and the value after costs is $49.31. In the stress test it is $40.35, or $18.86 after costs. For the model to reach the price, Filspari would have to sell $24.8B a year at peak in the US. The gap is so wide that no single input closes it. What could: a Filspari royalty to 2037 with partners' and analysts' peak sales and every approval certain, which gives $156.44, about 54% of the price, and gains on deals not yet made, which the tracker does not value."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Royalty of 9% on Filspari (Travere)",
+  "reason": "The base is wide, about 20 paying products, but the largest royalty ends about January 2033 and Kyprolis is about to face generics. Ohtuvayre (2035), Ojemda and QTORIN last longer and are smaller at Ligand's rates. Most end dates are my estimates.",
+  "exclusivityThrough": "about January 2033 (Filspari); 2035 (Ohtuvayre)",
+  "threats": [
+   "Filspari generics or an end to the contract in February 2032",
+   "Generic Kyprolis in 2027 or sooner",
+   "An early challenge to Ohtuvayre; filings can start in June 2028"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 115,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $125M a year: core cash costs guided at about $58M for 2027, the first full year with XOMA; Captisol cost of sales about $10M; and stock compensation of about $57M (nine months $42.4M, at a yearly rate). Amortization of bought royalties, interest and one-off costs are left out. Revenue base $299.2M: each marketed line's sales today times Ligand's rate, plus Captisol; contract income (about $15M in 2026) has no line and is left out. Costs grow between 0% and 3% a year; the charge is the part of them that the lines do not already carry. That averages $115M a year, $467M in present value or $21.48 a share. Without stock compensation it is $56M a year. On the Q3 2026 rate ($38.8M x 4 = $155M, with $18.2M of stock compensation in the quarter) it would be about $30M a year more and the value after costs $43.71.",
+  "untilYear": 2031.9,
+  "untilBasis": "The rule charges the gap for up to five years, to 2031.9. Ligand's royalties carry no cost, so the gap does not close by itself: the overhead goes on as long as there are royalties to collect and deals to look for. Charged for ten years the value after costs would be $35.35.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. The company earns cash: $45.1M from operations in nine months of 2026, after XOMA costs, and it illustrates $331M for 2027. The notes fall due in October 2030 and September 2031; the 2030 notes may be called for earlier, up to $460M in cash against $447.4M in hand, a $125M credit line and yearly receipts. If shares were issued instead, see the share note.",
+  "_method": "costgap.js with gap.json in the writer's folder: rev0 299.2, cost0 125, stock compensation 57; shares equal to each royalty rate; Captisol 37% cost of sales.",
+  "_checkNote": "Checked on 23 Dec 2026 and kept: $115M a year to 2031.9, no raise. The $125M cost base was rebuilt from the December deck (core cash costs about $53M in 2026 and $58M in 2027; cost of sales about $13.5M and $10M) and the 10-Q (stock compensation $42.4M in nine months, $57M at a yearly rate): 58 + 10 + 57 = 125. It holds no money spent on buying royalties: the $12.3M paid to Orchestra and booked as research in 2026, and $62.1M booked that way in 2025, are outside the company's core measure. The nine-month accounts give about $64M a year for research and general costs without stock compensation, that payment and the one-off items named for Q3 (my arithmetic), before the savings at XOMA. The calculator was run again after the review changed three royalty rates and one peak. Contract income, guided at $10M to $20M a year, stays out of the revenue side because no filing sizes those payments; with $15M counted the value after costs would be $52.11. The rule stops after five years while the overhead goes on; the end-year note gives the ten-year figure."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "qtorin-mlm",
+  "drug": "QTORIN rapamycin (3.9% gel)",
+  "indication": "Microcystic lymphatic malformations",
+  "evidence": "SELVA, one Phase 3 without a control group: a mean gain of 2.13 points in the 49 patients aged 6 and up (p<0.001), and 41 of 43 completers improved. Same grade as in the Palvella record.",
+  "vsStandard": "No approved drug and no head-to-head trial; rapamycin by mouth is used off label.",
+  "mechanism": "Blocks mTOR, the pathway that drives these malformations; rapamycin by mouth acts on it too.",
+  "path": "FDA decision on 28 Feb 2027, with priority review. Palvella plans its own US launch.",
+  "risk": "The FDA may want a controlled trial. The market may be smaller than the $1B or more in Ligand's deck; I use $450M.",
+  "provesIt": {
+   "event": "FDA decision on QTORIN rapamycin",
+   "date": "2027-02-28"
+  },
+  "_note": "Ligand owns 8.0% to 9.8% of sales, not the drug. The line is worth $134M, $6.15 a share."
+ }
+}

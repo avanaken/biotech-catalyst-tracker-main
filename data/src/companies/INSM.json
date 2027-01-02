@@ -1,0 +1,1099 @@
+{
+ "ticker": "INSM",
+ "name": "Insmed Incorporated",
+ "exchange": "NasdaqGS",
+ "hq": "Bridgewater, New Jersey, USA",
+ "website": "https://insmed.com",
+ "status": "pending_acquisition",
+ "statusNote": "Sanofi agreed on 23 Nov 2026 (announced 24 Nov) to buy Insmed for $175.00 a share in cash, about $41.0B, with no later payment. It still needs the votes of more than two-thirds of all shares (no meeting date found), the end of the US antitrust waiting period (11 Jan 2027 unless extended), and clearances in Austria, Australia, France, Germany, Italy, Japan and the United Kingdom. The companies expect to close in the first half of 2027; the end date is 23 Aug 2027 and can move to 23 Feb 2028. The model value is a stand-alone value: the tracker does not model acquisitions. The terms and their sources are in the research notes under The takeover.",
+ "profile": "commercial_stage",
+ "oneLiner": "Sanofi has signed to buy Insmed for $175.00 a share in cash, so the offer sets the price; the model value here, $88.31 a share, is a stand-alone value on the tracker's method. Insmed sells Brinsupri for bronchiectasis ($400.1M in Q3 2026) and Arikayce for MAC lung disease ($124.4M), and has the once-daily inhaled drug TPIP in Phase 3.",
+ "whyOnList": "Added on request on 25 Dec 2026; there was no first-pass row. At $169.85 the market value is $39.9B on 234.831M diluted shares, $39.5B with net cash taken out. The model values the products and drugs at $20.4B, 89% of it Brinsupri, and the shares at $88.31 (-48.0%). The offer, not the model, sets the price.",
+ "therapeuticAreas": [
+  "Respiratory",
+  "Infectious disease",
+  "Pulmonary hypertension",
+  "Pulmonary fibrosis"
+ ],
+ "market": {
+  "price": 169.85,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 37324.7,
+  "sharesBasicM": 219.751,
+  "sharesDilutedM": 234.831,
+  "sharesNote": "Basic: 219,750,747 shares at 20 Nov 2026 (merger agreement). Diluted at $169.85: 13.912M options, performance options included, at an average of $27.82 (31 Dec 2025, the last figure found) add 11.633M; 3.277M stock units and 0.170M performance units at maximum count in full: 234.831M. $41.0B at $175.00 implies about 234.3M and an average exercise price near $35, which would give $88.55 a share. No warrants or convertible notes. Left out: up to 4.980M shares owed to the sellers of two gene therapy companies bought in 2021 if milestones are met. They pay out only on drugs that have no value here, and the company itself weights the milestones at 28% (10-Q); if all were issued the value would be $86.48. The deal papers read do not say how these shares are treated.",
+  "cashUSDm": 1146.6,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $396.6M and US Treasury bills $750.1M at 30 Sep 2026 (10-Q). No financing since was found in the filing list.",
+  "debtUSDm": 765.9,
+  "debtNote": "Term loan $546.8M owed at face, with the interest added to principal (9.6%, repaid $341.7M in 2028 and $205.0M in 2029), and the 2% exit fee due on each repayment, $10.9M (10-Q); OrbiMed royalty financing $158.2M before issue costs, repaid by 4.5% of Arikayce and 0.75% of Brinsupri sales up to a cap of 1.8 to 1.9 times the $150.0M received, so those percentages are not also taken from the margins; and $50.0M of milestones owed to AstraZeneca and accrued at 30 Sep 2026 (Japan's approval, and $1.0B of sales in a year, judged probable). Left out: leases of $39.8M, and the $178.1M carried at 30 Sep 2026 for the milestones of the gene therapy companies bought in 2021 ($372.1M at the end of 2025). That sum is payable mostly in shares and only if drugs that have no value here succeed, so it is in neither the debt nor the share count.",
+  "quarterlyOpexUSDm": 523,
+  "runwayGuidance": "The 10-Q says cash is enough for at least the next 12 months. The slides of 29 Oct 2026 expect positive cash flow in 2027 without additional capital, assuming no large new spending from deals. Operating cash use was $348.0M in nine months of 2026 and about $36M in the third quarter. 2026 guidance: Brinsupri $1.35B to $1.4B, Arikayce $460M to $470M.",
+  "ltmRevenueUSDm": 1519.7,
+  "consensusPriceTargetUSD": 177.11,
+  "analystRatingSummary": "21 analysts (stockanalysis.com, 15 Dec 2026, secondary): mean target $177.11, median $175, range $175 to $213; these follow the offer. Revenue for 2026: $1.9B on average. Trailing revenue is Q4 2025 ($263.8M) plus nine months of 2026 ($1,255.9M)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. Not valued: tax losses. The proxy opens 2026 with $3,230M of federal losses; the company puts the tax they and credits save at $108M to $432M a year from 2028 to 2032, worth about $3.75 a share at 10.5% (my arithmetic). The engine takes 21% tax from the first dollar; the company paid $6.0M in nine months of 2026 on a loss. Nothing of the offer, or of the $1.125B fee, is counted.",
+ "thesis": {
+  "bull": [
+   "Sanofi has signed to pay $175.00 a share in cash, and financing is not a condition.",
+   "Brinsupri is the only approved drug for bronchiectasis and sold $400.1M in its fourth full quarter, up 29% on the quarter before.",
+   "Arikayce met its main goal in newly diagnosed MAC lung disease; FDA date 28 Jan 2027.",
+   "TPIP cut lung blood-flow resistance by 35% against placebo with one dose a day.",
+   "Cash use fell to about $36M in the third quarter of 2026."
+  ],
+  "bear": [
+   "Alone, the model finds $88.31 a share; the shares stood at $119.80 before the news of the offer.",
+   "89% of the value is one drug, and a rival of its class finishes Phase 3 about June 2027.",
+   "Brinsupri's substance patent ends in March 2035 unless the extension asked for is granted (to about July 2039), and a Medicare price can apply from 2035.",
+   "TPIP's patents end in October 2034 unless extended, about four years after the first launch.",
+   "Brensocatib failed in both other diseases it was tried in."
+  ],
+  "keyDebate": "Two questions. Does the deal close? The conditions and dates are in the status note. If it does not, how large and how long is Brinsupri? The model matches the $175.00 offer only with $12,239M of peak sales, against $5,500M here and the company's \"more than $7B\"."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-11",
+   "windowEnd": "2027-01-11",
+   "dateLabel": "11 Jan 2027",
+   "certainty": "fixed",
+   "event": "US antitrust waiting period on the Sanofi takeover ends, unless more information is asked for",
+   "assetId": null,
+   "type": "Regulatory",
+   "importance": "high",
+   "winLooksLike": "It ends with no second request.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126047921/ny20086349x1_prem14a.htm"
+  },
+  {
+   "date": "2027-01-28",
+   "windowEnd": "2027-01-28",
+   "dateLabel": "28 Jan 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on Arikayce in all MAC lung disease",
+   "assetId": "arikayce-all-mac",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "A label for newly diagnosed patients, and full approval of the present use.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+  },
+  {
+   "date": "2027-02-18",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (my estimate from last year's date; the call spoke of guidance in January)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "brinsupri-bronchiectasis",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "Brinsupri guided above $2.2B for 2027.",
+   "sourceUrl": "https://www.webull.com/news/15832880397952000"
+  },
+  {
+   "date": "2027-04-26",
+   "windowEnd": "2027-04-26",
+   "dateLabel": "26 Apr 2027",
+   "certainty": "fixed",
+   "event": "Rival: FDA decision on nebulised Tyvaso in IPF",
+   "assetId": "tpip-ipf",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 93,
+   "winLooksLike": "For TPIP, a refusal or no orphan exclusivity. The odds shown are for the rival's approval.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/09-02-2026-120033661"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Closing of the Sanofi takeover at $175.00 a share",
+   "assetId": null,
+   "type": "Company event",
+   "importance": "high",
+   "winLooksLike": "Holders and all named authorities approve.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "PALM-IPF starts: TPIP in idiopathic pulmonary fibrosis",
+   "assetId": "tpip-ipf",
+   "type": "Trial start",
+   "importance": "low",
+   "winLooksLike": "First patient dosed on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion 15 Jun 2027 (registry); result later in 2027",
+   "certainty": "estimated",
+   "event": "Rival: Phase 3 of verducatib in bronchiectasis (AIRTIVITY)",
+   "assetId": "brinsupri-bronchiectasis",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "For Brinsupri, a failure or a weaker effect. The odds shown are for the rival's success.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06872892"
+  },
+  {
+   "date": "2027-08-23",
+   "windowEnd": "2027-08-23",
+   "dateLabel": "23 Aug 2027, extendable to 23 Nov 2027 and 23 Feb 2028",
+   "certainty": "fixed",
+   "event": "End date of the merger agreement",
+   "assetId": null,
+   "type": "Company event",
+   "importance": "medium",
+   "winLooksLike": "The deal has closed before it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_ex2-1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "Rival: TETON-PPF, nebulised Tyvaso in progressive pulmonary fibrosis",
+   "assetId": "tpip-ppf",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A win proves the drug class in PPF, but also puts a rival three years ahead. The odds shown are for the rival's success.",
+   "sourceUrl": "https://ir.unither.com/press-releases/2026/08-17-2026-120020653"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027",
+   "certainty": "guided",
+   "event": "First data on INS1201 (Duchenne), INS1202 (ALS) and INS1033",
+   "assetId": null,
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "winLooksLike": "Protein in muscle, lower SOD1 and lower neutrophil enzymes. No value is given to these drugs.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-2.htm"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028",
+   "certainty": "guided",
+   "event": "PALM-ILD enrolment complete",
+   "assetId": "tpip-ph-ild",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "344 patients enrolled.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "brinsupri-bronchiectasis",
+   "drug": "brensocatib",
+   "brand": "Brinsupri",
+   "codes": "INS1007, AZD7986",
+   "indication": "Bronchiectasis not caused by cystic fibrosis, age 12 and over",
+   "modality": "small molecule, oral",
+   "target": "DPP1 (cathepsin C)",
+   "mechanism": "Stops young neutrophils from arming the enzymes that damage the airways.",
+   "stage": "Approved",
+   "stageDetail": "US approval 12 Aug 2025 (10 mg and 25 mg); EU November 2025, UK February 2026 and Japan 24 Aug 2026 (25 mg). Launched in the US, and in Japan on 19 Oct 2026. The company plans no conventional launch in Europe for the foreseeable future.",
+   "designations": "New-chemical exclusivity to 12 Aug 2030 (Orange Book).",
+   "rights": "Exclusive world licence from AstraZeneca (2016). Royalties from high single digits to mid-teens; thresholds not disclosed. AstraZeneca has no option left: its rights in COPD and asthma lapsed in June 2024.",
+   "econType": "owned",
+   "netMarginPct": 72,
+   "econNote": "My estimate, 72% at maturity: 100 less royalty 13, making 3 and selling and patient support 12 (about $660M a year at the peak). Behind it: cost of product sales, royalties included, was 14.9% of all sales in Q3 2026; at about 24% for Arikayce that leaves about 12% for Brinsupri, and the royalty share rises with sales. The company's own forecast has 70% of revenue left after every cost, research included, in 2039. OrbiMed's 0.75% is in debt, not here. Five points lower: $82.96.",
+   "peakSalesUSDm": 5500,
+   "peakSalesBasis": "US: 82,000 patients on treatment x $62,000 net = $5,084M. Net price: list $88,000 a year less the mid to high 20s percent discount guided for 2026 is about $64,000; a rival takes a little more. Today's $398.1M a quarter is about 24,000 to 25,000 paid patient-years on the same price, 5% of the 500,000 people diagnosed. Starts ran at about 7,800 and 7,000 in the first two quarters of 2026. At 30,000 a year, with about 60% still on it after a year (the company likened it to statins, slightly better) and a fifth leaving each year after, about 80,000 are on it in 2032: my arithmetic. Rival: I give verducatib and later DPP1 drugs a quarter of US class volume from about 2029, so the class is about 109,000 people, 22% of those diagnosed. Abroad $416M: Japan about $300M (the reported official forecast of ¥49.0B at ¥162 to the dollar, search extracts only, not confirmed) and about $115M elsewhere. Total $5,500M from 2031. Set against: the company's \"more than $7B\", raised in August 2026 from \"more than $5B\"; published estimates from $4.3B (TD Cowen) to $7.3B (Guggenheim), $6.3B at Visible Alpha in August 2025 (search extracts, not confirmed). Path: $2,006M, $2,973M, $4,127M, $5,094M, $5,500M from 2027; the engine's S-curve is low in 2027 (Q4 2026 guidance alone is $433M to $483M). Halved $52.94; doubled $159.06; rivals taking half, not a quarter, $66.51; the company's $7,000M $107.61.",
+   "currentAnnualSalesUSDm": 1600,
+   "launchYear": 2025.6,
+   "yearsToPeak": 5.4,
+   "loeYear": 2038.8,
+   "loeBasis": "2038.8. A patent term extension is on record: Insmed asked for 1,585 more days on the substance patent 9,522,894 (Federal Register, 10 Aug 2026, corrected for its day counts on 23 Oct 2026). FDA's list has that patent ending 12 Mar 2035, so the extension would carry it to 14 Jul 2039 (my arithmetic; inside the limit of 14 years from approval, 12 Aug 2039). It is not yet granted: petitions on due diligence can be filed until 8 Feb 2027 and the patent office sets the final length. The other listed patents: eleven end 21 Jan 2035, and two product patents end 1 Mar 2039 (12,201,638, on tablet compositions by its title) and 21 Feb 2040 (12,059,424); the date does not rest on them. I take July 2039 less 0.7 of a year that stands in for Medicare: a tablet approved in August 2025 can carry a negotiated price from 2035 (the 10-K says negotiation is likely; the year is my reading of the law), and about 15% off all US sales for four and a half years equals about 0.7 of a year. The company's forecast for all products drops from $19.2B in 2039 to $14.5B in 2040, which fits. If the extension were refused and the product patents did not hold, 2035.2, the end of patent 9,522,894 as it stands: $71.94. To 2040.1, the last product patent, with no Medicare cut: $92.93.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $60M is what is left of follow-on studies (EMBARC, up to 3,000 patients; BEST-BE), my estimate.",
+   "keyTrial": "ASPEN (NCT04594369), Phase 3, 1,767 enrolled, 52 weeks against placebo; New England Journal of Medicine, April 2025.",
+   "efficacy": "Yearly flare-ups 21.1% lower on 10 mg (p=0.0019) and 19.4% lower on 25 mg (p=0.0046). Lung function (FEV1) 38 mL better on 25 mg, 11 mL and not significant on 10 mg. Severe flare-ups about 26% lower, not significant.",
+   "safety": "Skin reactions and gum disease are warnings. Skin cancers 1.9% on 25 mg, 0.5% on 10 mg, 1.1% on placebo.",
+   "evidenceGaps": "Patients on treatment now, persistence and quarterly starts are no longer published. An ICER panel voted 11 to 0 for low value at the present price.",
+   "nextCatalyst": "2027 sales guidance, early 2027; the verducatib Phase 3 after June 2027.",
+   "competition": "No other approved drug for bronchiectasis. Verducatib (Boehringer Ingelheim): Phase 3, 1,755 patients, primary completion 15 Jun 2027; Phase 2 hazard ratios 0.71 (5 mg) and 0.66 (2.5 mg), neither significant alone. HSK31858: Phase 3 in China due about now, and Chiesi's Phase 3 elsewhere to April 2030; Phase 2 rate ratios 0.52 and 0.41 in China. Trials differ and cannot be compared directly.",
+   "categoryName": "Bronchiectasis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Verducatib (Boehringer Ingelheim), HSK31858/CHF10196 (Haisco, Chiesi).",
+   "risks": [
+    "A rival of the same class from about 2028 to 2029",
+    "Patients stopping treatment",
+    "Payers asking for two flare-ups a year",
+    "Medicare price from 2035",
+    "The patent extension is asked for, not yet granted"
+   ],
+   "sources": [
+    {
+     "name": "Insmed Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+    },
+    {
+     "name": "Insmed Q3 2026 slides",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-2.htm"
+    },
+    {
+     "name": "Insmed Form 10-Q for Q3 2026 (read as page-tool extracts)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000047/insm-20260930.htm"
+    },
+    {
+     "name": "Insmed Form 10-K for 2025 (patents, patients, licences)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: Brinsupri patents and exclusivity (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217673&Appl_type=N"
+    },
+    {
+     "name": "Federal Register: review period for Brinsupri and the patent extension asked for (docket FDA-2025-E-5206)",
+     "date": "2026.08.10",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-10/html/2026-16247.htm"
+    },
+    {
+     "name": "Federal Register: correction of the day counts in that notice (read through the register's data service)",
+     "date": "2026.10.23",
+     "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21711/determination-of-regulatory-review-period-for-purposes-of-patent-extension-correction-of"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04594369: ASPEN (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT04594369"
+    },
+    {
+     "name": "Managed Healthcare Executive: Brinsupri list price and coverage (trade press)",
+     "date": "2026.11.24",
+     "url": "https://www.managedhealthcareexecutive.com/view/faq-what-payers-need-to-know-about-coverage-for-the-first-bronchiectasis-drug"
+    },
+    {
+     "name": "ICER final report on Brinsupri",
+     "date": "2025.10.30",
+     "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-treatment-for-non-cystic-fibrosis-bronchiectasis/"
+    },
+    {
+     "name": "Q1 2026 call transcript (third-party; persistence)",
+     "date": "2026.05.07",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/insmed-insm-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "Q2 2026 call transcript (third-party; peak assumptions)",
+     "date": "2026.08.06",
+     "url": "https://www.webull.com/news/15396213972739072"
+    },
+    {
+     "name": "Fierce Pharma: analyst peak estimates for Brinsupri (search extract; the page refused access)",
+     "date": "2026.01",
+     "url": "https://fiercepharma.com/pharma/insmed-blowout-brinsupri-sales-beat-fuels-multi-blockbuster-outlook"
+    },
+    {
+     "name": "S&P Global: Visible Alpha consensus for Brinsupri (search extract; the page refused access)",
+     "date": "2025.08",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/8/insmed-revenue-set-to-surge-on-brinsupri-launch-92215509"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06872892: verducatib, AIRTIVITY (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06872892"
+    },
+    {
+     "name": "Verducatib Phase 2 (AIRLEAF), Eur Respir J 2025",
+     "date": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39255990/"
+    },
+    {
+     "name": "HSK31858 Phase 2, Lancet Respir Med",
+     "date": "2025.05",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40154523/"
+    },
+    {
+     "name": "exchangerate.guru: yen to the dollar (search extract; read 25 Dec 2026)",
+     "date": "2026.12.20",
+     "url": "https://exchangerate.guru/jpy/usd/"
+    }
+   ]
+  },
+  {
+   "id": "arikayce-refractory-mac",
+   "drug": "amikacin liposome inhalation suspension",
+   "brand": "Arikayce",
+   "codes": "ALIS",
+   "indication": "MAC lung disease that did not clear on standard treatment (present label)",
+   "modality": "small molecule, inhaled liposome",
+   "target": "Bacterial 30S ribosome",
+   "mechanism": "An antibiotic in fat droplets, breathed in through its own nebuliser.",
+   "stage": "Approved",
+   "stageDetail": "US since September 2018 (accelerated approval), EU October 2020, Japan March 2021. The filing now at the FDA would also turn this into full approval.",
+   "designations": "US exclusivity to 28 Sep 2030; patents to 15 May 2035 (Orange Book).",
+   "rights": "Insmed owns it and owes PARI, the only maker of the nebuliser, a mid single-digit royalty.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: about 24 for making it and the PARI royalty (cost of sales was 23% to 26% when it was the only product, first half of 2025) and about 16 for selling. OrbiMed's 4.5% is in debt, not here.",
+   "peakSalesUSDm": 520,
+   "peakSalesBasis": "$124.4M in Q3 2026, up 9% on the year, is $498M a year; 2026 guidance is $460M to $470M. Flat at $520M from 2029: growth abroad is offset by a widening US discount, as the company's Medicare share rises to 20% by 2031. About 30,000 people fit today's label in the US, Europe and Japan. Newly diagnosed patients are in the next line.",
+   "currentAnnualSalesUSDm": 498,
+   "launchYear": 2018.75,
+   "yearsToPeak": 10.25,
+   "loeYear": 2035.4,
+   "loeBasis": "2035.4: nine method patents end 15 May 2035. A copy would also need the special nebuliser, so the engine's fast fall for a small molecule may be too quick.",
+   "remainingDevCostUSDm": 15,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. If the confirmatory trial were rejected the accelerated US approval would be exposed; ENCORE met its main goal, so nothing is taken off.",
+   "keyTrial": "CONVERT (approval trial, not reopened here); ENCORE confirms.",
+   "efficacy": "See the next line for ENCORE.",
+   "safety": "Boxed warning for breathing reactions.",
+   "evidenceGaps": "Sales in Japan and Europe are not split.",
+   "nextCatalyst": "FDA date 28 Jan 2027.",
+   "competition": "No other inhaled drug is approved for MAC. Inhaled clofazimine (November 2025) and epetraborole both failed late trials.",
+   "categoryName": "MAC lung disease",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Azithromycin with ethambutol and rifampicin.",
+   "risks": [
+    "Medicare discount rises to 2031",
+    "Single supplier of the nebuliser",
+    "Patents end 2035"
+   ],
+   "sources": [
+    {
+     "name": "Insmed Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+    },
+    {
+     "name": "Insmed Q3 2026 slides",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-2.htm"
+    },
+    {
+     "name": "Insmed Form 10-Q for Q3 2026 (read as page-tool extracts)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000047/insm-20260930.htm"
+    },
+    {
+     "name": "Insmed Form 10-K for 2025 (patents, patients, licences)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: Arikayce patents and exclusivity (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=207356&Appl_type=N"
+    }
+   ]
+  },
+  {
+   "id": "arikayce-all-mac",
+   "drug": "amikacin liposome inhalation suspension, wider use",
+   "brand": "Arikayce",
+   "codes": "ALIS",
+   "indication": "MAC lung disease newly diagnosed or recurrent (label expansion)",
+   "modality": "small molecule, inhaled liposome",
+   "target": "Bacterial 30S ribosome",
+   "mechanism": "The same drug, given at the start of treatment.",
+   "stage": "Filed",
+   "stageDetail": "US filing of July 2026 accepted in September with priority review; FDA date 28 Jan 2027, no advisory committee planned (call). Japan filing planned for Q4 2026; no notice that it was made was found.",
+   "designations": "Priority review. Patents to 15 May 2035. New orphan exclusivity: not found.",
+   "rights": "As for the present label.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "60%, as for the present label.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Only patients outside today's label, so nobody is in two lines. US: 95,000 to 115,000 diagnosed, less 12,000 to 17,000 refractory, about 90,000; 2,400 patient-years (under 3%) x about $165,000 net (list about $219,000, search extract, not confirmed, less the low to mid 20s percent) = about $395M. Japan: about 118,000 more; about 2,000 x about $52,000, my price = about $105M. $500M in all; with the present label $1.0B, in line with the company's \"more than $1B\". The share is low because most mild cases are watched, a course is about a year, and hoarseness is common.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.15,
+   "yearsToPeak": 5,
+   "loeYear": 2035.4,
+   "loeBasis": "2035.4, as for the present label.",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 92,
+   "posBaseRatePct": 90,
+   "posRationale": "92%: base rate 90% for a filed drug; the agreed main goal was met and review is by priority, but the symptom gain was small (p=0.0299) and more patients had bronchospasm. The $25M is the filings and launch studies.",
+   "keyTrial": "ENCORE (NCT04677569), Phase 3b, 425 patients, against an empty-liposome control, both with azithromycin and ethambutol.",
+   "efficacy": "Symptom score up 17.77 against 14.66 at month 13 (p=0.0299). Sputum clear by month 6 in 87.8% against 57.0%; still clear at month 15 in 76.2% against 47.6%. Fatigue: no difference.",
+   "safety": "Stopped treatment 18.3% against 11.8%; bronchospasm 23.0% against 11.8%; hoarseness 58.7% against 8.5%; one death in each arm.",
+   "evidenceGaps": "How many mild cases doctors would treat; net price in Japan.",
+   "nextCatalyst": "FDA decision by 28 Jan 2027.",
+   "competition": "Three-drug oral treatment, all generic.",
+   "categoryName": "MAC lung disease",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Azithromycin with ethambutol and rifampicin.",
+   "risks": [
+    "A narrower label than asked",
+    "Doctors keep it for hard cases"
+   ],
+   "sources": [
+    {
+     "name": "Insmed release: ENCORE topline",
+     "date": "2026.03.23",
+     "url": "https://investor.insmed.com/2026-03-23-Insmed-Announces-Positive-Topline-Results-from-Phase-3b-ENCORE-Study-of-ARIKAYCE-R-Amikacin-Liposome-Inhalation-Suspension-in-Patients-with-MAC-Lung-Disease"
+    },
+    {
+     "name": "Insmed Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+    },
+    {
+     "name": "Insmed Q3 2026 slides",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04677569: ENCORE (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT04677569"
+    },
+    {
+     "name": "Insmed Form 10-K for 2025 (patents, patients, licences)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: Arikayce patents and exclusivity (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=207356&Appl_type=N"
+    }
+   ]
+  },
+  {
+   "id": "tpip-ph-ild",
+   "drug": "treprostinil palmitil inhalation powder",
+   "brand": "",
+   "codes": "TPIP, INS1009",
+   "indication": "Pulmonary hypertension with interstitial lung disease (PH-ILD)",
+   "modality": "small molecule, inhaled powder",
+   "target": "Prostacyclin receptors",
+   "mechanism": "An inhaled prodrug that releases treprostinil slowly in the lung, so that one dose lasts a day.",
+   "stage": "Phase 3",
+   "stageDetail": "PALM-ILD: 344 patients, 24 weeks against placebo, more than 35% enrolled by October 2026; enrolment ends in the first half of 2028, registry primary completion 30 Dec 2028.",
+   "designations": "None found.",
+   "rights": "Made in Insmed's own laboratories; no partner and no royalty owed were found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%, as the tracker uses for Tyvaso: about 12 for making the powder and inhaler, about 28 for selling through the company's own lung-disease team. No royalty owed on TPIP was found. Trial costs are charged apart.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "US: 50,000 diagnosed (10-K; United Therapeutics says at least 30,000). About 13,000 on an inhaled drug of this kind, TPIP a third of them: about 4,400 x $170,000 net, the tracker's Tyvaso price = about $750M. Japan about $100M. $850M. It is held down for United Therapeutics' use patent to 2042, which stopped Yutrepia here on 30 Sep 2026; whether it reaches TPIP was not found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.2,
+   "yearsToPeak": 5,
+   "loeYear": 2034.8,
+   "loeBasis": "2034.8. The six US patents on TPIP (compound, powder, use in lung fibrosis and in PH-ILD) end on 24 Oct 2034 (10-K). The tracker counts a patent extension only where a request is on record, and none can be made before approval; the first draft assumed five more years, to 2039.8. An approval in 2030 could add up to five years to one patent, so to October 2039 at the latest, but the company has not said it will apply, and as an ester of a known drug TPIP may not earn five years of new-chemical exclusivity. Applications still pending would run to October 2041 if granted and are not counted. On the listed dates the PH-ILD and PAH uses have under five years on sale and never reach their peak, and the PPF and IPF uses are worth less than their trials cost. With five more years on all four uses the whole company is worth $94.87 a share.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "65%: base 60%. The active drug is proven in this disease (Tyvaso) and the trial has 96% power for 30 m. Against: TPIP's own trial had 39 patients, was a safety trial and showed no separation on NT-proBNP; rivals gained 21 m. The $180M still to spend is my estimate from the trial's size and length; outside spending on TPIP was $79.2M in Q3 2026.",
+   "keyTrial": "PALM-ILD (NCT07179380), Phase 3.",
+   "efficacy": "Phase 2a, 29 on TPIP and 10 on placebo, 16 weeks: walk distance 30 m better with a wide interval; worsening 10.3% against 50.0%. Efficacy was exploratory.",
+   "safety": "Drug-related cough 37.9% against none; serious events 20.7% against 40.0%.",
+   "evidenceGaps": "No Phase 3 result in any use; no price or cost of goods.",
+   "nextCatalyst": "Enrolment complete, first half of 2028.",
+   "competition": "Tyvaso and Tyvaso DPI (United Therapeutics), $503.8M in Q3 2026; L606 (Liquidia), Phase 3 to July 2029; mosliciguat (Roivant), Phase 3 to January 2029.",
+   "categoryName": "PH-ILD",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tyvaso and Tyvaso DPI (United Therapeutics), $503.8M in Q3 2026; L606 (Liquidia), Phase 3 to July 2029; mosliciguat (Roivant), Phase 3 to January 2029.",
+   "risks": [
+    "The 2042 use patent held by United Therapeutics",
+    "Two other Phase 3 rivals finish in 2029"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07179380: PALM-ILD (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07179380"
+    },
+    {
+     "name": "TPIP Phase 2a in PH-ILD, Pulmonary Circulation",
+     "date": "2026.06",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42306238/"
+    },
+    {
+     "name": "Insmed release: the four PALM trials",
+     "date": "2026.10.15",
+     "url": "https://investor.insmed.com/2026-10-15-Insmed-Features-the-Global-Phase-3-PALM-Clinical-Development-Program-Evaluating-Treprostinil-Palmitil-Inhalation-Powder-TPIP-at-CHEST-2026"
+    },
+    {
+     "name": "Insmed Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+    },
+    {
+     "name": "Q2 2026 call transcript (third-party; peak assumptions)",
+     "date": "2026.08.06",
+     "url": "https://www.webull.com/news/15396213972739072"
+    },
+    {
+     "name": "Insmed Form 10-K for 2025 (patents, patients, licences)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+    },
+    {
+     "name": "United Therapeutics Form 10-K for 2025 (patient figures, as held in the tracker's UTHR record)",
+     "date": "2026.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "tpip-pah",
+   "drug": "treprostinil palmitil inhalation powder",
+   "brand": "",
+   "codes": "TPIP, INS1009",
+   "indication": "Pulmonary arterial hypertension (PAH)",
+   "modality": "small molecule, inhaled powder",
+   "target": "Prostacyclin receptors",
+   "mechanism": "An inhaled prodrug that releases treprostinil slowly in the lung, so that one dose lasts a day.",
+   "stage": "Phase 3",
+   "stageDetail": "PALM-PAH: 344 patients, 24 weeks against placebo; first patient July 2026, registry primary completion 28 Dec 2028. Management says one trial is enough for approval (call only).",
+   "designations": "US orphan designation, January 2026. It brings seven years of exclusivity only if TPIP is judged clinically superior to the treprostinil already approved in PAH (my reading of the orphan rules), so it is not counted.",
+   "rights": "Made in Insmed's own laboratories; no partner and no royalty owed were found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%, as the tracker uses for Tyvaso: about 12 for making the powder and inhaler, about 28 for selling through the company's own lung-disease team. No royalty owed on TPIP was found. Trial costs are charged apart.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "US: 35,000 diagnosed (10-K). 4,000 on TPIP, 11%, x $170,000 net = $680M. Japan (15,000 diagnosed) about $70M. $750M. Once a day against four times for Tyvaso and Yutrepia, but Winrevair moves earlier and a once-daily pill (ralinepag) may be approved in June 2027. The tracker's Tyvaso ($2,300M) and Yutrepia ($1,300M) peaks already allow for TPIP's entry.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.2,
+   "yearsToPeak": 5,
+   "loeYear": 2034.8,
+   "loeBasis": "2034.8. The six US patents on TPIP (compound, powder, use in lung fibrosis and in PH-ILD) end on 24 Oct 2034 (10-K). The tracker counts a patent extension only where a request is on record, and none can be made before approval; the first draft assumed five more years, to 2039.8. An approval in 2030 could add up to five years to one patent, so to October 2039 at the latest, but the company has not said it will apply, and as an ester of a known drug TPIP may not earn five years of new-chemical exclusivity. Applications still pending would run to October 2041 if granted and are not counted. On the listed dates the PH-ILD and PAH uses have under five years on sale and never reach their peak, and the PPF and IPF uses are worth less than their trials cost. With five more years on all four uses the whole company is worth $94.87 a share.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 78,
+   "posApprovalPct": 72,
+   "posBaseRatePct": 60,
+   "posRationale": "72%: base 60%, raised for a placebo-controlled Phase 2b that hit on blood-flow resistance, walk distance and NT-proBNP with a drug whose active part is long approved here. Held down by one Phase 3 and more cough. The $200M still to spend is my estimate from the trial's size and length; outside spending on TPIP was $79.2M in Q3 2026.",
+   "keyTrial": "PALM-PAH (NCT07481981), Phase 3; Phase 2b NCT05147805, 102 patients.",
+   "efficacy": "Phase 2b, 16 weeks, about a day after dosing: resistance 35% lower than placebo (95% interval 21% to 46%), walk distance +35.5 m (p=0.003), NT-proBNP 60% lower. At 12 months, without a control arm, +55.7 m and +54.1 m.",
+   "safety": "Cough 40.6% against 21.2%; serious events 7.2% against 3.0%. Four deaths in the extension, none judged related.",
+   "evidenceGaps": "No Phase 3 result in any use; no price or cost of goods.",
+   "nextCatalyst": "Phase 3 result, about early 2029.",
+   "competition": "Tyvaso and Tyvaso DPI (United Therapeutics), $503.8M in Q3 2026; Yutrepia (Liquidia), $222.7M in Q3 2026; Winrevair (Merck); Uptravi; ralinepag, filed; seralutinib, filed.",
+   "categoryName": "Pulmonary arterial hypertension",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tyvaso and Tyvaso DPI (United Therapeutics), $503.8M in Q3 2026; Yutrepia (Liquidia), $222.7M in Q3 2026; Winrevair (Merck); Uptravi; ralinepag, filed; seralutinib, filed.",
+   "risks": [
+    "Winrevair used first",
+    "Generic selexipag and treprostinil"
+   ],
+   "sources": [
+    {
+     "name": "Insmed release: TPIP Phase 2b in PAH",
+     "date": "2025.06.10",
+     "url": "https://investor.insmed.com/2025-06-10-Insmed-Announces-Positive-Topline-Results-from-Phase-2b-Study-of-Treprostinil-Palmitil-Inhalation-Powder-TPIP-as-Once-Daily-Therapy-in-Patients-with-Pulmonary-Arterial-Hypertension"
+    },
+    {
+     "name": "Insmed release: TPIP 12-month extension in PAH",
+     "date": "2026.07.16",
+     "url": "https://investor.insmed.com/2026-07-16-Insmed-Announces-Positive-12-Month-Data-from-the-Ongoing-Open-Label-Extension-Study-of-Treprostinil-Palmitil-Inhalation-Powder-TPIP-in-Patients-with-Pulmonary-Arterial-Hypertension"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07481981: PALM-PAH (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07481981"
+    },
+    {
+     "name": "Insmed release: the four PALM trials",
+     "date": "2026.10.15",
+     "url": "https://investor.insmed.com/2026-10-15-Insmed-Features-the-Global-Phase-3-PALM-Clinical-Development-Program-Evaluating-Treprostinil-Palmitil-Inhalation-Powder-TPIP-at-CHEST-2026"
+    },
+    {
+     "name": "Q1 2026 call transcript (third-party; persistence)",
+     "date": "2026.05.07",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/insmed-insm-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "Insmed Form 10-K for 2025 (patents, patients, licences)",
+     "date": "2026.02.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "tpip-ppf",
+   "drug": "treprostinil palmitil inhalation powder",
+   "brand": "",
+   "codes": "TPIP, INS1009",
+   "indication": "Progressive pulmonary fibrosis (PPF)",
+   "modality": "small molecule, inhaled powder",
+   "target": "Prostacyclin receptors",
+   "mechanism": "An inhaled prodrug that releases treprostinil slowly in the lung, so that one dose lasts a day.",
+   "stage": "Phase 3",
+   "stageDetail": "PALM-PPF: 800 patients, 52 to 104 weeks, forced vital capacity at week 52. Called started in September 2026, which means the first site; no first patient notice was found. Primary completion 31 Aug 2030.",
+   "designations": "None found.",
+   "rights": "Made in Insmed's own laboratories; no partner and no royalty owed were found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%, as the tracker uses for Tyvaso: about 12 for making the powder and inhaler, about 28 for selling through the company's own lung-disease team. No royalty owed on TPIP was found. Trial costs are charged apart.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "US: about 200,000 patients (United Therapeutics). TPIP 5,300, 2.7%, x $170,000 = $900M; Japan about $100M. $1,000M. The tracker gives Tyvaso 7.5% of the same patients and a launch in 2029, almost three years earlier; together about one in ten.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.8,
+   "yearsToPeak": 5,
+   "loeYear": 2034.8,
+   "loeBasis": "2034.8. The six US patents on TPIP (compound, powder, use in lung fibrosis and in PH-ILD) end on 24 Oct 2034 (10-K). The tracker counts a patent extension only where a request is on record, and none can be made before approval; the first draft assumed five more years, to 2039.8. An approval in 2030 could add up to five years to one patent, so to October 2039 at the latest, but the company has not said it will apply, and as an ester of a known drug TPIP may not earn five years of new-chemical exclusivity. Applications still pending would run to October 2041 if granted and are not counted. On the listed dates the PH-ILD and PAH uses have under five years on sale and never reach their peak, and the PPF and IPF uses are worth less than their trials cost. With five more years on all four uses the whole company is worth $94.87 a share.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "55%, a little under the 60% base: no TPIP data in these patients and once-daily dosing is untested on lung capacity. In its favour, nebulised Tyvaso won twice in the sister disease, IPF. Tyvaso's own trial here reports in the second half of 2027 and will move this figure. The $300M still to spend is my estimate from the trial's size and length; outside spending on TPIP was $79.2M in Q3 2026.",
+   "keyTrial": "PALM-PPF (NCT07805785), Phase 3.",
+   "efficacy": "None in PPF. Nebulised Tyvaso in IPF: lung capacity 111.8 mL better than placebo at 52 weeks, pooled (tracker's UTHR record).",
+   "safety": "Known only from PAH and PH-ILD: cough in about four in ten.",
+   "evidenceGaps": "No Phase 3 result in any use; no price or cost of goods.",
+   "nextCatalyst": "Tyvaso's TETON-PPF result, second half of 2027.",
+   "competition": "Nebulised Tyvaso (TETON-PPF, 754 patients); Ofev; Jascayd; admilparant.",
+   "categoryName": "Pulmonary fibrosis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Nebulised Tyvaso (TETON-PPF, 754 patients); Ofev; Jascayd; admilparant.",
+   "risks": [
+    "Tyvaso about three years ahead",
+    "Patents end three years after launch unless extended"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07805785: PALM-PPF (read 25 Dec 2026)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07805785"
+    },
+    {
+     "name": "Insmed release: the four PALM trials",
+     "date": "2026.10.15",
+     "url": "https://investor.insmed.com/2026-10-15-Insmed-Features-the-Global-Phase-3-PALM-Clinical-Development-Program-Evaluating-Treprostinil-Palmitil-Inhalation-Powder-TPIP-at-CHEST-2026"
+    },
+    {
+     "name": "Insmed Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+    },
+    {
+     "name": "United Therapeutics Form 10-K for 2025 (patient figures, as held in the tracker's UTHR record)",
+     "date": "2026.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    },
+    {
+     "name": "United Therapeutics release: TETON-PPF fully enrolled (from the tracker's UTHR record, not reopened)",
+     "date": "2026.08.17",
+     "url": "https://ir.unither.com/press-releases/2026/08-17-2026-120020653"
+    },
+    {
+     "name": "TETON pooled results in IPF, PubMed (from the tracker's UTHR record, not reopened)",
+     "date": "2026.09.23",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42776606/"
+    }
+   ]
+  },
+  {
+   "id": "tpip-ipf",
+   "drug": "treprostinil palmitil inhalation powder",
+   "brand": "",
+   "codes": "TPIP, INS1009",
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "modality": "small molecule, inhaled powder",
+   "target": "Prostacyclin receptors",
+   "mechanism": "An inhaled prodrug that releases treprostinil slowly in the lung, so that one dose lasts a day.",
+   "stage": "Phase 3",
+   "stageDetail": "PALM-IPF is to start in the first half of 2027 (moved from the second half of 2026); not registered. Entered as Phase 3 because it is a trial meant to support approval that is about to start.",
+   "designations": "None found.",
+   "rights": "Made in Insmed's own laboratories; no partner and no royalty owed were found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%, as the tracker uses for Tyvaso: about 12 for making the powder and inhaler, about 28 for selling through the company's own lung-disease team. No royalty owed on TPIP was found. Trial costs are charged apart.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "US: about 100,000 patients. TPIP 4,700, 4.7%, x $170,000 = $800M; Japan about $100M. $900M, late: if nebulised Tyvaso is approved on its date of 26 Apr 2027 its orphan exclusivity would bar the same drug to about April 2034 unless TPIP is judged clinically better. The company's peak figure assumes that it gets past this.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.3,
+   "yearsToPeak": 4,
+   "loeYear": 2034.8,
+   "loeBasis": "2034.8. The six US patents on TPIP (compound, powder, use in lung fibrosis and in PH-ILD) end on 24 Oct 2034 (10-K). The tracker counts a patent extension only where a request is on record, and none can be made before approval; the first draft assumed five more years, to 2039.8. An approval in 2030 could add up to five years to one patent, so to October 2039 at the latest, but the company has not said it will apply, and as an ester of a known drug TPIP may not earn five years of new-chemical exclusivity. Applications still pending would run to October 2041 if granted and are not counted. On the listed dates the PH-ILD and PAH uses have under five years on sale and never reach their peak, and the PPF and IPF uses are worth less than their trials cost. With five more years on all four uses the whole company is worth $94.87 a share.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 53,
+   "posBaseRatePct": 60,
+   "posRationale": "53%: as for PPF, with a second risk that the FDA treats TPIP as the same drug for longer. The launch year already carries the orphan block. The $280M still to spend is my estimate from the trial's size and length; outside spending on TPIP was $79.2M in Q3 2026.",
+   "keyTrial": "PALM-IPF, planned Phase 3, 52 to 104 weeks.",
+   "efficacy": "None in IPF. See PPF for the sister drug's result.",
+   "safety": "As above.",
+   "evidenceGaps": "No Phase 3 result in any use; no price or cost of goods.",
+   "nextCatalyst": "FDA decision on nebulised Tyvaso in IPF, 26 Apr 2027.",
+   "competition": "Nebulised Tyvaso (filed), Ofev, pirfenidone, Jascayd, admilparant.",
+   "categoryName": "Pulmonary fibrosis",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Nebulised Tyvaso (filed), Ofev, pirfenidone, Jascayd, admilparant.",
+   "risks": [
+    "Orphan exclusivity of Tyvaso",
+    "Little time between launch and patent end"
+   ],
+   "sources": [
+    {
+     "name": "Insmed release: the four PALM trials",
+     "date": "2026.10.15",
+     "url": "https://investor.insmed.com/2026-10-15-Insmed-Features-the-Global-Phase-3-PALM-Clinical-Development-Program-Evaluating-Treprostinil-Palmitil-Inhalation-Powder-TPIP-at-CHEST-2026"
+    },
+    {
+     "name": "Insmed Q3 2026 results release",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+    },
+    {
+     "name": "Q2 2026 call transcript (third-party; peak assumptions)",
+     "date": "2026.08.06",
+     "url": "https://www.webull.com/news/15396213972739072"
+    },
+    {
+     "name": "United Therapeutics Form 10-K for 2025 (patient figures, as held in the tracker's UTHR record)",
+     "date": "2026.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+    },
+    {
+     "name": "United Therapeutics release: FDA accepts nebulised Tyvaso in IPF (from the tracker's UTHR record, not reopened)",
+     "date": "2026.09.02",
+     "url": "https://ir.unither.com/press-releases/2026/09-02-2026-120033661"
+    },
+    {
+     "name": "TETON pooled results in IPF, PubMed (from the tracker's UTHR record, not reopened)",
+     "date": "2026.09.23",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42776606/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Insmed Form 10-Q for Q3 2026 (read as page-tool extracts)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000047/insm-20260930.htm"
+  },
+  {
+   "name": "Insmed Q3 2026 results release",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+  },
+  {
+   "name": "Insmed Q3 2026 slides",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-2.htm"
+  },
+  {
+   "name": "Insmed Q2 2026 slides (peak sales aims)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126031502/ef20079469_ex99-2.htm"
+  },
+  {
+   "name": "Insmed Q1 2026 slides (coverage, stocking)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126019430/ef20072589_ex99-2.htm"
+  },
+  {
+   "name": "Insmed January 2026 slides (early launch measures)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126000778/ef20062540_ex99-2.htm"
+  },
+  {
+   "name": "Insmed Form 10-K for 2025 (patents, patients, licences)",
+   "date": "2026.02.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+  },
+  {
+   "name": "Insmed 10-K for 2025, option table",
+   "date": "2026.02.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/R79.htm"
+  },
+  {
+   "name": "Merger agreement with Sanofi",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_ex2-1.htm"
+  },
+  {
+   "name": "Sanofi and Insmed joint release",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_ex99-1.htm"
+  },
+  {
+   "name": "Preliminary merger proxy (conditions, company forecast, bank valuation)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126047921/ny20086349x1_prem14a.htm"
+  },
+  {
+   "name": "Insmed staff questions and answers on the merger",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126048614/ef20088109_defa14a.htm"
+  },
+  {
+   "name": "FDA Orange Book: Brinsupri patents and exclusivity (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=217673&Appl_type=N"
+  },
+  {
+   "name": "Federal Register: review period for Brinsupri and the patent extension asked for (docket FDA-2025-E-5206)",
+   "date": "2026.08.10",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-10/html/2026-16247.htm"
+  },
+  {
+   "name": "Federal Register: correction of the day counts in that notice (read through the register's data service)",
+   "date": "2026.10.23",
+   "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21711/determination-of-regulatory-review-period-for-purposes-of-patent-extension-correction-of"
+  },
+  {
+   "name": "FDA Orange Book: Arikayce patents and exclusivity (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=207356&Appl_type=N"
+  },
+  {
+   "name": "Insmed release: ENCORE topline",
+   "date": "2026.03.23",
+   "url": "https://investor.insmed.com/2026-03-23-Insmed-Announces-Positive-Topline-Results-from-Phase-3b-ENCORE-Study-of-ARIKAYCE-R-Amikacin-Liposome-Inhalation-Suspension-in-Patients-with-MAC-Lung-Disease"
+  },
+  {
+   "name": "Insmed release: BiRCh failure in sinusitis",
+   "date": "2025.12.17",
+   "url": "https://investor.insmed.com/2025-12-17-Insmed-Provides-Clinical-and-Business-Update"
+  },
+  {
+   "name": "Insmed release: CEDAR failure in hidradenitis",
+   "date": "2026.04.07",
+   "url": "https://investor.insmed.com/2026-04-07-Insmed-Provides-Clinical-Update-on-Phase-2b-CEDAR-Study"
+  },
+  {
+   "name": "Insmed release: TPIP Phase 2b in PAH",
+   "date": "2025.06.10",
+   "url": "https://investor.insmed.com/2025-06-10-Insmed-Announces-Positive-Topline-Results-from-Phase-2b-Study-of-Treprostinil-Palmitil-Inhalation-Powder-TPIP-as-Once-Daily-Therapy-in-Patients-with-Pulmonary-Arterial-Hypertension"
+  },
+  {
+   "name": "Insmed release: TPIP 12-month extension in PAH",
+   "date": "2026.07.16",
+   "url": "https://investor.insmed.com/2026-07-16-Insmed-Announces-Positive-12-Month-Data-from-the-Ongoing-Open-Label-Extension-Study-of-Treprostinil-Palmitil-Inhalation-Powder-TPIP-in-Patients-with-Pulmonary-Arterial-Hypertension"
+  },
+  {
+   "name": "Insmed release: the four PALM trials",
+   "date": "2026.10.15",
+   "url": "https://investor.insmed.com/2026-10-15-Insmed-Features-the-Global-Phase-3-PALM-Clinical-Development-Program-Evaluating-Treprostinil-Palmitil-Inhalation-Powder-TPIP-at-CHEST-2026"
+  },
+  {
+   "name": "TPIP Phase 2a in PH-ILD, Pulmonary Circulation",
+   "date": "2026.06",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42306238/"
+  },
+  {
+   "name": "Verducatib Phase 2 (AIRLEAF), Eur Respir J 2025",
+   "date": "2025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39255990/"
+  },
+  {
+   "name": "HSK31858 Phase 2, Lancet Respir Med",
+   "date": "2025.05",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40154523/"
+  },
+  {
+   "name": "Managed Healthcare Executive: Brinsupri list price and coverage (trade press)",
+   "date": "2026.11.24",
+   "url": "https://www.managedhealthcareexecutive.com/view/faq-what-payers-need-to-know-about-coverage-for-the-first-bronchiectasis-drug"
+  },
+  {
+   "name": "ICER final report on Brinsupri",
+   "date": "2025.10.30",
+   "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-treatment-for-non-cystic-fibrosis-bronchiectasis/"
+  },
+  {
+   "name": "Q1 2026 call transcript (third-party; persistence)",
+   "date": "2026.05.07",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/insmed-insm-q1-2026-earnings-transcript/"
+  },
+  {
+   "name": "Q2 2026 call transcript (third-party; peak assumptions)",
+   "date": "2026.08.06",
+   "url": "https://www.webull.com/news/15396213972739072"
+  },
+  {
+   "name": "Q3 2026 call transcript (third-party)",
+   "date": "2026.10.29",
+   "url": "https://www.webull.com/news/15832880397952000"
+  },
+  {
+   "name": "Fierce Pharma: analyst peak estimates for Brinsupri (search extract; the page refused access)",
+   "date": "2026.01",
+   "url": "https://fiercepharma.com/pharma/insmed-blowout-brinsupri-sales-beat-fuels-multi-blockbuster-outlook"
+  },
+  {
+   "name": "S&P Global: Visible Alpha consensus for Brinsupri (search extract; the page refused access)",
+   "date": "2025.08",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/8/insmed-revenue-set-to-surge-on-brinsupri-launch-92215509"
+  },
+  {
+   "name": "stockanalysis.com: INSM analyst forecasts (secondary)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/insm/forecast/"
+  },
+  {
+   "name": "United Therapeutics Form 10-K for 2025 (patient figures, as held in the tracker's UTHR record)",
+   "date": "2026.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"
+  },
+  {
+   "name": "United Therapeutics release: FDA accepts nebulised Tyvaso in IPF (from the tracker's UTHR record, not reopened)",
+   "date": "2026.09.02",
+   "url": "https://ir.unither.com/press-releases/2026/09-02-2026-120033661"
+  },
+  {
+   "name": "United Therapeutics release: TETON-PPF fully enrolled (from the tracker's UTHR record, not reopened)",
+   "date": "2026.08.17",
+   "url": "https://ir.unither.com/press-releases/2026/08-17-2026-120020653"
+  },
+  {
+   "name": "TETON pooled results in IPF, PubMed (from the tracker's UTHR record, not reopened)",
+   "date": "2026.09.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42776606/"
+  },
+  {
+   "name": "exchangerate.guru: yen to the dollar (search extract; read 25 Dec 2026)",
+   "date": "2026.12.20",
+   "url": "https://exchangerate.guru/jpy/usd/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06872892: verducatib, AIRTIVITY (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06872892"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04677569: ENCORE (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT04677569"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07179380: PALM-ILD (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07179380"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07481981: PALM-PAH (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07481981"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07805785: PALM-PPF (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07805785"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07765706: INS1033 Phase 1 (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07765706"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06817382: INS1201, ASCEND (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06817382"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07290062: INS1202, ARMOR (read 25 Dec 2026)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07290062"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC filings were read through a tool that returns extracts, and the end of long filings was not reached. Call statements are from third-party transcripts. Reviewed the same day: see the second check at the end.\n\nThe takeover. Terms: Sanofi agreed on 23 Nov 2026 (announced 24 Nov) to buy Insmed for $175.00 a share in cash, about $41.0B, with no later payment. That is 46% above the $119.80 close of 18 Nov 2026, the day before press reports. Conditions: more than two-thirds of all votes, with shares not voted counting against; no legal bar; no material adverse effect. Both sides filed in the US on 11 Dec 2026 and the waiting period ends on 11 Jan 2027 unless extended. Approvals are also needed in Austria, Australia, France, Germany, Italy, Japan and the United Kingdom; the proxy reports none received. Sanofi must offer remedies within limits. Financing is not a condition: bridge loans of up to $35B are signed. If it fails: Insmed pays $1.125B if it leaves for a better offer or its board changes its recommendation, and in some cases if another deal follows within 12 months; Sanofi pays no fee, but a court can order it to perform. Timetable: closing expected in the first half of 2027; end date 23 Aug 2027, extended to 23 Nov 2027 and 23 Feb 2028 if only regulatory conditions are open. No meeting date, rival bid, lawsuit or holder's filing against it was found. Options are paid at $175.00 less the exercise price. The papers read do not name the 4.98M milestone shares or the OrbiMed financing; OrbiMed can ask 180% of its $150.0M less payments made. Sources: merger agreement (23 Nov 2026), joint release (24 Nov 2026), preliminary proxy (14 Dec 2026), staff questions and answers (17 Dec 2026).\n\nWhat the market pays: 234.831M diluted shares x $169.85 = $39,886M, less $381M of net cash = $39,505M for the business. The model has $20,358M: Brinsupri $18,040M, Arikayce $2,203M, TPIP $115M; less $4,652M of costs outside the lines. So the price holds $19,148M more than the model finds, before those costs. At $175.00 a share the business costs $40,715M, 2.0 times what the model finds.\n\nThe shares in 2026. The proxy gives a 52-week range of $91.88 to $211.41 (to 18 Nov 2026); the price feed gives $90.39 to $186.19 for the past year. They closed at $198.46 on 17 Dec 2025 and fell about 16% the next morning on the sinusitis failure (trade press, search extract, not confirmed); fell after first-quarter results on 7 May 2026 (23% in one headline, search extract, not confirmed); were at $110.00 on 4 Nov 2026 and $119.80 on 18 Nov; closed at $144.46 on 19 Nov on a press report of the talks; and have followed the offer since. The last close is 3% under it.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): brinsupri-bronchiectasis $18,040M ($76.82); arikayce-refractory-mac $1,459M ($6.21); arikayce-all-mac $744M ($3.17); tpip-ph-ild $192M ($0.82); tpip-pah $167M ($0.71); tpip-ppf -$75M (-$0.32); tpip-ipf -$169M (-$0.72). Products and drugs $20,358M, net cash $381M: $20,738M, $88.31 a share (-48.0%). After costs $68.50 (-59.7%); stress test $64.00 (-62.3%); stress test after costs $44.18 (-74.0%).\n\nAgainst the deal documents. The company's forecast in the proxy, which already counts the odds, has $2,869M of revenue in 2027, $5,871M in 2030, $11,108M in 2034 and a peak of $19,180M in 2039; this model has $2,516M, $5,969M, $7,664M and $2,077M. The company is higher in most years to 2033, by up to a fifth, and far higher after that. The bank discounts the company's cash flows at 9% to 11% and gets $143 to $191 a share. On my arithmetic, at 10.5% those cash flows are worth $87.49 a share to 2039, $59.68 after 2039, $3.75 of tax savings and $1.62 of net cash: $152.54. The company's cash flows are after all costs, so $68.50 is the figure to compare. Up to 2039 the company's own cash flows, tax savings and cash come to $92.86, $24.36 more than that, mostly on higher sales from 2033. The larger part of the difference is what comes after 2039: $59.68 there, $1.17 here. The company counts second-generation DPP1 drugs in rheumatoid arthritis and bowel disease, gene therapies, tax savings, and sales to 2050; the bank adds a platform of drugs not yet found and value after 2050. The company also plans more spending than this record charges: it has $1,716M of operating profit on $5,871M of revenue in 2030, where this record's revenue less its cost base, stock pay included, leaves about $2,852M with costs flat. This tracker values only drugs on sale or in late trials, to the end of protection. Its odds are published for no drug. A lower rate matters less: at 9% this model gives $95.86. Step by step from this record towards the offer, value a share (after costs in brackets): Brinsupri at the company's $7.0B $107.61 ($87.79); then its exclusivity to 2040.1 with no Medicare cut $113.49 ($93.67); then TPIP at the company's $6.0B with five more years of patent $127.36 ($107.55); then every approval certain, the most that odds could add, $138.18 ($118.36); then a 9% rate, the low end of the bank's range, $152.34 ($131.90). That still leaves $43.10 to $175.00 after costs: what this tracker does not value (sales after exclusivity ends, the second-generation DPP1 drugs, the gene therapies, drugs not yet found, tax losses), less the higher costs in the company's own plan.\n\nSensitivities, value a share (after costs in brackets). Brinsupri peak halved $52.94 ($33.13), doubled $159.06 ($139.25); at the lowest and highest broker figures found, $4.3B and $7.3B (search extracts, not confirmed), $72.88 ($53.06) and $111.47 ($91.65); at the company's $7.0B $107.61 ($87.79). Exclusivity ending in 2035.2 $71.94 ($52.13), in 2040.1 $92.93 ($73.12). Rivals taking half of the US class, not a quarter, $66.51 ($46.70). Peak reached a year later $84.81 ($65.00). Margin 67% $82.96 ($63.15). TPIP certain and failed by use (failed: the trial is paid for and nothing is sold): PH-ILD $89.10 ($69.29) and $86.84 ($67.03); PAH $88.87 ($69.06) and $86.88 ($67.07); PPF $88.87 ($69.06) and $87.63 ($67.82); IPF $88.40 ($68.59) and $88.21 ($68.40); all four $90.31 ($70.50) and $84.63 ($64.81). TPIP sales doubled $92.00 ($72.18); TPIP with a five-year patent extension, to 2039.8, $94.87 ($75.06). Wider Arikayce label approved $88.60 ($68.78), refused $85.14 ($65.33); no Arikayce at all $78.93 ($59.12). Approved products only $84.65 ($64.84). Every approval certain $90.59 ($70.78). Discount rate 9% $95.86 ($75.42), 12% $81.61 ($62.40). Yearly spending 20% higher $64.54, 20% lower $72.46 after costs.\n\nSales the price needs. The model value equals the $175.00 offer at $12,239M of Brinsupri peak sales ($13,779M after costs), the $169.85 close at $11,839M ($13,379M), and the $119.80 price before the news at $7,948M ($9,488M).\n\nNamed but not valued, with what each would add on my rough inputs (peak sales and odds): INS1033 in rheumatoid arthritis ($2,000M at 7%) $23M; INS1148 in pulmonary fibrosis ($1,000M at 8%) $18M; INS1201 in Duchenne ($500M at 10%) $24M; INS1202 in ALS ($600M at 7%) $1M. None reaches 1% of the value. INS1033, a second DPP1 drug, is in healthy volunteers; results and a Phase 2 in rheumatoid arthritis are planned for 2027. INS1148 is to start Phase 2 in pulmonary fibrosis in 2027 and is not running; it missed its goal in atopic dermatitis (p=0.095). INS1201 is in 12 boys, INS1202 in up to 23 people with ALS. INS1203 (Stargardt disease) is no longer mentioned in releases. The carried milestones for the gene therapies fell from $372.1M to $178.1M in nine months: shares worth $54.9M were issued in March and a non-cash gain of $139.2M was booked. The sum is payable mostly in shares, so it moves with the share price, and the company weights the milestones at 28%. Brensocatib in sinusitis and hidradenitis: failed and stopped, no value.\n\nProfile: commercial_stage (10.5%). Insmed sells products at a loss: $244.2M of operating loss in nine months of 2026, $383.4M without a $139.2M non-cash gain. Effective tax means little on a loss; the company's forecast uses 25%.\n\nNo double counting. Arikayce's two lines split patients by label. The four TPIP lines are separate diseases. OrbiMed is in debt and not in the margins. The AstraZeneca royalty is in the margin, its two due milestones in debt. Costs outside the lines are net of what the margins and trial lines charge. The loan's exit fee is in debt once. The milestone shares and the $178.1M carried for them are in neither the share count nor the debt.\n\nAgainst other records. United Therapeutics: the same $170,000 net price and US patients in IPF (100,000) and PPF (200,000); in PH-ILD it uses at least 30,000, Insmed 50,000. Its record gives Tyvaso 17.5% of IPF and 7.5% of PPF; TPIP adds 4.7% and 2.7%. Its Tyvaso line expects TPIP about 2029 to 2030; this record says 2030.2. Liquidia: Yutrepia $1,300M in PAH and L606 $400M; with Tyvaso and TPIP that is a full market, and not all four can reach their peaks. Roivant: mosliciguat in PH-ILD at $190,000 net and 87,000 US patients, both higher than here. All treat inhaled treprostinil as a small molecule that falls fast after patents end, and so does this record. The United Therapeutics record ends Tyvaso's protection in 2035.3 on a listed product patent; this record ends TPIP's in 2034.8 on its own listed patents. Stale elsewhere: none found; the two comparison files already carry the Sanofi deal.\n\nNot found or unsure: patients now on Brinsupri, royalty steps, whether and at what length the patent office will grant Brinsupri's extension, the option price after 2025, whether United Therapeutics' 2042 patent reaches TPIP, the size of PALM-IPF, the state of the Japanese Arikayce filing, and the meeting date. Japan's Brinsupri price and forecast, the analyst peaks and the Arikayce list price are search extracts, not confirmed. The 10-K prints two patent numbers against dates that differ from FDA's list; FDA's list is used.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the 54 figures an independent checker opened again at the source, the engine's code, the cost calculator and the Federal Register). Three inputs changed. TPIP's exclusivity now ends in 2034.8 on all four lines, not 2039.8: the draft's date rested on a five-year patent extension that has not been asked for and cannot be before approval, and the tracker's reviewed records count an extension only where a request is on record. TPIP's value fell from $1,655M to $115M; on the listed dates the PPF and IPF trials cost more than those uses bring. Brinsupri's exclusivity moved from 2038.6 to 2038.8: the draft had found no extension request, but one is on record for the substance patent (1,585 days, Federal Register of 10 Aug 2026), so the date now rests on that patent, to 14 Jul 2039, and no longer on a tablet patent; without the extension the value is $71.94. Debt rose from $755.0M to $765.9M: the loan's 2% exit fee is owed on each repayment (10-Q). With those changes the model value went from $94.14 to $88.31 a share, the value after costs from $74.33 to $68.50, the stress test from $66.74 to $64.00 and the stress test after costs from $46.93 to $44.18. Kept after checking. Cash and the share count; the milestone shares stay out with the $178.1M carried for them, as the drugs they pay for have no value here. Brinsupri's $5,500M peak: it needs about $57M of added sales each quarter for four more years, against $101M and $91M in the last two quarters and $33M to $83M guided for the fourth; new patients were about 7,800 and 7,000 in the first two quarters of 2026 and are no longer published; today's sales are about 25,000 paid patient-years on my arithmetic; Japan launched in October 2026 and no European launch is planned; and this record's revenue for 2030, $5,969M at its odds, is at the company's own forecast of $5,871M. Its 72% margin, both Arikayce lines, TPIP's odds, sales and trial costs, and the 10.5% rate. The cost block, rebuilt by hand year by year: it follows the tracker's rule, charges no trial twice and is well below what the company's own forecast plans to spend (the note in the spending block has the figures). Two things lean against each other and were left: the engine's curve credits Brinsupri about $0.3B a year less in 2027 and 2028 than a straight line from the fourth-quarter guidance, about $1 a share, and the cost block uses today's 12% cost of sales on added Brinsupri sales where the 16% in the margin would take about $1.35 a share more. Wording changed: the status note and the first sentences, the bear case, a claim that the company expects a Medicare price from 2035 (it says only that negotiation is likely), and the sentence on the gene therapy milestones, whose fall the draft put down to lower odds. A failed TPIP use now means the trial is paid for and nothing is sold. The odds shown for the rival's PPF result are now the 75% of the tracker's United Therapeutics record, not 70%. Not confirmed from a primary source: the corrected day counts in the Federal Register notice of 23 Oct 2026 (read as a summary; the days asked for are in the notice of 10 Aug), whether the extension will be granted and at what length, the broker peak figures, Japan's price and forecast, the Arikayce list price, the share-price moves of December 2025 and May 2026, the option price after 2025, how the deal treats the milestone shares, and the rival's dates, which come from the tracker's United Therapeutics record.",
+ "valueCase": {
+  "whyCheap": "The offer sets the price: the shares trade 3% below Sanofi's $175.00 in cash, and the value here is a stand-alone value, what the business is worth on the tracker's method without the deal. The market pays $39.5B for the business; the model finds $20.4B, of which Brinsupri $18.0B, or $88.31 a share, $68.50 after costs. Before the news the shares stood at $119.80.",
+  "marketFears": [
+   "The deal failing or being delayed by an authority or the vote",
+   "A rival DPP1 drug in bronchiectasis from about 2028",
+   "Brinsupri patients stopping treatment",
+   "A Medicare price on Brinsupri from 2035",
+   "TPIP's patents ending in 2034, four years after its first launch"
+  ],
+  "closesGap": [
+   {
+    "event": "US antitrust waiting period ends",
+    "date": "2027-01-11"
+   },
+   {
+    "event": "FDA decision on the wider Arikayce label",
+    "date": "2027-01-28"
+   },
+   {
+    "event": "Expected closing of the takeover (by)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Verducatib Phase 3 result (after primary completion in June 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Without the deal the price before the news was $119.80, and the model gives $88.31.",
+   "Brinsupri's patent extension refused and its product patents not holding, so exclusivity ends in 2035: $71.94.",
+   "Rivals taking half of the class: $66.51.",
+   "TPIP failing in all four uses, with the trials paid for: $84.63.",
+   "The company would owe $1.125B if it left for another offer."
+  ],
+  "financing": "No raise is counted. $1,146.6M of cash and securities against $546.8M of term loan due in 2028 and 2029; the company expects positive cash flow in 2027. Until closing it may add no more than $20M of debt without Sanofi's consent.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "Alone the model gives $88.31 a share against $169.85 (-48.0%), $68.50 after costs (-59.7%), $64.00 under the stress test (-62.3%) and $44.18 with both (-74.0%). With every approval certain it is $90.59. The price is set by a signed cash offer that pays for sales after 2039 and for early drugs that this tracker does not value."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Brinsupri, bronchiectasis",
+  "reason": "The first and only approved drug for bronchiectasis, $1.6B a year at the Q3 2026 rate and growing, with 500,000 people diagnosed in the US. The substance patent runs to March 2035, and to about July 2039 if the extension asked for is granted; product patents run to 2039 and 2040. It is not graded higher because it is one drug, the extension is not yet granted, it owes a royalty to the mid-teens and rivals of its class are in Phase 3.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Verducatib and other DPP1 drugs",
+   "Medicare price from 2035",
+   "Patent challenges from 2029",
+   "Patients stopping treatment"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 1182,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator on the third quarter of 2026 x 4. Cost base $2,425.0M: research $270.0M, selling and administration $253.0M, cost of product sales $78.2M and amortisation of licensed rights $5.1M a quarter, stock pay included; the non-cash milestone charge ($7.5M) is left out and the release names no other one-off. Revenue base $2,097.7M. Operating result -$327.3M. The model credits $990M of profit at today's sales and charges $314M of development in the next 12 months. The gap by year, costs flat: 2026 $903M, 2027 $1,126M, 2028 $1,309M, 2029 $1,097M, 2030 $1,039M, 2031 $988M. Costs growing 3% a year: 2026 $903M, 2027 $1,158M, 2028 $1,396M, 2029 $1,241M, 2030 $1,241M, 2031 $1,247M. It rises when the model stops charging a finished trial and falls slowly, because a dollar of added Brinsupri sales brings about 88 cents before selling costs and the margin credits 72. The midpoint is a present value of $4,654M, $19.82 a share, or $1,182M a year to 2031.9. It pays for head office, launch teams ahead of sales, the build-up of TPIP supply, and research with no line here (gene therapies, INS1033, INS1148). Other bases, yearly figure, end and present value: research and selling at the nine-month rate $1,001M to 2031.9, $3,939M; Brinsupri's cost of sales at 16%, its later level with higher royalties, $1,263M to 2031.9, $4,972M; research and selling 10% higher $1,399M to 2031.9, $5,506M. Without stock pay ($164.9M a year) $1,012M a year to 2031.9. Yearly amount 20% higher $64.54 after costs, 20% lower $72.46.",
+  "untilYear": 2031.9,
+  "untilBasis": "2031.9, the rule's five-year limit. The gap does not close: in 2031 it is still $988M a year with costs flat and $1,247M with costs growing 3%, and nothing is charged after that. Charged at the same yearly figure to 2036.9: $56.47 after costs.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Starting from $1,146.6M less the $50.0M owed to AstraZeneca, with modelled revenue at its odds, costs without stock pay, interest, OrbiMed's share and the loan repaid on schedule with its 2% exit fee ($341.7M in 2028, $205.0M in 2029, plus $10.9M), cash at the end of 2027 to 2031 is $1,151M, $1,741M, $3,553M, $6,492M, $9,969M with costs flat and $1,094M, $1,566M, $3,199M, $5,896M, $9,066M with costs growing 3% a year, before tax. The lowest point is $1,094M. The company also expects positive cash flow in 2027 without new capital (slides, 29 Oct 2026).",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, end year set by the tool. Cost of sales by line, royalties owed included: Brinsupri 12%, Arikayce 24%; at today's sales they add to $311.5M against $312.9M reported.",
+  "_checkNote": "Checked on 25 Dec 2026 and kept at $1,182M a year to 2031.9, with no raise. The reviewer rebuilt the gap year by year from the engine's own figures. The engine credits a new product 60% of its margin in its second calendar year and 80% in its third, so at today's sales the model credits $990M, not the $1,451M that full margins would give. In 2031 the model credits about $4.5B of profit and charges about $0.1B of development, where the company would earn about $3.5B on the same sales with its costs held at the third-quarter rate: the difference, about $1.0B a year, is research and overhead that no line carries. It does not close inside five years because each added dollar of Brinsupri sales brings the company 88 cents and the model credits 72. No trial is charged twice: the development the lines charge ($314M in the first twelve months) is taken off the gap, and outside spending on TPIP in the quarter ($79.2M) is more than the lines charge for it. The base keeps today's 12% cost of sales on added Brinsupri sales; at the 16% that the margin assumes the figure is $1,263M a year, so the base leans a little low. The company's own forecast in the proxy has costs (revenue less operating profit) of $3.1B in 2027 and $3.9B to $4.3B a year in 2028 to 2031, well above the $2.4B base used here; its slide of positive cash flow in 2027 fits the cash schedule, whose lowest point is $1,094M. The review added the loan's exit fee to the repayments in that schedule."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "arikayce-all-mac",
+  "drug": "Arikayce (amikacin liposome inhalation suspension)",
+  "indication": "MAC lung disease, newly diagnosed or recurrent",
+  "evidence": "ENCORE, 425 patients: symptom score 17.77 against 14.66 at month 13 (p=0.0299); sputum clear by month 6 in 87.8% against 57.0%, and still clear three months after stopping in 76.2% against 47.6%.",
+  "vsStandard": "Added to azithromycin and ethambutol it beat those two alone; not compared with the usual three-drug course.",
+  "mechanism": "An antibiotic carried into the lung in fat droplets.",
+  "path": "FDA decision by 28 Jan 2027, then Japan.",
+  "risk": "A small gain in symptoms, with more bronchospasm and hoarseness, may limit use.",
+  "provesIt": {
+   "event": "FDA decision",
+   "date": "2027-01-28"
+  },
+  "_note": "Chosen as the unapproved line with the most value ($744M). TPIP's four lines together are worth $115M on the listed patent dates; its best evidence is the controlled Phase 2b in PAH."
+ }
+}

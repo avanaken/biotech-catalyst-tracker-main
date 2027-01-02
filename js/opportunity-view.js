@@ -15,7 +15,7 @@ window.createOpportunityView = function (ui) {
     dosing:'Which dosing decisions used AI? Discovery, exposure modeling and dose comparisons alone earn no AI credit.',
     sensitivity:'One indication at a time, using the current company inputs. A higher chance of approval can also raise expected development costs.'
   };
-  const signedPct = x => Number.isFinite(x) ? (x > 0 ? '+' : '') + x.toFixed(1) + '%' : '–';
+  const signedPct = x => Number.isFinite(x) ? (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(1) + '%' : '–';
   const signedM = x => (x > 0 ? '+' : '') + fmtM(x);
   const sub = text => text && h('div', {class:'l2', text});
   const main = text => h('div', {class:'l1', text});
@@ -58,7 +58,7 @@ window.createOpportunityView = function (ui) {
       h('p', null, 'The research score uses six grades from 1 to 5. ', O.factors.map(([, label, weight]) => label + ' ' + weight + '%').join(' · '), '. Each grade contributes its fraction of the weight. A missing grade leaves the total blank.'),
       h('p', null, 'Human evidence progresses from no human result through a biomarker, an early signal, controlled benefit and replication. Potential improvement, novelty and commercial potential are research judgments. Funding grades rise at 2, 4, 6 and 8 quarters of estimated runway. A going-concern warning earns 1.'),
       h('p', null, 'The sensitivity grade rises at 1%, 3%, 7% and 15% of the share price. We increase FDA approval probability by ten percentage points for one model line, holding other inputs fixed. Above 90% the test stops at 100% and receives no grade. Expected development costs move with the odds.'),
-      h('p', null, 'The percentage divides the change in rNPV per share by the quoted share price before new financing. When the model has spending and issuance inputs, a second figure includes them. Quick records use the Candidates snapshot and may use basic shares. An unmodeled asset has no dollar estimate.'),
+      h('p', null, 'The percentage divides the change in rNPV per share by the quoted share price before new financing. When the model has spending and issuance inputs, a second figure includes them. Quick records use the Candidates snapshot and may use basic shares. A reviewed quick record belongs to a company outside the Candidates list: a row of the Value screen, or a record kept for this page that values one drug. It gives its own price date and the reason for each input, and a foreign share price is converted to dollars. An unmodeled asset has no dollar estimate.'),
       h('p', null, 'AI dosing evidence has four levels. ', O.ai.slice(1).map((s,i) => (i+1) + ' · ' + s).join(' / '), '. The level describes the evidence for dosing only. Neither the score nor the AI level changes any model input.'),
       h('p', null, 'Weekly lists preserve the original selections and show current research and model values. Sorting by milestone uses the end of a window or an approximate cutoff for broad guidance. Check for updated results once the window passes. Scores prioritize further research. A sensitivity estimate is a scenario, not a price target.'));
   }
@@ -76,6 +76,23 @@ window.createOpportunityView = function (ui) {
       block('Dosing evidence', p(r.dose), sub((r.ai ? 'Level ' + r.ai + ' · ' : '') + O.ai[r.ai])),
       block('Sources · reviewed ' + fmtDate(r.reviewed), h('div', {class:'opp-sources'}, r.sources.map(s =>
         h('a', {href:s.url, target:'_blank', rel:'noopener noreferrer', text:s.label + ' ↗'})))));
+    // A reviewed quick record sits outside the company pages, so its reasons are shown here.
+    const rv = r.quick?.review, q = r.asset;
+    const built = rv && h('div', {class:'opp-built'},
+      h('h3', {text:'How the value was built · reviewed ' + fmtDate(rv.date)}), p(rv.summary),
+      h('dl', null, [
+        ['Peak sales', fmtM(q.peakSalesUSDm) + ' a year', rv.basis.peak],
+        ['Approval odds', fmtPct(q.pos.approvalPct), rv.basis.odds],
+        ['Launch', Math.floor(q.launchYear) + ' · peak after ' + q.yearsToPeak + ' years · protected to ' + q.loeYear, rv.basis.launch],
+        [q.econ.type === 'royalty' ? 'Royalty kept' : 'Share of sales kept', fmtPct(q.econ.netMarginPct), rv.basis.keeps],
+        ['Cost still to come', fmtM(q.remainingDevCostUSDm), rv.basis.cost],
+        q.milestonesUSDm > 0 && ['Milestones to receive', fmtM(q.milestonesUSDm), rv.basis.milestones]
+      ].filter(Boolean).flatMap(([name, value, why]) =>
+        [h('dt', null, h('span', {text:name}), h('span', {class:'num', text:value})), h('dd', {text:why})])),
+      rv.range && p('Range. ' + rv.range), rv.notConfirmed && p('Not confirmed. ' + rv.notConfirmed), p(rv.price),
+      rv.how && p(rv.how),
+      h('div', {class:'opp-sources'}, rv.sources.map(s =>
+        h('a', {href:s.url, target:'_blank', rel:'noopener noreferrer', text:s.label + ' ↗'}))));
     const metrics = [];
     const stat = (name,value) => metrics.push(h('div',null,h('small',{text:name}),h('div',{class:'num',text:value})));
     if (x) {
@@ -95,13 +112,14 @@ window.createOpportunityView = function (ui) {
       evidence, x ? h('div',{class:'opp-metrics'},metrics) :
         p(r.base ? 'The model already assigns 100% approval probability.' : 'No matching asset valuation. The financial sensitivity and total score remain open.'),
       r.asset && p('The valuation uses ' + r.asset.stage + ' assumptions for ' + r.asset.drug + ' · ' + r.asset.indication + '.'),
-      r.scope && p(r.scope),
+      r.scope && p(r.scope), built,
       h('div',{class:'opp-links'},
         r.model === 'full' && h('a',{href:link(r.ticker,r.assetId),text:'Open company model →'}),
         r.model === 'full' && r.asset.stage !== 'Approved' && h('a',{href:'#/analysis/implied/'+encodeURIComponent(r.ticker)+'/'+encodeURIComponent(r.assetId),text:'Check implied odds →'}),
         r.model === 'full' && r.asset.stage !== 'Approved' && h('a',{href:'#/analysis/scenarios/'+encodeURIComponent(r.ticker)+'/'+encodeURIComponent(r.assetId),text:'Test scenarios →'}),
-        r.model !== 'none' && h('a',{href:'#/analysis/readthrough/'+encodeURIComponent(r.ticker)+'/'+encodeURIComponent(r.asset.id),text:'Scientific read-through →'}),
-        r.model === 'quick' && h('a',{href:'#/candidates',text:'Quick model · Candidates →'}),
+        r.model !== 'none' && r.quick?.from !== 'review' && h('a',{href:'#/analysis/readthrough/'+encodeURIComponent(r.ticker)+'/'+encodeURIComponent(r.asset.id),text:'Scientific read-through →'}),
+        r.model === 'quick' && !r.quick.from && h('a',{href:'#/candidates',text:'Quick model · Candidates →'}),
+        r.model === 'quick' && r.quick.from === 'value' && h('a',{href:'#/value',text:'Quick model · Value screen →'}),
         r.quick?.flags?.length ? sub(r.quick.flags.join(' · ')) : null,
         r.edited && sub('Includes your model edits')));
   }
@@ -194,7 +212,7 @@ window.createOpportunityView = function (ui) {
           const i=col++;
           tr.append(h('td',{class:i>=(all?3:4)?'r opp-val':'','data-label':cols[i]},children));
         }
-        const modelName = ({full:'Full',quick:'Quick',none:'Unmodeled'})[r.model];
+        const modelName = ({full:'Full',quick:'Quick',none:'Unmodeled'})[r.model] + (r.quick?.review ? ' · reviewed' : '');
         if (all) {
           cell(h('a',{class:'tick',href:link(r.ticker,r.assetId),text:r.ticker}),sub(r.company));
           cell(main(r.drug),sub(r.disease)); cell(r.stage,sub(r.modality));
@@ -208,7 +226,7 @@ window.createOpportunityView = function (ui) {
             draw();
             container.querySelector('[data-fk="opp-'+r.id+'"]').focus({preventScroll:true});
           });
-          cell(toggle,sub(r.company+(r.exchange && !r.assetId && !r.quick ? ' · '+r.exchange : '')),sub(r.disease));
+          cell(toggle,sub(r.company+(r.exchange && !r.assetId && (!r.quick || r.quick.from === 'review') ? ' · '+r.exchange : '')),sub(r.disease));
           cell(dosing ? main((r.ai ? r.ai+' · ' : '')+O.ai[r.ai]) : immune ? main(r.modality) : r.idea,
             !immune && sub(r.modality), immune && sub(r.dose));
           cell(dosing ? r.dose : immune ? r.evidence : h('span',{class:'tag '+['','v-early','v-comp','v-diff','v-best','v-best'][r.scores.human],text:O.evidence[r.scores.human-1]}),

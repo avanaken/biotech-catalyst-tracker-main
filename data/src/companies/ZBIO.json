@@ -1,0 +1,651 @@
+{
+ "ticker": "ZBIO",
+ "name": "Zenas BioPharma, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://zenasbio.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger, tender offer or strategic review was found in the 8-K list on EDGAR to 22 Dec 2026. InnoCare, the licensor of orelabrutinib, held 7,000,000 shares (10.33%) at 30 Sep 2026; they are registered for resale and since 7 Oct 2026 can be sold up to a monthly cap (the greater of 1% of the shares or average weekly volume). The finance chief left that post on 30 Sep 2026; the president and chief operating officer covers it and no permanent successor was found. A change in control would require the Pharmakon loan to be repaid in full.",
+ "profile": "clinical_stage",
+ "oneLiner": "Zenas has filed obexelimab, a weekly self-injected antibody that quiets B cells, for IgG4-related disease (FDA date 27 May 2027), and is running two Phase 3 trials of orelabrutinib, a BTK inhibitor licensed from InnoCare, in progressive multiple sclerosis.",
+ "whyOnList": "At $25.89 the market value is $1,759.2M ($1,923.4M on diluted shares). Adding $308.8M of debt and taking off $641.8M of cash, the market pays about $1,426M to $1,590M for the drugs. The model values them at $595.2M: obexelimab in IgG4-related disease $627.3M, and orelabrutinib in progressive multiple sclerosis -$32.1M, less than nothing, because its Phase 3 trials cost more than its sales are worth at 35% odds. That is $12.49 a share (-52%). The overhead, other research and launch preparation left out of those lines have a present value of $479.7M; after them the value is $6.58 (-75%). Obexelimab in relapsing multiple sclerosis has no line, because no Phase 3 is committed. The next event is the FDA decision on 27 May 2027.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 25.89,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 1759.2,
+  "sharesBasicM": 67.95,
+  "sharesDilutedM": 74.29,
+  "sharesNote": "Basic: 67,949,283 common shares, the latest count that filings support: 67,795,055 at 30 Sep 2026 plus 142,431 issued on options and 11,797 on stock units after that date, as the prospectus supplement of 6 Nov 2026 lists them (my sum; the Q3 10-Q cover gives 67,817,793 at 30 Oct 2026). Diluted 74.29M by the treasury-stock method at $25.89: the 11,525,049 options left (11,667,480 at 30 Sep less those exercised), at an average of about $14.77, add 11.525 x (1 - 14.77/25.89) = 4.95M; the 1,338,962 unvested stock units left add 1.34M; new-hire awards of November and December 2026 add 0.05M (46,200 units, and 17,900 options at $24.17; 225,000 options at $27.93 are out of the money; these two awards were seen only as reposted releases). 67.95 + 4.95 + 1.34 + 0.05 = 74.29M. Options are taken at their average price because no table by strike was found. No warrants or pre-funded warrants are listed, and no reverse split was seen, though no filing says so outright. The convertible notes (8,679,234 shares at about $26.50) are not in the count: the share price and the model value are both below the conversion price, so the notes are debt. Shares sold under the at-the-market programme opened on 6 Nov 2026 were not found; the annual report will show them.",
+  "cashUSDm": 641.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $177.778M, short-term investments $407.534M and long-term investments $61.770M at 30 Sep 2026 = $647.082M (Q3 10-Q). Less the $7.5M that the October 2026 European filing made payable to Xencor, a fixed and filed amount; plus $2.2M received for the 142,431 option shares issued after 30 Sep at an average $15.49, which are in the share count = $641.8M. The tracker does not deduct ordinary spending since the balance sheet date; that counts in the raise. No financing has been reported since; sales under the new at-the-market programme, if any, are not known.",
+  "debtUSDm": 308.8,
+  "debtNote": "Convertible notes at principal, $230.0M (2.50%, due 1 Apr 2032, conversion about $26.50 a share), plus the Pharmakon term loan, $75.0M drawn and $3.753M of interest added = $78.753M (due 27 Mar 2031; three-month SOFR, floor 3.25%, plus 5.75%) = $308.8M. Left out: the $99.190M royalty obligation to Royalty Pharma, which is an accounting estimate of a 5.5% royalty already in obexelimab's margin, so counting it here would count it twice; leases of $1.5M; and the loan's exit fee of 1% to 2%. If FDA approval is not obtained by 30 Jun 2028 the loan is repaid in four quarterly instalments from 30 Sep 2028.",
+  "quarterlyOpexUSDm": 85.9,
+  "runwayGuidance": "5 Nov 2026: cash is expected to last into 2029, and with $75M from Royalty Pharma and $75M more from the loan, both tied to FDA approval in IgG4-related disease, at least through the second quarter of 2029. The presentation of 30 Nov 2026, after the lupus miss, repeats a runway into 2029. The going-concern doubt in the 10-K of 16 Mar 2026 came before the March and April 2026 financings.",
+  "ltmRevenueUSDm": 11,
+  "consensusPriceTargetUSD": 49.13,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 22 Dec 2026): 8 analysts, average target $49.13, range $44 to $59. Other data sites show averages from about $35 to $48 and look older. The $11.0M of revenue is licence income ($1.0M from Tenacia and $10.0M from Bristol Myers Squibb); Zenas has no product sales. Quarterly operating cost is Q3 2026 research and overhead ($58.5M and $27.4M), without $27.5M of licence milestones."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Left out because no filing gives both the size and the date: Bristol Myers Squibb (BMS) milestones on obexelimab in Japan and five other Asia-Pacific markets (up to about $69.5M development and regulatory and $70.0M sales, split not disclosed), Tenacia (up to about $85.0M for ZB005) and Zai Lab (up to about $117.0M for ZB001 and ZB011, of which $21.0M passes to Viridian). Royalty Pharma's further $75.0M on US approval in lupus is not counted, since the lupus Phase 2 missed and no trial is planned. The $75.0M on approval in IgG4-related disease is on the drug, not here. The engine taxes every line's profit at 21%; the company pays no income tax now (a net loss of $301.4M in nine months of 2026) and reports an accumulated deficit of $1,066.5M, and the tracker does not value tax losses.",
+ "thesis": {
+  "bull": [
+   "INDIGO, a placebo-controlled Phase 3 in 194 patients, met its primary endpoint (flare risk cut by 56%, p=0.0005) and all key secondary endpoints, and the FDA decision is due on 27 May 2027.",
+   "Obexelimab is injected at home once a week and quiets B cells without removing them; severe adverse events were rarer than on placebo (11.3% against 23.7%). The approved rival, Uplizna, is an infusion that depletes B cells.",
+   "The market is proving larger than expected: Uplizna sold $451M in Q3 2026 across its three uses, up 191% on a year earlier.",
+   "Cash and investments of $647.1M at 30 Sep 2026 are guided to last into 2029, about two years past the FDA date."
+  ],
+  "bear": [
+   "Uplizna cut flare risk by 87% in its own placebo trial against 56% for obexelimab. The trials were separate, but the gap is wide, and Uplizna is given twice a year and is already sold by Amgen.",
+   "Obexelimab missed in lupus on 30 Nov 2026 with no difference on the primary endpoint (42.0% against 41.3%, p=0.99), the second lupus Phase 2 miss for the drug.",
+   "Orelabrutinib is in Phase 3 in progressive multiple sclerosis without any disability data in that disease, and with two serious liver signals; on the model's inputs the line is worth less than nothing (-$32.1M).",
+   "The spending outside the drug lines is about $213M a year, and debt is $308.8M.",
+   "The composition patent on obexelimab ends in May 2028, before the launch is a year old; after that the drug leans on biologic exclusivity and use patents."
+  ],
+  "keyDebate": "Is IgG4-related disease big enough to carry the company, and how much of it can the second drug take? The market pays about $1,426M or more for the drugs. The model gets $627.3M from peak sales of $520M, a quarter of the patients on a branded drug; the price needs about $1,280M before the company's other spending and about $1,650M after it."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; the last 10-K came on 16 Mar 2026)",
+   "certainty": "estimated",
+   "event": "Annual report and full-year 2026 results, with cash at 31 Dec 2026 and any shares sold since November",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Cash above about $560M, the runway still into 2029, and a decision on lupus and relapsing multiple sclerosis.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123035/tm2628936d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "ZB021 (oral IL-17 inhibitor) multiple-dose Phase 1 complete; no line in the model",
+   "assetId": "",
+   "type": "Clinical update",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Once-daily dosing holds drug levels above target with no safety signal, so that the psoriatic arthritis Phase 2a can start in mid-2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132850/tm2630913d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-05-27",
+   "windowEnd": "2027-05-27",
+   "dateLabel": "27 May 2027 (PDUFA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on obexelimab in IgG4-related disease; approval brings $75.0M from Royalty Pharma and opens $75M more of loan, and costs $20.0M to Xencor",
+   "assetId": "obexelimab-igg4-related-disease",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Approval by the goal date for all adults with the disease, self-injection at home, no boxed warning and no comparative trial required first.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123035/tm2628936d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "ZB021 Phase 2a starts in psoriatic arthritis; no line in the model",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "First patient dosed on time with a date for the readout.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132850/tm2630913d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 or early 2028 (my estimate: validated in October 2026, a normal review of 12 to 15 months; the company gives no date)",
+   "certainty": "estimated",
+   "event": "European opinion and decision on obexelimab in IgG4-related disease; approval costs $15.0M to Xencor",
+   "assetId": "obexelimab-igg4-related-disease",
+   "type": "Regulatory decision",
+   "importance": "medium",
+   "posPct": 82,
+   "winLooksLike": "A positive opinion with orphan status kept.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123040/zbio-20260930x10q.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By end of 2027 (guided: in 2027)",
+   "certainty": "guided",
+   "event": "First human trials of ZB022 (oral TYK2 inhibitor) and ZB014 (longer-acting antibody) start; no line in the model. A regulatory step for ZB022 that the filing does not name triggers $20.0M to InnoCare",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Both start in 2027; ZB022 was first expected in 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123035/tm2628936d1_ex99-1.htm"
+  },
+  {
+   "date": "2028-06-28",
+   "windowEnd": "2028-06-28",
+   "dateLabel": "28 Jun 2028 (registry, estimated primary completion)",
+   "certainty": "estimated",
+   "event": "Rival: Sanofi's oral rilzabrutinib completes its Phase 3 in IgG4-related disease (RILIEF, 170 planned)",
+   "assetId": "obexelimab-igg4-related-disease",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For Zenas: a weaker flare result than obexelimab, or none. An effective pill would compete for the same patients who want to avoid infusions.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07190196"
+  },
+  {
+   "date": "2030-07-01",
+   "windowEnd": "2030-12-31",
+   "dateLabel": "2030 (guided; the registry puts primary completion of both trials in June 2030)",
+   "certainty": "guided",
+   "event": "Topline results of PriMroSe and Monarch, the two Phase 3 trials of orelabrutinib in progressive multiple sclerosis",
+   "assetId": "orelabrutinib-progressive-ms",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A clear slowing of confirmed disability in at least one trial, with no liver failure.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07299019"
+  }
+ ],
+ "assets": [
+  {
+   "id": "obexelimab-igg4-related-disease",
+   "modality": "monoclonal antibody (biologic)",
+   "stage": "Filed",
+   "econType": "owned",
+   "netMarginPct": 44,
+   "peakSalesUSDm": 520,
+   "launchYear": 2027.5,
+   "yearsToPeak": 6,
+   "loeYear": 2039.4,
+   "remainingDevCostUSDm": 91,
+   "milestonesUSDm": 75,
+   "posApprovalPct": 88,
+   "posNextCatalystPct": 88,
+   "posBaseRatePct": 90,
+   "drug": "obexelimab",
+   "brand": "none yet",
+   "codes": "ZB012 (from the registry's study numbers)",
+   "indication": "IgG4-related disease, adults",
+   "target": "CD19 and Fc gamma receptor IIb (FcγRIIb)",
+   "mechanism": "An antibody that binds CD19 on B cells and, with its tail, the inhibitory receptor FcγRIIb. Bringing the two together quiets the B cell without killing it. 250 mg under the skin once a week, self-injected.",
+   "stageDetail": "FDA licence application submitted in May 2026 and accepted in August 2026, goal date 27 May 2027. That is about 12 months from submission, which fits a standard review (my inference; no document read states the type of review). The European application was validated in October 2026 and BMS filed in Japan in August 2026; neither has a decision date. It rests on one Phase 3, INDIGO.",
+   "designations": "Orphan drug in the US and EU (EU/3/17/1962). No Breakthrough or Fast Track status found.",
+   "rights": "Zenas holds the world outside Japan, South Korea, Taiwan, Hong Kong, Singapore and Australia, which are BMS's. Zenas owes Xencor a tiered royalty from the mid-single digits to the mid-teens and Royalty Pharma 5.5% of its own worldwide sales. BMS pays a royalty: the 10-Q of 5 Nov 2026 says high single digits to low double digits; the earlier 10-K gave mid-teens to very low twenties in Japan and high single digits to low teens elsewhere. The later filing is used.",
+   "econNote": "My estimate; no cost of goods is disclosed. US (about 76% of sales): 100 less about 10 for making a weekly antibody, 25 for selling, 9.5 for Xencor and 5.5 for Royalty Pharma = 50. Europe (about 15%): 12, 35, 9.5 and 5.5 = 38. BMS territory (about 9%): a royalty of about 10%, less Xencor's share and 25% of the rest to Royalty Pharma, about 3 (my estimate; supply mark-up not counted). Weighted: 44% (45% in the draft, on its larger US share). Exact royalty tiers are not disclosed. Both royalties are here and nowhere else. The engine credits 40%, 60% and 80% of this margin in the first three calendar years on sale, which is the tracker's allowance for selling that runs ahead of sales; the spending estimate says how far that falls short.",
+   "peakSalesBasis": "The rival's price and sales are the anchor; the patient counts are the company's and the shares are my estimates. Uplizna (Amgen), approved for this disease in April 2025, is given by infusion twice a year after two starting doses. Its Medicare payment limit is $511.57 a mg in the fourth quarter of 2026 (an aggregator's copy of the CMS file; the file itself was not opened), so two 300 mg infusions a year are about $307,000, or about $290,000 without the 6% add-on, and the three of the first year about $460,000. It sold $91M in the first quarter of 2025, the last before that approval; $655M in 2025; and $262M, $335M and $451M in the first three quarters of 2026 (US $352M in the third), across three uses with no split. Quarterly sales are therefore about $360M higher than before this approval. How much of the rise is this disease is not disclosed, because Uplizna is also sold for myasthenia gravis and an older use, but it supports a large market for a branded drug. Obexelimab has no price yet. I take $230,000 net a year, a fifth below Uplizna for the rebates a self-injected second drug must give. Patients: the company counts about 25,000 diagnosed and treated in the US, of whom about 12,500 are eligible for maintenance (presentation of 30 Nov 2026; its 10-K of March said about 20,000 diagnosed). I take 55% of the 12,500 on a branded drug at peak, about 6,900, and a quarter of those on obexelimab, about 1,720. The second check cut that share from 30%. In separate trials 27% of patients flared within a year on obexelimab against 10% on Uplizna, with placebo rates close together (55% and 60%); Uplizna will have had more than two years alone; and a patient who is stable on two infusions a year has little reason to move to 52 injections. So obexelimab's patients must come mostly from new starts and from those who cannot or will not have an infusion that removes B cells. Home injection, fewer severe events than placebo and B cells left in place are what earn it a quarter; a sceptic would not give the weaker drug on flares more before any sales exist. US 1,720 x $230,000 = about $395M. Europe about 1,000 patients at $80,000 = $80M. BMS's markets about 1,000 at $45,000 = $45M (both my placeholders). Total $520M, about 3,720 patients. The company speaks of more than $1B in the US and a market of about $4B, which is every patient eligible for maintenance at about Uplizna's price. Against a larger figure: once two or three drugs compete, net prices fall, and an oral rival is in Phase 3. With the draft's 30% share ($600M, margin 45%): $14.14 and $8.17 after costs. With an equal share, half of the branded patients (about $915M, margin 47%): $20.53 and $14.41. Price a third lower ($347M): $9.45 and $3.70. $1,000M: $20.92 and $14.80.",
+   "currentAnnualSalesUSDm": 0,
+   "loeBasis": "Twelve years of US biologic exclusivity from approval on 27 May 2027 runs to about May 2039 (2039.4). The composition patent ends in May 2028, or May 2033 at most with a full extension; US orphan exclusivity ends about May 2034 and does not block other drugs. The patent on use in IgG4-related disease runs to June 2043 and one on the INDIGO data to January 2047, so a biosimilar might be held off longer; use patents are easier to avoid, so I do not count them. Medicare price-setting: a biologic can be chosen only 11 years after licensing, so no price would apply before about 2041, and a drug approved only for rare diseases is exempt. To 2043.4: $13.75 and $7.79 after costs.",
+   "posRationale": "Base rate for a filed drug about 90%. Up: a randomised, blinded Phase 3 with a clear result on flares and on every key secondary endpoint, clean safety and an accepted filing; the rival's registration trial, MITIGATE, was also a single placebo-controlled study, and a smaller one (135 patients). Down: one trial only; the company said in its 10-K, before filing, that the FDA had not agreed the plan was adequate and could ask for a comparative trial against an approved therapy; and the drug comes from a single contract manufacturer, WuXi Biologics, for a first-time applicant. Result 88%. The lupus miss does not bear on this use: a different disease with a different endpoint, and the flare result stands on its own. Next event: the decision itself, so the same figure. The figure is for approval, not for approval on the first goal date: a delay would push the launch back and could cost Royalty Pharma's $75.0M, which is due only if approval comes by a date that the filing redacts.",
+   "keyTrial": "INDIGO (NCT05662241): 194 patients, 97 an arm, 250 mg weekly or placebo for 52 weeks, then an open-label extension to February 2029 (registry estimate).",
+   "efficacy": "First flare needing rescue: hazard ratio 0.44 (95% CI 0.277 to 0.711), p=0.0005; flare-free 73.2% against 45.4%. The trial was sized for 0.376. Annual flare rate ratio 0.48 (p=0.0008). Complete remission 37.1% against 19.6% (p=0.0049). Mean rescue steroid 329.5 mg against 929.8 mg. In the extension about 93% stayed flare-free for 12 months, with no control arm.",
+   "safety": "Severe (grade 3 or higher) events 11.3% against 23.7% on placebo, serious events 10.3% against 18.6%, infections 53.6% against 62.9%. Moderate or worse allergic reactions 16.5% against 11.3%, joint pain 19.6% against 11.3% and diarrhoea 11.3% against 6.2%. One death, on placebo. Vaccine responses were kept in a small sub-study after a pause in dosing. The severe-event, infection and death figures come from a copy of the company release; the rest are in the journal abstract.",
+   "evidenceGaps": "Not found: price, cost of goods, review type, plans for an advisory committee, Uplizna's sales or patients in this disease. No head-to-head trial exists.",
+   "nextCatalyst": "FDA decision, 27 May 2027.",
+   "competition": "Uplizna (inebilizumab, Amgen), approved in April 2025, is the only approved drug: 300 mg by infusion on day 1, day 15 and then every six months. In its placebo trial (MITIGATE, 135 patients) the hazard ratio was 0.13 (95% CI 0.06 to 0.28), flares 10% against 60%, with more serious events than placebo (18% against 9%). Steroids and off-label rituximab are cheap. Sanofi's oral rilzabrutinib is in Phase 3 (completion June 2028).",
+   "categoryName": "IgG4-related disease",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Uplizna (inebilizumab, Amgen; approved); rilzabrutinib (Sanofi; Phase 3); rituximab off label; steroids.",
+   "risks": [
+    "Doctors choose the stronger flare control and twice-yearly dosing of Uplizna",
+    "The FDA asks for a comparative trial or delays over manufacturing",
+    "Payers force price competition or require Uplizna or rituximab first",
+    "An oral rival from about 2029",
+    "A biosimilar before 2039 if exclusivity law changes, or after it if the use patents fail"
+   ],
+   "sources": [
+    {
+     "name": "Zenas Q3 2026 results release (8-K Exhibit 99.1; FDA date, runway, Waltham dateline, website)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123035/tm2628936d1_ex99-1.htm"
+    },
+    {
+     "name": "Zenas INDIGO full-data release (Finviz copy; secondary source)",
+     "date": "2026.06.02",
+     "url": "https://finviz.com/news/359111/zenas-biopharma-announces-data-from-the-registrational-phase-3-indigo-trial-of-obexelimab-in-immunoglobulin-g4-related-disease-igg4-rd-simultaneously-presented-at-the-eular-2026-congress-and-published-in-the-new-england-journal-of-medicine"
+    },
+    {
+     "name": "Obexelimab for the Treatment of IgG4-Related Disease, NEJM (abstract on PubMed)",
+     "date": "2026.06.02",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42233621/"
+    },
+    {
+     "name": "Zenas INDIGO topline release (8-K Exhibit 99.1)",
+     "date": "2026.01.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926000402/tm261774d1_ex99-1.htm"
+    },
+    {
+     "name": "Zenas symposium release on the INDIGO extension (8-K Exhibit 99.1)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926115151/tm2627406d1_ex99-1.htm"
+    },
+    {
+     "name": "Zenas FY2025 Form 10-K (patents, markets, licences, trial designs)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926027964/zbio-20251231x10k.htm"
+    },
+    {
+     "name": "Zenas Q3 2026 Form 10-Q (balance sheet, shares at 30 Oct 2026, debt, licences, costs by programme; notes read as R pages in the same folder)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123040/zbio-20260930x10q.htm"
+    },
+    {
+     "name": "Zenas company presentation (8-K Exhibit 99.2; patient counts, launch team, SunStone detail)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05662241 (INDIGO; study number ZB012-03-001)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05662241"
+    },
+    {
+     "name": "Inebilizumab for Treatment of IgG4-Related Disease (MITIGATE), NEJM 2025;392:1168-1177, doi 10.1056/NEJMoa2409712 (abstract on PubMed, opened 22 Dec 2026)",
+     "date": "2025.03.27",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39541094/"
+    },
+    {
+     "name": "Amgen Q3 2026 results release (Uplizna sales; day as on a copy of the release)",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Amgen Q4 and full-year 2025 results release (Uplizna sales by quarter of 2025; day approximate)",
+     "date": "2026.02.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "PayerPrice lookup of the Medicare payment limit for J1823, Uplizna (an aggregator's copy of the CMS Part B file, opened 22 Dec 2026; secondary source; the CMS file itself was not opened)",
+     "date": "2026.12.22",
+     "url": "https://payerprice.com/medicare-fee-schedule-lookup?codes=J1823"
+    },
+    {
+     "name": "Zenas 8-K: Royalty Pharma agreement",
+     "date": "2025.09.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465925085982/tm2524961d1_8k.htm"
+    },
+    {
+     "name": "Xencor Q3 2026 Form 10-Q (obexelimab milestones received; filing day not seen)",
+     "date": "2026.11.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326732/000132673226000063/xncr-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07190196 (RILIEF, rilzabrutinib in IgG4-related disease)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07190196"
+    }
+   ]
+  },
+  {
+   "id": "orelabrutinib-progressive-ms",
+   "modality": "small molecule (oral)",
+   "stage": "Phase 3",
+   "econType": "owned",
+   "netMarginPct": 49,
+   "peakSalesUSDm": 1000,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2039.7,
+   "remainingDevCostUSDm": 330,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 35,
+   "posNextCatalystPct": 50,
+   "posBaseRatePct": 60,
+   "drug": "orelabrutinib",
+   "brand": "none outside China",
+   "codes": "ZB020 (from the registry's study numbers)",
+   "indication": "Progressive multiple sclerosis (primary progressive, and secondary progressive without relapses)",
+   "target": "Bruton's tyrosine kinase (BTK)",
+   "mechanism": "A pill that blocks BTK, an enzyme in B cells and in the brain's own immune cells. The aim is to slow the smouldering inflammation behind steady disability, which drugs that act mainly in the blood reach poorly. 80 mg once a day.",
+   "stageDetail": "Two placebo-controlled Phase 3 trials are recruiting: PriMroSe (NCT07067463, primary progressive, 705 planned) and Monarch (NCT07299019, secondary progressive without active disease, 990 planned). Both have a registry start of 23 Mar 2026 and primary completion in June 2030; the company dates the start of PriMroSe to September 2025. Topline is guided for 2030.",
+   "designations": "None found.",
+   "rights": "Licensed from InnoCare in October 2025: multiple sclerosis worldwide, other non-cancer uses outside greater China and Southeast Asia. Zenas owes royalties from the high single digits to the high teens and up to $723.0M of milestones, split not disclosed. $60.0M and 7,000,000 shares have been paid for orelabrutinib and its sister compounds, besides $20.0M for ZB021.",
+   "econNote": "My estimate. US (about 78% of sales): 100 less 5 for making a pill, 30 for selling to neurologists and 13 for InnoCare = 52. Elsewhere about 40. Weighted: 49%. InnoCare's milestones, up to $723.0M, are in neither the margin nor the cost: the filings give no split, and the tracker counts only what a filing sizes. They would come off this drug's value if it succeeded. The draft's guess of $60M on approvals, at 35%, would take about $16M off the line.",
+   "peakSalesBasis": "My estimate, if the drug is approved. The company counts about 150,000 to 185,000 diagnosed US patients in the two groups. I take about 13,000 on orelabrutinib, 8% of about 165,000, because many are too old or too disabled for a label like the trials' and rivals will be ahead. Net price about $60,000 a year, about 30% below the list price of Ocrevus, the only drug approved in the US for primary progressive disease ($86,857 a year as of January 2026, per the National MS Society). US about $780M; elsewhere about $220M (about 15,000 patients at $15,000). Total $1,000M. The company speaks of a US opportunity of more than $12B. No published forecast was found. At twice the peak: $15.39 and $9.38 after costs.",
+   "currentAnnualSalesUSDm": 0,
+   "loeBasis": "An assumption, stated as one: the composition patent ends in September 2034, and I add the full five years of patent term extension, to September 2039 (2039.7). The extension cannot be applied for until approval. Five years is the legal maximum, and a drug with trials as long as these would normally earn it (my inference; the US start date that counts was not checked). Two patents on the solid form of the drug (September and October 2039) end at about the same time and would stand behind it, and the patent on use in multiple sclerosis runs to November 2043. Without the extension, and if the solid-form patents did not hold, five years of new-chemical exclusivity from a 2032 approval would end in 2037: the line would then be worth -$123.8M and the company $11.26 and $5.40 after costs. To 2043.9, on the use patent: $13.81 and $7.85. Launch 2032: topline in the second half of 2030, filing in 2031 and a standard review; that is the early end, and a few months later is as likely. Medicare price-setting could start about nine years after approval, after the modelled end.",
+   "posRationale": "Base rate for Phase 3 about 60%. The odds rest on the record of this drug class in progressive disease, because orelabrutinib has no disability data of its own: its only multiple sclerosis result is on brain scans in relapsing disease. That record is mixed. For: tolebrutinib slowed disability in secondary progressive disease without relapses (6-month progression 22.6% against 30.7%) and was approved for it in Europe in June 2026; fenebrutinib was no worse than Ocrevus in primary progressive disease (hazard ratio 0.88, 95% CI 0.75 to 1.03). Against: tolebrutinib missed in primary progressive disease and is not being filed there; the FDA refused it in secondary progressive disease in December 2025, after a positive trial, and Sanofi's release gives no reason; and the class has harmed the liver. Orelabrutinib had two cases that met the test for drug-caused liver injury (Hy's Law), and the FDA put a partial hold on its relapsing trial; no statement was found that the hold was lifted, though the FDA cleared the Phase 3 protocols with extra monitoring. My steps: about 50% that at least one of the two trials shows a clear effect (two chances, but one drug and one class, so not independent), and about 70% that a positive result then wins FDA approval with a usable label. 50% x 70% = 35% for approval in at least one form. Next event: topline in 2030, 50%. The second check raised that from 38%, which beside 35% for approval implied that approval was almost certain after a good result.",
+   "keyTrial": "PriMroSe: 80 mg daily against placebo, primary endpoint 12-week composite confirmed disability progression. Monarch: 80 mg daily against placebo, 24-week confirmed progression. More than 300 sites each; liver tests every week for the first 12 weeks.",
+   "efficacy": "Phase 2 in relapsing disease (158 randomised): at 80 mg daily new brain lesions fell 90.4% against placebo at week 12. No disability data in progressive disease.",
+   "safety": "Two Hy's Law cases, one in multiple sclerosis and one in lupus, both resolved after stopping. The FDA cleared the Phase 3 protocols with extra monitoring.",
+   "evidenceGaps": "Not found: whether the partial hold was lifted, the cost of the trials, the split of InnoCare's milestones, any peak sales forecast.",
+   "nextCatalyst": "Phase 3 topline, 2030.",
+   "competition": "Ocrevus is the only drug approved in the US for primary progressive disease; none is approved there for secondary progressive disease without relapses. Tolebrutinib (Cenrifki, Sanofi) has been approved in Europe since June 2026 and was refused by the FDA in December 2025. Fenebrutinib (Roche) is under FDA priority review for relapsing and primary progressive disease. Sanofi's frexalimab (completion March 2028) and Novartis's remibrutinib (December 2030) are in Phase 3 in secondary progressive disease.",
+   "categoryName": "Progressive multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Ocrevus (Roche); tolebrutinib (Sanofi); fenebrutinib (Roche; filed); remibrutinib (Novartis; Phase 3); frexalimab (Sanofi; Phase 3).",
+   "risks": [
+    "Liver injury stops the trials or narrows the label",
+    "No effect on disability",
+    "Three BTK inhibitors may reach the market first",
+    "A short patent life after a 2032 launch, which leans on an extension not yet granted",
+    "The company pays about $330M for the trials before it knows, and owes InnoCare milestones that are not sized"
+   ],
+   "sources": [
+    {
+     "name": "Zenas FY2025 Form 10-K (patents, markets, licences, trial designs)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926027964/zbio-20251231x10k.htm"
+    },
+    {
+     "name": "Zenas Q3 2026 Form 10-Q (balance sheet, shares at 30 Oct 2026, debt, licences, costs by programme; notes read as R pages in the same folder)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123040/zbio-20260930x10q.htm"
+    },
+    {
+     "name": "Zenas company presentation (8-K Exhibit 99.2; patient counts, launch team, SunStone detail)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07067463 (PriMroSe; study number ZB020-03-001)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07067463"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07299019 (Monarch; study number ZB020-03-002)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07299019"
+    },
+    {
+     "name": "Zenas prospectus supplement for the $200M at-the-market programme (424B5; shares issued after 30 Sep 2026)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123876/tm2629107-1_424b5.htm"
+    },
+    {
+     "name": "EMA: Cenrifki (tolebrutinib) in secondary progressive MS",
+     "date": "2026.12.22",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
+    },
+    {
+     "name": "Roche release: FDA priority review of fenebrutinib in relapsing and primary progressive MS",
+     "date": "2026.09.30",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-09-30"
+    },
+    {
+     "name": "Sanofi release: FDA complete response letter for tolebrutinib in non-relapsing secondary progressive MS (opened 22 Dec 2026)",
+     "date": "2025.12.24",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-12-24-06-00-00-3210238"
+    },
+    {
+     "name": "Multiple Sclerosis News Today: FDA denies tolebrutinib; its trial in primary progressive MS missed (trade press, opened 22 Dec 2026; secondary source)",
+     "date": "2025.12.29",
+     "url": "https://multiplesclerosisnewstoday.com/news-posts/2025/12/29/fda-denies-tolebrutinib-approval-nonrelapsing-progressive-ms/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06141486 (frexalimab in secondary progressive MS)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06141486"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07225504 (remibrutinib in secondary progressive MS)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07225504"
+    },
+    {
+     "name": "National MS Society letter to the Oregon Prescription Drug Affordability Board: annual price of Ocrevus $86,857 as of January 2026 (opened 22 Dec 2026)",
+     "date": "2026.05.01",
+     "url": "https://dfr.oregon.gov/pdab/Documents/Letters/National-MS-Society-Ocrevus-20260505.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zenas Q3 2026 Form 10-Q (balance sheet, shares at 30 Oct 2026, debt, licences, costs by programme; notes read as R pages in the same folder)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123040/zbio-20260930x10q.htm"
+  },
+  {
+   "name": "Zenas Q3 2026 results release (8-K Exhibit 99.1; FDA date, runway, Waltham dateline, website)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123035/tm2628936d1_ex99-1.htm"
+  },
+  {
+   "name": "Zenas prospectus supplement for the $200M at-the-market programme (424B5; shares issued after 30 Sep 2026)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926123876/tm2629107-1_424b5.htm"
+  },
+  {
+   "name": "Zenas FY2025 Form 10-K (patents, markets, licences, trial designs)",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926027964/zbio-20251231x10k.htm"
+  },
+  {
+   "name": "Zenas SunStone topline release (8-K Exhibit 99.1)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-1.htm"
+  },
+  {
+   "name": "Zenas company presentation (8-K Exhibit 99.2; patient counts, launch team, SunStone detail)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-2.htm"
+  },
+  {
+   "name": "Zenas ZB021 Phase 1 release (8-K Exhibit 99.1)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132850/tm2630913d1_ex99-1.htm"
+  },
+  {
+   "name": "Zenas INDIGO topline release (8-K Exhibit 99.1)",
+   "date": "2026.01.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926000402/tm261774d1_ex99-1.htm"
+  },
+  {
+   "name": "Zenas INDIGO full-data release (Finviz copy; secondary source)",
+   "date": "2026.06.02",
+   "url": "https://finviz.com/news/359111/zenas-biopharma-announces-data-from-the-registrational-phase-3-indigo-trial-of-obexelimab-in-immunoglobulin-g4-related-disease-igg4-rd-simultaneously-presented-at-the-eular-2026-congress-and-published-in-the-new-england-journal-of-medicine"
+  },
+  {
+   "name": "Obexelimab for the Treatment of IgG4-Related Disease, NEJM (abstract on PubMed)",
+   "date": "2026.06.02",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42233621/"
+  },
+  {
+   "name": "Zenas symposium release on the INDIGO extension (8-K Exhibit 99.1)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926115151/tm2627406d1_ex99-1.htm"
+  },
+  {
+   "name": "Inebilizumab for Treatment of IgG4-Related Disease (MITIGATE), NEJM 2025;392:1168-1177, doi 10.1056/NEJMoa2409712 (abstract on PubMed, opened 22 Dec 2026)",
+   "date": "2025.03.27",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39541094/"
+  },
+  {
+   "name": "Amgen Q3 2026 results release (Uplizna sales; day as on a copy of the release)",
+   "date": "2026.11.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Amgen Q4 and full-year 2025 results release (Uplizna sales by quarter of 2025; day approximate)",
+   "date": "2026.02.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "PayerPrice lookup of the Medicare payment limit for J1823, Uplizna (an aggregator's copy of the CMS Part B file, opened 22 Dec 2026; secondary source; the CMS file itself was not opened)",
+   "date": "2026.12.22",
+   "url": "https://payerprice.com/medicare-fee-schedule-lookup?codes=J1823"
+  },
+  {
+   "name": "StockAnalysis: analyst targets for ZBIO (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/zbio/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for ZBIO (secondary source; read again by the second check)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZBIO?range=1y&interval=1d"
+  },
+  {
+   "name": "Zenas 8-K: Royalty Pharma agreement",
+   "date": "2025.09.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465925085982/tm2524961d1_8k.htm"
+  },
+  {
+   "name": "Xencor Q3 2026 Form 10-Q (obexelimab milestones received; filing day not seen)",
+   "date": "2026.11.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326732/000132673226000063/xncr-20260930.htm"
+  },
+  {
+   "name": "Pharmakon loan agreement of 14 Mar 2026 (10-Q exhibit)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926059735/zbio-20260331xex10d3.htm"
+  },
+  {
+   "name": "Zenas resale registration for InnoCare's 7,000,000 shares (S-3ASR)",
+   "date": "2026.09.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926107108/tm2624811-1_s3asr.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05662241 (INDIGO; study number ZB012-03-001)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05662241"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06559163 (SunStone)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06559163"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06564311 (MoonStone)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06564311"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07067463 (PriMroSe; study number ZB020-03-001)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07067463"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07299019 (Monarch; study number ZB020-03-002)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07299019"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07190196 (RILIEF, rilzabrutinib in IgG4-related disease)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07190196"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06141486 (frexalimab in secondary progressive MS)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06141486"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07225504 (remibrutinib in secondary progressive MS)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07225504"
+  },
+  {
+   "name": "EMA: Cenrifki (tolebrutinib) in secondary progressive MS",
+   "date": "2026.12.22",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
+  },
+  {
+   "name": "Roche release: FDA priority review of fenebrutinib in relapsing and primary progressive MS",
+   "date": "2026.09.30",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-09-30"
+  },
+  {
+   "name": "Sanofi release: FDA complete response letter for tolebrutinib in non-relapsing secondary progressive MS (opened 22 Dec 2026)",
+   "date": "2025.12.24",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-12-24-06-00-00-3210238"
+  },
+  {
+   "name": "Multiple Sclerosis News Today: FDA denies tolebrutinib; its trial in primary progressive MS missed (trade press, opened 22 Dec 2026; secondary source)",
+   "date": "2025.12.29",
+   "url": "https://multiplesclerosisnewstoday.com/news-posts/2025/12/29/fda-denies-tolebrutinib-approval-nonrelapsing-progressive-ms/"
+  },
+  {
+   "name": "National MS Society letter to the Oregon Prescription Drug Affordability Board: annual price of Ocrevus $86,857 as of January 2026 (opened 22 Dec 2026)",
+   "date": "2026.05.01",
+   "url": "https://dfr.oregon.gov/pdab/Documents/Letters/National-MS-Society-Ocrevus-20260505.pdf"
+  }
+ ],
+ "researchNotes": "Researched on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov, with a few searches for prices and analyst targets. SEC documents were read through a page-fetch tool that returns extracts, so wording should be checked before it is quoted. The main figures were opened again at the source by a second researcher the same day; its corrections are applied. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $25.89, the 21 Dec 2026 close): obexelimab in IgG4-related disease $627.3M, orelabrutinib in progressive multiple sclerosis -$32.1M (sales worth $614.5M if approved, at 35%, less $247.2M of development); drug lines $595.2M, plus cash $641.8M, less debt $308.8M = $928.2M, $12.49 per diluted share (-52%). After costs $6.58 (-75%); stress test $6.23 (-76%); both $0.84 (-97%).\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, and sources opened for the check: the company's releases of 5 Nov and 30 Nov 2026, the MITIGATE paper on PubMed, Sanofi's release of 24 Dec 2025, a trade report on tolebrutinib, the National MS Society's price letter, a lookup of the Medicare payment file and the price history). Changed: (1) Obexelimab in relapsing multiple sclerosis has no line any more. The draft valued it as if a partner paid for Phase 3, and no partner exists; a line may not assume a deal that has not been signed, and the company has committed to no further trial. (2) IgG4-related disease: obexelimab's share of branded patients 30% to 25%, so peak sales $600M to $520M and the margin 45% to 44% on the new mix; the reasons are beside the input. (3) Orelabrutinib: the cost fell from $350M to $330M, because the draft added $60M of approval milestones to InnoCare (at 35%) that no filing sizes; and the odds of a good topline rose from 38% to 50% with approval kept at 35%, since the FDA refused tolebrutinib after a positive trial. (4) Yearly spending $228M to $213M: selling after launch ($32M a year in the draft) is left to the drug's margin, as the tracker's rule and its enGene record have it, and $17M a year of research stock pay that the draft's parts left out is added. (5) The raise $75M to $85M, on a cash schedule rebuilt with selling after launch in it. (6) Shares and cash: the count moves to the latest that filings support (67.82M to 67.95M basic, 74.22M to 74.29M diluted), with the $2.2M those option shares brought ($639.6M to $641.8M). (7) Removed: two analyst forecasts and a trade-press remark seen only as search extracts (Visible Alpha, Wedbush, BioPharma Dive), a second and lower Ocrevus price, and two drug codes found in no document read. With those changes: model value $14.01 to $12.49 a share; after costs $7.56 to $6.58; stress test $6.83 to $6.23; stress test after costs $0.86 to $0.84. Kept after checking: 88% for a filed drug; the $75.0M from Royalty Pharma on the drug and Xencor's $20.0M and $15.0M in its costs, each once and at the odds; cash on the reported footing; debt at principal ($230.0M of notes, whose shares are not also counted, and the $78.8M loan), with the royalty liability left out because the 5.5% is in the margin; launch in mid-2027 and exclusivity to May 2039; orelabrutinib's 35%, its $1,000M and its 2039.7, which is an assumed patent extension; the end of spending at 2029.5; the verdict and both grades. Confirmed at the source in this check: Waltham and the website (release of 5 Nov 2026); MITIGATE's figures (PubMed); the FDA's refusal of tolebrutinib (Sanofi's release, which gives no reason); the Ocrevus price of $86,857; Uplizna's payment limit, on a second aggregator's page; and the share prices quoted. Not confirmed from a primary source: Uplizna's price in the CMS file itself and its sales by use; INDIGO's severe events, infections and deaths (a reposted release); the miss of tolebrutinib in primary progressive disease (trade press); whether the FDA's partial hold on orelabrutinib was lifted; the type of FDA review; the date by which approval must come for Royalty Pharma's $75.0M (redacted); shares sold since 6 Nov 2026; the new-hire awards of November and December 2026 (reposted releases). One point is not settled across the tracker: the Palvella and Achieve records charge selling after launch beyond the margin, and the enGene, Celldex, Bicycle and Avalo records leave it to the margin. This record follows the second group and gives the figure both ways in the spending estimate.\n\nWHAT THE MARKET PAYS FOR. Market value $1,759.2M on basic shares, $1,923.4M diluted; plus debt $308.8M, less cash $641.8M = $1,426M to $1,590M. The model has $595.2M of drug value against that, and $479.7M of other spending to come. The shares closed 52% lower at $16.61 on 5 Jan 2026, the day INDIGO's 56% cut in flares was reported, and recovered to $32.27 on 30 Jul 2026. The lupus miss of 30 Nov 2026 took only 5% off that day. They then moved between $22.53 and $27.37; no company news was found for those moves.\n\nSENSITIVITIES (model value per share, then after costs). IgG4-related disease approved for certain $13.75 and $7.79; refused $3.27 and -$1.51, with the yearly spending unchanged, though a refusal would cut it. Orelabrutinib certain $17.87 and $11.80; failing after the trials are paid for $9.60 and $3.83; if it had no line at all, neither value nor cost, $12.93 and $6.99. IgG4 price a third lower $9.45 and $3.70; the draft's 30% share $14.14 and $8.17; an equal share with Uplizna $20.53 and $14.41. The model value equals the price at IgG4 peak sales of about $1,280M ($1,130M with approval certain); the value after costs does at about $1,650M. On orelabrutinib alone the price needs peak sales of about $5,630M. Every approval certain $19.13 and $13.04, still below the price. Discount rate 10.5%, which is also the tracker's rate for a company selling at a loss, $13.90 and $7.83; 13.5% $11.29 and $5.53. Yearly spending 20% higher $5.40 after costs, 20% lower $7.76. No raise $6.04; a raise of $200M $7.18. IgG4 launch a year later, with exclusivity and spending a year longer, $11.53 and $3.82. IgG4 margin 40% $11.66 and $5.78. Orelabrutinib odds 50% $13.73 and $7.77; without the assumed patent extension $11.26 and $5.40.\n\nORELABRUTINIB IS WORTH LESS THAN NOTHING ON THESE INPUTS. Sales worth $614.5M if approved, at 35%, come to $215.1M; the two trials cost $247.2M in today's money and are paid whatever they show. The line is -$32.1M, and if the programme ended there the company would be worth more without it: $12.93 a share with no line against $12.49. The line pays only above odds of about 40%, or with a much larger market. It is in the model because the trials are recruiting and the plan spends the money. The $330M is my estimate: 1,695 patients in two placebo-controlled trials that run about four years at more than 300 sites each, with weekly liver tests at first, at about $190,000 a patient ($322M), plus filing. No budget is disclosed. The direct cost was $12.9M in Q3 2026 ($34.2M in nine months) while recruitment was starting; $330M spread to mid-2030 is about $90M a year, which fits two trials at full enrolment. $100M more or less moves the value by about $1.01 a share.\n\nCONVERTIBLE NOTES. Carried at $230.0M of principal, because the price is below the conversion price of about $26.50, and their 8.68M shares are not counted. If they were shares and not debt, the value would be $13.96 and $8.57 after costs. Holders would convert only above $26.50, which the model value does not reach even with every approval certain. The notes are worth more than their principal because of the right to convert: fair value was about $301.1M at 30 Sep 2026, about $71M more than is counted here.\n\nNOTHING COUNTED TWICE. Xencor's and Royalty Pharma's royalties are in obexelimab's margin only; the $99.2M royalty liability is not in debt. On approval Royalty Pharma pays Zenas $75.0M (milestones on the drug, at 88% odds) and Zenas pays Xencor $20.0M (US) and $15.0M (Europe), entered in the drug's costs at the same odds: 35 x 0.88 = $31M, plus $60M for the INDIGO extension, the pen, manufacturing and filing work (my estimate) = $91M. The engine pays half of a milestone at launch and half at peak sales, so the $75.0M is understated by about $14M after tax, $0.17 a share after odds. The $75M of extra loan is debt and not income. The $7.5M owed to Xencor for the European filing is off the cash and nowhere else. Xencor's and InnoCare's sales milestones (up to $385.0M and an undisclosed part of $723.0M) are not counted, nor are the BMS milestones Zenas may receive, nor Xencor's other regulatory payments (about $20M of the $55.0M left is for steps that are not sized). Selling cost is in the margin after launch and in the yearly spending before it, not in both.\n\nRELAPSING MULTIPLE SCLEROSIS: NO LINE. MoonStone (Phase 2, 93 planned) met its primary endpoint: new contrast-enhancing brain lesions fell 95% against placebo at week 12 (adjusted mean 0.01 against 0.23, p=0.0009), held to week 24. But no Phase 3 is committed. The 10-K of March 2026 says the company will weigh the changing treatment landscape and its capital before deciding, and the releases of 5 Nov and 30 Nov 2026 say nothing of a next trial or a partner. The tracker gives a line only to a drug in, or about to start, a trial meant to support approval, and a line may not assume a deal that has not been signed, so this use is text only. What a partnership would add: if a partner paid for Phase 3 and sold the drug (peak sales of about $700M from about 14,000 patients at $50,000 net, a royalty of about 22% less the 15 points owed to Xencor and Royalty Pharma, 10% odds, launch 2032.5; all my estimates, with no upfront payment), the line would be worth $6.8M, $0.09 a share. If Zenas paid about $350M itself and kept the product at a 45% margin, the line would be worth -$79.4M: on these odds, paying for it alone would lose value. A weekly injection would compete with Ocrevus twice a year and Kesimpta once a month, and biologic exclusivity runs from the first approval of the product, so it would end in May 2039 for this use too.\n\nLUPUS. SunStone (190 patients) missed on BICLA: 42.0% against 41.3%, p=0.99. SRI-4, a secondary measure, leaned to the drug (60.5% against 47.5%, nominal p=0.12). An earlier Phase 2 run by Xencor missed too, and no trial is committed, so there is no line. The miss removes the largest of the later uses and puts Royalty Pharma's $75.0M for lupus out of reach for now. It says little about IgG4-related disease, where a Phase 3 has already worked, and is a mild caution for multiple sclerosis, where the measure is a brain scan and the B-cell link is proven. Warm autoimmune haemolytic anaemia and rheumatoid arthritis are not being taken forward. ZB021, ZB022 and ZB014 are text only; their cost is in the yearly spending.\n\nDIFFERENCES FROM THE FIRST-PASS ROW (26 Nov 2026). Cash $641.8M against $585M, which left out long-term investments; debt $308.8M at principal against $301M of carrying values and leases; lupus removed (it had $1,500M of peak sales at 20%); orelabrutinib moved from relapsing disease, launch 2030, 45%, to progressive disease, launch 2032, 35%, with peak sales kept at $1,000M; IgG4 peak $520M against $600M, odds kept at 88%, margin 44% against 50% (Royalty Pharma's 5.5% was missing), exclusivity 2039.4 against 2038; diluted shares in place of basic.\n\nOTHER RECORDS. The Viridian and Zai Lab records mention Zenas only for the thyroid eye disease antibodies in China, not valued here. The Zai Lab record speaks of mid-teen royalties; the Zenas 10-Q gives Zenas low to mid single digits, and the difference is probably the part that passes to Viridian (my inference). TG Therapeutics' record uses $200,000 net for a one-time cell therapy in progressive multiple sclerosis, not comparable with a daily pill. The myasthenia gravis comparison gives the same $451M for Uplizna in Q3 2026.\n\nNOT FOUND. Obexelimab's price and cost of goods; Uplizna's sales in this disease; exact royalty tiers; whether the hold on orelabrutinib was lifted; shares sold since 6 Nov 2026; why the BMS royalty range differs between two filings; any published sales forecast that could be opened. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: $12.49 a share against $25.89, and $6.58 after costs. The price rests on the view that IgG4-related disease is a market of several billion dollars, which Uplizna's fast growth supports, and that Zenas takes a large part of it. The shares halved in January 2026 on INDIGO and have recovered part of the loss.",
+  "marketFears": [
+   "Uplizna controls flares better and is dosed twice a year",
+   "After the lupus miss the company is close to a one-use story until 2030",
+   "Heavy spending on trials in progressive multiple sclerosis with a class that has a liver problem",
+   "Debt that falls due from 2028 if approval slips"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision in IgG4-related disease",
+    "date": "2027-05-27"
+   },
+   {
+    "event": "First full quarters of US sales (my estimate)",
+    "date": "2028-02-28"
+   },
+   {
+    "event": "Rilzabrutinib Phase 3 completion, the oral rival",
+    "date": "2028-06-28"
+   },
+   {
+    "event": "Orelabrutinib Phase 3 topline (guided 2030)",
+    "date": "2030-07-01"
+   }
+  ],
+  "trapRisks": [
+   "A refusal: the model value falls to $3.27 a share and the loan is repaid from September 2028.",
+   "Approval alone does not close the gap: with it certain the value is $13.75, $7.79 after costs.",
+   "A slow launch against Amgen, which already has the prescribers.",
+   "New shares sold under the $200M programme, and up to 7,000,000 shares that InnoCare can sell."
+  ],
+  "financing": "Cash and investments $647.1M at 30 Sep 2026; debt $308.8M. Operations used $58.0M in Q3 2026 and licence milestones $27.5M more. Raised in 2026: about $71M and $48M through the at-the-market programme, about $108M in share sales at $20.00, $230.0M of convertible notes and $75.0M of loan. A new $200M at-the-market programme opened on 6 Nov 2026. The company says its cash lasts into 2029. On the model's inputs it falls about $85M short by mid-2029, most of which the further $75M of loan tied to approval could cover instead of new shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The price of $25.89 is above the model value ($12.49), the value after costs ($6.58), the stress test ($6.23) and both together ($0.84). It stays above the model value even with every approval certain ($19.13). Only a much larger market changes that: IgG4 peak sales of about $1,280M, or $1,650M after costs, against $520M here. Even an equal share with Uplizna at the price assumed here gives $20.53; the price needs that and more: more of the eligible patients on a branded drug, a price nearer Uplizna's, or orelabrutinib working."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "obexelimab, IgG4-related disease",
+  "reason": "Obexelimab has a positive controlled Phase 3 and could be protected to 2039 by biologic exclusivity, but it is not approved, its composition patent ends in May 2028, a stronger rival is on the market and the wider uses have missed or have no next trial. Orelabrutinib has no disability data in progressive multiple sclerosis. About 15 points of obexelimab's sales go to Xencor and Royalty Pharma.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Uplizna's stronger flare result",
+   "An oral rival, rilzabrutinib",
+   "Reliance on biologic exclusivity and use patents after May 2028"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 213,
+  "untilYear": 2029.5,
+  "raiseUSDm": 85,
+  "_checkNote": "Changed by the second check of 22 Dec 2026: the yearly figure from $228M to $213M and the raise from $75M to $85M; the end year, 2029.5, follows the tracker's rule (the lead drug's modelled launch plus two years) and is kept. Out: $32M a year of selling after launch, net of what the margin allows. The tracker's rule charges selling before launch and leaves selling after launch to the drug's margin, as the enGene, Celldex, Bicycle and Avalo records do (the Palvella and Achieve records charge it); it stays in the cash schedule behind the raise, and the text gives the value with it charged. In: $17M a year of research stock pay. The 10-Q's table of research by programme is shown without stock pay ($22.6M + $12.9M + $2.0M + $16.7M, plus $4.3M of stock pay, is the $58.5M reported), so the draft's parts held only the overhead's share: they came to $155M at the Q3 rate where its own cross-check gave $173M. The draft also took $35M of stock pay off for the cash schedule when its parts held about $23M, so its cash costs were about $12M a year light. Checked and kept: overhead without the $7.3M of one-off awards; no development of a modelled drug in the figure; the ZB022 payment and the 2027 trials as estimates of dated plans; no selling cost in both the margin and this figure. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026 with debt service in it, and it is a little harsher than the company's own statement.",
+  "annualBasis": "From the Q3 2026 accounts, at that quarter's rate. (1) Overhead: $27.4M, less about $7.3M of one-off award charges for departing staff = about $20.1M a quarter, $80M a year; it holds about $23M a year of stock pay and the first hires for the launch. (2) Research not tied to a programme: $16.7M a quarter, $67M a year. The accounts show it without stock pay. It includes the company's own scientists on the modelled drugs, whose development figures here are outside costs only. (3) Research stock pay: $4.3M a quarter, $17M a year. (4) Other programmes: $2.0M a quarter, $8M a year, plus about $17M a year for the ZB021 Phase 2a and the first trials of ZB022 and ZB014 planned for 2027 (my estimate) = $25M. (5) The $20.0M step payment to InnoCare on ZB022, about $8M a year over the 2.6 years (its trigger is not disclosed; I assume it falls due with the first trial in 2027). (6) Closing SunStone and MoonStone, about $15M, $6M a year (my estimate). (7) Selling before launch beyond what overhead holds, to May 2027, about $25M, $10M a year (my estimate). Total 80 + 67 + 17 + 25 + 8 + 6 + 10 = $213M. Cross-check: Q3 research and overhead of $85.9M is $344M a year; less the direct cost of the two modelled drugs ($142M) and the one-off awards ($29M) it is $173M, which is items 1 to 3 and the $8M; the other $41M is new or one-off. Not in this figure, by the tracker's rule: the development of the modelled drugs, and selling after launch, which is left to the drug's margin. That is light for a first launch. The field team of 65 (45 sales staff, 14 in market access and 6 nurse educators) with marketing and patient support costs about $70M a year (my estimate), $140M to mid-2029, while the model's first sales ($39M in 2028, $135M in 2029) leave room for about $41M at the stepped margin. The draft charged the gap at 88% odds; on these inputs that is about $33M a year, and with it the value after costs would be $5.66. Stock pay, about $40M a year without the one-off part, is a cost here; without it the value after costs is $7.69. Interest is left out on both sides: in Q3 2026 the cash earned $5.8M and the loan and notes cost $3.8M, and the first will shrink as cash is spent.",
+  "untilBasis": "Obexelimab in IgG4-related disease carries the most value and is modelled to launch in mid-2027 (2027.5); the tracker charges these costs for two years after that, to 2029.5, 2.6 years from the valuation date. The company would probably still be losing money then, since orelabrutinib's trials run to 2030, so the cut-off is not harsh.",
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to mid-2029, 2.75 years, if obexelimab is approved. It counts all the cash the plan needs, including selling after launch, which the yearly figure leaves to the drug's margin. Out: running costs in cash, $133M a year (overhead without stock pay $14.4M a quarter, research not tied to a programme $16.7M, other programmes $2.0M) x 2.75 = $365M; the new and one-off items of the yearly figure (new trials $44M, the ZB022 payment $20M, closing two trials $15M, launch preparation $25M), $104M; obexelimab's remaining costs with Xencor's two approval payments in full, $95M; orelabrutinib to mid-2029, about $190M of its $330M; selling after launch, about $60M a year beyond what overhead already holds, $120M. Total $874M. In: cash $641.8M; $75.0M from Royalty Pharma on approval; gross profit on the model's first sales (about $95M to mid-2029, less a quarter for making the drug and the two royalties), about $71M. Total $788M. Shortfall about $86M, entered as $85M. Debt service to mid-2029 (the notes' 2.5% coupon, $5.75M a year, and the loan's interest, paid in cash from March 2028: about $27M in all) and the interest earned on a falling cash balance (about $25M; $5.8M in Q3 2026) are taken to cancel. No principal falls due before mid-2029 if approval comes. The schedule is a little harsher than the company's own statement, that cash lasts into 2029, and through at least the second quarter of 2029 with the $75M from Royalty Pharma and $75M more of loan. The undrawn loan is not counted: if it were drawn, less stock would be sold and debt would rise by the same amount. If approval is refused, the $75.0M does not come, the selling is not spent, the loan falls due in four instalments from September 2028 and the plan would have to be cut. The new shares are counted at the model value, because it is below the price."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "obexelimab-igg4-related-disease",
+  "drug": "obexelimab",
+  "indication": "IgG4-related disease",
+  "evidence": "INDIGO, 194 patients, blinded and placebo-controlled for 52 weeks: flare hazard ratio 0.44 (95% CI 0.277 to 0.711, p=0.0005); complete remission 37.1% against 19.6%; fewer severe adverse events than placebo.",
+  "vsStandard": "Uplizna, the only approved drug, had a hazard ratio of 0.13 in its own trial. The trials are separate, but obexelimab looks weaker on flares and easier to take and to stop.",
+  "mechanism": "B cells drive the disease, as Uplizna and rituximab show. Quieting them without removing them is new and has now worked in one Phase 3.",
+  "path": "FDA decision on 27 May 2027; European and Japanese reviews under way.",
+  "risk": "Not whether it works but how many patients choose it over a stronger, less frequent rival; and a request for a comparative trial.",
+  "provesIt": {
+   "event": "FDA decision",
+   "date": "2027-05-27"
+  }
+ }
+}

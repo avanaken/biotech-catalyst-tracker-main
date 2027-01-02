@@ -70,9 +70,6 @@ table.iv-list th button:hover, table.iv-list th[aria-sort=ascending], table.iv-l
   .iv-mobile-sort {display:flex}
 }
 @media(max-width:760px){
-  body:has(.iv) .top {position:static}
-  body:has(.iv) .tabs {flex-wrap:nowrap;overflow-x:auto;max-width:100%}
-  body:has(.iv) .tab {font-size:12px;padding-inline:6px}
   .iv {--iv-pad:10px}
   .iv-tools input {width:100%}
   .iv-tools select,.iv-tools .btn,.iv-fields input,.iv-tools input {min-height:40px}

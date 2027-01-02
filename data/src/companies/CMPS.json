@@ -5,34 +5,35 @@
  "hq": "London, United Kingdom",
  "website": "https://compasspathways.com",
  "status": "independent",
- "statusNote": "EDGAR checked 26 Nov 2026: the latest filings are the 10-Q and results 8-K of 3 Nov 2026, with no tender offer, merger proxy or Rule 425 filing. News feeds through 25 Nov 2026 show no deal. Lilly's purchase of AtaiBeckley (announced Jul 2026, closed Sep 2026, up to $3.8B with milestones) is the nearest sector deal.",
+ "statusNote": "Independent. EDGAR and the company's release list, read on 22 Dec 2026, show no tender offer, merger or sale process; the newest 8-K is of 30 Nov 2026 (an appointment). Lilly's purchase of AtaiBeckley (closed September 2026, up to $3.8B with milestones; first record, not reopened) is the nearest deal in the field.",
  "profile": "clinical_stage",
- "oneLiner": "Compass Pathways is a London-based, Nasdaq-listed developer of COMP360, a synthetic psilocybin treatment now under FDA review for treatment-resistant depression (TRD).",
- "whyOnList": "Compass completed its rolling New Drug Application (NDA) for COMP360 in TRD on 9 Nov 2026 and holds a Commissioner's National Priority Voucher that targets a 1-2 month review, so the first FDA decision on a classic psychedelic could land between December 2026 and Q1 2027. Approval would be followed by Drug Enforcement Administration (DEA) rescheduling and a US launch guided for H1 2027, with first sales prints inside the window. The stock fell 27% on 2 Nov 2026 on a report that Usona Institute filed a rival psilocybin NDA, so both the decision and the order of entry can move the shares by 20% or more.",
+ "oneLiner": "Compass Pathways is a London-based, Nasdaq-listed developer of COMP360, a synthetic psilocybin given in supervised sessions, with an application at the FDA for treatment-resistant depression (TRD).",
+ "whyOnList": "The first FDA decision on a psilocybin drug. The application was completed on 9 Nov 2026; as of 22 Dec 2026 no acceptance, goal date or decision has been announced. The company still aims to launch in the first half of 2027, but a report says that the FDA's fast voucher programme is shelved, and an ordinary priority review points to about July 2027. The drug must then be moved out of Schedule I before it can be sold. At $11.17 the market value is $1,582.9M ($1,911M on diluted shares). Add $50.0M of debt and take off $444.0M of cash and the market pays $1,517M for the drug. The model gives it $1,330M, or $10.08 a share with the cash (-10%), and $7.64 after overhead, launch costs and a $250M share sale (-32%).",
  "therapeuticAreas": [
   "Psychiatry",
   "Treatment-resistant depression",
   "Post-traumatic stress disorder"
  ],
  "market": {
-  "price": 8.92,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 1264.1,
+  "price": 11.17,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 1582.9,
   "sharesBasicM": 141.71,
-  "sharesDilutedM": 169.5,
-  "sharesNote": "Basic: 141,710,353 ordinary shares at 28 Oct 2026 (10-Q cover); 1 ADS = 1 ordinary share. Diluted estimate = 141.71 + 23.85 pre-funded warrants ($0.0001 strike) + 1.93 unvested RSUs + about 2.0 net shares from 10.41M options (weighted-average strike not found; assumed half in the money at about $5.50) = about 169.5M. Excluded as out of the money: about 8.03M PIPE warrants at $9.93 (three-year exercise period that began Feb 2024, so expiry about Feb 2027) and a 94,222-share Hercules warrant. Cash is the 30 Sep 2026 balance, which already includes $24.2M net from 1.80M ADSs sold at the market in Q3 at $13.80. No financing after quarter end appears on EDGAR (no prospectus supplement since Feb 2026), and the share count rose by only 26,000 between 30 Sep and 28 Oct, so no material at-the-market sales occurred in October; $123.8M of capacity remains.",
+  "sharesDilutedM": 171.1,
+  "sharesNote": "One ADS is one ordinary share, so every count is in ADSs. Basic: 141,710,353 shares at 28 Oct 2026 (10-Q cover). Diluted 171.1M at $11.17: plus 23.849M pre-funded warrants at $0.0001, counted as shares; 2.117M stock units (1,932,396 at 30 Sep and 184,645 granted since); 0.891M net for the 8,025,339 private-placement warrants at $9.93, which are in the money and expire in February 2027, about the 18th by my reading of the 2023 prospectus; 0.027M net for the lender's 94,222 warrants at $7.96; and about 2.5M net for options, my estimate. The 10-Q gives 10,409,220 options and no average price. At the end of 2025 there were 7,603,293 at an average $10.52: about 3.1M not yet exercisable at about $6.10 (my arithmetic) and 4.5M exercisable at $13.58, a mix of low and high prices. The first gives about 1.4M net shares; I take about 0.4M from the cheaper part of the second and 0.7M from 2026 grants, whose price is not disclosed. One million shares either way moves the value by about $0.06. If all the $9.93 warrants are exercised for cash instead, there are 8.025M new shares and $79.7M of cash; the value is then $10.12 a share. The first record left these warrants out as above the share price.",
   "cashUSDm": 444,
   "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents of $443.979M at 30 Sep 2026 (10-Q); the company holds no securities. $0.4M of restricted cash is left out. No financing since was found: the share count rose by only 26,000 in October, and EDGAR shows no prospectus supplement after February. At-the-market sales or warrant exercises after 28 Oct would first show in the 10-K. Cash used since is not deducted, as in every record; operations used $50.8M in Q3.",
   "debtUSDm": 50,
-  "debtNote": "Hercules term loan: $50.0M principal drawn 5 Jan 2026 (facility up to $150M), interest at the greater of 9.75% or prime plus 2.75%, interest-only to Q1 2029, matures 5 Jan 2031. A $5.3M end-of-term charge brings scheduled payments to $55.3M; carrying value $51.0M. Further tranches: up to $30M on an FDA approval milestone, up to $20M on a commercial milestone and up to $50M at Hercules's discretion. The $296.7M warrant liability is the non-cash fair value of pre-funded warrants, which are counted as shares, not debt.",
+  "debtNote": "Hercules term loan: $50.0M of principal drawn on 5 Jan 2026, at the greater of 9.75% or prime plus 2.75%, interest only until the first quarter of 2029, due 5 Jan 2031. Left out: $5.3M of end-of-term charges (about $0.03 a share), and leases of $3.4M. Not drawn: up to $30.0M on certain FDA approvals, up to $20.0M on a sales milestone, and up to $50.0M more ($30.0M of it opened by a clinical milestone that the filing describes as met) that needs the approval of the lender's investment committee. None is counted. The $296.7M warrant liability on the balance sheet is the pre-funded warrants at fair value: they are counted as shares, never also as debt. From October 2027 the loan asks for cash of at least 55% of the debt ($27.5M). That falls away only if the company has met the loan's performance milestones and its market value is at least $850M; whether they are met was not found.",
   "quarterlyOpexUSDm": 56.4,
-  "runwayGuidance": "Cash position at 30 Sep 2026 is expected to fund operating expenses and capital expenditure requirements into 2028 (10-Q and Q3 2026 release, 3 Nov 2026).",
+  "runwayGuidance": "3 Nov 2026: cash is expected to fund operating expenses and capital expenditure \"into 2028\". Whether that counts sales, the loan's later tranches or warrant money is not stated.",
   "ltmRevenueUSDm": 0,
   "consensusPriceTargetUSD": 23.31,
-  "analystRatingSummary": "16 analysts: 12 Strong Buy, 3 Buy, 1 Hold, 0 Sell; mean target $23.31, median $21, range $10 to $65, per stockanalysis.com, Nov 2026 (Finviz shows $22.92)."
+  "analystRatingSummary": "Stock Analysis, November 2026 (secondary source, not refreshed): 16 analysts, mean target $23.31, median $21, range $10 to $65."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. The Commissioner's National Priority Voucher is a review-speed award tied to COMP360, not a transferable priority review voucher, so it carries no separate value.",
+ "otherAssetsNote": "None counted. The Commissioner's National Priority Voucher only speeds the review of COMP360; it cannot be sold. The small holding in Delix Therapeutics is immaterial. The $15.2M UK research tax credit owed to the company is left out (about $0.09 a share). Tax losses are not valued; their size was not found. The engine taxes profit at 21%; the company has no profit and no meaningful tax rate of its own.",
  "assets": [
   {
    "id": "comp360-treatment-resistant-depression",
@@ -44,60 +45,96 @@
    "target": "Serotonin 5-HT2A receptor",
    "mechanism": "Synthetic psilocybin converts to psilocin, a serotonin 5-HT2A receptor agonist, given as a 25 mg oral dose in a monitored multi-hour session with psychological support.",
    "stage": "Filed",
-   "stageDetail": "Rolling NDA completed 9 Nov 2026 under a Commissioner's National Priority Voucher (awarded 24 Apr 2026, target review 1-2 months). As of 26 Nov 2026 neither the FDA nor Compass has reported acceptance, an advisory committee or an action date.",
+   "stageDetail": "Application completed on 9 Nov 2026 after a rolling submission. As of 22 Dec 2026 neither the FDA nor the company has announced acceptance, a goal date, an advisory committee or a decision. The FDA's 60-day filing date is 8 Jan 2027 (my arithmetic). COMP360 holds a Commissioner's National Priority Voucher (target one to two months), but Reuters reported on 12 Nov that the programme is shelved; the FDA says work is \"ongoing\". On 18 Nov management said that the goal date \"may well be\" a standard six-month priority review.",
    "designations": "FDA Breakthrough Therapy (Oct 2018); Commissioner's National Priority Voucher and rolling review (24 Apr 2026); UK Innovative Licensing and Access Pathway Innovation Passport",
-   "rights": "Compass owns worldwide development and commercial rights with no partner; the 10-K states it retains global rights and lists no licence or royalty on COMP360. It plans its own US sales force and may partner outside the US.",
+   "rights": "Compass keeps worldwide rights to develop and sell COMP360. No royalty or milestone owed on it was found, and no partner outside the US.",
    "econType": "owned",
    "netMarginPct": 50,
-   "econNote": "Wholly owned worldwide, no royalty owed. Psychiatry guide range is 40-55; 50 chosen because the call point is about 8,500 interventional psychiatry centres rather than primary care, offset by REMS, patient-support and reimbursement-code costs. 100% of sales x 50% operating margin = 50.",
-   "peakSalesUSDm": 1500,
-   "peakSalesBasis": "Jefferies sees a peak opportunity above $1.5B (Proactive, 9 Nov 2026) and RBC $1.9B in TRD alone (Pharma Voice, 20 Nov 2026); the low end is used because a low-cost Usona psilocybin could cap price. Cross-check: about 50,000 US patients a year (1.25% of 4 million with TRD) at about $30,000 net a year (Citeline list-price estimate about $34,000 for 2-4 doses) = $1.5B. Spravato, the closest analog, ran above $2.3B annualised in Q2 2026. Ex-US sales treated as minor.",
+   "econNote": "My estimate; neither a price, a cost of goods nor a launch budget is public. At $1,300M of sales: 100 less 5 for making and shipping, 27 for selling (about $350M a year: about 100 sales staff, reimbursement help for clinics, the safety programme, patient aid), 8 for medical and safety work and 10 for overhead = 50. No royalty is owed. The tracker uses 45% for Definium's LSD, which owes royalties, and 40% for Helus's drug, which would sell less. At 40% on both lines the value is $8.38 a share and $6.01 after costs. Checked and kept at 50.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "My estimate: patients, times doses, times a net price, less an allowance for a low-cost rival. Patients: the company counts about 4 million Americans with TRD, fewer than 5% of them on a treatment approved for it. I take 50,000 a year, 1.25% of the 4 million, the number the tracker also gives Definium's drug in depression. Doses: management says two to four a year; in COMP006, 58% of the 25 mg group were treated again after week 9. I take 2.5. Price: none is set. Management said on 18 Nov that it \"can and should\" charge more than Spravato's $50,000 to $65,000 a year; Citeline puts the list price near $34,000 a year (PharmaVoice). I take about $14,500 a dose at list and $12,000 net, $30,000 a year. Payers should resist more: in the trials 25% to 39% of patients had even a 25% fall in their score, and Spravato patients stop long before a full year. That is $1,500M. I take off about an eighth for Usona, a non-profit whose aim, by PharmaVoice's account, is to supply psilocybin at low cost; Compass's own 10-K says that it may supply at cost or for free. Its filing is not confirmed, its use is major depression and its Phase 3 results are not public, so I put about a one in three chance (my estimate) on its costing COMP360 a third of its sales or a little more. That gives about $1,310M; $1,300M is entered. Clinic capacity does not limit this: 125,000 sessions a year is about 15 at each of 8,500 clinics, or 63 if only 2,000 take part, though each session needs a room for six hours or more. Payment might: the three billing codes for the sessions (0820T to 0822T) are temporary, with no national rate, and management expects permanent ones 12 to 18 months after launch. Supply planned as a gift to the Department of Veterans Affairs earns nothing. Published peaks: Jefferies above $1.5B, RBC $1.9B in TRD, both quoted in articles dated after the report of Usona's filing; this record is below both. At $1,900M: $13.70 a share; at $1,500M $11.28; at $900M, if Usona's drug does more harm, $7.66. Sales outside the US are not counted.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2027.45,
+   "launchYear": 2027.85,
    "yearsToPeak": 7,
    "loeYear": 2038.8,
-   "loeBasis": "The 10-K lists 16 issued US patents: crystalline psilocybin, formulation and manufacturing families expire about 2038, depression method families about 2040 and redosing families about 2042. 2038.8 assumes an October 2038 expiry for the core crystalline-form family (exact date unverified). Five-year new chemical entity exclusivity would end about 2032; patent term extension may add time and is not assumed. Post-grant review petitions against three patents were dismissed or denied institution.",
-   "remainingDevCostUSDm": 30,
+   "loeBasis": "US patent 10,519,175 on crystalline psilocybin runs to 9 Oct 2038 (Google Patents estimate); the 10-K gives about 2038 for the crystalline, formulation, manufacturing and two TRD method patents, and about 2042 for a pending application on repeat dosing. New-chemical-entity exclusivity, if granted, lasts five years, to about 2032. A patent extension is possible and is not counted, because none has been applied for: an end in 2041 would give $11.20 a share. The patents cover forms and methods, not the molecule, so rivals may use other forms of psilocybin before 2038. Medicare price setting could reach a pill about nine years after approval (2036); it is not modelled.",
+   "remainingDevCostUSDm": 50,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 80,
    "posApprovalPct": 80,
    "posBaseRatePct": 90,
-   "posRationale": "Filed-stage base rate is about 90%. Two Phase 3 trials and a Phase 2b each met the MADRS primary endpoint at p<0.001, and FDA posture is supportive (Breakthrough status, priority voucher, rolling review, April 2026 executive order). Deductions: a 3.6 to 3.8 point effect, functional unblinding (central to the 2024 MDMA rejection), a suicidality signal including one suspected suicide, and no disclosed acceptance or action date 17 days after submission. First-cycle approval is put at 80%; cumulative approval is held at the same figure because the schema caps it at the next-catalyst probability.",
-   "keyTrial": "COMP005: Phase 3, n=258, single 25 mg dose vs placebo (2:1), primary endpoint change in Montgomery-Asberg Depression Rating Scale (MADRS) at week 6, blinded to week 26, open label to week 52. COMP006: Phase 3, n=581, two doses three weeks apart of 25 mg vs 10 mg vs 1 mg, primary endpoint MADRS at week 6. Supported by Phase 2b COMP001 (n=233, 25 mg vs 10 mg vs 1 mg).",
-   "efficacy": "COMP005: a single 25 mg dose beat placebo by 3.6 MADRS points at week 6 (95% CI -5.7 to -1.5, p<0.001). COMP006: two 25 mg doses beat 1 mg by 3.8 points at week 6 (95% CI -5.8 to -1.8, p<0.001) and 2.9 at week 9 (p=0.002); 10 mg beat 1 mg by 2.5 at week 6 (p=0.016). A 25% or greater MADRS reduction at week 6 was reached by 25% (COMP005) and 39% (COMP006) of 25 mg patients, and the average effect held to week 26. In COMP005 open-label follow-up, 25 mg patients given another dose (n=90) averaged a 13-point reduction from baseline at week 52, with about 30% remission. Phase 2b: 25 mg beat 1 mg by 6.6 points at week 3 (p<0.001).",
-   "safety": "COMP006 through week 26 (25 mg, n=296): any adverse event 94.6% vs 86.7% on 1 mg; serious events 5.7% vs 6.3%; nausea 44.9%, headache 39.9%, anxiety 28.0%, visual hallucination 17.2%. 89.5% of 25 mg participants had an event starting on a dosing day, and 83% of events in the blinded period resolved within a day. Serious suicidal ideation 1.4% on 25 mg vs 2.8% on 1 mg; suicidal ideation of any severity 5.1% on 25 mg; one suspected suicide (0.3%) on 25 mg, judged unrelated by the investigator. COMP005 through week 26: 11 serious events in 8 participants (4.7%) on 25 mg. No clinical hold disclosed; Jefferies expects a boxed warning on suicidality and a Risk Evaluation and Mitigation Strategy (REMS).",
-   "evidenceGaps": "Functional unblinding is likely given 17% visual hallucinations against a placebo or 1 mg control. The effect is modest and most patients did not reach a 25% MADRS reduction. Durability beyond week 26 is open label, 58% of the COMP006 25 mg arm was retreated after week 9, COMP006 52-week data are not out, and there is no head-to-head against Spravato. Label, REMS terms and price are not final.",
-   "nextCatalyst": "FDA decision on the TRD NDA, estimated Dec 2026 to Q1 2027 (no action date disclosed; voucher target is 1-2 months after the 9 Nov 2026 submission).",
-   "competition": "Spravato (esketamine nasal spray, Johnson & Johnson) is the only branded TRD drug, with Q2 2026 worldwide sales of $584M (Q3 not checked), but it needs up to 52 clinic visits a year against 2-4 sessions for COMP360. Usona Institute, a non-profit with its own priority voucher, reportedly completed an NDA for psilocybin in major depressive disorder on 2 Nov 2026 (unconfirmed, no Phase 3 data published), which threatens price and first-mover status. Helus Pharma's HLP003 beat placebo by 7.6 MADRS points at week 6 (p<0.0001, n=222) in adjunctive major depressive disorder on 16 Nov 2026, a wider gap than COMP360 showed in TRD, with a second trial due Q4 2027 and a filing in 2028; Lilly's BPL-003 and GH Research's GH001 (both 5-MeO-DMT, shorter sessions) are in or entering Phase 3 for TRD.",
+   "posRationale": "Base rate for a filed drug about 90%. After two positive Phase 3 trials the tracker would stay at 85% or more; RBC has 85%. I take 80%. For approval: two large controlled trials and a Phase 2b agree (p<0.001 in both Phase 3 trials), Breakthrough status since 2018, an April 2026 executive order that favours the class, and Spravato approved on an effect of about four points. Against: the effect is modest (3.6 and 3.8 points); patients can probably tell that they had the drug, the issue behind the refusal of MDMA in 2024; one suspected suicide on 25 mg, judged unrelated by the investigator; and no word from the FDA yet. The delay itself is in the launch date, not in the odds. An early refusal followed by approval is not credited. Each 10 points is worth about $0.98 a share. At 90%: $11.06; at 70%: $9.09; certain: $12.04; refused, with the PTSD work stopped: $2.03 before costs. Checked and kept at 80%.",
+   "keyTrial": "COMP005 (NCT05624268): Phase 3, 258 patients, one 25 mg dose against placebo. COMP006 (NCT05711940): Phase 3, 581 dosed by the company's count (572 in the registry), two doses three weeks apart of 25 mg, 10 mg or 1 mg. Main goal in both: change in the MADRS depression score at week 6. Supported by a Phase 2b (NCT03775200, 233 patients).",
+   "efficacy": "Week 6, MADRS: COMP005 3.6 points better than placebo (95% interval 1.5 to 5.7, p<0.001); COMP006 3.8 points better than 1 mg (1.8 to 5.8, p<0.001). A fall of 25% or more in the score: 25% of patients (COMP005) and 39% (COMP006) on 25 mg. Remission at week 6 in COMP006: 48 of 269, 17.8% (my division). The average benefit held to week 26. Open label, COMP005: after a further 25 mg dose about 30% were in remission in the next six weeks, and those 90 patients averaged a fall of about 13 points from the start at week 52, with no control group. Phase 2b: 6.6 points better than 1 mg at week 3 (first record, not reopened).",
+   "safety": "COMP006 to week 26: serious events in 6.3%, 3.5% and 5.7% on 1, 10 and 25 mg. On 25 mg: nausea 44.9%, headache 39.9%, anxiety 28.0%, suicidal thoughts of any severity 5.1% (against 9.8% on 1 mg), and one suspected suicide (0.3%), judged unrelated by the investigator. The first record also gives visual hallucination in 17.2% (not reopened). A safety programme (REMS) modelled on Spravato's is being settled with the FDA; a boxed warning is likely (Jefferies' view, first record).",
+   "evidenceGaps": "What the FDA thinks of the file; how well patients were kept from knowing their dose; controlled results beyond week 26; COMP006 at 52 weeks; any trial against Spravato; the price, the safety programme and the payment for six-hour sessions.",
+   "nextCatalyst": "FDA filing decision by about 8 Jan 2027, then a decision: about 9 Jul 2027 on an ordinary priority review, earlier if the voucher still works.",
+   "competition": "Spravato (Johnson & Johnson) is the only brand approved for TRD: about $624M of sales in Q3 2026, up 36% (search summary, not confirmed in the company's table). It needs two hours in the clinic each time and 35 to 55 visits a year on label; COMP360 needs about six hours two to four times a year. Usona, a non-profit, is reported to have filed its own psilocybin in major depression on 2 Nov 2026; neither it nor the FDA has confirmed this. Helus's HLP003 beat placebo by 7.6 points at week 6 as an add-on (222 patients; a different population), with a second trial due in Q4 2027. Definium's DT120 (LSD) is in Phase 3 in depression. Lilly's BPL-003 and GH Research's GH001 promise shorter sessions (first record).",
    "categoryName": "Treatment-resistant depression",
    "categoryArea": "Psychiatry",
    "categoryComparators": "Spravato esketamine (Johnson & Johnson), olanzapine/fluoxetine (generic; Eli Lilly originator), PSIL201 psilocybin (Usona Institute), HLP003 deuterated psilocin (Helus Pharma), BPL-003 intranasal 5-MeO-DMT (Eli Lilly, via AtaiBeckley), GH001 inhaled 5-MeO-DMT (GH Research), DT120 LSD (Definium Therapeutics)",
    "risks": [
-    "FDA delays or rejects on unblinding, effect size or suicidality, or the voucher review runs well past two months",
-    "Usona's psilocybin wins approval first or at a low price and undercuts COMP360 pricing and payer coverage",
-    "DEA and state rescheduling, a complex REMS and temporary billing codes slow the launch ramp",
-    "Launch spending outruns cash guidance and forces dilution; 23.8M pre-funded warrants already sit behind the share count"
+    "The FDA refuses, or asks for more data, because patients could probably tell what they had taken, the effect is modest, or of suicide risk",
+    "The review runs to July 2027 or later, and scheduling after it takes longer than 90 days",
+    "Usona's psilocybin is approved and sold cheaply",
+    "Clinics are not paid enough for six-hour sessions",
+    "A share sale to pay for the launch"
    ],
    "sources": [
     {
-     "name": "Compass Pathways press release: NDA completion for COMP360 in TRD",
+     "name": "Compass Pathways press release: application completed",
      "date": "2026.11.09",
      "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-completes-comp360-psilocybin-new-drug-application-08jxd0bkfquw.html"
     },
     {
-     "name": "Compass Pathways Q3 2026 results press release (8-K exhibit)",
+     "name": "Compass Pathways Form 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000076/cmps-20260930.htm"
+    },
+    {
+     "name": "Compass Pathways Q3 2026 results release (8-K exhibit)",
      "date": "2026.11.03",
      "url": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000078/q32026pressrelease.htm"
     },
     {
-     "name": "Compass Pathways 8-K: COMP006 Phase 3 primary endpoint and COMP005 26-week data",
-     "date": "2026.02.17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000007/cmps-20260217.htm"
+     "name": "Compass Pathways Form 10-K for 2025",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000020/cmps-20251231.htm"
     },
     {
-     "name": "Compass Pathways investor presentation: COMP006 and COMP005 results (8-K exhibit 99.1)",
+     "name": "Company talk at the Jefferies conference (Investing.com transcript; third party)",
+     "date": "2026.11.18",
+     "url": "https://www.investing.com/news/transcripts/compass-pathways-at-jefferies-psilocybin-launch-plan-takes-shape-93CH-5035226"
+    },
+    {
+     "name": "Q3 2026 results call (Webull transcript; third party)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15861781849086976"
+    },
+    {
+     "name": "BioSpace, citing Reuters: FDA voucher programme reported shelved; FDA says work continues",
+     "date": "2026.11.12",
+     "url": "https://www.biospace.com/fda/fdas-commissioner-voucher-program-reportedly-shuttered-ahead-of-senate-vote-on-overton"
+    },
+    {
+     "name": "Psychiatric Times: what the voucher pause could mean for psilocybin reviews",
+     "date": "2026.11.27",
+     "url": "https://www.psychiatrictimes.com/view/what-the-fdas-reported-voucher-pause-could-mean-for-psilocybin-reviews-in-depression"
+    },
+    {
+     "name": "21 U.S.C. 811(j): 90-day rule on scheduling a newly approved drug",
+     "date": "2026.12.22",
+     "url": "https://www.law.cornell.edu/uscode/text/21/811"
+    },
+    {
+     "name": "Compass Pathways release: COMP005 primary endpoint (figures from a search summary)",
+     "date": "2025.06.23",
+     "url": "https://www.businesswire.com/news/home/20250623615674/en"
+    },
+    {
+     "name": "Compass Pathways release: COMP006 primary endpoint (figures from a search summary)",
      "date": "2026.02.17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000007/exhibit991investorpresen.htm"
+     "url": "https://www.businesswire.com/news/home/20260217100836/en"
     },
     {
      "name": "Compass Pathways investor presentation: COMP006 26-week data (8-K exhibit 99.1)",
@@ -105,44 +142,54 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000047/a8-kdated7july2026ex991.htm"
     },
     {
-     "name": "Compass Pathways press release via Finviz: 52-week open-label COMP005 data",
+     "name": "COMP005 52-week open-label data (Finviz copy of the release)",
      "date": "2026.09.09",
      "url": "https://finviz.com/news/390003/compass-pathways-new-52-week-topline-open-label-data-from-phase-3-comp005-trial-demonstrates-additional-benefit-from-another-comp360-dose-in-part-c-extending-durability-out-to-1-year"
     },
     {
-     "name": "Proactive via Yahoo Finance: Jefferies on approval timing and peak sales",
+     "name": "ClinicalTrials.gov NCT05711940 (COMP006)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05711940"
+    },
+    {
+     "name": "Compass Pathways press release: planned donation of supply to the Department of Veterans Affairs",
+     "date": "2026.12.17",
+     "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-expands-long-standing-relationship-with-u-s-itpwirkst3sx.html"
+    },
+    {
+     "name": "PharmaVoice: RBC and Citeline on COMP360 sales and price; Usona",
+     "date": "2026.11.20",
+     "url": "https://www.pharmavoice.com/news/race-first-psilocybin-blockbuster-compass-usona/875270/"
+    },
+    {
+     "name": "Proactive via Yahoo Finance: Jefferies on timing and peak sales",
      "date": "2026.11.09",
      "url": "https://finance.yahoo.com/healthcare/articles/compass-pathways-could-secure-us-190000940.html"
     },
     {
-     "name": "Pharma Voice via Yahoo Finance: Will the first approved psychedelic become a blockbuster?",
-     "date": "2026.11.20",
-     "url": "https://finance.yahoo.com/healthcare/articles/first-approved-psychedelic-become-blockbuster-135528927.html"
+     "name": "Billing codes for psychedelic therapy (secondary source)",
+     "date": "2026.12.05",
+     "url": "https://delphi-circle.com/psychedelic-therapy-billing-codes/"
     },
     {
-     "name": "Drug Discovery and Development: Compass files for FDA approval as rivals close in",
-     "date": "2026.11.10",
-     "url": "https://www.drugdiscoverytrends.com/psychedelic-pioneer-compass-files-for-fda-approval-as-rivals-close-in/"
+     "name": "US 10,519,175, crystalline psilocybin (Google Patents; anticipated expiry 9 Oct 2038)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US10519175B2/en"
     },
     {
-     "name": "Helus Pharma press release: positive Phase 3 APPROACH topline for HLP003",
+     "name": "Helus Pharma release: Phase 3 APPROACH",
      "date": "2026.11.16",
      "url": "https://www.stocktitan.net/news/HELP/helus-pharma-announces-positive-topline-results-from-phase-3-ktie3mc12e58.html"
     },
     {
-     "name": "Compass Pathways 10-K for 2025 (patents, competition, Phase 2b data)",
-     "date": "2026.03.24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000020/cmps-20251231.htm"
+     "name": "Healing Maps: Usona filing reported, unconfirmed",
+     "date": "2026.11.11",
+     "url": "https://healingmaps.com/psilocybin-nda-usona-compass-indications/"
     },
     {
-     "name": "Proactive via Yahoo Finance: Spravato Q2 2026 sales and Jefferies read-through",
-     "date": "2026.07.15",
-     "url": "https://finance.yahoo.com/m/b46303ae-6f2d-3169-bd32-7f48f6cdbef5/johnson-%26-johnson%E2%80%99s-spravato.html"
-    },
-    {
-     "name": "HCPLive: COMP360 NDA submitted for TRD (opened by first analyst)",
-     "date": "2026.11.09",
-     "url": "https://www.hcplive.com/view/comp360-psilocybin-nda-fda-treatment-resistant-depression"
+     "name": "Zacks via Webull: Spravato Q3 2026 sales (search summary)",
+     "date": "2026.10.15",
+     "url": "https://www.webull.com/news/15745515895022592"
     }
    ]
   },
@@ -156,271 +203,238 @@
    "target": "Serotonin 5-HT2A receptor",
    "mechanism": "Synthetic psilocybin converts to psilocin, a serotonin 5-HT2A receptor agonist, given as 25 mg oral doses in monitored sessions with psychological support.",
    "stage": "Phase 3",
-   "stageDetail": "Registration-enabling Phase 2b/3 Redefine trial (NCT07570654) started 14 Sep 2026 and is recruiting an estimated 300 participants at 20 sites (17 US, 3 Canada); primary completion is estimated for Nov 2028 and study completion for Sep 2029.",
+   "stageDetail": "Redefine (COMP202, NCT07570654), a Phase 2b/3 trial that the company calls registration-enabling, started on 14 Sep 2026 and is recruiting 300 people at 24 sites (20 in the US, 4 in Canada). Primary completion November 2028, study completion September 2029 (registry).",
    "designations": "None found for PTSD",
    "rights": "Compass owns worldwide rights with no partner.",
    "econType": "owned",
    "netMarginPct": 50,
-   "econNote": "Wholly owned, no royalty owed; same commercial infrastructure as TRD. 100% of sales x 50% operating margin = 50.",
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "No published analyst estimate found. Own estimate: about 20,000 US patients a year (0.15% of 13 million adults with PTSD) at about $30,000 net a year = $600M.",
+   "econNote": "Wholly owned, no royalty found; sold by the same field force as in depression. Kept at 50%, the same build-up.",
+   "peakSalesUSDm": 525,
+   "peakSalesBasis": "My estimate; no published figure was found. About 13 million US adults have PTSD in a year (company figure). I take 20,000 patients a year at $30,000 net, $600M, the count the tracker gives Definium's drug in PTSD, and take off about an eighth for low-cost psilocybin as in depression: $525M is entered. A rival, methylone, has two Phase 3 trials that finish in December 2027 and February 2028, ahead of this one.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2030.5,
    "yearsToPeak": 6,
    "loeYear": 2038.8,
-   "loeBasis": "Indication method-of-use patents run to about 2040 per the 10-K, but generic psilocybin could be used off label once the crystalline-form patents expire about 2038, so 2038.8 is used.",
+   "loeBasis": "A PTSD method patent runs to about 2040 (10-K), but generic psilocybin could be used once the crystalline-form patent ends in October 2038, so 2038.8 is used.",
    "remainingDevCostUSDm": 90,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 40,
-   "posApprovalPct": 30,
-   "posBaseRatePct": 15,
-   "posRationale": "The only PTSD efficacy data are from a 22-patient open-label study, so the Phase 2 psychiatry base rate (about 15%) applies despite the registrational label. Upgrades: psilocybin has beaten controls in three TRD trials, the drug may be approved and rescheduled before the readout, and the 25 mg vs 1 mg design repeats COMP006. Downgrades: PTSD trials have high control-arm response, unblinding risk, and the FDA may want a second trial.",
-   "keyTrial": "Redefine (COMP202, NCT07570654): Phase 2b/3, n=300 (estimated), randomised double-blind, COMP360 25 mg or 10 mg vs 1 mg, primary endpoint change in Clinician-Administered PTSD Scale (CAPS-5) total score at week 8 for 25 mg vs 1 mg, with an open-label extension.",
-   "efficacy": "Open-label Phase 2 (n=22, single 25 mg dose, baseline CAPS-5 47.5): mean CAPS-5 reduction of 29.9 points at week 4 and 29.5 at week 12; response (15-point improvement) 81.8% and 77.3%; remission (CAPS-5 of 20 or less) 63.6% and 54.5%. No control arm, so no p-value.",
-   "safety": "No serious adverse events and no withdrawals in 22 participants. Company figures: headache 50%, nausea 36%, crying 27%, fatigue 27% (the ClinicalTrials.gov table lists headache at 27%). Two suicidal ideation events resolved during the study.",
-   "evidenceGaps": "No controlled PTSD data. The open-label effect is large but uncontrolled, and the Phase 2 used one dose. Whether one trial supports a supplemental filing is unconfirmed.",
-   "nextCatalyst": "Redefine topline after the Nov 2028 primary completion, which falls outside the 18-month window; enrolment updates only before then.",
-   "competition": "Only sertraline and paroxetine are approved for PTSD. The FDA rejected Lykos Therapeutics' MDMA-assisted therapy in Aug 2024 (background knowledge, not re-checked), and Transcend Therapeutics' methylone received a national priority voucher in April 2026 alongside COMP360 (stage and indication details unverified). COMP360 has only open-label PTSD data, so its standing against these is untested.",
+   "posApprovalPct": 25,
+   "posBaseRatePct": 55,
+   "posRationale": "Phase 3 base rate about 60% in the tracker's general rule and 55% in its psychiatry records; 55% is entered. I take 40% for the trial, because the only PTSD data are from 22 people with no control group, and placebo response in PTSD is high. Then 62% that one trial is accepted and COMP360 is approvable by then: patients will probably know what they took, the FDA may ask for a second trial, and a refusal in depression would stop this too. 40% x 62% = 25%. The first record had 30% and gave the depression risk no weight here.",
+   "keyTrial": "Redefine: randomised, double-blind, 300 people, 1, 10 or 25 mg. Main goal: change in the CAPS-5 score at week 8, 25 mg against 1 mg.",
+   "efficacy": "Open label, 22 people, one 25 mg dose: CAPS-5 down 29.9 points at week 4 and 29.5 at week 12, from 47.5. At week 12, 77.3% had responded and 54.5% were in remission. No control group.",
+   "safety": "No serious events in 22 people; two events of suicidal thoughts. Headache in 50%, nausea in 36% (company figures, first record).",
+   "evidenceGaps": "No controlled PTSD data. Whether one trial would support approval is not confirmed.",
+   "nextCatalyst": "Redefine results after primary completion in November 2028, outside the 18-month window.",
+   "competition": "Sertraline and paroxetine are the only approved drugs. Methylone (TSND-201, Transcend) is in two Phase 3 trials that finish first. The FDA refused MDMA-assisted therapy in August 2024 (first record). Definium plans a Phase 3 of LSD in PTSD.",
    "categoryName": "Post-traumatic stress disorder",
    "categoryArea": "Psychiatry",
    "categoryComparators": "sertraline (Zoloft, Pfizer; generic), paroxetine (Paxil, GSK; generic), MDMA-assisted therapy (Lykos Therapeutics), methylone (Transcend Therapeutics), brexpiprazole plus sertraline (Otsuka / Lundbeck)",
    "risks": [
-    "Controlled trial fails to repeat the open-label effect",
-    "FDA requires a second PTSD trial, adding cost and two or more years",
-    "Readout in late 2028 or 2029 leaves under nine years before the 2038 patent expiry"
+    "The controlled trial does not repeat the open-label effect",
+    "The FDA asks for a second trial",
+    "A refusal in depression stops this use too",
+    "Results in late 2028 or 2029 leave about eight years of sales before the patent ends"
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov NCT07570654 (Redefine Phase 2b/3 in PTSD)",
-     "date": "2026.11.12",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07570654"
+     "name": "ClinicalTrials.gov NCT07570654 (Redefine, PTSD)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07570654"
     },
     {
-     "name": "ClinicalTrials.gov NCT05312151 (Phase 2 open-label PTSD study, posted results)",
-     "date": "2025.06.13",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05312151?fields=ResultsSection,StatusModule,DesignModule"
-    },
-    {
-     "name": "Compass Pathways 10-K for 2025 (PTSD Phase 2 data and patent table)",
+     "name": "Compass Pathways Form 10-K for 2025",
      "date": "2026.03.24",
      "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000020/cmps-20251231.htm"
+    },
+    {
+     "name": "Compass release: PTSD open-label Phase 2, 12 weeks",
+     "date": "2024.05.08",
+     "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2024/Compass-Pathways-announces-durable-improvement-in-symptoms-through-12-weeks-in-open-label-phase-2-study-of-COMP360-psilocybin-in-post-traumatic-stress-disorder/default.aspx"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07456696 (methylone Phase 3 in PTSD, a rival)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07456696"
     }
    ]
   }
  ],
  "catalysts": [
   {
-   "date": "2026-12-20",
-   "windowEnd": "2027-01-08",
-   "dateLabel": "Dec 2026 to early Jan 2027 (estimated; 60-day filing date is 8 Jan 2027)",
+   "date": "2027-01-08",
+   "windowEnd": "2027-01-22",
+   "dateLabel": "By about 8 Jan 2027 (60 days from submission; my arithmetic)",
    "certainty": "estimated",
-   "event": "FDA acceptance of the COMP360 NDA and any disclosure of an action date or advisory committee",
+   "event": "FDA decision to file the COMP360 application, and a goal date. The company has said it expects both but not when it will report them",
    "assetId": "comp360-treatment-resistant-depression",
    "type": "Regulatory submission",
-   "importance": "medium",
+   "importance": "high",
    "posPct": 90,
-   "winLooksLike": "FDA files the NDA with no refuse-to-file issues, confirms review under the priority voucher and does not call an advisory committee.",
-   "sourceUrl": "https://www.drugdiscoverytrends.com/psychedelic-pioneer-compass-files-for-fda-approval-as-rivals-close-in/"
+   "winLooksLike": "The FDA files the application, names a goal date no later than July 2027 and plans no advisory committee.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/compass-pathways-at-jefferies-psilocybin-launch-plan-takes-shape-93CH-5035226"
   },
   {
-   "date": "2027-01-31",
+   "date": "2027-02-18",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "About 18 Feb 2027 (the 10-K says February; the day is inferred from the 2023 prospectus)",
+   "certainty": "estimated",
+   "event": "About 8.0M private-placement warrants at $9.93 expire: up to $79.7M of cash if all are exercised",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "The shares stay above $9.93 and the holders pay cash, so that fewer new shares are needed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000020/cmps-20251231.htm"
+  },
+  {
+   "date": "2027-03-23",
    "windowEnd": "2027-03-31",
-   "dateLabel": "Dec 2026 to Q1 2027 (estimated; no action date disclosed; voucher target 1-2 months from 9 Nov 2026)",
+   "dateLabel": "Late March 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter 2026 results and 10-K: 2027 spending, how long the cash lasts, any shares sold since October",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Cash still lasts into 2028 with the launch paid for, and the goal date is public.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000078/q32026pressrelease.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Mid-2027 if filed on 2 Nov 2026 (estimate; filing not confirmed)",
+   "certainty": "estimated",
+   "event": "Rival: FDA decision on Usona's psilocybin in major depression. It was also given a voucher in April 2026 (PharmaVoice), so it could come sooner if that programme still works",
+   "assetId": "",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Compass: COMP360 is approved first, or Usona's label and price leave the TRD market alone.",
+   "sourceUrl": "https://healingmaps.com/psilocybin-nda-usona-compass-indications/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid-2027 or later (the registry has the study ending in December 2026; no date given for results)",
+   "certainty": "estimated",
+   "event": "COMP006 52-week results, open label",
+   "assetId": "comp360-treatment-resistant-depression",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Scores hold to a year with one to three repeat doses and no new safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05711940"
+  },
+  {
+   "date": "2027-07-09",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "About 9 Jul 2027 on an ordinary priority review; from January 2027 if the voucher still works",
    "certainty": "estimated",
    "event": "FDA decision on COMP360 for treatment-resistant depression",
    "assetId": "comp360-treatment-resistant-depression",
    "type": "FDA decision",
    "importance": "high",
    "posPct": 80,
-   "winLooksLike": "First-cycle approval with a broad TRD label, retreatment language supporting 2-4 doses a year, and a REMS that existing Spravato-certified centres can meet without new facility requirements.",
-   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/compass-pathways-could-secure-us-190000940.html"
-  },
-  {
-   "date": "2027-01-31",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "Dec 2026 to H1 2027 (estimated; filing unconfirmed by Usona or the FDA)",
-   "certainty": "estimated",
-   "event": "Competitor decision: FDA action on Usona Institute's psilocybin (PSIL201) NDA in major depressive disorder, reportedly completed 2 Nov 2026 with a priority voucher",
-   "assetId": "",
-   "type": "FDA decision",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "For Compass, a win is COMP360 approved first or alone, or Usona's label and price leaving TRD pricing intact. posPct is the chance the outcome is neutral to favourable for Compass.",
-   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/first-approved-psychedelic-become-blockbuster-135528927.html"
-  },
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-02-28",
-   "dateLabel": "About Feb 2027 (three-year exercise period began Feb 2024; exact date not stated in the 10-Q)",
-   "certainty": "estimated",
-   "event": "Expiry of about 8.0M PIPE warrants at $9.93 per ADS (up to $79.7M of proceeds if exercised)",
-   "assetId": "",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 45,
-   "winLooksLike": "Shares trade above $9.93 into expiry so holders exercise for cash, adding about $80M without a discounted offering.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000076/cmps-20260930.htm"
-  },
-  {
-   "date": "2027-03-23",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Late Mar 2027 (estimated; FY2025 results were 24 Mar 2026)",
-   "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results with launch, pricing and 2027 spending commentary",
-   "assetId": "",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "Runway into 2028 reaffirmed with no immediate equity raise, plus disclosure of price, field-force size and certified-centre count.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000078/q32026pressrelease.htm"
-  },
-  {
-   "date": "2027-04-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "Q1 to Q2 2027 (estimated; Jefferies expects rescheduling within about 90 days of approval)",
-   "certainty": "estimated",
-   "event": "DEA rescheduling of COMP360 out of Schedule I, followed by state rescheduling",
-   "assetId": "comp360-treatment-resistant-depression",
-   "type": "Other",
-   "importance": "medium",
-   "posPct": 90,
-   "winLooksLike": "DEA issues its rule within 90 days of approval and the states that have committed to follow (more than 93% of the US population, per management) act quickly. posPct is conditional on FDA approval.",
-   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/compass-pathways-could-secure-us-190000940.html"
-  },
-  {
-   "date": "2027-05-12",
-   "windowEnd": "2027-05-21",
-   "dateLabel": "Mid May 2027 (estimated; Q1 2026 results were 13 May 2026)",
-   "certainty": "estimated",
-   "event": "Q1 2027 results: approval and rescheduling status, launch readiness and any financing",
-   "assetId": "",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 55,
-   "winLooksLike": "Approval and DEA rule in hand, H1 2027 launch reaffirmed, field force hired and no discounted equity raise.",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816590&type=8-K&dateb=&owner=include&count=20"
-  },
-  {
-   "date": "2027-05-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027 (estimated; study completion listed as Dec 2026, and COMP005 52-week data came five months after completion)",
-   "certainty": "estimated",
-   "event": "COMP006 52-week open-label (Part C) durability data",
-   "assetId": "comp360-treatment-resistant-depression",
-   "type": "Phase 3 readout",
-   "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "MADRS reductions at week 52 in line with COMP005 (about 13 points) with one to three retreatments and no new safety signal.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.intr=COMP360&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,Condition,LeadSponsorName"
-  },
-  {
-   "date": "2027-06-01",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
-   "certainty": "guided",
-   "event": "US commercial launch of COMP360 in treatment-resistant depression",
-   "assetId": "comp360-treatment-resistant-depression",
-   "type": "Launch",
-   "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "First commercial patients dosed by 30 Jun 2027 with a disclosed price near $30,000 a year and several hundred certified centres at launch.",
-   "sourceUrl": "https://www.stocktitan.net/news/CMPS/compass-pathways-completes-comp360-psilocybin-new-drug-application-08jxd0bkfquw.html"
-  },
-  {
-   "date": "2027-08-04",
-   "windowEnd": "2027-08-13",
-   "dateLabel": "Early Aug 2027 (estimated; Q2 2026 results were 5 Aug 2026)",
-   "certainty": "estimated",
-   "event": "Q2 2027 results: first launch metrics and possibly first COMP360 sales",
-   "assetId": "comp360-treatment-resistant-depression",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Launch confirmed on schedule with certified centres, patients dosed and payer coverage disclosed, tracking to the roughly $27M to $31M of 2027 revenue analysts model.",
-   "sourceUrl": "https://stockanalysis.com/stocks/cmps/forecast/"
+   "winLooksLike": "Approval on the first review, with repeat dosing on the label and a safety programme that Spravato clinics can already meet.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/compass-pathways-at-jefferies-psilocybin-launch-plan-takes-shape-93CH-5035226"
   },
   {
    "date": "2027-09-15",
    "windowEnd": "2027-09-30",
-   "dateLabel": "Sep 2027 (court schedule per the 10-Q)",
+   "dateLabel": "September 2027",
    "certainty": "guided",
-   "event": "Trial in Terran Biosciences' trade-secret suit against Compass (US District Court, District of Maryland)",
+   "event": "Trial of the trade-secret suit brought by Terran Biosciences. The company says the disputed secret is not used in COMP360; no loss has been booked",
    "assetId": "",
    "type": "Other",
    "importance": "low",
-   "posPct": 55,
-   "winLooksLike": "Verdict for Compass or a settlement with no injunction and no material damages; Compass says the alleged trade secret is not used in COMP360.",
+   "posPct": 60,
+   "winLooksLike": "The company wins, or settles for a small sum.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000076/cmps-20260930.htm"
   },
   {
-   "date": "2027-11-02",
-   "windowEnd": "2027-11-12",
-   "dateLabel": "Early Nov 2027 (estimated; Q3 2026 results were 3 Nov 2026)",
+   "date": "2027-10-07",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Within 90 days of approval, then about 30 days for the states (estimate)",
    "certainty": "estimated",
-   "event": "Q3 2027 results: first full quarter of COMP360 sales",
+   "event": "Drug Enforcement Administration moves COMP360 out of Schedule I, and the states follow. No sale is legal before this",
    "assetId": "comp360-treatment-resistant-depression",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Net sales of $10M or more in the quarter, sequential growth in active centres, and evidence of retreatment.",
-   "sourceUrl": "https://stockanalysis.com/stocks/cmps/forecast/"
+   "type": "Other",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Schedule III within 90 days, and states with most of the population a month later. The odds assume approval.",
+   "sourceUrl": "https://www.law.cornell.edu/uscode/text/21/811"
+  },
+  {
+   "date": "2027-11-06",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "About November 2027 in this record; the company aims for the first half of 2027",
+   "certainty": "estimated",
+   "event": "US launch of COMP360, and its price",
+   "assetId": "comp360-treatment-resistant-depression",
+   "type": "Launch",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "A price near $14,500 a dose or more, and several hundred clinics ready to treat.",
+   "sourceUrl": "https://www.stocktitan.net/news/CMPS/compass-pathways-completes-comp360-psilocybin-new-drug-application-08jxd0bkfquw.html"
   },
   {
    "date": "2027-11-15",
    "windowEnd": "2027-12-31",
-   "dateLabel": "Q4 2027",
+   "dateLabel": "Fourth quarter of 2027",
    "certainty": "guided",
-   "event": "Competitor readout: Helus Pharma EMBRACE, the second Phase 3 trial of HLP003 in adjunctive major depressive disorder",
+   "event": "Rival: second Phase 3 trial of Helus's HLP003 in depression",
    "assetId": "",
-   "type": "Phase 3 readout",
-   "importance": "low",
-   "posPct": 50,
-   "winLooksLike": "For Compass, a result that supports the class without widening HLP003's efficacy lead or pulling forward its 2028 filing. posPct is the chance the read-through is neutral to positive for Compass.",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "For Compass, a smaller effect than the 7.6 points of the first trial.",
    "sourceUrl": "https://www.stocktitan.net/news/HELP/helus-pharma-announces-positive-topline-results-from-phase-3-ktie3mc12e58.html"
   },
   {
-   "date": "2028-03-21",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "Late Mar 2028 (estimated)",
+   "date": "2027-12-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "December 2027 (registry); data later",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2027 results with first 2028 outlook",
-   "assetId": "comp360-treatment-resistant-depression",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "2027 sales at or above about $30M, a 2028 outlook that points to a ramp comparable to Spravato's early years, and funding in place past 2028.",
-   "sourceUrl": "https://finance.yahoo.com/healthcare/articles/compass-pathways-could-secure-us-190000940.html"
+   "event": "Rival: methylone's first Phase 3 trial in PTSD reaches primary completion",
+   "assetId": "comp360-ptsd",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "For Compass, a weak result, or one that shows the FDA's bar can be met.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07456696"
   },
   {
    "date": "2028-05-10",
    "windowEnd": "2028-05-19",
-   "dateLabel": "Mid May 2028 (estimated; Q1 2026 results were 13 May 2026)",
+   "dateLabel": "Mid-May 2028 (estimate)",
    "certainty": "estimated",
-   "event": "Q1 2028 results: launch trajectory and progress on permanent billing codes",
+   "event": "First-quarter 2028 results: first full quarter of sales in the usual case for launch",
    "assetId": "comp360-treatment-resistant-depression",
    "type": "Commercial update",
-   "importance": "low",
+   "importance": "high",
    "posPct": 50,
-   "winLooksLike": "Quarter-on-quarter sales growth above 30% and a path to permanent (Category I) billing codes, which management expects 12-18 months after launch.",
-   "sourceUrl": "https://finviz.com/news/414440/compass-pathways-beats-on-a-warrant-driven-loss-as-the-comp360-nda-nears-the-finish-line-while-launch-costs-climb-and-the-stock-has-fallen-nearly-half-from-its-september-high"
+   "winLooksLike": "Sales on course for the $32M that this record has for 2028, and repeat orders from clinics.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000078/q32026pressrelease.htm"
   }
  ],
  "thesis": {
   "bull": [
-   "FDA approves COMP360 on the first cycle between Dec 2026 and Q1 2027 with a broad TRD label, making it the first approved classic psychedelic.",
-   "DEA reschedules within about 90 days and states follow (management cites commitments covering more than 93% of the US population), so launch starts in H1 2027 through more than 8,500 interventional psychiatry centres.",
-   "Two to four sessions a year against up to 52 Spravato visits wins payer and clinic support near $30,000 a year, supporting peak sales of $1.5B to $1.9B.",
-   "Cash of $444M funds the launch into 2028; FDA approval unlocks up to $30M more from Hercules, and warrant exercises above $9.93 could add about $80M.",
-   "Lilly's purchase of AtaiBeckley for up to $3.8B sets a strategic value marker for late-stage psychedelic assets."
+   "Two controlled Phase 3 trials, about 840 patients together, met the main goal (p<0.001 in each).",
+   "Two to four sessions a year, against 35 to 55 on Spravato's label.",
+   "More than 8,500 US clinics already give supervised treatments, and Spravato sells about $2.5B a year at the Q3 2026 rate.",
+   "The company owns the drug outright, and management says that it can charge more than Spravato does.",
+   "Cash of $444.0M covers the decision and the first part of a launch."
   ],
   "bear": [
-   "FDA balks at a 3.6 to 3.8 point MADRS benefit with likely functional unblinding and a suicidality signal, or the voucher review runs well past two months.",
-   "Usona's psilocybin is approved first or priced low for the broader major depressive disorder population, eroding COMP360 pricing and payer access.",
-   "Helus's HLP003 showed a 7.6-point placebo-adjusted benefit on 16 Nov 2026; with the short-session drugs from Lilly and GH Research it could take share before COMP360 reaches peak.",
-   "A complex REMS, temporary billing codes (12-18 months to permanent codes) and state scheduling produce a slow Spravato-style ramp while quarterly operating expenses run at $56M and rise.",
-   "Share count grew from 96M to 142M in 2026, 23.8M pre-funded warrants sit behind it, a raise around approval is likely, and a trade-secret trial against Terran Biosciences is set for Sep 2027."
+   "The effect is modest (3.6 to 3.8 points), and patients could probably tell that they had taken the drug.",
+   "The fast review is in doubt: an ordinary one ends about July 2027, with scheduling after it.",
+   "A rival psilocybin from a non-profit could be approved at about the same time and sold cheaply.",
+   "Clinics have no national payment rate for a six-hour session.",
+   "Even with depression approved for certain the model gives $12.04 a share, and $9.48 after costs."
   ],
-  "keyDebate": "Will the FDA approve COMP360 on the voucher timeline with a workable label and REMS, and can Compass hold branded pricing if Usona's low-cost psilocybin is approved at about the same time?"
+  "keyDebate": "How many patients will be treated each year, and at what net price? The model takes 50,000 at $30,000, less an allowance for a cheap rival, $1,300M at peak. The share price needs about $1,480M at the same odds, or about $1,940M once costs are counted."
  },
  "sources": [
   {
@@ -429,19 +443,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000076/cmps-20260930.htm"
   },
   {
-   "name": "Compass Pathways Q3 2026 financial results press release (8-K exhibit)",
+   "name": "Compass Pathways Q3 2026 results release (8-K exhibit)",
    "date": "2026.11.03",
    "url": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000078/q32026pressrelease.htm"
-  },
-  {
-   "name": "Compass Pathways investor presentation, COMP006 26-week data (8-K exhibit 99.1; latest deck reachable)",
-   "date": "2026.07.07",
-   "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000047/a8-kdated7july2026ex991.htm"
-  },
-  {
-   "name": "Compass Pathways press release: NDA completion",
-   "date": "2026.11.09",
-   "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-completes-comp360-psilocybin-new-drug-application-08jxd0bkfquw.html"
   },
   {
    "name": "Compass Pathways Form 10-K for 2025",
@@ -449,184 +453,209 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000020/cmps-20251231.htm"
   },
   {
-   "name": "SEC EDGAR filing index for Compass Pathways (CIK 1816590)",
+   "name": "Compass Pathways press release: application completed",
+   "date": "2026.11.09",
+   "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-completes-comp360-psilocybin-new-drug-application-08jxd0bkfquw.html"
+  },
+  {
+   "name": "Compass Pathways press release: planned donation of supply to the Department of Veterans Affairs",
+   "date": "2026.12.17",
+   "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-expands-long-standing-relationship-with-u-s-itpwirkst3sx.html"
+  },
+  {
+   "name": "Company talk at the Jefferies conference (Investing.com transcript; third party)",
+   "date": "2026.11.18",
+   "url": "https://www.investing.com/news/transcripts/compass-pathways-at-jefferies-psilocybin-launch-plan-takes-shape-93CH-5035226"
+  },
+  {
+   "name": "Q3 2026 results call (Webull transcript; third party)",
    "date": "2026.11.03",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816590&type=&dateb=&owner=include&count=40"
+   "url": "https://www.webull.com/news/15861781849086976"
   },
   {
-   "name": "StockTitan CMPS press-release index",
-   "date": "2026.11.19",
-   "url": "https://www.stocktitan.net/news/CMPS/"
+   "name": "BioSpace, citing Reuters: FDA voucher programme reported shelved; FDA says work continues",
+   "date": "2026.11.12",
+   "url": "https://www.biospace.com/fda/fdas-commissioner-voucher-program-reportedly-shuttered-ahead-of-senate-vote-on-overton"
   },
   {
-   "name": "Stockanalysis.com CMPS analyst forecast",
-   "date": "2026.11.23",
-   "url": "https://stockanalysis.com/stocks/cmps/forecast/"
+   "name": "Psychiatric Times: what the voucher pause could mean for psilocybin reviews",
+   "date": "2026.11.27",
+   "url": "https://www.psychiatrictimes.com/view/what-the-fdas-reported-voucher-pause-could-mean-for-psilocybin-reviews-in-depression"
   },
   {
-   "name": "Stockanalysis.com CMPS statistics",
-   "date": "2026.11.26",
-   "url": "https://stockanalysis.com/stocks/cmps/statistics/"
+   "name": "21 U.S.C. 811(j): 90-day rule on scheduling a newly approved drug",
+   "date": "2026.12.22",
+   "url": "https://www.law.cornell.edu/uscode/text/21/811"
   },
   {
-   "name": "Finviz CMPS quote and headline list",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=CMPS"
+   "name": "Compass Pathways investor presentation: COMP006 26-week data (8-K exhibit 99.1)",
+   "date": "2026.07.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000047/a8-kdated7july2026ex991.htm"
   },
   {
-   "name": "Earnings Whispers via Finviz: Q3 2026 call recap",
-   "date": "2026.11.03",
-   "url": "https://finviz.com/news/414440/compass-pathways-beats-on-a-warrant-driven-loss-as-the-comp360-nda-nears-the-finish-line-while-launch-costs-climb-and-the-stock-has-fallen-nearly-half-from-its-september-high"
+   "name": "Compass Pathways release: COMP005 primary endpoint (figures from a search summary)",
+   "date": "2025.06.23",
+   "url": "https://www.businesswire.com/news/home/20250623615674/en"
   },
   {
-   "name": "Stocktwits via Yahoo Finance: CMPS and HELP fall on Usona filing report",
-   "date": "2026.11.02",
-   "url": "https://finance.yahoo.com/healthcare/articles/cmps-help-stocks-track-worst-195733318.html"
+   "name": "Compass Pathways release: COMP006 primary endpoint (figures from a search summary)",
+   "date": "2026.02.17",
+   "url": "https://www.businesswire.com/news/home/20260217100836/en"
   },
   {
-   "name": "Helus Pharma press release: positive Phase 3 APPROACH topline",
+   "name": "COMP005 52-week open-label data (Finviz copy of the release)",
+   "date": "2026.09.09",
+   "url": "https://finviz.com/news/390003/compass-pathways-new-52-week-topline-open-label-data-from-phase-3-comp005-trial-demonstrates-additional-benefit-from-another-comp360-dose-in-part-c-extending-durability-out-to-1-year"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05711940 (COMP006)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05711940"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07570654 (Redefine, PTSD)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07570654"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07456696 (methylone Phase 3 in PTSD, a rival)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07456696"
+  },
+  {
+   "name": "PharmaVoice: RBC and Citeline on COMP360 sales and price; Usona",
+   "date": "2026.11.20",
+   "url": "https://www.pharmavoice.com/news/race-first-psilocybin-blockbuster-compass-usona/875270/"
+  },
+  {
+   "name": "Proactive via Yahoo Finance: Jefferies on timing and peak sales",
+   "date": "2026.11.09",
+   "url": "https://finance.yahoo.com/healthcare/articles/compass-pathways-could-secure-us-190000940.html"
+  },
+  {
+   "name": "Billing codes for psychedelic therapy (secondary source)",
+   "date": "2026.12.05",
+   "url": "https://delphi-circle.com/psychedelic-therapy-billing-codes/"
+  },
+  {
+   "name": "US 10,519,175, crystalline psilocybin (Google Patents; anticipated expiry 9 Oct 2038)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US10519175B2/en"
+  },
+  {
+   "name": "Helus Pharma release: Phase 3 APPROACH",
    "date": "2026.11.16",
    "url": "https://www.stocktitan.net/news/HELP/helus-pharma-announces-positive-topline-results-from-phase-3-ktie3mc12e58.html"
   },
   {
-   "name": "SEC EDGAR filing list for Compass Pathways (latest 8-K and 10-Q 3 Nov 2026, S-3ASR 5 Aug 2026, no prospectus supplement listed)",
-   "date": "2026-11-28",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816590&type=&dateb=&owner=include&count=20"
+   "name": "Healing Maps: Usona filing reported, unconfirmed",
+   "date": "2026.11.11",
+   "url": "https://healingmaps.com/psilocybin-nda-usona-compass-indications/"
   },
   {
-   "name": "Web search results: COMP360 NDA completed 9 Nov 2026, no FDA acceptance or decision reported (Psychiatric Times listing)",
-   "date": "2026-11-09",
-   "url": "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression"
+   "name": "Zacks via Webull: Spravato Q3 2026 sales (search summary)",
+   "date": "2026.10.15",
+   "url": "https://www.webull.com/news/15745515895022592"
   },
   {
-   "name": "Web search results: Usona voucher confirmed April 2026, NDA completion reported only by Psychedelic Alpha, no confirmation (Fierce Biotech listing)",
-   "date": "2026-04-24",
-   "url": "https://www.fiercebiotech.com/biotech/compass-usona-score-fda-national-priority-vouchers-amid-trump-administrations-psychedelic"
+   "name": "StockTitan list of Compass releases (none reports acceptance or a goal date)",
+   "date": "2026.12.22",
+   "url": "https://www.stocktitan.net/news/CMPS/"
+  },
+  {
+   "name": "Stock Analysis: analyst targets (not refreshed)",
+   "date": "2026.11.23",
+   "url": "https://stockanalysis.com/stocks/cmps/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for CMPS (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/CMPS?range=1y&interval=1d"
   }
  ],
- "researchNotes": "Unverified items: (1) No FDA acceptance or action date exists; the acceptance and decision dates are estimates from the voucher's 1-2 month target and Jefferies' December or January view, and I did not check how long earlier voucher reviews took. (2) Usona's NDA is reported by Psychedelic Alpha; Usona declined to comment, neither it nor the FDA has confirmed, and no Phase 3 data are public. Pharma Voice cites Stifel that the six-week blinded period may fall short of FDA expectations and that the current drug-centre head previously worked at Usona. (3) The Q3 release's forward-looking statement mentions a prospectus supplement for a proposed public offering, but EDGAR shows no prospectus supplement after 19 Feb 2026 and the share count barely moved in October, so no new shares or cash are included. (4) Option weighted-average strike was not found, so the diluted count is an estimate. (5) PIPE warrant expiry (about Feb 2027) is inferred from the three-year exercise period; patent term extension and the exact 2038 expiry date are not stated in filings read. (6) Price, REMS terms, field-force size and ex-US filing dates are undisclosed. (7) Lykos history, the brexpiprazole PTSD program and Transcend's methylone status come from background knowledge or an unopened search headline (https://www.fiercebiotech.com/biotech/compass-usona-score-fda-national-priority-vouchers-amid-trump-administrations-psychedelic). (8) Spravato Q3 2026 sales, the Redefine dose interval and Usona's registry entry were not re-checked. (9) The company investor site was not reachable; the latest deck used is the 7 Jul 2026 8-K exhibit.\nConflicts: the Feb 2026 8-K reported no completed suicides, while the Jul 2026 26-week table lists one suspected suicide (0.3%) in the COMP006 25 mg arm; the later table is used. The Jul deck's 39% responder figure for COMP006 does not match its own counts (116 of 269, about 43%); the company's 39% is quoted. PTSD headache rate is 50% in the 10-K and 27% in the ClinicalTrials.gov table; the 10-K is used. ClinicalTrials.gov lists COMP006 enrolment as 572 against 581 dosed in company materials; company figure used. Centre count is more than 8,500 on the Q3 call against about 7,500 Spravato clinics in the Jul deck. Debt is $50.0M principal (10-Q) against $54.4M on stockanalysis.com, which includes leases and the end-of-term charge. Consensus target is $23.31 on stockanalysis.com and $22.92 on Finviz.\nLeft out: the Department of Veterans Affairs Phase 3 trial in veterans with TRD (NCT07226232, n=240, primary completion Dec 2030), the Phase 2 recurrent major depressive disorder study (NCT05733546), anorexia nervosa Phase 2, and exploratory areas named on the Q3 call (alcohol use disorder, bipolar II, obsessive-compulsive disorder). The PTSD readout (Nov 2028 primary completion) is outside the window. Conference appearances (Evercore, 1 Dec 2026) are not catalysts.\nModel check: TRD value if approved is about $2.04B (peak $1.5B, 50% margin, launch mid-2027, seven-year ramp, exclusivity to late 2038) x 80% = about $1.63B; PTSD adds about $73M; net cash is $394M. Total about $2.1B, or about $12.40 per diluted share, roughly 39% above the $8.92 price and well below the $23.31 mean target. I found no input error that closes the gap. It reflects items the model does not capture: two to three years of launch losses at $225M or more a year before sales scale, likely dilution around approval, the Usona price threat, HLP003's stronger Phase 3 data, and a discount for the missing FDA action date.",
+ "researchNotes": "Full review of 22 Dec 2026 of a record first written in November 2026, from two fact files compiled the same day. SEC pages were read through a page-fetch tool as extracts. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $11.17): depression $1,296.4M ($1,632.4M if approval were certain), PTSD $33.7M, plus cash $444.0M, less debt $50.0M = equity $1,724.1M; $10.08 a diluted share (-10%). After costs $7.64 (-32%; spending with a present value of $476.4M and $250M raised at the model value of $10.08). Stress test $5.84 (-48%); stress test after costs $3.94 (-65%). What the market is paying for: $1,911.2M of market value on diluted shares plus $50.0M of debt less $444.0M of cash is $1,517.2M, against $1,330.1M for the two lines and $476.4M of spending that they leave out. Sensitivities (model value, then after costs): depression peak sales halved to $650M $6.15 and $3.90; launch a year later, spending to 2030.85 $8.71 and $5.68; launch in mid-June 2027, the company's own timetable, spending to 2029.45 $10.62 and $8.45; depression at the base rate of 90% $11.06 and $8.60; depression certain $12.04 and $9.48; both uses certain $13.92 and $11.14; refused, with the PTSD trial stopped, $2.03 before costs; the raise priced at half the share price $6.94 after costs; discount rate 10.5% (the commercial-stage rate) $11.01 and $8.51, 13.5% $9.26 and $6.90; yearly spending 20% higher $7.16 after costs, 20% lower $8.13; spending charged for a third year after launch, as the first record had it, $6.99; no value for PTSD $9.88 and $7.45; exclusivity to 2041 $11.20 and $8.73; all the $9.93 warrants exercised for cash and the raise cut to $170M $10.12 and $7.68. Where the model equals the price: depression peak sales of about $1,480M at 80% odds, or odds of about 91% at $1,300M; after costs, about $1,940M at 80%, or $1,550M with approval certain. Main judgement calls. Profile: clinical stage, 12%, because nothing has been sold. Timing: nothing is confirmed. An ordinary priority review of a new drug ends six months after the 60-day filing date, about 9 Jul 2027; the 90-day federal limit on scheduling and 30 days for the states then give about early November, so launch is 2027.85. The first record's 2027.45 rested on the voucher. The company still says the first half of 2027, and on 18 Nov said that the FDA could beat a six-month date. Two other cases are above; the read is the same in all three. Sales modelled before odds: $32M in 2028, $183M in 2029, $418M in 2030. Development: $50M for depression is outside work to launch, the end of COMP006 and studies the FDA may ask for after approval; $90M for PTSD is the 300-person trial with long supervised sessions, the filing and part of a possible second trial. Both are my estimates: Q3 outside development cost was $13.4M for everything, with no split. Nothing is counted twice: pre-funded warrants are shares and not debt; the $9.93 warrants are net shares and not cash; the delay is in the launch year and not in the odds; financing risk is in the raise only; Usona's effect is in peak sales only. Not modelled: recurrent major depression (Phase 2, NCT05733546, 102 patients, no results found), anorexia nervosa (Phase 2, completed) and the veterans' trial (NCT07226232, to 2030). No programme was dropped or added. Consistency with the tracker. Patients (50,000) and net price ($30,000) match what the Definium and Helus records say of this drug; the peak is lower than their $1,500M basis by the allowance for Usona. The Definium and Helus records and the depression and anxiety comparisons still give the voucher timetable (a decision between December 2026 and the first half of 2027). No first-pass row, quick record or owner's valuation of Compass exists. The hand-built case of 29 Nov 2026 in this record keeps its own figures. Conflicts. COMP006 has 572 people in the registry and 581 in company papers. The company's 39% with a 25% fall in COMP006 was worked out after the trial and does not match its own counts (116 of 269, 43%); the company's figure is quoted. The Q3 results release mentions a proposed public offering, but EDGAR shows no supplement after 19 Feb 2026. The share of TRD patients on an approved treatment is under 5% in one company statement and under 3% in another. One transcript summary gives two hours of monitoring for COMP360; the results call, the 10-K and the rest of that talk give six or more. Not confirmed from a primary source: the report that the voucher programme is shelved (press, unnamed sources), Usona's filing, Spravato's Q3 sales, the management remarks of 3 and 18 Nov (third-party transcripts), the billing codes, the patent expiry day, analyst figures, and the main trial results' confidence intervals (search summaries of the releases). Marked \"first record\" in the text: figures carried over and not reopened. Not found: the average option price, 2027 spending plans, cost of goods, whether the loan's performance milestones are met, and what the FDA has asked. A separate source check the same day confirmed the cash, debt, shares, warrants, costs, registry entries and trial safety figures, and corrected five points, now in this record: the cash test in the loan, the loan's later tranches, the warrants' expiry day, suicidal thoughts on 1 mg, and who the week-52 result covers. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the PharmaVoice article, a third-party transcript of the 18 Nov talk and the price feed). No valuation input changed: the model value stays $10.08 a share, the value after costs $7.64, the stress test $5.84 and the stress test after costs $3.94. One grade changed. The long-term grade is Solid again, as in the first record; the draft had Unproven. The tracker keeps Unproven for value that rests on assets without controlled proof. COMP360 won two controlled Phase 3 trials and is filed, one product in a crowded class is the weakness that Solid allows for, and the tracker grades the drugs of Definium and Helus, which are further from the market, Solid. Corrected in the text: the allowance for Usona is about an eighth, with the rounding shown (the draft printed 12% beside a figure 13% lower); Usona's aim of low-cost supply is PharmaVoice's account and a risk named in Compass's 10-K, not a statement by Usona that was found, and its Phase 3 results are not public; Citeline's $34,000 is a list price for a year; and the source of Usona's voucher is given. Kept, each rebuilt. Cash of $444.0M: the balance of 30 Sep 2026, with nothing taken off for spending since and no financing found since. Debt of $50.0M: the loan's principal; its $5.3M of end-of-term charges is left out ($0.03 a share; the tracker's records differ on such charges). Diluted shares of 171.1M: warrants in the money are counted by the treasury-stock method at the close, as in the Celcuity, Apnimed and Belite records, so the 8,025,339 warrants at $9.93 add 0.891M; the pre-funded warrants count whole and are not also debt; the 2.5M for options is an estimate, because no price is disclosed for the 10.4M options (my own range is 2.4M to 3.0M, and one million shares is about $0.06). Depression odds of 80%: ten points under the base rate for a modest effect, doubtful blinding and one suspected suicide; nothing more is taken off for the delay, which is in the launch year, and approval after a first refusal is not credited. Peak sales of $1,300M: 50,000 patients, 2.5 doses and $12,000 net a dose give $1,500M, each factor an estimate, and about an eighth comes off for Usona. Both published figures are higher; at $1,500M the model gives $11.28 and $8.81 after costs, so the read does not turn on the allowance. Launch at 2027.85: 9 Nov 2026 plus 60 days is 8 Jan 2027, six months more is about 9 Jul, and 90 days for the federal schedule and 30 for the states give about 6 Nov 2027; management said on 18 Nov that the goal date may be an ordinary priority review. The share kept (50%) is the figure the Helus record quotes for this drug; seven years to peak follows Spravato; 2038.8 is the crystalline-form patent. PTSD: the trial started on 14 Sep 2026 and is recruiting, so the Phase 3 label is right; odds of 25% and $525M stand. Spending of $190M a year to 2029.85 and the $250M raise: see the check note in the spending block. The catalyst dates were traced to the fact files; those that are arithmetic or estimates say so. The gap case of 29 Nov 2026 is unchanged apart from its dated first sentence. The share prices quoted in the value case were checked against the price feed. Not confirmed from a primary source: the depression-scale differences and their intervals (search summaries; the release wire refused access); the report that the voucher programme is shelved (press); Usona's filing (a trade report; Usona would not comment); the remarks of 3 and 18 Nov (third-party transcripts); the billing codes; the patent's last day; option prices; and whether the loan's performance milestones are met.",
  "_verified": true,
  "valueCase": {
-  "whyCheap": "The market is discounting a binary FDA decision on a modest effect (3.6 to 3.8 MADRS points, likely functional unblinding, one suspected suicide) and a rival psilocybin filing: the stock fell 27% on 2 Nov 2026 after Psychedelic Alpha reported that Usona had finished its application (not confirmed by Usona or the FDA). It was already about 27% below its $15.87 high of 9 Sep before that day, a drift whose cause I could not identify; it coincided with a year in which shares rose from 96M to 142M and the ATM sold stock at $13.80 in Q3. The 10-Q has no going-concern or substantial-doubt language (cash sufficient for at least twelve months and into 2028), so this is outcome risk plus an equity-financing overhang ($123.8M of ATM capacity, an S-3ASR filed 5 Aug 2026, 23.85M pre-funded warrants), not solvency.",
+  "whyCheap": "It is not cheap on this model. The shares closed 2025 at $6.90. They rose 31% on 17 Feb 2026 with the COMP006 result and 42% on 20 Apr after the executive order on psychiatric drugs, and closed at $15.17 on 9 Sep. They fell 27% to $8.41 on 2 Nov, when Usona was reported to have filed a rival psilocybin, and closed at $7.81 on 5 Nov. They rose 17% to $11.21 on 17 Dec, the day of the plan to give supply to veterans, and closed at $11.17 on 22 Dec, up 62% on the year. The market pays $1,517M for a drug that the model values at $1,330M, before $476M of spending.",
   "marketFears": [
-   "FDA delay or rejection on functional unblinding, the six-week blinded period, small effect size or suicidality; 19 days after the 9 Nov 2026 submission neither FDA acceptance nor an action date has been disclosed",
-   "Usona's non-profit psilocybin (own priority voucher, status unconfirmed) is approved first or at a low price and caps COMP360 pricing and payer access; Helus HLP003 (7.6 points vs placebo, n=222, but adjunctive MDD, not TRD, and a cross-trial comparison) and the Lilly and GH Research 5-MeO-DMT drugs take share later",
-   "Launch costs outrun a slow Spravato-style ramp: Q3 2026 SG&A was $33.0M against $13.2M a year earlier, operating loss $56.4M a quarter, and the 10-Q says expenses will rise; consensus 2027 revenue is only about $27M against a non-GAAP EPS of about -$1.44",
-   "Equity overhang: 2026 saw an $8.00 offering in February plus ATM sales, the Q3 release's forward-looking statement refers to a 'proposed public offering' (no prospectus supplement appears in the EDGAR filing list as of 28 Nov), and the 27 Nov close of $9.57 sits just below the $9.93 PIPE warrant strike"
+   "The FDA refuses, or takes until July 2027 or later, because the effect is modest and patients could probably tell what they had taken",
+   "Usona's low-cost psilocybin arrives at the same time and holds down the price",
+   "Clinics are not paid enough for a six-hour session, so the start is slow",
+   "A share sale around approval: costs were $56.4M in Q3 2026 and selling and overhead had risen to $33.0M from $13.2M a year before"
   ],
   "closesGap": [
    {
-    "event": "FDA acceptance of the COMP360 TRD NDA (60-day filing date) and any disclosure of an action date or advisory committee",
+    "event": "FDA files the application and gives a goal date",
     "date": "2027-01-08"
    },
    {
-    "event": "FDA action on COMP360 in TRD (voucher target 1-2 months after filing; no date disclosed, Jefferies expects Dec 2026 to early 2027); approval, label and REMS terms",
-    "date": "2027-01-31"
+    "event": "FDA decision (ordinary priority review; earlier if the voucher works)",
+    "date": "2027-07-09"
    },
    {
-    "event": "Expiry of about 8.0M PIPE warrants at $9.93 (up to $79.7M of cash if exercised; exact date not stated in the 10-Q, three-year period began Feb 2024)",
-    "date": "2027-02-15"
+    "event": "Move out of Schedule I",
+    "date": "2027-10-07"
    },
    {
-    "event": "Q4 and full-year 2026 results: runway reaffirmed or equity raise, price, field force and certified-centre count",
-    "date": "2027-03-23"
+    "event": "Launch and price",
+    "date": "2027-11-06"
    },
    {
-    "event": "FDA action on Usona's psilocybin application in major depressive disorder (reported complete 2 Nov 2026, unconfirmed; window Jan to Jun 2027)",
-    "date": "2027-03-31"
-   },
-   {
-    "event": "DEA rescheduling of COMP360 after approval (Jefferies expects about 90 days), then state rescheduling",
-    "date": "2027-04-30"
-   },
-   {
-    "event": "Q1 2027 results: approval and rescheduling status, launch readiness and any financing",
-    "date": "2027-05-12"
-   },
-   {
-    "event": "COMP006 52-week open-label durability data (estimated H1 2027)",
-    "date": "2027-05-15"
-   },
-   {
-    "event": "US commercial launch of COMP360 in TRD (company guide: first half of 2027)",
-    "date": "2027-06-01"
-   },
-   {
-    "event": "Q2 2027 results: first launch metrics and possibly first COMP360 sales",
-    "date": "2027-08-04"
-   },
-   {
-    "event": "Trial in Terran Biosciences' trade-secret suit (company's summary judgment motion denied 25 Sep 2026; trial set for Sep 2027)",
-    "date": "2027-09-15"
-   },
-   {
-    "event": "Q3 2027 results: first full quarter of sales against the $10M-plus bar",
-    "date": "2027-11-02"
-   },
-   {
-    "event": "Helus HLP003 second Phase 3 (EMBRACE) readout, a read-through on competition (guided Q4 2027)",
-    "date": "2027-11-15"
-   },
-   {
-    "event": "Q4 and full-year 2027 results with the first 2028 outlook and whether funding extends past 2028",
-    "date": "2028-03-21"
-   },
-   {
-    "event": "Q1 2028 results: launch trajectory and permanent billing-code progress",
+    "event": "First full quarter of sales",
     "date": "2028-05-10"
    }
   ],
   "trapRisks": [
-   "Overhead and pre-launch cost not in the model: SG&A was $13.2M a quarter in Q3 2025 before the launch build (about $53M a year) and R&D not tied to the two modelled drugs adds roughly $45M a year (my estimate); carried about five years to self-funding this is a present value of roughly $1.4 to $2.2 per diluted share",
-   "Launch-ramp losses beyond the 50% margin the model applies to ramp-year sales: 2027 consensus implies a loss of roughly $205M to $245M on about $27M of revenue, and cash of $444M does not cover several such years without a raise",
-   "Dilution: a raise of $200M to $300M near $9.50 would add about 21M to 32M shares (12% to 19% of 169.5M diluted); it costs holders little if the model is right, but a raise after a delay or rejection would be priced far lower, and the ATM was only used at $13.80 in Q3 2026",
-   "Value could be smaller than modelled: a rejection, boxed warning or burdensome REMS, or Usona approved first at a low price, cuts peak sales below the $1.5B used; the PTSD value of about $73M rests on 22 open-label patients; exploratory programmes named on the Q3 call (alcohol use disorder, bipolar II, OCD, anorexia nervosa, VA trial) could absorb cash; a Terran adverse verdict is an unquantified risk"
+   "A refusal leaves about $2.03 a share, nearly all of it cash, before the cost of running on.",
+   "Approval alone is not enough: with depression certain the model gives $12.04 and $9.48 after costs.",
+   "At half the sales modelled the value is $6.15, and $3.90 after costs.",
+   "Neither the price nor the payment for sessions is known; both rest on management remarks and one outside estimate."
   ],
-  "financing": "Cash was $444.0M at 30 Sep 2026 (debt $50.0M principal) against Q3 operating expenses of $56.4M (R&D $23.5M, SG&A $33.0M): about 8 quarters at that rate, 6 to 7 if launch spend lifts expenses to $65M or more a quarter (nine-month operating cash use was $139.0M, about $46M a quarter; management guides into 2028). The next financing need is around FDA action or the first launch quarters (H1 2027 to H1 2028); sources are $123.8M of ATM, the S-3ASR filed 5 Aug 2026, $30M more from Hercules on approval (per the record), and up to $79.7M of PIPE warrants only if shares trade above $9.93 before about Feb 2027. A $250M raise near $9.50 is about 26M shares, 15% of 169.5M diluted; the Hercules minimum-cash covenant (55% of debt, about $27.5M) starts 1 Oct 2027 and falls away only if performance milestones are met and market cap is at least $850M.",
+  "financing": "$444.0M of cash and $50.0M of debt. The company says the cash lasts into 2028. On this record's schedule about $251M more is needed to late 2029, so a $250M share sale is counted: 24.8M new shares at $10.08, 15% more. The $9.93 warrants could bring up to $79.7M by February 2027, and the loan up to $30.0M on approval; $123.8M is left on the at-the-market programme.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "The model's $12.37 charges no corporate overhead and early research (about $1.4 to $2.2 a share until self-funding), leaving roughly $10.2 to $11 before a likely $250M raise, which takes about $0.15 to $0.30 more, so about $10.2 to $10.4 against the 27 Nov close of $9.57, a gap of only 7% to 9% (about 15% against the 25 Nov $8.92). That is inside the 10% band, before launch-ramp losses and the Usona and Helus price threats, so the 29% headline gap (39% on the stale $8.92) does not survive."
+  "verdictReason": "The model value is $10.08 a share (-10%), $7.64 after costs (-32%), $5.84 in the stress test and $3.94 with both. The price after costs needs peak sales of about $1,940M, 1.5 times the figure here and about RBC's estimate. An early approval does not change that: on the company's own timetable the value is $10.62, and $8.45 after costs. The read would change with approval, a net price well above $12,000 a dose, and no cheap psilocybin on the market."
  },
  "longTermAssets": {
   "grade": "Solid",
-  "anchorAsset": "COMP360 (synthetic psilocybin) in treatment-resistant depression",
-  "reason": "Two Phase 3 trials and a Phase 2b met the MADRS primary endpoint (p<0.001), Compass owns it worldwide with no royalty, and Spravato, the only branded TRD drug, ran about $2.3B annualised in Q2 2026; patents listed in the 10-K run to about 2038 to 2042. It is not Franchise because it is a single product with no second leg (the PTSD programme has only 22 open-label patients), the effect is modest (3.6 to 3.8 points) with unblinding doubts, and it is not clearly first or best in a crowded psychedelic class (Usona, Helus, Lilly, GH Research).",
-  "exclusivityThrough": "2038",
+  "anchorAsset": "COMP360 (synthetic psilocybin), treatment-resistant depression",
+  "reason": "A real asset with clear weaknesses. COMP360 won two controlled Phase 3 trials (p<0.001 in each), is filed, and is owned outright with no royalty, in a market where Spravato sells about $2.5B a year (Q3 2026 rate, a secondary figure). It is one product with no second leg: the PTSD use rests on 22 patients with no control group. The effect is modest, and patients could probably tell what they had taken. It is not approved and cannot be sold until it is rescheduled. The patents cover crystal forms and methods, not the molecule; a non-profit may sell the same molecule cheaply; and at least four other psychedelics are close behind. The draft of this review graded it Unproven. The second check restored Solid: the tracker keeps Unproven for value without controlled proof, and it grades the Definium and Helus drugs, which are further from the market, Solid. A refusal, an FDA objection on blinding, or low-cost psilocybin on the market would lower the grade.",
+  "exclusivityThrough": "2038 (crystalline-form patent; about 2032 by regulation; 2042 if a pending repeat-dosing patent is granted)",
   "threats": [
-   "Competing psychedelics erode price and share: Usona's non-profit psilocybin (unconfirmed filing), Helus HLP003 (7.6 points in adjunctive MDD, a different and cross-trial comparison), Lilly BPL-003 and GH001 with shorter sessions",
-   "Protection is thinner than the 2038 date suggests: five-year new chemical entity exclusivity from a 2027 approval ends about 2032, and the patents the record lists (crystalline-form, formulation, manufacturing and method families, exact 2038 date unverified) are narrower than a compound patent, so generic or off-label psilocybin is possible afterwards, while the Terran trade-secret suit (trial Sep 2027) adds legal risk",
-   "A boxed warning for suicidality, a heavy REMS, and slow billing-code, DEA and state-scheduling progress could keep COMP360 a niche clinic-based product below the $1.5B peak"
+   "Low-cost psilocybin from Usona",
+   "Helus, Definium, Lilly and GH Research with larger effects so far or shorter sessions",
+   "A safety programme and temporary billing codes that keep clinics away",
+   "Other forms of psilocybin that avoid the patents"
   ],
   "checked": true
  },
- "_valueCaseDate": "2026-11-28",
+ "_valueCaseDate": "2026-12-22",
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-22",
   "checked": true,
-  "annualUSDm": 155,
-  "annualBasis": "Q3 2026 opex $56.4M (R&D $23.5M, SG&A $33.0M), about $226M a year; the record does not split G&A from selling, so I take pre-build SG&A of $13.2M a quarter (Q3 2025, the record's account of the price) = about $53M a year as G&A, and the record's own estimate of about $45M a year for R&D tied to neither modelled drug (the VA TRD trial, recurrent MDD, anorexia nervosa, exploratory areas the notes list as left out). The other SG&A, about $79M a year ($132M less $53M), is the launch build; the model's 20/30/40% ramp margins on tiny early sales do not cover it, so I charge it to launch plus two years (2029.45), about $56M a year when spread to 2030.5: 53 + 45 + 56 = about $154M.",
-  "untilYear": 2030.5,
-  "untilBasis": "Modelled launch 2027.45 plus three years: the record carries 'about five years to self-funding' (the record's account of the price) and 'two to three years of launch losses at $225M or more a year' (research notes), consensus 2027 revenue is only about $27M against a $205M to $245M loss, and there is no partner or royalty.",
+  "annualUSDm": 190,
+  "annualBasis": "The rule for a company with no product sales, from the Q3 2026 accounts. Selling, general and administrative cost was $33.0M, $132M a year; it already holds the launch build-up to date. Research of $23.5M less the $13.4M spent on development, which the drug lines carry, is $10.1M: staff, facilities and stock pay, about $40M a year. Together $172M a year, with $18M of stock pay counted as a cost. Add launch cost beyond that rate that the margin does not cover: about $25M before launch and $100M a year for two years (my estimate, for about 100 sales staff, reimbursement help and the safety programme), $225M; the engine's stepped margin on $187M of sales leaves room for about $106M; the other $119M, at 80% odds, is about $32M a year. Take off about $14M a year for the half of running costs that I assume would be cut if the FDA refuses. Total $191M; $190M is entered. At $172M, without the added launch cost and the saving, the value after costs is $7.88.",
+  "untilYear": 2029.85,
+  "untilBasis": "Two years after the modelled launch in depression (2027.85), the line with almost all the value: 2029.85, 2.95 years from the valuation date. The first record charged three years after an earlier launch; one more year here gives $6.99 after costs. The model has $418M of sales in 2030.",
   "raiseUSDm": 250,
-  "raiseBasis": "Net cash use from 30 Sep 2026 to mid-2030 is about $635M (Q4 2026 $50M, 2027 $225M at the consensus loss, 2028 $210M on a slow ramp, 2029 $130M, H1 2030 $20M), plus about $15M interest, $37.5M of Hercules principal (interest-only ends Q1 2029, then it amortises to the Jan 2031 maturity) and the $27.5M minimum-cash covenant from Oct 2027, about $717M; less $444M cash is about $273M, so about $250M (the record's own estimate; about 26M shares at $9.50, 15% of 169.5M). It fits guidance: $444M at $226M a year lasts to about Sep 2028, against 'into 2028'; the $30M Hercules approval tranche nets to roughly nothing by 2030.5 once its own repayments are counted, and the $79.7M PIPE warrants (only above $9.93, about 45% chance) and the $123.8M ATM are not counted as sources.",
-  "_checkNote": "The estimate was too low: it charged launch selling cost only until launch although its own cash table showed burn of $250M in 2028 and $240M a year in H1 2029, so self-funding by mid-2029 did not hold. I moved the end year to 2030.5, charged the launch build to launch plus two years (annual figure $115M to $155M), and recomputed the raise at $250M after finding that the Hercules loan starts amortising in Q1 2029, not 2031."
+  "raiseBasis": "A cash schedule on the approval path from 30 Sep 2026 to late 2029 (3.1 years). Out: running costs without stock pay $479M; added launch cost $225M; depression development $50M; PTSD development $74M; working capital $25M; loan repayments due by late 2029 about $20M: $873M. Interest on the loan and on the cash are taken to cancel out. In: cash of $444.0M and $177M of gross profit on the model's first sales. Short by $251M; $250M is entered. On this schedule about $133M is left at the end of 2027 and the cash runs out in 2028, which fits the company's \"into 2028\". Not counted as sources: up to $79.7M from the $9.93 warrants (counted as net shares instead) and up to $30.0M of the loan on approval, which must be repaid; it would about offset the $27.5M of cash the loan may hold back from October 2027. If the FDA refuses, no launch money is needed. The risk of raising money is counted here only.",
+  "_checkNote": "Checked on 22 Dec 2026 and kept: $190M a year to 2029.85 and a $250M raise. The yearly figure was rebuilt from the Q3 2026 accounts, which an independent checker confirmed at the source: selling, general and administrative cost of 32.979, plus research of 23.458 less the 13.382 of outside development that the two drug lines carry, is 43.055 a quarter, $172M a year. The research parts add to the total (13.382 + 6.356 + 1.229 + 2.491 = 23.458), so nothing is in twice or missing. Stock pay ($17.8M a year) is in as a cost and out of the cash schedule, as the README sets out. The launch top-up is the writer's estimate and formula: $225M of selling beyond today's rate, less the $106M that the engine's stepped margin leaves on the model's first sales, at 80% odds, less a saving if the FDA refuses; it adds about $18M a year. It is kept: the first record's checker also charged the launch build for two years after launch, and the Apnimed and Disc Medicine records reviewed the same day keep the same top-up, though the review of Zenas took its own out. On the narrower reading of the rule the figure is $172M and the value after costs $7.88. With the development in the two drug lines (about $42M a year to late 2029) the record charges about $232M a year, against $226M a year of operating cost in Q3 2026, before the launch. The end year follows the rule: the depression line carries almost all the value, and its modelled launch (2027.85) plus two years is 2029.85. The rule is light here: in 2030 the 50% margin on $418M of sales leaves about $188M for running costs after the cost of making the drug, against about $272M a year by then on this record's own launch estimate. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: $479M of running costs without stock pay over 3.1 years, $225M of launch cost, $50M and $74M of development, $25M of working capital and about $20M of loan repayments are $873M; less $444.0M of cash and $177M of gross profit on first sales, the shortfall is $251M. About $133M is left at the end of 2027, so the cash runs out during 2028, as the company's \"into 2028\" implies; that statement points to cash use of about $250M a year if the cash lasts to mid-2028 (my arithmetic), against $203M a year used in Q3 2026. The size of the raise matters little: at $200M the value after costs is $7.58."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-22",
   "checked": true,
   "grade": "Proven in a controlled trial",
   "assetId": "comp360-treatment-resistant-depression",
   "drug": "psilocybin (COMP360)",
   "indication": "Treatment-resistant depression (TRD) in adults",
-  "evidence": "Two randomized Phase 3 trials met the MADRS week-6 primary endpoint at p<0.001: COMP005 (n=258, single 25 mg dose vs placebo, 3.6 points, 95% CI -5.7 to -1.5) and COMP006 (n=581, two 25 mg doses vs 1 mg, 3.8 points, 95% CI -5.8 to -1.8); the Phase 2b (n=233) showed 6.6 points at week 3. The rolling NDA rests on these and was completed on 9 Nov 2026.",
-  "vsStandard": "The effect is modest (3.6 to 3.8 points, lower CI bounds of 1.5 and 1.8; only 25% to 39% of 25 mg patients reached a 25% MADRS reduction) and unblinding is likely. Spravato, the only branded TRD drug (Q2 2026 sales $584M), needs up to 52 clinic visits a year against 2 to 4 sessions here, but there is no head-to-head, the record gives no Spravato effect size, and Helus HLP003 showed 7.6 points in adjunctive MDD (cross-trial, different population).",
-  "mechanism": "Psilocin is a 5-HT2A receptor agonist; no approved drug in the record acts on this target in this disease (Spravato is esketamine, a different drug), so the mechanism is not validated by an approved drug or by human genetics. Support is the company's own two Phase 3 trials.",
-  "path": "Filed: rolling NDA completed 9 Nov 2026 under a Commissioner's National Priority Voucher (1-2 month target review), with Breakthrough Therapy status since Oct 2018. As of 26 Nov 2026 FDA acceptance, an action date and any advisory committee are all undisclosed, so the regulator has not yet said the package is sufficient.",
-  "risk": "FDA delays or refuses on functional unblinding (17% visual hallucinations against a 1 mg control, the issue behind the 2024 MDMA rejection), the modest effect or the suicidality signal (one suspected suicide judged unrelated; boxed warning and REMS expected). Usona's reported psilocybin filing also threatens first-mover status and price.",
+  "evidence": "Two randomised, blinded Phase 3 trials met the main goal at week 6: 3.6 points better than placebo after one dose (COMP005, 258 patients, p<0.001) and 3.8 points better than 1 mg after two (COMP006, 581 patients, p<0.001). The Phase 2b (233 patients) points the same way.",
+  "vsStandard": "No trial against Spravato, whose label shows a gap of about four points at week 4 with a new antidepressant; COMP360 needs far fewer visits but longer ones. Helus's HLP003 showed 7.6 points in a different population.",
+  "mechanism": "Psilocin, the active form, acts on the serotonin 5-HT2A receptor. No drug that works this way is approved for depression.",
+  "path": "Application completed 9 Nov 2026. No acceptance or goal date announced as of 22 Dec 2026. An ordinary priority review ends about 9 Jul 2027; scheduling comes after approval.",
+  "risk": "Patients could probably tell that they had the drug, which may have raised the effect. The FDA refused MDMA in 2024 partly on that ground. No FDA objection to COMP360 is on record; one would move the grade to Contested.",
   "provesIt": {
-   "event": "FDA decision on the COMP360 TRD NDA (acceptance by the 8 Jan 2027 filing date comes first)",
-   "date": "2027-01-31"
-  },
-  "_checkNote": "The grade stands: two randomized Phase 3 trials (n=258 and n=581) met the primary endpoint at p<0.001 and the NDA is filed, which is the Proven definition. I found no trigger for Contested (no missed or mixed pivotal, no regulator refusal) and a one-step downgrade to Strong signal fits the tier definition poorly; the soft spots are effect size and unblinding. I removed the unsupported \"NMDA\" target for Spravato and tightened the text on effect size, regulator status and risk."
+   "event": "FDA decision on COMP360 in treatment-resistant depression",
+   "date": "2027-07-09"
+  }
  },
  "gapCase": {
   "date": "2026-11-29",
@@ -700,7 +729,7 @@
   "dilutionPct": 0,
   "resolved12Pct": 50,
   "resolved24Pct": 55,
-  "newsSince": "No company or FDA news found since 25 Nov 2026: no FDA acceptance, action date, advisory committee, offering or Usona confirmation (StockTitan list newest item 19 Nov; SEC list latest filings 3 Nov, no 424B5). The 1 Dec Evercore chat is not a catalyst. The 27 Nov close was $9.57, already about equal to the $9.47 after-costs value.",
+  "newsSince": "Full review, 22 Dec 2026: the model value went from $12.37 to $10.08 a share and the value after costs from $9.84 to $7.64; the figures in this case predate the review. No company or FDA news found since 25 Nov 2026: no FDA acceptance, action date, advisory committee, offering or Usona confirmation (StockTitan list newest item 19 Nov; SEC list latest filings 3 Nov, no 424B5). The 1 Dec Evercore chat is not a catalyst. The 27 Nov close was $9.57, already about equal to the $9.47 after-costs value.",
   "objection": "At the 27 Nov close of $9.57 the price already sits at the $9.47 after-costs value, so most of the gap is spending and dilution the model omits and approval does not remove it. What remains is lopsided: about +$2.2 on approval (to about $11.8) against about -$7.6 on a rejection (to about $2), and at my 65% first-cycle odds that averages to about $8.4, below the price (the model's 80% gives about $9.8), with launch also needing DEA rescheduling and Usona a possible price threat.",
   "sources": [
    {

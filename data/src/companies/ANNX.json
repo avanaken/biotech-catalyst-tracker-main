@@ -5,166 +5,128 @@
  "hq": "Brisbane, California",
  "website": "https://www.annexonbio.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. The SEC submissions feed (data.sec.gov, fetched 2026-11-26) lists no 8-K after 2026-11-09; the 2026 8-Ks cover earnings, the Oxford loan (2026-07-30), the FORWARD update (2026-08-06), a director appointment and an annual meeting. The 2026-11-09 10-Q cover shows Nasdaq: ANNX. Not an exhaustive deal search.",
+ "statusNote": "Independent. No merger, tender offer, strategic review or partner was found to 23 Dec 2026. The newest event 8-K in the SEC feed is that of 15 Dec 2026, on the eye trial. Not an exhaustive deal search.",
  "profile": "clinical_stage",
- "oneLiner": "Annexon develops antibodies and small molecules that block C1q, the first step of the classical complement cascade, for Guillain-Barre syndrome (GBS), geographic atrophy (GA) and autoimmune disease.",
- "whyOnList": "The stock is $3.48, 52% below its 52-week high of $7.18, ahead of the ARCHER II Month 15 readout for vonaprument in GA (Q4 2026) and a planned US BLA (Biologics License Application) for tanruprubart in GBS in Q1 2027 (moved from year end on 2026-12-10). A positive GA result would open a market where Biogen agreed in March 2026 to pay $5.6B for Apellis, maker of Syfovre; a miss leaves about $2.2 a share (tanruprubart plus net cash, before overhead). It screens cheap against a $17 analyst mean target, but my model gives about $4.2 a share before overhead and about $3.4 after it.",
+ "oneLiner": "Annexon develops antibodies that block C1q, the first step of the classical complement cascade: vonaprument, an eye injection for geographic atrophy (GA), and tanruprubart, a single infusion for Guillain-Barre syndrome (GBS).",
+ "whyOnList": "The shares closed at $1.65 on 23 Dec 2026, down 67% this year, after the Phase 3 eye trial missed its Month 15 threshold on 15 Dec. On 207.8M diluted shares, with $163.6M of cash net of debt, the market pays $179.3M for the drugs. The model gives them $102.0M, so $1.28 a share (-23%); after overhead, other research and the share sale the plan needs it is $0.71 (-57%). Two events decide it: the European opinion on tanruprubart in January 2027 and the eye trial's Month 24 result in Q3 2027.",
  "therapeuticAreas": [
   "Ophthalmology",
   "Neurology",
   "Immunology"
  ],
  "market": {
-  "price": 3.48,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 663.8,
+  "price": 1.65,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 314.8,
   "sharesBasicM": 190.764,
-  "sharesDilutedM": 210,
-  "sharesNote": "Basic = 190,763,984 common shares on the 10-Q cover as of 2026-11-05 (3.48 x 190.764M = $663.8M; stockanalysis.com shows $663.86M; Finviz shows 190.09M, the 9/30 balance-sheet count). Diluted adds 14,745,093 pre-funded warrants ($0.001 exercise price) plus an estimated 4.5M net shares from in-the-money options and RSUs by the treasury method at $3.48; option and RSU counts are unverified because the notes were not readable. No convertible notes. ATM (at-the-market) shares sold 2026-10-01 to 2026-11-09 (639,068 shares, $2.7M net) are largely inside the cover count; any sold 11-06 to 11-09 are not.",
+  "sharesDilutedM": 207.83,
+  "sharesNote": "Basic: 190,763,984 common shares on 5 Nov 2026 (10-Q cover). Diluted 207.83M: plus 14,745,093 pre-funded warrants ($0.001 strike) and 2,318,396 unvested stock units. Options count as nil: 23,487,204 at an average strike of $6.36, almost four times the price; the list of strikes was not found, so a few may be in the money. No other warrants are left (the last expired unused on 30 Jun 2026) and there are no convertible notes. The earlier 210M was worked out at $3.48. Common plus pre-funded shares rose 7.2% from the end of 2025; most of the rise in the common count was pre-funded warrants turning into shares.",
   "cashUSDm": 216.1,
   "cashDate": "2026-09-30",
-  "debtUSDm": 50,
-  "debtNote": "Oxford Finance Term A loan, $50.0M face funded 2026-07-30 (7.60% minimum floating rate, interest-only to 2029-09-01, matures 2031-07-01; carrying value $49.3M). Excludes $23.9M of operating lease liabilities that stockanalysis.com counts in its $73.19M total debt. Final-payment fee not found. The facility is $200M in total: up to $100M more is tied to clinical and regulatory milestones (Term B $25M, Term C $25M plus unused B, Term D $50M) and $50M (Term E) needs Oxford's approval.",
+  "cashNote": "Cash $102.389M plus short-term investments $110.985M = $213.374M at 30 Sep 2026 (10-Q), plus $2.7M net from at-the-market sales between 1 Oct and 9 Nov. No later financing was found; at-the-market sales after 9 Nov would not show yet. The 15 Dec 8-K's caution paragraph mentions a \"public offering\", which looks like left-over wording: no offering was found. Cash used since (about $49M a quarter) is not deducted, as in every record.",
+  "debtUSDm": 52.5,
+  "debtNote": "Oxford Finance term loan: $50.0M drawn on 30 Jul 2026 plus the 5.0% final payment, $52.5M to repay: $8.7M in 2029, $26.1M in 2030, $17.7M in 2031. Interest at least 7.60%. Left out: leases of $23.9M, which are paid through overhead. The next two draws have separate conditions: up to $25M needs statistically significant Phase 3 eye data before 30 Sep 2027 and a profile the lenders find viable; up to $25M more needs FDA approval of tanruprubart before 31 Dec 2027. A European approval does not count. No further draw is assumed.",
   "quarterlyOpexUSDm": 52.2,
-  "runwayGuidance": "Q3 2026 release: cash, cash equivalents and short-term investments of $213.4M are expected to fund operations and anticipated milestones into 2028 (Q2 release extended runway from 2H 2027 to 2028 including the credit facility). The 10-Q says additional financing will be needed to reach the company's goals.",
+  "runwayGuidance": "9 Nov 2026: cash is \"expected to fund operations and anticipated milestones into 2028\". That was before the 15 Dec miss, and it has not been found repeated since. Operations used $48.7M in Q3 2026. On my schedule the reported cash runs out at about the end of 2027.",
   "ltmRevenueUSDm": 0,
   "consensusPriceTargetUSD": 17,
-  "analystRatingSummary": "6 Strong Buy, 2 Buy, 2 Hold, 0 Sell (10 analysts); mean target $17, median $15, range $7 to $27 per stockanalysis.com, Nov 2026 (Finviz shows 12 analysts, 10 Buy, 2 Hold, same $17 mean)"
+  "analystRatingSummary": "November 2026, before the miss, so out of date: mean target $17, median $15, range $7 to $27 from ten analysts (stockanalysis.com, a data site). No analyst figure from after 15 Dec was found."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. ANX1502 (oral C1s inhibitor; 9-patient cold agglutinin disease proof-of-concept complete, tablet formulation work underway, no timeline), ANX005 in Huntington's disease and ALS, ANX009 in lupus nephritis and the platform are not valued. Cash of $216.1M = $213.4M at 2026-09-30 plus $2.7M net ATM proceeds through 2026-11-09; October-November operating burn is not deducted.",
+ "otherAssetsNote": "None. ANX1502, a pill that blocks C1s, finished a study in nine patients with cold agglutinin disease and has gone back for a better tablet, with no date; its cost is in the yearly spending. ANX009 (lupus nephritis), ANX105 and the older studies of ANX005 in Huntington's disease and ALS have no active trial. Tax losses are not valued: the filings show an accumulated deficit of $1,068.1M at 30 Sep 2026, and the usable losses were not looked up. The company pays no income tax; the model still taxes each drug's profit at 21%.",
  "thesis": {
   "bull": [
-   "ARCHER II (659 patients, discontinuation below 10%) confirms the Phase 2 vision-protection signal: monthly dosing cut the risk of 15-letter vision loss 72% (p=0.006) in Phase 2.",
-   "A vision-preserving GA drug would be the first in the class; Syfovre had $587M of 2025 net sales and Biogen agreed to pay $5.6B for Apellis, with Syfovre CVR (contingent value right) thresholds of $1.5B and $2B in sales.",
-   "Tanruprubart is the first targeted GBS therapy: a placebo-controlled Phase 3 met its primary endpoint at 30 mg/kg (adjusted odds ratio 2.4, 95% CI 1.29 to 4.5), and an EU application is under review.",
-   "Net cash of about $166M equals one-quarter of the market cap, the Oxford facility offers up to $150M more ($100M on milestones, $50M at the lender's discretion), and insiders bought in September and November 2026."
+   "Tanruprubart has a positive placebo-controlled Phase 3: at 30 mg/kg the odds of a better GBS disability score at Week 8 were 2.4 times those on placebo (95% interval 1.3 to 4.5, p=0.0058). Europe gives its opinion in January 2027.",
+   "The eye trial cleared its futility and safety checks at Month 15 and runs on, masked, to Month 24. About 90% of patients were still on study.",
+   "Net cash was $163.6M, $0.79 a share, about half the price, on the 30 Sep 2026 balance sheet.",
+   "In Phase 2, monthly vonaprument cut the risk of losing 15 letters of vision (hazard ratio 0.28). No approved drug for this disease has shown a clear gain in vision."
   ],
   "bear": [
-   "The Phase 2 primary endpoint (lesion growth) missed (6.2% change, p=0.526); the ARCHER II endpoint was a Phase 2 secondary, and FDA has not approved a GA drug on a vision endpoint.",
-   "Annexon added a Month 24 dual primary endpoint on 2026-08-12, which suggests a Month 15 miss is possible; the stock fell from about $5.4 to $3.5 since.",
-   "Tanruprubart's Phase 3 ran only in Bangladesh and the Philippines, the 75 mg/kg dose missed the primary endpoint, and the US BLA rests on open-label FORWARD data and is still unfiled (Jefferies projected approval for mid-2026 in April 2025).",
-   "Burn of about $48M a quarter leaves $216M lasting to about late 2027 without new money; ATM and equity raises dilute at a low price, and the share count rose 28.6% in a year."
+   "The Phase 3 eye trial missed the look that, by trade press accounts, held most of the statistical allowance. What is left is a stricter test at Month 24, and the US filing also needs two halves of the trial to hold up.",
+   "The FDA has indicated that the tanruprubart package \"may not be sufficient to support BLA approval absent additional patient data\" (10-K, repeated in the 10-Q of 9 Nov 2026). The application slipped to Q1 2027.",
+   "The company uses about $49M a quarter. The model has it selling about $295M of shares by mid-2030, 1.8 times its net cash.",
+   "The higher tanruprubart dose missed (p=0.5548), and the trial ran only in Bangladesh and the Philippines in patients without access to standard care."
   ],
-  "keyDebate": "Will ARCHER II show a statistically significant reduction in confirmed 15-letter vision loss, and will FDA accept that as a registrational endpoint for GA?"
+  "keyDebate": "After the Month 15 miss, is there enough left of the eye trial to win at Month 24? And will regulators in Europe and the US accept a GBS trial run where standard care was not available?"
  },
  "catalysts": [
   {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "Tanruprubart US BLA submission for GBS (moved from Q4 2026: after an FDA meeting the company guides a BLA package in Q1 2027 that adds data from the observational IGOS study; release 2026-12-10)",
-   "assetId": "tanruprubart-guillain-barre-syndrome",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 65,
-   "winLooksLike": "BLA submitted by 31 Mar 2027 with FORWARD and IGOS data and no new FDA request for controlled data; a further slip would hurt.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
-  },
-  {
-   "date": "2027-04-30",
-   "windowEnd": "2027-05-31",
-   "dateLabel": "Q2 2027 (estimated)",
-   "certainty": "estimated",
-   "event": "FDA filing acceptance of tanruprubart BLA (about 60 days after submission) and review designation",
-   "assetId": "tanruprubart-guillain-barre-syndrome",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "BLA accepted with priority review and no refuse-to-file letter or advisory committee.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
-  },
-  {
-   "date": "2027-01-22",
+   "date": "2027-01-28",
    "windowEnd": "2027-01-31",
    "dateLabel": "January 2027",
    "certainty": "guided",
-   "event": "EMA CHMP (Committee for Medicinal Products for Human Use) opinion on tanruprubart MAA in GBS (MAA filed January 2026; oral explanation completed December 2026; company guides the final opinion for January 2027)",
-   "assetId": "tanruprubart-guillain-barre-syndrome",
+   "event": "European opinion (CHMP) on tanruprubart in GBS. The oral explanation was completed in December 2026",
+   "assetId": "tanruprubart-guillain-barre-syndrome-europe",
    "type": "Other",
+   "importance": "high",
+   "posPct": 52,
+   "winLooksLike": "A positive opinion for adults and children without a demand for a new controlled trial.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "US application (BLA) for tanruprubart, now with data from the IGOS patient registry; moved from Q4 2026",
+   "assetId": "tanruprubart-guillain-barre-syndrome",
+   "type": "Regulatory submission",
    "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Positive CHMP opinion for adult and pediatric GBS without a request for a new controlled trial. The company says the opinion is on track for January 2027 (release 2026-12-10).",
+   "posPct": 80,
+   "winLooksLike": "Submitted by 31 Mar 2027 with no request for another trial.",
    "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
   },
   {
    "date": "2027-05-31",
    "windowEnd": "2027-05-31",
-   "dateLabel": "May 2027 (estimated)",
+   "dateLabel": "May 2027 (registry date)",
    "certainty": "estimated",
-   "event": "FORWARD open-label study (n=30, pharmacokinetic primary endpoint) primary completion per ClinicalTrials.gov",
+   "event": "FORWARD, open-label study of tanruprubart in US and European patients (30 planned): primary completion",
    "assetId": "tanruprubart-guillain-barre-syndrome",
    "type": "Other",
    "importance": "low",
    "posPct": 85,
-   "winLooksLike": "Exposure and C1q suppression match Phase 3 at 30 mg/kg, no new safety signal, pediatric patients included; the company may report earlier cohorts at meetings.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07020819"
+   "winLooksLike": "Drug levels match those of the Phase 3 at 30 mg/kg, with no new safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07020819"
   },
   {
-   "date": "2027-08-15",
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-15",
+   "dateLabel": "About end of May 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "FDA accepts, or refuses to file, the tanruprubart application, and sets the type of review (about 60 days after submission)",
+   "assetId": "tanruprubart-guillain-barre-syndrome",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Accepted. The FDA's doubts about the package make a refusal to file a real risk.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+  },
+  {
+   "date": "2027-08-31",
    "windowEnd": "2027-09-30",
    "dateLabel": "Q3 2027",
    "certainty": "guided",
-   "event": "ARCHER II Month 24 dual primary endpoint topline, overall study and both FDA-agreed sub-studies (Month 15 threshold not reached on 15 Dec 2026; company guides Q3 2027)",
+   "event": "ARCHER II, Month 24: vonaprument in geographic atrophy, whole trial and both sub-studies",
    "assetId": "vonaprument-geographic-atrophy",
    "type": "Phase 3 readout",
    "importance": "high",
-   "posPct": 40,
-   "winLooksLike": "Significant 15-letter loss reduction at Month 24 (the only route to success if Month 15 fails; ClinicalTrials.gov primary completion 2027-07-31). Probability covers Month 15 or Month 24 success.",
+   "posPct": 17,
+   "winLooksLike": "A significant cut in lasting 15-letter vision loss in the whole trial, with both sub-studies pointing the same way. A win would also meet the clinical test for $25M of the loan if it comes by 30 Sep 2027.",
    "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
   },
   {
-   "date": "2027-10-31",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "H2 2027 (estimated)",
-   "certainty": "estimated",
-   "event": "Vonaprument BLA submission for GA (earlier if Month 15 succeeds); the company has not guided a BLA date",
-   "assetId": "vonaprument-geographic-atrophy",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 30,
-   "winLooksLike": "BLA submitted on ARCHER II data with FDA alignment on the vision-loss endpoint.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-expands-vonaprument-phase-3-program-in-geographic-atrophy-d538h7vnqwhk.html"
-  },
-  {
-   "date": "2027-12-15",
+   "date": "2028-03-31",
    "windowEnd": "2028-03-31",
-   "dateLabel": "Q4 2027 to Q1 2028 (estimated)",
+   "dateLabel": "About Q1 2028 on a standard review (estimated); from about late Q3 2027 on a priority review",
    "certainty": "estimated",
-   "event": "FDA decision on tanruprubart BLA for GBS (about Oct 2027 if priority review from a Q1 2027 filing, about Q1 2028 if standard)",
+   "event": "FDA decision on tanruprubart in GBS",
    "assetId": "tanruprubart-guillain-barre-syndrome",
    "type": "FDA decision",
    "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "Approval with a broad label (adult and pediatric) on Phase 3 plus FORWARD data.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
-  },
-  {
-   "date": "2028-01-31",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "Q1 2028 (estimated)",
-   "certainty": "estimated",
-   "event": "Tanruprubart US launch and first quarterly product revenue",
-   "assetId": "tanruprubart-guillain-barre-syndrome",
-   "type": "Launch",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "First-quarter sales show hospital formulary uptake against IVIg (intravenous immunoglobulin) and plasma exchange; consensus 2027 revenue is only $23M, so analysts expect an earlier launch than I do.",
-   "sourceUrl": "https://stockanalysis.com/stocks/annx/forecast/"
-  },
-  {
-   "date": "2028-01-31",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "Q1 2028 (estimated)",
-   "certainty": "estimated",
-   "event": "FDA filing acceptance of vonaprument BLA",
-   "assetId": "vonaprument-geographic-atrophy",
-   "type": "Regulatory submission",
-   "importance": "low",
-   "posPct": 28,
-   "winLooksLike": "BLA accepted without refuse-to-file; timing assumes a Q4 2027 submission.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-expands-vonaprument-phase-3-program-in-geographic-atrophy-d538h7vnqwhk.html"
+   "posPct": 45,
+   "winLooksLike": "Approval on the Phase 3 plus bridging data. After 31 Dec 2027 it no longer unlocks the next loan tranche.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
   }
  ],
  "assets": [
@@ -178,89 +140,79 @@
    "target": "C1q",
    "mechanism": "Intravitreal anti-C1q antibody fragment (Fab) that blocks the start of the classical complement cascade in the retina.",
    "stage": "Phase 3",
-   "stageDetail": "ARCHER II (659 patients, about 90% retained through Month 15) did not reach the Month 15 threshold at the DMC assessment announced 15 Dec 2026; it cleared the prespecified efficacy futility analysis and the safety review, and the DMC recommended continuing, fully masked, to the Month 24 primary endpoint. Month 24 topline for the overall study and both FDA-agreed sub-studies is guided for Q3 2027. A 605-patient open-label extension (NCT07807969) is planned.",
+   "stageDetail": "ARCHER II (NCT06510816): 659 patients, 2:1, vonaprument or sham every month for 24 months. On 15 Dec 2026 the independent committee found that the Month 15 threshold was not reached. The trial cleared its futility and safety checks and goes on, masked, to Month 24, with results for the whole trial and two sub-studies in Q3 2027. No event rates, effect size or p-value were given. The extension study AiiM (NCT07807969) is recruiting.",
    "designations": "FDA Fast Track; EMA PRIME; EMA Product Development Coordinator pilot",
-   "rights": "Wholly owned by Annexon, worldwide; the pipeline page names no partner and no royalty was found in the sources opened.",
+   "rights": "Annexon holds worldwide rights and names no partner. Stanford is owed a low single-digit royalty on net sales under a 2011 licence; its patents end between 2026 and 2030, before or soon after launch, and whether the royalty ends with them was not established.",
    "econType": "owned",
    "netMarginPct": 50,
-   "econNote": "Wholly owned specialty retina drug: 65% guide for a specialty product less about 15 points for a global retina field force and likely ex-US partnering or third-party costs = 50. No royalties found (unverified).",
-   "peakSalesUSDm": 1200,
-   "peakSalesBasis": "US GA market about $980M in 2025 (Syfovre $587M net sales / 60% share per Apellis JPM release, not re-opened); Apellis guided combined Syfovre and Empaveli growth in the mid-to-high teens through 2028. I assume about $4B worldwide by the mid-2030s and a 30% share for a vision-protecting monthly drug. Biogen's Syfovre CVR thresholds are $1.5B and $2B. No consensus peak found.",
+   "econNote": "My estimate; no cost of goods or launch budget is public. 100 less 12 for making and supplying the injection, 33 for a retina sales force, access and medical staff, 1 for the Stanford royalty and 4 for lower-priced sales outside the US through others = 50. The Belite record sets 60% for a pill in this disease and the Ocugen record 45% for a gene therapy. Development left, $115M: my split of reported research, because none is given by drug. Cash research was $36.9M in Q3 2026; I give this drug $22M, tanruprubart $10M and other work $4.9M. Four quarters to the result, $88M; then $110M for the application, the extension study and manufacturing if it wins, counted at 17%, and $10M to close down if it does not, at 83%: $115M. With the winning path charged in full ($198M): $0.93 a share.",
+   "peakSalesUSDm": 1150,
+   "peakSalesBasis": "My estimate, if the drug is approved on vision. US: about 1 million people have the disease (company, 10-K) and over 80% are untreated (secondary source). I assume 25% treated by the mid-2030s and vonaprument in 22% of those, 55,000 patient-years at about $17,000 (ten monthly injections at $1,700 net; the rivals listed at $2,190 and $2,100 a vial at launch) = $935M. Elsewhere: 30,000 patient-years at $7,000 = $210M. Total about $1,150M. For scale, the two approved drugs sell at a rate of about $1.5 billion a year: Syfovre $191.3M in Q3 2026, all US; Izervay 56.2 billion yen in April to September 2026 (search extract), about $370M at an assumed 152 yen. Shares, net prices and years of use are assumptions. A clear gain in vision could sell more; a late, narrow win would sell less, and a pill (tinlarebant) reads out in 2027. No published peak estimate for the drug alone was found. Half: $0.97 a share; twice: $1.89.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029,
+   "launchYear": 2029.25,
    "yearsToPeak": 6,
-   "loeYear": 2041,
-   "loeBasis": "12 years of biologic exclusivity from an assumed approval in late 2028; patent terms not verified.",
-   "remainingDevCostUSDm": 100,
+   "loeYear": 2041.2,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in early 2029. The company's own patents on the drug end in 2036 to 2038 before any extension (10-K), and the wider C1q patents in 2034 to 2037, so the date rests on the statute. Europe gives ten years, to about 2039. Launch: results in Q3 2027, an application in early 2028 and a standard twelve-month review give about the second quarter of 2029.",
+   "remainingDevCostUSDm": 115,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 33,
-   "posApprovalPct": 30,
-   "posBaseRatePct": 55,
-   "posRationale": "Base 55% (Phase 3 to approval, ophthalmology). Cut because the Phase 2 primary endpoint missed (lesion growth change 6.2%, p=0.526) and the 15-letter vision endpoint was a secondary, FDA has not yet approved a GA drug on vision, and the Month 24 dual endpoint was added in August 2026. Kept above 25% because the effect was dose-dependent (monthly 72%, every other month 48%) and ARCHER II repeats the Phase 2 population. Approval needs success at either timepoint (about 40%) and FDA acceptance (about 75%).",
-   "keyTrial": "ARCHER II (NCT06510816), Phase 3, n=659, randomized, double-masked, vonaprument monthly vs monthly sham for 24 months; dual primary endpoint: confirmed 15-letter BCVA loss at two consecutive visits through Month 15 and through Month 24. Secondary: time to loss, low-luminance visual acuity loss, ellipsoid zone loss.",
-   "efficacy": "Phase 2 ARCHER (NCT04656561, n=270, topline 2023-05-25): primary endpoint of GA lesion growth missed (monthly 6.2% change, p=0.526; every other month 1.3%, p=0.896; pooled 3.7%, p=0.673). Secondary 15-letter vision loss: monthly 72% lower risk (p=0.006), every other month 48% (p=0.064), pooled 59% (p=0.008). Company also reported reduced ellipsoid zone loss (not confirmed in a source I opened). No Phase 3 data yet.",
-   "safety": "Phase 2: Annexon called both arms generally well tolerated; three cases of endophthalmitis or inflammation were reported at topline and attributed to administration. CNV (choroidal neovascularization) and retinal vasculitis rates: unverified. Phase 3 discontinuation below 10%, compliance above 95% (company release 2026-08-12). The two approved complement inhibitors raise neovascular AMD rates versus sham in a 2026 network meta-analysis.",
-   "evidenceGaps": "Vision benefit rests on a Phase 2 secondary endpoint with no lesion-growth benefit; FDA written acceptance of the 15-letter endpoint not seen; Phase 3 effect-size assumptions not disclosed; Phase 2 CNV and vasculitis data not verified; payer value of a vision endpoint untested.",
-   "nextCatalyst": "ARCHER II Month 15 topline, Q4 2026 (about 2026-12-15)",
-   "competition": "Syfovre (Apellis; Biogen agreed to acquire it 2026-03-31, closing not confirmed) and Izervay (Astellas) are approved complement inhibitors that slow lesion growth; no complement inhibitor has improved low-luminance visual acuity in a 2026 network meta-analysis. Late-stage rivals per ClinicalTrials.gov: elamipretide (Stealth, Phase 3 primary completion 2027-08), tinlarebant (Belite Bio, 2027-06), pozelimab with or without cemdisiran (Regeneron, 2028-07), OCU410 (Ocugen, 2028-07) and a J&J gene therapy (2029-08). Vonaprument would compete on vision protection and a different target (C1q, upstream of C3 and C5), dosed monthly like the incumbents.",
+   "posNextCatalystPct": 17,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 60,
+   "posRationale": "8% = 17% that the whole trial wins at Month 24, times 47% that regulators approve on it. Base rate 60% for a Phase 3. Why 17%: most of the statistical allowance was assigned to Month 15 (trade press reporting an investor call; no company document read for this review says so, and the split is not public) and that look missed, so Month 24 faces a stricter test. If the design figures were right, the trial had over 90% power in all and 90% in each half (secondary source), so a miss is itself evidence that the effect is smaller than planned. A calculation of mine shows why the odds are low (every design figure in it is assumed, because none is disclosed: 15% of sham patients losing vision by Month 15 and 24% by Month 24, an allowance of 0.03 to 0.045 at the first look and the rest of 0.05 at the second, and a 40% or 55% chance, before the trial, that the drug works at all). It gives a 5% to 26% chance of a win at Month 24, and a chance of 14% to 34%, after a win, that both halves pass on their own. The second check of 23 Dec 2026 redid that calculation exactly and weighted what is not known: a chance of a Month 15 win of about 30% before the look (the old record had 33%), how the allowance was split, how strict the futility rule was, whether the effect grows or fades with time on treatment, and patients lost before Month 24. It gives about 17%, and 13% to 18% in the cautious cases; only a generous starting view, with a more even split of the allowance as likely as not, reaches 28%. The first draft took 20%, toward the upper end, for two reasons its calculation had already counted: sham patients go on losing vision, and the futility check was passed. Why 47%: the US is about 80% of the sales, and its filing needs two sub-studies in place of a second trial. In the calculation both halves pass on their own in about a fifth of wins, and approval is then likely (taken as 90%). In the other four-fifths the FDA would have to accept one trial that won at one of its two timepoints, with halves that agree but do not each pass (taken as 30%; no rule is public, and the 10-Q of 9 Nov 2026 gives no assurance that it will): 43% in all. Europe looks at the whole trial (taken as 65%; it refused Syfovre in 2024). Weighted by sales, 47%. Also against: no drug has been approved here on vision, Phase 2 missed its main goal, and its vision result rests on five events in the monthly arm. Izervay's one-year vision signal was not confirmed at two years. For: Syfovre's DERBY missed at 12 months and showed an effect at 24, though on lesion size. The old 30% did not take in the Month 15 miss. Each point is worth about $0.08 a share. At 5%: $1.05; at 10%, the first draft's odds: $1.43; 20%: $2.19; the old 30%: $2.96; the base rate of 60%: $5.24. The price implies about 13% before costs and 29% after them.",
+   "keyTrial": "ARCHER II (NCT06510816), Phase 3, 659 patients, randomised 2:1, masked, monthly injection against monthly sham. Main goals: loss of 15 or more letters of best-corrected vision at two visits in a row, through Month 15 (missed) and through Month 24. Registry primary completion 31 Jul 2027.",
+   "efficacy": "Phase 3: Month 15 threshold not reached; no figures disclosed. Phase 2 ARCHER (NCT04656561, 270 patients): missed its main goal, lesion growth (monthly 6.2% slower, p=0.526; every other month 1.3%, p=0.896). Lasting 15-letter vision loss, a secondary result with no correction for multiple tests: hazard ratio 0.28 monthly (95% interval 0.11 to 0.76) and 0.52 every other month (0.24 to 1.13); 5.6%, 10.9% and 21.3% (sham) of patients.",
+   "safety": "Phase 2: endophthalmitis in three treated patients and none on sham; no retinal vasculitis; one isolated blocked retinal artery. Phase 3: the committee's safety review was passed; no figures given.",
+   "evidenceGaps": "The Month 15 figures, the split of the statistical allowance and the futility rule are undisclosed. The company says the trial \"remains well-positioned and powered\" for Month 24 and gives no number. The 2:1 split and the design power come from trade press and a secondary summary. No rule has been published for what the two sub-studies must each show.",
+   "nextCatalyst": "ARCHER II Month 24 results, Q3 2027",
+   "competition": "Syfovre (Biogen) and Izervay (Astellas) slow lesion growth, with no clear gain in vision. In Phase 3: tinlarebant (Belite, a pill, primary completion June 2027), elamipretide (Stealth, August 2027), OCU410 (Ocugen, July 2028) and pozelimab with cemdisiran (Regeneron, July 2028).",
    "categoryName": "Geographic atrophy (dry AMD): complement inhibitors",
    "categoryArea": "Ophthalmology",
-   "categoryComparators": "Syfovre (pegcetacoplan, Apellis/Biogen), Izervay (avacincaptad pegol, Astellas), tinlarebant (Belite Bio), elamipretide (Stealth BioTherapeutics), pozelimab/cemdisiran (Regeneron), OCU410 (Ocugen), JNJ-81201887 (Janssen)",
+   "categoryComparators": "Syfovre (Biogen), Izervay (Astellas), tinlarebant (Belite Bio), elamipretide (Stealth), pozelimab/cemdisiran (Regeneron), OCU410 (Ocugen).",
    "risks": [
-    "Month 15 and Month 24 both miss; Phase 2 secondary signal does not replicate",
-    "FDA does not accept 15-letter BCVA loss as a registrational endpoint",
-    "Incumbents with Biogen's backing hold share; payers resist a third monthly injection"
+    "Month 24 misses as well, on the smaller allowance left",
+    "The whole trial wins but one of the two sub-studies does not, and the FDA asks for another trial",
+    "A pill or an entrenched injection takes the market first"
    ],
    "sources": [
     {
-     "name": "Annexon Q3 2026 results and milestones",
+     "name": "Annexon release: ARCHER II continues to Month 24 (StockTitan copy)",
+     "date": "2026.12.15",
+     "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
+    },
+    {
+     "name": "Ophthalmology Times on the Month 15 miss (trade press)",
+     "date": "2026.12.16",
+     "url": "https://www.ophthalmologytimes.com/view/vonaprument-misses-month-15-threshold-in-phase-3-archer-ii-geographic-atrophy-trial"
+    },
+    {
+     "name": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+    },
+    {
+     "name": "Annexon Q3 2026 results and milestones (StockTitan copy)",
      "date": "2026.11.09",
      "url": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
     },
     {
-     "name": "Annexon adds Month 24 dual primary endpoint",
-     "date": "2026.08.12",
-     "url": "https://www.stocktitan.net/news/ANNX/annexon-expands-vonaprument-phase-3-program-in-geographic-atrophy-d538h7vnqwhk.html"
-    },
-    {
      "name": "ClinicalTrials.gov ARCHER II NCT06510816",
-     "date": "2026.10.06",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06510816"
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06510816"
     },
     {
-     "name": "ClinicalTrials.gov vonaprument studies (Phase 2 NCT04656561, OLE NCT07807969)",
-     "date": "2026.11.26",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ANX007&pageSize=10"
+     "name": "Quartr summary of the November 2026 study update (machine-written, secondary): design power",
+     "date": "2026.11.03",
+     "url": "https://quartr.com/events/annexon-inc-annx-study-update_FLVYErfU"
     },
     {
-     "name": "Benzinga/Yahoo on ARCHER Phase 2 mixed results",
-     "date": "2023.05.25",
-     "url": "https://finance.yahoo.com/news/annexons-eye-disease-drug-reports-141227676.html"
+     "name": "Biogen Q3 2026 results: Syfovre sales (mirror of the 8-K)",
+     "date": "2026.10.28",
+     "url": "https://last10k.com/sec-filings/biib/0000875045-26-000094.htm"
     },
     {
-     "name": "Annexon ARCHER II baseline characteristics notice",
-     "date": "2026.09.24",
-     "url": "https://www.stocktitan.net/news/ANNX/annexon-to-present-patient-baseline-characteristics-from-vonaprument-jzh6cnkeiv3n.html"
-    },
-    {
-     "name": "Apellis news list (FY2025 Syfovre $587M, JPM 2026 update)",
-     "date": "2026.05.07",
-     "url": "https://www.stocktitan.net/news/APLS/"
-    },
-    {
-     "name": "Biogen to acquire Apellis",
-     "date": "2026.03.31",
-     "url": "https://www.stocktitan.net/news/APLS/biogen-to-acquire-apellis-enhancing-the-company-s-growth-portfolio-hsq7hkokhamc.html"
-    },
-    {
-     "name": "ClinicalTrials.gov late-stage GA trials (competitors)",
-     "date": "2026.11.26",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=geographic+atrophy&filter.overallStatus=RECRUITING,ACTIVE_NOT_RECRUITING,ENROLLING_BY_INVITATION&query.term=AREA[Phase]PHASE3&pageSize=25&fields=NCTId,BriefTitle,Phase,OverallStatus,LeadSponsorName,PrimaryCompletionDate,InterventionName"
-    },
-    {
-     "name": "Survey of Ophthalmology network meta-analysis of GA complement inhibitors (PMID 43057623)",
-     "date": "2026.11.19",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=43057623"
+     "name": "Optometry Times on the Month 15 miss (trade press)",
+     "date": "2026.12.21",
+     "url": "https://www.optometrytimes.com/view/vonaprument-misses-month-15-mark-phase-3-ga-trial"
     }
    ]
   },
@@ -274,244 +226,317 @@
    "target": "C1q",
    "mechanism": "Intravenous anti-C1q antibody that blocks classical complement activation to stop complement-driven nerve damage early in GBS.",
    "stage": "Phase 3",
-   "stageDetail": "Placebo-controlled Phase 3 (n=242) topline reported 2024-06-04; EMA MAA (Marketing Authorisation Application) filed January 2026, oral explanation to the CHMP completed December 2026, final opinion guided for January 2027; US BLA not yet submitted, guided for Q1 2027 (moved from Q4 2026 after an FDA meeting) with FORWARD and observational IGOS data, 18 FORWARD patients treated as of 2026-11-09.",
-   "designations": "FDA Fast Track; FDA Orphan Drug; EMA orphan drug",
-   "rights": "Wholly owned by Annexon, worldwide; the pipeline page names no partner and no royalty was found in the sources opened.",
+   "stageDetail": "This line is the US. The Phase 3 (NCT04701164) is complete. The US application is not submitted, so the line stays Phase 3; it is guided for Q1 2027, moved from Q4 2026 after an FDA meeting, and now adds data from the IGOS patient registry. FORWARD, the open-label study in US and European patients (NCT07020819), had treated 18 of 30 by 9 Nov 2026. Europe is a separate line.",
+   "designations": "FDA Fast Track; FDA Orphan Drug",
+   "rights": "Annexon holds worldwide rights and names no partner. Stanford is owed a low single-digit royalty on net sales; its patents end between 2026 and 2030.",
    "econType": "owned",
-   "netMarginPct": 60,
-   "econNote": "Wholly owned rare acute-care biologic: 65 guide less about 5 points for a 30 mg/kg IV dose (high cost of goods) and hospital channel = 60. No royalties found (unverified).",
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "About 7,000 US and 15,000 EU GBS cases a year (Jefferies via BioSpace; the company cites 22,000 across both). US: 7,000 x 40% x $65k net = $182M; EU: 15,000 x 22% x $35k = $116M; total about $300M. Lowered from the draft's $450M: 55% US share against low-cost IVIg is too high for a single Asia-only trial and an add-on use. Net prices are my assumption; consensus 2027 revenue is $23M.",
+   "netMarginPct": 50,
+   "econNote": "My estimate. At $150M of sales: 100 less 12 for making a single large antibody dose, 35 for selling (about $50M a year; the company says about 50 practices treat half of US patients, so the team can be small), 1 for the Stanford royalty and 2 for safety work = 50. The old 60% did not count the royalty and rested on twice the sales. At 60%: $1.38 a share; 40%: $1.17. Development left, $50M: about $10M a quarter to mid-2027 for FORWARD, the registry comparison and the application, then about $4M a quarter to launch and a small allowance for studies the FDA may ask for after approval (my split; no figure by drug is given). A new controlled trial is not in it.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate, US only. New cases: the company's 10-K counts about 8,000 patients in hospital a year and a conference write-up 7,000; published rates give about 3,400 to 6,100. I use 5,500. About 70% are severe and early enough to treat (3,850), 35% of those get the drug (1,350), and the net price is about $110,000 a course = $148M, rounded to $150M. No price is set; analysts' $100,000 to $150,000 was called \"not unreasonable\" by the chief executive in March 2026. The share is held down because nobody has compared the drug with immunoglobulin, the standard treatment, and because hospitals are paid a fixed sum per stay. The old record had about $180M for the US. Half: $1.02 a share; twice: $1.80.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
+   "launchYear": 2028.5,
    "yearsToPeak": 5,
-   "loeYear": 2039.8,
-   "loeBasis": "12 years of biologic exclusivity from an assumed approval in late 2027; patent terms not verified.",
-   "remainingDevCostUSDm": 40,
+   "loeYear": 2040.4,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in the first half of 2028; orphan exclusivity gives seven. The company's own C1q antibody patents end in 2034 to 2037 before any extension; dosing and formulation patents (2046 and 2043) are not granted. Launch in mid-2028: an application at the end of March 2027 and a standard twelve-month review end in about March 2028, plus time to get onto hospital lists. A priority review could bring it to late 2027.",
+   "remainingDevCostUSDm": 50,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 65,
-   "posApprovalPct": 55,
-   "posBaseRatePct": 55,
-   "posRationale": "Base 55% (Phase 3 to approval). A randomized placebo-controlled Phase 3 met its primary endpoint at 30 mg/kg, in a disease with no targeted therapy and with Fast Track and Orphan status. Held at 55 because the trial ran only in Bangladesh and the Philippines in patients without IVIg access, the 75 mg/kg dose missed the primary endpoint, FORWARD is open-label (n=30, PK primary) and no FDA feedback on the package is disclosed. Next catalyst is BLA submission by year end and filing acceptance.",
-   "keyTrial": "Phase 3 (NCT04701164), n=242, randomized, placebo-controlled, single IV dose of 30 mg/kg (n=79), 75 mg/kg or placebo, ages 16+, GBS Disability Score (GBS-DS) 3-5 and onset within 10 days; 11 sites in Bangladesh and the Philippines; primary GBS-DS at week 8. FORWARD (NCT07020819) open-label, single 30 mg/kg dose, ages 8-85, n=30 planned, PK primary, US and Europe.",
-   "efficacy": "30 mg/kg met the primary endpoint at week 8: adjusted odds ratio 2.4 (95% CI 1.29 to 4.5; company release reported p=0.0058, seen only in a search summary). Week 1 GBS-DS adjusted odds ratio 7.2 (95% CI 3.07 to 16.96; BioSpace cites about 14x, a conflict); median independent walking 56 vs 87 days (p=0.0211), ventilation 20 vs 48 days (p=0.0356); twice as many fully recovered at week 26. The 75 mg/kg dose was not significant on the primary endpoint. FORWARD: all first 10 patients improved in strength within 4 days.",
-   "safety": "Phase 3: most adverse events grade 1-2; infusion-related reactions in 30.4% (mostly mild transient rash); no autoimmune events, drug-related deaths or serious infections reported at topline (RARE Daily, 2024-06-04). Serious-event and discontinuation counts by arm not retrieved. FORWARD: generally well tolerated in 18 patients. No clinical hold found.",
-   "evidenceGaps": "Phase 3 population (South and Southeast Asia, no IVIg access) differs from US and EU practice; no head-to-head vs IVIg or plasma exchange; the higher 75 mg/kg dose did not beat placebo on the primary endpoint; FDA feedback on generalizability not disclosed; p-value for the 30 mg/kg primary unverified; serious-event counts not retrieved.",
-   "nextCatalyst": "CHMP opinion, January 2027; US BLA submission, Q1 2027",
-   "competition": "No approved GBS-specific drug; standard care is IVIg or plasma exchange. Tanruprubart would add to, not replace, IVIg for most patients, as a faster early-acting option. I found no other late-stage GBS drug in the sources opened.",
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "45% = 70% that the application is submitted and accepted, times 65% that it is approved. A Phase 3 that has already won would normally stand near 85%. I take it well below that, because the doubt comes from the FDA: the 10-K, and again the 10-Q of 9 Nov 2026, says discussions indicated that the package meant to show the results carry over to US patients \"may not be sufficient to support BLA approval absent additional patient data\". What has been added since is an open-label study of 30 patients that measures drug levels, and a comparison with a patient registry; neither is a controlled trial. The Phase 3 ran only in Bangladesh and the Philippines, in patients who could not get immunoglobulin or plasma exchange, and the 75 mg/kg dose missed (p=0.5548), so there is no dose response behind it. For: the 30 mg/kg result was clear (p=0.0058), there is no approved drug for this disease, and the FDA has since held a meeting that the company called productive (10 Dec); the release speaks of an \"aligned path\" to submission, not of agreement that the package is enough. The launch year is the date if the first review succeeds; a refusal would mean a new trial that the company has no money for. At 30%: $1.10 a share; at the base rate of 60%: $1.45; certain: $1.92; refused: $0.76.",
+   "keyTrial": "GBS-02 (NCT04701164), Phase 3, 242 patients, one infusion of 30 mg/kg, 75 mg/kg or placebo, in Bangladesh and the Philippines, without access to immunoglobulin or plasma exchange. Main goal: GBS disability score at Week 8. FORWARD (NCT07020819): open-label, 30 patients, drug levels as the main goal.",
+   "efficacy": "30 mg/kg at Week 8: odds ratio 2.4 (95% interval 1.3 to 4.5, p=0.0058); good health in 29% against 12%, severely disabled or dead 27% against 37%. Week 1 odds ratio 7.2 (3.07 to 16.96). Median time to walk alone 56 against 87 days (p=0.0211); on a ventilator 20 against 48 days (p=0.0356). 75 mg/kg missed (p=0.5548). A match with 79 registry patients found fewer on ventilators, 15 against 32 (p=0.022), without randomisation.",
+   "safety": "30 mg/kg, 75 mg/kg and placebo: serious events 19.0%, 11.1% and 18.5%; infusion reactions 30.4%, 39.5% and 4.9% (Grade 4 in 1, 3 and 1 patients; the one in the placebo group had apparently received the drug). Three deaths in each group, none judged due to treatment.",
+   "evidenceGaps": "No randomised comparison with immunoglobulin or plasma exchange. Why the higher dose missed is not explained. The minutes of the FDA meeting are not public.",
+   "nextCatalyst": "US application, Q1 2027; the FDA's acceptance about 60 days later",
+   "competition": "No drug is approved for this disease in particular; immunoglobulin or plasma exchange is standard. In Phase 2: empasiprubart added to immunoglobulin (argenx, not yet recruiting), efgartigimod against immunoglobulin (investigator-led) and imlifidase (Hansa). Eculizumab's Japanese Phase 3 missed its main goal (10-K).",
    "categoryName": "Guillain-Barre syndrome",
    "categoryArea": "Neurology",
-   "categoryComparators": "IVIg (Takeda, CSL Behring, Grifols), plasma exchange",
+   "categoryComparators": "Immunoglobulin (Takeda, CSL Behring, Grifols), plasma exchange",
    "risks": [
-    "FDA requires US controlled data or more bridging for the Asia-only Phase 3",
-    "BLA submission slips again beyond Q1 2027 (it already moved from Q4 2026)",
-    "Slow uptake against low-cost IVIg and plasma exchange"
+    "The FDA refuses to file or asks for a controlled trial against standard care",
+    "The application slips again",
+    "Hospitals stay with immunoglobulin, with no head-to-head trial to move them"
    ],
    "sources": [
     {
-     "name": "Annexon Q3 2026 results and milestones",
+     "name": "Annexon release: CHMP oral explanation and FDA meeting (StockTitan copy)",
+     "date": "2026.12.10",
+     "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+    },
+    {
+     "name": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+    },
+    {
+     "name": "Company poster, EAN 2026: tanruprubart Phase 3 results and safety",
+     "date": "2026.06.27",
+     "url": "https://annexonbio.com/wp-content/uploads/2026/07/EAN-2026-Safety_ePoster_v5.0_22Jun2026_Final.pdf"
+    },
+    {
+     "name": "Annexon Q3 2026 results and milestones (StockTitan copy)",
      "date": "2026.11.09",
      "url": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
     },
     {
-     "name": "Annexon first FORWARD cohort release",
-     "date": "2026.08.06",
-     "url": "https://finviz.com/news/378543/annexon-reports-first-us-and-european-patient-cohort-of-gbs-forward-study-demonstrated-rapid-positive-clinical-responses-in-all-tanruprubart-treated-patients-within-one-week"
+     "name": "Conference write-up, Yahoo Finance (secondary): patients, price remarks",
+     "date": "2026.03.04",
+     "url": "https://finance.yahoo.com/news/annexon-spotlights-ga-phase-iii-104837949.html"
     },
     {
-     "name": "RARE Daily on Phase 3 topline (30 mg/kg and 75 mg/kg, safety)",
-     "date": "2024.06.04",
-     "url": "https://globalgenes.org/raredaily/annexon-reports-positive-results-from-phase-3-trial-of-anx005-in-guillain-barre-syndrome/"
-    },
-    {
-     "name": "Healio on Phase 3 data at EAN 2026 (aOR, p-values, EMA timing)",
+     "name": "Healio on the Phase 3 data at EAN 2026 (trade press)",
      "date": "2026.07.27",
      "url": "https://www.healio.com/news/neurology/20260727/guillainbarr-syndrome-patients-see-faster-recovery-better-outcomes-with-tanruprubart"
     },
     {
-     "name": "BioSpace on Phase 3 AAN presentation (market size, 14x week 1)",
-     "date": "2025.04.10",
-     "url": "https://www.biospace.com/drug-development/annexon-touts-rapid-and-durable-improvements-for-targeted-guillain-barre-therapy"
-    },
-    {
-     "name": "ClinicalTrials.gov Phase 3 NCT04701164",
-     "date": "2025.05.29",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04701164"
+     "name": "ClinicalTrials.gov GBS-02 NCT04701164",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT04701164"
     },
     {
      "name": "ClinicalTrials.gov FORWARD NCT07020819",
-     "date": "2026.10.26",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07020819"
-    },
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07020819"
+    }
+   ]
+  },
+  {
+   "id": "tanruprubart-guillain-barre-syndrome-europe",
+   "drug": "tanruprubart",
+   "brand": "",
+   "codes": "ANX005",
+   "indication": "Guillain-Barre syndrome (GBS), Europe",
+   "modality": "antibody",
+   "target": "C1q",
+   "mechanism": "Intravenous anti-C1q antibody that blocks classical complement activation to stop complement-driven nerve damage early in GBS.",
+   "stage": "Filed",
+   "stageDetail": "Application filed with the European agency in January 2026 and under review (EMEA/H/C/006782). The agency listed outstanding issues on 15 Oct 2026 and set an oral explanation for 8 Dec 2026; the company says that is done and expects the final opinion in January 2027. The proposed use covers adults and children. A Commission decision would follow about 67 days after a positive opinion, in March or April 2027 (my estimate).",
+   "designations": "EMA orphan drug",
+   "rights": "Annexon holds worldwide rights. No European partner and no European launch plan is on record: the 10-K says it may sell itself, with partners, or both.",
+   "econType": "royalty",
+   "netMarginPct": 25,
+   "econNote": "Valued at what a licence might pay, because nobody is named to sell it: 25% of sales, an assumed royalty after the partner's costs. No upfront or milestone is counted, because no deal exists. If Annexon sold it itself and kept 40%: $1.32 a share. Development left $5M for the end of the review and the hand-over to a partner.",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "My estimate. The company counts about 15,000 cases a year in Europe; at the published US rates it would be nearer 6,000 to 13,000, and I use 10,000. About 65% could be treated, 20% of those get the drug (1,300), at about $40,000 net = $52M, rounded to $50M. National payers would set the price against immunoglobulin, with no trial comparing the two. The old record had about $115M inside its $300M. Twice: $1.36 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.0,
+   "yearsToPeak": 6,
+   "loeYear": 2037.3,
+   "loeBasis": "Ten years of European orphan exclusivity from an approval in spring 2027, which can be cut to six. Launch in 2028, not 2027, because a partner has to be found and prices agreed country by country.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 52,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug about 90%. I take 50%. Issues were still outstanding after two rounds of questions (May and October 2026), and an oral explanation is normally held for that reason (my reading). What the issues are is not public. The likely ones are the same as in the US: one trial, in patients without access to standard care, and a higher dose that missed. For: the trial won clearly, there is no approved drug, and the company calls the step positive. The next event is the opinion, at 52%; the Commission nearly always follows it. Certain: $1.36 a share; refused: $1.19.",
+   "keyTrial": "GBS-02 (NCT04701164), Phase 3, 242 patients, one infusion of 30 mg/kg, 75 mg/kg or placebo, in Bangladesh and the Philippines, without access to immunoglobulin or plasma exchange. Main goal: GBS disability score at Week 8. FORWARD (NCT07020819): open-label, 30 patients, drug levels as the main goal.",
+   "efficacy": "30 mg/kg at Week 8: odds ratio 2.4 (95% interval 1.3 to 4.5, p=0.0058); good health in 29% against 12%, severely disabled or dead 27% against 37%. Week 1 odds ratio 7.2 (3.07 to 16.96). Median time to walk alone 56 against 87 days (p=0.0211); on a ventilator 20 against 48 days (p=0.0356). 75 mg/kg missed (p=0.5548). A match with 79 registry patients found fewer on ventilators, 15 against 32 (p=0.022), without randomisation.",
+   "safety": "30 mg/kg, 75 mg/kg and placebo: serious events 19.0%, 11.1% and 18.5%; infusion reactions 30.4%, 39.5% and 4.9% (Grade 4 in 1, 3 and 1 patients; the one in the placebo group had apparently received the drug). Three deaths in each group, none judged due to treatment.",
+   "evidenceGaps": "No randomised comparison with immunoglobulin or plasma exchange. Why the higher dose missed is not explained. The minutes of the FDA meeting are not public.",
+   "nextCatalyst": "CHMP opinion, January 2027",
+   "competition": "No drug is approved for this disease in particular; immunoglobulin or plasma exchange is standard. In Phase 2: empasiprubart added to immunoglobulin (argenx, not yet recruiting), efgartigimod against immunoglobulin (investigator-led) and imlifidase (Hansa). Eculizumab's Japanese Phase 3 missed its main goal (10-K).",
+   "categoryName": "Guillain-Barre syndrome",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Immunoglobulin (Takeda, CSL Behring, Grifols), plasma exchange",
+   "risks": [
+    "A negative opinion in January 2027, which would also weigh on the US case",
+    "No partner comes forward, or payers will not pay more than for immunoglobulin",
+    "Orphan exclusivity is cut to six years"
+   ],
+   "sources": [
     {
-     "name": "Annexon Q2 2026 results",
-     "date": "2026.08.12",
-     "url": "https://www.stocktitan.net/news/ANNX/annexon-reports-second-quarter-2026-financial-results-business-rpkcir3lp171.html"
-    },
-    {
-     "name": "Annexon release: CHMP oral explanation and FDA meeting (GlobeNewswire via StockTitan)",
+     "name": "Annexon release: CHMP oral explanation and FDA meeting (StockTitan copy)",
      "date": "2026.12.10",
      "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+    },
+    {
+     "name": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+    },
+    {
+     "name": "Company poster, EAN 2026: tanruprubart Phase 3 results and safety",
+     "date": "2026.06.27",
+     "url": "https://annexonbio.com/wp-content/uploads/2026/07/EAN-2026-Safety_ePoster_v5.0_22Jun2026_Final.pdf"
+    },
+    {
+     "name": "EMA CHMP agenda, 7 to 10 Dec 2026 (outstanding issues, oral explanation)",
+     "date": "2026.12.07",
+     "url": "https://www.ema.europa.eu/it/media/76448"
+    },
+    {
+     "name": "Conference write-up, Yahoo Finance (secondary): patients, price remarks",
+     "date": "2026.03.04",
+     "url": "https://finance.yahoo.com/news/annexon-spotlights-ga-phase-iii-104837949.html"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Form 10-Q for Q3 2026 (SEC EDGAR primary document)",
+   "name": "Form 10-Q for Q3 2026",
    "date": "2026.11.09",
    "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453585/annx-20260930.htm"
   },
   {
-   "name": "Form 10-Q for Q3 2026 (StockTitan mirror with summary)",
+   "name": "Form 10-Q for Q3 2026: loan note",
    "date": "2026.11.09",
-   "url": "https://www.stocktitan.net/sec-filings/ANNX/10-q-annexon-inc-quarterly-earnings-report-4f279b3cae0b.html"
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453585/R14.htm"
   },
   {
-   "name": "Annexon Q3 2026 results and milestones",
+   "name": "Form 10-Q for Q3 2026: equity note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453585/R16.htm"
+  },
+  {
+   "name": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+  },
+  {
+   "name": "Oxford Finance loan agreement",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526326199/d113783dex101.htm"
+  },
+  {
+   "name": "Form 8-K on the ARCHER II Month 15 assessment",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm"
+  },
+  {
+   "name": "Annexon Q3 2026 results and milestones (StockTitan copy)",
    "date": "2026.11.09",
    "url": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
   },
   {
-   "name": "Annexon Q2 2026 results",
+   "name": "Annexon Q2 2026 results (StockTitan copy)",
    "date": "2026.08.12",
    "url": "https://www.stocktitan.net/news/ANNX/annexon-reports-second-quarter-2026-financial-results-business-rpkcir3lp171.html"
   },
   {
-   "name": "ARCHER II investor event notice (event 2026-11-03)",
-   "date": "2026.10.28",
-   "url": "https://www.stocktitan.net/news/ANNX/annexon-to-host-virtual-investor-event-on-november-3-2026-udy6h2zcr8o4.html"
-  },
-  {
-   "name": "SEC submissions feed for Annexon (CIK 1528115)",
-   "date": "2026.11.26",
-   "url": "https://data.sec.gov/submissions/CIK0001528115.json"
-  },
-  {
-   "name": "StockTitan SEC filings list (10-Q, 8-K, Form 4, 13G)",
-   "date": "2026.11.25",
-   "url": "https://www.stocktitan.net/sec-filings/ANNX/"
-  },
-  {
-   "name": "stockanalysis.com ANNX statistics",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/annx/statistics/"
-  },
-  {
-   "name": "stockanalysis.com ANNX forecast",
-   "date": "2026.11.24",
-   "url": "https://stockanalysis.com/stocks/annx/forecast/"
-  },
-  {
-   "name": "Finviz ANNX quote",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=ANNX"
-  },
-  {
-   "name": "Annexon pipeline page (no partners named)",
-   "date": "2026.11.26",
-   "url": "https://www.annexonbio.com/pipeline/"
-  },
-  {
-   "name": "Annexon release: positive regulatory developments with CHMP and FDA for tanruprubart (2026-12-10)",
+   "name": "Annexon release: CHMP oral explanation and FDA meeting (StockTitan copy)",
    "date": "2026.12.10",
    "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
   },
   {
-   "name": "Annexon release: ARCHER II continues to Month 24 primary endpoint (GlobeNewswire via StockTitan, 2026-12-15)",
-   "date": "2026.12.16",
+   "name": "Annexon release: ARCHER II continues to Month 24 (StockTitan copy)",
+   "date": "2026.12.15",
    "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
+  },
+  {
+   "name": "Ophthalmology Times on the Month 15 miss (trade press)",
+   "date": "2026.12.16",
+   "url": "https://www.ophthalmologytimes.com/view/vonaprument-misses-month-15-threshold-in-phase-3-archer-ii-geographic-atrophy-trial"
+  },
+  {
+   "name": "Company poster, EAN 2026: tanruprubart Phase 3 results and safety",
+   "date": "2026.06.27",
+   "url": "https://annexonbio.com/wp-content/uploads/2026/07/EAN-2026-Safety_ePoster_v5.0_22Jun2026_Final.pdf"
+  },
+  {
+   "name": "Conference write-up, Yahoo Finance (secondary): patients, price remarks",
+   "date": "2026.03.04",
+   "url": "https://finance.yahoo.com/news/annexon-spotlights-ga-phase-iii-104837949.html"
+  },
+  {
+   "name": "SEC submissions feed, Annexon (CIK 1528115)",
+   "date": "2026.12.23",
+   "url": "https://data.sec.gov/submissions/CIK0001528115.json"
+  },
+  {
+   "name": "SEC company data feed, Annexon (cash use by quarter)",
+   "date": "2026.12.23",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528115.json"
+  },
+  {
+   "name": "stockanalysis.com ANNX forecast (data site, before the miss)",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/annx/forecast/"
+  },
+  {
+   "name": "Tickeron on the fall of 8 Dec 2026 (data site; no cause found)",
+   "date": "2026.12.08",
+   "url": "https://tickeron.com/blogs/why-is-annexon-annx-stock-down-24-41-today-58182/"
   }
  ],
- "researchNotes": "Draft numbers were too generous in places and partly wrong. Corrections: tanruprubart peak cut from $450M to $300M (55% US share against IVIg was too high for an Asia-only trial); runway at the current burn is about 4.5 quarters, to about late 2027, not early 2028 (management says into 2028); the Oxford facility is $200M, of which only $100M is milestone-linked and $50M needs lender approval; the Phase 3 GBS record now shows 30 mg/kg and 75 mg/kg arms, and 75 mg/kg missed the primary endpoint; ARCHER II is double-masked per the company, not quadruple-masked; the EMA timing now follows Healio's H1 2027 approval reference. The draft's eculizumab 'failed Phase 3' line was removed because no opened source supports it. Model check: my scaling of the model output gives vonaprument rNPV about $420M and tanruprubart about $300M (the draft's $459M scaled by peak sales; not re-run), so pipeline $720M + cash $216M - debt $50M = about $886M, or about $4.2 per diluted share, 21% above $3.48. That excludes corporate overhead (G&A $31.8M in nine months) and ANX1502 spend; capitalising about $42M a year of G&A over eight years at 12% after tax takes about $0.8 off, to about $3.4. Gap to the $17 analyst mean is not closed: analysts likely assume a higher GA probability and peak sales and an earlier tanruprubart launch (consensus 2027 revenue $23M). Conflicts: BioSpace says week 1 about 14x more likely to improve while Healio (EAN 2026) gives a week 1 adjusted odds ratio of 7.2; I used the Healio figure. Phase 3 enrollment is 241 (2024 release) or 242 (ClinicalTrials.gov, Healio); I used 242. Finviz shows 190.09M shares (9/30) and 12 analysts; stockanalysis shows 190.76M and 10; I used the 10-Q cover and stockanalysis. Unverified: option and RSU counts, Oxford final fee, patent expiry dates, any royalty owed to a licensor, the 0.0058 p-value for the tanruprubart primary (seen in a search summary; the MarketScreener page loaded empty), FDA written acceptance of the 15-letter endpoint, FDA feedback on the tanruprubart BLA (the 'alignment' wording comes from StockTitan's AI summary of the 10-Q, not filing text), Phase 2 ARCHER CNV and vasculitis rates, Izervay sales, Syfovre Q3 2026 sales, whether the Biogen-Apellis deal has closed (expected Q2 2026; no closing release found), Syfovre 60% share (from the draft's Apellis JPM source, not re-opened), US and EU GBS net prices (my assumptions). The company IR site returned 403; the 10-Q on EDGAR loaded only through the financial statements, so notes on options, royalties and licenses were not read. Programs left out of valuation: ANX1502, ANX005 in Huntington's disease and ALS, ANX009 in lupus nephritis. One web search used (1 of 1), on the GBS Phase 3 endpoint. 2026-12-11 (daily update): Annexon's release of 10 Dec 2026 (GlobeNewswire, read on StockTitan) says it completed an oral explanation to the CHMP, which will proceed to a final opinion on tanruprubart expected in January 2027, and that after an FDA meeting it will submit the GBS BLA in Q1 2027 with data from the observational IGOS study; the release does not say the FDA agreed the package is enough. BLA, filing-acceptance, CHMP and FDA-decision catalysts moved accordingly; probabilities, peak sales and the 2028 launch year are unchanged (a delay of about one quarter). The shares rose 16.9% on 11 Dec. 2026-12-16 (daily update): Annexon said the DMC found ARCHER II did not reach the Month 15 threshold for confirmed 15-letter BCVA loss but cleared the efficacy futility analysis and the safety review, and recommended continuing to the Month 24 primary endpoint (Q3 2027); no effect size was given (company release, 15 Dec 2026). Against the bar on file (at least a 40% relative reduction at Month 15, with continuation to Month 24 named as not a failure) the Month 15 look missed, and Month 24 remains. The rules do not cover an interim primary look that misses while the trial continues, so the approval odds (30%) were not changed and the question went to the owner. The December catalyst and the sub-study catalyst (evaluated only if Month 15 was met) were removed; the Month 24 catalyst now carries the Q3 2027 guidance.",
+ "researchNotes": "Full review of 23 Dec 2026, replacing a record written in November, from two fact files compiled that day and a separate check of the main figures at the source. SEC documents were read through a page-fetch tool as extracts, not as raw text, and the 10-Q's risk factors were read only in part. Model check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $1.65): vonaprument $26.1M ($1,483.5M if approval were certain), tanruprubart in the US $63.0M ($195.9M), in Europe $12.9M ($30.6M), cash $216.1M, debt $52.5M = equity $265.6M; $1.28 a share (-23%). After costs $0.71 (-57%). Stress test $0.67 (-59%); stress test after costs $0.42 (-75%). Under the stress test vonaprument is worth -$37.3M, because its costs are paid whether or not it wins. What the market is paying for: $342.9M on diluted shares ($314.8M on basic) plus $52.5M of debt less $216.1M of cash is $179.3M, against $102.0M for the three lines, before $251.3M of spending (present value) that the lines leave out. Sensitivities (model value, then after costs). The lead line, tanruprubart in the US: peak sales halved $1.02 and $0.51; launch a year later, with spending a year longer, $1.21 and $0.54; odds at the base rate of 60% $1.45 and $0.84; 30% $1.10 and $0.57; approval certain $1.92 and $1.14; refused $0.76 and $0.34. Vonaprument: peak sales halved $0.97 and $0.48; launch a year later $1.21 and $0.66; odds 5% $1.05 and $0.54, 10% (the first draft) $1.43 and $0.82, 15% $1.81 and $1.09, 20% $2.19 and $1.29, 30% $2.96 and $1.70, 60% (base rate) $5.24 and $2.93; no chance of approval but the costs still paid $0.67 and $0.28. A Month 24 win, with approval odds at 47% and the whole winning path charged: $3.90 and $2.21, before any change in the share price or the raise. A miss, with only the trial and the close-down charged: $0.74 and $0.33. Europe refused $1.19 and $0.64. Every approval certain $9.01 and $4.96; none $0.06 and $0.01. Discount rate 10.5% $1.43 and $0.81, 13.5% $1.15 and $0.62. Yearly spending 20% higher $0.59 after costs, 20% lower $0.82. Raise priced at half the share price $0.55. The model value equals the price at US tanruprubart sales of about $260M, or US odds of about 77%, or vonaprument odds of about 13%. The value after costs equals it at vonaprument odds of about 29%. Vonaprument after the miss. A calculation of mine shows why the odds are low (every design figure in it is assumed, because none is disclosed: 15% of sham patients losing vision by Month 15 and 24% by Month 24, an allowance of 0.03 to 0.045 at the first look and the rest of 0.05 at the second, and a 40% or 55% chance, before the trial, that the drug works at all). It gives a 5% to 26% chance of a win at Month 24, and a chance of 14% to 34%, after a win, that both halves pass on their own. The script is a rough guide, not a reconstruction of the company's plan. The second check redid it by exact integration and weighted the design choices that are not known: about 17%, and 13% to 18% in the cautious cases. The lead drug. Tanruprubart carries the most value after this review ($63.0M in the US and $12.9M in Europe, against $26.1M for vonaprument), so the spending runs to two years after its US launch. With vonaprument as the lead the end would be 2031.25 and the value after costs $0.61, on the same raise. Counted once: the Stanford royalty is in the margins; the loan's conditions and the covenant are in the raise and not in the odds; the research on each drug is in its line, and ANX1502 and overhead are in the yearly spending; US and European patients are in separate lines; selling before launch is in the spending and after it in the margin. Price history. In 2026 the shares went from $5.02 at the end of 2025 to a high close of $6.96 on 22 Jan and $5.33 on 12 Aug, the day the company added a second main goal at Month 24. They fell 31% on 8 Dec 2026, to $2.36, the day the European agency's agenda had set for the oral explanation; no source links the two and no cause was found; rose 17% on 11 Dec after the regulatory update; and fell 44% on 16 Dec, to $1.54, after the Month 15 miss (closing prices from a data service). Consistency with the tracker. The first-pass row (26 Nov 2026) had vonaprument at $1,500M and 40%, launching in 2028, and tanruprubart at $400M and 55%; both predate the miss and the US delay, and its debt of $73M includes leases. Belite's record sizes its pill at $1,000M in this disease on a price of $250,000 for few patients, and Ocugen's its gene therapy at $600M: this record's figure is higher because an office injection has fewer barriers than eye surgery and because approval here would mean a proven gain in vision. Ocugen's odds are 15%; vonaprument's 8% is lower because its Phase 3 has already missed once. The argenx and Dianthus records do not size GBS. Not found: the Month 15 figures, the split of the statistical allowance, the European agency's objections, research cost by drug, the covenant's percentage (redacted), the cost of a course of immunoglobulin, the cause of the 8 Dec fall, and any runway statement or analyst figure from after the miss. The split of the statistical allowance, the 2:1 randomisation and the design power rest on trade press and a machine-written summary. People are referred to by role. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the 54 figures an independent checker opened again at the source that day, of which 47 were confirmed as written, the engine's code and an exact recalculation of the Month 24 odds). Two inputs changed, and two figures that follow from them. (1) Vonaprument's odds, from 10% to 8%. The chance of a win at Month 24 went from 20% to 17%: the draft's calculation gave 5% to 26%, and the draft took 20%, toward the upper end, for two reasons that calculation had already counted (sham patients go on losing vision, and the futility check was passed). Redone exactly and weighted over what is not known (a chance of a Month 15 win of about 30% before the look, how the statistical allowance was split, how strict the futility rule was, whether the effect grows or fades with time on treatment, patients lost before Month 24), it gives about 17%, and 13% to 18% in the cautious cases. The chance of approval after a win went from 50% to 47%, now with its arithmetic in the drug's text: the US is about 80% of the sales and needs both sub-studies, which pass on their own in about a fifth of wins. Every design figure in both calculations is assumed, because none is disclosed. Vonaprument's development cost follows, from $120M to $115M (the costs after a win are counted at 17%), and the raise, from $300M to $295M on the same schedule. (2) The pipeline grade, from Proven in a controlled trial to Contested: the Phase 3 met its goal at 30 mg/kg, but the higher dose missed and the FDA has said the package may not be sufficient for approval without more patient data. That is what the tracker's definition of Contested describes, and its Candel record, where one Phase 3 met its goal and the FDA questions the result, is graded the same way. One sentence was corrected: the raise is 1.8 times the net cash, not more than twice. Values per share, draft to now: model $1.41 to $1.28; after costs $0.81 to $0.71; stress test $0.72 to $0.67; stress test after costs $0.47 to $0.42. Vonaprument's line went from $53.4M to $26.1M. The read is unchanged. Kept: cash $216.1M (the reported $213.374M plus $2.7M of share sales to 9 Nov 2026, with nothing taken off for spending since), debt $52.5M and 207.83M diluted shares (pre-funded warrants and stock units counted; the options, at an average strike of $6.36, are not); $85M a year to 2030.5, which the review rebuilt from the Q3 2026 cost lines; tanruprubart as the lead drug, now by a wide margin; tanruprubart in the US at 45%, $150M of peak sales, 50% kept and a launch in mid-2028; Europe as a filed drug at 50%, on a 25% royalty on $50M; vonaprument's $1,150M, 50% and launch in 2029.25; other assets at zero; the long-term grade. Judged and left: the 45% for the US sets the FDA's written doubt at about half the usual odds for a Phase 3 that has won, and the European opinion of January 2027 will test it; the US price of $110,000 a course sits inside the range analysts use, with the share held at 35% because hospitals are paid a fixed sum per stay; the $25M held back for the loan's covenant is a guess, because the percentage is redacted (without it the value after costs is $0.68). Not confirmed from a primary source: the split of the statistical allowance, the 2:1 randomisation and the design power (trade press and a machine-written summary); the Month 15 figures and the futility rule (not disclosed); the European reviewers' objections; research cost by drug (the $22M, $10M and $4.9M a quarter are the writer's split of a reported total); the covenant's percentage; the cost of a course of immunoglobulin; the release of 10 Dec 2026, read as a copy because the company's site refused the request; and the closing prices in the price history, which come from a data service. The tracker's Ocugen and Belite records still quote this record's old vonaprument inputs ($1,200M and 30%).",
  "valueCase": {
-  "whyCheap": "The market prices a binary GA Phase 3 and a funding need. ARCHER II rests on a Phase 2 secondary endpoint after the lesion-growth primary missed, the August 2026 Month 24 add-on reads as a hedge, and the tanruprubart BLA is still unfiled (Jefferies projected approval for mid-2026 in April 2025). Shares outstanding grew 28.6% in a year through ATM sales and warrant exercises, short interest is 15.5% of shares, and cash lasts to about late 2027.",
+  "whyCheap": "It is not cheap once the plan is paid for. The market pays $179.3M for the drugs, against $102.0M in the model before costs. The fall has a cause: the eye trial missed its first and main look on 15 Dec 2026, and the shares fell 44% the next day. The US application for the other drug had just slipped a quarter, and money has to be raised at a low price.",
   "marketFears": [
-   "ARCHER II Month 15 miss and no FDA path on a vision endpoint",
-   "FDA rejects or delays the tanruprubart BLA because the Phase 3 ran only in Bangladesh and the Philippines and the higher dose missed",
-   "More dilution: about $48M quarterly burn against $216M cash, with about $112M of ATM capacity left after October-November sales",
-   "Competition from Syfovre under Biogen ownership"
+   "Month 24 also misses, because most of the statistical allowance was spent at Month 15",
+   "The FDA asks for a controlled trial of tanruprubart in patients who get standard care",
+   "A large share sale at or below today's price, before either answer is known",
+   "The loan: a minimum-cash covenant starts on 31 Mar 2027, or on 30 Sep 2027 if $200M of equity is raised first"
   ],
   "closesGap": [
    {
-    "event": "ARCHER II Month 15 topline",
-    "date": "2026-12-15"
+    "event": "European opinion on tanruprubart",
+    "date": "2027-01-28"
    },
    {
-    "event": "Tanruprubart BLA submission",
-    "date": "2026-12-15"
+    "event": "FDA accepts the US application",
+    "date": "2027-05-31"
    },
    {
-    "event": "ARCHER II sub-study results (if Month 15 met)",
-    "date": "2027-02-15"
+    "event": "ARCHER II Month 24 results",
+    "date": "2027-08-31"
    },
    {
-    "event": "FDA acceptance of tanruprubart BLA",
-    "date": "2027-02-28"
-   },
-   {
-    "event": "EMA CHMP opinion on tanruprubart",
-    "date": "2027-04-15"
-   },
-   {
-    "event": "ARCHER II Month 24 completion",
-    "date": "2027-08-15"
-   },
-   {
-    "event": "FDA decision on tanruprubart",
-    "date": "2027-10-15"
+    "event": "FDA decision on tanruprubart (standard review)",
+    "date": "2028-03-31"
    }
   ],
   "trapRisks": [
-   "Both trials fail or FDA wants new data, leaving only about $2.2 a share of tanruprubart plus net cash before overhead",
-   "Financing at $3 to $4 adds 20% or more to the share count before value is realised",
-   "Cash spent on the ARCHER II open-label extension (605 patients), launch build and ANX1502 without a partner",
-   "A take-under after a split GA outcome"
+   "With no approvals the model value is $0.06 a share: the planned development would use up the net cash. A company that stopped sooner would keep more",
+   "Selling $295M of shares at the model value adds 231M shares, 111% of today's count",
+   "Halting vonaprument, or an FDA rejection of it, raises the cash the lender requires the company to hold",
+   "A European approval with no partner and no plan to sell brings little money"
   ],
-  "financing": "About 4.5 quarters of runway from 2026-09-30 at about $48M a quarter of operating cash burn (to about late 2027); management guides into 2028 and the 10-Q says more financing is needed. Next raise is likely in 2027 around ARCHER II news: $150M at $3.48 is about 43M shares, 23% of basic. Oxford tranches (Term B $25M on a clinical milestone, C and D on approval, E at the lender's discretion) offer limited relief.",
+  "financing": "Cash $213.4M at 30 Sep 2026 plus $2.7M of share sales, against $52.5M owed on the loan. Operations used $48.7M in Q3. The company said \"into 2028\" on 9 Nov, before the miss; my schedule runs out at about the end of 2027, so its date needs lower spending, new money or loan draws. Two further loan draws have separate conditions: up to $25M for a win in the eye trial before 30 Sep 2027 (results are due that same quarter) and up to $25M for FDA approval of tanruprubart before 31 Dec 2027 (a standard review ends after that). From 31 Mar 2027, or earlier if the eye programme is halted, the company must hold cash equal to a set share of the loan; the share is redacted, and $200M of new equity would only put the date back to 30 Sep 2027. About $112M is left on the at-the-market programme, about 68M shares at $1.65.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "My inputs give about $4.2 a share before overhead and about $3.4 after it, against $3.48, so the model sees little discount; ARCHER II binary risk, FDA uncertainty over the Asia-only GBS trial and coming dilution explain the price. The $17 analyst mean does not survive normal peak and probability standards."
+  "verdictReason": "The model gives $1.28 a share against $1.65 (-23%), before $85M a year of overhead and other costs and before a share sale of about $295M. After them it is $0.71 (-57%), and with the stress test as well $0.42. The price needs vonaprument odds of about 13% before costs and 29% after them; the evidence left after the miss supports about 8%. The read would change with a win at Month 24 or with an FDA filing accepted without a demand for a new trial, together with money that lasts past the decisions."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Unproven",
-  "anchorAsset": "vonaprument (ANX007, anti-C1q Fab) in geographic atrophy",
-  "reason": "Most of the value rests on vonaprument, which has no controlled proof yet: the Phase 2 lesion-growth primary endpoint missed (p=0.526), the 72% cut in 15-letter vision loss was a secondary endpoint, and the Phase 3 ARCHER II readout is pending with the record putting approval at 30% and no GA drug yet approved on a vision endpoint. The GA market is real and growing (Syfovre had $587M of 2025 sales; peak sales for vonaprument are modeled at $1.2B), economics are fully owned at about 50% net margin, and exclusivity runs to about 2041 on an assumed late-2028 approval, but the second asset, tanruprubart, is a $300M-peak GBS drug whose single placebo-controlled Phase 3 ran only in Bangladesh and the Philippines and whose US BLA is unfiled.",
-  "exclusivityThrough": "2041",
+  "anchorAsset": "tanruprubart (ANX005) in Guillain-Barre syndrome",
+  "reason": "No approved drug and no sales. Tanruprubart has one positive controlled trial, but in a setting unlike US or European care, and its market is small: about $150M a year in the US and $50M in Europe at peak in this model. Vonaprument's market is far larger, but its Phase 3 has missed once. The company owns both drugs outright; its main patents end in 2034 to 2038, and the later dates rest on US biologic exclusivity.",
+  "exclusivityThrough": "2040",
   "threats": [
-   "ARCHER II misses at Month 15 and Month 24, or FDA declines to accept 15-letter vision loss as a registrational endpoint, which would leave vonaprument with no approvable path",
-   "FDA requires US or more controlled data for tanruprubart because the Phase 3 was Asia-only and the 75 mg/kg dose failed, and uptake stays slow against low-cost IVIg and plasma exchange",
-   "Syfovre (Biogen agreed in March 2026 to acquire Apellis; closing not confirmed), Izervay and late-stage rivals (elamipretide, tinlarebant, pozelimab) hold share, while cash of about $216M lasts only to late 2027 to 2028 and forces dilutive raises"
+   "A second miss for vonaprument in Q3 2027",
+   "The FDA or the European agency finds the tanruprubart trial not relevant to its patients",
+   "Money: new shares have to be sold at a low price before the main answers"
   ],
   "checked": true
  },
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
-  "annualUSDm": 108,
-  "annualBasis": "Cash burn is about $48M a quarter ($192M a year; market notes and the record's account of the price), against $52.2M of operating expense the difference being non-cash items and interest income. The model already charges about $84M a year for vonaprument and tanruprubart development, which leaves about $108M a year uncharged. The record gives only G&A ($31.8M in nine months, about $42M a year, the research notes) and does not split R&D, so I assumed the other about $66M is research outside the two modelled drugs (ANX1502, ANX005 in Huntington's and ALS, ANX009 in lupus nephritis) plus launch preparation.",
-  "untilYear": 2031,
-  "untilBasis": "Vonaprument is modelled to launch in 2029, so the rule gives 2031; tanruprubart (launch 2028, 60% margin stepped 40/60/80%) cannot cover a $192M burn by then and both launches are unapproved, so nothing earlier is supported.",
-  "raiseUSDm": 575,
-  "raiseBasis": "Burn $192M x 4.1 years (to 2031) = $785M, plus Oxford principal falling due (interest-only to 2029-09, then amortising to 2031-07; about $36M by 2031), less about $184M of cash today ($216.1M less about two months of burn since 2026-09-30), less about $60M of risk-weighted tanruprubart margin from a 2028 launch = about $575M (my recomputation gives $577M), roughly 165M shares at $3.48 (about 87% of basic). This is far above the company's guidance of cash into 2028 and the record's expected $150M raise in 2027, which cover only the first year or so; a failed ARCHER II would cut the need sharply.",
-  "_checkNote": "I recomputed each figure against the record and they hold: G&A is about $42M a year, the $192M burn less the model's $84M development charge leaves $108M, 2029 plus two years gives 2031, and the raise recomputes to about $577M. The record supports no earlier self-funding, no royalty or partner income, and no missing cost, so no number moves."
+  "annualUSDm": 85,
+  "annualBasis": "The rule for a company with no product sales. General and administrative cost was $10.870M in Q3 2026, $43.5M a year with its stock pay. Add research on no modelled drug (ANX1502 and early work), about $4.9M a quarter, $19.6M a year (my split of the $36.9M of cash research in Q3; none is given by drug). Add about $16M a year of stock pay in research, which the drugs' development costs leave out ($4.5M a quarter of non-cash cost, less some depreciation). Add $20M of selling cost before the US launch of tanruprubart (my estimate), $5.6M a year over 3.6 years. Total $84.7M, entered as $85M.",
+  "untilYear": 2030.5,
+  "untilBasis": "Two years after the modelled US launch of tanruprubart in mid-2028; that line carries the most value ($63.0M, against $26.1M for vonaprument). Its sales in 2030 are about $53M, so the company would still not cover its costs by then.",
+  "raiseUSDm": 295,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to mid-2030, 3.75 years, with tanruprubart approved in the US. Overhead without stock pay $38.9M a year = $146M; other research $74M; selling before launch $20M; development of the three lines $170M; selling after launch $45M a year for two years less 88% of $42M of sales = $53M; loan principal due by then $22M. Total $484M, less $216.1M of cash = $268M. Add $25M to stay above the loan's minimum-cash covenant (half the loan; the real share is redacted) = $293M, entered as $295M. Interest paid and earned are taken to cancel out. No further loan draw is counted, because the conditions look hard to meet. Set against the company's \"into 2028\" (9 Nov, before the miss): the schedule uses about $47M a quarter until mid-2027 and runs out at about the end of 2027. A vonaprument launch is not in it; it would need more money, raised after a win. The engine sells the shares at the model value, $1.28, because that is below the price: 231M new shares.",
+  "_checkNote": "Changed by the review of 23 Dec 2026: the yearly figure is kept at $85M and the end year at 2030.5; the raise moved from $300M to $295M. The yearly figure was rebuilt from the Q3 2026 cost lines, which an independent checker confirmed at the source the same day: general and administrative cost $10.870M a quarter with its stock pay ($43.5M a year); cash research $29.964M outside plus $6.919M of staff = $36.883M a quarter, of which $4.9M is on no modelled drug ($19.6M a year); the stock pay and depreciation inside research, 41.368 - 36.883 = $4.485M a quarter, about $16M a year of stock pay, which the drugs' development costs leave out because they were built from cash research; and $20M of selling cost before the US launch, spread over the period. 43.5 + 19.6 + 16 + 5.6 = $84.7M. The split of research by drug ($22M, $10M and $4.9M a quarter) is the writer's estimate, because the company gives none: it moves cost between the drugs' lines and the yearly figure, and the value after costs charges every dollar once. The end year follows the tracker's rule: the lead drug is tanruprubart ($63.0M in the US against $26.1M for vonaprument), launched in the US in mid-2028. The raise was rebuilt on the cash schedule from 30 Sep 2026: $145.8M + $73.5M + $20.0M + $170.0M + $53.0M + $21.8M = $484.1M, less $216.1M, plus $25.0M = $293.0M, entered as $295M. The one change is vonaprument's development cost, $115M in place of $120M, because the costs after a Month 24 win are now counted at 17%. Stock pay is in the yearly figure and not in the raise, as the tracker's rule has it. The $25M held back for the loan's minimum-cash covenant is a guess, because the percentage is redacted; without it the value after costs is $0.68. No further loan draw is counted: one needs a win in the eye trial before 30 Sep 2027 and the other an FDA approval of tanruprubart before 31 Dec 2027. The company's \"into 2028\" (9 Nov 2026) predates the Month 15 miss; this schedule runs out at about the end of 2027."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
-  "grade": "Early signal",
-  "assetId": "vonaprument-geographic-atrophy",
-  "drug": "vonaprument",
-  "indication": "Geographic atrophy secondary to dry age-related macular degeneration",
-  "evidence": "There are no Phase 3 data yet. The Phase 2 ARCHER trial (n=270, monthly and every-other-month arms) missed its primary endpoint of GA lesion growth (monthly 6.2% change, p=0.526; every other month 1.3%, p=0.896). The vision result was a secondary endpoint: 15-letter loss was 72% lower on monthly dosing (p=0.006) and 48% lower every other month (p=0.064). The pivotal ARCHER II (n=659, randomized, double-masked vs monthly sham, 24 months) is fully enrolled.",
-  "vsStandard": "Syfovre and Izervay slow lesion growth, but no complement inhibitor has improved low-luminance visual acuity in a 2026 network meta-analysis. Vonaprument's 72% cut in 15-letter loss (monthly arm) is a different endpoint with no head-to-head or comparable data, and it is dosed monthly like the incumbents.",
-  "mechanism": "Not validated on vision. C1q sits upstream of C3 and C5, the targets of the approved Syfovre and Izervay, which show the complement pathway can slow lesion growth. But the record shows no approved drug or human genetics validating C1q, or a vision benefit, in GA. FDA has not approved a GA drug on vision.",
-  "path": "ARCHER II is running with Fast Track (FDA) and PRIME (EMA). FDA written acceptance of 15-letter BCVA loss as a registrational endpoint was not seen, and the Month 24 dual primary endpoint was added only in August 2026. No BLA is filed or guided (H2 2027 is the record's estimate).",
-  "risk": "ARCHER II fails to replicate the Phase 2 vision signal, because the whole case rests on a secondary result after the primary missed. FDA acceptance of the endpoint is the other gate. The record puts approval at 30%.",
+  "grade": "Contested",
+  "assetId": "tanruprubart-guillain-barre-syndrome",
+  "drug": "tanruprubart",
+  "indication": "Guillain-Barre syndrome",
+  "evidence": "One placebo-controlled Phase 3 (242 patients) met its main goal at 30 mg/kg: odds ratio 2.4 for a better disability score at Week 8 (95% interval 1.3 to 4.5, p=0.0058). The 75 mg/kg dose missed (p=0.5548), and patients had no access to immunoglobulin or plasma exchange. The FDA has indicated that the package may not be sufficient for approval without more patient data (10-K, repeated in the 10-Q of 9 Nov 2026), and the European reviewers still had open issues in October 2026. So the grade is Contested: a controlled trial was won, but the regulator disputes what it proves for its own patients.",
+  "vsStandard": "No randomised comparison with immunoglobulin or plasma exchange. A matched comparison with 79 registry patients found fewer on ventilators (15 against 32, p=0.022), but it was not randomised.",
+  "mechanism": "C1q starts the classical complement cascade, which damages nerves in this disease. The Phase 3 supports it at one dose. Eculizumab, which acts later in the same cascade, missed in a Japanese Phase 3.",
+  "path": "European opinion January 2027. US application Q1 2027; the FDA has indicated that the package may not be sufficient without more patient data.",
+  "risk": "Regulators decide that the trial does not carry over to patients who get standard care, and ask for a new one.",
   "provesIt": {
-   "event": "ARCHER II Month 15 topline from the independent Data Monitoring Committee (33% chance of a good outcome in the record)",
-   "date": "2026-12-15"
-  },
-  "_checkNote": "Early signal holds: the Phase 2 primary missed, the vision result is a secondary, the mechanism is not validated on vision, no pivotal data exist, and FDA acceptance of the endpoint was not seen. That is not Strong signal, and not Contested because no regulator dispute or failed pivotal exists. I only tightened wording: the record does not say Phase 2 was sham-controlled, and \"randomized, sham-controlled\" belongs to ARCHER II, so I removed it from Phase 2. I also added the every-other-month primary figure and merged the risk into one thing."
+   "event": "European opinion (CHMP) on tanruprubart",
+   "date": "2027-01-28"
+  }
  }
 }

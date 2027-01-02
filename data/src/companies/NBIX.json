@@ -1,0 +1,979 @@
+{
+ "ticker": "NBIX",
+ "name": "Neurocrine Biosciences, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "San Diego, California",
+ "website": "https://www.neurocrine.com",
+ "status": "independent",
+ "statusNote": "No offer for the company was found in the filings read. Neurocrine bought Soleno Therapeutics on 18 May 2026 for $2,829.9M in cash. A new chief medical officer, a former holder of the role, started on 28 Sep 2026.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Neurocrine sells Ingrezza for tardive dyskinesia ($801.5M in Q3 2026), Crenessity for congenital adrenal hyperplasia ($210.8M) and Vykat XR for hunger in Prader-Willi syndrome ($106.7M), and has two psychiatry drugs in Phase 3 with results from the second half of 2027.",
+ "whyOnList": "Added on request on 24 Dec 2026; there was no first-pass row. At $164.42 the market value is $17.7B on 107.9M diluted shares, $17.0B after cash. The model values the drugs at $18.9B, $12,225M of it Ingrezza, and the shares at $183.62 (+11.7%), or $122.86 (-25.3%) after research and overhead that the drug lines do not charge.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Psychiatry",
+  "Endocrinology"
+ ],
+ "market": {
+  "price": 164.42,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 16642.4,
+  "sharesBasicM": 101.219,
+  "sharesDilutedM": 107.907,
+  "sharesNote": "Basic: 101,218,643 shares at 26 Oct 2026 (10-Q cover). Diluted, treasury-stock method at $164.42: 9.8M options at an average $102.54 add 3.688M net; 2.6M restricted and 0.4M performance units are counted in full: 107.91M. The option and unit counts are from 31 Dec 2025, the latest found, so awards exercised or vested in 2026 may be counted twice and 2026 grants are missing. Check: Q3 diluted shares in the accounts were 105.2M, with 2.4M more left out. No warrants, preferred or convertible notes were found. Buybacks: 1.1M shares for $158.1M in nine months of 2026, already out of the count; $174.2M of the programme is left and is not counted. 4,000,000 shares were added to the equity plan in 2026; not counted.",
+  "cashUSDm": 789.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $641.5M plus debt securities of $96.4M and $51.8M at 30 Sep 2026 (10-Q). The Soleno purchase is already paid. No financing, purchase or later figure was found in the filing list to 24 Dec 2026.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings. A $1.0B credit line to May 2031 is unused; $600.0M was drawn in May 2026 and repaid in June. Left out: operating leases ($451.8M), and up to $13.8M that Soleno owed the sellers of Essentialis at 31 Mar 2026 (whether it has been paid was not found; $0.13 a share).",
+  "quarterlyOpexUSDm": 744.7,
+  "runwayGuidance": "Profitable. The Q3 10-Q says resources are sufficient for at least the next 12 months. Operations brought in $677.4M in nine months of 2026. Guidance for 2026 (2 Nov 2026): Ingrezza $2,900M to $2,925M; research $1,275M to $1,325M; selling and administration $1,540M to $1,560M, one-off costs included.",
+  "ltmRevenueUSDm": 3701.7,
+  "consensusPriceTargetUSD": 209.19,
+  "analystRatingSummary": "29 analysts (stockanalysis.com, 17 Dec 2026, secondary): mean target $209.19, median $215, range $150 to $253. Revenue estimates about $4.0B for 2026 and $4.59B for 2027. Trailing revenue is Q4 2025 ($805.5M) plus nine months of 2026 ($2,896.2M)."
+ },
+ "otherAssetsUSDm": 95,
+ "otherAssetsNote": "Equity investments at their 30 Sep 2026 value, $95.0M (10-Q), reported apart from cash: $0.88 a share. They include 8,575,316 Voyager shares (count at 31 Mar 2026, from the tracker's Voyager record), worth $9.4M at Voyager's close of $1.10 on 23 Dec 2026, after it stopped its Alzheimer's antibody in December. The other holdings are not named in the filings read, so they cannot be marked to today's prices and the September figure is kept as reported. Not valued: a rare pediatric disease priority review voucher issued with Crenessity's approval (Federal Register, 10 Jan 2025); whether it has been sold or used was not found, and no filing read sizes it. Also not valued: tax credits of $74.6M and operating losses of $8.4M (tax-effected, 31 Dec 2025) and Soleno's losses, whose size and yearly limits were not found. The company's tax rate was 20.8% in nine months of 2026, helped by a one-time item, and 27.2% in Q3; the model charges 21%. Royalties on elagolix (AbbVie) and valbenazine in Asia (Tanabe) bring about $15M a year and are inside the cost estimate's revenue, not a line.",
+ "thesis": {
+  "bull": [
+   "Ingrezza is still growing by volume nine years after launch: sales up 17% in Q3 2026, with about one in ten patients on a drug of its class.",
+   "Generics of Ingrezza are held off until March 2038 by settlements with every maker that challenged the capsule.",
+   "Crenessity reached $843M a year in under two years, with orphan exclusivity to December 2031 and a use patent that the extension applied for would carry to April 2037.",
+   "No borrowings, and $677.4M of operating cash flow in nine months.",
+   "Four efficacy results are guided for 2027: osavampator (three Phase 3 trials), direclidine, NBI-'890 and NBIP-'1435."
+  ],
+  "bear": [
+   "A Medicare price can apply to Ingrezza from 2029, and the company already expects net price to fall in 2027.",
+   "Vykat XR, bought for $2.8B, has patient deaths reported after treatment, a withdrawn European filing and a generic challenger.",
+   "Both Phase 3 drugs rest on one Phase 2 trial each in which only the lowest dose worked.",
+   "Costs run at about $2.9B a year, and much of the research has no line here.",
+   "A once-daily rival to Crenessity finishes its main Phase 3 period in May 2027."
+  ],
+  "keyDebate": "How much of today's profit is reinvested without a return that can be valued? The products alone are worth more than the price; after $1,614M a year of costs outside the lines they are worth less. The other question is the size of Ingrezza after the Medicare price: the model needs $2,178M a year in 2030 to match the price before those costs, and $3,894M after them."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-29",
+   "windowEnd": "2027-01-29",
+   "dateLabel": "29 Jan 2027",
+   "certainty": "fixed",
+   "event": "Last brief on the motion to dismiss the Soleno shareholder class action",
+   "assetId": "vykat-xr-pws",
+   "type": "Other",
+   "importance": "low",
+   "winLooksLike": "The case is dismissed; no hearing is set.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+  },
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "By 1 Feb 2027 (set by law)",
+   "certainty": "fixed",
+   "event": "Medicare list for 2029 prices, the first on which Ingrezza can appear",
+   "assetId": "ingrezza-td-hd",
+   "type": "Other",
+   "importance": "high",
+   "winLooksLike": "Ingrezza is not on the list. The model assumes it is.",
+   "sourceUrl": "https://www.law.cornell.edu/uscode/text/42/1320f"
+  },
+  {
+   "date": "2027-02-10",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (company; the day is my estimate)",
+   "certainty": "guided",
+   "event": "Full-year results and 2027 Ingrezza guidance",
+   "assetId": "ingrezza-td-hd",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Ingrezza guided above $3,006M.",
+   "sourceUrl": "https://www.webull.com/news/15858006868255744"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Primary completion May 2027 (registry); the tracker's Vertex record expects the result between August and November 2027",
+   "certainty": "estimated",
+   "event": "Rival: atumelnant Phase 3 in adults with congenital adrenal hyperplasia (Vertex)",
+   "assetId": "crenessity-cah",
+   "type": "Competitor",
+   "importance": "high",
+   "winLooksLike": "An effect on steroid dose no better than Crenessity's, or a safety problem.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07144163"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "NBI-'890, the next VMAT2 drug, Phase 2 result in tardive dyskinesia",
+   "assetId": "ingrezza-td-hd",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A clear fall in movement scores at week 8 at a dose that suits a long-acting injection. Not valued as a line.",
+   "sourceUrl": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "Osavampator: three Phase 3 results in depression",
+   "assetId": "osavampator-mdd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "At least two of three trials won, by 3 points or more on MADRS.",
+   "sourceUrl": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "NBIP-'1435, a long-acting injection for congenital adrenal hyperplasia: first result",
+   "assetId": "crenessity-cah",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Androgens fall with dosing far apart. Not valued as a line.",
+   "sourceUrl": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027; primary completion October 2027",
+   "certainty": "guided",
+   "event": "Direclidine: first Phase 3 result in schizophrenia",
+   "assetId": "direclidine-schizophrenia",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "About 5 points or more on PANSS over placebo.",
+   "sourceUrl": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "By 30 Nov 2027",
+   "certainty": "fixed",
+   "event": "Medicare publishes agreed 2029 prices",
+   "assetId": "ingrezza-td-hd",
+   "type": "Other",
+   "importance": "high",
+   "winLooksLike": "If chosen, a price less than 30% below today's net Medicare price.",
+   "sourceUrl": "https://www.law.cornell.edu/uscode/text/42/1320f-4"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028 (third-party summary; not in the company release)",
+   "certainty": "estimated",
+   "event": "Direclidine: second Phase 3 result",
+   "assetId": "direclidine-schizophrenia",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A second win, which would complete the efficacy case for a filing.",
+   "sourceUrl": "https://quartr.com/events/neurocrine-biosciences-inc-nbix-r-d-day-2026_ozjdMLwG"
+  },
+  {
+   "date": "2028-03-26",
+   "windowEnd": "2028-03-26",
+   "dateLabel": "26 Mar 2028",
+   "certainty": "fixed",
+   "event": "Vykat XR new-product exclusivity ends; orphan exclusivity runs to March 2032",
+   "assetId": "vykat-xr-pws",
+   "type": "Other",
+   "importance": "low",
+   "winLooksLike": "No effect on sales.",
+   "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216665&Appl_type=N"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ingrezza-td-hd",
+   "drug": "valbenazine",
+   "brand": "Ingrezza, Ingrezza Sprinkle",
+   "codes": "NBI-98854",
+   "indication": "United States: tardive dyskinesia (since 2017) and chorea of Huntington's disease (since 2023)",
+   "modality": "oral small molecule",
+   "target": "VMAT2",
+   "mechanism": "A once-daily capsule that lowers dopamine release and so calms involuntary movements caused by long use of antipsychotic drugs.",
+   "stage": "Approved",
+   "stageDetail": "Approved in 2017. Q3 2026 net sales $801.5M, up 17% on the year. 2026 guidance $2,900M to $2,925M. The sprinkle capsule is inside the line.",
+   "designations": "Orphan exclusivity in Huntington's chorea to 18 Aug 2030 (FDA Orange Book).",
+   "rights": "Neurocrine sells it in the US. Tanabe sells it in Japan and parts of Asia and pays a royalty of undisclosed rate, too small for a line.",
+   "econType": "owned",
+   "netMarginPct": 75,
+   "econNote": "My estimate, 75% before research and head office: 100 less about 1 for making it, less about 24 for selling, medical and the branded drug fee, roughly $740M a year. Behind it: group cost of revenues was $26.6M in Q3 2026, 2.4% of sales; group selling and administration without one-off items or stock pay was $326.6M in Q3, $1,306M a year, for three products, head office included. No split by product is published. At 70%: $176.04 a share; at 80%: $191.19.",
+   "peakSalesUSDm": 2720,
+   "peakSalesBasis": "US net sales, a level figure of $2,720M from 2029. It is not a peak: it is the constant that has the same present value as the year-by-year path I built. Start: $3,080M, the average of Q3 ($801.5M, with $20M of early orders in it) and the fourth quarter that guidance implies ($725M to $750M), at an annual rate. Path: $2,912M in 2026; 2027 volume up 11% and net price down 7% (the company expects double-digit volume and a mid- to high single-digit price fall; call transcript), $3,006M; $3,117M in 2028; a Medicare price from 2029 takes the year to $2,724M; $2,803M in 2030; $2,898M in 2032; then a slow fall to $2,437M in 2035 as generic deutetrabenazine (Austedo) arrives. Medicare: I assume 50% of sales are in Medicare (no source gives the share) and a price 30% lower there from 2029 to the end, so 15% off all sales. The law has two steps (42 U.S.C. 1320f-3, read again in the review of 24 Dec 2026). First, for a small-biotech drug whose first price year is 2029 the price must lie between 66% and 75% of a benchmark, the drug's 2021 average price to non-federal buyers raised by inflation: a cut of 25% to 34% from that benchmark. Today's Medicare price is already below the benchmark after rebates, which argues for less against today's price, and Austedo's 38% cut from list argues for more. Second, once 16 years have passed since approval (April 2033) the drug counts as a long-monopoly drug: its price is negotiated again and the ceiling falls to 40% of the benchmark. I read that as applying from price year 2034; the company's 10-K, in the passage read for this record, speaks only of the first step. The flat 30% stands for both steps: a cut of 20% from 2029 and 50% from 2034 gives $183.54 a share, and 15% and 47% gives $185.60. At a flat 25%: $185.81; at 50%: $173.97; with no Medicare price: $197.66. Rival generics: Teva's settlements let Lupin and Aurobindo sell deutetrabenazine from April 2033 or earlier; I take 5% of volume a year off in 2033 and 2034. Room to grow: about 800,000 US patients, half of them diagnosed and about 10% on a drug of this class (company). Share: Austedo sold $751M worldwide in Q3 (secondary) against $801.5M, so Ingrezza has about half the class by sales; other rivals are generic tetrabenazine and off-label drugs. A level 10% higher: $193.25; 10% lower: $173.98. No published peak estimate was found.",
+   "currentAnnualSalesUSDm": 3080,
+   "launchYear": 2017.28,
+   "yearsToPeak": 11.72,
+   "loeYear": 2038.17,
+   "loeBasis": "1 March 2038 (2038.17): all generic makers that settled in 2023 may enter then, or earlier in certain circumstances (10-K). Listed patents run from November 2027 to August 2040. Open: Zydus's separate challenge to the sprinkle capsule, in court in Delaware since April 2025. Two years earlier: $172.03 a share, $111.27 after costs. Sales after March 2038 are worth $534M of the line, on the engine's fast decline for pills.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $40M is the Phase 4 work after deutetrabenazine (100 patients, to June 2028) and follow-up, my estimate.",
+   "keyTrial": "KINECT-PRO (NCT05859698, 59 patients, open-label, completed); NCT07105111 (Phase 4 after deutetrabenazine, 100 planned).",
+   "efficacy": "KINECT-PRO: about 58% reached a remission threshold at week 24 (news report). A brain imaging study showed nearly twice the target occupancy of Austedo XR; that is not a clinical result (call transcript).",
+   "safety": "No new concerns in KINECT-PRO. The label was not re-read for this record.",
+   "evidenceGaps": "Not found: net price per patient, the Medicare share of sales, the result of a 442-patient add-on trial in schizophrenia completed in February 2025. A Phase 3 in cerebral palsy failed in December 2025.",
+   "nextCatalyst": "Medicare list for 2029 prices, due by 1 Feb 2027; 2027 guidance in February 2027.",
+   "competition": "Austedo and Austedo XR (Teva; Medicare price from January 2027 of $4,093 a month, secondary), generic tetrabenazine. Neurocrine's own next drug, NBI-'890, is in Phase 2.",
+   "categoryName": "Tardive dyskinesia and Huntington's chorea",
+   "categoryArea": "Neurology and psychiatry",
+   "categoryComparators": "Austedo and Austedo XR (deutetrabenazine), tetrabenazine.",
+   "risks": [
+    "A Medicare price cut deeper than modelled",
+    "The Medicare ceiling falls to 40% of the benchmark price from 2034, 16 years after approval",
+    "Net price falls faster than volume grows",
+    "Generic Austedo from April 2033",
+    "Justice Department demand on sales and marketing (August 2025), outcome unknown",
+    "Generic sprinkle capsule before 2038"
+   ],
+   "sources": [
+    {
+     "name": "Neurocrine Form 10-Q for Q3 2026 (read as page-tool extracts; the risk factors were cut off)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+    },
+    {
+     "name": "Neurocrine Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000914475/000091447526000053/q3-2026xearningsrelease.htm"
+    },
+    {
+     "name": "Neurocrine Form 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000007/nbix-20251231.htm"
+    },
+    {
+     "name": "Neurocrine Q3 2026 call (third-party transcript; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15858006868255744"
+    },
+    {
+     "name": "FDA Orange Book: Ingrezza",
+     "date": "2026.12.24",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=209241&Appl_type=N"
+    },
+    {
+     "name": "CMS: drugs selected for Medicare negotiation",
+     "date": "2026.12.21",
+     "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+    },
+    {
+     "name": "42 U.S.C. 1320f-3 (price ceilings by years since approval, the small-biotech floor, renegotiation)",
+     "date": "2026.12.24",
+     "url": "https://www.law.cornell.edu/uscode/text/42/1320f-3"
+    },
+    {
+     "name": "Teva Form 10-K for 2022 (deutetrabenazine settlements; search extract)",
+     "date": "2023.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/818686/000119312523031250/d443725d10k.htm"
+    },
+    {
+     "name": "Teva Q3 2026 results (Austedo sales; search extract, secondary; date read)",
+     "date": "2026.12.24",
+     "url": "https://finviz.com/news/414071"
+    }
+   ]
+  },
+  {
+   "id": "crenessity-cah",
+   "drug": "crinecerfont",
+   "brand": "Crenessity",
+   "codes": "NBI-74788",
+   "indication": "Classic congenital adrenal hyperplasia, age 4 and older, added to steroid treatment",
+   "modality": "oral small molecule",
+   "target": "CRF type 1 receptor",
+   "mechanism": "Blocks the brain signal that drives the adrenal glands to make too much androgen, so patients need less steroid.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval December 2024. Quarterly net sales from Q1 2025: $14.5M, $53.2M, $98.1M, $135.3M, $153.3M, $183.5M, $210.8M.",
+   "designations": "Orphan exclusivity to 13 Dec 2031; new-chemical exclusivity to 13 Dec 2029. A patent extension of up to 820 days has been applied for (Federal Register, 13 Feb 2026).",
+   "rights": "Licensed from Sanofi in 2014: Neurocrine pays 3.0% to 5.0% of US net sales for the longer of 16 years or patent life, and up to $10.0M more in milestones.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "My estimate, 70% before research and head office: 100 less 5 for the Sanofi royalty and making it, less 25 for a specialist sales force and patient support (about $360M at the peak). No split by product is published. The $10.0M left to Sanofi is not charged (its triggers were not found; under $0.10 a share).",
+   "peakSalesUSDm": 1450,
+   "peakSalesBasis": "US net sales, reached about 2032. At least 20,000 people in the US have the classic form (10-K). More than 15% of those diagnosed have been prescribed the drug (call), about 3,000. If three quarters of them are treated and paid for, 2,250 patients bring $843M a year (Q3 x 4), about $375,000 each; no net price is published, so that is an estimate. At the peak: 40% of 20,000 on a drug of this kind = 8,000, half on Crenessity = 4,000, x $360,000 = $1,440M, entered as $1,450M. The other half goes to atumelnant (Vertex, bought with Crinetics on 1 Sep 2026), whose adult Phase 3 has its primary completion in May 2027 (registry). The tracker's Vertex record, reviewed the same day, launches it at the start of 2029 with 70% odds and is built on this count and this price: 8,000 US patients at $360,000, 4,000 for each drug, with atumelnant reaching its 4,000 about 2035. This line counts the rival's half as lost for certain, which is cautious while that record gives it 70%. Modelled Crenessity sales are $1,147M in 2029, the rival's first year, and $1,405M in 2031. Atumelnant is taken once a day and cut androstenedione by 58% to 80% in an open 12-week trial of 38 patients; there is no head-to-head trial. For Crenessity: a lead of nearly four years, about 80% of patients kept at two years, and approval in children. An older broker survey put sales near $1B in 2030 (2025, secondary): $172.34 a share. At $2,000M: $197.40. If the rival takes half of what I give Crenessity ($725M, below today's rate): $165.43. Outside the US nothing is counted.",
+   "currentAnnualSalesUSDm": 843,
+   "launchYear": 2024.95,
+   "yearsToPeak": 7.05,
+   "loeYear": 2037.3,
+   "loeBasis": "About 20 April 2037 (2037.3), my arithmetic: the patent on treating this disease with crinecerfont (US 10,905,690) ends on 21 Jan 2035, and Neurocrine has applied to extend it. The request is on record: the FDA published the review period on 13 Feb 2026 (Federal Register), naming this patent and two sister patents and saying that 355, 596 or 820 days are sought. By the dates of issue the 820 days belong to this patent, the first of the three (my arithmetic). Only one patent can be extended, and the Orange Book still showed January 2035 on 24 Dec 2026, so the extension was not yet granted. Five patents are listed (FDA Orange Book; the 10-K of February 2026 lists four). The three on the use end on 21 Jan 2035. The one that ends on 9 Jun 2041 claims the compound at a stated purity of one mirror form, and the one that ends on 12 Jan 2043 claims a way of making it (claims read on Google Patents in the review). I count neither as a bar to generics: such claims are easier to avoid or overturn than a claim on the use. Against that, a generic maker may file a challenge from December 2028 and could sell from about mid-2032, after the orphan period, if every patent fell; no challenge was found. I take those two chances as offsetting. Without the extension (2035.05): $176.57 a share; if the 2041 patent holds (2041.44): $193.53; if every patent falls (2032.5): $166.67.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $60M is the 100-patient Phase 3b, the trials in children under 4 and the long extensions, my estimate.",
+   "keyTrial": "Adult Phase 3 (NCT04490915, 182 patients); pediatric Phase 3 (NCT04806451, 103 patients).",
+   "efficacy": "Adults, week 24: steroid dose down 27.3% against 10.3% on placebo (search extract of the 2024 paper). Two years, open-label: steroid dose down 38%.",
+   "safety": "Label warnings: allergic reactions, and adrenal insufficiency if steroid doses are too low.",
+   "evidenceGaps": "Net price, patients on paid drug, new enrolments in 2026.",
+   "nextCatalyst": "Atumelnant Phase 3, primary completion May 2027.",
+   "competition": "Atumelnant (Vertex, Phase 3, once daily); asedebart (Lundbeck, Phase 1/2); high-dose steroids. Neurocrine's own long-acting NBIP-'1435 has a first result due in the second half of 2027.",
+   "categoryName": "Congenital adrenal hyperplasia",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Atumelnant (Vertex), asedebart (Lundbeck), hydrocortisone.",
+   "risks": [
+    "Atumelnant proves stronger and takes new patients from 2029",
+    "Generics from January 2035 if the patent extension is refused, or from 2032 if the use patents fall",
+    "Growth slows after the first keen patients"
+   ],
+   "sources": [
+    {
+     "name": "Neurocrine Form 10-Q for Q3 2026 (read as page-tool extracts; the risk factors were cut off)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+    },
+    {
+     "name": "Neurocrine Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000914475/000091447526000053/q3-2026xearningsrelease.htm"
+    },
+    {
+     "name": "Neurocrine Form 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000007/nbix-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: Crenessity",
+     "date": "2026.12.24",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=218808&Appl_type=N"
+    },
+    {
+     "name": "Federal Register: review period for a patent extension, Crenessity (FDA notice naming three patents)",
+     "date": "2026.02.13",
+     "url": "https://www.federalregister.gov/documents/2026/02/13/2026-02973/determination-of-regulatory-review-period-for-purposes-of-patent-extension-crenessity"
+    },
+    {
+     "name": "Google Patents: US10905690B2, Neurocrine (treating the disease with crinecerfont)",
+     "date": "2026.12.24",
+     "url": "https://patents.google.com/patent/US10905690B2/en"
+    },
+    {
+     "name": "Google Patents: US12128033B2, Sanofi and Neurocrine (the compound at a stated purity)",
+     "date": "2026.12.24",
+     "url": "https://patents.google.com/patent/US12128033B2/en"
+    },
+    {
+     "name": "Google Patents: US12582634B2, Sanofi and Neurocrine (a way of making the compound)",
+     "date": "2026.12.24",
+     "url": "https://patents.google.com/patent/US12582634B2/en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07144163 (atumelnant Phase 3)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07144163"
+    },
+    {
+     "name": "Crinetics: atumelnant Phase 2 at ENDO 2026 (reposted release of June 2026; date read)",
+     "date": "2026.12.24",
+     "url": "https://finviz.com/news/361535/crinetics-presents-full-results-from-phase-2-trial-of-atumelnant-in-congenital-adrenal-hyperplasia-cah-in-oral-presentation-at-endo-2026"
+    },
+    {
+     "name": "Neurocrine: two-year Crenessity data (reposted release)",
+     "date": "2026.06.15",
+     "url": "https://finviz.com/news/361688/neurocrine-biosciences-presents-new-two-year-crenessity-crinecerfont-data-demonstrating-improvements-in-cardiometabolic-outcomes-in-adults-with-classic-congenital-adrenal-hyperplasia-at-endo-2026"
+    },
+    {
+     "name": "Neurocrine Q3 2026 call (third-party transcript; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15858006868255744"
+    },
+    {
+     "name": "Benzinga: Needham survey, Crenessity about $1B in 2030 (2025; search extract, secondary; date read)",
+     "date": "2026.12.24",
+     "url": "https://benzinga.com/z/44818760"
+    }
+   ]
+  },
+  {
+   "id": "vykat-xr-pws",
+   "drug": "diazoxide choline extended-release tablets",
+   "brand": "Vykat XR",
+   "codes": "DCCR",
+   "indication": "Hyperphagia (constant hunger) in Prader-Willi syndrome, age 4 and older",
+   "modality": "oral small molecule",
+   "target": "ATP-sensitive potassium channel",
+   "mechanism": "A slow-release salt of an old drug, thought to quiet the brain cells that drive hunger.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval March 2025. Came with Soleno, bought for $2,829.9M; closed on 18 May 2026. Whole-quarter sales, with Soleno's before the purchase: $91.7M, $94.6M, $94M (pro forma) and $106.7M in Q3 2026.",
+   "designations": "New-product exclusivity to 26 Mar 2028; orphan exclusivity to 26 Mar 2032.",
+   "rights": "Owned worldwide. Soleno's filings mention a royalty inside cost of goods; the rate and the payee were not found.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "My estimate, 70% before research and head office: 100 less 2.5 for making it and the undisclosed royalty, less about 27 for a small specialist team and patient support. Soleno's cost of goods was $2.7M on $190.4M of 2025 sales. The step-up of purchased stock, a non-cash charge, is left out.",
+   "peakSalesUSDm": 665,
+   "peakSalesBasis": "US net sales, reached about 2031, weighted for the open safety question because the engine treats an approved drug as certain. Kept as it is (70%): the company puts US patients at 10,000 to 12,000, most of them with hyperphagia; 11,000 x 80% x 21% = 1,900 patients x $450,000 net = $850M. Today's $427M is about 950 patients at that price, against 859 active at the end of 2025. Restricted to closely watched patients (20%): $350M. Withdrawn (10%): nothing. Weighted: $665M, entered as $665M. The odds are my judgement: eight deaths after treatment have been reported (one news article's count; seven in the FDA database at 31 Jul 2026), none shown to be caused by the drug; a former FDA medical officer has urged withdrawal; Europe's regulator held a provisional negative view and the filing was withdrawn on 6 Apr 2026; and one of the two main trials missed. The company says the label is sufficient and plans a 2027 study in complex patients. Product kept: $187.59 a share; restricted: $176.85; gone: $166.06. Sales halved from today on: $174.66. Published peaks in June 2026 (secondary): UBS $616M, consensus $1.36B, both before the August safety statement. Against the price paid: the line is worth $1,895M here, 33% less than the $2,829.9M paid and 20% less than the $2,358.5M paid net of the cash that came with Soleno (10-Q). A price paid is not a value.",
+   "currentAnnualSalesUSDm": 427,
+   "launchYear": 2025.24,
+   "yearsToPeak": 5.76,
+   "loeYear": 2034.8,
+   "loeBasis": "A weighted date. Orphan exclusivity to 26 Mar 2032 stands whatever happens to the patents. Four listed patents end on 12 Nov 2035 (FDA Orange Book). Alvogen has filed for a generic; the suit of October 2026 brings a 30-month stay, to about March 2029, inside the orphan period. Apotex has asked the patent office to review one patent; no outcome was found. I give 30% to generics in 2032.23 and 70% to 2035.86: 2034.8. The company speaks of protection to the mid-2040s, which rests on patents not yet issued, so it is not counted. No notice of a request to extend a Vykat XR patent was found in the Federal Register (searched 24 Dec 2026), so no extension is counted either. Ending in November 2035: $185.26 a share; in March 2032: $178.95; in 2045: $194.62.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%; the risk of a restriction or withdrawal is in the sales figure, and only there. The $40M is the 2027 study and a 200-patient observational study, my estimate.",
+   "keyTrial": "C601 (NCT03440814, 127 patients) and the randomised withdrawal in C602 (NCT03714373).",
+   "efficacy": "C601 missed its main endpoint. In the withdrawal study (77 patients, 16 weeks) hunger worsened significantly on placebo.",
+   "safety": "Label warnings: high blood sugar, including ketoacidosis, and fluid overload. Eight deaths reported after treatment (one news article's count; seven in the FDA database at 31 Jul 2026); no causal link established.",
+   "evidenceGaps": "Patients on drug now; the royalty; the count and causes of the deaths from a primary source; the outcome of the Apotex petition.",
+   "nextCatalyst": "Any FDA label change (no date); the 2027 study in complex patients.",
+   "competition": "No other approved drug for this hunger. ARD-101 (Aardvark) resumes in 2027 at a lower dose; setmelanotide (Rhythm) is in Phase 2. Harmony's pitolisant trial measures daytime sleepiness, not hunger.",
+   "categoryName": "Prader-Willi syndrome",
+   "categoryArea": "Endocrinology (rare genetic)",
+   "categoryComparators": "ARD-101 (Aardvark), setmelanotide (Rhythm).",
+   "risks": [
+    "A label restriction or withdrawal after the reported deaths",
+    "A generic in 2032 if the patents fall",
+    "More patients stopping than the 25% to 30% the company expects",
+    "Soleno shareholder class action"
+   ],
+   "sources": [
+    {
+     "name": "Neurocrine Form 10-Q for Q3 2026 (read as page-tool extracts; the risk factors were cut off)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+    },
+    {
+     "name": "Neurocrine Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000914475/000091447526000053/q3-2026xearningsrelease.htm"
+    },
+    {
+     "name": "Soleno Q4 2025 results release (Vykat XR patients and sales)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1484565/000119312526071528/d251192dex991.htm"
+    },
+    {
+     "name": "EMA: Viokat, application withdrawn",
+     "date": "2026.04.24",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/viokat"
+    },
+    {
+     "name": "BioSpace: Vykat XR after another patient death (news)",
+     "date": "2026.11.03",
+     "url": "https://biospace.com/business/neurocrine-defends-prader-willi-drug-after-another-patient-death"
+    },
+    {
+     "name": "FDA Orange Book: Vykat XR",
+     "date": "2026.12.24",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216665&Appl_type=N"
+    },
+    {
+     "name": "Finimize: UBS and consensus peak sales for Vykat XR (secondary)",
+     "date": "2026.06.30",
+     "url": "https://finimize.com/content/ubs-sees-more-ingrezza-upside-for-neurocrine"
+    },
+    {
+     "name": "Neurocrine Q3 2026 call (third-party transcript; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15858006868255744"
+    },
+    {
+     "name": "Neurocrine Q2 2026 call (third-party transcript; secondary)",
+     "date": "2026.08.03",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/03/neurocrine-nbix-q2-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Neurocrine 8-K: Soleno purchase closed",
+     "date": "2026.05.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000119312526228013/d94926d8k.htm"
+    }
+   ]
+  },
+  {
+   "id": "osavampator-mdd",
+   "drug": "osavampator",
+   "brand": "None yet",
+   "codes": "NBI-1065845; formerly TAK-653",
+   "indication": "Major depression with too little response to an antidepressant, added to it",
+   "modality": "oral small molecule",
+   "target": "AMPA receptor",
+   "mechanism": "A once-daily pill that strengthens a fast signal between brain cells.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3. Three trials of 200 patients each, primary completion July 2027 (registry estimate). A relapse trial (550 patients) runs to July 2028 and an open safety study (850) to May 2029.",
+   "designations": "None found.",
+   "rights": "Worldwide except Japan, from Takeda. Neurocrine owes royalties in the mid-to-upper teens in the US and low double digits elsewhere, and up to $742.5M of milestones; Takeda pays a royalty on Japanese sales.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "My estimate, 30%: 50 for a psychiatry pill sold partly by the Ingrezza team (the tracker's Axsome record has 47 for Auvelity after a 3% royalty), less 16.5 for Takeda's royalty and 3.5 for sales milestones. Approval milestones are in the cost line instead, so nothing owed is taken twice.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "End-market sales outside Japan, about 2035. US: 21 million adults with major depression a year, 61% treated (tracker comparison file) = 12.8 million; about a third get too little relief = 4.2 million; 2% of them, 85,000 patient-years, x $9,000 net (the price in the tracker's Xenon record) = $765M, plus $35M elsewhere = $800M. Check: Auvelity sells at about $830M a year four years after approval. The Ligand record has $600M, a consensus figure Ligand quotes, with exclusivity to 2040: that pair gives $183.95 a share here. At $1,600M: $185.44.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2036.3,
+   "loeBasis": "Launch: results in the second half of 2027, filing about mid-2028, approval about mid-2029; whether the FDA wants the relapse trial first is not known, and it would cost up to a year. Exclusivity is an estimate: the filings read give no patent year. Takeda's patent family on this chemical class was first filed on 9 Aug 2011. In it US 8,778,934 claims a single compound whose name matches the structure published for TAK-653, and US 9,884,875 claims that compound's use in depression; Google Patents gives 9 Aug 2031 as the end of both, before any extension (claims read in the review; no filing ties a patent to the drug, so the match is my reading). US 8,575,154, of the same family, ends on 24 Oct 2031 but claims a different compound. With the most a patent extension can add, five years, that is 2036.6; without it, five years of new-chemical exclusivity end in 2034.5. At 85% and 15%: 2036.3. The Ligand record uses 2040, an estimate with no patent behind it: $184.67 a share.",
+   "remainingDevCostUSDm": 235,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%, cut to 45%, as in the Ligand record. For: the single Phase 2 met its main goal at one dose, and there are three trials, of which two must succeed. Against: only the lowest dose worked, 1 mg in 45 patients, while 3 mg did not, so there is no dose response and the 1 mg result may be partly luck; the reason given for choosing 1 mg is an analysis done after the fact; and depression trials often fail on placebo response. I put 50% on at least two wins and 90% on approval after that. The $235M is $190M of trials and filing plus $100M of assumed approval milestones to Takeda at 45%. Certain: $185.84 a share; failing, with the trials paid for: $181.79.",
+   "keyTrial": "NCT06786624, NCT06911112 and NCT06963021: depression score (MADRS) at day 56 against placebo.",
+   "efficacy": "SAVITRI, Phase 2, 183 patients: at one dose 4.3 points better than placebo at day 28 (p=0.0159, the main goal) and 7.5 at day 56 (p=0.0016); at the other 3.0 and 3.6, not significant. The April 2024 release did not name the doses; the 2025 release shows the better one was 1 mg. A 2025 poster is reported to give 6.9 at day 56 (secondary, not opened).",
+   "safety": "Any side effect in 55.6% on 1 mg, 44.7% on 3 mg and 42.9% on placebo; no serious events.",
+   "evidenceGaps": "The dose in Phase 3 is not in the registry; patent dates; no peer-reviewed paper was looked for.",
+   "nextCatalyst": "Three Phase 3 results in the second half of 2027.",
+   "competition": "Caplyta, Rexulti, Vraylar, Auvelity and Spravato. Azetukalner (Xenon) won a Phase 3 in depression on 16 Dec 2026, with 19.8% stopping for side effects (secondary). Seltorexant (J&J) is in Phase 3.",
+   "categoryName": "Major depression, add-on treatment",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Caplyta (lumateperone), Rexulti (brexpiprazole), Auvelity, Spravato (esketamine), azetukalner (Xenon), seltorexant (J&J).",
+   "risks": [
+    "Placebo response sinks the trials",
+    "The 1 mg result does not repeat",
+    "Patents end only a few years after launch",
+    "Royalty in the mid-to-upper teens"
+   ],
+   "sources": [
+    {
+     "name": "Neurocrine Form 10-Q for Q3 2026 (read as page-tool extracts; the risk factors were cut off)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+    },
+    {
+     "name": "Neurocrine R&D day release",
+     "date": "2026.12.15",
+     "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+    },
+    {
+     "name": "Neurocrine: osavampator Phase 2 result",
+     "date": "2024.04.23",
+     "url": "https://www.biospace.com/neurocrine-biosciences-reports-positive-phase-2-data-for-nbi-1065845-in-adults-with-major-depressive-disorder"
+    },
+    {
+     "name": "Neurocrine: osavampator Phase 2 by dose (reposted release)",
+     "date": "2025.09.22",
+     "url": "https://finviz.com/news/172134/neurocrine-biosciences-presents-positive-new-data-from-phase-2-study-of-osavampator-in-adults-with-major-depressive-disorder"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06786624 (osavampator Phase 3)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06786624"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07196501 (osavampator relapse prevention)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07196501"
+    },
+    {
+     "name": "Google Patents: US8778934B2, Takeda (the compound; that it is this drug is the reviewer's reading of the claim)",
+     "date": "2026.12.24",
+     "url": "https://patents.google.com/patent/US8778934B2/en"
+    },
+    {
+     "name": "Google Patents: US9884875B2, Takeda (the compound's use in depression)",
+     "date": "2026.12.24",
+     "url": "https://patents.google.com/patent/US9884875B2/en"
+    }
+   ]
+  },
+  {
+   "id": "direclidine-schizophrenia",
+   "drug": "direclidine",
+   "brand": "None yet",
+   "codes": "NBI-1117568; formerly HTL-0016878",
+   "indication": "Schizophrenia in adults",
+   "modality": "oral small molecule",
+   "target": "Muscarinic M4 receptor",
+   "mechanism": "A once-daily pill that acts on one muscarinic receptor to calm psychosis without blocking dopamine, and needs no dose steps.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3. Two five-week trials of 284 patients, primary completion October and November 2027 (registry estimates). A relapse trial (560) runs to July 2029 and a safety study (600) to December 2031. A Phase 2 in bipolar mania (150) is not valued.",
+   "designations": "None found.",
+   "rights": "Worldwide, from Nxera. Neurocrine owes royalties and up to $2.5B of further milestones across all the muscarinic drugs. The 2021 release gives the royalty as high single digits to mid-teens; the bands are not public.",
+   "econType": "owned",
+   "netMarginPct": 32,
+   "econNote": "My estimate, 32%: 45 for a psychiatry pill sold by a team already calling on psychiatrists (the tracker has 40 for LB Pharma's drug and 35 for MapLight's, sold by companies with no other product), less 11 for Nxera's royalty (my middle for the high single-digit to mid-teens range) and 2 for sales milestones.",
+   "peakSalesUSDm": 480,
+   "peakSalesBasis": "US only, about 2036, on the same market as the MapLight and LB Pharma records: 800,000 patient-years of treatment and about $15,000 net a year. The MapLight record gives all muscarinic drugs 10% of patients, $1.2B; I give direclidine 40% of that, 32,000 patient-years: $480M. That leaves 15% for MapLight, as in its record, and 45% for Cobenfy and others. For it: once a day, no dose steps, no fasting. Against it: Cobenfy's effect was larger in its own trials (8.4 and 9.6 points) and its sales have flattened near $230M a year. At twice the figure: $184.92 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.9,
+   "yearsToPeak": 6,
+   "loeYear": 2039.4,
+   "loeBasis": "Launch: first result in the second half of 2027 (company), second in the first half of 2028 (a third-party summary, not in the release), filing about the end of 2028, approval about the end of 2029. Exclusivity is an estimate: the filings read give no patent year. A Heptares patent family on this class (US 9,670,183, filed February 2015) is listed as ending in February 2035, and a later Neurocrine application on this drug's crystals cites it; that it covers the drug is my inference, because the claims could not be read, and the review did not read them either. With the full five-year extension: 2040.1; without it: 2035.1. At 85% and 15%: 2039.4.",
+   "remainingDevCostUSDm": 257,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 36,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%, cut to 36%. For: the mechanism is proven by Cobenfy, and the 20 mg arm did well. Against: the only Phase 2 won at its lowest dose, 20 mg, in 35 patients, while 40 mg, 60 mg and 30 mg twice daily all missed, so there is no dose response; AbbVie's drug on the same receptor failed two Phase 2 trials; and placebo response has grown in such trials. I put 50% on the first trial, the odds the tracker's MapLight and LB Pharma records already give this event, 80% on the second after a first win and 90% on approval. For their own drugs the LB Pharma record has 54% on a cleaner Phase 2 and MapLight's has 30% at an earlier stage. The $257M is $230M of trials and filing plus $75M of assumed approval milestones to Nxera at 36%. The line is worth less than nothing at these odds because the trials cost more than the weighted sales. Certain: $185.94 a share; failing, with the trials paid for: $182.31.",
+   "keyTrial": "NCT06963034 and NCT07105098: symptom score (PANSS) at week 5 against placebo.",
+   "efficacy": "Phase 2, week 6, points better than placebo on PANSS: 20 mg 7.5 (p=0.011, 35 patients); 40 mg 1.9; 60 mg 2.9; 30 mg twice daily 5.0 (p=0.090).",
+   "safety": "Sleepiness 10.7% against 2.9% on placebo and dizziness 9.3% against 1.4% (secondary); no weight gain against placebo.",
+   "evidenceGaps": "The Phase 3 dose, the royalty bands, patent dates.",
+   "nextCatalyst": "First Phase 3 result, second half of 2027.",
+   "competition": "Cobenfy (BMS), ML-007C-MA (MapLight, Phase 3 planned), LB-102 (LB Pharma, Phase 3), Caplyta, Vraylar, Rexulti, generic antipsychotics.",
+   "categoryName": "Schizophrenia",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Cobenfy (xanomeline-trospium), ML-007C-MA (MapLight), LB-102 (LB Pharma), emraclidine (AbbVie).",
+   "risks": [
+    "The 20 mg result was chance",
+    "High placebo response",
+    "The class stays small, as Cobenfy's sales suggest"
+   ],
+   "sources": [
+    {
+     "name": "Neurocrine Form 10-Q for Q3 2026 (read as page-tool extracts; the risk factors were cut off)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+    },
+    {
+     "name": "Neurocrine R&D day release",
+     "date": "2026.12.15",
+     "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+    },
+    {
+     "name": "Neurocrine: direclidine Phase 2 result (8-K exhibit)",
+     "date": "2024.08.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447524000199/nbix2024828-exhibit991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06963034 (direclidine Phase 3)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06963034"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07105098 (direclidine Phase 3)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07105098"
+    },
+    {
+     "name": "Neurocrine and Sosei Heptares agreement release (8-K exhibit; royalty range)",
+     "date": "2021.11.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447521000062/nbix-20211122exhibit991.htm"
+    },
+    {
+     "name": "Google Patents: US9670183B2, Heptares (family inferred, claims not read)",
+     "date": "2026.12.24",
+     "url": "https://patents.google.com/patent/US9670183B2/en"
+    },
+    {
+     "name": "Quartr summary of the R&D day (secondary)",
+     "date": "2026.12.15",
+     "url": "https://quartr.com/events/neurocrine-biosciences-inc-nbix-r-d-day-2026_ozjdMLwG"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Neurocrine Form 10-Q for Q3 2026 (read as page-tool extracts; the risk factors were cut off)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+  },
+  {
+   "name": "Neurocrine Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000914475/000091447526000053/q3-2026xearningsrelease.htm"
+  },
+  {
+   "name": "Neurocrine Form 10-K for 2025",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000007/nbix-20251231.htm"
+  },
+  {
+   "name": "Neurocrine R&D day release",
+   "date": "2026.12.15",
+   "url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-highlights-proven-rd-execution-and-multiple-new-growth-opportunities-at-2026-rd-day-302968031.html"
+  },
+  {
+   "name": "Neurocrine Q3 2026 call (third-party transcript; secondary)",
+   "date": "2026.11.02",
+   "url": "https://www.webull.com/news/15858006868255744"
+  },
+  {
+   "name": "Neurocrine Q2 2026 call (third-party transcript; secondary)",
+   "date": "2026.08.03",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/03/neurocrine-nbix-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "FDA Orange Book: Ingrezza",
+   "date": "2026.12.24",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=209241&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: Crenessity",
+   "date": "2026.12.24",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=218808&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: Vykat XR",
+   "date": "2026.12.24",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216665&Appl_type=N"
+  },
+  {
+   "name": "CMS: drugs selected for Medicare negotiation",
+   "date": "2026.12.21",
+   "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "name": "42 U.S.C. 1320f-3 (price ceilings by years since approval, the small-biotech floor, renegotiation)",
+   "date": "2026.12.24",
+   "url": "https://www.law.cornell.edu/uscode/text/42/1320f-3"
+  },
+  {
+   "name": "42 U.S.C. 1320f (dates of the lists)",
+   "date": "2026.12.24",
+   "url": "https://www.law.cornell.edu/uscode/text/42/1320f"
+  },
+  {
+   "name": "42 U.S.C. 1320f-4 (agreed prices are published by 30 November two years before the price year)",
+   "date": "2026.12.24",
+   "url": "https://www.law.cornell.edu/uscode/text/42/1320f-4"
+  },
+  {
+   "name": "Federal Register: review period for a patent extension, Crenessity (FDA notice naming three patents)",
+   "date": "2026.02.13",
+   "url": "https://www.federalregister.gov/documents/2026/02/13/2026-02973/determination-of-regulatory-review-period-for-purposes-of-patent-extension-crenessity"
+  },
+  {
+   "name": "Federal Register: priority review voucher issued with Crenessity (FDA notice)",
+   "date": "2025.01.10",
+   "url": "https://www.federalregister.gov/documents/2025/01/10/2025-00340/issuance-of-priority-review-voucher-rare-pediatric-disease-product-crenessity-crinecerfont"
+  },
+  {
+   "name": "Google Patents: US10905690B2, Neurocrine (treating the disease with crinecerfont)",
+   "date": "2026.12.24",
+   "url": "https://patents.google.com/patent/US10905690B2/en"
+  },
+  {
+   "name": "Google Patents: US12128033B2, Sanofi and Neurocrine (the compound at a stated purity)",
+   "date": "2026.12.24",
+   "url": "https://patents.google.com/patent/US12128033B2/en"
+  },
+  {
+   "name": "Google Patents: US12582634B2, Sanofi and Neurocrine (a way of making the compound)",
+   "date": "2026.12.24",
+   "url": "https://patents.google.com/patent/US12582634B2/en"
+  },
+  {
+   "name": "Teva Form 10-K for 2022 (deutetrabenazine settlements; search extract)",
+   "date": "2023.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/818686/000119312523031250/d443725d10k.htm"
+  },
+  {
+   "name": "Teva Q3 2026 results (Austedo sales; search extract, secondary; date read)",
+   "date": "2026.12.24",
+   "url": "https://finviz.com/news/414071"
+  },
+  {
+   "name": "EMA: Viokat, application withdrawn",
+   "date": "2026.04.24",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/viokat"
+  },
+  {
+   "name": "BioSpace: Vykat XR after another patient death (news)",
+   "date": "2026.11.03",
+   "url": "https://biospace.com/business/neurocrine-defends-prader-willi-drug-after-another-patient-death"
+  },
+  {
+   "name": "Soleno Q4 2025 results release (Vykat XR patients and sales)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1484565/000119312526071528/d251192dex991.htm"
+  },
+  {
+   "name": "Finimize: UBS and consensus peak sales for Vykat XR (secondary)",
+   "date": "2026.06.30",
+   "url": "https://finimize.com/content/ubs-sees-more-ingrezza-upside-for-neurocrine"
+  },
+  {
+   "name": "Benzinga: Needham survey, Crenessity about $1B in 2030 (2025; search extract, secondary; date read)",
+   "date": "2026.12.24",
+   "url": "https://benzinga.com/z/44818760"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07144163 (atumelnant Phase 3)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07144163"
+  },
+  {
+   "name": "Crinetics: atumelnant Phase 2 at ENDO 2026 (reposted release of June 2026; date read)",
+   "date": "2026.12.24",
+   "url": "https://finviz.com/news/361535/crinetics-presents-full-results-from-phase-2-trial-of-atumelnant-in-congenital-adrenal-hyperplasia-cah-in-oral-presentation-at-endo-2026"
+  },
+  {
+   "name": "Neurocrine: two-year Crenessity data (reposted release)",
+   "date": "2026.06.15",
+   "url": "https://finviz.com/news/361688/neurocrine-biosciences-presents-new-two-year-crenessity-crinecerfont-data-demonstrating-improvements-in-cardiometabolic-outcomes-in-adults-with-classic-congenital-adrenal-hyperplasia-at-endo-2026"
+  },
+  {
+   "name": "Neurocrine: osavampator Phase 2 result",
+   "date": "2024.04.23",
+   "url": "https://www.biospace.com/neurocrine-biosciences-reports-positive-phase-2-data-for-nbi-1065845-in-adults-with-major-depressive-disorder"
+  },
+  {
+   "name": "Neurocrine: osavampator Phase 2 by dose (reposted release)",
+   "date": "2025.09.22",
+   "url": "https://finviz.com/news/172134/neurocrine-biosciences-presents-positive-new-data-from-phase-2-study-of-osavampator-in-adults-with-major-depressive-disorder"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06786624 (osavampator Phase 3)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06786624"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07196501 (osavampator relapse prevention)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07196501"
+  },
+  {
+   "name": "Google Patents: US8778934B2, Takeda (the compound; that it is this drug is the reviewer's reading of the claim)",
+   "date": "2026.12.24",
+   "url": "https://patents.google.com/patent/US8778934B2/en"
+  },
+  {
+   "name": "Google Patents: US9884875B2, Takeda (the compound's use in depression)",
+   "date": "2026.12.24",
+   "url": "https://patents.google.com/patent/US9884875B2/en"
+  },
+  {
+   "name": "Neurocrine: direclidine Phase 2 result (8-K exhibit)",
+   "date": "2024.08.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447524000199/nbix2024828-exhibit991.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06963034 (direclidine Phase 3)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06963034"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07105098 (direclidine Phase 3)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07105098"
+  },
+  {
+   "name": "Neurocrine and Sosei Heptares agreement release (8-K exhibit; royalty range)",
+   "date": "2021.11.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447521000062/nbix-20211122exhibit991.htm"
+  },
+  {
+   "name": "Google Patents: US9670183B2, Heptares (family inferred, claims not read)",
+   "date": "2026.12.24",
+   "url": "https://patents.google.com/patent/US9670183B2/en"
+  },
+  {
+   "name": "Quartr summary of the R&D day (secondary)",
+   "date": "2026.12.15",
+   "url": "https://quartr.com/events/neurocrine-biosciences-inc-nbix-r-d-day-2026_ozjdMLwG"
+  },
+  {
+   "name": "StockAnalysis: analyst targets and revenue estimates (secondary)",
+   "date": "2026.12.17",
+   "url": "https://stockanalysis.com/stocks/nbix/forecast/"
+  },
+  {
+   "name": "Neurocrine 8-K: Soleno purchase closed",
+   "date": "2026.05.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000119312526228013/d94926d8k.htm"
+  },
+  {
+   "name": "Neurocrine Form S-8 (4,000,000 plan shares)",
+   "date": "2026.07.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000040/nbix-20260730xs8.htm"
+  },
+  {
+   "name": "Neurocrine 2025 10-K, option table",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000007/R62.htm"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. I looked up seven things myself: the generic date for Austedo, the royalty range in the 2021 Nxera release, patent families for the two Phase 3 drugs, analyst estimates for Vykat XR, Crenessity and the company, the payer mix for Ingrezza (not found) and atumelnant's outlook. What the market pays: 107.91M diluted shares x $164.42 = $17,742M, less $790M of cash = $16,952M. Against that the model has $19,027M of products and -$99M of drugs in trials, less $6,556M of spending outside them: $12,372M. Model check (valuation date 2026.9, 9%, tax 21%): Ingrezza $12,225M ($113.29); Crenessity $4,907M ($45.48); Vykat XR $1,895M ($17.56); osavampator -$13M (-$0.12); direclidine -$85M (-$0.79). Drugs $18,929M, cash $790M, other assets $95M: $19,814M. The readings: $183.62 a share (+11.7%); after costs $122.86 (-25.3%); stress test $137.65 (-16.3%); stress test after costs $76.89 (-53.2%). Modelled revenue, new drugs at their odds, is $4.3B, $4.4B, $4.5B, $4.7B, $4.9B from 2027 to 2031; the average estimate for 2027 is $4.59B (secondary). Ingrezza: level sales that make the model value equal the price $2,178M a year in 2030, against $2,720M modelled, and $3,894M after costs; or all three products 1.28 times their modelled peaks after costs. A Medicare cut of 25% $185.81, of 50% $173.97, none $197.66; on the law's two steps, 20% from 2029 and 50% from 2034, $183.54, and 15% and 47%, $185.60. Generics two years earlier $172.03. Margin five points lower $176.04, higher $191.19. Vykat XR: sales halved $174.66, exclusivity to November 2035 $185.26, to March 2032 $178.95, kept without restriction $187.59, restricted $176.85, gone $166.06. Crenessity losing half its share $165.43; generics in January 2035 $176.57; the 2041 patent holding $193.53. Osavampator certain $185.84, failing $181.79. Direclidine certain $185.94, failing $182.31. Every approval certain $188.16, $127.40 after costs; both failing with the trials paid for $180.49; both left out with their costs $184.53. Discount rate 10.5% $171.90 ($113.02 after costs), 7.5% $196.75 ($133.99). Yearly spending 20% higher $110.71, 20% lower $135.01 after costs. Profile: profitable_commercial (9%), because operating income was $676.2M in nine months of 2026 with $149.3M of one-off Soleno costs in it; the neighbouring rate is 10.5%. No double counting: the sprinkle capsule is inside Ingrezza; the Vykat XR safety risk is in its sales figure and not in its odds; royalties owed are in margins and approval milestones in development cost; the price of Soleno is out of the September cash; the equity investments are in other assets and not in cash. Text only, no line: NBI-'890 (Phase 2, result mid-2027) would mostly replace Ingrezza; counting only what it might add after generics arrive in 2038 ($700M a year at 25% odds, my rough case) it is worth about $57M, under 1% of the value. The Friedreich's gene therapy NBIB-'223, on the Voyager record's own figures ($400M peak, 10% odds, launch 2032.5) at my 31% margin after royalty and with $150M of development left, is worth about -$5M to Neurocrine before milestones of up to $465.0M under the 2019 agreement. The Voyager record takes 12% of sales as its royalty after possible cuts; I charge 14%, before cuts. The GBA1 gene therapy is missing from the company's pipeline page. Also without a line: NBI-1117570 (schizophrenia, Phase 2), NBI-1117567 (Alzheimer's cognition, Phase 2), NBI-1117569 (Alzheimer's psychosis, Phase 1), NBIP-'1435 (congenital adrenal hyperplasia, Phase 2), direclidine in bipolar mania (Phase 2), the obesity drugs NBIP-'2118 and NBIP-'1968, three antibodies in Phase 1, and NBI-921355 (epilepsy, from Xenon). Stopped: NBI-1070770, NBI-'986, NBI-921352, luvadaxistat, and valbenazine in cerebral palsy. Maximum milestones owed under all agreements were $16.5B at 30 Sep 2026; nearly all depend on events that may not happen. Against the rest of the tracker: the Ligand record has osavampator at a $600M peak, a 2029.0 launch and exclusivity to 2040; I have $800M, 2029.5 and 2036.3, because I built the market from patients and the Takeda patents that match the compound end in August 2031 before any extension; the Ligand record's 2040 has no patent behind it, and its $600M is a consensus figure. The Harmony record counts 15,000 to 20,000 US patients with Prader-Willi syndrome from its 10-K; Neurocrine says 10,000 to 12,000, and I use the lower. The MapLight and LB Pharma records use the same schizophrenia patients and price as here, and both give 50% to direclidine's first Phase 3 result, the odds used here. The Xenon record and the depression comparison were written before Xenon's positive Phase 3 in depression of 16 Dec 2026, and the comparison still says osavampator's Phase 2 numbers were not found. The Vertex record, reviewed the same day, builds atumelnant on this record's count and price: 8,000 US patients on a drug of this kind at $360,000 a year, 4,000 for each drug, with atumelnant launched at the start of 2029 at 70% odds. Not found: option counts after December 2025, net prices, the Medicare share of Ingrezza, the royalty on Vykat XR, any stated patent year for the two Phase 3 drugs, buybacks after 30 Sep 2026, and whether the priority review voucher issued with Crenessity is still held. From secondary sources only: everything said on the calls (2027 price and volume, the $20M of early orders, patient shares), the count of deaths on Vykat XR, Austedo's sales and Medicare price, direclidine's second result date and side effect rates, and analyst figures. Second check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the source checker's table, the engine's code, the tracker's cost calculator and the tracker's records that share these markets, among them the Vertex record reviewed the same day; the reviewer also opened, that day, the Medicare price law (42 U.S.C. 1320f-3 and 1320f-4), the FDA's Orange Book pages for Crenessity and Vykat XR, two Federal Register notices on Crenessity and the claims of six patents). Three inputs changed. (1) Crenessity's exclusivity: 2037.6 to 2037.3. The draft weighed generics in January 2035 against a 2041 patent it had not read. Neurocrine has applied to extend the patent on treating the disease with the drug by up to 820 days (Federal Register, 13 Feb 2026), which would carry it to about 20 April 2037; the 2041 patent claims the compound at a stated purity and the 2043 patent a way of making it, and neither is counted as a bar. (2) Osavampator's exclusivity: 2036.5 to 2036.3. The patent the draft named, US 8,575,154, claims another compound. Two patents of the same family claim a compound that matches this drug's published structure and its use in depression; both end on 9 Aug 2031, eleven weeks before the one the draft named. The Ligand record's 2040 has no patent behind it and looks late. (3) Direclidine's odds: 40% to 36%, with 50% in place of 55% on the first Phase 3 result, the figure the MapLight and LB Pharma records already give that event; the assumed milestone in its cost moved with the odds ($260M to $257M). One reason changed without its input. The draft's 30% Medicare cut for Ingrezza cited only the ceiling of 75% and the floor of 66%. The law has a second step: once 16 years have passed since approval, in April 2033, the ceiling falls to 40% of the benchmark and the price is negotiated again, which I read as applying from 2034. The flat 30% is kept because it is worth about the same as 20% from 2029 and 50% from 2034 ($183.54 against $183.62). Smaller points: Vykat XR is now also set beside the price net of the cash that came with Soleno, $2,358.5M; the note on other assets no longer says that today's value is lower, since only the Voyager shares can be marked; a priority review voucher issued with Crenessity is noted and not valued; the date on which Medicare publishes agreed prices now cites the law; the cost estimate also quotes the fourth quarter that the guidance implies. Per share: model value $184.64 to $183.62; after costs $123.88 to $122.86; stress test $138.36 to $137.65; stress test after costs $77.60 to $76.89. Kept after checking: cash ($789.7M at 30 Sep 2026; nothing filed since) and no debt; the share count, rebuilt as 101.219M + 3.688M + 3.0M, on award counts of 31 Dec 2025; the cost base and the calculator's run; Ingrezza's start, path, margin and generic date; Crenessity's $1,450M, which shares 8,000 US patients at $360,000 with atumelnant in the Vertex record and counts the rival's half as lost for certain; Vykat XR's odds of 70%, 20% and 10%, a judgement, whose weighted figure values the line within $0.33 a share of the three cases valued apart; osavampator's odds, size and margin; the $95.0M of equity investments, a balance-sheet figure of 30 Sep 2026; every dated event; the grades; and the read, which is the one the tracker gives a company priced above its value after costs and above its stress test. Not confirmed from a primary source: the Medicare share of Ingrezza's sales and every net price; the count of deaths on Vykat XR (one article); what was said on the calls (third-party transcripts); award counts after 31 Dec 2025; that the 2015 Heptares patent covers direclidine (claims not read) and, beyond my reading of the claims, that the 2011 Takeda patents cover osavampator; the royalty bands owed to Nxera; whether the voucher is still held; whether the extension of the Crenessity patent has been granted; and the date of direclidine's second result.",
+ "valueCase": {
+  "whyCheap": "It is not cheap once costs are counted. The shares closed at $164.42 on 24 Dec 2026, inside a 52-week range of $122.14 to $186.12. The market pays $16,952M for the business after cash (107.9M shares, no debt). The model has the three products at $19,027M, the two drugs in Phase 3 at -$99M and spending outside the lines at $6,556M, which leaves $12,372M. Before that spending the shares are worth $183.62 (+11.7%); after it $122.86 (-25.3%). The market is paying for Ingrezza holding its size, or for research that has no line here.",
+  "marketFears": [
+   "Medicare choosing Ingrezza in February 2027",
+   "Safety reports on Vykat XR",
+   "Atumelnant against Crenessity",
+   "Phase 3 trials that rest on one good dose each",
+   "Another large purchase"
+  ],
+  "closesGap": [
+   {
+    "event": "Medicare list for 2029",
+    "date": "2027-02-01"
+   },
+   {
+    "event": "2027 Ingrezza guidance (my estimate of the day)",
+    "date": "2027-02-10"
+   },
+   {
+    "event": "Atumelnant Phase 3, primary completion",
+    "date": "2027-05-31"
+   },
+   {
+    "event": "Osavampator, three Phase 3 results (second half of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Direclidine, first Phase 3 result (second half of 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "A 50% Medicare cut from 2029: $173.97 a share before costs outside the lines.",
+   "Vykat XR withdrawn: $166.06.",
+   "Crenessity loses half its share: $165.43.",
+   "Both Phase 3 drugs fail, trials paid for: $180.49.",
+   "Spending outside the lines runs ten years, not five: $83.37 after costs."
+  ],
+  "financing": "No need for new shares. Cash and securities of $789.7M, no borrowings, a $1.0B unused credit line. The use of cash is deals: Soleno took most of the $2,543.4M held at the end of 2025.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $183.62 a share (+11.7%); after costs $122.86 (-25.3%); stress test $137.65 (-16.3%); stress test after costs $76.89 (-53.2%). The value before costs is above the price, but the company spends about $1,614M a year that no line charges, and after that it is below the price, as it is under the stress test. Most of that spending is research on drugs that have no line here (the next VMAT2 drug, the other muscarinic drugs, obesity, antibodies and gene therapies: $978M a year of research today beyond what the lines charge); the rest is stock pay, head office and the cost of the two new launches. With both Phase 3 drugs certain it is $188.16, or $127.40 after costs."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "valbenazine (Ingrezza), VMAT2 inhibitor, tardive dyskinesia",
+  "reason": "Ingrezza leads a growing class by a small margin and settled generics wait until March 2038. Crenessity adds a second long-lived product. The clear weakness is dependence: Ingrezza is 64% of the products' value, a Medicare price is likely from 2029, and generic Austedo may come in 2033. That is Solid, not Franchise.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "A Medicare price from 2029, with a lower ceiling from 2034",
+   "Generic deutetrabenazine from April 2033",
+   "Atumelnant in congenital adrenal hyperplasia",
+   "A restriction on Vykat XR"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 1614,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator on the third quarter of 2026 at an annual rate. Cost base $2,874M: research $317.0M and selling and administration $326.6M without the items the release takes out, plus $54.3M of stock pay, x 4 = $2,792M, plus cost of sales at 1.9% of sales, $83M (the nine-month rate without the step-up of Soleno's stock). Amortisation of acquired rights and acquired research are out. Revenue base $4,365M: today's sales of the three lines and $15M of royalties. Operating result $1,491M. The model credits $2,961M of profit at today's sales and charges $290M of development in the next 12 months, a gap of $1,181M. Milestones to Takeda and Nxera are not in the company's cost base, so the calculator leaves them out. Along the model's sales the gap is $1,041M in 2026, $1,394M in 2027, $1,553M in 2028, $1,570M in 2029, $1,623M in 2030, $1,588M in 2031 with costs flat (present value $6,191M), and $1,041M in 2026, $1,438M in 2027, $1,674M in 2028, $1,769M in 2029, $1,903M in 2030, $1,947M in 2031 with costs growing 3% a year ($6,922M). The midpoint, $6,556M, equals $1,614M a year, $60.76 a share. It pays for research outside the lines (NBI-'890, the other muscarinic drugs, obesity, antibodies, gene therapies), head office and the launch cost that ramped margins leave out. That research has no value here, so the figure is hard on the company if it works. On the middle of the 2026 guidance without $149.3M of Soleno one-off costs ($2,701M, stock pay included), which holds Soleno for only seven months: $1,520M a year and $126.40 after costs. On the fourth quarter that the guidance implies (research $300M and selling and administration $387M before stock pay; $2,966M a year with stock pay): $1,795M a year and $116.04 after costs. Without stock pay: $1,389M and $131.33. 20% higher: $110.71; 20% lower: $135.01.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit. The gap does not close in either case, and Ingrezza keeps its exclusivity past that date. In the last year it is still $1,588M with costs flat and $1,947M with costs growing 3%, and nothing is charged after that. Charged at the same figure to 2036.9 the value after costs would be $83.37.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash and securities were $789.7M at 30 Sep 2026 with no borrowings, and operations brought in $677.4M in nine months. A simple check, before tax and interest: modelled revenue (new drugs at their odds) less the cost base gives $1.4B, $1.5B, $1.6B, $1.8B, $2.1B a year from 2027 to 2031 with costs flat, $8.4B in all, and $1.4B, $1.4B, $1.4B, $1.5B, $1.6B with costs growing 3% a year, $7.2B in all. Purchases and buybacks are left out.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line: Ingrezza 1.2%, Crenessity 5% (Sanofi royalty included), Vykat XR 2.5%; at today's sales they add to $90M against $83M in the base. Development of the two Phase 3 drugs enters at $190M and $230M, without the assumed milestones.",
+  "_checkNote": "Checked in the review of 24 Dec 2026. The method, the base and the end year are kept. The calculator was run again on the reviewed record: the same $1,614M a year, because the review changed nothing that the calculator reads before 2031.9. Rebuilt from the fact files: research $317.0M and selling and administration $326.6M in the third quarter before stock pay and the acquisition costs the release takes out (reported: $351.8M and $366.3M), plus $54.3M of stock pay, x 4 = $2,792M; cost of sales $83M; acquired research ($11.7M) and amortisation ($35.0M) left out, as the rule says. The $10.0M paid to Nxera in the quarter is inside the base, $40M a year against about $33M of milestones guided for 2026. The revenue base, $4,365M, is below the third quarter x 4 ($4,491M) because Ingrezza enters at $3,080M, as its line does, and not at the quarter's $3,206M. The third quarter is the first full quarter with Soleno, so it is the right base: the 2026 guidance holds Soleno for seven months ($1,520M a year), and the fourth quarter that the guidance implies runs higher ($1,795M a year, $116.04 after costs); the results due in February 2027 will show which holds. No raise: revenue less the cost base stays at or above $1.4B a year, before tax, in every year to 2031 in both cases."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "osavampator-mdd",
+  "drug": "osavampator",
+  "indication": "Major depression, added to an antidepressant",
+  "evidence": "One controlled Phase 2 (183 patients): 4.3 points better than placebo at day 28 (p=0.0159) and 7.5 at day 56 at one dose, 1 mg in 45 patients; the 3 mg dose missed.",
+  "vsStandard": "No head-to-head trial. Add-on Caplyta gained 4.5 to 4.9 points and Auvelity 3.9 in their own trials.",
+  "mechanism": "No drug of this kind is approved for depression, and the inverted dose response is not explained.",
+  "path": "Three Phase 3 results in the second half of 2027; approval about mid-2029 (my estimate).",
+  "risk": "Placebo response, and a 1 mg result that may not repeat.",
+  "provesIt": {
+   "event": "Three Phase 3 results",
+   "date": "2027-12-31"
+  },
+  "_note": "Chosen as the lead because its line is worth more than direclidine's and three trials report together. Graded Early signal, not Strong signal, because the Phase 2 was mixed."
+ }
+}

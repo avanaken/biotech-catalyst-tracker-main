@@ -1,0 +1,538 @@
+{
+  "ticker": "ALT",
+  "name": "Altimmune, Inc.",
+  "exchange": "Nasdaq",
+  "hq": "Morristown, New Jersey",
+  "website": "https://altimmune.com",
+  "status": "independent",
+  "statusNote": "Independent. The SEC filing list, read on 31 Dec 2026, shows no takeover filing, strategic review or listing notice; the latest 8-K is of 7 Dec 2026 (a new director). A takeover rumour of about March 2026 has no filing behind it. The chairman became chief executive on 1 Jan 2026 (search summary). The board grew from nine to eleven in November 2026 and added one more director in December; three will retire at the 2027 annual meeting, with no disagreement stated. Two shareholder lawsuits were dismissed without prejudice in late 2025.",
+  "profile": "clinical_stage",
+  "oneLiner": "Altimmune has one drug, pemvidutide, a weekly injection that acts on the GLP-1 and glucagon receptors. It is in Phase 3 for the liver disease MASH, with the result due in 2029, and has a positive Phase 2 in alcohol use disorder.",
+  "whyOnList": "Added on request on 31 Dec 2026. At $1.32 all the shares, with pre-funded warrants and stock units, come to $273.7M, about 56% of the $489.8M of cash and investments and $171.1M less than that cash after the $45.0M loan. So the market assumes the MASH trial and the overhead will use up the cash, and more, before anything is earned. The model agrees: the drug comes to -$195.2M after its odds and costs, which gives $1.20 a share (-9%), and $0.57 (-56%) after overhead and the shares it must sell.",
+  "therapeuticAreas": [
+    "Hepatology",
+    "MASH",
+    "Alcohol use disorder",
+    "Metabolic"
+  ],
+  "market": {
+    "price": 1.32,
+    "priceDate": "2026-12-31",
+    "marketCapUSDm": 256.9,
+    "sharesBasicM": 194.589,
+    "sharesDilutedM": 207.378,
+    "sharesNote": "Basic: 194,589,451 common shares at 6 Nov 2026 (10-Q cover). Diluted 207.378M: plus 10,750,000 pre-funded warrants at $0.001 with no expiry, and 2,038,137 stock units in full. The basic figure, and the market value beside it, leave the pre-funded warrants out, as the cover does; every value per share uses the diluted figure. The 11,807,454 options average $6.43 and add nothing at $1.32 on that average; the filing gives no table by price, so a few cheap ones could add a little. The 75,000,000 warrants at $3.00 from April 2026 add nothing by the treasury-stock method while the shares are under $3.00. Used in full they would bring $225M. They lapse on 24 Apr 2031, or 45 days after the company publicly announces a \"successful data readout\" from the Phase 3 MASH trial, if sooner. They matter only above $3.00: even with approval certain the model value is $1.98. In a takeover agreed by the board, holders can ask for the warrants' Black-Scholes value in cash, which would come out of any sale price. No preferred stock or convertible notes. Prices are on the basis of the reverse split of September 2018.",
+    "cashUSDm": 489.8,
+    "cashDate": "2026-09-30",
+    "cashNote": "At 30 Sep 2026: cash $28.9M, short-term investments $236.2M and long-term investments $214.8M = $479.9M (10-Q). Plus about $9.9M received from the loan draw of 27 Oct 2026 ($10.0M less a 1.0% charge) = $489.8M. The $265.1M on data pages leaves out the long-term investments. Spending since September is not deducted, as in the other records; operations used $37.7M in Q3 2026 (derived) and $82.9M in nine months.",
+    "debtUSDm": 45,
+    "debtNote": "Hercules term loan at face value: $35.0M at 30 Sep 2026 plus $10.0M drawn on 27 Oct 2026. The rate is the greater of 9.70% and prime plus 2.45%; interest only to 1 June 2028; due 1 January 2029, which is before or about when the Phase 3 result comes. Cash must stay at or above 60% of the loan. Up to $80.0M more needs the lender's approval. Left out: the end charge of 6.25%, about $2.8M (it is in the raise); leases of $1.2M; a $4.6M Australian research credit held as a liability; and up to $80.0M owed to former Spitfire holders on sales (it is in the margin).",
+    "quarterlyOpexUSDm": 35.7,
+    "runwayGuidance": "12 Nov 2026 (call transcript, not a filing): the cash funds operations through the 52-week PERFORMA readout in 2029. April 2026 prospectus: through the same readout, then expected in the first half of 2029, with no further loan draws. No budget for the trial is given, and no cost or start date for a Phase 3 in alcohol use disorder.",
+    "ltmRevenueUSDm": 0,
+    "consensusPriceTargetUSD": 16.33,
+    "analystRatingSummary": "The $16.33 average target comes from the data service behind the tracker's first-pass screen and was not confirmed; the number of analysts was not found. The same service showed forecast revenue of $147.7M in 2030 and $769.1M in 2032, also not confirmed. Sales in 2030 would need an approval earlier than a 2029 readout allows."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is counted. No partner owes Altimmune a payment. Not valued: pemvidutide in alcohol use disorder, alcohol-associated liver disease and obesity, because no trial meant to support approval has a date; the Adocia licence for a pill form; and tax losses, $366.6M federal and $365.0M state at the end of 2025, whose use may be cut by the share sales of 2025 and 2026. The tracker does not value tax losses. The company pays no income tax now; the model taxes future profit at 21%.",
+  "thesis": {
+    "bull": [
+      "The cash after debt is $444.8M, $2.14 a share, against a price of $1.32.",
+      "In the 212-patient Phase 2b, MASH cleared in 58% and 52% of patients against 20% on placebo at week 24, and few people stopped the drug.",
+      "In alcohol use disorder a placebo-controlled Phase 2 met its goal and the FDA gave Breakthrough status on 21 Dec 2026. The model counts none of this.",
+      "Merck's drug of the same kind improved scarring in 34% to 52% of patients, by dose, against 21% at 52 weeks (trade press), a longer test than pemvidutide has had.",
+      "The cash is said to last through the Phase 3 result in 2029."
+    ],
+    "bear": [
+      "The Phase 2b missed its scarring goal at week 24 (33% and 36% against 28%), and no biopsy was taken at week 48.",
+      "The drug's profit weighted by the odds ($161.5M) is less than the present value of what it costs to finish ($356.7M).",
+      "The cash is about gone by the 2029 result, and on the model about $500M more is needed, nearly twice today's market value.",
+      "Wegovy is already approved for MASH and its list price falls to about $675 a month in January 2027; larger companies are running Phase 3 trials.",
+      "The patent on the drug itself ends in May 2035 before any extension, about four years after a launch in 2031."
+    ],
+    "keyDebate": "Is the cash safer than the market thinks? The shares trade $171.1M below cash after debt. The model spends that cash: the MASH line is worth -$195.2M, and overhead and other research to 2033 cost a present value of $391.9M. The value equals the price if peak MASH sales are $575M before those costs, but $1,790M after them. A partner who pays for the Phase 3 would change this most; the 2029 result would settle it."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-01-31",
+      "dateLabel": "January 2027 (guided)",
+      "certainty": "guided",
+      "event": "Minutes of the FDA End-of-Phase 2 meeting on alcohol use disorder, held in December 2026",
+      "assetId": "",
+      "type": "Regulatory",
+      "importance": "high",
+      "winLooksLike": "A Phase 3 plan with an agreed measure, a stated size and cost, and a way to pay for it that is not a share sale near $1.",
+      "sourceUrl": "https://www.biospace.com/press-releases/altimmune-receives-fda-breakthrough-therapy-designation-for-pemvidutide-in-alcohol-use-disorder"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "1Q 2027 (talks expected, call transcript)",
+      "certainty": "guided",
+      "event": "Talks with the European regulator on alcohol use disorder",
+      "assetId": "",
+      "type": "Regulatory",
+      "importance": "low",
+      "winLooksLike": "The same trial plan accepted in Europe and the US.",
+      "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/12/altimmune-alt-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "1Q 2027 (update, trade press)",
+      "certainty": "guided",
+      "event": "Inventiva update on NATiV3, delayed because biopsy reads were judged unreliable",
+      "assetId": "pemvidutide-mash",
+      "type": "Competitor readout",
+      "importance": "medium",
+      "winLooksLike": "For Altimmune: a fix for the reads that regulators accept, since PERFORMA also rests on biopsies.",
+      "sourceUrl": "https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads"
+    },
+    {
+      "date": "2027-03-05",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "By about 31 Mar 2027 (my estimate)",
+      "certainty": "estimated",
+      "event": "Annual report and full-year 2026 results: cash, runway wording and PERFORMA enrolment",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "medium",
+      "winLooksLike": "Cash near $455M, patient numbers for PERFORMA, a budget for it, and the 2029 runway repeated.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000067/alt-ex99d1.htm"
+    },
+    {
+      "date": "2027-07-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2H 2027 (guided)",
+      "certainty": "guided",
+      "event": "RESTORE Phase 2 topline in alcohol-associated liver disease: liver stiffness at week 48, then week 24",
+      "assetId": "",
+      "type": "Phase 2 readout",
+      "importance": "medium",
+      "posPct": 50,
+      "winLooksLike": "A clear fall in liver stiffness against placebo, with no more drinking-related or stomach problems.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000067/alt-ex99d1.htm"
+    },
+    {
+      "date": "2028-03-31",
+      "windowEnd": "2028-06-30",
+      "dateLabel": "Mar 2028 (registry primary completion; results would follow)",
+      "certainty": "estimated",
+      "event": "GSK efimosfermin ZENITH-1 Phase 3 in MASH completes its week 52 stage",
+      "assetId": "pemvidutide-mash",
+      "type": "Competitor readout",
+      "importance": "medium",
+      "winLooksLike": "For Altimmune, a modest effect on scarring; a strong monthly drug would take patients first.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07221227"
+    },
+    {
+      "date": "2028-04-30",
+      "windowEnd": "2028-07-31",
+      "dateLabel": "Apr 2028 (registry primary completion; results would follow)",
+      "certainty": "estimated",
+      "event": "Lilly brenipatide RENEW-ALC Phase 3 trials in alcohol use disorder complete",
+      "assetId": "",
+      "type": "Competitor readout",
+      "importance": "medium",
+      "winLooksLike": "For Altimmune, proof that this kind of drug works in Phase 3, but by a rival years ahead.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07219966"
+    },
+    {
+      "date": "2028-06-01",
+      "windowEnd": "2029-01-01",
+      "dateLabel": "Jun 2028 to 1 Jan 2029 (loan terms)",
+      "certainty": "guided",
+      "event": "Loan repayments begin after 1 June 2028; the last $45.0M less repayments falls due on 1 January 2029",
+      "assetId": "",
+      "type": "Financing",
+      "importance": "medium",
+      "winLooksLike": "The loan refinanced, or repaid from a partner payment, before the readout.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/R11.htm"
+    },
+    {
+      "date": "2029-01-01",
+      "windowEnd": "2029-12-31",
+      "dateLabel": "2029 (guided; the April 2026 prospectus said the first half, the model takes the second)",
+      "certainty": "guided",
+      "event": "PERFORMA 52-week topline in MASH: resolution and scarring on biopsy",
+      "assetId": "pemvidutide-mash",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 62,
+      "winLooksLike": "Both measures met, with an effect on scarring of 15 points or more over placebo and nausea held down by the slow dose increase.",
+      "sourceUrl": "https://www.biospace.com/press-releases/altimmune-initiates-performa-phase-3-trial-of-pemvidutide-in-patients-with-mash"
+    }
+  ],
+  "assets": [
+    {
+      "id": "pemvidutide-mash",
+      "drug": "Pemvidutide",
+      "brand": "none yet",
+      "codes": "pemvidutide; formerly ALT-801",
+      "indication": "MASH (fatty liver disease with inflammation) with moderate to advanced scarring (F2-F3), adults",
+      "modality": "peptide, injection under the skin",
+      "target": "GLP-1 and glucagon receptors (agonist at both)",
+      "mechanism": "A weekly peptide that acts equally on two hormone receptors. The GLP-1 side lowers appetite and weight; the glucagon side makes the liver burn fat.",
+      "stage": "Phase 3",
+      "stageDetail": "PERFORMA (NCT07795164) began on 30 July 2026: 1,800 patients planned, 1.8 mg or 2.4 mg or placebo. Cohort 1, about 990 patients with a biopsy, is meant to support accelerated approval on the 52-week biopsy; cohort 2, about 800 chosen by non-invasive tests, adds safety and outcomes. Full approval rests on liver events at about 60 months. About 300 sites worldwide, a third in the US; more than 70 US sites were open in November 2026 (call transcript). The number enrolled is not disclosed. Result guided for 2029. The April 2026 prospectus said the first half of 2029.",
+      "designations": "FDA Fast Track and Breakthrough (granted December 2025, announced 5 Jan 2026) in MASH.",
+      "rights": "Worldwide. Core patents are licensed from Mederis Diabetes; the filings say licences carry milestones and royalties, but the rates were not found. Up to $80.0M is owed to former Spitfire holders on worldwide sales within ten years of approval; the sales levels were not found. No partner.",
+      "econType": "owned",
+      "netMarginPct": 39,
+      "econNote": "My estimate. US sales (85%) at 50%: about 10 points for making the drug and 40 for selling, medical and head office costs, heavy because sales are modest for a liver sales force. Less 5 points for a royalty to Mederis and about 2 for the Spitfire payments = 43%. The Mederis royalty is assumed, not found: no filing read says one is owed on pemvidutide or gives a rate. The 10-K describes the licence without payment terms in the part that could be read, and the notes size only the Spitfire payments; a general risk factor says the company's licences carry royalties. Elsewhere (15%) through a partner at a 20% royalty, less 5 = 15%. Together 39%. On $425M of US sales the 40 points are about $170M a year, little for a company selling alone to liver doctors. The company has no sales force; the filings speak of building one and of partnerships. If no royalty is owed (44%): $1.30 before costs and $0.64 after. A licence of the whole drug at a 15% royalty with the partner paying for the Phase 3, and no upfront counted: $2.46 before costs and $0.68 after.",
+      "peakSalesUSDm": 500,
+      "peakSalesBasis": "My estimate, built from patients, and cut at the second check from $700M. Madrigal counts more than 530,000 reachable US patients with F2-F3 MASH at mid 2026. I let that grow about 7.5% a year to about 1,170,000 by 2037; the tracker's Madrigal record has the count growing about 30% a year so far. Half take any MASH drug (about 585,000) and 12% of those take pemvidutide = about 70,000, against more than 55,850 on Rezdiffra today. Net price about $6,000 a year = $420M. Elsewhere $75M, 15%. Total $495M, entered as $500M. The price is the weakest step. The first draft used $11,000, which had no support and was above Wegovy's list price. Pemvidutide is a drug of the GLP-1 type: a patient would take it in place of another such drug, not with one. Wegovy, already approved for MASH, lists at about $8,100 a year from January 2027 and costs Medicare about $3,300 to $4,700 (search summaries). The tracker's obesity records (Kailera, Structure) assume $245 a month net, $2,940 a year, for the whole class in the mid-2030s. Survodutide, of the same kind and from a much larger owner, began its Phase 3 in October 2024, about 21 months before PERFORMA. $6,000 is about twice the class figure, for a label in a serious liver disease: management said in March 2025 that serious diseases leave more room on price than obesity (conference transcript). Rezdiffra, a pill that works another way, nets about $28,500 in 2031 in the Madrigal record. A second route gives about the same total: the first draft's 54,000 patients at Wegovy's full list price come to $437M in the US. Because exclusivity is taken to about April 2038 (2038.3), modelled sales reach $500.0M in 2037. With the first draft's $700M: $1.52 before costs and $0.72 after. At the class price with the same patients ($240M): $0.80 before costs and $0.33 after. Half the patients: $0.81 before costs and $0.34 after. The first-pass figure of $1,500M: $2.76 before costs and $1.16 after.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2031,
+      "yearsToPeak": 6,
+      "loeYear": 2038.3,
+      "loeBasis": "about April 2038 (2038.3), moved at the second check from January 2039. It is halfway between two dates. The earlier is about 2037. The patent on the drug itself ends in May 2035; no extension can be requested before approval, and the tracker counts one only when a request is on record. So what decides is five years of US exclusivity for a new drug, from approval at the end of 2030, plus about a year for a copy to be cleared. The later is 21 July 2039, the end of US patent 11,541,028 (\"Peptide pharmaceuticals for treatment of NASH and other disorders\", filed 3 January 2019, granted 3 January 2023, owners Altimmune and Mederis) as a patent database shows it with an adjustment for office delay. It fits the 10-K, which says the licensed patents on use in MASH are granted in the US, Europe, Japan and Korea and end no earlier than January 2039; that it is the patent the 10-K means is my reading. MASH would be the only use on the label, so a copy could not easily avoid such a patent. But its claims could not be read (the database page is cut short before them and two other sites refused automated reading), and a patent on a use is more open to challenge than one on the drug. It gets even odds, as the one use patent in the tracker's Trevi record does. If it fell: $1.10 before costs and $0.51 after. If it held to July 2039: $1.29 before costs and $0.63 after. A full five-year extension of the 2035 patent would reach May 2040: $1.35 before costs and $0.66 after. The company's formulation patents run to November 2043 and dosing patents to February 2041; if they held: $1.52 before costs and $0.72 after. The filings point to a drug application and not a biologic, so 12 years of exclusivity is not assumed. The model's slower fall for peptides after exclusivity is kept. Medicare price-setting would come after exclusivity ends.",
+      "remainingDevCostUSDm": 450,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 62,
+      "posApprovalPct": 50,
+      "posBaseRatePct": 60,
+      "posRationale": "Base rate for Phase 3 about 60%. Down 10 points. For: MASH cleared in 52% to 58% against 20%, a large effect in a controlled trial; at 48 weeks two blood and scan markers of scarring moved the right way; Merck's drug of the same kind improved scarring at 52 weeks; survodutide and semaglutide also work in MASH; the FDA has given Breakthrough status. The release calls the 52-week measure \"MASH resolution and/or fibrosis improvement\" (read again at the second check), and a payer's summary says either can support accelerated approval; FDA's own guidance is a PDF and was not opened. Against: the scarring goal was missed at both doses (p = 0.59 and 0.27), so the case for 52 weeks rests on markers and on other drugs; a better result on a computer-read measure was supportive only. Whether resolution alone would be enough in 2031, with two or more drugs approved and perhaps one with full approval, is open. Inventiva's delay in December 2026 shows that biopsy reads can spoil a trial. Both approved drugs met both measures, so approval on resolution alone is untested, and a label without scarring would sell less than the model assumes, so the 50% counts mostly the case where both are met. The tracker's other Phase 3 MASH lines are at 35% (Madrigal's cirrhosis use, an outcomes trial; Regeneron's CIDEB drug, with no biopsy result); pemvidutide has a controlled biopsy trial that met one of its two goals, so ten points off the base is enough. My chain: 62% that PERFORMA gives a result that can be filed, about 81% that approval follows = 50%. At 40%: $1.05 before costs and $0.48 after. At 60%: $1.36 before costs and $0.67 after.",
+      "keyTrial": "PERFORMA (NCT07795164): randomised, double-blind, placebo-controlled Phase 3; main measures at week 52 are MASH resolution without worse scarring and scarring better by one stage without worse MASH; then time to the first liver event to about month 60.",
+      "efficacy": "IMPACT Phase 2b, 212 patients (placebo 86, 1.2 mg 41, 1.8 mg 85). Week 24: MASH resolution 58% and 52% against 20% (p<0.0001, met); scarring improved in 33% and 36% against 28% (p = 0.59 and 0.27, missed). A computer-read analysis showed a fall in scarring of 60% or more in 31% on 1.8 mg against 8% (p<0.001), supportive only. Week 48, no biopsy: liver fat down 45% and 55% against 8%; the ELF scarring score -0.49 and -0.58 against +0.16; weight down 4.5% and 7.5% against 0.2%.",
+      "safety": "Week 48: nausea 22% and 41% against 17%; stopped for side effects 0% and 1% against 3%; no serious event judged drug-related. In the alcohol trial at 2.4 mg, a higher dose than IMPACT tested, 10% stopped for drug-related events against none. PERFORMA raises the dose in monthly steps.",
+      "evidenceGaps": "Any biopsy beyond 24 weeks; a significant effect on scarring; results at 2.4 mg in MASH; the PERFORMA budget, enrolment and success rule; the royalty owed to Mederis; a price.",
+      "nextCatalyst": "PERFORMA 52-week result, 2029 (guided).",
+      "competition": "Approved: Rezdiffra (Madrigal, $431.3M of sales in Q3 2026) and Wegovy (Novo Nordisk, August 2025). Phase 3, same kind: survodutide (Boehringer Ingelheim, 1,800 patients, started October 2024, about 21 months before PERFORMA; registry primary completion June 2029). Phase 3, strong on scarring: efruxifermin (Novo Nordisk), pegozafermin (Roche), efimosfermin (GSK, monthly, March 2028). Lilly is testing tirzepatide and retatrutide in an outcomes trial to 2030. Merck's efinopegdutide, same kind, has finished Phase 2b with no Phase 3 found.",
+      "categoryName": "MASH: noncirrhotic F2-F3 fibrosis",
+      "categoryArea": "Gastroenterology and hepatology",
+      "categoryComparators": "Wegovy/semaglutide (Novo Nordisk), Rezdiffra/resmetirom (Madrigal), survodutide (Boehringer Ingelheim), efruxifermin (Novo Nordisk), pegozafermin (Roche), efimosfermin (GSK), tirzepatide (Eli Lilly)",
+      "risks": [
+        "The scarring measure misses again at 52 weeks",
+        "Regulators or payers want more than MASH resolution once other drugs are approved",
+        "Cheap semaglutide sets the price",
+        "The cash runs out at about the time of the result",
+        "Protection ends before 2040"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07795164 (PERFORMA, pemvidutide Phase 3 in MASH)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07795164"
+        },
+        {
+          "name": "Altimmune release: PERFORMA started (reposted by BioSpace)",
+          "date": "2026.08.03",
+          "url": "https://www.biospace.com/press-releases/altimmune-initiates-performa-phase-3-trial-of-pemvidutide-in-patients-with-mash"
+        },
+        {
+          "name": "IMPACT Phase 2b at week 24, Lancet 2025;406:2644-2655",
+          "date": "2025.11.11",
+          "url": "https://doi.org/10.1016/S0140-6736(25)02114-2"
+        },
+        {
+          "name": "IMPACT Phase 2b at week 48, Lancet Gastroenterol Hepatol 2027;12:36-47",
+          "date": "2026.11.11",
+          "url": "https://doi.org/10.1016/S2468-1253(26)00263-3"
+        },
+        {
+          "name": "Altimmune Q3 2026 results release (8-K Exhibit 99.1)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000067/alt-ex99d1.htm"
+        },
+        {
+          "name": "Altimmune Form 10-K for 2025 (patents, licences, tax losses; long page, partly read)",
+          "date": "2026.03.06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000018/alt-20251231x10k.htm"
+        },
+        {
+          "name": "Altimmune Q3 2026 Form 10-Q, commitments note (payments owed to former Spitfire holders)",
+          "date": "2026.11.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/R16.htm"
+        },
+        {
+          "name": "Altimmune Q3 2026 call transcript (Motley Fool; third party, not a filing)",
+          "date": "2026.11.12",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/altimmune-alt-q3-2026-earnings-call-transcript/"
+        },
+        {
+          "name": "Madrigal Q3 2026 results release (patients and sales)",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/exhibit991-93026earningspr.htm"
+        },
+        {
+          "name": "Novo Nordisk US release: Wegovy list price from January 2027 (search summary)",
+          "date": "2026.02.24",
+          "url": "https://www.novonordisk-us.com/media/news-archive/news-details.html?id=916505"
+        },
+        {
+          "name": "Healio: efinopegdutide Phase 2b at 52 weeks (trade press)",
+          "date": "2026.12.14",
+          "url": "https://www.healio.com/news/gastroenterology/20261214/efinopegdutide-increases-mash-resolution-without-worsening-fibrosis-at-52-weeks"
+        },
+        {
+          "name": "HCPLive: NATiV3 topline delayed over unreliable biopsy reads (trade press)",
+          "date": "2026.12.09",
+          "url": "https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT06632444 (LIVERAGE, survodutide Phase 3 in MASH)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT06632444"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07221227 (ZENITH-1, efimosfermin Phase 3 in MASH)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07221227"
+        },
+        {
+          "name": "Highmark medical policy on MASH drugs: either histology measure can support accelerated approval (payer summary, search extract)",
+          "date": "2026.12.31",
+          "url": "https://securecms.highmark.com/content/medpolicy/en/wyoming/all/policies/Injections/05-01-013/05-01-013.html"
+        },
+        {
+          "name": "Google Patents: US 11,541,028, peptide pharmaceuticals for treatment of NASH (dates and owners read; the page is cut short before the claims)",
+          "date": "2026.12.31",
+          "url": "https://patents.google.com/patent/US11541028B2/en"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Altimmune Q3 2026 Form 10-Q (balance sheet, shares at 6 Nov 2026, costs)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/alt-20260930x10q.htm"
+    },
+    {
+      "name": "Altimmune Q3 2026 results release (8-K Exhibit 99.1)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000067/alt-ex99d1.htm"
+    },
+    {
+      "name": "Altimmune Q3 2026 Form 10-Q, loan note",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/R11.htm"
+    },
+    {
+      "name": "Altimmune Q3 2026 Form 10-Q, equity and warrant note",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/R13.htm"
+    },
+    {
+      "name": "Altimmune Q3 2026 Form 10-Q, share award note",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/R14.htm"
+    },
+    {
+      "name": "Altimmune Q3 2026 Form 10-Q, commitments note (payments owed to former Spitfire holders)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000070/R16.htm"
+    },
+    {
+      "name": "Altimmune 8-K on the third loan draw of $10.0M",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000060/alt-20261027x8k.htm"
+    },
+    {
+      "name": "Altimmune Form 10-K for 2025 (patents, licences, tax losses; long page, partly read)",
+      "date": "2026.03.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000018/alt-20251231x10k.htm"
+    },
+    {
+      "name": "Altimmune prospectus supplement for the April 2026 offering",
+      "date": "2026.04.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000110465926047979/alt-20260423x424b5.htm"
+    },
+    {
+      "name": "Form of the $3.00 common stock warrant (8-K Exhibit 4.1)",
+      "date": "2026.04.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326190/000110465926048552/tm2612493d2_ex4-1.htm"
+    },
+    {
+      "name": "Altimmune Q3 2026 call transcript (Motley Fool; third party, not a filing)",
+      "date": "2026.11.12",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/altimmune-alt-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07795164 (PERFORMA, pemvidutide Phase 3 in MASH)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07795164"
+    },
+    {
+      "name": "Altimmune release: PERFORMA started (reposted by BioSpace)",
+      "date": "2026.08.03",
+      "url": "https://www.biospace.com/press-releases/altimmune-initiates-performa-phase-3-trial-of-pemvidutide-in-patients-with-mash"
+    },
+    {
+      "name": "IMPACT Phase 2b at week 24, Lancet 2025;406:2644-2655",
+      "date": "2025.11.11",
+      "url": "https://doi.org/10.1016/S0140-6736(25)02114-2"
+    },
+    {
+      "name": "IMPACT Phase 2b at week 48, Lancet Gastroenterol Hepatol 2027;12:36-47",
+      "date": "2026.11.11",
+      "url": "https://doi.org/10.1016/S2468-1253(26)00263-3"
+    },
+    {
+      "name": "Altimmune release: RECLAIM Phase 2 in alcohol use disorder (reposted by BioSpace)",
+      "date": "2026.07.28",
+      "url": "https://www.biospace.com/press-releases/altimmune-announces-positive-topline-results-from-reclaim-phase-2-trial-of-pemvidutide-in-alcohol-use-disorder"
+    },
+    {
+      "name": "Altimmune release: FDA Breakthrough designation in alcohol use disorder (reposted by BioSpace)",
+      "date": "2026.12.21",
+      "url": "https://www.biospace.com/press-releases/altimmune-receives-fda-breakthrough-therapy-designation-for-pemvidutide-in-alcohol-use-disorder"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07009860 (RESTORE, pemvidutide Phase 2 in alcohol-associated liver disease)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07009860"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07219966 (RENEW-ALC-1, brenipatide Phase 3 in alcohol use disorder)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07219966"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07221227 (ZENITH-1, efimosfermin Phase 3 in MASH)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07221227"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06632444 (LIVERAGE, survodutide Phase 3 in MASH)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT06632444"
+    },
+    {
+      "name": "Healio: efinopegdutide Phase 2b at 52 weeks (trade press)",
+      "date": "2026.12.14",
+      "url": "https://www.healio.com/news/gastroenterology/20261214/efinopegdutide-increases-mash-resolution-without-worsening-fibrosis-at-52-weeks"
+    },
+    {
+      "name": "HCPLive: NATiV3 topline delayed over unreliable biopsy reads (trade press)",
+      "date": "2026.12.09",
+      "url": "https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads"
+    },
+    {
+      "name": "Madrigal Q3 2026 results release (patients and sales)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/exhibit991-93026earningspr.htm"
+    },
+    {
+      "name": "Novo Nordisk US release: Wegovy list price from January 2027 (search summary)",
+      "date": "2026.02.24",
+      "url": "https://www.novonordisk-us.com/media/news-archive/news-details.html?id=916505"
+    },
+    {
+      "name": "Altimmune release: MOMENTUM Phase 2 in obesity (BioSpace)",
+      "date": "2023.11.30",
+      "url": "https://www.biospace.com/altimmune-announces-positive-topline-results-from-momentum-48-week-phase-2-obesity-trial-of-pemvidutide"
+    },
+    {
+      "name": "Altimmune at a March 2025 conference (Investing.com transcript)",
+      "date": "2025.03.10",
+      "url": "https://ng.investing.com/news/transcripts/altimmune-at-leerinks-global-healthcare-conference-strategic-insights-on-pemvidutide-93CH-1806823"
+    },
+    {
+      "name": "Highmark medical policy on MASH drugs: either histology measure can support accelerated approval (payer summary, search extract)",
+      "date": "2026.12.31",
+      "url": "https://securecms.highmark.com/content/medpolicy/en/wyoming/all/policies/Injections/05-01-013/05-01-013.html"
+    },
+    {
+      "name": "Google Patents: US 11,541,028, peptide pharmaceuticals for treatment of NASH (dates and owners read; the page is cut short before the claims)",
+      "date": "2026.12.31",
+      "url": "https://patents.google.com/patent/US11541028B2/en"
+    },
+    {
+      "name": "SEC EDGAR filing list for Altimmune, CIK 1326190",
+      "date": "2026.12.31",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326190&type=&dateb=&owner=exclude&count=100"
+    },
+    {
+      "name": "Yahoo Finance daily price history for ALT (secondary source)",
+      "date": "2026.12.31",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ALT?range=1y&interval=1d"
+    }
+  ],
+  "researchNotes": "Researched on request on 31 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source, whose corrections are applied. SEC pages were read through a page tool that cuts long documents, so the 10-Q's management discussion and part of the 10-K were not read. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $1.32, the 31 Dec 2026 close): pemvidutide in MASH -$195.2M (-$33.7M if approval were certain); plus cash $489.8M less debt $45.0M = equity $249.6M, $1.20 per diluted share (-9%). After costs $0.57 (-56%). Stress test $0.81 (-38%). Stress test after costs $0.44 (-66%). What the market is paying for. 207.378M shares, counting pre-funded warrants and units, at $1.32 = $273.7M ($256.9M on common shares alone); plus debt $45.0M, less cash $489.8M = -$171.1M. The market pays less than nothing for the drug. Against that the model has -$195.2M for the MASH line and a further $391.9M of overhead and other research that the line leaves out. Together they are more than the cash after debt ($444.8M), which is what the price implies. Why the MASH line is negative: $323.1M of profit at present value, half of it after the odds ($161.5M), against $356.7M of cost. That is harsher than the company would act: the engine charges the cost of a Phase 3 in full, while about $164M of the $450M falls after 2029 and would mostly not be spent after a miss. After a good 2029 result the value, in today's money and before overhead, would be $1.68 a share. The cash, year by year (my schedule; the company gives none). Start: $489.8M. last quarter of 2026 $34M, leaving $456M; 2027 $157M, leaving $299M; 2028 $214M, leaving $85M; 2029 $155M, leaving -$70M; 2030 $178M, leaving -$248M; 2031 $140M, leaving -$388M; 2032 $114M, leaving -$502M. Each year is overhead and other research in cash, PERFORMA and manufacturing, and the loan, which is repaid in 2028 with its end charge. So the cash runs out during 2029. Interest on the cash, perhaps $30M to $40M in all and not credited, would stretch it to about the end of 2029. That fits the company's own statement, and it leaves nothing for filing, launch or the outcomes stage. Lines. Only MASH has one. Alcohol use disorder: RECLAIM (100 patients with a body mass index above 25, 24 weeks) cut heavy drinking days by 4.20 a week against 2.75 (p = 0.0014); 42.2% against 17.4% had no heavy drinking days at the end (p = 0.0066). The FDA meeting was held in December 2026 and minutes are due in January 2027. No Phase 3 has a date, a size, a cost or funding, so by the tracker's rule it is text. For scale only: a line at 30% odds, $600M of peak sales, a launch in 2032, the same margin and exclusivity and $300M of trial cost is worth -$73.3M, and $19.8M at $1,200M. With the first, and the raise $300M larger, the value would be $0.85 before costs and $0.51 after. Lilly's brenipatide is in two Phase 3 trials of 1,100 patients that complete in April 2028, and only 2.5% of people with the disorder took a medicine in 2024 (search summary). A partner who paid for the trial would make this worth something. Alcohol-associated liver disease: RESTORE, 121 patients, enrolled, result in the second half of 2027; its main measure was moved from week 24 to week 48 in 2026. No value. Obesity: 15.6% weight loss at 48 weeks on 2.4 mg in Phase 2, but the then chief executive said in March 2025 it would go on only with a partner. No value. HepTcell was stopped in 2024. Sensitivities. Cash and investments less the loan, and nothing else: $2.14 a share. Without the MASH line, its cost or a raise: $2.14 before costs and $0.25 after. A licence at a 15% royalty with the partner paying for the Phase 3, no upfront counted, and a raise of $50M: $2.46 before costs and $0.68 after. Odds 40%: $1.05 before costs and $0.48 after; 60%: $1.36 before costs and $0.67 after. Phase 3 programme 30% dearer ($585M, raise $635M): $0.69 before costs and $0.34 after. Approval certain: $1.98 before costs and $0.89 after. Peak at half ($250M): $0.81 before costs and $0.34 after; the first draft's $700M: $1.52 before costs and $0.72 after; at $1,500M: $2.76 before costs and $1.16 after. Exclusivity to 2037: $1.10 before costs and $0.51 after; to July 2039: $1.29 before costs and $0.63 after; to May 2040: $1.35 before costs and $0.66 after; to November 2043: $1.52 before costs and $0.72 after. Launch a year later (2032, spending to 2034, raise $580M): $1.14 before costs and $0.54 after. Discount rate 10.5%, the rate for a company with sales: $1.27 before costs and $0.59 after; 13.5%: $1.15 before costs and $0.56 after. Yearly spending 20% higher ($107M): $0.45 after costs; 20% lower ($71M): $0.70. The model value equals the price at peak sales of $575M, or at odds of 57%; with approval certain, at $285M. After costs it equals the price at $1,790M. The two alcohol uses add nothing to the base value, so the value without them is the same. The share price. $3.51 on 2 Jan 2026 and a high close of $6.18 on 27 January, when the company agreed a $75.0M sale of shares at about $4.40. In April it sold 75,000,000 shares and pre-funded warrants at $3.00, each with a $3.00 warrant, for about $211.1M net, and the close went from $3.47 to $2.89 on 23 April. The alcohol result in July barely moved it ($2.96 to $2.99). It fell from $2.76 on 1 October to $2.02 on 2 November, with no cause found, and from $1.93 to $1.61 on 12 November, results day. The low close was $1.23 on 16 December; the Breakthrough news on 21 December took it to $1.51, and it ended the year at $1.32. Timing, my estimates. Enrolment of cohort 1 over 18 to 24 months (an analyst's range on the call, not company guidance) ends by mid 2028; 52 weeks and the biopsy reads give a result in the second half of 2029; filing early in 2030, a shortened review, approval at the end of 2030 and launch at the start of 2031. The registry's primary completion of December 2028 is earlier than the company's 2029. Development cost, $450M, my estimate, because no budget was found: about $340M for PERFORMA (1,800 patients at about $190,000, through the outcomes stage to 2032), about $70M to prepare commercial manufacturing and a second supplier, and about $40M for other studies and the filing. MASH and manufacturing cost $16.1M in Q3 2026 and will rise. Nothing is counted twice: outside trial and manufacturing cost for MASH is in this figure; staff, overhead and the alcohol trials are in the yearly spending; royalties and sales payments are in the margin; the need for money is in the raise, not in the odds. Against the tracker's first-pass row. It had cash of $265.1M and no debt: the long-term investments and the loan were missing. It had peak MASH sales of $1,500M, against $500M on counted patients and a GLP-1 price; odds of 60% against 50%, for the missed scarring goal; a margin of 45% against 39%; exclusivity to 2042 against 2038.3; and the same $450M of cost. It gave alcohol use disorder its own line. It called the drug a biologic; the filings point to a peptide drug. Against other records: patients and the Rezdiffra price follow the Madrigal record and the MASH comparison file, which lists pemvidutide among the drugs it could not compare. The net price starts from the tracker's obesity records (Kailera and Structure: $245 a month for the class in the mid-2030s), doubled for a liver label, and not from Rezdiffra's price. The comparison file still has the lanifibranor result due in Q4 2026; it was delayed on 8 Dec 2026. Not found and material: the PERFORMA budget, enrolment and success rule; the Mederis and Adocia terms; the sales levels for the Spitfire payments; the outcome of the FDA meeting on alcohol use disorder; the number of the MASH use patent. That the company's runway leaves out a Phase 3 in alcohol use disorder is outside commentary, not a company statement. People are referred to by role. Second check, 31 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, ClinicalTrials.gov and a patent database). Two inputs changed. Peak sales fell from $700M to $500M: the draft's net price of $11,000 a year had no support and was above the list price of Wegovy, a drug of the same type that is already approved for MASH. The check uses $6,000, about twice what the tracker's obesity records assume for the class, and 70,000 US patients in place of 54,000. Exclusivity moved from January 2039 to about April 2038 (2038.3): the claims of the licensed use patent could not be read, so it gets even odds between about 2037 and July 2039. With both, the model value fell from $1.59 to $1.20 a share, the value after costs from $0.75 to $0.57, the stress test from $1.01 to $0.81 and the stress test after costs from $0.54 to $0.44. The draft's model value was above the share price; the checked one is below it, so the engine now counts the new shares at the model value, not the price. The read does not change. Also changed: the PERFORMA result is dated to the whole of 2029, as the company guides; the text now says survodutide's Phase 3 began on 14 October 2024 (registry), about 21 months ahead; a remark on starting doses in the alcohol trial that no source supports is gone. Kept: cash of $489.8M, which is the $479.9M reported at 30 Sep 2026 plus $9.9M net from the October loan draw, with the whole $45.0M loan in debt, the long-term investments in and nothing counted twice; 207.378M shares, with the pre-funded warrants counted in the diluted figure (the basic figure is the cover count) and the $3.00 warrants at nil; odds of 50%; a margin of 39%; $450M of development, which fits the company's statement that the cash lasts to the 2029 result; launch in 2031; $89M a year of other spending to 2033 and a raise of $500M, rebuilt on the cash schedule; one line only. Read again at the source by the check: the release's \"and/or\" wording and cohort sizes; the US grant, dates and owners of the use patent; the start of the survodutide trial. Not confirmed from a primary source: the claims of the use patent (the database page is cut short before them, and two other sites refused automated reading); whether any royalty is owed to Mederis; the PERFORMA budget, enrolment and success rule; FDA's guidance on which biopsy measure is enough (a PDF, not opened); Wegovy's 2027 list price and the Medicare prices (search summaries); the November runway statement and the site numbers (a third-party call transcript).",
+  "valueCase": {
+    "whyCheap": "The shares fell about 79% from the January 2026 high close of $6.18. Two share sales added 92M shares and pre-funded warrants and 75M warrants, the Phase 3 result is three years away, and spending is rising. The price is $171.1M below cash after debt.",
+    "marketFears": [
+      "The cash is spent before the 2029 result",
+      "Another large share sale near today's price",
+      "Pemvidutide misses on scarring again",
+      "Cheap semaglutide and larger rivals take the MASH market",
+      "An alcohol use disorder Phase 3 that no one has agreed to pay for"
+    ],
+    "closesGap": [
+      {
+        "event": "Minutes of the FDA End-of-Phase 2 meeting on alcohol use disorder, held in December 2026 (January 2027 (guided))",
+        "date": "2027-01-01"
+      },
+      {
+        "event": "Annual report and full-year 2026 results: cash, runway wording and PERFORMA enrolment (By about 31 Mar 2027 (my estimate))",
+        "date": "2027-03-05"
+      },
+      {
+        "event": "RESTORE Phase 2 topline in alcohol-associated liver disease: liver stiffness at week 48, then week 24 (2H 2027 (guided))",
+        "date": "2027-07-01"
+      },
+      {
+        "event": "Loan repayments begin after 1 June 2028; the last $45.0M less repayments falls due on 1 January 2029 (Jun 2028 to 1 Jan 2029 (loan terms))",
+        "date": "2028-06-01"
+      },
+      {
+        "event": "PERFORMA 52-week topline in MASH: resolution and scarring on biopsy (2029 (guided; the April 2026 prospectus said the first half, the model takes the second))",
+        "date": "2029-01-01"
+      }
+    ],
+    "trapRisks": [
+      "Cash after debt of $2.14 a share is not a floor: no filing says it will be returned, and the company plans to spend it.",
+      "With no MASH line at all, overhead to 2033 alone would take the value to $0.25.",
+      "On the model about $500M must be raised, nearly twice the market value. Counted at the model value of $1.20, that is about 415M new shares.",
+      "The loan is due on 1 January 2029, before or about when the result comes.",
+      "The $3.00 warrants would take part of any sharp rise, and have a cash claim in an agreed takeover."
+    ],
+    "financing": "$489.8M with the October loan draw, against $45.0M of debt. The company says the cash lasts through the 2029 readout. On my schedule it runs out during 2029 before interest income. To the end of 2032 the need is about $991M, a shortfall of about $502M. $165.3M of shares can still be sold through the at-the-market programme. Management prefers royalty debt or a partner for the alcohol trial. The $3.00 warrants would bring $225M, but only with the shares above $3.00.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model value is $1.20 a share against $1.32 (-9%), $0.57 after costs (-56%), $0.81 under the stress test (-38%) and $0.44 with both (-66%). The shares are below cash because the cash is committed to a trial that costs more than its weighted profit: cash after debt is $2.14 a share, and the MASH line takes $0.94 of it before overhead. So the price is below the cash but above the model value on all four readings. The read would change with a partner who pays for the Phase 3, a funded plan in alcohol use disorder, or evidence that scarring improves at 52 weeks."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Unproven",
+    "anchorAsset": "Pemvidutide, weekly GLP-1 and glucagon agonist, MASH",
+    "reason": "Pemvidutide clears MASH in a controlled trial but missed on scarring, has no approval, and would arrive after Rezdiffra, Wegovy and probably survodutide. The patent on the drug itself ends in May 2035 before any extension; protection after about 2037 rests on a licensed patent on its use to 2039, whose claims were not read. It is the only drug. Graded Unproven; the second check kept the grade.",
+    "exclusivityThrough": "2038",
+    "threats": [
+      "PERFORMA misses on scarring in 2029",
+      "Semaglutide at a low price and survodutide from a larger owner",
+      "Copies after 2035 to 2037 if the use and dosing patents do not hold"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-31",
+    "checked": true,
+    "annualUSDm": 89,
+    "annualBasis": "From the Q3 2026 accounts. Out: outside costs of MASH ($10.7M) and manufacturing ($5.4M), which the drug line carries. In: general and administrative $8.7M; research staff and other research $6.7M ($27.0M less $20.3M of direct pemvidutide cost); and the alcohol trials $4.3M (call transcript) = $19.7M a quarter, about $79M a year. Preparing a launch in 2031, about $60M in all (my estimate), adds about $10M a year: $89M. RESTORE ends in 2027; after that its $17M a year stands for follow-up work in the alcohol uses, but it would not pay for a Phase 3, whose cost is not known and not charged. Without the alcohol cost from now ($72M): $0.69 after costs. Stock compensation was $2.9M in Q3, about $11.5M a year; without it ($77.5M): $0.66. Loan interest ($1.1M in Q3) is in the raise. Interest income ($4.8M in Q3) is not credited.",
+    "untilYear": 2033,
+    "untilBasis": "The MASH launch is modelled at the start of 2031; the tracker charges these costs to two years after the lead drug's launch: 2033.0, 6.1 years from the valuation date.",
+    "raiseUSDm": 500,
+    "raiseBasis": "From 30 Sep 2026 to the end of 2032 is 6.25 years. Spending in cash $77.5M a year ($89M less stock compensation) = $484M; development $450M, not weighted by the odds; the loan $57M ($45.0M, the $2.8M end charge and about $9.6M of interest). Need $991M against $489.8M: short by about $502M, entered as $500M. Early sales are not credited. The new shares are counted at the model value of $1.20, which is below the price of $1.32 (the tracker takes the lower of the two): about 415M of them, 2.0 times today's count. That many could hardly be sold near today's price; a real raise would wait for data or a partner. With no raise the value after costs would be -$0.69. Much of the money is needed only if the 2029 result is good.",
+    "_checkNote": "Checked on 31 Dec 2026 (second check) and kept: $89M a year to 2033.0 and a raise of $500M. The yearly figure was rebuilt from the third-quarter accounts, which an independent checker confirmed at the source: general and administrative $8.689M; research $27.016M less $20.3M of direct pemvidutide cost, $6.7M; and $4.3M for the two alcohol trials = $19.7M a quarter, $79M a year, plus $10M a year to prepare a launch (an estimate). The MASH trial ($10.7M) and manufacturing ($5.4M) are left out because the drug's line carries them, so no trial cost is in both. Stock compensation ($11.5M a year) is in the yearly figure and out of the raise. The end year is the modelled launch (2031.0) plus two years. The cash schedule was rebuilt: $77.5M x 6.25 years = $484M, plus $450M of development, plus $57M for the loan, less $489.8M = $502M. The check's cuts to peak sales and exclusivity took the model value below the share price, so the engine counts the new shares at the model value, $1.20, not the price: 415M of them against 379M in the draft. Not credited: interest income ($4.8M in the third quarter) and early sales. Not charged: a Phase 3 in alcohol use disorder, which has no date or budget."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-31",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "pemvidutide-mash",
+    "drug": "Pemvidutide",
+    "indication": "MASH with F2-F3 scarring",
+    "evidence": "Placebo-controlled Phase 2b in 212 patients: MASH resolution 58% and 52% against 20% at week 24 (met); scarring better in 33% and 36% against 28% (missed). Markers of scarring improved at week 48, with no biopsy.",
+    "vsStandard": "Wegovy showed 62.9% against 34.3% on resolution and 36.8% against 22.4% on scarring at 72 weeks; Rezdiffra 25.9% to 29.9% against 9.7% and 24.2% to 25.9% against 14.2% at 52 weeks. Trials differ in length, so these cannot be set side by side. Pemvidutide has fewer stops for side effects but no proof on scarring.",
+    "mechanism": "GLP-1 action is proven in MASH. Adding glucagon lowers liver fat further, and Merck's drug of the same kind improved scarring at 52 weeks.",
+    "path": "One Phase 3, PERFORMA, 1,800 patients: 52-week biopsies for accelerated approval, liver events for full approval. FDA minutes of January 2026 describe a clear path, in the company's words.",
+    "risk": "Scarring misses again, or resolution alone is no longer enough by 2031.",
+    "provesIt": {
+      "event": "PERFORMA 52-week result (guided for 2029)",
+      "date": "2029-07-01"
+    }
+  }
+}

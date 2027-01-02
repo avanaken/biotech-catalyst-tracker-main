@@ -5,7 +5,7 @@
  "hq": "Zug, Switzerland (Dutch N.V.; files Forms 20-F and 6-K as a foreign private issuer)",
  "website": "https://pharvaris.com",
  "status": "independent",
- "statusNote": "No deal announced as of 25 Nov 2026. The EDGAR filing list shows only a Q3 results 6-K (12 Nov 2026) plus Form 4, Form 144 and Schedule 13G filings since September; no tender offer, merger or prospectus filings. Closest peer KalVista was bought by Chiesi for $27.00 per share in cash (about $1.9B equity value), completed 11 Jun 2026.",
+ "statusNote": "Independent. No deal, tender offer or financing was found to 23 Dec 2026: EDGAR shows no Form 6-K after the Q3 results of 12 Nov 2026, only ownership forms. The closest peer, KalVista, was bought by Chiesi at $27.00 a share (about $1.9B of equity), completed in June 2026.",
  "profile": "clinical_stage",
  "oneLiner": "Pharvaris is a single-molecule company developing deucrictibant, an oral bradykinin B2 receptor antagonist, as an immediate-release capsule for on-demand treatment and an extended-release tablet for prevention of hereditary angioedema (HAE) attacks.",
  "whyOnList": "The FDA decision on deucrictibant immediate-release (IR) for on-demand HAE treatment is due 23 Apr 2027; approval would bring the company's first launch. Around it sit a Q1 2027 Phase 3 readout in acquired angioedema, the H1 2027 US filing of the extended-release (XR) tablet for prophylaxis after an 83% attack reduction in CHAPTER-3, and an estimated XR decision in H1 2028. Deucrictibant is the company's only molecule, so each event moves the whole equity.",
@@ -15,37 +15,38 @@
   "Rare disease"
  ],
  "market": {
-  "price": 34.06,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 2411,
+  "price": 31.16,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 2206,
   "sharesBasicM": 70.79,
-  "sharesDilutedM": 74.6,
-  "sharesNote": "Basic: 70,794,808 ordinary shares at 30 Sep 2026, derived from share capital of EUR 8,495,377 at EUR 0.12 par in the Q3 2026 interim statements; matches 70.79M on stockanalysis.com and finviz. Ordinary shares trade directly on Nasdaq (no ADS). Roll-forward: 65,210,590 at 31 Dec 2025 (20-F cover) + 4,455,863 sold on 11 May 2026 at $29.68 (gross $132.3M, already in the 30 Sep cash balance) + about 1.13M from option exercises and RSU vesting. No financing since 30 Sep 2026 appears on EDGAR. Diluted (estimate): basic + about 3.8M for options (3,951,032 at a $15.29 weighted exercise price and 1,417,632 RSUs at 31 Dec 2025 per the May 2026 prospectus, less 2026 exercises, plus 2026 grants, treasury method at $34.06). 500,000 pre-funded warrants were sold in July 2025; the May 2026 prospectus does not list any as outstanding, so none are added (unverified). Cash: EUR 282.7M converted at the ECB reference rate of 1.1355 USD/EUR on 30 Sep 2026 = $321M; at the 25 Nov 2026 rate of 1.0935 the same euro balance is about $309M (currency mix of holdings not read).",
-  "cashUSDm": 321,
+  "sharesDilutedM": 73.9,
+  "sharesNote": "Basic: 70,794,808 ordinary shares at 30 Sep 2026, worked out from share capital of EUR 8,495,377 at EUR 0.12 a share (Q3 statements); two sale notices of 17 Dec 2026 give 70,791,931. The shares trade directly on Nasdaq. The May 2026 offering (4,455,863 shares at $29.68) is in the count and in the cash. Diluted 73.9M: plus 1,545,152 stock units and 1.55M net shares for options. Options: 4,455,397 at 30 Jun 2026 at about $17.80, less the 590,302 shares issued in Q3 (all taken as option exercises, which fits the EUR 6.2M received) = 3.87M at about $18.69, by the treasury method at $31.16. The $17.80 is rebuilt from the filing's rows (options at the start of the year at $15.29, those granted at EUR 24.27, those exercised at EUR 4.85). The filing prints an average of EUR 12.56, which its own rows contradict; on that figure the count is about 74.4M. No pre-funded warrants are left: the last 500,000 were exercised in September 2025. Award counts at 30 Sep 2026 were not found.",
+  "cashUSDm": 313.8,
   "cashDate": "2026-09-30",
+  "cashNote": "EUR 282.7M at 30 Sep 2026 (Q3 statements). It is held in dollars, euros and Swiss francs, so one rate for all of it would be wrong. The last split published (31 Dec 2025) was $213.1M, EUR 72.2M and CHF 35.5M: 62% in dollars. I value 62% at the rate of the balance sheet day (1.1355, which gives back the dollars held) and 38% at the ECB rate of 23 Dec 2026 (1.0678): $313.8M. All at 1.1355 is $321.0M; all at 1.0678 is $301.9M. The split at 30 Sep was not found; the May 2026 offering added about $124.3M, so the dollar share may be higher. No financing since. Spending since 30 Sep is not deducted, as in every record.",
   "debtUSDm": 0,
-  "debtNote": "No borrowings, convertibles or royalty financing on the 30 Sep 2026 balance sheet; lease liabilities of EUR 0.6M only. A sales agreement with Leerink Partners allows up to $175M of at-the-market share sales; amounts sold are not disclosed. Contractual commitments, mainly R&D contracts, were EUR 123M at 30 Sep 2026.",
-  "quarterlyOpexUSDm": 57,
-  "runwayGuidance": "Q1 and Q2 2026 releases: the $132.3M May 2026 offering \"extends cash runway into 2028\"; the May 2026 prospectus said \"into the first half of 2028\". The Q3 2026 filing says cash funds the operating plan \"for at least twelve months\"; the Q3 press release gave no runway statement.",
+  "debtNote": "None: no loan, convertible or royalty financing at 30 Sep 2026. Left out: leases of EUR 0.6M and research commitments of EUR 123M, which are future costs and sit in the drug lines. About EUR 7.0M of licence milestones may still fall due to BRAIN Biotech; they are in the on-demand drug's cost. An at-the-market programme of up to $175M exists; the note says none had been sold by 31 Mar 2026.",
+  "quarterlyOpexUSDm": 53.5,
+  "runwayGuidance": "May 2026 prospectus: \"into the first half of 2028\". May and August 2026 releases: \"extends cash runway into 2028\". The Q3 papers of 12 Nov 2026 say only that cash is enough \"for at least twelve months\" and give no date.",
   "ltmRevenueUSDm": 0,
   "consensusPriceTargetUSD": 58.15,
-  "analystRatingSummary": "14 analysts: 11 Strong Buy, 3 Buy, 0 Hold, 0 Sell; mean target $58.15, median $61.52, range $39.92 to $78.19 per stockanalysis.com, data as of 23 Nov 2026 (finviz shows 13 Buy and $58.17)."
+  "analystRatingSummary": "Data site, not a primary source (read 23 Nov 2026): 14 analysts, mean target $58.15, median $61.52, range $39.92 to $78.19."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. No royalty interests, equity stakes or priority review vouchers identified.",
+ "otherAssetsNote": "Zero. No royalty interest, equity stake or review voucher was found. Tax losses are not valued: EUR 643.0M at 31 Dec 2025, of which EUR 609.1M is Swiss and expires (EUR 103.2M in 2027, 74.6M in 2028, 108.3M in 2029 and 323.0M in 2030), so much of it lapses before the model shows a profit. The company pays no material tax today; the model taxes every profit at 21%.",
  "thesis": {
   "bull": [
    "FDA approves deucrictibant IR on 23 Apr 2027 with a clean label; RAPIDe-3 hit the primary endpoint (median 1.28 hours to onset of symptom relief versus more than 12 hours on placebo, p<0.0001) and all 11 secondary endpoints with no discontinuations for adverse events.",
-   "XR becomes the preferred oral prophylaxis: the 83% attack reduction in CHAPTER-3 (95% CI 72% to 90%) is close to injectable results and well above the roughly 44% for Orladeyo, which is guided to $625M to $645M of 2026 sales.",
+   "The daily tablet becomes the preferred oral preventive: 83% fewer attacks than placebo in CHAPTER-3 (95% CI 72% to 90%), close to injectable results and well above the 44% on Orladeyo's label (different trials). Orladeyo is guided to $625M to $645M of 2026 sales.",
    "One molecule covers on-demand and prevention, so one sales force and prescriber base carry two launches, with acquired angioedema (no approved therapy) as a third label.",
    "The composition-of-matter patent runs to 23 Nov 2038 before any extension, giving more than a decade of protected sales.",
    "Strategic value: Chiesi paid about $1.9B for KalVista, which has one oral on-demand drug; Pharvaris has positive pivotal data in both settings."
   ],
   "bear": [
    "IR would launch about two years behind Ekterly (sebetralstat), now owned by Chiesi and recommended by NICE in England, with generic icatibant as the cheap incumbent; cross-trial speed advantages may not translate into share.",
-   "Prophylaxis is crowded: Takhzyro, Orladeyo, Andembry and Dawnzera are marketed, the one-time gene-editing therapy lonvo-z has an FDA date of 10 Mar 2027, and navenibart (dosed every three or six months) has pivotal data due Q3 2027, all for at least 7,000 US patients.",
-   "Chronic-dosing safety: the FDA held US trials from August 2022 over rodent toxicology and lifted the prophylaxis hold only in January 2024; CHAPTER-3 exposed 55 patients for 24 weeks and showed grade 3 or 4 adverse events in 4 of 55 on drug versus 0 of 30 on placebo (none judged drug-related).",
-   "Cash of about $321M against operating expenses near $57M a quarter and a first launch make another equity raise likely before XR approval.",
+   "Prevention is crowded: Takhzyro, Orladeyo, Andembry and Dawnzera are sold, the one-time treatment lonvo-z has an FDA date of 10 Mar 2027, and navenibart (every three or six months) reads out in Q3 2027, for about 4,900 US patients on preventive treatment.",
+   "Long-term safety is thinly tested: the FDA held US trials from August 2022 over rodent findings and lifted the prevention hold in January 2024. In CHAPTER-3 55 people took the drug for 24 weeks; grade 3 or 4 events were 4 of 55 against 0 of 30 (none judged related to the drug).",
+   "Cash of $313.8M against operating costs near EUR 50M a quarter: on this record's schedule it runs out about the end of March 2028, so a share sale before the prevention launch is likely.",
    "Single-asset company: any label restriction, review delay or manufacturing issue hits the entire valuation."
   ],
   "keyDebate": "Can an oral B2 antagonist with near-injectable efficacy take a leading share of HAE prophylaxis against long-acting injectables and a one-time gene edit, or does it end up as the second oral on-demand drug behind Ekterly and a better Orladeyo in a market where most patients are already controlled?"
@@ -73,7 +74,7 @@
    "assetId": "deucrictibant-aae-c1inh",
    "type": "Phase 3 readout",
    "importance": "medium",
-   "posPct": 75,
+   "posPct": 70,
    "winLooksLike": "Statistically significant cut in investigator-confirmed attack rate versus placebo (70% or more) with clean safety, supporting inclusion in the XR filing.",
    "sourceUrl": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
   },
@@ -160,7 +161,7 @@
    "windowEnd": "2027-12-31",
    "dateLabel": "H2 2027 (est.)",
    "certainty": "estimated",
-   "event": "CREAATE part 2 topline: deucrictibant IR 20 mg versus placebo for on-demand treatment of acquired angioedema attacks (ClinicalTrials.gov primary completion June 2027)",
+   "event": "CREAATE part 2 topline: deucrictibant IR 20 mg versus placebo for on-demand treatment of acquired angioedema attacks (ClinicalTrials.gov primary completion June 2027). On-demand use in this disease needs its own later application",
    "assetId": "deucrictibant-aae-c1inh",
    "type": "Phase 3 readout",
    "importance": "low",
@@ -186,11 +187,11 @@
    "windowEnd": "2028-06-30",
    "dateLabel": "H1 2028 (est.)",
    "certainty": "estimated",
-   "event": "FDA decision on deucrictibant XR for prophylaxis of HAE (and acquired angioedema) attacks, assuming an H1 2027 submission and a 10 to 12 month review",
+   "event": "FDA decision on deucrictibant XR for prevention of HAE (and acquired angioedema) attacks, assuming a filing in the second quarter of 2027 and a review of 10 to 12 months (my estimate; the company has not dated it)",
    "assetId": "deucrictibant-xr-hae-prophylaxis",
    "type": "FDA decision",
    "importance": "high",
-   "posPct": 82,
+   "posPct": 85,
    "winLooksLike": "Approval for ages 12 and older across HAE types with no liver, cardiac or duration-of-use restrictions, plus labeling that allows IR use on top of XR.",
    "sourceUrl": "https://www.stocktitan.net/news/PHVS/pharvaris-announces-positive-topline-data-from-chapter-3-pivotal-ptov42j06p7l.html"
   }
@@ -206,39 +207,39 @@
    "target": "Bradykinin B2 receptor",
    "mechanism": "Oral competitive antagonist of the bradykinin B2 receptor, blocking the final step that causes swelling in HAE; once-daily 40 mg extended-release tablet.",
    "stage": "Phase 3",
-   "stageDetail": "CHAPTER-3 pivotal study reported positive topline data on 8 Sep 2026 and was presented as a late-breaking abstract at the American College of Allergy, Asthma and Immunology meeting on 14 Nov 2026; US NDA submission is guided for H1 2027; the CHAPTER-4 open-label extension (NCT06679881, planned n=170) is ongoing.",
+   "stageDetail": "CHAPTER-3 (85 people, against placebo, 24 weeks) met its main goal on 8 Sep 2026 and was presented on 14 Nov 2026. Not filed: the US application is planned for the first half of 2027 and rests on CHAPTER-3, the open-label CHAPTER-4 (NCT06679881, 170 listed) and part 1 of CREAATE, which has not read out.",
    "designations": "FDA orphan drug designation for bradykinin-mediated angioedema (18 Mar 2022); European Commission orphan designation (announced 1 Apr 2025); Swissmedic orphan designation.",
-   "rights": "Pharvaris holds a worldwide exclusive license (2016) from AnalytiCon Discovery, which merged into BRAIN Biotech AG in June 2024; a September 2024 amendment ties royalties to products covered by US patent 10,836,748 and records BRAIN's planned sale of its royalty right to Royalty Pharma. No commercial partner in any region; the company plans to sell in the US itself and is weighing partners elsewhere.",
+   "rights": "Worldwide exclusive licence of 2016 from AnalytiCon, now BRAIN Biotech: tiered low to medium single-digit royalties (exact rates not disclosed) and milestones of up to EUR 11.7M, of which up to EUR 8.0M was unpaid at 31 Dec 2025 and EUR 1.0M was booked in Q2 2026. Royalty Pharma bought BRAIN's royalty right in September 2024; that changes who is paid, not what Pharvaris owes. No partner in any region: the company plans to sell in the US itself and is weighing partners elsewhere.",
    "econType": "owned",
-   "netMarginPct": 62,
-   "econNote": "66% steady-state margin for a wholly owned rare-disease drug, less about 4 points for tiered low-to-medium single-digit royalties on net sales under the BRAIN Biotech (AnalytiCon) license = 62%. Exact royalty tiers are undisclosed; partnered ex-US sales would earn less and are not modeled.",
-   "peakSalesUSDm": 1100,
-   "peakSalesBasis": "About 2,500 US patients (roughly 30% of an estimated 8,500) at an assumed $350,000 net a year, plus about 20% from outside the US. Equal to about 31% of the prophylaxis share (assumed 75%) of the $4.7B 2036 HAE market the company cites, and about 1.7 times Orladeyo's 2026 guidance. Broker estimates seen only in search summaries range from $917M (Bank of America) to $1.6B (Citizens JMP).",
+   "netMarginPct": 55,
+   "econNote": "My estimate. US: 100 less about 3 for making a small molecule, 4 for the royalty and 33 for selling, patient support and free drug handling (the allowance in the Ionis record for the same patients) = 60%. Outside the US: 28%, a blend of a partner's royalty and low-priced own sales. On $525M and $90M that is 55%. The old record used 62%, which was 66% less the royalty and assumed US economics everywhere. At 62% on all three lines the value is $20.69 a share.",
+   "peakSalesUSDm": 615,
+   "peakSalesBasis": "My estimate for 2033: US $525M plus $90M elsewhere. US pool: about 4,900 patients on long-term prevention today (Intellia's deck: about 7,500 treated adults, 65% on prevention; Ionis: 7,000 and 70%), the same pool as the Ionis record. Deucrictibant gets 25% of it, 1,225 patients. Why 25%: Orladeyo, a pill with a 44% reduction, already treats about 1,600, or 33% of this pool; a pill with an 83% reduction should do as well with a clear field, but by 2033 it shares the field with a one-time treatment and injections given twice a year. In a study of 107 patients paid for by a rival, 16% chose deucrictibant first and 44% the one-time treatment; if that treatment ends up with 11% of the pool, the same answers give deucrictibant about 25%. They would also give navenibart 22%, more than this record or the BioCryst record assumes, so the study supports a ranking, not a share. About 640 of the 1,225 come from Orladeyo (40% of its patients) and 585 from injections, new starts and patients now treated only on demand. Net price: $430,000 for each patient on treatment, the same as the Ionis record. It equals Orladeyo's list price (about $632,000 a year) less 20%, with 85% of patients paid for; Orladeyo itself earns about $380,000 per patient on treatment and $450,000 per paid patient. No price has been announced. Outside the US $90M: Orladeyo's European sales ran at about $50M a year when they were sold in 2025. The old record's $1,100M needed 2,500 US patients, 51% of the pool, at $350,000. Broker estimates seen only in search summaries: $917M to $1,600M. At 1,470 patients (30%): $20.29 a share; at $540,000 net: $20.80; at $350,000: $16.82.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2028.5,
    "yearsToPeak": 5,
-   "loeYear": 2041.3,
-   "loeBasis": "US composition-of-matter patent 10,836,748 expires 23 Nov 2038 before extension. Estimate adds patent term extension, capped at 14 years after first approval of the molecule (April 2027), giving about April 2041. Extension is not yet granted (unverified). Orphan exclusivity would run 7 years from approval.",
-   "remainingDevCostUSDm": 100,
+   "loeYear": 2038.9,
+   "loeBasis": "23 Nov 2038, the year of the US composition patent 10,836,748 (Form 6-K of June 2026: patents expire on that date \"or later\"). No extension is counted, as in the tracker's other records reviewed this week for drugs with none applied for: one can be requested only after approval. The law caps it at 14 years from the first approval, and my estimate is about early 2041; with all three lines at 2041.2 the value is $20.58 a share ($15.31 after costs). The old record counted that extension. Formulation patents on the tablet are mostly not granted yet. US orphan exclusivity would run seven years from approval. A drug with only orphan uses is outside Medicare price negotiation.",
+   "remainingDevCostUSDm": 75,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 82,
-   "posApprovalPct": 82,
-   "posBaseRatePct": 58,
-   "posRationale": "The pivotal trial hit the primary endpoint (83% reduction, 95% CI 72% to 90%, p<0.0001) and all secondary endpoints and repeated the Phase 2 result (84.5% at 40 mg), on a validated target and an FDA-accepted endpoint. Held below the 85 to 95 range for filed drugs because the NDA is not yet submitted, the filing rests on one 85-patient study with 55 patients on drug for 24 weeks, grade 3 or 4 adverse events occurred only in the drug arm (4 of 55, none judged related), and the FDA held the prophylaxis program until January 2024 over rodent toxicology.",
-   "keyTrial": "CHAPTER-3 (NCT06669754): Phase 3, n=85 randomized 2:1 (55 deucrictibant XR 40 mg once daily, 30 placebo), ages 12 and older, HAE Types 1 and 2 and HAE with normal C1 inhibitor, double-blind, 24 weeks, 21 countries.",
-   "efficacy": "Monthly attack rate fell 83% versus placebo (95% CI 72% to 90%, p<0.0001); 87% in the 80 Type 1/2 patients (not multiplicity-adjusted). Moderate-to-severe attacks fell 77%; 45% of patients were attack-free for 24 weeks; 65% had a 90% or greater reduction from baseline; effect appeared in week 1. Phase 2 CHAPTER-1 (n=34): 84.5% reduction at 40 mg (95% CI 53.8% to 94.8%, p=0.0008).",
-   "safety": "CHAPTER-3: any adverse event 76.4% on drug versus 56.7% on placebo; drug-related events 20.0% versus 10.0%; grade 3 in 3 patients and grade 4 in 1 patient on drug versus none on placebo; one serious adverse event on drug, not drug-related; one discontinuation for an adverse event in each arm. No QTc prolongation or cardiovascular signal across more than 740 exposed participants. The FDA clinical hold on prophylaxis (August 2022, rodent toxicology) was lifted in January 2024.",
-   "evidenceGaps": "Absolute on-treatment attack rates, the list of specific adverse events and details of the grade 3 and 4 events are not published. Long-term safety rests on a small Phase 2 extension (up to about 34 months) and the ongoing CHAPTER-4 study. No head-to-head data against injectables or Orladeyo.",
-   "nextCatalyst": "US NDA submission, H1 2027; FDA decision estimated H1 2028.",
-   "competition": "Takeda's Takhzyro leads prophylaxis, CSL's Andembry and Ionis' Dawnzera were approved in 2025, and BioCryst's Orladeyo (about 44% attack reduction, $625M to $645M 2026 guidance) is the only approved oral. Deucrictibant XR's 83% reduction is close to injectable results in a daily pill. Intellia's one-time lonvo-z (priority review, FDA date 10 Mar 2027) and BioCryst's navenibart, dosed every three or six months (pivotal data Q3 2027), are the main new threats.",
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 60%, plus 25 points because the trial has read out. For: 83% fewer attacks (95% CI 72% to 90%, p<0.0001), all secondary goals met, the same size of effect as in Phase 2 (84.5%), 92% below baseline over a mean of 22 months in the open extension, a target already proven by icatibant, and an endpoint the FDA has accepted for every rival; those rivals were approved on single trials of similar size. 85% is the bottom of the range the tracker uses after a positive pivotal trial (85% to 92%). Held there because the application is not filed, only 55 people took the drug in the controlled part for 24 weeks, the FDA stopped the programme until January 2024 over a rodent finding, and all four grade 3 or 4 events were on the drug (none judged related; the grade 4 was a hospital stay for suspected airway symptoms that were not angioedema). At the plain 60%: $15.37 a share. Next decisive event: the filing, then an FDA decision about February to June 2028.",
+   "keyTrial": "CHAPTER-3 (NCT06669754): Phase 3, 85 people aged 12 and older (55 on 40 mg once daily, 30 on placebo), double-blind, 24 weeks; 80 had type 1 or 2 HAE and 5 had normal C1 inhibitor.",
+   "efficacy": "Attacks per four weeks: 0.35 on drug against 2.06 on placebo, 83% lower (95% CI 72% to 90%, p<0.0001). In types 1 and 2 alone 0.28 against 2.1, 87% lower (not adjusted for multiple tests). Moderate or severe attacks 77% lower; attacks needing treatment 83% lower (these rates and the attack-free share are from a trade press report of the November talk). 45% had no attack; 65% cut attacks by at least 90%. Phase 2 (34 people): 84.5% lower at 40 mg. Open extension: 0.12 attacks a month over a mean of 22.2 months in 30 people, 92.4% below baseline, with no control group.",
+   "safety": "CHAPTER-3: any adverse event 76.4% against 56.7% on placebo; judged drug-related 20.0% against 10.0%; grade 3 in three people and grade 4 in one on the drug, none on placebo; one serious event, not drug-related (the grade 4: an intensive-care stay for suspected airway symptoms that was not angioedema); one person in each arm stopped for an adverse event. No treatment-related heart findings. The FDA hold of August 2022 was lifted for prevention in January 2024.",
+   "evidenceGaps": "What the three grade 3 events were; how many on placebo had no attack; any trial against Orladeyo or an injection; controlled safety beyond 24 weeks; the price; the exact royalty rates.",
+   "nextCatalyst": "US filing, first half of 2027; FDA decision about February to June 2028 (my estimate).",
+   "competition": "Injections: Takhzyro (Takeda, the leader), Andembry (CSL), Dawnzera (Ionis, $37M in Q3 2026), Haegarda and Cinryze. Orladeyo (BioCryst) is the only approved pill: 44% reduction, $174.8M in Q3 2026 with a one-time stocking gain. Coming: the one-time lonvo-z (Intellia, FDA date 10 Mar 2027; 87% reduction, 62% attack-free), navenibart (BioCryst, every three or six months, result Q3 2027) and onvuzosiran (ADARx; the registry gives 30 Nov 2027 as the primary completion date, so a result about the end of 2027).",
    "categoryName": "Hereditary angioedema: long-term prophylaxis",
    "categoryArea": "Immunology and inflammation",
    "categoryComparators": "Takhzyro (lanadelumab, Takeda), Orladeyo (berotralstat, BioCryst), Andembry (garadacimab, CSL), Dawnzera (donidalorsen, Ionis), Haegarda (C1 inhibitor, CSL), Cinryze (C1 inhibitor, Takeda), lonvo-z (Intellia), navenibart (BioCryst), BW-20805 (Argo Biopharma)",
    "risks": [
-    "Single small pivotal trial and limited long-term exposure could draw an FDA request for more safety data",
-    "Crowded prophylaxis market with one-time and twice-yearly options arriving first",
-    "Payer step edits behind established injectables or Orladeyo",
-    "Needs new capital before launch"
+    "A small trial and short exposure draw an FDA request for more safety data",
+    "A one-time treatment and twice-yearly injections reach patients first",
+    "Insurers ask for Orladeyo or an injection first",
+    "A share sale is needed before launch"
    ],
    "sources": [
     {
@@ -295,6 +296,31 @@
      "name": "APeX-2 berotralstat Phase 3 (PubMed 33098856)",
      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=38819658,33098856",
      "date": "2020.10.21"
+    },
+    {
+     "name": "Healio: CHAPTER-3 attack rates and grade 4 event (trade press)",
+     "url": "https://www.healio.com/news/allergy-asthma/20261118/large-reduction-in-hereditary-angioedema-attack-rate-found-with-deucrictibant-tablets",
+     "date": "2026.11.18"
+    },
+    {
+     "name": "Pharvaris: CHAPTER-1 extension, long-term data",
+     "url": "https://finviz.com/news/431600/long-term-data-of-oral-deucrictibant-published-in-jaci-in-practice-show-durable-prevention-of-hae-attacks-and-sustained-quality-of-life-improvements",
+     "date": "2026.12.09"
+    },
+    {
+     "name": "Intellia deck: treated US patients, share on prevention, patient choice study (a rival)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm",
+     "date": "2026.11"
+    },
+    {
+     "name": "Orladeyo US list price disclosure (BioCryst)",
+     "url": "https://www.biocryst.com/wp-content/uploads/Connecticut-WAC-Disclosure-ORLADEYO.pdf",
+     "date": "2026.10"
+    },
+    {
+     "name": "Pharvaris Form 6-K, June 2026: licence milestones, patents (StockTitan copy)",
+     "url": "https://www.stocktitan.net/sec-filings/PHVS/6-k-pharvaris-n-v-current-report-foreign-issuer-4cf4879a96f8.html",
+     "date": "2026.06.11"
     }
    ]
   },
@@ -308,31 +334,31 @@
    "target": "Bradykinin B2 receptor",
    "mechanism": "Oral competitive antagonist of the bradykinin B2 receptor, the same target as injectable icatibant; one 20 mg immediate-release capsule per attack.",
    "stage": "Filed",
-   "stageDetail": "FDA accepted the NDA on 6 Jul 2026 with a target action date of 23 Apr 2027; the European application was validated in July 2026 and is under centralized review; a US expanded access program is open.",
-   "designations": "FDA orphan drug designation for bradykinin-mediated angioedema (18 Mar 2022); European Commission and Swissmedic orphan designations. Review type and advisory committee plans are not stated by the company (unverified); the dates imply a standard 12-month review from a submission near 23 Apr 2026.",
-   "rights": "Pharvaris holds a worldwide exclusive license (2016) from AnalytiCon Discovery, now BRAIN Biotech AG; royalties run until the last valid claim of the US 10,836,748 patent family expires. No commercial partner in any region; US launch planned with the company's own sales force.",
+   "stageDetail": "The FDA accepted the application, announced on 6 Jul 2026, with a decision date of 23 Apr 2027. Europe validated its application in July 2026. A US expanded access programme is open.",
+   "designations": "FDA orphan designation for bradykinin-mediated angioedema (18 Mar 2022); also in the EU and Switzerland. The company has not stated the type of review, the submission date or whether an advisory committee is planned.",
+   "rights": "Worldwide exclusive licence of 2016 from AnalytiCon, now BRAIN Biotech: tiered low to medium single-digit royalties (exact rates not disclosed) and milestones of up to EUR 11.7M, of which up to EUR 8.0M was unpaid at 31 Dec 2025 and EUR 1.0M was booked in Q2 2026. Royalty Pharma bought BRAIN's royalty right in September 2024; that changes who is paid, not what Pharvaris owes. No partner in any region: the company plans to sell in the US itself and is weighing partners elsewhere.",
    "econType": "owned",
-   "netMarginPct": 62,
-   "econNote": "66% steady-state margin for a wholly owned rare-disease drug, less about 4 points for tiered low-to-medium single-digit royalties on net sales under the BRAIN Biotech (AnalytiCon) license = 62%.",
-   "peakSalesUSDm": 450,
-   "peakSalesBasis": "About 38% of an on-demand segment I estimate at $1.2B (assumed 25% of the $4.7B 2036 HAE market the company cites), reflecting entry two years behind Ekterly and generic icatibant pricing. Cross-check: Chiesi paid about $1.9B for KalVista, the first oral entrant. Broker estimates seen only in search summaries (Citizens JMP about $600M, Guggenheim up to $800M) predate Ekterly's launch.",
+   "netMarginPct": 53,
+   "econNote": "US 60% (about 3 for making it, 4 for the royalty, 33 for selling and support) and 28% elsewhere; on $162M and $48M that is 53%. The capsule and the tablet share one sales force. The old record used 62%.",
+   "peakSalesUSDm": 210,
+   "peakSalesBasis": "My estimate for about 2032, from attacks, not from a share of a market forecast. US attacks today: about 2,600 patients treated only on demand at about 20 a year and 4,900 on prevention at about 5 = about 76,000 (both rates are my estimates; people entering CHAPTER-3 had 3.5 to 3.8 every four weeks, and those on the drug 0.35). Better prevention cuts that by a fifth, to about 61,000, and about 80% are treated: 49,000. Pills treat 60% of them, because generic icatibant is cheap and insurers can ask for it first: 29,400. Deucrictibant gets 40% of the pills, about 11,760 attacks, since Ekterly will have had almost two years alone. At 1.15 capsules an attack (83% of attacks needed one) and $12,000 net a capsule, that is $162M. Price: Ekterly's list price is about $17,800 a dose by my estimate (its average wholesale price is $21,368), so $12,000 is about a third off; no net price is published. Outside the US $48M. Check: Ekterly sold $40.9M in Q1 2026, about $164M a year, three quarters after launch, which at the same price is about 3,400 doses a quarter; 1,702 start forms had come in by February 2026. A forecast made before its launch had Ekterly at $651M worldwide in 2032 (S&P Global, seen as a search extract only). The old record had $450M: 38% of an assumed $1.2B market. At $450M: $23.42 a share; at half my figure $16.29.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2027.55,
    "yearsToPeak": 5,
-   "loeYear": 2041.3,
-   "loeBasis": "US composition-of-matter patent 10,836,748 expires 23 Nov 2038 before extension. Estimate adds patent term extension capped at 14 years after approval (April 2027), giving about April 2041. Extension is not yet granted (unverified). Orphan exclusivity would run to 2034.",
-   "remainingDevCostUSDm": 20,
+   "loeYear": 2038.9,
+   "loeBasis": "23 Nov 2038, the year of the US composition patent 10,836,748 (Form 6-K of June 2026: patents expire on that date \"or later\"). No extension is counted, as in the tracker's other records reviewed this week for drugs with none applied for: one can be requested only after approval. The law caps it at 14 years from the first approval, and my estimate is about early 2041; with all three lines at 2041.2 the value is $20.58 a share ($15.31 after costs). The old record counted that extension. Formulation patents on the tablet are mostly not granted yet. US orphan exclusivity would run seven years from approval. A drug with only orphan uses is outside Medicare price negotiation.",
+   "remainingDevCostUSDm": 33,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 90,
    "posApprovalPct": 90,
    "posBaseRatePct": 90,
-   "posRationale": "The filed-stage base rate of 90% holds: the pivotal trial met its primary and all 11 secondary endpoints at p<0.0001 with no discontinuations for adverse events, the target is validated by icatibant, and the Phase 3 was published in The Lancet. No upward adjustment because of the 2022 to 2023 clinical hold, a first-time filer and manufacturer, and an undisclosed review type.",
+   "posRationale": "Base rate for a filed drug 90%, kept. The pivotal trial met its main goal and all 11 secondary goals (p<0.0001), nobody stopped for an adverse event, icatibant proves the target, and the trial is in The Lancet. No more than 90% because this is a first application from a company that relies on contract makers, the FDA held the programme from 2022 to June 2023, and the type of review is not disclosed. If it is refused: $14.12 a share, before any effect on the tablet.",
    "keyTrial": "RAPIDe-3 (NCT06343779): Phase 3, n=134 randomized (88 with paired treated attacks in the primary analysis), double-blind two-period crossover, deucrictibant IR 20 mg versus placebo, ages 12 and older, 59 sites in 24 countries.",
-   "efficacy": "Median time to onset of symptom relief 1.28 hours (95% CI 1.05 to 1.52) versus more than 12 hours on placebo (p<0.0001). End of progression at 17.47 minutes versus 228.67 minutes; complete resolution at 11.95 hours versus more than 24 hours; 83.0% of attacks treated with one capsule and 93.2% without rescue medication.",
-   "safety": "No treatment-related serious or severe adverse events and no discontinuations for adverse events; fatigue was the only event reported more than once within 3 days of dosing. The FDA clinical hold on the on-demand program (August 2022, rodent toxicology) was lifted in June 2023.",
+   "efficacy": "RAPIDe-3, capsule against placebo. Median time to the start of relief 1.28 hours against more than 12 (p<0.0001); to the end of worsening 17.47 minutes against 228.67; to complete resolution 11.95 hours against more than 24 (the journal report says more than 48). Resolved at 24 hours: 60% against 15%. Rescue drug used: 9% against 44%. 83.0% of attacks were treated with one capsule.",
+   "safety": "No treatment-related serious or severe event and nobody stopped for one. The annual report says there were no drug-related events; a trade report on the Lancet paper counts six, each seen once. The FDA hold of August 2022 was lifted for on-demand use in June 2023.",
    "evidenceGaps": "No head-to-head data against Ekterly or icatibant; comparisons are cross-trial. Only 10 adolescents were randomized, and laryngeal attacks were limited to non-severe ones.",
    "nextCatalyst": "FDA decision, 23 Apr 2027.",
-   "competition": "Generic icatibant injection is the standard on-demand therapy, and Ekterly (sebetralstat, KalVista, now Chiesi) became the first oral in July 2025, with $49.1M of sales by year-end 2025 and 1,702 US start forms by 28 Feb 2026. Deucrictibant's median 1.28 hours to onset of relief compares with 1.61 hours for sebetralstat 300 mg in its own trial, but Ekterly has a two-year head start and a planned filing for ages 2 to 11.",
+   "competition": "Generic icatibant injection is the cheap standard: seven generics since 2019. Ekterly (sebetralstat; KalVista, now Chiesi) became the first pill in July 2025, with $49.1M of sales by the end of 2025 and $40.9M in Q1 2026 (search extract). Deucrictibant's 1.28 hours to the start of relief compares with 1.61 for sebetralstat 300 mg in its own trial. Berinert, Ruconest and Kalbitor are the other injections.",
    "categoryName": "Hereditary angioedema: on-demand treatment",
    "categoryArea": "Immunology and inflammation",
    "categoryComparators": "Ekterly (sebetralstat, KalVista/Chiesi), Firazyr and generic icatibant (Takeda and generics), Berinert (C1 inhibitor, CSL), Ruconest (conestat alfa, Pharming), Kalbitor (ecallantide, Takeda)",
@@ -387,6 +413,26 @@
      "name": "KONFIDENT sebetralstat Phase 3, NEJM (PubMed 38819658)",
      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=38819658,33098856",
      "date": "2024.05.31"
+    },
+    {
+     "name": "Healio on the Lancet paper: RAPIDe-3 (trade press)",
+     "url": "https://www.healio.com/news/allergy-asthma/20261102/deucrictibant-capsule-shortens-time-to-symptom-relief-after-hereditary-angioedema-attack",
+     "date": "2026.11.02"
+    },
+    {
+     "name": "Ekterly average wholesale price disclosure (KalVista)",
+     "url": "https://www.kalvista.com/wp-content/uploads/2026/05/Vermont-AWP-Disclosure-Ekterly-Long-Form-updated-20260504.pdf",
+     "date": "2026.05"
+    },
+    {
+     "name": "S&P Global: Ekterly consensus forecast before launch",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/08/kalvista-eyes-growth-as-analysts-point-to--651m-in-peak-orphan-d",
+     "date": "2025.08"
+    },
+    {
+     "name": "Intellia deck: treated US patients (a rival)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm",
+     "date": "2026.11"
     }
    ]
   },
@@ -400,29 +446,29 @@
    "target": "Bradykinin B2 receptor",
    "mechanism": "Oral bradykinin B2 receptor antagonist; acquired C1 inhibitor deficiency drives the same bradykinin-mediated swelling as HAE.",
    "stage": "Phase 3",
-   "stageDetail": "CREAATE pivotal study started 16 Oct 2025; part 1 (prophylaxis, 24 participants) has topline data guided for Q1 2027; part 2 (on-demand crossover) is enrolling; ClinicalTrials.gov lists primary completion in June 2027.",
+   "stageDetail": "CREAATE (NCT07266805) started on 16 Oct 2025. Part 1, prevention: 24 people randomised, enrolment complete, first results guided for the first quarter of 2027. Part 2, on-demand use, is still enrolling; the registry gives June 2027 as the primary completion date.",
    "designations": "Orphan designation for bradykinin-mediated angioedema (FDA 18 Mar 2022; European Commission; Swissmedic).",
-   "rights": "Pharvaris holds worldwide exclusive rights under the BRAIN Biotech (formerly AnalytiCon Discovery) license; no partner.",
+   "rights": "Worldwide exclusive licence of 2016 from AnalytiCon, now BRAIN Biotech: tiered low to medium single-digit royalties (exact rates not disclosed) and milestones of up to EUR 11.7M, of which up to EUR 8.0M was unpaid at 31 Dec 2025 and EUR 1.0M was booked in Q2 2026. Royalty Pharma bought BRAIN's royalty right in September 2024; that changes who is paid, not what Pharvaris owes. No partner in any region: the company plans to sell in the US itself and is weighing partners elsewhere.",
    "econType": "owned",
-   "netMarginPct": 62,
-   "econNote": "66% steady-state margin for a wholly owned rare-disease drug, less about 4 points for license royalties = 62%; sold through the HAE sales force at little added cost.",
+   "netMarginPct": 54,
+   "econNote": "US 60% and 28% elsewhere, on $65M and $15M: 54%. Sold by the same sales force. The old record used 62%.",
    "peakSalesUSDm": 80,
-   "peakSalesBasis": "Company-cited prevalence of about 1 in 500,000 gives roughly 700 US and 900 EU patients; about 300 treated patients worldwide at an assumed blended net price near $270,000 a year. No approved therapy exists and no separate broker estimate was found.",
+   "peakSalesBasis": "My estimate. About 1 person in 500,000 (company) is roughly 680 in the US; if half are diagnosed and just under half of those take the drug, about 150 patients at $430,000 net = $65M, plus $15M elsewhere. These patients are outside the HAE pool. The figure is unchanged from the old record, which had 300 patients worldwide at $270,000. No approved therapy exists. On-demand use needs its own later application and adds little.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2028.5,
    "yearsToPeak": 4,
-   "loeYear": 2041.3,
-   "loeBasis": "Same composition-of-matter patent as HAE (expires 23 Nov 2038) plus estimated patent term extension to about April 2041 (unverified).",
-   "remainingDevCostUSDm": 30,
+   "loeYear": 2038.9,
+   "loeBasis": "23 Nov 2038, the year of the US composition patent 10,836,748 (Form 6-K of June 2026: patents expire on that date \"or later\"). No extension is counted, as in the tracker's other records reviewed this week for drugs with none applied for: one can be requested only after approval. The law caps it at 14 years from the first approval, and my estimate is about early 2041; with all three lines at 2041.2 the value is $20.58 a share ($15.31 after costs). The old record counted that extension. Formulation patents on the tablet are mostly not granted yet. US orphan exclusivity would run seven years from approval. A drug with only orphan uses is outside Medicare price negotiation.",
+   "remainingDevCostUSDm": 25,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 75,
-   "posApprovalPct": 62,
-   "posBaseRatePct": 58,
-   "posRationale": "Above the Phase 3 base rate because the same pathway responded in two HAE Phase 3 trials and two small investigator studies in this disease showed near-zero attack rates on drug (0.0 versus 0.6 to 2.0 a month on placebo in a 3-patient crossover; 0.01 versus 1.35 at baseline in 4 patients on XR). Capped because part 1 randomizes only about 24 patients for 12 weeks and patients often have underlying lymphoproliferative disease. Approval probability is the readout probability times the 82% assigned to the XR filing.",
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "The plain Phase 3 base rate, 60%: a 70% chance that part 1 succeeds, times about 85% that the shared application is approved. The evidence in this disease is four patients. In a placebo-controlled crossover in three, attacks fell to none from 0.6 to 2.0 a month; in four on the tablet for 563 to 612 days (three of them the same people) the rate was 0.01 a month against 1.35. The disease works through the same molecule as HAE, where the drug has won two Phase 3 trials, which is why the odds are not lower. Part 1 has only 24 people for 12 weeks. The old record had 62% and counted seven patients.",
    "keyTrial": "CREAATE (NCT07266805): Phase 3, planned n=48; part 1 XR 40 mg daily versus placebo 1:1 for 12 weeks (about 24 patients); part 2 IR 20 mg versus placebo crossover over two attacks; part 3 open-label extension.",
    "efficacy": "No company-sponsored controlled data yet. Investigator studies: a randomized placebo-controlled crossover (n=3, J Allergy Clin Immunol 2024) showed monthly attack rates of 0.0 on deucrictibant versus 2.0, 0.6 and 1.0 on placebo; an open-label study of XR 40 mg (n=4, 563 to 612 days) showed a mean monthly rate of 0.01 versus 1.35 at baseline.",
-   "safety": "Seven patients in investigator studies: one self-limiting abdominal pain event reported. HAE program safety otherwise applies (no treatment-related serious adverse events in Phase 3).",
-   "evidenceGaps": "Controlled evidence in this disease covers 3 patients; the pivotal sample is very small; endpoint validation in this disease was published only in August 2026.",
+   "safety": "Four patients in the two outside studies: no treatment-related event in the longer one, one self-limiting abdominal pain reported in the other. The HAE safety record applies otherwise.",
+   "evidenceGaps": "Controlled evidence in this disease covers three patients; the pivotal sample is very small.",
    "nextCatalyst": "CREAATE part 1 topline, Q1 2027.",
    "competition": "No therapy is approved for acquired angioedema; physicians use icatibant, C1 inhibitor concentrates and rituximab off label. Deucrictibant would be the first labeled option if CREAATE succeeds.",
    "categoryName": "Acquired angioedema due to C1 inhibitor deficiency",
@@ -557,120 +603,150 @@
    "name": "Web search: Pharvaris deucrictibant news (NDA acceptance 6 Jul 2026, CHAPTER-3 83% result; no approval or FDA letter reported)",
    "date": "2026-07-06",
    "url": "https://finviz.com/news/365887/pharvaris-announces-fda-acceptance-of-new-drug-application-for-deucrictibant-ir-for-on-demand-treatment-of-hereditary-angioedema-attacks"
+  },
+  {
+   "name": "Pharvaris Form 6-K, June 2026: business description (StockTitan copy)",
+   "url": "https://www.stocktitan.net/sec-filings/PHVS/6-k-pharvaris-n-v-current-report-foreign-issuer-4cf4879a96f8.html",
+   "date": "2026.06.11"
+  },
+  {
+   "name": "Intellia deck, November 2026: US patients, share on prevention, costs (a rival)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm",
+   "date": "2026.11"
+  },
+  {
+   "name": "Healio: CHAPTER-3 details",
+   "url": "https://www.healio.com/news/allergy-asthma/20261118/large-reduction-in-hereditary-angioedema-attack-rate-found-with-deucrictibant-tablets",
+   "date": "2026.11.18"
+  },
+  {
+   "name": "Healio: RAPIDe-3 in The Lancet",
+   "url": "https://www.healio.com/news/allergy-asthma/20261102/deucrictibant-capsule-shortens-time-to-symptom-relief-after-hereditary-angioedema-attack",
+   "date": "2026.11.02"
+  },
+  {
+   "name": "Pharvaris: long-term CHAPTER-1 data",
+   "url": "https://finviz.com/news/431600/long-term-data-of-oral-deucrictibant-published-in-jaci-in-practice-show-durable-prevention-of-hae-attacks-and-sustained-quality-of-life-improvements",
+   "date": "2026.12.09"
+  },
+  {
+   "name": "ECB euro reference rates (1.0678 on 23 Dec 2026)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "date": "2026.12.23"
+  },
+  {
+   "name": "Form 20-F for FY2025: currency split of cash (data page R24)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/R24.htm",
+   "date": "2026.04.02"
+  },
+  {
+   "name": "Share awards at 30 Jun 2026 (Form 6-K data page R23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526345702/R23.htm",
+   "date": "2026.08.12"
+  },
+  {
+   "name": "Orladeyo US list price disclosure (BioCryst)",
+   "url": "https://www.biocryst.com/wp-content/uploads/Connecticut-WAC-Disclosure-ORLADEYO.pdf",
+   "date": "2026.10"
+  },
+  {
+   "name": "BioCryst at a November 2026 conference: Orladeyo patients and market size (transcript)",
+   "url": "https://www.investing.com/news/transcripts/biocryst-at-jefferies-global-healthcare-conference-growth-pipeline-93CH-5036296",
+   "date": "2026.11.18"
   }
  ],
- "researchNotes": "Filer type: Pharvaris is a foreign private issuer reporting under IFRS in euros on Forms 6-K and 20-F, so there is no 10-Q. USD figures use the ECB reference rate of 1.1355 USD/EUR on 30 Sep 2026; the rate was 1.0935 on 25 Nov 2026, which would put the same euro cash balance at about $309M.\nUnverified: (1) pre-funded warrants: 500,000 were sold in July 2025 and are not listed as outstanding in the May 2026 prospectus; the share-capital and share-based payment notes of the Q3 2026 statements could not be read (the page text cuts off after Note 11), so option and RSU counts are 31 Dec 2025 figures rolled forward by estimate; (2) usage of the $175M at-the-market agreement is not disclosed; the Q3 share increase of about 0.59M coincides with insider option exercises (many Form 4 and Form 144 filings in September 2026), not a visible offering; (3) the royalty rate (low-to-medium single-digit, tiered; EUR 11.4M total milestones) comes from the FY2020 20-F; the September 2024 amendment does not restate rates, and whether BRAIN Biotech completed the sale of its royalty right to Royalty Pharma was not checked (it does not change what Pharvaris owes); (4) patent term extension to about 2041 is my estimate, only the 23 Nov 2038 expiry is sourced; (5) IR review type and advisory committee plans are not stated; standard review is inferred from the dates; (6) broker peak sales figures (Bank of America $917M and Citizens JMP $1.6B for prophylaxis; Citizens JMP about $600M and Guggenheim up to $800M for on-demand) come from secondary summaries, the notes themselves were not opened; (7) net price assumptions ($350,000 a year for prophylaxis, $270,000 in acquired angioedema) and the 75/25 prophylaxis/on-demand market split are my assumptions; (8) efficacy figures for Takhzyro, Andembry and Dawnzera (81% to 87%) and lonvo-z (87%) were not re-fetched from primary publications; (9) ir.pharvaris.com returned 403, so the latest corporate deck used is the 8 Sep 2026 presentation filed on EDGAR.\nVerified this session: Ekterly's 1.61 hours (KONFIDENT, NEJM 2024) and Orladeyo's roughly 44% reduction (APeX-2: 1.31 versus 2.35 attacks a month).\nConflicts: finviz shows 13 Buy ratings and a $58.17 target, stockanalysis.com shows 14 analysts and $58.15; stockanalysis is used. Runway wording differs between \"into the first half of 2028\" (May 2026 prospectus) and \"into 2028\" (Q1 and Q2 releases); the Q3 release is silent. stockanalysis.com's Q1 2026 share count (66.70M) does not reconcile with the 20-F and prospectus; the Q3 figure does.\nEstimated dates: the XR FDA decision (H1 2028) assumes submission in Q2 2027 and a 10 to 12 month review; the CHMP opinion, launch month and sales-print dates are inferences. The Evercore fireside chat on 2 Dec 2026 is not listed as a catalyst because no new data or guidance is flagged for it.\nCompetitor events to watch (not listed as catalysts): FDA decision on Intellia's lonvo-z on 10 Mar 2027 (priority review, no advisory committee planned) and BioCryst's navenibart pivotal readout in Q3 2027.\nLeft out: no other clinical programs; pediatric development and HAE with normal C1 inhibitor sit inside the HAE lines. The XR NDA is planned to cover acquired angioedema prophylaxis using CREAATE part 1, so that line's timing and approval odds follow the XR filing.\nModel check: with these inputs the model gives roughly $1.67B for XR prophylaxis, $0.89B for IR on-demand and $0.08B for acquired angioedema, plus $0.32B cash, or about $2.96B and about $40 per diluted share, roughly 17% above the $34.06 price and well below the $58.15 mean target. The remaining gap to the price is consistent with pre-launch selling costs (operating expenses of about $57M a quarter and rising) and a likely equity raise, neither of which the model deducts. Peak sales were cut from the draft ($1.2B to $1.1B for XR, $550M to $450M for IR) on patient-share and market-share arithmetic, not to match the price.",
+ "researchNotes": "Full review of 23 Dec 2026, replacing a record written in November 2026, from two fact files compiled that day and a separate check of the main figures at the source. sec.gov was read through a page-fetch tool as extracts, not raw text. Pharvaris reports in euros under IFRS on Forms 6-K and 20-F.\nModel check (valuation date 2026.9, 12% because nothing is sold, tax 21%, price $31.16): prevention $709M ($846M if approval were certain), on demand $289M ($325M), acquired angioedema $53M ($103M); drugs $1051M; plus cash $313.8M, no debt = $1364M, $18.46 a diluted share (-41%). After costs $13.25 (-57%): spending of $435M in present value and $175M of new shares. Stress test $10.52 (-66%); stress test after costs $6.21 (-80%).\nWhat the market pays for: $2303M on diluted shares ($2,206M on common) less $313.8M of cash is $1989M ($1892M) for the drugs, against $1051M in the model. The spending the lines leave out, $435M, widens the gap.\nUS prevention market in 2033: one pool of 4,900 patients on preventive treatment today, shared with the Ionis and BioCryst records. Each drug's share is what it holds if approved, with the odds its own tracker record gives it. One-time gene editing (lonvo-z, 85%) takes patients out of the pool: the Intellia record has about 200 US patients a year at the peak, about 720 in all by mid-2033, of which I take three quarters from this pool, 540 (11%). Deucrictibant (85%): 1,225 (25%). Dawnzera (approved): 980 (20%, the Ionis record). Orladeyo (approved): about 1,600 today (33%), and 960 (20%) once deucrictibant has taken 640. Navenibart (72% in the BioCryst record): 490 (10%). Takhzyro, Andembry, the older C1 inhibitors and onvuzosiran (not approved; 65% in the ADARx record) together: what is left, 705 (14%). With every drug approved the shares add to 100% and nothing is spare. Weighted by odds, gene editing takes 9%, deucrictibant 21%, Dawnzera 20%, Orladeyo 22% and navenibart 7%: 79% in all, which leaves 21% for the last group. That group treats more than half of the pool today, so the table holds only if those injections lose most of their patients or the pool grows: for them to keep 30%, the pool would have to be about a tenth larger. The 25% for deucrictibant is on the generous side. The BioCryst record sets navenibart's share: its draft gave 16% (784 patients) if approved, and its review of the same day settled on 10% (490 patients), as here. BioCryst's chief executive counts about 8,000 on prevention today and 10,000 by the mid-2030s, which does not fit the other sources (Ionis, Intellia) and may include patients on old drugs; growth at that pace would add about a fifth to the pool and is not counted.\nWhat it means for Orladeyo: if deucrictibant is approved it takes 40% of Orladeyo's about 1,600 US patients by 2033, about 640. On the model's sales curve that is about 70 patients in 2029, 230 in 2030, 410 in 2031, 570 in 2032 and 640 in 2033. At 85% odds the expected loss is 34%, about 540. A broker's long-term view of $400M to $450M for Orladeyo (secondary source) implies a loss of about a third. The BioCryst record is being reviewed on the same day and should carry the same loss.\nSensitivities, model value and value after costs. Prevention sales halved $13.20 and $8.22; doubled $28.98 and $23.54; at a broker's $917M $23.63 and $18.28, at another's $1,600M $35.31 and $29.55; 1,470 US patients (30%) $20.29 and $15.03; net price $350,000 $16.82 and $11.66, $540,000 $20.80 and $15.52. Prevention and acquired angioedema a year later, with spending a year longer, $16.54 and $10.31. Prevention odds at the base rate of 60% $15.37 and $10.27; certain $20.32 and $15.05; refused, with acquired angioedema, $6.92 and $2.54. On demand at the old $450M $23.42 and $18.08; halved $16.29 and $11.16; refused $14.12 and $9.09. Every approval certain $21.48 and $16.19. Exclusivity to 2041.2 on all lines $20.58 and $15.31. Margin 62% on all lines $20.69 and $15.41. Discount rate 10.5% $20.15 and $14.77; 13.5% $16.98 and $11.93. Yearly spending 20% higher $12.21 after costs, 20% lower $14.29, a year longer $12.14. Raise at half the share price $12.98. All cash at the September rate $18.56 and $13.35; all at the December rate $18.30 and $13.10. The old record's two peak sales in today's model $31.72 and $26.21.\nThe model value equals the price at prevention peak sales of about $1,360M (2.2 times the estimate; about 2,950 US patients at the same net price, 60% of today's pool), or about $1,100M with every approval certain. The value after costs equals it at about $1,700M.\nProfile: clinical stage, 12%. It would move to 10.5% once the first product is sold.\nNothing is counted twice. The royalty is in the margins and the last EUR 7.0M of licence milestones in the on-demand drug's cost, once. Outside trial costs are in the lines; research staff and other shared research are in the yearly spending. Selling before launch is in the spending, selling after launch in the margins. The money still to be raised is in the raise and not in the odds. On-demand patients are counted by attacks and prevention patients by the year; the attack count is cut for better prevention. Acquired angioedema is a separate disease.\nCosts left (my estimates from the Q3 2026 rates): prevention $75M (EUR 7.9M a quarter to mid-2028, then CHAPTER-4 to 2031); on demand $33M (EUR 5.8M a quarter to launch, European and paediatric work, EUR 7.0M of licence milestones, charged in full though one is due only on sales); acquired angioedema $25M (EUR 3.6M a quarter to mid-2027, then the extension and a second application). Together $133M, against EUR 123M ($131M) of commitments, mainly research contracts, that the company reports.\nDifferences from other tracker records. The Ionis record (reviewed 22 Dec 2026) uses the same pool and the same $430,000. The Intellia record uses 7,500 treated and 65% on prevention, which is the same pool. The BioCryst record as it stood in November used 5,500 patients and $550,000 and gave navenibart 15%; rewritten and reviewed on the same day as this record, it uses this pool and gives navenibart 10%, as this record's table does; it has Orladeyo at 990 patients in 2033 where this table has 960, and the loss to deucrictibant comes a little sooner there. The ADARx record sizes onvuzosiran at $700M, a tenth of a forecast for the whole market, which is not on this pool. The hereditary angioedema comparison says the details of the grade 3 and 4 events are unpublished; the counts and the grade 4 case now are. The Alkermes and Genmab records quote deucrictibant's odds at 82% (85% here), and the Palvella record its 62% margin before this review.\nThe shares in 2026 (closing prices from a price data feed): $27.75 at the end of 2025, $24.05 on 6 Jan (the low close), $37.84 on 8 Sep after CHAPTER-3 (+7% that day), $38.86 on 14 Sep (the high close), $27.74 on 16 Oct and $31.16 now. No company news that explains the fall from mid-September to mid-October was found. Insider sale notices were filed in September and again to December, at least one under a trading plan.\nNot confirmed: the currency split of the cash today; share awards at 30 Sep; the average exercise price of the options (the filing's figure does not follow from its own rows); the absolute attack rates, the 77% and the attack-free share in CHAPTER-3, which rest on a trade press report of the November talk; exact royalty rates; any net price in this disease; attack rates by type of patient; Ekterly sales after Q1 2026; KalVista's costs in its launch quarter and the S&P forecast for Ekterly (search extracts); the closing prices of the shares (a data feed); the type of FDA review. Attack counts, shares and net prices are my estimates and carry the result. People are referred to by role.\nSecond check, 23 Dec 2026 (a review in Fable of the draft, input by input, against the two fact files, the 46 figures an independent checker opened again at the source that day, the engine's code, the tracker's rules for odds, the Ionis, Intellia and ADARx records and the fact files of the BioCryst review of the same day). No valuation input changed, so the draft's four values stand: $18.46 a share, $13.25 after costs, $10.52 under the stress test and $6.21 with both, against $31.16. One grade changed: the evidence grade goes from Strong signal to Proven in a controlled trial. The Method tab asks for a randomised, controlled trial that met its primary endpoint with a meaningful effect and on which the filing rests; CHAPTER-3 is that, and the tracker's reviewed records grade argenx's empasiprubart, Genmab's Rina-S and Disc Medicine's bitopertin the same way before a filing. The check of 29 Nov 2026 had asked for a filed package, which the definition does not. Changed in the text: the market table gives each drug's share if approved, with its odds, and what the shares leave; figures seen only as search extracts are marked as such; the date of onvuzosiran's result follows the registry; the tablet's FDA decision has a date among the events that would settle the gap. Rebuilt and kept. Cash: EUR 282.7M as reported; dollars held are counted as dollars, on a currency split nine months older than the balance sheet, and the range is $301.9M to $321.0M. Shares: 73.9M, on the rebuilt option price. The third-quarter share issue is read as option exercises; stock units settled in it would lower the count slightly, and the option price as filed would raise it to about 74.4M. Yearly spending: $147M, rebuilt from the cost lines the checker confirmed; the five research lines add to the EUR 32.4M reported, the three by programme are in the drug lines and the other two here, so nothing is in twice. The costs are converted at today's euro rate; if 62% of them are paid in dollars, as the cash was held, the figure is about $152M and the value after costs $13.07. The raise: the schedule run again gives cash to about the end of March 2028, inside the company's \"into the first half of 2028\", and the same low point, -$171M. If selling and administration after launch cost the $179M a year that KalVista's launch quarter implies, the low point would be -$313M; with a raise of $300M the value after costs is $13.64 (the new shares are counted at the model value, which is above the value after costs), so the result does not hang on the raise. Prevention: 4,900 x 25% x $430,000 = $527M in the US, and the engine's value for the line agrees with a calculation by hand. The odds stay at 85%, the bottom of the tracker's range after a positive pivotal trial: the drug is not filed, 55 people took it in the controlled part and the programme was once on hold. The 25% share is the most generous input left, as the table shows; at 20%, the share the Ionis record gives Dawnzera, the values are $16.69 and $11.54. On demand: on my own count (12,000 to 17,000 attacks a year treated with the capsule, at $12,000 to $13,500 a capsule) US sales are $166M to $260M against $162M here, so the figure is at the cautious end; at $250M in all the values are $19.29 and $14.05. Exclusivity: November 2038 with no patent extension is kept, because the tracker's reviewed records count none before one is applied for (Compass, Larimar, Tyra, Edgewise, and Dawnzera in the Ionis record). The law allows a request within 60 days of the first approval and caps the term 14 years after it, about April 2041 if the capsule is approved on 23 Apr 2027; with it the model value would be $20.58 a share ($15.31 after costs), and the date should be read again after the FDA decision. Also kept: no debt; other assets at zero; 90% for the capsule; 60% and $80M for acquired angioedema; the shares kept (55%, 53%, 54%); $133M of costs left; the launch years; the read; the long-term grade Solid. Not confirmed from a primary source: the items listed above, and the type of review of the capsule's application. The dates fit a standard review (the acceptance was announced 74 days after 23 Apr 2026 and the FDA date is twelve months after that day), but the company has not said so, and a release of May 2026 still called the submission planned.",
  "_verified": true,
  "valueCase": {
-  "whyCheap": "The shares do not look cheap on a fair reading: at $34.06 (and $34.42 on 27 Nov) the market values Pharvaris at about $2.4B, or about $2.1B net of cash, and the model's 15% premium disappears once corporate overhead and funding are counted. No failed trial, complete response letter, debt, partner exit or going-concern warning sits behind the price (RAPIDe-3 and CHAPTER-3 were both positive, and the Q3 statements say management has not identified significant going concern risks). The price reflects a single-molecule company with about $309M of cash against operating expenses near $57M a quarter (Q3 opex EUR 50.1M, G&A up 79% on the commercial build) that must raise equity around its first approval and enters two crowded markets, which is why it trades well below the $58.15 mean target.",
+  "whyCheap": "It is not cheap on the model. At $31.16 the market pays $1989M for the drugs on diluted shares; the model gives them $1051M, of which prevention is $709M. With cash that is $18.46 a share (-41%), and $13.25 after costs. The gap is mostly patients: the price needs about $1,360M of prevention sales, 2.2 times the estimate here, or about 60% of all US patients now on preventive treatment. The trials are not in doubt. Both Phase 3 programmes won, and the shares rose 7% to $37.84 on the prevention result; they have since fallen 18%, with no failed trial, refusal or debt behind it.",
   "marketFears": [
-   "Late second oral on-demand entrant: Ekterly (now Chiesi's; NICE final draft recommendation 25 Nov 2026) has a head start of nearly two years and generic icatibant is the cheap incumbent, so the record's $450M IR peak may be too high.",
-   "Prophylaxis is crowded and the next wave is more convenient: Intellia's one-time lonvo-z has a priority-review FDA date of 10 Mar 2027 with a launch planned for Q1 2027, and BioCryst's navenibart (every 3 or 6 months) reads out Q3 2027, so a daily pill may win less than the modelled 31% of the prophylaxis segment, and XR carries 63% of the modelled drug value.",
-   "An equity raise around approval: EUR 282.7M of cash lasts roughly 5.5 to 6.5 quarters from 30 Sep 2026 (to about March to June 2028) before rising launch costs, the XR decision falls in mid-2028, the Q3 release dropped the runway statement, and a $175M at-the-market agreement is available.",
-   "Single-asset first launch by a company with no commercial record, a history of FDA clinical holds (2022 to 2024), and prophylaxis proof from one 85-patient trial with 55 patients on drug for 24 weeks."
+   "A one-time treatment (FDA date 10 Mar 2027) and an injection every three or six months (result Q3 2027) shrink the pool before the tablet arrives in 2028",
+   "Ekterly has almost two years alone as the only on-demand pill, and generic icatibant is cheap",
+   "A share sale before the prevention launch: cash lasts to about the end of March 2028 on this record's schedule",
+   "The FDA wants more long-term safety data after a 24-week trial with 55 people on the drug, given the hold of 2022 to 2024"
   ],
   "closesGap": [
    {
-    "event": "Evercore Healthcare fireside chat; management commentary on launch readiness and funding (low importance)",
-    "date": "2026-12-02"
-   },
-   {
-    "event": "2027 strategic priorities update (issued 12 Jan in 2026): launch plan, XR filing timing and any runway wording after the Q3 release dropped it",
-    "date": "2027-01-12"
-   },
-   {
-    "event": "CREAATE part 1 topline (acquired angioedema prophylaxis, about 24 patients); guided for Q1 2027",
+    "event": "First results in acquired angioedema (guided for Q1 2027)",
     "date": "2027-02-15"
    },
    {
-    "event": "FDA decision on Intellia's lonvo-z (one-time HAE therapy; priority review, no advisory committee planned): the main new prophylaxis threat",
+    "event": "FDA decision on lonvo-z, the one-time treatment",
     "date": "2027-03-10"
    },
    {
-    "event": "FDA decision (PDUFA) on deucrictibant IR for on-demand HAE; the company's first approval",
+    "event": "FDA decision on the on-demand capsule, and its price",
     "date": "2027-04-23"
    },
    {
-    "event": "Q1 2027 results (estimated from the 12 May 2026 pattern): pre-launch spending, runway wording and whether any at-the-market shares were sold",
-    "date": "2027-05-12"
-   },
-   {
-    "event": "Next equity raise, most likely around IR approval or the XR filing (at-the-market capacity $175M); not announced",
-    "date": ""
-   },
-   {
-    "event": "US NDA submission for deucrictibant XR prophylaxis (guided H1 2027; end of window)",
+    "event": "US filing for prevention (guided for the first half of 2027)",
     "date": "2027-06-30"
    },
    {
-    "event": "Q2 2027 results (estimated): first partial-quarter IR sales if launched by mid-2027",
-    "date": "2027-08-12"
-   },
-   {
-    "event": "BioCryst navenibart pivotal readout (Q3 2027, confirmed in BioCryst's Q3 2026 release)",
+    "event": "Navenibart Phase 3 result (Q3 2027)",
     "date": "2027-09-30"
    },
    {
-    "event": "Q3 2027 results (estimated): first full quarter of IR sales against the $10M benchmark; cash and runway update",
+    "event": "First full quarter of capsule sales (estimate)",
     "date": "2027-11-11"
    },
    {
-    "event": "FDA decision on XR prophylaxis: the record estimates April to June 2028 on a 10 to 12 month review; the company has not dated it and a late-H1 2027 filing on a 12-month clock could land just after 31 May 2028",
-    "date": ""
+    "event": "FDA decision on the tablet for prevention (estimate: February to June 2028)",
+    "date": "2028-04-15"
    }
   ],
   "trapRisks": [
-   "Dilution at a low price: a $200M to $300M raise at about $34 is 5.9M to 8.8M new shares, 8% to 12% of the 70.8M basic count, total funding needs through self-funding (about 2030) could reach $350M to $450M, and a raise forced by a weak launch or a competitor result would price lower (the May 2026 raise was at $29.68).",
-   "Peak sales too high: the record assumes $1.1B for XR (broker range $917M to $1.6B, from secondary summaries) and $450M for IR; lonvo-z, navenibart, payer step edits behind generic icatibant and Orladeyo, or a restrictive label could cut both materially.",
-   "The model's cash and overhead are generous: it uses $321M of cash converted at 1.1355 (about $309M at 1.0935 on 25 Nov and $310M at 1.0957 on 27 Nov) and charges no corporate overhead, which I estimate at $3 to $5 a share.",
-   "Take-under or no premium on a sale: Chiesi paid $27.00 a share (about $1.9B) for KalVista, which had an approved, launched drug with $49M of 2025 sales, while Pharvaris already carries a $2.4B market value before any approval, so a bid at a similar multiple would offer little premium.",
-   "Patent term extension to about 2041 is the record's estimate and has not been granted; only the 23 Nov 2038 expiry is sourced."
+   "If the tablet is refused the model value is $6.92 a share, and $2.54 after costs.",
+   "At half the prevention sales the model value is $13.20, and $8.22 after costs.",
+   "Even with every approval certain the value is $21.48, and $16.19 after costs.",
+   "A sale of $175M of shares at half today's price would leave $12.98 after costs.",
+   "Chiesi paid $27.00 a share, about $1.9B, for KalVista with its pill already on sale; Pharvaris is valued above that before any approval."
   ],
-  "financing": "Cash was EUR 282.7M (about $309M at the 25 Nov rate) at 30 Sep 2026 with no borrowings; commitments of EUR 123M are mostly R&D contracts. Nine-month operating cash outflow was EUR 128.8M (about EUR 43M a quarter) and Q3 operating expenses were EUR 50.1M (about EUR 6M a quarter of it non-cash share-based pay), so cash lasts about 5.5 to 6.5 quarters from 30 Sep 2026 (roughly March to June 2028), inside the May 2026 prospectus wording of 'into the first half of 2028' but with launch costs still to come; the Q3 filing says only 'at least twelve months' (the standard going-concern test) and the Q3 release gave no runway. The next raise is likely in 2027 around the 23 Apr IR decision or the XR filing: $200M to $300M is 8% to 12% of basic shares at $34.06, and the $175M at-the-market agreement alone would be about 5.1M shares (7%); the nine-month share issuance in the Q3 statements (EUR 112.4M gross, EUR 7.2M costs) matches the May offering alone, which suggests no at-the-market sales through 30 Sep, though that note was only partly readable. Because the cash would fund costs already deducted from value, a raise near $34 is roughly neutral per share, while a 10% discount on $300M would cost about $0.5 a share.",
+  "financing": "Cash $313.8M at 30 Sep 2026, no debt. The company said in May that it lasts into the first half of 2028 and in November gave no date. On this record's schedule, with launch selling included, it runs out about the end of March 2028, before the tablet can be sold, and the low point is -$171M in the autumn of 2029. That is a raise of $175M. The at-the-market programme allows $175M.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "Charging corporate overhead of about $3 to $5 a share (non-drug-tied opex of about $150M a year for about three years, discounted) and the euro cash correction of about $0.16 takes the model's $39.12 to roughly $34 to $36, within about 5% of the $34.06 close, and a raise near the current price leaves that unchanged. With no hidden problem and a gap inside the uncertainty of the peak-sales inputs, the shares look fairly priced rather than mispriced."
+  "verdictReason": "The model gives $18.46 a share against $31.16 (-41%); $13.25 after costs, $10.52 under the stress test and $6.21 with both. No single approval closes the gap: with the tablet certain it is $20.32. The old record's $39.12 rested on half of all US patients on preventive treatment and on a patent extension not yet granted. The read would change with evidence that the tablet can win far more than a quarter of those patients, or that prevention itself is growing quickly."
  },
  "longTermAssets": {
   "grade": "Solid",
-  "anchorAsset": "Deucrictibant XR (once-daily oral prophylaxis of HAE attacks), with the IR capsule and acquired angioedema on the same molecule",
-  "reason": "CHAPTER-3 (n=85) cut attacks 83% versus placebo (95% CI 72% to 90%) in a once-daily pill and RAPIDe-3 was positive and published in The Lancet; the composition-of-matter patent runs to 23 Nov 2038 and Pharvaris keeps the economics apart from a low-to-medium single-digit royalty (rate from a 2021 filing). It falls short of Franchise because the drug is not first or proven best in either market (Ekterly and generic icatibant on demand; Takhzyro, Andembry, Dawnzera and Orladeyo in prophylaxis, with lonvo-z and navenibart arriving), its second leg is the same molecule, and the XR case rests on one 85-patient trial with 24-week exposure.",
+  "anchorAsset": "Deucrictibant, one molecule: a daily tablet for prevention, a capsule for attacks",
+  "reason": "The drug has won two controlled Phase 3 programmes in a lifelong disease, the compound patent runs to 23 Nov 2038 before any extension, and Pharvaris keeps all but a low to medium single-digit royalty. It falls short of Franchise because everything rests on one molecule that is not first in either use, the prevention case rests on one 85-person trial of 24 weeks, and a one-time treatment may shrink the market.",
   "exclusivityThrough": "2038",
   "threats": [
-   "Long-acting injectables and one-time gene editing (lonvo-z, FDA date 10 Mar 2027; navenibart pivotal data Q3 2027) shrink the pool of patients who prefer a daily pill.",
-   "Ekterly, now backed by Chiesi, and generic icatibant limit IR share and price, and better prophylaxis cuts the number of attacks that need on-demand treatment.",
-   "Chronic-dosing safety is thinly tested (FDA holds in 2022 to 2024 over rodent toxicology; grade 3 or 4 events in 4 of 55 on drug versus 0 of 30 on placebo), and a late safety signal or label restriction would hit the single molecule."
+   "One-time gene editing and twice-yearly injections take patients out of reach of a daily pill",
+   "Ekterly and generic icatibant hold down share and price for attacks, and better prevention means fewer attacks",
+   "A late safety finding would hit the one molecule"
   ],
   "checked": true
  },
- "_valueCaseDate": "2026-11-28",
+ "_valueCaseDate": "2026-12-23",
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
-  "annualUSDm": 115,
-  "annualBasis": "Q3 2026 operating expenses were EUR 50.1M = $57M a quarter = $228M a year (the record's account of the price); the record does not split G&A from research, but all research is deucrictibant, so I took $228M less the $112M a year the model already charges for development = about $115M of G&A, unallocated research and pre-launch selling. About $27M of the $228M is non-cash share pay (EUR 6M a quarter) but opex is rising with the commercial build (G&A up 79%), so the two roughly offset and 115 holds as a cash average; the record's own $150M looks high for today's run-rate but is about right once launch costs step up.",
-  "untilYear": 2030,
-  "untilBasis": "XR launch 2028.5 plus two years is 2030.5, but IR launches 2027.55 and my quarterly cash check turns cash-flow positive about 2029.6 to 2030.0, in line with the record's 'self-funding about 2030'.",
-  "raiseUSDm": 200,
-  "raiseBasis": "Cash $309M (25 Nov rate) carries about $195M a year of cash burn to roughly mid-2028 (guidance: into the first half of 2028); on a quarterly path to 2030.0 with $150M of modelled development, overhead stepping from $115M to $135M-$150M at the IR launch, and IR/XR margins at the model's 40/60/80% launch steps, cash bottoms at about -$100M to -$145M in 2029, and adding about one quarter of burn (~$55M) as a floor gives about $200M. That is the low end of the record's $200M-$300M next raise (5.9M shares, about 8% of basic at $34.06); an earlier estimate of $150M was below it.",
-  "_checkNote": "Annual cost (115) and self-funding year (2030.0) hold up against the record; the raise was too low because it kept overhead flat at $115M after the IR launch and used a thin cash floor, so I lifted it from $150M to $200M, the low end of the record's $200M-$300M and consistent with the runway guidance."
+  "annualUSDm": 147,
+  "annualBasis": "The rule for a company with no product sales, at the Q3 2026 rate and 1.0678 dollars to the euro. General and administrative cost EUR 17.7M a quarter = $75.4M a year; it includes the build-up of the commercial team (it was EUR 9.8M a year earlier). Research staff EUR 11.3M and other research EUR 3.8M a quarter = $64.5M a year: all of it serves deucrictibant, but it is a standing cost that the drug lines do not carry. The lines carry only the outside costs reported by programme. Plus $25M for hiring and launch stock before the capsule is sold (my estimate), about $7M a year over 3.6 years. Total $147M. Stock compensation ($29.1M a year) is in. Selling after launch is left to the drugs' margins. The old record charged $115M and had found no split of the costs; the filings give one.",
+  "untilYear": 2030.5,
+  "untilBasis": "Two years after the modelled launch of the prevention tablet (2028.5), the drug that carries the most value: 2030.5, 3.6 years from the valuation date. The old record stopped at 2030. A year longer gives $12.14 after costs.",
+  "raiseUSDm": 175,
+  "raiseBasis": "The low point of a quarterly cash schedule from 30 Sep 2026 to mid-2030, on the path where all three uses are approved. In: $313.8M of cash and $274M of gross profit on the model's sales. Out: $416M of overhead and shared research without stock compensation; $25M of launch build-up; $135M of selling after launch on top of the team already in today's costs ($45M a year, my estimate; KalVista's selling and administrative cost was $44.7M in the single quarter to July 2025, the month its pill was launched, a search extract); $133M of development and licence milestones. Cash runs out about the end of March 2028, inside the company's \"into the first half of 2028\", and the low point is -$171M at the end of September 2029. Rounded: $175M, about 9.5M new shares at $18.46 (13% more), the lower of the price and the model value. No cushion is added.",
+  "_checkNote": "Checked on 23 Dec 2026; nothing changed. The yearly figure was rebuilt from the third-quarter cost lines, which an independent checker confirmed at the source: general and administrative cost EUR 17.66M, research staff EUR 11.3M and other shared research EUR 3.8M a quarter, EUR 131.0M a year, $75.4M and $64.5M at 1.0678 dollars to the euro, plus the writer's $25M launch top-up spread over 3.6 years. The outside costs of the three uses (EUR 5.8M, 7.9M and 3.6M a quarter) are out because the drug lines carry them; with them the five research lines add to the EUR 32.4M reported, so nothing is in twice or missing. Stock compensation is in the yearly figure and out of the cash schedule. The end year follows the rule: the tablet, the line with the most value, is launched in 2028.5. The cash schedule was run again: cash lasts to about the end of March 2028, inside the company's \"into the first half of 2028\", and the low point is -$171M, with no cushion. Two limits. The costs are converted at today's euro rate although part of them is paid in dollars: at the cash's currency mix the yearly figure is about $152M and the value after costs $13.07. Selling after launch above the $45M a year assumed would deepen the low point (-$313M at the rate KalVista's launch quarter implies, a search extract) without changing the yearly charge; with a raise of $300M the value after costs is $13.64."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
-  "grade": "Strong signal",
+  "grade": "Proven in a controlled trial",
   "assetId": "deucrictibant-xr-hae-prophylaxis",
   "drug": "deucrictibant",
   "indication": "Prophylaxis of hereditary angioedema (HAE) attacks, ages 12 and older",
-  "evidence": "CHAPTER-3 (NCT06669754): randomized 2:1, double-blind, n=85 (55 deucrictibant XR 40 mg daily, 30 placebo), 24 weeks, HAE ages 12 and older; monthly attack rate fell 83% versus placebo (95% CI 72% to 90%, p<0.0001), with moderate-to-severe attacks down 77% and 45% of patients attack-free; Phase 2 CHAPTER-1 (n=34) gave 84.5%.",
-  "vsStandard": "83% is close to the injectable prophylaxis results the record cites (81% to 87%, not re-checked from primary sources) and far above the only approved oral, Orladeyo, at about 44% (1.31 versus 2.35 attacks a month in APeX-2); there are no head-to-head data, so this is a cross-trial comparison.",
-  "mechanism": "Validated in HAE: icatibant is an approved bradykinin B2 antagonist for HAE attacks (generic, the on-demand standard), and Takhzyro, Andembry, Dawnzera and Orladeyo are approved HAE prophylactics; the record names no approved B2 antagonist for prophylaxis, so B2 blockade is proven for attacks and, for prophylaxis, rests on this trial.",
-  "path": "The XR prophylaxis NDA is not filed: it is guided for H1 2027 on CHAPTER-3, CHAPTER-4 and CREAATE part 1 (not yet read out), and the record shows only an FDA-accepted endpoint, not an FDA agreement on the package. The IR NDA for the same molecule (a different use, on-demand) was accepted 6 Jul 2026 with an action date of 23 Apr 2027; orphan designations are held in the US, EU and Switzerland.",
-  "risk": "The FDA could ask for more long-term safety data on one 85-patient trial with 55 on drug for 24 weeks, grade 3 or 4 events in 4 of 55 on drug versus 0 of 30 on placebo, and a 2022 to 2024 clinical hold over rodent toxicology, delaying approval of a single-molecule company.",
+  "evidence": "CHAPTER-3 (NCT06669754), 85 people, double-blind against placebo, 24 weeks: 0.35 against 2.06 attacks per four weeks, 83% lower (95% CI 72% to 90%, p<0.0001); 45% had no attack. Phase 2 (34 people) gave 84.5%.",
+  "vsStandard": "Close to the 81% to 87% reported for the injections and lonvo-z, and well above the 44% on Orladeyo's label, the only approved pill. No head-to-head trial exists.",
+  "mechanism": "Blocks the receptor through which bradykinin causes swelling. Icatibant, an injection for attacks, works on the same receptor; no drug of this kind is approved for prevention.",
+  "path": "US filing planned for the first half of 2027 on CHAPTER-3, CHAPTER-4 and part 1 of CREAATE, which has not read out; decision about February to June 2028. The capsule for attacks has an FDA date of 23 Apr 2027.",
+  "risk": "The FDA asks for more long-term safety data: 55 people took the drug in the controlled part, and the programme was on hold until January 2024 over a rodent finding.",
   "provesIt": {
-   "event": "US NDA submission for XR prophylaxis, guided for H1 2027 (window ends 30 Jun 2027), with no new study requested; that would lift the grade to proven. A new study request, or a problem in the 23 Apr 2027 FDA decision on IR, would lower it.",
-   "date": "2027-04-01"
+   "event": "US filing for prevention with no new study asked for (guided for the first half of 2027), then the FDA decision (my estimate: February to June 2028)",
+   "date": "2027-06-30"
   },
-  "_checkNote": "Downgraded from \"Proven in a controlled trial\" because that grade needs a filed package or a filing guided with the regulator's agreement. The XR prophylaxis NDA is not filed, the record shows only an FDA-accepted endpoint and no agreed package, and part of that package (CREAATE part 1) has not yet read out. The trial results (83%, n=85, p<0.0001) check out against the record, and I reworded the mechanism text to drop a claim the record does not state (no approved B2 antagonist for prophylaxis)."
+  "_checkNote": "Changed on 23 Dec 2026 from Strong signal. The Method tab's Proven needs a randomised, controlled trial that met its primary endpoint with a meaningful effect and on which the filing rests. CHAPTER-3 is double-blind and placebo-controlled, cut attacks by 83% (p<0.0001), repeats the randomised Phase 2, and the planned filing rests on it. The check of 29 Nov 2026 had asked for a filed package; the tracker's reviewed records of argenx (empasiprubart), Genmab (Rina-S) and Disc Medicine (bitopertin) carry Proven before a filing. The risk is unchanged: the FDA may ask for more long-term safety data."
  },
  "gapCase": {
   "date": "2026-11-29",
@@ -744,7 +820,7 @@
   "dilutionPct": 8,
   "resolved12Pct": 30,
   "resolved24Pct": 40,
-  "newsSince": "None found. The company news page on StockTitan (opened 29 Nov 2026) has nothing after 12 Nov 2026 (the Q3 results and ACAAI data), and the dates (23 Apr 2027 FDA decision, H1 2027 XR filing, Q1 2027 CREAATE part 1, 10 Mar 2027 lonvo-z) are unchanged. EDGAR was not read directly for filings after 25 Nov, so a late filing could be missed.",
+  "newsSince": "Full review, 23 Dec 2026: the model value moved from $39.12 to $18.46 a share and the value after costs from $34.78 to $13.25; the figures in this case predate the review. None found. The company news page on StockTitan (opened 29 Nov 2026) has nothing after 12 Nov 2026 (the Q3 results and ACAAI data), and the dates (23 Apr 2027 FDA decision, H1 2027 XR filing, Q1 2027 CREAATE part 1, 10 Mar 2027 lonvo-z) are unchanged. EDGAR was not read directly for filings after 25 Nov, so a late filing could be missed.",
   "objection": "After the costs the model leaves out, the value is about $34.6 against a $34.06 price, so only about $0.5 a share (1.5%) is left, which is smaller than the uncertainty in peak sales or the 12% discount rate. The one event that moves value most (XR approval, 63% of the drug value) is about 18 months away on an unfiled NDA and tests approval, which the Street already assumes, not the $1.1B peak, while lonvo-z and BioCryst's navenibart readout (Q3 2027) can only cut that peak.",
   "sources": [
    {

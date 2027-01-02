@@ -5,207 +5,195 @@
  "hq": "Cambridge, Massachusetts",
  "website": "https://apnimed.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. The EDGAR 8-K list runs through 2026-11-23 (items 1.01/5.02, 2.02, 4.02, 2.02, 5.03) and the Q3 10-Q cover shows no deal. IPO priced at $16.00 on 2026-07-30, shares began trading 2026-07-31, closed 2026-08-03 (13.8M shares including the full over-allotment).",
+ "statusNote": "Independent. No acquisition, merger or tender offer was found to 22 Dec 2026. The shares were sold at $16.00 in the IPO priced on 30 Jul 2026 (13.8M shares with the full over-allotment). The largest holders named in ownership filings are two venture funds at about 17% each and Shionogi at 7.1% (seen on an aggregator, not opened).",
  "profile": "clinical_stage",
  "oneLiner": "Apnimed is a single-asset company with a filed once-daily oral pill for obstructive sleep apnea (AD109, proposed brand Oxnimbi) that has an FDA decision due 28 February 2027.",
- "whyOnList": "The stock closed at $15.57 on 2026-11-25, 3% below its $16.00 IPO price and 56% below its $35.29 high, for an enterprise value of about $346M against a filed drug with two positive Phase 3 trials. The FDA decision on 28 Feb 2027 and the first sales prints in H2 2027 decide whether the discount to model value is warranted.",
+ "whyOnList": "One filed drug, a nightly pill for sleep apnea, with an FDA decision due by 28 Feb 2027. At $19.75 (21 Dec 2026 close) the market value is $822.2M. Add $52.0M of debt and take off $351.8M of cash and the market pays $522.4M for the drug ($663M on diluted shares). The model gives it $581.4M, or $18.27 a share with the cash (-7%), and $12.54 after overhead, launch costs and a $150M share sale (-37%).",
  "therapeuticAreas": [
   "Sleep apnea",
   "Respiratory",
   "Sleep medicine"
  ],
  "market": {
-  "price": 15.57,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 648.2,
+  "price": 19.75,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 822.2,
   "sharesBasicM": 41.631,
-  "sharesDilutedM": 47.9,
-  "sharesNote": "Basic: 41,630,779 common shares at 2026-11-10 (10-Q cover; one class after the IPO conversion). Diluted adds 0.10M lender warrants (100,163 shares, nominal strike) and about 6.2M net shares from options by the treasury method at $15.57. Options at 9/30/2026: 10,914,655 outstanding at a $7.24 weighted-average strike, of which 6,233,447 are exercisable at $3.85 (10-Q equity note). Treasury method on the exercisable block gives about 4.7M net shares; the 4.68M unvested options (implied average strike about $11.75) add about 1.5M after excluding an estimated 1.6M recent grants near $19 that are out of the money. The split is my estimate; treating all options at the average strike gives 5.8M. 331,000 inducement options granted 2026-11-02 at $15.40 add almost nothing. No RSUs disclosed, no pre-funded warrants, no convertibles (notes converted at the IPO). Additional lender warrants are due if HCR Tranches B or C fund (not counted). No financing since 9/30, so cash needs no adjustment.",
+  "sharesDilutedM": 48.76,
+  "sharesNote": "Basic: 41,630,779 shares at 10 Nov 2026 (10-Q cover). Diluted 48.76M by the treasury-stock method at $19.75: 10,914,655 options at an average $7.24 add 6.91M net shares; 100,163 lender warrants at a nominal price add 0.10M; 331,000 options granted on 2 Nov at $15.40 add 0.07M; 409,000 granted on 1 Dec add 0.04M if they carry that day's close of $17.61 (the release gives no price). Another 481,300 at $22.54 are above the share price and add nothing. The first record had 47.9M, worked out at $15.57. No preferred stock, convertible notes, restricted units or pre-funded warrants are outstanding. More lender warrants are due if the later loan tranches are drawn; they are not counted.",
   "cashUSDm": 351.8,
   "cashDate": "2026-09-30",
-  "debtUSDm": 50,
-  "debtNote": "Tranche A term loan from HealthCare Royalty (HCR) funds, $50.0M face advanced 2026-04-02, three-month SOFR plus 5.75%, matures 2031-04-02, carried at fair value $39.1M. Interest can be paid in kind until 2027-04-02 (adds 0.75% to the rate), so principal may grow; a 4.0% final payment premium applies on repayment. Excludes the $10.3M revenue-interest liability (carrying value), which is modelled as a deduction in the margin. Tranche B ($50M, after FDA authorization with an OSA indication, needs lender agreement) and Tranche C ($50M, needs trailing-twelve-month net sales of at least $175M by 2028-06-30) are undrawn. $20M minimum cash covenant.",
+  "cashNote": "Cash and equivalents of $351.826M at 30 Sep 2026 (10-Q), IPO money included. $0.5M of restricted cash is left out. No financing since was found, so nothing is added; cash used since is not deducted, as in every record. The loan requires $20.0M of cash to be kept at all times.",
+  "debtUSDm": 52,
+  "debtNote": "$50.0M of face value plus the fixed 4.0% final payment ($2.0M): the first tranche of the HealthCare Royalty loan, drawn 2 Apr 2026, due 2 Apr 2031, at three-month SOFR plus 5.75%. It is carried at a fair value of $39.1M. Interest may be added to the loan until 2 Apr 2027; whether the company does so was not found. Two more tranches of $50.0M (after approval; and at $175.0M of trailing sales by 30 Jun 2028) both need the lenders' agreement, so they are not committed money and are not counted. The lender's share of sales (carried at $10.3M) is taken in the margin. Left out: a $0.7M office lease.",
   "quarterlyOpexUSDm": 34.7,
-  "runwayGuidance": "Cash of $351.8M is expected to fund the potential U.S. launch of Oxnimbi and operations into the second quarter of 2028 (Q3 2026 press release, 2026-11-16).",
+  "runwayGuidance": "Cash \"expected to fund the potential U.S. launch of Oxnimbi and operations into the second quarter of 2028\" (Q3 2026 release, 16 Nov 2026). Whether that counts any sales or the second loan tranche is not stated.",
   "ltmRevenueUSDm": 108.8,
   "consensusPriceTargetUSD": 50,
-  "analystRatingSummary": "4 Buy ratings (stockanalysis.com labels the consensus Strong Buy), 0 Hold, 0 Sell; mean target $50 across 3 published targets: BofA $40 (cut from $41 on 2026-11-18), LifeSci $50, Cantor $60; Evercore has no listed target. Per stockanalysis.com, Nov 2026."
+  "analystRatingSummary": "Stock Analysis, November 2026 (secondary source, not refreshed): four Buy ratings; mean target $50 from three published targets of $40, $50 and $60. Revenue so far is service and licence income from the Shionogi venture, now sold: $99.4M in nine months of 2026, of which $81.3M is a non-cash catch-up. It will not recur, and the $108.8M for twelve months rests on a fourth quarter of 2025 that could not be confirmed. No product has been sold."
  },
  "otherAssetsUSDm": 9.8,
- "otherAssetsNote": "Carrying value (fair value, probability-weighted) of the contingent $50M Shionogi payment from the April 2026 sale of the Shionogi-Apnimed Sleep Science (SASS) stake. It is due on the earlier of the first subject enrolling in a second sulthiame clinical trial sponsored by Shionogi, SASS or their licensees, or FDA acceptance of a sulthiame NDA by an earnout party. Earnout royalties (mid to low single digit percent of net sales of certain SASS products) are carried at $0.",
+ "otherAssetsNote": "$9.8M: the balance-sheet value of a $50.0M payment that Shionogi owes when the first patient joins a second sulthiame trial, or when the FDA accepts a sulthiame application, whichever is first (10-Q). The filed value is already weighted for odds and time. The registry shows no second sulthiame trial in sleep apnea, but Shionogi has registered a small Phase 1 sulthiame study in people with kidney impairment (NCT07857837, 30 people, listed as not yet recruiting). The filed trigger names no phase or disease, so that study might count; no filing says that it does or that the payment is due. Paid in full, it would add about $0.82 a share before tax. The sales-based earnouts are carried at zero and are not counted. Tax losses are not valued and their size was not found; the engine taxes profit at 21%, and the company's own effective rate was not found.",
  "thesis": {
   "bull": [
-   "FDA approves Oxnimbi by 28 Feb 2027 on two placebo-controlled Phase 3 trials (1,306 patients) that each hit the primary AHI (apnea-hypopnea index) endpoint (p=0.001 and p<0.001), with no deaths and fewer serious adverse events on drug than placebo in both trials.",
-   "A once-daily oral option reaches U.S. patients who refuse or fail CPAP (continuous positive airway pressure) and sit outside the Zepbound label (moderate-to-severe OSA with obesity); the trials enrolled mild to severe OSA and the NDA seeks an adult OSA label.",
-   "Launch is funded: $351.8M cash plus a $50M loan tranche on approval, with guided runway into Q2 2028 and an EVERSANA commercial services agreement signed 2026-11-17.",
-   "Early prescription and persistence data in H2 2027 show adherence better than the dry mouth and insomnia rates imply, which would support a $1B+ peak sales case.",
-   "The stock trades below its IPO price and below the $40-$60 analyst targets, so an approval clears a low bar."
+   "Two placebo-controlled Phase 3 trials, 1,299 patients together, met the same main goal with almost the same result: about four fewer breathing events an hour (p=0.001 and p<0.001).",
+   "It would be the first pill made for sleep apnea in people who refuse or cannot stand a breathing machine, including mild disease and people without obesity, whom Zepbound's label leaves out.",
+   "About 10.5 million Americans are diagnosed and untreated (company figure).",
+   "Two issued Apnimed patents run to about 2040 and 2042 on a search site's estimates.",
+   "Cash of $351.8M covers the decision and the first year of a launch."
   ],
   "bear": [
-   "A complete response letter or narrow label: the effect is small in absolute terms (placebo-corrected AHI about -4 events/hour on a median baseline of 19.6), commercial manufacturing methods are still being validated per the colleague's reading of the NDA disclosures (unverified in the filings I could open), and PROMIS-Fatigue did not differ from placebo in SynAIRgy.",
-   "Tolerability limits uptake: dry mouth in 35-40% of patients, insomnia, nausea and urinary hesitation, and a published SynAIRgy abstract reporting 21.2% vs 3.1% adverse-event discontinuation, for a pill taken every night.",
-   "Payers and doctors prefer CPAP, Inspire nerve stimulation and Zepbound, and several incretin drugs are in Phase 3 for OSA, so launch sales could undershoot; step edits are likely.",
-   "Governance and financing overhang: a Q2 restatement (classification of the SASS gain, no net income effect) with a disclosed material weakness, an IPO lock-up expiring about 26 Jan 2027 on roughly 28M shares, and a probable equity raise after approval.",
-   "One drug, one indication: an FDA delay or CRL leaves $350M of cash and no second asset."
+   "The FDA told the company, at the meeting before filing, that it had concerns about whether the main result is meaningful to patients, and it has raised questions about the application since.",
+   "One patient in four stopped because of side effects (25.0% against 6.7% on placebo), and in one trial only 65.7% were still on the pill at six months.",
+   "Lilly's weight-loss pill Foundayo cut breathing events by 13.2 an hour against placebo in heavier patients and sells for $149 to $349 a month to people who pay themselves.",
+   "Management puts the price below about $1,000 a month and agrees that half could go in discounts at first.",
+   "Even with approval certain the model gives $23.81 a share, and $17.47 after costs."
   ],
-  "keyDebate": "Does a roughly 4 events-per-hour placebo-corrected AHI benefit, with heavy dry-mouth and insomnia rates, win real prescriptions at an assumed $10,000 net a year against CPAP, nerve stimulation and GLP-1 drugs?"
+  "keyDebate": "How many people will still be taking, and paying for, this pill a year after they start? The model takes about 150,000 paid patient-years at $5,000 net, $750M at peak. The share price needs about $850M at the same odds, or $1,200M once costs are counted. Neither the price nor real-life use can be known before the launch in 2027."
  },
  "catalysts": [
   {
-   "date": "2026-12-01",
-   "windowEnd": "2026-12-01",
-   "dateLabel": "1 Dec 2026, 3:50 pm ET",
-   "certainty": "fixed",
-   "event": "Fireside chat at the 9th Annual Evercore Healthcare Conference (Coral Gables, Florida, 30 Nov to 2 Dec). Management commentary on launch readiness and financing.",
-   "assetId": "",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 50,
-   "winLooksLike": "Management reaffirms the 28 Feb 2027 PDUFA date and Q2 2028 runway with no new disclosures of FDA issues.",
-   "sourceUrl": "https://www.stocktitan.net/news/APMD/apnimed-to-participate-in-the-9th-annual-evercore-healthcare-tvpkarc18x2i.html"
-  },
-  {
    "date": "2027-01-26",
    "windowEnd": "2027-01-26",
-   "dateLabel": "~26 Jan 2027",
+   "dateLabel": "About 26 Jan 2027 (180 days from the IPO; estimate)",
    "certainty": "estimated",
-   "event": "IPO lock-up expiry: the S-1/A says holders cannot sell for 180 days after the prospectus date without consent from BofA, Evercore and Cantor, who can release early. 180 days from the 2026-07-30 pricing is 2027-01-26 (my arithmetic). About 27.8M shares (41.6M outstanding less 13.8M IPO shares) are pre-IPO holdings, about two thirds of the count; assumes all signed.",
+   "event": "IPO lock-up ends. About 27.8M shares, two thirds of the total, were held before the IPO. The 180-day term was read for the first record and could not be opened again",
    "assetId": "",
    "type": "Other",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "Stock absorbs the unlock without a new low below $13.88.",
+   "winLooksLike": "The shares absorb the new supply without a sharp fall.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526316811/apni-20260727.htm"
   },
   {
    "date": "2027-02-28",
    "windowEnd": "2027-02-28",
-   "dateLabel": "28 Feb 2027 (PDUFA)",
+   "dateLabel": "28 Feb 2027 (FDA goal date; a Sunday)",
    "certainty": "fixed",
-   "event": "FDA decision on the Oxnimbi (AD109) NDA for adults with obstructive sleep apnea. The date is a Sunday, so action may come on Friday 26 Feb.",
+   "event": "FDA decision on Oxnimbi (AD109) for adults with obstructive sleep apnea",
    "assetId": "ad109-obstructive-sleep-apnea",
    "type": "FDA decision",
    "importance": "high",
-   "posPct": 80,
-   "winLooksLike": "Approval on time for adults with mild, moderate and severe OSA, no boxed warning specific to sleep apnea use and no REMS (risk evaluation and mitigation strategy).",
-   "sourceUrl": "https://www.biospace.com/press-releases/apnimed-announces-fda-acceptance-of-new-drug-application-for-ad109-an-investigational-oral-pill-to-treat-adults-with-obstructive-sleep-apnea-osa"
+   "posPct": 70,
+   "winLooksLike": "Approval for adults with mild, moderate and severe disease, with no limit by severity and no restricted distribution.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm"
   },
   {
    "date": "2027-03-15",
-   "windowEnd": "2027-04-30",
-   "dateLabel": "Q1-Q2 2027 (est.)",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "From approval; the window is an estimate",
    "certainty": "estimated",
-   "event": "Post-approval financing: draw of the $50M HCR Tranche B (needs lender agreement after FDA authorization) and a probable follow-on equity offering to fund launch beyond Q2 2028.",
+   "event": "Second $50.0M loan tranche: it can be drawn once the FDA approves Oxnimbi, if the lenders agree. The company has given no date for a share sale; this record counts one of $150M by 2029.4",
    "assetId": "",
    "type": "Other",
    "importance": "medium",
-   "posPct": 70,
-   "winLooksLike": "Raise priced above $20 per share, or no equity needed beyond Tranche B.",
+   "posPct": 50,
+   "winLooksLike": "The tranche is drawn, so that fewer new shares are needed.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R25.htm"
   },
   {
    "date": "2027-03-25",
    "windowEnd": "2027-03-31",
-   "dateLabel": "Late Mar 2027 (est.)",
+   "dateLabel": "Late March 2027 (estimate)",
    "certainty": "estimated",
-   "event": "FY2026 results and Form 10-K, the first post-decision update on launch timing, pricing plans and patents; the EVERSANA agreement and a retirement agreement are to be filed as exhibits to it.",
+   "event": "First annual report (10-K): the EVERSANA contract is to be filed with it, and it should give the company's own patent dates",
    "assetId": "ad109-obstructive-sleep-apnea",
    "type": "Commercial update",
    "importance": "low",
    "posPct": 60,
-   "winLooksLike": "Clear launch date and a remediation plan that closes the disclosed material weakness.",
+   "winLooksLike": "Patent dates of 2040 or later, and launch costs in line with cash into the second quarter of 2028.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526472366/apmd-20261117.htm"
   },
   {
-   "date": "2027-05-13",
-   "windowEnd": "2027-05-31",
-   "dateLabel": "May 2027 (est.)",
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "April 2027 (registry); data later",
    "certainty": "estimated",
-   "event": "Q1 2027 results: launch readiness, payer contracting and cash against the Q2 2028 runway guide.",
+   "event": "Rival: IHL-42X (Incannex, a pill) Phase 2 dose study in sleep apnea reaches primary completion",
    "assetId": "ad109-obstructive-sleep-apnea",
-   "type": "Commercial update",
+   "type": "Competitor readout",
    "importance": "low",
-   "posPct": 55,
-   "winLooksLike": "Quarterly cash use at or below $50M and launch on track.",
-   "sourceUrl": "https://www.stocktitan.net/news/APMD/apnimed-reports-third-quarter-2026-financial-results-and-provides-tmgd3kqwkj0q.html"
+   "posPct": 35,
+   "winLooksLike": "For Apnimed, a weak result.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07635563"
   },
   {
    "date": "2027-05-31",
    "windowEnd": "2027-06-30",
-   "dateLabel": "Q2 2027 (est.)",
+   "dateLabel": "Second quarter of 2027 if approved (company is preparing for it, not guided)",
    "certainty": "estimated",
-   "event": "U.S. commercial launch of Oxnimbi, if approved (PDUFA date plus about one quarter; no launch date guided by the company). EVERSANA services agreement signed 2026-11-17.",
+   "event": "US launch of Oxnimbi, and its price. About 150 sales staff are to be hired after approval",
    "assetId": "ad109-obstructive-sleep-apnea",
    "type": "Launch",
-   "importance": "medium",
-   "posPct": 80,
-   "winLooksLike": "Product in pharmacies within 90 days of approval with broad commercial payer coverage by launch.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526472366/apmd-20261117.htm"
-  },
-  {
-   "date": "2027-08-12",
-   "windowEnd": "2027-09-15",
-   "dateLabel": "Aug 2027 (est.)",
-   "certainty": "estimated",
-   "event": "Q2 2027 results: first reported Oxnimbi net sales and prescription counts (a partial quarter at most).",
-   "assetId": "ad109-obstructive-sleep-apnea",
-   "type": "Commercial update",
    "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "First net sales reported with rising weekly prescriptions and early refill persistence; consensus revenue for all of 2027 is only about $22M (stockanalysis.com, unclear year label).",
-   "sourceUrl": "https://www.stocktitan.net/news/APMD/apnimed-reports-third-quarter-2026-financial-results-and-provides-tmgd3kqwkj0q.html"
+   "posPct": 70,
+   "winLooksLike": "A list price near $1,000 a month with early insurer cover.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/apnimed-at-evercore-isi-healthconx-eyeing-a-broad-sleep-apnea-launch-93CH-5059890"
   },
   {
-   "date": "2027-11-12",
-   "windowEnd": "2027-12-15",
-   "dateLabel": "Nov 2027 (est.)",
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "No date given (placeholder window)",
    "certainty": "estimated",
-   "event": "Q3 2027 results: first full quarter of Oxnimbi sales, payer coverage update and cash burn versus the Q2 2028 runway guide.",
-   "assetId": "ad109-obstructive-sleep-apnea",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "Quarterly net sales above $10M with 3-month persistence above 60%.",
-   "sourceUrl": "https://www.stocktitan.net/news/APMD/apnimed-reports-third-quarter-2026-financial-results-and-provides-tmgd3kqwkj0q.html"
-  },
-  {
-   "date": "2027-12-31",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "Timing not disclosed (est.)",
-   "certainty": "estimated",
-   "event": "Possible Shionogi $50M contingent payment, due on the earlier of the first subject enrolling in a second sulthiame trial sponsored by Shionogi/SASS or FDA acceptance of a sulthiame NDA. Timing is controlled by Shionogi; ClinicalTrials.gov shows only one completed sulthiame Phase 2 (Desitin, NCT05236842) and no second trial.",
+   "event": "Possible $50.0M payment from Shionogi, due when the first person joins a second sulthiame trial or the FDA accepts a sulthiame application. A Phase 1 study in kidney impairment is registered; whether it counts is not known",
    "assetId": "",
    "type": "Other",
    "importance": "low",
-   "posPct": 35,
-   "winLooksLike": "Payment of $50M cash (about 8% of market cap) received.",
+   "posPct": 25,
+   "winLooksLike": "Apnimed reports the $50.0M as due or received.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R13.htm"
   },
   {
-   "date": "2028-03-25",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "Late Mar 2028 (est.)",
+   "date": "2027-08-12",
+   "windowEnd": "2027-08-16",
+   "dateLabel": "August 2027 (estimate)",
    "certainty": "estimated",
-   "event": "FY2027 results and 10-K: first full-year Oxnimbi sales, financing plan ahead of the Q2 2028 runway end and progress toward the HCR Tranche C test (trailing-twelve-month net sales of $175M by 2028-06-30).",
+   "event": "Second-quarter 2027 results: first sales and prescriptions, a few weeks at most",
    "assetId": "ad109-obstructive-sleep-apnea",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "Quarterly sales run-rate above $75M and a funded plan to profitability.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R25.htm"
+   "winLooksLike": "Sales on course for the $30M to $40M that the finance chief gave on 1 Dec 2026 as a ballpark of what analysts expect for 2027.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/apnimed-at-evercore-isi-healthconx-eyeing-a-broad-sleep-apnea-launch-93CH-5059890"
   },
   {
-   "date": "2028-05-14",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "May 2028 (est.)",
+   "date": "2027-08-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "August 2027 (registry); data later",
    "certainty": "estimated",
-   "event": "Q1 2028 results: run-rate sales about one year after launch, and the cash position against the Q2 2028 runway end.",
+   "event": "Rival: maridebart cafraglutide (Amgen, monthly injection) Phase 3 in sleep apnea reaches primary completion",
+   "assetId": "ad109-obstructive-sleep-apnea",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "For Apnimed, an effect limited to heavier patients.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07226765"
+  },
+  {
+   "date": "2027-11-12",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "November 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "Third-quarter 2027 results: first full quarter of sales, and the first look at refills",
    "assetId": "ad109-obstructive-sleep-apnea",
    "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 50,
-   "winLooksLike": "Annualised sales run-rate above $100M and a funded plan to profitability.",
-   "sourceUrl": "https://www.stocktitan.net/news/APMD/apnimed-reports-third-quarter-2026-financial-results-and-provides-tmgd3kqwkj0q.html"
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Most patients refilling after three months, and net sales above $10M in the quarter.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/apnimed-at-evercore-isi-healthconx-eyeing-a-broad-sleep-apnea-launch-93CH-5059890"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "30 Jun 2028 (loan test)",
+   "certainty": "fixed",
+   "event": "Test for the third loan tranche: $175.0M of sales in the twelve months before",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "low",
+   "posPct": 10,
+   "winLooksLike": "The test is met; this record models far less by then.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R25.htm"
   }
  ],
  "assets": [
@@ -217,275 +205,364 @@
    "indication": "Obstructive sleep apnea (OSA) in adults, mild, moderate and severe",
    "modality": "small molecule",
    "target": "Norepinephrine transporter (atomoxetine) plus muscarinic receptors (aroxybutynin, the R-enantiomer of oxybutynin)",
-   "mechanism": "Atomoxetine raises norepinephrine and aroxybutynin blocks muscarinic signalling, which together keep upper-airway dilator muscles active during sleep.",
+   "mechanism": "Atomoxetine raises norepinephrine and aroxybutynin blocks muscarinic signals. Together they keep the muscles that hold the throat open working during sleep.",
    "stage": "Filed",
-   "stageDetail": "NDA filed under Section 505(b)(2) and accepted (announced 2026-07-14) for aroxybutynin 2.3 mg / atomoxetine 75 mg; PDUFA goal date 2027-02-28 (a Sunday); the Q3 10-Q (2026-11-16) says it remains under review. Review type is not stated; the date fits a standard 10-month review from an inferred late-April 2026 submission.",
-   "designations": "Fast Track (May 2022, per prospectus). No priority review or advisory committee disclosed.",
-   "rights": "Apnimed owns AD109 and, on the filings I could read, holds worldwide rights, in-licensed from Brigham and Women's Hospital (BWH) under a 2020 amended and restated patent license (royalty rate not disclosed in the text I opened). Shionogi bought the SASS joint venture stake in April 2026 for $100M upfront; the S-1/A says exclusive licences to JV compounds became non-exclusive, royalty-free licences and that a five-year worldwide non-compete covers JV-compound products for sleep disorders (which party is bound and any reach into AD109 ex-U.S. are unverified). Apnimed plans a U.S. launch with EVERSANA.",
+   "stageDetail": "Application submitted in April 2026 under Section 505(b)(2) and accepted in July 2026. FDA goal date 28 Feb 2027, which fits a standard ten-month review. \"Under review\" as of 16 Nov 2026; on 1 Dec management said that it does not expect an advisory committee but has prepared for one (third-party transcript).",
+   "designations": "Fast Track (May 2022). No priority review found.",
+   "rights": "Exclusive licence from Brigham and Women's Hospital (2018, restated 2020, amended 2023), plus Apnimed's own patents. Owed: a low single-digit percentage of net sales, up to $8.6M of milestones across three products, and a low double-digit share of any sublicence income. No Shionogi right over the drug was found: it was left out of the venture licence, and the negotiation right ended in April 2026. Shionogi does hold a co-exclusive licence to intellectual property on atomoxetine under the sulthiame agreement (April 2025); its field could not be read. No partner outside the US and no filing plan there was found.",
    "econType": "owned",
    "netMarginPct": 40,
-   "econNote": "Start at 50 for a large-salesforce specialty/primary-care drug; minus 7 for the outsourced commercial model (EVERSANA fees, which can rise from 2028) and heavy DTC and PCP promotion at a lower peak; minus 2 for the BWH royalty (assumed low single digit, rate unverified); minus 0.5 for the HCR revenue interest (low single digit % to $200M, under 1% from $200M to $500M, about 0.5% blended on $1.2B). 50-7-2-0.5 = 40.5, rounded to 40. U.S. end-market sales only.",
-   "peakSalesUSDm": 1200,
-   "peakSalesBasis": "BofA initiation (2026-08-25, Buy, $41 target) estimates about $2.0B U.S. peak, unrisked. I cut 40% (was 25%) for the small absolute effect (about -4 AHI events/hour), dry mouth in 35-40%, a published adverse-event discontinuation rate of 21.2% vs 3.1% in SynAIRgy, no fatigue benefit in SynAIRgy and likely payer step edits. Cross-check: about 120,000 patients at an assumed $10,000 net a year (no price disclosed). U.S. only; no ex-U.S. sales included.",
+   "econNote": "My estimate; no cost of goods or launch budget is public. At $750M of sales: 100 less 8 for making and shipping, 3 for the hospital's royalty (low single digit in the 10-Q; 3 is my reading), 1 for the lender's share of sales (a low single-digit percentage on the first $200M a year and under 1% on the next $300M, for up to ten years; about $6M), 37 for selling, consumer advertising, patient support and EVERSANA's fees (about $278M a year), 5 for overhead tied to the product and 6 for medical affairs, safety and research = 40. The tracker uses 39% to 47% for other pills sold by large field forces (its Mineralys, Phathom and Axsome records). At 48%, close to what the owner's separate valuation implies at these sales: $20.86 a share; at 30%: $15.04. The hospital's milestones are in the development cost, not here.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate, US only: patients who stay on, times a net price. Price: none is set, but on 1 Dec 2026 the finance chief said that it would sit below the specialty level, about $1,000 a month, and that half could \"absolutely\" go in discounts early on (third-party transcript). A list price of about $10,000 a year less half is $5,000 net for a full year. Foundayo's cash price of $1,790 to $4,190 a year also holds it down. The first record's $10,000 net would need the full list price with almost no discount taken off. Starts: about 3 million Americans are newly diagnosed each year and about 10.5 million are diagnosed and untreated (company figures). I assume 45% of new patients are not on a machine a year later and 5% of those start the pill (about 67,000 a year), plus 0.4% of the standing group (about 42,000): about 110,000 starts a year at peak. In the company's own survey, 70% of untreated adults had never seriously tried to restart treatment. Staying on: 65.7% finished six months in SynAIRgy, with free drug and trial visits. I assume about half are still paying at six months and a third at a year, then a loss of 25% to 30% a year: about 1.4 paid years for each start. 110,000 x 1.4 = about 150,000 patient-years, 1.4% of the untreated group; x $5,000 = $750M. The start and staying-on rates are my assumptions; no launch has tested them. Range: BofA's $2.0B before odds at the top ($39.81 a share), half this figure at the bottom ($11.81). At $4,000 net: $15.69; at $6,000: $20.86.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2027.4,
    "yearsToPeak": 7,
    "loeYear": 2040,
-   "loeBasis": "Unverified. The Business section of the prospectus was not in the text I could open. Assumes BWH-licensed method-of-use and combination patents expiring about 2038-2040, with possible patent term extension capped at 14 years from approval (about 2041). The prospectus risk factors confirm the extension rules but give no expiry dates. Aroxybutynin is a single enantiomer of an approved racemate, so five-year new-chemical-entity exclusivity is unlikely; three-year exclusivity for new clinical investigations would run to about 2030.",
-   "remainingDevCostUSDm": 70,
+   "loeBasis": "Estimates from a patent search site, not a filing: no 10-K exists yet and the prospectus pages with patent dates could not be opened. Hospital method patent, about 1 Jun 2038; Apnimed's method patent on atomoxetine with purified aroxybutynin, about 11 Oct 2040; Apnimed's crystal-form patent, about 16 Jan 2042 (whether the tablet uses that form is not confirmed). I use the start of 2040, nine months before the second date, because a patent on combining two old drugs is likely to be challenged. How firm: moderate. Not counted: a patent extension (possible, capped at 14 years from approval, about February 2041). Regulatory protection is shorter: three years (2030), or five (2032) if the FDA treats aroxybutynin as a new chemical entity, as the company believes it may. The goal date argues against five: ten months from submission is the clock for a drug that is not new (my reading). Generic atomoxetine and ordinary oxybutynin can be prescribed at any time; atomoxetine alone gave about 72% of the effect in Phase 2b. Medicare price setting could reach a pill about nine years after approval (2036); it is not modelled, because sales of this size may not be picked. End in 2038.4: $17.01 a share; 2040.8: $18.81; 2042: $19.55.",
+   "remainingDevCostUSDm": 50,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 80,
-   "posApprovalPct": 80,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 70,
    "posBaseRatePct": 90,
-   "posRationale": "Base rate 90% for filed NDAs. I cut 10 points because the absolute AHI benefit is small, one site was excluded from each trial's primary analysis, tolerability is poor (a published 21.2% adverse-event discontinuation in SynAIRgy), one aortic dissection and one intracranial aneurysm sit in the LunAIRo drug arm (blood-pressure effects of a norepinephrine reuptake inhibitor), and the company disclosed a material weakness. In favour: two replicated Phase 3 trials at p<=0.001, an AHI endpoint the FDA accepted for Zepbound, the 505(b)(2) pathway, no deaths, fewer serious adverse events on drug than placebo, and no advisory committee announced. I could not verify the colleague's statements on manufacturing methods and six-month stability data.",
-   "keyTrial": "SynAIRgy (NCT05813275), Phase 3, n=646 randomized (324 AD109, 322 placebo started), double-blind placebo-controlled, 26 weeks, 69 centers, adults with mild to severe OSA who were intolerant of or refused PAP, median baseline AHI 19.6 (35% mild, 42% moderate, 23% severe); primary endpoint change in AHI at week 26. LunAIRo (NCT05811247), Phase 3, n=660 (329 AD109, 331 placebo started), same design with 51 weeks of treatment and the primary AHI at 6 months. Both exclude a terminated site from the primary set (1416 and 1308).",
-   "efficacy": "Treatment-policy AHI change vs placebo: SynAIRgy -3.99 events/hour (95% CI -6.40 to -1.59, p=0.001; AD109 -3.28, placebo +0.71; n=302 vs 313); LunAIRo -4.08 (-6.14 to -2.03, p<0.001; AD109 -3.88, placebo +0.21; n=324 vs 326). While-on-treatment: -6.54 and -5.81 (both p<0.0001). The SynAIRgy publication (AJRCCM 2026;212:1569) also reports a model-estimated AHI decrease of 44.1% vs 17.6% (p<0.0001), a different estimand from the absolute LS-mean change. PROMIS-Fatigue did not differ significantly from placebo. Company-reported hypoxic burden reductions of 44.7% and 37.4% and the LunAIRo percent change of 33.7% vs 7.3% are unverified (not opened).",
-   "safety": "No deaths. Serious adverse events 5/325 vs 8/319 (SynAIRgy) and 5/328 vs 10/327 (LunAIRo); LunAIRo drug-arm events include aortic dissection and intracranial aneurysm (one each). Dry mouth 35.4% vs 9.1% (SynAIRgy), 130/328 (39.6%) vs 31/327 (9.5%) (LunAIRo); nausea 11.4% vs 0.6% and 43 vs 7; urinary hesitation 8.9% vs 0.3% and 27 vs 2; insomnia 9-12% vs 1-3% (middle and initial insomnia reported as separate terms). Adverse-event discontinuation: the SynAIRgy abstract and a 2026 review report 21.2% vs 3.1%; ClinicalTrials.gov participant flow shows study withdrawals for adverse events of 4 vs 1 (SynAIRgy) and 12 vs 7 (LunAIRo). The definitions differ (drug vs study discontinuation, my inference); unresolved. No clinical hold found.",
-   "evidenceGaps": "No head-to-head or add-on data versus CPAP or Zepbound beyond a 40-patient Phase 2 in GLP-1 users (NCT06400615, completed); blood-pressure and heart-rate effects of a norepinephrine reuptake inhibitor in long-term use; terminated sites excluded from the primary analyses; no real-world persistence data; open-label continuation study NCT06566820 is the only long-term safety follow-up found; I could not verify the commercial manufacturing and stability status.",
-   "nextCatalyst": "FDA decision (PDUFA) 28 Feb 2027.",
-   "competition": "CPAP (ResMed, Philips Respironics) is first-line for moderate to severe OSA, and Inspire's nerve stimulator is the main surgical alternative. Lilly's Zepbound was approved on 20 Dec 2024 for moderate-to-severe OSA in adults with obesity; ClinicalTrials.gov lists Phase 3 OSA programs from Amgen (maridebart cafraglutide, primary completion Aug 2027), Novo Nordisk (NNC0487-0111), Pfizer (berobenatide), Lilly (eloralintide, Mar 2028) and several Chinese incretin makers. Oral non-incretin rivals are earlier: Incannex IHL-42X Phase 2 (primary completion Apr 2027) and Shionogi Phase 2 (sivopixant, acetazolamide, SASS-001). Bayer's BAY 2586116 nasal spray Phase 2 completed in 2021 with no later trial found. AD109 is the only filed non-device, non-incretin OSA drug I found; I did not compare its effect size with the Zepbound label.",
+   "posRationale": "Base rate for a filed drug about 90%; after two positive pivotal trials the tracker would normally stay at 85% or more. I take 70% because the doubt comes from the FDA itself. At the meeting before filing it questioned whether the results, \"including the primary endpoint\", are meaningful to patients, and it noted the limits of the patient questionnaires. The prospectus says separately that the acceptance letter raised questions about whether the application is adequate, and on 1 Dec 2026 management would not discuss its exchanges with the FDA, beyond calling the requests typical of a review, while arguing that the fatigue questionnaire is not precise for sleep apnea (third-party transcript). The data give the FDA grounds: about four events an hour from a median of 19.6; at least a halving of events in 30.2% against 19.1% (pooled), a gap that was not significant in SynAIRgy (25.8% against 19.8%, p=0.18); and the fatigue goal missed (p=0.059). Take off 15 points for that and 5 for tolerability (25.0% stopped for side effects), heart rate up 3.6 beats a minute, two sites closed for poor conduct, only six months of stability data and a first application. For approval: two trials agree (p=0.001 and p<0.001), oxygen levels improve, no deaths and fewer serious events than on placebo, the FDA accepted the same measure for Zepbound (with an effect five times as large), it took the application in after giving its feedback, and management does not expect an advisory committee. A refusal would probably ask for another trial, so little is added for a later approval. Each 10 points is worth about $1.85 a share. At the base rate of 90%: $21.96; at the first record's 80%: $20.12; certain: $23.81; refused: $5.35.",
+   "keyTrial": "SynAIRgy (NCT05813275): Phase 3, 646 randomised, 26 weeks. LunAIRo (NCT05811247): Phase 3, 660 randomised, 51 weeks. Both double-blind against placebo in adults with mild to severe disease who refused or could not tolerate a breathing machine. Main goal in both: change in breathing events an hour (AHI) at week 26. One closed site was left out of each main analysis.",
+   "efficacy": "All patients, change against placebo at week 26: SynAIRgy -3.99 events an hour (95% interval -6.40 to -1.59, p=0.001), LunAIRo -4.08 (-6.14 to -2.03, p<0.001), pooled -4.0 (-5.6 to -2.5). While still on the drug: -6.54 and -5.81. In percent, pooled: down 39.3% against 12.6%. At least a halving: 30.2% against 19.1% pooled; 25.8% against 19.8% in SynAIRgy (p=0.18). Fatigue in SynAIRgy: missed (p=0.059); the pooled paper reports less fatigue only in patients who were sleepy at the start. Sleep impairment: no difference. The effect in all patients shrank from -5.7 at week 4 to -4.0 at week 26, mostly because people stopped.",
+   "safety": "Stopped for side effects: 25.0% against 6.7% pooled; 21.2% against 3.1% in SynAIRgy. (The registry's 4 against 1 counts people who left the study, not the drug; both are right.) Still on treatment at six months in SynAIRgy: 65.7% against 83.7%. Dry mouth 35% to 40% against 9%; insomnia, nausea and trouble passing urine were the other common ones. Heart rate rose by 3.6 beats a minute; average blood pressure did not change. REM sleep fell from 15.6% to 7.2% of the night. No deaths; serious events 5 against 8 and 5 against 10. LunAIRo had one aortic dissection and one brain aneurysm on drug, and a stroke and two heart attacks on placebo; none was judged related to treatment. Atomoxetine carries a boxed warning on suicidal thoughts in children and teenagers, and a similar one could appear here.",
+   "evidenceGaps": "What the FDA has asked since filing; how many people pay for and refill the pill outside a trial; the price; LunAIRo's own stopping rate and its difference at 51 weeks; results of the open-label study (past its registry end date); add-on use with a weight-loss drug beyond a 40-patient study; whether the two old drugs taken apart would do as well.",
+   "nextCatalyst": "FDA decision by 28 Feb 2027.",
+   "competition": "Breathing machines (ResMed, Philips) come first; Inspire's nerve stimulator is the main implant. Zepbound (Lilly, injection) is approved for moderate to severe disease with obesity: about 20 to 24 fewer events an hour than placebo, from about 50. Foundayo (Lilly, daily pill, sold for weight) cut events by 13.2 an hour against placebo without a machine and 12.0 with one, in people with a body mass index of 27 or more (JAMA, November 2026); Lilly reportedly files by the end of 2026. The trials cannot be compared directly: Lilly's patients were heavier and started above 50 events an hour, against a median of 19.6 here. Oxnimbi's own ground is mild disease and people without much excess weight: 34% of SynAIRgy patients had a body mass index under 30. Phase 3: maridebart (Amgen), eloralintide (Lilly), and drugs from Novo Nordisk and Pfizer. Phase 2: IHL-42X (Incannex) and sulthiame (Shionogi).",
    "categoryName": "Obstructive sleep apnea: pharmacotherapy",
    "categoryArea": "Respiratory",
-   "categoryComparators": "Zepbound/tirzepatide (Eli Lilly), Inspire hypoglossal nerve stimulation (Inspire Medical Systems), CPAP devices (ResMed, Philips Respironics), maridebart cafraglutide (Amgen, Phase 3), eloralintide (Eli Lilly, Phase 3), berobenatide (Pfizer, Phase 3), NNC0487-0111 (Novo Nordisk, Phase 3), IHL-42X (Incannex, Phase 2)",
+   "categoryComparators": "Zepbound and Foundayo (Eli Lilly), Inspire hypoglossal nerve stimulation, CPAP devices (ResMed, Philips), maridebart cafraglutide (Amgen, Phase 3), eloralintide (Lilly, Phase 3), berobenatide (Pfizer, Phase 3), NNC0487-0111 (Novo Nordisk, Phase 3), IHL-42X (Incannex, Phase 2), sulthiame (Shionogi, Phase 2)",
    "risks": [
-    "FDA complete response letter, delay or narrow label on 28 Feb 2027, including manufacturing and stability questions (unverified)",
-    "Tolerability (dry mouth, insomnia, urinary hesitation; 21.2% adverse-event discontinuation in SynAIRgy per the publication) limits persistence and payer coverage",
-    "Launch costs and an equity raise at a low price; $20M minimum cash covenant on the HCR loan",
-    "Restatement and material weakness in financial controls"
+    "The FDA refuses, asks for another trial, or limits the label by severity because it does not see a meaningful benefit",
+    "Patients stop: one in four left the drug for side effects in the trials",
+    "Weight-loss pills take the heavier patients at a lower cash price",
+    "Insurers ask for a trial of a machine or a cheaper drug first",
+    "A share sale to pay for the launch"
    ],
    "sources": [
     {
-     "name": "Apnimed NDA acceptance press release (PDUFA 2027-02-28)",
-     "url": "https://www.biospace.com/press-releases/apnimed-announces-fda-acceptance-of-new-drug-application-for-ad109-an-investigational-oral-pill-to-treat-adults-with-obstructive-sleep-apnea-osa",
-     "date": "2026.07.14"
+     "name": "IPO prospectus, 424B4 (FDA feedback, shelf life, patients; the page tool stops inside the risk factors)",
+     "date": "2026.07.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm"
     },
     {
-     "name": "ClinicalTrials.gov SynAIRgy NCT05813275 (results posted)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05813275",
-     "date": "2026.09.11"
+     "name": "Apnimed S-1/A (FDA feedback given at the pre-NDA meeting; lock-up as read for the first record)",
+     "date": "2026.07.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526316811/apni-20260727.htm"
     },
     {
-     "name": "ClinicalTrials.gov LunAIRo NCT05811247 (results posted)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05811247",
-     "date": "2026.11.03"
+     "name": "Company talk at the Evercore ISI conference, 1 Dec 2026: price, discounts, sales force, 2027 sales (Investing.com transcript; third party)",
+     "date": "2026.12.01",
+     "url": "https://www.investing.com/news/transcripts/apnimed-at-evercore-isi-healthconx-eyeing-a-broad-sleep-apnea-launch-93CH-5059890"
     },
     {
-     "name": "PubMed: SynAIRgy, Strollo et al., Am J Respir Crit Care Med 2026;212:1569 (PMID 42148495)",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42148495",
-     "date": "2026.07.01"
+     "name": "Pooled Phase 3 analysis, Am J Respir Crit Care Med (PubMed, abstract; 1,299 patients)",
+     "date": "2026.12.18",
+     "url": "https://doi.org/10.1093/ajrccm/aamag651"
     },
     {
-     "name": "PubMed: precision pharmacotherapy review citing 21.2% vs 3.1% discontinuation (PMID 42797407)",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42797407",
-     "date": "2026.08.28"
+     "name": "SynAIRgy Phase 3 paper, Am J Respir Crit Care Med (PubMed)",
+     "date": "2026.07.01",
+     "url": "https://doi.org/10.1093/ajrccm/aamag215"
     },
     {
-     "name": "Apnimed S-1/A (lock-up, SASS non-compete, Fast Track, patent term rules)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526316811/apni-20260727.htm",
-     "date": "2026.07.27"
+     "name": "ClinicalTrials.gov NCT05813275 (SynAIRgy, results posted)",
+     "date": "2026.09.11",
+     "url": "https://clinicaltrials.gov/study/NCT05813275"
     },
     {
-     "name": "Apnimed IPO prospectus (424B4; brand name status, Fast Track May 2022)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm",
-     "date": "2026.07.31"
+     "name": "ClinicalTrials.gov NCT05811247 (LunAIRo, results posted)",
+     "date": "2026.11.03",
+     "url": "https://clinicaltrials.gov/study/NCT05811247"
     },
     {
-     "name": "Apnimed 10-Q, Q3 2026 (balance sheet, option table)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/apmd-20260930.htm",
-     "date": "2026.11.16"
+     "name": "ClinicalTrials.gov NCT05071612 (MARIPOSA Phase 2b, results posted)",
+     "date": "2026.08.12",
+     "url": "https://clinicaltrials.gov/study/NCT05071612"
     },
     {
-     "name": "10-Q note: HCR credit agreement (R25)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R25.htm",
-     "date": "2026.11.16"
+     "name": "Orforglipron (Foundayo) in sleep apnea, Phase 3, JAMA (PubMed)",
+     "date": "2026.11.09",
+     "url": "https://doi.org/10.1001/jama.2026.24080"
     },
     {
-     "name": "10-Q note: Shionogi SASS sale and $50M contingent payment (R13)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R13.htm",
-     "date": "2026.11.16"
+     "name": "Tirzepatide in sleep apnea, NEJM (PubMed)",
+     "date": "2024.06.21",
+     "url": "https://doi.org/10.1056/NEJMoa2404881"
     },
     {
-     "name": "10-Q note: stock option activity (R29)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R29.htm",
-     "date": "2026.11.16"
+     "name": "LillyDirect Foundayo terms: self-pay prices (search summary)",
+     "date": "2026.12.22",
+     "url": "https://lilly.com/lillydirect/medicines/foundayo/foundayo-full-terms-conditions"
     },
     {
-     "name": "BofA initiation coverage (peak sales about $2B U.S., unrisked)",
-     "url": "https://finance.yahoo.com/healthcare/articles/apnimed-shares-surge-bullish-bofa-161200270.html",
-     "date": "2026.08.25"
+     "name": "Company survey of untreated adults with sleep apnea (StockTitan copy)",
+     "date": "2026.11.19",
+     "url": "https://www.stocktitan.net/news/APMD/new-national-survey-found-many-people-with-sleep-apnea-struggle-to-hzn9mccitdhf.html"
     },
     {
-     "name": "FDA press release: Zepbound approved for OSA",
-     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea",
-     "date": "2024.12.20"
+     "name": "BofA initiation: peak US sales about $2.0B (trade press)",
+     "date": "2026.08.25",
+     "url": "https://www.proactiveinvestors.com.au/companies/news/1097585/apnimed-shares-surge-on-bullish-bofa-initiation-1097585.html"
     },
     {
-     "name": "ClinicalTrials.gov OSA drug trials (competitor list)",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obstructive+sleep+apnea&filter.overallStatus=RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING,ENROLLING_BY_INVITATION&query.term=AREA[InterventionType]DRUG&pageSize=40",
-     "date": "2026.11.26"
+     "name": "US 11,123,313 (Brigham and Women's Hospital; Google Patents estimate 1 Jun 2038)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US11123313B2/en"
     },
     {
-     "name": "ClinicalTrials.gov IHL-42X trials (Incannex)",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=IHL-42X&pageSize=10",
-     "date": "2026.11.26"
+     "name": "US 11,911,351 (Apnimed; Google Patents estimate 11 Oct 2040)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US11911351B2/en"
     },
     {
-     "name": "ClinicalTrials.gov BAY 2586116 trials (Bayer)",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=BAY+2586116+OR+MOS118+OR+mosanna&pageSize=10",
-     "date": "2026.11.26"
+     "name": "US 12,448,347 (Apnimed, crystal form; Google Patents estimate 16 Jan 2042)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12448347B2/en"
+    },
+    {
+     "name": "Draft prospectus of June 2026 (company view on new-chemical-entity status)",
+     "date": "2026.06.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526249229/filename1.htm"
+    },
+    {
+     "name": "10-Q note: Brigham and Women's Hospital licence (low single-digit royalty, up to $8.6M of milestones)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R16.htm"
+    },
+    {
+     "name": "10-Q note: sale of the Shionogi venture stake and the $50.0M contingent payment",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R13.htm"
+    },
+    {
+     "name": "10-Q note: HealthCare Royalty credit agreement (tranches, premium, revenue interest)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R25.htm"
+    },
+    {
+     "name": "10-Q note: segment costs (outside Oxnimbi research, staff, medical affairs, marketing)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R23.htm"
+    },
+    {
+     "name": "Form 8-K: EVERSANA master services agreement",
+     "date": "2026.11.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526472366/apmd-20261117.htm"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Apnimed Form 10-Q for quarter ended 2026-09-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/apmd-20260930.htm",
-   "date": "2026.11.16"
+   "name": "Apnimed Form 10-Q for the quarter ended 30 Sep 2026 (balance sheet, costs, shares)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/apmd-20260930.htm"
   },
   {
-   "name": "Apnimed Q3 2026 results press release (via Stock Titan)",
-   "url": "https://www.stocktitan.net/news/APMD/apnimed-reports-third-quarter-2026-financial-results-and-provides-tmgd3kqwkj0q.html",
-   "date": "2026.11.16"
+   "name": "10-Q note: HealthCare Royalty credit agreement (tranches, premium, revenue interest)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R25.htm"
   },
   {
-   "name": "Apnimed Q2 2026 results press release (via Stock Titan)",
-   "url": "https://www.stocktitan.net/news/APMD/apnimed-reports-second-quarter-2026-financial-results-and-provides-f2edhfvwiiga.html",
-   "date": "2026.09.08"
+   "name": "10-Q note: sale of the Shionogi venture stake and the $50.0M contingent payment",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R13.htm"
   },
   {
-   "name": "Form 8-K Item 4.02 non-reliance on Q2 financial statements",
-   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460864/apmd-20261113.htm",
-   "date": "2026.11.13"
+   "name": "10-Q note: Brigham and Women's Hospital licence (low single-digit royalty, up to $8.6M of milestones)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R16.htm"
   },
   {
-   "name": "Form 8-K EVERSANA master services agreement; CMO retirement",
-   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526472366/apmd-20261117.htm",
-   "date": "2026.11.23"
+   "name": "10-Q note: options and stock compensation",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R22.htm"
   },
   {
-   "name": "Apnimed Evercore Healthcare Conference announcement (via Stock Titan)",
-   "url": "https://www.stocktitan.net/news/APMD/apnimed-to-participate-in-the-9th-annual-evercore-healthcare-tvpkarc18x2i.html",
-   "date": "2026.11.23"
+   "name": "10-Q note: segment costs (outside Oxnimbi research, staff, medical affairs, marketing)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/R23.htm"
   },
   {
-   "name": "Apnimed inducement grants release (via Stock Titan)",
-   "url": "https://www.stocktitan.net/news/APMD/apnimed-inc-reports-inducement-grants-under-nasdaq-listing-rule-5635-zlwjfvjzxric.html",
-   "date": "2026.11.05"
+   "name": "Apnimed Q3 2026 results (8-K exhibit 99.1)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526462171/apmd-ex99_1.htm"
   },
   {
-   "name": "Apnimed untreated-OSA survey release (via Stock Titan)",
-   "url": "https://www.stocktitan.net/news/APMD/new-national-survey-found-many-people-with-sleep-apnea-struggle-to-hzn9mccitdhf.html",
-   "date": "2026.11.19"
+   "name": "IPO prospectus, 424B4 (FDA feedback, shelf life, patients; the page tool stops inside the risk factors)",
+   "date": "2026.07.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm"
   },
   {
-   "name": "IPO prospectus (424B4)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm",
-   "date": "2026.07.31"
+   "name": "Apnimed S-1/A (FDA feedback given at the pre-NDA meeting; lock-up as read for the first record)",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526316811/apni-20260727.htm"
   },
   {
-   "name": "Stock Analysis APMD forecast page (analyst targets)",
-   "url": "https://stockanalysis.com/stocks/apmd/forecast/",
-   "date": "2026.11.18"
+   "name": "Form 8-K: EVERSANA master services agreement",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526472366/apmd-20261117.htm"
   },
   {
-   "name": "Stock Analysis APMD statistics page",
-   "url": "https://stockanalysis.com/stocks/apmd/statistics/",
-   "date": "2026.11.25"
+   "name": "Form 8-K, item 4.02: Q2 statements not to be relied on",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460864/apmd-20261113.htm"
   },
   {
-   "name": "Finviz APMD quote and news list",
-   "url": "https://finviz.com/quote.ashx?t=APMD",
-   "date": "2026.11.25"
+   "name": "Company talk at the Evercore ISI conference, 1 Dec 2026: price, discounts, sales force, 2027 sales (Investing.com transcript; third party)",
+   "date": "2026.12.01",
+   "url": "https://www.investing.com/news/transcripts/apnimed-at-evercore-isi-healthconx-eyeing-a-broad-sleep-apnea-launch-93CH-5059890"
   },
   {
-   "name": "Stock Titan APMD news index",
-   "url": "https://www.stocktitan.net/news/APMD/",
-   "date": "2026.11.26"
+   "name": "Pooled Phase 3 analysis, Am J Respir Crit Care Med (PubMed, abstract; 1,299 patients)",
+   "date": "2026.12.18",
+   "url": "https://doi.org/10.1093/ajrccm/aamag651"
+  },
+  {
+   "name": "SynAIRgy Phase 3 paper, Am J Respir Crit Care Med (PubMed)",
+   "date": "2026.07.01",
+   "url": "https://doi.org/10.1093/ajrccm/aamag215"
+  },
+  {
+   "name": "Orforglipron (Foundayo) in sleep apnea, Phase 3, JAMA (PubMed)",
+   "date": "2026.11.09",
+   "url": "https://doi.org/10.1001/jama.2026.24080"
+  },
+  {
+   "name": "Tirzepatide in sleep apnea, NEJM (PubMed)",
+   "date": "2024.06.21",
+   "url": "https://doi.org/10.1056/NEJMoa2404881"
+  },
+  {
+   "name": "LillyDirect Foundayo terms: self-pay prices (search summary)",
+   "date": "2026.12.22",
+   "url": "https://lilly.com/lillydirect/medicines/foundayo/foundayo-full-terms-conditions"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07857837 (sulthiame Phase 1 in kidney impairment, Shionogi)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07857837"
+  },
+  {
+   "name": "US 11,123,313 (Brigham and Women's Hospital; Google Patents estimate 1 Jun 2038)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US11123313B2/en"
+  },
+  {
+   "name": "US 11,911,351 (Apnimed; Google Patents estimate 11 Oct 2040)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US11911351B2/en"
+  },
+  {
+   "name": "US 12,448,347 (Apnimed, crystal form; Google Patents estimate 16 Jan 2042)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US12448347B2/en"
+  },
+  {
+   "name": "Company survey of untreated adults with sleep apnea (StockTitan copy)",
+   "date": "2026.11.19",
+   "url": "https://www.stocktitan.net/news/APMD/new-national-survey-found-many-people-with-sleep-apnea-struggle-to-hzn9mccitdhf.html"
+  },
+  {
+   "name": "Inducement option grants, 1 Dec 2026 (StockTitan copy)",
+   "date": "2026.12.03",
+   "url": "https://www.stocktitan.net/news/APMD/apnimed-inc-reports-inducement-grants-under-nasdaq-listing-rule-5635-5dqrl86bdfd8.html"
+  },
+  {
+   "name": "BofA initiation: peak US sales about $2.0B (trade press)",
+   "date": "2026.08.25",
+   "url": "https://www.proactiveinvestors.com.au/companies/news/1097585/apnimed-shares-surge-on-bullish-bofa-initiation-1097585.html"
+  },
+  {
+   "name": "Stock Analysis APMD forecast page (analyst targets, November 2026)",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/apmd/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for APMD (secondary source; read 22 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/APMD?range=6mo&interval=1d"
   }
  ],
- "researchNotes": "1) Seed corrections kept from the first pass: AD109 is treated as wholly owned worldwide in the filings I could read, but only U.S. sales are modelled; ex-U.S. rights and Shionogi's reach over AD109 are unverified. 2) Changes in this review. (a) Peak sales cut from $1.5B to $1.2B and margin from 42% to 40% because the draft dismissed the 21.2% vs 3.1% adverse-event discontinuation figure that appears in the SynAIRgy journal abstract and a 2026 review; I could not reconcile it with the registry's 4 vs 1 study withdrawals (likely drug vs study discontinuation, my inference), so I treat the published figure as real tolerability risk and the registry as a different measure. (b) The percent AHI reductions (44.1% vs 17.6%) are now explained: the SynAIRgy abstract reports them as model-estimated percent changes alongside the -4.0 events/hour absolute difference; baseline median AHI is 19.6, not 22-24 as the draft said. (c) The draft's claim that insiders hold about 25% was unsupported; about 27.8M of 41.6M shares are pre-IPO holdings. (d) The restatement is a reclassification of the $85.4M SASS gain to discontinued operations; net income, cash and equity are unchanged. (e) The draft called the stock 'at' the IPO price and 'down 20% in a month'; it closed 3% below $16.00 and I found no source for the monthly decline. (f) Evercore is an underwriter and analyst, not a launch partner; the draft's bull case said otherwise. (g) The Bayer and Mosanna 'Phase 2 rivals' were stale or unverified: Bayer's Phase 2 completed in 2021 and I found no Mosanna trial. (h) Shionogi $50M date moved to a low-probability undated window because ClinicalTrials.gov shows no second sulthiame trial. (i) Added the 1 Dec 2026 Evercore chat, 10-K and quarterly-results catalysts; lowered the Q3 2027 sales bar to $10M because consensus 2027 revenue is only about $22M. 3) Unverified: patent expiry and exclusivity (loeYear 2040 is an assumption); BWH royalty rate; exact option strike distribution; 'six months of stability data' and manufacturing validation claims from the draft; the colleague's 10.5M diagnosed-untreated U.S. figure (company says about 80M people live with OSA; no untreated count found); the hypoxic burden percentages; the cause of the 8.4% fall on 2026-11-25 (no news found; the CT.gov results postings of 2026-09-11 and 2026-11-03 and the 11-13 restatement 8-K are candidates, not confirmed). Aroxybutynin dose is 2.3 mg in the NDA release and 2.5 mg in ClinicalTrials.gov, likely salt vs base (unverified). 4) Conflicts. Stock Analysis shows TTM revenue of $108.8M and net income of $145M; revenue is related-party revenue from SASS (reversal of deferred revenue, $17.3M deferred left), not product sales, and will not recur; the 10-Q is the more credible source. 5) Programs left out: sulthiame and other SASS assets now sit with Shionogi; AD504 appears only in the completed MARIPOSA Phase 2. 6) Model check. After my changes the model value scales as peak x margin: draft value if approved $1,822M at $1.5B x 42% becomes about $1,388M at $1.2B x 40%; at 80% approval and $70M development cost, rNPV is about $1.10B, plus $351.8M cash, less $50M debt, plus $9.8M other assets, gives equity near $1.41B, or about $29 per diluted share (47.9M) vs $15.57 (+89%). The gap survives. I did not force it. Part of it is a model limit: sales earn the steady-state margin from the first dollar, so launch-phase losses are missing (guided runway to Q2 2028 implies about $50M a quarter average spend against small early sales); I estimate $150-250M of extra pre-breakeven cost, about $2-4 per share after probability. At $800M peak the model gives about $22 per share (+39%). The market price implies an approval-weighted commercial value near $350M, about 25% of my if-approved value, which fits fears on tolerability, a small AHI effect, payer friction, the lock-up and a dilutive raise; none can be tested before the February 2027 decision and mid-2027 launch. The analyst mean target of $50 sits well above my value; I did not anchor to it.",
+ "researchNotes": "Full review of 22 Dec 2026 of a record first written in November 2026, from two fact files compiled the same day. SEC pages were read through a page-fetch tool as extracts; the prospectus could be read only as far as its risk factors, and the 10-Q's discussion and risk sections not at all. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $19.75): Oxnimbi $581.4M ($851.4M if approval were certain), plus cash $351.8M, less debt $52.0M, plus $9.8M for the Shionogi payment = equity $891.0M; $18.27 a diluted share (-7%). After costs $12.54 (-37%; spending with a present value of $326.6M and $150M raised). Stress test $11.81 (-40%); stress test after costs $7.01 (-64%). What the market is paying for: $822.2M of market value plus $52.0M of debt less $351.8M of cash is $522.4M ($663M on diluted shares), against $581.4M for the drug and $326.6M of spending that the drug line leaves out. Sensitivities (model value, then after costs): peak sales halved to $375M $11.81 and $6.50; launch a year later, spending to 2030.4 $16.27 and $8.80; approval at the base rate of 90% $21.96 and $15.87; approval certain, the only approval the company awaits, $23.81 and $17.47; refused $5.35 before costs; the raise priced at half the share price $11.17 after costs; discount rate 10.5% (the commercial-stage rate) $19.72 and $13.83, 13.5% $17.01 and $11.42; yearly spending 20% higher $11.39 after costs, 20% lower $13.69; six years to peak instead of seven $19.26 and $13.48; margin 48% $20.86 and $14.91, 30% $15.04 and $9.48; end of exclusivity 2038.4 $17.01 and $11.34, 2042 $19.55 and $13.76; no Shionogi payment $18.07 and $12.35, the payment in full $19.10 and $13.33. Where the model equals the price: peak sales of about $850M at 70% odds (about 165,000 paid patient-years at $5,000), $600M with approval certain, and, after costs, $1,200M at 70% or $850M with approval certain. Main judgement calls. Profile: clinical stage, 12%, because nothing has been sold. One line: the company calls Oxnimbi its only clinical product, and its other programmes were sold to Shionogi or have stopped. No programme was dropped. Modelled sales before odds are $50M in 2028, $162M in 2029 and $311M in 2030. Asked on 1 Dec 2026 what analysts expect for 2027, the finance chief gave a \"ballpark\" of $30M to $40M, on a launch in the second quarter; the company has given no forecast of its own. The tracker's sales curve gives almost nothing in the first months, so the model starts about a year behind that figure. Development of $50M: outside work on Oxnimbi to the launch at the Q3 rate about $8M, making and stability work about $8M, paediatric and post-approval studies about $25M (both my estimates) and the hospital's milestones of up to $8.6M in full. That is a ceiling for three products: the contract sets payments at the first Phase 3 patient ($250,000), a year after approval and at two sales levels, with the later amounts redacted. The first record's $70M left the milestones at zero and took in staff costs that now sit in the spending figure. Nothing is counted twice: the hospital's royalty and the lender's share are in the margin, its milestones in the development cost, the loan and its final payment in the debt, and the need for money only in the raise. The owner's separate valuation (mid-December 2026) has a base case of $10.39 a share. It takes $650M of peak sales (130,000 patient-years at $5,000 net), 65% odds, a 12% rate, sales from 2027 that peak in the eighth year and erode from 2041, about 48M shares and $351.8M of cash less $40M for the fourth quarter; it holds back $20M, sells about $125M of new shares at about $12, and counts neither later loans nor the Shionogi payment. The first record took $1,200M at $10,000 net and 80%. Point by point, on today's facts. Price: the facts support $5,000, which both now use; the finance chief's remarks make $10,000 net very unlikely. Odds: the FDA's stated concern supports 65% to 70% far better than the first record's 80%, and nothing in the facts separates 65% from 70%. Patients: nothing settles it. The valuation's 130,000 and the 150,000 here are both assumptions, and its other sum, 171,000 users at $5,000 ($855M) to support the share price at its odds, compares with about $1,200M here after costs. Launch: both start in 2027 and peak in 2034, but the valuation's first three years of sales ($32.5M, $104M and $208M) run ahead of this model's (almost nothing, $50M and $162M). The finance chief's ballpark for 2027 sits with the valuation. The difference is the tracker's standard sales curve, which is kept; it moves the value little, because early sales carry a thin margin, but faster first sales would lower the money to be raised. Money to be raised: about $125M there and $150M here, both built on the company's statement that its cash lasts into the second quarter of 2028; the valuation prices the new shares lower. Cash: the tracker does not deduct spending since the balance sheet date but charges it in the costs. The valuation's base sales and odds put through this model give $15.75 and $10.15. The rest of the difference is mostly method: it charges fixed costs year by year. First-pass row (26 Nov 2026): $2,000M at a 50% margin, 88% odds, $300M of development, launch in 2027. On this record's cash, debt and shares those inputs give $57.78. Its note that rights outside the US sit with a Shionogi venture is wrong: the 10-Q says that Oxnimbi was left out of that licence. Corrected from the first record: stock pay in Q3 was $6.3M, not $4.4M, which was the rise in overhead's part of it; most research cost is staff and medical affairs, not Oxnimbi trials; the two stopping figures measure different things and do not conflict; the royalty is confirmed as low single digit; no Shionogi right over the drug was found. The restatement of 13 Nov 2026 moved the $85.4M venture gain to discontinued operations and changed neither cash nor total net income; a material weakness in financial controls (staff, control environment and computer systems) remains. A separate source check the same day confirmed the cash, debt, shares, options, costs, trial results and FDA dates; it corrected three points, now in this record: the endpoint concern was raised at the meeting before filing and not in the acceptance letter, the later loan tranches need the lenders' agreement, and a Phase 1 sulthiame study is registered. Not confirmed from a primary source: the price and sales remarks of 1 Dec 2026 (third-party transcript, which also misprints the year), patent dates (Google Patents estimates), Foundayo's prices and Lilly's filing plan (search summaries), the lock-up date and the analyst targets. Not found: the exact royalty rates, cost of goods, EVERSANA's fees, what the FDA has asked since filing, and LunAIRo's own stopping rate. For context only: 25.0% pooled and 21.2% in SynAIRgy imply about 29% in the year-long trial (my arithmetic). People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the third-party transcript of the 1 Dec 2026 talk and the price feed). No valuation input changed: the model value stays $18.27 a share, the value after costs $12.54, the stress test $11.81 and the stress test after costs $7.01. One grade changed. The pipeline grade went from Proven in a controlled trial to Contested: both trials met the main goal, but the tracker's top grade asks for a meaningful effect, and before the filing the FDA told the company that it had concerns about whether the results, the main one included, are meaningful to patients; the patient-reported goals missed. An approval with no limit by severity would move the grade back. Corrected in the text: the $30M to $40M for 2027 was the finance chief's ballpark of what analysts expect, given in answer to a question about the consensus, and not a company forecast; management did not say that it is still answering the FDA on the endpoint, it declined to discuss its exchanges; Shionogi holds a co-exclusive licence to intellectual property on atomoxetine whose field could not be read, so \"no right over the drug\" became \"none was found\"; the tracker's comparison margins run from 39% to 47%; and the financing event now names the loan tranche, because no date for a share sale exists. Kept, each rebuilt. Cash of $351.8M, with nothing taken off for spending since 30 Sep 2026. Debt of $52M: the loan's face and its fixed final payment; the lender's share of sales is in the margin, not here. Diluted shares of 48.76M: 10,914,655 options at $7.24 give 6.91M net shares at $19.75, with 0.10M warrants and 0.12M for the two later grants that are in the money. Other assets of $9.8M, the filed value of the Shionogi payment: no filing says that the registered Phase 1 study triggers it. Odds of 70%, against the tracker's usual 85% to 92% after positive pivotal trials: judged right, because the doubt is the regulator's own and goes to whether the benefit counts. MoonLake's filed drug, with a missed second trial, stands at 65% in the tracker and Monopar's at 55%. My own estimate, about two thirds for approval on the goal date and a little for a later one, comes to the same figure. At 80% the model value is $20.12 and the value after costs $14.27, so the read does not turn on it. Peak sales of $750M: the $5,000 net price sits in the upper half of what the 1 Dec remarks allow (a list price below about $1,000 a month, less about half, is at most about $6,000), and the 150,000 patient-years are an assumption, as the owner's 130,000 are; at $4,000 net the model value is $15.69. Margin of 40%, launch in 2027.4, seven years to peak, exclusivity to 2040 and $50M of development are kept; the hospital's milestones are entered at their $8.6M ceiling. Spending of $150M a year to 2029.4 and the $150M raise are kept (the note in the spending block gives the rebuild): the yearly figure holds a top-up for selling after launch that the margin does not cover, and without it the value after costs would be $13.50. The share prices quoted in the value case were read again on the price feed and agree. Not confirmed from a primary source: the remarks of 1 Dec 2026 on price, discounts, the sales force and the advisory committee (one third-party transcript, read twice); the patent years (a search site's estimates); the lock-up date; the exercise price of the December option grant; the analyst targets; Foundayo's prices and Lilly's filing plan. Not opened: the 10-Q's discussion and risk sections, the prospectus beyond its risk factors, and the full text of the pooled paper.",
  "valueCase": {
-  "whyCheap": "The stock fell from a $35.29 high to $15.57 (3% below the $16 IPO price) with no single trial or FDA event; I found none. Candidates are the registry and journal postings showing a modest AHI effect and heavy tolerability burden, the 13 Nov 8-K restatement and material weakness, a Q3 G&A jump to $22.6M (professional services $8.1M, launch infrastructure $4.0M, stock compensation $4.4M), and the approaching lock-up on about 28M shares. I found no news explaining the 8.4% drop on 25 Nov.",
+  "whyCheap": "It is not cheap on this model. The shares sold at $16.00 in the IPO of 30 Jul 2026, closed the first day at $25.00 and peaked at a close of $32.55 on 17 Aug. They then slid to $14.16 on 5 Nov, with drops to $22.49 on 23 Sep and $18.65 on 6 Oct; no company news was found on either day. They rose from $15.86 to $19.84 between 30 Nov and 2 Dec, the days of the Evercore talk and of the release on the EVERSANA agreement, and closed at $19.75 on 21 Dec. The model gives $18.27 a share and $12.54 after costs.",
   "marketFears": [
-   "FDA complete response letter, delay or restrictive label on 28 Feb 2027",
-   "Small absolute AHI benefit and dry mouth, insomnia and urinary hesitation (21.2% adverse-event discontinuation in SynAIRgy per the publication) cap persistence and payer coverage",
-   "Accounting control weakness and restatement undermine confidence in management",
-   "Lock-up expiry about 26 Jan 2027 and a post-approval equity raise at a low price"
+   "The FDA does not see four fewer events an hour as a benefit that patients feel",
+   "Patients do not stay on the pill",
+   "Foundayo and Zepbound take the heavier patients",
+   "A share sale after approval, just after two thirds of the shares are freed from lock-up"
   ],
   "closesGap": [
    {
-    "event": "IPO lock-up expiry (estimated)",
-    "date": "2027-01-26"
-   },
-   {
-    "event": "FDA decision on Oxnimbi NDA (PDUFA)",
+    "event": "FDA decision",
     "date": "2027-02-28"
    },
    {
-    "event": "Post-approval financing and HCR Tranche B draw",
-    "date": "2027-03-15"
+    "event": "Launch and price",
+    "date": "2027-05-31"
    },
    {
-    "event": "First Oxnimbi net sales reported with Q2 2027 results",
-    "date": "2027-08-12"
-   },
-   {
-    "event": "Q3 2027 results: first full quarter of sales and persistence",
+    "event": "First full quarter of sales and refills",
     "date": "2027-11-12"
    }
   ],
   "trapRisks": [
-   "Approval with a narrow label or payer step edits holds peak sales near $0.6-0.8B, below the $1.2B modelled",
-   "Equity raise of $100-150M at $15-20 per share adds 6-10M shares (13-20% of the diluted count) before sales prove out",
-   "Launch spending runs ahead of sales; cash falls toward the $20M covenant minimum by mid-2028",
-   "Delay or CRL leaves one asset and about $350M of cash eroded by $20-35M a quarter of burn"
+   "Refusal leaves about $5.35 a share before the cost of running on, nearly all of it cash.",
+   "Approval alone is not enough: with it certain the model gives $23.81 and $17.47 after costs.",
+   "At half the sales modelled the value is $11.81, and $6.50 after costs.",
+   "The price of $5,000 net rests on one conference remark, and early discounts could be deeper."
   ],
-  "financing": "Cash of $351.8M lasts about 10 quarters at the $34.7M Q3 operating expense level, but management guides only to Q2 2028 (about 7 quarters from 9/30/2026), which implies roughly $50M a quarter through launch. Q3 cash use was about $20M by my arithmetic (June cash $172.8M plus $198.9M net IPO proceeds less $351.8M), flattered by $6.3M of non-cash stock compensation and unpaid accruals. The next need is a raise after approval in H1 2027; the $50M HCR Tranche B needs lender agreement. A $100M raise at $15.57 would add about 6.4M shares (13% of the 47.9M diluted count).",
-  "verdict": "Cheap for a reason",
-  "verdictReason": "Approval looks likely (about 80%), but the model gap of about 89% depends on commercial uptake of a drug with a roughly 4 events/hour effect and heavy tolerability burden, and the model omits launch-phase losses. With a lock-up on about two thirds of the shares and a probable raise, the discount is mostly a price for uptake risk that no data can test before mid-2027."
+  "financing": "$351.8M of cash, $52.0M of debt with its final payment, and $20.0M that must stay in the bank. The company says the cash lasts into the second quarter of 2028. On this record's schedule about $143M more is needed to 2029.4, so a $150M share sale is counted: 8.2M new shares at $18.27, 17% more. The later loan tranches would lower that but need the lenders' agreement.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $18.27 a share (-7%), $12.54 after costs (-37%), $11.81 in the stress test and $7.01 with both. The price after costs needs peak sales of about $1,200M, 1.6 times the figure here. The read would change if the drug is approved without limits and refill data show that most people who start are still paying after six months at a net price of $5,000 or more."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Unproven",
-  "anchorAsset": "AD109 (aroxybutynin plus atomoxetine, proposed brand Oxnimbi)",
-  "reason": "AD109 is a filed oral pill for obstructive sleep apnea (PDUFA 28 Feb 2027) with two positive placebo-controlled Phase 3 trials (n=1,306, p=0.001 and p<0.001) and an owned asset where Apnimed keeps about a 40% net margin, but the effect is modest (about -4 AHI events/hour versus placebo), tolerability is poor (dry mouth 35-40%, 21.2% versus 3.1% adverse-event discontinuation in SynAIRgy), and it is the only asset and only indication, with no second leg. The 2040 loss-of-exclusivity year is an unverified assumption (the prospectus pages I opened gave no patent dates), and as a single-enantiomer 505(b)(2) drug it likely gets no five-year new-chemical-entity exclusivity, with three-year exclusivity running only to about 2030, so the ten-year durability and the commercial value against CPAP, Inspire and incretins remain unproven.",
-  "exclusivityThrough": "2040",
+  "anchorAsset": "Oxnimbi (AD109, aroxybutynin plus atomoxetine), obstructive sleep apnea",
+  "reason": "One drug in one disease carries everything. It won two controlled trials, but it is not approved, the FDA has questioned what the result means to patients, and one in four stopped for side effects. Patents may last to about 2040, on a search site's estimates. Both ingredients are related to cheap generics, and weight-loss drugs with larger effects are arriving. A clean label and good refill data would support a higher grade.",
+  "exclusivityThrough": "2040 (estimate; 2038 to 2042 by patent, 2030 to 2032 by regulation)",
   "threats": [
-   "Incretin and device competition: Zepbound is already approved for OSA with obesity, Amgen, Novo, Pfizer and Lilly have Phase 3 OSA programs, and CPAP and Inspire remain preferred, so payer step edits and a small effect could hold peak sales near $0.6-0.8B rather than the $1.2B modelled.",
-   "Tolerability and persistence: dry mouth, insomnia, urinary hesitation and a 21.2% adverse-event discontinuation rate for a nightly pill, plus unresolved long-term blood-pressure and cardiovascular safety (one aortic dissection and one intracranial aneurysm in the LunAIRo drug arm) from a norepinephrine reuptake inhibitor.",
-   "Single-asset concentration with unverified protection: no second asset or indication, patent expiry of 2038-2040 is assumed rather than confirmed, regulatory exclusivity may end near 2030, and a CRL, narrow label or dilutive raise before launch sales prove out (cash runway only into Q2 2028) would leave nothing else to carry the company."
+   "Weight-loss pills and injections with larger effects in heavier patients",
+   "Patients stopping because of side effects",
+   "Generic atomoxetine with ordinary oxybutynin used in its place",
+   "A challenge to patents on combining two old drugs"
   ],
   "checked": true
  },
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-22",
   "checked": true,
-  "annualUSDm": 120,
-  "annualBasis": "Q3 2026 G&A was $22.6M (the record's account of the price), $90M a year, or about $73M in cash after $4.4M a quarter of stock compensation; the other $12.1M of the $34.7M opex is AD109 development the model already charges, and the record shows no research outside AD109. I add about $47M a year of launch build (EVERSANA fees, DTC, inventory) because the guided runway implies about $50M a quarter of burn against the $70M of development the model charges over about 1.6 years, leaving about $156M a year of uncharged cost early on, which falls as launch margins step up. I average it to about $120M a year over the period.",
+  "annualUSDm": 150,
+  "annualBasis": "From the Q3 2026 accounts. General and administrative cost of $22.6M, less a $3.1M one-off charge on former staff's options, is $19.5M; it holds $5.2M of marketing. Research of $11.8M less the $2.5M spent outside on Oxnimbi, which the drug line carries, is $9.3M: staff $5.4M, medical affairs $2.7M, stock pay $1.0M, other $0.2M. Together $28.8M a quarter, about $115M a year, with about $13M of stock pay counted as a cost. Add $10M a year for launch preparation beyond that rate ($25M before mid-2027, my estimate). Add launch selling that the margin does not cover: 150 sales staff, consumer advertising, patient support and EVERSANA may cost about $100M a year more than today's rate already holds (my estimate), $200M over two years; the engine's stepped margin on $99M of sales leaves room for about $59M; the other $141M, at 70% odds, is about $39M a year. Take off about $14M a year for the half of running costs that I assume would be cut if the FDA refuses (30% odds). Total about $151M; $150M is entered. Without the selling after launch and that saving, the narrower reading of the tracker's rule, it is about $125M and the value after costs $13.50. Cross-check: the company's own statement implies $47M to $55M a quarter to the spring of 2028, launch included, about $190M to $220M a year.",
   "untilYear": 2029.4,
-  "untilBasis": "Modelled launch 2027.4 plus two years; margins are only 16%, 24% and 32% of sales in launch years 1 to 3, so margin on a ramp towards the $1.2B peak first covers the $73M of cash G&A in launch year 2, and the record shows no partner income or royalty to cover it sooner.",
-  "raiseUSDm": 100,
-  "raiseBasis": "The guided runway spends the $352M of cash by about mid-2028 (about $50M a quarter, $332M above the $20M covenant floor), and 2028.5 to 2029.4 needs about $60M more (G&A $73M + R&D $25M + interest $6M, less about $60M of margin, plus about $15M of working capital) plus the $20M covenant floor, about $80M, rounded up to $100M for launch overruns; this matches the record's $100M at $15.57 (about 6.4M shares) and its $100-150M trap-risk range. The $50M HCR Tranche B (needs lender agreement) is debt and not counted, and Tranche A does not mature until 2031, so no debt falls due. An extra $110M for 2028.5 to 2029.4 at $30M a quarter would overstate the burn once margins reach 24-32%, so I do not use a $128M gap.",
-  "_checkNote": "I raised the annual uncharged cost from $100M to $120M because the guided $50M-a-quarter burn implies more launch build than the colleague's $25M; the cash G&A of about $73M, the 2029.4 self-funding year and the $100M raise stand, but I rebuilt the raise from the guided runway instead of the colleague's overstated $110M post-2028 burn."
+  "untilBasis": "Two years after the modelled launch of Oxnimbi (2027.4), the only drug: 2029.4, 2.5 years from the valuation date. The company would probably still be losing money then.",
+  "raiseUSDm": 150,
+  "raiseBasis": "A cash schedule if the drug is approved, from 30 Sep 2026 to 2029.4 (2.65 years). Out: running costs without stock pay, $103M a year, $272M; launch preparation $25M; selling after launch beyond today's rate $200M; development in the drug line $50M; working capital $15M: $562M. Interest on the loan and on the cash are taken to cancel out. In: gross profit on the model's first sales, $87M, and cash of $351.8M less the $20.0M the loan holds back, $332M. Short by $143M; $150M is entered. On this schedule the cash above the floor runs out in mid-2028, close to the company's \"into the second quarter of 2028\". If 2027 sales reach the $30M to $40M that the finance chief gave as a ballpark of what analysts expect, less is needed. The second loan tranche would cut it by up to $50.0M but needs the lenders' agreement. If the FDA refuses, no raise is needed for a launch. The risk of raising money is counted here only, not in the odds.",
+  "_checkNote": "Checked on 22 Dec 2026 and kept: $150M a year to 2029.4 and a $150M raise. The yearly figure was rebuilt from the Q3 2026 accounts, which an independent checker confirmed at the source: overhead of 22.628 less the 3.1 one-off, plus research of 11.812 less the 2.517 spent outside on Oxnimbi, is 28.823 a quarter, $115.3M a year. The segment lines add to the reported totals (12.191 + 5.155 + 5.282 = 22.628 and 2.517 + 2.709 + 5.369 + 0.226 + 0.991 = 11.812), so nothing is in twice or missing. Stock pay ($12.7M a year) is in as a cost and out of the cash schedule, as the README sets out. The top-up for the launch is the writer's estimate and formula: $200M of selling in the two years after launch beyond today's rate, less the $59M that the engine's stepped margin leaves for selling on the model's first sales, weighted by the 70% odds, less a saving if the FDA refuses. No selling cost is charged twice: to 2029.4 the margin's room comes off the top-up, and after 2029.4 nothing is charged here and the 40% margin carries all of it. The tracker's records differ on this point: the Zenas record leaves selling after launch to the margin, and the Disc Medicine and Belite records charge what the margin does not cover. On the narrower reading the figure is about $125M and the value after costs $13.50. The top-up is kept because the company's own statement on its cash implies $47M to $55M a quarter with the launch, against $21.2M of cash used in Q3, and the model's first two years of sales pay for little of that. The end year follows the rule: the modelled launch of the only drug (2027.4) plus two years. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: with approval, cash above the $20.0M that the loan holds back runs out about mid-2028, which agrees with the company's \"into the second quarter of 2028\", and the shortfall to 2029.4 is $143M; $150M is entered. The later loan tranches need the lenders' agreement and are not counted. The need to raise money is counted here only."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-22",
   "checked": true,
-  "grade": "Proven in a controlled trial",
+  "grade": "Contested",
   "assetId": "ad109-obstructive-sleep-apnea",
   "drug": "aroxybutynin plus atomoxetine (AD109)",
   "indication": "Obstructive sleep apnea (OSA) in adults, mild, moderate and severe",
-  "evidence": "Two double-blind, placebo-controlled Phase 3 trials met the primary endpoint (change in apnea-hypopnea index, AHI) in adults with mild to severe OSA who were intolerant of or refused PAP: SynAIRgy (n=646, 26 weeks) -3.99 events/hour vs placebo (95% CI -6.40 to -1.59, p=0.001) and LunAIRo (n=660, 51 weeks, primary at 6 months) -4.08 (-6.14 to -2.03, p<0.001); both exclude a terminated site from the primary analysis, and PROMIS-Fatigue did not differ from placebo in SynAIRgy.",
-  "vsStandard": "The record does not compare the effect with the Zepbound label or CPAP and has no head-to-head data, so 'clinically meaningful' rests on the filing, not on a benchmark; the placebo-corrected gain is about 4 events/hour, roughly 20% of SynAIRgy's median baseline AHI of 19.6. CPAP is first-line, and AD109 is the only filed non-device, non-incretin OSA drug the record found, aimed at patients who refuse or fail CPAP, including mild OSA and patients without obesity outside the Zepbound label.",
-  "mechanism": "Not validated in OSA by an approved drug or by human genetics anywhere in the record: the only approved OSA drug, Zepbound (an incretin, a different mechanism), validates AHI as an FDA-accepted endpoint, not norepinephrine reuptake plus antimuscarinic action. The mechanism rests on the company's own two Phase 3 trials.",
-  "path": "The NDA (Section 505(b)(2)) was filed and accepted (announced 2026-07-14) with a PDUFA goal date of 2027-02-28 and Fast Track (May 2022); the record shows no pre-NDA agreement on the package, no priority review and no advisory committee, and the review type is not stated.",
-  "risk": "A complete response letter, delay or narrow label on tolerability (dry mouth 35-40%; 21.2% vs 3.1% adverse-event discontinuation in the SynAIRgy publication, against 4 vs 1 study withdrawals in the registry, unreconciled; one aortic dissection and one intracranial aneurysm in the LunAIRo drug arm) or on unverified manufacturing and stability questions.",
+  "evidence": "Two double-blind, placebo-controlled Phase 3 trials (1,299 patients) each met the main goal: about four fewer breathing events an hour than placebo at 26 weeks (pooled -4.0, 95% interval -5.6 to -2.5). What that result is worth to patients is in dispute. Fatigue was not improved in SynAIRgy (p=0.059), sleep impairment did not differ, and a halving of events was not significantly more common there (25.8% against 19.8%, p=0.18). Before the filing the FDA told the company that it had concerns about whether the results, including the main one, are meaningful to patients.",
+  "vsStandard": "No trial against a machine, Zepbound or Foundayo. Foundayo cut 13.2 events an hour and Zepbound about 20 to 24 against placebo, in heavier and sicker patients.",
+  "mechanism": "No drug with this mechanism is approved for sleep apnea. In Phase 2b atomoxetine alone gave 5.2 fewer events an hour and the combination 7.2.",
+  "path": "FDA goal date 28 Feb 2027; standard review; no advisory committee expected by management.",
+  "risk": "The FDA may decide that the benefit is too small to matter to patients. The grade is Contested because the top grade needs a meaningful effect and the regulator has questioned exactly that, on the record; neither trial missed its main goal. An approval with no limit by severity would move the grade to Proven in a controlled trial.",
   "provesIt": {
-   "event": "FDA decision (PDUFA) on the Oxnimbi NDA; approval without a boxed warning or REMS (risk evaluation and mitigation strategy) would confirm the grade, a complete response letter would lower it to Contested. The date is a Sunday, so action may come on 2027-02-26.",
+   "event": "FDA decision on Oxnimbi",
    "date": "2027-02-28"
   },
-  "_checkNote": "The grade holds because two replicated placebo-controlled Phase 3 trials hit the primary endpoint and the NDA is filed and accepted. I did not lower it, but I corrected the text: the 19.6 baseline is SynAIRgy's only, both trials exclude a terminated site, clinical meaningfulness and FDA agreement on the package are not shown in the record, and the 21.2% discontinuation figure conflicts with the registry's 4 vs 1."
+  "_checkNote": "Changed by the second check of 22 Dec 2026, from Proven in a controlled trial to Contested. Neither trial missed: both met the main goal, and an independent checker confirmed the figures in the grade at the source. The change rests on the rubric. Its top grade asks for a meaningful effect, and its Contested grade covers a package that the regulator has disputed. The prospectus says that the FDA had concerns about whether certain results, \"including the primary endpoint\", are meaningful to patients, and that the company must justify that they are; the patient-reported goals did not help (fatigue p=0.059, sleep impairment no different). The odds in this record were cut to 70% for the same reason, and the tracker's Monopar and MoonLake records, two filed drugs whose main result is in doubt, are graded the same way. The grade does not change the value. An approval with no limit by severity would move it back."
  },
  "gapCase": {
   "date": "2026-11-29",
@@ -559,7 +636,7 @@
   "dilutionPct": 13,
   "resolved12Pct": 20,
   "resolved24Pct": 35,
-  "newsSince": "No company news found after 25 Nov 2026 (newest item is the 2026-11-23 notice of the Evercore Healthcare Conference fireside chat on 2026-12-01; the PDUFA date of 2027-02-28 and the Q2 2028 runway guide are unchanged). The stock closed at $15.31 on 2026-11-27, 1.7% below the $15.57 reference price, so the gap is slightly wider: $21.5 is 40% above $15.31.",
+  "newsSince": "Full review, 22 Dec 2026: the model value went from $29.13 to $18.27 a share and the value after costs from $23.30 to $12.54; the figures in this case predate the review. No company news found after 25 Nov 2026 (newest item is the 2026-11-23 notice of the Evercore Healthcare Conference fireside chat on 2026-12-01; the PDUFA date of 2027-02-28 and the Q2 2028 runway guide are unchanged). The stock closed at $15.31 on 2026-11-27, 1.7% below the $15.57 reference price, so the gap is slightly wider: $21.5 is 40% above $15.31.",
   "objection": "The market probably already prices approval: at an 80% chance and a $4.3 failure value, $15.57 implies a share is worth only about $18.4 if approved (a peak near $0.7B to $0.75B, not $1.2B), so a clean approval closes under half of the roughly $6 gap after costs. About 27.8M pre-IPO shares unlock around 26 Jan 2027, a month before the decision, and a raise follows, so supply may hold the price down even on good news; the 17 Nov pop to $17.80 had already reversed, and all four analysts rate it Buy with a $50 mean target without lifting the stock.",
   "sources": [
    {

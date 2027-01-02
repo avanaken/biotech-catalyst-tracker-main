@@ -3,7 +3,23 @@ import fs from 'node:fs';
 import O from '../js/opportunities.js';
 
 // The weekly review dates belong to the research, independent of nightly price updates.
-export function buildOpportunities({src, listJSON, readJSON, isISO, companyOf, candidates, quickModel, warn, err}) {
+// A reviewed quick record explains each input of the line it values. Keep the reasons beside the numbers they explain.
+function reviewOf(raw, drug, isISO) {
+  if (raw.reviewed == null) return null;
+  const text = x => typeof x === 'string' ? x.trim() : '';
+  const a = raw.assets.find(x => x.name === drug);
+  const basis = {peak:text(a.peakSalesBasis), odds:text(a.posReason), launch:text(a.launchBasis), keeps:text(a.economics),
+    cost:text(a.devCostBasis), milestones:text(a.milestonesBasis)};
+  const sources = (Array.isArray(raw.sources) ? raw.sources : []).filter(s => /^https?:\/\//i.test(s?.url || ''))
+    .map(s => ({label:text(s.name) || s.url, url:s.url}));
+  if (!isISO(raw.reviewed) || !text(raw.review?.summary) || !text(raw.priceNote) || !sources.length ||
+      ['peak', 'odds', 'launch', 'keeps', 'cost'].some(k => !basis[k]) || (a.milestonesUSDm > 0 && !basis.milestones))
+    throw Error('reviewed quick record needs a date, summary, price note, sources and a reason for each input');
+  return {date:raw.reviewed, summary:text(raw.review.summary), range:text(raw.review.range), how:text(raw.review.how),
+    notConfirmed:text(raw.unverified), price:text(raw.priceNote), basis, sources};
+}
+
+export function buildOpportunities({src, listJSON, readJSON, isISO, companyOf, candidates, quickModel, quickRecord, warn, err}) {
   const entries = [], ids = new Set(), lines = new Set();
   const folder = path.join(src, 'opportunities');
   const index = path.join(src, 'opportunity-reviews.json');
@@ -31,13 +47,21 @@ export function buildOpportunities({src, listJSON, readJSON, isISO, companyOf, c
         if (lines.has(line)) throw Error('duplicate model line');
         let quick = null;
         if (r.quickDrug) {
-          if (!candidate) throw Error('no candidate record');
-          const raw = readJSON(path.join(src, 'candidates', 'quick', r.ticker + '.json'));
-          const co = quickModel(raw, r.ticker, where)?.co;
+          // A company outside the Candidates tab can bring a quick record of its own.
+          const other = candidate ? null : quickRecord?.(r.ticker);
+          if (!candidate && !other) throw Error('no quick record');
+          const raw = candidate ? readJSON(path.join(src, 'candidates', 'quick', r.ticker + '.json')) : other.record;
+          const model = quickModel(raw, r.ticker, where);
+          const co = model?.co;
           const matches = co?.assets.filter(a => a.drug === r.quickDrug);
           if (matches?.length !== 1) throw Error('quick drug must match exactly once');
-          co.market.priceDate = candidate.priceDate;
-          quick = {company:co, id:matches[0].id, flags:candidate.quick.flags};
+          co.market.priceDate = candidate ? candidate.priceDate : other.priceDate;
+          quick = {company:co, id:matches[0].id, flags:candidate ? candidate.quick.flags : model.row.flags};
+          if (other) {
+            quick.from = other.from;
+            const review = reviewOf(raw, r.quickDrug, isISO);
+            if (review) quick.review = review;
+          }
           if (full) warn(where, 'now has a full record, review the quick mapping');
         }
         if (r.assetId && !full?.assets.some(a => a.id === r.assetId))

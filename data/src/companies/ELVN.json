@@ -1,0 +1,556 @@
+{
+ "ticker": "ELVN",
+ "name": "Enliven Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boulder, Colorado",
+ "website": "https://www.enliventherapeutics.com",
+ "status": "independent",
+ "statusNote": "Formerly Imara Inc.; the merger closed on 23 Feb 2023. No takeover approach, merger or company-wide strategic review was found. The search for alternatives named in the 10-K covers only ELVN-002, the stopped programme. An index manager held 7.1% of the shares at 30 Sep 2026. A new chief executive took office in December 2025. The chief financial officer gave notice on 23 Dec 2026 of a sale of 13,000 shares (about $0.65M) under a plan adopted in March 2026 (secondary source).",
+ "profile": "clinical_stage",
+ "oneLiner": "Enliven has one drug in development, relcobatinib, a daily pill for chronic myeloid leukemia that has stopped working or is not tolerated; a 450-patient Phase 3 is opening and results are expected in 2029.",
+ "whyOnList": "Added on request on 23 Dec 2026. At $50.48 the market value is $3,715M on 73.6M shares, or $4,183M on the 82.87M diluted shares used here. Less cash of $884.4M, the market pays about $3,299M for relcobatinib. The model gives it $692M ($1,078M if approval were certain), so with the cash the shares come to $19.02 (-62%). After $460M of overhead and other research that the drug line leaves out, the value is $13.47 (-73%). On these inputs the price needs peak sales of about $4,090M a year, 3.9 times the figure used and most of the $5 billion Novartis now expects from Scemblix. The Phase 3 result is due in 2029; the next data, from Phase 1, are expected about mid-2027.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Hematology"
+ ],
+ "market": {
+  "price": 50.48,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 3715.1,
+  "sharesBasicM": 73.595,
+  "sharesDilutedM": 82.87,
+  "sharesNote": "Basic: 73,595,132 common shares at 28 Oct 2026 (cover of the Q3 10-Q). Diluted 82.87M: the basic count, plus 4,585,101 pre-funded warrants at $0.001 (counted as shares), 351,762 unvested stock units, and 4.337M net new shares for 7,563,051 options at an average $21.53 (30 Sep 2026) by the treasury-stock method at $50.48: 7.563M x (1 - 21.53 / 50.48). Left out: a 200,000-share performance option at $27.16 whose vesting is not probable (the filing extract does not say whether it is inside the option count), and 5.9M shares still available under the stock plans. No other warrants, preferred stock or convertible notes. The only reverse split found is 1-for-4 in February 2023.",
+  "cashUSDm": 884.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and cash equivalents $151.667M and US Treasury securities $732.684M at 30 Sep 2026 = $884.351M. No restricted cash. It includes the June 2026 offering ($460.0M gross, $432.6M after costs). No later share sale was found in the EDGAR list to 23 Dec 2026; sales under the $200M at-the-market programme, unused at 30 Sep, would show only in the next report. Cash used since 30 Sep is not deducted. Operating cash use was $50.4M in nine months of 2026 and $12.6M in the third quarter, after $8.4M of interest income.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes or royalty financing. Left out, as in the other records: a lease liability of $1.3M.",
+  "quarterlyOpexUSDm": 36.0,
+  "runwayGuidance": "5 Nov 2026 (Q3 release): $884.4M is expected to provide cash runway into 2030. In May 2026, before the offering, it was into the first half of 2029 on $452.4M, so $432M of new money moved the date by about a year: planned spending rose too (my reading).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 66.89,
+  "analystRatingSummary": "Investing.com (secondary, read as a search summary): average target $66.89, range $59 to $80. The tracker's unchecked first-pass row shows $74.33, and consensus revenue of $199M in 2030 and $1,008.5M in 2032. The only published peak-sales figure found is HC Wainwright's in 2024: more than $500M as a third-line drug."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. The old Imara asset sale (tovinontrine, to Cardurion) could still bring $50.0M on a regulatory or commercial event, but it is owed to the pre-merger holders through contingent value rights, the company judges it improbable, and little or nothing would reach today's shares. ELVN-002 is unsold and no offer was found. Tax losses are not valued: at 31 Dec 2025 the 10-K reports federal losses of $266.9M ($258.9M without expiry), state losses of $342.6M and $16.0M of federal research credits, all under a full valuation allowance. The company pays no tax today; the model taxes the drug's profit at 21%.",
+ "thesis": {
+  "bull": [
+   "The target is proven: all six approved targeted pills for this leukemia block BCR-ABL. Relcobatinib brought 48% of 21 patients not already in response to a major molecular response by 24 weeks at the Phase 3 dose, though 62% of all patients in the trial had already taken Scemblix.",
+   "The Phase 3 compares it with dasatinib, nilotinib or bosutinib. Scemblix beat bosutinib on the same endpoint by 25.5% to 13.2%.",
+   "It binds where the older pills bind, not where Scemblix and Merck's embibatinib bind. So it can follow either of them, and more first-line use of Scemblix should leave more patients who need such a drug.",
+   "The class pays: Scemblix sold $1,588M in nine months of 2026, up 78%, and Merck paid $53.00 a share, about $6.7 billion of equity, for the owner of embibatinib before any Phase 3.",
+   "Cash of $884.4M, no debt, worldwide rights, no royalty found, and money guided into 2030, past the first Phase 3 result."
+  ],
+  "bear": [
+   "The price needs about $4,090M of peak sales on these inputs, against $1,050M here and $593M in the last quarter for Scemblix, a drug sold since 2021 with a first-line label.",
+   "The response rate at the Phase 3 dose rests on 21 patients. It was 40% in 53 patients across the Phase 1b doses, against 55% in 66 for embibatinib (different trials).",
+   "The Phase 3 will not show how the drug compares with Scemblix, so doctors and insurers will have to judge from separate trials.",
+   "Arterial blockage events occurred in 7 patients (4.4%), all with heart risk factors. Drugs that bind this site have carried such warnings, and one report ties the FDA's wish for longer follow-up before a first-line trial to heart safety.",
+   "Generic imatinib, dasatinib and nilotinib are cheap, and Merck can outspend Enliven in the same patients."
+  ],
+  "keyDebate": "Is relcobatinib a useful third or fourth choice, or one of three drugs that split a market of several billion dollars? The model reads it as the drug used beside and after Scemblix, at $1,050M a year and 70% odds. That is worth $692M, while the market pays $3,299M. The odds do not explain the gap: with approval certain the value is $23.68. Sales would have to approach those expected of Scemblix, which probably takes first-line use, and that trial has not begun."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "About year-end 2026 (guided before year-end; the window is mine)",
+   "certainty": "guided",
+   "event": "First patient dosed in ENABLE-2, the Phase 3 against older pills",
+   "assetId": "relcobatinib-previously-treated-cml",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 95,
+   "winLooksLike": "A release saying a patient has been dosed. The registry lists the trial as recruiting at four US sites, with an estimated start of 31 Dec 2026; no such release was found by 23 Dec.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07905183"
+  },
+  {
+   "date": "2027-03-03",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate from last year's date)",
+   "certainty": "estimated",
+   "event": "Annual report and full-year 2026 results: cash, runway, first sight of Phase 3 spending",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "winLooksLike": "Cash above $850M and the runway still into 2030 with a first-line trial in the plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526449819/elvn-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "About mid-2027 (management, third-party transcript)",
+   "certainty": "guided",
+   "event": "Phase 1 update for relcobatinib: durability, safety and early T315I data",
+   "assetId": "relcobatinib-previously-treated-cml",
+   "type": "Phase 1 update",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Newly achieved response at 80 mg still near 48% in 40 or more patients, held with longer follow-up, and an arterial event rate no higher than 4.4%.",
+   "sourceUrl": "https://stockanalysis.com/stocks/elvn/transcripts/801885-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (an estimate, dated as in the tracker's Ascentage record: enrolment ends in H1 2027 and the endpoint takes 24 weeks; registry primary completion 30 Jun 2027)",
+   "certainty": "estimated",
+   "event": "POLARIS-2: olverembatinib (Ascentage) against bosutinib after earlier pills",
+   "assetId": "",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "For Enliven: a clear win over bosutinib supports its own trial design, while platelet toxicity limits the rival. The 85% is the odds in the tracker's Ascentage record.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06423911"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028 (management, third-party transcript)",
+   "certainty": "guided",
+   "event": "Start of a pivotal trial in newly diagnosed patients",
+   "assetId": "",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "The FDA accepts the 80 mg follow-up and agrees a design. Not in the model.",
+   "sourceUrl": "https://stockanalysis.com/stocks/elvn/transcripts/801885-jefferies-global-healthcare-conference/"
+  },
+  {
+   "date": "2029-05-15",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "2029 (management, third-party transcript: as early as early 2029; registry primary completion 31 Dec 2028; this record takes about mid-2029 and the window is its own)",
+   "certainty": "guided",
+   "event": "ENABLE-2 topline: major molecular response at week 24 against dasatinib, nilotinib or bosutinib, 450 patients",
+   "assetId": "relcobatinib-previously-treated-cml",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "A gain of 20 points or more with few arterial events. A gain of about 10 points would be enough for a statistical win but would sell poorly.",
+   "sourceUrl": "https://stockanalysis.com/stocks/elvn/transcripts/801885-jefferies-global-healthcare-conference/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "relcobatinib-previously-treated-cml",
+   "drug": "relcobatinib",
+   "brand": "none yet",
+   "codes": "ELVN-001",
+   "indication": "Chronic myeloid leukemia in chronic phase after one or more earlier pills, without the T315I mutation",
+   "modality": "oral small molecule",
+   "target": "BCR-ABL1 (ATP site)",
+   "mechanism": "A once-daily pill that blocks BCR-ABL1, the abnormal enzyme that drives chronic myeloid leukemia. It binds the ATP site, as imatinib, dasatinib, nilotinib, bosutinib and ponatinib do, and was designed to be more selective. Scemblix (asciminib) and Merck's embibatinib bind a different, allosteric site, so a mutation that defeats them need not defeat this drug.",
+   "stage": "Phase 3",
+   "stageDetail": "ENABLE-2 (NCT07905183), read on 23 Dec 2026: listed as recruiting (record verified November 2026), 450 patients planned, four US sites, estimated start 31 Dec 2026, primary completion 31 Dec 2028, study completion July 2033. On 5 Nov 2026 the company said it was on track to start before year-end; no announcement of a first patient was found. The Phase 1 (NCT05304377, 250 planned, 161 enrolled at 10 Mar 2026) and a small Japanese Phase 1 (NCT06787144) are still recruiting. There is no Phase 2.",
+   "designations": "FDA orphan drug (November 2024) and Fast Track (reported August 2026), both for this leukemia. No Breakthrough designation was found; embibatinib has one.",
+   "rights": "Found in-house and owned worldwide (10-K). No licence, partner or royalty was found; the exhibit list and the 10-Q's discussion were not fully read.",
+   "econType": "owned",
+   "netMarginPct": 61,
+   "econNote": "My estimate; the company has published no price, cost or sales plan. US sales (about 72% of the total) at 65% and other countries (28%) at 52%, the split the tracker's Parabilis and Immunome records use for a first own launch: about 61%. No royalty is taken off because none was found. The tracker gives established sellers with a sales force in place 60% to 72%. At 55%: $17.95 a share; at 67%: $20.09.",
+   "peakSalesUSDm": 1050,
+   "peakSalesBasis": "My estimate, from patients, for about 2037. This is a market of people who stay on treatment for years, mostly on generics. US pool: 76,692 people lived with this leukemia in 2023 (SEER). At about 2% growth a year (my estimate) that is about 100,000 in 2036. The company cites 110,000 for 2020; SEER is later and lower and is used. I take 20,000 of them as past their first drug and on, or candidates for, a branded drug: 8,000 in third line or later, the figure in the tracker's Ascentage record, and 12,000 in second line (my estimate, set against about 3,900 patients a year who reach a second drug, 40% of 9,650 new cases). Share: 20%, about 4,000 patients (about 2,000 in each group). For it: high response rates, a once-daily pill, and a binding site that Scemblix and embibatinib do not use, which makes it a logical choice after either fails. Against it: the trial gives a label against older pills, not against Scemblix; Scemblix is sold for all lines; embibatinib shows a higher rate across trials and belongs to a company with far more reach. Net price $190,000 a year, as in the Ascentage record. The gross figure behind it: Medicare drug plans paid about $22,461 for 60 Scemblix tablets in Q2 2026 (secondary source, strength not stated), or about $273,000 a year if that is a month's supply; about 30% comes off for discounts and missed doses (my estimate). US: 4,000 x $190,000 = $760M. Other countries: no patient count was found. I assume about 5,300 patients in Europe, Japan and elsewhere at about $55,000 net = about $290M; the UK list price of Scemblix is GBP 4,050.37 for 60 tablets, about $65,000 a year at $1.33 to the pound (my assumed rate). Total about $1,050M, about 9,300 patients. Checks: Scemblix sold $593M in Q3 2026, about $2.4 billion a year, and Novartis raised its peak forecast to $5 billion in November 2026 (trade press), so this is about a fifth of that. Share of the branded market. In patients: 4,000 of the 20,000 US patients on, or due, a branded drug after their first, 20%, at $190,000 net. In dollars: the three newer drugs with a peak figure are Scemblix at $5,000M, olverembatinib at $300M (the tracker's Ascentage record) and relcobatinib at $1,050M, so relcobatinib would have about 17% of the three. Embibatinib has no published forecast; if it sold $2,000M (my assumption) the share would be about 13%. Today's branded sales are led by Scemblix and by Tasigna ($141M in Q3 2026, about $0.6 billion a year and falling as generics arrive); the Ascentage record puts Iclusig at about $0.4 billion a year; Bosulif and Sprycel were not read. The unchecked consensus has $1,008.5M already in 2032, when this model has $205M. Range: $500M (the 2024 analyst figure for a third-line drug), $13.33 a share, to $1,800M (the first-pass figure), $26.78. With the US share at half (10%) the peak is about $670M and the value $15.09; at twice (40%) about $1,810M and $26.88. First-line use is not in the figure. Nor is a generic Scemblix. Patent databases list a US patent on it to October 2035 and crystal-form patents to May 2040 (search summary; not confirmed, and they do not agree on which date holds). A generic before 2041.75 would be a cheap rival in patients who have not had Scemblix, in years when this model keeps sales at the peak; it would also add to the patients who have had it.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.8,
+   "yearsToPeak": 6,
+   "loeYear": 2041.75,
+   "loeBasis": "2041.75. The 10-K lists two patent families on the BCR-ABL compounds expiring in 2041 before any extension: one with three issued US patents, one in Japan and one in China, the other pending. The US chain begins with a filing of 4 Oct 2021, so 20 years end in October 2041 (search summary of the patent office gazette; the claims were not matched to the drug by me). No extension is counted, as in the tracker's other records. A US extension of up to five years, capped at 14 years after approval, could reach about 2044.8: $20.91 a share. Two further families, pending, would run to 2045; what they claim was not confirmed. Seven years of US orphan exclusivity alone would end about 2037.8: $15.37. Medicare negotiation: a pill can be chosen about seven years after approval, with a set price about two years later, so about 2040 here. A drug approved only for rare diseases for which it holds orphan status is exempt under the 2025 law. Relcobatinib holds that status for this leukemia and has no other use in trials, so no cut is modelled. If the exemption were repealed and exclusivity in effect ended at 2040.0, the value would be $17.61.",
+   "remainingDevCostUSDm": 260,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up, 20 points: the target is proven and the endpoint is a blood test that tracks the drug's direct effect; Scemblix, tested the same way, beat bosutinib by 25.5% to 13.2% at 24 weeks; relcobatinib's newly achieved response was 40% in 53 heavily treated patients and 48% in 21 at the Phase 3 dose; and a gain of about 10 points is enough for a statistical win. Down, 10 points: there is no controlled evidence and no Phase 2; newly achieved response at 80 mg moved from 38% (6 of 16, December 2025 cut) to 48% (21 patients, March 2026 cut), and at the earlier cut the 60 and 120 mg groups together did better (9 of 17), which shows how small the numbers are; only 27 evaluable patients had one or two earlier pills, the group closest to the trial; older pills do better in second line than bosutinib did in third; the trial is open label; and arterial events were seen in 4.4%, which could cost a clean label. Result 70%: 80% that the trial reads positive x 88% to approval. That is five points below the 75% the tracker gives olverembatinib on a similar design, because that drug already has a randomised result. What ENABLE-2 has to show: more patients in major molecular response at week 24 on relcobatinib than on the investigator's choice of dasatinib, nilotinib or bosutinib, in 450 patients. The company says a gain of at least 10 points gives statistical superiority. The unknown is the rate on the older pills in a group that includes second-line patients; bosutinib gave 13.2% after two or more pills. Full approval then needs the same at week 96, and the trial says nothing about Scemblix. At the base rate of 60% the value is $17.47 a share; at 65%: $18.24; at 75%: $19.80; at 80%: $20.57. Next decisive event: the ENABLE-2 topline in 2029.",
+   "keyTrial": "ENABLE-2, NCT07905183: about 450 adults in chronic phase after one or more pills, whose last pill failed or was not tolerated; T315I excluded. Open label, 1:1, relcobatinib 80 mg once daily or the investigator's choice of dasatinib, nilotinib or bosutinib. Primary endpoint: major molecular response at week 24, which could support accelerated approval. Key secondary: the same at week 96, which could support full approval. Earlier Scemblix use is a stratification factor. About 180 sites are planned, all open by the second half of 2027, with about 18 months of enrolment.",
+   "efficacy": "Phase 1b, cut 10 Mar 2026, major molecular response by 24 weeks. At 80 mg: 61% overall (28 patients), 48% newly achieved (21), and all 7 already in response kept it. All Phase 1b doses: 54% overall (69), 40% newly achieved (53). The overall figure counts patients who entered already in response, so the newly achieved one is the fairer test. Overall response was 67% after one or two earlier pills (27 patients), 50% after three or four (26) and 38% after five or more (16); about 42% after Scemblix (43, my arithmetic from three groups). Embibatinib, in another trial: 63% overall (82) and 55% newly achieved (66), but 31% (26) after an allosteric drug, ponatinib or an investigational pill.",
+   "safety": "Grade 3 or higher side effects in 24% at 80 mg (15 of 62) and 34% at all doses (53 of 158); 6% stopped for side effects; under 10% had a dose reduction at the December 2025 cut. Arterial blockage events in 7 patients (4.4%), three of them grade 3, all with heart disease or risk factors (trade press only; not in the company's June release). 13% stopped for lack of effect. No patient progressed to blast phase.",
+   "evidenceGaps": "Not found: controlled data, response in T315I disease, the number of patients behind some subgroup rates, the cost of ENABLE-2, confirmation of a first patient, a net price for Scemblix, its sales by country or line of treatment, and patient counts outside the US. The mid-2027 and early-2029 dates rest on third-party records of a conference talk.",
+   "nextCatalyst": "First patient in ENABLE-2, about year-end 2026; Phase 1 update about mid-2027; topline in 2029.",
+   "competition": "Scemblix (asciminib, Novartis): approved for newly diagnosed and previously treated patients; $1,588M in nine months of 2026, up 78% at constant currency. It works at a different site from relcobatinib but is the modern drug to beat. Embibatinib (TERN-701, MK-4208, Merck): the same kind of drug as Scemblix, in a 330-patient Phase 1/2 with no Phase 3 on the registry; Breakthrough designation. Olverembatinib (Ascentage): Phase 3 against bosutinib, result expected in H2 2027. Iclusig (ponatinib): for resistant disease, with arterial warnings. TGRX-678 (TargetRx) and HS-10382 (Hansoh) have Phase 3 trials listed but not recruiting. Generic imatinib, dasatinib and nilotinib hold most patients.",
+   "categoryName": "CML: BCR-ABL inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Scemblix (asciminib, Novartis), embibatinib (Merck), olverembatinib (Ascentage), Iclusig (ponatinib), generic dasatinib, nilotinib and bosutinib",
+   "risks": [
+    "Response in the Phase 3 falls short of the small Phase 1 groups",
+    "Arterial events bring a boxed warning or block first-line use",
+    "Scemblix and embibatinib keep most branded patients",
+    "Insurers require generics first and discounts after",
+    "180 new sites open slowly and the result slips past 2029",
+    "Week-24 approval depends on later week-96 confirmation",
+    "A generic Scemblix arrives before relcobatinib's own patents end (dates not confirmed)"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07905183 (ENABLE-2)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07905183"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05304377 (ENABLE, Phase 1)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05304377"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06787144 (Phase 1, Japan)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06787144"
+    },
+    {
+     "name": "Enliven release: Phase 1 data, cut 10 Mar 2026 (8-K Exhibit 99.1)",
+     "date": "2026.06.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526266731/d202685dex991.htm"
+    },
+    {
+     "name": "Enliven Q3 2026 results release (8-K Exhibit 99.1; cash into 2030, ENABLE-2 design)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526449819/elvn-ex99_1.htm"
+    },
+    {
+     "name": "Enliven release: FDA alignment on ENABLE-2 (Finviz copy; secondary)",
+     "date": "2026.10.06",
+     "url": "https://finviz.com/news/399498/enliven-therapeutics-announces-fda-alignment-on-enable-2-phase-3-trial-design-for-relcobatinib-elvn-001-in-previously-treated-chronic-myeloid-leukemia"
+    },
+    {
+     "name": "Conference talk by management (third-party transcript; timing of data and trials)",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/elvn/transcripts/801885-jefferies-global-healthcare-conference/"
+    },
+    {
+     "name": "OncLive: relcobatinib Phase 1 data at SOHO 2026 (arterial events, response by earlier treatment)",
+     "date": "2026.09.10",
+     "url": "https://www.onclive.com/view/elvn-001-produces-molecular-responses-in-heavily-pretreated-cp-cml"
+    },
+    {
+     "name": "Enliven 2025 Form 10-K (patents, rights, market, ELVN-002)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526088232/elvn-20251231.htm"
+    },
+    {
+     "name": "US patent 12,240,846 (Enliven, BCR-ABL compounds; chain begins with a filing of 4 Oct 2021; search summary)",
+     "date": "2025.03.04",
+     "url": "https://patentsgazette.uspto.gov/week09/OG/html/1532-1/US12240846-20250304.html"
+    },
+    {
+     "name": "KFF: the 2025 law widens the orphan drug exclusion from Medicare price negotiation (search summary)",
+     "date": "2026.12.23",
+     "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+    },
+    {
+     "name": "NCI SEER: chronic myeloid leukemia",
+     "date": "2026.12.23",
+     "url": "https://seer.cancer.gov/statfacts/html/cmyl.html"
+    },
+    {
+     "name": "Novartis Q3 2026 release (Ritzau copy; Scemblix and Tasigna sales)",
+     "date": "2026.10.27",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15249857/novartis-pharma-ag?publisherId=90446"
+    },
+    {
+     "name": "Pharmaphorum: Novartis raises peak sales forecast for Scemblix to $5 billion (secondary)",
+     "date": "2026.11.19",
+     "url": "https://pharmaphorum.com/news/novartis-raises-forecasts-three-key-growth-products"
+    },
+    {
+     "name": "HelloPharmacist: Medicare Part D average cost of Scemblix, Q2 2026 (secondary; read as a search summary)",
+     "date": "2026.12.23",
+     "url": "https://hellopharmacist.com/ndc/00078-1196-20"
+    },
+    {
+     "name": "NICE TA813: asciminib, UK list price (search summary)",
+     "date": "2026.12.23",
+     "url": "https://www.nice.org.uk/guidance/ta813/chapter/2-Information-about-asciminib"
+    },
+    {
+     "name": "ASCEMBL: asciminib against bosutinib, PubMed (search summary)",
+     "date": "2026.12.23",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34407542/"
+    },
+    {
+     "name": "AJMC: embibatinib (TERN-701, MK-4208) data at ASH 2026",
+     "date": "2026.12.15",
+     "url": "https://www.ajmc.com/view/jabbour-most-patients-respond-stay-on-therapy-with-embibatinib-in-pretreated-cml"
+    },
+    {
+     "name": "Merck release: Terns acquisition completed",
+     "date": "2026.05.05",
+     "url": "https://www.merck.com/news/merck-completes-acquisition-of-terns-pharmaceuticals-inc/"
+    },
+    {
+     "name": "Merck release: agreement to buy Terns, about $6.7 billion of equity (search summary)",
+     "date": "2026.03.25",
+     "url": "https://www.merck.com/news/merck-to-acquire-terns-pharmaceuticals-inc-expanding-its-hematology-pipeline-with-tern-701-a-novel-candidate-for-chronic-myeloid-leukemia-cml/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06423911 (POLARIS-2, olverembatinib)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06423911"
+    },
+    {
+     "name": "Benzinga: HC Wainwright, over $500 million as a third-line drug (2024; secondary, search summary)",
+     "date": "2024.09",
+     "url": "https://www.benzinga.com/general/biotech/24/09/40779569/enliven-therapeutics-leukemia-candidate-could-challenge-pfizer-astrazeneca-in-broader-target-mark"
+    },
+    {
+     "name": "Drugs.com: generic Scemblix availability, listed US patent dates (secondary, search summary; not confirmed)",
+     "date": "2026.12.23",
+     "url": "https://drugs.com/availability/generic-scemblix.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Enliven Q3 2026 Form 10-Q (balance sheet, cover share count; discussion and risk factors not read)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526449870/elvn-20260930.htm"
+  },
+  {
+   "name": "Enliven Q3 2026 Form 10-Q, notes on equity, options and pre-funded warrants",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526449870/R18.htm"
+  },
+  {
+   "name": "Enliven Q3 2026 Form 10-Q, note on options and stock compensation",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526449870/R19.htm"
+  },
+  {
+   "name": "Enliven Q3 2026 Form 10-Q, research cost by programme",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526449870/R20.htm"
+  },
+  {
+   "name": "Enliven Q3 2026 results release (8-K Exhibit 99.1; cash into 2030, ENABLE-2 design)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526449819/elvn-ex99_1.htm"
+  },
+  {
+   "name": "Enliven release: Phase 1 data, cut 10 Mar 2026 (8-K Exhibit 99.1)",
+   "date": "2026.06.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526266731/d202685dex991.htm"
+  },
+  {
+   "name": "Enliven prospectus supplement, June 2026 offering",
+   "date": "2026.06.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526269621/d114232d424b5.htm"
+  },
+  {
+   "name": "Enliven 2025 Form 10-K (patents, rights, market, ELVN-002)",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526088232/elvn-20251231.htm"
+  },
+  {
+   "name": "Enliven 2025 Form 10-K, tax note",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312526088232/R22.htm"
+  },
+  {
+   "name": "Imara proxy material: sale of tovinontrine to Cardurion",
+   "date": "2022.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672619/000119312522239427/d396958ddefa14a.htm"
+  },
+  {
+   "name": "Enliven release: FDA alignment on ENABLE-2 (Finviz copy; secondary)",
+   "date": "2026.10.06",
+   "url": "https://finviz.com/news/399498/enliven-therapeutics-announces-fda-alignment-on-enable-2-phase-3-trial-design-for-relcobatinib-elvn-001-in-previously-treated-chronic-myeloid-leukemia"
+  },
+  {
+   "name": "Conference talk by management (third-party transcript; timing of data and trials)",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/elvn/transcripts/801885-jefferies-global-healthcare-conference/"
+  },
+  {
+   "name": "OncLive: relcobatinib Phase 1 data at SOHO 2026 (arterial events, response by earlier treatment)",
+   "date": "2026.09.10",
+   "url": "https://www.onclive.com/view/elvn-001-produces-molecular-responses-in-heavily-pretreated-cp-cml"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07905183 (ENABLE-2)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07905183"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05304377 (ENABLE, Phase 1)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT05304377"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06787144 (Phase 1, Japan)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06787144"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06423911 (POLARIS-2, olverembatinib)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06423911"
+  },
+  {
+   "name": "NCI SEER: chronic myeloid leukemia",
+   "date": "2026.12.23",
+   "url": "https://seer.cancer.gov/statfacts/html/cmyl.html"
+  },
+  {
+   "name": "Novartis Q3 2026 release (Ritzau copy; Scemblix and Tasigna sales)",
+   "date": "2026.10.27",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15249857/novartis-pharma-ag?publisherId=90446"
+  },
+  {
+   "name": "Pharmaphorum: Novartis raises peak sales forecast for Scemblix to $5 billion (secondary)",
+   "date": "2026.11.19",
+   "url": "https://pharmaphorum.com/news/novartis-raises-forecasts-three-key-growth-products"
+  },
+  {
+   "name": "HelloPharmacist: Medicare Part D average cost of Scemblix, Q2 2026 (secondary; read as a search summary)",
+   "date": "2026.12.23",
+   "url": "https://hellopharmacist.com/ndc/00078-1196-20"
+  },
+  {
+   "name": "NICE TA813: asciminib, UK list price (search summary)",
+   "date": "2026.12.23",
+   "url": "https://www.nice.org.uk/guidance/ta813/chapter/2-Information-about-asciminib"
+  },
+  {
+   "name": "ASCEMBL: asciminib against bosutinib, PubMed (search summary)",
+   "date": "2026.12.23",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34407542/"
+  },
+  {
+   "name": "AJMC: embibatinib (TERN-701, MK-4208) data at ASH 2026",
+   "date": "2026.12.15",
+   "url": "https://www.ajmc.com/view/jabbour-most-patients-respond-stay-on-therapy-with-embibatinib-in-pretreated-cml"
+  },
+  {
+   "name": "Merck release: Terns acquisition completed",
+   "date": "2026.05.05",
+   "url": "https://www.merck.com/news/merck-completes-acquisition-of-terns-pharmaceuticals-inc/"
+  },
+  {
+   "name": "Merck release: agreement to buy Terns, about $6.7 billion of equity (search summary)",
+   "date": "2026.03.25",
+   "url": "https://www.merck.com/news/merck-to-acquire-terns-pharmaceuticals-inc-expanding-its-hematology-pipeline-with-tern-701-a-novel-candidate-for-chronic-myeloid-leukemia-cml/"
+  },
+  {
+   "name": "US patent 12,240,846 (Enliven, BCR-ABL compounds; chain begins with a filing of 4 Oct 2021; search summary)",
+   "date": "2025.03.04",
+   "url": "https://patentsgazette.uspto.gov/week09/OG/html/1532-1/US12240846-20250304.html"
+  },
+  {
+   "name": "KFF: the 2025 law widens the orphan drug exclusion from Medicare price negotiation (search summary)",
+   "date": "2026.12.23",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  },
+  {
+   "name": "Benzinga: HC Wainwright, over $500 million as a third-line drug (2024; secondary, search summary)",
+   "date": "2024.09",
+   "url": "https://www.benzinga.com/general/biotech/24/09/40779569/enliven-therapeutics-leukemia-candidate-could-challenge-pfizer-astrazeneca-in-broader-target-mark"
+  },
+  {
+   "name": "Investing.com: analyst targets for ELVN (secondary, search summary)",
+   "date": "2026.12.23",
+   "url": "https://au.investing.com/equities/imara-inc-consensus-estimates"
+  },
+  {
+   "name": "Yahoo Finance daily price history for ELVN (secondary)",
+   "date": "2026.12.23",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ELVN?range=1y&interval=1d"
+  },
+  {
+   "name": "Stocktwits: Enliven shares after the Terns deal (secondary, search summary)",
+   "date": "2026.03.25",
+   "url": "https://stocktwits.com/news-articles/markets/equity/terns-buyout-deal-ignites-optimism-for-enliven-therapeutics-blood-cancer-portfolio/cZ3Y6W6RIjP"
+  },
+  {
+   "name": "Barchart copy of the January 2026 release: first Phase 1b data (secondary, search summary)",
+   "date": "2026.01",
+   "url": "https://www.barchart.com/story/news/36948438/enliven-reports-positive-initial-phase-1b-data-for-elvn-001-in-cml-and-outlines-2026-clinical-milestones"
+  },
+  {
+   "name": "StockTitan list of ELVN insider and holder filings (secondary)",
+   "date": "2026.12.23",
+   "url": "https://stocktitan.net/sec-filings/ELVN/"
+  },
+  {
+   "name": "SEC EDGAR filing list for Enliven, CIK 1672619",
+   "date": "2026.12.23",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001672619"
+  },
+  {
+   "name": "Drugs.com: generic Scemblix availability, listed US patent dates (secondary, search summary; not confirmed)",
+   "date": "2026.12.23",
+   "url": "https://drugs.com/availability/generic-scemblix.html"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from two fact files compiled that day (finances; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov. SEC pages were read through a page-reading tool that returns extracts, and some sources only as search summaries, marked as such. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $50.48, the 23 Dec 2026 close): relcobatinib $692M (present value of profits $1,286M, of development $208M) plus cash $884.4M = equity $1,576M; $19.02 per diluted share (-62%). After costs $13.47 (-73%; spending with a present value of $460M, no raise). Stress test $13.59 (-73%); stress test after costs $8.03 (-84%). Second check, 23 Dec 2026 (a review of the first draft by a second model, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's Ascentage record; the review itself read ENABLE-2 on ClinicalTrials.gov, Novartis's third-quarter release and the trade article on its forecast). No valuation input changed, so the four values are the draft's: $19.02 a share, $13.47 after costs, $13.59 under the stress test and $8.03 with both. What changed. The rival trial POLARIS-2 is now dated as in the Ascentage record, the second half of 2027 from July, and it and the annual report no longer carry relcobatinib's asset id, because neither is an event for the drug itself. The odds now say what ENABLE-2 has to show and give the value at the base rate. The peak sales now give relcobatinib's share of the branded market. The cash schedule behind the zero raise is set out line by line, and the development estimate is set against today's spending. One risk the draft did not name is added: a generic Scemblix, which patent databases date between 2035 and 2040 (not confirmed), before relcobatinib's own patents end; no input was changed for it. What was kept, and why. Stage, Phase 3: the registry lists ENABLE-2 as recruiting at four US sites (read by the review), which is the tracker's test, though no first patient has been announced. Odds, 70%: the review's own rebuild gives about 62% to 73% (a true gain over the older pills of 15 to 20 points, uncertain by about 10 points either way, gives a 73% to 86% chance of a statistical win in 450 patients; a little comes off for a trial that has not enrolled; then 88% to approval). Peak sales, $1,050M: every factor is an estimate and is marked as one; the price and the third-line pool are those of the Ascentage record; the share price needs 3.9 times the figure, so no reading inside the quoted range changes the result. Launch, 2030.8: a result in the first half of 2029 and a standard review; the earlier case is quoted. Exclusivity, 2041.75: no extension, the tracker's practice for a drug not yet approved. Development, $260M: at the low end of the review's own range of $260M to $310M; at $310M the value would be about $18.54 a share. Cash, debt and shares: as filed, with nothing counted twice; the 37,763 shares issued in October and the performance option move the count by less than 0.2%. Spending and the raise: rebuilt from the confirmed cost lines and kept; the note in the spending block says why no raise is entered although the company guides its cash only into 2030. Evidence grade Early signal and long-term grade Unproven: kept, because the data are open label, small and uncontrolled. What could not be confirmed from a primary source is listed in the last paragraph; the review could not shorten that list. What the market pays for. At $50.48 the diluted shares are worth $4,183M; less $884.4M of cash and no debt, the drugs are priced at $3,299M. The model puts $692M on relcobatinib after earlier pills, which leaves $2,607M for everything else, before the $460M present value of spending the model leaves out. Read as sales of this one use, the price needs a peak of about $4,090M a year at 70% odds, $2,860M with approval certain, and $4,630M after costs. For scale, Scemblix is running at about $2.4 billion a year and Novartis expects $5 billion at the peak. What could fill the gap and is not counted: use in newly diagnosed patients (a pivotal trial guided for the first half of 2028), a combination with an allosteric drug (raised at the November conference, no trial announced), a preclinical pill for Graves' disease (trial application expected in early 2027), and a takeover. Merck paid about $6.7 billion of equity for Terns before any Phase 3, 1.6 times Enliven's diluted market value at this price. That is a price someone paid, not a value the model can derive, and only one large buyer has acted. Label and share. The trial can support use after one or more pills, first on a week-24 result (accelerated approval) and then on week 96. It cannot support a claim against Scemblix. That is why the share is set at 20% of the branded pool. Scemblix and embibatinib share a binding site and compete head on; relcobatinib has a different one. If they take the earlier lines, relcobatinib keeps the patients they fail. If relcobatinib proves as good early on, it competes for all. Sensitivities (value per share, then after costs): approval certain $23.68 and $18.12; relcobatinib failing, with its development spent, $8.16 and $2.60; peak sales halved $13.59 and $8.03, doubled $29.88 and $24.33, doubled with approval certain $39.20 and $33.64; US share 10% $15.09 and $9.53, 40% $26.88 and $21.33; net price a third lower at the same margin $15.40 and $9.84, and with the margin down to 47%, since costs would not fall with the price, $13.74 and $8.18; launch a year later (2031.8, spending to 2033.8, exclusivity unchanged) $17.30 and $11.12; launch at 2030.3, on a priority review of an early-2029 result (spending to 2032.3), $19.83 and $14.62; odds 60% $17.47 and $11.91, 75% $19.80 and $14.24; exclusivity to 2044.8 $20.91 and $15.36, orphan exclusivity only $15.37 and $9.81; margin 55% $17.95 and $12.40, 67% $20.09 and $14.53; development $180M $19.79 and $14.24, $400M $17.67 and $12.11; discount rate 10.5% (the commercial-stage rate) $20.60 and $14.84, 13.5% $17.69 and $12.32; yearly spending 20% higher $12.35 after costs, 20% lower $14.58; $200M a year with a $390M raise, closer to the pace the company's own runway implies, $10.70. First-line use added at my odds: $20.74 and $15.19 (a peak of $1,000M, 35% odds, launch 2032.5, $280M of development; the line is worth $143M). With both uses certain: $31.79 and $26.24. It is not a line, because no such trial has started or been agreed and the FDA wants longer follow-up at 80 mg first. Even so the sum stays below the price. Development cost, my estimate because the company gives none: ENABLE-2 about $170M (450 patients at about $380,000 each over the trial and its follow-up, 180 sites, with cheap comparators), the Phase 1 cohorts and Japanese study that support the filing $30M, making and validating the drug at commercial scale $35M, filings in the US, Europe and Japan $25M = $260M. These are outside costs only; staff are in the yearly spending. A check against today's spending: outside costs on relcobatinib were $11.969M in Q3 2026, about $48M a year, before the Phase 3 had a patient; $260M over the 3.9 years to launch is about $67M a year, so the estimate is not a generous one. At $400M the value is $17.67 a share. A separate source check the same day opened the main figures again (cash, shares, options, costs, the Phase 1 data, the Phase 3 design and dates). It confirmed them, and its corrections are taken in here: the like-for-like trend at 80 mg, the dose reductions, the performance option, and the combination trial, for which the company has given no date. Launch: enrolment of about 18 months from the start of 2027 plus 24 weeks gives the end of 2028 at best, and the last sites open only in the second half of 2027. I take the topline around the middle of 2029, a filing late in 2029 and a standard review, so approval and launch about the autumn of 2030 (2030.8). ASCEMBL, the Scemblix trial of the same design, took about 14 months from its result to approval (general knowledge, not in the sources read). How double counting was avoided: relcobatinib's outside costs are in development only and are taken out of the yearly spending; staff and stock compensation are in the yearly spending only; the pre-funded warrants are in the share count and their money is already in the cash; the $50.0M Cardurion payment belongs to the pre-merger holders and is not counted; first-line use and the Graves' programme carry their cost so far, in the yearly spending, and no value. Profile: clinical stage (12%), because the company has never had product sales. Shares in 2026 (Yahoo daily closes): $16.73 on 24 Dec 2025 and a low close of $15.14 on 6 Jan; $23.25 on 8 Jan (+50%), with the first Phase 1b data; $35.53 on 25 Mar (+14%) and $39.29 the next day, when Merck agreed to buy Terns; $40.36 on 11 Jun and $46.13 on 12 Jun, with new Phase 1 data, the FDA's agreement on the main points of the Phase 3 and the $37.50 offering; a high close of $61.15 on 24 Aug; $39.49 on 13 Oct, a fall for which no company news was found; $49.43 on 6 Nov (+10%), the day after third-quarter results; and $50.48 on 23 Dec. The shares have about tripled in a year. Lines: only relcobatinib after earlier pills is modelled. ELVN-002 (HER2) gets no line: the 10-K says the company is no longer pursuing its development, and its last costs ($1.0M in Q3) are left out of the spending. Differences from the tracker. First-pass row (one unchecked pass, late November to early December 2026): relcobatinib at $1,800M of peak sales, 25% odds, 65% margin, launch 2030 and $350M of development; with those inputs in this record the value is $14.77. This record uses lower sales because the trial has no Scemblix arm and Merck has entered the field, and higher odds because the Phase 3 design is agreed and compares the drug with older pills. The row's $800M line for ELVN-002 should go, because the programme has stopped; its Phase 2 stage, its trial against Scemblix and its $1M of debt (a lease) are also wrong, and its 73.6M shares leave out the pre-funded warrants. Ascentage record: this record uses its US figures (76,692 people, 8,000 in third line or later, $190,000 net). That record gives olverembatinib 12% of the 8,000; this one gives relcobatinib about 25% of them, because it needs no platelet warning on the evidence so far and follows Scemblix; together that leaves 63% for Scemblix, embibatinib and generics. This record adds the second line, which olverembatinib's trial does not cover. The odds differ for the reason given with them. The Immunome record names ELVN-002 only as a rival, not as a value. The ASH 2026 event file gives embibatinib's rate from the abstract (27 of 50, 54%); the figure here (55% of 66) is from the meeting itself. Could not be confirmed from a primary source: the first patient in ENABLE-2, the timing given at the November conference, Scemblix's US price, Novartis's $5 billion forecast (a trade article, read by the review), the consensus figures, the patent claims, and the dates of Scemblix's own patents. Not read: the 10-Q's management discussion and risk factors. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are far above it, and have about tripled in a year. The rise followed the first Phase 1b data in January, Merck's purchase of Terns in March and stronger data with the FDA's agreement on the Phase 3 in June. At $50.48 the market pays about $3,299M for the drugs on top of $884.4M of cash. The model finds $692M in the one use that has a Phase 3. The rest of the price rests on first-line use, on a share near that of Scemblix, or on a buyer paying what Merck paid.",
+  "marketFears": [
+   "Small early groups flatter the response rate",
+   "Merck's embibatinib gets there with a better rate",
+   "Arterial events limit the label or first-line use",
+   "Scemblix is entrenched before 2030",
+   "A two-year wait for the pivotal result"
+  ],
+  "closesGap": [
+   {
+    "event": "Phase 1 update with durability and T315I data (about mid-2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Start of a first-line pivotal trial (guided first half of 2028)",
+    "date": "2028-06-30"
+   },
+   {
+    "event": "ENABLE-2 topline (2029)",
+    "date": "2029-12-31"
+   }
+  ],
+  "trapRisks": [
+   "If the Phase 3 fails the value falls to $8.16 a share before costs and $2.60 after them, below the cash because the trial money is spent.",
+   "Approval alone does not support the price: with it certain the value is $23.68, and $39.20 with twice the sales as well.",
+   "No pivotal data fall in the next two years, so the price depends on small Phase 1 updates and on news from rivals.",
+   "The company's runway (into 2030 on $884.4M) implies faster spending than this record charges. At $200M a year and a $390M raise the value after costs is $10.70."
+  ],
+  "financing": "Cash $884.4M, no debt, guided into 2030. On this record's schedule the company needs about $712M from 30 Sep 2026 to 2032.8, less than it has, so no raise is entered. A first-line pivotal trial is not in that schedule and would probably bring another share sale. A $200M at-the-market programme is unused.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $19.02 a share against $50.48 (-62%), of which $10.67 is cash. After $107M a year of other spending it is $13.47 (-73%); the stress test gives $13.59, and $8.03 with the costs as well. The drug is likelier than not to reach the market. But the price needs about $4,090M of peak sales, about four-fifths of what Novartis expects from Scemblix, and neither certain approval nor the first-line use at my odds closes the gap."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "relcobatinib, BCR-ABL1 pill, chronic myeloid leukemia",
+  "reason": "One drug, wholly owned, against a proven target, in a disease treated for years or for life, with patents to 2041. That is the shape of a lasting asset. But it has no controlled data and faces an entrenched rival and Merck. Graded Unproven until ENABLE-2 reports.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Scemblix as the first choice in every line",
+   "Embibatinib, backed by Merck",
+   "Generic pills and insurers' rules that require them first"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 107,
+  "annualBasis": "From the Q3 2026 accounts. Research and development $28.024M, less $11.969M of outside costs on relcobatinib (charged to the drug line as development) and $1.030M on ELVN-002 (stopped) = $15.025M a quarter, about $60M a year: staff, stock compensation and other research, including the Graves' programme. General and administrative $8.021M a quarter, about $32M a year. Selling and medical preparation before launch, about $90M over the period (my estimate), $15M a year. Total about $107M. Stock compensation of $8.056M a quarter ($32M a year) is in it. Interest on the cash ($8.4M in Q3) is not credited, as in the other records. A first-line pivotal trial, the combination study and the first Graves' trial would add to this; they are not in today's run-rate, and neither is their value. The figure is therefore more likely too low than too high.",
+  "untilYear": 2032.8,
+  "untilBasis": "The launch is modelled at 2030.8, and the tracker charges these costs to two years after the lead drug's launch: 2032.8, 5.9 years from the valuation date.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None: the cash schedule leaves a surplus. From 30 Sep 2026, the date of the balance sheet, to 2032.8 is 6.05 years. Out: yearly spending in cash $75M ($107M less $32M of stock compensation) x 6.05 = about $452M; relcobatinib's development in full, not weighted by odds, $260M. The Phase 3 is charged once: its outside costs are in that $260M and in the drug line, and are not in the yearly figure. Total about $712M against $884.4M of cash: about $172M is left, before interest ($8.4M in Q3) and before any sales. With development at $400M about $32M would still be left. The company's own statement is shorter: cash only into 2030, which implies about $235M a year ($884M over about 3.75 years, my arithmetic) against about $141M a year here before launch. The difference is probably work that has not started, which this record neither charges nor values: a first-line cohort and the first Graves' trial in 2027, a first-line pivotal trial from 2028 (about $280M in this record's own what-if) and a larger organisation. With $200M a year of spending, the pace that statement implies, the schedule is short by about $390M ($168M in cash x 6.05 + $260M - $884.4M), and the value after costs is $10.70.",
+  "_checkNote": "Checked in the review of 23 Dec 2026; all three inputs are kept. The yearly figure was rebuilt from the third-quarter cost lines that an independent checker confirmed at the source: research and development 28.024, less 11.969 of outside costs on relcobatinib (in the drug's development) and 1.030 on ELVN-002 (stopped), plus general and administrative 8.021 = 23.046 a quarter, $92.2M a year; the same lines over nine months give $92.8M a year; plus $15M a year of selling cost before launch = $107M. Nothing sits in two places: the drug line's $260M holds outside costs only, staff and stock compensation are here, and selling after launch is left to the drug's margin. The end year follows the rule, the modelled launch (2030.8) plus two years. The cash schedule was rebuilt, (107 - 32.2) x 6.05 = $452M, plus $260M, against $884.4M, and shows no shortfall, so no raise is entered. Not settled by the rule: the company guides its cash only into 2030, so it plans to spend much faster than this schedule before launch, on work the model does not value (a first-line pivotal trial, the Graves' programme, a larger organisation). The record charges today's run-rate, as the rule says, and quotes the faster pace as a case: $200M a year and a $390M raise give $10.70 after costs. The Dianthus record likewise enters no raise where the company's own statement is shorter than the schedule. That record does add the first trials of its early programmes; here the first Graves' trial and a first-line cohort, both guided for 2027 and neither started, would add about $13M a year by the review's estimate, about $0.67 a share after costs. They are left out because they are not in today's run-rate, and the difference is inside the error of the estimate."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "relcobatinib-previously-treated-cml",
+  "drug": "relcobatinib",
+  "indication": "Chronic myeloid leukemia after earlier pills",
+  "evidence": "Phase 1b, no control: newly achieved major molecular response by 24 weeks in 40% of 53 patients across doses and 48% of 21 at the Phase 3 dose, in patients of whom most had taken three or more pills. The endpoint is a laboratory measure that rarely improves by chance, and the FDA has agreed the Phase 3. But the data are open label and the groups small, with no controlled trial, so it stays at Early signal although the mechanism is proven and the design agreed.",
+  "vsStandard": "No direct comparison. Bosutinib gave 13.2% and Scemblix 25.5% at 24 weeks in the ASCEMBL trial; embibatinib 55% newly achieved in 66 patients. The trials enrolled different patients.",
+  "mechanism": "BCR-ABL1 causes the disease, and six approved drugs work by blocking it.",
+  "path": "ENABLE-2, 450 patients against dasatinib, nilotinib or bosutinib; week-24 response for accelerated approval, week 96 for full approval. Listed as recruiting, first patient not yet announced; topline in 2029.",
+  "risk": "Small groups, arterial events in 4.4%, and no comparison with Scemblix.",
+  "provesIt": {
+   "event": "ENABLE-2 topline",
+   "date": "2029-12-31"
+  }
+ }
+}

@@ -1,0 +1,1019 @@
+{
+ "ticker": "ROIV",
+ "name": "Roivant Sciences Ltd.",
+ "exchange": "Nasdaq",
+ "hq": "London, United Kingdom",
+ "website": "https://www.roivant.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger or tender offer for Roivant appears in the SEC filing list to 23 Dec 2026. It controls Immunovant (55%), Priovant (71%), Pulmovant (95%) and Genevant (83%).",
+ "profile": "commercial_stage",
+ "oneLiner": "Roivant is a holding company that sells Lisraya (brepocitinib) for dermatomyositis through Priovant, controls Immunovant, develops the inhaled lung drug mosliciguat, and collects on vaccine delivery patents through Genevant.",
+ "whyOnList": "Lisraya, approved in August 2026, sold $31.0M in its first five weeks, and the same pill then won two Phase 3 trials in uveitis. In 2027 come the uveitis filing, two Graves' disease readouts at Immunovant and a court ruling worth up to $1.3B to the patent owners. The model gives $14.27 a share against $43.24.",
+ "therapeuticAreas": [
+  "Immunology and inflammation",
+  "Ophthalmology",
+  "Cardiovascular",
+  "Endocrinology"
+ ],
+ "market": {
+  "price": 43.24,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 31330,
+  "sharesBasicM": 724.561,
+  "sharesDilutedM": 841,
+  "sharesNote": "Basic: 724,561,460 shares at 3 Nov 2026 (10-Q cover), after buybacks of 9.36M shares for $281.2M in the six months to September. Diluted, treasury-stock method at $43.24: 68.089M options at an average $6.71 (the 31 Mar 2026 figure; none is given for September) add 57.52M; 11.625M restricted units; 48.187M performance units at their maximum, 43.35M of them for senior executives with every price hurdle met. Sum 841.9M, less 0.874M shares issued between 30 Sep and 3 Nov that may be the same awards: 841.0M. High rather than low: shares held back for tax are not taken off. No warrants or convertible notes were found.",
+  "cashUSDm": 3909.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $1,642.3M plus marketable securities $2,565.3M = $4,207.6M consolidated at 30 Sep 2026 (10-Q). Less the part of Immunovant's $722.3M that belongs to its other holders (47.5%, $343.0M). Plus $44.8M received from Arbutus's tender offer after the quarter. Total $3,909.4M. The $950.0M from Moderna is in this cash. Cash at Genevant, Priovant and Pulmovant is not disclosed, so their minority share could not be taken off. A rough size is $279M ($0.33 a share): the $575.4M of noncontrolling interests on the balance sheet less about $296M for Immunovant (45.1% of its $656.9M equity). Buybacks since 30 Sep were not found.",
+  "debtUSDm": 89.5,
+  "debtNote": "No borrowings, convertible notes or royalty financing. The $89.5M is bills already on the 30 Sep 2026 balance sheet that belong to money already counted in cash: income tax payable $59.1M, the unpaid part of Genevant's distribution to other holders $7.5M ($186.6M less $179.1M), and bonuses on the Moderna settlement $22.9M. Left out: leases ($106.6M), ordinary payables, $42.5M accrued for stopping batoclimab (left out in the Immunovant record too), up to $420.0M of milestones to HanAll, and up to $280M to Bayer, which is in mosliciguat's margin.",
+  "quarterlyOpexUSDm": 303.2,
+  "runwayGuidance": "\"Cash runway into profitability\" (9 Nov and 9 Dec 2026 releases); no year given.",
+  "ltmRevenueUSDm": 41.1,
+  "consensusPriceTargetUSD": 52.55,
+  "analystRatingSummary": "13 analysts (stockanalysis.com, updated 14 Dec 2026, secondary): mean target $52.55, median $51, range $44 to $62. Average revenue estimate for the year to March 2027: $188.7M. The company has given no revenue guidance."
+ },
+ "otherAssetsUSDm": 655.1,
+ "otherAssetsNote": "$655.1M, three parts. (1) The contingent Moderna payment, $218.2M. Moderna owes up to $1.3B more if the appeals court holds that a US government-contractor law (28 U.S.C. 1498) does not shield its sales; argued 5 Nov 2026, no ruling found. Roivant's part before tax is estimated at $666M (its 64% diluted share of Genevant's 80%) to $800M (the 61.6% it kept of the first payment, $585.0M of $950.0M). Middle $733M, less 21% tax, paid in about 0.6 years, x 40% odds. The odds: the lower court sided with Genevant, but the judges pressed both sides; a partial result pays in part, and a win reversed later is repaid. The tracker's Arbutus record carries $100M for its patent cases; 40% on Arbutus's part of the same payment (about $336M before tax) gives about the same after tax, so the two records agree. Paid in full it adds $0.39 a share; not paid it takes off $0.26. (2) Datavant, about 9% of its Class A units, $319.2M as carried at 30 Sep 2026 (the company's own estimate, not a market price). (3) Arbutus, 29.880M shares left after the tender x $3.94 = $117.7M; the tender cash is in cash. No value: the Pfizer and BioNTech patent cases (no judgment, no US trial date, final pretrial conference November 2027), the claim against the US government, up to $950M of sales milestones and royalties shared from the sale of Vtama to Organon (Roivant's part is not sized), Covant, and stakes in Proxima and PsiThera. The engine taxes profit at 21%; Roivant booked $133.3M of tax in the year to March 2026, mostly Swiss. Tax losses are not valued and their size was not read.",
+ "thesis": {
+  "bull": [
+   "Lisraya becomes the standard second treatment in dermatomyositis: more than 1,000 paying patients in about three months (secondary source).",
+   "Uveitis: treatment failure cut from about 78% to 34% in two trials, with one approved systemic rival.",
+   "Two Graves' trials at Immunovant win in 2027, in a disease with no approved drug of this class.",
+   "Mosliciguat repeats its Phase 2 walk gain and is taken once a day.",
+   "About $3.9B of cash after minority holders, no borrowings, and up to $1.3B more from Moderna to share."
+  ],
+  "bear": [
+   "The price asks for about 4.2 times the drug value modelled.",
+   "First sales were swollen by stocking; the amount is not disclosed.",
+   "Lisraya has a boxed warning, with serious infections in 10% against 1% on placebo.",
+   "More patients stopped mosliciguat than placebo (12.1% against 4.5%), and a tablet with the same target did harm in a related disease.",
+   "Others own 35% of the brepocitinib profits and 47% of Immunovant's, on diluted counts."
+  ],
+  "keyDebate": "How many patients with rare inflammatory diseases will payers fund at about $300,000 a year for a pill with a boxed warning, and for how long before generics?"
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-08",
+   "windowEnd": "2027-02-16",
+   "dateLabel": "Feb 2027 (est.)",
+   "certainty": "estimated",
+   "event": "Results for the December quarter: the first full quarter of Lisraya sales (last year's were filed on 6 Feb)",
+   "assetId": "lisraya-dermatomyositis",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Net sales above about $60M after the stocking has run down, with a patient count from the company.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/roiv-20260930.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "2027 (est.)",
+   "certainty": "estimated",
+   "event": "Appeals court ruling on up to $1.3B more from Moderna (No. 26-1581, argued 5 Nov 2026; the court gives no date)",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "The court holds that the government-contractor law does not shield the appealed doses, and Moderna pays in full.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001447028/000117184326007311/exh_991.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Immunovant starts Phase 3 of IMVT-1402 in difficult-to-treat rheumatoid arthritis",
+   "assetId": "imvt-1402-d2t-ra",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "First patient dosed, with a design that uses the finished trial as one of two studies.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/imvt-20261209.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027",
+   "certainty": "guided",
+   "event": "Filing of brepocitinib in non-infectious uveitis",
+   "assetId": "brepocitinib-uveitis",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Filed by the end of June 2027 and accepted without a request for more safety data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001635088/000114036126047461/ef20087284_ex99-1.htm"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "First results of IMVT-1402 in Graves' disease (FORWARD II)",
+   "assetId": "imvt-1402-graves-disease",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "The high dose beats placebo by 30 points or more on normal thyroid function off drugs at week 26.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/imvt-20261209.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Late 2027",
+   "certainty": "guided",
+   "event": "Second Graves' trial of IMVT-1402 (FORWARD)",
+   "assetId": "imvt-1402-graves-disease",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "A second clear win that supports a filing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/imvt-20261209.htm"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Nov 2027",
+   "certainty": "guided",
+   "event": "Final pretrial conference in the US patent case against Pfizer and BioNTech (no trial date is set)",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "low",
+   "winLooksLike": "The case stays on schedule and a trial date is set.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1447028/000144702826000064/abus-20260930.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "Phase 3 results of IMVT-1402 in myasthenia gravis (registry primary completion December 2027, so it may slip)",
+   "assetId": "imvt-1402-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "At least 2 points better than placebo on the MG-ADL score, and better than the low dose.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001635088/000163508826000130/q2fy2026roivantearningsrel.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Late 2027 to early 2028 (est.)",
+   "certainty": "estimated",
+   "event": "FDA decision on brepocitinib in uveitis, if filed in the first half of 2027",
+   "assetId": "brepocitinib-uveitis",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Approval at 45 mg without a required failure of adalimumab.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-2.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lisraya-dermatomyositis",
+   "drug": "brepocitinib",
+   "brand": "Lisraya",
+   "codes": "PF-06700841",
+   "indication": "Dermatomyositis in adults",
+   "modality": "small molecule, oral",
+   "target": "TYK2 and JAK1",
+   "mechanism": "Blocks two signalling enzymes, TYK2 and JAK1, that carry interferon and other inflammatory signals.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA on 27 Aug 2026 (30 mg once daily) and on sale at once. First sales: $30.969M net in about five weeks to 30 Sep 2026, swollen by pharmacy stocking of undisclosed size.",
+   "designations": "Priority Review and Orphan Drug designation (FDA release, read in a search summary)",
+   "rights": "Roivant owns 71% of Priovant (65% fully diluted, 30 Sep 2026; Pfizer 24%). Priovant holds the US and Japan; Pfizer keeps the rest of the world and owes Priovant a tiered high-single-digit to sub-teens royalty there. No filing outside the US was found, so nothing is counted for it.",
+   "econType": "owned",
+   "netMarginPct": 42.9,
+   "econNote": "42.9% = 66% x 65%. At full scale I assume cost of goods 4%, the Pfizer royalty 10% (tiered, below the teens; tiers not disclosed, so my average) and selling 20%, which leaves 66% of sales; Roivant's diluted share of Priovant is 65%. Pfizer's single sales milestone (mid tens of millions) is worth about 0.2 points and is inside the rounding. The reported cost of revenue ($3.3M on $35.1M) is too low a guide, because product made before approval was expensed as research. Trial cost entered: two studies the FDA requires after approval, $20M, at 65%. My estimates.",
+   "peakSalesUSDm": 2100,
+   "peakSalesBasis": "US only. About 7,000 patient-years at $300,000 net = $2.1B. Patients: the company shows 50,000 to 70,000 US adults (December 2026), trade press about 34,000; 7,000 is 14% of 50,000 or 21% of 34,000. Price: $35,000 per 30 days at list (company 8-K, 28 Aug 2026), about $426,000 a year of 365 days; management is reported to expect low to mid $300,000s net (secondary), and I go to the bottom of that for later discounts. Published estimates, read only in search summaries: S&P Global $3.5B for the drug worldwide by 2039; Jefferies $4B to $6B for dermatomyositis and uveitis together. My two lines add to $3.5B. Implied sales: $470M in 2027, $982M in 2028; one analyst figure for 2027 is up to $900M. Start of $250M a year: about 800 paying patients, between \"many hundreds\" on 9 Nov and \"more than 1,000\" in December (both secondary), not the first five weeks multiplied up. Analysts average $188.7M of company revenue for the year to March 2027 (stockanalysis.com), or about $300M a year for the last six months of it.",
+   "currentAnnualSalesUSDm": 250,
+   "launchYear": 2026.65,
+   "yearsToPeak": 4,
+   "loeYear": 2035.6,
+   "loeBasis": "19 Aug 2035, entered as 2035.6: the expiry the FDA's Orange Book lists for both patents on Lisraya (US 9,663,526 and 11,197,867, each on the drug substance and the product; read 23 Dec 2026). It also lists new-chemical-entity exclusivity to 27 Aug 2031; seven years of orphan exclusivity would end in August 2033 and is not yet listed. No patent term extension is counted, because no request for one is on record, the rule the tracker follows (as in the Ionis record). A request had to be made within 60 days of the approval of 27 Aug 2026. On 23 Dec 2026 regulations.gov held no docket for Lisraya or brepocitinib, and Google Patents showed no extension request among the legal events of either patent. Neither settles it: the FDA's newest dockets of this kind are for drugs approved in late 2025, and the patent office's own file refused automated reading. The company's decks of August and December call the extension \"potential\" and expect exclusivity \"at least until 2039\" with it. With 2039 on all four brepocitinib lines the shares are worth $16.00; with the longest extension the law allows, to August 2040, $16.63. Once a request is on record, the date it supports becomes the base. Medicare: no negotiation date was found; on my reading of the law a negotiated price could not apply before 2036, after the modelled end, so none is entered.",
+   "remainingDevCostUSDm": 13,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. Risks after approval (the boxed warning, payers, rivals) are in the peak sales. The record also gives the value with this line gone.",
+   "keyTrial": "NCT05437263 (VALOR), Phase 3, 241 adults, 1:1:1 to 30 mg, 15 mg or placebo for 52 weeks on top of background treatment; primary endpoint mean Total Improvement Score at week 52.",
+   "efficacy": "Label, week 52, 30 mg (81) against placebo (79): mean score 47.5 against 33.3, difference 14.2 (95% CI 5.5 to 22.9). Score of at least 40: 69% against 47%. At least 40 with a steroid dose of 2.5 mg a day or less: 55% against 30%.",
+   "safety": "Boxed warning: serious infections, death, cancer, major heart events, clots. Serious infections 10% against 1%; serious adverse events 16% against 13%; shingles 5% on drug. With open-label treatment, three adjudicated major heart events (1.1 per 100 patient-years).",
+   "evidenceGaps": "The size of the stocking, the discount rate from a primary source, how long patients stay on the drug beyond 60 days, and head-to-head data against immunoglobulin.",
+   "nextCatalyst": "December-quarter sales, expected in early February 2027 (last year 6 Feb); management flagged a modest headwind from stocking.",
+   "competition": "Immunoglobulin (Octagam 10%) is the other approved product; steroids and older immune drugs come first. Efgartigimod missed in the dermatomyositis group of its Phase 3 (difference 14.5, 95% CI -3.4 to 32.5). In Phase 3: Pfizer's dazukibart (primary completion July 2030) and AstraZeneca's anifrolumab (January 2028). Pfizer owns 24% of Priovant and develops a rival.",
+   "categoryName": "Dermatomyositis: oral and targeted drugs",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Octagam 10% (immunoglobulin), efgartigimod (argenx), dazukibart (Pfizer), anifrolumab (AstraZeneca), rese-cel (Cabaletta)",
+   "risks": [
+    "Boxed warning keeps patients on steroids and immunoglobulin",
+    "Payers ask for immunoglobulin first",
+    "Early sales were stocking and patients who had waited",
+    "Generic entry in August 2035 unless a patent term extension is requested and granted"
+   ],
+   "sources": [
+    {
+     "name": "FDA label, Lisraya (NDA 220106)",
+     "date": "2026.08.27",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220106Orig1s000lbl.pdf"
+    },
+    {
+     "name": "FDA approval letter, NDA 220106",
+     "date": "2026.08.27",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220106Orig1s000ltr.pdf"
+    },
+    {
+     "name": "Roivant Form 10-Q, quarter to 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/roiv-20260930.htm"
+    },
+    {
+     "name": "Roivant Investor Day deck (patients, ownership, exclusivity)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-2.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Lisraya",
+     "date": "2026.12.23",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220106&Appl_type=N"
+    },
+    {
+     "name": "Google Patents: US 9,663,526, legal events (no extension request shown)",
+     "date": "2026.12.23",
+     "url": "https://patents.google.com/patent/US9663526B2/en"
+    },
+    {
+     "name": "Google Patents: US 11,197,867, legal events (no extension request shown)",
+     "date": "2026.12.23",
+     "url": "https://patents.google.com/patent/US11197867B2/en"
+    },
+    {
+     "name": "regulations.gov: docket search for Lisraya (none found)",
+     "date": "2026.12.23",
+     "url": "https://www.regulations.gov/search/docket?filter=Lisraya"
+    },
+    {
+     "name": "Roivant 8-K: approval and list price",
+     "date": "2026.08.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126034854/ef20081283_8k.htm"
+    },
+    {
+     "name": "BioPharma Dive: approval and patient count (trade press)",
+     "date": "2026.08.28",
+     "url": "https://www.biopharmadive.com/news/fda-priovant-pfizer-lisraya-brepocitinib-approved/829021/"
+    },
+    {
+     "name": "Quartr summary of the approval call: net price (secondary)",
+     "date": "2026.08.28",
+     "url": "https://quartr.com/events/roivant-sciences-ltd-roiv-fda-announcement_FGKjrT36"
+    },
+    {
+     "name": "Automated transcript of the 9 Nov 2026 call: stocking (secondary)",
+     "date": "2026.11.09",
+     "url": "https://www.webull.com/news/15894202351862784"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05437263",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05437263"
+    }
+   ]
+  },
+  {
+   "id": "brepocitinib-uveitis",
+   "drug": "brepocitinib",
+   "brand": "",
+   "codes": "PF-06700841",
+   "indication": "Non-infectious uveitis, not confined to the front of the eye",
+   "modality": "small molecule, oral",
+   "target": "TYK2 and JAK1",
+   "mechanism": "Same drug at 45 mg, to hold down inflammation inside the eye without steroids.",
+   "stage": "Phase 3",
+   "stageDetail": "Both Phase 3 trials (CLARITY-1 and CLARITY-2) met their goal, announced 21 Oct 2026. Not yet filed: the supplementary application is planned for the first half of 2027. Entered as Phase 3 until it is filed.",
+   "designations": "Fast Track, September 2024 (trade press)",
+   "rights": "Roivant owns 71% of Priovant (65% fully diluted, 30 Sep 2026; Pfizer 24%). Priovant holds the US and Japan; Pfizer keeps the rest of the world and owes Priovant a tiered high-single-digit to sub-teens royalty there. No filing outside the US was found, so nothing is counted for it.",
+   "econType": "owned",
+   "netMarginPct": 40.3,
+   "econNote": "40.3% = 62% x 65%. As for dermatomyositis, with 4 points more selling cost for a new group of eye and joint specialists. Trial cost entered: the end of the extension and the filing, $45M, at 65%. My estimates.",
+   "peakSalesUSDm": 1400,
+   "peakSalesBasis": "US only. About 4,800 patient-years at $290,000 net = $1.4B. The company counts over 50,000 US patients on advanced treatment for uveitis in 2025 and about 52,000 outside the front of the eye with a reason to change; 4,800 is a little under 10%. Payers will want adalimumab first (about $90,000 a year at list, far less for copies); the company says about 68% of patients starting that class stop or show failure within a year. The price of the 45 mg dose is not decided. These patients are separate from dermatomyositis.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.1,
+   "yearsToPeak": 5,
+   "loeYear": 2035.6,
+   "loeBasis": "As for dermatomyositis: 19 Aug 2035, the patents the Orange Book lists. No extension is counted, because no request for one is on record. Orphan status for uveitis was not found.",
+   "remainingDevCostUSDm": 29.3,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 88,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 is 60%. Both controlled trials have already succeeded, with hazard ratios of 0.27 and 0.22 (p<0.0001 each), at a dose 50% above the marketed one. Set at 88%, just under the 90% for a filed drug, because nothing is filed and event rates by arm are not published. The next decisive event is the FDA decision, late 2027 to early 2028 on the company's timeline (slide layout unclear).",
+   "keyTrial": "NCT06431373 (CLARITY-1 and -2), Phase 3, 371 randomized and 370 analysed (one received no masked drug), 1:1 to 45 mg or placebo for 48 weeks with a steroid course tapered to zero by week 8; primary endpoint time to treatment failure.",
+   "efficacy": "Treatment failure 35.4% against 78.7% (hazard ratio 0.27, 95% CI 0.17 to 0.43) and 32.4% against 77.8% (0.22, 0.14 to 0.34). Quiet eyes without steroids at week 48: 58.8% against 19.8% and 64.4% against 19.4%.",
+   "safety": "3% of participants stopped for an adverse event; \"no new safety signals\". No rates by arm in the release. The drug carries a boxed warning in its approved use.",
+   "evidenceGaps": "Adverse events by arm, a comparison with adalimumab, the price of the higher dose, and the FDA's view of 45 mg against 30 mg.",
+   "nextCatalyst": "Supplementary filing, first half of 2027.",
+   "competition": "Adalimumab is the only approved systemic drug that is not a steroid. Tulisokibart (Merck) is in Phase 2b to June 2029 and academic groups test baricitinib. Injections into the eye for macular swelling (the tracker's uveitic macular edema comparison) treat a consequence and overlap only in part.",
+   "categoryName": "Non-infectious uveitis: systemic drugs",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "adalimumab (Humira and copies), tulisokibart (Merck), baricitinib (academic), steroid implants",
+   "risks": [
+    "FDA limits the use to patients who failed adalimumab",
+    "Safety of 45 mg in long use",
+    "Payers refuse a price three or more times that of adalimumab"
+   ],
+   "sources": [
+    {
+     "name": "Roivant release: CLARITY results",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126040332/ef20084121_ex99-1.htm"
+    },
+    {
+     "name": "Roivant Investor Day release (filing 1H 2027)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001635088/000114036126047461/ef20087284_ex99-1.htm"
+    },
+    {
+     "name": "Roivant Investor Day deck (patients, timeline)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06431373",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06431373"
+    }
+   ]
+  },
+  {
+   "id": "brepocitinib-cutaneous-sarcoidosis",
+   "drug": "brepocitinib",
+   "brand": "",
+   "codes": "PF-06700841",
+   "indication": "Cutaneous sarcoidosis",
+   "modality": "small molecule, oral",
+   "target": "TYK2 and JAK1",
+   "mechanism": "Blocks interferon-gamma and other signals that build the skin granulomas of sarcoidosis.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (BEACON+, 140 adults, 3:2 to 45 mg or placebo) recruiting; first patient August 2026, results guided for 2028. One registry number covers it and the finished Phase 2.",
+   "designations": "Breakthrough Therapy (10-K)",
+   "rights": "Roivant owns 71% of Priovant (65% fully diluted, 30 Sep 2026; Pfizer 24%). Priovant holds the US and Japan; Pfizer keeps the rest of the world and owes Priovant a tiered high-single-digit to sub-teens royalty there. No filing outside the US was found, so nothing is counted for it.",
+   "econType": "owned",
+   "netMarginPct": 41.6,
+   "econNote": "41.6% = 64% x 65%: the dermatomyositis margin less 2 points for extra selling; the same skin specialists already prescribe the drug. Trial cost entered: BEACON+ and the filing, $70M, at 65%. My estimates.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "US only. About 2,500 patient-years at $280,000 net = $700M, 6% of the 40,000 US adults the company counts. No modern drug is approved. My estimate; no published forecast was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 5,
+   "loeYear": 2035.6,
+   "loeBasis": "As for dermatomyositis: 19 Aug 2035, the listed patents; no extension is counted, because no request for one is on record.",
+   "remainingDevCostUSDm": 45.5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%, kept. For: a very large effect in Phase 2, breakthrough status and a drug already approved elsewhere. Against: that Phase 2 had 31 patients, 7 of them on placebo, for 16 weeks. Next decisive event: BEACON+ results, 2028.",
+   "keyTrial": "NCT06978725 (BEACON and BEACON+), Phase 2/3; Phase 3 part 140 adults, primary endpoint at least a 50% improvement on the CSAMI-A skin score; registry primary completion 31 Dec 2028.",
+   "efficacy": "Phase 2, 16 weeks: skin score better by 22.3 points on 45 mg (13 patients) against 0.7 on placebo (7), p<0.0001. Clear or almost clear skin 69% against 0%.",
+   "safety": "No deaths or serious events in Phase 2. The boxed warning applies to the drug.",
+   "evidenceGaps": "Any trial of useful size, results past 16 weeks, and an effect on sarcoidosis of the lung.",
+   "nextCatalyst": "BEACON+ results, 2028.",
+   "competition": "No approved modern drug. No industry Phase 2 or 3 rival aimed at the disease was found in the registry.",
+   "categoryName": "Cutaneous sarcoidosis: targeted drugs",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "steroids, hydroxychloroquine, methotrexate, infliximab (unapproved use)",
+   "risks": [
+    "Small Phase 2 effect does not hold",
+    "High price for a skin disease",
+    "Under six years of sales before the listed patents end in 2035"
+   ],
+   "sources": [
+    {
+     "name": "Roivant Form 10-K, year to 31 Mar 2026",
+     "date": "2026.05.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000061/roiv-20260331.htm"
+    },
+    {
+     "name": "Roivant Investor Day deck (BEACON+ design)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06978725",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06978725"
+    }
+   ]
+  },
+  {
+   "id": "brepocitinib-lichen-planopilaris",
+   "drug": "brepocitinib",
+   "brand": "",
+   "codes": "PF-06700841",
+   "indication": "Lichen planopilaris (scarring hair loss)",
+   "modality": "small molecule, oral",
+   "target": "TYK2 and JAK1",
+   "mechanism": "Blocks interferon signals that destroy hair follicles.",
+   "stage": "Phase 2",
+   "stageDetail": "ALPINE, a joined Phase 2b/3 trial, recruiting since March 2026: 72 patients in the 2b part, then about 270 in Phase 3, the size to be set again in between. Entered as Phase 2 because only the 2b part has started and nothing has been read.",
+   "designations": "None found",
+   "rights": "Roivant owns 71% of Priovant (65% fully diluted, 30 Sep 2026; Pfizer 24%). Priovant holds the US and Japan; Pfizer keeps the rest of the world and owes Priovant a tiered high-single-digit to sub-teens royalty there. No filing outside the US was found, so nothing is counted for it.",
+   "econType": "owned",
+   "netMarginPct": 40.3,
+   "econNote": "40.3% = 62% x 65%: the dermatomyositis margin less 4 points for extra selling. Trial cost entered: both parts of ALPINE and the filing, $110M, at 65%. My estimates.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "US only. About 2,150 patient-years at $280,000 net = $600M, 2% of the roughly 100,000 US adults the company counts. My estimate; no published forecast was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5,
+   "loeYear": 2035.6,
+   "loeBasis": "As for dermatomyositis: 19 Aug 2035, the listed patents; no extension is counted, because no request for one is on record.",
+   "remainingDevCostUSDm": 71.5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Phase 2 base rate, 25%. An academic Phase 2 of 51 patients in scarring hair loss is complete, but its results were not in the facts read. Next decisive event: the 2b part, no date given.",
+   "keyTrial": "NCT07532603 (ALPINE), Phase 2/3, 342 estimated, primary endpoint a skin score of 0 or 1 with a gain of at least two steps at week 24; registry primary completion 31 Dec 2028, study end 31 Jul 2029.",
+   "efficacy": "None reported by the company in this use.",
+   "safety": "As for the approved use; no figures here.",
+   "evidenceGaps": "Everything specific to the disease.",
+   "nextCatalyst": "Results of the Phase 2b part; no date guided.",
+   "competition": "No approved modern drug. Two academic Phase 2 trials test upadacitinib and delgocitinib in groups of diseases that include this one.",
+   "categoryName": "Lichen planopilaris: targeted drugs",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "topical and injected steroids, hydroxychloroquine, upadacitinib and delgocitinib (academic trials)",
+   "risks": [
+    "No controlled data",
+    "Lost hair does not grow back, so the effect may be hard to show",
+    "About five years of sales before the listed patents end in 2035"
+   ],
+   "sources": [
+    {
+     "name": "Roivant Investor Day deck (ALPINE design)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07532603",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07532603"
+    }
+   ]
+  },
+  {
+   "id": "mosliciguat-ph-ild",
+   "drug": "mosliciguat",
+   "brand": "",
+   "codes": "BAY 1237592",
+   "indication": "Pulmonary hypertension with interstitial lung disease (PH-ILD)",
+   "modality": "small molecule, inhaled",
+   "target": "Soluble guanylate cyclase",
+   "mechanism": "Inhaled once a day; switches on an enzyme that widens the blood vessels of the lung.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (PHrontier, NCT07816185) recruiting since 31 Aug 2026: 378 patients, primary completion 28 Jan 2029 on the registry. The Phase 2 (PHocus) met its goal in September 2026.",
+   "designations": "None found",
+   "rights": "Roivant owns 95% of Pulmovant (90% fully diluted). Licensed from Bayer in July 2023, worldwide by press accounts. Owed: a tiered high-single-digit royalty and up to $280M of milestones.",
+   "econType": "owned",
+   "netMarginPct": 54,
+   "econNote": "54% = 60% x 90%. Assumed at full scale: cost of goods 8%, Bayer royalty 8.5%, Bayer milestones about 1.5 points of lifetime sales (up to $280M), selling 22%; 60% is left, and Roivant's diluted share is 90%. Trial cost entered: PHrontier, the add-on study and the filing, $240M, at 90%. My estimates.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Worldwide $1.5B: about 6,500 US patient-years at $190,000 net = $1.24B, plus about $0.26B elsewhere. The company counts about 87,000 US patients; United Therapeutics speaks of at least 30,000. 6,500 is 7% of the first and 22% of the second. Inhaled treprostinil launched at about $272,000 a year at list (secondary); $190,000 is my net figure. Inhaled treprostinil sold $503.8M in Q3 2026 in all uses. No published forecast was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.7,
+   "yearsToPeak": 6,
+   "loeYear": 2038.2,
+   "loeBasis": "2038.2, the earliest a copy could be approved: five years of new-drug exclusivity from an approval in late 2030, and the stay that holds a first challenger until seven and a half years after approval when a listed patent is asserted (21 U.S.C. 355(j)(5)(F)(ii)). The 10-K gives five licensed patent families that end between 2033 and 2042 \"if issued\": the compound, a crystal form, a formulation for inhalation, a process, use in heart and lung disorders and a dosing regimen. The earliest, which I take to be the compound patent, ends in 2033, before a copy could be filed. The later ones were not read and cannot be listed before approval, and no extension can be requested before approval, so both are the upside case: with 2042 the shares are worth $14.68; with 2040, $14.49. The company says \"mid-2040s\", which also counts an extension. Launch 2030.7: the Phase 3 trial's primary completion is 28 Jan 2029 on the registry; results, a filing in the second half of 2029 and a twelve-month review follow. The company aims to launch by the end of 2030.",
+   "remainingDevCostUSDm": 216,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 63,
+   "posApprovalPct": 57,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate 60%. For: a controlled Phase 2 of 135 patients with lung vessel resistance down 56.3% against placebo (p<0.0001) and a 35.2 m longer walk (p=0.0027), and walking is the Phase 3 endpoint. Against, and the reason for 57%: stops for adverse events were 12.1% against 4.5%, serious events 33.0% against 27.3%, deaths 3 of 91 against 1 of 44; the arms were not even at the start; and a tablet acting on the same enzyme, riociguat, was stopped in a related lung disease because of more deaths and serious events (RISE-IIP, 2019). Next decisive event: PHrontier results, first half of 2029.",
+   "keyTrial": "NCT07816185 (PHrontier), Phase 3, 378 patients, 1:1, double-blind, 24 weeks; primary endpoint change in six-minute walk at week 24. Background treprostinil is allowed (Investor Day deck).",
+   "efficacy": "PHocus (91 on drug, 44 on placebo), week 16: lung vessel resistance -51.3% against +6.6%; walk +20.3 m against -14.9 m. Week 24, exploratory: walk +52.7 m against placebo. With inhaled treprostinil (open label, 5 patients): resistance down about 59%.",
+   "safety": "Stopped for adverse events 12.1% against 4.5%; serious events 33.0% against 27.3%; deaths 3.3% against 2.3%; cough 12.1% against 18.2%; headache 17.6% against 6.8%. The September release left out the first three.",
+   "evidenceGaps": "Effect on worsening and survival, the cause of the extra stops, a comparison with treprostinil, and a peer-reviewed paper.",
+   "nextCatalyst": "Full results of the 20-patient add-on study (no date guided); Phase 3 in 2029.",
+   "competition": "Tyvaso (inhaled treprostinil) is approved; Yutrepia is leaving this use under an October 2026 settlement. Insmed's once-daily TPIP is in a 344-patient Phase 3 due about a month earlier (December 2028), and Liquidia's L606 is due July 2029.",
+   "categoryName": "PH-ILD: inhaled drugs",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Tyvaso (United Therapeutics), TPIP (Insmed), L606 (Liquidia), mirivadelgat (Foresee)",
+   "risks": [
+    "The gap in stops and serious events widens in Phase 3",
+    "TPIP arrives first with a known drug class",
+    "Walk distance misses at week 24"
+   ],
+   "sources": [
+    {
+     "name": "Roivant release: PHocus results",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126035859/ef20081686_ex99-1.htm"
+    },
+    {
+     "name": "Roivant Investor Day deck (safety, baseline, Phase 3 design)",
+     "date": "2026.12.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07816185",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07816185"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06635850",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06635850"
+    },
+    {
+     "name": "PubMed 31416769: riociguat in PH with idiopathic interstitial pneumonia (RISE-IIP), Lancet Respiratory Medicine",
+     "date": "2019.09",
+     "url": "https://doi.org/10.1016/S2213-2600(19)30250-4"
+    },
+    {
+     "name": "Roivant Form 10-K (Bayer terms, patents)",
+     "date": "2026.05.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000061/roiv-20260331.htm"
+    }
+   ]
+  },
+  {
+   "id": "imvt-1402-graves-disease",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "Graves' disease in adults who remain hyperthyroid despite antithyroid drugs",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn so that IgG, including the TSH-receptor autoantibodies that drive Graves' disease, is degraded instead of recycled.",
+   "stage": "Phase 3",
+   "stageDetail": "Two potentially registrational trials (registered as Phase 2b; started Dec 2024 and Jun 2025), FORWARD and FORWARD II, completed enrollment (Roivant release in Immunovant's 8-K of 9 Dec 2026); topline is guided for FORWARD II in mid-2027 and FORWARD in late 2027, and the company says registrational status depends on future FDA alignment.",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Roivant owns 55% of Immunovant (52.5% diluted). Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 27.31,
+   "econNote": "27.31% = 52% x 52.5%, Roivant's diluted share of Immunovant (55% of issued shares). Copied from the tracker's Immunovant record, not valued afresh: \"63% steady-state margin for a wholly owned specialty biologic sold to endocrinologists, less about 11% average HanAll royalty (tiered mid-single digits to mid-teens) = 52%. Up to $420M of HanAll regulatory and sales milestones across all indications are not in the margin.\" Trial costs $300M there, $157.5M here.",
+   "peakSalesUSDm": 3200,
+   "peakSalesBasis": "As in the Immunovant record: Immunovant's licensed territories only. US: about 22,000 patient-years at peak, roughly 6% of the 330,000 prevalent relapsed, uncontrolled or intolerant patients plus part of 20,000 new second-line patients a year (company claims analysis), at about $120,000 net per year = $2.6B; plus about $0.6B from Europe and other licensed territories. Net price is assumed below neurology FcRn pricing because of the larger population. Unverified against consensus: no published product forecast was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody (jointly owned with HanAll, issued 12 Mar 2024) may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity from a 2029 approval would run to 2041, and patent term extension is capped at 14 years after approval.",
+   "remainingDevCostUSDm": 157.5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 68,
+   "posApprovalPct": 58,
+   "posBaseRatePct": 55,
+   "posRationale": "Above the 35 to 50% range for a Phase 3 after an open-label Phase 2 because the endpoint is an objective lab measure, FcRn blockade lowers the causal antibody, the batoclimab effect was large (20 of 25 responders at Week 12; 17 of 21 still responding six months off drug) and thyroid hormone normalization recurred in the hyperthyroid subset of the failed thyroid eye disease trials. Held below 70% because the proof of concept was 25 patients on a different antibody, the primary endpoint also requires normal TSH and no antithyroid drug at Week 26, FDA alignment on registration is not disclosed, and the class failed in three other diseases in 2026.",
+   "keyTrial": "NCT07018323: Phase 2b, n=210, randomized 1:1:1 to 600 mg, 300 mg or placebo weekly subcutaneous for 26 weeks. NCT06727604: Phase 2b, n=240, randomized 1:1:1 to 600 mg for 52 weeks, 600 mg for 26 weeks then placebo for antibody responders or continued 600 mg for non-responders, or placebo, with 52 weeks of off-treatment follow-up. Primary endpoint in both: share of patients euthyroid (T3, T4 and TSH normal) and off antithyroid drugs at Week 26.",
+   "efficacy": "No IMVT-1402 efficacy data in Graves' disease yet. Batoclimab open-label Phase 2 (n=25): 20/25 responders (T3 and T4 at or below the upper limit of normal without raising the antithyroid dose) at Week 12 on 680 mg, 18/25 at Week 24 after step-down to 340 mg, 17/21 six months off treatment, and 8 of those 17 off all antithyroid drugs; no control arm or p-value. IMVT-1402 lowered IgG 74% at 600 mg and 63% at 300 mg after four weekly doses in Phase 1.",
+   "safety": "IMVT-1402 Phase 1 showed no or minimal albumin and LDL cholesterol changes, similar to placebo. In the randomized period of the rheumatoid arthritis trial, adverse events occurred in 22.5% on 600 mg, 28.6% on 300 mg and 30.8% on placebo, with no serious events, no Grade 3 or higher events and no discontinuations for adverse events; infections, injection-site and hypersensitivity events occurred in 15.0%, 25.7% and 20.5%. No clinical hold is disclosed in the filings reviewed.",
+   "evidenceGaps": "No placebo-controlled data for any FcRn blocker in Graves' disease, no IMVT-1402 data in the indication, unknown placebo rate on the strict endpoint, and no long-term safety data at 600 mg weekly for 52 weeks. Durability of remission rests on 21 patients.",
+   "nextCatalyst": "FORWARD II topline guided for mid-2027, FORWARD for late 2027 (8-K, 9 Dec 2026).",
+   "competition": "No FcRn drug is approved for Graves' disease; standard care is methimazole, radioactive iodine or surgery. argenx started two Phase 3 trials of efgartigimod PH20 in June 2026 (n=230 each, primary completion June 2028) and Biohaven started a Phase 3 of the IgG degrader BHV-1300 (n=300, primary completion January 2028), both on the same endpoint, so IMVT-1402 leads by 6 to 12 months. Phase 2 programs include Yarrow YB-101 (n=232, December 2027), Biogen felzartamab and Sanofi rilzabrutinib.",
+   "categoryName": "Graves' disease: FcRn blockers and IgG-lowering agents",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "methimazole (generic), propylthiouracil (generic), radioactive iodine, efgartigimod PH20 (argenx), BHV-1300 (Biohaven), YB-101 (Yarrow Bioscience), felzartamab (Biogen), rilzabrutinib (Sanofi)",
+   "risks": [
+    "Placebo-controlled trials miss or show a smaller effect than the 25-patient open-label batoclimab study",
+    "FDA does not accept the two Phase 2b trials as registrational or asks for more safety exposure",
+    "Payers restrict a high-priced biologic behind cheap antithyroid drugs and ablation",
+    "argenx and Biohaven arrive within 6 to 12 months with competing data"
+   ],
+   "sources": [
+    {
+     "name": "Immunovant corporate presentation, November 2026",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07018323 (Graves' 26-week trial)",
+     "date": "2026.10.30",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07018323"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06727604 (Graves' 52-week trial)",
+     "date": "2026.08.25",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06727604"
+    },
+    {
+     "name": "Immunovant press release: six-month treatment-free remission data in Graves' disease",
+     "date": "2025.09.03",
+     "url": "https://www.immunovant.com/investors/news-events/press-releases/detail/75/immunovant-unveils-durability-and-treatment-free-six-month"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07596849 (argenx efgartigimod Graves' Phase 3)",
+     "date": "2026.11.03",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07596849"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07661056 (Biohaven BHV-1300 Graves' Phase 3)",
+     "date": "2026.11.12",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07661056"
+    },
+    {
+     "name": "ClinicalTrials.gov search: Graves' disease trials of efgartigimod, felzartamab, rilzabrutinib and batoclimab",
+     "date": "2026.11.26",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Graves%20Disease&query.intr=efgartigimod%20OR%20felzartamab%20OR%20rilzabrutinib%20OR%20nipocalimab%20OR%20batoclimab&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,StartDate,LeadSponsorName,InterventionName"
+    },
+    {
+     "name": "Immunovant Form 10-K for fiscal year ended 31 Mar 2026 (patents, HanAll terms, Phase 1 data)",
+     "date": "2026.05.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000064/imvt-20260331.htm"
+    },
+    {
+     "name": "Immunovant press release: batoclimab Phase 3 results in thyroid eye disease",
+     "date": "2026.04.02",
+     "url": "https://www.stocktitan.net/news/IMVT/immunovant-announces-phase-3-study-results-for-batoclimab-in-thyroid-bionj8z0p9sm.html"
+    }
+   ]
+  },
+  {
+   "id": "imvt-1402-myasthenia-gravis",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "Generalized myasthenia gravis (antibody-positive)",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn to lower IgG, including the acetylcholine-receptor and MuSK autoantibodies that impair neuromuscular transmission.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 trial NCT07039916 (n=231, started May 2025) is recruiting at 87 sites; topline is guided for calendar 2027 and ClinicalTrials.gov (updated 13 Nov 2026) lists primary completion in December 2027.",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Roivant owns 55% of Immunovant (52.5% diluted). Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 26.25,
+   "econNote": "26.25% = 50% x 52.5%, Roivant's diluted share of Immunovant (55% of issued shares). Copied from the tracker's Immunovant record, not valued afresh: \"60% margin for a wholly owned neurology biologic in a contested market, less about 10% average HanAll royalty = 50%.\" Trial costs $170M there, $89.3M here.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "As in the Immunovant record: Company sizes the US addressable population at 20,000 to 35,000. As the fourth FcRn blocker launching around 2029 to 2030, about 3,500 US patients at roughly $230,000 net per year = $0.8B, plus $0.2B from other licensed territories. Global anti-FcRn sales exceeded $4.3B in 2025 per the company deck. Unverified against consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity runs from first approval.",
+   "remainingDevCostUSDm": 89.3,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 55,
+   "posRationale": "Three FcRn blockers are approved in this disease on the MG-ADL endpoint, each on a single Phase 3, and the predecessor batoclimab met its Phase 3 primary endpoint (680 mg: 5.6-point improvement versus 3.6 on placebo). The trial repeats that design with a molecule that gave the same 74% IgG reduction at 600 mg in Phase 1. Approval is discounted for reliance on one trial, a possible slip into 2028 and undisclosed FDA alignment.",
+   "keyTrial": "NCT07039916, Phase 3, n=231, randomized 1:1:1 to 600 mg, 300 mg or placebo weekly subcutaneous for 12 weeks, then active treatment for 14 and 52 weeks; primary endpoint is change in MG-ADL from baseline to Week 12 in antibody-positive patients.",
+   "efficacy": "No IMVT-1402 data in this indication yet. Batoclimab Phase 3 (acetylcholine-receptor-positive patients, Week 12): MG-ADL improved 5.6 points on 680 mg and 4.7 on 340 mg versus 3.6 on placebo (release table: p<=0.001 for 680 mg, p<0.05 for 340 mg); minimal symptom expression 42%, 31% and 7%; mean IgG reduction 74% and 64%.",
+   "safety": "The batoclimab Phase 3 release described safety as consistent with earlier studies and gave no numbers. IMVT-1402 showed no or minimal albumin and LDL changes in Phase 1 and no serious events, Grade 3 or higher events or discontinuations in the randomized period of the rheumatoid arthritis trial.",
+   "evidenceGaps": "No head-to-head data against approved FcRn blockers; the best-in-class claim rests on cross-trial comparison. Whether 600 mg separates from 300 mg on clinical outcomes is untested for IMVT-1402 in this disease.",
+   "nextCatalyst": "Phase 3 topline guided for calendar 2027 (primary completion December 2027 per ClinicalTrials.gov; slip into Q1 2028 possible)",
+   "competition": "Vyvgart and Vyvgart Hytrulo (argenx), Rystiggo (UCB) and Imaavy (nipocalimab, Johnson & Johnson) are approved FcRn blockers; complement inhibitors Soliris, Ultomiris and Zilbrysq and the CD19 antibody Uplizna also compete. IMVT-1402 would arrive several years later and must win on depth of response and a weekly autoinjector.",
+   "categoryName": "Generalized myasthenia gravis: FcRn blockers",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart/Vyvgart Hytrulo (efgartigimod, argenx), Rystiggo (rozanolixizumab, UCB), Imaavy (nipocalimab, Johnson & Johnson), Soliris (eculizumab, AstraZeneca), Ultomiris (ravulizumab, AstraZeneca), Zilbrysq (zilucoplan, UCB), Uplizna (inebilizumab, Amgen)",
+   "risks": [
+    "Late entry against three approved FcRn blockers with established access",
+    "600 mg fails to show a clear advantage over 300 mg or over approved drugs",
+    "Single pivotal trial; readout could slip into 2028",
+    "Price pressure in the FcRn class by 2030"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07039916 (IMVT-1402 myasthenia gravis Phase 3)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07039916"
+    },
+    {
+     "name": "Immunovant press release: batoclimab myasthenia gravis Phase 3 and CIDP Phase 2b results",
+     "date": "2025.03.19",
+     "url": "https://www.immunovant.com/investors/news-events/press-releases/detail/71/immunovant-announces-positive-results-for-batoclimab"
+    },
+    {
+     "name": "Immunovant corporate presentation, November 2026",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    },
+    {
+     "name": "DailyMed: Imaavy (nipocalimab-aahu) label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nipocalimab"
+    }
+   ]
+  },
+  {
+   "id": "imvt-1402-cidp",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "Chronic inflammatory demyelinating polyneuropathy (CIDP)",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn to lower pathogenic IgG that demyelinates peripheral nerves.",
+   "stage": "Phase 3",
+   "stageDetail": "Potentially registrational Phase 2b trial NCT07032662 (n=162, started March 2025) is recruiting; topline is guided for calendar 2028 and ClinicalTrials.gov (updated 13 Nov 2026) lists primary completion in August 2028.",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Roivant owns 55% of Immunovant (52.5% diluted). Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 26.25,
+   "econNote": "26.25% = 50% x 52.5%, Roivant's diluted share of Immunovant (55% of issued shares). Copied from the tracker's Immunovant record, not valued afresh: \"60% margin for a wholly owned neurology biologic, less about 10% average HanAll royalty = 50%.\" Trial costs $170M there, $89.3M here.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "As in the Immunovant record: Company sizes the US addressable population at about 16,000 (58,000 patients, about 30% inadequately controlled). About 2,300 US patients at roughly $250,000 net per year = $0.57B, plus $0.13B from other licensed territories, as a later entrant behind Vyvgart Hytrulo and immunoglobulin. Unverified against consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.4,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity runs from first approval.",
+   "remainingDevCostUSDm": 89.3,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 62,
+   "posApprovalPct": 52,
+   "posBaseRatePct": 55,
+   "posRationale": "Efgartigimod is approved in CIDP on a single trial, which validates the mechanism, and batoclimab's open-label run-in showed an 84% response in patients with 70% or greater IgG reduction versus 44% with less. The pivotal trial uses a new placebo-controlled relapse-free design without a washout, has no controlled predecessor data, tests one dose and may need a second study, so the estimate sits near the base rate.",
+   "keyTrial": "NCT07032662, Phase 2b, n=162, randomized 2:1 to 600 mg weekly subcutaneous or placebo for 24 weeks, then a 52-week open-label extension; primary endpoint is the share of patients remaining relapse-free (no worsening of 1 point or more on adjusted INCAT) by Week 24.",
+   "efficacy": "No IMVT-1402 data in this indication yet. Batoclimab Phase 2b open-label run-in (n=73 pooled, Week 12): adjusted INCAT improved 1.8 points on average and 84% of patients with IgG reduction of 70% or more responded, versus 44% with less; randomized-period data were not reported.",
+   "safety": "No indication-specific safety data for IMVT-1402. Data to date show no serious events in the randomized period of the rheumatoid arthritis trial and no or minimal albumin or LDL effect in Phase 1.",
+   "evidenceGaps": "No placebo-controlled CIDP data for batoclimab or IMVT-1402; the trial design differs from the ADHERE design used for efgartigimod; only one dose is tested.",
+   "nextCatalyst": "Topline guided for calendar 2028 (primary completion August 2028 per ClinicalTrials.gov), likely after the 31 May 2028 tracker horizon",
+   "competition": "Vyvgart Hytrulo (argenx) is approved and immunoglobulin remains standard care. Sanofi's riliprubart, argenx's empasiprubart, Dianthus's DNTH103 and Johnson & Johnson's nipocalimab are in late-stage development (competitor status not re-checked this session), so IMVT-1402 would be one of several new options by 2030.",
+   "categoryName": "CIDP: FcRn blockers and complement inhibitors",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart Hytrulo (efgartigimod, argenx), intravenous and subcutaneous immunoglobulin (CSL, Takeda, Grifols), riliprubart (Sanofi), empasiprubart (argenx), DNTH103 (Dianthus), nipocalimab (Johnson & Johnson)",
+   "risks": [
+    "Novel trial design with no controlled precedent for this molecule",
+    "Readout not until 2028 and launch not before 2030",
+    "Complement inhibitors and Vyvgart Hytrulo set a high bar by then"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07032662 (IMVT-1402 CIDP trial)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07032662"
+    },
+    {
+     "name": "Immunovant press release: batoclimab myasthenia gravis Phase 3 and CIDP Phase 2b results",
+     "date": "2025.03.19",
+     "url": "https://www.immunovant.com/investors/news-events/press-releases/detail/71/immunovant-announces-positive-results-for-batoclimab"
+    },
+    {
+     "name": "Immunovant corporate presentation, November 2026",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    }
+   ]
+  },
+  {
+   "id": "imvt-1402-d2t-ra",
+   "drug": "imeroprubart",
+   "brand": "",
+   "codes": "IMVT-1402",
+   "indication": "ACPA-positive difficult-to-treat rheumatoid arthritis after failure of two or more advanced therapy mechanisms",
+   "modality": "antibody",
+   "target": "Neonatal Fc receptor (FcRn)",
+   "mechanism": "Blocks FcRn to lower IgG autoantibodies such as anti-citrullinated protein antibodies (ACPA) and their immune complexes.",
+   "stage": "Phase 2",
+   "stageDetail": "The Phase 2b randomized-withdrawal trial, which the company calls potentially registrational, met its primary endpoint at 600 mg but not at 300 mg (announced 9 Nov 2026). After discussions with the FDA on the Period 2 results, Immunovant is finalizing a Phase 3 program design and expects to start it in the first half of calendar 2027 (8-K, 9 Dec 2026).",
+   "designations": "None disclosed in the 10-K and 10-Q sections reviewed",
+   "rights": "Roivant owns 55% of Immunovant (52.5% diluted). Immunovant holds exclusive rights from HanAll Biopharma in the US, Canada, Mexico, EU, UK, Switzerland, Middle East, North Africa and Latin America; HanAll keeps the rest of the world.",
+   "econType": "owned",
+   "netMarginPct": 24.68,
+   "econNote": "24.68% = 47% x 52.5%, Roivant's diluted share of Immunovant (55% of issued shares). Copied from the tracker's Immunovant record, not valued afresh: \"58% margin for a wholly owned biologic needing a rheumatology sales force, less about 11% average HanAll royalty = 47%.\" Trial costs $220M there, $115.5M here.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "As in the Immunovant record: Company sizes the US target at about 85,000 patients (820,000 on advanced therapies x 15% failing two or more mechanisms x 70% ACPA-positive). About 8,500 patients (10%) at roughly $90,000 net per year = $0.77B US, plus $0.23B from other licensed territories. Net price is assumed well below neurology FcRn pricing. Unverified against consensus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.2,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "US patent covering the antibody may expire in 2043 before any adjustment or extension (10-K); 12-year biologic exclusivity runs from first approval.",
+   "remainingDevCostUSDm": 115.5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 15,
+   "posRationale": "The 600 mg dose met the randomized-withdrawal primary endpoint (92.5% versus 75.6%, p=0.0139) in fourth-line patients, but 300 mg matched placebo, both secondary endpoints missed, three in four placebo patients kept their response and the open-label lead-in has no control. Johnson & Johnson's nipocalimab missed its Phase 2a primary endpoint in rheumatoid arthritis. Approval needs at least one more placebo-controlled trial that is neither agreed with the FDA nor funded: about 60% that the program proceeds x 50% trial success x 90% approval = about 25%.",
+   "keyTrial": "NCT06754462, Phase 2b: 170 patients received open-label 600 mg weekly for 16 weeks (165 in the efficacy population); 118 ACR20 responders at Weeks 14 and 16 were randomized 1:1:1 to 600 mg, 300 mg or placebo for 12 weeks (117 analysed: 40, 36 and 41); primary endpoint was maintenance of ACR20 response at Week 28.",
+   "efficacy": "Week 28 ACR20: 92.5% on 600 mg versus 75.6% on placebo (p=0.0139); 300 mg 75.0% (p=0.94). Exploratory ACR50 80.0% versus 56.1% (nominal p=0.0117) and ACR70 52.5% versus 36.6% (nominal p=0.17). Secondary CDAI and SDAI changes favored 600 mg but were not significant (p=0.11 and p=0.13). Open-label Week 16 (n=165): ACR20 72.7%, ACR50 54.5%, ACR70 35.8%.",
+   "safety": "Randomized period (safety population 40, 35 and 39): adverse events in 22.5% on 600 mg, 28.6% on 300 mg and 30.8% on placebo; infections, injection-site and hypersensitivity events in 15.0%, 25.7% and 20.5%; no serious events, no Grade 3 or higher events and no discontinuations for adverse events. The deck says open-label safety was generally comparable; no numbers were given.",
+   "evidenceGaps": "No placebo-controlled induction data, a short 12-week randomized period, arms of about 40, no IgG or autoantibody data disclosed, no open-label safety numbers and no radiographic data.",
+   "nextCatalyst": "Phase 3 program start guided for 1H 2027.",
+   "competition": "No drug is approved specifically for difficult-to-treat rheumatoid arthritis; patients cycle through TNF, IL-6, JAK, CD20 and CD80/86 agents. Johnson & Johnson's nipocalimab missed the primary endpoint of its 53-patient Phase 2a IRIS-RA trial, with larger effects in patients with high ACPA. IMVT-1402 is the first FcRn blocker with a positive primary endpoint in this group.",
+   "categoryName": "Difficult-to-treat rheumatoid arthritis: later-line biologics",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Rinvoq (upadacitinib, AbbVie), Xeljanz (tofacitinib, Pfizer), Olumiant (baricitinib, Lilly), Actemra (tocilizumab, Roche), Kevzara (sarilumab, Sanofi), Orencia (abatacept, Bristol Myers Squibb), rituximab (Roche and biosimilars), nipocalimab (Johnson & Johnson)",
+   "risks": [
+    "FDA rejects the randomized-withdrawal trial as registrational evidence",
+    "Second trial is unfunded and would add two to three years",
+    "Only the 600 mg dose worked and both secondary endpoints missed",
+    "Rheumatology payers resist FcRn-level pricing"
+   ],
+   "sources": [
+    {
+     "name": "Immunovant press release: results for quarter ended 30 Sep 2026 and rheumatoid arthritis Period 2 data",
+     "date": "2026.11.09",
+     "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-kmh12vpb7km1.html"
+    },
+    {
+     "name": "Immunovant Form 10-Q for quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000122/imvt-20260930.htm"
+    },
+    {
+     "name": "Immunovant press release: fiscal 2026 results and rheumatoid arthritis Period 1 data",
+     "date": "2026.05.20",
+     "url": "https://www.stocktitan.net/news/IMVT/immunovant-provides-corporate-updates-and-reports-financial-results-f849ekbhodny.html"
+    },
+    {
+     "name": "Immunovant corporate presentation, November 2026 (disposition, safety table)",
+     "date": "2026.11.09",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_41b3b74370fa18144b37a0db7929c2c5/immunovant/db/934/9472/pdf/IMVT_Master_Deck_November_2026_vFFF.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06754462 (IMVT-1402 rheumatoid arthritis trial)",
+     "date": "2026.04.22",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06754462"
+    },
+    {
+     "name": "PubMed 38942592: nipocalimab Phase 2a IRIS-RA, RMD Open",
+     "date": "2024.06.28",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=38942592"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Roivant Form 10-Q, quarter to 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/roiv-20260930.htm"
+  },
+  {
+   "name": "Roivant results release, quarter to 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001635088/000163508826000130/q2fy2026roivantearningsrel.htm"
+  },
+  {
+   "name": "Roivant 10-Q data page: share awards",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/R17.htm"
+  },
+  {
+   "name": "Roivant 10-K data page: option exercise price",
+   "date": "2026.05.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000061/R18.htm"
+  },
+  {
+   "name": "Roivant Form 10-K, year to 31 Mar 2026",
+   "date": "2026.05.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000061/roiv-20260331.htm"
+  },
+  {
+   "name": "Roivant Investor Day release",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001635088/000114036126047461/ef20087284_ex99-1.htm"
+  },
+  {
+   "name": "Roivant Investor Day deck",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-2.htm"
+  },
+  {
+   "name": "Roivant deck on the Lisraya approval",
+   "date": "2026.08.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126034854/ef20081283_ex99-1.htm"
+  },
+  {
+   "name": "Roivant 8-K: Lisraya approval and list price",
+   "date": "2026.08.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126034854/ef20081283_8k.htm"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Lisraya (NDA 220106)",
+   "date": "2026.12.23",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220106&Appl_type=N"
+  },
+  {
+   "name": "Roivant 8-K: Moderna settlement",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126007548/ef20067067_8k.htm"
+  },
+  {
+   "name": "Schedule 13D: Arbutus tender",
+   "date": "2026.10.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126038693/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Immunovant Form 10-Q, quarter to 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000122/imvt-20260930.htm"
+  },
+  {
+   "name": "Immunovant 8-K",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/imvt-20261209.htm"
+  },
+  {
+   "name": "Arbutus Form 10-Q, quarter to 30 Sep 2026 (patent cases)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1447028/000144702826000064/abus-20260930.htm"
+  },
+  {
+   "name": "Arbutus results release",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001447028/000117184326007311/exh_991.htm"
+  },
+  {
+   "name": "IAM: the appeal hearing (trade press)",
+   "date": "2026.11.18",
+   "url": "https://www.iam-media.com/article/federal-circuit-consider-scope-of-patent-infringement-liability-government-contractors-in-moderna-vaccine-dispute"
+  },
+  {
+   "name": "stockanalysis.com: analyst targets and revenue estimate (secondary)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/roiv/forecast/"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from three fact files (finance, marketed product, pipeline) and a separate source check, whose corrections are applied. SEC pages were read through a tool that returns extracts; the management discussion and risk factors of the September 10-Q could not be opened. I looked up Immunovant's quarterly costs (its 10-Q), analyst figures and the riociguat trial (PubMed) myself.\n\nWhat the market pays. At $43.24 the diluted shares are worth $36,365M. Less $3,909M of cash, plus $90M of bills owed, less $655M of other assets, the market pays $31,890M for the drugs. The model has them at $7,525M: brepocitinib $4,512M (dermatomyositis $3,138M, uveitis $1,117M, sarcoidosis $225M, lichen planopilaris $31M), mosliciguat $577M and Roivant's part of Immunovant $2,436M. Spending outside the drug lines takes off $2,259M. So the price asks for about 4.2 times the drug value modelled here. The shares ranged from $20.78 to $47.64 in the 52 weeks to 23 Dec 2026. In that time Moderna settled (3 March), Lisraya was approved (27 August) and mosliciguat (8 September) and uveitis (21 October) succeeded; which day moved the price by how much was not looked up.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%). lisraya-dermatomyositis $3,138M ($3.73); brepocitinib-uveitis $1,117M ($1.33); brepocitinib-cutaneous-sarcoidosis $225M ($0.27); brepocitinib-lichen-planopilaris $31M ($0.04); mosliciguat-ph-ild $577M ($0.69); imvt-1402-graves-disease $1,532M ($1.82); imvt-1402-myasthenia-gravis $588M ($0.70); imvt-1402-cidp $220M ($0.26); imvt-1402-d2t-ra $96M ($0.11). Drugs $7,525M, cash less bills $3,820M, other assets $655M: $12,000M, $14.27 a share (-67.0%); after costs $11.58 (-73.2%); stress test $10.33 (-76.1%); stress test after costs $7.52 (-82.6%).\n\nRoivant's share, once. Peak sales are end-market sales; ownership sits in the margin and in each drug's costs. Ownership used, diluted: Priovant 65%, Pulmovant 90%, Immunovant 52.5% (113,327,007 shares over the 215.8M diluted shares in the tracker's Immunovant record; the company says 52%).\n\nImmunovant. The four lines are copied from the Immunovant record, with only the margin and trial costs scaled. Check at that record's 12%: the lines come to $2,068M; plus $379M of cash = $2,448M, against 52.5% of the $4,661M that record gives ($2,448M). That record has no estimate of spending outside its drugs. Taking its administration cost ($19.1M x 4 = $76M a year to 2031.5), the whole company would be worth about $4,387M after costs and Roivant's part $2,304M, by either route. At Roivant's 10.5% the lines are worth $2,436M, $368M more ($0.44 a share): one company has one rate in the engine. For comparison only: at $36.37 the stake has a market value of $4,122M, $4.90 a Roivant share. With Immunovant at that market value the shares are worth $15.82; with it worth nothing, its cash included, $10.92.\n\nSensitivities (value a share, then after costs). Lisraya in dermatomyositis at half the peak $12.46, $9.77; at twice $17.89, $15.21; gone $10.54, $7.85. Peak at which the model value equals the price, nothing else changed: $18.9B ($20.4B after costs), against $2.1B. With all four brepocitinib uses raised together, 6.4 times, or $30.6B against $4.8B. Uveitis failing $12.91, $10.22; approved $14.45. Moderna's further payment not made $14.01; made in full $14.66. Mosliciguat worth nothing $13.58, $10.90; approval certain $14.95; peak at twice $15.17. Every approval certain $18.13, $15.45; every unapproved drug failing, trials paid for, $8.35, $5.66. Every approval certain and brepocitinib and mosliciguat at twice their peaks $25.75, still below the price. Brepocitinib's exclusivity to 2039, the company's date, $16.00, $13.31; to August 2040 $16.63. Mosliciguat's to 2042 $14.68; to 2040 $14.49. Brepocitinib to 2039 and mosliciguat to 2042 together $16.42, $13.73. Discount rate 12% $13.34, $10.73; 9% $15.35, $12.57. Yearly spending 20% higher $11.05, 20% lower $12.12 after costs. A rough $279M for the minority share of the other subsidiaries' cash taken off $13.94.\n\nWhat the price needs. No single input reaches $43.24. Dermatomyositis alone would need peak sales of $18.9B against $2.1B, or all four brepocitinib uses 6.4 times their modelled peaks. With every approval certain the value is $18.13. With that and the longer exclusivity (brepocitinib to 2039, mosliciguat to 2042) it is $20.98. With that and twice the peak sales of brepocitinib and mosliciguat it is $31.44, still below the price. So the price counts on things the model leaves out by rule, and no value is put on them here: drugs before the stage that earns a line (three further uses of existing drugs due to enter Phase 3 by the end of 2027, ropsacitinib, IMVT-1402 in Sjogren's disease); brepocitinib outside the US, where no filing was found; the patent cases with no judgment or settlement (Pfizer and BioNTech, the claim against the US government); the sales milestones and royalties from Organon, whose part for Roivant no filing sizes; a patent term extension with no request on record; deals not yet made, such as a new licence or the sale of a subsidiary; and buybacks ($609.3M still authorised), which lower cash and the share count together.\n\nProfile: commercial_stage (10.5%). Roivant has sold Lisraya since August 2026 and runs at a loss (net loss $191.6M in the September quarter). The neighbouring rates are 12% and 9%, above.\n\nNo double counting. Dermatomyositis, uveitis, sarcoidosis and lichen planopilaris are separate patients. Immunovant's cash is counted at Roivant's share only. Moderna's $950.0M is in cash; only the contingent part is in other assets. Arbutus shares are counted at market after the tender; Genevant's payments to Arbutus are left out of Roivant's part. Bayer's milestones are in mosliciguat's margin and not in debt.\n\nAgainst the rest of the tracker. The Immunovant record gives 54.9% ownership (issued shares); I use the diluted share. The Cabaletta record gives the VALOR means as 46.5 against 31.2 (10-K); the FDA label has 47.5 against 33.3, used here. It takes 40,000 US patients with dermatomyositis, of whom about 23,500 have muscle disease; on that count my 7,000 would be 18% and 30%. The United Therapeutics record sizes PH-ILD at 30,000 patients or more; the 87,000 here is Roivant's figure. The pulmonary hypertension comparison calls the mosliciguat dose undisclosed; the deck gives 4 mg. The uveitic macular edema comparison lists brepocitinib as Phase 2 in uveitis; both Phase 3 trials have since succeeded. The Arbutus record's $100M for patent cases is set against mine in the other assets note. BioNTech's record books nothing for the Genevant case, and neither do I. The first-pass screen has no row for Roivant.\n\nText only, no value: three further uses of existing drugs to enter Phase 3 by the end of 2027, ropsacitinib, IMVT-1402 in Sjogren's disease (not expected to go on), batoclimab and IMVT-1402 in cutaneous lupus (stopped). A September 2026 suit by an Immunovant holder names Roivant over a January 2025 share sale; damages are not specified and the company calls it without merit.\n\nNot confirmed from a primary source: Lisraya's net price, patient counts on drug and the stocking comments (call summaries); the S&P Global and Jefferies forecasts (search summaries); the timing of the uveitis decision (slide layout unclear). Not found: the stocking amount, royalty tiers, a granted patent extension or an application for one, cash at the other subsidiaries, Priovant's selling cost, a trial date against Pfizer and BioNTech. The registry date for the 52-week Graves' trial (June 2028) is later than the guided late 2027. People are referred to by role.\n\nSecond check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the FDA's Orange Book and the patent text of the 10-K). Three inputs changed, and the cost estimate was run again. (1) Brepocitinib's exclusivity, on all four lines, from 2039 to 2035.6. The Orange Book lists both patents on Lisraya to 19 Aug 2035. The company's 2039 counts a patent term extension. The tracker counts one only where a request for it is on record, and none was found for Lisraya: no FDA docket on regulations.gov and no entry among the legal events of the two patents on Google Patents; the patent office's own file refused automated reading. So 2039 is the upside case ($16.00) and not the base. If a request is on record, the base moves to the date it supports, August 2040 at most ($16.63). (2) Mosliciguat's exclusivity from 2042 to 2038.2. Its compound patent ends in 2033, and 2042 belongs to later families (crystal form, inhaled formulation, use, dosing) that the 10-K lists \"if issued\" and that were not read. 2038.2 is the earliest a copy could be approved; at 2042 the value is $14.68. (3) Mosliciguat's launch from 2030.4 to 2030.7: the Phase 3 trial's primary completion is 28 Jan 2029 on the registry, and a new drug then needs a filing and a review of about twelve months. The cost estimate on the new lines stays at $574M a year to 2031.9. Model value $16.47 to $14.27 a share; after costs $13.78 to $11.58; stress test $11.64 to $10.33; stress test after costs $8.83 to $7.52. The read, Not cheap on closer look, is unchanged. The evidence grade now describes IMVT-1402 in Graves' disease, the unapproved line with the most value ($1,532M at Roivant's share, against $1,117M for uveitis): Early signal, where the draft graded uveitis as Proven in a controlled trial. Text: the list price is cited to the company's 8-K; the start of the rheumatoid arthritis Phase 3 is dated as in the Immunovant record; the paragraph on what the price needs is new. Kept after a rebuild: 841.0M diluted shares; cash of $3,909.4M (the group's $4,207.6M, less the other holders' 47.5% of Immunovant's $722.3M, plus $44.8M from Arbutus's tender); bills of $89.5M, each still owed at 30 Sep 2026; other assets, with the contingent Moderna payment at 40% odds, which puts Arbutus's part at about the $100M in that record; the four Immunovant lines, which equal that record's with the margin and trial costs times 52.5%; peak sales, odds and margins on Roivant's own lines; the long-term grade, Solid. Not confirmed from a primary source: the points listed above; whether a patent term extension was requested for Lisraya; what the later mosliciguat patents claim and whether they are issued; how much of Genevant's cash belongs to its other holders.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $43.24 the diluted shares are worth $36,365M. Less $3,909M of cash, plus $90M of bills owed, less $655M of other assets, the market pays $31,890M for the drugs. The model has them at $7,525M: brepocitinib $4,512M (dermatomyositis $3,138M, uveitis $1,117M, sarcoidosis $225M, lichen planopilaris $31M), mosliciguat $577M and Roivant's part of Immunovant $2,436M. Spending outside the drug lines takes off $2,259M. That gives $14.27 a share (-67.0%). The market expects a much larger brepocitinib than my $4.8B of combined peak sales, a longer life for it than the listed patents give (August 2035; with 2039 the value is $16.00), more from Immunovant (the stake alone is $4.90 a share at its market price, against $3.35 here), or drugs not yet named.",
+  "marketFears": [
+   "Early Lisraya sales were stocking",
+   "Payers put immunoglobulin or adalimumab first",
+   "Immunovant fails in Graves' disease",
+   "The appeals court sides with Moderna",
+   "Safety of mosliciguat in Phase 3"
+  ],
+  "closesGap": [
+   {
+    "event": "December-quarter Lisraya sales",
+    "date": "2027-02-08"
+   },
+   {
+    "event": "Appeals court ruling on Moderna (my estimate of the date)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First Graves' results at Immunovant",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "FDA decision in uveitis (estimate)",
+    "date": "2028-01-31"
+   },
+   {
+    "event": "Mosliciguat Phase 3 primary completion",
+    "date": "2029-01-28"
+   }
+  ],
+  "trapRisks": [
+   "Lisraya peaks at half my figure in dermatomyositis: $12.46 a share, $9.77 after costs.",
+   "Mosliciguat is worth nothing: $13.58.",
+   "Every unapproved drug fails: $8.35, with the trials paid for.",
+   "Immunovant is worth nothing: $10.92."
+  ],
+  "financing": "No need for new shares. $3,909M of cash and securities at Roivant's share, no borrowings, and $609.3M of buyback authorization left. The company says its cash lasts into profitability. The option and unit overhang is large: 116M shares net, 16% on top of the basic count.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The four readings are $14.27 a share (-67.0%); after costs $11.58 (-73.2%); stress test $10.33 (-76.1%); stress test after costs $7.52 (-82.6%). Even with every approval certain the value is $18.13. Dermatomyositis alone would need peak sales of $18.9B to reach the price."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "brepocitinib (Lisraya) in dermatomyositis and uveitis",
+  "reason": "An approved drug with three controlled Phase 3 wins in two diseases, alone as an oral drug in dermatomyositis. Its listed patents run to August 2035; the company expects 2039 or later with a patent term extension, and no request for one was found on record. Behind it stand a 55% stake in Immunovant (antibody patent to 2043) and mosliciguat, with a controlled Phase 2 win, a compound patent to 2033 and later patents to 2042. Held back from a higher grade by one short, stocked quarter of sales, a boxed warning, shared ownership and the nine years of exclusivity that the listed patents give.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "Listed patents end in August 2035; no extension request was found on record",
+   "Boxed warning and payer limits",
+   "Pfizer's dazukibart and other rivals in dermatomyositis from 2028",
+   "Minority owners share the profits"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 574,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, on Roivant's own share of each subsidiary's costs. September quarter, $M: Immunovant $104.1M (research 85.0, administration 19.1) x 52.5% = 54.7; brepocitinib research 14.4 x 65% = 9.4; Priovant's selling and administration, not disclosed, assumed at 35.0 x 65% = 22.8; mosliciguat research 19.1 x 90% = 17.2; other research 27.2 and other selling and administration 100.0 in full. That is $231.2M a quarter, $925M a year, against $1,199M for the whole group; with cost of sales of $22.8M (14% of booked sales, the Pfizer royalty included) the base is $948M. Revenue base: Lisraya at $250M a year x 65% = $162.5M; $4.2M of licence income in the quarter is left out. The gap narrows at first as Lisraya grows, then widens as the modelled trials end while the rule holds costs where they are: with costs flat 2026 $557M, 2027 $527M, 2028 $489M, 2029 $540M, 2030 $590M, 2031 $648M (present value $2,167M); with costs growing 3% a year 2026 $557M, 2027 $539M, 2028 $522M, 2029 $593M, 2030 $665M, 2031 $744M ($2,354M). The midpoint, $2,261M, equals $574M a year, $2.69 a share. Stock pay of about $293M a year is counted. I infer that much of it is one executive award, whose shares are already in the share count and which finishes vesting by mid-2027 (the split is not in the pages read), so the figure is hard on the company; without stock pay it is $271M a year and the value after costs $13.00. 20% higher $11.05, 20% lower $12.12.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the rule's limit. Lisraya, the largest marketed drug, keeps its exclusivity to August 2035 in the model, so that does not end the charge sooner. In 2031 the gap is $648M with costs flat and $744M with costs growing 3% a year; nothing is charged after 2031.9.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. $3,909M of cash is Roivant's, against $2,259M of spending outside the drugs and trial costs of $702M at Roivant's share (both present values). Without the Moderna money, operations used $175.8M in the September quarter for the whole group. The company buys shares back ($609.3M of authorization left). Immunovant may sell shares of its own before a launch; that would cut Roivant's percentage, not its cash, and is not modelled.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record; inputs in Roivant's share. Lisraya books 65% of modelled sales, cost of sales 14% of that.",
+  "_checkNote": "Second check, 23 Dec 2026. The calculator was run again after the changes to exclusivity and to mosliciguat's launch: the yearly figure stays at $574M to 2031.9, because those changes move little before 2032. Checked and kept. The cost base is the September quarter at Roivant's share of each subsidiary, rebuilt from figures the checker confirmed at the source: research $145.7M and selling and administration $154.1M for the group, and Immunovant's $85.0M and $19.1M from its own 10-Q. The revenue base is Lisraya at $250M a year x 65%, with licence income left out. Stock pay is counted, as the rule says. The launch cost is not charged twice: the drug line keeps 20 points of sales for selling, and as Lisraya grows the calculator takes the gross profit on the added sales off the gap, so the charge carries only what that margin does not cover. The $35M a quarter assumed for Priovant's own selling and administration only decides how much of the group's cost the other holders bear: each $10M a quarter more or less moves the yearly charge by about $14M the other way. No raise: the cash covers the charge and the trial costs. Not confirmed: Priovant's costs, which are not disclosed, and how much of the stock pay is the executive award."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "imvt-1402-graves-disease",
+  "drug": "imeroprubart (IMVT-1402)",
+  "indication": "Graves' disease",
+  "evidence": "No controlled result in Graves' disease, and none in it with this antibody. The earlier antibody, batoclimab, in an open-label study of 25 patients: 20 responded at week 12, and 17 of 21 still responded six months off the drug. IMVT-1402 lowered IgG by 74% at 600 mg in healthy volunteers. This is the unapproved line with the most value at Roivant's share ($1,532M); the next, brepocitinib in uveitis ($1,117M), is proven in two controlled Phase 3 trials (hazard ratios 0.27 and 0.22).",
+  "vsStandard": "No comparison with antithyroid drugs, radioactive iodine or surgery; the trials enrol patients whom antithyroid drugs do not control.",
+  "mechanism": "Blocks FcRn and so lowers the antibodies that drive the disease. The class is approved in myasthenia gravis and CIDP, not in Graves' disease.",
+  "path": "Two placebo-controlled trials are fully enrolled, with first results guided for mid-2027 and late 2027; the company says their registrational status depends on the FDA.",
+  "risk": "The controlled trials show a smaller effect than the 25-patient study, or the FDA asks for more.",
+  "provesIt": {
+   "event": "First Graves' results at Immunovant (FORWARD II)",
+   "date": "2027-07-15"
+  }
+ }
+}

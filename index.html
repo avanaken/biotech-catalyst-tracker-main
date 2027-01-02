@@ -5,6 +5,16 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Biotech Catalyst Tracker</title>
+<!-- Added to a phone's home screen, the page opens full screen with its own icon (manifest.webmanifest, icons/, sw.js). -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Biotech">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
 <script>
 // Shown inside the terminal, the page is opened with ?theme=dark or ?theme=light so it matches the terminal's theme instead of the system setting.
 (function () {
@@ -17,37 +27,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=analysis3">
+<link rel="stylesheet" href="css/styles.css?v=nav1">
 <link rel="stylesheet" href="css/independent.css?v=1">
 <link rel="stylesheet" href="css/mispricing.css?v=1">
 <link rel="stylesheet" href="css/review.css?v=1">
 <link rel="stylesheet" href="css/coverage.css?v=1">
+<link rel="stylesheet" href="css/checks.css?v=1">
+<link rel="stylesheet" href="css/ask.css?v=1">
+<link rel="stylesheet" href="css/portfolio.css?v=1">
+<link rel="stylesheet" href="css/company-nav.css?v=1">
+<link rel="stylesheet" href="css/updates.css?v=1">
+<link rel="stylesheet" href="css/research.css?v=1">
 </head>
 <body>
 <header class="top">
   <div class="top-inner">
-    <a class="brand" href="#/companies">Biotech catalyst tracker</a>
-    <nav class="tabs" aria-label="Sections">
-      <a class="tab" data-tab="companies" href="#/companies">Companies</a>
-      <a class="tab" data-tab="coverage" href="#/coverage/companies">Coverage</a>
-      <a class="tab" data-tab="conviction" href="#/conviction">Conviction</a>
-      <a class="tab" data-tab="independent" href="#/independent">Independent valuation</a>
-      <a class="tab" data-tab="mispricing" href="#/mispricing">Mispricing analysis</a>
-      <a class="tab" data-tab="predictions" href="#/predictions">Prediction history</a>
-      <a class="tab" data-tab="opportunities" href="#/opportunities">Scientific opportunities</a>
-      <a class="tab" data-tab="analysis" href="#/analysis/implied">Catalyst analysis</a>
-      <a class="tab" data-tab="catalyst" href="#/catalyst">Catalyst</a>
-      <a class="tab" data-tab="categories" href="#/categories">Therapeutic categories</a>
-      <a class="tab" data-tab="value" href="#/value">Value screen</a>
-      <a class="tab" data-tab="price-check" href="#/price-check">Price check</a>
-      <a class="tab" data-tab="watch" href="#/watch">Best-in-class watch</a>
-      <a class="tab" data-tab="mechanisms" href="#/mechanisms">New mechanisms</a>
-      <a class="tab" data-tab="ai" href="#/ai">AI biotechs</a>
-      <a class="tab" data-tab="candidates" href="#/candidates">Candidates</a>
-      <a class="tab" data-tab="changes" href="#/changes">Daily changes</a>
-      <a class="tab" data-tab="all-changes" href="#/all-changes">All changes</a>
-      <a class="tab" data-tab="judgment" href="#/judgment">Agent view</a>
-      <a class="tab" data-tab="method" href="#/method">Method</a>
+    <a class="brand" href="#/watchlist" aria-label="Biotech Catalyst Tracker home">
+      <svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 8 14 2 4 8v12l10 6 10-6v-6"/><path d="m8 17 5-6 4 4 7-7"/>
+      </svg>Catalyst Tracker
+    </a>
+    <nav class="tabs" id="tabs" aria-label="Sections">
+      <a class="tab" data-tab="watchlist" href="#/watchlist">Watchlist</a>
+      <a class="tab" data-tab="companies" href="#/companies">Company rNPV</a>
+      <a class="tab" data-tab="changes" href="#/changes">Daily updates</a>
+      <a class="tab" data-tab="research" href="#/research">Research</a>
     </nav>
     <div class="top-meta" id="top-meta"></div>
   </div>
@@ -73,12 +77,12 @@
 <script src="js/charts.js"></script>
 <script src="data/opportunities.js"></script>
 <script src="js/opportunities.js"></script>
-<script src="js/opportunity-view.js?v=analysis1"></script>
+<script src="js/opportunity-view.js?v=reviews1"></script>
 <script src="js/implied.js"></script>
 <script src="js/scenarios.js?v=analysis3"></script>
 <script src="js/readthrough.js"></script>
 <script src="js/readthrough-news.js"></script>
-<script src="js/analysis-view.js?v=mispricing1"></script>
+<script src="js/analysis-view.js?v=reviews1"></script>
 <script src="data/independent.js?v=2"></script>
 <script src="js/independent.js?v=2"></script>
 <script src="js/independent-view.js?v=2"></script>
@@ -91,6 +95,29 @@
 <script src="data/coverage.js"></script>
 <script src="js/coverage.js?v=1"></script>
 <script src="js/coverage-view.js?v=1"></script>
-<script src="js/app.js?v=coverage1"></script>
+<script src="data/pace.js"></script>
+<script src="data/trial-changes.js"></script>
+<script src="data/owners.js"></script>
+<script src="js/pace.js?v=2"></script>
+<script src="js/pace-view.js?v=2"></script>
+<script src="js/trial-changes-view.js?v=1"></script>
+<script src="js/owners-view.js?v=1"></script>
+<script src="js/ask.js?v=1"></script>
+<script src="js/ask-view.js?v=1"></script>
+<script src="js/portfolio.js?v=1"></script>
+<script src="js/portfolio-view.js?v=1"></script>
+<script src="js/research-view.js?v=1"></script>
+<script src="js/app.js?v=nav1"></script>
+<script>
+// Opened from a home screen the page keeps a copy of its files, so it still opens with no connection (sw.js). Not inside the terminal's frame.
+if ('serviceWorker' in navigator && window.top === window && !/\/research\/sectors\/biotech\//.test(location.pathname)) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').then(function () { return navigator.serviceWorker.ready; }).then(function (reg) {
+      var urls = [location.href.split('#')[0]].concat(performance.getEntriesByType('resource').map(function (e) { return e.name; }));
+      if (reg.active) reg.active.postMessage({ type: 'keep', urls: urls });
+    }).catch(function () { /* no service worker here: the page works without one */ });
+  });
+}
+</script>
 </body>
 </html>

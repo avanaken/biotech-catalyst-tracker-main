@@ -1,0 +1,577 @@
+{
+ "ticker": "LBRX",
+ "name": "LB Pharmaceuticals Inc",
+ "exchange": "Nasdaq",
+ "hq": "New York, New York",
+ "website": "https://lbpharma.com",
+ "status": "independent",
+ "statusNote": "Listed on Nasdaq in September 2025 at $15.00 a share. No takeover approach, merger, strategic review or activist was found in the SEC filing list to 22 Dec 2026. Deep Track, RA Capital and Commodore held about $263M of the shares at 30 Sep 2026 (the tracker's owners file). The chief medical officer resigned in June 2026 and a successor started on 14 Sep; a new chief financial officer started on 2 Sep. A director resigned effective 31 Dec 2026, which the company says was not due to any disagreement.",
+ "profile": "clinical_stage",
+ "oneLiner": "LB Pharmaceuticals has one drug, LB-102, a once-daily pill made by modifying amisulpride, an antipsychotic long used in Europe but not sold in the US; it beat placebo in a 359-patient Phase 2 trial in schizophrenia, and the one Phase 3 trial the company plans to file on reads out in the first half of 2027.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $42.41 the 36.39M diluted shares are worth $1,543M. Less $403.8M of cash, the market pays about $1,139M for LB-102. The model puts $37.1M on schizophrenia and -$11.9M on bipolar depression, so with the cash the shares come to $11.79 (-72%). After the overhead and other spending the drug lines leave out (present value $394.3M) and a $270M raise, the value is $5.14 (-88%). The price needs schizophrenia sales of about $2,750M a year at the peak, 6.5 times the figure used, or success in depression as well. The Phase 3 result in the first half of 2027 settles most of it.",
+ "therapeuticAreas": [
+  "Psychiatry"
+ ],
+ "market": {
+  "price": 42.41,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 1463,
+  "sharesBasicM": 34.5,
+  "sharesDilutedM": 36.39,
+  "sharesNote": "Basic: 32,363,040 common shares at 3 Nov 2026 (cover of the Q3 10-Q) plus 2,132,620 pre-funded warrants issued in 2026 (exercise price $0.0001, no expiry) = 34,495,660. Diluted 36.39M: plus 1.87M net new shares for 3.419M options at an average $19.26 (30 Sep 2026) by the treasury-stock method, 3.419M x (1 - 19.26 / 42.41), and 0.03M for about 31,300 old warrants at $0.28 (41,797 at 30 Jun 2026 less the 10,511 shares issued on warrant exercises in the third quarter, which the share count already holds; my estimate, because the 10-Q gives no count by class). Another 3,361 warrants at $41.83 add nothing that shows. None of the pre-funded warrants had been exercised by 30 Sep, by the source check's arithmetic, and this assumes the same to 3 Nov; the 93,349 common shares added since 30 Sep are not explained in the pages read, and if they came from those warrants they are counted twice. Not counted: 1,559,995 shares reserved for future awards, and any sale under the $200M at-the-market programme after 3 Nov.",
+  "cashUSDm": 403.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and cash equivalents $215.075M and short-term investments $188.685M at 30 Sep 2026 = $403.760M (Q3 10-Q). Both 2026 placements ($93.7M net in February at $21.17, $140.9M net in July at $34.94) closed before that date and are in it. Restricted cash of $0.8M is left out. No financing since has been found; a third-party summary says the at-the-market programme of 1 Oct 2026 was unused at the filing date, which no primary source read confirms. Cash used since 30 Sep is not deducted; it counts in the raise. Another $38.7M has been paid ahead to trial contractors; it is not cash and is allowed for in the development cost.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note, convertible or royalty financing on the 30 Sep 2026 balance sheet. Left out, as in the other records: $5.2M of office leases, which the first-pass screen counted as debt. The royalty owed on LB-102 is in the margin.",
+  "quarterlyOpexUSDm": 62.5,
+  "runwayGuidance": "5 Nov 2026 (Q3 release): cash will support planned operations beyond the second quarter of 2029. Operating cash use was $125.2M in nine months and $64.3M in Q3 alone (derived), at which rate the cash lasts about six quarters, so the guidance assumes spending falls well below today's. What it includes was not found.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 58,
+  "analystRatingSummary": "Average target $58 from the first-pass screen's data service (between 25 Nov and 7 Dec 2026; unchecked, secondary). The same source had consensus revenue of $208M for 2030 and $762M for 2032, also unchecked. No published peak-sales estimate was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. LB-102 is owned outright with no partner, so no milestones or royalties are due to the company. Tax losses are not valued: at 31 Dec 2025 they were about $70.3M federal and $41.7M state, with $4.9M of federal research credits and a full valuation allowance. The company pays no tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "NOVA-1 was a large, controlled Phase 2: 359 inpatients, and all three doses beat placebo on the main symptom score, by 5.0 points at 50 mg (p=0.0009) and 6.8 at 100 mg (nominal p=0.0017, 36 patients).",
+   "The mechanism carries little risk. Amisulpride, the parent drug, has been used in Europe for decades (about 2 million prescriptions a month), and most approved antipsychotics act on the same dopamine receptor.",
+   "The path may be short: the company says the FDA noted in writing that NOVA-1 had many of the characteristics of an adequate and well-controlled trial, which would leave one more successful trial to file.",
+   "It is easy to take: once a day with no dose steps. Movement side effects were 1.0% at 50 mg against 3.7% on placebo. Sleepiness was uncommon: one case reported as sedation and seven as somnolence among 251 patients on the drug, with no somnolence among 108 on placebo.",
+   "Cash of $403.8M and no debt covers the Phase 3 result and the bipolar depression result due in the first quarter of 2028."
+  ],
+  "bear": [
+   "The market pays about $1,139M for a drug that is worth $208.4M in schizophrenia on these inputs even if approval were certain.",
+   "Brands sold only for schizophrenia stay small. Cobenfy, with a new mechanism and larger effects in its trials, sold $57M in Q3 2026, two years after approval. The company's own slides say blockbuster sales typically need more uses.",
+   "LB-102 is a new version of an old idea in a market of cheap generic pills that block the same receptor. Generic Vraylar may arrive around its launch (dates not confirmed at a primary source).",
+   "It raised prolactin in the laboratory in 87.5% to 94% of patients. That can cause sexual, menstrual and bone effects over years of use (general knowledge), and weight gain of 7% or more was seen in 26% at 50 mg against 10% on placebo.",
+   "Six-week schizophrenia trials often fail on placebo response: ulotaront lost two Phase 3 trials that way after a positive Phase 2. Accepting NOVA-1 as the second pivotal trial is the FDA's decision, and the 10-K lists a refusal as a risk.",
+   "The compound patent ends in 2037; the years to about 2041 rest on an extension not yet granted. A royalty of up to 2.75% of sales, 3.25% from 2036, is owed forever to early investors, founders and insiders."
+  ],
+  "keyDebate": "Is LB-102 a schizophrenia pill that could sell a few hundred million dollars a year, or the next Caplyta, which grew quickly once it was approved in depression? The model takes the first view with some credit for bipolar depression: $420M and $300M of peak sales, together a little above the $680.5M Caplyta sold in 2024 for the same two uses. The price needs about $2,750M from schizophrenia at 54% odds, or $1,500M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "Start of the Phase 2 trial of LB-102 added to an antidepressant in major depression, about 380 patients",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Registered and enrolling by the end of March 2027, with the result still guided for the first half of 2029.",
+   "sourceUrl": "https://biospace.com/press-releases/lb-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Update on a trial design for negative symptoms of schizophrenia, after talks with the FDA",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "An agreed design that could put negative symptoms on the label, at a cost the cash can carry.",
+   "sourceUrl": "https://biospace.com/press-releases/lb-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late March 2027 (my estimate, from the 26 Mar 2026 filing)",
+   "certainty": "estimated",
+   "event": "Annual report for 2026: cash, spending plan, any at-the-market sales, and whether the internal-control weaknesses are fixed",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Cash near $350M, the runway still beyond the second quarter of 2029, and NOVA-2 enrolment complete.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526126368/lbrx-20251231.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided; the registry gives June 2027 for primary completion)",
+   "certainty": "guided",
+   "event": "NOVA-2 Phase 3 topline: LB-102 50 mg and 100 mg against placebo in about 460 inpatients with acute schizophrenia, PANSS total at six weeks",
+   "assetId": "lb-102-schizophrenia",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 68,
+   "winLooksLike": "Both doses beat placebo by 5 points or more, few patients stop for side effects at 100 mg, and heart-rhythm and prolactin findings no worse than in NOVA-1.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526311357/d173035dex991.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Pre-NDA meeting with the FDA: whether NOVA-1 and NOVA-2 together are enough, and the size of the safety database",
+   "assetId": "lb-102-schizophrenia",
+   "type": "Regulatory meeting",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "The company reports that the FDA accepts NOVA-1 as the second pivotal trial and gives a filing date in the first half of 2028. The 80% is for a meeting held after a positive NOVA-2.",
+   "sourceUrl": "https://biospace.com/press-releases/lb-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to Q1 2028 (Neurocrine guides the first Phase 3 result in 2027; the registry gives October 2027 for primary completion; dated as in the tracker's MapLight record)",
+   "certainty": "estimated",
+   "event": "Rival: first Phase 3 result for Neurocrine's direclidine, a once-daily M4 agonist, in acute schizophrenia",
+   "assetId": "",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For LB Pharmaceuticals the better outcome is a failure or an effect of no more than about 5 points; the odds are those in the tracker's MapLight record.",
+   "sourceUrl": "https://biospace.com/press-releases/neurocrine-biosciences-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "date": "2028-02-28",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (guided)",
+   "certainty": "guided",
+   "event": "ILLUMINATE-1 Phase 2 topline: LB-102 25 mg or 50 mg against placebo in 320 patients with bipolar I depression, MADRS at six weeks",
+   "assetId": "lb-102-bipolar-depression",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A clear gain over placebo on MADRS, about 3 points or more, with little weight gain, so that one more trial could support approval.",
+   "sourceUrl": "https://biospace.com/press-releases/lb-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  }
+ ],
+ "assets": [
+  {
+   "id": "lb-102-schizophrenia",
+   "drug": "LB-102 (N-methyl amisulpride)",
+   "brand": "none yet",
+   "codes": "LB-102",
+   "indication": "Acute schizophrenia in adults",
+   "modality": "small molecule (oral)",
+   "target": "Dopamine D2 and D3 receptors, serotonin 5-HT7 receptor",
+   "mechanism": "Blocks the dopamine D2 receptor, as nearly all approved antipsychotics do, and the D3 and 5-HT7 receptors. It is amisulpride with one methyl group added so that more of it reaches the brain; 50 mg is said to be about equal to 400 mg of amisulpride. A scan study found about 70% of D2 receptors occupied at 50 mg and about 80% at 100 mg.",
+   "stage": "Phase 3",
+   "stageDetail": "NOVA-2 (NCT07363577) is recruiting: started 25 Mar 2026, about 460 patients, primary completion June 2027 (registry, last verified July 2026), topline guided for the first half of 2027. NOVA-3 (NCT07369154), a 52-week open-label safety study in 900 patients, has been recruiting since April 2026. No completion of enrolment has been reported.",
+   "designations": "None found (no Fast Track, Breakthrough or orphan status in the sources read).",
+   "rights": "Owned worldwide, no partner. A royalty of up to 2.75% of worldwide net sales to the end of 2035, then up to 3.25% with no end date, is owed to existing investors, co-founders and current and former directors and officers (August 2023 agreements). It can be bought out by tender if holders of two-thirds accept.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "My estimate; the company has given no price, cost or sales plan. At $420M of US sales: about 36% for the field force, access and medical staff (about $150M a year), 10% for a share of overhead, 6% for later trials and safety work, 5% for making the pill and 3% for the royalty = 60%, leaving 40%. That sits between the tracker's 35% for MapLight's drug at $180M of sales and 45% for Acadia's remlifanserin at $1,000M; Helus has 40% at $750M. The royalty is charged here and nowhere else. At 33% in both uses: $10.71 a share; at 47%: $12.87.",
+   "peakSalesUSDm": 420,
+   "peakSalesBasis": "My estimate, US only, for about 2036; the company gives none. Patients: 800,000 US patient-years of antipsychotic treatment in schizophrenia, the figure the tracker's MapLight record builds from Medicaid claims. The company's \"about 3 million\" counts everyone with the disease. Share: 3.5%, about 28,000 patient-years. Net price: about $15,000 a year, as in the MapLight record, about a third below Cobenfy's list price ($1,887 a month). 800,000 x 3.5% x $15,000 = $420M. Why 3.5%: Cobenfy sells at about $230M a year two years after approval, about 2% of treated patients at the same price, and that record gives all muscarinic drugs 10% and MapLight's drug 1.5%. LB-102 earns more than MapLight's because it is taken once a day, needs no dose steps, works through a target every psychiatrist knows, and had the larger effect in its own trial (5.0 to 6.8 points against 4.5, separate trials). It does not earn more because payers can ask for a generic with the same target first. Hormone and heart effects: laboratory prolactin rose in nearly every patient, which would steer some doctors away for women, younger patients and long-term use, so I give about a fifth less than the profile would otherwise suggest. The heart-rhythm effect is small (QTcF up 4 to 5 ms against 1 on placebo), and probably means a caution on the label, not a barrier. Checks: Caplyta sold $462.2M in 2023 and $680.5M in 2024 for schizophrenia and bipolar depression together; Lybalvi, in the tracker's Alkermes record, sells about $376M a year for schizophrenia and bipolar I at a net price nearer $12,000. That is about 31,000 patient-years in two uses five years after launch, so 28,000 in schizophrenia alone is not a low figure. At that price for both uses the value is $10.56 a share. Outside the US nothing is counted: generic amisulpride is sold across Europe, which limits price. At half the figure: $9.03; at twice: $17.32.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 7,
+   "loeYear": 2041,
+   "loeBasis": "Launch: topline about June 2027, pre-NDA meeting in the second half of 2027, a filing about the second quarter of 2028 once enough patients have a year of treatment (the company expects to need about 1,500 people exposed, at least 100 of them for a year), a standard twelve-month review and approval about mid-2029. The company gives no filing or launch date. Exclusivity: the compound patent was filed on 28 Nov 2017 (EP 3544606, whose first claim is LB-102 itself; the 10-K says five US patents in the family have issued and expire in 2037), so it runs to about 2037.9. The company estimates about 2041 with a patent term extension. I give the extension 85%: LB-102 would be a first approval of a new molecule, and half the trial period from December 2019 plus the review comes close to the five-year limit, but nothing is granted. 85% of a date in mid-2041 and 15% of 2037.9 gives 2041.0. Without an extension: $10.20 a share; with the full five years (2042.9): $12.51. Five years of new-chemical-entity exclusivity would end about 2034.5 and does not bind. Use patents to 2042 to 2046 and a second compound filing to 2047 are only pending and are not counted. Medicare could set a price from about 2039; it is not modelled, because at these sales the drug is unlikely to be among those chosen (my judgement).",
+   "remainingDevCostUSDm": 190,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 68,
+   "posApprovalPct": 54,
+   "posBaseRatePct": 60,
+   "posRationale": "Built in two steps. NOVA-2 positive: 68%. The Phase 3 base rate is about 60%. The FDA's own staff counted a success rate of 57% (8 of 14 trials) for acute schizophrenia trials in applications after 2009, against 78% (25 of 32) before, as the placebo response grew; in North American trials the average gain over placebo fell from 9.0 to 3.4 points, and NOVA-2, like NOVA-1, uses US sites only. Up, 14 points: NOVA-1 was large and clean at every dose, with an effect size of 0.50 at 50 mg and 0.64 at 100 mg on the cautious analysis; the target is the best proven in psychiatry; NOVA-2 has about 150 patients an arm at US sites like those of NOVA-1, and if the true effect is only 0.35 each dose still has about 85% power (my arithmetic). Down, 6 points: placebo response has sunk drugs with good Phase 2 results (ulotaront twice, emraclidine twice); 100 mg rests on 36 patients, 8.3% of whom stopped for side effects; six weeks is longer than has been tested; and early effects tend to shrink. Approval after a positive NOVA-2: 80%. That is about 80% that the FDA accepts NOVA-1 as the second of the two positive trials it normally wants, then 92% for the review; and, if it does not, credit of about six points for the later route through another trial. 68% x 80% = 54%. For comparison the tracker gives Helus 55% after one positive Phase 3 and MapLight 30% after a mixed Phase 2. At 44%: $10.77 a share; at 64%: $12.81.",
+   "keyTrial": "NOVA-2 (NCT07363577): randomised 1:1:1, double-blind, 50 mg, 100 mg or placebo once a day for six weeks in about 460 hospitalised adults aged 18 to 65 with a PANSS total of 80 to 120, about 25 US sites; treatment-resistant patients excluded. Primary endpoint: change in PANSS total at day 42.",
+   "efficacy": "NOVA-1 (NCT06179108), four weeks, 359 patients, 25 US sites, change in PANSS total: placebo -9.3 (n=108), 50 mg -14.3 (n=107), 75 mg -14.0 (n=108), 100 mg -16.1 (n=36, exploratory). Against placebo: -5.0 (95% CI -8.0 to -2.1, p=0.0009), -4.7 (-7.7 to -1.7, p=0.0022) and -6.8 (-11.1 to -2.6, nominal p=0.0017). Effect sizes with missing data filled in: 0.50, 0.45 and 0.64; the larger figures the company leads with (0.61 and 0.83) count only patients who finished. Negative symptoms: -1.1 against placebo at 50 mg (p=0.01), not significant at the higher doses. Cognition improved in an after-the-fact analysis that left out outliers. Labels of rivals, in separate trials: Cobenfy 9.6 and 8.4 points, Caplyta 5.8 and 4.2, Rexulti 7.6 and 6.5, Vraylar 6.0 to 10.4.",
+   "safety": "NOVA-1, placebo then 50, 75 and 100 mg: stopped for side effects 1.9%, 1.9%, 2.8%, 8.3%. High prolactin reported as a side effect 0%, 10.3%, 7.4%, 16.7%, but found in the laboratory in 87.5% to 94% of patients on the drug against 5.2%. Movement side effects 3.7%, 1.0%, 5.6%, 5.6%. Weight gain of 7% or more 10%, 26%, 19%, 9%; the average gain at day 28 was 2.2 kg more than placebo at 50 mg, 1.2 kg at 75 mg and 0.8 kg at 100 mg (the company quotes about 1.6 kg, a pooled figure). QTcF change at day 28: 1.2, 4.9, 4.3 and 5.4 ms. Somnolence 0%, 0.9%, 3.7% and 5.6%; the \"single case of sedation\" in the company slides of 5 Nov 2026 is a separate term. Five serious events, two of them on placebo including one death; suicidal ideation (50 mg) and dystonia (75 mg) were judged possibly related.",
+   "evidenceGaps": "No controlled data beyond four weeks; no long-term prolactin, weight or bone data; current NOVA-2 enrolment; the text of the FDA's letter; a filing or launch date; a price; peak-sales guidance; the remaining trial budget; net prices of rivals; a count of treated US patients from a primary source; US patent numbers and the extension arithmetic behind \"about 2041\". SEC pages and the journal paper were read through a page-reading tool, so wording attributed to them should be checked before it is quoted.",
+   "nextCatalyst": "NOVA-2 topline in the first half of 2027 (guided).",
+   "competition": "Generic risperidone, olanzapine, aripiprazole, quetiapine and others take most prescriptions (general knowledge). Brands: Vraylar (AbbVie; $1,068M worldwide in Q3 2026), Rexulti (Otsuka and Lundbeck), Caplyta (J&J; $398M in Q3 2026, secondary; generic entry agreed with Sandoz for July 2040, from a search extract of a January 2025 filing), Cobenfy (Bristol Myers Squibb; $57M in Q3 2026, secondary) and Bysanti (Vanda; approved February 2026). In trials: direclidine (Neurocrine, Phase 3, result in 2027) and ML-007C-MA (MapLight, Phase 3 planned). All but Cobenfy and those last two work through dopamine receptors.",
+   "categoryName": "Schizophrenia",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Cobenfy (xanomeline-trospium, BMS), Caplyta (lumateperone, J&J), Vraylar (cariprazine, AbbVie), Rexulti (brexpiprazole), Bysanti (milsaperidone, Vanda), direclidine (Neurocrine, Phase 3), ML-007C-MA (MapLight, Phase 2), generic antipsychotics",
+   "risks": [
+    "NOVA-2 fails on a high placebo response",
+    "The FDA asks for a second Phase 3 trial, which moves the launch to about 2031",
+    "Payers require one or two generics with the same target first",
+    "Raised prolactin limits long-term use or draws a label warning",
+    "The patent extension is shorter than the company estimates",
+    "A single contractor makes the final drug substance"
+   ],
+   "sources": [
+    {
+     "name": "JAMA Psychiatry: LB-102 in acute schizophrenia (NOVA-1, Phase 2)",
+     "date": "2026.04.22",
+     "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2848043"
+    },
+    {
+     "name": "LB Pharmaceuticals corporate presentation",
+     "date": "2026.11.05",
+     "url": "https://ir.lbpharma.com/wp-content/uploads/2025/05/LBRX_Overview_November_5_2026.pdf"
+    },
+    {
+     "name": "LB Pharmaceuticals R&D day presentation",
+     "date": "2026.10.27",
+     "url": "https://ir.lbpharma.com/wp-content/uploads/2026/10/RD-Day_10_27_26.pdf"
+    },
+    {
+     "name": "LB Pharmaceuticals Form 10-K for 2025 (NOVA-1, patents, royalty, risk factors)",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526126368/lbrx-20251231.htm"
+    },
+    {
+     "name": "LB Pharmaceuticals: NOVA-2 topline moved to the first half of 2027 (8-K exhibit)",
+     "date": "2026.07.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526311357/d173035dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07363577 (NOVA-2, Phase 3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07363577"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07369154 (NOVA-3, 52-week safety study)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07369154"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06179108 (NOVA-1)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06179108"
+    },
+    {
+     "name": "European patent EP 3544606 B1 (compound LB-102; filed 28 Nov 2017)",
+     "date": "2022.03.09",
+     "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/20220309/patents/EP3544606NWB1/document.html"
+    },
+    {
+     "name": "J Clin Psychiatry 2020;81(2):19r12960: The trend of increasing placebo response and decreasing treatment effect in schizophrenia trials continues, an update from the US Food and Drug Administration (abstract read on PubMed; doi 10.4088/JCP.19r12960)",
+     "date": "2020.03.03",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32141721/"
+    },
+    {
+     "name": "Sumitomo and Otsuka: ulotaront Phase 3 results (search extract)",
+     "date": "2023.07.31",
+     "url": "https://otsuka-us.com/news/sumitomo-pharma-and-otsuka-announce-topline-results-phase-3-diamond-1-and-diamond-2-clinical"
+    },
+    {
+     "name": "Intra-Cellular Therapies 2024 results: Caplyta sales (search extract)",
+     "date": "2025.02.21",
+     "url": "https://www.biospace.com/press-releases/intra-cellular-therapies-reports-fourth-quarter-and-full-year-2024-financial-results"
+    },
+    {
+     "name": "Zacks: Cobenfy Q3 2026 sales (secondary; search extract, read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://www.zacks.com/stock/news/3036853/"
+    },
+    {
+     "name": "Cobenfy list price",
+     "date": "2026.08.01",
+     "url": "https://www.cobenfy.com/support-program/faqs"
+    },
+    {
+     "name": "Neurocrine Q3 2026 results (direclidine Phase 3 readout in 2027)",
+     "date": "2026.11.02",
+     "url": "https://biospace.com/press-releases/neurocrine-biosciences-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06963034 (direclidine Phase 3; primary completion October 2027)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06963034"
+    },
+    {
+     "name": "MapLight ZEPHYR Phase 2 topline",
+     "date": "2026.07.27",
+     "url": "https://www.biospace.com/press-releases/maplight-therapeutics-announces-positive-topline-results-from-phase-2-zephyr-trial-of-ml-007c-ma-in-schizophrenia"
+    }
+   ]
+  },
+  {
+   "id": "lb-102-bipolar-depression",
+   "drug": "LB-102 (N-methyl amisulpride)",
+   "brand": "none yet",
+   "codes": "LB-102",
+   "indication": "Bipolar I depression",
+   "modality": "small molecule (oral)",
+   "target": "Dopamine D2 and D3 receptors, serotonin 5-HT7 receptor",
+   "mechanism": "The same pill at a lower dose. At low doses amisulpride is thought to block the receptors that hold dopamine release back, so that signalling rises rather than falls. Amisulpride is approved in some European countries for dysthymia, a long-lasting form of depression.",
+   "stage": "Phase 2",
+   "stageDetail": "ILLUMINATE-1 (NCT07494305), recruiting since 23 Jan 2026: 320 patients, 25 mg for three weeks then 25 or 50 mg, or placebo; primary endpoint MADRS at week 6; primary completion February 2028 (registry), topline guided for the first quarter of 2028. The company calls it potentially registrational, so it has a line; it is entered as Phase 2 because that is how it is registered.",
+   "designations": "None found.",
+   "rights": "Owned worldwide; the royalty is as for schizophrenia.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "The same 40% as schizophrenia. The field force is partly shared, which would argue for more, but bipolar depression brands advertise to patients heavily, which argues for less. The royalty of up to 3.25% is inside it.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, US only. About 7 million US adults have bipolar disorder in a given year; I assume about 2.5 million take medicine for it (my estimate; no sourced count was found). 0.8% of them, about 20,000 patient-years, at the same net $15,000 = $300M. Check: with schizophrenia the total is $720M, against $680.5M for Caplyta in 2024 with both uses, five years after its first approval. LB-102 would come about ten years after Caplyta in this use and after generic quetiapine and lurasidone (general knowledge). The two patient groups do not overlap. Major depression is not in this figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.75,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Topline in the first quarter of 2028, a second trial from late 2028 to mid-2030, a supplementary filing about the end of 2030 and a ten-month review give about the end of the third quarter of 2031 (my estimate; no company date). The same patents and end date as schizophrenia.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 12,
+   "posRationale": "The tracker's psychiatry records start a Phase 2 at 10% to 13%, below the general 25%; 12% is entered. LB-102 has no data in any mood disorder. For: antidepressant effects of low-dose amisulpride in older trials, and other D2 and D3 drugs that work in bipolar depression (Vraylar, Caplyta). Against: high placebo responses in depression trials, a second trial needed, and dependence on the schizophrenia approval for the safety file. ILLUMINATE-1 positive 35%, then about a third for the second trial, the filing and the review. At these odds the line is worth -$11.9M, because its trials cost more than its weighted sales; with approval certain it would be $120.6M. Without the line the value is $12.12 a share.",
+   "keyTrial": "ILLUMINATE-1 (NCT07494305): randomised 1:1, double-blind, placebo-controlled, 320 patients with bipolar I depression, six weeks, MADRS total.",
+   "efficacy": "None in this disease.",
+   "safety": "No data in this disease. Doses are at or below those of NOVA-1, where prolactin rose in nearly all patients and weight rose at 50 mg.",
+   "evidenceGaps": "Everything in this disease; any FDA view on whether ILLUMINATE-1 can count towards approval; the plan for a second trial.",
+   "nextCatalyst": "ILLUMINATE-1 topline in the first quarter of 2028 (guided).",
+   "competition": "Caplyta (J&J), Vraylar (AbbVie), and generic quetiapine and lurasidone. The 10-K also names Alto, NRx, Xenon and Neurocrine as developing drugs for it; their stages were not checked.",
+   "categoryName": "Bipolar depression",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Caplyta (lumateperone, J&J), Vraylar (cariprazine, AbbVie), quetiapine and lurasidone (generic)",
+   "risks": [
+    "No sign yet that LB-102 works in depression",
+    "Placebo response",
+    "Weight gain and prolactin weigh more in this group than in acute schizophrenia",
+    "A second trial is needed"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07494305 (ILLUMINATE-1)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07494305"
+    },
+    {
+     "name": "LB Pharmaceuticals corporate presentation",
+     "date": "2026.11.05",
+     "url": "https://ir.lbpharma.com/wp-content/uploads/2025/05/LBRX_Overview_November_5_2026.pdf"
+    },
+    {
+     "name": "LB Pharmaceuticals Q3 2026 results release (BioSpace copy)",
+     "date": "2026.11.05",
+     "url": "https://biospace.com/press-releases/lb-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "Intra-Cellular Therapies 2024 results: Caplyta sales (search extract)",
+     "date": "2025.02.21",
+     "url": "https://www.biospace.com/press-releases/intra-cellular-therapies-reports-fourth-quarter-and-full-year-2024-financial-results"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "LB Pharmaceuticals Form 10-Q, 30 Sep 2026 (balance sheet, cover share count; management discussion not read)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449994/lbrx-20260930.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q, cash flow statement",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449994/R7.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q, spending by programme",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449994/R12.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q, equity and pre-funded warrants",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449994/R17.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q, options and stock compensation",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449994/R19.htm"
+  },
+  {
+   "name": "Q3 2026 Form 10-Q, commitments and royalty",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449994/R21.htm"
+  },
+  {
+   "name": "LB Pharmaceuticals Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449887/d167920dex991.htm"
+  },
+  {
+   "name": "LB Pharmaceuticals Form S-3 ($200M at-the-market programme, older warrants)",
+   "date": "2026.10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526410651/d171801ds3asr.htm"
+  },
+  {
+   "name": "LB Pharmaceuticals 8-K: July 2026 private placement",
+   "date": "2026.07.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526322208/d156920d8k.htm"
+  },
+  {
+   "name": "LB Pharmaceuticals 8-K: director resignation",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526503281/d200257d8k.htm"
+  },
+  {
+   "name": "SEC filing list for LB Pharmaceuticals, CIK 1691082",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1691082&type=&dateb=&owner=exclude&count=100"
+  },
+  {
+   "name": "Merlintrader summary (control weaknesses, no at-the-market sales; secondary)",
+   "date": "2026.12.11",
+   "url": "https://www.merlintrader.com/lb-pharmaceuticals-stock-hub/"
+  },
+  {
+   "name": "Yahoo Finance daily closes (secondary)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/LBRX?range=1y&interval=1d"
+  },
+  {
+   "name": "JAMA Psychiatry: LB-102 in acute schizophrenia (NOVA-1, Phase 2)",
+   "date": "2026.04.22",
+   "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2848043"
+  },
+  {
+   "name": "LB Pharmaceuticals corporate presentation",
+   "date": "2026.11.05",
+   "url": "https://ir.lbpharma.com/wp-content/uploads/2025/05/LBRX_Overview_November_5_2026.pdf"
+  },
+  {
+   "name": "LB Pharmaceuticals R&D day presentation",
+   "date": "2026.10.27",
+   "url": "https://ir.lbpharma.com/wp-content/uploads/2026/10/RD-Day_10_27_26.pdf"
+  },
+  {
+   "name": "LB Pharmaceuticals Form 10-K for 2025 (NOVA-1, patents, royalty, risk factors)",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526126368/lbrx-20251231.htm"
+  },
+  {
+   "name": "LB Pharmaceuticals: NOVA-2 topline moved to the first half of 2027 (8-K exhibit)",
+   "date": "2026.07.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526311357/d173035dex991.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07363577 (NOVA-2, Phase 3)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07363577"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07369154 (NOVA-3, 52-week safety study)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07369154"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06179108 (NOVA-1)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06179108"
+  },
+  {
+   "name": "European patent EP 3544606 B1 (compound LB-102; filed 28 Nov 2017)",
+   "date": "2022.03.09",
+   "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/20220309/patents/EP3544606NWB1/document.html"
+  },
+  {
+   "name": "J Clin Psychiatry 2020;81(2):19r12960: The trend of increasing placebo response and decreasing treatment effect in schizophrenia trials continues, an update from the US Food and Drug Administration (abstract read on PubMed; doi 10.4088/JCP.19r12960)",
+   "date": "2020.03.03",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32141721/"
+  },
+  {
+   "name": "Sumitomo and Otsuka: ulotaront Phase 3 results (search extract)",
+   "date": "2023.07.31",
+   "url": "https://otsuka-us.com/news/sumitomo-pharma-and-otsuka-announce-topline-results-phase-3-diamond-1-and-diamond-2-clinical"
+  },
+  {
+   "name": "Intra-Cellular Therapies 2024 results: Caplyta sales (search extract)",
+   "date": "2025.02.21",
+   "url": "https://www.biospace.com/press-releases/intra-cellular-therapies-reports-fourth-quarter-and-full-year-2024-financial-results"
+  },
+  {
+   "name": "Zacks: Cobenfy Q3 2026 sales (secondary; search extract, read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://www.zacks.com/stock/news/3036853/"
+  },
+  {
+   "name": "Cobenfy list price",
+   "date": "2026.08.01",
+   "url": "https://www.cobenfy.com/support-program/faqs"
+  },
+  {
+   "name": "Neurocrine Q3 2026 results (direclidine Phase 3 readout in 2027)",
+   "date": "2026.11.02",
+   "url": "https://biospace.com/press-releases/neurocrine-biosciences-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06963034 (direclidine Phase 3; primary completion October 2027)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06963034"
+  },
+  {
+   "name": "MapLight ZEPHYR Phase 2 topline",
+   "date": "2026.07.27",
+   "url": "https://www.biospace.com/press-releases/maplight-therapeutics-announces-positive-topline-results-from-phase-2-zephyr-trial-of-ml-007c-ma-in-schizophrenia"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and slides, the journal paper and ClinicalTrials.gov, plus my own checks of the NOVA-2 registry entry, the European patent, the FDA staff paper on schizophrenia trials (first through a search extract; its abstract was read at the second check) and daily share prices. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $42.41): schizophrenia $37.1M (present value of profits $372.4M, of development $164.0M), bipolar depression -$11.9M, plus cash $403.8M = equity $429.0M; $11.79 per diluted share (-72%). After costs $5.14 (-88%; spending with a present value of $394.3M, and the $270M raise counted as 22.9M new shares at the model value, because the price is above it). Stress test $9.35 (-78%); stress test after costs $3.06 (-93%). Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the saved company slides, ClinicalTrials.gov and the abstract of the FDA staff paper). Three inputs changed, and the raise with them. Bipolar depression development $110M to $90M: the draft put the rest of ILLUMINATE-1 at $45M, but the 10-Q shows the programme costing $8.4M in nine months and $2.8M in the third quarter with about five quarters of enrolment left, so $25M is entered; the $65M for a second trial, an extension and the filing is kept. Yearly spending $115M to $110M: the major depression trial is costed at $40M, not $60M, from the same filed cost rate with an allowance for more sites. Diluted shares 36.40M to 36.39M: 10,511 shares issued on warrant exercises in the third quarter were in the share count and again among the warrants. The raise, rebuilt on the same schedule, $310M to $270M. A test of the costs as a whole: without launch preparation and with interest, and with each drug's development spread evenly to its launch, the draft's schedule ran the cash out at about 2029.3 and the checked one at about 2029.5; the company guides beyond the second quarter of 2029. Per share, draft to checked: model value $11.57 to $11.79; after costs $5.05 to $5.14; stress test $9.35, unchanged; stress test after costs $3.10 to $3.06. That last figure fell although the costs did, because the smaller raise sells fewer new shares at the model value, which is above what a share is worth on that test. Wording corrected: the company's \"single case of sedation\" stands beside somnolence in 7 of 251 patients on the drug and none on placebo in the same slides; the rival direclidine result is dated as in the MapLight record; the FDA staff paper's 57% and 78% were confirmed in its abstract, which adds the fall in North American trials. Kept after a rebuild: cash, no debt and the pre-funded warrants counted as shares; schizophrenia peak sales of $420M (the MapLight record's patients and price; 3.5% is above the 2% Cobenfy holds after two years, and 28,000 patient-years is about what Lybalvi has in two uses after five); the 40% margin; odds of 54%, level with Helus after a positive Phase 3 and inside the 45% to 55% the tracker's psychiatry records give a Phase 3; launch at 2029.5; exclusivity to 2041.0, the company's own estimate weighted for an extension not yet granted; schizophrenia development of $190M, the top of the reviewer's range of $150M to $190M (at $160M the model value is $12.50); the bipolar depression line at a negative value, as the MapLight record keeps its own, because the trial is running and its cost has to be charged somewhere; the end year of the spending; and both grades. What the price pays for: $1,139M for LB-102 against $25.2M in the model and $329.1M with both approvals certain. The difference is not an input error. It is major depression and other uses with no trial running, schizophrenia sales several times those of any brand sold for that use alone in the sources read, and the chance of a takeover like Intra-Cellular's, none of which the rules count. Not confirmed from a primary source: the 10-Q's management discussion and controls section, so the open control weaknesses and the unused at-the-market programme rest on secondary summaries and what the quarter's \"preclinical and other direct\" cost holds is not known; the cause of the 93,349 shares added after 30 Sep; rivals' sales and net prices; the daily share prices; and any company budget for the trials. What the market pays for. The diluted shares are worth $1,543M; less $403.8M of cash, LB-102 is priced at $1,139M ($1,059M on basic shares and pre-funded warrants). The model puts $25.2M on it, or $329.1M if approval were certain in both uses. The spending left out has a further present value of $394.3M. The price equals the model value at about $2,750M of schizophrenia peak sales (about 183,000 patient-years at $15,000, 23% of all treated patients) and the value after costs at about $3,550M; with approval certain it needs $1,500M. So the price rests on LB-102 becoming a broad brand across schizophrenia, bipolar depression and major depression, as Vraylar and Caplyta did, and the model counts only the first two and discounts the second heavily. Sensitivities (value per share, then after costs): schizophrenia approval certain $16.50 and $9.02, both uses certain $20.14 and $12.22; schizophrenia failing with its development spent $6.26, and $6.07 with the bipolar line failing at the same time after the cost of its first trial (model value only; after a failure the yearly spending would be cut, so no figure after costs is given); schizophrenia peak sales halved $9.03 and $3.08, doubled $17.32 and $9.73, both uses doubled $17.94 and $10.27, both doubled and certain $35.57 and $26.60; net price $12,000 in both uses $10.56 and $4.20; launch a year later in both uses (spending to 2032.5, raise $360M) $11.03 and $4.42; a second Phase 3 trial required (launch 2031.0, $70M more development, odds 68% x 68% x 92% = 43%, spending to 2033.0, raise $490M) $8.37 and $3.27; exclusivity to 2037.9 $10.20 and $3.93, to 2042.9 $12.51 and $5.71; odds 44% $10.77 and $4.35, 64% $12.81 and $5.95; no bipolar line $12.12 and $5.40; margin 33% $10.71 and $4.31, 47% $12.87 and $5.99; schizophrenia development $140M $12.97 and $6.08, $160M $12.50 and $5.70, $240M $10.60 and $4.23; discount rate 10.5% (also the commercial-stage rate) $12.54 and $5.54, 13.5% $11.16 and $4.83; yearly spending 20% higher ($132M, raise $370M) $4.81 after costs, 20% lower ($88M, raise $160M) $5.48; no raise $0.95. Where the raise is not mentioned it is held at $270M. What drives the result: the cash ($11.10 of the $11.79), then schizophrenia peak sales, then the odds of NOVA-2 and of the FDA accepting one Phase 3, then the yearly spending. Development cost, my estimate because the company gives no budget. Schizophrenia $190M from 30 Sep 2026, after the $38.7M already paid ahead to contractors: the rest of NOVA-2 about $60M, NOVA-3 about $50M (900 patients for up to a year), clinical pharmacology $20M, manufacturing scale-up and launch-quality batches $35M, filing $15M and close-out $10M. Schizophrenia trial spending was $36.4M in Q3 2026, near its peak; four more quarters at a falling rate and a two-year tail give about the same. Bipolar depression $90M: the rest of ILLUMINATE-1 about $25M (the programme cost $8.4M in nine months of 2026 and $2.8M in the third quarter, and about five quarters of enrolment remain) and a second trial, extension and filing about $65M. Both hold outside costs only; the company's own staff are in the yearly spending. How double counting was avoided: the royalty is in the margin only; both 2026 placements are in the cash and their pre-funded warrants in the shares; schizophrenia and bipolar patients are separate groups; outside trial and manufacturing costs of the two lines are in development only, staff and the major depression trial in the yearly spending only; the need for a second Phase 3 is in the odds, not also in the launch date or the cost. Not given lines: major depression (Phase 2 to start early 2027, result in the first half of 2029; its cost is in the yearly spending), a long-acting injection (before the clinic), negative symptoms (design update due in the first quarter of 2027) and psychosis or agitation in Alzheimer's disease (possible start in the second half of 2027). Major depression is the largest market of the four and is upside the rules do not count. Differences from the tracker. MapLight record: the same patient count (800,000) and net price ($15,000), a larger share for LB-102 (3.5% against 1.5%) for the reasons given at peak sales; if both succeed, the two shares and Cobenfy's fit within the treated group. That record enters exclusivity without patent extensions; this one weights the extension at 85%, and 2037.9 is shown. Alkermes record: Lybalvi's net price is nearer $12,000 a year; shown as a case. First-pass row (unchecked): $2,000M of schizophrenia sales, 50% odds, 55% margin, launch 2029, exclusivity to 2043 and $350M of development, with $800M and 15% for bipolar depression. This record uses far lower sales because no brand sold for schizophrenia alone has come near that figure in the sources read; a lower margin for a first launch and the royalty; exclusivity to 2041.0 because 2043 has no support in the filings; and slightly higher odds from the published Phase 2. The row also counted $5.2M of leases as debt and left out 2.13M pre-funded warrants. Shares in 2026: IPO at $15.00 in September 2025; $20.44 on 2 Jan 2026, a low close of $19.03 on 12 Jan, $35.84 on 22 Jul (up 11% on the day the NOVA-2 result was brought forward), $39.00 on 29 Jul (up 12%, the day after the July placement was signed), a high close of $49.48 on 2 Sep, $35.93 on 12 Oct, $42.01 on 6 Nov (up 10%, the day after Q3 results) and $42.41 on 22 Dec. No company news was found that explains the fall from September to October. Could not be confirmed from a primary source: that internal-control weaknesses were still open at 30 Sep 2026 and that the at-the-market programme was unused (secondary summaries); Cobenfy's and Caplyta's Q3 2026 sales; generic dates for Vraylar and Rexulti; the analyst target; the daily share prices (a price feed). Not found: the management discussion and controls section of the 10-Q, a trial budget, and the cause of the 93,349 new shares since 30 Sep. A separate source check the same day re-opened the main figures (cash, shares, options, costs, trial data, registry entries, royalty, patents and dated events) and found none wrong; its wording points are taken in here. The FDA's written comment on NOVA-1 is known only from the company's account. The check did not cover rivals' sales, prices and readouts. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are far above it. They have about doubled in 2026, from $20.44 on 2 Jan to $42.41, with a high close of $49.48 on 2 Sep, as the Phase 3 enrolled quickly and its result was brought forward to the first half of 2027. The market pays about $1,139M for LB-102 on top of $403.8M of cash; the model finds $25.2M. What supports the price is a clean Phase 2, a proven target, a result within about six months, and the example of Intra-Cellular, whose one antipsychotic grew through depression and which Johnson & Johnson bought in 2025 for about $14.6B (general knowledge; not in the fact files).",
+  "marketFears": [
+   "NOVA-2 fails on placebo response",
+   "The FDA wants a second Phase 3 trial",
+   "LB-102 is seen as one more dopamine blocker and sells like one",
+   "Prolactin and weight findings worsen with longer use",
+   "More shares are sold after a good result"
+  ],
+  "closesGap": [
+   {
+    "event": "NOVA-2 Phase 3 topline (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Pre-NDA meeting (guided second half of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "ILLUMINATE-1 in bipolar depression (guided Q1 2028)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "If the schizophrenia trial fails the model value is $6.26 a share, below the $11.10 of cash because the trials will have been paid for.",
+   "Even with both uses certain and twice the sales, the model gives $35.57 a share, 84% of the price.",
+   "A second Phase 3 trial would take the value to $8.37 a share and $3.27 after costs.",
+   "Spending outside the two lines is about $110M a year, with a present value of $394.3M, about as much as the cash.",
+   "A small first launch into a market of generics often loses money for years."
+  ],
+  "financing": "Cash $403.8M, no debt, guided beyond the second quarter of 2029. On this record's schedule the company needs about $672M net from 30 Sep 2026 to 2031.5 and is short by about $269M, entered as $270M. It has a $200M at-the-market programme in place since 1 Oct 2026. The new shares are counted at the model value, 22.9M of them; at the share price the same money takes 6.4M. A good NOVA-2 result would be the natural time to raise it.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $11.79 a share against $42.41 (-72%), of which $11.10 is cash. After $110M a year of other spending and a $270M raise it is $5.14 (-88%); the stress test gives $9.35 (-78%), and $3.06 with the costs as well. No single input closes the gap: approval certain in both uses gives $20.14, and the price needs about $2,750M of schizophrenia sales. A strong NOVA-2 result, the FDA's acceptance of a single Phase 3 and a positive trial in depression would each raise the value; together they are what the price already assumes."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "LB-102, dopamine D2/D3 blocker, schizophrenia",
+  "reason": "One drug with a clean controlled Phase 2 and a Phase 3 running, wholly owned, with a compound patent to 2037 and probably about 2041. The tracker's grades allow a Solid asset one clear weakness, and strong Phase 2 data awaiting Phase 3 is one of those they name. LB-102 has that weakness and two more: it is the company's only drug, and it works through a target that generic pills already serve, with no trial against any of them. Its larger uses in depression have no data. So Unproven until NOVA-2 reads out; a clear win there would support Solid.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "NOVA-2 fails, or the FDA asks for another trial",
+   "Generic and branded drugs with the same target limit price and use",
+   "The patent extension is not granted, which ends protection in 2037"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 110,
+  "annualBasis": "From the Q3 2026 accounts, times four: general and administrative cost $11.0M a quarter, $44M a year; research staff $4.7M, $19M; consulting and other $0.6M, $2.5M; preclinical and other direct work $4.0M, $16M (the injection and other early work; the nine-month figure was $6.0M, so the third quarter is the high one). Added: the major depression Phase 2 (about 380 patients at about 50 sites), about $40M over the 4.6 years, $9M a year, costed from the bipolar trial, which is running at about $25M to $30M in all for 320 patients on the 10-Q's figures; and selling and medical preparation before the launch, about $90M, $20M a year (both my estimates). Total about $110M a year. Stock compensation of $3.6M a quarter ($14.5M a year) is in it; without it the value after costs is $6.02. Not in it: outside trial costs in schizophrenia ($36.4M in Q3) and bipolar depression ($2.8M), and drug formulation and manufacturing ($3.0M), which the two lines charge as development. Not included because nothing is committed: trials in negative symptoms and in Alzheimer's disease. Interest ($3.8M in Q3) is not credited, as in the other records.",
+  "untilYear": 2031.5,
+  "untilBasis": "The schizophrenia launch is modelled at 2029.5, and the tracker charges these costs to two years after the lead drug's launch: 2031.5, 4.6 years from the valuation date.",
+  "raiseUSDm": 270,
+  "raiseBasis": "From 30 Sep 2026 to 2031.5 is 4.75 years. Yearly spending in cash $95.5M (without stock compensation) x 4.75 = $454M; schizophrenia development $190M in full; bipolar depression $48M (the rest of the first trial, $25M, in full, and the later $65M at the 35% odds that it goes ahead); less about $19M of profit from the first two years on sale = $672M, against $403.8M of cash: short by $269M, entered as $270M. The company guides beyond the second quarter of 2029. With each drug's development spread evenly to its launch, this schedule spends about $174M a year in cash and the cash lasts to about 2029.1. Without the launch preparation, which would wait for the Phase 3 result, and with about $20M of interest (my estimate, from $3.8M in the third quarter on a falling balance), it lasts to about 2029.5, in line with the guidance. The new shares are counted at $11.79, the model value, because the price is above it: 22.9M of them.",
+  "_checkNote": "Checked in the review of 22 Dec 2026. The yearly figure moved from $115M to $110M and the raise from $310M to $270M; the end year is kept (two years after the modelled schizophrenia launch, the lead drug's). Rebuilt from the third-quarter cost lines that an independent checker confirmed at the source: 10.982 + 4.720 + 0.625 + 4.029 = 20.356 a quarter, $81.4M a year; plus $40M for the major depression trial and $90M of launch preparation over 4.6 years ($8.7M and $19.6M a year) = $109.7M. The draft had $60M for the major depression trial. The bipolar trial of 320 patients is costing about $25M to $30M in all on the 10-Q's figures ($8.4M in nine months, $2.8M in the third quarter, about five quarters of enrolment left), so $40M is entered for about 380 patients at more sites. Outside costs of the two modelled uses and of manufacturing are left to the drug lines; staff are counted here and nowhere else. The raise was rebuilt on the schedule in raiseBasis, where the rest of ILLUMINATE-1 is now $25M, not $45M. Not settled: what the third quarter's $4.0M of preclinical and other direct work holds (the management discussion could not be opened; if part of it is the start of the major depression trial, that trial is counted a little twice, by up to about $5M a year); and the launch preparation, which is an estimate with no company figure behind it (at $60M the yearly figure would be about $103M, at $120M about $116M)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "lb-102-schizophrenia",
+  "drug": "LB-102 (N-methyl amisulpride)",
+  "indication": "Acute schizophrenia",
+  "evidence": "NOVA-1, a randomised, double-blind, placebo-controlled Phase 2 in 359 inpatients: PANSS total fell 5.0 points more than on placebo at 50 mg (p=0.0009), 4.7 at 75 mg (p=0.0022) and 6.8 at 100 mg (nominal p=0.0017, 36 patients) over four weeks. Strong signal and not Proven because the pivotal trial has not read out and one of its two doses rests on 36 patients.",
+  "vsStandard": "No direct comparison. The effect is in the range of Caplyta's label trials (5.8 and 4.2 points) and below Cobenfy's (9.6 and 8.4). Less sedation and movement trouble than many older drugs, but prolactin rises in nearly every patient.",
+  "mechanism": "Fully proven: D2 blockade is how nearly all antipsychotics work, and the parent drug is approved for schizophrenia outside the US.",
+  "path": "NOVA-2, about 460 patients, topline in the first half of 2027; a pre-NDA meeting in the second half. The company believes NOVA-1 and one positive Phase 3 can support approval; the FDA has not guaranteed it.",
+  "risk": "Placebo response in a six-week trial, and an FDA request for a second Phase 3.",
+  "provesIt": {
+   "event": "NOVA-2 Phase 3 topline (guided first half of 2027)",
+   "date": "2027-06-30"
+  }
+ }
+}

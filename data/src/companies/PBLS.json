@@ -1,0 +1,573 @@
+{
+ "ticker": "PBLS",
+ "name": "Parabilis Medicines, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://parabilismed.com",
+ "status": "independent",
+ "statusNote": "Listed on Nasdaq on 10 Jun 2026 at $20.00 a share; its drug was first called FOG-001. No takeover approach, merger, strategic review or activist was found in the EDGAR list or in releases to 22 Dec 2026. The largest holder found is RA Capital, with 28.9M shares, 23.8% of the voting stock at 11 Jun 2026. Regeneron bought 4,166,666 shares at $18.00 beside the IPO. The 180-day lock-up ended about 6 Dec 2026. The chief financial officer and the chief technical operations officer then sold about 23,000 shares between them on 14 to 17 Dec 2026 at $33.69 to $35.45, all under pre-arranged plans.",
+ "profile": "clinical_stage",
+ "oneLiner": "Parabilis makes stapled peptides called Helicons; its one drug in patients, zolucatetide, blocks beta-catenin, the driver of desmoid tumours, and the company announced the initiation of its placebo-controlled Phase 3 in that disease on 17 Dec 2026, with results guided for 2029.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $38.73 the market value is $4,851M on 125.26M shares, or $5,387M on the 139.1M diluted shares used here. Less cash of $1,070.9M, the market pays about $4,317M for the pipeline. The model values zolucatetide in desmoid tumours at $127.5M ($287.5M if approval were certain), so with the cash the shares come to $8.62 (-78%). After the overhead and research that the drug line leaves out (present value $952.7M) and a $460M raise, the value is $3.67 (-91%). On these inputs the price needs peak desmoid sales of about $6,000M a year, 15 times the figure used, or a great deal of value in the uses and programmes that are still early. The Phase 3 result is guided for 2029; the next data are in familial adenomatous polyposis and liver cancer, both guided for the first quarter of 2027.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 38.73,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 4851,
+  "sharesBasicM": 125.26,
+  "sharesDilutedM": 139.1,
+  "sharesNote": "Basic: 123,676,615 common and 1,581,210 non-voting common shares at 9 Nov 2026 (cover of the Q3 10-Q) = 125,257,825; the non-voting shares convert one for one. Diluted 139.1M: the basic count plus 13.85M net new shares for 15,431,906 options at an average $3.98 (30 Sep 2026) by the treasury-stock method at $38.73: 15.432M x (1 - 3.98 / 38.73) = 13.85M. The options are far below the share price, so nearly all of them count, and they add 11% to the shares; 419,506 of them carry a market condition not yet met and are counted. No warrants, pre-funded warrants, preferred stock, convertible notes or restricted units are outstanding. The common count rose by 1,600,109 between 30 Sep and 9 Nov 2026 and the notes read do not explain it. If it came from option exercises, those options are counted twice here and the diluted count would be 137.7M ($8.71 a share before costs); the larger count is kept as the cautious one.",
+  "cashUSDm": 1070.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and cash equivalents $521.198M, current marketable securities $350.425M and non-current marketable securities $201.309M at 30 Sep 2026 = $1,072.9M (money market funds, commercial paper and US Treasury bills), less the $2.0M final payment on the Silicon Valley Bank term loan made on 1 Oct 2026 = $1,070.9M. Restricted cash of $2.9M (a lease guarantee) is left out. No share sale or other financing has been found since 30 Sep 2026. Cash used since then is not deducted; it counts in the raise. Operating cash use was $41.1M in Q3 2026 and $93.9M in nine months, or about $135.6M ($45M a quarter) without the money Regeneron paid upfront (my estimate). In 2026 the company raised $305.2M from a Series F, $50.0M from a convertible instrument, $712.9M net from the IPO and $75.0M of stock sold to Regeneron.",
+  "debtUSDm": 0,
+  "debtNote": "None. The only borrowing, a $2.0M term loan, was repaid on 1 Oct 2026. Left out, as in the other records: leases of $39.8M ($38.2M operating, $1.6M finance), and the lease extension signed on 30 Oct 2026, with about $91.6M of added base rent payable from 2029 to 2037. Deferred revenue of $40.8M is research owed to Regeneron, not debt; its cost is in the yearly spending. The Harvard milestones still unpaid (up to $18.0M) are in the drug's development cost.",
+  "quarterlyOpexUSDm": 56.9,
+  "runwayGuidance": "12 Nov 2026 (Q3 release): cash at 30 Sep 2026 is expected to fund operations into 2030, unchanged from 13 Aug 2026. The June 2026 prospectus had said into the second half of 2029, on a smaller IPO. That covers the guided 2029 Phase 3 result, but not clearly a launch.",
+  "ltmRevenueUSDm": 2.3,
+  "consensusPriceTargetUSD": 41,
+  "analystRatingSummary": "MarketBeat (secondary source): average target $41.00 on 21 Dec 2026 (from a search summary; page not opened) and $40.80 on 30 Nov 2026. No published peak-sales estimate for zolucatetide was found. Revenue of $2.3M is collaboration revenue only: $1.4M from Altos and $0.8M released from the Regeneron upfront payment."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Regeneron (15 May 2026) pays for antibody-Helicon conjugates against five targets: $50.0M upfront and $75.0M of stock, both received and in the cash, then up to $470.0M of development, $575.0M of regulatory and $1.15B of commercial milestones, and royalties from high single digits to low double digits. The filing gives no trigger, date or size for any single milestone, all are treated as fully constrained in the accounts, no target has been named and nothing is in patients, so nothing is counted. As a guide, each $100M of value found outside the model adds about $0.72 a share. The Altos research collaboration (August 2026, $1.0M upfront) has no licence terms set. The Revolution Medicines collaboration shares costs and brings no payment. Tax losses are not valued: the accumulated deficit was $683.8M at 30 Sep 2026; the loss carryforwards themselves were not found. The company pays no tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "Zolucatetide aims at the cause of the disease: desmoid tumours are driven by beta-catenin, and no other drug in trials for them is reported to block it directly. In the latest cut 13 of 18 patients (72.2%) at 32 weeks had a response and none of 46 evaluable patients had progressed.",
+   "The Phase 3 design carries less risk than most: placebo as the control and progression-free survival as the endpoint. All three placebo-controlled trials that the tracker holds in this disease (nirogacestat, varegacestat and sorafenib) succeeded, with hazard ratios of 0.29, 0.16 and 0.13.",
+   "It has not shown the ovarian harm seen with gamma secretase inhibitors (75% of women of reproductive age on nirogacestat, 56% on varegacestat), which matters in a disease that peaks at 30 to 40 and is twice as common in women.",
+   "Cash of $1,070.9M with no debt is guided to last into 2030, past the Phase 3 result.",
+   "Beta-catenin drives other diseases: early responses in familial adenomatous polyposis, craniopharyngioma and liver cancer could widen the drug's use, and Regeneron paid $125.0M in cash for access to the platform and stock."
+  ],
+  "bear": [
+   "The market pays about $4,317M for the pipeline, against $127.5M for the one drug in a Phase 3; the price needs about $6,000M of peak desmoid sales, while the only approved drug sells at a rate of about $334M a year in its third year.",
+   "The disease is small. Germany's drug assessment body counts 350 to 630 patients there who need drug treatment, which scales to about 1,400 to 2,600 in the US, far below the 11,000 the company calls actively managed.",
+   "Zolucatetide is an infusion every two weeks against pills taken at home. The first self-injected version was paused in March 2026 after injection site reactions.",
+   "The evidence is one open-label arm: 18 patients at the 32-week mark and a median 4.7 months on treatment. No duration of response has been found.",
+   "Two gamma secretase inhibitors are likely to be established before a launch about 2031. The company's own patents on the drug had not issued by May 2026, and none was found granted in patent records on 22 Dec 2026.",
+   "The chief medical officer left on 30 Sep 2026, eleven weeks before the initiation of the Phase 3 was announced, and no successor was found."
+  ],
+  "keyDebate": "Is Parabilis a one-drug company in a small disease, or the owner of a way to block beta-catenin that will work in many cancers? The desmoid drug alone is worth $127.5M on these inputs and $287.5M if approval were certain; the market pays $4,317M for the pipeline, about 34 times the first figure. So most of the price rests on uses with a handful of patients each, or on programmes not yet in people. The first test of the wider case is the polyposis and liver cancer data guided for the first quarter of 2027."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "More data for zolucatetide in patients with familial adenomatous polyposis (FAP), clinical and translational, at a medical meeting",
+   "assetId": "",
+   "type": "Phase 1/2 update",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Clear falls in duodenal polyp stage in most of a dozen or more patients, at a dose people can stay on for years, and a date for a registrational trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526456892/ck0001657677-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Data for zolucatetide in liver cancer with a Wnt-pathway mutation, at a medical meeting",
+   "assetId": "",
+   "type": "Phase 1/2 update",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Confirmed responses in several patients on the drug alone; only one responder has been reported so far.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526456892/ck0001657677-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By about 31 Mar 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "First annual report (10-K) and full-year 2026 results: cash, patent status, tax losses and any word on the Phase 3 budget",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cash near $1.0B or more, the runway still into 2030, and an issued patent that covers zolucatetide itself.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526456892/ck0001657677-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-28",
+   "windowEnd": "2027-04-28",
+   "dateLabel": "28 Apr 2027 (FDA action date)",
+   "certainty": "fixed",
+   "event": "FDA decision on Immunome's varegacestat, the second gamma secretase inhibitor for desmoid tumours",
+   "assetId": "zolucatetide-desmoid-tumors",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "For Parabilis the better outcomes are a refusal or a label with strong ovarian and dose-reduction warnings. The 90% is the odds of approval in the tracker's Immunome record.",
+   "sourceUrl": "https://www.onclive.com/view/fda-accepts-nda-for-varegacestat-in-desmoid-tumors"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (my reading of the November 2026 plan)",
+   "certainty": "estimated",
+   "event": "PEDESTAL enrolment under way: a registry entry and the first patient treated (neither found by 22 Dec 2026)",
+   "assetId": "zolucatetide-desmoid-tumors",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "A registry entry with the statistical plan, first patients treated in the US, Europe and Asia, and a completion date that still fits results in 2029.",
+   "sourceUrl": "https://finviz.com/news/434586/parabilis-medicines-initiates-global-phase-3-pedestal-registrational-trial-of-zolucatetide-in-desmoid-tumors"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Updated data for zolucatetide in adamantinomatous craniopharyngioma",
+   "assetId": "",
+   "type": "Phase 1/2 update",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Responses in clearly more than the three patients reported so far, with a design for a registrational trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526456892/ck0001657677-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Trial applications for the ERG and ARON degraders in prostate cancer",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Both applications cleared, which would put a second and third drug into patients.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526347869/ck0001657677-ex99_2.htm"
+  },
+  {
+   "date": "2029-07-01",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "2029 (guided; the half is my estimate)",
+   "certainty": "guided",
+   "event": "PEDESTAL topline: progression-free survival against placebo in about 148 patients with growing desmoid tumours",
+   "assetId": "zolucatetide-desmoid-tumors",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "A hazard ratio of about 0.3 or lower with a response rate well above the 41% and 56% of the two pills, and no ovarian toxicity.",
+   "sourceUrl": "https://finviz.com/news/434586/parabilis-medicines-initiates-global-phase-3-pedestal-registrational-trial-of-zolucatetide-in-desmoid-tumors"
+  }
+ ],
+ "assets": [
+  {
+   "id": "zolucatetide-desmoid-tumors",
+   "drug": "zolucatetide",
+   "brand": "none yet",
+   "codes": "FOG-001 (earlier code)",
+   "indication": "Desmoid tumours that are growing, untreated or previously treated",
+   "modality": "stapled peptide (Helicon), intravenous",
+   "target": "Beta-catenin (its binding to TCF transcription factors, Wnt pathway)",
+   "mechanism": "A chemically stapled helical peptide that enters cells and blocks beta-catenin from binding the TCF family of transcription factors, the last step of the Wnt signal. Nearly all desmoid tumours carry a mutation in beta-catenin or in APC (general knowledge), which leaves that signal switched on. The approved drug and the one under review act on a different pathway (Notch). Given by vein: 450 mg weekly for four cycles, then 300 mg every two weeks.",
+   "stage": "Phase 3",
+   "stageDetail": "PEDESTAL: the company announced its initiation on 17 Dec 2026. Global, randomised 1:1, double blind, placebo controlled, about 148 patients, topline guided for 2029. The release does not say that a patient has been enrolled or treated, and no registry entry was found on 22 Dec 2026 (searched again in the second check), so the stage rests on the company's announcement. The Phase 1/2 (NCT05919264, open label, 619 planned across all tumours) is still recruiting, with an estimated primary completion of 1 Apr 2027.",
+   "designations": "FDA Fast Track (November 2025) and Orphan Drug (January 2026), both for desmoid tumours. No Breakthrough or European orphan designation was found.",
+   "rights": "Owned worldwide; no partner has rights to it in anything read. Harvard (exclusive licence of August 2017) is owed a low-single-digit royalty and up to $18.3M of milestones, of which $0.3M had been reached. The S-1 says the Harvard patents may cover the drug in general terms.",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "My estimate; the company has published no sales plan, price or cost of goods. US sales (about 75% of the total) at 65% before royalty and other countries (about 25%) at 52% through a partner or distributor, both as the tracker's Immunome record uses for varegacestat: together about 62%. Less about 3 points for the Harvard royalty (low single digits; the rate is redacted) and about 2 for making and infusing a long synthetic peptide with a single supplier of the finished drug = 57%. A search extract of the S-1 says the company treats the drug as a licensed product under that agreement, and the royalty runs to the last valid Harvard claim, so if those patents end by 2034 the later years are charged about 3 points too much. The royalty is charged here and nowhere else. At 65%: $8.92 a share; at 50%: $8.35.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, from patients, for about 2037; no published forecast was found. Anchor: Ogsiveo, the only approved drug, sold $172.0M in the US in 2024, its first full year, and about EUR 78M in Q3 2026 (secondary source), which is about $334M a year at $1.07 to the euro, in its third year, growing about 24% a year. At about $270,000 a patient that is about 1,200 patients on the drug worldwide today (my arithmetic). Pool: 3,300 US patients on a branded drug at the peak, the figure the tracker's Immunome record uses for the two pills, about three times today's number. The company counts about 30,000 people living with the disease and about 11,000 actively managed (claims analysis), but managed includes watching. The German drug assessment body, G-BA, counted 350 to 630 adults with growing tumours who need systemic treatment (2 Apr 2026); by population that is about 1,400 to 2,600 in the US. So 3,300 is already above the German rate, and the first draft's 3,500 had no source of its own. Share: a third, about 1,100 patients. For it: the highest response rate reported so far, a different mechanism that works after a gamma secretase inhibitor (about 70% of trial patients had failed one), and no ovarian toxicity reported, in a disease that peaks at 30 to 40 and is twice as common in women. Against it: an infusion every two weeks, for years, against a pill taken at home; hair loss in more than a third of patients and liver tests to watch; and two pills ahead of it, one on sale since late 2023 and one with an FDA decision due in April 2027. My reading (both parts are my estimates): about 600 patients who have stopped a pill and still need a drug, and about 500 of the other 2,700 for whom it is the first drug, roughly one in five. The first draft's 45% would have made an infusion that arrives third the most used drug. Net price: about $270,000 a year, as in the Immunome record. Ogsiveo's list price works out at about $404,000 a year at full use; about a third comes off for rebates, discounts and missed doses (my estimate; the net price is not published). US: 1,100 x $270,000 = about $297M. Other countries: the German rate applied to the large European markets and Japan gives about 2,650 patients who need treatment; 28% of them, about 740 patients, at about $135,000 = about $100M (Germany's starting price is EUR 260,761 a year). Total about $400M, about 1,850 patients. Checks: that is above Ogsiveo's sales today and below the $650M the tracker gives varegacestat, a once-daily pill that would reach the market about four years sooner. Range: $200M (used only after a pill has failed) to $800M (a self-injected version at launch and the first choice for most new patients). At $200M: $7.55 a share; at $800M: $10.75. With the first draft's $600M (3,500 patients, 45%, $300,000): $9.68.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "A judgement, not a granted right. 2042 is the earliest 20-year term of the company's own zolucatetide patent families, which the S-1 of 19 May 2026 gives as 2042 to at least 2044 with no patent issued (read through a search extract; one passage says they may cover the composition, another limits them to formulations or uses). The second check looked in patent records on 22 Dec 2026 (Google Patents): a European application titled Stapled peptides and methods thereof (EP 4355350, filed 8 Jun 2022, so a term to June 2042) and a US application of the same title (US 2024/0376151, filed 30 Oct 2023) are both shown as pending. No granted patent on the drug was found, and the claims of the two applications were not read. The licensed Harvard patents, the only ones said to have issued, appear to end between 2028 and 2034 (also a search extract, not read in place), before or soon after the modelled launch. 2042 is kept for three reasons: the tracker's other reviewed records count a pending application on the compound itself (Avenzo, Adlai Nortye); a new compound that a company invented usually gets such a patent (my judgement); and no extension is counted, though one of up to five years, capped at 14 years after approval, could reach about 2045. What statute alone gives is seven years of US orphan exclusivity from approval, to about 2038.5: $8.12 a share. At 2045: $8.91. The engine erodes a peptide slowly, as it does an antibody; copies of a synthetic peptide could come faster, and with the small-molecule curve the value is $8.38. Medicare price negotiation is not modelled: patients are mostly of working age and drugs for rare diseases are largely exempt (general knowledge, not in the sources read).",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up, 10 points: placebo-controlled trials with progression-free survival as the endpoint have succeeded every time in this disease (nirogacestat, hazard ratio 0.29; varegacestat, 0.16; sorafenib, 0.13), and their placebo arms showed responses of only 8% to 20%; the drug blocks the protein whose mutation causes the tumour; and the early response rate, 13 of 18, is far above those placebo rates even at the low end of its 95% range (about 47% to 90%, my arithmetic). Down, 5 points: the evidence is one open-label arm; the 18 are the patients who had reached week 32, out of 46 evaluable, with a median of only 4.7 months on treatment and no reported duration of response; raised bilirubin and liver enzymes were each seen in about a quarter of patients, in a disease that is not a cancer and is treated for years; no stapled peptide is known to have been approved (general knowledge, not in the sources read); no patient is reported in the trial yet, and half would get placebo while approved pills exist; and the finished drug has one supplier. Result 65%. The first draft had 70% (up 15, down 5). The second check took 5 points off: the company's agreement with the FDA on the design, which the draft counted, is not evidence that the drug works, and the draft's reasons left out the liver findings and how the 18 patients were chosen. The tracker's reviewed cancer records start lower for a Phase 3 that follows single-arm data (Revolution Medicines 46% to 62%, Relay 48%, ORIC 38%), but those trials face an active drug and this one faces placebo. Next decisive event: the PEDESTAL topline, guided for 2029, 75%, which leaves about 87% for approval after a positive result. At 60%: $8.45 a share; at 70%: $8.78; at 80%: $9.11.",
+   "keyTrial": "PEDESTAL: about 148 patients with growing desmoid tumours (at least 20% growth in the prior 12 months, by a secondary summary), untreated or previously treated, including with a gamma secretase inhibitor, in the US, Europe and Asia; zolucatetide or placebo, 1:1, with crossover for placebo patients who progress. Primary endpoint: progression-free survival. Key secondary: response rate, tumour volume on MRI, duration of response and patient-reported outcomes. In August 2026 the company was still seeking response rate as a second primary endpoint; the final design does not have it.",
+   "efficacy": "Phase 1/2, cut 22 Jun 2026 (ESMO, 24 Oct 2026): 76 desmoid patients treated at all doses, 48 starting at 450 mg or more, 46 of those evaluable, of whom 18 had reached the 32-week mark. Response at that mark 13 of 18 (72.2%); at 24 weeks 13 of 21 (61.9%, from a secondary summary). Disease control 46 of 46; responses with or without earlier gamma secretase treatment. Median time on treatment 4.7 months. Earlier cut (16 Feb 2026): 14 of 19 (74%), with one complete response. The groups overlap and the denominators differ. Across trials, without a direct comparison: nirogacestat 41% against 8% on placebo, varegacestat 56% against 9%.",
+   "safety": "38 desmoid patients to 16 Feb 2026, treatment-related: fatigue 42.1%, nausea 39.5%, hair loss 36.8%, raised AST 28.9%, raised bilirubin 26.3%, raised ALT 23.7%, low sodium 23.7%, nosebleed 21.1%, headache 21.1%, and 18.4% each for rash, itching, gum bleeding, constipation and joint pain; muscle pain 15.8%. Grade 3 or higher: raised bilirubin in 3 (one later corrected to grade 2), raised ALT in 1, and one raised AST left out of the table by error. No treatment-related discontinuations in the October 2026 update, which gives no percentages. The company says it does not cause the ovarian, severe gut or skin effects of gamma secretase inhibitors, though its own table lists rash. Across the whole trial higher doses brought more grade 3 events.",
+   "evidenceGaps": "Not found: duration of response, progression-free survival, any controlled data, side-effect rates in the latest cut, response by earlier treatment, the PEDESTAL registry entry and statistical plan, the trial's cost, a granted patent on the drug (two applications are shown as pending in patent records on 22 Dec 2026; their claims were not read), a price or sales plan, and a date for a new self-injected version. The Harvard patent years (2028 to 2034) are unconfirmed. The Business section of the prospectus could not be read. Most filings were read through a page-reading tool, so wording attributed to them should be checked before it is quoted.",
+   "nextCatalyst": "First patient and registry entry for PEDESTAL, expected in the first half of 2027; topline in 2029 (guided).",
+   "competition": "Ogsiveo (nirogacestat, Merck KGaA), a twice-daily pill, is the only approved drug: approved in the US in November 2023 and in Europe in August 2025; hazard ratio 0.29, response 41%, ovarian toxicity in 75% of women of reproductive age, 20% stopped for side effects. Varegacestat (Immunome), a once-daily pill, has an FDA decision due on 28 Apr 2027: hazard ratio 0.16, response 56%, dose reductions in 80%, ovarian toxicity in 56%. ES014 (Elpiscience), an infusion, is in a 50-patient Phase 2. Sorafenib is used off label.",
+   "categoryName": "Desmoid tumors: gamma secretase inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "nirogacestat/Ogsiveo (Merck KGaA), varegacestat (Immunome), ES014 (Elpiscience), sorafenib (off label)",
+   "risks": [
+    "Patients prefer a pill to an infusion every two weeks, and no self-injected version is ready at launch",
+    "The treated population is nearer the German count than the company's",
+    "PEDESTAL enrols slowly because approved drugs exist and half the patients get placebo",
+    "Responses fade, or liver and sodium effects limit long treatment",
+    "None of the company's own patents on the drug issues, leaving about seven years of orphan exclusivity after the Harvard patents end",
+    "One supplier makes the finished drug; past vendors have lost lots"
+   ],
+   "sources": [
+    {
+     "name": "Parabilis release: PEDESTAL Phase 3 initiated (Finviz copy; secondary)",
+     "date": "2026.12.17",
+     "url": "https://finviz.com/news/434586/parabilis-medicines-initiates-global-phase-3-pedestal-registrational-trial-of-zolucatetide-in-desmoid-tumors"
+    },
+    {
+     "name": "Parabilis release: ESMO 2026 desmoid data, cut 22 Jun 2026 (StockTitan copy; secondary)",
+     "date": "2026.10.24",
+     "url": "https://www.stocktitan.net/news/PBLS/parabilis-medicines-presents-updated-phase-1-2-data-for-zolucatetide-zt97p9dps0g9.html"
+    },
+    {
+     "name": "Parabilis corporate presentation (8-K Exhibit 99.2; desmoid data to 16 Feb 2026, patient counts, pipeline)",
+     "date": "2026.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526347869/ck0001657677-ex99_2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05919264 (zolucatetide / FOG-001 Phase 1/2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05919264"
+    },
+    {
+     "name": "Parabilis IPO prospectus (424B4; read only as far as the intellectual property risk factors)",
+     "date": "2026.06.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526265983/pbls_424b4.htm"
+    },
+    {
+     "name": "Parabilis S-1 (patent terms 2042 to at least 2044; read through a search extract)",
+     "date": "2026.05.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526230994/ck0001657677-20260519.htm"
+    },
+    {
+     "name": "Parabilis Q3 2026 Form 10-Q, note on commitments (Harvard licence)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/R19.htm"
+    },
+    {
+     "name": "Harvard licence of 30 Aug 2017 (S-1 Exhibit 10.9, rates redacted)",
+     "date": "2026.05.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526230994/ck0001657677-ex10_9.htm"
+    },
+    {
+     "name": "OncLive: FOG-001 in desmoid tumours (ESMO 2025 data)",
+     "date": "2025.12.17",
+     "url": "https://www.onclive.com/view/fog-001-is-safety-yields-antitumor-activity-in-desmoid-tumors"
+    },
+    {
+     "name": "Investing.com article on a company conference talk (secondary; share of patients who had failed a gamma secretase inhibitor)",
+     "date": "2026.11.30",
+     "url": "https://www.investing.com/news/transcripts/parabilis-at-guggenheim-healthcare-conference-pipeline-gains-momentum-93CH-5012459"
+    },
+    {
+     "name": "ApexOnco: a third desmoid tumour player (secondary)",
+     "date": "2026.05.01",
+     "url": "https://www.apexonco.com/here-comes-third-desmoid-tumour-player"
+    },
+    {
+     "name": "OncLive: FDA accepts the varegacestat application, decision date 28 Apr 2027",
+     "date": "2026.07.08",
+     "url": "https://www.onclive.com/view/fda-accepts-nda-for-varegacestat-in-desmoid-tumors"
+    },
+    {
+     "name": "SpringWorks Ogsiveo price disclosure form (list price $7,746.58 a pack)",
+     "date": "2026.01.05",
+     "url": "https://springworkstx.com/CT/OgsiveoPriceDisclosureForm"
+    },
+    {
+     "name": "Merck KGaA Q3 2026 results coverage (Ogsiveo EUR 78M; secondary)",
+     "date": "2026.11.13",
+     "url": "https://www.chemeurope.com/en/news/1190328/merck-delivers-solid-q3-2026-results-and-advances-strategic-priorities-across-the-business.html"
+    },
+    {
+     "name": "German Federal Joint Committee (G-BA) decision on nirogacestat: 350 to 630 eligible patients in Germany, EUR 260,760.82 a year",
+     "date": "2026.04.02",
+     "url": "https://www.g-ba.de/downloads/39-261-7764/2026-04-02_AM-RL-XII_Nirogacestat_D-1255.pdf"
+    },
+    {
+     "name": "Nirogacestat, a gamma-secretase inhibitor for desmoid tumors (the DeFi trial), N Engl J Med 2023",
+     "date": "2023.03.09",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36884323/"
+    },
+    {
+     "name": "Sorafenib for advanced and refractory desmoid tumors, N Engl J Med 2018",
+     "date": "2018.12.20",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30575484/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03785964 (nirogacestat DeFi trial: 142 patients, started 17 Apr 2019, primary completion 7 Apr 2022; read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT03785964"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04871282 (varegacestat RINGSIDE trial: primary completion 3 Dec 2025; read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT04871282"
+    },
+    {
+     "name": "Google Patents: European application EP 4355350, Stapled peptides and methods thereof (Fog Pharmaceuticals, now Parabilis; filed 8 Jun 2022; shown as pending; read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/EP4355350A1/en"
+    },
+    {
+     "name": "Google Patents: US application 2024/0376151, Stapled peptides and methods thereof (Parabilis; filed 30 Oct 2023; shown as pending; read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US20240376151A1/en"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Parabilis Q3 2026 Form 10-Q (balance sheet, cover share count, notes on options, licences, leases and research cost by programme)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/ck0001657677-20260930.htm"
+  },
+  {
+   "name": "Parabilis Q3 2026 Form 10-Q, note on options and stock compensation",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/R16.htm"
+  },
+  {
+   "name": "Parabilis Q3 2026 Form 10-Q, note on collaboration agreements (Regeneron, ARTBIO)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/R20.htm"
+  },
+  {
+   "name": "Parabilis Q3 2026 Form 10-Q, note on commitments (Harvard licence)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/R19.htm"
+  },
+  {
+   "name": "Parabilis Q3 2026 Form 10-Q, research cost by programme",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/R24.htm"
+  },
+  {
+   "name": "Parabilis Q3 2026 Form 10-Q, subsequent events (Revolution Medicines collaboration, lease)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/R25.htm"
+  },
+  {
+   "name": "Parabilis Q3 2026 results release (8-K Exhibit 99.1; cash into 2030)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526456892/ck0001657677-ex99_1.htm"
+  },
+  {
+   "name": "Parabilis corporate presentation (8-K Exhibit 99.2; desmoid data to 16 Feb 2026, patient counts, pipeline)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526347869/ck0001657677-ex99_2.htm"
+  },
+  {
+   "name": "Parabilis IPO prospectus (424B4; read only as far as the intellectual property risk factors)",
+   "date": "2026.06.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526265983/pbls_424b4.htm"
+  },
+  {
+   "name": "Parabilis S-1 (patent terms 2042 to at least 2044; read through a search extract)",
+   "date": "2026.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526230994/ck0001657677-20260519.htm"
+  },
+  {
+   "name": "Harvard licence of 30 Aug 2017 (S-1 Exhibit 10.9, rates redacted)",
+   "date": "2026.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526230994/ck0001657677-ex10_9.htm"
+  },
+  {
+   "name": "Parabilis 8-K: chief medical officer to leave on 30 Sep 2026",
+   "date": "2026.09.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526380171/0001193125-26-380171.txt"
+  },
+  {
+   "name": "Parabilis 8-K: lease extended to 2037",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526449869/0001193125-26-449869.txt"
+  },
+  {
+   "name": "Form 4: officer sale under a 10b5-1 plan (one of three)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526499335/0001193125-26-499335.txt"
+  },
+  {
+   "name": "RA Capital Schedule 13D (holding, lock-up)",
+   "date": "2026.06.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1346824/000134682426000178/0001346824-26-000178.txt"
+  },
+  {
+   "name": "Parabilis release: PEDESTAL Phase 3 initiated (Finviz copy; secondary)",
+   "date": "2026.12.17",
+   "url": "https://finviz.com/news/434586/parabilis-medicines-initiates-global-phase-3-pedestal-registrational-trial-of-zolucatetide-in-desmoid-tumors"
+  },
+  {
+   "name": "Parabilis release: ESMO 2026 desmoid data, cut 22 Jun 2026 (StockTitan copy; secondary)",
+   "date": "2026.10.24",
+   "url": "https://www.stocktitan.net/news/PBLS/parabilis-medicines-presents-updated-phase-1-2-data-for-zolucatetide-zt97p9dps0g9.html"
+  },
+  {
+   "name": "Parabilis release: FAP dose-ranging cohort started (Finviz copy; secondary)",
+   "date": "2026.10.14",
+   "url": "https://finviz.com/news/402249/parabilis-medicines-initiates-dose-ranging-clinical-study-of-zolucatetide-in-familial-adenomatous-polyposis"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05919264 (zolucatetide / FOG-001 Phase 1/2)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05919264"
+  },
+  {
+   "name": "OncLive: FOG-001 in desmoid tumours (ESMO 2025 data)",
+   "date": "2025.12.17",
+   "url": "https://www.onclive.com/view/fog-001-is-safety-yields-antitumor-activity-in-desmoid-tumors"
+  },
+  {
+   "name": "Investing.com article on a company conference talk (secondary; share of patients who had failed a gamma secretase inhibitor)",
+   "date": "2026.11.30",
+   "url": "https://www.investing.com/news/transcripts/parabilis-at-guggenheim-healthcare-conference-pipeline-gains-momentum-93CH-5012459"
+  },
+  {
+   "name": "ApexOnco: a third desmoid tumour player (secondary)",
+   "date": "2026.05.01",
+   "url": "https://www.apexonco.com/here-comes-third-desmoid-tumour-player"
+  },
+  {
+   "name": "OncLive: FDA accepts the varegacestat application, decision date 28 Apr 2027",
+   "date": "2026.07.08",
+   "url": "https://www.onclive.com/view/fda-accepts-nda-for-varegacestat-in-desmoid-tumors"
+  },
+  {
+   "name": "SpringWorks Ogsiveo price disclosure form (list price $7,746.58 a pack)",
+   "date": "2026.01.05",
+   "url": "https://springworkstx.com/CT/OgsiveoPriceDisclosureForm"
+  },
+  {
+   "name": "Merck KGaA Q3 2026 results coverage (Ogsiveo EUR 78M; secondary)",
+   "date": "2026.11.13",
+   "url": "https://www.chemeurope.com/en/news/1190328/merck-delivers-solid-q3-2026-results-and-advances-strategic-priorities-across-the-business.html"
+  },
+  {
+   "name": "German Federal Joint Committee (G-BA) decision on nirogacestat: 350 to 630 eligible patients in Germany, EUR 260,760.82 a year",
+   "date": "2026.04.02",
+   "url": "https://www.g-ba.de/downloads/39-261-7764/2026-04-02_AM-RL-XII_Nirogacestat_D-1255.pdf"
+  },
+  {
+   "name": "Nirogacestat, a gamma-secretase inhibitor for desmoid tumors (the DeFi trial), N Engl J Med 2023",
+   "date": "2023.03.09",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36884323/"
+  },
+  {
+   "name": "Sorafenib for advanced and refractory desmoid tumors, N Engl J Med 2018",
+   "date": "2018.12.20",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30575484/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03785964 (nirogacestat DeFi trial: 142 patients, started 17 Apr 2019, primary completion 7 Apr 2022; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT03785964"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04871282 (varegacestat RINGSIDE trial: primary completion 3 Dec 2025; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT04871282"
+  },
+  {
+   "name": "Google Patents: European application EP 4355350, Stapled peptides and methods thereof (Fog Pharmaceuticals, now Parabilis; filed 8 Jun 2022; shown as pending; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/EP4355350A1/en"
+  },
+  {
+   "name": "Google Patents: US application 2024/0376151, Stapled peptides and methods thereof (Parabilis; filed 30 Oct 2023; shown as pending; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US20240376151A1/en"
+  },
+  {
+   "name": "MarketBeat: lock-up expiry and average analyst target $40.80 (secondary)",
+   "date": "2026.11.30",
+   "url": "https://www.marketbeat.com/instant-alerts/lockup-parabilis-medicines-incs-nasdaq-pbls-lock-up-period-to-expire-on-december-7th-2026-11-30/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for PBLS and the euro (secondary; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/PBLS?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC EDGAR filing list for Parabilis, CIK 1657677 (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001657677"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov. Several releases were read as copies on Finviz, StockTitan or BioSpace. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $38.73, the 21 Dec 2026 close): zolucatetide $127.5M ($287.5M if approval were certain; present value of profits $457.0M, of development $169.5M), plus cash $1,070.9M = equity $1,198.4M; $8.62 per diluted share (-78%). After costs $3.67 (-91%; spending with a present value of $952.7M, and the $460M raise counted as 53.4M new shares at $8.62, the model value, because the price is above it). Stress test $7.55 (-81%); stress test after costs $2.89 (-93%). What the market pays for. At $38.73 the diluted shares are worth $5,387M; less $1,070.9M of cash the pipeline is priced at $4,317M ($3,780M on basic shares). The model puts $127.5M on desmoid tumours, which leaves $4,189M for everything else, and $4,029M if approval were certain. The spending the model leaves out has a further present value of $952.7M, which a holder also pays for. Read as desmoid sales alone, the price needs a peak of about $6,000M a year at 65% odds (about 16,600 US patients at $270,000, more than the 11,000 the company says are actively managed) or $3,900M with approval certain; after costs it needs $7,300M. The model cannot support that from this disease. What the price rests on that the model does not count. First, zolucatetide in other diseases driven by the same pathway: familial adenomatous polyposis (polyp results in two patients so far; more data are guided for the first quarter of 2027), craniopharyngioma (three patients), liver cancer (one response) and bowel cancer in combinations (no response rate found). Second, three degraders that have not reached patients. Third, the Regeneron collaboration, with up to $2.195B of milestones and royalties on drugs that have not been named, and whatever else the platform produces. The tracker's rules give a line only to a drug that has been given to patients and is in, or about to start, a trial meant to support approval, and count a milestone only where a filing gives its size and date. Everything earlier is text, and its cost goes into the yearly spending. So the value after costs charges the research on these programmes and credits nothing for them. That is the rule for every record, and it is why a company priced on its platform reads as far above its model value here: the gap measures what the rules leave out as much as it judges the price. As a guide to scale, each $100M of value found outside the model adds about $0.72 a share. Sensitivities (value per share, then after costs): approval certain $9.77 and $4.65; desmoid use failing, with its development spent, $6.48 and $1.95; peak sales halved $7.55 and $2.79, doubled $10.75 and $5.51, doubled with approval certain $13.05 and $7.59; launch a year later (2032.5, spending to 2034.5, raise $650M, exclusivity unchanged) $8.35 and $3.53; launch at 2031.0, the first draft's date (spending to 2033.0, raise $360M) $8.74 and $3.73; odds 60% $8.45 and $3.53, 70% $8.78 and $3.80, 80% $9.11 and $4.08; exclusivity to 2038.5 $8.12 and $3.26, to 2045 $8.91 and $3.91; small-molecule erosion $8.38 and $3.47; margin 50% $8.35 and $3.45, 65% $8.92 and $3.92; development $150M $9.00 and $3.78, $300M $8.17 and $3.53; discount rate 10.5% (the commercial-stage rate) $8.94 and $3.74, 13.5% $8.35 and $3.62; yearly spending 20% higher ($246M, raise $740M) $3.53 after costs, 20% lower ($164M, raise $180M) $3.85; no raise $1.77; twice the raise $4.74. Polyposis added at my odds: $8.45 and $3.53. Inputs: $400M of peak sales (the tracker gives Recursion's REC-4881 the same in this disease), 15% odds (Phase 2 base 25%, less 10 for two patients with reported polyp results and no agreed design), launch 2034, $180M of development; the line is worth -$22.6M, or $166.6M with approval certain, so at these odds it does not pay for its own trials. With $1,000M of peak sales and approval certain the company would be worth $12.91 a share. It is not a line because no registrational trial has a date. What drives the result: the cash ($7.70 of the $8.62 a share), then the yearly spending and the raise, then peak sales and the odds. Shares in 2026: IPO at $20.00 on 10 Jun, first close $31.60, $41.73 on 18 Sep, a low close of $22.75 on 16 Oct, $27.44 on 20 Nov, a high close of $41.88 on 4 Dec, $36.56 on 7 Dec (4.5M shares traded, the first day after the lock-up), $33.52 on 11 Dec and $38.73 on 21 Dec. No company news was found that explains the fall of September and October, the rise from 20 Nov to 4 Dec, or the 9% rise on 21 Dec, the second trading day after the Phase 3 news of 17 Dec. How double counting was avoided: the Harvard royalty is in the margin only and its milestones in development only; development holds outside costs only, and the company's own staff are in the yearly spending; half of today's outside spending on zolucatetide is left to the desmoid line, and the other half, for other uses, stays in the yearly spending (the company publishes no split; the IPO plan set about $150.0M for desmoid tumours and about $120.0M for polyposis, liver cancer and other rare tumours, 56% and 44%, which is the basis for a half); Regeneron's $125.0M is in the cash and no later payment is counted; the loan repaid on 1 Oct is taken off the cash and not shown as debt. Development cost, my estimate because the company gives none: PEDESTAL about $110M (148 patients at about $750,000 each including drug, scans and the crossover period), the rest of the desmoid Phase 1/2 about $15M, manufacturing scale-up and validation about $37M, bridging work for a self-injected version about $20M, filing about $20M, and the unpaid Harvard milestones of about $18M in full = $220M. The IPO plan set about $150.0M for desmoid tumours including starting the Phase 3 (search extract), before the offering was enlarged. Launch: the company guides the topline for 2029 and has given no filing or launch date. No patient is reported in the trial yet. Nirogacestat's trial, of a similar size and the same design, took three years from its start to its primary completion (17 Apr 2019 to 7 Apr 2022, ClinicalTrials.gov), so the result is taken at the end of 2029. From primary completion to approval took about 20 months for nirogacestat (to November 2023) and will take about 17 for varegacestat if it is approved on its FDA date (3 Dec 2025 to 28 Apr 2027; its twelve-month review clock points to a standard review). The same here gives approval about the middle of 2031, and the launch is entered at 2031.5. The first draft had 2031.0, on a priority review that has not been granted and that the second drug in this disease does not appear to have had. Lines: only the desmoid use is modelled. Text only: polyposis (a dose-ranging cohort since 14 Oct 2026; one patient went from Spigelman stage 4 to a normal duodenum in 10 weeks, another from stage 2 to 1), craniopharyngioma (two confirmed partial responses in three patients), liver cancer (one response, lasting nine months), bowel cancer (no response rate found; a combination with Revolution Medicines' zoldonrasib and cetuximab in KRAS G12D disease, all costs other than each side's own drug shared equally, not yet registered), and the ERG, ARON and beta-catenin degraders, all before the clinic. Differences from the tracker. First-pass row (26 Nov 2026, one unchecked pass): $1,000M of desmoid sales, 35% odds, 65% margin, launch 2030 and $350M of development; with those desmoid inputs in this record the value would be $9.71. This record uses lower sales because of the approved drug's sales so far and the German count, higher odds because the Phase 3 design is now known, and a later launch. The row called the drug a small molecule (it is a peptide), gave $42M of debt (mostly leases) and basic shares only, and carried a bowel cancer line at $1,500M and 8% odds, which is not a line here because no trial meant to support approval exists. Its unchecked consensus revenue of $419.5M for 2032 is far above the $30M modelled here for that year. Immunome record: this record uses its pool (3,300 US patients on a branded drug) and its net price ($270,000 a year). That record gives all 3,300 to the two pills at varegacestat's peak, about 2032.5, when zolucatetide has only just launched here. By this record's peak, about 2037.5, 1,100 of them are on zolucatetide and 2,200 are left for the pills. So the two records agree until zolucatetide's launch and differ after it; the Immunome record has not been changed. Desmoid comparison file: it still lists the drug as Phase 2 with the Phase 3 planned, and gives no value for Ogsiveo's Q3 2026 sales; the fact files have the initiation announced on 17 Dec 2026 and EUR 78M (secondary). Its efficacy and safety figures agree with these. A separate source check the same day re-opened the main figures (cash, shares, options, costs, the desmoid data, the Phase 3 design, the licences and the dated events) and found none wrong; its wording points are taken in here. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures the independent checker opened again at the source that day, the engine's code, the tracker's Immunome record and desmoid comparison, ClinicalTrials.gov, patent records and the daily closing prices). Three inputs of the desmoid line changed, and the end of the spending and the raise with one of them. Peak sales $600M to $400M: the draft's 3,500 US patients, 45% share and $300,000 became the Immunome record's 3,300 patients and $270,000, with a share of a third. The draft's pool had no source of its own, its price was above the Immunome record's for the same market without a firm reason, and its share would have made an infusion that arrives third the most used drug; the approved pill sells about $334M a year in its third year. Odds 70% to 65%, and 78% to 75% for the trial: the agreement with the FDA on the design is not evidence that the drug works, the 13 of 18 are the patients who had reached week 32 out of 46 evaluable, and the draft's reasons left out the liver findings and that no stapled peptide is known to have been approved. Launch 2031.0 to 2031.5: the draft assumed a priority review; the dates of the two earlier trials in this disease give a result at the end of 2029 and approval about the middle of 2031. Spending is therefore charged to 2033.5, not 2033.0, and the raise, rebuilt on the same schedule, rose from $360M to $460M. Value per share, draft to now: model $10.15 to $8.62; after costs $4.97 to $3.67; stress test $8.30 to $7.55; stress test after costs $3.50 to $2.89. In steps: the peak sales alone give $8.91, and $3.88 after costs; with the odds as well $8.74 and $3.73; with the launch, the figures now. Kept after a rebuild: cash of $1,070.9M (the reported $1,072.9M, which already holds Regeneron's upfront payment, less the $2.0M loan repaid on 1 Oct 2026) and no debt, with leases left out; 139.1M diluted shares (the treasury-stock count at $38.73 was worked again and agrees); other assets at zero; the margin, the development cost and six years to the peak; exclusivity to 2042, now stated as a judgement with the value on orphan exclusivity alone beside it ($8.12); $205M a year of spending, with half of today's outside zolucatetide cost left to the desmoid line; the verdict and both grades. Text corrected: the Phase 3 is described as announced, not started; a sentence about a share purchase by the largest holder in July 2026, which is not in the fact files, was removed; two journal sources are now cited by title. Opened again by the reviewer on 22 Dec 2026: ClinicalTrials.gov (no PEDESTAL record; the dates of the nirogacestat and varegacestat trials), the German G-BA decision (350 to 630 patients, EUR 260,760.82 a year), the daily closes quoted above, and patent records (two applications shown as pending, no grant found). Could not be confirmed from a primary source: the S-1's patent passages and the drug's status under the Harvard licence (search extracts; the Business section could not be opened), the years the Harvard patents end, the cause of the rise of 1.6M shares after 30 Sep 2026, the ESMO and 17 Dec releases (read as reposts), Ogsiveo's Q3 2026 sales and its net price, the first-pass row's consensus figures and the analyst target. Not found and material: the management discussion of the 10-Q, the prospectus's Business section, the Phase 3 budget, the reason for the 1.6M rise in shares, the chief medical officer's successor, whether Harvard is owed a share of the Regeneron upfront, and the points under evidence gaps. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are far above it. They have nearly doubled from the $20.00 IPO price of June 2026, with a low close of $22.75 on 16 Oct and a high close of $41.88 on 4 Dec. At $38.73 the market pays about $4,317M for the pipeline on top of $1,070.9M of cash. The model finds $127.5M of that in desmoid tumours. The rest of the price rests on things the model does not count: the same drug in polyposis, liver cancer, craniopharyngioma and bowel cancer, each with a handful of patients so far; three degraders not yet in people; and the Regeneron collaboration, whose milestones have no dates. The tracker's rules value a drug only once it is in, or about to start, a trial meant to support approval, so these stay as text and only their cost is counted. What supports the price is a strong early response rate, a Phase 3 design that has worked three times in this disease, cash into 2030, and hope that blocking beta-catenin works in larger diseases.",
+  "marketFears": [
+   "Response rates in the Phase 3 fall short of the early single-arm figures",
+   "The desmoid market is too small for the price",
+   "Doctors and patients stay with pills",
+   "The wider uses do not repeat the first few responses",
+   "Holders sell now that the lock-up has ended"
+  ],
+  "closesGap": [
+   {
+    "event": "FAP and liver cancer data (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "FDA decision on rival varegacestat",
+    "date": "2027-04-28"
+   },
+   {
+    "event": "Craniopharyngioma update (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "PEDESTAL topline (guided 2029)",
+    "date": "2029-12-31"
+   }
+  ],
+  "trapRisks": [
+   "If the desmoid trial fails the value falls to $6.48 a share before costs and $1.95 after them, close to what is left of the cash.",
+   "Even with approval certain and twice the sales, the model gives $13.05 a share, 34% of the price.",
+   "The Phase 3 result is about three years away, so the price depends until then on small open-label updates.",
+   "Overhead and research outside the desmoid use run at about $205M a year, with a present value of $952.7M to 2033.5, about 7.5 times the value of the drug.",
+   "The company's own patents on the drug had not issued by May 2026, and the licensed ones appear to end by 2034."
+  ],
+  "financing": "Cash $1,070.9M after the loan repayment, no debt, guided into 2030. On this record's schedule the company needs about $1,530M from 30 Sep 2026 to 2033.5 and is short by about $459M, entered as $460M; the money would run out about early 2031, shortly before the modelled launch. No shelf or at-the-market programme was found; a short-form shelf needs 12 months as a listed company, so about June 2027 at the earliest (my inference). The model counts the new shares at its own value per share, which makes 53.4M of them; at the share price, about 4.5 times that value, the same raise would take 11.9M shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $8.62 a share against $38.73 (-78%), of which $7.70 is cash and $0.92 is zolucatetide. After $205M a year of other spending and a $460M raise it is $3.67 (-91%); the stress test gives $7.55 (-81%), and $2.89 with the costs as well. No single input closes the gap: twice the sales with approval certain gives $13.05. The price needs about $6,000M of desmoid sales, or several other uses to succeed. Data in polyposis or liver cancer from more than a few patients, and a dated registrational trial, would give the model something to add."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "zolucatetide, beta-catenin blocking peptide, desmoid tumours",
+  "reason": "One drug in patients and no controlled data. If the Phase 3 succeeds, zolucatetide would be the first drug against the cause of desmoid tumours, wholly owned and with patent terms from 2042 if they issue, and the same target drives larger diseases. But this market is small and served by pills, and the other uses rest on a few patients each. Graded Unproven until a controlled result.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "Oral gamma secretase inhibitors keep most patients",
+   "No patent on the drug itself issues",
+   "The early responses in other tumours do not repeat"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 205,
+  "annualBasis": "From the Q3 2026 accounts. Research and development was $45.597M, of which outside costs on zolucatetide were $17.844M. No split by use is published: half ($8.9M) is taken as desmoid tumours, which the drug line charges as development, and the other half, for polyposis, liver, bowel and other uses, stays here. The basis for a half is the IPO plan, which set about $150.0M for desmoid tumours and about $120.0M for the other uses (56% and 44%; search extract). That leaves $36.7M a quarter, about $147M a year: staff ($12.4M a quarter), other research cost ($8.5M), the three degraders ($3.8M), early discovery ($1.5M), stock compensation and the other uses of zolucatetide. It includes the work owed to Regeneron. General and administrative cost $11.253M a quarter, about $45M a year. Selling and medical preparation before launch, about $80M over the period (my estimate), $12M a year. Total about $205M a year. Stock compensation of $2.7M a quarter ($10.9M a year) is in it; without it the value after costs is $3.93. With all of the outside zolucatetide cost kept here the figure would be $240M and the value after costs $3.55; with none of it, $170M and $3.82. Interest on the cash ($10.4M in Q3) is not credited, as in the other records. Research cost has risen in each quarter of 2026 ($37.8M, $39.4M, $45.6M), and the company's guidance of cash into 2030 implies faster spending than this, so the figure is more likely too low than too high. Spending on the other uses and the degraders would probably rise if they succeed; that is not included, and neither is their value.",
+  "untilYear": 2033.5,
+  "untilBasis": "The desmoid launch is modelled at 2031.5, and the tracker charges these costs to two years after the lead drug's launch: 2033.5, 6.6 years from the valuation date.",
+  "raiseUSDm": 460,
+  "raiseBasis": "From 30 Sep 2026 to 2033.5 is 6.75 years. Yearly spending in cash $194M ($205M less $10.9M of stock compensation) x 6.75 = about $1,310M, plus $220M of development not weighted by odds = about $1,530M, against $1,070.9M of cash: short by about $459M, entered as $460M. On an even spread (about $48M a year of development) the cash lasts to about early 2031; the company guides into 2030, so it probably plans to spend somewhat faster. Not credited: Regeneron milestones, which have no dates; product profit in the first two years on sale; and interest. With about $120M of interest over the period (my estimate) the raise would be $340M and the value after costs $3.28. The new shares are counted at $8.62, the model value, because the price is above it: 53.4M of them. At the share price the same raise would take 11.9M shares.",
+  "_checkNote": "Checked by the review of 22 Dec 2026. The yearly figure is kept at $205M. It was rebuilt from the third-quarter lines that the independent checker confirmed at the source: 45.597 less half of 17.844, plus 11.253, a quarter; times four, plus about $12M a year of preparation for the launch. Nothing sits in two places: the desmoid line's $220M holds outside costs only (the trial, manufacturing, filing and the Harvard milestones), the staff and the other uses of zolucatetide are here, and the Harvard royalty is in the margin. The half split has no published basis; the review added the IPO plan's 56% and 44% as support, and the values with all or none of that cost here ($3.55 and $3.82). The end year moved from 2033.0 to 2033.5 with the launch (2031.0 to 2031.5), by the tracker's rule of the lead drug's launch plus two years. The raise was rebuilt on the cash schedule from the balance sheet of 30 Sep 2026 ($194M x 6.75 = $1,310M, plus $220M, less $1,070.9M = $459M) and rose from $360M to $460M. Stock compensation is in the yearly figure and out of the raise. The engine charges the yearly spending from 25 Nov 2026, so the 56 days from the balance sheet to that date are counted in the raise but taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "zolucatetide-desmoid-tumors",
+  "drug": "zolucatetide",
+  "indication": "Desmoid tumours",
+  "evidence": "One open-label arm: 13 of 18 patients (72.2%) had a response at 32 weeks and none of 46 evaluable patients had progressed (cut 22 Jun 2026), with a median 4.7 months on treatment. No controlled data and no reported duration of response, so it stays below Strong signal although the pivotal design is agreed.",
+  "vsStandard": "Nirogacestat, the only approved drug, showed a 41% response and a hazard ratio of 0.29 against placebo; varegacestat 56% and 0.16. Zolucatetide's rate is higher but uncontrolled, and it is an infusion where they are pills. It has not shown their ovarian toxicity.",
+  "mechanism": "Mutated beta-catenin or APC causes nearly all desmoid tumours, which is strong human genetic support. No approved drug blocks beta-catenin directly.",
+  "path": "PEDESTAL, about 148 patients against placebo with progression-free survival as the endpoint. Its initiation was announced on 17 Dec 2026, with no patient reported yet; topline guided for 2029.",
+  "risk": "Early single-arm rates may not hold, enrolment against placebo may be slow, and an infusion may win few patients from pills.",
+  "provesIt": {
+   "event": "PEDESTAL topline (guided 2029)",
+   "date": "2029-12-31"
+  }
+ }
+}

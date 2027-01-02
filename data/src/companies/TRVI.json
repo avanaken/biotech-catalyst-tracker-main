@@ -1,0 +1,741 @@
+{
+ "ticker": "TRVI",
+ "name": "Trevi Therapeutics, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "New Haven, Connecticut",
+ "website": "https://www.trevitherapeutics.com",
+ "status": "independent",
+ "statusNote": "No takeover approach, merger or strategic review was found in the SEC filing index to 25 Dec 2026. The largest holder found is FMR, with 14.6M shares (10.2%, event date 30 Nov 2026). A director exercised options and sold 39,473 shares on 15 Sep 2026 at about $15.09 under a plan set in June; the chief commercial officer adopted a plan in August to sell up to 81,553 option shares by the end of 2027. The company's only supplier of the active ingredient, Par Health, is chaired by a Trevi director; it was paid for about $2.5M of ingredient in the third quarter.",
+ "profile": "clinical_stage",
+ "oneLiner": "Trevi has one drug, Haduvio, a slow-release pill of the opioid-type painkiller nalbuphine. It cut coughing by about a third more than placebo in a six-week trial in the lung-scarring disease IPF, and two Phase 3 trials report in the second half of 2027 and the first half of 2028.",
+ "whyOnList": "Added on request on 25 Dec 2026. At $15.02 the market value is $2,141M on 142.56M shares, or $2,530M on the 168.46M diluted shares used here. Less $299.4M of cash and with no debt, the market pays about $2,231M for one drug. The model values Haduvio at $332.7M in IPF cough (63% odds, $850M of peak sales, launch at the start of 2030), $15.4M in the cough of other scarring lung diseases and -$35.1M in refractory chronic cough, where the Phase 3 still to be paid for outweighs the profits at 20% odds. With the cash the shares come to $3.64 (-76%). Overhead and launch preparation that the drug lines leave out have a present value of $220.8M; after them and a $315M raise the value is $2.77 (-82%). With approval in IPF certain it is $5.23. The price needs about $4,400M a year of IPF cough sales on these odds.",
+ "therapeuticAreas": [
+  "Respiratory"
+ ],
+ "market": {
+  "price": 15.02,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 2141.2,
+  "sharesBasicM": 142.559,
+  "sharesDilutedM": 168.46,
+  "sharesNote": "Basic: 142,559,400 common shares at 31 Oct 2026 (10-Q cover). Diluted 168.46M: plus 17,248,948 pre-funded warrants at $0.001 (all still open at 30 Sep 2026), 1.68M for 1,851,852 warrants at $1.37 and 6.97M for 11,527,382 options at an average $5.94, both by the treasury-stock method at $15.02. No stock units were found. The third-quarter weighted average of 159.7M is the common shares plus the pre-funded warrants, before options, which is why a count of about 160M is also seen. The options include 710,500 tied to trial results, none vested; counting them is cautious. Options priced above $15.02 could not be separated.",
+  "cashUSDm": 299.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $27.849M and securities $271.559M = $299.4M at 30 Sep 2026 (10-Q). No share sale or other later event is reported in the 10-Q, and no offering was filed after it. A $200.0M at-the-market programme had not been used by 30 Sep 2026; use since then is unknown. The April 2026 sale of 13.34M shares at $13.00 (about $162.3M net) is already in the cash. Spending since September is not deducted. Operations used $19.7M in the third quarter (derived) and $53.8M in nine months.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note or royalty financing on the balance sheet. Left out, as in the other records: office leases of $0.5M. The $1.1M of milestones owed to Keenova is in the development cost.",
+  "quarterlyOpexUSDm": 24.5,
+  "runwayGuidance": "9 Nov 2026: cash into 2030, covering IPF cough through potential approval, the other lung-scarring use through Phase 2, and the LAKE trial. The August statement had the same date but funded that second use through Phase 3, so the date held while the plan shrank. On the November call (third-party transcript) management said launch costs and any Phase 3 in the other two uses are not covered.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 28.3,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 25 Dec 2026, updated 18 Dec): 10 analysts, average target $28.30, range $23 to $40. The tracker's first-pass row holds a sales consensus of $239M in 2030 and $1,285M in 2032 from a data service (not checked). No product and no revenue."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No contract pays Trevi anything. Tax losses are not valued, as in the other records: about $238.3M at 31 Dec 2025, of which $178.4M was already limited by a change-of-ownership test at the end of 2022, with a full allowance against them. The company pays no tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "In a blinded trial of 165 patients (CORAL) the Phase 3 dose cut 24-hour cough by 53.4% against 16.9% on placebo (p<0.0001), and a higher dose did more. An earlier crossover trial agreed.",
+   "Patients felt it: the cough score fell 3.2 points at that dose against 1.5 on placebo (p<0.01).",
+   "No drug is approved for cough in IPF, and no late-stage rival was found. About two thirds of about 140,000 US patients have uncontrolled cough, on the company's figures.",
+   "$299.4M of cash, no debt, and a stated runway past both Phase 3 results.",
+   "Two more uses share the pill. In refractory chronic cough a small crossover trial showed a 57% fall beyond placebo, and GSK's rival was stopped in July 2026."
+  ],
+  "bear": [
+   "The market pays $2,231M for the drug; the model finds $313.1M in all three uses.",
+   "The controlled data stop at six weeks. The first Phase 3 endpoint that lasts six months reports in the first half of 2028.",
+   "At the Phase 3 dose 6 of 43 patients (14.0%) stopped for side effects against 2 of 40 on placebo; 37.2% had nausea.",
+   "No patent covers the molecule. One use patent, on IPF cough alone, runs to July 2039; patents of this kind are often defeated, and the model counts on protection to mid-2037.",
+   "Payers are asked for $75,000 or more a year to treat a symptom, when low-dose morphine, a cheap generic, also cut cough in a controlled trial."
+  ],
+  "keyDebate": "Is this a pill for a symptom, or a drug that nearly every IPF patient with a cough will take for years? The model has about 11,000 US patients on it at a net $70,000 a year, and gets $3.64 a share. The company speaks of $2,000M to $4,000M of US sales in IPF alone. At $4,000M the model gives $13.72 at these odds and $21.25 with approval certain. The trials settle the odds in 2027 and 2028; only the launch settles the sales."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Early in Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "LAKE sample-size check in refractory chronic cough: stay at 100 patients, enlarge up to 152, or a sign of futility; no efficacy data are due",
+   "assetId": "haduvio-refractory-chronic-cough",
+   "type": "Interim analysis",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "The conditional power at the top dose is 80% or more and the trial stays at 100 patients. At 40% to 80% it grows to as many as 152. Below 40% it may be futile, though management said it would still finish.",
+   "sourceUrl": "https://www.stocktitan.net/news/TRVI/trevi-therapeutics-announces-50-enrollment-achieved-in-the-phase-2b-htkyrx9iya04.html"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Phase 2 trial starts in chronic cough of lung scarring other than IPF (about 120 patients)",
+   "assetId": "haduvio-non-ipf-ild-cough",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "The FDA clears the protocol and the first patient is treated on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; the last annual report was filed on 17 Mar 2026)",
+   "certainty": "estimated",
+   "event": "Annual report and full-year 2026 results: cash, runway, progress of the OCEAN trials",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "The runway stays into 2030 and both OCEAN trials are half enrolled or close to it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "OCEAN-2 Phase 3 results in IPF cough: 24-hour cough after 12 weeks on the full dose",
+   "assetId": "haduvio-ipf-cough",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 82,
+   "winLooksLike": "Cough falls at least 30 points more than on placebo, the patient cough score clearly improves, and stopping for side effects stays near or below 15%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "LAKE Phase 2b full results in refractory chronic cough (three doses against placebo, six weeks)",
+   "assetId": "haduvio-refractory-chronic-cough",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A clear fall against placebo at 27 mg as well as 54 mg twice a day, with a small placebo response and better patient scores.",
+   "sourceUrl": "https://www.stocktitan.net/news/TRVI/trevi-therapeutics-announces-50-enrollment-achieved-in-the-phase-2b-htkyrx9iya04.html"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (guided; registry date June 2028)",
+   "certainty": "guided",
+   "event": "OCEAN-1 Phase 3 results in IPF cough: 24-hour cough after 24 weeks on the full dose, with safety to 52 weeks",
+   "assetId": "haduvio-ipf-cough",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 76,
+   "winLooksLike": "The effect at six months matches the effect at six weeks, with no new signal on breathing, dependence or falls. The odds shown are before OCEAN-2 is known; if that works they rise to about 88%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (guided)",
+   "certainty": "guided",
+   "event": "Phase 2 results in chronic cough of lung scarring other than IPF",
+   "assetId": "haduvio-non-ipf-ild-cough",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "An effect close to that in IPF at the 54 mg dose, and agreement that one Phase 3 is enough for a supplement.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "haduvio-ipf-cough",
+   "drug": "nalbuphine extended release",
+   "brand": "Haduvio (name conditionally accepted by the FDA)",
+   "codes": "NAL ER",
+   "indication": "Chronic cough in idiopathic pulmonary fibrosis (IPF)",
+   "modality": "small molecule, oral",
+   "target": "Kappa opioid receptor (agonist) and mu opioid receptor (antagonist)",
+   "mechanism": "A pill that acts on two opioid receptors: it switches on the kappa receptor and blocks the mu receptor, the one behind most opioid addiction and slowed breathing. Both receptors sit on the nerves that carry the cough reflex. Nalbuphine has long been given by injection for pain; that form is not a controlled drug.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials against placebo, 2 patients on drug to 1 on placebo, both at 54 mg twice a day after two weeks of building up the dose. OCEAN-1 (NCT07671911): 306 patients planned, 52 weeks, main measure at week 26, recruiting since 29 Jun 2026. OCEAN-2 (NCT07868419): 201 planned, 12 weeks at full dose, main measure at week 14, recruiting since 30 Sep 2026. OCEAN-2 was planned at about 130 patients in March; no reason for the rise was found. The company's 8-K of 9 Mar 2026 reports 'overall alignment' with the FDA after the end-of-Phase 2 meeting: two randomised, double-blind, placebo-controlled trials at 54 mg twice a day, one with 52 weeks of dosing and its main measure after 24 weeks, one with 12 weeks, both on the change in 24-hour cough count, and agreement on the remaining Phase 1 studies. It does not say how many patients must be followed for six months or a year, and it does not mention scheduling. That is the company's account; no FDA document was found. About 204 patients would be on the drug in OCEAN-1 and 134 in OCEAN-2.",
+   "designations": "None for cough was found. Management spoke on 10 Nov 2026 of fast track as something not yet held. No orphan designation for IPF cough was found. An older FDA Fast Track covers itch in prurigo nodularis only.",
+   "rights": "Worldwide rights, no partner. The formulation came from Penwest (now Keenova) in 2011: Trevi owes $0.3M when a Phase 3 trial first succeeds, $0.8M on US approval, a royalty on net sales until the later of patent expiry or ten years from first sale, then a low single-digit royalty, and a low-to-mid double-digit share of some sublicence income.",
+   "econType": "owned",
+   "netMarginPct": 56,
+   "econNote": "My estimate; the company has published no price or cost of goods. US (about 90% of sales) at 61%: 100 less 4 for making and shipping a pill, 5 for the Keenova royalty (mid-single-digit in the 2020 annual report; the latest gives no rate), 24 for selling and medical staff and 6 for overhead and later trials. The company plans 50 to 75 representatives. Elsewhere (about 10%) at 12%: a partner's royalty of about 20% less what Trevi owes Keenova. Weighted: 56%. The 10-K plans partners outside the US; on the November call (third-party transcript) management said it means to keep worldwide rights, which would bring more sales and more cost. The tracker uses 60% for Tyvaso in IPF. At 50%: $3.34 a share; at 65%: $4.07.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "Rebuilt at the second check, for about 2036. Patients: the tracker's United Therapeutics record counts about 100,000 US patients with IPF (that company's annual report) and Trevi counts about 140,000 (150,000 in its annual report); 120,000, halfway, is used. Two thirds have uncontrolled cough on Trevi's figure = 80,000. The next three shares are estimates: 60% of those are seen regularly by a lung specialist and can pass prior approval and a trial of cheaper drugs = 48,000; 45% of them start Haduvio = 21,600; and half of the starters stay on it = 10,800, entered as 11,000. That is 14% of those with uncontrolled cough and 9% of all patients. The draft had 64% staying on it and 16,000 patients on Trevi's 140,000. Half is what the data support: at the Phase 3 dose in CORAL 22 of the 43 patients assigned had their cough at least halved at week 6, 8 had no week 6 count and 6 stopped for side effects within six weeks; 37.2% had nausea, 25.6% vomiting, 20.9% constipation and 11.6% dizziness; in the itch trial PRISM 36.9% stopped treatment against 19.3% on placebo; and in two US claims sets for 2013 to 2019 only 9.2% and 29.1% of IPF patients took a drug that slows the disease, and 47% and 66% of those stopped it during follow-up. Median survival after diagnosis in Medicare was 3.8 years. The tracker's United Therapeutics record puts Tyvaso, which slows the disease, at 17.5% of 100,000 patients, about 17,500. Price: none is set. What payers pay for IPF medicines: from 2027 Medicare pays $6,350 a month for Ofev, about $76,000 a year, and new drugs list near $195,000 (Jascayd). What they pay for cough medicines: very little; no branded drug for chronic cough is sold in the US, and gefapixant was priced at JPY 203.20 in Japan, probably per tablet, which is about $1,000 a year at two a day and 150 yen to the dollar (not confirmed: PDF only, read in a search summary; my arithmetic). The company tested $75,000 to $125,000 a year with payers (press account). The draft's $70,000 net is kept: a list price of $100,000, the middle of that range, less 30%, because most patients are on Medicare, where the maker pays up to a fifth of the cost above the yearly cap by law (my knowledge, not from a source read here). It is close to what Medicare will pay for the drug that slows the disease, which is high for a drug that treats a symptom; it is kept because no drug is approved for this cough, the seller sets the price of a drug with no rival, and my own figure, from what drugs for the symptoms of other serious diseases cost (my knowledge), is about $65,000, within a tenth. US: 11,000 x $70,000 = $770M. Elsewhere $80M, a partner's sales at much lower prices, about the draft's share of the total; no patient count outside the US was found. Total $850M. On 100,000 US patients (9,000 on the drug): $3.19 a share; on Trevi's 140,000 (12,600): $3.99; with the draft's 16,000: $4.76. At the ends of the tested range and the same discount ($52,500 and $87,500 net): $3.02 and $4.25 a share. The company's own figure for US IPF cough is $2,000M to $4,000M (secondary summary).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6,
+   "loeYear": 2037.5,
+   "loeBasis": "Mid-2037, a weighted date set at the second check; the draft used July 2039 in full. One US patent protects this use: 11,660,296, granted on 30 May 2023, with an expected end on 23 Jul 2039 (Google Patents). Its only independent claim, read for this check, covers treating IPF cough by giving nalbuphine by mouth in an effective amount; the claims that hang on it add doses, the building up of the dose, the slow-release form and the size of the fall in cough. It covers the use, not the molecule, which is old; no composition patent exists, and the licensed formulation patents end between 2026 and 2029. It is not listed with the FDA, because nothing is approved yet; a patent on an approved use can be listed, and the company said in March 2023 that it expects to list it. While IPF cough is the only approved use a copy cannot leave it off its label, so a generic maker would have to defeat the patent. That is common: in court cases that ran to a judgment, branded makers have won about a third of those on patents other than the molecule's (my knowledge, not from a source read here), and a claim this broad, on a class of drug long used against cough, invites a challenge once sales are large. No challenge was found, and none was searched for in court records. Other protection: about three years after approval for an old drug in a new form (to about 2033; my inference), or seven with an orphan designation, which it does not have; no extension of the patent, because the molecule was first approved long ago (my reading); a patent on dosing in liver damage (US 12,274,696, to January 2041) that is too narrow to count; and applications still pending, which could run to 2045. I give the patent even odds of keeping copies out to July 2039 and otherwise take copies from about mid-2035 (a challenge once sales are large, a stay of 30 months, a ruling and an appeal); halfway is mid-2037. With the patent holding to July 2039 on all three lines: $4.70 a share; copies from mid-2035: $2.44; only the three years after approval (2033): $1.06; to 2045: $6.52. Medicare could set a price about nine years after approval (my reading), about 2039, after this date, so it does not matter here.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 82,
+   "posApprovalPct": 63,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up, 8 points: the Phase 3 dose has already beaten placebo on the same measure in a blinded trial of 165 patients (36.5 points better, p<0.0001), with more effect at higher doses; a crossover trial of 42 patients agreed; patients' own scores moved at this dose; the company reports overall alignment with the FDA on a plan with this measure and these trial lengths (8-K of 9 Mar 2026; its own account); and it puts the power of both trials above 95% (secondary). The draft added 14 points. Most drugs that reach Phase 3 have a good Phase 2 behind them, so only what is better than usual is counted here; and morphine's result in IPF cough is weak support, because morphine switches on the mu receptor, which this drug blocks (my knowledge). Down, 5 points: the controlled data stop at six weeks, while OCEAN-1 is read after 24 weeks on the full dose; GSK's camlipixant met its goal at week 12 and missed it at week 24, though in another disease and by another mechanism; at the Phase 3 dose 8 of 43 patients had no week 6 count and 6 (14.0%) stopped for side effects against 2 of 40 on placebo, more will be missing over 24 weeks, and missing patients count against a drug; an opioid-type drug taken for a year by frail patients needs clean data on breathing, falls and dependence, and at most about 204 patients will be on it for up to a year in OCEAN-1, where the usual standard for a long-term drug is 300 to 600 patients followed for six months (my knowledge; the 8-K is silent on this, and the earlier itch trials add patients); and the FDA twice refused gefapixant because the benefit was too small to matter. Result 63%: OCEAN-2 82%, then OCEAN-1 88%, then approval 87%. Scheduling is not in the odds. The injected form is not a controlled drug; the 10-K says the DEA could place the pill in Schedule IV or V; in the abuse study the two lower doses were liked less than an injected comparator and the highest was not. A schedule would not stop approval: it is in the launch date (up to three months) and, with the warnings an opioid-type label would carry, in the number of patients. No source read mentions a claim that the pill deters abuse. The money risk is in the spending and the raise, not here. At 55%: $3.29; at 70%: $3.94; at the draft's 68%: $3.85. A good OCEAN-2 would lift the odds to 77% and the value to $4.23.",
+   "keyTrial": "CORAL (NCT05964335), Phase 2b: 165 patients with IPF and chronic cough, 27, 54 or 108 mg twice a day or placebo for six weeks. Published in JAMA in 2026.",
+   "efficacy": "CORAL, change in 24-hour cough at week 6: -47.9% at 27 mg, -53.4% at 54 mg, -60.2% at 108 mg, against -16.9% on placebo; better than placebo by 30.9, 36.5 and 43.3 points (company p<0.01, <0.0001 and <0.0001). Cough at least halved in 60%, 63% and 65% against 19%, counted among patients with week 6 data (22 of 35 at 54 mg, though 43 were assigned). Cough score (0 to 10): -2.0 (not significant), -3.2 (p<0.01) and -3.0 (p<0.05) against -1.5. One placebo patient with an extreme rise was left out of the main analysis, which makes the result more cautious, not less. CANAL, a crossover trial in 42 patients: -76.1% against -25.3% on placebo (p<0.0001). Nothing controlled is longer than six weeks.",
+   "safety": "CORAL, side effects at 27, 54 and 108 mg against placebo: nausea 14.3%, 37.2% and 50.0% against 5.0%; vomiting 9.5%, 25.6% and 27.5% against none; constipation 11.9%, 20.9% and 27.5% against none; dizziness 9.5%, 11.6% and 35.0% against 5.0%. Stopped for side effects: none, 6 of 43 (14.0%) and 1 of 40 (2.5%) against 2 of 40 (5.0%), so no clear dose trend, on small numbers. Serious events: 1.6% on drug against 10.0%. In a study of abuse potential, doses of 81 and 162 mg were liked less than an injected comparator; 486 mg was not. The US drug agency (DEA) could still place it in Schedule IV or V. A breathing study in nine IPF patients is complete; its results were not found.",
+   "evidenceGaps": "Not found: results of the breathing study; the exact royalty rate; cost of goods; trial budgets; an orphan designation. Not opened: the management discussion, liquidity section and risk factors of the third-quarter 10-Q. The tested price range, the late-2029 launch and the size of the sales force rest on a press account. What the FDA asked for on long-term safety numbers and on scheduling is in no document read.",
+   "nextCatalyst": "OCEAN-2 results, guided for the second half of 2027.",
+   "competition": "No drug is approved for it. In use without approval: benzonatate, steroids, acid reducers, nerve-acting drugs and opioids. Low-dose slow-release morphine cut daytime cough 39.4% against placebo over 14 days in 44 patients (published in 2024); it is a cheap generic, but a controlled drug. Suplatast (Melius, ME-015): Phase 2, 40 patients, results not found. Boehringer's BI 1839100 was ended in September 2025. Drugs that slow the scarring (Ofev, pirfenidone, Jascayd and, if approved in April 2027, Tyvaso) are taken beside it; about half of patients on inhaled Tyvaso coughed in its trials, which could add to demand.",
+   "categoryName": "Chronic cough",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Low-dose morphine (generic, off label); suplatast (Melius; Phase 2); benzonatate and other off-label drugs",
+   "risks": [
+    "The effect fades between week 6 and week 26",
+    "More patients stop the drug than in the short trial",
+    "The FDA or DEA adds limits because it is an opioid-type drug",
+    "Payers insist on cheap morphine first, or refuse the price",
+    "A generic maker defeats the one use patent sooner than the mid-2037 the model counts on",
+    "One supplier makes the active ingredient, with no supply guarantee"
+   ],
+   "sources": [
+    {
+     "name": "Trevi Q3 2026 results release (8-K Exhibit 99.1; cash, runway, trial dates, patients)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+    },
+    {
+     "name": "Trevi Form 10-K for 2025 (trials, patents, licence, supply, scheduling)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/trvi-20251231.htm"
+    },
+    {
+     "name": "Oral Nalbuphine in Idiopathic Pulmonary Fibrosis-Associated Cough, JAMA (CORAL)",
+     "date": "2026",
+     "url": "https://doi.org/10.1001/jama.2025.26179"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07671911 (OCEAN-1)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07671911"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07868419 (OCEAN-2)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07868419"
+    },
+    {
+     "name": "Trevi 8-K: end-of-Phase 2 meeting on IPF cough",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526098676/trvi-20260309.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (third party, secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/trevi-therapeutics-trvi-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Yahoo Finance report on the May 2026 investor day (secondary; price tested, launch, sales force)",
+     "date": "2026.05.09",
+     "url": "https://finance.yahoo.com/sectors/healthcare/articles/trevi-therapeutics-maps-haduvio-chronic-090520737.html"
+    },
+    {
+     "name": "Quartr summary of the November 2026 corporate presentation (secondary; company sales estimates)",
+     "date": "2026.11.09",
+     "url": "https://quartr.com/events/trevi-therapeutics-inc-trvi-corporate-presentation_oSGUSC2N"
+    },
+    {
+     "name": "Trevi Form 10-K for 2025, Keenova licence note",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/R22.htm"
+    },
+    {
+     "name": "Trevi Form 10-K for 2020 (mid-single-digit royalty)",
+     "date": "2021.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563880/000156459021015506/trvi-10k_20201231.htm"
+    },
+    {
+     "name": "Google Patents: US 11,660,296 B2 (treatment of chronic cough, breathlessness and dyspnea)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US11660296B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,274,696 B2 (nalbuphine in liver impairment)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US12274696B2/en"
+    },
+    {
+     "name": "Trevi release: notice of allowance for the IPF cough patent (expected to be listable with the FDA, to 2039)",
+     "date": "2023.03.08",
+     "url": "https://www.prnewswire.com/news-releases/trevi-therapeutics-announces-notice-of-allowance-for-us-patent-application-covering-use-of-haduvio-nalbuphine-er-for-the-treatment-of-chronic-cough-in-idiopathic-pulmonary-fibrosis-301765376.html"
+    },
+    {
+     "name": "Trevi release: PRISM trial in prurigo nodularis (repost)",
+     "date": "2022.06.29",
+     "url": "https://www.biospace.com/trevi-therapeutics-reports-positive-results-from-the-ph2b-3-prism-trial-of-haduvio-in-the-treatment-of-prurigo-nodularis"
+    },
+    {
+     "name": "Morphine for treatment of cough in idiopathic pulmonary fibrosis (PACIFY COUGH), Lancet Respir Med (PubMed)",
+     "date": "2024",
+     "url": "https://doi.org/10.1016/S2213-2600(23)00432-0"
+    },
+    {
+     "name": "Real-world antifibrotic treatment patterns in idiopathic pulmonary fibrosis, Ther Adv Respir Dis (PubMed)",
+     "date": "2024",
+     "url": "https://doi.org/10.1177/17534666241280704"
+    },
+    {
+     "name": "Idiopathic pulmonary fibrosis in US Medicare beneficiaries, Lancet Respir Med (PubMed)",
+     "date": "2014",
+     "url": "https://doi.org/10.1016/S2213-2600(14)70101-8"
+    },
+    {
+     "name": "GSK release: camlipixant CALM-1 and CALM-2",
+     "date": "2026.07.17",
+     "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/"
+    },
+    {
+     "name": "Merck release: second FDA refusal of gefapixant",
+     "date": "2023.12.20",
+     "url": "https://www.merck.com/news/merck-provides-u-s-regulatory-update-on-gefapixant/"
+    },
+    {
+     "name": "Managed Healthcare Executive: Jascayd approval and list price (secondary)",
+     "date": "2025.10.09",
+     "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+    },
+    {
+     "name": "Manatt: Medicare prices for 2027, with Ofev (secondary)",
+     "date": "2025",
+     "url": "https://www.manatt.com/insights/newsletters/health-highlights/cms-obtains-meaningful-discounts-for-ipay-2027-selected-drugs"
+    }
+   ]
+  },
+  {
+   "id": "haduvio-non-ipf-ild-cough",
+   "drug": "nalbuphine extended release",
+   "brand": "Haduvio (name conditionally accepted by the FDA)",
+   "codes": "NAL ER",
+   "indication": "Chronic cough in scarring lung disease other than IPF (non-IPF ILD)",
+   "modality": "small molecule, oral",
+   "target": "Kappa opioid receptor (agonist) and mu opioid receptor (antagonist)",
+   "mechanism": "A pill that acts on two opioid receptors: it switches on the kappa receptor and blocks the mu receptor, the one behind most opioid addiction and slowed breathing. Both receptors sit on the nerves that carry the cough reflex. Nalbuphine has long been given by injection for pain; that form is not a controlled drug.",
+   "stage": "Phase 2",
+   "stageDetail": "A Phase 2 trial of about 120 patients, 27 mg and 54 mg twice a day against placebo for 12 weeks, is due to start in the first quarter of 2027 once the FDA has reviewed the protocol. No patient with this disease has been dosed in a trial of the drug found here. The trial is not itself meant to support approval; it has a line because it is close to starting, is funded, and its value is above 1% of the total. Management hopes for one Phase 3 and a supplement to the IPF approval; that Phase 3 is not funded.",
+   "designations": "None found.",
+   "rights": "Worldwide rights, no partner. The formulation came from Penwest (now Keenova) in 2011: Trevi owes $0.3M when a Phase 3 trial first succeeds, $0.8M on US approval, a royalty on net sales until the later of patent expiry or ten years from first sale, then a low single-digit royalty, and a low-to-mid double-digit share of some sublicence income.",
+   "econType": "owned",
+   "netMarginPct": 59,
+   "econNote": "My estimate: the US at 62%, a point above IPF because the same representatives call on the same doctors, and other countries at 14%: 59% on this mix of sales.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, for about 2038, cut at the second check with the IPF figure. The company counts about 228,000 US patients, 50% to 60% with uncontrolled cough = about 125,000. I take 6,000 on the drug, about 5% of those, against 14% in IPF (the draft had 8,000, or 6%, against 17%): the diseases are many, the doctors more scattered, some patients improve on immune treatment, and the launch comes 2.5 years later, with about five years of protection on the date used. At the IPF price of $70,000 net = $420M, plus $30M elsewhere = $450M. No patient is counted twice: this group leaves IPF out by definition. The company speaks of $2,000M to $4,000M (secondary).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2037.5,
+   "loeBasis": "Mid-2037, the date used for IPF: it is one pill, so a copy approved for any use would be dispensed for all. The granted patent to July 2039 claims IPF cough only and does not cover this use; the draft said it did. What could cover it: a notice of allowance of November 2026 on dosing in patients with liver damage in this use, to 2041, which the company expects to list with the FDA but which is narrow; applications still pending; and about three years after a supplement is approved (my inference). If a copy could be approved for this use alone before the IPF patent ends, it would undercut IPF as well.",
+   "remainingDevCostUSDm": 85,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up, 14 points: the cough comes from the same kind of scarring, and the drug has cut cough in three controlled trials, two in IPF and one in refractory cough. Down, 4 points: no patient with these diseases has been tested, the group is mixed, the Phase 2 has not started, and the plan was cut from a joint Phase 2/3 to a Phase 2 alone, so a Phase 3 must still follow. Result 35%, a little over half the IPF odds: approval here needs the IPF approval first (63%) and then a good Phase 2 and Phase 3 in this group (about 55% together). If the OCEAN trials fail, this line is worth little, so the two must not be read as separate chances. That the Phase 3 has no money yet is in the raise, not in the odds; the draft named it here, and the odds are unchanged. Next event: the Phase 2 results, 65%.",
+   "keyTrial": "Phase 2, about 120 patients, due to start in the first quarter of 2027; results guided for the first half of 2028.",
+   "efficacy": "None in this disease. See IPF.",
+   "safety": "See IPF.",
+   "evidenceGaps": "Not found: any data in this group, a protocol on the registry, the cost of a Phase 3. The outcome of the October 2026 FDA meeting is the company account only.",
+   "nextCatalyst": "Trial start, guided for the first quarter of 2027; results in the first half of 2028.",
+   "competition": "No drug is approved for this cough. Duloxetine is in a Phase 2 trial at the Mayo Clinic. Off-label drugs as in IPF.",
+   "categoryName": "Chronic cough",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Off-label drugs; duloxetine (Mayo Clinic; Phase 2)",
+   "risks": [
+    "The IPF trials fail and take this use with them",
+    "The effect differs between the many diseases in the group",
+    "No money for Phase 3 without a share sale"
+   ],
+   "sources": [
+    {
+     "name": "Trevi Q3 2026 results release (8-K Exhibit 99.1; cash, runway, trial dates, patients)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+    },
+    {
+     "name": "Trevi Q2 2026 results release (earlier runway statement)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526337974/trvi-ex99_1.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (third party, secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/trevi-therapeutics-trvi-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Trevi Form 10-K for 2025 (trials, patents, licence, supply, scheduling)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/trvi-20251231.htm"
+    },
+    {
+     "name": "Quartr summary of the November 2026 corporate presentation (secondary; company sales estimates)",
+     "date": "2026.11.09",
+     "url": "https://quartr.com/events/trevi-therapeutics-inc-trvi-corporate-presentation_oSGUSC2N"
+    },
+    {
+     "name": "Google Patents: US 11,660,296 B2 (treatment of chronic cough, breathlessness and dyspnea)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US11660296B2/en"
+    }
+   ]
+  },
+  {
+   "id": "haduvio-refractory-chronic-cough",
+   "drug": "nalbuphine extended release",
+   "brand": "Haduvio (name conditionally accepted by the FDA)",
+   "codes": "NAL ER",
+   "indication": "Refractory chronic cough (no cause found or not helped by treating the cause)",
+   "modality": "small molecule, oral",
+   "target": "Kappa opioid receptor (agonist) and mu opioid receptor (antagonist)",
+   "mechanism": "A pill that acts on two opioid receptors: it switches on the kappa receptor and blocks the mu receptor, the one behind most opioid addiction and slowed breathing. Both receptors sit on the nerves that carry the cough reflex. Nalbuphine has long been given by injection for pain; that form is not a controlled drug.",
+   "stage": "Phase 2",
+   "stageDetail": "LAKE (NCT07671924), Phase 2b in Canada and the UK: about 100 patients on 27 mg once a day, 27 mg twice a day, 54 mg twice a day or placebo, measured at week 6. Half were enrolled by 2 Dec 2026. A blinded check of the sample size is due early in the first quarter of 2027; it can also signal futility, and it is not a readout. A Phase 3 would follow; it is not funded. The trial is not meant to support approval; it has a line because the market talks of this use as part of the value, and it takes more than 1% off the total.",
+   "designations": "None found.",
+   "rights": "Worldwide rights, no partner. The formulation came from Penwest (now Keenova) in 2011: Trevi owes $0.3M when a Phase 3 trial first succeeds, $0.8M on US approval, a royalty on net sales until the later of patent expiry or ten years from first sale, then a low single-digit royalty, and a low-to-mid double-digit share of some sublicence income.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate: 53% in the US, below IPF because the patients are spread over lung, allergy and throat clinics and need a larger sales force; other countries at 12%. Weighted: 50%.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, for about 2038. One pill cannot carry two prices: the IPF and refractory cough doses overlap, so a low price here would become the price in IPF. I therefore keep the IPF price ($70,000 net) and let payers limit the drug to the worst cases: 6,000 US patients, under 1% of the 650,000 to 1 million the company calls treatment-resistant. That is $420M, plus $30M elsewhere = $450M. A mass market at a few thousand dollars a year is not modelled: it would have to replace the lung-disease price, not add to it. The rivals that block the P2X3 receptor take nothing from this figure: the FDA refused gefapixant twice and GSK stopped camlipixant in this use, so none is on its way to the US market; what their failures say about the bar is in the odds. No patient is counted twice: these are people with no scarring lung disease behind the cough. On these inputs the line is worth less than the Phase 3 it needs, so it lowers the value; without the line and its trials the value is $3.84 a share. The company speaks of $2,000M to $10,000M (secondary) and says it wants to protect the price in the other uses.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2037.5,
+   "loeBasis": "Mid-2037, as for the other two lines: a copy approved for any use would be dispensed for all. No granted patent on this use was found. The patent to July 2039 claims IPF cough only, and an international application on refractory chronic cough (first filed in July 2024, published in January 2026) is pending; it would run to about 2045 if granted. Management gives 2039 for each use (third-party transcript); for this use that rests on applications, not on a granted claim read here.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up, 5 points: in RIVER, a blinded crossover trial of 66 patients, 24-hour cough fell 57 points more than on placebo (p<0.0001). Down, 10 points: that trial went up to 108 mg twice a day, twice LAKE's top dose; this is a graveyard, with gefapixant refused twice by the FDA, camlipixant stopped after a missed Phase 3 and taplucainium reported to have failed on a large placebo response; and patients are otherwise fairly healthy, so nausea and an opioid-type drug weigh more with them and with the FDA. Result 20%. That the Phase 3 has no money yet is in the raise, not in the odds; the draft named it here, and the odds are unchanged. Next event that counts: the full LAKE results, 60%.",
+   "keyTrial": "RIVER (NCT05962151), Phase 2a, crossover, 66 patients, the dose rising to 108 mg twice a day over 21 days.",
+   "efficacy": "RIVER: 24-hour cough -67% against -10% on placebo (57 points better, p<0.0001); at least a 30% fall in 84% against 29%.",
+   "safety": "RIVER: no serious events on treatment. The most common side effects are those seen in IPF; rates in this trial were not in the sources read.",
+   "evidenceGaps": "Not found: a Phase 3 plan or budget, a price for this use, the result of the check due in early 2027.",
+   "nextCatalyst": "Blinded sample-size check, early in the first quarter of 2027; full results in the second half of 2027.",
+   "competition": "No drug is approved in the US. Gefapixant (Merck) is approved in Europe, the UK, Japan and Switzerland; the FDA refused it a second time in December 2023. Camlipixant (GSK): stopped in this use on 17 Jul 2026 after 50 mg met its goal in one Phase 3 and missed in the other. Taplucainium (Nocion): Phase 2b reported failed in October 2026 (press report only). Small trials of other drugs are open, so management's remark that no active rival programmes remain is not quite right.",
+   "categoryName": "Chronic cough",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Gefapixant (Merck; not approved in the US); camlipixant (GSK; stopped); taplucainium (Nocion; reported failed)",
+   "risks": [
+    "The placebo response hides the effect, as it did for rivals",
+    "Lower doses than in the first trial do not work",
+    "A low price here pulls down the price in lung disease",
+    "Side effects outweigh the benefit in people who are otherwise well"
+   ],
+   "sources": [
+    {
+     "name": "Trevi release: LAKE half enrolled (read as a repost)",
+     "date": "2026.12.02",
+     "url": "https://www.stocktitan.net/news/TRVI/trevi-therapeutics-announces-50-enrollment-achieved-in-the-phase-2b-htkyrx9iya04.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07671924 (LAKE)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07671924"
+    },
+    {
+     "name": "Trevi Q3 2026 results release (8-K Exhibit 99.1; cash, runway, trial dates, patients)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (third party, secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/trevi-therapeutics-trvi-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Trevi Form 10-K for 2025 (trials, patents, licence, supply, scheduling)",
+     "date": "2026.03.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/trvi-20251231.htm"
+    },
+    {
+     "name": "GSK release: camlipixant CALM-1 and CALM-2",
+     "date": "2026.07.17",
+     "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/"
+    },
+    {
+     "name": "Investing.com report: taplucainium trial missed (secondary)",
+     "date": "2026.10.07",
+     "url": "https://ca.investing.com/news/stock-market-news/bmo-reiterates-trevi-therapeutics-stock-rating-after-rival-study-fails-93CH-4870140"
+    },
+    {
+     "name": "Merck release: second FDA refusal of gefapixant",
+     "date": "2023.12.20",
+     "url": "https://www.merck.com/news/merck-provides-u-s-regulatory-update-on-gefapixant/"
+    },
+    {
+     "name": "Quartr summary of the November 2026 corporate presentation (secondary; company sales estimates)",
+     "date": "2026.11.09",
+     "url": "https://quartr.com/events/trevi-therapeutics-inc-trvi-corporate-presentation_oSGUSC2N"
+    },
+    {
+     "name": "Google Patents: US 11,660,296 B2 (treatment of chronic cough, breathlessness and dyspnea)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US11660296B2/en"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Trevi Q3 2026 results release (8-K Exhibit 99.1; cash, runway, trial dates, patients)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001563880/000119312526453670/trvi-ex99_1.htm"
+  },
+  {
+   "name": "Trevi Q3 2026 Form 10-Q (balance sheet, cover share count)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526453674/trvi-20260930.htm"
+  },
+  {
+   "name": "Trevi Q3 2026 Form 10-Q, equity note (warrants, options, share sales)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526453674/R14.htm"
+  },
+  {
+   "name": "Trevi Q3 2026 Form 10-Q, cost by programme",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526453674/R17.htm"
+  },
+  {
+   "name": "Trevi Q3 2026 Form 10-Q, related parties (Par Health)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526453674/R19.htm"
+  },
+  {
+   "name": "Trevi Q3 2026 Form 10-Q, cash flow",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526453674/R6.htm"
+  },
+  {
+   "name": "Trevi Q2 2026 results release (earlier runway statement)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526337974/trvi-ex99_1.htm"
+  },
+  {
+   "name": "Trevi Form 10-K for 2025 (trials, patents, licence, supply, scheduling)",
+   "date": "2026.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/trvi-20251231.htm"
+  },
+  {
+   "name": "Trevi Form 10-K for 2025, Keenova licence note",
+   "date": "2026.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/R22.htm"
+  },
+  {
+   "name": "Trevi Form 10-K for 2025, tax note",
+   "date": "2026.03.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/R19.htm"
+  },
+  {
+   "name": "Trevi Form 10-K for 2020 (mid-single-digit royalty)",
+   "date": "2021.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000156459021015506/trvi-10k_20201231.htm"
+  },
+  {
+   "name": "Trevi 8-K: end-of-Phase 2 meeting on IPF cough",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526098676/trvi-20260309.htm"
+  },
+  {
+   "name": "Trevi 8-K: April 2026 share sale",
+   "date": "2026.04.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526160355/d587027d8k.htm"
+  },
+  {
+   "name": "Oral Nalbuphine in Idiopathic Pulmonary Fibrosis-Associated Cough, JAMA (CORAL)",
+   "date": "2026",
+   "url": "https://doi.org/10.1001/jama.2025.26179"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07671911 (OCEAN-1)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07671911"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07868419 (OCEAN-2)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07868419"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07671924 (LAKE)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07671924"
+  },
+  {
+   "name": "Trevi release: LAKE half enrolled (read as a repost)",
+   "date": "2026.12.02",
+   "url": "https://www.stocktitan.net/news/TRVI/trevi-therapeutics-announces-50-enrollment-achieved-in-the-phase-2b-htkyrx9iya04.html"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript (third party, secondary)",
+   "date": "2026.11.10",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/trevi-therapeutics-trvi-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Yahoo Finance report on the May 2026 investor day (secondary; price tested, launch, sales force)",
+   "date": "2026.05.09",
+   "url": "https://finance.yahoo.com/sectors/healthcare/articles/trevi-therapeutics-maps-haduvio-chronic-090520737.html"
+  },
+  {
+   "name": "Quartr summary of the November 2026 corporate presentation (secondary; company sales estimates)",
+   "date": "2026.11.09",
+   "url": "https://quartr.com/events/trevi-therapeutics-inc-trvi-corporate-presentation_oSGUSC2N"
+  },
+  {
+   "name": "GSK release: camlipixant CALM-1 and CALM-2",
+   "date": "2026.07.17",
+   "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/"
+  },
+  {
+   "name": "Investing.com report: taplucainium trial missed (secondary)",
+   "date": "2026.10.07",
+   "url": "https://ca.investing.com/news/stock-market-news/bmo-reiterates-trevi-therapeutics-stock-rating-after-rival-study-fails-93CH-4870140"
+  },
+  {
+   "name": "Merck release: second FDA refusal of gefapixant",
+   "date": "2023.12.20",
+   "url": "https://www.merck.com/news/merck-provides-u-s-regulatory-update-on-gefapixant/"
+  },
+  {
+   "name": "Morphine for treatment of cough in idiopathic pulmonary fibrosis (PACIFY COUGH), Lancet Respir Med (PubMed)",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/S2213-2600(23)00432-0"
+  },
+  {
+   "name": "Real-world antifibrotic treatment patterns in idiopathic pulmonary fibrosis, Ther Adv Respir Dis (PubMed)",
+   "date": "2024",
+   "url": "https://doi.org/10.1177/17534666241280704"
+  },
+  {
+   "name": "Idiopathic pulmonary fibrosis in US Medicare beneficiaries, Lancet Respir Med (PubMed)",
+   "date": "2014",
+   "url": "https://doi.org/10.1016/S2213-2600(14)70101-8"
+  },
+  {
+   "name": "Google Patents: US 11,660,296 B2 (treatment of chronic cough, breathlessness and dyspnea)",
+   "date": "2026.12.25",
+   "url": "https://patents.google.com/patent/US11660296B2/en"
+  },
+  {
+   "name": "Google Patents: US 12,274,696 B2 (nalbuphine in liver impairment)",
+   "date": "2026.12.25",
+   "url": "https://patents.google.com/patent/US12274696B2/en"
+  },
+  {
+   "name": "Trevi release: notice of allowance for the IPF cough patent (expected to be listable with the FDA, to 2039)",
+   "date": "2023.03.08",
+   "url": "https://www.prnewswire.com/news-releases/trevi-therapeutics-announces-notice-of-allowance-for-us-patent-application-covering-use-of-haduvio-nalbuphine-er-for-the-treatment-of-chronic-cough-in-idiopathic-pulmonary-fibrosis-301765376.html"
+  },
+  {
+   "name": "Managed Healthcare Executive: Jascayd approval and list price (secondary)",
+   "date": "2025.10.09",
+   "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "name": "Manatt: Medicare prices for 2027, with Ofev (secondary)",
+   "date": "2025",
+   "url": "https://www.manatt.com/insights/newsletters/health-highlights/cms-obtains-meaningful-discounts-for-ipay-2027-selected-drugs"
+  },
+  {
+   "name": "Trevi release: PRISM trial in prurigo nodularis (repost)",
+   "date": "2022.06.29",
+   "url": "https://www.biospace.com/trevi-therapeutics-reports-positive-results-from-the-ph2b-3-prism-trial-of-haduvio-in-the-treatment-of-prurigo-nodularis"
+  },
+  {
+   "name": "Schedule 13G/A of the largest holder",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563880/000031506626003014/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "StockAnalysis: analyst forecasts (secondary)",
+   "date": "2026.12.25",
+   "url": "https://stockanalysis.com/stocks/trvi/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for TRVI (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/TRVI?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC filing index for Trevi, CIK 1563880",
+   "date": "2026.12.25",
+   "url": "https://data.sec.gov/submissions/CIK0001563880.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a source check that opened the main figures again; its corrections are taken in. The writer also opened the trial registry, PubMed, two patent records, the November call transcript and a report on the investor day. A second check followed the same day; what it changed is in the last paragraph. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $15.02, the 24 Dec 2026 close): IPF cough $332.7M, other lung scarring $15.4M, refractory cough -$35.1M, plus cash $299.4M = equity $612.5M; $3.64 per diluted share (-76%). After costs $2.77 (-82%; spending with a present value of $220.8M, and the $315M raise counted as 86.6M new shares at $3.64, the model value, because the price is above it). Stress test $2.39 (-84%); stress test after costs $1.49 (-90%). What the market pays for. The diluted shares are worth $2,530M; less cash the drug is priced at $2,231M, against $313.1M in the model. A holder also pays for the spending the model leaves out ($220.8M), so the drug has to be worth about $2,452M to support the price. In IPF cough alone, with the other two uses as modelled, the price needs peak sales of about $4,400M at 63% odds (about 62,000 US patients at $70,000), $3,600M at the 77% a good OCEAN-2 would support, and $2,800M with approval certain (about 39,000 patients). After costs it needs $4,800M. Sensitivities (value per share, then after costs). IPF cough certain $5.23 and $4.27; failed, with its development still spent, $0.91 and $0.48; all three failed $0.67 and $0.33; every approval certain $6.38 and $5.36. Net price at the low end of the tested range ($52,500 net of $75,000) $3.02 and $2.21 for IPF alone and $2.88 and $2.08 on all three lines; at the high end ($87,500 net of $125,000) $4.25 and $3.34 and $4.40 and $3.48. IPF share of patients halved $2.27 and $1.56; doubled $6.36 and $5.35; 9,000 US patients, on the 100,000 the tracker's United Therapeutics record counts, $3.19 and $2.36; 12,600, on Trevi's 140,000, $3.99 and $3.10; the first draft's 16,000 $4.76 and $3.82. Exclusivity: the patent holding to July 2039 on all three lines $4.70 and $3.76; copies from mid-2035 $2.44 and $1.70; three years earlier than used (mid-2034) $1.84 and $1.19 on all lines, $2.28 and $1.56 on IPF alone; to January 2041 $5.28 and $4.32. Other uses worth nothing (and not developed, raise unchanged) $3.75 and $2.88; refractory cough alone left out $3.84 and $2.96; other uses certain $4.78 and $3.84. IPF odds 55% $3.29 and $2.45, 70% $3.94 and $3.05, the first draft's 68% $3.85 and $2.97. IPF margin 50% $3.34 and $2.50, 65% $4.07 and $3.17. Peak reached in five years, not six $3.94 and $3.05. Launch in late 2029 $3.88 and $2.99; all three launches a year later (spending to 2033, raise $355M) $2.84 and $1.99. IPF development half as much again $3.26 and $2.43. Discount rate 10.5% (the commercial-stage rate) $4.00 and $3.08; 13.5% $3.32 and $2.51. Yearly spending 20% higher (raise $375M) $2.66 after costs, 20% lower (raise $255M) $2.90; without stock pay $2.98; no raise $2.32. At the low end of the company's own US figures for all three uses ($2,000M each) $9.30 and $8.21; at the middle ($3,000M, $3,000M and $6,000M) $15.02 and $13.86. If OCEAN-2 succeeds $4.23 on today's date. Cash alone is $1.78 a share. What drives the result: IPF peak sales (patients times net price), the years of protection between a 2030 launch and mid-2037, and the odds. Even certain approval gives $5.23, so the gap to the price is a view of the market, not of the trials. The model's IPF sales are $133M in 2031 and $320M in 2032; the sales consensus in the first-pass row is $1,285M in 2032, for all uses, which needs a far faster launch than used here. Timing. The company gives no launch date in a filing. A press account of the May investor day has an application about six months after OCEAN-1 and a US launch possible in late 2029. The registry puts OCEAN-1's main completion in June 2028 and its end in July 2028, the last weeks of the guided window, so an application would go in about the end of 2028. A new form of an old drug has a ten-month review (my reading), which leads to about October 2029, and the DEA may then need up to about three months to decide on scheduling. The start of 2030 is used. The other two uses follow as supplements, about mid-2032, after a Phase 3 each that has not been planned in detail or funded. Development cost, my estimates because the company gives none; outside costs only. IPF $150M: OCEAN-1 about $60M (306 patients), OCEAN-2 about $25M (201), less a little already spent, trial supply and scale-up $30M, an extension and small safety studies $20M, filing and Keenova's $1.1M of milestones $15M. Other lung scarring $85M: Phase 2 $25M, one Phase 3 $50M, filing $10M. Refractory cough $150M: the rest of LAKE $15M, one Phase 3 with long-term safety $125M, filing $10M. Check: overhead of about $44M a year in cash plus $190M for what the company says it has funded, spread to early 2030, comes close to its cash with interest, which fits 'into 2030'. How double counting was avoided: a patient has one lung disease or none, so the three groups do not overlap; one price is used for all three; the Keenova royalty is only in the margins and its milestones only in the IPF development; staff costs are only in the yearly spending; the pre-funded warrants are only in the share count, and their $17,000 of exercise money is ignored; the April share sale is in the cash and the count once. The three lines do share one risk: if Haduvio fails in IPF for safety, all three go. The sum is still right on average, but the spread of outcomes is wider than three separate drugs would give. Each line that counts sales carries its own trials once, in its development cost; the yearly spending holds no trial cost; and the raise counts that development only as cash to be found, not as a second charge on the value. Shares in 2026 (daily closes, secondary source): $11.89 on 2 Jan; a low of $9.99 on 23 Jan; $11.70 on 9 Mar (down 12%), the day the FDA alignment on two trials was announced; about $13 to $14 at the April share sale at $13.00; a high of $19.50 on 7 Jul (up 9%; no reason found); $19.07 on 17 Jul (up 10%), when GSK stopped camlipixant, and $16.77 the next trading day (down 12%); $12.11 on 15 Oct; $15.31 on 9 Nov (up 7%), the day of the third-quarter results; $15.98 on 2 Dec (up 6%), when LAKE passed half enrolment; $15.02 on 24 Dec. Differences from the tracker. First-pass row (25 Nov to 7 Dec 2026, one unchecked pass): IPF peak $1,000M at 60% odds, a 60% margin, launch in 2029 and exclusivity to 2040; other lung scarring $500M and a third line $400M, each at 20%. With those lines this record would give $6.29 and $5.28 on the full share count, and $7.43 on the row's 142.5M shares, which leave out the pre-funded warrants, the options and the other warrants. The row calls its third line itch; it is refractory chronic cough, and what is due in January 2027 is a sample-size check, not a readout. Its 100,000 to 150,000 IPF patients 'with severe cough' is the whole IPF population; about 93,000 have uncontrolled cough on the company's figures. Its quarterly cash use of $17M was $19.7M in the third quarter. Lung fibrosis comparison and United Therapeutics record: they use 100,000 to 150,000 and 100,000 US patients with IPF; Trevi says 140,000 (150,000 in its annual report), and since the second check this record uses 120,000, halfway. On 100,000 the same shares of patients would give 9,000 on the drug and $3.19 a share. That record has about 17,500 patients on Tyvaso, which slows the disease; this one has 11,000 on a drug for the cough. The price here ($70,000 net) is far below that record's $170,000 for Tyvaso, which treats the disease itself. No record or comparison in the tracker names Trevi or its cough rivals. Not settled: the exact Keenova royalty and whether it falls when the licensed patents end in 2029; whether the drug will be scheduled; how firm the IPF use patent is (no challenge was found, and none was searched for in court records) and whether patents will be granted on the two smaller uses; why OCEAN-2 grew from about 130 to 201 patients; the 10-K's 2042 for a liver-damage patent, which Google Patents gives as January 2041. Not confirmed from a primary source: the tested prices, the late-2029 launch, the company's peak sales, what the November runway leaves out, the failure of taplucainium, analyst targets and daily prices. SEC filings were read through a page tool that returns extracts, so wording should be checked before it is quoted. People are referred to by role. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the engine's code, the company's 8-K of 9 Mar 2026, the cost note of the third-quarter 10-Q, the claims of US patent 11,660,296 and the PubMed abstracts of the two studies of US claims). Three inputs of the IPF line changed, and the other two lines with them. Odds 68% to 63%: the draft added 14 points for the Phase 2 result, but most drugs in Phase 3 have a good Phase 2 behind them; 8 points are added and 5 taken off, for six weeks of data against a measure at 24 weeks, the patients without a week 6 count and the stops at the Phase 3 dose, and a year's safety that at most about 204 patients will supply. Peak sales $1,250M to $850M: 11,000 US patients, not 16,000, because half of those who start are taken to stay on the drug, not 64% (in CORAL 22 of 43 at the Phase 3 dose had their cough at least halved, 8 had no week 6 count and 6 stopped for side effects), and because 120,000 US patients are counted, halfway between the tracker's United Therapeutics record (100,000) and Trevi's figure (140,000). The net price of $70,000 is kept. Other lung scarring follows, $600M to $450M. Exclusivity July 2039 to mid-2037 on all three lines: the one granted patent claims IPF cough only, it protects a use of an old molecule, and it is given even odds of keeping copies out to its end; the draft's statement that every planned use is covered was wrong. Model value per share: $6.93 to $6.53 (odds), to $4.70 (peak sales), to $3.64 (exclusivity). Value after costs $5.90 to $2.77; stress test $3.77 to $2.39; stress test after costs $2.87 to $1.49. Kept: cash and debt; the share count (the pre-funded warrants are now counted in full, 1,148 more shares, which leaves 168.46M); the launch at the start of 2030; the margins; the development costs, which sit once in each line; the yearly spending of $57M to 2032.0, rebuilt from the cost note; and the $315M raise, the shortfall of a cash schedule that holds all three lines' development. The reasons for the odds of the two smaller lines no longer name their unfunded Phase 3 trials, which belong in the raise; those odds stay at 35% and 20%. The read stays 'Not cheap on closer look'. Not confirmed from a primary source: what the FDA asked for on long-term safety numbers and on scheduling (the 8-K is silent, and no FDA document was found); a listing of the patent with the FDA, since nothing is approved; any granted patent on the two smaller uses; the tested prices; the number of US patients; the share of court cases won on patents of this kind, which is from memory.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: the price is 4.1 times the model value of $3.64 a share. The shares rose from $9.99 in January to $19.50 in July 2026, as the Phase 3 trials started, and have since given back part of that. At $15.02 the market pays about $2,231M for Haduvio, against $313.1M here. The market appears to assume that the trials work and that several times more patients take the drug, or pay more for it, than this record does.",
+  "marketFears": [
+   "The effect fades over six months",
+   "Side effects make patients stop",
+   "The refractory cough check in early 2027 points to futility",
+   "Payers will not pay a rare-disease price for a cough drug"
+  ],
+  "closesGap": [
+   {
+    "event": "OCEAN-2 Phase 3 results in IPF cough (guided H2 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "OCEAN-1 Phase 3 results in IPF cough (guided H1 2028)",
+    "date": "2028-06-30"
+   },
+   {
+    "event": "A US price and first payer decisions (my estimate: early 2030)",
+    "date": "2030-06-30"
+   }
+  ],
+  "trapRisks": [
+   "One molecule carries everything: if Haduvio fails in all three uses the model value is $0.67 a share, and $0.33 after costs.",
+   "Approval certain in IPF gives $5.23, still 65% below the price.",
+   "The protection rests on one use patent, on IPF cough, to July 2039. The model counts on mid-2037; with copies from mid-2035 the value is $2.44.",
+   "The date of the cash runway has held only because less is now funded.",
+   "Low-dose morphine is cheap and has its own controlled trial."
+  ],
+  "financing": "Cash $299.4M, no debt. The company says this lasts into 2030, without launch costs or a Phase 3 in the two smaller uses. On this record's schedule, which includes both, it lasts to about early 2029, and about $315M more is needed by the start of 2032. A $200.0M at-the-market programme is open. The model counts the new shares at its own value, 86.6M of them; at today's price it would take 21.0M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $3.64 a share against $15.02 (-76%). After $57M a year of other spending and a $315M raise it is $2.77 (-82%); the stress test gives $2.39 (-84%), and $1.49 with the costs as well. The evidence that Haduvio reduces cough in IPF is good, but the price needs about $2,800M a year of IPF sales even if approval were certain, against $850M here."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Haduvio, nalbuphine extended release, cough in IPF",
+  "reason": "A blinded Phase 2 trial supports it and Trevi keeps worldwide rights, but there are three clear weaknesses: one old molecule carries the company; one use patent, on IPF cough alone, protects it, and patents of that kind are often defeated; and no controlled result is longer than six weeks. A launch at about 2030 would leave about seven and a half years of protection on the date the model counts on (mid-2037), and under ten if the patent holds to July 2039. Two good Phase 3 trials would be the case for a higher grade.",
+  "exclusivityThrough": "mid-2037 as a single date; July 2039 if the one use patent holds (even odds)",
+  "threats": [
+   "A challenge to the one use patent",
+   "Cheap low-dose morphine",
+   "Limits on an opioid-type drug from the FDA or DEA"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 57,
+  "annualBasis": "From the Q3 2026 accounts, times four. Pay without stock $3.442M, other running costs $2.181M and stock pay $3.366M a quarter = $36.0M a year; these cover all overhead and the company's own research staff. Clinical work not tied to a trial $1.523M a quarter = $6.1M. The trial costs ($6.870M in IPF, $2.787M in refractory cough, $0.546M of small studies) and trial supply ($3.755M) are left to the drug lines. Added, my estimate: about $75M to prepare the launch and hire a sales force of 50 to 75 before the start of 2030, spread over 5.1 years = $15M a year. Total $57M. Stock pay of $13.5M a year is in it; without it the value after costs is $2.98. Not credited: interest on the cash ($3.0M in the quarter). Selling after launch is left to the drug's margin, which is light for a first launch.",
+  "untilYear": 2032.0,
+  "untilBasis": "Haduvio in IPF cough, the line with the most value, is modelled to launch at the start of 2030 (2030.0), and the tracker charges these costs to two years after that: 2032.0, 5.1 years from the valuation date.",
+  "raiseUSDm": 315,
+  "raiseBasis": "From 30 Sep 2026 to 2032.0 is 5.25 years. Yearly spending in cash $43.5M ($57M less $13.5M of stock pay) x 5.25 = about $228M, plus $385M of development not weighted by odds ($150M, $85M and $150M) = about $613M, against $299.4M of cash: short by about $315M. Each line that counts sales carries its trials once, in its own development cost, and the same amounts are the cash to be found here. The two smaller uses' Phase 3 trials are in it although the company has not funded them, because the model counts their value; a few months of their cost would fall after 2032.0. With only what the company says it has funded ($190M of development) the raise would be about $120M; with the two later Phase 3 trials counted at the engine's chance that they are run (80% and 61%), about $250M. On an even spread the cash lasts about 2.3 years. Not credited: interest, and product profit in the first two years on sale. The new shares are counted at $3.64, the model value, because the price is above it: 86.6M of them. At the share price it would take 21.0M.",
+  "_checkNote": "Checked at the second check of 25 Dec 2026; no figure changed. The yearly figure was rebuilt from the cost note of the third-quarter 10-Q, opened again for this check: its eight cost lines less interest come to the reported net loss of $21.452M. Pay, other running costs and stock pay are $36.0M a year, clinical work tied to no trial (general research, regulatory, medical affairs and quality staff, by the note) $6.1M, and launch preparation $75M over 5.1 years: $57M. Trial costs and trial supply stay in the drug lines, and selling after launch in the drug's margin. The end year follows the tracker's rule: the launch of the lead drug, IPF cough at 2030.0, plus two years. The raise was rebuilt on the cash schedule from the balance sheet of 30 Sep 2026: $43.5M a year in cash for 5.25 years plus $385M of development in full, less $299.4M, is $314M, entered as $315M. Each line that counts sales carries its trials once, in its own development cost; the raise holds the same amounts as cash to be found, the two unfunded Phase 3 trials included ($50M and $125M, with $20M of filing costs), and nothing is charged both in a line and in the yearly spending. Counted only at the engine's chance that they are run, those two trials would lower the raise to about $250M; that is not used, as in most of the tracker's records. Interest and first-year profit are not credited. The engine charges the yearly spending from 25 Nov 2026, so the 56 days from the balance sheet to that date are in the raise but are taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "haduvio-ipf-cough",
+  "drug": "Haduvio (nalbuphine extended release)",
+  "indication": "Chronic cough in idiopathic pulmonary fibrosis",
+  "evidence": "A blinded, placebo-controlled Phase 2b in 165 patients: 24-hour cough 36.5 points lower than placebo at the Phase 3 dose (p<0.0001), more at a higher dose, with better patient scores. A 42-patient crossover trial agreed. All of it is six weeks or shorter.",
+  "vsStandard": "No drug is approved. Low-dose morphine cut daytime cough 39.4% against placebo over 14 days; the trials cannot be ranked against each other. Morphine is far cheaper but is a controlled drug.",
+  "mechanism": "Opioid drugs are long known to quiet the cough reflex, and morphine has a controlled trial in this disease. Those drugs switch on the mu receptor, which this one blocks (my knowledge, not from a source read here); the case that the kappa receptor does the work rests on three controlled trials of this drug, two in IPF and one in refractory cough. No drug with this pair of actions is approved for cough, so the grade's test of a mechanism proven by an approved drug is met only loosely; the grade is kept because two controlled trials in IPF itself agree.",
+  "path": "OCEAN-2 in the second half of 2027 and OCEAN-1 in the first half of 2028, one application after both, launch about the start of 2030 (my estimate).",
+  "risk": "The effect or the tolerability may not hold for six to twelve months.",
+  "provesIt": {
+   "event": "OCEAN-1 results at week 26 (guided H1 2028)",
+   "date": "2028-06-30"
+  }
+ }
+}

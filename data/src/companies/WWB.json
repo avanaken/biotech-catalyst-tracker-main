@@ -1,0 +1,524 @@
+{
+ "ticker": "WWB",
+ "name": "Windward Bio Group AG",
+ "exchange": "Nasdaq",
+ "hq": "Basel, Switzerland",
+ "website": "https://windwardbio.com",
+ "status": "independent",
+ "statusNote": "Independent. The SEC filing list to 26 Dec 2026 shows no merger, tender offer or strategic review; only ownership forms follow the 6-K of 16 Nov 2026. News searches on 26 Dec found no pending takeover. Listed on Nasdaq in November 2026 at $17.00. The listed security is an ordinary (common) share of a Swiss company, nominal value CHF 0.015, not a depositary share. As a foreign private issuer it need not file quarterly reports. Sales by 82% of the shares then outstanding were restricted for 180 days, to about 11 May 2027. The two licensors of WIN378 are owed an undisclosed share of a takeover price.",
+ "profile": "clinical_stage",
+ "oneLiner": "Windward Bio develops WIN378, an antibody against TSLP meant to be injected twice a year, licensed from two Chinese companies: a pivotal asthma trial began in September 2026 and a Phase 2 trial in COPD in June 2026, with pivotal asthma results due in the first half of 2029.",
+ "whyOnList": "Added on request on 26 Dec 2026. At $27.96 the diluted shares are worth $1,789M. Take off $409.8M of cash, with no debt, and the market pays $1,379M for the drugs. The model gives WIN378 -$26.7M in asthma and -$80.0M in COPD after trial costs: at these odds the trials and licence payments cost more than the sales are worth, so the shares come to $4.74 (-83%), below the $6.40 a share of cash. After other spending with a present value of $330M and a $570M share sale the value is $2.94 (-89%). The model does not agree with the price: it needs asthma sales of about $4,350M a year, 5.1 times the figure used and about 33% of the world market for asthma antibodies on the basis used for Upstream and Generate.",
+ "therapeuticAreas": [
+  "Respiratory",
+  "Immunology"
+ ],
+ "market": {
+  "price": 27.96,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1705.3,
+  "sharesBasicM": 60.99,
+  "sharesDilutedM": 63.99,
+  "sharesNote": "Basic 60.99M: 59,582,865 common shares at 16 Nov 2026 plus 1,408,485 pre-funded warrants held by Sanofi, which cost nothing to exercise and are counted as shares. Common shares alone are worth $1,666M. Diluted 63.99M: add 1,553,040 options at about $0.02 (that average is quoted for the first 1,296,368), 513,082 stock units, and 0.937M for the 2,390,010 options granted at the IPO, by the treasury-stock method at $27.96 against $17.00. The count includes 4,527,355 restricted shares that can be bought back if service ends. Not counted: 6,300,000 shares reserved under the 2026 plan (the IPO options come out of these) and 630,000 for employee purchases. The 3-for-2 reverse split of 6 Nov 2026 is in every figure.",
+  "cashUSDm": 409.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "An estimate built from two published figures. Cash and marketable securities were about $181.8M at 30 Sep 2026 (company figure, preliminary and unaudited). The two share sales that closed on 16 Nov 2026 then brought in $228.0M net: $179.7M from 11,838,234 shares at $17.00, the extra-share option included, and $48.2M from Sanofi (the prospectus total, rounded). $181.8M + $228.0M = $409.8M. Some listing costs may have been paid by 30 Sep, which would make this slightly low. Spending since 30 Sep is not deducted, as in every record. The last full balance sheet, 30 Jun 2026, had $207.3M. The May 2026 round is often given as $165M: only $110.0M came in, and the other $55.0M was waived on 30 Oct 2026.",
+  "debtUSDm": 0,
+  "debtNote": "None: the prospectus says there are no outstanding borrowings. Total liabilities were $25.0M at 30 Jun 2026; the size of the leases was not found. Payments that depend on success, to Kelun-Biotech and Harbour BioMed and to Qyuns, are not debt: those for WIN378 are in the drug lines.",
+  "quarterlyOpexUSDm": 22.3,
+  "runwayGuidance": "12 Nov 2026 (prospectus): with the proceeds, cash lasts \"into the first half of 2029\", the same half-year as the pivotal asthma results. The company expects to need more money to finish even its planned uses of the proceeds.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 60,
+  "analystRatingSummary": "Ticker Nerd (secondary source, read 26 Dec 2026, figures as at 24 Dec): four analysts, all rating the shares a buy, with a median target of $60 and a range of $48 to $62. Piper Sandler and TD Cowen began coverage on 8 Dec 2026, 25 days after the listing. A search summary of other market-data pages, which refused the reader, gives three targets of $48, $60 and $62, an average of $56.67. The brokers' own notes were not seen. No published sales forecast was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No partner owes the company anything. Swiss tax losses of $40.2M at 31 Dec 2025 expire after ten years and the company sees a high risk that they go unused; they are not valued. The company pays no tax today; the model taxes profits at 21%, and the lower Swiss rate that might apply was not established. WIN027, in healthy volunteers, carries no value here, while its cost is in the yearly spending.",
+ "thesis": {
+  "bull": [
+   "The target is proven. Tezspire, which blocks the same signal, cut asthma attacks by 56% in its main trial and sold $538M in the US in Q3 2026, up 43%.",
+   "WIN378 has something its twice-yearly TSLP rival GB-0895 lacks: a lung function result from a placebo-controlled Phase 2, up to 267 mL better than placebo at week 24 after one dose (an interim look, at the best dose).",
+   "No treatment-related serious events were reported, reactions at the injection site were below 1%, and 2.2% of patients made antibodies against the drug.",
+   "$409.8M of cash and no debt, guided to last into the first half of 2029.",
+   "Sanofi, which owns a rival drug on the same pathway, bought $50.0M of shares and warrants at the IPO price. The contract read gives it no rights to the drugs."
+  ],
+  "bear": [
+   "No asthma attack result exists, and that is what the pivotal trial measures. More than a third of the headline lung gain is a fall in the placebo group (from a search extract).",
+   "The one test found of a drug on this pathway given twice a year, verekitug, cut attacks by 49% and 39% at its two twice-yearly doses, below the 56% of its quarterly arm.",
+   "By registry dates three twice-yearly TSLP programmes finish between October 2028 and May 2029; one of the others is GSK's. Exdensur, the only approved twice-yearly asthma antibody, sold just GBP 56M in its first nine months of 2026.",
+   "No US patent on the antibody is granted, by the extracts read, and the family ends in 2040. Twelve years of US exclusivity after approval is the firmest protection.",
+   "The cash ends as the results arrive. The model expects about $570M more to be raised.",
+   "Two licensors take royalties, milestones and an undisclosed share of any takeover price."
+  ],
+  "keyDebate": "Is twice-yearly dosing enough to win a large part of a crowded market? The model takes 55% odds and $850M of peak asthma sales. The price needs about $4,350M, or about $2,400M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "March or April 2027 (my estimate: a foreign issuer's annual report is due by 30 April; no date announced)",
+   "certainty": "estimated",
+   "event": "First annual report: audited cash, patents, cost by trial",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Year-end cash of about $380M or more and the runway still into 2029.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "date": "2027-05-11",
+   "windowEnd": "2027-05-11",
+   "dateLabel": "About 11 May 2027 (180 days from 12 Nov 2026)",
+   "certainty": "estimated",
+   "event": "Selling restrictions end on about 47.7M shares, most of those outstanding",
+   "assetId": "",
+   "type": "Share supply",
+   "importance": "medium",
+   "winLooksLike": "Little selling, or an orderly sale by early holders.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "POLARIS-1 Phase 2 part: week 24 results in all 147 patients with asthma",
+   "assetId": "win378-severe-asthma",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "The lung function gain holds in all patients with the placebo group flat, results are given by dose, and there is a first count of attacks.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "POLARIS-2, the second pivotal asthma trial, starts to recruit",
+   "assetId": "win378-severe-asthma",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "A registry entry with about 600 patients, the doses named, and a primary completion by early 2029.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "WIN027 (TSLP and IL-13) full Phase 1 results in healthy volunteers; Phase 2 trials in COPD and atopic dermatitis to start recruiting",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A half-life near the 84 days of the November cut, few antibodies against the drug, and support for dosing every three months or less often.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "date": "2027-12-17",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided); 17 December 2027 on the registry, so a slip is possible",
+   "certainty": "guided",
+   "event": "SIRIUS Phase 2 results: WIN378 in about 105 people with COPD",
+   "assetId": "win378-copd",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Clearly better lung function than placebo and a dose for Phase 3. The trial does not list attacks as an endpoint.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07646587"
+  },
+  {
+   "date": "2029-04-15",
+   "windowEnd": "2029-06-30",
+   "dateLabel": "First half of 2029 (guided)",
+   "certainty": "guided",
+   "event": "POLARIS-1 and POLARIS-2 pivotal results: asthma attacks over a year against placebo",
+   "assetId": "win378-severe-asthma",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 63,
+   "winLooksLike": "Both trials cut attacks by about half or more, close to Tezspire, including in patients with low eosinophils.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "win378-severe-asthma",
+   "drug": "WIN378",
+   "brand": "none yet",
+   "codes": "WIN378; HBM9378; SKB378",
+   "indication": "Severe asthma with attacks despite inhaled treatment",
+   "modality": "antibody",
+   "target": "TSLP",
+   "mechanism": "A fully human antibody that blocks TSLP, an alarm signal from the lining of the airways that sets off inflammation. Changes to its tail lengthen its stay in the blood (half-life up to 75 days by the company's model), so that two injections a year may be enough. Tezspire blocks the same signal with an injection every four weeks.",
+   "stage": "Phase 3",
+   "stageDetail": "POLARIS-1 (NCT07120503) holds both parts: a Phase 2 with 147 patients and a pivotal part that started in September 2026, about 600 more patients on one of two twice-yearly doses or placebo, measuring asthma attacks. The registry still labels the record Phase 2 and gives 1 Oct 2028 for the last main measurement. POLARIS-2, a second pivotal trial of about 600, is to recruit from the first half of 2027 and was not on the registry on 26 Dec 2026. The sizes were read in search extracts. The two Phase 3 doses have not been disclosed.",
+   "designations": "None found.",
+   "rights": "Licensed from Kelun-Biotech and Harbour BioMed (agreement of 31 Dec 2024): the world outside Greater China and 15 other Asian countries. Paid: $40.0M upfront, half in shares, and $10.0M of milestones. Still owed if reached: up to $320.0M of development milestones, up to $600M of sales milestones per product, and royalties from low single digits to low double digits with, as the prospectus words it, a spread of not more than 5 percentage points. The licensors also get a share of any partnering income and of the first payment in a takeover of Windward. Both percentages are blacked out, so what a buyer would leave for shareholders cannot be worked out. Late payment can return the drug to them.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate; no price, cost of goods or selling plan is public. US sales (about 82% of the total) at 50% and other countries (18%) at 30% through a partner give about 46%, the base that the tracker's Upstream record uses. Less about 8 points for royalties (my reading of low single to low double digits) and about 3 for sales milestones (about half of the $600M over the life of the drug; the triggers are blacked out) = 35%. Generate's drug carries 42% and Upstream's 41%, with smaller royalties. No partner is assumed in the US. At 30% on this line: $3.93 a share; at 42%: $5.86. With every licence term at the top of what the filings give (royalties of 12%, my reading of the top of low double digits; all $600M of sales milestones, about 6 points at these asthma sales; and all $320.0M of development milestones charged in full, $240M to asthma and $80M to COPD) the margin is 28% in asthma and 31% in COPD and the value $1.53 a share.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "My estimate for about 2037, for the countries Windward holds. US: class sales of about $10.0B a year, held flat after 2032, and about 370,000 patients on a biologic, both as in the Upstream record. Share 7% = $700M, or about 23,333 patient-years at $30,000 net. That is about half of Tezspire's list price of about $59,600 a year (secondary source; the net price is not public). Other countries: about $150M, roughly 5% of about $2.9B in Europe, Japan and the rest, with the excluded Asian countries taken out (my estimate). Total $850M. For the share: twice-yearly dosing, a proven target with a broad label, and controlled lung function data. Against it: it arrives about 2031 behind Tezspire and Exdensur and level with two other twice-yearly TSLP antibodies, GB-0895 and GSK's felcorekibart. Felcorekibart's two Phase 3 asthma trials (514 and 370 patients, recruiting on the registry on 26 Dec 2026) end in February and May 2029. GSK has a large respiratory sales force; Windward has never sold a drug, and the margin used assumes it sells alone in the US. The share assumes that the long-acting TSLP drugs together take a little under 30% of the class and WIN378 about a quarter of that (my estimates). The second check cut it from the draft's 9% and $1,100M, which amounted to an equal third beside GSK. Exdensur's GBP 56M in nine months shows that dosing twice a year does not by itself win patients fast. Side by side, as a share of a world market of about $13.3B (the basis of the Generate record; the US part is the $10.0B above): Generate's GB-0895 $1,200M (9%), WIN378 $850M (6%), Upstream's verekitug, dosed every 12 weeks, $450M (3%). The three add to about 19%, before felcorekibart. The Generate record does not name felcorekibart, so its 9% was set without those trials; on this record's reasoning it would be about 7% too. Tezspire is given $3,400M in US asthma and polyps for 2030 in the Amgen record, where its exclusivity ends in 2034, so part of that share is open by the peak year used here. Windward puts severe asthma biologics at about $14B in 2025, above the base used here. At the draft's $1,100M: $6.39 a share. At half: $1.92 a share; at twice: $10.36.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.25,
+   "yearsToPeak": 6,
+   "loeYear": 2043.25,
+   "loeBasis": "Twelve years of US exclusivity for a new biologic from approval, set by law: 2031.25 + 12 = 2043.25. Patents do not go further with any certainty. By search extracts of the filings, not confirmed at source, the antibody family has one pending US application, is granted only in Japan and Russia, and ends in 2040; a formulation family, also pending, would run to 2044. The prospectus itself says only that exclusivity rests on pending applications and expected extensions. Outside the US protection may be shorter. Medicare price negotiation would apply about 13 years after approval, after exclusivity ends, so it is not modelled. If protection ended in 2040: $3.67 a share. Launch: both trials report in the first half of 2029 (guided). I take mid-2029, a filing in early 2030 once the injector work is in, and a twelve-month review, so approval about March 2031. Upstream is entered at 2031.5 and Generate at 2031.0. A year later (with exclusivity and spending moved too): $4.47.",
+   "remainingDevCostUSDm": 495,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 63,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up 10: the target is proven by Tezspire in the same patients on the same endpoint (6), and WIN378 has a placebo-controlled Phase 2 result on lung function and two inflammation markers (4). Down 15: pivotal trials in this class are judged on attacks, and none has been reported for WIN378; the look was an interim one with p=0.033 at the best dose, and 93 mL of the 267 mL came from the placebo group falling (8). Twice-yearly dosing on this pathway has had one test on attacks, in Phase 2: verekitug cut them by 49% (100 mg) and 39% (400 mg) every 24 weeks, both significant, against 56% for its quarterly arm; it binds the receptor and leaves the blood sooner (3). Two trials must succeed, the second has not started, and the doses are not public (2). Manufacturing is moving from China to the US and the injector has to be bridged (2). Result 55%. The second check kept it. The trial did begin on an interim look, but the pathway and the endpoint are proven, WIN378's two markers stayed down for 24 weeks after one dose, verekitug's 24-week arms cut attacks in a trial of 478 patients, and each pivotal trial has about 200 patients an arm. Generate's drug has 50% in the tracker, from a base of 55: its Phase 1 in 96 patients with asthma lowered the same markers for six months, but it has no lung function or attack result. A lung function gain does predict fewer attacks in part: Tezspire's was 130 mL beside a 56% cut. Next decisive event: both pivotal results in the first half of 2029, 63%, which leaves about 87% for approval after that. The need for money is in the spending, not here. At 60%: $5.25 a share; at 50%, Generate's figure: $4.22; at 40%: $3.20.",
+   "keyTrial": "POLARIS-1 pivotal part and POLARIS-2: about 600 patients each, two doses of WIN378 given twice a year against placebo, 1:1:1; primary endpoint the yearly rate of asthma attacks. POLARIS-1 requires at least two attacks in the prior year. The company plans to file on both trials.",
+   "efficacy": "Interim look at the first 98 of 147 patients, week 24 after one dose, prospectus figures: lung function (FEV1 before a bronchodilator) up to 267 mL better than placebo at the best dose (p=0.033), made of a gain of up to 174 mL on the drug and a fall of 93 mL on placebo. The September release gave 256 mL; no reason for the change was found. The fall on placebo fits the arithmetic but was read only in a search extract. FeNO, a marker of airway inflammation, fell up to 24 ppb (43%, p=0.006) and blood eosinophils up to 200 cells per microlitre (51%, p<0.0001), from a reprint of the partner's release. All are \"up to\" figures, not pooled ones. No asthma attack result has been given. For comparison, not head to head: Tezspire gained 130 mL over placebo at week 52 and cut attacks from 2.10 to 0.93 a year.",
+   "safety": "Prospectus: no treatment-related serious events, withdrawals or discontinuations; reactions at the injection site below 1%; antibodies against the drug in 2.2%. Four unrelated serious events, two on the drug and two on placebo, by a search extract.",
+   "evidenceGaps": "No attack rates, confidence intervals, symptom scores or full results by dose. By a search extract only 17 patients took each of the two lower doses (150 and 300 mg) and 56 took 600 mg. No FDA minutes or designation were found. The Business section of the prospectus could not be read in full, so patents, trial sizes and arms rest on extracts. The registry lists safety and drug levels as the first endpoints of the Phase 2 part and lung function as secondary.",
+   "nextCatalyst": "Week 24 results in all Phase 2 patients, first half of 2027 (guided); pivotal results in the first half of 2029.",
+   "competition": "Tezspire (Amgen and AstraZeneca, every four weeks) is the marketed drug of the class. Exdensur (GSK, IL-5, every six months) was approved in December 2025. In Phase 3 for asthma: GB-0895 (Generate, TSLP, every six months; two trials of 786, ending December 2028 and January 2029) and felcorekibart (GSK, TSLP, every six months; trials of 514 and 370, ending February and May 2029). Verekitug (Upstream, every 12 weeks) plans Phase 3 for early 2027. Sanofi's lunsekimig hits TSLP and IL-13. Dupixent, Nucala, Fasenra and Xolair are established.",
+   "categoryName": "Severe asthma",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tezspire (tezepelumab), Exdensur (depemokimab), GB-0895, felcorekibart, verekitug, lunsekimig, Dupixent (dupilumab), Nucala (mepolizumab).",
+   "risks": [
+    "Better lung function does not turn into fewer attacks when the drug is given twice a year",
+    "GSK or Generate reaches the market at the same time or first",
+    "No US patent on the antibody is granted",
+    "The pivotal results arrive as the cash runs out",
+    "The move of manufacturing from China to the US causes a delay or a new comparison study"
+   ],
+   "sources": [
+    {
+     "name": "Windward Bio final prospectus (424B4)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+    },
+    {
+     "name": "Windward Bio Form F-1/A (partly read through search extracts)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653df1a.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07120503 (POLARIS-1, asthma)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07120503"
+    },
+    {
+     "name": "Partner release on the interim Phase 2 result (VIR reprint; secondary)",
+     "date": "2026.09.10",
+     "url": "https://vir.com.vn/kelun-biotech-partner-reports-positive-asthma-phase-2-trial-results-160395.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05790694 (Phase 1, China)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT05790694"
+    },
+    {
+     "name": "Licence with Kelun-Biotech and Harbour BioMed (exhibit 10.1, redacted)",
+     "date": "2026.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526430315/d111653dex101.htm"
+    },
+    {
+     "name": "Amgen third-quarter 2026 results (Tezspire)",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "NAVIGATOR trial of tezepelumab, N Engl J Med 2021",
+     "date": "2021.05.13",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33979488/"
+    },
+    {
+     "name": "GSK third-quarter 2026 results (Exdensur, Nucala; repost)",
+     "date": "2026.10.28",
+     "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+    },
+    {
+     "name": "GoodRx: list prices of asthma biologics (secondary, search extract)",
+     "date": "2026.06.30",
+     "url": "https://www.goodrx.com/conditions/asthma/biologics-for-asthma-cost"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07780643 (felcorekibart, PERSIST ASTHMA-1)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07780643"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07782996 (felcorekibart, PERSIST ASTHMA-2)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07782996"
+    }
+   ]
+  },
+  {
+   "id": "win378-copd",
+   "drug": "WIN378",
+   "brand": "none yet",
+   "codes": "WIN378; HBM9378; SKB378",
+   "indication": "COPD with raised eosinophils and attacks despite triple inhaled treatment",
+   "modality": "antibody",
+   "target": "TSLP",
+   "mechanism": "A fully human antibody that blocks TSLP, an alarm signal from the lining of the airways that sets off inflammation. Changes to its tail lengthen its stay in the blood (half-life up to 75 days by the company's model), so that two injections a year may be enough. Tezspire blocks the same signal with an injection every four weeks.",
+   "stage": "Phase 2",
+   "stageDetail": "SIRIUS (NCT07646587): two doses against placebo over 24 weeks in about 105 former smokers in the US and Argentina, recruiting since June 2026; the first patients were dosed by 9 Jun 2026. Results are guided for the second half of 2027. Two Phase 3 trials of about 660 patients each would follow (search extract); no date is set and the uses of the IPO money do not include them.",
+   "designations": "None found.",
+   "rights": "Licensed from Kelun-Biotech and Harbour BioMed (agreement of 31 Dec 2024): the world outside Greater China and 15 other Asian countries. Paid: $40.0M upfront, half in shares, and $10.0M of milestones. Still owed if reached: up to $320.0M of development milestones, up to $600M of sales milestones per product, and royalties from low single digits to low double digits with, as the prospectus words it, a spread of not more than 5 percentage points. The licensors also get a share of any partnering income and of the first payment in a takeover of Windward. Both percentages are blacked out, so what a buyer would leave for shareholders cannot be worked out. Late payment can return the drug to them.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "The same 35% as in asthma, where the arithmetic is given. More of these patients are on Medicare, which argues for less. A partner is likely for trials of this size and would take part of both cost and profit, with the licensors taking a share.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate for about 2040. US: the Upstream record's pool, about 2.3 million patients with raised eosinophils of whom 11% (about 253,000) are on a biologic by the late 2030s, at about $27,000 net, or about $6.8B. Share 6% = $410M, about 15,178 patients; other countries about $90M. Upstream's drug is given 4% and $300M; Generate's record has $800M in this disease. Six per cent, because dosing twice a year suits people who are often on many medicines, but Dupixent and Nucala are approved already and Tezspire, felcorekibart and lunsekimig are in Phase 3. No patient is counted in both lines. At zero sales with no trial cost (raise $415M): $5.99 a share, more than with the line, because the model charges the trials at better odds than those of approval.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 6,
+   "loeYear": 2043.25,
+   "loeBasis": "The same clock as asthma: a second use gets no new twelve-year term, so protection ends 12 years after the first approval. Launch (my estimate): SIRIUS at the end of 2027, FDA talks in 2028, two trials from late 2028 with a year of treatment, results in about 2032 and approval about the start of 2034. Upstream, whose larger Phase 2b reports first, is entered at 2033.5.",
+   "remainingDevCostUSDm": 320,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 14,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Down 11: Tezspire's Phase 2a trial in COPD missed (17% fewer attacks, not significant), though it did better at high eosinophils (3); SIRIUS is small and does not list attacks as an endpoint, so Phase 3 would start without knowing whether attacks fall (5); no Phase 3 is dated and its need for FDA agreement and dose choice is open (3). Result 14%, beside 15% for Upstream's drug, whose 481-patient trial does measure attacks. Next decisive event: SIRIUS, 50%.",
+   "keyTrial": "SIRIUS (NCT07646587): about 105 patients, two doses or placebo for 24 weeks; first endpoints are safety and drug levels, with lung function, FeNO and eosinophils secondary. Primary completion 17 Dec 2027.",
+   "efficacy": "None in COPD yet.",
+   "safety": "No COPD data; see the asthma line.",
+   "evidenceGaps": "No results. SIRIUS cannot show an effect on attacks. No plan, budget or partner for Phase 3.",
+   "nextCatalyst": "SIRIUS results, second half of 2027 (guided).",
+   "competition": "Dupixent and Nucala are approved in COPD. In Phase 3: Tezspire (two trials of 990, ending March 2029), felcorekibart (two of 624, ending July 2029) and lunsekimig (two of 942, ending November 2029). AstraZeneca's tozorakimab has an FDA decision expected in the first quarter of 2027.",
+   "categoryName": "COPD",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Dupixent (dupilumab), Nucala (mepolizumab), Tezspire (Phase 3), felcorekibart (Phase 3), lunsekimig (Phase 3), tozorakimab (filed).",
+   "risks": [
+    "TSLP blocking does not cut COPD attacks enough",
+    "The two Phase 3 trials are not funded",
+    "Several rivals reach the market years earlier"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07646587 (SIRIUS, COPD)",
+     "date": "2026.12.26",
+     "url": "https://clinicaltrials.gov/study/NCT07646587"
+    },
+    {
+     "name": "Windward release: first COPD patients dosed (BioSpace copy; secondary)",
+     "date": "2026.06.09",
+     "url": "https://www.biospace.com/press-releases/windward-bio-doses-first-patients-in-phase-2-sirius-copd-study-of-ultra-long-acting-anti-tslp-antibody-win378"
+    },
+    {
+     "name": "Windward Bio final prospectus (424B4)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+    },
+    {
+     "name": "Windward Bio Form F-1/A (partly read through search extracts)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653df1a.htm"
+    },
+    {
+     "name": "Fierce Pharma on the COURSE trial of Tezspire in COPD (secondary, search extract)",
+     "date": "2026.12.26",
+     "url": "https://www.fiercepharma.com/pharma/amgen-astrazeneca-trial-demonstrates-tezspires-effectiveness-copd"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Windward Bio final prospectus (424B4)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "name": "Windward Bio Form 6-K: closing of the IPO and Sanofi placement",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526463922/d166930d6k.htm"
+  },
+  {
+   "name": "Windward Bio Form F-1/A (partly read through search extracts)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653df1a.htm"
+  },
+  {
+   "name": "Windward Bio Form F-1 (partly read through search extracts)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526430315/d111653df1.htm"
+  },
+  {
+   "name": "Licence with Kelun-Biotech and Harbour BioMed (exhibit 10.1, redacted)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526430315/d111653dex101.htm"
+  },
+  {
+   "name": "Licence with Qyuns for WIN027 (exhibit 10.2, redacted)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526430315/d111653dex102.htm"
+  },
+  {
+   "name": "Form of pre-funded warrant (exhibit 4.2)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653dex42.htm"
+  },
+  {
+   "name": "Sanofi share purchase agreement (exhibit 10.7)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653dex107.htm"
+  },
+  {
+   "name": "Schedule 13D of a fund holder (share count at 16 Nov 2026)",
+   "date": "2026.12.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856879/000185687926000004/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "SEC filing list for Windward Bio, CIK 0002145089",
+   "date": "2026.12.26",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002145089"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07120503 (POLARIS-1, asthma)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07120503"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07646587 (SIRIUS, COPD)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07646587"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05790694 (Phase 1, China)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT05790694"
+  },
+  {
+   "name": "Partner release on the interim Phase 2 result (VIR reprint; secondary)",
+   "date": "2026.09.10",
+   "url": "https://vir.com.vn/kelun-biotech-partner-reports-positive-asthma-phase-2-trial-results-160395.html"
+  },
+  {
+   "name": "Windward release: first COPD patients dosed (BioSpace copy; secondary)",
+   "date": "2026.06.09",
+   "url": "https://www.biospace.com/press-releases/windward-bio-doses-first-patients-in-phase-2-sirius-copd-study-of-ultra-long-acting-anti-tslp-antibody-win378"
+  },
+  {
+   "name": "Amgen third-quarter 2026 results (Tezspire)",
+   "date": "2026.11.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "NAVIGATOR trial of tezepelumab, N Engl J Med 2021",
+   "date": "2021.05.13",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33979488/"
+  },
+  {
+   "name": "GSK third-quarter 2026 results (Exdensur, Nucala; repost)",
+   "date": "2026.10.28",
+   "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+  },
+  {
+   "name": "Fierce Pharma on the COURSE trial of Tezspire in COPD (secondary, search extract)",
+   "date": "2026.12.26",
+   "url": "https://www.fiercepharma.com/pharma/amgen-astrazeneca-trial-demonstrates-tezspires-effectiveness-copd"
+  },
+  {
+   "name": "HCPLive: lunsekimig misses in atopic dermatitis (secondary, search extract)",
+   "date": "2026.04.08",
+   "url": "https://www.hcplive.com/view/lunsekimig-meets-end-points-in-asthma-and-crswnp-misses-in-atopic-dermatitis"
+  },
+  {
+   "name": "GoodRx: list prices of asthma biologics (secondary, search extract)",
+   "date": "2026.06.30",
+   "url": "https://www.goodrx.com/conditions/asthma/biologics-for-asthma-cost"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07780643 (felcorekibart, PERSIST ASTHMA-1)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07780643"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07782996 (felcorekibart, PERSIST ASTHMA-2)",
+   "date": "2026.12.26",
+   "url": "https://clinicaltrials.gov/study/NCT07782996"
+  },
+  {
+   "name": "Ticker Nerd: analyst ratings and targets for WWB (secondary)",
+   "date": "2026.12.24",
+   "url": "https://tickernerd.com/stock/wwb-forecast/"
+  }
+ ],
+ "researchNotes": "Researched on request on 26 Dec 2026 from two fact files and a source check made that day. sec.gov pages were read through a page tool that cuts the prospectus off early in its Business section, so patents, trial arms and sizes, the placebo figures and the WIN027 result dates rest on search extracts and are marked so. The company's own data release exists only as a PDF and was not opened.\n\nSecond check, 26 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, ClinicalTrials.gov, the SEC filing list and a news search). One input changed, and the raise with it. Asthma peak sales fell from $1,100M to $850M: 7% of the US class in place of 9%, and $150M abroad in place of $200M. The draft's share put WIN378 level with GB-0895 in the Generate record, and so gave a company that has never sold a drug an equal third beside GSK, whose felcorekibart is in two Phase 3 asthma trials that end in February and May 2029 (registry, read 26 Dec 2026). The draft's own text called the tracker generous to this class. The raise, rebuilt on the same cash schedule, rose from $555M to $570M, because the first sales now bring about $39M, not $51M. With those changes: model value $6.39 to $4.74 a share; value after costs $4.20 to $2.94; stress test $4.00 to $3.17; stress test after costs $2.43 to $1.78. Kept, each rebuilt: cash (the company's figure for 30 Sep 2026 plus the net proceeds of the two share sales closed on 16 Nov 2026), no debt, the share count, the asthma odds of 55% (the reasons are beside the input, with the value at 50% and 40%), the margin, the launch and exclusivity years, both development costs, the COPD line, the yearly spending and its end year. The $52M of own trial staff is probably not counted twice: the company's planned uses ($302.5M to $322.5M) leave about $97M of its cash for about 2.5 years, about $39M a year, which is what overhead in cash (about $19M) and research staff (about $20M) cost on this record's figures, so its trial budgets do not seem to hold the staff. Corrected in the text: GB-0895 does have marker results in patients (the draft said it had none); verekitug's two 24-week arms were both significant; analyst targets exist. Added: the value with every licence term at the top of the filed ranges, the value at Generate's 50% odds, and the raise on the stricter convention. News: no company filing or release after 17 Nov 2026 was found (SEC filing list and web searches, 26 Dec 2026); four brokers began coverage on 8 Dec 2026 with targets of $48 to $62 (a market-data page; secondary). Not confirmed at a primary source: the patent families and their end years, the Phase 2 arm sizes and doses, the fall of 93 mL on placebo, the WIN027 result dates, the royalty rates, milestone triggers and the licensors' share of a takeover price (all blacked out in the filing), Tezspire's list price and Exdensur's sales (secondary pages), and the analyst targets.\n\nModel check (engine run on these inputs; valuation date 2026.9, discount rate 12%, tax 21%, price $27.96): asthma -$26.7M ($267.9M if approval were certain; present value of profits $654.8M, of development $386.9M), COPD -$80.0M, plus cash $409.8M = equity $303.1M; $4.74 (-83%) per diluted share. After costs $2.94 (-89%): spending with a present value of $330.5M, and $570M raised as 120.4M new shares at $4.74, the model value, because the price is above it. Stress test $3.17 (-89%); stress test after costs $1.78 (-94%).\n\nWhat the market pays for. The diluted shares are worth $1,789M; less $409.8M of cash that is $1,379M for the drugs. The model finds -$106.7M in the two lines together, and the spending outside them costs another $330M. With both approvals certain the drugs are worth $296M and the shares $11.03. The price therefore assumes sales far above those used here, value in WIN027, or a takeover. A buyer would also have to pay the two licensors an undisclosed share.\n\nSensitivities (value per share, then after costs): asthma peak sales halved $1.92 and $1.01, doubled $10.36 and $7.59; asthma peak sales at the draft's $1,100M, with its raise of $555M, $6.39 and $4.20; asthma odds 60%, the plain base rate, $5.25 and $3.33; 50% $4.22 and $2.56; 40% $3.20 and $1.84; launch a year later, with exclusivity and spending moved and $630M raised, $4.47 and $2.69; COPD at zero with no trial cost and $415M raised $5.99 and $3.51; every approval certain $11.03 and $8.17; margin on both lines 30% $3.86 and $2.30, 42% $5.97 and $3.90; every licence term at the top of the filed ranges (margin 28% and 31%, development $640M and $365M) $1.53 before costs; discount rate 10.5% (also the commercial-stage rate) $5.57 and $3.50, 13.5% $4.08 and $2.52; yearly spending 20% higher (raise $665M) $2.80 after costs, 20% lower (raise $475M) $3.13. The raise sold at half the share price ($13.98) instead of the model value: $5.18 after costs; at the share price: $6.43. With the COPD trials counted in full and no profit from first sales, as most of the tracker's recent records build the schedule, the raise would be $745M and the value after costs $3.24. The model value equals the price at asthma peak sales of about $4,350M (after costs about $5,150M; with approval certain about $2,400M). If the pivotal results are good the model value is $8.04; if they fail, with the asthma money spent, -$0.89.\n\nWhat drives the result: the cash, then asthma peak sales, then the asthma odds.\n\nDevelopment costs. Asthma $495M: POLARIS-1 and POLARIS-2, the company's own figure $197.5M, overrun $30M, safety extension, syringe and injector bridging $35M, US manufacturing validation $70M, own trial staff $52M, filing $15M, milestones before approval $40M, approval milestones at the odds $55M. The company puts $217.5M to $227.5M on finishing both POLARIS trials and SIRIUS; I take the middle, $222.5M, less $25M for SIRIUS. The other items are my estimates. The company's budget could hold some of its own staff, which would count up to $52M twice. The second check found that unlikely (the planned uses leave about $97M of the cash for about 2.5 years, which is what overhead and research staff cost). Without the $52M: $5.37 a share. COPD $320M: rest of SIRIUS $20M, two Phase 3 trials, 1,320 patients at $190,000 $250M, supply and filing $15M, milestones, weighted $35M. The model charges COPD at a weight of 0.53. Of the $320.0M of milestones left on WIN378, about $140M is placed on asthma ($40M before approval in full, $100M at filing and approval at the odds) and $80M on COPD, weighted; about $100M is taken to belong to other uses and is not counted. The split is a guess, because the triggers are blacked out. Whether the Phase 3 start in September triggered a payment is not known.\n\nNo double counting: royalties and sales milestones are in the margin only; development milestones in development only; WIN027 and the bispecifics in the yearly spending only; the November money in the cash only; financing risk in the raise only.\n\nText only. WIN027 (TSLP and IL-13, from Qyuns, world outside Greater China) is in healthy volunteers, with a half-life of 84 days in the November cut (62 in June). It has not been given to patients by Windward, so it gets no line; Qyuns started Phase 2 trials in China in September 2026. Up to $100M of development and $570M of sales milestones and royalties of mid to high single digits are owed. Sanofi's lunsekimig, which hits the same two targets, missed its goal in atopic dermatitis. Undisclosed bispecifics are before the clinic.\n\nDifferences from the tracker. The Upstream record calls felcorekibart a Phase 2 drug in asthma; two Phase 3 asthma trials are now on the registry. The Generate record describes the 256 mL figure of September; the prospectus gives 267 mL. Prices and patient pools are Upstream's. The Generate record gives GB-0895 9% of the world market and does not name felcorekibart; this record gives WIN378 6% with GSK's trials counted. First-pass row: cash $186M at 30 June (it was $207.3M, and $409.8M is used here), 58M shares, asthma peak $2,000M at a 45% margin, COPD $1,500M at 20% from 2032, WIN027 $1,500M at 10%, and no licence payments. Its asthma inputs alone would be worth $639M in this engine against -$26.7M here. This record is lower on sales because of the crowd of rivals, lower on margin because of royalties and milestones, and later in COPD. The row's statement that there are no efficacy data from a global Phase 2 is out of date.\n\nOpen points: patent status at source, the Phase 3 doses, royalty rates, milestone triggers, the takeover share, and the net price of the class.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares were sold at $17.00 in November 2026 and closed at $27.96 on 24 Dec, 64% higher, with no company news found after 17 November. Four brokers began coverage on 8 Dec with targets of $48 to $62 (a market-data page; secondary). The shares have traded between $18.35 and $34.38. At $27.96 the market pays $1,379M for the drugs. The model gives asthma -$26.7M and COPD -$80.0M, and sets $330M of other spending against them. The price needs about $4,350M of asthma sales a year, more than Tezspire's present US rate of about $2,150M and about 33% of the world market on the basis used for Upstream and Generate.",
+  "marketFears": [
+   "Lung function gains that do not become fewer asthma attacks",
+   "GSK and Generate finishing similar twice-yearly drugs at the same time",
+   "A large share sale before or just after the 2029 results",
+   "Weak patent cover in the US"
+  ],
+  "closesGap": [
+   {
+    "event": "Full Phase 2 asthma results at week 24 (guided, first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "SIRIUS results in COPD (guided, second half of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "POLARIS-1 and POLARIS-2 pivotal results (guided, first half of 2029)",
+    "date": "2029-06-30"
+   }
+  ],
+  "trapRisks": [
+   "If the pivotal trials fail the model value is -$0.89 a share before costs (the engine counts the whole asthma budget as spent, including payments that a failure would cancel).",
+   "If they succeed it is $8.04, still below the price.",
+   "Even with both approvals certain the shares come to $11.03 on these sales.",
+   "The licensors' undisclosed share lowers what a takeover would pay holders.",
+   "About 47.7M shares become free to sell around 11 May 2027."
+  ],
+  "financing": "Cash of about $409.8M (an estimate), no debt. The company guides to the first half of 2029, when the pivotal results are due. This record's schedule needs about $570M more to 2033.25, for the filing, launch, COPD trials and overhead. The model counts those shares at its own value, which makes 120.4M of them; at today's price it would take 20.4M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $4.74 (-83%) against $27.96, and $2.94 (-89%) after costs. The stress test gives $3.17 (-89%), and $1.78 (-94%) with costs as well. The target is proven and the early lung data are encouraging, but no attack data exist, rivals are level, and even certain approval gives $11.03."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "WIN378, twice-yearly TSLP antibody, severe asthma",
+  "reason": "The value rests on one licensed antibody with a proven target and controlled lung function data, but no result on asthma attacks. It would enter a crowded class beside two similar twice-yearly drugs, pays royalties and milestones to two licensors, and by the extracts read has no granted US patent.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Felcorekibart and GB-0895 reach the market at the same time",
+   "Exclusivity depends on the twelve-year rule, not on a granted US patent",
+   "Money for launch and COPD must still be raised"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-26",
+  "checked": true,
+  "annualUSDm": 73,
+  "annualBasis": "General and administrative cost was $14.5M in the first half of 2026, or $29.1M a year, with $11.9M a year of stock pay. Added: about $4M a year for the options granted at the IPO and $2M for being listed = $35M. WIN027 and the bispecifics: the planned $80M to $85M and $5M to $10M, $90M in the middle, spread over 6.35 years = $14M. Staff on those programmes and general research: $8M (my estimate; the company does not split research by programme). Preparing the launch: about $150M, of which $15M before the results and the rest at the 63% odds that they are good, about $100M in all = $16M a year (my estimate). Total $73M. The cost of WIN378 is in the two lines, not here. Milestones owed on WIN027 are left out because their triggers are blacked out. Check: with asthma and COPD development charged evenly the total is about $211M a year, against operating cost of $89M a year in the first half of 2026, before Phase 3 began.",
+  "untilYear": 2033.25,
+  "untilBasis": "Asthma, the line with the most value, is modelled to launch at 2031.25, and the tracker charges these costs to two years after that: 2033.25.",
+  "raiseUSDm": 570,
+  "raiseBasis": "From 30 Sep 2026 to 2033.25 is 6.5 years. Yearly spending in cash $57M ($73M less about $16M of stock pay) x 6.5 = $371M; asthma development $495M; COPD development to that date at the model's risk weight $153M. Total $1,018M. Less cash of $409.8M and about $39M of profit before tax from the first sales = about $569M, entered as $570M. The company says its cash lasts into the first half of 2029; its plan has $302.5M to $322.5M for trials, and overhead comes on top. This record's costs are higher because they also hold manufacturing, filing, milestones and launch, most of which fall after the results. Up to half of the next milestones, at most $73.75M, may be paid in shares; this is not credited. Interest is not credited. With the COPD trials in full and no profit from first sales the raise would be $745M.",
+  "_checkNote": "Checked on 26 Dec 2026. The yearly figure of $73M was kept: overhead at the first-half rate with stock pay, the IPO awards and listing costs; WIN027 and the bispecifics at the company's own budget, spread over the period; other research staff; and launch preparation. Nothing in it is also in a drug line: the trials, staff and milestones of WIN378 are in the two lines. The company does not split research by programme, so that split is an estimate. The end year follows the rule: asthma, the line with the most value, is modelled to launch at 2031.25, plus two years. The raise was rebuilt on the same cash schedule and moved from $555M to $570M, because the check lowered asthma peak sales and the first sales now bring about $39M, not $51M. COPD's trials are counted at the model's risk weight and first sales are credited, as in the Upstream record. On the stricter convention of most recent records (COPD in full, no first sales) the raise would be $745M and the value after costs $3.24, which is higher because the new shares are counted at the model value."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-26",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "win378-severe-asthma",
+  "drug": "WIN378",
+  "indication": "Severe asthma with attacks despite inhaled treatment",
+  "evidence": "An interim look at 98 patients in a placebo-controlled Phase 2: lung function up to 267 mL better than placebo at week 24 after one dose (p=0.033), with falls in FeNO and eosinophils. There is no result on asthma attacks, the endpoint of the pivotal trials, so this is not a strong signal by the tracker's definition.",
+  "vsStandard": "Not compared head to head. Tezspire cut attacks by 56% and gained 130 mL. Verekitug cut attacks by 49% and 39% at its two twice-yearly doses. GB-0895 has marker results in patients but no lung function or attack result.",
+  "mechanism": "Validated: Tezspire blocks the same signal and is approved for severe asthma.",
+  "path": "Two pivotal trials of about 600 patients each, results in the first half of 2029, a filing in early 2030 and a launch in early 2031 (the last two are my estimates). No public statement of the FDA's agreement was found.",
+  "risk": "Twice-yearly dosing may cut attacks by less than monthly Tezspire, and similar rivals finish at the same time.",
+  "provesIt": {
+   "event": "POLARIS-1 and POLARIS-2 pivotal results",
+   "date": "2029-06-30"
+  }
+ }
+}

@@ -2,251 +2,634 @@
  "ticker": "CMPX",
  "name": "Compass Therapeutics, Inc.",
  "exchange": "NasdaqCM",
- "hq": "United States",
+ "hq": "Boston, Massachusetts",
+ "website": "https://www.compasstherapeutics.com",
  "status": "independent",
+ "statusNote": "No merger, strategic review or wind-down was found in the filing list to 25 Dec 2026. Nasdaq gave notice on 19 Nov 2026 that the shares had closed below $1.00 for 30 business days; the company has until 18 May 2027 to cure this, may get a further 180 days, and says it may consider a reverse split. On 14 Dec 2026 the board cut the exercise price of current employees' options priced above $0.85, executives included, to that day's close of $0.74.",
  "profile": "clinical_stage",
- "oneLiner": "A Boston antibody developer whose lead, tovecimig, met response and PFS goals in biliary tract cancer but not survival; the FDA wants a survival study before filing. Cash of $163M is above the market value.",
- "whyOnList": "Tovecimig blocks both DLL4/Notch and VEGF-A blood-vessel signalling in one molecule, a combination no approved biliary tract cancer medicine covers.",
+ "oneLiner": "Compass develops antibody drugs for cancer. Its lead, tovecimig, shrank tumours and delayed progression in biliary tract cancer but did not lengthen survival, and the FDA wants a trial that shows it does before a filing. Two other antibodies are in Phase 1 and one is starting Phase 2.",
+ "whyOnList": "Reviewed in full on 25 Dec 2026, replacing a quick single-pass record. At $0.807 the diluted market value is $153.6M, $9.5M less than the $163.1M of cash and securities. The model does not agree that this is cheap: the work on tovecimig, with the survival trial the FDA asked for taken at a 40% chance that it is run, costs more than its odds-weighted sales bring, so tovecimig counts for -$34.6M and the shares for $0.62 (-23%). After overhead and other research with a present value of $234M and a raise of $320M the value is $0.29 (-64%).",
  "therapeuticAreas": [
-  "Second-line biliary tract cancer"
+  "Biliary tract cancer",
+  "Cancers after checkpoint inhibitors"
  ],
  "market": {
-  "price": 0.738,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 132.91,
+  "price": 0.807,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 145,
   "sharesBasicM": 180.09,
-  "sharesDilutedM": 186.8,
-  "sharesNote": "Diluted estimate from the underlying research. ",
+  "sharesDilutedM": 190.39,
+  "sharesNote": "180,087,915 shares on 5 Nov 2026 (10-Q cover), plus 6.71M pre-funded warrants at $0.0001, 1.606M unvested stock units and 1.98M net shares for options. The options: 23.883M were outstanding on 30 Sep 2026 at an average of $3.85, but on 14 Dec current employees' options above $0.85 were repriced to $0.74. The total repriced is not published (13.2M for six executives); I treat all of them as repriced, which is an upper bound: 23.883M x (1 - 0.74/0.807). Directors' options were excluded, and an option exercised before the retention period ends, twelve months at most, still costs its old price. Without any options the model value is $0.63. The company has 300M shares authorised, and about 88M are free after those issued or reserved (my estimate).",
   "cashUSDm": 163.1,
   "cashDate": "2026-09-30",
+  "cashNote": "$163.058M at 30 Sep 2026 (10-Q): $41.469M of cash and $121.589M of marketable securities. No share sale after that date was found; sales under the $100M at-the-market programme after 5 Nov would first show in the 10-K. Left out: $0.568M of restricted cash. Not deducted: $22.7M of payables and accrued costs, of which $12.2M is manufacturing, mostly for tovecimig, still to be paid. Nothing is taken off for spending since September.",
   "debtUSDm": 0,
-  "debtNote": "",
+  "debtNote": "No loans, notes, convertibles or royalty financing on the balance sheet. The office and laboratory lease, $10.5M of payments to May 2031, is paid through the yearly spending. Payments that depend on approval, to ABL Bio and to former TRIGR holders, are in the drug's cost.",
+  "quarterlyOpexUSDm": 28.8,
   "ltmRevenueUSDm": 0,
-  "runwayGuidance": "Estimated net use of $16M per quarter before new funding. This is a scenario input."
+  "runwayGuidance": "9 Nov 2026: cash is expected to fund operations \"into 2028\". The parts of the filings read do not say whether that includes a new survival trial. Operations used $48.3M in nine months, $16.1M a quarter, helped by $9.7M of bills not yet paid.",
+  "consensusPriceTargetUSD": 5.26,
+  "analystRatingSummary": "An average target of $5.26 is in the tracker's quick record of 11 Dec 2026 (StockAnalysis, a data site). It was not checked at a primary source."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "Not valued: CTX-471 (CD137 agonist, Phase 2 starting in CD56-positive neuroendocrine cancers).",
+ "otherAssetsNote": "Zero. Not valued: CTX-471, an antibody that switches on CD137, in a Phase 2 of 58 planned patients with neuroendocrine cancers (first results in the second half of 2027). It is a search for a signal and not a trial meant to support approval, so it has no line; its cost is in the yearly spending. Also not valued: tovecimig in first-line biliary, colorectal and brain cancer (trials run by hospitals), and possible milestones from Elpiscience in China, whose trial there was terminated. Tax losses are not valued: the accumulated deficit is $501.8M, but the tax note with the usable amounts was not read. The company pays no income tax on its losses, while the model taxes each drug's profit at 21%.",
  "thesis": {
   "bull": [
-   "Tovecimig blocks both DLL4/Notch and VEGF-A blood-vessel signalling in one molecule, a combination no approved biliary tract cancer medicine covers."
+   "Cash and securities of $163.1M are more than the diluted market value, and there is no debt.",
+   "Tovecimig met its main goal in a randomised trial and cut the risk of progression or death by 56%.",
+   "More than half of the control group later received the drug, which may have hidden a survival gain.",
+   "CTX-8371 brought 3 responses in 15 patients whose cancer had grown on earlier checkpoint drugs."
   ],
   "bear": [
-   "In September 2026 the FDA asked for an additional study showing a survival benefit before a tovecimig BLA, and the company disagrees.",
-   "A further survival study could cost more than the company has and take years."
+   "Survival was 8.9 months with tovecimig and 9.4 without.",
+   "The FDA recommended a trial that shows a survival benefit before a filing. On this record's timing that means a launch in 2032.",
+   "93.5% of patients on the drug had a severe side effect, against 64.2% of controls.",
+   "The new trial and seven more years of overhead need more shares than the company is authorised to issue.",
+   "A new first-line drug that also blocks VEGF may change treatment before tovecimig arrives."
   ],
-  "keyDebate": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer."
+  "keyDebate": "Will the FDA accept a filing on delayed progression alone? If it does, a launch before 2030 is possible at modest cost. If it does not, the company must decide whether a survival trial is worth its remaining cash."
  },
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Early January 2027 (said on 2 Dec; moved from late 2026)",
+   "certainty": "guided",
+   "event": "CTX-8371 status update: enrolment in the expansion groups",
+   "assetId": "ctx-8371-cancers-after-checkp-2",
+   "type": "Clinical update",
+   "importance": "medium",
+   "winLooksLike": "More confirmed responses in one cancer type, not scattered over three.",
+   "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Early January 2027 (said on 2 Dec; moved from late 2026)",
+   "certainty": "guided",
+   "event": "CTX-10726: enrolment and any first sign of activity in Phase 1",
+   "assetId": "ctx-10726-rcc-gastroesophageal-3",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 20,
+   "winLooksLike": "Confirmed responses at a dose that patients tolerate.",
+   "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (said on 2 Dec; no date given)",
+   "certainty": "guided",
+   "event": "Company comments on its FDA talks: whether tovecimig goes forward, by an accelerated filing or by a new survival trial",
+   "assetId": "tovecimig-second-line-biliary-1",
+   "type": "Regulatory update",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Best: written FDA agreement that delayed progression can support an accelerated filing, with a confirming trial the company can afford (about 12% by itself). A new survival trial without such an agreement keeps the drug alive but costs more than it is worth on this record's figures: the move the model shows for this event counts the better odds and not the rest of the trial's cost.",
+   "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+  },
+  {
+   "date": "2027-05-18",
+   "windowEnd": "2027-05-18",
+   "dateLabel": "18 May 2027 (stated)",
+   "certainty": "fixed",
+   "event": "Nasdaq deadline to close at $1.00 or more for ten business days in a row; a second 180 days is possible",
+   "assetId": "",
+   "type": "Corporate",
+   "importance": "medium",
+   "winLooksLike": "The price recovers without a reverse split. A split changes the share count and not the value.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/f8k_111926.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "CTX-471: first-stage Phase 2 data in neuroendocrine cancers (36 patients)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 20,
+   "winLooksLike": "Several confirmed responses at one of the two doses.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (said on 2 Dec)",
+   "certainty": "guided",
+   "event": "CTX-8371: data from the expansion groups at a scientific meeting",
+   "assetId": "ctx-8371-cancers-after-checkp-2",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 25,
+   "winLooksLike": "A response rate of 20% or more in one cancer type with responses that last.",
+   "sourceUrl": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By the end of 2027 (management: could read out; registry primary completion 1 May 2027)",
+   "certainty": "estimated",
+   "event": "Tovecimig added to first-line treatment in biliary cancer: MD Anderson trial of 50 patients",
+   "assetId": "tovecimig-second-line-biliary-1",
+   "type": "Phase 1/2 readout",
+   "importance": "medium",
+   "winLooksLike": "Responses and time to progression clearly above those of the standard three-drug treatment.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06548412"
+  }
+ ],
  "assets": [
   {
    "id": "tovecimig-second-line-biliary-1",
    "drug": "Tovecimig (CTX-009, DLL4 x VEGF-A)",
+   "brand": "none yet",
+   "codes": "CTX-009; ABL001",
    "indication": "Second-line biliary tract cancer",
    "modality": "biologic",
    "target": "DLL4 × VEGF",
-   "mechanism": "Tovecimig: DLL4 x VEGF-A bispecific antibody; CTX-8371: PD-1 x PD-L1 bispecific; CTX-10726: PD-1 x VEGF-A bispecific",
+   "mechanism": "One antibody that blocks two signals tumours use to grow blood vessels, DLL4 and VEGF-A. Given with paclitaxel.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Compass holds rights (licensed from ABL Bio; royalties owed not read today)",
+   "stageDetail": "COMPANION-002 (NCT05506943), a randomised Phase 2/3 trial of 168 patients, has reported all its main results; no other company trial in this disease is open. On 22 Sep 2026 the company said the FDA recommended a trial that shows a survival benefit before a filing. None has been designed or started, and the company has said that it does not think one is needed before a filing. The line stays at Phase 3 for the completed trial, as the Candel record does for a drug whose Phase 3 is done and whose filing the FDA discouraged. The engine charges a Phase 3 line its whole cost, so the new trial is entered at the chance that it is run, 40% (my estimate), in the odds and in the cost alike, as the Summit record does for a trial that Summit has not committed to.",
+   "designations": "Fast Track (with paclitaxel, April 2024; secondary source, repeated in company releases); orphan drug (April 2026).",
+   "rights": "Licensed from ABL Bio: worldwide except South Korea, where Handok holds the rights. Greater China is sublicensed to Elpiscience, whose colorectal trial there was terminated at 12 patients. Sales in both are left out.",
    "econType": "owned",
-   "econNote": "Compass holds rights (licensed from ABL Bio; royalties owed not read today)",
-   "netMarginPct": 55,
-   "peakSalesUSDm": 500,
-   "peakSalesBasis": "My estimate: about 15,000 US, EU and Japan second-line BTC patients a year x 30% share x about 6 months x $25,000 a month = about $675M, cut to $500M for a modest benefit",
+   "netMarginPct": 45,
+   "econNote": "My estimate at peak: making 12% of sales, selling 28% (a small specialist force on $300M of sales), medical and other 6%, royalty to ABL Bio 7%, and 2% for its sales milestones. That leaves 45%. The filings say only \"tiered single-digit\" royalties and up to $303M of commercial milestones; I assume about $40M of those would be reached at this size. No share of any payment from Elpiscience is counted. At 35% the model value is $0.60, at 55% $0.65. The old record had 55% and had not read the terms.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, for a drug that has shown a survival gain, because this line assumes the trial the FDA asked for. United States: 26,500 new cases a year (10-K). I take half as starting drug treatment for advanced disease (no source), 13,250; 46% of treated US patients went on to a second line in a claims study of 413, about 6,100 (a French series had 32%, which would give 4,200). Less about 15% who have a mutation or HER2 marker with its own drug: 5,200. A 30% share is 1,550 patients. Trial patients went a median 4.7 months before progression, so I assume 5.5 months of treatment on average, at $25,000 a month net: $213M. Europe and Japan: 1,700 patients at $9,000 a month, $84M (my estimate). Total $297M, entered as $300M. Side effects, a long wait and new first-line drugs hold the share down. The company speaks of more than 15,000 eligible US patients and a market above $3B, with no method shown. The Zymeworks and Jazz records give no patient pool to reuse: they build Ziihera from sales, and it treats only HER2-positive disease, a small part of this cancer, at about $37,000 a month. Tovecimig needs no marker, so its pool is larger and its share smaller. At half the peak the model value is $0.57, at twice $0.73. The old record had $500M.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030,
+   "launchYear": 2032.5,
    "yearsToPeak": 6,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 150,
+   "loeYear": 2044.5,
+   "loeBasis": "Twelve years of US exclusivity for a biologic from an approval in mid-2032. The patents start to expire in 2033, before any extension (10-K), so protection rests on the law and not on them; orphan exclusivity lasts seven years. Europe's rules differ and are not modelled apart. Exclusivity stops copies, not other drugs. At 2041.5 the model value is $0.61. The old record had 2040 for a 2030 launch.",
+   "remainingDevCostUSDm": 76,
    "milestonesUSDm": 0,
-   "posApprovalPct": 25,
-   "posBaseRatePct": 55,
    "posNextCatalystPct": 40,
-   "posRationale": "Oncology Phase 3 base 45; -20 because overall survival was not significant (crossover-adjusted HR 0.85, p=0.53) and the FDA asked in Sept 2026 for a further survival study before a BLA; positive response rate and PFS (HR 0.44) kept it above Phase 2 levels",
-   "keyTrial": "",
-   "efficacy": "COMPANION-002 in second-line biliary tract cancer: response 18.0% vs 5.3% with paclitaxel alone (p=0.023), median PFS 4.7 vs 2.6 months (HR 0.44), overall survival not significant (crossover-adjusted HR 0.85, p=0.53).",
-   "safety": "",
-   "evidenceGaps": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
-   "nextCatalyst": "Further FDA engagement on the tovecimig BLA path; CTX-8371 and CTX-10726 updates",
-   "competition": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
+   "posApprovalPct": 8,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60% for Phase 3 (the tracker's cancer records use about 48%). Down 52 points, in three steps. (1) A survival trial is run: 40%, my estimate. The FDA recommended one before a filing. The company has said that it does not think one is needed and has committed to none; on 2 Dec it named two possible designs, as the confirming trial of an accelerated approval that it had not yet raised with the FDA. For: this is the lead drug and the only one near the market. Against: on the figures below the trial costs more than it is worth, and the company's own view is that the data in hand are enough. (2) The trial shows longer survival: 22%. The one randomised trial showed no gain: 8.9 months against 9.4, hazard ratio 1.05, p=0.78. Some of the effect may have been hidden, because 54% of the control group later received the drug: one analysis that corrects for this gives 0.85 (0.59 to 1.26), another gives 1.13, and both were done after the fact. The build, all my own weights: a trial of 420 patients with about 350 deaths would succeed about 77% of the time if the true ratio is 0.75, 33% if it is 0.85, and almost never if there is no effect. At 11%, 40% and 49% for those three cases the trial wins 22% of the time. In favour: response 18.0% against 5.3%, and the risk of progression or death cut by 56%. (3) Approval after a win: 90%. Together 8%, and 20% once a trial is under way. The first draft entered 20% with the whole cost, as if the trial were certain: $0.57 a share. A filing without the trial is not in these odds. If the company filed now against the FDA's advice I would put approval at 10%: the FDA refused ivonescimab in lung cancer in November 2026 because its survival gain was not significant (reports say it also objected to how many of the patients were in China, which does not apply here), although ivosidenib was approved in 2021 in this disease on delayed progression with a non-significant survival result that leaned its way (0.79). Tovecimig's leans the other way. Next decisive event: the company's comment on its FDA talks, early 2027, which should show whether a trial follows: 40%. A survival result would then come in about early 2031. The move the model shows for that event counts the better odds and not the rest of the trial's cost; with the trial certain the line is worth -$45.7M, less than today. With the chance of a trial at 25% the model value is $0.64, at 60% $0.61; with the trial certain and odds at the plain 60%, $1.01.",
+   "keyTrial": "COMPANION-002 (NCT05506943): 168 patients who had had one earlier treatment, 111 on tovecimig with paclitaxel and 57 on paclitaxel; main goal response rate by blinded central review. The control was paclitaxel, not FOLFOX, the usual second-line choice.",
+   "efficacy": "Response 18.0% against 5.3% (p=0.0228). Median time to progression or death 4.7 against 2.6 months (hazard ratio 0.44, p<0.0001). Survival 8.9 against 9.4 months (hazard ratio 1.05, p=0.78). Adjusted for the 31 of 57 controls who later received the drug: 0.85 (0.59 to 1.26, p=0.53) by one method and 1.13 (p=0.65) by another, which the company calls largely uninterpretable. Responses lasted a median 4.9 months. An earlier Korean trial with no control group had 37.5% responses and 12.5 months of survival; the randomised trial fell well short of both.",
+   "safety": "Grade 3 or worse events in 93.5% against 64.2%; events that ended treatment 27.8% against 11.3%; events leading to death 5.6% against 1.9%. High blood pressure in 69%.",
+   "evidenceGaps": "No survival gain. No comparison with FOLFOX. The FDA's own words are not public, and no design, size, cost or start date exists for a new trial.",
+   "nextCatalyst": "The company's comment on its talks with the FDA, expected in early 2027. It should show whether a survival trial will be run.",
+   "competition": "FOLFOX is the usual second-line treatment (survival 6.2 against 5.3 months with supportive care, hazard ratio 0.69). Targeted drugs take patients with IDH1, FGFR2 or HER2 changes. Ivonescimab, which also blocks VEGF, beat durvalumab on survival in first-line disease in China (14.9 against 12.1 months, hazard ratio 0.75) and is in a US trial of 336; patients who have had it may gain less from tovecimig (my view). Nanvuranlat has a Phase 3 in treated patients with primary completion in October 2027.",
+   "categoryName": "Second-line biliary tract cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "FOLFOX, zanidatamab (Jazz), ivosidenib (Servier), nanvuranlat",
    "risks": [
-    "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer."
+    "The new trial shows no survival gain",
+    "The FDA refuses a filing made without it",
+    "The trial cannot be funded at this share price",
+    "Ivonescimab or another drug changes first-line treatment before a launch",
+    "Side effects limit use"
    ],
    "sources": [
     {
-     "name": "Compass Q3 2026 results release (Nov 2026)",
-     "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+     "name": "Journal of Clinical Oncology: COMPANION-002 (abstract, PubMed 42920414)",
+     "date": "2026.10.24",
+     "url": "https://doi.org/10.1200/JCO-26-02188"
     },
     {
-     "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-     "url": "https://stockanalysis.com/stocks/cmpx/history/"
+     "name": "Compass 8-K: COMPANION-002 survival results",
+     "date": "2026.04.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326002720/f8k_042526.htm"
     },
     {
-     "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-     "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+     "name": "Compass release: journal paper and ESMO talk (repost)",
+     "date": "2026.10.24",
+     "url": "https://finviz.com/news/407444/compass-therapeutics-announces-publication-of-phase-23-companion-002-results-for-tovecimig-in-the-journal-of-clinical-oncology-and-oral-presentation-at-esmo-2026"
     },
     {
-     "name": "CMPX quote",
-     "url": "https://stockanalysis.com/stocks/cmpx/",
-     "date": "2026-12-11"
+     "name": "Compass release: FDA feedback on tovecimig (8-K exhibit)",
+     "date": "2026.09.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326006162/exh_991.htm"
+    },
+    {
+     "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+     "date": "2026.12.02",
+     "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+    },
+    {
+     "name": "BioSpace: Compass and the FDA request (news)",
+     "date": "2026.09",
+     "url": "https://www.biospace.com/drug-development/compass-vows-to-press-on-with-fda-application-despite-new-trial-request"
+    },
+    {
+     "name": "Compass 10-K for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
+    },
+    {
+     "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+    },
+    {
+     "name": "TRIGR merger exhibit: contingent payments and licence terms",
+     "date": "2021.06.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000095017021000831/cmpx-20210625ex99_2.htm"
+    },
+    {
+     "name": "Compass slides: market size (8-K exhibit)",
+     "date": "2026.07.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326004428/exh_991.htm"
+    },
+    {
+     "name": "Future Oncology: US treatment patterns in advanced biliary cancer, 413 patients (abstract, PubMed 39155836)",
+     "date": "2024.08.19",
+     "url": "https://doi.org/10.1080/14796694.2024.2379237"
+    },
+    {
+     "name": "US paper citing a French series: 196 of 603 patients had second-line treatment",
+     "date": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172082"
+    },
+    {
+     "name": "Lancet Oncology: ABC-06, FOLFOX in second line (PubMed 33798493)",
+     "date": "2021",
+     "url": "https://doi.org/10.1016/S1470-2045(21)00027-9"
+    },
+    {
+     "name": "Healio: FDA refuses ivonescimab in EGFR lung cancer (news)",
+     "date": "2026.11.16",
+     "url": "https://www.healio.com/news/hematology-oncology/20261116/fda-rejects-ivonescimab-for-egfrmutated-locally-advanced-or-metastatic-nsclc"
+    },
+    {
+     "name": "OncLive: ivonescimab in first-line biliary cancer (news)",
+     "date": "2026.10.25",
+     "url": "https://onclive.com/view/ivonescimab-plus-chemotherapy-improves-os-vs-durvalumab-plus-chemotherapy-in-first-line-biliary"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05506943 (COMPANION-002; read on this date)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05506943"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07265674 (nanvuranlat Phase 3; read on this date)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07265674"
     }
    ]
   },
   {
    "id": "ctx-8371-cancers-after-checkp-2",
    "drug": "CTX-8371 (PD-1 x PD-L1)",
+   "brand": "none yet",
+   "codes": "CTX-8371",
    "indication": "Cancers after checkpoint inhibitors (TNBC, NSCLC, Hodgkin)",
    "modality": "biologic",
    "target": "PD-1 × PD-L1",
-   "mechanism": "PD-1 × PD-L1",
+   "mechanism": "One antibody that blocks PD-1 and PD-L1, the two halves of the brake that existing checkpoint drugs block one at a time.",
    "stage": "Phase 1",
-   "stageDetail": "",
-   "rights": "Wholly owned; likely to need a partner",
+   "stageDetail": "NCT06150664, recruiting: 85 planned, primary completion December 2026. Dose escalation is done. Expansion groups are enrolling in triple-negative breast cancer (28), lung cancer (28) and Hodgkin lymphoma (12), half at each of two doses. The registry calls it Phase 1.",
+   "designations": "None found.",
+   "rights": "Owned by Compass. No payment owed to a licensor was found in the parts of the filings read.",
    "econType": "mixed",
-   "econNote": "Wholly owned; likely to need a partner",
-   "netMarginPct": 30,
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "My estimate: post-checkpoint NSCLC and TNBC; 10,000 patients x $100,000 a year",
+   "netMarginPct": 20,
+   "econNote": "My assumption: Compass pays to the end of a Phase 2 and a partner then pays for the rest, for terms worth 20% of sales to Compass. No partner exists and no terms have been published. Kept whole at 50% with $200M of development, the model value is $0.55. The old record had 30%.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate. Lung: the tracker's Candel record cites 47,920 US patients on second-line drugs; three quarters without a targeted-drug mutation is 36,000, and a 5% share is 1,800 at $90,000 a course: $162M. Triple-negative breast cancer after sacituzumab: about 5,000 (no source) x 12% x $90,000 = $54M. Hodgkin lymphoma after PD-1 drugs: about 1,500 (no source) x 15% x $150,000 = $34M. Add $100M elsewhere: $350M. The old record had $1,000M, 10,000 patients at $100,000, with no build. At twice the peak the model value is $0.68.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2032,
+   "launchYear": 2033,
    "yearsToPeak": 6,
    "loeYear": 2045,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 150,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval at the start of 2033. The patents start to expire in 2039 (10-K).",
+   "remainingDevCostUSDm": 70,
    "milestonesUSDm": 0,
-   "posApprovalPct": 10,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 8,
    "posBaseRatePct": 10,
-   "posNextCatalystPct": 10,
-   "posRationale": "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Base rate 10% for Phase 1. Up: 3 of 15 patients whose cancer had grown on earlier checkpoint drugs responded, 2 of 6 at the top two doses, two of them for more than 7 months, with one severe side effect. Down: three responses in three different cancers prove little, some patients respond to a second checkpoint drug anyway, and strong drugs already compete after PD-1 treatment. Result 8%. Next decisive event: the expansion data, second half of 2027, 25% that they support a Phase 2. At 15% the model value is $0.63. Launch in 2033 is my estimate: a Phase 2 in 2028 and 2029 and a pivotal trial after it.",
+   "keyTrial": "NCT06150664, one group, no control.",
+   "efficacy": "15 patients could be assessed (May 2026): one response each in triple-negative breast cancer (over 90% shrinkage), Hodgkin lymphoma and lung cancer, 20%. The breast and lymphoma responses were continuing at 10.5 and 7.5 months.",
+   "safety": "No dose-limiting side effect; one grade 3 event, a lab finding without symptoms.",
+   "evidenceGaps": "No result from the expansion groups. No sign yet that it does more than giving a PD-1 drug again.",
+   "nextCatalyst": "A status update in early January 2027, moved from late 2026; scientific data in the second half of 2027.",
+   "competition": "Sacituzumab govitecan and datopotamab deruxtecan in breast cancer; docetaxel and antibody-drug conjugates in lung cancer; favezelimab with pembrolizumab in Hodgkin lymphoma.",
+   "categoryName": "Cancers after checkpoint inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "sacituzumab govitecan (Gilead), datopotamab deruxtecan (AstraZeneca and Daiichi Sankyo)",
    "risks": [
-    "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read"
+    "Early responses do not repeat in the larger groups",
+    "No partner is found",
+    "Money goes to tovecimig first"
    ],
    "sources": [
     {
-     "name": "Compass Q3 2026 results release (Nov 2026)",
-     "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+     "name": "Compass release: CTX-8371 at ASCO 2026",
+     "date": "2026.05.21",
+     "url": "https://www.biospace.com/press-releases/compass-therapeutics-to-present-promising-phase-1-clinical-data-for-ctx-8371-in-patients-with-advanced-malignancies-treated-in-the-post-checkpoint-inhibitor-setting-at-the-2026-asco-annual-meeting"
     },
     {
-     "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-     "url": "https://stockanalysis.com/stocks/cmpx/history/"
+     "name": "Compass release: third-quarter 2026 results (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
     },
     {
-     "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-     "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+     "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+     "date": "2026.12.02",
+     "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
     },
     {
-     "name": "CMPX quote",
-     "url": "https://stockanalysis.com/stocks/cmpx/",
-     "date": "2026-12-11"
+     "name": "Compass 10-K for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
+    },
+    {
+     "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06150664 (CTX-8371 Phase 1; read on this date)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06150664"
     }
    ]
   },
   {
    "id": "ctx-10726-rcc-gastroesophageal-3",
    "drug": "CTX-10726 (PD-1 x VEGF-A)",
+   "brand": "none yet",
+   "codes": "CTX-10726",
    "indication": "RCC, gastroesophageal, HCC, endometrial",
    "modality": "biologic",
    "target": "PD-1 × VEGF",
-   "mechanism": "PD-1 × VEGF",
+   "mechanism": "One antibody that blocks the PD-1 immune brake and VEGF-A, the design ivonescimab and pumitamig made known.",
    "stage": "Phase 1",
-   "stageDetail": "",
-   "rights": "Wholly owned; likely to need a partner",
+   "stageDetail": "NCT07419841, recruiting: 70 planned, started 28 May 2026, primary completion 1 Apr 2028. Dose escalation from 0.3 to 10 mg/kg.",
+   "designations": "None found.",
+   "rights": "Discovered by Compass and owned by it. No payment owed to a licensor was found in the parts of the filings read.",
    "econType": "mixed",
-   "econNote": "Wholly owned; likely to need a partner",
-   "netMarginPct": 30,
-   "peakSalesUSDm": 800,
-   "peakSalesBasis": "My estimate: a late entrant in a crowded PD-1 x VEGF class (ivonescimab and others); 8,000 patients x $100,000",
+   "netMarginPct": 20,
+   "econNote": "The same assumption as for CTX-8371: a partner takes over after Phase 2, and Compass keeps 20% of sales. The Summit record has 43% for a company that owns its drug outside China, and the BioNTech record 27% for half of a shared profit; both are in Phase 3. The old record had 30%.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: about 110,000 patients a year start drug treatment in the four cancers in the US, Europe and Japan (no source), a 3% share for a drug that would arrive years after three larger companies, about 3,300 patients at $120,000 = $396M, entered as $400M. The old record had $800M. At twice the peak the model value is $0.65.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2032,
+   "launchYear": 2035,
    "yearsToPeak": 6,
-   "loeYear": 2045,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 150,
+   "loeYear": 2047,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval at the start of 2035. No patent expiry year was found.",
+   "remainingDevCostUSDm": 60,
    "milestonesUSDm": 0,
-   "posApprovalPct": 8,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 5,
    "posBaseRatePct": 10,
-   "posNextCatalystPct": 8,
-   "posRationale": "Phase 1 base 10; -2 for a crowded class with larger companies ahead No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 1 base 10; -2 for a crowded class with larger companies ahead",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Base rate 10% for Phase 1, halved. The class works in some cancers: ivonescimab delayed progression against pembrolizumab in squamous lung cancer. But the FDA refused it in another lung cancer, chiefly for want of a significant survival gain, no human efficacy result exists for CTX-10726, and it is years behind Summit, BioNTech with Bristol Myers Squibb, and Pfizer. The company spent $1.2M on it in the third quarter, against $4.6M a year earlier. Next decisive event: first signs of activity, early January 2027 or later, 20%. At 10% the model value is $0.63. Launch in 2035 follows from Phase 1 ending in 2028, then a Phase 2 and a pivotal trial.",
+   "keyTrial": "NCT07419841, one group, no control.",
+   "efficacy": "No human efficacy data. The November 2026 meeting data were from the laboratory.",
+   "safety": "No dose-limiting side effect up to 10 mg/kg, as management said on 2 Dec 2026 (news site transcript).",
+   "evidenceGaps": "No response data, no patent year and no stated reason why it would beat the leaders.",
+   "nextCatalyst": "Enrolment and any first sign of activity, early January 2027, moved from late 2026.",
+   "competition": "Ivonescimab (Summit and Akeso), pumitamig (BioNTech and Bristol Myers Squibb) and PF-08634404 (Pfizer), all in Phase 3.",
+   "categoryName": "PD-1 x VEGF antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "ivonescimab (Summit), pumitamig (BioNTech), PF-08634404 (Pfizer)",
    "risks": [
-    "Phase 1 base 10; -2 for a crowded class with larger companies ahead"
+    "A crowded class with larger companies years ahead",
+    "No partner is found",
+    "Spending on it has already been cut"
    ],
    "sources": [
     {
-     "name": "Compass Q3 2026 results release (Nov 2026)",
-     "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+     "name": "Compass release: third-quarter 2026 results (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
     },
     {
-     "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-     "url": "https://stockanalysis.com/stocks/cmpx/history/"
+     "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+     "date": "2026.12.02",
+     "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
     },
     {
-     "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-     "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+     "name": "Compass 10-K for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
     },
     {
-     "name": "CMPX quote",
-     "url": "https://stockanalysis.com/stocks/cmpx/",
-     "date": "2026-12-11"
+     "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+    },
+    {
+     "name": "Healio: FDA refuses ivonescimab in EGFR lung cancer (news)",
+     "date": "2026.11.16",
+     "url": "https://www.healio.com/news/hematology-oncology/20261116/fda-rejects-ivonescimab-for-egfrmutated-locally-advanced-or-metastatic-nsclc"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07419841 (CTX-10726 Phase 1; read on this date)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07419841"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "2027-03 estimate",
-   "certainty": "estimated",
-   "event": "Further FDA engagement on the tovecimig BLA path; CTX-8371 and CTX-10726 updates",
-   "assetId": "tovecimig-second-line-biliary-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 40,
-   "winLooksLike": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
-   "sourceUrl": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 17,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $16M per quarter.",
-  "untilYear": 2031.9,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 157,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Shares: quote page 180.09M; Q3 weighted average 186.8M (taken to include pre-funded warrants) used. ABL Bio royalty and milestone terms not read. Peak sales and costs are my estimates.",
  "sources": [
   {
-   "name": "Compass Q3 2026 results release (Nov 2026)",
-   "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+   "name": "Compass 10-Q for the quarter to 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
   },
   {
-   "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
-   "url": "https://stockanalysis.com/stocks/cmpx/history/"
+   "name": "Compass 10-K for 2025",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326001337/cmpx20251231_10k.htm"
   },
   {
-   "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
-   "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+   "name": "Compass release: third-quarter 2026 results (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007256/exh_991.htm"
   },
   {
-   "name": "CMPX quote",
-   "url": "https://stockanalysis.com/stocks/cmpx/",
-   "date": "2026-12-11"
+   "name": "Compass release: FDA feedback on tovecimig (8-K exhibit)",
+   "date": "2026.09.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326006162/exh_991.htm"
+  },
+  {
+   "name": "Compass 8-K: COMPANION-002 survival results",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326002720/f8k_042526.htm"
+  },
+  {
+   "name": "Compass release: journal paper and ESMO talk (repost)",
+   "date": "2026.10.24",
+   "url": "https://finviz.com/news/407444/compass-therapeutics-announces-publication-of-phase-23-companion-002-results-for-tovecimig-in-the-journal-of-clinical-oncology-and-oral-presentation-at-esmo-2026"
+  },
+  {
+   "name": "Journal of Clinical Oncology: COMPANION-002 (abstract, PubMed 42920414)",
+   "date": "2026.10.24",
+   "url": "https://doi.org/10.1200/JCO-26-02188"
+  },
+  {
+   "name": "Management remarks at an investor conference, 2 Dec 2026 (news site transcript, not a company document)",
+   "date": "2026.12.02",
+   "url": "https://ng.investing.com/news/stock-market-news/compass-therapeutics-at-piper-sandler-conference-pipeline-runway-in-focus-93CH-2838782"
+  },
+  {
+   "name": "Compass 8-K: Nasdaq minimum-bid notice",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/f8k_111926.htm"
+  },
+  {
+   "name": "Compass 8-K: option repricing",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326008111/f8k_121626.htm"
+  },
+  {
+   "name": "Compass Form S-3: $400M shelf with $100M at-the-market programme",
+   "date": "2025.12.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000119312525337063/d26360ds3.htm"
+  },
+  {
+   "name": "TRIGR merger exhibit: contingent payments and licence terms",
+   "date": "2021.06.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000095017021000831/cmpx-20210625ex99_2.htm"
+  },
+  {
+   "name": "Compass slides: market size (8-K exhibit)",
+   "date": "2026.07.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326004428/exh_991.htm"
+  },
+  {
+   "name": "Compass release: CTX-8371 at ASCO 2026",
+   "date": "2026.05.21",
+   "url": "https://www.biospace.com/press-releases/compass-therapeutics-to-present-promising-phase-1-clinical-data-for-ctx-8371-in-patients-with-advanced-malignancies-treated-in-the-post-checkpoint-inhibitor-setting-at-the-2026-asco-annual-meeting"
+  },
+  {
+   "name": "Future Oncology: US treatment patterns in advanced biliary cancer, 413 patients (abstract, PubMed 39155836)",
+   "date": "2024.08.19",
+   "url": "https://doi.org/10.1080/14796694.2024.2379237"
+  },
+  {
+   "name": "US paper citing a French series: 196 of 603 patients had second-line treatment",
+   "date": "2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172082"
+  },
+  {
+   "name": "Lancet Oncology: ABC-06, FOLFOX in second line (PubMed 33798493)",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/S1470-2045(21)00027-9"
+  },
+  {
+   "name": "Healio: FDA refuses ivonescimab in EGFR lung cancer (news)",
+   "date": "2026.11.16",
+   "url": "https://www.healio.com/news/hematology-oncology/20261116/fda-rejects-ivonescimab-for-egfrmutated-locally-advanced-or-metastatic-nsclc"
+  },
+  {
+   "name": "OncLive: ivonescimab in first-line biliary cancer (news)",
+   "date": "2026.10.25",
+   "url": "https://onclive.com/view/ivonescimab-plus-chemotherapy-improves-os-vs-durvalumab-plus-chemotherapy-in-first-line-biliary"
+  },
+  {
+   "name": "BioSpace: Compass and the FDA request (news)",
+   "date": "2026.09",
+   "url": "https://www.biospace.com/drug-development/compass-vows-to-press-on-with-fda-application-despite-new-trial-request"
+  },
+  {
+   "name": "CMPX daily closing prices (Yahoo Finance)",
+   "date": "2026.12.24",
+   "url": "https://finance.yahoo.com/quote/CMPX/history/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05506943 (COMPANION-002; read on this date)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05506943"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06548412 (tovecimig in first line, MD Anderson; read on this date)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06548412"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06150664 (CTX-8371 Phase 1; read on this date)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06150664"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07419841 (CTX-10726 Phase 1; read on this date)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07419841"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07684170 (CTX-471 Phase 2; read on this date)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07684170"
   }
  ],
- "_verified": false
+ "researchNotes": "Researched on 25 Dec 2026 to replace a single-pass record of 15 Dec, from two fact files compiled that day (finances and deals; drugs, trials and markets). sec.gov documents and news pages were read through a page-reading tool, not as raw text; the company's own site refused automated reading. Share prices come from a data site. Model check (valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $0.807): tovecimig -$34.6M ($203.9M if approval were certain), CTX-8371 -$5.8M, CTX-10726 -$4.0M; lines -$44.4M, plus cash $163.1M = equity $118.7M, $0.62 a share (-23%). After costs $0.29 (-64%; spending with a present value of $234.4M and the $320M raise as 513M new shares at $0.62). Stress test $0.62 (-23%); stress test after costs $0.25 (-69%; it also takes off $25.6M of development on the two Phase 1 drugs). Sensitivities (model value a share, after costs in brackets; the raise is unchanged unless stated). Tovecimig: peak sales at half $0.57 ($0.26), at twice $0.73 ($0.36); launch and the end of the spending a year later, exclusivity unchanged, raise $356M, $0.62 ($0.29); the chance that the trial is run at 25% $0.64 ($0.30), at 60% $0.61 ($0.28), at 100%, which is odds of 20% and a cost of $134M, $0.57 ($0.26); odds once the trial runs at 48%, the tracker's usual start for a cancer Phase 3, and at 60%, the plain base rate, each with the trial certain and charged in full, $0.88 ($0.43) and $1.01 ($0.47); development $30M lower $0.74 ($0.36), $30M higher $0.51 ($0.22). Every approval certain, with the trial and the payments on approval charged in full, $2.31 ($0.89). Discount rate 10.5%, which is also the rate for a company with product sales, $0.65 ($0.29); 13.5% $0.61 ($0.30). Yearly spending 20% higher $0.22 after costs, 20% lower $0.36. The raise at half the share price $0.21. The tovecimig peak at which the model value equals the price is about $805M; the chance of approval once a trial runs that does the same is about 61%, against the 20% used; for the value after costs the peak is about $4,200M. The company's own plan as a separate case. It says a new trial is not warranted before a filing and wants to propose accelerated approval on delayed progression, which on 2 Dec it had not yet discussed with the FDA. If it filed in 2027 with nothing agreed, I would put approval at 10%, launch at 2028.7, exclusivity to 2040.7, peak sales at $180M because a drug with no proven survival gain takes a smaller share, and cost at $50M ($35M for manufacturing and filing, $7M for approval payments and $8M for a confirmatory trial, both weighted by the odds). The model value is then $0.69, and $0.37 after costs charged to 2030.7 with a raise of $175M. That is more than the base case, because little is spent, and still below the price. With an FDA agreement in hand I would use odds of 60% and a cost of $124M ($35M, $39M of approval payments weighted by the odds, and $50M towards a confirmatory trial); the model value would then be $0.97, and $0.57 after costs with a raise of $225M. This is the event that could lift the value before costs above the price, and I put its chance at about 12%. The figure assumes that the approval lasts: an accelerated approval can be withdrawn if the confirming trial fails, and on my build that trial wins 22% of the time, so this is an upper reading. If the company stopped. With tovecimig dropped at no further cost the model value is $0.81, about the price; with only cash left, less payables, accruals and the lease, all as at 30 Sep 2026, it is $0.68, before closing costs and the spending since September. Main judgment calls, in order. (1) The base case follows the FDA's stated position: approval needs a new survival trial. Nobody has committed to that trial, so it is entered at a 40% chance that it is run, in the odds and in the cost. Charged in full at odds of 20%, as in the first draft, the model value is $0.57 ($0.31 after costs with that draft's raise of $405M). (2) Odds of 20% once the trial runs, resting on the randomised survival result (1.05) and not on the corrected one (0.85) alone. (3) $46M a year of spending to mid-2034, not $17M to 2031.9. (4) Peak sales of $300M, for the drug with a survival gain. (5) A launch in mid-2032: a design agreed in 2027, start in early 2028, two years to enrol 420 patients (COMPANION-002 opened in January 2023 with 168), a result in early 2031, a filing that year and a priority review. An analyst firm spoke of about a three-year delay from the company's earlier view of 2027 or 2028; this is a little longer because no trial has been designed. Tovecimig's cost, my estimate, since no budget exists. Charged in full, because the company is paying for both now: manufacturing $25M, which I take to include the $12.2M accrued and unpaid at 30 Sep 2026, and filing and other work $12M; together that is about two and a half quarters of spending on tovecimig at the rate of the third quarter of 2026 ($14.4M; that quarter's research cost rose on $8.6M of tovecimig manufacturing). At the 40% chance that the trial is run: 420 patients at $200,000 = $84M, so $33.6M. At the 8% odds: the payments due on approval, $60M of ABL Bio's $96M (the filings read do not split it by trigger) and $5M to former TRIGR holders, so $5.2M. Total $76M. All $96M due on approval would add about $3M. With the trial certain and odds of 20% the cost is $134M, the first draft's figure. Counted once. The survival trial is in the tovecimig line, at its 40% share, and not in the yearly spending; the raise takes the line's cost as entered. ABL Bio's royalty and sales milestones are in the margin and its approval milestones in the cost. The manufacturing bill accrued at 30 Sep 2026 is in the line's cost and is not taken off the cash. CTX-471 is in the spending only. The three drugs' direct costs are on their lines and not in the spending. The lease is in the spending and not in debt. The need for money is in the raise and not in the odds: the 40% is about whether the company chooses to run the trial, which the cash in hand could pay for. South Korea and Greater China are left out of sales. The owner's separate valuation (data/src/independent/CMPX.json, 15 Dec 2026) has $0.41 a share, below the price, where the old record had $1.18 before costs and $0.82 after them, above it. This record has $0.62 and $0.29. On whether the shares are priced above or below their value, the evidence supports the owner's side. Where the old gap came from: the old record charged $17M a year of overhead against the owner's $62M to $76M of fixed cost, and put $26M of value on two Phase 1 drugs. Input by input. Peak sales: $320M there from 4,000 courses at $80,000, $300M here from about 3,250 patients at a blended $91,000: close. Odds: 27% there; 8% here, or 20% once a survival trial is under way. The owner's text says survival was not significant but does not give the ratio of 1.05, and no trial has been committed to; both support the lower figure. Launch: 2030 there, 2032.5 here; no trial has been designed, which supports the later date. Margin: 63% there, 45% here; the ABL Bio terms and a small product support the lower one. Cash: it takes off $16M for the fourth quarter, and this record takes nothing off by the tracker's rule. Failure: it stops spending after $115M of present value, where this record charges the full period; stopping is the more realistic path, and it is why its result is above this record's value after costs, although both are far below the price. With its peak sales, margin, odds, launch and exclusivity in this model, and this record's cost, the model value is $1.29. Consistency with the tracker. The quick record on the Candidates tab (11 Dec 2026) has the old record's inputs. With the old tovecimig inputs and everything else as here the model value is $0.97. The Zymeworks and Jazz records value Ziihera at $150M of peak sales in HER2-positive biliary cancer; its patients are taken out of the pool here. The Summit record is the nearest case: the FDA refused ivonescimab in one lung cancer and asked for a new trial that Summit has not committed to, and that line has odds of 8%, a launch in 2031.5 and 30% of the cost of an assumed $200M trial. This line is built the same way, with 40% where Summit has 30% because tovecimig is the company's lead drug. Weighting the cost at 30% and leaving the odds at 20%, which no reviewed record does, would give $0.79. The Candel record values a filing that the FDA discouraged, at 22%, and puts no value on a new trial; here the filing is the side case, at 10%, because the randomised survival result leans against the drug. The Candel record quotes 25% for tovecimig, the old figure here; it is now 8%. Not confirmed from a primary source: the FDA's own words; the split of ABL Bio's milestones and its royalty rates; the total of options repriced; share sales after 5 Nov 2026; whether the \"into 2028\" plan includes a new trial; the remarks of 2 Dec 2026, on which the early January and early 2027 dates rest (a news site's transcript); the reasons for the ivonescimab refusal (trade press); whether an update on CTX-8371 or CTX-10726 appeared in December without an 8-K (none was found); the share of US patients who start treatment, the chance that a survival trial is run and that trial's size and cost, which are my estimates; the meaning of a mention of arbitration in the 10-K, which names no party or amount; the ivosidenib figures, which came from search extracts; the analyst target. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's reviewed records). Two inputs changed, tovecimig's odds and its cost, and the raise with them. Nobody has committed to the survival trial, and the first draft charged it in full at odds of 20%, as if it were certain. The tracker's reviewed records do not do that: the Summit record carries 30% of the cost of a new trial that Summit has not committed to, with odds of 8%, and the Alto, Protara and Alumis records charge only the trials that are committed and let the odds carry the chance that the larger trial never follows. Here the chance that a survival trial is run is put at 40% (my estimate; no source gives one). The odds fall from 20% to 8% (40% x 22% x 90%), the chance of the next event moves from 22% to 40% (it is now the decision to run the trial, not its result), and the cost falls from $134M to $76M: manufacturing and filing work in full, because the company is paying for both now, 40% of the $84M trial and 8% of the $65M due on approval. The draft also gave a case with 30% of the trial's cost and the odds left at 20%, worth $0.79, about the price. That case weights the cost and not the odds; with both weighted at 30% the model value is $0.63. The raise, rebuilt on the same kind of cash schedule, fell from $405M to $320M: tovecimig's cost as the line now enters it, no launch at odds of 8%, and yearly cash spending of $36M in place of $30M, because only about $10M of the $16M of stock pay sits in the $46M and the rest belongs to the modelled drugs. The catalyst list lost the survival result of 2031: no such trial exists, so it is not a dated event. The comment on the FDA talks, the event the site ties to this line, now carries the line's 40% and says what counts as going forward; the draft gave it 12% for an FDA agreement while the line carried 22% for a survival result. With those changes: model value $0.57 to $0.62 a share; value after costs $0.31 to $0.29; stress test $0.48 to $0.62; stress test after costs $0.26 to $0.25. The read does not turn on the treatment of the trial: with its chance anywhere from 25% to 100% the model value runs from $0.64 to $0.57, always below the price, and the value after costs from $0.30 to $0.26 with the raise unchanged. The stress test is no harsher than the model here, because its cut to tovecimig is offset by dropping the two Phase 1 drugs, whose lines are worth less than nothing; the reading with costs, which charges their development, is the one to use. Kept: cash of $163.1M at 30 Sep 2026 with nothing added or taken off, no debt, and 190.39M shares; $46M a year to mid-2034, which is the rule (the lead drug's launch in 2032.5 plus two years) and not a forecast; tovecimig at Phase 3 for its completed trial, $300M of peak sales for a drug that has shown a survival gain, 45% kept, launch in 2032.5 and exclusivity to 2044.5; the two Phase 1 lines as drafted; other assets at zero; the read and both grades. Checked and left: the power figures behind the 22% (77% and 33% at 350 deaths); the cost lines of the third quarter, which add to the reported research cost; the share price moves of 27 Apr and 22 Sep 2026; the figures quoted from the Zymeworks, Jazz, Summit, BioNTech and Candel records. Corrected in the text: the Summit record's 8% is for approval after a new trial, not for a refiling on the refused data; the accelerated-approval case now says that such an approval can be withdrawn if the confirming trial fails; the share note now says that a repriced option still costs its old price if it is exercised within the retention period. Not confirmed from a primary source: the items in the paragraph before this one.",
+ "valueCase": {
+  "whyCheap": "The shares trade below cash because the lead drug lost its clear path. They ended 2025 at $5.37. On 27 Apr 2026 they fell 64% in a day, from $5.03 to $1.79, when the trial showed no survival gain, and on 22 Sep 2026 another 32%, to $1.24, when the FDA's request became known. They closed at $0.807 on 24 Dec 2026, down 85% on the year (prices from a data site). The market value of $153.6M less $163.1M of cash is -$9.5M: the market gives all the drugs together slightly less than nothing. The model gives them -$44.4M (tovecimig -$34.6M, CTX-8371 -$5.8M, CTX-10726 -$4.0M), before the $234M present value of overhead and other research to 2034. So the price takes off less than the plans would cost.",
+  "marketFears": [
+   "The FDA holds to its request and years of cost follow",
+   "Cash is spent on a trial that is unlikely to succeed",
+   "A large share sale at a very low price",
+   "A reverse split or a Nasdaq delisting"
+  ],
+  "closesGap": [
+   {
+    "event": "CTX-8371 and CTX-10726 updates (early January 2027, said on 2 Dec)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Company comment on the FDA talks (early 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "CTX-8371 and CTX-471 data (guided second half of 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Cash is $0.86 a share, but it is not all free. Less payables, accrued costs and the lease, all at 30 Sep 2026, it is $0.68, already below the price, before severance and the spending since September.",
+   "If tovecimig were dropped with no further cost, the model value would be $0.81, about the price, before any overhead.",
+   "The raise needs about 513M new shares at the model value; about 88M are free under today's authorisation.",
+   "With approval of all three drugs certain, and the survival trial and the payments on approval charged in full, the model value is $2.31 and the value after costs $0.89."
+  ],
+  "financing": "$163.1M at 30 Sep 2026 and no debt, said to last \"into 2028\". The last sale was in August 2025 at $3.00 a share ($129.3M net). A $100M at-the-market programme was unused to 30 Sep. On this record's schedule the overhead to mid-2034, the two early drugs and tovecimig's cost as the model charges it need about $320M more, and about $430M with the survival trial and the payments on approval in full. At $0.807 the free authorised shares would bring about $71M, so holders would first have to approve more shares or a reverse split that leaves the authorised number alone. A partner is the other way.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $118.7M, $0.62 a diluted share against $0.807 (-23%). After $46M a year of spending to mid-2034 and a $320M raise it is $0.29 (-64%). The stress test gives $0.62 (-23%), and $0.25 with the costs as well (-69%). The discount to cash is real, but the cash is committed to plans worth less than they cost on these inputs. What could change the read: written FDA agreement to a filing without a new survival trial, a partner that pays for one, or a decision to stop and return the cash."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Tovecimig, second-line biliary tract cancer",
+  "reason": "No drug is approved, and the only one with a controlled trial did not lengthen survival. Its patents start to expire in 2033; twelve years of US biologic exclusivity would protect it only once approved. The other antibodies have few patients and no control groups. Graded Unproven.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "The FDA holds to its request and the trial fails",
+   "New first-line drugs that also block VEGF",
+   "Heavy share sales before any income"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 46,
+  "annualBasis": "The rule for companies with no product sales, at the September 2026 quarter's rate (10-Q): general and administrative cost $6.761M, CTX-471, which has no line, $1.603M, and research not allotted to a drug $3.160M, together $11.524M a quarter or $46M a year. The direct costs of the three modelled drugs ($17.3M in the quarter, $8.6M of it tovecimig manufacturing) are on their lines. Stock pay is included: about $10M a year, which is all of the administrative part ($2.147M in the quarter) and a share of the research part in line with cost ($0.40M of $1.860M). It is a cost but uses no cash. Launch preparation is inside the administrative cost ($1.5M more than a year earlier) and is kept, although a longer path would allow a cut. Interest earned, $1.6M in the quarter, is not counted. The old record had $17M, which is less than administration alone.",
+  "untilYear": 2034.5,
+  "untilBasis": "Two years after the modelled launch of tovecimig (2032.5), the lead drug: it is the nearest to the market, the one the company spends most on, and the one with the largest odds-weighted sales value ($20.7M against $10.1M for CTX-8371), though its cost makes the line negative. That is 7.6 years from the valuation date. The rule is applied as written, although a launch is far from sure. The charge assumes today's cost base is kept all that time. If the FDA talks fail the company would probably cut it. Charged only to the end of 2028, about when the cash runs out, with no raise, the value after costs is $0.19. The old record ended at 2031.9.",
+  "raiseUSDm": 320,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to mid-2034, 7.75 years. Spending in cash $36M a year ($46M less $10M of stock pay) = $279M. Development as the three lines enter it: tovecimig $76M, with the survival trial at its 40% share, and the two Phase 1 drugs to the end of Phase 2, $130M, not weighted by odds. Need $485M against $163.1M of cash: a shortfall of $322M, entered as $320M. No selling cost and no first sales are in it: at odds of 8% their balance is under $2M. With the survival trial and the payments on approval in full the shortfall would be $432M. The first draft had $405M: it charged those in full, added a launch, and took all $16M of stock pay out of the yearly cash cost, although part of that belongs to the modelled drugs. Against the company's \"into 2028\": this schedule spends $62.6M a year on average, $15.6M a quarter, close to the $16.1M a quarter used in 2026 and to the about $15M a quarter that management named on 2 Dec (transcript). At that pace the cash would last to the spring of 2029; at $19.4M a quarter, which is what 2026 would have used without the help of unpaid bills, to the autumn of 2028. Nothing in the filings says that \"into 2028\" pays for a survival trial. The new shares are counted at $0.62, the model value, because it is below the share price: 513M of them, 2.7 times today's count and far more than the 88M or so still authorised. This price is a convention and flatters the result: the spending charged is larger than the whole model value, so if today's shares bore it alone nothing would be left (-$0.61). At half the share price the value after costs is $0.21.",
+  "_checkNote": "Checked in the review of 25 Dec 2026. The yearly figure is kept at $46M: general and administrative $6.761M, CTX-471 $1.603M and research allotted to no drug $3.160M in the third quarter of 2026, figures that an independent checker confirmed at the source the same day. The five research lines of that quarter add to the $22.039M reported, so nothing is left out or counted twice; the three modelled drugs' $17.276M is on their lines, the rent is in once and not in debt, and stock pay is in. The end year is kept at 2034.5: the rule is the lead drug's modelled launch plus two years, and tovecimig (2032.5) is the lead drug by stage, by spending and by odds-weighted sales. The raise moved from $405M to $320M, rebuilt on a cash schedule from 30 Sep 2026: $36M a year in cash for 7.75 years ($279M) plus the three lines' development as entered ($76M, $70M and $60M), less $163.1M of cash, a shortfall of $322M. Two things changed in it. The draft took all $16M of stock pay out of the yearly cash cost; about $6M of that belongs to research on the modelled drugs, so only $10M comes out (a split in line with cost, since the filing gives none). And the draft charged in full a survival trial that nobody has committed to, the payments due on approval and a launch; the schedule now takes tovecimig's cost as its line enters it. Against the company's statement: the schedule spends about $15.6M a quarter on average, in line with 2026, and would last to the spring of 2029, a little longer than the company's \"into 2028\". Not in it: interest earned ($1.6M in the quarter), any share sales after 5 Nov 2026, and savings if the company cuts its costs after the FDA talks."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "tovecimig-second-line-biliary-1",
+  "drug": "Tovecimig",
+  "indication": "Second-line biliary tract cancer",
+  "evidence": "One randomised trial of 168 patients met its main goal, response (18.0% against 5.3%), and delayed progression (4.7 against 2.6 months). Survival was no better: 8.9 against 9.4 months, hazard ratio 1.05.",
+  "vsStandard": "Better than paclitaxel on tumour shrinkage. It has not been compared with FOLFOX, the usual choice, which lengthened survival by about a month against supportive care.",
+  "mechanism": "Blocking VEGF is proven in several cancers. No approved drug blocks DLL4.",
+  "path": "FDA comment in early 2027. If a new trial is run: start in 2028, survival result in early 2031, filing that year, launch in mid-2032 (my estimates). The company has committed to no trial.",
+  "risk": "The delay in progression does not turn into longer life, and the FDA has said that is what it wants to see.",
+  "provesIt": {
+   "event": "Company comment on the FDA talks",
+   "date": "2027-03-31"
+  }
+ }
 }

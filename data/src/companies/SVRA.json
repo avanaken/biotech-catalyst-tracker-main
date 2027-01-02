@@ -1,0 +1,588 @@
+{
+ "ticker": "SVRA",
+ "name": "Savara Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Yardley, Pennsylvania",
+ "website": "https://savarapharma.com",
+ "status": "independent",
+ "statusNote": "Independent. No takeover offer, merger or strategic review was found to 22 Dec 2026. The newest filings on EDGAR were insider ownership forms of 14 and 15 Dec 2026; no 8-K has been filed since 8 Jun. The chief financial officer resigned with effect from 15 Jul 2026 and the chief operating officer took on the role.",
+ "profile": "clinical_stage",
+ "oneLiner": "Savara has one drug, inhaled molgramostim (Molbreevi) for autoimmune pulmonary alveolar proteinosis, a rare lung disease; the FDA let its 22 Nov 2026 goal date pass without a decision, a reason or a new date.",
+ "whyOnList": "At $4.21 (22 Dec 2026 close) the market value is $1,070M, pre-funded warrants included. Add $32M of debt, take off $130M of cash, and the market pays $972M ($1,019M with options and stock units) for one drug under review. The model gives it $694M in the US and $69M in Europe, or $3.24 a share (-23%). After overhead, selling before launch and a share sale it is $2.72 (-35%). Even with US approval certain the model gives $3.99.",
+ "therapeuticAreas": [
+  "Rare lung disease",
+  "Autoimmune pulmonary alveolar proteinosis",
+  "Inhaled biologics"
+ ],
+ "market": {
+  "price": 4.21,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 1069.9,
+  "sharesBasicM": 254.136,
+  "sharesDilutedM": 265.3,
+  "sharesNote": "Basic-equivalent 254.1M: 220,623,511 common shares at 9 Nov 2026 (10-Q cover) plus about 33.5M pre-funded warrants at $0.001. Common stock alone is worth $929M. The warrant figure is an inference: 48,600,212 were outstanding at 30 Sep, and common shares then rose by 15,087,359 to 9 Nov with no share sale found, so I treat that rise as warrants exercised. The company's own weighted count for Q3, which includes these warrants, was 254.2M. If none had been exercised the count would be 15.1M higher and the value $3.07 ($2.57 after costs). Diluted 265.3M by the treasury-stock method at $4.21: 12,364,434 options at $2.82 (the average at 31 Dec 2025, the latest found) add 4.08M; 77,793 old warrants at $2.87 add 0.02M; 6,898,500 stock units and 160,000 vested deferred units add 7.06M. The stock units appear to include 4,560,000 that pay out only on approvals or sales targets; they are counted because the model values the approval. Insider forms filed in December 2026 are not added: those read show a grant of 40,000 stock units to a director on 10 Dec, vesting in a year, shares withheld for tax when the chief executive's units vested on 12 Dec, and options exercised by two insiders on 11 and 15 Dec (about 111,000 shares). New awards are what the stock pay in the yearly spending stands for.",
+  "cashUSDm": 129.649,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $29.812M plus short-term US government securities $99.837M = $129.649M at 30 Sep 2026 (10-Q). No share sale, loan draw or grant was found since. Cash used since is not deducted, as in every record; operations used about $42.5M in Q3. Not counted: $75.0M from RTW and up to $75M from Hercules, both of which need FDA approval first.",
+  "debtUSDm": 32.085,
+  "debtNote": "The Hercules loan: $30M drawn plus the $2.085M end-of-term charge, the $32.085M of payments due in 2028 to 2030 (10-Q). The balance sheet carries it at $30.2M. With principal only the value is $3.25 a share. No convertible notes. Left out: a $1.3M office lease, a $0.2M derivative on the royalty sale, $0.8M of milestones owed to PARI and GEMA (in development cost), and unpaid Fujifilm fees, whose total is not disclosed.",
+  "quarterlyOpexUSDm": 43.5,
+  "runwayGuidance": "10-Q of 9 Nov 2026: cash is enough \"for at least the next twelve months\". The same filing says \"we believe we are well capitalized based on our current operations\". Both were written before the missed date, and no update was found. At the Q3 pace of about $42.5M a quarter, $129.6M is about three quarters. In March the company had said cash plus the $150M tied to approval could fund a global launch.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 10.83,
+  "analystRatingSummary": "Data site, not a primary source (23 Nov 2026): nine analysts, mean target $10.83, median $10.50, range $9 to $16; revenue of about $74M expected in 2027. The first-pass data service had $207M in 2028, $527M in 2030 and $866M in 2032 (not checked)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing counted. RTW's $75.0M is a sale of future royalties, paid only if the FDA approves by 31 Mar 2027; it is neither income nor counted before the condition is met. Tax losses are not valued: at 31 Dec 2025 federal $195.3M after limits, state $96.0M, foreign $177.1M, and federal credits of about $30.2M, all fully reserved. The company pays no income tax; the engine taxes profit at 21%.",
+ "thesis": {
+  "bull": [
+   "A controlled Phase 3 of 164 patients met its main goal at 24 weeks (p=0.0007) and held at 48 weeks.",
+   "No approved drug in the US or Europe. The alternative is washing the lungs under general anaesthetic.",
+   "Breakthrough status, priority review, and no advisory committee planned.",
+   "The company has identified about 1,000 US patients and holds worldwide rights. Everyone who finished the blinded period went on to open-label treatment.",
+   "Twelve years of US biologic exclusivity would run from approval."
+  ],
+  "bear": [
+   "The FDA missed its date with no reason and no new date. The first application was refused filing in May 2025 over manufacturing data.",
+   "Some suppliers had not had an FDA inspection as of March 2026, and the drug substance now comes from a different maker than in the trials.",
+   "US patients may number about 2,000, not the 5,500 the company counts.",
+   "Cash is about three quarters at the Q3 pace. $75M from a royalty fund lapses if approval comes after 31 Mar 2027, and a $75M loan commitment after 30 Jun 2027.",
+   "At $400,000 to $500,000 a year, insurers may limit use to sicker patients; the trial took only those with gas transfer of 70% or less."
+  ],
+  "keyDebate": "How many US patients will take the drug for years, and how soon can it launch? The price needs more than an approval: with US approval certain the model reaches $3.99. It takes about $556M of peak US sales, some 1,590 patients at $350,000, for the model value to equal the price."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-04",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Overdue since 22 Nov 2026; no date given (window is my estimate)",
+   "certainty": "estimated",
+   "event": "FDA decision on molgramostim in autoimmune pulmonary alveolar proteinosis",
+   "assetId": "molgramostim-autoimmune-pap-us",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Approval on or before 31 Mar 2027, which releases $75.0M from RTW, with a label that does not limit use to severe disease.",
+   "sourceUrl": "https://investors.savarapharma.com/news/news-details/2026/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/default.aspx"
+  },
+  {
+   "date": "2026-12-22",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Guided for Q4 2026; none found by 22 Dec 2026 (the window to the end of January is my estimate)",
+   "certainty": "guided",
+   "event": "UK decision under accelerated review",
+   "assetId": "molgramostim-autoimmune-pap-europe",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "UK approval: the first anywhere, and a sign that the manufacturing file holds up.",
+   "sourceUrl": "https://investors.savarapharma.com/news/news-details/2026/Savara-Reports-Second-Quarter-2026-Financial-Results-and-Provides-Business-Update/default.aspx"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "31 Mar 2027 (contract date)",
+   "certainty": "fixed",
+   "event": "Last day for FDA approval under the $75.0M royalty sale to RTW",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "winLooksLike": "Approval in time, or a later date agreed with the fund.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R17.htm"
+  },
+  {
+   "date": "2027-01-25",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Company guides Q1 2027; my window runs to mid-2027",
+   "certainty": "guided",
+   "event": "EU opinion and decision",
+   "assetId": "molgramostim-autoimmune-pap-europe",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A positive opinion from the European committee, which had a list of outstanding issues on its December 2026 agenda.",
+   "sourceUrl": "https://www.ema.europa.eu/en/documents/agenda/agenda-chmp-meeting-7-10-december-2026_en.pdf"
+  },
+  {
+   "date": "2027-03-12",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid-March 2027 (last year: 13 Mar)",
+   "certainty": "estimated",
+   "event": "Annual report: cash, going-concern wording, review status",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "Cash still said to last twelve months, and an account of what the FDA is waiting for.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R10.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "New money: shares, or new terms with the royalty fund and the lender",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "winLooksLike": "Money raised after an approval, not before it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R10.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "30 Jun 2027 at the latest (contract date)",
+   "certainty": "fixed",
+   "event": "End of Hercules' commitment to lend up to $75M more after approval",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "winLooksLike": "Approval in time to draw, or an extension.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R14.htm"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "June 2027 (registry estimate)",
+   "certainty": "estimated",
+   "event": "IMPACT, the open-label trial in five children: primary completion",
+   "assetId": "molgramostim-autoimmune-pap-europe",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "Results in line with adults; the EU and UK paediatric plans require it.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06431776"
+  }
+ ],
+ "assets": [
+  {
+   "id": "molgramostim-autoimmune-pap-us",
+   "drug": "molgramostim",
+   "brand": "Molbreevi",
+   "codes": "",
+   "modality": "protein or enzyme",
+   "target": "GM-CSF receptor (inhaled recombinant GM-CSF)",
+   "mechanism": "An inhaled copy of GM-CSF, the growth signal that lung clean-up cells need. In this disease antibodies block the signal and surfactant builds up in the air sacs. Patients breathe in 300 micrograms once a day through a PARI nebuliser.",
+   "indication": "Autoimmune pulmonary alveolar proteinosis: United States",
+   "stage": "Filed",
+   "stageDetail": "First application refused filing in May 2025: more manufacturing data wanted, no safety concern and no new efficacy trial requested. Resubmitted December 2025 with Fujifilm as drug substance maker; accepted February 2026 with priority review and a goal date of 22 Aug. In April the FDA called the company's answers a major amendment and moved the date to 22 Nov 2026; the company then said the agency had cited no safety, efficacy or manufacturing concern. On 20 Nov the company said the FDA would not meet the date: \"The review of the BLA is ongoing and no revised action date has been provided by the agency.\" That release gives no reason and does not repeat the April assurance. It is not a refusal.",
+   "designations": "Orphan, Fast Track, Breakthrough Therapy, priority review.",
+   "rights": "Worldwide rights. Owed: 3.5% of net sales to PARI, the nebuliser maker; a low single-digit royalty to GEMA only on product made with GEMA's drug substance (the filed product uses Fujifilm's). If RTW pays its $75.0M, it takes 7.0% falling to 1.0% of US sales (9.5% on the first tier after a weak year; 2027 sales cannot trigger it, because approval did not come by 30 Sep 2026) until it has had $187.5M.",
+   "econType": "owned",
+   "netMarginPct": 63,
+   "econNote": "My estimate, on $420M of sales: drug, nebuliser and shipping about 10% (no cost was found in any filing), PARI 3.5%, and selling, patient support and medical staff about 23.5%, or $99M a year, for a field team of about 30. That leaves 63%. The RTW royalty is not in it, because its $75.0M is not counted either: the modelled launch falls after the date the money needs. At 53%: $2.77 a share; at 73%: $3.72.",
+   "peakSalesUSDm": 420,
+   "peakSalesBasis": "My estimate: 1,200 US patients on treatment all year at $350,000 net. Patients: the counts disagree. The company's claims study finds about 5,500; its own 2023 study found about 3,600; the 10-K's six to seven cases per million implies about 2,000 (6.5 x 340 million x 90%). The 10-K gives no other count: the 5,500 is in the company's releases and slides, not in the filing. I use 3,600, near the middle and the company's own earlier count. About 64% have moderate or severe disease (survey of 35 lung doctors), or 2,300, and the trial took only patients with gas transfer of 70% or less. I put just over half of those on lasting treatment: 1,200, a third of all diagnosed. The company says it had about 1,000 patients in sight by the end of 2025. How many are treated today was not found. Sales reach the peak in four years, faster than the five or six in the tracker's other first launches in rare diseases, because the peak is close to the number of patients already found; at five years the value is $3.05 a share. Price: the company points to $400,000 to $500,000 a year; $350,000 is about 22% below the middle, my allowance for rebates and missed doses. Range, at the same one-third share in both regions: on 2,000 patients $1.78 a share, on 5,500 $4.98. Price a third lower: $2.15. The first-pass service's consensus of $866M in 2032, split $720M and $146M by me: $5.63.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.75,
+   "yearsToPeak": 4,
+   "loeYear": 2039.5,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in about mid-2027. The clock starts at approval, so a delay moves the end too. US patents are only pending. Orphan exclusivity would end in about 2034; it blocks the same drug for the same disease, while biologic exclusivity blocks only copies that rely on this application. Neither stops a separately developed sargramostim once the orphan term ends. If sales eroded from mid-2034: $2.48 a share. A drug with only an orphan use is outside Medicare price negotiation.",
+   "remainingDevCostUSDm": 104,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug about 90%. I take off 10 points. Manufacturing, 6: the first filing failed on it, the drug substance maker changed since the trials so the two versions must be shown to match, and some suppliers had not been inspected by March 2026. The missed date, unexplained, fits an open inspection or manufacturing question but does not show one. Efficacy, 4: one positive trial after one that missed, and quality of life not significant at week 48. A refusal would most likely rest on manufacturing, which can be repaired; that delay is in the launch date. For: Breakthrough status, a clear primary endpoint (p=0.0007), no committee planned. The odds are for approval in time for the modelled launch or soon after. At 65%: $2.68 a share; at 90%: $3.62; certain: $3.99; refused in the US: $0.25; refused everywhere: -$0.05. Lack of money is in the raise, not here.",
+   "keyTrial": "IMPALA-2 (NCT04544293): Phase 3, 164 patients, placebo-controlled for 48 weeks, then 96 weeks open-label; full completion estimated for May 2027.",
+   "efficacy": "IMPALA-2, 164 patients, double-blind for 48 weeks. Lung gas transfer (DLCO, % of predicted) rose 9.8 points against 3.8 on placebo at week 24, a gap of 6.0 (p=0.0007, primary); at week 48 the gap was 6.9 (p=0.0008). Quality of life (SGRQ total, lower is better) was 6.59 points better at week 24 (p=0.0072), but 4.87 at week 48 was not significant (p=0.1046). Exercise capacity missed at week 24 (p=0.0845) and was nominally better at week 48 (p=0.0234). Rescue lung washing: 7% against 13%. Open-label follow-up to week 96 held the gain. The earlier trial, IMPALA (138 patients), missed its primary endpoint in 2019. What this means: a real effect on lung function, with a weaker case on how patients feel after a year.",
+   "safety": "IMPALA-2: any side effect 85% against 86% on placebo, serious 17% against 24%, no deaths. COVID-19 (22% against 10%) and diarrhoea (11% against 2%) were commoner on the drug. One serious event was judged possibly related. 94% stayed in the open-label period.",
+   "evidenceGaps": "Why the date was missed; any inspection result; the number of patients who will be treated; list and net price; cost of goods; how many use compounded sargramostim; effect in mild disease (only a small look back at IMPALA).",
+   "nextCatalyst": "FDA decision, overdue and undated.",
+   "competition": "No drug is approved in the US or Europe. Standard care is washing out the lungs under general anaesthetic. Some US patients inhale compounded Leukine (sargramostim, Partner Therapeutics) off label; the company cannot say how many. The same molecule is approved for this disease in Japan as Sargmalin since 2024, and the EMA agreed a paediatric plan for it in April 2025. Cell therapy trials in China are early.",
+   "categoryName": "Autoimmune pulmonary alveolar proteinosis",
+   "categoryArea": "Rare lung disease",
+   "categoryComparators": "Sargmalin / Leukine (inhaled sargramostim; Nobelpharma, Partner Therapeutics), whole lung lavage",
+   "risks": [
+    "A refusal over manufacturing or an inspection, and a new review cycle",
+    "Approval after 31 Mar 2027, which costs the $75.0M royalty sale as written",
+    "Far fewer treatable patients than the company counts",
+    "Insurers restrict use at $400,000 or more a year",
+    "Off-label or approved inhaled sargramostim takes patients"
+   ],
+   "sources": [
+    {
+     "name": "Savara release: the FDA will not act by the goal date",
+     "date": "2026.11.20",
+     "url": "https://investors.savarapharma.com/news/news-details/2026/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/default.aspx"
+    },
+    {
+     "name": "Savara release: review extended to 22 Nov 2026",
+     "date": "2026.04.15",
+     "url": "https://www.businesswire.com/news/home/20260415775650/en"
+    },
+    {
+     "name": "Savara corporate slides, April 2026 (trial results, patients, price)",
+     "date": "2026.04.15",
+     "url": "https://s205.q4cdn.com/999407632/files/doc_presentations/2026/Apr/15/SVRA_Corporate-Presentation_April-15-2026_vFinal.pdf"
+    },
+    {
+     "name": "New England Journal of Medicine: Phase 3 trial of inhaled molgramostim",
+     "date": "2025.08.21",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40834301/"
+    },
+    {
+     "name": "Savara 10-K for 2025 (manufacturing, licences, exclusivity, tax, royalty agreement)",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526105076/svra-20251231.htm"
+    },
+    {
+     "name": "Savara 10-Q for Q3 2026, commitments note (PARI, Fujifilm, Parexel, royalty sale)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R17.htm"
+    },
+    {
+     "name": "Orphanet Journal of Rare Diseases: US claims study of prevalence",
+     "date": "2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6069872"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04544293 (IMPALA-2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT04544293"
+    },
+    {
+     "name": "Japanese label and price of Sargmalin (inhaled sargramostim)",
+     "date": "2026.12.16",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071380"
+    },
+    {
+     "name": "Jefferies conference transcript (third party, read as an extract; secondary)",
+     "date": "2026.06",
+     "url": "https://stockanalysis.com/stocks/svra/transcripts/682566-jefferies-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "Pharmaceutical Executive: FDA misses the date (secondary)",
+     "date": "2026.11.24",
+     "url": "https://www.pharmexec.com/view/fda-misses-deadline-savara-rare-lung-disease-drug-leaving-approval-timeline-open"
+    }
+   ]
+  },
+  {
+   "id": "molgramostim-autoimmune-pap-europe",
+   "drug": "molgramostim",
+   "brand": "Molbreevi",
+   "codes": "",
+   "modality": "protein or enzyme",
+   "target": "GM-CSF receptor (inhaled recombinant GM-CSF)",
+   "mechanism": "An inhaled copy of GM-CSF, the growth signal that lung clean-up cells need. In this disease antibodies block the signal and surfactant builds up in the air sacs. Patients breathe in 300 micrograms once a day through a PARI nebuliser.",
+   "indication": "Autoimmune pulmonary alveolar proteinosis: European Union and United Kingdom",
+   "stage": "Filed",
+   "stageDetail": "EU application validated 30 Mar 2026; questions adopted in July, and a list of outstanding issues was on the committee's agenda for 7 to 10 Dec 2026 (what was decided is not known, and the highlights of that meeting announce no opinion on the drug, so an opinion comes in 2027 at the earliest). The company guides a decision in Q1 2027; a further round of questions makes that tight. The UK accepted the application for accelerated review and a decision was expected in Q4 2026; none was found by 22 Dec.",
+   "designations": "Orphan in the EU; UK innovation passport and promising innovative medicine.",
+   "rights": "Worldwide rights, no partner. PARI is owed 3.5% of net sales. The RTW royalty is on US sales only.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "My estimate, 40%: the same product cost on a much lower price (about 20% of sales), PARI 3.5%, and small country teams (about 36%). The company plans to sell alone, and has not settled when.",
+   "peakSalesUSDm": 80,
+   "peakSalesBasis": "My estimate: about 620 patients at $130,000 net. The company's 5,200 for Germany, the UK, France, Italy and Spain only applies its US rate to their populations; at my lower US rate it is about 3,400, and I treat 18% of them. $130,000 sits between about $50,000 a year for the Japanese rival (my arithmetic from its price list, one vial a treatment day, at an assumed 155 yen to the dollar) and the US range. Japan is not counted: no filing was found, and a rival is approved there. With no European sales or costs: $2.99 ($2.47 after costs).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041.2,
+   "loeBasis": "European formulation patent EP 4121000, granted, to March 2041; a device and drug patent held with PARI runs to March 2043. EU orphan exclusivity would last ten years, to about mid-2037; on that alone $3.19 a share.",
+   "remainingDevCostUSDm": 12,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate about 90%, less 15 points: the same manufacturing file, a single positive trial, quality of life not significant at a year, and issues still open in December. It is a separate decision on the same data, so in life it would tend to follow the US result.",
+   "keyTrial": "IMPALA-2, as for the US; IMPACT in children is required by the EU and UK paediatric plans.",
+   "efficacy": "The same data as in the US line.",
+   "safety": "The same data as in the US line.",
+   "evidenceGaps": "What the outstanding issues are; the UK result; prices; when and where the company would launch.",
+   "nextCatalyst": "UK decision (due Q4 2026) and EU decision (guided Q1 2027).",
+   "competition": "No drug is approved in the US or Europe. Standard care is washing out the lungs under general anaesthetic. Some US patients inhale compounded Leukine (sargramostim, Partner Therapeutics) off label; the company cannot say how many. The same molecule is approved for this disease in Japan as Sargmalin since 2024, and the EMA agreed a paediatric plan for it in April 2025. Cell therapy trials in China are early.",
+   "categoryName": "Autoimmune pulmonary alveolar proteinosis",
+   "categoryArea": "Rare lung disease",
+   "categoryComparators": "Sargmalin / Leukine (inhaled sargramostim; Nobelpharma, Partner Therapeutics), whole lung lavage",
+   "risks": [
+    "Outstanding issues lead to a negative opinion or a withdrawal",
+    "Prices far below the US",
+    "A launch put off to protect the US price"
+   ],
+   "sources": [
+    {
+     "name": "EMA: agenda of the December 2026 CHMP meeting (list of outstanding issues)",
+     "date": "2026.12.07",
+     "url": "https://www.ema.europa.eu/en/documents/agenda/agenda-chmp-meeting-7-10-december-2026_en.pdf"
+    },
+    {
+     "name": "EMA: highlights of the December 2026 CHMP meeting (no opinion on molgramostim)",
+     "date": "2026.12",
+     "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+     "name": "Savara Q2 2026 results release (EU and UK decision dates)",
+     "date": "2026.08.11",
+     "url": "https://investors.savarapharma.com/news/news-details/2026/Savara-Reports-Second-Quarter-2026-Financial-Results-and-Provides-Business-Update/default.aspx"
+    },
+    {
+     "name": "Savara corporate slides, April 2026 (trial results, patients, price)",
+     "date": "2026.04.15",
+     "url": "https://s205.q4cdn.com/999407632/files/doc_presentations/2026/Apr/15/SVRA_Corporate-Presentation_April-15-2026_vFinal.pdf"
+    },
+    {
+     "name": "Savara 10-K for 2025 (manufacturing, licences, exclusivity, tax, royalty agreement)",
+     "date": "2026.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526105076/svra-20251231.htm"
+    },
+    {
+     "name": "Japanese label and price of Sargmalin (inhaled sargramostim)",
+     "date": "2026.12.16",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071380"
+    },
+    {
+     "name": "EMA: paediatric plan agreed for sargramostim",
+     "date": "2025.04.14",
+     "url": "https://www.ema.europa.eu/en/documents/pip-decision/ema-pe-0000232765-ema-decision-14-april-2025-agreement-paediatric-investigation-plan-granting-deferral-granting-waiver-sargramostim_en.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06431776 (IMPACT, children)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06431776"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Savara 10-Q for the quarter to 30 Sep 2026 (cash, shares, costs, cash flow)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/svra-20260930.htm"
+  },
+  {
+   "name": "Savara 10-Q for Q3 2026, liquidity note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R10.htm"
+  },
+  {
+   "name": "Savara 10-Q for Q3 2026, debt note (Hercules)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R14.htm"
+  },
+  {
+   "name": "Savara 10-Q for Q3 2026, commitments note (PARI, Fujifilm, Parexel, royalty sale)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R17.htm"
+  },
+  {
+   "name": "Savara 10-Q for Q3 2026, warrants",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R16.htm"
+  },
+  {
+   "name": "Savara 10-Q for Q3 2026, stock awards",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526453535/R18.htm"
+  },
+  {
+   "name": "Savara 10-K for 2025 (manufacturing, licences, exclusivity, tax, royalty agreement)",
+   "date": "2026.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526105076/svra-20251231.htm"
+  },
+  {
+   "name": "Savara 10-K for 2025, commitments note (GEMA royalty)",
+   "date": "2026.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526105076/R19.htm"
+  },
+  {
+   "name": "Savara 10-K for 2025, option price",
+   "date": "2026.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526105076/R20.htm"
+  },
+  {
+   "name": "Savara 8-K: Hercules loan agreement (cash and sales covenants)",
+   "date": "2025.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312525064145/d936539d8k.htm"
+  },
+  {
+   "name": "Savara 8-K: royalty sale to RTW",
+   "date": "2025.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312525256290/d55049d8k.htm"
+  },
+  {
+   "name": "Savara release: the FDA will not act by the goal date",
+   "date": "2026.11.20",
+   "url": "https://investors.savarapharma.com/news/news-details/2026/Savara-Informed-That-FDA-Will-Not-Take-Action-on-the-Molgramostim-BLA-for-Autoimmune-Pulmonary-Alveolar-Proteinosis-Autoimmune-PAP-by-the-PDUFA-Date/default.aspx"
+  },
+  {
+   "name": "Pharmaceutical Executive: FDA misses the date (secondary)",
+   "date": "2026.11.24",
+   "url": "https://www.pharmexec.com/view/fda-misses-deadline-savara-rare-lung-disease-drug-leaving-approval-timeline-open"
+  },
+  {
+   "name": "Savara release: review extended to 22 Nov 2026",
+   "date": "2026.04.15",
+   "url": "https://www.businesswire.com/news/home/20260415775650/en"
+  },
+  {
+   "name": "Savara Q2 2026 results release (EU and UK decision dates)",
+   "date": "2026.08.11",
+   "url": "https://investors.savarapharma.com/news/news-details/2026/Savara-Reports-Second-Quarter-2026-Financial-Results-and-Provides-Business-Update/default.aspx"
+  },
+  {
+   "name": "Savara corporate slides, April 2026 (trial results, patients, price)",
+   "date": "2026.04.15",
+   "url": "https://s205.q4cdn.com/999407632/files/doc_presentations/2026/Apr/15/SVRA_Corporate-Presentation_April-15-2026_vFinal.pdf"
+  },
+  {
+   "name": "New England Journal of Medicine: Phase 3 trial of inhaled molgramostim",
+   "date": "2025.08.21",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40834301/"
+  },
+  {
+   "name": "EMA: agenda of the December 2026 CHMP meeting (list of outstanding issues)",
+   "date": "2026.12.07",
+   "url": "https://www.ema.europa.eu/en/documents/agenda/agenda-chmp-meeting-7-10-december-2026_en.pdf"
+  },
+  {
+   "name": "EMA: highlights of the December 2026 CHMP meeting (no opinion on molgramostim)",
+   "date": "2026.12",
+   "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+  },
+  {
+   "name": "Orphanet Journal of Rare Diseases: US claims study of prevalence",
+   "date": "2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6069872"
+  },
+  {
+   "name": "Japanese label and price of Sargmalin (inhaled sargramostim)",
+   "date": "2026.12.16",
+   "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071380"
+  },
+  {
+   "name": "EMA: paediatric plan agreed for sargramostim",
+   "date": "2025.04.14",
+   "url": "https://www.ema.europa.eu/en/documents/pip-decision/ema-pe-0000232765-ema-decision-14-april-2025-agreement-paediatric-investigation-plan-granting-deferral-granting-waiver-sargramostim_en.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04544293 (IMPALA-2)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT04544293"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06431776 (IMPACT, children)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06431776"
+  },
+  {
+   "name": "Jefferies conference transcript (third party, read as an extract; secondary)",
+   "date": "2026.06",
+   "url": "https://stockanalysis.com/stocks/svra/transcripts/682566-jefferies-global-healthcare-conference-2026/"
+  },
+  {
+   "name": "Stock Analysis: analyst forecasts (secondary)",
+   "date": "2026.11.23",
+   "url": "https://stockanalysis.com/stocks/svra/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for SVRA (secondary; read 22 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SVRA?range=13mo&interval=1d"
+  },
+  {
+   "name": "EDGAR filing index for Savara (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001160308.json"
+  },
+  {
+   "name": "Savara Form 4: stock units granted to a director on 10 Dec 2026",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526496508/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "Savara Form 4: shares withheld for tax on the chief executive's vested units, 12 Dec 2026",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526498025/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "Savara Form 4: options exercised by the chief business officer, 11 Dec 2026",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526498028/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "Savara Form 4: options exercised by a director, 15 Dec 2026",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526498044/xslF345X06/ownership.xml"
+  }
+ ],
+ "researchNotes": "Researched on 22 Dec 2026 from two fact files compiled that day. The Q3 10-Q, the 2025 10-K and the April slides were read as text from copies on the company's own site; other SEC pages through a page-fetch tool as extracts. A second researcher opened the main figures again at the source the same day and its corrections are applied. Model check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $4.21): US $694.5M ($892.9M if approval were certain), Europe $68.7M ($95.3M), cash $129.6M, debt $32.1M = equity $860.7M; $3.24 a share (-23%). After costs $2.72 (-35%). Stress test $1.60 (-62%); stress test after costs $1.31 (-69%). Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the saved text of the Q3 10-Q and the 2025 10-K, the engine's code and the tracker's Belite, Zenas, enGene, Larimar and Apnimed records; opened for this check: two of the December 2026 insider forms and a news search, which found nothing after 20 Nov). No input changed, so the four values per share stand: $3.24, $2.72 after costs, $1.60 under the stress test and $1.31 with both. What the check rebuilt and kept. Cash, debt and shares: cash is the filed balance and nothing has been raised since; the loan is in debt once, at the $32.085M of payments due; common shares plus pre-funded warrants come to 254.1M whether or not the 15.1M rise was warrants exercised, because an exercise turns a warrant into a share. US odds and launch: read together, 80% and a launch in late 2027 fit a little better than even odds of approval in the first half of 2027, and about one in four of a refusal over manufacturing that is repaired in time for a launch in 2028 (my split; no source gives one). Approvals later than that are left out, and so is the extra year of costs they would bring. Peak sales: the 3,600 patients are a middle figure, not a cautious one. The 2025 annual report gives only six to seven cases per million, about 2,000 patients, and 1,200 on treatment is more than the 1,000 the company had in sight at the end of 2025. Four years to peak is the fastest among the tracker's comparable first launches (five in the Larimar, Belite and Rezolute records, six in Disc Medicine and Zenas); it is kept because the peak is close to the number of patients already found, and at five years the value is $3.05 and $2.53. The 63% margin is in line with Larimar and Belite (60%). The royalty fund's $75.0M and its royalty are both left out, and the check accepts that: counted together they change little ($3.56 and $3.08, against $3.54 and $3.08 for the same early approval without them). Spending: the yearly figure was rebuilt from the Q3 accounts at $67.3M and the cash schedule at a shortfall of about $142M. With approval before April 2028 the loan is interest-only until it ends on 1 Apr 2030, so no repayment falls inside the schedule. Research staff are charged on the lines only to the launch; carried in the yearly figure to 2029.75, as in the Zenas and Apnimed records, the values would be $3.30 and $2.67. Changed in the text only: the yearly spending now says what it leaves out (selling after launch beyond what the margin allows, and the figure without stock pay); the share note records the December insider forms; one catalyst label says that its window is an estimate; a personal detail about a former officer was removed. Not confirmed from a primary source: why the FDA missed its date and whether an inspection is open; any UK decision; why common shares rose by 15.1M after 30 Sep; the current average option price; cost of goods and net price; the royalty fund's sales tiers, which are blanked out in the filed agreement. Most of the thirteen December insider forms were not read; none of those read shows a purchase or a sale. What the market is paying for: $1,070M of market value with pre-funded warrants, plus $32M of debt, less $130M of cash, is $972M ($1,019M with options and stock units), against $694M and $69M for the two lines and $163M of spending (present value) that the lines leave out. Sensitivities (model value, then after costs): US approval certain $3.99 and $3.45; every approval certain $4.09 and $3.55; refused in the US $0.25 and $0.06; refused everywhere -$0.05 and -$0.66, with the whole development plan still charged. Launch a year later, with exclusivity a year later, $30M more development and $90M more raised, $2.80 and $2.20. Treated patients halved in both regions $1.60 and $1.14, doubled $6.54 and $5.72; diagnosed patients of 2,000 $1.78 and $1.31, of 5,500 $4.98 and $4.35; price a third lower $2.15 and $1.66. US odds 65% $2.68 and $2.17, 90% $3.62 and $3.08. US margin 53% $2.77 and $2.26, 73% $3.72 and $3.18. Five years to peak, not four, $3.05 and $2.53; six years $2.86 and $2.35. Discount rate 10.5% (also the rate for a company that sells at a loss) $3.61 and $3.07, 13.5% $2.92 and $2.42. Yearly spending 20% higher $2.61 after costs, 20% lower $2.82. The model value equals the price at US peak sales of about $556M, and the value after costs at about $642M. No odds of US approval get it there on these sales. The date that passed. The facts are three: the FDA missed 22 Nov 2026, it gave no reason and no new date, and the company's release of 20 Nov leaves out the April statement that no concern had been cited. I read that as a real but unproven sign of a manufacturing or inspection matter. It acts in two places because it is two risks: a refusal, in the odds, and a delay, in the launch. The launch at late 2027 is a middle date between approval early in 2027 and a refusal with a new review cycle that ends in 2028. With approval by 31 Mar 2027, launch in spring and no RTW money: $3.54 and $3.08. With RTW's $75.0M added at 80% odds ($60M), about half the raise, and four points off the US margin for its royalty (my average; the tiers are redacted, and the $187.5M cap is left out): $3.56 and $3.08. On these sales the money and the royalty roughly cancel out; what the deal buys is fewer shares to sell. Counted once: the PARI royalty is in the margins; the GEMA royalty is left out because it falls on GEMA's drug substance only (the 10-K also describes a duty to buy part of the supply from GEMA, with exceptions, so a small amount may be owed); the RTW royalty and its $75.0M are both out; all research cash cost is in the lines and only its stock pay is in the yearly spending; selling before launch is in the spending and selling after it in the margin; the financing gap is in the raise and not in the odds; no patient is in both lines. Development, $116M: research without stock pay at the Q3 rate of $22.7M for four quarters to launch, $91M, then $25M for the end of IMPALA-2 and IMPACT, a second supplier and follow-up (my estimate). It includes making stock for launch, which the company expenses. $12M of it is set against Europe. First-pass row (25 Nov to 7 Dec 2026): one line at $650M, 65% margin, 80% odds, launch 2027, to 2039, development $80M, cash $131M, debt $32M, 269.3M shares. This record uses $500M because it takes the lower patient count and splits off Europe at a lower price; a later launch, because the date passed; 265.3M shares, because 269.3M adds November's common shares to September's warrants and counts about 15.1M twice, and then leaves out options and stock units. Its 31 Dec 2026 catalyst date matches no statement by the FDA or the company. No other company record or comparison mentions this drug. The price in 2026: $6.03 at the end of 2025, a high close of $6.46 on 22 Jan, $5.21 on 19 Nov, $4.26 on 20 Nov (down 18%) on the missed date, a low close of $3.85 on 10 Dec, $4.21 on 22 Dec: down 30% in 2026. Not found and material: the reason for the missed date, inspection results, a UK decision, the content of the EU issues, cost of goods, net price, the number treated today, the RTW tiers, the current average option price, the reason for the 15.1M rise in common shares, and any statement on cash after 9 Nov. Inspection remarks of June 2026 rest on a third-party transcript. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares fell 18% on 20 Nov 2026, when the FDA missed its date, and are down 30% in 2026, but the price still puts $972M on one unapproved drug that the model values at $763M.",
+  "marketFears": [
+   "An open manufacturing or inspection question behind the missed date",
+   "Approval too late for the $75.0M royalty sale and the $75M loan",
+   "A large share sale before the decision",
+   "Fewer US patients than the company counts"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision (overdue, undated)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "UK and EU decisions",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Financing, or new terms with the fund and the lender",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First quarters of sales: patients starting and staying",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "If the US refuses for good, the model value is $0.25 a share; if both do, -$0.05, before overhead.",
+   "On the 10-K's prevalence, about 2,000 patients, the value is $1.78 ($1.31 after costs).",
+   "A launch a year later is worth $2.80 ($2.20 after costs), and both approval-linked fundings lapse.",
+   "The lender can require cash of 70% of the loan ($21M) from 1 Apr 2027 while the drug is unapproved, unless the market value is above $600M. The common stock is at about $929M, so a fall of about a third would bring it in.",
+   "Selling $145M of shares at $4.21 adds 34M shares; the engine prices them at the model value and adds 45M."
+  ],
+  "financing": "Cash and investments $129.6M at 30 Sep 2026; loan $30M. Operations used about $42.5M in Q3, about $7M more than operating costs without stock pay. My schedule spends about $36M a quarter and reaches the end of June 2027 with about $21M, before any new money. So a raise is likely at approval, or before a decision if that slips past spring. Two sums of $75M each need approval, by 31 Mar 2027 and by 30 Jun 2027 at the latest; neither is counted. The last offering, in October 2025, sold shares at $4.20 and raised $140.2M net.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $3.24 a share against $4.21 (-23%), $2.72 after costs (-35%) and $1.31 with the stress test as well. The trial is good and approval is likely, so the drug is not what falls short: the price needs about $556M of US sales against $420M here, and even certain approval gives $3.99. The read rests on the patient count: on the company's 5,500 the value is $4.98 ($4.35 after costs), above the price. Sales in the first year after launch would settle it."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "molgramostim",
+  "reason": "One drug, filed but not approved. The trial evidence is solid, the disease is lifelong and there is no approved rival in the US or Europe. But there is no second drug, US protection rests on exclusivity rather than granted patents, and the number of patients is uncertain by a factor of nearly three.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "The FDA refuses or keeps delaying",
+   "A rival GM-CSF, sargramostim, is approved outside Japan",
+   "Few patients, or limits set by insurers",
+   "No other drug to fall back on"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 67,
+  "annualBasis": "The rule for a company with no product sales. To launch (0.85 years): general and administrative cost at the Q3 2026 rate, $18.541M x 4 = $74.2M, which already holds the launch team and $22.3M of stock pay, plus research stock pay of $2.255M x 4 = $9.0M, which the drug's development cost leaves out: $83.2M a year, $70.7M in all. After launch (2 years) selling moves to the drug's margin, so overhead falls back to its level before the build-up: cash cost of $7.309M x 4 = $29.2M (Q3 2025) plus today's stock pay of $22.3M and $9.0M = $60.5M a year, $121.0M in all. Together $191.7M over 2.85 years = $67M a year. All other research is the drug's. Not in this figure, by the tracker's rule: selling after launch, which is left to the drug's margin. That is light for a first launch. The cash schedule behind the raise has about $172M of selling from launch to the autumn of 2029, and the stepped margin leaves room for about $68M on the model's first sales. The other $104M, spent only if the drug is approved, would add about $29M a year at the lines' odds and give $2.49 after costs. Stock pay is $31.3M a year of the figure; it has more than doubled in a year ($3.4M to $7.8M a quarter), partly on performance units that the share count already holds. Without stock pay the yearly figure is $36M and the value after costs $2.96.",
+  "untilYear": 2029.75,
+  "untilBasis": "Two years after the modelled US launch in late 2027; the US line carries the most value. The model has $171M of US sales in 2029.",
+  "raiseUSDm": 145,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to 1 Oct 2029, on the approval path. Overhead without stock pay: $13.0M a quarter for four quarters, then $29.2M a year = $110M. Development $116M. Selling after launch $80M a year in the US and $10M in Europe = $172M. Loan interest $7.5M. Less gross profit of about $149M (86.5% of $167M in the US, 80% of $6M in Europe) = $257M. Less cash of $129.6M = $127M, plus $15M of cash the lender can require = about $145M. The need before launch alone is $145M, $16M more than the cash, so part must come before or at approval. Not counted: RTW's $75.0M and Hercules' $75M, whose dates (31 Mar and 30 Jun 2027) come before the modelled launch, and interest income. If both came in time the raise could fall to little or nothing, against new debt and a royalty. With twice as much raised, $2.78 after costs: the engine sells new shares at the model value, $3.24, which is more than a share is worth after the spending, so a larger raise lifts the figure slightly.",
+  "_checkNote": "Checked on 22 Dec 2026 and kept: $67M a year to 2029.75 and a $145M raise. The yearly figure was rebuilt from the Q3 2026 accounts, which an independent checker confirmed at the source. To the modelled launch: general and administrative cost of $18.541M a quarter, which holds $5.572M of stock pay and the launch team, plus research stock pay of $2.255M, is $83.2M a year. After launch the tracker leaves selling to the drug's margin, as the Belite, enGene and Zenas records do (the Apnimed record charges part of it), so overhead goes back to its cash level before the launch team was hired, $7.309M a quarter in Q3 2025, plus today's stock pay: $60.5M a year. (0.85 x 83.2 + 2 x 60.5) / 2.85 = $67.3M. No research cash cost is in it: the 10-Q splits research into $18.574M paid outside on the one programme and $4.117M of staff and overhead in Q3, and all of it sits in the two lines' development cost to the launch, so nothing is in twice. After the launch the lines hold $25M, the writer's estimate; two more years of that staff alone would be $33M. The Zenas and Apnimed records carry such staff in the yearly figure to the end year. Done that way here (a yearly figure of about $84M, US development of $87.5M and a raise of $178M) the model value would be $3.30 and the value after costs $2.67. The end year is the US line's modelled launch plus two years, the tracker's rule; that line carries the most value. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: $145M is needed before the modelled launch, against $129.6M of cash, and about $257M to the autumn of 2029, when the model's sales cover the costs. Less the cash, and with $15M held for the lender, that is $142M; $145M is kept. Stock pay is a cost in the yearly figure and out of the schedule, as the README sets out. No loan repayment is in the schedule: with approval before April 2028 the loan is interest-only until it ends on 1 Apr 2030 (10-K); without approval $11.4M falls due in 2028 and $14.7M in 2029. The royalty fund's $75.0M and the lender's further $75M are not counted, since both need approval by dates before the modelled launch. Added to the basis sentence: the selling after launch that the margin does not cover (about $104M; charged at the lines' odds the value after costs would be $2.49, in full $2.43) and the figure without stock pay ($2.96). Not confirmed: any budget for the launch, and what the company would cut if approval slips; it says only that cash lasts at least twelve months from 9 Nov 2026, which holds only if cash use falls below the Q3 pace of $42.5M a quarter."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "molgramostim-autoimmune-pap-us",
+  "drug": "molgramostim",
+  "indication": "Autoimmune pulmonary alveolar proteinosis",
+  "evidence": "Phase 3 IMPALA-2, 164 patients, placebo-controlled: gas transfer 6.0 points better at week 24 (p=0.0007) and 6.9 at week 48 (p=0.0008). Quality of life better at week 24 (p=0.0072), not significant at week 48 (p=0.1046). An earlier trial missed its primary endpoint.",
+  "vsStandard": "No approved drug in the US or Europe. Rescue lung washing was needed in 7% on the drug and 13% on placebo. Inhaled sargramostim, approved in Japan, rests on a smaller trial (64 patients) with a different endpoint.",
+  "mechanism": "It supplies the signal that the patients' antibodies block. Cause and treatment match closely.",
+  "path": "Under FDA review, goal date of 22 Nov 2026 missed, no new date; UK decision due; EU decision guided for Q1 2027.",
+  "risk": "A manufacturing or inspection problem behind the missed date, and cash of about three quarters.",
+  "provesIt": {
+   "event": "FDA decision (overdue; the date shown is the deadline of the royalty sale)",
+   "date": "2027-03-31"
+  }
+ }
+}

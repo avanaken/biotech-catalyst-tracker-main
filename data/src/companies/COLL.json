@@ -1,0 +1,1107 @@
+{
+ "ticker": "COLL",
+ "name": "Collegium Pharmaceutical, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Stoughton, Massachusetts, US",
+ "website": "https://www.collegiumpharma.com",
+ "status": "independent",
+ "statusNote": "No offer or strategic review was found. Collegium is a buyer: Ironshore in September 2024 and Azstarys in May 2026 (about $655.6M at closing). The chief commercial officer left on 30 Aug 2026 and the departure of the chief medical officer was announced in May 2026; no successor to either was found.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Collegium sells three opioid pain medicines (Belbuca, Xtampza ER and Nucynta) and two stimulants for ADHD (Jornay PM and Azstarys, the second bought in May 2026). Revenue was $216.3M in Q3 2026. It runs no trials of its own.",
+ "whyOnList": "Added on request on 25 Dec 2026. At $26.33 the market value is $894M on 33.942M diluted shares, and $1,902M with net debt of $1,008M. The model values the six products at $2,207M, or $34.28 a share (+30.2%); after $837M of overhead and other costs the product lines do not carry it is $9.63 (-63.4%).",
+ "therapeuticAreas": [
+  "Pain",
+  "Psychiatry"
+ ],
+ "market": {
+  "price": 26.33,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 818.2,
+  "sharesBasicM": 31.075424,
+  "sharesDilutedM": 33.942,
+  "sharesNote": "Basic: 31,075,424 shares at 31 Oct 2026 (10-Q cover). Diluted at $26.33: 2,383,871 restricted units and 416,524 performance units at target count in full, and 488,714 options at $22.74 add 0.067M: 33.942M. No warrants were found. The convertible notes add nothing: those due 2032 convert at about $32.25 (7.131M shares) and those due 2029 at about $36.56 (1.354M), both above the price, so they are in debt at face value. At the model value of $34.28 the 2032 notes would be in the money; a capped call covers the excess up to $43.42, so I add no shares. The final delivery of the $50.0M buyback paid for in August ($10.0M held back, about 0.38M shares at the close) was due in Q4 2026 and not found; with it the value is $34.67.",
+  "cashUSDm": 126.1,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $144.8M at 30 Sep 2026, no securities (10-Q), plus $222.2M net from the 2032 notes, less about $20.0M for the capped call, about $203.9M (with interest) for $192.0M of the 2029 notes, and $17.0M paid to Grünenthal on 15 Oct 2026: $126.1M. Cash earned in Q4 is not counted because it is not reported; nine months brought in $215.0M from operations. Restricted cash of $19.9M is left out with the $17.6M still owed to former Ironshore holders, which it appears to stand behind; counting both gives $34.35 a share.",
+  "debtUSDm": 1134,
+  "debtNote": "Face value: term loan $854.5M, 2.875% convertible notes due 15 Feb 2029 $49.5M (my subtraction: $241.5M less $192.0M bought back), 2.50% convertible notes due 1 Dec 2032 $230.0M. The term loan costs SOFR plus 2.75% to 3.75% (7.1% effective) and falls due as follows: $11.0M in the rest of 2026, $66.0M in 2027, $66.0M in 2028, $88.0M in 2029, $623.5M in 2030, the last on 23 Dec 2030. It moves up to 18 Nov 2028 if more than $50.0M of the 2029 notes is then left and liquidity is under $350.0M; what is left is just under that. Not in debt: the Jornay PM royalty obligation ($120.6M carried), which is in that line's margin; what may be owed on Azstarys, in that line's cost; leases ($5.5M). A $100.0M credit line is unused.",
+  "quarterlyOpexUSDm": 107.7,
+  "runwayGuidance": "Profitable: $215.0M of operating cash flow in nine months of 2026. The company expects cash and operating inflows to cover its costs, debt service and capital spending for the foreseeable future (10-Q, read in a copy). 2026 guidance, cut on 6 Aug and kept on 5 Nov: revenue $825M to $855M (was $865M to $895M), adjusted EBITDA $445M to $470M (was $475M to $500M).",
+  "ltmRevenueUSDm": 815.2,
+  "consensusPriceTargetUSD": 44.22,
+  "analystRatingSummary": "9 analysts (stockanalysis.com, updated 21 Dec 2026, secondary): mean target $44.22, median $45, range $28 to $60. Revenue estimate for 2026: $832.7M. Trailing revenue is Q4 2025 ($205.4M) plus nine months of 2026 ($609.7M)."
+ },
+ "otherAssetsUSDm": -35.7,
+ "otherAssetsNote": "-$35.7M: a risk-weighted charge for the arbitration over Ironshore. The claimant, who took over the rights of a former Ironshore licensor in liquidation, says Ironshore broke a licence agreement and forced the licensor out of business, before Collegium bought it. The claim is above $204M (the note prints \"$204,000\" and is in thousands; an earlier filing had $500M). Collegium says it cannot judge the odds or the loss, and no accrual was found. My odds: 35% that something is awarded, and then half the claim on average: 0.35 x $102M. Lost in full $29.32 a share, won $35.33. About $19.9M is still in escrow against such claims and is not credited. Not valued: ArkBio and Knight milestones and royalties; KP1077, a sleep drug that probably came with Azstarys (no Collegium filing opened mentions it). Tax: the engine takes 21%. The 2026 rate means little: Q3 had a $13.9M tax benefit that includes a one-off $21.0M from a Swiss rule change. Cash tax was $37.9M in nine months. At 25% the value is $30.94. Deferred tax assets of $126.2M are not valued.",
+ "thesis": {
+  "bull": [
+   "Jornay PM grew 24% in Q3 2026 with prescriptions up 16%, and has patents to 2032.",
+   "The FDA's data list no approved generic of Belbuca and no tentative approval of one for any known filer (updated 22 Dec 2026), and the company sees no sign of a launch.",
+   "The business earned $121.6M of adjusted EBITDA in Q3 2026; with net debt the market pays about 4.2 times the middle of 2026 guidance.",
+   "The December 2026 notes moved most of the 2029 repayment to 2032 at 2.50%."
+  ],
+  "bear": [
+   "Debt of $1,134M sits ahead of $894M of shares, so small changes in the products move the shares a lot: 10% less sales takes the model value from $34.28 to $27.68.",
+   "Three Belbuca filers are in play, and one may launch from 23 Jan 2027 if the FDA approves its product.",
+   "Nucynta fell 44% in Q3 2026 and more generics are likely in 2027.",
+   "Azstarys cost about $655.6M and its prescriptions are up only about 2%.",
+   "An arbitration claim above $204M is heard from 29 Mar 2027."
+  ],
+  "keyDebate": "How long do the pain medicines last, and does the cash they earn pay off the debt before generics arrive? Belbuca's generic in January 2027 gives $23.93 a share, and none until December 2032 $42.20."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-23",
+   "windowEnd": "2027-01-23",
+   "dateLabel": "23 Jan 2027 (licence date; needs FDA approval, and none was listed on 22 Dec 2026)",
+   "certainty": "fixed",
+   "event": "Teva may launch a generic of Belbuca from this day if the FDA has approved it",
+   "assetId": "belbuca",
+   "type": "Competitor",
+   "importance": "high",
+   "winLooksLike": "No FDA approval and no launch; the company says it has seen no signs of one.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001103021/000119312518322672/d609838d10q.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late February 2027 (my estimate from last year's date, 26 February)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and first 2027 guidance",
+   "assetId": "jornay",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Revenue guided above the 2026 range, Jornay PM still growing by more than 10%, and adjusted EBITDA at or above $445M to $470M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011990/coll-2025x12x31xex99x1.htm"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Between March and December 2027 (10-Q)",
+   "certainty": "guided",
+   "event": "Manufacturing milestones on Azstarys that would trigger payments to the seller",
+   "assetId": "azstarys",
+   "type": "Other",
+   "importance": "low",
+   "winLooksLike": "Goals met: a payment is due, and supply is secured.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R13.htm"
+  },
+  {
+   "date": "2027-03-29",
+   "windowEnd": "2027-04-05",
+   "dateLabel": "29 Mar to 5 Apr 2027 (hearing)",
+   "certainty": "fixed",
+   "event": "Arbitration hearing on the claim above $204M against the Ironshore subsidiary",
+   "assetId": "jornay",
+   "type": "Legal",
+   "importance": "high",
+   "winLooksLike": "An award of nothing, or a settlement inside the $19.9M still in escrow. The ruling comes later; no date is given.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+  },
+  {
+   "date": "2027-04-12",
+   "windowEnd": "2027-04-12",
+   "dateLabel": "12 Apr 2027 (trial starts)",
+   "certainty": "fixed",
+   "event": "Belbuca patent trial against Alvogen over its changed product",
+   "assetId": "belbuca",
+   "type": "Legal",
+   "importance": "high",
+   "winLooksLike": "The court finds that the changed product infringes the patent that runs to December 2032.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "From July 2027 (company talk; secondary)",
+   "certainty": "estimated",
+   "event": "Teva may launch a generic of Nucynta ER",
+   "assetId": "nucynta",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "No launch in 2027, or one with little effect on the brand.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/collegium-at-piper-sandler-conference-adhd-gains-offset-pain-erosion-93CH-5062824"
+  },
+  {
+   "date": "2027-12-09",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "About December 2027 (30 months from the June 2025 notice; my arithmetic)",
+   "certainty": "estimated",
+   "event": "The stay on FDA approval of Alvogen's changed Belbuca generic ends",
+   "assetId": "belbuca",
+   "type": "Legal",
+   "importance": "high",
+   "winLooksLike": "A ruling for Collegium before this date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "belbuca",
+   "drug": "buprenorphine buccal film",
+   "brand": "Belbuca",
+   "codes": "",
+   "indication": "Severe, persistent pain that needs daily long-term opioid treatment (US)",
+   "modality": "small molecule (buprenorphine film for the cheek)",
+   "target": "Mu-opioid receptor (partial agonist)",
+   "mechanism": "A film that sticks to the inside of the cheek and releases buprenorphine, a partial opioid agonist in Schedule III, a less restricted class than oxycodone.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in October 2015. No company trial is running.",
+   "designations": "No exclusivity is left. Three listed patents: two end on 23 Jul 2027 and one, on its use, on 21 Dec 2032 (FDA Orange Book, read 25 Dec 2026).",
+   "rights": "Owned. No royalty is stated in the parts of the filings read. If an outside generic enters, a long-standing authorised generic agreement starts (Q2 call; secondary).",
+   "econType": "owned",
+   "netMarginPct": 82,
+   "econNote": "My estimate, 82%: 100 less cost of sales 8, less selling cost 10. Group cost of product sales without the Azstarys stock step-up was $25.9M in Q3 2026, 11.9% of revenue; the split by product is not published, and my splits add to $106M a year against $103M reported at that rate. The pain team is about 105 people for about 10,000 prescribers (10-K).",
+   "peakSalesUSDm": 220,
+   "peakSalesBasis": "US net sales. $221.7M in 2025, $168.0M in nine months of 2026 (+3%), $57.7M in Q3 2026 (-1%), so $231M a year. The 10-K says 2025 growth came from price and lower rebates while volume fell. Management expects it to be about stable (1 Dec 2026; secondary), and cover for 9 million more people began in Q4 2026 (call; secondary). I take a slow fall to $220M by 2031 before generics. Path with the weighted end date: 2027 $229M, 2028 $227M, 2029 $224M, 2030 $89M, 2031 $44M, 2032 $22M, 2033 $11M, 2034 $7M, 2035 $4M.",
+   "currentAnnualSalesUSDm": 231,
+   "launchYear": 2015.85,
+   "yearsToPeak": 15.15,
+   "loeYear": 2030,
+   "loeBasis": "2030, a weighted date. Teva may launch from 23 Jan 2027 under a 2018 settlement, with no payment to Collegium, but needs FDA approval, and none is listed. In the FDA's data (Drugs@FDA, updated 22 Dec 2026) Belbuca is the only approved buccal film of buprenorphine alone, and the FDA's product directory shows no other seller. No tentative approval of a copy is listed for Teva and its Actavis units, Alvogen, Chemo or Ascent: the tentative approvals Teva's group holds for buccal films (2017 and 2018) are all for films of buprenorphine with naloxone, copies of Bunavail and Suboxone. The company said on 1 Dec 2026 that it saw no launch signs (secondary), and a 2024 trade report said Teva had no tentative approval. So a launch on the licence date looks unlikely, though an approval can come in any month. A second filer, Alvogen, is barred to 21 Dec 2032 with its first product and goes to trial on 12 Apr 2027 with a changed one; its stay ends about December 2027 (30 months from the notice, my arithmetic). Ascent was sued in July 2026. Chemo Research had its sixth FDA refusal in March 2026. My odds: 20% a generic in the course of 2027 (mid-2027), 20% early 2028 after a loss to Alvogen, 20% late 2029 from any filer, 40% none until the last patent, 21 Dec 2032. The single date with the same present value of sales is 2030. No one of these cases gives that date. Value a share: entry on 23 Jan 2027 $23.93; 1 Jan 2029 $31.08; no entry until December 2032 $42.20.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The generic risk is in the end date.",
+   "keyTrial": "Two Phase 3 trials that took patients off the drug at random: 461 patients new to opioids, 511 with opioid experience (published abstracts).",
+   "efficacy": "Patients new to opioids: pain at week 12 was 0.67 points better than placebo (95% CI -1.07 to -0.26); 63% against 47% had at least 30% relief (abstract; paper not opened).",
+   "safety": "Boxed warnings of the opioid class: addiction, slowed breathing, misuse. Sold under the class safety programme.",
+   "evidenceGaps": "Why the FDA has not approved Teva's application since the 2018 settlement and where Alvogen's stands (the FDA publishes nothing on pending applications), the terms of the authorised generic, net price and Medicare share.",
+   "nextCatalyst": "Teva's licence date, 23 Jan 2027; trial against Alvogen, 12 Apr 2027.",
+   "competition": "Generic buprenorphine patches (Butrans), generic long-acting opioids, Xtampza ER, non-opioid drugs such as Journavx in acute pain.",
+   "categoryName": "Chronic pain, long-acting opioids",
+   "categoryArea": "Pain",
+   "categoryComparators": "Butrans and generics, Xtampza ER, Nucynta ER, generic morphine and oxycodone.",
+   "risks": [
+    "Teva gets FDA approval and launches in 2027",
+    "A loss to Alvogen at the April 2027 trial",
+    "Rebates rise faster than price",
+    "Volume keeps falling"
+   ],
+   "sources": [
+    {
+     "name": "Collegium Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001267565/000162828026070585/coll-2026x09x30xex99x1.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, revenue note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R9.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, commitments and legal note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+    },
+    {
+     "name": "Collegium Form 10-K for 2025 (patents, products; read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011992/coll-20251231.htm"
+    },
+    {
+     "name": "BioDelivery Sciences 10-Q: Teva settlement on Belbuca",
+     "date": "2018",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001103021/000119312518322672/d609838d10q.htm"
+    },
+    {
+     "name": "FDA Drugs@FDA data (openFDA): approved and tentatively approved buprenorphine buccal products",
+     "date": "2026.12.22",
+     "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22BUPRENORPHINE+HYDROCHLORIDE%22+AND+products.route:%22BUCCAL%22&limit=50"
+    },
+    {
+     "name": "FDA product directory (openFDA): buprenorphine buccal products on sale",
+     "date": "2026.12.25",
+     "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22buprenorphine%22+AND+route:%22BUCCAL%22&limit=100"
+    },
+    {
+     "name": "FDA Drugs@FDA: Teva application 209831, tentative approval of a buprenorphine and naloxone buccal film",
+     "date": "2018.06.15",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209831"
+    },
+    {
+     "name": "FDA Drugs@FDA data (openFDA): tentative approvals by sponsor, read for Teva, Actavis, Watson, Alvogen, Chemo, Xiromed, Insud, IntelGenx and Ascent",
+     "date": "2026.12.22",
+     "url": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name:TEVA*+AND+submissions.submission_status:%22TA%22&limit=100"
+    },
+    {
+     "name": "FDA Orange Book: patents listed for Belbuca",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=207932&Appl_type=N"
+    },
+    {
+     "name": "Citeline on the Belbuca generic filers (secondary)",
+     "date": "2024.04.08",
+     "url": "https://insights.citeline.com/GB153417/Duo-Falter-Again-On-US-Belbuca-ANDA-Eight-Years-After-Joining-Hands/"
+    },
+    {
+     "name": "Collegium Q3 2026 call, automated transcript (secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.webull.com/news/15872988365284352"
+    },
+    {
+     "name": "Collegium Q2 2026 call, automated transcript (secondary)",
+     "date": "2026.08.06",
+     "url": "https://www.webull.com/news/15695156414989312"
+    },
+    {
+     "name": "Company talk at an investor conference, summary (secondary)",
+     "date": "2026.12.01",
+     "url": "https://www.investing.com/news/transcripts/collegium-at-piper-sandler-conference-adhd-gains-offset-pain-erosion-93CH-5062824"
+    },
+    {
+     "name": "Belbuca Phase 3 in patients new to opioids, Postgraduate Medicine (search extract)",
+     "date": "2016",
+     "url": "https://www.epistemonikos.org/en/documents/ee5777f2a84e2b68bb48d00cf653af392228e5cd"
+    }
+   ]
+  },
+  {
+   "id": "xtampza",
+   "drug": "oxycodone extended-release capsules, abuse-deterrent",
+   "brand": "Xtampza ER",
+   "codes": "",
+   "indication": "Severe, persistent pain that needs daily long-term opioid treatment (US)",
+   "modality": "oral small molecule",
+   "target": "Mu-opioid receptor (agonist)",
+   "mechanism": "Oxycodone in waxy beads that keep their slow release when crushed or chewed.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in 2016. No company trial is running.",
+   "designations": "Eight listed patents: one ends on 9 Oct 2028, three on 10 Dec 2030 and four on 2 Sep 2036 (FDA Orange Book, read 25 Dec 2026).",
+   "rights": "Owned. The successor of the maker of OxyContin sues over three patents and seeks damages and an injunction; a hearing on some counts was set for 21 Dec 2026 and its outcome was not found.",
+   "econType": "owned",
+   "netMarginPct": 75,
+   "econNote": "My estimate, 75%: 100 less cost of sales 17, less selling cost 8. Cost of sales is set above the group average because it is made in a dedicated suite at a contract maker (10-K); the figure itself is not published.",
+   "peakSalesUSDm": 175,
+   "peakSalesBasis": "US net sales. $199.3M in 2025, $141.6M in nine months of 2026, $45.8M in Q3 2026 (-9%), so $183M a year. From 1 Jan 2027 it is the only product of its kind on a plan covering about 15 million people (call; secondary), which may hold volume while rebates take price. I take a slow fall to $175M by 2031, about 1% a year, although nine-month sales were 6% below the same months of 2025. Path: 2027 $181M, 2028 $180M, 2029 $178M, 2030 $177M, 2031 $175M, 2032 $175M, 2033 $140M, 2034 $58M, 2035 $29M, 2036 $15M, 2037 $8M, 2038 $5M, 2039 $2M. With a fall to $155M by 2031 instead, about 4% a year: $33.00 a share.",
+   "currentAnnualSalesUSDm": 183,
+   "launchYear": 2016.45,
+   "yearsToPeak": 14.55,
+   "loeYear": 2033.67,
+   "loeBasis": "2033.67: Teva is licensed from 2 Sep 2033, or earlier in some circumstances, if the FDA approves its product. The last patents end on 2 Sep 2036 (FDA Orange Book), three years after the licence date, so the licence comes first. Entry two years earlier: $30.79 a share; no generic until 2036: $37.67.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The patent suit against it is not in the value: no size is given.",
+   "keyTrial": "NCT01685684, Phase 3 in low back pain: 740 enrolled, 389 randomised.",
+   "efficacy": "Met its main goal, pain at week 12, against placebo (p<0.0001; search extract, not opened).",
+   "safety": "Boxed warnings of the opioid class: addiction, slowed breathing, misuse. Sold under the class safety programme.",
+   "evidenceGaps": "Net price, volume by payer, the outcome of the December 2026 hearing.",
+   "nextCatalyst": "2027 guidance, which should show what the exclusive plan position is worth.",
+   "competition": "OxyContin and its authorised generics, generic morphine, Belbuca, Nucynta ER.",
+   "categoryName": "Chronic pain, long-acting opioids",
+   "categoryArea": "Pain",
+   "categoryComparators": "OxyContin, Belbuca, Nucynta ER, generic long-acting opioids.",
+   "risks": [
+    "An injunction or damages in the patent suit",
+    "A Teva launch before 2033 under the early-entry terms",
+    "Fewer long-acting opioid prescriptions each year"
+   ],
+   "sources": [
+    {
+     "name": "Collegium Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001267565/000162828026070585/coll-2026x09x30xex99x1.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, revenue note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R9.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, commitments and legal note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+    },
+    {
+     "name": "Collegium Form 10-K for 2025 (patents, products; read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011992/coll-20251231.htm"
+    },
+    {
+     "name": "Collegium release: Teva settlement on Xtampza ER",
+     "date": "2020.09.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465920110179/tm2031781d2_ex99-1.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents listed for Xtampza ER",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208090&Appl_type=N"
+    },
+    {
+     "name": "Collegium Q3 2026 call, automated transcript (secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.webull.com/news/15872988365284352"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT01685684: Xtampza ER Phase 3",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT01685684"
+    }
+   ]
+  },
+  {
+   "id": "jornay",
+   "drug": "methylphenidate, delayed and extended release, taken in the evening",
+   "brand": "Jornay PM",
+   "codes": "",
+   "indication": "Attention deficit hyperactivity disorder (ADHD) from age 6 (US)",
+   "modality": "oral small molecule",
+   "target": "Dopamine and noradrenaline transporters",
+   "mechanism": "A stimulant capsule taken in the evening. A coating delays release so that the drug works from waking.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in August 2018; bought with Ironshore on 3 Sep 2024. The trial in ages 4 to 5 was ended early in July 2025, after the FDA dropped the requirement. An investigator trial in ADHD with cannabis use disorder (66 patients) has not started.",
+   "designations": "Sixteen listed patents, all ending on 23 Mar 2032 (FDA Orange Book, read 25 Dec 2026).",
+   "rights": "Owned. 9.7% of net sales goes to former Ironshore lenders to March 2032. Knight has Canada and parts of Latin America; its payments are small and not valued.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: 100 less cost of sales 8, less royalty 9.7, less selling cost 22.3. The royalty is booked as debt ($120.6M carried, $132.7M at fair value) and not in cost of sales. I count it once, in this margin, and not in debt. Counted as debt at its carrying value instead, with the margin at 70%, the value would be $33.70 a share. Selling cost: about 190 people sell both ADHD drugs, which with promotion I put at about $75M a year.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "US net sales. $148.9M in 2025, $136.8M in nine months of 2026, $51.9M in Q3 2026 (+24%; prescriptions +16%), so $207M a year. 2026 guidance is $190M to $200M. Peak $300M in 2030, my estimate; no published peak was found. The path has growth slowing from 24% now to about 13% a year. What Simtriyo, a new kind of ADHD drug approved on 24 Jul 2026 and on sale since 7 Dec 2026, will take is not yet measurable; the halved peak below shows the cost of being wrong. In 2025 there were more than 760,000 prescriptions, about $196 each net, so the peak means about 1.5 million a year, or about 125,000 patients on treatment all year. About 7 million US children have a diagnosis, and about 5 million adults took a stimulant in 2023 (33.4% of 15.5 million; my arithmetic from the CDC). Path: 2027 $222M, 2028 $254M, 2029 $285M, 2030 $300M, 2031 $300M, 2032 $160M, 2033 $73M, 2034 $37M, 2035 $18M, 2036 $10M, 2037 $7M, 2038 $1M. Peak halved $27.46 a share, doubled $47.89.",
+   "currentAnnualSalesUSDm": 207,
+   "launchYear": 2019.45,
+   "yearsToPeak": 10.55,
+   "loeYear": 2032.22,
+   "loeBasis": "2032.22: all sixteen listed patents end on 23 Mar 2032 (FDA Orange Book), which fits the end of the royalty in March 2032. No generic challenge is known: the legal note of the 10-Q of 5 Nov 2026, read through a tool that returns extracts, names no patent suit over Jornay PM, and a patent owner normally sues within 45 days of a challenge. The FDA's own list of challenges is a PDF and was not read, so a later one cannot be ruled out. Two years earlier: $28.85 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "NCT02520388, Phase 3, ages 6 to 12, 163 enrolled.",
+   "efficacy": "At week 3 the ADHD symptom score was 24.1 against 31.2 on placebo (p=0.002) and the early-morning score 18.7 against 28.4 (p<0.001) (abstract extract).",
+   "safety": "Schedule II stimulant with a boxed warning on abuse and misuse; insomnia and loss of appetite were the most common side effects.",
+   "evidenceGaps": "Any generic filing, net price by payer, how far the two ADHD drugs take patients from each other.",
+   "nextCatalyst": "2027 guidance, early 2027.",
+   "competition": "Generic methylphenidate and amphetamine, Azstarys, Vyvanse generics, Qelbree (Q3 2026 sales $90.8M, +12%; search extract) and Simtriyo (centanafadine), on sale since 7 Dec 2026.",
+   "categoryName": "ADHD",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Azstarys, Concerta and generics, Vyvanse and generics, Qelbree, Simtriyo.",
+   "risks": [
+    "Growth slows as Simtriyo launches",
+    "Rebates rise: about two thirds of the list price is already given up",
+    "A generic filing settles for a date before 2032"
+   ],
+   "sources": [
+    {
+     "name": "Collegium Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001267565/000162828026070585/coll-2026x09x30xex99x1.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, revenue note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R9.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, deferred royalty obligation (Jornay PM)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R20.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, fair value note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R13.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, commitments and legal note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents listed for Jornay PM",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=209311&Appl_type=N"
+    },
+    {
+     "name": "Collegium Form 10-K for 2025 (patents, products; read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011992/coll-20251231.htm"
+    },
+    {
+     "name": "Collegium 2025 results release",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011990/coll-2025x12x31xex99x1.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 call, automated transcript (secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.webull.com/news/15872988365284352"
+    },
+    {
+     "name": "Company talk at an investor conference, summary (secondary)",
+     "date": "2026.12.01",
+     "url": "https://www.investing.com/news/transcripts/collegium-at-piper-sandler-conference-adhd-gains-offset-pain-erosion-93CH-5062824"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06431256: Jornay PM, ages 4 to 5 (terminated)",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06431256"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07838311: Jornay PM, ADHD with cannabis use disorder",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07838311"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT02520388: Jornay PM Phase 3, ages 6 to 12",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT02520388"
+    },
+    {
+     "name": "Phase 3 trial of Jornay PM in children (search extract of the abstract)",
+     "date": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041320"
+    },
+    {
+     "name": "CDC: ADHD data and statistics",
+     "date": "2026.12.25",
+     "url": "https://www.cdc.gov/adhd/data/index.html"
+    },
+    {
+     "name": "CDC MMWR: ADHD in adults, 2023",
+     "date": "2024.10",
+     "url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7340a1.htm"
+    },
+    {
+     "name": "Otsuka release: Simtriyo (centanafadine) on sale",
+     "date": "2026.12.07",
+     "url": "https://www.otsuka-us.com/news/otsukas-first-class-simtriyor-centanafadine-now-available-united-states-treatment-attention"
+    }
+   ]
+  },
+  {
+   "id": "azstarys",
+   "drug": "serdexmethylphenidate and dexmethylphenidate",
+   "brand": "Azstarys",
+   "codes": "",
+   "indication": "ADHD from age 6 (US)",
+   "modality": "oral small molecule",
+   "target": "Dopamine and noradrenaline transporters",
+   "mechanism": "A once-daily capsule: 30% fast-acting dexmethylphenidate and 70% of an inactive form that the gut turns into the drug through the day.",
+   "stage": "Approved",
+   "stageDetail": "On the US market since 2021; bought on 12 May 2026. Two follow-up trials in young children have finished. The label still advises against use under age 6.",
+   "designations": "Six listed patents: one ends on 7 May 2035 and five, one of them on the drug substance, on 9 Dec 2037. New-chemical exclusivity ended on 7 May 2026 (FDA Orange Book, read 25 Dec 2026).",
+   "rights": "Owned. No royalty: the seller bought out Zevra for $50M in March 2026. Up to $135M more may be owed to the seller on manufacturing and sales goals to 31 Mar 2029. ArkBio has greater China: up to $98.5M of sales milestones and royalties of 7% to 14%, nothing earned yet and not valued.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: 100 less cost of sales 12, less selling cost 28. The same ADHD team sells it. Cost of sales leaves out the $31.7M stock step-up from the purchase, which is not a cash cost.",
+   "peakSalesUSDm": 165,
+   "peakSalesBasis": "US net sales. The seller had $79.6M in 2024 and $113.6M in 2025. Collegium booked $39.4M from 12 May to 30 Sep 2026 and $26.5M in Q3, so $106M a year. Pro forma revenue suggests about $25.6M for Q3 2025, so growth was about 4%, with prescriptions up almost 2%. Peak $165M in 2032, my estimate, on a larger sales team and advertising to patients from 2027. From the Q3 rate that is growth of about 9% a year, a little above the 8% a year of the whole ADHD market in 2020 to 2025 (IQVIA, in the company slides of 19 Mar 2026), although its own prescriptions are growing far more slowly; 2026 guidance of $65M to $75M implies $25.6M to $35.6M for Q4 2026. That is the same net sales per prescription as 2025 (about $149 on more than 760,000) and about 1.1 million prescriptions a year. Path: 2027 $110M, 2028 $121M, 2029 $136M, 2030 $150M, 2031 $161M, 2032 $165M, 2033 $165M, 2034 $165M, 2035 $165M, 2036 $86M, 2037 $40M, 2038 $20M, 2039 $10M, 2040 $6M, 2041 $4M. Peak halved $29.15 a share, doubled $44.53. Collegium paid about $655.6M at closing; the line is worth $426M here, so the model does not support the price paid without faster growth.",
+   "currentAnnualSalesUSDm": 106,
+   "launchYear": 2021.55,
+   "yearsToPeak": 10.45,
+   "loeYear": 2036.2,
+   "loeBasis": "2036.2, a weighted date: 75% on December 2037, when most listed patents end, and 25% on a settlement or a court loss that lets generics in at the start of 2032. One listed patent ends earlier, on 7 May 2035. No generic challenge is known: the legal note of the 10-Q of 5 Nov 2026 names no patent suit over Azstarys. New-chemical exclusivity has ended, so filings are open. On the 2037 date alone $35.86 a share; on 2032 alone $29.38.",
+   "remainingDevCostUSDm": 36,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The $36M is not a trial cost: it is the fair value of what may still be owed to the seller ($27.6M manufacturing, $8.0M sales; 10-Q). In full, at $135M: $31.43.",
+   "keyTrial": "NCT03292952, controlled classroom trial, ages 6 to 12, 150 patients.",
+   "efficacy": "The classroom score changed by -4.87 on drug and +0.54 on placebo, a difference of -5.4 (95% CI -7.1 to -3.7). A later trial (NCT05685732) showed larger falls in the symptom score than placebo: -18.6 against -4.4 at ages 4 to 5, -17.6 against -10.3 at ages 6 to 12 (registry; no p-values shown).",
+   "safety": "Schedule II stimulant with a boxed warning on abuse and misuse. Weight loss and higher exposure under age 6.",
+   "evidenceGaps": "The goals behind the $135M, who now makes it, and who owes a supplier $3.75M a quarter to 2027 under the seller's contract.",
+   "nextCatalyst": "Manufacturing milestones, expected between March and December 2027; advertising to patients in 2027.",
+   "competition": "Generic methylphenidate, Jornay PM, Vyvanse generics, Qelbree, Simtriyo.",
+   "categoryName": "ADHD",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Jornay PM, Concerta and generics, Vyvanse and generics, Qelbree, Simtriyo.",
+   "risks": [
+    "Prescriptions are barely growing",
+    "The two ADHD drugs compete for the same patients",
+    "Generic filings now that exclusivity has ended",
+    "Rebates and discounts already take 73% of the list price"
+   ],
+   "sources": [
+    {
+     "name": "Collegium Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001267565/000162828026070585/coll-2026x09x30xex99x1.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, acquisitions note (Azstarys)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R10.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, fair value note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R13.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, licence note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R11.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, commitments and legal note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Azstarys",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=212994&Appl_type=N"
+    },
+    {
+     "name": "Audited accounts of the acquired Azstarys business (8-K/A)",
+     "date": "2026.06.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926079323/tm2618928d1_ex99-1.htm"
+    },
+    {
+     "name": "Collegium release: agreement to buy Azstarys",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926032166/tm269336d1_ex99-1.htm"
+    },
+    {
+     "name": "Collegium slides on the Azstarys purchase (ADHD market)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926032166/tm269336d1_ex99-2.htm"
+    },
+    {
+     "name": "Azstarys label (DailyMed)",
+     "date": "2026.05.11",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05685732: Azstarys, ages 4 to 12",
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05685732"
+    },
+    {
+     "name": "Collegium Q3 2026 call, automated transcript (secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.webull.com/news/15872988365284352"
+    },
+    {
+     "name": "Company talk at an investor conference, summary (secondary)",
+     "date": "2026.12.01",
+     "url": "https://www.investing.com/news/transcripts/collegium-at-piper-sandler-conference-adhd-gains-offset-pain-erosion-93CH-5062824"
+    },
+    {
+     "name": "Otsuka release: Simtriyo (centanafadine) on sale",
+     "date": "2026.12.07",
+     "url": "https://www.otsuka-us.com/news/otsukas-first-class-simtriyor-centanafadine-now-available-united-states-treatment-attention"
+    }
+   ]
+  },
+  {
+   "id": "nucynta",
+   "drug": "tapentadol tablets, immediate and extended release",
+   "brand": "Nucynta and Nucynta ER, and the share of authorised generics",
+   "codes": "",
+   "indication": "Acute pain from age 6, and severe persistent pain including diabetic nerve pain (US)",
+   "modality": "oral small molecule",
+   "target": "Mu-opioid receptor and noradrenaline uptake",
+   "mechanism": "An opioid that also slows the uptake of noradrenaline.",
+   "stage": "Approved",
+   "stageDetail": "Approved from November 2008. Generics are on the market; Hikma sells authorised versions since February and March 2026.",
+   "designations": "Exclusivity for children's studies ends on 3 Jan 2027 for the immediate-release form; for the extended-release form it ended on 27 Dec 2025.",
+   "rights": "The Grünenthal licence (royalty up to 14%) ended on 15 Oct 2026 for $17.0M; nothing is owed on sales after 16 Sep 2026. Hikma pays a share of its profit; the percentage is not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 78,
+   "econNote": "My estimate, 78%: 100 less cost of sales 18, less selling cost 4. The Q3 cost of sales still held the Grünenthal royalty for most of the quarter. It has ended, so this line's cost may fall; the amount was not published and I have not taken credit for it.",
+   "peakSalesUSDm": 115,
+   "peakSalesBasis": "US net sales plus the Hikma share. $196.3M in 2025; $30.8M in Q3 2026 (-44%), of which $16.7M immediate release, $9.9M extended release and $4.2M from Hikma, so $123M a year. Management says prices have settled and expects a modest decline (1 Dec 2026; secondary). I take a steeper one: $115M is the level before the next generic, and the path is 2027 $81M, 2028 $35M, 2029 $17M, 2030 $9M, 2031 $5M, 2032 $3M, 2033 $1M. With that level at $60M: $33.13 a share.",
+   "currentAnnualSalesUSDm": 123,
+   "launchYear": 2009.5,
+   "yearsToPeak": 17.5,
+   "loeYear": 2027.5,
+   "loeBasis": "2027.5: Teva could launch an extended-release generic in July 2027 and another maker in 2028 (company talk; secondary; not confirmed in a filing). The two listed patents on the extended-release form end on 21 Apr 2028 and 22 Sep 2028, each six months later with the extension for children's studies (FDA Orange Book, read 25 Dec 2026); the 10-Q writes the patents taken over from Grünenthal off to 22 Sep 2028. The immediate-release form has no listed patent; its last listed exclusivity, with the same extension, ends on 3 Jan 2027. An outside generic of the immediate-release form has been on sale since late February 2026.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The fall is in the sales path.",
+   "keyTrial": "None running.",
+   "efficacy": "Approved for acute and for persistent pain; older trials were not re-read.",
+   "safety": "Boxed warnings of the opioid class: addiction, slowed breathing, misuse. Sold under the class safety programme.",
+   "evidenceGaps": "Hikma's share, the July 2027 date in a filing.",
+   "nextCatalyst": "Teva's possible extended-release generic, July 2027.",
+   "competition": "Generic tapentadol, generic opioids, Journavx in acute pain.",
+   "categoryName": "Pain, opioids",
+   "categoryArea": "Pain",
+   "categoryComparators": "Generic tapentadol, oxycodone, tramadol, Journavx.",
+   "risks": [
+    "More immediate-release generics after 3 Jan 2027",
+    "Hikma sets the price of the authorised versions"
+   ],
+   "sources": [
+    {
+     "name": "Collegium Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001267565/000162828026070585/coll-2026x09x30xex99x1.htm"
+    },
+    {
+     "name": "Collegium Q3 2026 10-Q, revenue note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R9.htm"
+    },
+    {
+     "name": "Collegium 8-K: end of the Nucynta licence",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926116876/tm2627827d1_8k.htm"
+    },
+    {
+     "name": "Collegium Form 10-K for 2025 (patents, products; read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011992/coll-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents listed for Nucynta ER",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=200533&Appl_type=N"
+    },
+    {
+     "name": "FDA Orange Book: exclusivity listed for Nucynta",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=022304&Appl_type=N"
+    },
+    {
+     "name": "Full-text copy of the Q3 2026 10-Q (secondary host)",
+     "date": "2026.11.05",
+     "url": "https://www.boardroomalpha.com/sec/coll-10-q-2026-11-05-0001628280-26-070589"
+    },
+    {
+     "name": "Collegium Q3 2026 call, automated transcript (secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.webull.com/news/15872988365284352"
+    },
+    {
+     "name": "Collegium Q2 2026 call, automated transcript (secondary)",
+     "date": "2026.08.06",
+     "url": "https://www.webull.com/news/15695156414989312"
+    },
+    {
+     "name": "Company talk at an investor conference, summary (secondary)",
+     "date": "2026.12.01",
+     "url": "https://www.investing.com/news/transcripts/collegium-at-piper-sandler-conference-adhd-gains-offset-pain-erosion-93CH-5062824"
+    }
+   ]
+  },
+  {
+   "id": "symproic",
+   "drug": "naldemedine",
+   "brand": "Symproic",
+   "codes": "",
+   "indication": "Constipation caused by opioids in adults with chronic non-cancer pain (US)",
+   "modality": "oral small molecule",
+   "target": "Opioid receptors outside the brain (blocker)",
+   "mechanism": "Blocks opioid receptors in the gut and hardly enters the brain, so pain relief is kept.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in March 2017.",
+   "designations": "Four unexpired listed patents, ending on 24 Feb 2031, 11 Nov 2031 and 13 May 2033 (two); a fifth ended on 5 Oct 2026 (FDA Orange Book, read 25 Dec 2026).",
+   "rights": "Licensed from Shionogi: 8.5% to 17.5% of net sales, plus 1% passed through; Shionogi supplies it at cost plus a markup.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "My estimate, 65%: 100 less cost of sales 35. Cost of sales here includes the Shionogi royalty and supply price. No selling cost is set against it.",
+   "peakSalesUSDm": 13,
+   "peakSalesBasis": "US net sales. $3.6M in Q3 2026 and $10.8M in nine months, about $14.5M a year; 2025 was about $14.4M with small other items. Held at about $13M.",
+   "currentAnnualSalesUSDm": 14.5,
+   "launchYear": 2017.8,
+   "yearsToPeak": 12,
+   "loeYear": 2031.15,
+   "loeBasis": "2031.15: 24 Feb 2031, the earliest of the four unexpired listed patents, the cautious date; the others run to 11 Nov 2031 and 13 May 2033 (FDA Orange Book). No generic challenge is named in the 10-Q. The line is too small to matter.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%.",
+   "keyTrial": "None running.",
+   "efficacy": "Approved on placebo-controlled trials; not re-read.",
+   "safety": "Risk of a hole in the gut wall and of opioid withdrawal (class warnings).",
+   "evidenceGaps": "Which of the listed patents would hold against a generic.",
+   "nextCatalyst": "None dated.",
+   "competition": "Movantik, Relistor, laxatives.",
+   "categoryName": "Opioid-induced constipation",
+   "categoryArea": "Gastroenterology",
+   "categoryComparators": "Movantik, Relistor.",
+   "risks": [
+    "A generic before 2031"
+   ],
+   "sources": [
+    {
+     "name": "Collegium Q3 2026 10-Q, revenue note",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R9.htm"
+    },
+    {
+     "name": "Collegium Form 10-Q for Q3 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/coll-20260930.htm"
+    },
+    {
+     "name": "Collegium Form 10-K for 2025 (patents, products; read in part)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011992/coll-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents listed for Symproic",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208854&Appl_type=N"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Collegium Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001267565/000162828026070585/coll-2026x09x30xex99x1.htm"
+  },
+  {
+   "name": "Collegium Form 10-Q for Q3 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/coll-20260930.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, commitments and legal note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R23.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, acquisitions note (Azstarys)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R10.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, licence note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R11.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, fair value note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R13.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, revenue note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R9.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, term notes",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R18.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, convertible notes",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R19.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, deferred royalty obligation (Jornay PM)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R20.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, equity and buyback note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R21.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, share awards note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R22.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 10-Q, tax note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/R24.htm"
+  },
+  {
+   "name": "Full-text copy of the Q3 2026 10-Q (secondary host)",
+   "date": "2026.11.05",
+   "url": "https://www.boardroomalpha.com/sec/coll-10-q-2026-11-05-0001628280-26-070589"
+  },
+  {
+   "name": "Collegium Q3 2026 results slides",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070585/collq32026earningspresen.htm"
+  },
+  {
+   "name": "Collegium Q2 2026 results release (guidance cut)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026053849/coll-2026x06x30xex99x1.htm"
+  },
+  {
+   "name": "Collegium 2025 results release",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011990/coll-2025x12x31xex99x1.htm"
+  },
+  {
+   "name": "Collegium Form 10-K for 2025 (patents, products; read in part)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011992/coll-20251231.htm"
+  },
+  {
+   "name": "Collegium 8-K: 2.50% convertible notes due 2032 and buyback of 2029 notes",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926135409/tm2631400d1_8k.htm"
+  },
+  {
+   "name": "Collegium 8-K: end of the Nucynta licence",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926116876/tm2627827d1_8k.htm"
+  },
+  {
+   "name": "Collegium release: agreement to buy Azstarys",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926032166/tm269336d1_ex99-1.htm"
+  },
+  {
+   "name": "Collegium slides on the Azstarys purchase (ADHD market)",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926032166/tm269336d1_ex99-2.htm"
+  },
+  {
+   "name": "Audited accounts of the acquired Azstarys business (8-K/A)",
+   "date": "2026.06.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926079323/tm2618928d1_ex99-1.htm"
+  },
+  {
+   "name": "Collegium 8-K: Azstarys closing and management changes",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926059018/tm2614189d1_8k.htm"
+  },
+  {
+   "name": "BioDelivery Sciences 10-Q: Teva settlement on Belbuca",
+   "date": "2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001103021/000119312518322672/d609838d10q.htm"
+  },
+  {
+   "name": "Collegium release: Teva settlement on Xtampza ER",
+   "date": "2020.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465920110179/tm2031781d2_ex99-1.htm"
+  },
+  {
+   "name": "Collegium Q3 2026 call, automated transcript (secondary)",
+   "date": "2026.11.05",
+   "url": "https://www.webull.com/news/15872988365284352"
+  },
+  {
+   "name": "Collegium Q2 2026 call, automated transcript (secondary)",
+   "date": "2026.08.06",
+   "url": "https://www.webull.com/news/15695156414989312"
+  },
+  {
+   "name": "Company talk at an investor conference, summary (secondary)",
+   "date": "2026.12.01",
+   "url": "https://www.investing.com/news/transcripts/collegium-at-piper-sandler-conference-adhd-gains-offset-pain-erosion-93CH-5062824"
+  },
+  {
+   "name": "Citeline on the Belbuca generic filers (secondary)",
+   "date": "2024.04.08",
+   "url": "https://insights.citeline.com/GB153417/Duo-Falter-Again-On-US-Belbuca-ANDA-Eight-Years-After-Joining-Hands/"
+  },
+  {
+   "name": "stockanalysis.com: COLL analyst forecasts (secondary)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/coll/forecast/"
+  },
+  {
+   "name": "stockanalysis.com: COLL daily closes (secondary)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/coll/history/"
+  },
+  {
+   "name": "Finviz news: Q3 2026 results and the share price (secondary)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/417153/collegium-beats-on-adhd-strength-but-pain-erosion-and-heavier-spending-keep-earnings-shrinking"
+  },
+  {
+   "name": "Benzinga price history for COLL (search extract; secondary)",
+   "date": "2026",
+   "url": "https://www.benzinga.com/quote/COLL/charts"
+  },
+  {
+   "name": "Azstarys label (DailyMed)",
+   "date": "2026.05.11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05685732: Azstarys, ages 4 to 12",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT05685732"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06431256: Jornay PM, ages 4 to 5 (terminated)",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT06431256"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07838311: Jornay PM, ADHD with cannabis use disorder",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT07838311"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02520388: Jornay PM Phase 3, ages 6 to 12",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT02520388"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01685684: Xtampza ER Phase 3",
+   "date": "2026.12.25",
+   "url": "https://clinicaltrials.gov/study/NCT01685684"
+  },
+  {
+   "name": "Phase 3 trial of Jornay PM in children (search extract of the abstract)",
+   "date": "2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041320"
+  },
+  {
+   "name": "Belbuca Phase 3 in patients new to opioids, Postgraduate Medicine (search extract)",
+   "date": "2016",
+   "url": "https://www.epistemonikos.org/en/documents/ee5777f2a84e2b68bb48d00cf653af392228e5cd"
+  },
+  {
+   "name": "CDC: ADHD data and statistics",
+   "date": "2026.12.25",
+   "url": "https://www.cdc.gov/adhd/data/index.html"
+  },
+  {
+   "name": "CDC MMWR: ADHD in adults, 2023",
+   "date": "2024.10",
+   "url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7340a1.htm"
+  },
+  {
+   "name": "Otsuka release: Simtriyo (centanafadine) on sale",
+   "date": "2026.12.07",
+   "url": "https://www.otsuka-us.com/news/otsukas-first-class-simtriyor-centanafadine-now-available-united-states-treatment-attention"
+  },
+  {
+   "name": "CMS: drugs selected for 2028 Medicare price negotiation",
+   "date": "2026.01.27",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+  },
+  {
+   "name": "FDA Drugs@FDA data (openFDA): approved and tentatively approved buprenorphine buccal products",
+   "date": "2026.12.22",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22BUPRENORPHINE+HYDROCHLORIDE%22+AND+products.route:%22BUCCAL%22&limit=50"
+  },
+  {
+   "name": "FDA product directory (openFDA): buprenorphine buccal products on sale",
+   "date": "2026.12.25",
+   "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22buprenorphine%22+AND+route:%22BUCCAL%22&limit=100"
+  },
+  {
+   "name": "FDA Drugs@FDA: Teva application 209831, tentative approval of a buprenorphine and naloxone buccal film",
+   "date": "2018.06.15",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209831"
+  },
+  {
+   "name": "FDA Drugs@FDA data (openFDA): tentative approvals by sponsor, read for Teva, Actavis, Watson, Alvogen, Chemo, Xiromed, Insud, IntelGenx and Ascent",
+   "date": "2026.12.22",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=sponsor_name:TEVA*+AND+submissions.submission_status:%22TA%22&limit=100"
+  },
+  {
+   "name": "FDA Orange Book: patents listed for Belbuca",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=207932&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents listed for Xtampza ER",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208090&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents listed for Jornay PM",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=209311&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Azstarys",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=212994&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents listed for Nucynta ER",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=200533&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: exclusivity listed for Nucynta",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=022304&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents listed for Symproic",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208854&Appl_type=N"
+  }
+ ],
+ "researchNotes": "Researched on request on 25 Dec 2026 from two fact files (finance, products) and a separate source check. SEC pages were read through a tool that returns extracts; the later part of the 10-Q (liquidity, Hikma terms, some suits) was read in a full-text copy on another site. What the market pays: 33.942M diluted shares x $26.33 = $894M, plus $1,007.9M of net debt = $1,902M. Against that the model has $2,207M of products and nothing in trials, less $36M for the arbitration and $837M of costs outside the product lines: $1,335M. The shares have ranged from $21.43 to $50.787 in a year. On 6 Aug 2026, when the company cut its guidance because authorised generics of Nucynta sold at lower prices than expected, they fell 18.6% (price site; secondary). They reached the low on 1 Oct, rose 6.3% on 5 Nov with third-quarter results and kept guidance, and closed at $24.81 on 2 Dec before the new notes. The reason for the fall before August was not researched.\n\nThe shares are a thin slice above the debt. Net debt is $29.69 a share, more than the share price. So $221M more or less in the products (10%) is $6.50 a share, 25% of the price.\n\nModel check (valuation date 2026.9, 9%, tax 21%): Belbuca $478M ($14.07); Xtampza ER $581M ($17.12); Jornay PM $605M ($17.84); Azstarys $426M ($12.56); Nucynta $89M ($2.62); Symproic $28M ($0.83). Sum $2,207M, less net debt $1,007.9M, less arbitration $35.7M = $1,164M, $34.28 a share. After costs $9.63, stress test $17.77, both -$6.89. Every drug is approved, so the value with every approval certain is the same $34.28. In the stress test only the product values fall, by a quarter; the debt stays whole.\n\nSensitivities, value a share, with the value after costs in brackets (the cost figure is held the same in each). Belbuca's generic on 23 Jan 2027: $23.93 (-$0.72 after costs). On 1 Jan 2029: $31.08 ($6.43 after costs). Not before 2029, on the later two of my four cases: $39.29 ($14.63 after costs). Not until December 2032: $42.20 ($17.55 after costs). Jornay PM's peak halved: $27.46 ($2.81 after costs); doubled: $47.89 ($23.24 after costs). Azstarys's peak halved: $29.15 ($4.49 after costs); doubled: $44.53 ($19.87 after costs). Arbitration lost in full: $29.32 ($4.67 after costs); won: $35.33 ($10.68 after costs). Xtampza ER's generic two years earlier: $30.79 ($6.13 after costs). Yearly costs 10% higher (all operating costs, run again in the calculator: $253M a year outside the lines): $4.00 after costs. Yearly spending outside the lines 20% higher: $4.70; 20% lower: $14.56 after costs. The tracker charges this spending before tax; if all of it cut the tax bill at 21%: $14.80. Every product's sales 10% higher: $40.89 ($16.23 after costs); 10% lower: $27.68 ($3.02 after costs). Every margin five points lower: $29.43 ($4.78 after costs). Discount rate 7.5%: $37.29 ($11.83 after costs); 10.5%, the rate for a company that sells at a loss: $31.51 ($7.62 after costs).\n\nWhat the price needs: the model value equals $26.33 with Jornay PM's peak at $125M (its sales today are $207M), or with Belbuca's generic at 2027.7. After costs the price needs a Jornay PM peak of $668M, or costs outside the lines of $66M a year instead of $206M.\n\nCounted once: the 9.7% Jornay PM royalty is in the margin and not in debt; Azstarys milestones are a cost of that line and not debt; the arbitration is in other assets; interest is not a cost in the model because the debt is taken at face value; the $17.0M to Grünenthal is off cash; the escrow and the money owed to former Ironshore holders are both left out. The Hikma share is inside the Nucynta line only.\n\nNot confirmed: the outcome of the Xtampza ER hearing of 21 Dec 2026; the end of the buyback; Hikma's share; the Azstarys milestone triggers; the July 2027 date for Nucynta ER; whether anyone has challenged the patents of Jornay PM or Azstarys since the 10-Q of 5 Nov 2026 (the FDA's list of challenges is a PDF and was not read). Confirmed in the second check: the FDA's data list no approved generic of Belbuca and no tentative approval of one for any known filer (updated 22 Dec 2026). The seller of Azstarys owed a supplier $3.75M a quarter to the end of 2027. The purchase accounts list no such debt, so it is left out; if Collegium pays five more, $18.75M, the value is $33.74.\n\nLaw and opioids, text only: several dozen insurers and health plans sued over opioid promotion in July 2026, Walgreens claims more than $14.0M, and three states have open inquiries. The filings size no loss.\n\nAgainst the tracker. The first-pass row (rough, not checked) had Belbuca at $100M of sales; it sold $221.7M in 2025. It had Xtampza ER at $300M ($199.3M), Nucynta at $270M ($196.3M in 2025, $123M a year now) and one ADHD line at $220M ($313M now, two lines here because patents end in 2032 and 2037). It left out Symproic, had debt of $1,210M, which seems to add the royalty obligation and leases to the September debt, and used 31.1M basic shares. Zevra's record is consistent: it sold its Azstarys rights for $50M in March 2026 and values no royalty, and Collegium owes it none. The ADHD market is also in the Supernus record: Qelbree is not a stimulant and is not counted against these lines one for one.\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source, the FDA's own databases and the engine's code). One input changed. Symproic's end date moved from 2030, a midpoint of two secondary sites, to 2031.15: the FDA's patent list shows four unexpired patents, the earliest ending on 24 Feb 2031. The model value moved from $34.13 to $34.28 a share, the value after costs from $9.47 to $9.63, the stress test from $17.65 to $17.77 and both together from -$7.00 to -$6.89; the read is the same. Settled at the source: in the FDA's data (updated 22 Dec 2026) no generic of Belbuca is approved, none of the known filers (Teva and its Actavis units, Alvogen, Chemo, Ascent) holds a tentative approval for one, and the tentative approvals Teva's group does hold for buccal films are for films of buprenorphine with naloxone, so Teva cannot launch on its licence date of 23 Jan 2027 unless an approval arrives first. The four cases and their odds are kept: they already assumed that Teva had no approval, one can still come in any month, and both ends are shown ($23.93 with a generic in January 2027, $42.20 with none until December 2032). The patent dates of all six products now come from the FDA's list and fit the end dates used: Jornay PM 23 Mar 2032, Azstarys 7 May 2035 and 9 Dec 2037, Xtampza ER to 2 Sep 2036 behind Teva's licence of 2 Sep 2033, Nucynta ER 2028. The 10-Q's legal note, read through a tool that returns extracts, names no patent suit over Jornay PM or Azstarys. Kept: cash $126.1M and debt $1,134.0M at face value, with both convertible notes out of the money at $26.33 and no shares added for them; 33.942M shares; the escrow and the payable to former Ironshore holders, both left out, so that the same money is not counted twice; the peaks and margins; and the arbitration charge, which rests on a claim the 10-Q sizes (above $204M: the note is in thousands, as the yearly rent it prints for the new offices, $2,075, shows) and on the tracker's own odds, because the company gives none and the 10-Q shows no provision; without the charge the model value is $35.33. Costs: rebuilt and kept at $206M a year to 2031.9. The model credits $620M a year at today's sales; the gap to the reported result is $205M, which this charge covers, leaving $414M. Adjusted EBITDA at the Q3 rate ($486M) less stock pay and the Jornay PM royalty is $416M, and the middle of 2026 guidance on the same footing is about $390M. So the model's yearly profit after the overhead charge matches the reported one: no cost is counted twice and no margin needed changing. The split of selling cost between the lines and the overhead is an estimate, but it does not change what is charged to 2031: the calculator holds the whole reported cost base and takes off whatever the lines carry. The end year follows the rule as the Harmony record reads it: where the largest marketed drug has several possible end dates the latest is taken, and Belbuca's is its last patent, 21 Dec 2032, past the five-year limit, so on that reading the rule gives 2031.9, the year the first draft had set by hand. The README does not say which date to take when the end is a blend of cases. The calculator left alone stops at the blended date, 2030.0, which would give $18.09 after costs. Not confirmed from a primary source: Teva's July 2027 date for Nucynta ER, the 15 million people on the plan that favours Xtampza ER, Hikma's share, the Azstarys milestone triggers, the outcome of the hearing of 21 Dec 2026, the final delivery of the buyback, and whether a generic of Jornay PM or Azstarys has been filed since the 10-Q.",
+ "valueCase": {
+  "whyCheap": "The shares look cheap on earnings: with net debt the market pays $1,902M, about 4.2 times the middle of 2026 adjusted EBITDA guidance. The model has $2,207M for the products: Jornay PM $605M, Xtampza ER $581M, Belbuca $478M, Azstarys $426M, Nucynta $89M, Symproic $28M. That is $34.28 a share (+30.2%). But these products must also carry about $206M a year of overhead, stock pay and other costs, worth $837M, and after it the value is $9.63. The low multiple reflects sales that end: three of the six products lose or have lost protection by about 2030.",
+  "marketFears": [
+   "A generic of Belbuca from January 2027",
+   "Nucynta falling faster than guided, as in August 2026",
+   "$1,134M of debt, $623.5M of it due in 2030",
+   "An arbitration award of up to $204M or more",
+   "Azstarys not growing enough to repay its price",
+   "Suits over opioid promotion"
+  ],
+  "closesGap": [
+   {
+    "event": "Whether Teva launches a Belbuca generic",
+    "date": "2027-01-23"
+   },
+   {
+    "event": "2027 guidance (my estimate of the date)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Arbitration hearing (ruling later)",
+    "date": "2027-03-29"
+   },
+   {
+    "event": "Belbuca trial against Alvogen",
+    "date": "2027-04-12"
+   }
+  ],
+  "trapRisks": [
+   "Belbuca's generic in January 2027: $23.93 (-$0.72 after costs).",
+   "Azstarys's peak halved: $29.15 ($4.49 after costs).",
+   "Arbitration lost in full: $29.32 ($4.67 after costs).",
+   "All sales 10% lower: $27.68 ($3.02 after costs).",
+   "Another purchase paid for with debt before the pain medicines fade."
+  ],
+  "financing": "No new shares are needed on the model. After overhead, interest and tax, my sketch leaves $254M, $247M, $260M, $185M, $206M a year from 2027 to 2031, against $66M, $66M, $137.5M and $623.5M of repayments from 2027 to 2030. Cash would be $571M at the end of 2029 and $132M after the 2030 repayment, so the loan can be repaid from cash. With a Belbuca generic in 2027 or a lost arbitration part of the 2030 payment would have to be refinanced. The sketch leaves out rebates already owed: accrued rebates and returns were $427.2M at 30 Sep 2026 against $310.8M of receivables, and paying them as Nucynta shrinks would use cash.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $34.28 a share against $26.33 (+30.2%), $9.63 after costs (-63.4%), $17.77 under the stress test (-32.5%) and -$6.89 with both (-126.2%). The read is taken after costs. The gap to the model rests on leaving out overhead: the price is reached after costs only if that spending is about $66M a year, not $206M, or if Jornay PM peaks near $668M. Even with no Belbuca generic until December 2032 the value after costs is $17.55, and with the spending stopped at 2030.0 it is $18.09. With so much debt the answer is sensitive: 10% more sales from every product adds $6.61 a share. With both tests the value is below zero. In plain words: if every product were worth a quarter less than modelled ($1,647M in all) and the costs outside the lines ($837M) stayed as they are, the $810M left would be less than what the company owes net of its cash ($1,007.9M, plus the $35.7M set against the arbitration). On those inputs the business would be worth less than its debt. Lenders are paid before shareholders, so the model would leave nothing for the shares; a share cannot be worth less than nothing, and the minus sign only measures the shortfall, $234M. Net debt is $29.69 a share, more than the share price, so a change in the value of the products falls on the shares several times over. This is a test of the inputs, not a forecast: on the base inputs the cash sketch in the cost estimate covers the $623.5M repayment due in 2030."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Jornay PM (evening methylphenidate), ADHD, US",
+  "reason": "The largest growing product has patents only to 2032, just over five years away. Belbuca may meet a generic in any year from 2027, Nucynta already has, and Xtampza ER has a licensed generic from September 2033. Azstarys has patents to 2037, but it is the slower grower of the two ADHD drugs and its exclusivity as a new drug has ended. Nothing is in trials to follow them, so new products have to be bought.",
+  "exclusivityThrough": "2032 (Jornay PM); 2037 (Azstarys)",
+  "threats": [
+   "Generic Belbuca from 2027",
+   "Generic Jornay PM in 2032",
+   "Simtriyo and other new ADHD drugs"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 206,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $451M, Q3 2026 at a yearly rate: selling and administration $99.6M less $11.0M (Grünenthal settlement) and $6.7M (purchase costs), x 4 = $327M; cost of sales $35.6M less $9.7M of stock step-up, x 4 = $103M; and the Jornay PM royalty, $20M, which the company books as interest and repayment of an obligation. Stock pay of $50M is counted; amortisation of bought rights and interest are out. Revenue $865M, so the operating result is $414M. The model credits $620M at today's sales, which already pays $119M of direct selling cost. The gap today is $205M: general and administrative cost, medical, legal and market-access work, and stock pay. It runs $205M, $203M, $195M, $185M, $192M, $193M from 2026 to 2031 with costs flat and $205M, $209M, $211M, $211M, $228M, $240M with costs growing 3% a year; the middle is $206M a year, present value $837M. Set beside the reported result: adjusted EBITDA at the Q3 rate is $486M, and less stock pay and the royalty it is $416M, so the lines and this charge together count each cost once. Cross-check with guidance: the middle of adjusted EBITDA ($457.5M) less stock pay and the royalty is about $390M for 2026, with Azstarys for under eight months; the implied Q4 at a yearly rate is about $400M. So the Q3 base is not harsh. Without stock pay: $154M a year, $15.85 after costs. If the $50M a year of savings promised on Azstarys were all still to come: $154M a year, $15.85; part is probably in Q3 already.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit, set by hand in place of the calculator's 2030.0. The rule charges the gap until it closes, or to the end of exclusivity of the largest marketed drug, and for five years at most. The gap does not close in either case: in 2031 it is still $193M with costs flat and $240M with costs growing. The largest drug today is Belbuca, and its end in the model is not a patent date but a blend of four cases (2030), the latest being its last patent on 21 Dec 2032. As in the Harmony record, the latest case is read as the end of exclusivity, the cautious reading, and it lies past the five-year limit; Jornay PM, the largest line by value, also keeps its patents to March 2032. The calculator left alone takes the blended date and stops at 2030.0 ($202M a year): $18.09 a share after costs. That end is not used, because the overhead does not stop when Belbuca fades; the Incyte, Exelixis and Acadia records made the same choice. The cost base is held as it is while Belbuca and Nucynta fade; a company that cut its pain team then would spend less. Run to 2036.9: -$6.40.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Sketch, before any purchase or buyback, starting from $126.1M less the $11.0M repayment due in Q4 2026 and leaving out Q4 earnings: modelled profit less the spending above, about $67M of interest in 2027 and 21% tax gives 2027 $254M, 2028 $247M, 2029 $260M, 2030 $185M, 2031 $206M. After repayments of $66.0M, $66.0M, $137.5M (with the 2029 notes) and $623.5M, and $36M for Azstarys milestones, year-end cash is $267M, $449M, $571M, $132M, $338M.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line, royalties included: belbuca 8%, xtampza 17%, jornay 17.7%, azstarys 12%, nucynta 18%, symproic 35%. The Azstarys payments ($36M) are not in the company's cost base and are left out of the calculator.",
+  "_checkNote": "Second check, 25 Dec 2026: kept at $206M a year to 2031.9, with no raise. The cost base was rebuilt from the Q3 2026 statements, whose figures an independent checker confirmed at the source: selling and administration 99.591 less 11.034 and 6.722, cost of sales 35.575 less 9.724, times four, plus the royalty: $450.9M. The items taken out are the one-off items the release names, and the adjusted operating expenses it reports ($69.4M) follow from the same figures. The calculator was run again on the built record after the review's one change to a line (Symproic's end date) and gave the same figure. Against reported profit: the model's $620M less the gap of $205M is $414M a year; adjusted EBITDA at the Q3 rate less stock pay and the royalty is $416M; nine-month operating cash flow of $215.0M, with the interest ($60.8M) and tax ($37.9M) paid and the purchase costs charged ($37.0M) added back, is $351M, against adjusted EBITDA of $339.3M for the same months, so the adjusted figures behind the cost base are matched by cash. End year: the gap does not close, so the rule runs to the end of exclusivity of the largest marketed drug, for five years at most. Belbuca's end date in the model is a blend of four cases; the Harmony record's review read such a blend by its latest case, and Belbuca's latest is its last patent on 21 Dec 2032, past the limit, so the charge runs the full five years. The Incyte, Exelixis and Acadia records run five years for another reason, that the costs do not stop with the largest drug, which also holds here. The calculator left alone stops at 2030.0 and gives $18.09 after costs; both figures are below the price. The raise was rebuilt on a cash schedule from $126.1M: no shortfall appears, and the schedule covers the $623.5M repayment of 2030 from cash."
+ }
+}

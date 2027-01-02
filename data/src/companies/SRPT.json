@@ -1,0 +1,844 @@
+{
+ "ticker": "SRPT",
+ "name": "Sarepta Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.sarepta.com",
+ "status": "independent",
+ "statusNote": "No takeover bid, merger or strategic review was found in the filings read to 21 Dec 2026. A new chief executive started on 28 Jul 2026; the president and chief operating officer left on 18 Dec 2026 and the role was eliminated (8-K of 21 Dec 2026). Roche holds the rights to Elevidys outside the US; Arrowhead licensed the siRNA programmes to Sarepta in November 2024. Largest holders found: BlackRock 15.8% (30 Jun 2026), Vanguard Portfolio Management 8.05% (30 Jun 2026), State Street 7% (30 Sep 2026). Of about 34 insider filings in 2026, ten were opened: no purchase on the market was seen, and one sale by a director (7,239 shares at $17.02 on 12 Mar 2026, for tax on vesting awards).",
+ "profile": "profitable_commercial",
+ "oneLiner": "Sarepta sells three exon-skipping drugs and the gene therapy Elevidys for Duchenne muscular dystrophy, and is developing siRNA medicines licensed from Arrowhead for facioscapulohumeral and myotonic dystrophy.",
+ "whyOnList": "Added on request on 21 Dec 2026. At $13.60 (the 21 Dec 2026 close) the market value is $1,458M on 107.2M shares; with units counted ($1,523M) and net debt of $326M, the price puts $1,849M on the drugs. The model gives the products and pipeline $2,187M, or $16.62 a share (+22%), but $1.95 (-86%) after the research, selling and head-office costs the drug lines do not carry (present value $2,063M). Three dated events come first: an FDA decision on a rival exon 51 drug (21 Jan 2027), an FDA decision on two of the exon-skippers (28 Feb 2027), and first-quarter 2027 data on sirolimus with Elevidys. $158.6M of convertible notes fall due on 15 Sep 2027 and $893.4M on 1 Sep 2030.",
+ "therapeuticAreas": [
+  "Neuromuscular",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 13.6,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 1458.4,
+  "sharesBasicM": 107.236,
+  "sharesDilutedM": 112,
+  "sharesNote": "Basic: 107,235,848 shares at 2 Nov 2026 (Q3 2026 10-Q cover); 107.236M x $13.60 = $1,458.4M. Diluted 112.0M: the basic count plus about 4.7M restricted and performance units, with options at zero. Arithmetic: 13.124M equity awards left out of the Q3 loss per share plus 0.4M performance awards = 13.5M, less at most 8.8M options (6.59M at the end of 2025 at a $83.00 average exercise price, plus the new chief executive's 2.22M at $17.74) = about 4.7M units. Awards outstanding at 30 Sep 2026 could not be confirmed from a primary source: the 10-Q gives only the 2026 grants and the 13.124M, so the split is my estimate. If options lapsed in 2026 the unit count is higher; with all 13.5M awards counted (120.7M shares) the model value is $15.42 a share. All known options are out of the money on average at $13.60. The convertible notes add no shares: they convert at $141.97 (2027) and $60.00 (2030, about 14.9M shares) and are counted as debt. No warrants were found.",
+  "cashUSDm": 926.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "$926.5M = cash and equivalents $472.8M + short-term investments $406.0M + long-term investments $108.8M = $987.6M at 30 Sep 2026, less two one-off amounts accrued but not yet paid at that date: the $39.0M Regenxbio patent settlement (due within ten days of 23 Sep 2026; the tracker's Regenxbio record has it received in October) and the $22.1M unpaid part of the Catalent take-or-pay charge. Both are left out of the yearly cost estimate as one-offs, so they are taken off here, once. Restricted cash of $11.1M is left out (with it $16.72 a share); the company's own headline of $998.7M includes it.",
+  "debtUSDm": 1252,
+  "debtNote": "$1,252.0M = convertible notes at face value, $158.6M (1.25%, due 15 Sep 2027, convert at $141.97) and $893.4M (4.875%, due 1 Sep 2030, convert at $60.00), $1,052.0M together, plus $200.0M still owed to Arrowhead. The principal of each note is printed in the 10-K at 31 Dec 2025, not in the Q3 10-Q; the 2026 cash flow shows no repayment or exchange, and the shares the notes convert into, as counted in the Q3 10-Q, match the same amounts, so they are taken as unchanged at 30 Sep 2026. The Arrowhead amount is four yearly fees of $50.0M, about February 2027 to February 2030 (dates inferred from the first anniversary rule), the same instalments that the Arrowhead record in this tracker counts as an asset (there at a present value of about $160M; at that value here $16.96 a share). The fees stop if Sarepta ends the agreement. The notes are carried in the accounts at $857.4M because they were issued at a discount; face is what must be repaid (at carrying value $18.36). The $600.0M revolver is undrawn. Interest, about $45M a year, is not charged separately, as elsewhere in the tracker; it is in the cash schedule. Left out: lease liabilities ($210.6M at 31 Dec 2025), $354.1M of manufacturing commitments to 2028 (whether that figure already reflects the October 2026 cut to the Catalent contract could not be confirmed; $1,076.7M of inventory is already paid for), and Arrowhead's milestones and royalties, which sit in each programme's cost and margin.",
+  "quarterlyOpexUSDm": 389.6,
+  "runwayGuidance": "5 Nov 2026: the company says its balance sheet and cash flow from products should fund the siRNA programmes through late-stage development; in February 2026 it expected to stay profitable and cash-flow positive in 2026. Operating cash flow was $54.4M in the first nine months of 2026 after $250.0M paid to Arrowhead. 2026 guidance: net product revenue $1.25B to $1.3B, non-GAAP research plus selling costs $800M to $825M. No 2027 guidance.",
+  "ltmRevenueUSDm": 1956.3,
+  "consensusPriceTargetUSD": 21.14,
+  "analystRatingSummary": "24 analysts (StockAnalysis, 21 Dec 2026, secondary): average target $21.14, median $18.50, range $5 to $38. Consensus (Simply Wall St, 15 Dec 2026, secondary): revenue $1.9B in 2026, $1.4B in 2027 and $1.3B in 2028; operating cash flow $72.5M, $260.7M and $184.6M. The $1,956.3M of revenue over twelve months includes $365.0M of one-off income from Roche: $325.0M recognised when Roche declined an option (no new cash, by inference from the fall in deferred revenue) and a $40.0M milestone in Japan."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. A December 2024 jury awarded Sarepta about $115.2M against Nippon Shinyaku; motions are pending, nothing has been paid and no date exists, so it is left out (in full after tax it would give $17.43 a share). On the other side, the Genzyme patent suit over Elevidys (trial 14 Jun 2027, treble damages claimed) has no accrual and no stated amount and is not charged. Up to about $1.6B of Roche milestones remain (my subtraction), mostly tied to approvals and sales that are not in sight. Tax: the model taxes every line at 21%; the effective rate was 5.7% in the first nine months of 2026. The 10-K reports federal losses of $200.8M, state losses of $376.9M, federal orphan-drug credits of $308.4M and research credits of $59.0M at 31 Dec 2025, under a full valuation allowance; the tracker does not value them. Deferred revenue from Roche ($188.8M) brings no cash and is not counted.",
+ "thesis": {
+  "bull": [
+   "The three exon-skippers have sold about $960M a year for three years and earn most of the money: $1,479M of the $2,187M the model finds, even with sales falling to $610M by 2030.",
+   "SRP-1001 cut DUX4-regulated genes by about 90% against placebo in FSHD at 8 mg/kg (14 Dec 2026), with KHDC1L and creatine kinase about 50% and 55% lower; if approval were certain the model value would be $22.61 a share.",
+   "Elevidys still sells at about $334M a year on the narrowed label, and the price needs only $66M of lasting US sales before the uncharged costs.",
+   "About $926.5M of cash, an undrawn $600M revolver and positive cash flow cover the $158.6M of notes due in September 2027."
+  ],
+  "bear": [
+   "The exon-skippers rest on accelerated approvals, their confirmatory trial missed (p=0.309), their patents start to expire in 2028, and a stronger rival for exon 51, about 57% of their sales, may be approved on 21 Jan 2027.",
+   "Elevidys sales fell from $375.0M in Q1 2025 to $83.5M in Q3 2026 after two deaths from liver failure; patients who cannot walk are no longer on the label, and payers often cover only ages 4 to 5 or 4 to 7.",
+   "After the costs the drug lines leave out the value is $1.95 a share, and -$1.80 before the share sale the cash schedule calls for: on its own 2026 guidance the company spends about $900M a year on research, selling and overhead (about $804M at the third-quarter rate) against products that shrink.",
+   "The myotonic dystrophy drug lowered its target but did not reliably correct splicing, in a disease where a rival's Phase 3 missed in September 2026.",
+   "$893.4M of notes fall due on 1 Sep 2030, close to when the exon-skippers' patents run out."
+  ],
+  "keyDebate": "Can Sarepta shrink its costs as fast as its Duchenne products shrink, while an siRNA drug takes their place? The model gives $16.62 a share before the costs the lines leave out and $1.95 after them; with $200M a year less cost than the company guides it is $5.10."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-21",
+   "windowEnd": "2027-01-21",
+   "dateLabel": "21 Jan 2027 (FDA target date)",
+   "certainty": "fixed",
+   "event": "FDA decision on z-rostudirsen (Dyne), a rival exon 51 drug given monthly against weekly Exondys 51, about 57% of exon-skipper sales",
+   "assetId": "pmo-exon-skippers-duchenne",
+   "type": "Competitor",
+   "importance": "high",
+   "posPct": 22,
+   "winLooksLike": "Best for Sarepta: a refusal or delay. I would then set exon-skipper sales in 2030 at about $780M, $18.94 a share. If approved (78%, the odds in the tracker's Dyne record): about $560M, $15.94 a share.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001818794/000119312526308343/dyn-20260720.htm"
+  },
+  {
+   "date": "2027-02-04",
+   "windowEnd": "2027-02-04",
+   "dateLabel": "4 Feb 2027",
+   "certainty": "fixed",
+   "event": "Patent office hearing on one of the Genzyme patents asserted against Elevidys (the 894 patent)",
+   "assetId": "elevidys-duchenne-us",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Signs that the claims will fall, which would weaken Genzyme's case before the trial on 14 Jun 2027. No amount is stated for the case, so no figure is in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R25.htm"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb to early Mar 2027 (my estimate from past years)",
+   "certainty": "estimated",
+   "event": "Q4 2026 results and first 2027 guidance for product sales and spending",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Product sales guided at $1.2B or more and research plus selling costs at or below the $800M to $825M guided for 2026, which is the cost base used here. The quarter also shows whether costs rose as that guidance implies. At the third-quarter rate the uncharged spending would be $454M a year, not $553M, and the value after costs $1.50 a share before any share sale, against -$1.80; with $200M a year less than guided it would be $5.10.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "28 Feb 2027 (FDA target date)",
+   "certainty": "fixed",
+   "event": "FDA decision on converting Vyondys 53 and Amondys 45 (about 43% of exon-skipper sales) from accelerated to full approval, on a trial that missed its primary endpoint",
+   "assetId": "pmo-exon-skippers-duchenne",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Full approval: withdrawal risk nearly goes and sales in 2030 would be about $670M, $17.44 a share. Refusal: I would raise the odds of withdrawal or lost cover to 35% and set $555M, $15.87 a share; both drugs withdrawn would leave $12.70.",
+   "sourceUrl": "https://www.sarepta.com/community-bulletin-update-fda-acceptance-sndas-exon-skipping-therapies"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "ENDEAVOR Cohort 8: 12-week liver safety and micro-dystrophin with preventive sirolimus in about 25 patients who cannot walk, then an FDA meeting",
+   "assetId": "elevidys-duchenne-us",
+   "type": "Trial milestone",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Clearly fewer acute liver injuries (the company said a cut of 50% or more; a secondary summary says 30%) and no serious case: I would raise the odds that these patients return from 25% to 40%, peak sales $320M, $16.88 a share. If injuries persist: close to zero odds, $265M, $16.17. The result also decides whether the FDA will discuss the limb-girdle therapy SRP-9003.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/873303/000119312526335056/srpt-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (rival; guided by Dyne)",
+   "certainty": "guided",
+   "event": "Topline from the registrational cohort of z-basivarsen (Dyne) in myotonic dystrophy type 1",
+   "assetId": "srp-1003-dm1",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "A win would show that lowering DMPK in muscle improves hand opening, which SRP-1003 needs, but would put Dyne years ahead. A second miss after Novartis's would probably end SRP-1003: without it the model value is $16.73 a share. The 55% is the figure in the tracker's Dyne record.",
+   "sourceUrl": "https://finviz.com/news/416822/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "SRP-1001: data from the 11 mg/kg cohort, choice of dose and FDA advice on the Phase 3 design, including whether blood markers could support accelerated approval",
+   "assetId": "srp-1001-fshd1",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A dose chosen and FDA agreement that KHDC1L with imaging or function can support accelerated approval: odds of approval then about 42%, $17.63 a share. If the FDA asks for a full functional trial, the launch moves out and the odds fall; without the drug the value is $15.90.",
+   "sourceUrl": "https://www.webull.com/news/16091911945798656"
+  },
+  {
+   "date": "2027-06-14",
+   "windowEnd": "2027-06-14",
+   "dateLabel": "14 Jun 2027 (trial date)",
+   "certainty": "fixed",
+   "event": "Genzyme patent trial over Elevidys",
+   "assetId": "elevidys-duchenne-us",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "A verdict for Sarepta or a settlement without a running royalty, as with Regenxbio ($39.0M, paid once). Each 1 point of royalty on US Elevidys sales costs about $0.16 a share.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R25.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Filing to extend Elevidys to children under 4, resting partly on 26 children aged 2 to 3",
+   "assetId": "elevidys-duchenne-us",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "The filing accepted for review. It would bring treatment forward to diagnosis as newborn screening spreads; it is not counted apart from the steady state in the model.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262285905-"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Mid-2027 (guided on the call; earlier \"early 2027\")",
+   "certainty": "guided",
+   "event": "First human biology data for SRP-1005 in Huntington's disease",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 45,
+   "winLooksLike": "A clear fall in huntingtin protein with no safety signal. No line in the model; its cost is in the yearly spending.",
+   "sourceUrl": "https://www.tradingkey.com/news/transcripts/262285905-"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-09-15",
+   "dateLabel": "15 Sep 2027",
+   "certainty": "fixed",
+   "event": "$158.6M of 1.25% convertible notes fall due",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Repaid from cash, leaving about $864M at the end of 2027 on my schedule, with no new shares sold. The company has stated no plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/R24.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (my estimate; the company says 2027)",
+   "certainty": "estimated",
+   "event": "SRP-1001 moves into a registrational trial in FSHD",
+   "assetId": "srp-1001-fshd1",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "First patient dosed in a placebo-controlled trial whose design the FDA has agreed, before Novartis's del-brax Phase 3 completes (May 2028).",
+   "sourceUrl": "https://www.webull.com/news/16091911945798656"
+  }
+ ],
+ "assets": [
+  {
+   "id": "pmo-exon-skippers-duchenne",
+   "drug": "eteplirsen, golodirsen and casimersen",
+   "brand": "Exondys 51, Vyondys 53, Amondys 45",
+   "codes": "none",
+   "indication": "Duchenne muscular dystrophy with mutations that suit skipping of exon 51, 53 or 45",
+   "modality": "antisense oligonucleotide (phosphorodiamidate morpholino oligomer, PMO)",
+   "target": "Dystrophin pre-mRNA (exons 51, 53 and 45)",
+   "mechanism": "Antisense oligonucleotides given by vein every week. Each makes the cell skip one exon of the dystrophin gene, so that a shortened but working dystrophin protein can be made.",
+   "stage": "Approved",
+   "stageDetail": "One line for three products, because the filings give only a group total. All three hold US accelerated approval: Exondys 51 since September 2016, the other two later. Q3 2026 sales $240.3M (US $204.3M, elsewhere $36.0M); $965.6M in 2025 and about $967M in 2024. On the Q4 2025 call the split was Exondys $148M, Amondys $77M and Vyondys $34M (57%, 30% and 13%; seen in transcript copies, one of which gives a figure for Vyondys that does not add up). The FDA is reviewing full approval of Vyondys and Amondys, target date 28 Feb 2027 (company letter of 30 Jun 2026).",
+   "designations": "Orphan drug exclusivity (FDA Orange Book, read 21 Dec 2026): Vyondys 53 ended on 12 Dec 2026; Amondys 45 runs to 25 Feb 2028. Exondys 51: none left.",
+   "rights": "Owned by Sarepta. The University of Western Australia is owed a low single-digit royalty ($12.1M in 2025, 1.3% of sales). BioMarin's royalty ended in 2024. The EU refused eteplirsen in 2018.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate, 50%: 100 less cost of sales 15 (Western Australia royalty of 1.3 points included), less selling, medical and patient support 16, less a share of head office 13, less research on the products 6 (the exon 51 confirmatory study, manufacturing work). Company figures behind it: cost of sales without the Catalent charge and without supply made for Roche was $78.9M in Q3 2026, 24% of product sales of $323.8M; how much belongs to each product is not disclosed, and 15% here leaves about 51% for Elevidys. Research, selling and head-office costs were $201.2M, 62% of product sales, far more than the lines carry; the difference is the yearly spending charged after the model value. At a 40% margin the value is $13.98 a share before costs.",
+   "peakSalesUSDm": 610,
+   "peakSalesBasis": "The figure is a level reached going down: $961M a year now (Q3 2026 x 4), $610M by 2030. It is the sum of three products, each weighted for its risks. Exondys 51, about $548M now: a rival (z-rostudirsen, Dyne) has an FDA date of 21 Jan 2027; at the 78% approval odds in the tracker's Dyne record, Exondys keeps 50% of its sales by 2030 if the rival is approved and 90% if not, so 59%, $322M. Dyne's record puts about 800 of 1,600 US exon 51 patients on its drug at peak, against about 500 on Exondys today (Dyne's figure, unconfirmed); Sarepta expects little effect before late 2027. Amondys 45, about $288M: 20% odds that it is withdrawn or loses payers' cover by 2030, and 10% lost to rivals, $207M. Vyondys 53, about $125M: the same 20%, and 20% lost to rivals and to its 2028 patent expiry, $80M. The 20%: the FDA decides on 28 Feb 2027 on a trial that missed; I put full approval at 45% (then 3% odds of withdrawal) and refusal at 55% (then 35%). Consensus revenue for the whole company of $1.3B in 2028 (secondary) compares with about $1,270M in the model that year, including about $150M of supply to Roche. Patients: at about $1M a year at list, $961M implies roughly 1,000 to 1,300 people on treatment (my estimate; the company gives only \"more than 1,800\" ever treated). Kept at today's sales to patent expiry: $21.40 a share. All three gone by 2028: $5.36. Only Vyondys and Amondys gone: $12.70.",
+   "currentAnnualSalesUSDm": 961,
+   "launchYear": 2016.7,
+   "yearsToPeak": 13.3,
+   "loeYear": 2031.4,
+   "loeBasis": "A blend of three products by their modelled 2030 sales. US patents listed in the FDA Orange Book (read 21 Dec 2026): Exondys 51, one on the product to 2 Feb 2029, one on its use to 27 Oct 2028 and three on its use to 14 Mar 2034, taken at 2032.5, about two thirds of the way from the first to the last; Amondys 45, four to 12 Nov 2030 and one to 16 Feb 2029, taken at 2030.9; Vyondys 53, one, to 28 Jun 2028, taken at 2028.5. Weighted 53%, 34% and 13% = 2031.4 (the first draft had 2031.3, from the years given in the 10-K). Valued as three separate lines with these dates and the same 2030 sales (Vyondys 53 at $100M, its patent expiry being left to its own date) the model value is $16.69 a share, against $16.62, so the blend does not flatter. The Western Australia licence's last patent runs to November 2030. After that the engine applies its slower decline for RNA medicines (80% of sales kept in the first year), because these are complex injected products for small groups; they are regulated as ordinary drugs, so copies can use the generic route. On the faster decline the engine uses for small-molecule drugs (40% of sales kept in the first year) the model value would be $14.25 a share. No generic filing is mentioned in the fact files and none was searched for. At 2034: $19.35 a share; at 2029.5: $14.19. Medicare price negotiation is not modelled: most patients are boys and young men covered by Medicaid or private insurance.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market, so the engine counts it as certain. The real risks (a refusal on 28 Feb 2027, withdrawal after the failed trial, payers, a better rival) are in the sales path above, with the odds stated, and not here.",
+   "keyTrial": "ESSENCE (casimersen and golodirsen): 225 patients aged 6 to 13, placebo-controlled, 96 weeks; primary endpoint speed of climbing four steps. MIS51ON (eteplirsen at higher doses): last patient visit done, results pending.",
+   "efficacy": "Approved on small rises in dystrophin. ESSENCE missed: 0.05 steps per second better than placebo, p=0.309. Leaving out 57 patients whose trial overlapped the pandemic: 0.11, p=0.09, still not significant. For eteplirsen the label reports dystrophin rising from 0.16% to 0.44% of normal in 12 patients (from the tracker's Duchenne class page).",
+   "safety": "ESSENCE showed no new signals; 88% of events were mild. The labels carry kidney and allergic-reaction warnings. Weekly infusions; about 90% of patients take part in home infusion.",
+   "evidenceGaps": "No controlled trial has shown a benefit in function. Sales and patients by product are not in the filings read. What the FDA would do with the approvals after a refusal is unknown; no payer has been found to change its policy after ESSENCE.",
+   "nextCatalyst": "FDA decision on the exon 51 rival, 21 Jan 2027; FDA decision on full approval of Vyondys 53 and Amondys 45, 28 Feb 2027.",
+   "competition": "z-rostudirsen (Dyne, exon 51, filed; dystrophin 5.46% of normal, muscle-adjusted, in 32 patients). Viltepso (Nippon Shinyaku, exon 53, marketed; its confirmatory trial also missed). Entrada has exon 45 and 51 drugs in early work; Wave's exon 53 programme appears to have stepped back.",
+   "categoryName": "Duchenne muscular dystrophy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Exondys 51, Vyondys 53 and Amondys 45 (Sarepta), Viltepso (Nippon Shinyaku), z-rostudirsen (Dyne, filed), WVE-N531 (Wave), Elevidys (Sarepta), Duvyzat (Italfarmaco), Agamree (Santhera, Catalyst)",
+   "risks": [
+    "Dyne's exon 51 drug takes patients sooner than late 2027",
+    "The FDA refuses full approval and starts withdrawal of Vyondys 53 and Amondys 45",
+    "Payers cut cover after the failed trial",
+    "Generic copies from 2028 to 2030 as composition patents expire"
+   ],
+   "sources": [
+    {
+     "name": "Sarepta 10-Q for Q3 2026, revenue note (sales by product and region)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R14.htm"
+    },
+    {
+     "name": "Sarepta Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+    },
+    {
+     "name": "Sarepta release: ESSENCE results (8-K Exhibit 99.1)",
+     "date": "2025.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312525262591/srpt-ex99_1.htm"
+    },
+    {
+     "name": "Sarepta 10-K for 2025 (patents, licences, payers, limb-girdle programmes)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/srpt-20251231.htm"
+    },
+    {
+     "name": "Sarepta community letter: FDA accepts the golodirsen and casimersen supplements, target date 28 Feb 2027",
+     "date": "2026.06.30",
+     "url": "https://www.sarepta.com/community-bulletin-update-fda-acceptance-sndas-exon-skipping-therapies"
+    },
+    {
+     "name": "Dyne 8-K: priority review of z-rostudirsen, target date 21 Jan 2027",
+     "date": "2026.07.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001818794/000119312526308343/dyn-20260720.htm"
+    },
+    {
+     "name": "Sarepta Q3 2026 call transcript (machine transcript, secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.tradingkey.com/news/transcripts/262285905-"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Exondys 51 (read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=206488&Appl_type=N"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Amondys 45 (read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213026&Appl_type=N"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity listed for Vyondys 53 (read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211970&Appl_type=N"
+    }
+   ]
+  },
+  {
+   "id": "elevidys-duchenne-us",
+   "drug": "delandistrogene moxeparvovec",
+   "brand": "Elevidys (US)",
+   "codes": "SRP-9001",
+   "indication": "Duchenne muscular dystrophy, patients aged 4 and older who can walk (US)",
+   "modality": "gene therapy (AAVrh74 vector)",
+   "target": "Muscle cells: delivers a gene for micro-dystrophin",
+   "mechanism": "A single infusion of an AAVrh74 viral vector that carries a shortened dystrophin gene into muscle.",
+   "stage": "Approved",
+   "stageDetail": "US accelerated approval June 2023 and full approval for patients aged 4 and older who can walk in June 2024. After two fatal liver failures in 2025 in patients who could not walk, the FDA on 14 Nov 2025 added a boxed warning and removed that group from the licence. US sales by quarter: $375.0M (Q1 2025), $281.9M, $131.5M, $110.4M, $102.0M, $98.1M, $83.5M (Q3 2026); Q4 2026 is guided in line with Q3.",
+   "designations": "US data exclusivity to 2035 and orphan exclusivity to 2030 (10-K). The FDA revoked the AAVrh74 platform designation in July 2025.",
+   "rights": "Sarepta sells in the US; Roche has the rest of the world (separate line). Nationwide Children's Hospital is owed a lower single-digit royalty ($38.5M in 2025, about 4.3% of US sales).",
+   "econType": "owned",
+   "netMarginPct": 28,
+   "econNote": "My estimate, 28%: 100 less cost of sales 42 (Nationwide royalty of about 4 points included), less selling and treatment-centre support 15, less a share of head office 9, less research on the product 6 (the FDA-required safety study in at least 200 patients to 2029, Cohort 8, the filing under age 4). Today's cost of sales is higher, about 51% of sales by subtraction (company product cost of sales $316M a year at the Q3 rate without one-offs, less 15% of exon-skipper sales), probably because plant capacity bought for larger sales stands idle and batches are written off. Inventory of $1,076.7M (all products) is already paid for, so cash costs could run below this for some years, with more write-downs possible ($165.3M in 2025). At 35%: $17.76 a share.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "A level reached going down slightly: $334M a year now (Q3 2026 x 4), $300M from 2029. A one-time treatment has no repeat sales, so the flat line stands for new boys treated each year, not for a pool kept on treatment. Patients still open: about 1,900 to 2,400 US boys on the label are untreated (estimate in the fact files), but many are outside payers' limits (Cigna ages 4 to under 8; Anthem 4 to 5), and about 365 US boys are born with the disease each year (estimate from published birth rates). Now: about 140 treatments a year at about $2.4M net (an analyst figure; list price $3.2M; the company gives no counts). Steady state under today's label: about 120 a year, a third of new cases, x $2.4M = $288M, less 10% for the risk of a further safety restriction or withdrawal = $260M. That is lower than today because Regenxbio's RGX-202 (filing Q1 2027) and Solid's SGT-003 would share new cases from about 2028. Return of patients who cannot walk: 25% odds x about 60 a year x $2.4M = about $36M. Why 25%: this use is off the licence altogether and needs a new approval, the confirmatory trial ENVISION will not resume, and only a cohort of about 25 patients is running; against that, no liver injury was seen in a group given sirolimus whose size was not stated. Total about $300M. Sales flat at the Q3 rate ($334M): $17.06 a share; at the implied 2026 total ($367M): $17.49; falling to nothing by 2030: $13.02; the patients who cannot walk certain to return ($405M): $17.98; certain not to ($260M): $16.10; the $500M a year the company once called a floor: $19.21.",
+   "currentAnnualSalesUSDm": 334,
+   "launchYear": 2023.5,
+   "yearsToPeak": 5.5,
+   "loeYear": 2035.5,
+   "loeBasis": "US data exclusivity as a biologic ends in June 2035, 12 years from the first approval; the composition patent runs to 2037 (10-K). A copy of a gene therapy is unlikely, so the engine's slow decline for gene therapies (90% of sales kept in the first year) stands for better rivals. Medicare negotiation is not modelled: the patients are children.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market with full approval for the group that can walk, so the engine counts it as certain. The risk of a further restriction (10%) and the odds that patients who cannot walk return (25%) are in the sales figure.",
+   "keyTrial": "EMBARK: placebo-controlled Phase 3 in boys aged 4 to 7 who can walk, 52 weeks, primary endpoint the North Star movement score. ENDEAVOR Cohort 8: about 25 patients who cannot walk, sirolimus from 14 days before to 12 weeks after infusion.",
+   "efficacy": "EMBARK missed its primary endpoint: 0.65 points better than placebo (95% CI -0.45 to 1.74, p=0.24); time to rise 0.64 seconds and 10-metre walk 0.42 seconds faster (secondary endpoints). Three years, against outside patients and not a control group: 4.39 points better (p=0.0002; 52 treated against 73; the score was seen in a search extract only).",
+   "safety": "Boxed warning for acute serious liver injury and liver failure, including deaths. Liver injury in 41% against 8% on placebo. Two patients who could not walk died of liver failure in 2025; no such death was found in a patient who can walk. The label also covers raised troponin (a heart marker) and serious infections.",
+   "evidenceGaps": "No benefit against a control group beyond a year, or in patients who cannot walk. Quarterly patient numbers and the 2026 net price are not disclosed. No survival, lung or heart benefit shown.",
+   "nextCatalyst": "ENDEAVOR Cohort 8 data and an FDA meeting, Q1 2027 (guided).",
+   "competition": "RGX-202 (Regenxbio, filing planned Q1 2027) and SGT-003 (Solid, Phase 3 dosing) are the nearest gene therapies. The exon-skippers, Duvyzat and Agamree are taken long term. Deramiocel (Capricor) was refused by the FDA on 20 Nov 2026.",
+   "categoryName": "Duchenne muscular dystrophy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "RGX-202 (Regenxbio), SGT-003 (Solid), Duvyzat (Italfarmaco), Agamree (Santhera, Catalyst), Exondys 51, Vyondys 53 and Amondys 45 (Sarepta), z-rostudirsen (Dyne, filed)",
+   "risks": [
+    "A death from liver failure in a boy who can walk",
+    "Payers narrow cover further than ages 4 to 7",
+    "RGX-202 or SGT-003 is approved with a cleaner safety record",
+    "A damages award or royalty in the Genzyme case (trial 14 Jun 2027)",
+    "More inventory write-downs"
+   ],
+   "sources": [
+    {
+     "name": "Sarepta 10-Q for Q3 2026, revenue note (sales by product and region)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R14.htm"
+    },
+    {
+     "name": "Sarepta Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+    },
+    {
+     "name": "Elevidys US prescribing information (FDA)",
+     "date": "2026.08.04",
+     "url": "https://www.fda.gov/media/184855/download"
+    },
+    {
+     "name": "FDA approval letter: Elevidys boxed warning and narrowed indication",
+     "date": "2025.11.14",
+     "url": "https://www.fda.gov/media/189632/download"
+    },
+    {
+     "name": "Sarepta 10-K for 2025 (patents, licences, payers, limb-girdle programmes)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/srpt-20251231.htm"
+    },
+    {
+     "name": "Cigna coverage policy for Elevidys",
+     "date": "2026.09.03",
+     "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/pharmacy/ip_0571_coveragepositioncriteria_delandistrogene_moxeparvovec_rokl.pdf"
+    },
+    {
+     "name": "Anthem coverage policy for Elevidys",
+     "date": "2026.10.01",
+     "url": "https://anthem.com/medpolicies/abc/active/mp_pw_e002509.html"
+    },
+    {
+     "name": "Global epidemiology of Duchenne muscular dystrophy, Orphanet J Rare Dis 2020",
+     "date": "2020.06.05",
+     "url": "https://doi.org/10.1186/s13023-020-01430-8"
+    },
+    {
+     "name": "Sarepta Q3 2026 call transcript (machine transcript, secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.tradingkey.com/news/transcripts/262285905-"
+    }
+   ]
+  },
+  {
+   "id": "elevidys-duchenne-roche-territory",
+   "drug": "delandistrogene moxeparvovec",
+   "brand": "Elevidys (outside the US, Roche)",
+   "codes": "SRP-9001",
+   "indication": "Duchenne muscular dystrophy, countries outside the US (sold by Roche)",
+   "modality": "gene therapy (AAVrh74 vector)",
+   "target": "Muscle cells: delivers a gene for micro-dystrophin",
+   "mechanism": "As the US line: a single infusion of an AAVrh74 vector carrying micro-dystrophin. Roche sells; Sarepta makes the product and receives a royalty.",
+   "stage": "Approved",
+   "stageDetail": "Roche sold CHF 291M in the first nine months of 2026 (Japan 40M, Europe 2M, other countries 249M), up 37%. Japan: conditional approval for ages 3 to under 8, launched February 2026. The EU refused it in September 2025; Brazil's registration was cancelled on 24 Aug 2026.",
+   "designations": "Japan: conditional, time-limited approval (May 2025).",
+   "rights": "Roche: exclusive rights outside the US since December 2019. Tiered royalties linked to Sarepta's manufacturing cost; up to $1.7B of milestones in all, $103.5M of them seen as received.",
+   "econType": "royalty",
+   "netMarginPct": 5.8,
+   "econNote": "The royalty as actually received: $19.8M in nine months of 2026 on CHF 291M of Roche sales, $338M at $1.16 per franc (mid-December 2026 rate, one rate for all periods), 5.8%. That is far below the mid-teens expected in 2019, and it fell while Roche's sales rose; no explanation was found. Supply to Roche adds no profit: revenue of $135.6M against cost of $145.4M in nine months. It is taken at zero here and left out of the cost estimate on both sides. The Nationwide royalty on Roche's sales, if any, is inside the 4.3% counted in the US line.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Roche's sales, in dollars: $450M a year now (CHF 291M x 4/3 x $1.16), $350M from 2029. Lower than today because Brazil has gone, several Gulf countries and Israel treat small one-time pools of patients, and Europe is closed until a new placebo-controlled trial of about 100 boys reads out (an analyst expects 2028); Japan, launched in February 2026, partly makes up for it. My estimate; no Roche forecast was found. With no royalty at all: $15.47 a share. No milestone is modelled: the likeliest, an EU approval, depends on that trial, and the amount is not disclosed.",
+   "currentAnnualSalesUSDm": 450,
+   "launchYear": 2024,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "My estimate. Royalties in each country last until the latest of 12 years from first sale, the end of exclusivity or the last patent (10-K), so 2036 is about 12 years from the first sales outside the US.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Sold by Roche, so counted as certain; the loss of Brazil and the refusal in Europe are in the sales figure.",
+   "keyTrial": "EMBARK (see the US line). A new Roche Phase 3 (announced 16 Apr 2026): about 100 boys who can walk, placebo-controlled, 72 weeks, primary endpoint time to rise, meant for a new EU filing.",
+   "efficacy": "As the US line. The EU refusal rested on the main study showing no movement benefit at 12 months.",
+   "safety": "As the US line. An 8-year-old boy treated in Brazil died in 2025; the reporting doctor judged it unrelated (press).",
+   "evidenceGaps": "Why the royalty is so far below the sales growth; sales and approval status by country in 2026; the milestones left and their triggers.",
+   "nextCatalyst": "Roche full-year 2026 sales (its 2025 figures came on 29 Jan 2026); no Sarepta date.",
+   "competition": "No other gene therapy for Duchenne was found on sale outside the US; Duvyzat is authorised in the EU.",
+   "categoryName": "Duchenne muscular dystrophy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "RGX-202 (Regenxbio), SGT-003 (Solid), Duvyzat (Italfarmaco), Agamree (Santhera, Catalyst)",
+   "risks": [
+    "More countries follow Brazil",
+    "Japan does not renew its conditional approval",
+    "The new trial misses, closing Europe for good"
+   ],
+   "sources": [
+    {
+     "name": "Roche nine-month 2026 sales tables (Elevidys outside the US)",
+     "date": "2026.10.22",
+     "url": "https://assets.roche.com/f/176343/x/042f4a071d/appendix-tables-q3-2026.pdf"
+    },
+    {
+     "name": "Sarepta 10-Q for Q3 2026, collaborations note (Roche royalties and supply; Arrowhead terms)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R11.htm"
+    },
+    {
+     "name": "Sarepta 10-K for 2025, licence and collaboration note (Roche, Arrowhead, Nationwide)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/R13.htm"
+    },
+    {
+     "name": "EMA: refusal of Elevidys",
+     "date": "2025.09.24",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elevidys"
+    },
+    {
+     "name": "Anvisa: the Elevidys registration in Brazil is cancelled at Roche's request",
+     "date": "2026.08.24",
+     "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-e-roche-informam-o-cancelamento-do-registro-do-medicamento-elevidys-r-a-pedido-da-empresa"
+    },
+    {
+     "name": "BioPharma Dive: Roche starts a new placebo-controlled Elevidys trial for Europe",
+     "date": "2026.04.16",
+     "url": "https://www.biopharmadive.com/news/roche-elevidys-europe-trial-duchenne-gene-therapy-sarepta/817674/"
+    },
+    {
+     "name": "Bestexchangerates: US dollar to Swiss franc (secondary)",
+     "date": "2026.12.12",
+     "url": "https://bestexchangerates.com/rates/usd-to-chf?amount=1&side=ccy1"
+    }
+   ]
+  },
+  {
+   "id": "srp-1001-fshd1",
+   "drug": "SRP-1001",
+   "brand": "none yet",
+   "codes": "ARO-DUX4",
+   "indication": "Facioscapulohumeral muscular dystrophy type 1 (FSHD1)",
+   "modality": "siRNA conjugate (alpha-v beta-6 integrin ligand)",
+   "target": "DUX4 mRNA",
+   "mechanism": "A small interfering RNA that silences DUX4, the gene whose wrong activation damages muscle in FSHD, joined to a ligand that binds the alpha-v beta-6 integrin and carries it into muscle. Given by vein.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2a (NCT06131983), randomised and placebo-controlled, about 60 patients aged 16 to 70, no US sites; tracked as Phase 2 because patients have had repeat doses with blood and muscle results. Multiple-dose data on 14 Dec 2026. The company plans to choose the dose in early 2027 and start registrational development in 2027. No Phase 3 design or FDA agreement has been announced.",
+   "designations": "None found in the fact files.",
+   "rights": "Worldwide licence from Arrowhead (November 2024). Owed on this programme: development milestones of $110M to $180M, sales milestones of $500M to $700M and tiered royalties up to the low double digits.",
+   "econType": "owned",
+   "netMarginPct": 49,
+   "econNote": "My estimate, 49%: 62% for a rare-disease medicine Sarepta sells itself, less a 9% average royalty to Arrowhead (the tracker's Arrowhead record uses the same 9%), less about 4 points for sales milestones. Those are $500M to $700M over the programme's life; at $700M of peak sales I assume about half is reached, $300M over about $7B of sales. The Arrowhead record counts all of them, risk-weighted; the thresholds are not disclosed.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate. US: about 27,500 patients (the middle of the 15,000 to 40,000 in Dyne's filings) x 6.7% on this drug = about 1,830 x $300,000 net a year = $550M. Elsewhere about $150M (about 750 patients at $200,000). $700M in all, about 2,600 patients, as the second or third drug to market: Novartis's del-brax is in Phase 3 and may file on a blood marker. The Dyne record uses the same price with 12% of patients on its own later drug. Sarepta's own patient range is the lowest published, 14,000 to 48,500 for the US and EU together; on its midpoint the figure needs about 8% of all patients. No analyst peak was found for this drug. The Arrowhead record, written before the December data, has about $500M. At twice the figure: $18.86 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2041.9,
+   "loeBasis": "The composition patent runs to 2041 (10-K), taken at the end of that year. No patent extension is counted; an extension to 14 years after approval (2045) on this drug, and to 2046.5 on SRP-1003, would give $17.11 a share.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%, kept. Up: placebo-controlled, about 90% knockdown of DUX4-regulated genes, muscle-damage marker creatine kinase down about 55%, a target proven by genetics, and FDA openness to KHDC1L as a marker (agreed with Avidity, per press). Down: patients per cohort were not given (not confirmed at any primary source); KHDC1L was down 50.4% at day 45 but 33.8% at six months (secondary source); function was exploratory with no p-values (six-minute walk 24.5 metres better than placebo, my subtraction); no drug has yet shown a benefit in function in FSHD; and no design is agreed. Next event: a dose and an FDA-agreed design, 60% (my estimate); a success would put approval at about 42%. At 15%: $16.02; at 40%: $17.53; certain: $22.61; failure with nothing more spent: $15.90.",
+   "keyTrial": "NCT06131983: Phase 1/2a, single and multiple ascending doses against placebo, about 60 patients, results to 8 mg/kg reported, 11 mg/kg running; safety primary, with drug levels, DUX4 genes, blood markers and exploratory function; registry primary completion 31 Dec 2028.",
+   "efficacy": "14 Dec 2026, against placebo: DUX4-regulated genes down about 90% at 8 mg/kg to day 90; KHDC1L down about 50% at peak, with half the patients at the higher dose in the normal range and none on placebo; creatine kinase down about 55% at month 9. Six-minute walk +14.6 metres against -9.9 on placebo.",
+   "safety": "No dose-limiting toxicity and no serious event judged related to treatment (14 Dec 2026). Exposure is small.",
+   "evidenceGaps": "Patients per cohort; statistics on function; durability beyond nine months; any FDA agreement on KHDC1L for this drug; no US site so far. Development cost still to pay, $300M in the model: about $225M for a registrational trial in about 150 to 200 patients, supply and filing (my estimate), plus $75M for Arrowhead's development milestones. These are $110M to $180M for each programme, taken at $145M, the middle. The single amounts and their triggers are not disclosed, so the split is my assumption: about $45M when Phase 3 starts (60% odds) and about $100M at filing and approval (25%), an expected $52M. The engine charges 68% of a Phase 2 drug's cost at these odds, so $75M is entered, of which it charges $51M.",
+   "nextCatalyst": "11 mg/kg data, dose choice and FDA advice on the Phase 3 design, early 2027 (guided).",
+   "competition": "del-brax (Novartis; biomarker cohort met its endpoints in June 2026, Phase 3 completes May 2028), DYNE-302 (Dyne, Phase 1), EPI-321 (Epicrispr, one-time, first patients), apitegromab (Scholar Rock, Phase 2).",
+   "categoryName": "Myotonic dystrophy type 1 and FSHD: RNA-targeted therapies",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "del-brax (Novartis), DYNE-302 (Dyne), EPI-321 (Epicrispr)",
+   "risks": [
+    "The FDA asks for a functional endpoint, which no FSHD drug has met",
+    "KHDC1L reductions fade further",
+    "Novartis reaches the market several years earlier",
+    "Trial cost arrives as Duchenne sales fall"
+   ],
+   "sources": [
+    {
+     "name": "Sarepta release: SRP-1001 and SRP-1003 multiple-dose data (reposted copy; the company site refused access)",
+     "date": "2026.12.14",
+     "url": "https://www.webull.com/news/16091911945798656"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06131983 (SRP-1001 in FSHD1)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06131983"
+    },
+    {
+     "name": "Sarepta 10-K for 2025 (patents, licences, payers, limb-girdle programmes)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/srpt-20251231.htm"
+    },
+    {
+     "name": "Sarepta 10-K for 2025, licence and collaboration note (Roche, Arrowhead, Nationwide)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/R13.htm"
+    },
+    {
+     "name": "MedCity News: Novartis del-brax biomarker cohort in FSHD",
+     "date": "2026.06.11",
+     "url": "https://medcitynews.com/2026/06/novartis-fshd-muscular-dystrophy-dux4-rna-genetic-medicine-neuroscience-aoc-nvs/"
+    },
+    {
+     "name": "MarketBeat summary of the 14 Dec 2026 data call (secondary)",
+     "date": "2026.12.14",
+     "url": "https://www.newsbreak.com/marketbeat-318743589/5069529432476-sarepta-therapeutics-targets-2027-for-fshd-pivotal-study-as-dm1-results-raise-questions"
+    }
+   ]
+  },
+  {
+   "id": "srp-1003-dm1",
+   "drug": "SRP-1003",
+   "brand": "none yet",
+   "codes": "ARO-DM1",
+   "indication": "Myotonic dystrophy type 1 (DM1), adults",
+   "modality": "siRNA conjugate (alpha-v beta-6 integrin ligand)",
+   "target": "DMPK mRNA",
+   "mechanism": "A small interfering RNA that lowers the toxic DMPK transcript, which traps splicing proteins in the nucleus, carried into muscle by the same integrin ligand. Given by vein; the trial also has an arm given under the skin.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2a (NCT06138743), randomised and placebo-controlled, about 78 adults, registry primary completion 31 Dec 2026; tracked as Phase 2. After mixed data on 14 Dec 2026 the next step is undecided and no Phase 3 date exists; on 5 Nov 2026 the company had said it was preparing for one.",
+   "designations": "None found in the fact files.",
+   "rights": "Worldwide licence from Arrowhead, on the same terms per programme. Two milestones totalling $300.0M for this drug were earned in 2025 and are paid. Sarepta may drop the programme after a trial failure.",
+   "econType": "owned",
+   "netMarginPct": 49,
+   "econNote": "My estimate, 49%, built as for SRP-1001: 62% less a 9% average royalty and about 4 points of sales milestones.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate. US: about 35,000 patients (as the Dyne record) x 4.8% on this drug = about 1,670 x $300,000 = $500M; elsewhere about $200M (about 1,000 patients at $200,000). $700M, as a later entrant. The Arrowhead record has about $1.0B, written before the December data; the first-pass screen also had $1.0B. I use less because splicing did not follow knockdown and Dyne would be about four years ahead.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "Arrowhead's DM1 patent group is estimated to expire in 2043 before extensions (the tracker's Arrowhead record, from its 10-K); taken at mid-year. No extension counted.",
+   "remainingDevCostUSDm": 270,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%, cut to 10%. Down: DMPK fell 54% after one dose but the splicing index did not follow it, and splicing is the step that should link knockdown to benefit; the release does not say what the gain in hand opening was compared with, and a secondary source says it was the patients' own starting point and not placebo (3.8 seconds against 1.0 on placebo at day 180); Novartis's del-desiran, with the same target, missed its Phase 3 on hand opening on 8 Sep 2026; and the company has no next step. Up: good drug levels in muscle, clean safety and a trend in hand opening. Next event: a decision to go on, 35% (my estimate). At 25%: $17.45 a share; certain: $22.83; dropped now: $16.73.",
+   "keyTrial": "NCT06138743: Phase 1/2a, single and multiple ascending doses against placebo by vein or under the skin, about 78 adults who can walk; safety primary, hand opening time at day 120 secondary.",
+   "efficacy": "14 Dec 2026: DMPK down 54% at day 30 after a single 8 mg/kg dose; hand opening 3.8 seconds faster at 4 mg/kg; the CASI-22 splicing index did not reliably follow knockdown. In the one patient with enough tissue, RNA clumps in the nucleus fell about 60% but splicing worsened.",
+   "safety": "No dose-limiting toxicity and no serious event judged related to treatment.",
+   "evidenceGaps": "Splicing percentages, knockdown after repeat doses and patients per cohort were not in the release, and the slides could not be opened. Development cost still to pay, $270M in the model: about $220M for a Phase 3, supply and filing if it goes ahead (my estimate), plus $50M for Arrowhead's milestones (taken at $145M and entered lower for the same reason as SRP-1001: about $45M at 35% odds and $100M at 10% is an expected $26M, and the engine charges 48% of the $50M, $24M). The line is worth -$12M in the model, less than nothing: the engine charges 48% of the $270M, although the record puts the odds that the trial goes ahead at 35%. With the cost entered at $197M, so that the engine charges 35% of $270M, the line would be worth $15M and the company $16.87 a share. The review of 21 Dec 2026 left the engine's weight as it stands for the drug's own trial costs.",
+   "nextCatalyst": "Data on the highest dose and a decision on the programme; no date given. Dyne's registrational data in Q1 2027 will matter more.",
+   "competition": "z-basivarsen (Dyne, registrational data Q1 2027), PGN-EDODM1 (PepGen, 46.5% mean splicing correction in six patients, partial US hold), VX-670 (Vertex), del-desiran (Novartis, a new pivotal programme planned), ATX-01 (ARTHEx).",
+   "categoryName": "Myotonic dystrophy type 1 and FSHD: RNA-targeted therapies",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "z-basivarsen (Dyne), PGN-EDODM1 (PepGen), VX-670 (Vertex), del-desiran (Novartis)",
+   "risks": [
+    "The company drops the programme",
+    "siRNA does not reach the nucleus, where the toxic RNA sits",
+    "Dyne or PepGen sets a splicing bar the drug cannot meet"
+   ],
+   "sources": [
+    {
+     "name": "Sarepta release: SRP-1001 and SRP-1003 multiple-dose data (reposted copy; the company site refused access)",
+     "date": "2026.12.14",
+     "url": "https://www.webull.com/news/16091911945798656"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06138743 (SRP-1003 in DM1)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06138743"
+    },
+    {
+     "name": "NeurologyLive: del-desiran misses the primary endpoint of HARBOR",
+     "date": "2026.09.08",
+     "url": "https://www.neurologylive.com/view/del-desiran-fails-meet-primary-endpoint-phase-3-harbor-trial-myotonic-dystrophy-1"
+    },
+    {
+     "name": "Dyne Q3 2026 release (Finviz copy)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416822/"
+    },
+    {
+     "name": "MarketBeat summary of the 14 Dec 2026 data call (secondary)",
+     "date": "2026.12.14",
+     "url": "https://www.newsbreak.com/marketbeat-318743589/5069529432476-sarepta-therapeutics-targets-2027-for-fshd-pivotal-study-as-dm1-results-raise-questions"
+    },
+    {
+     "name": "BioSpace: analysts on the 14 Dec 2026 siRNA data",
+     "date": "2026.12.15",
+     "url": "https://www.biospace.com/drug-development/sareptas-sirna-hopes-remain-alive-after-mixed-mid-stage-data-in-fshd1-dm1"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sarepta Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+  },
+  {
+   "name": "Sarepta 10-Q for Q3 2026, revenue note (sales by product and region)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R14.htm"
+  },
+  {
+   "name": "Sarepta 10-Q for Q3 2026, debt note (carrying and fair values)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R12.htm"
+  },
+  {
+   "name": "Sarepta 10-Q for Q3 2026, collaborations note (Roche royalties and supply; Arrowhead terms)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R11.htm"
+  },
+  {
+   "name": "Sarepta 10-Q for Q3 2026, commitments and litigation note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R25.htm"
+  },
+  {
+   "name": "Sarepta 10-Q for Q3 2026, earnings per share note (awards and notes left out)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/R23.htm"
+  },
+  {
+   "name": "Sarepta Q2 2026 results release (8-K Exhibit 99.1; Cohort 8 timing)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526335056/srpt-ex99_1.htm"
+  },
+  {
+   "name": "Sarepta 10-K for 2025 (patents, licences, payers, limb-girdle programmes)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/srpt-20251231.htm"
+  },
+  {
+   "name": "Sarepta 10-K for 2025, debt note (principal at 31 Dec 2025, maturities, conversion prices)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/R24.htm"
+  },
+  {
+   "name": "Sarepta 10-K for 2025, licence and collaboration note (Roche, Arrowhead, Nationwide)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526084144/R13.htm"
+  },
+  {
+   "name": "Sarepta community letter: FDA accepts the golodirsen and casimersen supplements, target date 28 Feb 2027",
+   "date": "2026.06.30",
+   "url": "https://www.sarepta.com/community-bulletin-update-fda-acceptance-sndas-exon-skipping-therapies"
+  },
+  {
+   "name": "Sarepta release: SRP-1001 and SRP-1003 multiple-dose data (reposted copy; the company site refused access)",
+   "date": "2026.12.14",
+   "url": "https://www.webull.com/news/16091911945798656"
+  },
+  {
+   "name": "Sarepta 8-K: chief operating officer role eliminated",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526504225/d192825d8k.htm"
+  },
+  {
+   "name": "Roche nine-month 2026 sales tables (Elevidys outside the US)",
+   "date": "2026.10.22",
+   "url": "https://assets.roche.com/f/176343/x/042f4a071d/appendix-tables-q3-2026.pdf"
+  },
+  {
+   "name": "Sarepta release: ESSENCE results (8-K Exhibit 99.1)",
+   "date": "2025.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312525262591/srpt-ex99_1.htm"
+  },
+  {
+   "name": "Sarepta Q3 2026 call transcript (machine transcript, secondary)",
+   "date": "2026.11.05",
+   "url": "https://www.tradingkey.com/news/transcripts/262285905-"
+  },
+  {
+   "name": "Simply Wall St: consensus revenue and cash flow (secondary)",
+   "date": "2026.12.15",
+   "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-srpt/sarepta-therapeutics/future"
+  },
+  {
+   "name": "StockAnalysis: price targets (secondary)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/srpt/forecast/"
+  },
+  {
+   "name": "Bestexchangerates: US dollar to Swiss franc (secondary)",
+   "date": "2026.12.12",
+   "url": "https://bestexchangerates.com/rates/usd-to-chf?amount=1&side=ccy1"
+  },
+  {
+   "name": "CGTLive: SRP-9003 Phase 3 expression and safety results",
+   "date": "2025.10.20",
+   "url": "https://www.cgtlive.com/view/sarepta-therapeutics-limb-girdle-muscular-dystrophy-gene-therapy-srp-9003-produces-robust-expression-sg-phase-3-trial"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Exondys 51 (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=206488&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Amondys 45 (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213026&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity listed for Vyondys 53 (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211970&Appl_type=N"
+  }
+ ],
+ "researchNotes": "Researched on request on 21 Dec 2026 from three fact files compiled that day (finances; Duchenne products; siRNA and the rest) and an independent check of their main figures at the source the same day. SEC documents were read through a page-reading tool that summarises, and the company's investor site refused access, so wording is paraphrased here and figures are preferred to quotations. Consensus, targets, call transcripts and the exchange rate are secondary.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 9%, tax 21%, price $13.60): exon-skippers $1,479M, Elevidys US $510M, Elevidys outside the US $129M, SRP-1001 $81M ($751M if approval were certain), SRP-1003 -$12M ($683M); drug lines $2,187M, plus cash $926.5M less debt $1,252.0M = equity $1,862M, $16.62 per diluted share (+22%). After costs $1.95 (-86%); stress test $11.28 (-17%); stress test after costs -$3.92 (-129%), which also takes off $272M of development on the two siRNA drugs.\n\nSales path in the model. Exon-skippers: $873M in 2027, $786M, $698M, $610M in 2030, $422M in 2032. Elevidys US: $323M, $311M, then $300M a year.\n\nSensitivities (model value a share, then after costs with the yearly spending unchanged). Elevidys US: flat at the Q3 2026 rate $17.06 and $2.28; flat at the implied 2026 total of $367M $17.49 and $2.61; falling to nothing by 2030 $13.02 and -$0.77; patients who cannot walk certain to return $17.98 and $2.98, certain not to $16.10 and $1.56; the peak at which the value equals the price $66M before costs, $1,491M after. Exon-skippers: kept at today's sales to patent expiry $21.40 and $5.57; all withdrawn by 2028 $5.36 and -$4.78; Vyondys and Amondys alone withdrawn $12.70 and -$1.00; the 2030 level at which the value equals the price $388M before costs, $1,744M after. SRP-1001: certain $22.61 and $6.48, failed $15.90 and $1.40. SRP-1003: certain $22.83 and $6.65, failed $16.73 and $2.03. Every approval certain $28.82 and $11.18; both failed $16.01 and $1.49. Exon-skippers kept and patients who cannot walk back on Elevidys, together: $22.76 and $6.59; Vyondys and Amondys withdrawn and Elevidys gone by 2030: $9.10 and -$3.34. Both notes repaid from cash: the base case, with a raise of $490M and $1.95 after costs. The 2027 notes refinanced to a date after 2030: a raise of $340M and $1.01. Both refinanced: no raise on the same schedule and -$1.80. The model value is the same in all three, since the debt is still owed. The value after costs falls with the raise only because new shares are counted at the share price, far above the value after costs. Cost base (yearly uncharged spending, the raise its own cash schedule needs, the value after costs with that raise and with none): the 2026 guidance used here $553M, $490M, $1.95 and -$1.80; the Q3 2026 rate $454M, $100M, $2.25 and $1.50; the fourth quarter that guidance implies, held for the year, $808M, $1,690M, $2.28 and -$10.29; $100M a year less than guided $450M, $30M, $1.87 and $1.63; $200M less $346M, $0M, $5.10 and $5.10. Exon-skippers as three lines with their own patent dates $16.69; on the engine's decline for small-molecule drugs $14.25. SRP-1003 with its cost weighted at the 35% odds of going ahead $16.87. Discount rate 7.5% $18.12 and $2.67; 10.5%, also the rate for a company that sells at a loss, $15.31 and $1.35. Yearly spending 20% higher -$0.84 after costs, 20% lower $4.74, the raise unchanged. With the Arrowhead record's inputs for the two siRNA drugs (peaks $500M and $1.0B, 18% odds, launch 2030.5) $17.41 and $2.55.\n\nMain judgement calls. Profile: profitable, 9%. Operating income for nine months of 2026 was $362.7M as reported; without Roche's one-off $365.0M in all ($325.0M for the declined option and $40.0M for Japan), $10.0M of other licence income, the $39.0M settlement and the $62.0M Catalent charge it is $88.7M ($138.7M before the $50.0M Arrowhead fee), and Q3 alone is $53.0M. The profit is thin: the cost guidance implies a fourth quarter about $86M dearer than the third, a loss on this basis, and 2026 as a whole would then show roughly $15M to $50M of profit before one-offs across the guided range of product sales. The profitable profile and its 9% are kept, narrowly; at 10.5% the model value is $15.31 and $1.35 after costs. No double counting: the $200M of Arrowhead fees is in debt and left out of the yearly costs; its development milestones are in each drug's cost and its royalty and sales milestones in the margin; the Regenxbio and Catalent one-offs come off cash and are left out of the yearly costs; Roche's royalty has its own line and supply to Roche is at zero on both sides; the FDA-required Elevidys study is in the margin, not in development cost; withdrawal and safety odds are in the sales paths only. Not valued either way: inventory of $1,076.7M (a cash saving or a write-down) against $354.1M of manufacturing commitments (not confirmed whether these reflect October's cut to the Catalent contract).\n\nText only. SRP-9003 (limb-girdle type 2E): on clinical hold; the FDA wants the Cohort 8 results first; protein expression rose in 17 patients but no functional result was reported, and 7 of 17 had liver-injury events. No filing date, so no line. The other limb-girdle therapies were suspended in July 2025; a patient in the SRP-9004 trial died of liver failure. SRP-1005 (Huntington's), SRP-1004 (spinocerebellar ataxia 2) and SRP-1002 (lung fibrosis; tiny groups, no dose trend) are early; their cost is in the yearly spending.\n\nAgainst the rest of the tracker. Arrowhead: same fees, dates and 9% royalty; it counts $1,490M of milestones on the two programmes together, all of the sales milestones included, and peaks of $1.5B with 18% odds; I count about half the sales milestones, $1.4B of combined peaks and 25% and 10% odds, because its record predates the 14 Dec 2026 data. Dyne: its 78% approval odds, 1,600 US exon 51 patients and $300,000 price are used here. Regenxbio: its record assumes about 4,000 treatable US boys and $3M a treatment; I use 1,900 to 2,400 untreated and $2.4M, and leave room for its roughly 200 treatments a year. Solid's record has $1.5B of peak sales at 30% odds; if both rivals reached their peaks, the $300M here would be too high. The class page counts 12,000 to 15,000 US Duchenne patients; I use about 12,000. The myotonic dystrophy and FSHD class pages still describe the December data as awaited. First-pass screen (late November 2026, medium confidence by its own mark, about $29 a share, no costs): exon-skippers held at $960M to 2033, Elevidys rising to $500M at a 45% margin, SRP-1003 at $1.0B and 15%, debt $1,080M and cash $879M. The differences: exon-skippers falling to $610M by 2030 with patents ending about 2031, Elevidys at $300M and 28%, SRP-1003 at 10% after its data, and the $200M owed to Arrowhead; cash is higher here because $108.8M of long-term investments is counted.\n\nSecond check, 21 Dec 2026, by a second model on every input, with the Q3 release, the 10-Q note on Roche and Arrowhead and the FDA Orange Book read again at the source. What it changed. (1) The cost base, from the Q3 2026 rate to the company's guidance for 2026, which is what the Alnylam, argenx, Genmab, BioNTech and Alkermes records use when a company guides its costs: research, selling and head-office costs of $900M a year against $804M, and yearly uncharged spending of $553M against $452M. The guidance was repeated on 5 Nov 2026 and needs a fourth quarter about half as dear again as the average of the first three; the call gave no reason. The base could be wrong either way ($454M a year at the Q3 rate, $808M if the guided fourth quarter became the yearly rate) and should be read again with the fourth-quarter results. (2) The cash schedule, on the same base: cash costs of $762.5M a year against $677M, so the shortfall and the raise go from $90M to $490M. The value after costs went from $2.39 to $1.95; before any raise it went from $1.73 to -$1.80, the fairer measure of the change, because the raise lifts the first figure. (3) The exon-skippers' end of exclusivity, 2031.3 to 2031.4, and the end of the charging period with it, from the patent dates in the Orange Book: Amondys 45 to November 2030 (taken at 2030.9, was 2030.5) and Vyondys 53 to June 2028 (2028.5, was 2028.7); Vyondys 53's orphan exclusivity ended on 12 Dec 2026. The model value went from $16.51 to $16.62. (4) The odds on Dyne's myotonic dystrophy readout, 50% to 55%, to match the Dyne record. What it kept, after rebuilding each: cash of $926.5M, debt of $1,252.0M and 112.0M shares; the 9% rate (thin, as above); the exon-skippers' path to $610M (a rebuild gave $530M to $575M, within a tenth of the value per share) and their 50% margin; Elevidys at $300M and 28% in the US (a rebuild gave about $250M to $260M) and at $350M and 5.8% elsewhere, which is on the generous side (a rebuild gave about $250M); taken together, the three rebuilds would give $14.61 to $15.35 a share against $16.62; both siRNA lines with their odds and costs; no other assets; the twelve catalyst dates; both grades; the verdict. Confirmed at the source by this check: non-GAAP research of $71.6M and selling and administration of $97.6M in Q3 2026, $285.8M and $271.7M in nine months; stock compensation of $26.7M and $80.6M; depreciation of $5.2M and $24.8M; the $50.0M Arrowhead fee expensed in research in 2026; $47.6M of cost for products made for Roche in Q3; no Arrowhead milestone accrued at 30 Sep 2026; the patent and exclusivity dates. The writer's check at the source the same day had confirmed exon-skipper sales of $240.3M and Elevidys US sales of $83.5M in Q3 2026 (10-Q), the notes at $158.608M and $893.394M of face value (10-K), cash and investments of $987.6M, the $200M owed to Arrowhead and 107,235,848 shares. The split of exon-skipper sales by product ($148M, $77M and $34M) still rests on call transcripts only.\n\nNot found or not confirmed at a primary source, and material: sales by exon-skipper; cost of sales by product; awards outstanding at 30 Sep 2026; patient numbers and splicing percentages in the December data; Arrowhead's triggers and the dates of its last four fees; what the guided fourth-quarter costs contain; whether the $354.1M of commitments reflects October's cut to the Catalent contract; why the Roche royalty is so low; a plan for the 2027 notes; the size of the Genzyme claim. Guidance of $550M to $600M for collaboration and supply revenue, and of $940M to $985M for research plus selling costs under GAAP, appear only in secondary summaries; the first is not used, and the second only as a cross-check on the cost base (about $912M without the Arrowhead fee, against the $900M used).",
+ "valueCase": {
+  "whyCheap": "What the market pays for: $13.60 x 112.0M diluted shares = $1,523M, plus $1,252.0M of debt less $926.5M of cash = $1,849M for the products and pipeline, net of the company's uncharged running costs. The model gives the products sold today $2,118M (exon-skippers $1,479M, Elevidys US $510M, the Roche royalty $129M) and the two siRNA drugs $81M and -$12M, $2,187M in all: $338M more than the price asks. The costs the lines do not carry are worth $2,063M, which leaves $124M, $1,724M less than the price asks. So the market assumes that costs will be cut, that the exon-skippers last longer than modelled, or that an siRNA drug works. The shares are at $13.60 against a 52-week range of $12.89 to $24.68: they fell from $18.99 to $17.57 on 5 Nov 2026 with Q3 results (Elevidys down again, a $62.0M Catalent charge) and from $14.02 to $12.97 on 14 Dec 2026, when the myotonic dystrophy data came in mixed.",
+  "marketFears": [
+   "Dyne's exon 51 drug, FDA date 21 Jan 2027, takes the largest exon-skipper's patients",
+   "The FDA refuses full approval of Vyondys 53 and Amondys 45 on 28 Feb 2027 after their trial missed",
+   "Elevidys keeps shrinking under its boxed warning, or another death occurs",
+   "Costs stay at $800M to $900M a year while sales fall",
+   "$893.4M of notes due in September 2030, when the patents are running out"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision on Dyne's exon 51 drug",
+    "date": "2027-01-21"
+   },
+   {
+    "event": "Q4 2026 results and 2027 guidance on sales and costs (my date)",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "FDA decision on full approval of Vyondys 53 and Amondys 45",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Elevidys with sirolimus: Cohort 8 data (Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "SRP-1001 dose choice and FDA advice (early 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "$158.6M of notes due",
+    "date": "2027-09-15"
+   }
+  ],
+  "trapRisks": [
+   "The model value of $16.62 looks above the price only because it leaves out much of the running costs; after them it is $1.95, and -$1.80 before the share sale the cash schedule calls for.",
+   "Both exon-skippers under review are withdrawn: $12.70 a share before costs, below the price.",
+   "Elevidys falls to nothing by 2030: $13.02 before costs.",
+   "Inventory already paid for turns into write-downs instead of lower costs ($165.3M in 2025), and more is due for batches not made ($62.0M in Q3 2026).",
+   "Another trial or deal is paid for from cash that the 2030 notes will need."
+  ],
+  "financing": "My cash schedule from 30 Sep 2026, with costs held at the level of the company's 2026 guidance ($812.5M of non-GAAP research, selling and head-office costs, less the $50M Arrowhead fee counted separately: $762.5M a year), gross profit from the model's sales, note interest of about $44M to $46M a year, $50M a year to Arrowhead to 2030, $25M a year of tax and equipment, and $45M in 2028 for a milestone when SRP-1001 starts Phase 3 (my assumption). By year: 2026 (fourth quarter): $252M of gross profit and royalties less $197M of costs, interest, fees and tax, cash $981M; 2027: $925M of gross profit and royalties less $884M of costs, interest, fees and tax and $159M of notes, cash $864M; 2028: $842M of gross profit and royalties less $927M of costs, interest, fees and tax, cash $781M; 2029: $760M of gross profit and royalties less $882M of costs, interest, fees and tax, cash $660M; 2030: $686M of gross profit and royalties less $882M of costs, interest, fees and tax and $893M of notes, cash -$429M; 2031 (first 5 months): $249M of gross profit and royalties less $315M of costs, interest, fees and tax, cash -$495M. So the 2027 notes are covered from cash but the 2030 notes are not: cash before their repayment would be about $464M at the end of 2030, against $893.4M due on 1 Sep 2030, and the shortfall reaches $495M by the end of the charging period in 2031, entered as a raise of $490M (rounded down). With the 2027 notes refinanced beyond 2030 the shortfall is $336M; with both refinanced there is none. At the Q3 2026 rate of costs ($677M a year) it is $97M. Not counted: interest earned on the cash, the cash released as inventory already paid for is used ($1,076.7M on hand, against $354.1M of commitments), the revolver (which matures in about February 2030), more trial cost than today's budget holds, or the 2030 notes being exchanged as the 2027 notes were in 2025 (5.9M shares and about $155M in cash in two deals). The first two would make the shortfall smaller, so the raise is an upper figure. No plan for the 2027 notes has been stated.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $16.62 a share, +22% against $13.60, but $1.95 (-86%) after costs, and that figure counts $490M of new shares sold at $13.60; before any raise it is -$1.80, because the costs and the debt together are larger than the drugs and the cash. The stress test gives $11.28 (-17%) and -$3.92 with the costs as well. The value after costs is harsh: the rule holds the costs the company guides for 2026 level or growing 3% a year while the products lose about 30% of their sales by 2030, and a company in that position would cut. At the Q3 2026 rate of costs, which the first nine months of 2026 support, it is $2.25 ($1.50 before any raise); with $200M a year less cost than guided $5.10, still below the price. The price needs yearly uncharged spending of no more than about $91M, against $553M. Consensus operating cash flow ($260.7M in 2027, $184.6M in 2028, secondary) is far higher than my schedule ($41M and -$85M), so analysts expect lower costs, better sales or cash from inventory. Certainty on both siRNA drugs would give $11.18 after costs, and exon-skipper sales that hold to patent expiry $5.57. On the evidence to date it is not cheap."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Exondys 51, Vyondys 53 and Amondys 45 in Duchenne muscular dystrophy",
+  "reason": "About two thirds of the value is in three exon-skippers whose composition patents end between 2028 and 2030, whose confirmatory trial missed, and whose largest product faces a stronger rival in 2027. Elevidys has exclusivity to 2035 but a boxed warning, a narrowed label and falling sales. SRP-1001 could last into the 2040s, but its data are early and royalties and milestones are owed on it. Short-lived until an siRNA drug passes a registrational trial.",
+  "exclusivityThrough": "2031",
+  "threats": [
+   "Dyne's exon 51 drug from 2027, and rivals for exons 45 and 53 later",
+   "Loss of the accelerated approvals",
+   "Newer gene therapies for the boys Elevidys treats"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by the review of 21 Dec 2026. The patent dates were read again in the FDA Orange Book (Vyondys 53 to June 2028, Amondys 45 to November 2030, Exondys 51 to February 2029 on the product and March 2034 on its use); they moved the blended date from 2031.3 to 2031.4 and do not bear on the grade."
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 553,
+  "annualBasis": "$553M a year, from the tracker's cost calculator on the built record. Revenue on the same basis as the lines, $1,321M a year: exon-skippers $961M and Elevidys US $334M (Q3 2026 x 4) and the Roche royalty $26M (5.8% of $450M). Left out: Roche's one-off $365.0M and $10.0M of other licence income, which fell before Q3, and supply made for Roche, taken out of revenue and cost alike. Costs, $1,219M a year. Research, selling and head-office costs come from the company's guidance for 2026, repeated on 5 Nov 2026: $812.5M (the middle of $800M to $825M, non-GAAP), less the $50.0M Arrowhead fee, which was expensed in research in 2026 and is counted in debt here, plus the stock compensation and depreciation that the non-GAAP figure leaves out, $107M and $30M (nine months plus Q3 again: $80.6M + $26.7M and $24.8M + $5.2M) = $900M. Cost of sales $316M (Q3 2026 x 4: $188.5M less the one-off $62.0M Catalent charge and $47.6M of supply for Roche) and amortisation $3M. Stock compensation of $107M a year is counted. Operating result $102M. At today's sales the model credits $600M of profit before tax and charges $56M of development in the next twelve months (own trial costs only; Arrowhead milestones are not in the company's cost base), so $442M a year is not charged. The gap widens as sales fall, because the costs are held: with costs flat $442M in 2026, $475M in 2027, $508M in 2028, $541M in 2029, $572M in 2030, $609M in 2031 (present value $1,959M); growing 3% a year $442M in 2026, $490M in 2027, $550M in 2028, $609M in 2029, $667M in 2030, $724M in 2031 ($2,165M). The midpoint, $2,062M, is $553M a year. Why guidance and not the latest quarter: the rule names the latest quarter, but the tracker's records of companies that guide their costs (Alnylam, argenx, Genmab, BioNTech, Alkermes) use the guided year, and the review of 21 Dec 2026 moved this record to it. The choice matters more here than there. The first nine months of 2026 averaged $169M a quarter of non-GAAP cost without the fee, the same as Q3 ($677M a year; $804M with stock compensation and depreciation), and the guidance needs a fourth quarter of $242.5M to $267.5M, which the company did not explain. At the Q3 rate: $454M a year, a raise of $100M and $2.25 a share after costs ($1.50 before any raise). If the guided fourth quarter became the yearly rate: $808M a year and -$10.29 before any raise. A secondary summary gives GAAP guidance of $940M to $985M, about $912M without the fee, close to the $900M here. To be read again when the fourth quarter is reported, in late February 2027. Without stock compensation $442M a year, $4.75 a share after costs. With costs $100M a year lower than guided $450M and $1.63 before any raise; $200M lower $346M and $5.10. The July 2025 plan aimed at about $400M a year of savings. 20% more or less spending, the raise unchanged: -$0.84 and $4.74.",
+  "untilYear": 2031.4,
+  "untilBasis": "The end of the exon-skippers' blended exclusivity (2031.4), the largest marketed line, which comes before the five-year limit (2031.9). The gap is still open then in both cases, so the charge stops by rule, not because the company has closed it; the exon-skippers still earn in the model after that date, with no costs charged against those years.",
+  "raiseUSDm": 490,
+  "raiseBasis": "The shortfall of the cash schedule in the value case: $495M after both notes are repaid from cash (2027 and 2030), rounded down to $490M. At $13.60 that is 36.0M new shares. It is an upper figure and it flatters: the value after costs is $1.95 with it and -$1.80 with no raise, because the new shares are counted at the share price, far above the value after costs; at twice the raise $4.23. The schedule leaves out interest earned on the cash and the cash released as paid-for inventory is used, either of which would make the raise smaller and the figure lower, and the 2030 notes would more likely be refinanced or exchanged than repaid with new shares. With the 2027 notes refinanced beyond 2030 the shortfall is $336M; with both refinanced there is none.",
+  "_method": "Worked out on 2026-12-21 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market): the gap between what the company spends, stock compensation counted and one-off items left out, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken, to the end of the largest line's exclusivity. Research, selling and head-office costs are taken at the company's 2026 guidance and cost of sales at the Q3 2026 rate.",
+  "_checkNote": "Changed by the review of 21 Dec 2026. The cost base moved from the Q3 2026 rate ($1,123M a year, $452M of uncharged spending in the first draft) to the company's 2026 guidance ($1,219M, $553M), as in the other records of companies that guide their costs; the charging period follows the exon-skippers' exclusivity from 2031.3 to 2031.4; the raise went from $90M to $490M on the same cash schedule with the guided costs. Checked and kept: the one-off items left out (Roche $365.0M and $10.0M, Catalent $62.0M, the $39.0M settlement), supply for Roche out of both sides, stock compensation counted, cost of sales counted once."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "_checkNote": "Kept at Early signal by the review of 21 Dec 2026: one placebo-controlled Phase 1/2a with falls in blood markers and no result on function with statistics; not Contested, since no trial of the drug has missed.",
+  "grade": "Early signal",
+  "assetId": "srp-1001-fshd1",
+  "drug": "SRP-1001",
+  "indication": "Facioscapulohumeral muscular dystrophy type 1",
+  "evidence": "In a placebo-controlled Phase 1/2a, repeat doses of 8 mg/kg cut DUX4-regulated genes by about 90% and creatine kinase by about 55% against placebo; KHDC1L fell about 50% at its peak. Walking distance moved the right way but was exploratory, with no statistics given.",
+  "vsStandard": "No drug is approved. Novartis's del-brax met its blood-marker endpoints in 51 patients and is in Phase 3; no trial compares them.",
+  "mechanism": "DUX4 is the proven genetic cause of FSHD, and two drugs now lower its signature in patients. No trial has yet shown that this improves function.",
+  "path": "Dose choice in early 2027, then a registrational trial in 2027; accelerated approval on blood markers with imaging or function is the company's hope, not an agreed route.",
+  "risk": "The blood marker may not be accepted, or its fall may fade: a secondary source gives 50.4% at day 45 and 33.8% at six months.",
+  "provesIt": {
+   "event": "11 mg/kg data, dose choice and FDA advice on the Phase 3 design (early 2027)",
+   "date": "2027-06-30"
+  }
+ }
+}

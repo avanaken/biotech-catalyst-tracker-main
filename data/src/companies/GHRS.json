@@ -1,0 +1,518 @@
+{
+ "ticker": "GHRS",
+ "name": "GH Research PLC",
+ "exchange": "Nasdaq",
+ "hq": "Dublin, Ireland",
+ "website": "https://www.ghres.com",
+ "status": "independent",
+ "statusNote": "Independent. The SEC filing list, read on 23 Dec 2026, shows no merger, tender offer or strategic review; the last 6-K is of 13 Nov 2026. An Irish company that files a 20-F and 6-Ks; the Nasdaq security is the ordinary share itself, not a depositary receipt. Closely held: officers, directors and 5% holders had about 85.5% on 17 Feb 2026, so few shares trade. The nearest deal in the field is Lilly's purchase of AtaiBeckley, which makes a nasal form of the same molecule: closed 11 Sep 2026, about $2.8B in cash plus up to about $1.0B.",
+ "profile": "clinical_stage",
+ "oneLiner": "GH Research develops GH001, inhaled mebufotenin (5-MeO-DMT), a psychedelic whose effect lasts minutes, for treatment-resistant depression; a pivotal programme is planned after an FDA meeting in the first quarter of 2027.",
+ "whyOnList": "Added on request on 23 Dec 2026. At $18.61 the market value is $1,278M ($1,326M on diluted shares). Take off $350.6M of cash, with no debt, and the market pays $975M for GH001. The model gives it $55.6M after its trial costs ($629M of sales value at 30% odds, less development), so the shares come to $5.70 (-69%) with the cash, and $3.84 (-79%) after about $293M of costs that the drug line leaves out and a $490M share sale. The one controlled trial was striking, 15.5 points better than placebo, but at Day 8 only. The pivotal trials will use one fixed dose, a new device and a Week 4 endpoint, none of them tested in patients.",
+ "therapeuticAreas": [
+  "Psychiatry",
+  "Treatment-resistant depression",
+  "Postpartum depression"
+ ],
+ "market": {
+  "price": 18.61,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 1278.1,
+  "sharesBasicM": 68.68,
+  "sharesDilutedM": 71.23,
+  "sharesNote": "Basic: 68,675,908 ordinary shares at 30 Sep 2026 (interim accounts: 62,029,395 at the start of the year, 6,527,779 sold in April and 118,734 from options). No later count is published. Diluted 71.23M at $18.61, treasury-stock method: 2,823,527 options at an average $3.76 add 2.253M, and 300,000 granted in November at about $0.03 add 0.300M. Most options are at the nominal $0.025, so they count almost in full. The average hides some options priced above the market, so the true figure is a little higher; with every option counted whole it is 71.80M and the value $5.66. No warrants, pre-funded warrants or preferred shares were found. An old 2.50-for-one consolidation of the shares does not affect these counts.",
+  "cashUSDm": 350.6,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $345.088M plus $5.501M of bonds at 30 Sep 2026, unaudited: $350.589M. The April 2026 offering ($117.5M gross at $18.00, $111.2M net) is already in it. No sale of shares after 30 Sep was found; sales on the at-the-market programme would show only in the next report. Cash used since is not deducted, as in every record.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertible notes or royalty financing. Left out: leases of $0.290M.",
+  "quarterlyOpexUSDm": 15.4,
+  "runwayGuidance": "13 Nov 2026: enough \"for at least the next twelve months\"; no longer period is given. The company also says it \"will need substantial additional funding\". No budget for the pivotal trials is published.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 40,
+  "analystRatingSummary": "Secondary sources, November 2026: nine analysts, average target about $40, range $32 to $65; one other average is $41.78. The tracker's data service has consensus sales of $201M in 2030 and $889M in 2032. No published peak-sales figure for GH001 was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No partner, no milestone or royalty is owed to the company. Tax losses of $179.7M at 31 Dec 2025 are reported and not valued. Irish research tax credits ($3.4M in 2025) are small and already net in the research cost. The company has no profit and so no meaningful tax rate; Irish trading profit is taxed at 12.5% (15% for very large groups), below the 21% the engine uses. At 12.5% the value is $5.99 and $4.08 after costs.",
+ "thesis": {
+  "bull": [
+   "The controlled trial (81 patients) showed 15.5 points on the MADRS depression scale at Day 8 against placebo, p<0.001; 23 of 40 were in remission against none of 41.",
+   "A visit of about an hour: the effect lasts a median 11 minutes, and patients were ready to leave within an hour at 99% of visits. Spravato, which sold $624M in Q3 2026, needs two hours and far more visits.",
+   "The company owns the drug outright and has $350.6M of cash and no debt.",
+   "The FDA lifted its hold in December 2025 and said in July 2026 that the manufacturing and device plans \"appear Phase 3 ready\".",
+   "Lilly paid about $2.8B up front in September 2026 for AtaiBeckley, whose lead drug is a nasal form of the same molecule."
+  ],
+  "bear": [
+   "The comparison with placebo lasted seven days. The same molecule as a nasal spray showed 5.3 to 6.2 points at Day 29 against a very low dose, about a third as much.",
+   "The pivotal plan changes the dose scheme, the device and the endpoint at once. The case for one fixed dose rests on eight healthy volunteers.",
+   "Patients can tell what they took. The placebo group did not improve at all, which is unusual in depression.",
+   "The pivotal start slipped from 2026 to after a meeting in early 2027. Lilly's version should report in early 2029, and three other psychedelics are ahead.",
+   "Even with approval certain the model gives $11.23 a share, below the price."
+  ],
+  "keyDebate": "How much of the Day 8 effect is left at Week 4 in a blinded trial, and how large is the market for the fifth psychedelic in line? The model takes 30% odds and $1,050M of peak sales. The price needs about $6,170M at the same odds, or about $1,930M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate, from last year's date)",
+   "certainty": "estimated",
+   "event": "Results for 2026 and the 20-F: pivotal budget, how long the cash lasts, any shares sold since September",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Trial sizes and a budget are published, and the cash covers the first pivotal results.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126007986/ef20059887_20f.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "Q1 2027 (guided); outcome may be reported later",
+   "certainty": "guided",
+   "event": "End-of-Phase 2 meeting with the FDA on the pivotal design in treatment-resistant depression",
+   "assetId": "gh001-treatment-resistant-depression",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "The FDA accepts one fixed dose, the new device, a Week 4 endpoint and the control group, and says how many trials it needs.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-3.htm"
+  },
+  {
+   "date": "2027-07-04",
+   "windowEnd": "2027-07-04",
+   "dateLabel": "4 Jul 2027 target date (trade press); the FDA says it plans to act earlier",
+   "certainty": "guided",
+   "event": "Rival: FDA decision on Compass's COMP360 psilocybin in treatment-resistant depression (filing accepted, priority review). The first test of how the FDA treats doubtful blinding in this class",
+   "assetId": "gh001-treatment-resistant-depression",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Approval with a workable safety programme: a path GH001 could follow, though also a rival on the market about four years earlier.",
+   "sourceUrl": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid-2027 (my estimate; the company says \"shortly\" after the FDA meeting)",
+   "certainty": "estimated",
+   "event": "First patient in the pivotal programme of GH001 in treatment-resistant depression",
+   "assetId": "gh001-treatment-resistant-depression",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "A trial on the registry by the third quarter with a size, a dose and a completion date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-3.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Pivotal programme of GH001 in postpartum depression to start",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "One trial agreed as enough. The earlier study stopped at 10 of 15 patients because recruitment was hard.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-3.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Fourth quarter of 2027",
+   "certainty": "guided",
+   "event": "Rival: second Phase 3 trial of Helus's HLP003 in depression, the first with a low-dose control in that programme",
+   "assetId": "",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For GH Research, a gap that holds against a low dose, which would ease the worry about blinding.",
+   "sourceUrl": "https://www.stocktitan.net/news/HELP/helus-pharma-announces-positive-topline-results-from-phase-3-ktie3mc12e58.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "gh001-treatment-resistant-depression",
+   "drug": "mebufotenin, inhaled (GH001)",
+   "brand": "",
+   "codes": "GH001; 5-MeO-DMT; trial GH001-TRD-201",
+   "indication": "Treatment-resistant depression (TRD) in adults",
+   "modality": "small molecule",
+   "target": "Serotonin 5-HT1A and 5-HT2A receptors",
+   "mechanism": "Mebufotenin (5-MeO-DMT) acts on serotonin receptors and causes an intense experience that lasts minutes. It is inhaled as an aerosol under supervision.",
+   "stage": "Phase 2",
+   "stageDetail": "The Phase 2b is complete. No pivotal trial is registered and no GH001 trial is open (registry, 23 Dec 2026). An End-of-Phase 2 meeting is expected in Q1 2027, with a start \"shortly\" after. The start had been guided for 2026 as late as 6 Aug 2026. Planned: randomised, double-blind, fixed-dose arms against placebo, one dose a visit from the company's own device, main goal at Week 4, blinded to Week 12. The number and size of the trials are not public.",
+   "designations": "None. No Breakthrough or Fast Track status (20-F); three rivals hold Breakthrough status.",
+   "rights": "The company's own drug, worldwide. No licensor, royalty or partner was found in the filings read.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "My estimate; no price, cost of goods or launch budget is public. At $1,050M of sales: 100 less 8 for the drug and its single-use device, 28 for selling (about $295M a year), 8 for medical and safety work and 11 for overhead = 45. No royalty is owed. The tracker uses 50% for COMP360 at $1,300M, 45% for Definium's drug and 40% for Helus's at $750M. At 40%: $5.41 a share; at the first-pass row's 55%: $6.29.",
+   "peakSalesUSDm": 1050,
+   "peakSalesBasis": "My estimate: patients, times treatments, times a net price. Pool: about 4 million Americans with TRD by the company's and Compass's count (2.8 million in a 2021 study). Patients: 35,000 a year at peak, 0.9% of the 4 million. The Compass record gives COMP360 50,000 of the same 4 million, 1.25%, before its allowance for low-cost psilocybin; the two records together treat 85,000 a year, 2.1% of the pool. The tracker also gives 50,000 to Definium's drug in depression and 30,000 to Helus's. GH001 would be about fifth in line and would meet Lilly's nasal spray of the same molecule, sold by a far larger company; its short visit puts it above Helus. Treatments: five a year. In the six-month extension completers had a mean of four and the first repeat came at a median of six weeks, but many patients stop within a year. Price: none is set. I take $5,500 net a treatment, $27,500 a year, near the $30,000 the tracker gives COMP360 ($12,000 net a dose, 2.5 doses a year): less than half of COMP360's price per visit, and about the same cost per year. That is about four times a Spravato session: its three devices cost about $1,290 at pharmacy cost (my reading of the price file) and two cost $860. The logic is a yearly cost level with Spravato, whose patients had about 25 sessions in about 13 months in one cohort, about $21,000 to $32,000. It assumes that payers pay for the year of benefit and not for the visit. US: $962.5M. Abroad: $90M, about 9% on top; Spravato earns 12% of its sales outside the US. The Compass record counts no sales abroad and the Definium record $0.1B in depression; they are counted here because the company ran its trials in Europe, holds European patents and plans to sell in the main European markets itself (20-F). Without them: $5.48 a share. Total about $1,053M; $1,050M is entered. The shorter session: 175,000 one-hour visits a year would fill about 180 rooms at four a day, against about 520 for COMP360's 125,000 six-hour sessions (240 days a year, one a day). So clinic capacity does not limit GH001. On the Compass record's count of more than 8,500 clinics that give supervised treatments, 175,000 visits is about 21 a year at each, or 88 if only 2,000 take part (COMP360: 15 and 63). A room takes about twice as many visits a day as with Spravato, and a patient needs about a fifth as many visits a year; I count that in the share, not in the price. At Spravato's price per session, the same visits would sell about $247M and the model value would be $3.68 a share, $2.25 after costs: less than the cash per share, because the trials would not repay their cost. Benchmarks: Spravato sold $1,696M in 2025 and $1,676M in nine months of 2026. Consensus for 2032 is $889M (data service), earlier than I think possible.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 7,
+   "loeYear": 2041,
+   "loeBasis": "2041 is entered: the earliest year among the granted US patents on the GH001 aerosol. The company's August 2026 presentation gives the earliest ends as 2040 for uses, 2041 for aerosol compositions, 2043 for salt forms and 2044 for the device, each \"no earlier than\". The month was not found, so the start of 2041 is used; mid-2041 gives $5.84 a share. Nothing covers the molecule, a natural substance known for decades: the patents cover the pure drug, the aerosol, its use and the device. The first draft used March 2043, the end of US patent 12,685,721, granted 21 Jul 2026 (Google Patents), which by the company's account claims the treatment of depression and TRD with the aerosol. The second check did not rest the base case on that patent alone. Nobody in this process has read its claims. Its term runs about three years beyond the company's first patents on use in depression (2040, not issued in the US), so it comes from a later filing (my reading of the dates), and what it adds to them is unknown. It has never been tested, and Lilly is taking the same molecule into the same use. The tracker's Definium record takes the earliest patent year for LSD for the same reason, and its Compass record takes a granted crystal-form patent (2038) and does not count a pending one. If the use patent holds to March 2043: $6.27. The four device families (2044 or later) were all pending in March and are not counted. Copying an inhaled drug with its device is slow in practice; the model gives no credit for that and has sales fall as fast as a pill's from 2041. In Europe the patent on use in depression was upheld after opposition in July 2026, to 2040 or later; whether it was appealed was not found, nor the outcome of the opposition to the salt patent. If only the regulatory period holds: five years from approval as a new active ingredient, to about 2037, gives $4.26, less than the cash per share alone ($4.92), so the trials would not repay their cost; with the further two and a half years that a patent suit can add, to mid-2039, $5.22. If Lilly's BPL-003 is approved first with the same active ingredient, GH001 would probably get three years, to about 2035 (my reading of the law; the filings read do not address it): $3.54. Europe gives ten years plus one. No patent extension is counted; none has been applied for.",
+   "remainingDevCostUSDm": 240,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: about 25%, and 13% in the tracker's psychiatry records. The figure is built in three steps. (1) The FDA agrees a design, the proposed one or another, and a trial starts: 90% (the 80% in the event list is for the proposed design being accepted at the meeting itself). The hold ran from September 2023 to December 2025 and is lifted, but the design changed in November 2026 and the start has slipped. (2) Both pivotal trials win: 50%. For: 15.5 points at Day 8 (p<0.001) in a blinded trial, no serious drug-related event, and a nasal form of the same molecule that worked at Day 29. Against, all in this step: one trial of 81 patients with a seven-day control period; one fixed dose instead of up to three (single doses on the old device brought on the full experience in 45% of patients, three rising doses in 86%); a new device tried only in healthy volunteers, eight of them at a planned dose; a Week 4 endpoint, where the nasal form showed 5 to 6 points. (3) Approval after two wins: 67%. Patients can tell what they took, the paper reports no test of blinding, the FDA's guidance warns about inert placebo, and the FDA refused MDMA in 2024 partly on that ground; no Breakthrough status; inhaled use needs lung safety data (one asthma attack in the Phase 2b). 90% x 50% x 67% = 30%. A cross-check: the Helus record's rule after a positive Phase 2 is to move about halfway to the Phase 3 base rate, which gives 34% on the tracker's psychiatry figures (13% and 55%) and about 42% on the general ones (25% and 60%); 30% is below both because the dose scheme, the device and the endpoint of the pivotal trials have not been used in a patient trial. It is above the first-pass row's 25%, and below the 55% for Helus's drug, which has one Phase 3 win. The delay is in the launch year and money risk is in the share sale, not here. At 40%: $6.26 a share; at 20%: $5.15; certain: $11.23; failing in the pivotal trials with all their cost spent: $2.40 before other costs.",
+   "keyTrial": "GH001-TRD-201 (NCT05800860): Phase 2b, double-blind, 81 patients at 16 European sites, 40 on GH001 (6, then 12, then 18 mg on one day as needed) and 41 on placebo. Main goal: change in the MADRS depression score at Day 8. Then six months open label with repeat treatment.",
+   "efficacy": "Day 8: 15.5 points better than placebo on the MADRS (standard error 1.7, p<0.001). The score fell 15.2 on GH001 and rose 0.3 on placebo. Remission 23 of 40 against 0 of 41. Six months, open label: 73.0% of the 63 who finished were in remission, about 57% of all 81 (my arithmetic); 18 left early. Mean of four treatments.",
+   "safety": "Whole trial, 81 patients: any adverse event 88.9%, severe 2.5%, one serious event judged unrelated, one stopped because of an event, no suicidal intent or behaviour. Nausea 45.7%, tingling 38.3%, salivation 29.6%, headache 19.8%. One asthma attack. Safety in the new-device studies was not found; the registry says that the early stop of one of them was not for safety.",
+   "evidenceGaps": "Any controlled result after Day 8; any patient treated with the new device or with one fixed dose as the whole treatment; a test of blinding; the size, cost and dates of the pivotal trials; the price; what the US patents claim; how well few-times-a-year treatment holds beyond six months.",
+   "nextCatalyst": "End-of-Phase 2 meeting with the FDA in Q1 2027 (guided), then the pivotal start, about mid-2027 on my estimate.",
+   "competition": "Spravato (Johnson & Johnson): the main brand in TRD, $624M in Q3 2026 (+36%); two hours in the clinic, about 23 visits in six months by the company's estimate. BPL-003 (Lilly), the same molecule as a nasal spray: 5.3 points (12 mg) and 6.2 (8 mg) better than 0.3 mg at Day 29 in 193 patients; Breakthrough status; two Phase 3 trials planned, results early 2029. COMP360 (Compass): accepted by the FDA, target date 4 Jul 2027 (trade press); 3.6 to 3.8 points in two Phase 3 trials, sessions of six hours or more. DT120 (Definium): 8.1 points at week 6 in major depression. HLP003 (Helus): 7.6 points as an add-on. These come from separate trials and cannot be compared directly.",
+   "categoryName": "Treatment-resistant depression",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Spravato esketamine (Johnson & Johnson), BPL-003 intranasal mebufotenin (Eli Lilly), COMP360 psilocybin (Compass Pathways), DT120 LSD (Definium Therapeutics), HLP003 deuterated psilocin (Helus Pharma), PSIL201 psilocybin (Usona Institute)",
+   "risks": [
+    "The effect at Week 4 is much smaller than at Day 8",
+    "One fixed dose on the new device gives fewer patients a full response",
+    "The FDA doubts the result because patients knew what they took",
+    "Lilly's nasal form of the same molecule arrives first and takes the short-visit market",
+    "A generic or rival works around the aerosol patents, since the molecule is not covered",
+    "Mebufotenin is in Schedule I and must be moved before any US sale"
+   ],
+   "sources": [
+    {
+     "name": "GH Research Q3 2026 results release (6-K exhibit 99.3)",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-3.htm"
+    },
+    {
+     "name": "GH Research company presentation, November 2026 (6-K exhibit 99.4)",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-4.htm"
+    },
+    {
+     "name": "JAMA Psychiatry 2026: GH001 against placebo in treatment-resistant depression (PubMed 41879760)",
+     "date": "2026.03.25",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2026.0096"
+    },
+    {
+     "name": "Full text of the same paper: blinding, durability by group",
+     "date": "2026.03.25",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13019340/"
+    },
+    {
+     "name": "GH Research posters: six-month data (6-K exhibit)",
+     "date": "2025.10.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036125038026/ef20056726_ex99-1.htm"
+    },
+    {
+     "name": "GH Research Form 20-F for 2025",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126007986/ef20059887_20f.htm"
+    },
+    {
+     "name": "GH Research Q2 2026 results release: patents, FDA written responses (6-K exhibit)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126031506/ef20075260_ex99-3.htm"
+    },
+    {
+     "name": "GH Research company presentation, August 2026: patent dates (6-K exhibit)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126031506/ef20075260_ex99-4.htm"
+    },
+    {
+     "name": "US 12,685,721, mebufotenin aerosol (Google Patents; adjusted expiration 8 Mar 2043)",
+     "date": "2026.12.23",
+     "url": "https://patents.google.com/patent/US12685721B2/en"
+    },
+    {
+     "name": "GH Research release: FDA lifts the clinical hold (6-K exhibit)",
+     "date": "2026.01.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126000255/ef20062325_ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05800860 (GH001 Phase 2b)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05800860"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06511947 (new aerosol device, healthy volunteers)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06511947"
+    },
+    {
+     "name": "JAMA 2026: BPL-003 nasal mebufotenin Phase 2b (PubMed 42931733)",
+     "date": "2026.12.08",
+     "url": "https://doi.org/10.1001/jama.2026.18380"
+    },
+    {
+     "name": "AtaiBeckley: end-of-Phase 2 outcome and Phase 3 plan for BPL-003 (Finviz copy; search extract)",
+     "date": "2026.05.12",
+     "url": "https://finviz.com/news/327953/ataibeckley-announces-successful-end-of-phase-2-meeting-for-bpl-003-in-treatment-resistant-depression"
+    },
+    {
+     "name": "Psychiatric Times: FDA accepts the COMP360 application, target date 4 Jul 2027 (trade press)",
+     "date": "2026.12.23",
+     "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+    },
+    {
+     "name": "Johnson & Johnson Q3 2026 sales table (Spravato)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "Medicaid NADAC pharmacy acquisition cost (Spravato)",
+     "date": "2026.12.23",
+     "url": "https://data.medicaid.gov/"
+    },
+    {
+     "name": "Journal of Clinical Psychiatry 2021: US treatment-resistant depression, 2.8M (search extract)",
+     "date": "2021.05.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33989464/"
+    },
+    {
+     "name": "J&J Medical Connect: real-world Spravato sessions per patient (search extract)",
+     "date": "2026.12.23",
+     "url": "https://www.jnjmedicalconnect.com/products/spravato/medical-content/real-world-evidence-effectiveness-and-safety-of-spravato-with-outcomes-over-12-months"
+    },
+    {
+     "name": "RAPS: FDA final guidance on psychedelic trials (trade article; guidance not opened)",
+     "date": "2026.07.13",
+     "url": "https://www.raps.org/resource/psychedelics-fda-offers-clarifications-compromises-in-final-clinical-trial-guidance.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GH Research interim accounts to 30 Sep 2026 (6-K exhibit 99.1)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-1.htm"
+  },
+  {
+   "name": "GH Research Q3 2026 management discussion (6-K exhibit 99.2)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-2.htm"
+  },
+  {
+   "name": "GH Research Q3 2026 results release (6-K exhibit 99.3)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-3.htm"
+  },
+  {
+   "name": "GH Research company presentation, November 2026 (6-K exhibit 99.4)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-4.htm"
+  },
+  {
+   "name": "GH Research Form 20-F for 2025",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126007986/ef20059887_20f.htm"
+  },
+  {
+   "name": "GH Research Q2 2026 results release: patents, FDA written responses (6-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126031506/ef20075260_ex99-3.htm"
+  },
+  {
+   "name": "GH Research company presentation, August 2026: patent dates (6-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126031506/ef20075260_ex99-4.htm"
+  },
+  {
+   "name": "GH Research prospectus supplement: April 2026 offering",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126017654/ny20069092x1_424b5.htm"
+  },
+  {
+   "name": "GH Research prospectus supplement: $200M at-the-market programme",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126021169/ny20073175x1_424b5.htm"
+  },
+  {
+   "name": "Form 3: 300,000 options at about $0.03 granted in November 2026",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000095010326018015/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "GH Research release: FDA lifts the clinical hold (6-K exhibit)",
+   "date": "2026.01.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126000255/ef20062325_ex99-1.htm"
+  },
+  {
+   "name": "JAMA Psychiatry 2026: GH001 against placebo in treatment-resistant depression (PubMed 41879760)",
+   "date": "2026.03.25",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2026.0096"
+  },
+  {
+   "name": "Full text of the same paper: blinding, durability by group",
+   "date": "2026.03.25",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13019340/"
+  },
+  {
+   "name": "GH Research posters: six-month data (6-K exhibit)",
+   "date": "2025.10.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036125038026/ef20056726_ex99-1.htm"
+  },
+  {
+   "name": "Journal of Clinical Psychiatry 2026: GH001 in postpartum depression (PubMed 42247279)",
+   "date": "2026.06.03",
+   "url": "https://doi.org/10.4088/JCP.25m16284"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05800860 (GH001 Phase 2b)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT05800860"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06511947 (new aerosol device, healthy volunteers)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06511947"
+  },
+  {
+   "name": "JAMA 2026: BPL-003 nasal mebufotenin Phase 2b (PubMed 42931733)",
+   "date": "2026.12.08",
+   "url": "https://doi.org/10.1001/jama.2026.18380"
+  },
+  {
+   "name": "AtaiBeckley: end-of-Phase 2 outcome and Phase 3 plan for BPL-003 (Finviz copy; search extract)",
+   "date": "2026.05.12",
+   "url": "https://finviz.com/news/327953/ataibeckley-announces-successful-end-of-phase-2-meeting-for-bpl-003-in-treatment-resistant-depression"
+  },
+  {
+   "name": "Psychiatric Times: FDA accepts the COMP360 application, target date 4 Jul 2027 (trade press)",
+   "date": "2026.12.23",
+   "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+  },
+  {
+   "name": "Lilly completes purchase of AtaiBeckley (search extract; page refused access)",
+   "date": "2026.09.11",
+   "url": "https://investor.lilly.com/node/54901"
+  },
+  {
+   "name": "Johnson & Johnson Q3 2026 sales table (Spravato)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+  },
+  {
+   "name": "Medicaid NADAC pharmacy acquisition cost (Spravato)",
+   "date": "2026.12.23",
+   "url": "https://data.medicaid.gov/"
+  },
+  {
+   "name": "Journal of Clinical Psychiatry 2021: US treatment-resistant depression, 2.8M (search extract)",
+   "date": "2021.05.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33989464/"
+  },
+  {
+   "name": "J&J Medical Connect: real-world Spravato sessions per patient (search extract)",
+   "date": "2026.12.23",
+   "url": "https://www.jnjmedicalconnect.com/products/spravato/medical-content/real-world-evidence-effectiveness-and-safety-of-spravato-with-outcomes-over-12-months"
+  },
+  {
+   "name": "RAPS: FDA final guidance on psychedelic trials (trade article; guidance not opened)",
+   "date": "2026.07.13",
+   "url": "https://www.raps.org/resource/psychedelics-fda-offers-clarifications-compromises-in-final-clinical-trial-guidance.html"
+  },
+  {
+   "name": "US 12,685,721, mebufotenin aerosol (Google Patents; adjusted expiration 8 Mar 2043)",
+   "date": "2026.12.23",
+   "url": "https://patents.google.com/patent/US12685721B2/en"
+  },
+  {
+   "name": "Investing.com: analyst targets, November 2026 (secondary, search extract)",
+   "date": "2026.11.24",
+   "url": "https://uk.investing.com/equities/gh-research-consensus-estimates"
+  },
+  {
+   "name": "Yahoo Finance daily closes for GHRS (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GHRS?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC filing list for GH Research (last 6-K 13 Nov 2026)",
+   "date": "2026.12.23",
+   "url": "https://data.sec.gov/submissions/CIK0001855129.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from two fact files compiled that day from SEC filings, ClinicalTrials.gov and PubMed. SEC pages were read through a page-fetch tool as extracts, and part of the 20-F would not open. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $18.61): GH001 in depression $55.6M ($449.2M if approval were certain), plus cash $350.6M, no debt = equity $406.2M, or $5.70 (-69%) on diluted shares. After costs $3.84 (-79%); spending with a present value of $292.6M and $490M raised at the model value. Stress test $4.92 (-74%): it gives nothing to a drug before Phase 3, so only cash is left. Stress test after costs $2.64 (-86%); it also charges $133.0M of risk-weighted trial cost. What the market is paying for: $1,325.6M on diluted shares less $350.6M of cash is $975.0M, against $55.6M for GH001 in the model and $292.6M of spending that the line leaves out. Sensitivities (model value, then after costs): GH001 certain $11.23 and $8.68; failing in the pivotal trials with all their cost spent $2.40 before other costs; odds 40% $6.26 and $4.30, 20% $5.15 and $3.39; peak sales halved $4.38 and $2.78, doubled $8.35 and $6.10; at COMP360's $1,300M $6.33 and $4.36; launch a year later (2033.0, spending to 2035.0, raise $530M) $5.25 and $3.40; launch in 2031.0, the first-pass date, spending to 2033.0 $6.22 and $4.46; price at Spravato's level per session (about $1,290, sales $247M) $3.68 and $2.25, where the trials would not repay their cost; exclusivity to March 2043 on the US use patent, the first draft's date, $6.27 and $4.31, and to 2046 with a patent extension as well $6.82 and $4.78; ending with data exclusivity in 2037 $4.26 and $2.69, in mid-2039 if a patent suit adds the two and a half years the law allows $5.22 and $3.45, in 2035 on three years $3.54 and $2.15; development $160M $6.33 and $4.36, $350M $4.85 and $3.15; margin 55% $6.29 and $4.33; discount rate 10.5% $6.07 and $4.06, 13.5% $5.40 and $3.67; yearly spending 20% higher $3.47 after costs, 20% lower $4.21; the raise at half $3.14 after costs. Where the model equals the price: peak sales of about $6,170M at 30% odds (about $7,790M after costs), or about $1,930M with approval certain; no odds reach it at $1,050M. Main judgement calls. Profile: clinical stage, 12%; nothing is sold. Stage: Phase 2 until a pivotal trial starts; labelled Phase 3 today with the same inputs, the model value would be $5.05 and the stress test $3.72. Timing: a start in mid-2027, two years to enrol (the Phase 2b took 17 months for 81 patients), 12 weeks blinded and the data gives results in early 2030; filing in late 2030 with long-term follow-up; about a year of review; 90 days for the federal schedule and a month for the states: early 2032. The company has given no date after the start. Development: $240M is my estimate, as no budget is public: about 650 patients in two trials at $200,000 each ($130M), a year of open follow-up ($35M), the device and commercial manufacturing ($45M), other studies the FDA expects ($15M) and the filing ($15M). The first-pass row had $400M. Nothing is counted twice: the device, the dose and the endpoint are in the odds; the delay is in the launch year; rivals are in the patient count; the raise is in spending only; the April offering is already in cash. Text only, with cost in spending and no value: postpartum depression, bipolar II depression and GH002. Postpartum depression: 10 patients, no control group, all in remission at Day 8, nothing reported later; the trial stopped short of 15 because recruitment was hard. A pivotal programme is guided for the second half of 2027. Zurzuvae sold $84.4M in Q3 2026 at a list price of $17,114 a course. The first-pass row for this use would be worth $16.9M, $0.24 a share. Bipolar II: 6 patients, 2 in remission, no next step dated. GH002 (injected) finished Phase 1 and its spending has almost stopped. A yardstick outside the model: Lilly paid about $2.8B up front for AtaiBeckley, about three times what the market pays for GH001 here; that price also bought a second drug, a completed end-of-Phase 2 agreement and Breakthrough status, and strategic buyers pay for more than a 12% model shows. Differences from the tracker. The first-pass row had sales of $2,000M, 55% margin, launch in 2031, 25% odds and a line for postpartum depression, which gives $279.3M and $16.9M. This record is lower on sales because four psychedelics would be sold first, one of them the same molecule; lower on margin; a year later; higher on odds; and the same on the end of exclusivity (2041). The row's \"Spravato over 1B\" is out of date. The Compass record's pool (4 million), session view and price logic are used; its patient count is 50,000 (1.25% of the pool) against 35,000 here (0.9%) because COMP360 would launch four years earlier. Its price is $12,000 net a dose for 2.5 doses, $30,000 a year, against $5,500 for five treatments, $27,500 a year, here. It counts no sales abroad; this record counts $90M. It ends exclusivity with a granted crystal-form patent, about 11 years after launch; this record takes the earliest granted aerosol patent, 9 years after launch. The Compass, Helus and Definium records say GH001 promises shorter sessions; that fits. The depression comparison says that the placebo-controlled period ended at Day 8 and gives no comparable figure, which also fits. Conflicts. The 20-F of March 2026 names no issued US patent on use in depression; the aerosol patent came in July 2026. The two fact files differ on this only because of their sources' dates. That patent's claims were not read at the patent office; the account of them is the company's. The company's 90% remission at six months is 36 of the 40 who finished and were in remission at Day 8 after their first active dose; 73.0% is all 63 who finished. Not confirmed from a primary source: the acceptance of COMP360 (trade press), Lilly's deal terms (search extract), the BPL-003 Phase 3 plan, analyst figures, the FDA guidance (trade article), Spravato's sessions per patient, and the reading of Spravato's price per device. Not found: the pivotal size, budget and dates; new-device safety; a price; an appeal in Europe; shares sold after 30 Sep 2026. A separate source check the same day confirmed the cash, shares, options, costs, trial figures, hold dates, patents and guidance. It corrected three points, now in this record: the US patent on use in depression has been granted, the European one was upheld, and the FDA has accepted the COMP360 filing. The Compass record of 22 Dec 2026 and the depression comparison were written before that acceptance. People are referred to by role. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's Compass, Helus and Definium records). One input changed. The end of exclusivity moved from March 2043 to 2041. The draft relied on US patent 12,685,721, granted in July 2026, whose claims nobody in this process has read, for a natural substance that no patent covers as a molecule; 2041 is the earliest year among the granted US patents on the aerosol, which is how the Definium record dates LSD. The model value moved from $6.27 to $5.70 a share and the value after costs from $4.31 to $3.84; the stress test stays $4.92, and the stress test after costs moved from $2.78 to $2.64. With the draft's date the model value is $6.27; if only the regulatory period holds it is $4.26 on five years and $3.54 on three. No grade and no read changed. Kept, each rebuilt. Cash of $350.6M: the balance of 30 Sep 2026 with the April offering in it, nothing taken off for spending since, and no financing found since. No debt; leases of $0.3M are left out. Diluted shares of 71.23M: the count of 30 Sep 2026 plus the options by the treasury-stock method at the close; the average exercise price hides the options priced above the market, and counting every option whole gives $5.66. Odds of 30%: the stage is Phase 2 until a pivotal trial starts; the Helus record's rule after a positive Phase 2 gives 34% on the tracker's psychiatry figures, and the rest comes off for a dose scheme, a device and an endpoint that no patient trial has used; the money risk is in the raise only. Peak sales of $1,050M: 35,000 patients, five treatments a year and $5,500 a treatment are each an estimate with no company figure behind it. They put GH001 at 0.9% of the 4 million patients that the Compass record also uses (COMP360: 1.25%), at about the same cost per year as COMP360 and less than half its price per visit, and at 175,000 one-hour visits, about 21 a year at each of the 8,500 clinics in the Compass record. The $90M abroad is kept although the Compass record counts none; without it the value is $5.48. At Spravato's price per visit it is $3.68. Launch in early 2032, 45% of sales kept, seven years to peak and $240M of development are kept; two trials of about 650 patients are the size of Lilly's programme for the nasal form. Spending of $60M a year to 2034.0 and the $490M raise are kept; the postpartum programme's $60M is charged once, in spending, and given no value. Evidence grade Early signal and long-term grade Unproven are kept, for the reasons written beside each. Corrected in the text: a treatment room takes twice as many visits as with Spravato, not twice as many patients; the cause given for the rise of 20 April is the Compass record's, not one found for this record; and the 80% in the event list and the 90% in the odds are now told apart. Not confirmed from a primary source: the claims of US patent 12,685,721 (the page-reading tool declined to read the patent page, and it was not tried another way); the month in 2041 when the aerosol patents end; the acceptance of the COMP360 filing (trade press); Lilly's deal terms and Phase 3 plan (search extracts); Spravato's sessions per patient and its price per device; the analyst figures.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares closed 2025 at $12.70 and are up 47% on the year. They rose 17% on 5 Jan 2026, when the FDA's lifting of the hold was announced, and 27% on 7 Jan with no cause found. They rose 17% on 20 Apr, the day the tracker's Compass record ties to an executive order on psychiatric drugs that lifted the class; no cause was looked up for this record. The company sold 6.5M shares at $18.00 on 30 Apr. The high close was $30.64 on 6 Aug, the day the company still aimed to start its pivotal trials in 2026. They fell to $20.45 by 8 Oct with no company news in the filings, and closed at $19.10 on 13 Nov, when the start moved to 2027. At $18.61 the market pays $975M for a drug that the model values at $55.6M after trial costs.",
+  "marketFears": [
+   "The Day 8 effect fades by Week 4, as the nasal form of the molecule suggests",
+   "The new device and the single dose do not repeat the Phase 2b",
+   "Another delay after the FDA meeting",
+   "Lilly arrives first with the same molecule",
+   "A share sale to pay for pivotal trials: a $200M at-the-market programme is open and unused at 30 Sep 2026"
+  ],
+  "closesGap": [
+   {
+    "event": "End-of-Phase 2 meeting with the FDA (guided)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Rival COMP360: FDA decision by this date",
+    "date": "2027-07-04"
+   },
+   {
+    "event": "Pivotal trial starts, with its size and dates (my estimate)",
+    "date": "2027-07-31"
+   },
+   {
+    "event": "Postpartum depression programme starts (guided)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Without GH001 there is $4.92 a share of cash, before any spending.",
+   "Approval alone is not enough on these sales: $11.23, and $8.68 after costs.",
+   "No pivotal result is likely before 2030, so the shares will trade on rivals' news and on share sales until then.",
+   "If payers pay by the visit, as they do for Spravato, a drug given five times a year earns too little to repay its trials."
+  ],
+  "financing": "$350.6M of cash and no debt. Operations used $36.3M in nine months of 2026, $46.9M before interest received. The company promises only twelve months, though at that pace the cash would last over five years; the pivotal trials will change the pace. On this record's schedule about $487M more is needed by the start of 2034, so a $490M share sale is counted: 85.9M new shares at the model value of $5.70. At today's price it would take 26.3M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $5.70 (-69%), $3.84 (-79%) after costs, $4.92 (-74%) in the stress test and $2.64 (-86%) with both. The price needs peak sales of about $6,170M at these odds, more than twice Spravato's present yearly rate. Doubling sales gives $8.35; at Spravato's price per visit the value is $3.68, and with the US use patent holding to March 2043 it is $6.27. The read would change with a clear win at Week 4 against placebo or a low dose, and a price per treatment well above $5,500. A takeover at a price like AtaiBeckley's is possible and is not in the model."
+ },
+ "_verified": true,
+ "_valueCaseDate": "2026-12-23",
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "GH001 (inhaled mebufotenin), treatment-resistant depression",
+  "reason": "One drug with one controlled trial, which measured the effect at Day 8. The regimen that would be sold, one fixed dose from a new device, has no patient data. If it works at Week 4 it is a real asset: owned outright, a visit of an hour, a market where Spravato sells about $2.5B a year, and patents on the aerosol and its use that run from 2041 to 2043. But the molecule itself is not covered, Lilly has the same molecule ahead, and no pivotal trial has started. Checked and kept at Unproven: Solid allows one clear weakness, such as strong Phase 2 data awaiting Phase 3, and here there are several: one product, a crowded class, no patent on the molecule, and Phase 2 data on a dose scheme, a device and an endpoint that are not the pivotal ones. Two wins, or a first one against a low dose, would lift the grade.",
+  "exclusivityThrough": "2041 (earliest granted US aerosol patent; March 2043 if the use patent holds; about 2037 on data exclusivity alone, 2035 if Lilly's form is approved first)",
+  "threats": [
+   "Lilly's nasal form of the same molecule",
+   "A much smaller effect at Week 4",
+   "Four other psychedelics on the market first",
+   "Patents that cover the aerosol, use and device, not the molecule"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 60,
+  "annualBasis": "The rule for a company with no product sales, from the nine months to 30 Sep 2026. General and administrative cost $18.711M, about $25M a year. Research outside GH001 $12.0M ($11.6M on other and exploratory work, $0.4M on GH002), about $16M a year. Together $41M a year, with about $7.7M of stock pay counted as a cost; over 7.1 years $291M. Add $60M for the postpartum depression programme, which this record does not value (about 200 women, my estimate, counted in full). Add selling cost before launch of $100M, at the 45% chance that the trials win: $45M. Add selling cost in the first two years of $300M, of which the engine's stepped margin on $139M of sales leaves room for $92M; the other $208M at 30% is $62M. Take off about $36M: half the running cost for three and a half years, at the 50% chance that the pivotal trials fail. Total $422M, about $59M a year; $60M is entered. GH001's own research ($22.9M in nine months) is in the drug line. Without the postpartum programme it is about $51M and the value after costs $4.01.",
+  "untilYear": 2034,
+  "untilBasis": "Two years after the modelled launch of GH001 in depression (2032.0): 2034.0, 7.1 years from the valuation date.",
+  "raiseUSDm": 490,
+  "raiseBasis": "A cash schedule on the approval path from 30 Sep 2026 to the start of 2034 (7.25 years). Out: running cost without stock pay $241M; GH001 development $240M; postpartum programme $60M; selling before launch $100M and in the first two years $300M; working capital $25M: $966M. In: cash of $350.6M and $128M of gross profit on the first sales. Short by $487M; $490M is entered. Interest on the cash ($7.8M in nine months of 2026) is left out, which is cautious. If the pivotal trials fail, the launch money is not needed. The risk of raising money is counted here only.",
+  "_checkNote": "Checked on 23 Dec 2026 and kept: $60M a year to 2034.0 and a $490M raise. The run-rate was rebuilt from the nine months to 30 Sep 2026, which an independent checker confirmed at the source: general and administrative cost of 18.711, plus research outside GH001 of 11.598 + 0.396 = 11.994, is 30.705 in nine months, $40.9M a year. The three research parts add to the total reported (22.855 + 0.396 + 11.598 = 34.849), so nothing is in twice or missing; GH001's own $30.5M a year is left to the drug line. Stock pay (5.787 in nine months, $7.7M a year) is in as a cost and out of the cash schedule, as the README sets out. The postpartum programme is charged once: $60M here and in the cash schedule, and nothing in the GH001 line, whose $240M holds only the depression trials, their follow-up, the device, other studies and the filing. It is charged with no value because the tracker gives a line only to a programme with a controlled trial; that costs about $0.17 a share after costs. The launch top-up is the writer's formula: selling cost before launch and in the first two years beyond what the engine's stepped margin leaves, weighted by the odds, less a saving if the trials fail. It adds about $10M a year and is kept because the Compass record, which shares this market, keeps the same top-up; the reviews of enGene and Zenas took theirs out. On the narrower reading, the run-rate and the postpartum programme alone, the figure is $49M a year and the value after costs $4.18. The end year follows the rule: GH001 in depression is the only line, and its modelled launch (2032.0) plus two years is 2034.0. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: $33.3M a year without stock pay for 7.25 years is $241M; with $240M of development, $60M for the postpartum programme, $400M of selling cost and $25M of working capital the outflow is $966M; less $350.6M of cash and $128M of gross profit on the first sales the shortfall is $487M. No budget for the pivotal trials is public and the company's own statement covers twelve months only, so the development and selling figures in the schedule are estimates. The size of the raise matters little, and a larger one flatters the result: the new shares are counted at the model value ($5.70), which is above the value after costs. With about $25M of interest on the cash counted (my estimate, at the 2026 yield) the raise would be $465M and the value after costs $3.79."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "gh001-treatment-resistant-depression",
+  "drug": "mebufotenin, inhaled (GH001)",
+  "indication": "Treatment-resistant depression (TRD) in adults",
+  "evidence": "One double-blind Phase 2b (81 patients): 15.5 points better than placebo on the MADRS at Day 8 (p<0.001), 23 of 40 in remission against 0 of 41. Open label after that: 73.0% of the 63 who finished six months were in remission.",
+  "vsStandard": "No trial against Spravato, whose label shows a gap of about four points at week 4 with a new antidepressant. The nasal form of the same molecule showed 5.3 to 6.2 points at Day 29. GH001 has no controlled result at that point.",
+  "mechanism": "Acts on serotonin 5-HT1A and 5-HT2A receptors. No drug that works this way is approved for depression; Lilly's BPL-003 supports the molecule.",
+  "path": "End-of-Phase 2 meeting in Q1 2027, then placebo-controlled trials with one fixed dose, a new device and a Week 4 endpoint. Graded Early signal, although the trial was controlled and positive. The tracker's definition of Strong signal asks for a clear effect on the pivotal endpoint, a mechanism that an approved drug or human genetics supports, and a pivotal trial running to an agreed design; here the effect was shown at Day 8 and not at Week 4, no psychedelic is approved, and no pivotal trial is agreed or running. An agreed design, a running trial and an approved psychedelic would bring Strong signal within reach. Checked and kept.",
+  "risk": "The effect at Week 4, blinding, and a dose and device never used in patients.",
+  "provesIt": {
+   "event": "First pivotal result at Week 4 (my estimate; no company date)",
+   "date": "2030-03-31"
+  }
+ }
+}

@@ -266,9 +266,6 @@ td.ev-affects { min-width: 90px; max-width: 200px; }
 .empty { padding: 40px 0; color: var(--ink-3); }
 
 @media (max-width: 760px) {
-  .top-inner { flex-wrap: wrap; gap: 4px 14px; padding: 8px 16px 0; }
-  .top-meta { width: 100%; text-align: left; padding-bottom: 6px; margin-left: 0; }
-  .tab { padding: 6px 10px; }
   .view { padding: 14px 16px 48px; }
 }
 @media print {
@@ -295,22 +292,12 @@ table.ai-crit td.why { min-width: 0; max-width: none; }
 table.ai-crit td.why .l2 { margin-top: 3px; }
 details.fp-out { margin-top: 12px; color: var(--ink-2); }
 details.fp-out summary { cursor: pointer; }
-@media (max-width: 760px) { .tabs { flex-wrap: wrap; } }   /* five tabs do not fit one row on a phone */
-
 /* best-in-class watch */
 td.watch-res { min-width: 320px; max-width: 560px; }
 .watch-line + .watch-line { margin-top: 8px; }
 details.watch-nc { margin: 14px 0 6px; }
 details.watch-nc > .note { margin: 8px 0; }
 details.watch-nc td.text { white-space: normal; min-width: 180px; max-width: 520px; }
-/* With eight tabs the brand, the tabs and the status line would need about 1,500px to share a row, more than the bar's 1,320px. So the
-   tabs take a row of their own, under the brand and the status line, and wrap there when they must. On a phone (760px and under) the
-   header still stacks brand, tabs, status line, as set above. */
-.top-inner { flex-wrap: wrap; gap: 4px 14px; padding-top: 8px; }
-.tabs { flex-wrap: wrap; order: 1; width: 100%; margin-left: -10px; }
-.tab { padding: 6px 10px; }
-@media (max-width: 760px) { .tabs { order: 0; width: auto; margin-left: 0; } }
-
 /* ---------- new mechanisms ---------- */
 .mech-proof { white-space: nowrap; }
 .mech-proof .pips { margin-right: 4px; }
@@ -403,11 +390,17 @@ table.opp-table .tag:before { flex-shrink: 0; }
 .opp-links { margin-top: 10px; }
 .opp-sources a { display: block; width: fit-content; text-decoration: underline; text-underline-offset: 2px; }
 .opp-ai { margin-bottom: 10px; border-top: 1px solid var(--rule); }
+.opp-built { margin: 12px 0 4px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.opp-built h3 { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
+.opp-built p, .opp-built dd { max-width: 75ch; color: var(--ink-2); margin: 0 0 6px; }
+.opp-built dl { margin: 10px 0; }
+.opp-built dt { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; font-size: 13px; font-weight: 600; margin-top: 10px; }
+.opp-built dt .num { font-weight: 400; }
 @media (max-width: 1120px) {
   .opp-table { min-width: 1050px; }
 }
 @media (max-width: 760px) {
-  body:has(.opps) .top { position: static; }
+
   .opp-tabs { gap: 0 16px; }
   .opp-toolbar input { flex: 1 1 100%; }
   .opp-toolbar select { flex: 1 1 130px; min-width: 0; }
@@ -521,9 +514,6 @@ table.ax-table th.ax-sort { padding: 0; }
   .ax-odds,.ax-scenarios { min-width: 975px; }
 }
 @media (max-width: 850px) {
-  body:has(.analysis) .top { position: static; }
-  body:has(.analysis) .tabs { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; }
-  body:has(.analysis) .tab { padding-inline: 6px; font-size: 12px; }
   .ax-top { grid-template-columns: 1fr auto; gap: 5px 8px; }
   .ax-top label { grid-column: 1/-1; min-width: 0; }
   .ax-top .ax-seg button { padding: 6px 8px; }
@@ -550,4 +540,14 @@ table.ax-table th.ax-sort { padding: 0; }
   .ax-table tr.ax-selected { background: var(--accent-wash); }
   .ax-table tr.ax-selected > td { background: transparent; }
   .ax-table .ax-ticker { font-size:14px; }
+}
+
+/* Opened from a phone's home screen the page runs edge to edge (viewport-fit=cover): keep it clear of the notch and the home bar. */
+@supports (padding: max(0px)) {
+  .top-inner { padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
+  .view { padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  @media (max-width: 760px) {
+    .top-inner { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+    .view { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); padding-bottom: calc(48px + env(safe-area-inset-bottom)); }
+  }
 }
