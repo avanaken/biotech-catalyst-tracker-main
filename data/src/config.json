@@ -2417,6 +2417,22 @@
    "week52Low": 0.91,
    "name": "Entera Bio Ltd.",
    "exchange": "NasdaqCM"
+  },
+  "BBOT": {
+   "price": 1.54,
+   "date": "2026-12-31",
+   "week52High": 14.6,
+   "week52Low": 1.3,
+   "name": "BridgeBio Oncology Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "CRBP": {
+   "price": 2.34,
+   "date": "2026-12-31",
+   "week52High": 12.881,
+   "week52Low": 2.01,
+   "name": "Corbus Pharmaceuticals Holdings, Inc.",
+   "exchange": "NasdaqCM"
   }
  },
  "categoryMap": {
@@ -2812,6 +2828,8 @@
   "QTTB",
   "IKT",
   "ATTO",
-  "ENTX"
+  "ENTX",
+  "BBOT",
+  "CRBP"
  ]
 }
