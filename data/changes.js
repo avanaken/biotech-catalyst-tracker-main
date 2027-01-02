@@ -14157,5 +14157,20 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "builtAt": "2027-01-01T23:40:18.904Z",
+  "checked": [
+   "KMDA"
+  ],
+  "summary": "No rNPV moved. The only new filing in the window was Kamada's 6-K naming an interim principal financial officer from 1 Jan 2027; searches found no trial result, FDA decision or takeover for a tracked company on 31 Dec or 1 Jan (a holiday).",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
  }
 ];
