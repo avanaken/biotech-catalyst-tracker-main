@@ -1746,22 +1746,6 @@
    "name": "Avalo Therapeutics, Inc.",
    "exchange": "NasdaqCM"
   },
-  "PRTA": {
-   "price": 7.77,
-   "date": "2026-12-18",
-   "week52High": 11.8,
-   "week52Low": 7.55,
-   "name": "Prothena Corporation plc",
-   "exchange": "NasdaqGS"
-  },
-  "CUVL": {
-   "price": 3.39,
-   "date": "2026-12-18",
-   "week52High": 8.92,
-   "week52Low": 3.16,
-   "name": "Clinuvel Pharmaceuticals Limited",
-   "exchange": "NasdaqGS"
-  },
   "BBOT": {
    "price": 1.59,
    "date": "2026-12-18",
@@ -1962,7 +1946,6 @@
   "CRMD",
   "CRSP",
   "CTMX",
-  "CUVL",
   "DBVT",
   "DCTH",
   "DMRA",
@@ -2043,7 +2026,6 @@
   "PRLD",
   "PRME",
   "PRQR",
-  "PRTA",
   "PTCT",
   "PVLA",
   "PYXS",

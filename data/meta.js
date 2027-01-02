@@ -4,7 +4,7 @@ window.BT.meta = {
  "asOf": "2026-11-25",
  "priceDate": "2026-12-18",
  "windowEnd": "2028-05-31",
- "builtAt": "2027-01-02T01:27:08.338Z",
+ "builtAt": "2027-01-02T01:28:06.123Z",
  "notes": [
   "Company research and its second check were run at full depth; the class comparisons were drafted and checked with a lighter model to fit usage limits, so treat competitor figures as a first read and follow the source links before relying on one.",
   "Web search was rationed during research; most facts come from pages read directly (company filings and releases, ClinicalTrials.gov, FDA labels, PubMed).",
@@ -13,8 +13,8 @@ window.BT.meta = {
  ],
  "bench": [],
  "counts": {
-  "companies": 218,
-  "assets": 701,
+  "companies": 216,
+  "assets": 695,
   "categories": 54
  }
 };

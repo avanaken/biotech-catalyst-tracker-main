@@ -4868,7 +4868,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/quote/asx/CUV/"
     }
    ],
-   "deep": true,
+   "deep": false,
    "triage": {
     "rank": 16,
     "picked": false,
@@ -5303,7 +5303,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/prta/statistics/"
     }
    ],
-   "deep": true,
+   "deep": false,
    "triage": {
     "rank": 40,
     "picked": false,
