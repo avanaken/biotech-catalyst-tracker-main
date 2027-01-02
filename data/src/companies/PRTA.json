@@ -1,0 +1,1070 @@
+{
+ "ticker": "PRTA",
+ "name": "Prothena Corporation plc",
+ "exchange": "Nasdaq",
+ "hq": "Dublin, Ireland (US operations in Brisbane, California)",
+ "website": "https://www.prothena.com",
+ "status": "independent",
+ "statusNote": "No takeover proposal, tender offer, merger agreement or activist filing (no Schedule 13D) was found, and no formal strategic review has been reported. When birtamimab failed on 23 May 2025 the board chair said the company would evaluate business options with its financial advisers; what followed was a 63% cut in the workforce (June 2025), a $459.7M capital reduction to create distributable reserves (approved by shareholders on 19 Nov 2025 and confirmed by the Irish High Court on 29 Jan 2026) and a $100M buyback authorization (27 Feb 2026). Holders above 5%, all passive Schedule 13G filers: Fidelity (FMR LLC) 13.8% at 30 Jun 2026; a private individual investor 12.47% at 30 Sep 2026 (6,404,846 shares, filing of 13 Nov 2026), whose Form 4 reports show 1,861,000 shares bought in the open market for about $15.8M at an average of $8.51 between 22 May and 16 Dec 2026, 1,036,000 of them after 30 Sep 2026, which would put the stake at up to about 14.5% (my arithmetic). The same reports show gifts of 2,133,997 shares out of the holder's own account and 1,278,997 into it between June and December 2026, without saying whether the shares stayed within the reported group, so the current stake is not known. A trustee of trusts connected with that holder, who reports shared voting power over 5,248,846 shares (10.2% at 18 Aug 2026; largely the same shares, not a further stake, on my reading), filed a Form 3 as a ten-percent owner on 13 Nov 2026 (event date 6 Nov 2026; the same filer's third such form since August 2026), again showing no shares held directly; Rubric Capital Management 5,000,000 shares at 30 Sep 2026 (9.7% of today's count); BlackRock 6.9% at 30 Jun 2026. The three largest hold about 36% to 38%. Bristol Myers Squibb holds about 2.2%. At the annual meeting of 14 May 2026 about 34% and 27% of votes were cast against the two directors standing. Directors and officers made no open-market purchases in 2026; officers took cash instead of shares for stock units that vested in July 2026, and two sold small amounts. The chief development officer left in October 2026 for a post at one of the partners. Short interest was 7.24M shares at 30 Nov 2026, 14.1% of the shares outstanding (my arithmetic). Irish takeover rules apply (a mandatory offer at 30%), and an August 2021 amendment lets an acquirer of Prothena keep its own alpha-synuclein antibody work without ending the Roche licence.",
+ "profile": "clinical_stage",
+ "oneLiner": "Prothena is an Irish drug developer with no product of its own on the market and three antibodies run and paid for by partners: it is owed royalties and milestones on Roche's prasinezumab (Parkinson's disease, Phase 3) and Bristol Myers Squibb's moponetug (Alzheimer's disease, Phase 2), and sales milestones but no royalty on Novo Nordisk's coramitug (ATTR cardiomyopathy, Phase 3); it has $271M of cash and no debt.",
+ "whyOnList": "Added on request on 21 Dec 2026, one of four companies priced near or below their cash that were picked from a screen of US-listed drug developers that day; the tracker held only a first-pass row for it (late November 2026), with a quick model and no full record. At $7.77 the market value is $399M (51.35M shares), 1.47 times the $271.4M of cash reported at 30 Sep 2026 and 1.54 times the about $259M the company guides for the end of 2026: it is priced well above its cash, not at it. The market pays about $128M for the drugs. The model values them at $112M (prasinezumab $57.9M, coramitug $33.7M, moponetug $20.7M), so the model value is $7.34 a share (-5.6% against the price). After $70M a year of overhead and research to 2033, which the drug lines do not carry, it is $1.44; counting that spending (present value $308M), the market pays about $436M for the drugs.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Cardiovascular"
+ ],
+ "market": {
+  "price": 7.77,
+  "priceDate": "2026-12-18",
+  "marketCapUSDm": 399,
+  "sharesBasicM": 51.35,
+  "sharesDilutedM": 52.29,
+  "sharesNote": "Basic: 51,349,796 ordinary shares at 29 Oct 2026 (Q3 10-Q cover; 51,341,036 at 30 Sep 2026). There are no pre-funded warrants, other warrants or convertible securities. $7.77 x 51.35M = $399M. Diluted by the treasury-stock method at $7.77: the 944,047 unvested restricted stock units are added in full, giving 52,293,843; the 10,907,212 options (weighted average exercise price $20.98) are left out because they would add almost nothing: the options in the money at $8.38 had only $182,000 of intrinsic value at 30 Sep 2026, $181,000 of it in options already exercisable, so some older options are in the money by a small amount, and at $7.77 they would add at most about 0.02M shares ($182,000 / $8.38 = about 21,700; my arithmetic), less than half a cent of model value a share. Diluted 52.29M. At a much higher price the options would count: at the $21.40 mean analyst target the 2026 grants (2,326,550 at an average of $9.46) would add about 1.30M shares (2,326,550 x (1 - 9.46/21.40)) and the 2025 grants (2,086,686 at $14.26) about 0.70M, so at least about 54.3M shares; the older grants are not disclosed by price band. At 54.29M shares the model value would be $7.07. The company bought back 2,745,380 shares for about $26.6M in March to July 2026 (average $9.69) and none in August to October (the count rose by 8,760 between 30 Sep and 29 Oct 2026); no later count was found. In July 2026 369,600 vested stock units were settled in cash ($3.2M) instead of shares.",
+  "cashUSDm": 271.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertible notes or royalty financing (Q3 10-Q; the release says \"no debt\"). Operating lease liabilities of $6.3M ($3.0M current, $3.2M non-current; the Brisbane sublease runs to 30 Sep 2028) are left out of debt by the tracker's definition. Other liabilities at 30 Sep 2026: payables and accruals of $7.8M and a restructuring liability of $0.6M; total liabilities $14.7M.",
+  "quarterlyOpexUSDm": 19.4,
+  "runwayGuidance": "Q3 2026 release (5 Nov 2026): net cash used in operating and investing activities of $18M to $23M in 2026, and about $259M (midpoint) of cash, cash equivalents and restricted cash at year end, on an estimated net loss of $25M to $30M that includes about $26M of non-cash share-based compensation; the figure excludes any further buyback. The 2026 cash use is net of the $50M Novo Nordisk milestone received in the first quarter, so the underlying use is about $68M to $73M (my arithmetic), including about $9.3M paid on the restructuring in the first nine months (the roll-forward of the liability in the 10-Q: $0.2M, $8.8M and $0.2M in the three quarters). The 10-Q says only that cash is sufficient for at least the next twelve months: there is no multi-year runway statement and no guidance for 2027. At the third-quarter rate (operating costs before restructuring $19.0M, of which $6.4M was stock compensation, so about $12.6M in cash; interest income $2.3M) cash use is about $10M to $12M a quarter.",
+  "ltmRevenueUSDm": 52.7,
+  "consensusPriceTargetUSD": 21.4,
+  "analystRatingSummary": "7 analysts (StockAnalysis, updated 14 Dec 2026, secondary): consensus Buy (2 Strong Buy, 2 Buy, 2 Hold, 1 Sell); targets $8 to $36, mean $21.40, median $20. Individual targets shown: H.C. Wainwright $30 (14 Dec 2026); Piper Sandler $36, RBC Capital $13 (Hold) and Bank of America Securities $8 (Sell), all 6 Nov 2026; Citizens JMP $20 (8 May 2026); Wolfe Research $18. No target was cut after BMS returned PRX019 in October 2026. No 2026 broker note was opened, so the reasoning behind the targets was not found. On this model even every approval treated as certain gives $17.83, below the mean target; of the targets shown, the one sell rating's $8 is the nearest to the model value of $7.34.",
+  "cashNote": "Reported: cash and cash equivalents of $271,368K at 30 Sep 2026 (Q3 10-Q; $256.0M of it in money-market funds) and no marketable securities. Restricted cash of $860K, which backs a letter of credit for the Brisbane sublease, is left out; the company's headline of $272.2M includes it. Nothing has been received since: no financing, milestone or other receipt after 30 Sep 2026 was disclosed, and the company has filed no 8-K since 5 Nov 2026. Cash used since the balance sheet is not deducted here (the company guides about $259M of cash and restricted cash at the end of 2026, before any further buyback); it is counted in the spending block's cash schedule. $237.5M of the cash is held by the US operations and treated as permanently reinvested; the company says bringing it to the Irish parent would incur withholding tax (see researchNotes)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: Irish trading losses of $1.4B and non-trading losses of $25.7M (no expiry), US federal losses of about $14.1M and state losses of $211.0M, federal research credits of $19.8M and California credits of $22.0M at 31 Dec 2025, all under a full valuation allowance ($266.6M). The tracker taxes all profit at 21% and does not value tax losses. For Prothena that is cautious, because most milestone and royalty income would be earned by the Irish subsidiary, taxed at 12.5% and sheltered by the losses: at a 12.5% tax rate the model value would be $7.57, and with no tax $7.91 (my runs of the engine with the rate changed; the tracker's figure stays at 21%). No equity stakes, receivables or vouchers are on the balance sheet. The rights to milestones and royalties are valued in the drug lines, and PRX019, PRX012, PRX123 and the CYTOPE technology are given no value.",
+ "thesis": {
+  "bull": [
+   "Three large companies run and pay for all three clinical programmes: two Phase 3 trials (900 and 1,280 patients) report in 2029, and Prothena can receive up to $2.26B of further milestones plus royalties on two of the three drugs without spending on them.",
+   "Cash of $271.4M and no debt is 68% of the market value ($5.19 per diluted share), and cash costs have fallen to about $45M to $50M a year after a 63% cut in the workforce.",
+   "Prasinezumab could be the first drug shown to slow Parkinson's disease: in PADOVA the levodopa-treated patients did better (hazard ratio 0.79, nominal p=0.043), PARAISO enrols only such patients and is larger and longer, and Roche puts peak sales potential above CHF 3bn (unadjusted).",
+   "Coramitug cut the heart-strain marker NT-proBNP by 48% against placebo (p=0.0017) on top of standard of care; and after eplontersen's failure a specialist buyer still committed $250M, and up to $425M, for 3% to 4% of the rival depleter's sales.",
+   "Shareholders are pressing: the largest individual holder bought 1.86M shares in 2026, about a third of votes went against one director, and a $459.7M capital reduction lets the board return cash; with overhead at $10M a year the value after costs would be $6.50."
+  ],
+  "bear": [
+   "Both randomized trials of prasinezumab missed their primary endpoints; the Phase 3 rests on a subgroup with nominal p-values, and three rival programmes aimed at alpha-synuclein or LRRK2 (cinpanemab, minzasolmin, BIIB122) each missed in Phase 2.",
+   "Coramitug pays no royalty and nothing on results or approval: what remains is one-time payments on sales whose thresholds are undisclosed, in a trial that must beat today's drugs as an add-on, which eplontersen failed to do, with a rival reading out 12 to 18 months earlier.",
+   "No cash milestone is in sight before about 2030, while overhead and research cost $70M a year ($45M in cash): charged to 2033, that has a present value of $308M, more than the cash.",
+   "Moponetug has no efficacy data, tau antibodies have failed before, BMS handed back PRX019 in October 2026, and a positive readout in 2027 would pay nothing.",
+   "The buyback stopped in July 2026 with $73.4M unused and expires on 31 Dec 2026; $237.5M of the cash sits in the US operations; and general and administrative cost now exceeds research."
+  ],
+  "keyDebate": "Is Prothena a store of cash with three options that its partners pay for, or a company spending $45M a year in cash ($70M with stock compensation) to wait three years for two Phase 3 results it cannot influence? On this model the drugs are worth $112M, a little less than the market pays above cash ($128M), so the shares are priced slightly above the model before overhead ($7.34) and far above it once the overhead to 2033 is charged ($1.44). The answer turns on how much of the cash is saved or returned before 2029, on the odds given to two Phase 3 trials that follow missed or mixed Phase 2 results, and on the redacted terms: at the generous end of every redacted royalty and milestone the model value is $10.97, and $5.07 after costs."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "31 Dec 2026 (fixed: the authorization's expiry date)",
+   "certainty": "fixed",
+   "event": "The $100M share repurchase authorization expires with about $73.4M unused at 30 Sep 2026; the board may extend it, replace it or let it lapse",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "An extension or a new authorization is announced, or a later filing shows that purchases resumed in the fourth quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000009/prta-20260227.htm"
+  },
+  {
+   "date": "2027-01-28",
+   "windowEnd": "2027-01-28",
+   "dateLabel": "28 Jan 2027 (fixed by BMS's notice of termination)",
+   "certainty": "fixed",
+   "event": "BMS's licence to PRX019 ends and the antibody returns to Prothena, which has not said what it will do with it",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 15,
+   "winLooksLike": "Prothena publishes the Phase 1 data and names a plan or a partner that costs it little.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm"
+  },
+  {
+   "date": "2027-02-18",
+   "windowEnd": "2027-03-01",
+   "dateLabel": "Mid to late February 2027 (estimated from the 19 Feb 2026 release and the 27 Feb 2026 10-K)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and 10-K: year-end cash against the $259M guided, cost guidance for 2027, shares bought back and any decision on returning cash",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Year-end cash at or above about $259M, 2027 cash use guided at or below about $45M, and a renewed way of returning cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (Prothena, citing BMS; BMS itself says 2027)",
+   "certainty": "guided",
+   "event": "TargetTau-1 Phase 2 readout: moponetug against placebo on brain tau PET at 76 weeks in 310 patients with early Alzheimer's disease",
+   "assetId": "moponetug-early-alzheimers",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 25,
+   "winLooksLike": "The tau PET primary endpoint is met with a dose response, the clinical scales lean the same way, and BMS commits to Phase 3. The readout pays Prothena nothing by itself.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-13",
+   "dateLabel": "Early May 2027 (estimated from the 7 May 2026 date)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: cash, costs and any buyback activity",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Cash use of about $11M or less in the quarter and no new spending commitments.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000016/exhibit991q12026earningsre.htm"
+  },
+  {
+   "date": "2027-05-13",
+   "windowEnd": "2027-05-17",
+   "dateLabel": "Mid-May 2027 (estimated from the 14 May 2026 meeting; the share-issue authority expires on 17 May 2027)",
+   "certainty": "estimated",
+   "event": "Annual general meeting: director elections after about 34% and 27% of votes went against two directors in 2026, and renewal of the board's authority to issue shares",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "The board answers the 2026 protest vote, for example with a clearer policy on costs and on returning cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000119312526226968/d48146d8k.htm"
+  },
+  {
+   "date": "2027-05-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Registry primary completion 30 May 2027; results at a medical meeting later in 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Coramitug cardiac imaging study (NCT07448623, 14 patients): the first direct test of whether the antibody reaches the heart and removes amyloid",
+   "assetId": "coramitug-attr-cm",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Clear uptake of the labelled antibody in the heart and a lower amyloid signal at week 52.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07448623"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-12",
+   "dateLabel": "Early August 2027 (estimated from the 6 Aug 2026 date)",
+   "certainty": "estimated",
+   "event": "Second-quarter 2027 results: cash, costs and progress on partnering the wholly owned programmes",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Cash use on or below guidance; a partner for PRX012-TfR, PRX123 or the CYTOPE technology that brings money in.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000021/exhibit991q22026earningsre.htm"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-11",
+   "dateLabel": "Early November 2027 (estimated from the 5 Nov 2026 date)",
+   "certainty": "estimated",
+   "event": "Third-quarter 2027 results: cash and costs, and any plan for moponetug after its Phase 2 readout",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Cash use on or below guidance and a clear next step from BMS if TargetTau-1 was positive.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (Royalty Pharma, citing AstraZeneca: results expected in 2028; AstraZeneca's own appendix says data after 2027; registry primary completion 6 Dec 2027)",
+   "certainty": "guided",
+   "event": "Rival readout: AstraZeneca's cliramitug, the other antibody depleter, in the 1,181-patient DepleTTR-CM Phase 3 on deaths and cardiovascular events",
+   "assetId": "coramitug-attr-cm",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A clear cut in deaths and cardiovascular events on top of stabilizers, which would prove the depleter approach and lift the odds for coramitug, though cliramitug would reach the market first.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06183931"
+  },
+  {
+   "date": "2029-06-29",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "2029 (Novo Nordisk: Phase 3 results expected in 2029; registry primary completion 29 Jun 2029)",
+   "certainty": "guided",
+   "event": "CLEOPATTRA Phase 3 results: coramitug against placebo on cardiovascular deaths and recurrent cardiovascular events in 1,280 patients with ATTR-CM",
+   "assetId": "coramitug-attr-cm",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A statistically significant cut in cardiovascular deaths and events on top of standard of care. Prothena is paid only on later sales.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07207811"
+  },
+  {
+   "date": "2029-06-30",
+   "windowEnd": "2029-12-31",
+   "dateLabel": "Second half of 2029 (my estimate: registry primary completion 30 Jun 2029; Prothena says primary completion is expected in 2029; no readout date is guided)",
+   "certainty": "estimated",
+   "event": "PARAISO Phase 3 results: prasinezumab against placebo on time to confirmed motor progression in 900 patients with early Parkinson's disease on levodopa",
+   "assetId": "prasinezumab-early-parkinsons",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 28,
+   "winLooksLike": "A statistically significant delay in motor progression with support from the week-104 motor score; Roche files in 2030.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07174310"
+  }
+ ],
+ "assets": [
+  {
+   "id": "prasinezumab-early-parkinsons",
+   "drug": "prasinezumab",
+   "brand": "none yet",
+   "codes": "RG7935, RO7046015, PRX002",
+   "indication": "Early-stage Parkinson's disease in patients on stable levodopa, to slow motor progression",
+   "modality": "monoclonal antibody, intravenous infusion every 4 weeks",
+   "target": "Aggregated alpha-synuclein (C-terminal epitope)",
+   "mechanism": "Humanized antibody that binds aggregated alpha-synuclein, the protein that builds up in the brain in Parkinson's disease, and is meant to slow its spread from cell to cell and so slow progression. In Phase 1b the level in spinal fluid was about 0.3% of the level in serum and free alpha-synuclein in serum fell by up to 97%. No direct measure of alpha-synuclein pathology in the brain has been reported, and no drug with this mechanism has been approved.",
+   "stage": "Phase 3",
+   "stageDetail": "PARAISO (NCT07174310, Roche study BN44715): Phase 3, randomized 1:1, double-blind, placebo-controlled; 900 patients planned at 192 listed sites (53 in the US); started 24 Nov 2025 and recruiting; at least 104 weeks of treatment, then an optional open-label extension. Primary endpoint: time to confirmed motor progression on MDS-UPDRS Part III, measured off medication. Registry primary completion 30 Jun 2029, study completion 30 Jun 2031. Roche has not said whether one trial is enough for approval; no interim analysis has been disclosed and the Phase 3 dose is not stated (PADOVA used 1,500 mg every 4 weeks). Roche's October 2026 slides put the first regulatory submission in the column \"2029 and beyond\". The two Phase 2 trials, PASADENA (316 patients) and PADOVA (586), continue as open-label extensions with about 750 patients.",
+   "designations": "None disclosed (no Fast Track, Breakthrough Therapy or orphan status found).",
+   "rights": "Licensed worldwide to Roche under the licence of December 2013 (effective January 2014). Roche runs and pays for all development and commercialization; Prothena shared US costs only until May 2021, when it gave up a 30% US profit share for US royalties and sales milestones. Prothena keeps an option to co-promote in the US, for which it would have to build a sales force. Roche may end the licence at will on 90 days' notice before first sale. Received to date $135M; up to $620M of milestones and tiered royalties remain.",
+   "econType": "royalty",
+   "netMarginPct": 7,
+   "econNote": "Royalty line. Prothena is owed tiered royalties described as \"high single-digit to high double-digit royalties in the teens\" on US and on ex-US annual net sales, \"subject to certain adjustments\". Every rate, tier boundary and step-down, and the royalty term, is blanked in the filed licence. What the exhibit shows: three separate royalty tables (the US with five tiers, most other countries with five, one blanked territory with four), marginal rates, two step-down cases (clause 9.6(a)), two reductions once a biosimilar is on sale (9.6(b)) with a floor (9.6(c)), and a term that runs country by country from first sale to the last of three blanked events. I use 7%, my estimate, built in three steps. (1) Tiers: at the modelled $810M of US and $540M of other sales, split over three tables with marginal rates, most sales sit in the lowest tiers, which start in the high single digits: about 8.5% on average. (2) Onward payments: under clause 9.13(b) Prothena and Roche each pay a blanked share of third-party royalties and other payments in the royalty territory, which the clause says include \"amounts due pursuant to the BI Supply Agreement and the UCSD License Agreement\". The first is the 2010 process development and clinical supply agreement with Boehringer Ingelheim, which made the supplies for the Phase 1 trials; what it could take is not disclosed, and its place in this clause suggests a payment tied to the manufacturing process (my reading). The second is the University of California licence of its share of jointly owned patents: the FY2024 10-K said it takes 1% of net sales of a covered product \"plus certain additional payments for milestones achieved and sublicense revenue\", so it could also take part of Roche's milestones, which I have not deducted. That licence no longer appears in the FY2025 10-K or in its exhibit index and may have ended (not confirmed). I take off half a point for Prothena's share of both, which leaves about 8%. (3) Step-downs: the composition patent expires in 2032 before any extension and in 2037 at the latest with a five-year extension, and a step-down usually applies once no patent claim covers the product; the size of the cut and its trigger are blanked. The flat 7% entered is close in value to 8% to the end of 2036 and 6% afterwards, a cut of a quarter (model value $7.32 against $7.34; my arithmetic on the engine's yearly figures). If the royalty were halved on all sales from 2037, the model value would be $7.17, the same as a flat 5.6%, so 7% is not the cautious end. The higher rates are kept as a sensitivity: a flat 8% gives $7.46; 10% gives $7.70; 15%, with the upper tiers reached and nothing passed on, gives $8.29. Lower: 6% gives $7.22 and 5% $7.10. Milestones: $620M remains, as $290M on development, regulatory and first commercial sale events, $155M on US sales thresholds and $175M on ex-US sales thresholds. I count $190M as reachable at the modelled sales, my estimate. (a) $140M, about half of the $285M tied to filings and first sales ($5M of the $290M is a clinical milestone for a second indication, per the company's presentation). The exhibit lists twelve such events in two sets of six, three filings and three first sales in each, with the territories blanked; I read the second set as a second indication, which Parkinson's disease alone would not trigger (if all twelve applied to Parkinson's disease about $335M would be countable, and the model value would be $7.55). About $70M of the $140M would be due on filings, before approval (my estimate: half). (b) $50M of the $330M of sales milestones, about 15%: the lowest thresholds only (four US events and eight ex-US events, every threshold blanked). The engine pays half of the $190M at launch (2031) and half in the peak year (2037), all weighted by the 20% odds of approval. Paying $70M at filing in 2030 at the 28% odds of a positive trial, $70M at first sales in 2031 and $50M in 2034 would add about $7M, or $0.13 a share (my arithmetic), so the engine's timing understates these milestones. No milestone was paid for starting Phase 3, and none should be expected before a filing. The other end, every remaining milestone but the $5M ($615M): $7.95; that with a 15% royalty: $8.90. Prothena pays no development cost.",
+   "peakSalesUSDm": 1350,
+   "peakSalesBasis": "My estimate, built for the label PARAISO could support: early-stage Parkinson's disease in patients already taking levodopa. United States: nearly 90,000 people are newly diagnosed each year and more than 1.1 million live with the disease (Parkinson's Foundation, secondary). The trial takes patients at stages 1 to 2 of the five-stage scale with no motor complications, roughly the first five years after diagnosis: 5 x 90,000, less deaths and faster progressors, is about 400,000 (my estimate); about 75% take levodopa (as in PADOVA), so about 300,000 are eligible. Share treated at peak: 9%, or 27,000 patients (my estimate). The reasons for a low share: a monthly intravenous infusion; a benefit that would be a slowing of decline, which a patient cannot feel; and the experience of the Alzheimer's antibodies, which in their fourth year sell about $1.6B a year worldwide (Leqembi $202M and Kisunla $193M in Q3 2026) in a disease with several times as many patients. Net price $30,000 a year (my estimate; no drug that slows Parkinson's disease is priced; the US list prices at launch were $26,500 a year for Leqembi and $32,000 for twelve months of Kisunla). 27,000 x $30,000 = $810M. Outside the US: 40% of the total, about $540M (my estimate; 47% of Leqembi's Q3 2026 sales were outside the US, at lower prices). Total about $1,350M. Cross-checks: Roche gives a \"peak sales potential\" above CHF 3bn, \"unadjusted\" for the odds of success (about $3.8B at the exchange rate in Prothena's presentation; Prothena rounds it to more than $3.5B). That is 2.8 times my figure; it is the owner's ambition for the drug, not a forecast for this label. Roche's slide of broker consensus showed CHF 0.3bn of prasinezumab sales by 2029, collected before the Phase 3 timetable was known. Sensitivity: at $675M the model value is $6.92; at $2,700M $8.17; at $3,800M $8.85. Counts of early-stage patients by region were not found, so the eligible pool is the weakest step.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Launch at the start of 2031, my estimate: registry primary completion 30 Jun 2029, results in the second half of 2029, a filing in the first half of 2030 (Roche's slides say \"2029 and beyond\") and a standard review of 10 to 12 months. Roche lists the drug among those with \"launch potential by 2030\", which I treat as the early end: a 2030 launch would give $7.47, a 2032 launch $7.22. Exclusivity: a US biologic has 12 years of reference-product exclusivity from approval, so 2031 + 12 = 2043. The patents are weaker: the FY2024 10-K gave the composition-of-matter patent's expiry as 2032 before any extension (an extension of up to five years could be sought; none is assumed), among about 11 patent families. The royalty term itself is blanked in the licence, so 2043 is my assumption that royalties run through the exclusivity period; the licence also has blanked step-downs that may cut the rate once no patent claim covers the product. If the royalty faded from 2037 instead, the model value would be $7.04. In the other direction the engine is generous: it goes on crediting the royalty on eroding sales for six years after 2043, while the licence ends the royalty when its term ends; that tail is about $5.3M of the line, $0.10 a share (my arithmetic).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 190,
+   "posNextCatalystPct": 28,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate for Phase 3: 50%, the figure the tracker's own records use for the nearest lines: PTC Therapeutics' votoplam in Huntington's disease and vatiquinone in Friedreich's ataxia (PTCT record), both meant to slow a degenerative disease of the nervous system, and Acadia's remlifanserin in Alzheimer's disease psychosis (ACAD record), a neurology Phase 3 that follows a missed Phase 2. One neurology peer is higher: the Ionis record uses 55% for ulefnersen in a genetic form of ALS. Cut to 20%, my estimate. Against: both randomized Phase 2 trials missed their primary endpoints. PASADENA (316 patients, 52 weeks): p=0.38. PADOVA (586 patients): hazard ratio for confirmed motor progression 0.84 (95% CI 0.69 to 1.01), p=0.066; the paper's own conclusion goes no further than \"prespecified exploratory evidence suggests clinical activity\". The Phase 3 is built on a prespecified subgroup, the 75% of patients on levodopa (hazard ratio 0.79, 0.63 to 0.99, nominal p=0.043), and subgroup effects usually shrink when tested again. The approach has no proof in this disease: Biogen's cinpanemab, UCB's minzasolmin and Biogen and Denali's BIIB122 all missed in Phase 2, and a 2026 meta-analysis that pooled PASADENA with cinpanemab's Phase 2 found no benefit (673 patients, the size of those two trials; its search ended in February 2026, before PADOVA was published). For: PARAISO enrols only levodopa-treated patients, is larger (900 against 586) and longer (at least 104 weeks against 18 months), so it will have more events; the motor score at week 104 favoured the drug in PADOVA (nominal p=0.012); exploratory imaging and the open-label extensions point the same way (not randomized); safety is clean; and Roche chose to pay for a Phase 3. My arithmetic for the odds of a positive trial: PADOVA's median times to progression (49.7 weeks on placebo, 61.1 on the drug) imply that about three quarters of 900 patients progress within 104 weeks, about 675 events; with that many, PARAISO has about 86% power if the true hazard ratio is 0.79, 62% at 0.84, 28% at 0.90 and 2.5% if the drug does nothing. Two missed Phase 2 trials put more weight on no effect. Weighting the four cases 5%, 20%, 25% and 50% gives about 25%; 10%, 20%, 25% and 45% gives about 29%; a hopeful 20%, 25%, 25% and 30% would give about 40%. I use 28% for a positive PARAISO, within the range of the first two weightings, and 70% to 75% for approval on one positive trial with the Phase 2 as support (neither Roche nor the FDA has said that one trial is enough), which gives about 20%. The tracker's rule that a missed primary endpoint leaves 0% to 5% fits both Phase 2 trials; 20% stays above that range only because a new, larger Phase 3 is running in the patients who appeared to respond. The tracker's Phase 3 lines that follow one missed Phase 2 (Acadia's remlifanserin, Annexon's vonaprument, NervGen's NVG-291 and Xenon's azetukalner in depression) sit at 30% to 37%; prasinezumab follows two. Sensitivity: at 5%, the top of the rule's range, the model value is $6.51; at 10% $6.78; at 15% $7.06; at 25% $7.61; at 30% $7.89. On the tool's figures a positive PARAISO adds $2.85 a share and a miss takes off $1.11.",
+   "keyTrial": "PARAISO (NCT07174310): Phase 3, 900 patients, 1:1 against placebo, intravenous infusion every 4 weeks for at least 104 weeks; early-stage Parkinson's disease (stages 1 to 2), age 50 to 85, on stable levodopa monotherapy with no motor complications; primary endpoint time to confirmed motor progression on MDS-UPDRS Part III in the off state; secondary endpoints include the change in Part III at week 104, time to patient-reported motor worsening and time to an increase in the levodopa dose. Started 24 Nov 2025; primary completion 30 Jun 2029 (registry). PADOVA (NCT04777331): Phase 2b, 586 patients treated for at least 18 months; top line December 2024; published in The Lancet on 30 May 2026.",
+   "efficacy": "PADOVA (586 patients on stable symptomatic therapy; 1,500 mg every 4 weeks or placebo): the primary endpoint was missed. Hazard ratio for confirmed motor progression 0.84 (0.69 to 1.01), p=0.066; median time to progression 61.1 weeks against 49.7 weeks on placebo. In the prespecified levodopa-treated subgroup (75% of patients) the hazard ratio was 0.79 (0.63 to 0.99), nominal p=0.043; covariate-adjusted analyses gave 0.81 overall (nominal p=0.033) and 0.76 in the subgroup (nominal p=0.018). The change in the motor score at week 104 favoured the drug (nominal p=0.012; a relative reduction of 35%). PASADENA (316 patients, 52 weeks): primary endpoint missed (p=0.38); the centrally rated motor sub-score favoured the drug by 1.88 points (p=0.09, not adjusted). Open-label extensions compared with outside patient cohorts suggest slower progression over four to five years; those comparisons are not randomized. No trial of prasinezumab has produced a statistically significant primary result.",
+   "safety": "Well tolerated in both Phase 2 trials with no new safety signals (company and paper). PADOVA: serious adverse events in 12% of each group; three deaths (one on the drug, two on placebo), none judged related. About 750 patients remain on the drug in open-label extensions.",
+   "evidenceGaps": "No trial of prasinezumab has met its primary endpoint. No interim analysis in PARAISO has been disclosed and the Phase 3 dose is not stated. There is no measure of alpha-synuclein pathology in the brain, so whether the antibody engages its target where it matters is unproven. Whether the FDA would approve on one trial is not known. The royalty rates, tiers, step-downs and term, and every milestone amount and trigger, are redacted. Whether the University of California licence is still in force, and what is owed under the Boehringer Ingelheim supply agreement, were not found.",
+   "nextCatalyst": "PARAISO primary completion 30 Jun 2029 (registry); Prothena says primary completion is expected in 2029; results in the second half of 2029 are my estimate. Roche's first filing sits in its column \"2029 and beyond\". Before then only extension and imaging analyses at medical meetings, none dated.",
+   "competition": "No approved drug slows Parkinson's disease; treatment is symptomatic (levodopa). Prasinezumab is the only alpha-synuclein antibody in Phase 3. Rivals aimed at the same protein are behind or stopped: cinpanemab (Biogen) and minzasolmin (UCB, Novartis) failed in Phase 2; exidavnemab (BioArctic) has finished a 38-patient Phase 2a with no results posted; AC Immune's vaccine ACI-7104.056 is in a 150-patient Phase 2 and a Phase 3 decision is years away. Other mechanisms: BIIB122 (Biogen, Denali; a LRRK2 inhibitor) missed in the 650-patient LUMA trial in May 2026; BHV-8000 (Biohaven) has a 550-patient Phase 2/3 in early Parkinson's disease with primary completion in August 2027, the nearest large readout in the same population; ambroxol is in an academic Phase 3 (2029). Drugs of another kind, the GLP-1 diabetes drugs, did meet a motor-score primary endpoint in two small Phase 2 trials (lixisenatide in 156 patients, p=0.007; exenatide in 62 patients, p=0.03), but exenatide's 194-patient Phase 3 then found no effect (p=0.47; the journal published an expression of concern about that paper in June 2026, whose reasons were not read). The tracker also follows Arvinas's ARV-102, aimed at the LRRK2 protein and in Phase 1 (from the tracker's own record; not researched here). Cell therapies (bemdaneprocel, BlueRock Therapeutics; sasineprocel, Aspen Neuroscience) are in Phase 3 for later-stage patients and need surgery. If PARAISO succeeds prasinezumab would be the first alpha-synuclein drug to reach the market; with no approved comparator the bar is a statistically significant result on its primary endpoint.",
+   "categoryName": "Parkinson's disease: disease-modifying therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "levodopa (symptomatic standard of care), BHV-8000 (Biohaven), ACI-7104.056 (AC Immune), exidavnemab (BioArctic), ARV-102 (Arvinas), bemdaneprocel (BlueRock Therapeutics), ambroxol (academic)",
+   "risks": [
+    "PARAISO misses: the Phase 3 tests a subgroup finding from a trial that missed its primary endpoint",
+    "The royalty averages less than 7%, steps down earlier or further than assumed (the composition patent expires in 2032 before any extension) or ends before 2043: every term is redacted",
+    "Roche ends the licence at will (90 days' notice) or gives the drug low priority",
+    "The FDA asks for a second trial, which would push a launch well beyond 2031",
+    "Uptake of a monthly infusion that slows decline modestly is lower than the Alzheimer's antibodies suggest",
+    "Fewer milestones are reachable than counted: the triggers and thresholds are blanked"
+   ],
+   "sources": [
+    {
+     "name": "Prothena 10-Q for Q3 2026 (note 7: Roche licence terms)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm"
+    },
+    {
+     "name": "Roche licence agreement, redacted (exhibit to the FY2013 10-K/A)",
+     "date": "2014.06.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905314000039/prta201310-kaex104rochelic.htm"
+    },
+    {
+     "name": "Prothena FY2013 10-K (original Roche milestone totals and royalty wording)",
+     "date": "2014.03.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905314000007/prta201310-k.htm"
+    },
+    {
+     "name": "Prothena FY2024 10-K (composition patent to 2032; University of California licence)",
+     "date": "2025.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905325000009/prta-20241231.htm"
+    },
+    {
+     "name": "Prothena 10-K for 2025 (trial results, patents; the university licence is no longer described or listed)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm"
+    },
+    {
+     "name": "Prothena release: Roche to advance prasinezumab into Phase 3 (8-K Exhibit 99.1)",
+     "date": "2025.06.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312525141098/d13247dex991.htm"
+    },
+    {
+     "name": "Roche Pharma Day 2025 slides (peak sales potential, PADOVA subgroup, broker consensus)",
+     "date": "2025.09.22",
+     "url": "https://assets.roche.com/f/176343/x/059c686d27/20250922_pharma-day-2025_vf_online.pdf"
+    },
+    {
+     "name": "Roche Q3 2026 sales slides (submission timing, PARAISO)",
+     "date": "2026.10.22",
+     "url": "https://www.roche.com/irp261022.pdf"
+    },
+    {
+     "name": "Prothena corporate presentation (PARAISO design, milestone footnote)",
+     "date": "2026.11.05",
+     "url": "https://s201.q4cdn.com/351053094/files/doc_presentations/2026/Nov/05/Corporate-Presentation-11-05-2026.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07174310 (PARAISO)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07174310"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04777331 (PADOVA)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT04777331"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03100149 (PASADENA)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT03100149"
+    },
+    {
+     "name": "PubMed abstracts: PADOVA in The Lancet (PMID 42208564), a meta-analysis in Immunotherapy (PMID 42992461) and a systematic review in Parkinson's Disease (PMID 42495570)",
+     "date": "2026.05.30",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42208564,42992461,42495570&rettype=abstract&retmode=text"
+    },
+    {
+     "name": "PubMed abstracts: lixisenatide Phase 2 in NEJM (PMID 38598572), exenatide Phase 2 (PMID 28781108) and Phase 3 (PMID 39919773) in The Lancet",
+     "date": "2025.02.22",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38598572,28781108,39919773&rettype=abstract&retmode=text"
+    },
+    {
+     "name": "Parkinson's Foundation statistics page (secondary)",
+     "date": "2026.12.21",
+     "url": "https://www.parkinson.org/understanding-parkinsons/statistics"
+    },
+    {
+     "name": "Eisai release: US launch price of Leqembi",
+     "date": "2023.01.07",
+     "url": "https://www.eisai.com/news/2023/news202302.html"
+    },
+    {
+     "name": "Lilly release: Kisunla approval and price",
+     "date": "2024.07.02",
+     "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-kisunlatm-donanemab-azbt-approved-fda-treatment-early"
+    },
+    {
+     "name": "Biogen Q3 2026 release (Leqembi sales)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Lilly Q3 2026 release (Kisunla sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+     "name": "UCB release: minzasolmin ORCHESTRA results",
+     "date": "2024.12.16",
+     "url": "https://www.ucb.com/newsroom/press-releases/article/findings-from-minzasolmin-proof-of-concept-orchestra-study-shape-next-steps-in-ucb-parkinson-s-research-program"
+    },
+    {
+     "name": "Denali 10-Q for Q3 2026 (BIIB122 LUMA result)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000109/dnli-20260930.htm"
+    },
+    {
+     "name": "AC Immune release: ACI-7104.056 Part 1 results (6-K exhibit)",
+     "date": "2026.09.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000020/aciu-20260923xex99d1.htm"
+    }
+   ]
+  },
+  {
+   "id": "coramitug-attr-cm",
+   "drug": "coramitug",
+   "brand": "none yet",
+   "codes": "NNC6019-0001, PRX004",
+   "indication": "Transthyretin amyloid cardiomyopathy (ATTR-CM), wild-type or hereditary, on top of standard of care",
+   "modality": "monoclonal antibody, intravenous infusion every 4 weeks",
+   "target": "Misfolded (non-native) transthyretin and transthyretin amyloid",
+   "mechanism": "Antibody that binds misfolded transthyretin and is designed to clear amyloid already deposited in the heart by prompting immune cells to remove it (a \"depleter\"). The approved drugs, the stabilizers tafamidis and acoramidis and the silencer vutrisiran, only reduce new deposits. No depleter has yet shown an effect on deaths or hospital admissions, and coramitug has not shown by imaging that it removes amyloid from the heart; a 14-patient imaging study is due in 2027.",
+   "stage": "Phase 3",
+   "stageDetail": "CLEOPATTRA (NCT07207811, Novo Nordisk study NN6019-4958): Phase 3, randomized, double-blind, placebo-controlled, on top of standard of care; 1,280 patients planned at 299 sites (63 in the US); started 2 Oct 2025 and recruiting; event driven, up to about 4 years. Primary endpoint: cardiovascular deaths and recurrent cardiovascular events (hospital admissions and urgent heart-failure visits). Registry primary completion 29 Jun 2029. Novo Nordisk expects Phase 3 results in 2029, \"with potential launch by the turn of this decade\". No interim analysis has been disclosed. Prothena earned $50M in March 2026 when the trial reached a prespecified enrolment target. Also running: the Phase 2 open-label extension (NCT06260709, 88 patients, to February 2028) and an imaging study of uptake in the heart (NCT07448623, 14 patients, primary completion 30 May 2027).",
+   "designations": "FDA Fast Track for ATTR-CM (announced 27 Apr 2026).",
+   "rights": "Prothena has no royalty and no other share of coramitug's sales. The 1% margin shown on this line is a placeholder that the tracker's build requires, because it rejects a margin of 0%; it is not a royalty. What is counted is $300M of milestones: the $222M entered plus the $78M that the placeholder stands for. Novo Nordisk owns coramitug outright: on 8 Jul 2021 it bought the Prothena subsidiary that held the ATTR business, with full worldwide rights, for $60M upfront and up to $1,170M of milestones. Novo Nordisk runs and pays for everything and must use diligent efforts until a blanked milestone; Prothena has no opt-in, co-promotion or reversion right. Received to date $150M ($60M upfront, $40M in 2022, $50M in March 2026). Remaining: up to $1,080M, which the company describes as sales milestones. Novo Nordisk may set off indemnity claims against milestone payments.",
+   "econType": "mixed",
+   "netMarginPct": 1,
+   "econNote": "Prothena has no royalty and no other share of coramitug's sales. The 1% margin shown on this line is a placeholder that the tracker's build requires, because it rejects a margin of 0%; it is not a royalty. What is counted is $300M of milestones: the $222M entered plus the $78M that the placeholder stands for. Prothena sold the drug and is owed only one-time milestone payments, up to $1,080M. How the placeholder is offset: measured with the engine, a 1% margin on the modelled sales is worth $29.3M if the drug is approved, the same as $78M of milestones on the engine's timing, so I enter $222M where I count $300M. The line is then worth $112M if approved and $33.7M after the 30% odds. Check: with the margin at 0% and $300M of milestones the engine gives the same $33.7M for the line and the same $7.34 a share for the company (my run of the engine outside the build, which rejects 0%); with 0% and only the $222M entered it would give $24.9M and $7.17. One distortion remains: any what-if that changes peak sales moves the value slightly through the placeholder although no royalty exists. Doubling peak sales to $2,600M adds $8.8M ($0.17 a share) and halving them takes off $4.4M ($0.08), where the true effect of sales comes only in steps, as thresholds are crossed. The type is entered as mixed because none of the engine's types fits a sale for contingent payments; the type changes nothing but a launch-year adjustment to the placeholder. What is owed: the agreement has five development and commercialization events (its Table I) and four one-time events on worldwide annual net sales (Table II); every amount, every Table I description and every sales threshold is blanked. Two payments have been made ($40M and $50M). Since March 2026 the company has described all of the $1,080M that remains as payable on \"commercial sales milestones\"; until then it said \"development and commercial sales milestones\". So on the company's own account nothing more is due on trial results, on filing or on approval. My reading: the three unpaid Table I events are first commercial sales (the 2021 announcement called them commercialization milestones) and the rest is the four sales thresholds. How much is reachable at $1,300M of peak sales is my estimate, with low confidence: $150M for the three first-sale events ($50M each, the size of the payments already made) and $150M for the first of the four thresholds (the other $930M would give $93M for the first if the four payments step up 1:2:3:4 and $232M if they are equal). Total $300M, 28% of the headline. The higher thresholds are probably set for sales well above $1,300M and are left out. Timing: in value terms the line pays $150M at launch in 2031 and $150M in the peak year, 2037. On the modelled sales ($489M in 2033, $811M in 2034, $1,097M in 2035) a first threshold of $0.5B to $1B would be crossed in 2034 or 2035, before the peak year: paid in those years, the second half would add about $2.9M to $4.6M, $0.06 to $0.09 a share, at the 30% odds and 21% tax (my arithmetic; $1.4M to $2.9M if it is paid after the year end). The three first-sale events would probably be spread over 2031 and 2032, which takes off about $1.2M. So the engine's timing understates these milestones a little: by about $1.7M to $3.4M net, $0.03 to $0.07 a share. Nothing is due before approval, so weighting all of it by the odds of approval is right. Other readings: $150M counted gives a model value of $7.02; $600M gives $7.98; all $1,080M gives $9.01 and would need sales several times my estimate; no line at all gives $6.69.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "Prothena has no royalty and no other share of coramitug's sales. The 1% margin shown on this line is a placeholder that the tracker's build requires, because it rejects a margin of 0%; it is not a royalty. What is counted is $300M of milestones: the $222M entered plus the $78M that the placeholder stands for. So the sales below are Novo Nordisk's, they matter here only for which sales thresholds are reached, and a what-if on them should not be read literally: it moves the value slightly through the placeholder although no royalty exists. My estimate of worldwide end-market sales, for the label CLEOPATTRA could support: ATTR-CM with heart failure, added to a stabilizer or a silencer. United States: about 85,000 patients on treatment by the late 2030s (my estimate). The sources conflict on today's count. Alnylam puts US prevalence at about 200,000 with about 80% untreated, so about 40,000 treated (the basis of the tracker's vutrisiran line, which takes 75,000 treated in 2031); BridgeBio says more than 50,000 are diagnosed; Novo Nordisk says 16,709 prevalent cases with 81% treated, which Pfizer's $1,086M of US tafamidis sales in one quarter contradicts, so I do not use it. Share given a depleter on top: 15%, about 12,750 patients (my estimate: a monthly infusion added to drugs listed at about $245,000 to $476,000 a year will be kept for patients who progress or have advanced disease). Coramitug's share of those: 40%, about 5,100 (my estimate: AstraZeneca's cliramitug should reach the market 12 to 18 months earlier, and BridgeBio's BBP-717 follows). Net price $180,000 a year (my estimate: a list price near the stabilizers' $245,000 to $250,000, from a secondary source, less about 27%; net prices are not disclosed). 5,100 x $180,000 = about $918M. Outside the US 30% of the total, about $390M (my estimate; 39% of tafamidis sales are international, at lower prices). Total about $1,300M. Cross-checks: the three marketed drugs sold about $3.16B in Q3 2026, about $12.6B a year, and the consensus that Novo Nordisk shows is of the order of $19B in 2035, so $1,300M is about 7% of the class; AstraZeneca's target for the rival depleter is $3B to $5B at peak (as relayed by Royalty Pharma); the tracker's line for Intellia's nex-z is $1,500M; Novo Nordisk calls coramitug a \"blockbuster opportunity\" and gives no figure. Because the line is milestone-only, peak sales should change its value only through my count of reachable milestones: at $2,600M of sales I would count the second threshold as well (about $600M in all, model value $7.98); at $650M perhaps only the first-sale events ($150M, model value $7.02).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Launch at the start of 2031, my estimate: registry primary completion 29 Jun 2029 in an event-driven trial, results in 2029 (Novo Nordisk), a filing in early 2030 and a review of 8 to 12 months with Fast Track; Novo Nordisk speaks of a \"potential launch by the turn of this decade\". A launch in mid-2030 would give $7.38. Exclusivity: 12 years of US biologic exclusivity from the modelled approval, so 2043. The patents belong to Novo Nordisk and were not reviewed. The date matters little: Prothena has no royalty, the milestones are one-time payments on first sales and on first reaching a sales threshold, and only the 1% placeholder runs to 2043.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 222,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 50,
+   "posRationale": "Base rate for Phase 3: 50%, the figure the tracker's own record uses for Intellia's nex-z in the same disease (NTLA record, ATTR-CM line). Cut to 30%, my estimate. For: in the 104-patient Phase 2 the 60 mg/kg dose cut NT-proBNP, a blood marker of strain on the heart, by 48% against placebo over 52 weeks (95% CI -65% to -22%, p=0.0017), with 90% of patients already on a disease-modifying drug; measures of heart function on echocardiography improved; the dose was well tolerated; Novo Nordisk committed to a 1,280-patient outcomes trial; the FDA granted Fast Track. Against: only one of the two co-primary endpoints was met in Phase 2, and that one is a blood marker. The other, the six-minute walk, showed no difference at either dose (13 metres at the high dose), and an independent review of the trial notes no change in the secondary endpoints. NT-proBNP is a marker, not an outcome. Coramitug has no imaging proof that it removes amyloid, which the rival cliramitug has shown in small studies. The Phase 3 must show fewer deaths and admissions on top of drugs that already cut them by about 30%, and the one comparable test failed: in July 2026 the silencer eplontersen missed in 1,432 patients (rate ratio 0.89, p=0.277), and in the patients already on a stabilizer \"no treatment effect was observed\" (Ionis). CLEOPATTRA tests an add-on in the same setting: 84% of the Phase 2 patients were on tafamidis. The counter-argument is that a depleter removes existing amyloid while a silencer only slows new deposits, and that vutrisiran's benefit was consistent with or without tafamidis; it is untested on outcomes. I put a positive CLEOPATTRA at 35% and approval after a positive outcomes trial at 85% to 90%, which gives about 30%. For comparison the tracker has nex-z in ATTR-CM at 27%. The Phase 3 result of cliramitug, due in 2028, will move these odds before coramitug's own. Sensitivity: at 20% the model value is $7.12; at 25% $7.23; at 35% $7.45; at 40% $7.55; at 50% $7.77. On the tool's figures a positive CLEOPATTRA adds $1.20 a share and a miss takes off $0.64.",
+   "keyTrial": "CLEOPATTRA (NCT07207811): Phase 3, 1,280 patients, coramitug against placebo every 4 weeks on top of standard of care, event driven (up to about 4 years); ATTR-CM with chronic heart failure (NYHA class I to IV), about 15% hereditary targeted; earlier treatment with a depleter or gene editing excluded; primary endpoint cardiovascular deaths and recurrent cardiovascular events; secondary endpoints include a quality-of-life score (KCCQ) and the six-minute walk at about 2 years, time to cardiovascular death and time to death from any cause. Started 2 Oct 2025; primary completion 29 Jun 2029. Phase 2 (NCT05442047): 104 patients dosed with 10 or 60 mg/kg or placebo for 52 weeks; published in Circulation (online 10 Nov 2025).",
+   "efficacy": "Phase 2 (104 patients dosed: 34 on 10 mg/kg, 35 on 60 mg/kg, 35 on placebo; median age 77; 84% on tafamidis): at 60 mg/kg NT-proBNP fell 48% against placebo at week 52 (p=0.0017). Novo Nordisk gives the ratio to baseline as 1.63 on placebo, 1.17 on 10 mg/kg and 0.85 on 60 mg/kg: the marker rose 63% on placebo and fell 15% on the high dose. The six-minute walk, the other co-primary endpoint, was not different from placebo at either dose (13.45 metres at 60 mg/kg). Echocardiographic measures of systolic and diastolic function favoured the high dose. A post hoc analysis showed lower hsCRP, a blood marker of inflammation, on the drug (nominal p=0.027), which the company itself calls hypothesis-generating. Deaths and hospital admissions by arm have not been reported.",
+   "safety": "The Phase 2 paper calls the 60 mg/kg dose well tolerated and the company calls safety acceptable; no figures by arm were in the sources read. The open-label extension (88 patients) allows dosing for up to 300 weeks; no results from it were found.",
+   "evidenceGaps": "No outcomes data for any depleter. No imaging evidence yet that coramitug removes amyloid from the heart (study due 2027). The 10 mg/kg results beyond Novo Nordisk's ratio, and deaths and admissions by arm, were not found. No interim analysis in CLEOPATTRA is disclosed. The split of the $1,080M between first-sale events and sales thresholds, and the thresholds themselves, are redacted; Novo Nordisk has given no sales forecast.",
+   "nextCatalyst": "Imaging study primary completion 30 May 2027 (registry); the rival cliramitug's Phase 3 result in 2028 (AstraZeneca: data after 2027); CLEOPATTRA primary completion 29 Jun 2029 with results in 2029 (Novo Nordisk).",
+   "competition": "Three drugs are approved and all slow new deposits: tafamidis (Pfizer; $1,773M in Q3 2026; US generics allowed from 1 Jun 2031 under settlements), vutrisiran (Alnylam's Amvuttra; $1,130M in Q3 2026) and acoramidis (BridgeBio's Attruby; $253M in Q3 2026). Each cut deaths and cardiovascular events by roughly 28% to 35% against placebo. The direct rival is AstraZeneca's cliramitug, also an antibody depleter: its 1,181-patient Phase 3 (DepleTTR-CM) has primary completion on 6 Dec 2027 with data expected in 2028, 12 to 18 months ahead of CLEOPATTRA, and small imaging studies of it show less amyloid in the heart. In July 2026 Royalty Pharma agreed to pay $125M upfront, $125M more in early 2027 and up to $175M on milestones for a 3% to 4% royalty on it. BridgeBio's BBP-717, a third depleter, is preclinical (an application to start human trials is planned for 2027). Other late-stage programmes: nex-z (Intellia, Regeneron; one-time gene editing; Phase 3 primary completion December 2027) and nucresiran (Alnylam; Phase 3 to 2030). Eplontersen (Ionis, AstraZeneca) missed its Phase 3 in July 2026, and AstraZeneca then dropped its Phase 2 of cliramitug with eplontersen.",
+   "categoryName": "ATTR cardiomyopathy: TTR silencers, stabilizers and depleters",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Vyndaqel/Vyndamax (tafamidis, Pfizer), Attruby (acoramidis, BridgeBio), Amvuttra (vutrisiran, Alnylam), cliramitug (ALXN2220; AstraZeneca), nex-z (Intellia, Regeneron), nucresiran (Alnylam), Wainua (eplontersen; Ionis, AstraZeneca), BBP-717 (BridgeBio)",
+   "risks": [
+    "CLEOPATTRA shows no added benefit on top of stabilizers and silencers, as eplontersen did not",
+    "Cliramitug fails in 2028, which would cut the odds for the whole depleter class, or succeeds and takes the market first",
+    "The sales thresholds are set above the sales coramitug reaches, so little of the $1,080M is ever paid",
+    "Novo Nordisk stops or slows the programme; Prothena has no royalty and no right to take the drug back",
+    "Novo Nordisk sets off indemnity claims against milestone payments"
+   ],
+   "sources": [
+    {
+     "name": "Prothena 10-Q for Q3 2026 (note 7: Novo Nordisk milestones)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm"
+    },
+    {
+     "name": "Share purchase agreement with Novo Nordisk, redacted (exhibit to the Q3 2021 10-Q)",
+     "date": "2021.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905321000045/prta2021q3xex104prothenaxn.htm"
+    },
+    {
+     "name": "Prothena 8-K: sale of the ATTR business to Novo Nordisk",
+     "date": "2021.07.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905321000027/prta-20210708.htm"
+    },
+    {
+     "name": "Prothena 10-K for 2025 (wording of the remaining milestones at 31 Dec 2025)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm"
+    },
+    {
+     "name": "Prothena release: Novo Nordisk to advance coramitug into Phase 3 (8-K Exhibit 99.1)",
+     "date": "2025.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312525174061/d42243dex991.htm"
+    },
+    {
+     "name": "Prothena release: FDA Fast Track for coramitug (Business Wire)",
+     "date": "2026.04.27",
+     "url": "https://www.businesswire.com/news/home/20260427325583/en/"
+    },
+    {
+     "name": "Novo Nordisk Capital Markets Day 2026 slides, cardiovascular and liver session",
+     "date": "2026.09.21",
+     "url": "https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/capital-markets-day/2026/CVD-liver-presentation.pdf"
+    },
+    {
+     "name": "Prothena corporate presentation (Phase 2 data, remaining milestones)",
+     "date": "2026.11.05",
+     "url": "https://s201.q4cdn.com/351053094/files/doc_presentations/2026/Nov/05/Corporate-Presentation-11-05-2026.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07207811 (CLEOPATTRA)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07207811"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05442047 (coramitug Phase 2)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT05442047"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06260709 (Phase 2 open-label extension)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06260709"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07448623 (cardiac imaging study)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07448623"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06183931 (DepleTTR-CM, cliramitug)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06183931"
+    },
+    {
+     "name": "PubMed abstracts: coramitug Phase 2 in Circulation (PMID 41212997), with PADOVA",
+     "date": "2025.11.10",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42208564,41212997&rettype=abstract&retmode=text"
+    },
+    {
+     "name": "PubMed abstract: review of the coramitug Phase 2 in Heart Failure Reviews (PMID 41801500)",
+     "date": "2026.03.09",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41801500&rettype=abstract&retmode=text"
+    },
+    {
+     "name": "PubMed abstracts: cliramitug Phase 1 (PMID 37212440) and long-term follow-up (PMID 42362866), read 21 Dec 2026",
+     "date": "2026.12.21",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37212440,42362866&rettype=abstract&retmode=text"
+    },
+    {
+     "name": "Ionis release: CARDIO-TTRansform results (8-K exhibit)",
+     "date": "2026.07.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874015/000114036126028092/ef20077664_ex99-1.htm"
+    },
+    {
+     "name": "AstraZeneca Q3 2026 results (6-K)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm"
+    },
+    {
+     "name": "AstraZeneca clinical trials appendix, nine months and Q3 2026",
+     "date": "2026.10.30",
+     "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+    },
+    {
+     "name": "Royalty Pharma release: royalty interest in cliramitug",
+     "date": "2026.07.22",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/"
+    },
+    {
+     "name": "Royalty Pharma 10-Q for Q3 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/rprx-20260930.htm"
+    },
+    {
+     "name": "AstraZeneca 6-K: Alexion licence of NI006 from Neurimmune",
+     "date": "2022.01.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495422000297/a7559x.htm"
+    },
+    {
+     "name": "Pfizer 10-Q for Q3 2026 (tafamidis sales, generic settlements)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm"
+    },
+    {
+     "name": "Alnylam Q3 2026 release (Amvuttra sales, nucresiran)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000074/alny2026q3earningsrelease.htm"
+    },
+    {
+     "name": "Alnylam 10-K for 2025 (prevalence, competitors)",
+     "date": "2026.02.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178670/000162828026007497/alny-20251231.htm"
+    },
+    {
+     "name": "BridgeBio 10-K for 2025 (diagnosed patients, BBP-717)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm"
+    },
+    {
+     "name": "BridgeBio Q3 2026 release (Attruby sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm"
+    },
+    {
+     "name": "Intellia release (nex-z Phase 3 enrolment)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm"
+    },
+    {
+     "name": "FDA label, tafamidis (DailyMed)",
+     "date": "2026.12.21",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/1b4121ee-a733-4456-a917-be2603477839.xml"
+    },
+    {
+     "name": "FDA label, acoramidis (DailyMed)",
+     "date": "2026.12.21",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/913552ef-875d-4cb7-bf05-a7d20a394c38.xml"
+    },
+    {
+     "name": "FDA label, vutrisiran (DailyMed)",
+     "date": "2026.12.21",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/8db0facb-81b6-4006-9239-27dc6409c5d3.xml"
+    },
+    {
+     "name": "BioPharma Dive: list prices of ATTR-CM drugs (secondary)",
+     "date": "2025.03.21",
+     "url": "https://www.biopharmadive.com/news/alnylam-amvuttra-price-ttr-cardiomyopathy-competition/743175/"
+    }
+   ]
+  },
+  {
+   "id": "moponetug-early-alzheimers",
+   "drug": "moponetug",
+   "brand": "none yet",
+   "codes": "BMS-986446, PRX005",
+   "indication": "Early Alzheimer's disease (mild cognitive impairment or mild dementia)",
+   "modality": "monoclonal antibody, intravenous infusion every 4 weeks (a subcutaneous form is in Phase 1)",
+   "target": "Tau, microtubule-binding region (MTBR)",
+   "mechanism": "Antibody against the microtubule-binding region of tau (it binds the R1, R2 and R3 repeats, in both 3R and 4R forms), meant to block the spread of tau from cell to cell. In Phase 1 the level in spinal fluid was about 0.2% of the level in plasma. No tau-directed drug is approved; two antibodies against the middle of tau failed in Phase 2, and no antibody against this region has reported a clinical result.",
+   "stage": "Phase 2",
+   "stageDetail": "TargetTau-1 (NCT06268886, BMS study CN008-0003): Phase 2 proof of concept, not registrational; randomized 4:3:3 to placebo, a low dose or a high dose every 4 weeks; 310 patients, fully enrolled, at 176 sites (119 in the US). Primary endpoint: change in brain tau on PET at week 76; secondary endpoints are clinical scales (CDR-SB, MMSE, iADRS, ADAS-Cog14, ADCS-iADL) at week 76. Registry primary completion 17 Dec 2026 (still shown as estimated); study completion April 2028. Prothena says data are expected in the first half of 2027 and cites BMS; BMS's own slides list the readout under \"Key next wave early-stage data\" for 2027. BMS is also running a Phase 1 of intravenous and subcutaneous dosing (NCT07780383, 84 planned, primary completion 17 Jun 2027) and has registered a Phase 1 in Chinese volunteers.",
+   "designations": "FDA Fast Track for Alzheimer's disease (announced October 2025).",
+   "rights": "Licensed worldwide to Bristol Myers Squibb (Global License Agreement of July 2023 with its Celgene Switzerland subsidiary, under the 2018 collaboration). BMS has sole responsibility and bears all cost; Prothena has no co-development, co-promotion or opt-in right. Received for this programme $135M ($80M in 2021 for US rights, $55M in 2023 for global rights). Remaining: up to $562.5M of milestones ($187.5M regulatory, $375M sales) and tiered royalties. BMS may terminate at will on notice (the period is blanked); the antibody would then return to Prothena with a licence back under BMS patents.",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "Royalty line. The 10-Q describes tiered royalties \"ranging from high single digit to high teen percentages, on a weighted average basis\" on worldwide annual net sales. The licence has ten tiers and every rate and boundary is blanked, with reductions (also blanked, with a floor) where no patent covers the product, after biosimilars and for payments to third parties. I use 9% as the cautious end, my estimate: at $1,500M of sales only the lower tiers of a ten-tier scale would apply. The other end is about 15%: model value $7.56 instead of $7.34. Royalties run per product and country to the latest of the last valid patent claim, the end of regulatory exclusivity and a blanked number of years after first sale. Milestones: up to $562.5M remains, none of it on development: nothing is paid on the Phase 2 result or on starting Phase 3. $187.5M is on six approval events (a first indication in the US, the EU and Japan, and a second indication in each); $375M is on four annual net-sales thresholds, all blanked. I count $150M as reachable at the modelled sales, my estimate: about $94M, half of the regulatory total, for a first indication in the three regions, and about $56M, 15% of the sales total, for the first threshold. All of it is due at or after approval, so the engine's timing (half at launch, half in the peak year, weighted by the odds of approval) fits. The other end, all $562.5M: $7.51. Prothena pays no development cost.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate, for a label in early Alzheimer's disease with confirmed pathology. More than 7 million Americans live with Alzheimer's disease (Alzheimer's Association, secondary), but treatment that slows it is still small: the two amyloid antibodies sold about $395M worldwide in Q3 2026, about $1.6B a year (Leqembi $202M, of which $107M in the US; Kisunla $193M), more than three years after the first approval. At US list prices of $26,500 to $32,000 a year that is of the order of 60,000 to 70,000 patients worldwide and roughly 50,000 in the US (my arithmetic, rough). I assume about 250,000 US patients on such a drug by about 2040 (my estimate: growth of about 12% a year), 20% of them given a tau antibody with or after an amyloid antibody (50,000 patients, my estimate), at $22,000 net a year (my estimate, below the amyloid antibodies' list prices): about $1,100M. Outside the US about 27% of the total, about $400M (my estimate). Total about $1,500M. Cross-checks: the tracker's line for Arrowhead's ARO-MAPT, a tau-lowering RNA drug, uses $3,000M (150,000 patients at $20,000); I use half that for an infused antibody that would follow Biogen's diranersen and Eisai's etalanetug in a class with no proof. Prothena says only \"Multi-billion dollar global peak sales potential\"; BMS gives no figure. Sensitivity: at $3,000M the model value is $7.67; at $750M $7.17.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 7,
+   "loeYear": 2045.5,
+   "loeBasis": "Launch in mid-2033, my estimate: Phase 2 data in the first half of 2027, a Phase 3 from 2028 with an 18-month endpoint and about two years of enrolment, results in about 2031 to 2032, a filing in 2032 and approval in mid-2033. That is the early end: with approval a year later, in mid-2034 (exclusivity to mid-2046), the model value would be $7.30, and with a launch in 2035 $7.28. Exclusivity: 12 years of US biologic exclusivity from approval, so mid-2045. Prothena owns the patents (about 14 families on passive immunotherapy for Alzheimer's disease, including this programme, at 31 Dec 2024); no expiry is given, so I rely on regulatory exclusivity. The royalty term runs to the latest of the last valid claim, the end of regulatory exclusivity and a blanked number of years from first sale. The engine goes on crediting the royalty on eroding sales for six years after mid-2045, while the licence ends the royalty when that term ends; the tail is about $2.3M of the line, $0.04 a share (my arithmetic).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 150,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%. Cut to 8%, my estimate. There are no efficacy data of any kind: Phase 1 showed safety and that about 0.2% of the plasma level reaches the spinal fluid. The class record is poor: UCB's bepranemab and Johnson & Johnson's posdinemab, both antibodies to the middle of tau, failed to slow decline in Phase 2 (trade press), and a broker quoted there speaks of \"repeated clinical failures\" for tau antibodies. Biogen's diranersen, which lowers the production of tau inside cells, missed its Phase 2 primary endpoint on dose response but showed slowing at the lowest dose and is going into Phase 3. The primary endpoint here is a scan (tau PET at 76 weeks) in 310 patients, so a positive Phase 2 would show slower build-up of tau, not a clinical benefit, and a Phase 3 of several years would follow. For: the microtubule-binding region is a different target from the failed antibodies'; BMS paid $135M for the programme and is still adding studies (a subcutaneous Phase 1, a Phase 1 in China); the FDA granted Fast Track. Against: BMS lists the readout as early-stage data, and in October 2026 it handed back PRX019, its other Prothena antibody, after Phase 1. I put the odds that TargetTau-1 meets its primary endpoint and BMS commits to Phase 3 at 25%, and the odds of a Phase 3 success and approval after that at about one in three, which gives 8%. The tracker's ARO-MAPT line is also at 8%. The stress test drops this line. Sensitivity: at 4% the model value is $7.14; at 15% $7.69; after a positive readout (approval odds 32%) it would be $8.53, and with no line at all $6.94.",
+   "keyTrial": "TargetTau-1 (NCT06268886): Phase 2, randomized, double-blind, placebo-controlled, three arms (placebo, low dose, high dose; 4:3:3), intravenous every 4 weeks; 310 patients aged 50 to 80 with early Alzheimer's disease (MMSE 20 to 28, CDR global 0.5 to 1.0); primary endpoint change in tau PET at week 76; optional 96-week extension. Started 20 Mar 2024; registry primary completion 17 Dec 2026; readout expected in the first half of 2027.",
+   "efficacy": "None yet. Phase 1 single ascending dose in 19 healthy volunteers: generally safe and well tolerated; spinal-fluid level about 0.2% of plasma at day 29 in the high-dose cohort. BMS presented multiple-dose Phase 1 data at meetings in 2025 and 2026; the company sums them up only as a favourable safety and tolerability profile, and no figures were found.",
+   "safety": "Phase 1: generally safe and well tolerated (company description); no numbers published. No Phase 2 safety data yet.",
+   "evidenceGaps": "No efficacy data. The doses are undisclosed. Phase 1 multiple-dose results were not found in any page opened. Whether slower build-up of tau on PET predicts a clinical benefit is unproven. The royalty tiers, the sales thresholds, the notice period for termination and the length of the royalty term are redacted.",
+   "nextCatalyst": "TargetTau-1 readout, first half of 2027 (Prothena, citing BMS; BMS says 2027). It pays Prothena nothing but decides whether the line has value. The subcutaneous Phase 1 has primary completion on 17 Jun 2027. Eisai's Phase 2 of etalanetug, an antibody to the same region of tau, could report first; no date is guided.",
+   "competition": "The approved drugs that slow Alzheimer's disease are the amyloid antibodies Leqembi (lecanemab; Eisai, Biogen; $202M in Q3 2026) and Kisunla (donanemab; Lilly; $193M), which slowed decline on CDR-SB by 27% to 29% in their trials. No tau drug is approved. Tau antibodies that failed in Phase 2: bepranemab (UCB) and posdinemab (Johnson & Johnson). Ahead of moponetug: diranersen (BIIB080; Biogen, Ionis), an antisense drug going into Phase 3 after a mixed Phase 2. The closest comparator is Eisai's etalanetug (E2814), also an antibody to the microtubule-binding region. Its 105-patient Phase 2 with lecanemab (NCT06602258) has as primary endpoint the change at 6 months in a spinal-fluid marker of tau from that region (MTBR-tau-243), not a scan or a clinical scale. The registry gives primary completion on 3 Dec 2026 (still marked estimated; the entry was last updated in February 2026) and study completion in August 2027, and no readout date is guided in the pages read. It could report before TargetTau-1, and a result either way would move the odds for moponetug. Etalanetug is also in a prevention trial in inherited Alzheimer's disease (primary completion April 2028). The tracker also follows Arrowhead's ARO-MAPT.",
+   "categoryName": "Alzheimer's disease: tau-lowering therapies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "diranersen (Biogen, Ionis), etalanetug / E2814 (Eisai), bepranemab (UCB), posdinemab (Johnson & Johnson), Leqembi (lecanemab; Eisai, Biogen), Kisunla (donanemab; Eli Lilly), ARO-MAPT (Arrowhead)",
+   "risks": [
+    "TargetTau-1 shows no effect on tau PET, or an effect with no supporting trend on the clinical scales",
+    "BMS does not go on to Phase 3, as it chose not to with PRX019 in October 2026",
+    "A positive scan result does not become a clinical benefit in Phase 3, the pattern of this class so far",
+    "The royalty at modelled sales is below 9% or is cut by the blanked reductions",
+    "Diranersen or etalanetug reaches the market first, or etalanetug fails in Phase 2 and takes the target down with it"
+   ],
+   "sources": [
+    {
+     "name": "Prothena 10-Q for Q3 2026 (note 7: BMS collaboration)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm"
+    },
+    {
+     "name": "Global License Agreement with BMS for the tau programme, redacted (exhibit to the Q3 2023 10-Q)",
+     "date": "2023.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905323000033/prta2023q3ex102redactedcel.htm"
+    },
+    {
+     "name": "Amendment No. 1 to the BMS tau licence (exhibit to the 2025 10-K)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta2025xex104bamendmentno.htm"
+    },
+    {
+     "name": "Prothena 8-K: BMS ends the PRX019 licence and continues moponetug",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm"
+    },
+    {
+     "name": "BMS Q3 2026 results slides (8-K exhibit)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm"
+    },
+    {
+     "name": "Prothena Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+    },
+    {
+     "name": "Prothena corporate presentation (TargetTau-1 design, Phase 1 summary)",
+     "date": "2026.11.05",
+     "url": "https://s201.q4cdn.com/351053094/files/doc_presentations/2026/Nov/05/Corporate-Presentation-11-05-2026.pdf"
+    },
+    {
+     "name": "Prothena 10-K for 2025 (Phase 1 data, Fast Track)",
+     "date": "2026.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm"
+    },
+    {
+     "name": "Prothena FY2024 10-K (patent families)",
+     "date": "2025.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905325000009/prta-20241231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06268886 (TargetTau-1)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06268886"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07780383 (Phase 1, intravenous and subcutaneous)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07780383"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06602258 (etalanetug with lecanemab, Eisai)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06602258"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04867616 (bepranemab TOGETHER, UCB)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT04867616"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05399888 (diranersen CELIA, Biogen)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT05399888"
+    },
+    {
+     "name": "Biogen 10-Q for Q3 2026 (diranersen, Leqembi)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 release (Leqembi sales)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "Lilly Q3 2026 release (Kisunla sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+     "name": "BioSpace: the anti-tau field after AAIC 2026 (secondary)",
+     "date": "2026.07.15",
+     "url": "https://www.biospace.com/drug-development/aaic-2026-anti-tau-space-begins-to-clarify-as-biogen-presents-detailed-data-on-antisense-drug"
+    },
+    {
+     "name": "FDA label, lecanemab (DailyMed)",
+     "date": "2026.12.21",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9d1ff786-e577-410a-a273-c4d7d0e4e975.xml"
+    },
+    {
+     "name": "FDA label, donanemab (DailyMed)",
+     "date": "2026.12.21",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/190352d4-ef62-4679-b4fa-e846e2766afa.xml"
+    },
+    {
+     "name": "Alzheimer's Association facts and figures page (secondary)",
+     "date": "2026.12.21",
+     "url": "https://www.alz.org/alzheimers-dementia/facts-figures"
+    },
+    {
+     "name": "Eisai release: US launch price of Leqembi",
+     "date": "2023.01.07",
+     "url": "https://www.eisai.com/news/2023/news202302.html"
+    },
+    {
+     "name": "Lilly release: Kisunla approval and price",
+     "date": "2024.07.02",
+     "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-kisunlatm-donanemab-azbt-approved-fda-treatment-early"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Prothena 10-Q for Q3 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm"
+  },
+  {
+   "name": "Prothena Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+  },
+  {
+   "name": "Prothena 8-K: BMS notice ending the PRX019 licence",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm"
+  },
+  {
+   "name": "Prothena 8-K: resignation of the chief development officer",
+   "date": "2026.10.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000024/prta-20261002.htm"
+  },
+  {
+   "name": "Prothena 10-Q for Q2 2026",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000022/prta-20260630.htm"
+  },
+  {
+   "name": "Prothena Q2 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000021/exhibit991q22026earningsre.htm"
+  },
+  {
+   "name": "Prothena 10-Q for Q1 2026",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000017/prta-20260331.htm"
+  },
+  {
+   "name": "Prothena Q1 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000016/exhibit991q12026earningsre.htm"
+  },
+  {
+   "name": "Prothena 10-K for 2025",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm"
+  },
+  {
+   "name": "Prothena Q4 2025 results release (8-K Exhibit 99.1)",
+   "date": "2026.02.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000003/exhibit991q42025earningsre.htm"
+  },
+  {
+   "name": "Prothena 8-K: $100M share repurchase plan",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000009/prta-20260227.htm"
+  },
+  {
+   "name": "Prothena 2026 proxy statement (DEF 14A)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000012/prta-20260327.htm"
+  },
+  {
+   "name": "Prothena 8-K: results of the 2026 annual general meeting",
+   "date": "2026.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312526226968/d48146d8k.htm"
+  },
+  {
+   "name": "Prothena proxy statement for the extraordinary general meeting on the capital reduction (DEF 14A)",
+   "date": "2025.10.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000114036125037500/ny20053507x2_def14a.htm"
+  },
+  {
+   "name": "Prothena 8-K: result of the extraordinary general meeting",
+   "date": "2025.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905325000047/prta-20251119.htm"
+  },
+  {
+   "name": "Prothena Irish statutory directors' report and financial statements for 2025",
+   "date": "2026.03.12",
+   "url": "https://s201.q4cdn.com/351053094/files/doc_downloads/irish_statuatory_financial_statements/2026/Director-s-Report-and-Financial-Statements-for-Fiscal-Year-2025.pdf"
+  },
+  {
+   "name": "Prothena corporate presentation",
+   "date": "2026.11.05",
+   "url": "https://s201.q4cdn.com/351053094/files/doc_presentations/2026/Nov/05/Corporate-Presentation-11-05-2026.pdf"
+  },
+  {
+   "name": "Roche licence agreement, redacted (exhibit to the FY2013 10-K/A)",
+   "date": "2014.06.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905314000039/prta201310-kaex104rochelic.htm"
+  },
+  {
+   "name": "Amendment No. 2 to the Roche licence (exhibit to the Q3 2021 10-Q)",
+   "date": "2021.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905321000045/prta2021q3xex103prothenaxr.htm"
+  },
+  {
+   "name": "Share purchase agreement with Novo Nordisk, redacted (exhibit to the Q3 2021 10-Q)",
+   "date": "2021.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905321000045/prta2021q3xex104prothenaxn.htm"
+  },
+  {
+   "name": "Prothena 8-K: sale of the ATTR business to Novo Nordisk",
+   "date": "2021.07.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905321000027/prta-20210708.htm"
+  },
+  {
+   "name": "Global License Agreement with BMS for the tau programme, redacted (exhibit to the Q3 2023 10-Q)",
+   "date": "2023.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905323000033/prta2023q3ex102redactedcel.htm"
+  },
+  {
+   "name": "Amendment No. 1 to the BMS tau licence (exhibit to the 2025 10-K)",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta2025xex104bamendmentno.htm"
+  },
+  {
+   "name": "Prothena FY2024 10-K",
+   "date": "2025.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905325000009/prta-20241231.htm"
+  },
+  {
+   "name": "Prothena release: Roche to advance prasinezumab into Phase 3 (8-K Exhibit 99.1)",
+   "date": "2025.06.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312525141098/d13247dex991.htm"
+  },
+  {
+   "name": "Prothena release: Novo Nordisk to advance coramitug into Phase 3 (8-K Exhibit 99.1)",
+   "date": "2025.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312525174061/d42243dex991.htm"
+  },
+  {
+   "name": "Prothena release: birtamimab Phase 3 result (8-K Exhibit 99.1)",
+   "date": "2025.05.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312525125881/d891971dex991.htm"
+  },
+  {
+   "name": "Prothena release: PRX012 Phase 1 results (8-K Exhibit 99.1)",
+   "date": "2025.08.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000119312525189765/d38911dex991.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Prothena",
+   "date": "2026.12.21",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json"
+  },
+  {
+   "name": "SEC list of filings for Prothena",
+   "date": "2026.12.21",
+   "url": "https://data.sec.gov/submissions/CIK0001559053.json"
+  },
+  {
+   "name": "Roche Pharma Day 2025 slides",
+   "date": "2025.09.22",
+   "url": "https://assets.roche.com/f/176343/x/059c686d27/20250922_pharma-day-2025_vf_online.pdf"
+  },
+  {
+   "name": "Roche Q3 2026 sales slides",
+   "date": "2026.10.22",
+   "url": "https://www.roche.com/irp261022.pdf"
+  },
+  {
+   "name": "Novo Nordisk Capital Markets Day 2026 slides, cardiovascular and liver session",
+   "date": "2026.09.21",
+   "url": "https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/capital-markets-day/2026/CVD-liver-presentation.pdf"
+  },
+  {
+   "name": "BMS Q3 2026 results slides (8-K exhibit)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07174310 (PARAISO, prasinezumab)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07174310"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07207811 (CLEOPATTRA, coramitug)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07207811"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06268886 (TargetTau-1, moponetug)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06268886"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06699680 (PRX019 Phase 1)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06699680"
+  },
+  {
+   "name": "Schedule 13G/A of FMR LLC (13.8%)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000031506626002104/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13G/A of the largest individual holder (12.47% at 30 Sep 2026)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000026/primary_doc.xml"
+  },
+  {
+   "name": "Form 3 of a trustee of trusts connected with the largest individual holder (ten-percent owner, no shares held directly)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000201142026000008/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13G/A of Rubric Capital Management (5,000,000 shares)",
+   "date": "2026.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000110465926062524/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13G/A of BlackRock (6.9%)",
+   "date": "2026.07.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000201238326002784/primary_doc.xml"
+  },
+  {
+   "name": "StockAnalysis: analyst forecasts and price targets for PRTA (secondary)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/prta/forecast/"
+  },
+  {
+   "name": "Nasdaq short-interest table for PRTA (secondary)",
+   "date": "2026.11.30",
+   "url": "https://api.nasdaq.com/api/quote/PRTA/short-interest?assetClass=stocks"
+  }
+ ],
+ "researchNotes": "Researched on request on 21 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; markets, rivals and analysts) compiled that day from SEC filings and their XBRL data, the redacted Roche, Novo Nordisk and Bristol Myers Squibb agreements filed as exhibits, company releases (read as SEC exhibits or syndicated copies, because the company's investor site refused automated reading), the company's presentation of 5 Nov 2026 and its Irish statutory accounts for 2025, ClinicalTrials.gov (read through the registry's public interface; the links are to the same records), PubMed abstracts, the partners' own slides, rivals' filings and releases, FDA labels, and secondary pages marked as such. Not readable: AstraZeneca's site refused the fetch tool (its trial appendix was read as a PDF by another route), two trade-press pages on PRX019 were seen only as search summaries, and no 2026 broker note was opened. I opened three more primary pages, Eisai's release of 7 Jan 2023 (Leqembi at $26,500 a year) and Lilly's of 2 Jul 2024 (Kisunla at $32,000 for twelve months) for prices and the PubMed abstracts of three trials of GLP-1 drugs in Parkinson's disease, and re-read the three redacted agreements, the Q3 2026 10-Q, the FY2024 and FY2025 10-Ks, the holders' ownership forms and the PubMed abstracts in the researcher's downloads. The base rates of the two Phase 3 lines are taken from the tracker's own records for PTC Therapeutics, Acadia and Intellia. People are named by role only. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): prasinezumab $57.9M; coramitug $33.7M; moponetug $20.7M; drugs $112M; plus cash $271.4M and no debt = equity $384M; $7.34 per diluted share (-5.6% against $7.77). After costs $1.44 (-81.4%; present value of the spending $308M, no raise); stress test $6.07 (-21.9%; drugs $45.8M, with moponetug dropped); stress test after costs $0.17 (-97.8%). With every approval certain $17.83. The price equals the model value at $2,043M of prasinezumab peak sales, 1.51 times my estimate; the value after costs equals the price only at about $11,575M, 8.6 times my estimate. No level of spending brings the value after costs up to the price, because the value before costs is already below it. Differences from the first-pass row (late November 2026). Coramitug: no royalty, $300M of milestones counted, odds 30%, peak sales $1,300M, launch 2031, worth $33.7M (first pass: an assumed 10% royalty on $3,000M, odds 50%, $150M of milestones, launch 2030, worth $420M) because the 2021 agreement is an outright sale for milestones with no royalty, the Phase 2 missed one of its two co-primary endpoints, and eplontersen showed in July 2026 that adding a second drug to a stabilizer may not improve outcomes. Moponetug: peak $1,500M, royalty 9%, odds 8%, $150M of milestones, launch 2033.5, worth $20.7M (first pass: $4,000M, an assumed 10%, 15%, $100M, launch 2031, worth $134M) because there are no efficacy data, tau antibodies have failed, and a 2031 launch leaves no time for a Phase 3. Prasinezumab: a new line worth $57.9M at $1,350M of peak sales, a royalty of 7% and odds of 20% (the first pass left it out; it is the largest line here). Shares 52.29M diluted (first pass 53M); cash $271.4M (first pass $271M); price $7.77 (first pass $8.78). The first pass charged no overhead; the spending block here charges $70M a year to 2033. Result: $7.34 a share before costs (first pass $15.57). The first-pass inputs put through the engine today give $15.58, so the difference lies in the inputs, not the method. The main judgment calls. Shares: 51,349,796 at 29 Oct 2026, the latest count found, plus 944,047 restricted units = 52.29M; the 10.9M options (average exercise price $20.98) would add at most about 0.02M shares at $7.77 and are left out, and there are no warrants. Cash: $271.4M as reported at 30 Sep 2026, with nothing received since; the company guides about $259M at the end of 2026, and the use is in the spending block. Coramitug: the filings conflict on what remains. To 31 Dec 2025 the company wrote of \"development and commercial sales milestones\" of up to $1.13B; since the $50M paid in March 2026 it writes of \"sales milestone payments\" of up to $1.08B on \"commercial sales milestones\"; yet the 2021 agreement's first table still has three unpaid \"Development and Commercialization\" events. I trust the 10-Q for the total and for the statement that nothing is left on development, and read the three events as first commercial sales. I count $300M of the $1,080M ($150M on first sales, $150M on the first of four sales thresholds), with low confidence: the model value is $7.02 at $150M, $7.98 at $600M and $9.01 at the full $1,080M. A known limit of the model for this line: Prothena has no royalty on coramitug, but the build rejects a margin of 0%, so the line shows a 1% placeholder and $222M of milestones where $300M is counted. The value is that of a milestone-only line (0% with $300M gives the same $7.34 a share), but a what-if on peak sales moves it slightly through the placeholder although no royalty exists. Prasinezumab: a royalty of 7%, built from about 8.5% on the lowest redacted tiers, half a point for onward payments shared with Roche and a step-down of about a quarter once the composition patent has gone ($7.46 at a flat 8%, $8.29 at 15%, $7.10 at 5%, and $7.17 if the royalty were halved from 2037); $190M of the $620M of milestones ($7.95 at $615M); peak sales $1,350M against Roche's unadjusted figure of more than CHF 3bn ($8.85 at $3,800M); odds 20% after two missed Phase 2 trials, above the 0% to 5% of the missed-trial rule only because a new Phase 3 is running ($6.51 at 5%, $6.78 at 10%, $7.61 at 25%, $7.89 at 30%). Coramitug's odds are 30% after a Phase 2 that met one of two co-primary endpoints, a blood marker, and after eplontersen showed no added effect in patients already on a stabilizer ($7.12 at 20%, $7.45 at 35%, $7.77 at 50%), and its $1,300M of peak sales matters only for which thresholds are reached. Moponetug: peak sales $1,500M ($7.67 at $3,000M, $7.17 at $750M), a royalty of 9% ($7.56 at 15%) and odds of 8% with no efficacy data ($7.14 at 4%, $7.69 at 15%); the line is 18% of the drug value and the stress test drops it. Dates: both Phase 3 drugs are modelled to launch at the start of 2031 (results in 2029, filing in 2030) with exclusivity to 2043, and moponetug in mid-2033 with exclusivity to mid-2045; a 2030 launch of prasinezumab would give $7.47, a 2032 launch $7.22, a mid-2030 launch of coramitug $7.38, a mid-2034 launch of moponetug $7.30 and a 2035 launch $7.28. Two features of the engine pull in opposite directions (my arithmetic): it pays milestones later than I expect them, which understates prasinezumab by about $0.13 a share and coramitug by about $0.03 to $0.07, and it goes on crediting royalties on eroding sales for six years after exclusivity, when both licences end the royalty with its term, which overstates the two royalty lines by about $0.14 a share together. With every redacted term at its generous end (15% royalties and all $2,257.5M of milestones) the model value would be $10.97, above the price, and the value after costs $5.07, below it; with spending counted in cash only as well, the value after costs would be $7.18, still below the price. Programmes with no line: PRX019 (an antibody to an undisclosed target; its Phase 1 in 50 healthy adults is finished; BMS's licence ends on 28 Jan 2027 and Prothena has not said what it will do with it), PRX012 (stopped in August 2025 after brain swelling in 38% to 42% of patients at the two higher doses) and its preclinical transferrin-receptor version, PRX123 (a vaccine cleared for trials in January 2024 and never dosed), the preclinical CYTOPE technology with its TDP-43 programme, and birtamimab (failed Phase 3 in May 2025). None has both human efficacy data and a disclosed plan, so none gets a line; their cost is in the spending block. The company says research collaborations on CYTOPE will run over the next 12 to 24 months and names no partner or terms. Spending: $70M a year ($42M general and administrative, $28M research; about $25.6M of the total is stock compensation) to 2033, two years after the modelled launches; present value $308M. That is more than the cash, which is why the value after costs is $1.44. It is the tracker's rule applied to today's run rate, which the company's own guidance for the 2026 net loss suggests is not too high (it implies a fourth quarter costlier than the third; see the spending block), and it is the input most open to challenge: at $45M (cash costs only) the value after costs is $3.55, at $35M $4.39, if the charge stops at the start of 2030 $3.84, and with cash costs only to 2030 $5.09. No raise is needed: the cash covers the cash costs to about late 2032 with no income at all. Cash returned to shareholders: what the company has done is one buyback. The board proposed a capital reduction in August 2025, shareholders approved it on 19 Nov 2025, and the Irish High Court confirmed a reduction of $459.7M on 29 Jan 2026, which on my arithmetic left about $531M of distributable reserves at the start of 2026 (about $504M after the buyback; the parent values its subsidiary by the group's market value, so a further write-off of the order of $100M is possible at the end of 2026). A $100M repurchase plan followed on 27 Feb 2026: 2,745,380 shares were bought for about $26.6M (average $9.69) from March to July 2026, none in August to October, and $73.4M was unused at 30 Sep 2026. The plan expires on 31 Dec 2026, and no extension, tender offer or dividend had been announced by 21 Dec 2026. The company says only that it has the potential to return capital \"via a share repurchase program or other permissible means\" and that it does not expect to pay dividends. The practical limit is where the cash sits, not the reserves: $237.5M of the $271.4M is held by the US operations and treated as permanently reinvested, and cash outside the US was about $33.9M at 30 Sep 2026 (my arithmetic), less than half the unused authorization. The model assumes no further return of cash and counts all the cash at face value. Tax and where the cash is: the engine taxes all profit at 21%. For Prothena that is cautious on income: milestones and royalties from Novo Nordisk, BMS and Roche outside the US would be earned by the Irish subsidiary, taxed at 12.5% and sheltered by $1.4B of Irish trading losses that do not expire; only the US part of Roche's payments goes to a US subsidiary, whose federal losses are small ($14.1M). At 12.5% the model value would be $7.57 and with no tax $7.91 (my runs of the engine with the rate changed; the tracker's figures stay at 21%). It is generous on the cash: the engine counts $271.4M in full, but most of it is in the US, the company says bringing it to Ireland would incur withholding tax (rate not stated), and Irish dividend withholding tax of 25% applies to distributions unless a holder is exempt (US residents generally can be). The company gives no assurance that it will not be a passive foreign investment company for US holders in 2026. Why the price is where it is. The shares closed at $7.77 on 18 Dec 2026, a cent above the 52-week closing low ($7.76 on 15 Dec 2026) and 32% below the closing high ($11.51 on 28 Apr 2026, the day after the Fast Track news for coramitug). The fall through 2026 was gradual. What is known: results days were down days (about 6% on 7 May and on 5 Nov 2026, from a secondary page); the buyback stopped after July; on 28 Oct 2026 BMS handed back PRX019, which removed a $55M milestone the company had flagged as possible in 2026 and $617.5M of headline milestones; short interest was 7.24M shares at 30 Nov 2026, 14.1% of the shares outstanding; and no cash milestone is in sight before about 2030. On the other side the largest individual holder bought 1.86M shares for about $15.8M between May and December 2026, the latest at $7.84 on 16 Dec 2026. What is not known: no article explains the December low; the one sell rating carries an $8 target, but its reasoning was not available; and of the two one-day moves of 12% or more since mid-2025, the rise on 6 Aug 2025 is explained (Novo Nordisk said it would take coramitug into Phase 3) and the rise on 24 Sep 2025 is not (the nearest dated event is Roche's Pharma Day two days earlier). On this model the price is a little above cash plus my value for the drugs, with no overhead charged at all: either the market gives the drugs better odds or terms than I do, or it expects the cash to be returned or the company to be sold before the cash is spent. Where sources conflict. (a) The Novo Nordisk remainder, above. (b) US ATTR-CM patients: Novo Nordisk gives 16,709 prevalent cases with 81% treated; BridgeBio more than 50,000 diagnosed; Alnylam about 200,000 prevalent with about 80% untreated; Pfizer's US tafamidis sales fit the larger figures. (c) Roche royalty wording: the FY2013 10-K had the US royalty starting at \"single-digit\" rates and the ex-US royalty at \"high single-digit\"; current filings say \"high single-digit\" for both, and I follow the current 10-Q. (d) Roche's peak-sales figure is in Swiss francs (above CHF 3bn, unadjusted); the $3.5B the company quotes is its own conversion and rounding. (e) The coramitug Phase 2 enrolled 105 on the registry and dosed 104 in the paper; the paper reports better echocardiographic measures, while an independent review says the secondary endpoints did not change. (f) TargetTau-1's entry score is 20 to 28 on the registry and 22 to 30 on the company's slide; I follow the registry. (g) AstraZeneca's appendix says its Phase 2 of cliramitug with eplontersen was discontinued; the registry still shows it active. (h) Eplontersen's trial had 1,432 patients per Ionis and 1,438 on the registry. (i) The patient foundation's page gives a US cost of Parkinson's disease of $82.2B; the company's slide still shows $52B. Not found: the amount and trigger of each Roche and Novo Nordisk milestone, the royalty tiers and step-downs, and Roche's royalty term (all redacted; the SEC's confidential-treatment orders that were read for the 2013 exhibit run to 7 Mar 2022, and no unredacted copy is on file); the split of Novo Nordisk's $1,080M and its sales thresholds; net prices of the ATTR-CM drugs; a reconciled count of treated US ATTR-CM patients; counts of early-stage Parkinson's patients and any price for a drug that slows the disease; cost guidance for 2027 or a multi-year runway; the share count and any buyback after 29 Oct 2026, and any decision on the authorization that expires on 31 Dec 2026; cash by legal entity today; options by exercise-price band; headcount after 31 Dec 2025 (67 then, with 17 more cuts planned for 2026); whether the University of California licence is still in force, how its 1% and the Boehringer Ingelheim payments are shared with Roche, and what the supply agreement could take; the current stake of the largest individual holder; a readout date for Eisai's Phase 2 of etalanetug; whether PARAISO or CLEOPATTRA has an interim analysis; the Phase 3 dose of prasinezumab; multiple-dose data for moponetug; the reasoning behind the analysts' targets; and what Prothena will do with PRX019. Second check, 21 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and the balance sheet and one on odds, trials, costs and reads, and a reviewer in Fable decided between their proposals. Six inputs changed: the prasinezumab royalty 8% to 7% (clause 9.13(b) of the licence has Prothena pay a blanked share of amounts due under a supply agreement and a university licence, and a step-down is likely once the composition patent has gone; the commercial checker); its odds of approval 25% to 20% and of a positive PARAISO 32% to 28% (both randomized Phase 2 trials missed and the Phase 3 tests a subgroup; the odds checker); coramitug's odds of approval 35% to 30% and of a positive CLEOPATTRA 40% to 35% (one of two co-primary endpoints met, on a blood marker, and eplontersen showed no effect in patients already on a stabilizer; the odds checker); and the Phase 3 base rate 60% to 50% on both lines, the figure of the tracker's nearest records. Model value $7.87 to $7.34, from 1.3% above the price to 5.6% below it; after costs $1.98 to $1.44; stress test $6.33 to $6.07; both $0.44 to $0.17; every approval certain $18.43 to $17.83. Read and grades kept. Not taken: a change to the tracker's build so that it accepts a margin of 0% on a line that earns milestones only, which would remove the coramitug placeholder (the build and the page's what-if tools were not tested with 0%, so the 1% stays, offset in the milestones entered and explained in three fields); a later launch for moponetug, kept as a sensitivity ($7.30 for mid-2034); a catalyst for Eisai's etalanetug, for which no date is guided. Confirmed without change: spending of $70M a year (the odds checker rebuilt $69.7M from the last four reported quarters) and no raise (the cash schedule ends about $34M to $46M above zero at the start of 2033). Also corrected in the text: the sentence that every Phase 2 trial of a drug meant to slow Parkinson's disease had missed, which was false (two small trials of GLP-1 drugs met their primary endpoints, and the larger Phase 3 of one then found no effect); the description of the 2026 meta-analysis; the restructuring cash in the guidance note; a caveat on the largest holder's estimated stake; the test for leaving the options out of the share count; and the timing of the engine's milestone payments and its royalty tail after exclusivity, restated at the new odds. Limits: the royalty and the milestones counted rest on readings of redacted terms (at the generous end of each the model value is $10.97, and $5.07 after costs); the coramitug line carries a 1% placeholder that is not a royalty; and the spending charged to 2033 is the tracker's rule, not company guidance ($3.84 after costs if the charge stops at the start of 2030). Checked again at the primary source on 21 Dec 2026, all held: the Q3 2026 10-Q (cash and cash equivalents $271,368K; 51,349,796 shares at 29 Oct 2026; 944,047 unvested stock units and 10,907,212 options at an average of $20.98; 2,745,380 shares bought in the nine months for about $26.6M at an average of $9.69, none in August or September, with $73,398K of the authorization unused; $237.5M held by the US operations; the Novo Nordisk agreement described as a sale for milestones with no royalty; the Roche royalty wording), the Roche licence exhibit (clause 9.13(b)), the largest holder's Schedule 13G (6,404,846 shares, 12.47%), and the PubMed abstracts of PADOVA (586 patients; hazard ratio 0.84, 0.69 to 1.01, p=0.066; 61.1 against 49.7 weeks), of the coramitug Phase 2 (NT-proBNP -48%, p=0.0017) and of the three GLP-1 trials (156 patients, p=0.007; 62 patients, p=0.0318; 194 patients, p=0.47, with an expression of concern published on 27 Jun 2026). Seven sensitivities were rerun on the engine and matched ($7.89, $6.51, $7.77, $7.14, $8.85, $7.67 and $5.59). The PADOVA abstract carries an erratum dated 4 Jul 2026 that was not read. Not re-checked: the redacted tables of the three agreements; the partners' slides and peak-sales statements; the registry entries; rivals' data and dates; drug prices and patient counts; the Irish statutory accounts and the tax figures; analysts' figures; share prices and short interest.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $7.77 the market value is $399M and cash is $271.4M, so the market pays about $128M for the drugs. The model values them at $112M (prasinezumab $57.9M, coramitug $33.7M, moponetug $20.7M), which gives $384M of equity and $7.34 per diluted share, -5.6% against the price. That is before the overhead and research that the drug lines do not carry: $70M a year ($45M in cash) at a company whose three programmes are run and paid for by partners. Charged to 2033 it has a present value of $308M, more than the cash, and the value after costs is $1.44. The screen picked the company as priced near its cash, but it trades at 1.47 times cash: cash is 68% of the market value ($5.19 per diluted share), and the rest is somewhat more than the royalties and milestones are worth on my readings of redacted terms and of two Phase 3 trials that follow missed or mixed Phase 2 results. The shares are at the bottom of their 52-week range (closing low $7.76 on 15 Dec 2026, high $11.51 on 28 Apr 2026) after BMS returned PRX019 in October and the buyback stopped in July. The price holds up on the model only if the overhead is cut or the cash returned well before 2033 and the terms or the odds are also better than I assume: at the generous end of every redacted term the model value is $10.97, but $5.07 after costs.",
+  "marketFears": [
+   "Nothing pays before about 2030: no development or approval milestone is left on coramitug or moponetug, and Roche paid nothing for starting Phase 3",
+   "Prasinezumab's Phase 3 rests on a subgroup of a trial that missed, and three rival programmes aimed at alpha-synuclein or LRRK2 (cinpanemab, minzasolmin, BIIB122) each missed their primary endpoints in Phase 2",
+   "Coramitug carries no royalty, its sales thresholds are undisclosed, eplontersen showed no effect when added to a stabilizer, and the rival depleter reads out first",
+   "About $45M a year of cash ($70M with stock compensation) is spent to wait; general and administrative cost ($10.6M in Q3 2026) exceeds research ($8.4M)",
+   "The buyback stopped in July 2026 with $73.4M unused and the authorization expires on 31 Dec 2026; $237.5M of the cash sits in the US operations",
+   "BMS handed back PRX019 after Phase 1 in October 2026, and tau antibodies have a record of failure ahead of the moponetug readout in 2027",
+   "Short interest of 7.24M shares at 30 Nov 2026, 14.1% of the shares outstanding"
+  ],
+  "closesGap": [
+   {
+    "event": "Buyback authorization expires: an extension, a new plan or nothing (fixed date)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "2026 results: year-end cash, 2027 cost guidance and any decision on returning cash (estimated date)",
+    "date": "2027-02-18"
+   },
+   {
+    "event": "Annual general meeting after the 2026 protest votes against two directors (estimated date)",
+    "date": "2027-05-13"
+   },
+   {
+    "event": "Coramitug cardiac imaging study reaches primary completion (registry)",
+    "date": "2027-05-30"
+   },
+   {
+    "event": "TargetTau-1 Phase 2 readout for moponetug (guided for the first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Phase 3 result of the rival depleter cliramitug (AstraZeneca: data after 2027)",
+    "date": "2028-06-30"
+   },
+   {
+    "event": "CLEOPATTRA and PARAISO Phase 3 results (primary completion June 2029)",
+    "date": "2029-09-30"
+   }
+  ],
+  "trapRisks": [
+   "The cash is spent on overhead before any drug pays: at $70M a year to 2033 the value after costs is $1.44; at half that spending it is $4.39, and with only cash costs counted ($45M) $3.55",
+   "Both Phase 3 trials fail in 2029: the model value falls to $5.59 (cash and the moponetug line), or $5.19 if moponetug has failed too, and by then about three years of cash costs have been paid; with the charge stopped at the start of 2030 the value after costs in that case is $2.09",
+   "One Phase 3 fails: without prasinezumab the model value is $6.23; without coramitug $6.69",
+   "The redacted terms are worse than assumed: a 5% royalty on prasinezumab gives $7.10; only $150M of coramitug milestones gives $7.02",
+   "The cash is not returned: $237.5M is held in the US operations as permanently reinvested, bringing it to Ireland would incur withholding tax, and the company has committed to nothing beyond the $100M authorization that expires on 31 Dec 2026",
+   "A partner walks away: Roche, BMS and Novo Nordisk can each stop at will, as BMS did with PRX019 in October 2026, and Prothena has no right to take coramitug back",
+   "Stress test: with the odds cut by a third, the royalties and milestones by a quarter and moponetug dropped, the value is $6.07 (-21.9%), and $0.17 after costs"
+  ],
+  "financing": "No financing is needed on this schedule. Cash was $271.4M at 30 Sep 2026 with no debt, and the company guides about $259M of cash and restricted cash at the end of 2026. Cash costs run at about $45M to $50M a year (third-quarter operating costs before restructuring were $19.0M, of which $6.4M was stock compensation); interest income is about $9M a year. At $45M a year the cash alone lasts about six years, to about late 2032, before any milestone, royalty or interest. The last underwritten offering was in December 2022 at $56.50 a share; nothing has been sold under the at-the-market prospectus of February 2024 (953,589 shares had been sold for $56.3M under the earlier one), and the shelf was converted to an ordinary $200M shelf in February 2026 with no new prospectus supplement. The company bought back 2,745,380 shares for about $26.6M in March to July 2026 under a $100M authorization that expires on 31 Dec 2026; no extension had been announced by 21 Dec 2026. The model assumes no raise and no further buyback.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays about $128M above cash. The model values the drugs at $112M (prasinezumab $57.9M, coramitug $33.7M, moponetug $20.7M), so equity is $384M and the model value is $7.34 per diluted share against a price of $7.77, a gap of -5.6%: the price is above the model value before any cost is charged. After $70M a year of overhead and research to 2033 (present value $308M, no raise) the value is $1.44 (-81.4%). The stress test gives $6.07 (-21.9%), and $0.17 after costs. With every approval certain the model gives $17.83. The price equals the model value at $2,043M of prasinezumab peak sales, 1.51 times my estimate, and the value after costs only at about $11,575M, 8.6 times my estimate. So the price already holds the cash and somewhat more than my value for the royalties and milestones, and none of the cost of waiting for them. Lower spending does not close the gap alone: at $10M a year the value after costs is $6.50, and with cash costs only and the charge stopped at the start of 2030 it is $5.09. Nor do better terms alone: at the generous end of every redacted term the model value is $10.97 before costs and $5.07 after. Better odds would lift the value before costs above the price ($7.89 with prasinezumab at 30%), but two missed Phase 2 trials do not support them. The company has given no cost guidance beyond 2026 and no commitment to return cash beyond an authorization that expires on 31 Dec 2026."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Royalty (7% assumed; the tiers are redacted) and up to $620M of milestones on Roche's prasinezumab, Phase 3 in early Parkinson's disease",
+  "reason": "Prothena's assets mostly belong to its partners. On prasinezumab it keeps a royalty that I put at 7% and the filings describe as high single digits to the teens, with the term and step-downs redacted and the main patent expiring in 2032 before any extension. Coramitug it sold outright: it keeps one-time milestones and no royalty. On moponetug it keeps a royalty I put at 9%. None of the three has controlled proof: both randomized prasinezumab trials missed their primary endpoints, coramitug met one of two co-primary endpoints, on a blood marker, and moponetug has no efficacy data. Graded Short-lived because the anchor is a partner's drug in which Prothena's share is small; on the evidence alone it would be Unproven, and when in doubt the lower grade stands. The model puts all three at $112M against $271.4M of cash. A positive PARAISO in 2029 would make the royalty a real asset with exclusivity to about 2043 on my assumption, but would not change who owns the drug.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "PARAISO misses, as both Phase 2 trials did",
+   "The redacted royalty steps down when the composition patent expires (2032 before extension) or ends before 2043",
+   "CLEOPATTRA fails or the sales thresholds for the coramitug milestones are not reached",
+   "A partner ends its programme at will, as BMS did with PRX019",
+   "Overhead consumes the cash before any royalty arrives"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by the odds checker and the reviewer: the anchor is a royalty on a partner's drug in which Prothena's share is small, both randomized trials of that drug missed, and the rate, the step-downs and the term are redacted. The royalty entered fell from 8% to 7%. Exclusivity through 2043 is 12 years of US biologic exclusivity from a launch modelled for 2031, an assumption; the composition patent expires in 2032 before any extension, and the model value would be $7.17 if the royalty were halved from 2037."
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 70,
+  "annualBasis": "The company gives no cost guidance beyond 2026, so this is built from the third quarter of 2026, the first quarter after the restructuring was largely done. General and administrative expense was $10.6M, about $42M a year, of which $4.6M was stock compensation ($18.5M a year); it was 20% lower than a year earlier. Research and development was $8.4M. None of it belongs to a modelled line, because Roche, Novo Nordisk and Bristol Myers Squibb pay for all three. Of the $8.4M, $1.1M was the wind-down of PRX012 and $0.4M the finished Phase 1 of PRX019, both ending; the rest, \"Other R&D\" of $6.9M (preclinical and discovery work such as PRX012-TfR and the CYTOPE technology, close-out costs and small costs on partnered programmes), has risen each quarter of 2026 ($5.1M, $5.4M, $6.9M). I take research at $7M a quarter, $28M a year, of which about $7M is stock compensation ($1.8M in the quarter). Total 42 + 28 = $70M a year, of which about $25.6M is stock compensation (the company guides about $26M for 2026); the cash part is about $45M a year. Stock compensation should fall as older awards vest (unrecognized cost was $35.4M at 30 Sep 2026, over about 2.2 to 2.8 years), and research could rise if a preclinical programme moves forward without a partner; I hold the total flat. For comparison the unadjusted third-quarter rate is $76M a year ($19.0M a quarter before restructuring), about $50M of it in cash. The company's own guidance points higher still: it guides a net loss of $25M to $30M for 2026, and the loss for the first nine months was $2.4M, so the fourth quarter would lose $22.6M to $27.6M. With no revenue and interest income of about $2.3M a quarter, that implies fourth-quarter operating costs of about $25M to $30M against $19.4M in the third quarter (my arithmetic). The company has not explained the step-up; if the guidance is current, $70M a year is not a generous figure, and I keep it. There is no development of modelled lines, no selling cost and no launch loss: Prothena sells nothing. Interest income (about $9M a year at the 2026 rate) is not counted, as in the other records. Sensitivity, value after costs: $1.44 at $70M; $3.55 with stock compensation left out ($45M); $4.39 at half ($35M); $0.94 at the unadjusted $76M; $6.50 at $10M a year, a level a company that only collected royalties might reach.",
+  "untilYear": 2033,
+  "untilBasis": "The lead lines, prasinezumab and coramitug, are both modelled to launch at the start of 2031, and the tracker charges corporate cost to two years after a first launch: 2033. Would the company cover its costs then on the model's own income? Only in part. If prasinezumab is approved, the royalty on the modelled sales is about $36M in 2033 (7% of $508M), about $59M in 2034 and about $80M in 2035, so royalties pass the cash cost in 2034 and the full cost in 2035, and the milestones (Roche's on filing and first sales, Novo Nordisk's on first sales) would arrive from about 2030 to 2032. Weighted by the odds, the income is far smaller. If both Phase 3 trials fail in 2029 the company would have little reason to go on spending at this rate, so a charge of $70M a year to 2033 overstates what a failed company would spend; if they succeed, the cost after 2033 is not charged, which is generous. The value after costs is $3.84 if the charge stops at the start of 2030, just after the Phase 3 results, $2.95 if it stops at 2031 and $0.24 if it runs to 2035.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash schedule from 30 Sep 2026 to the start of 2033 (6.25 years), my estimates: start with $271.4M (reported). Out: the spending without stock compensation, about $45M a year: about $260M at the end of 2026 (the company guides about $259M, restricted cash included), $215M at the end of 2027, $170M at the end of 2028, $125M at the end of 2029, $80M at the end of 2030, $35M at the end of 2031 and about -$10M at the end of 2032. The modelled lines need no development money from Prothena. In: what the model credits before 2033, weighted by the odds and before tax: half of prasinezumab's milestones at launch (20% x $95M = about $19M) and its 2031 and 2032 royalties (20% x about $17M = about $3M), and half of coramitug's entered milestones at launch (30% x $111M = about $33M) with under $1M from its placeholder: about $56M in all, or about $44M after the engine's 21% tax. The weighted schedule therefore ends about $34M to $46M above zero at the start of 2033, so no raise is charged. That schedule is an average of outcomes that will not happen as an average. If neither Phase 3 drug is approved there is no income and the cash would run out at this rate about October 2032; interest income, about $9M a year in 2026 and falling with the balance, is not counted and would more than cover that gap, and in that case the company would have cut its costs after the 2029 results. If either drug is approved the milestones arrive from about 2030. Not in the schedule: any further buyback (the company had $73.4M of unused authorization to 31 Dec 2026), which would shorten the runway dollar for dollar; restricted cash of $0.9M; and the $3.2M paid in July 2026 to settle vested stock units in cash, a practice that would add to cash costs if repeated.",
+  "_checkNote": "The yearly $70M to 2033 was kept: the odds checker rebuilt $69.7M from the last four reported quarters, of which about $26M is stock compensation, so about $44M to $45M is cash. No raise: the cash schedule from the $271.4M reported at 30 Sep 2026 ends about $34M to $46M above zero at the start of 2033 on the model's own weighted income, and the cash alone lasts to about late 2032 with no income at all. The company's guidance for the 2026 net loss implies a fourth quarter costlier than the third, so the figure is not generous. It is the tracker's rule applied to today's run rate, not company guidance: the value after costs is $3.84 if the charge stops at the start of 2030 and $3.55 with cash costs only."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "prasinezumab-early-parkinsons",
+  "drug": "prasinezumab",
+  "indication": "Early-stage Parkinson's disease on stable levodopa: slowing of motor progression",
+  "evidence": "Two randomized, placebo-controlled Phase 2 trials, both of which missed their primary endpoints. PADOVA (586 patients): hazard ratio for confirmed motor progression 0.84 (0.69 to 1.01), p=0.066; in the prespecified levodopa-treated subgroup (75% of patients) 0.79 (0.63 to 0.99), nominal p=0.043; motor score at week 104 nominal p=0.012. PASADENA (316 patients): p=0.38 on the primary endpoint, with a favourable motor sub-score (p=0.09). The rest is exploratory imaging and comparisons of open-label extensions with outside cohorts. Graded Early signal rather than Contested because the trials that missed were Phase 2, not pivotal: the case rests on a mixed Phase 2 and a mechanism not yet validated in the disease.",
+  "vsStandard": "No approved drug slows Parkinson's disease; the comparator is placebo on top of levodopa, which treats symptoms. In PADOVA the median time to confirmed motor progression was 61.1 weeks on the drug against 49.7 weeks on placebo, a difference of 11.4 weeks (my arithmetic) that was not statistically significant.",
+  "mechanism": "Removing or blocking aggregated alpha-synuclein is not validated in the disease: Biogen's antibody cinpanemab and UCB's oral minzasolmin failed in Phase 2, and no measure shows that prasinezumab reduces the protein in the brain.",
+  "path": "PARAISO, a 900-patient Phase 3 in levodopa-treated early-stage patients, started in November 2025 and has registry primary completion on 30 Jun 2029; Roche places the first filing in 2029 or later. Whether one trial is enough, the Phase 3 dose and any interim analysis are not disclosed. A launch at the start of 2031 is my estimate.",
+  "risk": "The Phase 3 tests a subgroup result from a trial that missed, so the effect may shrink: on my arithmetic the trial has about 86% power if the true effect is as large as the subgroup's and 28% if it is half as large. Roche can end the licence at will, and Prothena's share is a redacted royalty.",
+  "provesIt": {
+   "event": "PARAISO primary result: time to confirmed motor progression against placebo (registry primary completion 30 Jun 2029; results later in 2029, my estimate)",
+   "date": "2029-06-30"
+  },
+  "_checkNote": "Kept at Early signal by the odds checker and the reviewer: both randomized Phase 2 trials missed their primary endpoints and the case rests on a prespecified subgroup with nominal p-values; the misses were in Phase 2, not in a pivotal trial, so the grade is not Contested. The odds of approval fell from 25% to 20% and of a positive PARAISO from 32% to 28%. The PADOVA figures were read again in the PubMed abstract on 21 Dec 2026 and held."
+ }
+}

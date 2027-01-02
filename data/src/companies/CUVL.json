@@ -1,0 +1,908 @@
+{
+ "ticker": "CUVL",
+ "name": "Clinuvel Pharmaceuticals Limited",
+ "exchange": "Nasdaq (ADS, 1 ADS = 1 ordinary share) and ASX",
+ "hq": "Melbourne, Australia",
+ "website": "https://www.clinuvel.com/",
+ "status": "independent",
+ "statusNote": "No bid, strategic review or activist found: an SEC full-text search shows no Schedule 13D or 13G naming the company, and its 2026 announcement list shows no approach. The only corporate process is the company's own re-domiciliation. Announced on 4 Dec 2026: under an Australian scheme of arrangement a new British Virgin Islands holding company, Clinuvel Pharmaceuticals Group Ltd, takes over all the shares. Holders get 1 new share for every 10 held (about 5.05M shares in all, so a $3.39 ADS becomes about $33.90 a share, my arithmetic). The new shares list on Nasdaq alone under CUVL; the ASX and Frankfurt lines end and the ADS programme is closed (cancellation fee $0.05 per ADS). Conditions: at least 75% of votes cast and a majority by number of the holders voting, court approval, foreign-investment approval, the tax office's confirmation of roll-over relief (can be waived), an independent expert's opinion that the scheme is in holders' best interests (can be waived), an effective Form F-4 and Nasdaq approval. The company may end the deed for any reason before the scheme takes effect; the end date for the scheme is 12 months after the deed unless the parties agree another. Timetable: first court hearing 22 Feb 2027, booklet 23 Feb, meeting 2 Apr, second hearing 6 Apr, effective date and last ASX day 7 Apr, Nasdaq-only trading from 21 Apr 2027. A special dividend of A$0.50 a share, fully franked (A$25.2M, about $16.3M or $0.32 a share at the 18 Dec 2026 rate), is conditional on the scheme taking effect; the deed leaves it at the board's \"sole discretion\" and it is not a condition of the scheme. Later dividends are \"expected to be unfranked\". Holders with addresses outside 14 named countries, and parcels worth less than A$500 unless the holder opts in, are sold for cash by a sale agent. After the move holders' rights \"will be governed by BVI law\", the holding company's constitution and Nasdaq rules. Neither the scheme booklet nor the Form F-4 had been filed by 21 Dec 2026, and no cost for the scheme is given. Pay votes: holders voted against the remuneration report at four annual meetings in a row, 39.7% in 2023, about 52% in 2024, 63.0% in 2025 and 67.46% on 6 Nov 2026 (13,294,903 votes, 26.3% of all shares, my arithmetic), a \"second strike\" under Australian law. The motion that would have made the non-executive directors stand for re-election then failed, 77.34% to 22.66%, as it had in 2024. One non-executive director was re-elected with 29.80% against. The meeting results were lodged with the ASX and do not appear on a Form 6-K. The managing director has led the company since 2005, holds 3,425,222 shares (6.78%), was paid $2,927,397 in the year to June 2026 (12.6% of net income, my arithmetic) and has a contract to 30 Jun 2029. No director or executive bought shares on market in the year to 30 Jun 2026, and the 2026 announcement list shows no notice of a director's purchase since. Holders above 5%: JPMorgan 3,475,170 shares (6.88%; mostly lending inventory: 2,530,503 held under securities-lending agreements and 844,173 on loan as agent); the managing director; Vanguard 2,597,173 (5.15%, index funds); Ender 1 LLC 2,590,824 (5.13%); State Street 2,539,333 (5.03%) from 17 Dec 2026, by its notice dated 21 Dec. State Street had first gone above 5% on 1 Dec 2026 (2,542,511 shares, 5.04%) and fallen below on 2 Dec; its notices list index funds, custody holdings and shares lent or held as collateral, so the moves look like inventory and not a decision to invest (my reading). More than 66% of the shares are held outside Australia and about 6.9% are in ADS form. The registered office is in Melbourne. Under the reorganisation announced on 23 Jul 2026 the corporate headquarters and key functions move to the United States \"effective 1 January 2027\", with a staff cut (104 employees at 30 Jun 2026, 87 at the date of the 20-F). US tax status: the 20-F says the company does \"not believe\" it is a passive foreign investment company \"for the current year end\" and does not \"presently expect\" to become one, gives no \"assurance\", and says its status \"will depend in large part on the market price\" of the shares. This record takes no tax view; the wording and the figures that bear on it are in researchNotes.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Clinuvel sells one drug, SCENESSE (afamelanotide), an implant that lets adults with the rare light-intolerance disease erythropoietic protoporphyria spend more time in daylight. It is profitable and debt-free with about $168.1M of cash, but two oral rivals have FDA decisions due in 2027 and its Phase 3 trial in vitiligo missed on 16 Dec 2026.",
+ "whyOnList": "Added on request on 21 Dec 2026, one of four companies priced near or below their cash that were picked from a screen of US-listed drug developers that day; the tracker held only a first-pass row for it (25 Nov 2026), a quick model with no costs charged, which this record replaces. At $3.39 the market value is $171.2M against $168.1M of cash and term deposits (the 30 Jun 2026 balance at 18 Dec 2026 exchange rates) and no debt. The market therefore pays about $3.1M for the only approved drug for erythropoietic protoporphyria, which sold $64.3M and earned $27.9M from operations in the year to June 2026, and for everything else the company is working on.",
+ "therapeuticAreas": [
+  "Rare disease",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 3.39,
+  "priceDate": "2026-12-18",
+  "marketCapUSDm": 171.2,
+  "sharesBasicM": 50.49,
+  "sharesDilutedM": 51.24,
+  "sharesNote": "50,487,126 ordinary shares on issue after 59,228 performance rights converted on 30 Sep 2026 (ASX Appendix 2A; the forms of 15 Oct and 25 Nov 2026 show the same count). The 20-F cover figure of 50,427,898 is the 30 Jun 2026 count. One ADS is one ordinary share, so no ratio adjustment is needed; about 6.9% of the shares are held as ADSs, which fits the thin trading in the Nasdaq line (about 10,000 to 90,000 shares a day). Diluted 51,242,654 = 50,487,126 + 755,528 performance rights (nil exercise price, counted in full; 6,000 of them expire on 31 Dec 2026). No options, warrants, convertibles, shelf or at-the-market programme exist; no capital has been raised since 2016; no shares were bought back in the year to June 2026. Market value: 50,487,126 x $3.39 = $171.2M. Under the proposed scheme every 10 shares become 1 share of the new holding company (about 5.05M shares); vested rights are exercised or settled and unvested rights cancelled, possibly replaced.",
+  "cashUSDm": 168.1,
+  "cashDate": "2026-06-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings; the company says it has been debt-free for about 20 years (20-F). Lease liabilities of $1.3M ($264,759 current and $1,074,147 non-current) are not counted as debt. Total liabilities were $15.4M at 30 Jun 2026, mostly accruals ($7.2M) and income tax payable ($4.6M). Not deducted from cash: the final dividend of A$0.05 a share paid in September 2026 (about A$2.5M, $1.7M) and the proposed special dividend (about $16.3M), which would be cash paid to holders.",
+  "quarterlyOpexUSDm": 6.4,
+  "runwayGuidance": "Not a runway story: the company has been profitable for ten years. The 20-F (30 Oct 2026) says cash, term deposits and SCENESSE sales are \"sufficient to fund at least four years\" of current operating and capital spending. The company has said it will spend an average of A$55M a year, in two versions: A$220M for the four years to June 2030, excluding capital spending and communications, branding and marketing (meeting slides, 6 Nov 2026); or A$275M for the five years to June 2030, excluding communications, branding and marketing (release of 1 Dec 2026). The year to June 2026 cost A$45.1M on that basis, so the five-year version leaves about A$57.5M a year to June 2030 (my arithmetic). The annual report of 27 Aug 2026 had put the five-year average at \"no more than\" A$55M. A further A$30M is set aside for licensing or buying assets. No revenue or profit forecast is given; the 16 Dec 2026 slides list \"Maintain profitability\" as an aim. quarterlyOpexUSDm is the year to June 2026's operating expenses of $25.4M divided by four and excludes cost of revenue ($11.0M in the year).",
+  "ltmRevenueUSDm": 64.3,
+  "consensusPriceTargetUSD": 4.25,
+  "analystRatingSummary": "Secondary sources only (two aggregators read on 21 Dec 2026); no US broker covers the Nasdaq line. Three Australian brokers set targets after the vitiligo result of 16 Dec 2026: Morgans Sell A$4.60 (from A$7), Bell Potter Speculative Hold A$6.50 and Ord Minnett Buy A$8.60 (from A$19.20). Their average is A$6.567, which is $4.25 at the 18 Dec 2026 rate of $0.6466 and is the figure shown. Older targets still listed (Jefferies Buy A$21.60, MA Financial Buy A$14.43 of 30 Aug 2026, Canaccord Hold A$9.52) predate the result; with them one aggregator shows an average of A$10.33 and another A$11.71. One broker's forecast as quoted by an aggregator has earnings per share falling from 67.8 Australian cents in the year to June 2026 to 61.8 cents and then 44.8 cents. The company's own list of research houses shows report dates of August 2025.",
+  "cashNote": "As reported: cash and equivalents $13,914,953 plus bank term deposits $160,096,315 = $174,011,268 at 30 Jun 2026 (20-F, U.S. GAAP), which is A$252,055,390 in the Australian accounts (cash A$21,391,609 plus deposits A$230,663,781). The 20-F translated the balance at A$1 = $0.691195. The price in this record is a US dollar price of 18 Dec 2026, when the central bank's rate was A$1 = $0.6466, 5.9% lower than on 30 Jun 2026 ($0.6869), so the part of the cash not held in US dollars is restated. The currency-risk note in the Australian accounts lists the balances held in a currency other than the functional currency of the entity that holds them: US dollars 75,947,327 (deposits 72,499,999 and cash 3,447,328), euros 6,634,549, sterling 4,732,645, Swiss francs 654,086 and Singapore dollars 644,445. Everything not on that list is treated here as Australian dollars. At 30 June rates those equal A$131,887,148 (US dollars at the 20-F rate, the others at the central bank's rates), so the Australian dollar part is A$252,055,390 - A$131,887,148 = A$120,168,242. At 18 Dec 2026 rates (A$1 = $0.6466; EUR 1 = $1.0730, GBP 1 = $1.2791, CHF 1 = $1.1542, SGD 1 = $0.7687, cross rates from the same central bank table): US dollar part $75,947,327 unchanged; Australian dollar part A$120,168,242 x 0.6466 = $77,700,786 (it was $83,059,688 at the 20-F's 30 June rate); euros $7,118,983; sterling $6,053,666; francs $754,966; Singapore dollars $495,362. Total $168,071,090, shown as $168.1M: $5.9M (3.4%) below the reported figure, about $0.12 a share. The record uses the restated figure because the change is a revaluation of balances the company still holds, not cash spent, and a buyer paying dollars today gets the balances at today's rates. Three cautions. First, the list may be incomplete: a balance that a subsidiary holds in its own functional currency would not be on it, and any US dollars of that kind are marked down here by 5.9% as if they were Australian dollars. The accounts give no such figure. The same note's receivables convert to about A$21.7M of the A$23.5M on the balance sheet (my arithmetic at 30 June rates), and the product is sold by the US and Irish subsidiaries, so the list seems to take in most of the trading subsidiaries' balances. The bounds are $163.0M if every balance is treated as Australian dollars (model value $5.38) and $174.0M as reported ($5.59). Second, the note's columns are garbled in the PDF text and the amounts are read as units of each currency, which the round deposit figures support. Third, the split is as at 30 June. Not counted, by the tracker's convention of using the last balance sheet: cash generated since June. The chair said on 6 Nov 2026 that the company held \"more than A$260 million in cash, with no debt\" after paying the September dividend; if the US dollar balances were unchanged that is about $172.9M or more at the 18 Dec rate (my estimate), about $4.8M above the figure used. Cash is $3.28 per diluted share and 98% of the market value. The deposits earn interest ($7.1M in the year to June 2026; the company cites an average of 6.23%), sit with banks the filings do not name and are mostly not covered by deposit insurance. Money here is in US dollars ($) unless marked A$."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The company has no stakes in other companies, no royalty interests and no priority review voucher (20-F). Tax losses are small ($2.4M of foreign losses, fully reserved); it is a full taxpayer at about 29%. Not counted: the owned office in Egham, UK (inside property and equipment of $5.0M); receivables of $16.2M and inventory of $4.8M, the working capital of a going business; the Australian franking credits that the proposed special dividend is designed to pass to holders; and interest on the deposits ($7.1M in the year to June 2026). Programmes with no line are not counted either: NEURACTHEL Instant (filed in three EU states; no price, volume or launch plan disclosed), variegate porphyria, the VLRX-L liquid depot, the ZEROKIN device and the planned injectables plant in Singapore (researchNotes).",
+ "thesis": {
+  "bull": [
+   "The price is about the cash: $171.2M of market value against $168.1M of cash and term deposits and no debt, so a drug that earned $27.9M from operations in the year to June 2026 comes almost free.",
+   "SCENESSE is the only approved drug for erythropoietic protoporphyria anywhere, with ten years of sales, more than 22,000 implants given, patient retention above 90% over five years in Europe (company slide; no US figure is given) and cover from more than 100 US insurers. Neither tablet rival is approved in any country.",
+   "Europe, 56% of sales, grew 13% by volume in the year to June 2026 after the label allowed six implants a year in place of four, and the only rival with a stated European plan files in the second half of 2027.",
+   "Tablets may widen the market as well as split it: a rival counts about 14,000 diagnosed patients in the US, of whom SCENESSE reaches perhaps 100 to 190 (my estimate), and one tablet works by a different mechanism, so it might be used alongside the implant (my inference; no data exist).",
+   "The company has been profitable for ten years and has raised no capital since 2016, and in September 2026 a trade buyer paid up to $435M upfront and in near-term milestones for an unapproved oral rival in the same disease."
+  ],
+  "bear": [
+   "Regulatory exclusivity has ended in both markets (European Union December 2024, United States October 2026) and two once-daily tablets studied from age 12 have FDA decisions due by the end of February 2027 and by mid-2027. SCENESSE is for adults only and needs a clinic visit every two months.",
+   "US sales fell 9.9% in the year to June 2026, and 18.7% in the half to December 2025, on the rivals' free trial and access supplies alone, before either has a price or a sales force in the field. Two treatment centres make up 26% of revenue.",
+   "The one large growth project failed: on 16 Dec 2026 the Phase 3 vitiligo trial missed its primary endpoint (16.88% against 13.95%, p=0.6586) and the first key secondary endpoint as the release names it (48.05% against 40.70%, p=0.3295). The 20-F had said that with both missed the company would \"most likely discontinue\" the programme; the model's line for it is now a net cost of $4.5M.",
+   "The board keeps the cash. It plans to spend an average of A$55M a year to June 2030 (A$220M to A$230M over the four years) plus A$30M for acquisitions, against A$252M of cash; it has told holders that buy-backs show a company has \"run out of viable ideas\", has lost four pay votes in a row and is moving the company to the British Virgin Islands.",
+   "After the company's own running costs the model leaves $3.81 a share, of which $3.28 is the cash. A faster loss of sales in both markets takes that to $2.95, and the stress test after costs is $3.22; both are below the price."
+  ],
+  "keyDebate": "Is this a cash box attached to a drug that is about to shrink, run by a board that will spend the cash on a generic hormone product, a contract plant and acquisitions? Or is it the incumbent in a market that two tablets are about to widen, at a price that pays nothing for it? On the model the drugs are worth $2.20 a share before the company's running costs and $0.53 after them. The answer turns on how fast US sales go after the two FDA decisions in 2027, on when a tablet reaches Europe (the model assumes mid-2029) and on whether any of the cash is returned."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By the end of 2026 (the rival's guidance)",
+   "certainty": "guided",
+   "event": "Disc Medicine resubmits its US application for bitopertin, the second oral rival in EPP, after the positive APOLLO Phase 3 trial",
+   "assetId": "scenesse-epp-us",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 15,
+   "winLooksLike": "For Clinuvel a win is a delay: no resubmission by the date, which would push the FDA decision past the middle of 2027. The 15% is my estimate of that. Disc repeated the plan on 16 Dec 2026 and had not announced the filing by 21 Dec 2026. Its slides say the resubmission will be followed by \"communication of PDUFA action date\"; that date, once given, replaces the \"by mid-2027\" used in this record.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Mid-January 2027 (guided)",
+   "certainty": "guided",
+   "event": "Board decision on the vitiligo programme after an independent expert review of the failed CUV105 trial. The 20-F had tied the decision to full analyses of the trial expected in April 2027",
+   "assetId": "scenesse-vitiligo",
+   "type": "Corporate",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "\"Win\" here means only that the board continues the programme and funds a further registration study (the planned CUV107, about 300 patients). 40% is my estimate of that, and it is the step the line's 2% chance of approval depends on. It is not a judgment that continuing is good for holders. On my arithmetic continuing is the worse outcome for value: with the study funded the line is worth -$8.8M (odds 5%, cost $17M), $0.08 a share less than today's -$4.5M; with the programme stopped it is worth -$1.7M (only the $2M to finish CUV105), $0.06 a share more. The page's own figures for a hit and a miss on this event show the opposite signs, because the engine raises the odds on a hit but charges the same $8M in both outcomes. The 20-F said that if neither endpoint was met the company would \"most likely discontinue\" the programme, and the release now names two endpoints that missed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm"
+  },
+  {
+   "date": "2027-02-22",
+   "windowEnd": "2027-02-23",
+   "dateLabel": "22 and 23 Feb 2027 (company timetable)",
+   "certainty": "guided",
+   "event": "First court hearing on the re-domiciliation scheme (22 Feb), then the scheme booklet with the independent expert's report, alongside the Form F-4 (23 Feb)",
+   "assetId": "",
+   "type": "Corporate",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The court orders the meeting and the booklet arrives on time. It should give the cost of the scheme, the expert's opinion, the rights holders will have under British Virgin Islands law, the US tax discussion including passive foreign investment company status, and the board's intention on the A$0.50 dividend. 85% is my estimate that the dates hold.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex99-1.htm"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "End of February 2027 (guided)",
+   "certainty": "guided",
+   "event": "Half-year results to 31 Dec 2026: the first sales figures since June 2026, with the US and Europe split and the cash balance",
+   "assetId": "scenesse-epp-us",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "US sales in the half no lower than the year-earlier half ($12.7M for July to December 2025, itself 18.7% below July to December 2024), Europe still growing, cash above A$260M and costs inside the A$55M plan. 40% is my estimate that US sales hold: both rivals' free-supply programmes ran through the half.",
+   "sourceUrl": "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-managing-director-address.pdf"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "By the end of February 2027 (the rival's guidance)",
+   "certainty": "guided",
+   "event": "FDA decision on dersimelagon (LEO Pharma), a once-daily oral drug for EPP and X-linked protoporphyria under Priority Review",
+   "assetId": "scenesse-epp-us",
+   "type": "Competitor",
+   "importance": "high",
+   "posPct": 25,
+   "winLooksLike": "For Clinuvel a win is no approval by the date, or a label for adults only. 25% is my estimate that it is not approved on time: the file rests on one Phase 3 trial that met its endpoint and an earlier one that missed. Approval with a label from age 12 starts the US decline the model assumes; LEO is preparing a 2027 launch.",
+   "sourceUrl": "https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma/"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About the end of February 2027 (the company's \"around four months\" from 30 Oct 2026)",
+   "certainty": "estimated",
+   "event": "NEURACTHEL Instant (tetracosactide): validation of the European dossier and first formal feedback from the three member states",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "The dossier is validated and the first questions do not ask for clinical studies. 70% is my estimate of that. The company says the procedure \"is intended to take 300 days\" without clock stops, with a position at day 270, and it starts only after validation. With about four months for validation and at least one clock stop, a position comes in the fourth quarter of 2027 at the earliest (my estimate). The programme has no line in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049334/ex99-1.htm"
+  },
+  {
+   "date": "2027-04-02",
+   "windowEnd": "2027-04-07",
+   "dateLabel": "2 Apr 2027 (company timetable); second court hearing 6 Apr, effective 7 Apr",
+   "certainty": "guided",
+   "event": "Scheme meeting: holders vote on moving the company to a British Virgin Islands holding company with a sole Nasdaq listing and a 1-for-10 share exchange",
+   "assetId": "",
+   "type": "Corporate",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "At least 75% of votes cast and a majority of the holders voting approve, and the court approves on 6 Apr. 70% is my estimate: 67% of votes went against the board on pay in November 2026, but 77% backed it on the board spill, and the conditional A$0.50 dividend rewards a yes. Whether a yes is good for holders depends on the rights the booklet describes.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex99-1.htm"
+  },
+  {
+   "date": "2027-04-19",
+   "windowEnd": "2027-04-22",
+   "dateLabel": "19 Apr 2027 (dividend), 20 Apr (implementation), 21 Apr (Nasdaq-only trading), per the company timetable",
+   "certainty": "guided",
+   "event": "Special dividend of A$0.50 a share paid if the scheme is effective and the board declares it; the new shares start trading on Nasdaq and the ASX listing ends",
+   "assetId": "",
+   "type": "Corporate",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "The dividend is paid in full: A$25.2M, about $16.3M or $0.32 a share at the 18 Dec 2026 rate, the first sizeable return of cash. 65% is my estimate: the scheme must pass and the deed leaves the dividend at the board's discretion.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex2-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027 (the rival's guidance; it expects to give the exact action date after the resubmission)",
+   "certainty": "guided",
+   "event": "FDA decision on bitopertin (Disc Medicine), a once-daily oral drug that lowers the light-reactive molecule behind EPP",
+   "assetId": "scenesse-epp-us",
+   "type": "Competitor",
+   "importance": "high",
+   "posPct": 12,
+   "winLooksLike": "For Clinuvel a win is a second rejection or a delay. 12% is my estimate: the FDA agreed in 2026 that a positive APOLLO trial could support a traditional approval, and both main endpoints were met. A European application is planned for the second half of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Middle of 2027 (guided on 16 Dec 2026; the 20-F had expected the full analyses in April 2027)",
+   "certainty": "guided",
+   "event": "CUV105 final results in vitiligo, including the follow-up visits and the extension in which control patients received the implant",
+   "assetId": "scenesse-vitiligo",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 15,
+   "winLooksLike": "A clear group set out in advance (for example skin types V and VI, or patients given light therapy first) in which the implant beats light therapy alone, with the F-VASI75 figure the top-line release left out. 15% is my estimate that the final data change the picture. Subgroups found after a miss are hypotheses for a new study, not evidence for approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm"
+  },
+  {
+   "date": "2027-08-20",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "20 Aug 2027 (US patent) and 31 Aug 2027 (European and Canadian patents), from the 20-F patent table",
+   "certainty": "fixed",
+   "event": "Three afamelanotide patents expire: US 9,345,911 on 20 Aug 2027, and the use patents EP 2056855 (Europe) and CA 2,662,163 (Canada) on 31 Aug 2027",
+   "assetId": "",
+   "type": "Loss of exclusivity",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Nothing changes on the day. These patents guard against a copy of the implant, not against the tablets, and later use patents run to 28 Dec 2029 in Europe and 20 Jan 2033 in the US. A win is that no application for a generic afamelanotide has appeared by then; the company knew of none at the date of the 20-F. 90% is my estimate. Neither date is an input to the model, which starts the loss of sales with the tablets.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/form20-f.htm"
+  },
+  {
+   "date": "2027-08-26",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Late August 2027 (estimated from the 27 Aug 2026 date)",
+   "certainty": "estimated",
+   "event": "Results for the year to 30 Jun 2027: the first year with rivals' launches under way, cash after the special dividend, and the spending plan",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Sales near the $61M that today's volumes give at 18 Dec 2026 exchange rates (the model has $56.4M for calendar 2027), an operating profit, and cash higher than a year earlier after the special dividend. 40% is my estimate. The company's milestone list also puts an update on a US manufacturing facility in the second quarter of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/form20-f.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "scenesse-epp-us",
+   "drug": "afamelanotide",
+   "brand": "SCENESSE",
+   "codes": "NDA 210797; US billing code J7352",
+   "indication": "Erythropoietic protoporphyria (EPP) in adults, North America (United States and Canada): to increase pain-free light exposure in patients with a history of phototoxic reactions (the US label's wording)",
+   "modality": "peptide implant (controlled-release rod placed under the skin)",
+   "target": "Melanocortin-1 receptor (MC1R)",
+   "mechanism": "A synthetic analogue of alpha-melanocyte-stimulating hormone. It activates the melanocortin-1 receptor and raises eumelanin, the dark pigment of the skin, without sun exposure; the pigment shields the skin from the light that sets off the burning pain of EPP. One 16 mg implant, a rod about 1.7 cm long, dissolves under the skin and is replaced every two months.",
+   "stage": "Approved",
+   "stageDetail": "The FDA approved the new drug application (NDA 210797) in October 2019 and the first US patients were treated in April 2020. The current label (version 11, effective 11 May 2026) covers adults only: one 16 mg implant every 2 months, placed by a healthcare professional who has completed the company's training. In April 2026 the FDA told the company that the heart-rhythm study set as a condition of approval \"was no longer needed\"; no Risk Evaluation and Mitigation Strategy was ever required. Canada belongs to this line: the 20-F says North American revenue is booked by the US subsidiary. Canadian patients were supplied under special access from May 2023, Health Canada approved the drug for adults on 13 Jul 2026 and five Canadian centres are trained; no Canadian price or reimbursement decision was found. Clinuvel sells direct to trained specialty centres: 129 in the US at 30 Jun 2026. The annual report sets a target of 190 by 30 Jun 2027. It lists the target under EPP distribution, but it also says the US network was built \"with the future treatment of vitiligo patients in mind\" and that 190 centres are \"considered sufficient to support the initial commercial plans in vitiligo\". So after the vitiligo result of 16 Dec 2026 the target may be dropped, which would say nothing about EPP. More than 100 private insurers, Medicare, Medicaid and Veterans Affairs cover the drug, and the company reports prior-authorisation success above 95%. The US subsidiary's sales were $27.7M in the year to June 2026, down 9.9% from $30.8M ($27.6M the year before that); Canada's share is not given and is likely small (five centres). By half year (registration statement and 20-F): $12.7M in July to December 2025, 18.7% below the same half a year earlier ($15.6M), and $15.0M in January to June 2026, 0.8% below ($15.2M; the second halves are my arithmetic, the year less the first half). So the fall came in the second half of 2025, when the rivals' trials and access programmes were enrolling. The company puts it down to patients joining those trials and free access programmes and to centres ordering \"just in time\", and calls it the \"current competitive environment, rather than a structural change\". The number of patients on treatment is not disclosed.",
+   "designations": "US orphan drug exclusivity, seven years from the October 2019 approval, expired in October 2026 (20-F). No Risk Evaluation and Mitigation Strategy. The post-marketing heart-rhythm study was dropped by the FDA in April 2026.",
+   "rights": "Owned outright and sold by Clinuvel itself in the United States and Canada through trained specialty centres. The 20-F says \"No licenses have been granted to Clinuvel or to other third parties.\" No royalty or milestone is owed. One logistics distributor serves the US and Canada.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "Margin 70% is my estimate of what a dollar of SCENESSE sales earns before research, administration and tax; no partner or royalty takes a share. In the year to June 2026 cost of revenue was 17.1% of sales ($11.0M on $64.3M) and communications and marketing 9.0% ($5.8M), which leaves 73.9%; with sales and costs both restated at 18 Dec 2026 exchange rates (sales $61.4M, costs as in the spending block) they leave 73.7%. I use 70% because part of the cost of making and distributing the implant is fixed: cost of revenue stayed between $10.6M and $11.5M while sales rose from $52.5M to $64.3M over four years, so the margin falls as sales fall. The spending block still follows the tracker's rule and moves cost of revenue in step with sales; it also gives the value after costs if that cost is half fixed or wholly fixed. The same 70% is used on both SCENESSE lines. The true North American margin is higher and Europe's lower, because the US list price per implant is about two and a half to three times the German price after rebates; with 78% here and 62% in Europe the model value is $5.38 against $5.48. At 74% on both lines the model value is $5.61 and at 65% $5.31; the value after costs hardly moves ($3.79 and $3.82) once the cost estimate is redone on the same margin, because a higher margin here is a wider gap to the company's reported result there. Tax: the engine taxes profit at 21%, while Clinuvel pays about 29%, nearly all of it in Australia, where the product rights sit. At 30% the model value is $5.21 and the value after costs $3.55. Research, administration and the gap to the reported result are charged in the spending block, not in this margin.",
+   "peakSalesUSDm": 30.8,
+   "peakSalesBasis": "Not a forecast of growth: $30.8M is the highest year so far (the year to June 2025). The engine does not use the figure on this line. Because the exclusivity date (2026.8) is already past, it starts from current sales of $27.7M and applies its slower loss curve, the one it uses for peptides and other injected drugs. Modelled sales for the line: 2027 $22.0M, 2028 $17.1M, 2029 $13.3M, 2030 $10.5M, 2031 $8.3M, 2032 $5.5M and nothing after, so sales are 20% lower in the first year with tablets on the market and 52% lower by 2029. A change to the peak therefore does nothing here; the levers are current sales, the exclusivity date and the curve. This path is what I intend as the central case: a steady loss to two once-daily tablets, not a collapse and not a plateau (reasons in posRationale). One line cannot show the range, so here it is. Faster: on the engine's curve for small molecules, sales fall 59% in 2027 (to $11.3M) and to $5.7M in 2028; the line is worth $12.5M in place of $36.4M and the model value is $5.01 ($3.24 after costs, with the cost estimate redone on those sales). Slower: sales ease to $20M by 2029 and hold there until the US use patent ends in January 2033; the line is worth $72.3M and the model value is $6.18 ($4.58 after costs). No loss at all until 2033 gives $6.60. A steeper central path, put forward in the first check of this record, lies between my central case and the faster one: sales 25%, 50% and 65% lower in 2027 to 2029, 75%, 82% and 88% lower in 2030 to 2032 and nothing from 2033, worth $29.2M by hand with the engine's discounting, which is an adjusted model value of about $5.34 ($5.48 less $7.2M over 51.24M shares). Current sales are the year to June 2026 as reported in US dollars. By half: July to December 2025 $12.7M (down 18.7%) and January to June 2026 $15.0M (down 0.8%), so the latest half was level with the year before and I have not marked the starting figure down. No figure after June 2026 exists; a starting figure 10% lower ($24.9M) gives a model value of $5.40. Volume behind the sales, my estimate: at least about 560 implants a year. That count divides sales by a list or cash price of about $49,000 an implant; the net price after Medicaid and other rebates is not disclosed and is probably lower, which would mean more implants. It is roughly 100 to 190 patients at three to six implants a year, Canada's special-access patients included.",
+   "currentAnnualSalesUSDm": 27.7,
+   "launchYear": 2020.3,
+   "yearsToPeak": 5,
+   "loeYear": 2026.8,
+   "loeBasis": "2026.8: the seven-year US orphan exclusivity that followed the October 2019 approval expired in October 2026 (20-F). I use that date, and not the last US patent, because the date the model needs is the one from which sales start to be lost. Orphan exclusivity only ever blocked a second afamelanotide; it never blocked a different molecule, and the first tablet has an FDA decision due by the end of February 2027. US patents still run: the \"low plasma level\" patent US 9,345,911 to 20 Aug 2027 and the method-of-use patent for light-triggered skin disease US 8,334,265 to 20 Jan 2033. The Canadian use patent CA 2,662,163 runs to 31 Aug 2027. They protect against a copy of the implant, of which there is no sign (the company knows of no generic afamelanotide filing, and an implant supplied only through trained centres is hard to copy). They do not protect against the tablets. With the date in the past the engine erodes sales from today's level and credits nothing after 2032, close to the January 2033 patent end. Holding sales until 2033.05 instead is the slower case in peakSalesBasis.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so the odds are 100% and no base rate applies. The judgment on this line is how fast sales are lost, and that sits in the exclusivity date and the engine's curve, not in a probability. For a fall: (1) US sales already fell 9.9% in the year to June 2026, and 18.7% in the half to December 2025, on free trial and access supplies alone, so some patients have already left for a tablet that costs them nothing; (2) dersimelagon has Priority Review with a decision due by the end of February 2027, after a Phase 3 trial that met its primary endpoint (about 23 minutes more light a day before the first warning symptom, p=0.004), and its owner is preparing a 2027 launch; (3) bitopertin met both main endpoints in its Phase 3 trial (71% fewer phototoxic reactions) and expects a decision by mid-2027; (4) both are once-daily tablets studied from age 12, against an implant for adults placed in a clinic every two months; (5) the US list or cash price, about $47,000 to $53,000 an implant on secondary sources (the net price is not disclosed), is about two and a half to three times the German price, so each US patient lost costs more; (6) Canada, which is in this line, faces the same tablets: bitopertin's Phase 3 trial enrolled patients there. Against a collapse: (1) the fall came in one half, and January to June 2026 was only 0.8% below the year before; (2) the implant has ten years of safety follow-up, while dersimelagon's trial showed skin darkening, new moles and one melanoma in situ, and bitopertin's showed dizziness in 49% of patients; (3) dersimelagon's earlier Phase 3 trial missed, and its benefit is measured in minutes a day; (4) neither rival has a price or insurer cover yet; (5) bitopertin works on the cause of the disease and not on skin pigment, so it might be used with the implant (my inference; no data exist); (6) SCENESSE reaches a small part of the diagnosed US patients, so tablets may add patients as well as take them. Retention is not on this list: the company's figure, above 90% over five years, is for Europe, no US figure is given, and the annual report says North American treatment volumes moderated in the year. I put these together as the engine's slower curve from 2027: 20% down in the first year and about half gone by 2029. My rough odds are one in four that the faster case is nearer the truth and one in four the slower case.",
+   "keyTrial": "CUV039 (NCT01605136), the US pivotal trial: 93 adults, 48 on the implant and 45 on vehicle, three implants over 180 days. CUV029 (NCT00979745), the European pivotal trial: 74 adults, 38 and 36, five implants over 270 days. Both were vehicle-controlled and are long complete (US label; ClinicalTrials.gov). The 20-F says no further EPP studies are planned. CUV052 (NCT06388642, complete, 28 patients) measured drug levels in 14 adults and 14 adolescents to support a European filing for adolescents.",
+   "efficacy": "US label. CUV039: median total time in direct sunlight between 10 am and 6 pm on days without pain, over 180 days, was 64.1 hours on the implant against 40.5 hours on vehicle. CUV029: median total time between 10 am and 3 pm on pain-free days spent mostly in direct sunlight, over 270 days, was 6.0 hours against 0.75 hours. Use since launch: more than 22,000 implants given across trials, access programmes and sales, and retention above 90% over five years in Europe (company figures; no US retention figure is given). The rivals' Phase 3 results, for comparison: dersimelagon (INSPIRE, 165 patients, 16 weeks) raised average daily time in sunlight before the first warning symptom by 47.9 minutes against 24.7 on placebo; bitopertin (APOLLO, 183 patients, six months) added 12.2 hours a month of pain-free time in light against placebo and cut phototoxic reactions by 71%. The trials used different measures, so the figures cannot be ranked against each other.",
+   "safety": "US label, three vehicle-controlled trials, 244 adults (125 on the implant, 119 on vehicle) to month 6: implant-site reaction 21% against 10%, nausea 19% against 14%, mouth and throat pain 7% against 5%, cough 6% against 3%, fatigue 6% against 3%, skin darkening 4% against 0%, dizziness 4% against 3%, moles 4% against 2%. Warnings: serious allergic reactions including anaphylaxis have been reported since launch, and because the drug darkens skin a full-body skin check is advised twice a year.",
+   "evidenceGaps": "Patients on treatment, implants per patient and the US net price are not disclosed, so volume and price cannot be separated; the volume figures in this record are my estimates. No sales figure exists after 30 Jun 2026 because the company reports half-yearly. No head-to-head data against either tablet and no data on using a tablet with the implant. Not approved under 18 anywhere. Two treatment centres make up 26% of company revenue and their countries are not given. No US retention figure is given. Canada's share of the line's sales is not given, and no Canadian price or reimbursement decision was found.",
+   "nextCatalyst": "FDA decision on dersimelagon by the end of February 2027; half-year results at the end of February 2027, with US sales for July to December 2026; FDA decision on bitopertin by mid-2027. The company targets 190 US centres by 30 Jun 2027 (129 at 30 Jun 2026); the target was set for the vitiligo launch and may be dropped after the 16 Dec 2026 result, and I put the chance that it is both kept and met at about 20% (my estimate). US patent 9,345,911 expires on 20 Aug 2027 and the Canadian use patent on 31 Aug 2027.",
+   "competition": "SCENESSE has been the only approved EPP drug since 2014. Dersimelagon (LEO Pharma, bought from Tanabe Pharma in September 2026 for up to $435M upfront and in near-term milestones plus royalties up to the mid-teens): a once-daily oral MC1R agonist, the same target in a tablet; Priority Review with a decision by the end of February 2027; INSPIRE (NCT06144840) met its primary endpoint, an earlier Phase 3 trial (NCT04402489) missed; in INSPIRE skin darkening affected 19 of 82 patients against 4 of 83 on placebo and moles 17 against 1, with one melanoma in situ. LEO sells dermatology drugs in North America, where its revenue grew 38% at constant exchange rates in the first nine months of 2026. Bitopertin (Disc Medicine): a once-daily oral GlyT1 inhibitor that lowers protoporphyrin IX, the molecule that causes the light reaction; rejected in February 2026 on Phase 2 data, then APOLLO (NCT06910358, with patients in the US, Canada, Europe, the UK and Australia) met both main endpoints on 19 Oct 2026; resubmission planned by the end of 2026 and a decision expected by mid-2027; a free expanded access programme is enrolling \"in the US and other select countries\"; a US use patent is expected to run to 2042; Disc holds about $1.17B of cash (my arithmetic). PORT-77 (Portal Therapeutics, a BridgeBio subsidiary): oral, Phase 2/3 recruiting, primary completion March 2029. Both late-stage rivals were studied from age 12. No generic afamelanotide filing is known. Disc counts about 14,000 diagnosed US patients and calls US EPP a market of more than $2B; Clinuvel counts 5,000 to 10,000 patients worldwide and sizes all porphyria at just over $300M.",
+   "categoryName": "Erythropoietic protoporphyria",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "dersimelagon (LEO Pharma, FDA decision by the end of February 2027), bitopertin (Disc Medicine, FDA decision expected by mid-2027), PORT-77 (Portal Therapeutics, Phase 2/3)",
+   "risks": [
+    "Dersimelagon is approved by the end of February 2027 with a label from age 12 and takes US patients faster than the 20% first-year fall modelled",
+    "Bitopertin follows by mid-2027 with stronger light-tolerance data, seven years of orphan exclusivity and a patent to 2042",
+    "US insurers ask for a tablet first, or use the tablets' prices to press an implant list price of about $47,000 to $53,000",
+    "Free access programmes for the rivals keep running, as bitopertin's does now, so patients leave before either tablet has a price",
+    "Two treatment centres are 26% of company revenue; losing one moves sales by a tenth or more",
+    "One active-ingredient maker in China and one US contract manufacturer make every implant"
+   ],
+   "sources": [
+    {
+     "name": "Clinuvel Form 20-F for the year ended 30 Jun 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/form20-f.htm"
+    },
+    {
+     "name": "Clinuvel Form 20-F registration statement (20FR12B), with half-year accounts to 31 Dec 2025",
+     "date": "2026.06.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226028643/form20fr12b.htm"
+    },
+    {
+     "name": "FDA label for SCENESSE (openFDA, version 11)",
+     "date": "2026.05.11",
+     "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22scenesse%22&limit=1"
+    },
+    {
+     "name": "Clinuvel Annual Report 2026 with Appendix 4E (Australian accounts)",
+     "date": "2026.08.27",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/08/20260827-clinuvel-digital-appendix-4e-annual-report.pdf"
+    },
+    {
+     "name": "Clinuvel half-year report to 31 Dec 2025 (Appendix 4D)",
+     "date": "2026.02.26",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-appendix-4d-half-year-report.pdf"
+    },
+    {
+     "name": "Clinuvel release: SCENESSE approved for EPP in Canada",
+     "date": "2026.07.13",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/07/20260713-scenesse-approved-for-epp-in-canada.pdf"
+    },
+    {
+     "name": "Clinuvel release: FDA drops the SCENESSE post-marketing study requirement",
+     "date": "2026.04.27",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/04/20260427-fda-relaxes-scenesse-postmarketing-requirement.pdf"
+    },
+    {
+     "name": "LEO Pharma release: FDA accepts the dersimelagon application with Priority Review; purchase from Tanabe Pharma closed",
+     "date": "2026.09.18",
+     "url": "https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma/"
+    },
+    {
+     "name": "LEO Pharma nine-month 2026 report release",
+     "date": "2026.11.16",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15290140/leo-pharma-delivers-11percent-revenue-growth-at-cer-and-achieves-strategic-milestones?publisherId=12353927"
+    },
+    {
+     "name": "Tanabe Pharma release: INSPIRE Phase 3 results for dersimelagon",
+     "date": "2026.03.30",
+     "url": "https://www.tanabe-pharma.com/en/news/rel_260330/main/0/link/e_rel_260330.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov record NCT06144840 (INSPIRE, dersimelagon Phase 3) with posted results",
+     "date": "2026.12.10",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06144840"
+    },
+    {
+     "name": "ClinicalTrials.gov record NCT04402489 (earlier dersimelagon Phase 3) with posted results",
+     "date": "2025.03.21",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT04402489"
+    },
+    {
+     "name": "Disc Medicine release: APOLLO Phase 3 results for bitopertin (8-K Exhibit 99.1)",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/d156263dex991.htm"
+    },
+    {
+     "name": "Disc Medicine corporate presentation (8-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+    },
+    {
+     "name": "Disc Medicine Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526073602/iron-20251231.htm"
+    },
+    {
+     "name": "MODA medical policy for SCENESSE (payer document, last reviewed 5 May 2026)",
+     "date": "2026.05.05",
+     "url": "https://www.ohsu.edu/sites/default/files/2026-10/moda_mps_scenesse_05_26.pdf"
+    },
+    {
+     "name": "Billing-reference page for SCENESSE code J7352 (secondary)",
+     "date": "2026.12.07",
+     "url": "https://buyandbill.com/scenesse-j7352/"
+    },
+    {
+     "name": "Consumer price guide for SCENESSE (secondary)",
+     "date": "2026.12.21",
+     "url": "https://www.drugs.com/price-guide/scenesse"
+    }
+   ]
+  },
+  {
+   "id": "scenesse-epp-europe",
+   "drug": "afamelanotide",
+   "brand": "SCENESSE",
+   "codes": "EMA-authorised product SCENESSE (afamelanotide 16 mg implant); trials CUV029, CUV039, CUV052",
+   "indication": "Erythropoietic protoporphyria (EPP) in adults, outside North America: prevention of phototoxicity (European Union, Switzerland, Israel and named-patient supply elsewhere)",
+   "modality": "peptide implant (controlled-release rod placed under the skin)",
+   "target": "Melanocortin-1 receptor (MC1R)",
+   "mechanism": "The same implant as the North American line: a synthetic analogue of alpha-melanocyte-stimulating hormone that activates the melanocortin-1 receptor and raises eumelanin in the skin without sun exposure, shielding it from the light that sets off the pain of EPP. One 16 mg implant every two months.",
+   "stage": "Approved",
+   "stageDetail": "The European Commission authorised SCENESSE on 22 Dec 2014 under \"exceptional circumstances\" and renewed the authorisation on 19 Nov 2019. Clinuvel has sold it itself since June 2016 through an Irish subsidiary that holds the authorisation. The current product information is for adults: one implant every 2 months before and during increased sunlight, prescribed only by specialists in recognised porphyria centres and placed by clinicians the company has trained and accredited. In September 2025 the label was changed to allow treatment all year, up to six implants a year where the earlier wording recommended three and allowed four. Europe sold $36.0M in the year to June 2026, 56% of the company, up 21.0% in US dollars and 13.6% in Australian dollars, on volumes up 13%. In euros that is about EUR 30.9M against about EUR 27.5M, up about 12% (my arithmetic at average exchange rates). By half year in US dollars (registration statement and 20-F): $11.4M in July to December 2025, up 45.6%, and $24.7M in January to June 2026, up 12.3% (the second halves are my arithmetic), so growth was strongest in the first half after the label allowed treatment all year (my reading). Also in this line: Switzerland and Italy (special access), Israel (distributor), rest-of-world sales of $0.6M, and Colombia and Argentina (named-patient supply through distributors, first patients expected in the year to June 2027). Canada is not here: its sales are booked by the US subsidiary and sit in the North American line. The drug is approved but not sold in Australia, where reimbursement talks continue, and is not funded in England: NICE did not recommend it in July 2023. Special access programmes were 10% of company revenue.",
+   "designations": "EU orphan designation and ten-year market exclusivity ended in December 2024 (EMA; the 20-F says October 2024). Authorised under \"exceptional circumstances\", with a disease registry as a continuing obligation.",
+   "rights": "Owned outright and sold by Clinuvel itself in Europe; distributors buy and resell in Israel, Colombia and Argentina. No royalty or milestone is owed.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "Margin 70%, the same figure and reasoning as the North American line (see its econNote): 73.9% is left after cost of revenue and communications and marketing as reported, 73.7% with sales and costs both at 18 Dec 2026 exchange rates, and I use 70% because part of the cost of supply is fixed. Europe's true margin is below the company average because its price per implant is lower: EUR 17,291.95 in Germany after statutory rebates (my arithmetic from the Federal Joint Committee's 2021 cost range) against a US list or cash price of about $47,000 to $53,000. At 62% here and 78% in North America the model value is $5.38. Currency: Europe's sales are earned in euros and the company's costs are spread across US dollars, euros, Australian dollars, sterling and Singapore dollars in proportions the filings do not give, so a weaker euro lowers this line's dollar value without lowering costs in step.",
+   "peakSalesUSDm": 35,
+   "peakSalesBasis": "My estimate: $35M in 2028 against current sales of $33.7M. Current sales are the year to June 2026 at 18 Dec 2026 exchange rates. Europe's A$52.5M was about EUR 30.9M (first half A$17.3M at EUR 0.5619, second half A$35.2M at EUR 0.6023, the central bank's average rates), which is $33.2M at EUR 1 = $1.0730, plus $0.6M from the rest of the world. As reported in the 20-F the same sales were $36.6M, because the euro averaged about $1.166 in the year (my arithmetic from the central bank's daily series); the record uses the 18 Dec rate here as it does for the cash, which lowers the line's current sales by $2.9M. Growth to $35M is about 4%: a full year of the six-implant label (it changed in September 2025 and volumes rose 13% in the year) and first patients in Colombia and Argentina, with nothing for price, which the company says has not changed in Europe since 2016. I do not assume more. The treated population is small and well covered: Germany's Federal Joint Committee counted 540 to 1,090 eligible adults in statutory insurance, and EUR 30.9M is about 1,790 implants a year at the German price, or 300 to 600 patients at three to six implants each (my estimate). A higher yearly cost per patient also invites payer review (posRationale). Modelled sales: 2027 $34.4M, 2028 $35.0M, 2029 $31.5M, 2030 $24.8M, 2031 $19.3M, 2032 $15.1M, 2033 $11.9M, 2034 $9.5M, 2035 $4.2M, nothing after: small growth to 2028, about 10% off the peak in 2029 as the loss begins at mid-year, and then the engine's slower loss curve, which is the path I intend. Sensitivities: flat at $33.7M gives a model value of $5.43; $38M gives $5.59. Faster loss, from mid-2028 (sales $24.8M in 2029): the line is worth $67.7M in place of $80.6M and the model value is $5.22 ($3.52 after costs). Loss only from the expiry of the last use patent at the end of 2029: $86.7M and $5.60 ($3.94 after costs). Slower, from the end of 2031: $108.4M and $6.02 ($4.40 after costs). Both markets on the faster paths: model value $4.76 and $2.95 after costs. Both on the slower paths: $6.72 and $5.17.",
+   "currentAnnualSalesUSDm": 33.7,
+   "launchYear": 2016.5,
+   "yearsToPeak": 11.5,
+   "loeYear": 2029.5,
+   "loeBasis": "2029.5, my estimate of when European sales start to be lost. Disc plans its European application for bitopertin in the second half of 2027 (\"MAA submission expected in H2 2027\"). On a standard review that means approval around the end of 2028 and first launches in 2029, soonest in countries where a new drug can be sold from approval without waiting for a price agreement; Germany has worked that way, which is background knowledge and not a source read for this record. The patents do not stand in the way: the last European method-of-use patent, EP 2865422, runs to 28 Dec 2029 and the first, EP 2056855, to 31 Aug 2027, but a use patent on afamelanotide does not block a different molecule. Regulatory exclusivity is already over: the ten years that began with the December 2014 authorisation ended in December 2024 according to the EMA (October 2024 in the 20-F), and in the two years since no generic afamelanotide has been filed, to the company's knowledge. No European filing plan for dersimelagon was found; its owner is a Danish company and its Phase 3 trial had sites in nine European countries, so an earlier filing is possible. With the date at mid-year the engine holds 2029 sales about 10% below the peak and then applies its slower curve: 29% lower in 2030 and 45% lower in 2031. An earlier start (2028.5), the patent date (2029.99) and a later one (2031.99) are in peakSalesBasis.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so the odds are 100% and no base rate applies. The judgments are the small growth to 2028 and the year the loss begins. For the growth: volumes rose 13% in the year to June 2026 after the label allowed six implants a year, retention in Europe is above 90% over five years (company slide), more than 30 adolescents have already been treated under special access, and no rival is filed in Europe. Against it, and for an earlier loss: (1) payers. The German price was set when the label recommended three implants a year and allowed four; at six the yearly cost per patient rises from about EUR 52,000 to EUR 69,000 to about EUR 104,000 (my arithmetic), the German assessment found only a \"hint of a non-quantifiable additional benefit\", and England does not fund the drug at all. (2) The first European use patent expires on 31 Aug 2027. (3) A filing for adolescents has slipped: the 20-F says the second half of 2026, the annual report says 2027, and nothing has been filed, while both tablets were tested from age 12. (4) Disc plans its European application for bitopertin in the second half of 2027, and its free access programme is already enrolling \"in the US and other select countries\", which it does not name. Once a tablet is on sale in the US, European patients may also obtain it through named-patient schemes before it is approved in Europe (my expectation, not a reported fact). I weigh these as small growth to 2028 and loss from mid-2029 on the engine's slower curve. The use patent that runs to 28 Dec 2029 does not block a different molecule, so it does not set the date.",
+   "keyTrial": "CUV029 (NCT00979745), the European pivotal trial: 74 adults, 38 on the implant and 36 on vehicle, five implants over 270 days. CUV039 (NCT01605136): 93 adults, three implants over 180 days. The European product information also draws on a post-authorisation safety study in which five or up to six implants a year were given. CUV052 (NCT06388642, complete): drug levels in 14 adults and 14 adolescents, sent to the EMA in the year to June 2026 ahead of a new submission for adolescents.",
+   "efficacy": "CUV029 (as described in the US label): median total time between 10 am and 3 pm on pain-free days spent mostly in direct sunlight, over 270 days, was 6.0 hours on the implant against 0.75 hours on vehicle. CUV039: 64.1 hours against 40.5 hours of direct sunlight between 10 am and 6 pm on pain-free days over 180 days. Germany's Federal Joint Committee rated the benefit in 2021 as a \"hint of a non-quantifiable additional benefit\". Retention above 90% over five years in Europe (company slide).",
+   "safety": "As the North American line: implant-site reactions, nausea and skin darkening were the common effects in three vehicle-controlled trials of 244 adults (US label). The European product information says long-term safety data are \"limited\", does not recommend use in the elderly, and says safety and efficacy in children and adolescents have \"not yet been established\".",
+   "evidenceGaps": "No sales by country within the Irish subsidiary's total, no patient count and no price outside Germany and the price quoted to NICE (GBP 13,209 an implant, not launched in England). Whether payers have reviewed prices since the six-implant label is not disclosed. The company gives \"about 20\" European expert centres in the 20-F and more than 30 on a February 2026 slide. No European filing date for dersimelagon was found.",
+   "nextCatalyst": "Half-year results at the end of February 2027 (European sales for July to December 2026); Disc's European application for bitopertin in the second half of 2027; Clinuvel's EMA submission for adolescents during 2027; first European use patent expires 31 Aug 2027.",
+   "competition": "No other EPP drug is approved or filed in Europe. Bitopertin (Disc Medicine): European application planned for the second half of 2027, with a positive European orphan opinion. Dersimelagon (LEO Pharma, a Danish company): no European or Japanese filing plan found; its Phase 3 trial had sites in nine European countries. PORT-77: Phase 2/3, primary completion March 2029. No generic afamelanotide has been filed in Europe to the company's knowledge. Otherwise patients rely on avoiding light, protective clothing and sunscreen.",
+   "categoryName": "Erythropoietic protoporphyria",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "bitopertin (Disc Medicine, European application planned for the second half of 2027), dersimelagon (LEO Pharma, no European filing plan found), PORT-77 (Portal Therapeutics, Phase 2/3)",
+   "risks": [
+    "A tablet reaches European markets before mid-2029, or patients get one earlier through an access programme or named-patient supply",
+    "Payers review the price now that a patient can take six implants a year where the label recommended three",
+    "The first European use patent expires on 31 Aug 2027 and the last on 28 Dec 2029, with regulatory exclusivity already gone",
+    "The euro weakens further against the dollar: the 18 Dec 2026 rate already takes $2.9M off the year's European sales as reported",
+    "The adolescent filing slips again while both tablets carry data from age 12"
+   ],
+   "sources": [
+    {
+     "name": "Clinuvel Form 20-F for the year ended 30 Jun 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/form20-f.htm"
+    },
+    {
+     "name": "Clinuvel Form 20-F registration statement (20FR12B), with half-year accounts to 31 Dec 2025",
+     "date": "2026.06.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226028643/form20fr12b.htm"
+    },
+    {
+     "name": "EMA product information for SCENESSE",
+     "date": "2026.09.25",
+     "url": "https://www.ema.europa.eu/en/documents/product-information/scenesse-epar-product-information_en.pdf"
+    },
+    {
+     "name": "EMA overview page for SCENESSE",
+     "date": "2026.10.07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse"
+    },
+    {
+     "name": "Clinuvel Annual Report 2026 with Appendix 4E (Australian accounts)",
+     "date": "2026.08.27",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/08/20260827-clinuvel-digital-appendix-4e-annual-report.pdf"
+    },
+    {
+     "name": "Clinuvel half-year report to 31 Dec 2025 (Appendix 4D)",
+     "date": "2026.02.26",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-appendix-4d-half-year-report.pdf"
+    },
+    {
+     "name": "German Federal Joint Committee resolution on afamelanotide",
+     "date": "2021.07.01",
+     "url": "https://www.g-ba.de/downloads/39-261-4906/2021-07-01_AM-RL-XII_Afamelanotid_D-641_BAnz.pdf"
+    },
+    {
+     "name": "NICE guidance HST27: afamelanotide for EPP, recommendations",
+     "date": "2023.07.26",
+     "url": "https://www.nice.org.uk/guidance/hst27/chapter/1-Recommendations"
+    },
+    {
+     "name": "NICE guidance HST27: the technology and its price",
+     "date": "2023.07.26",
+     "url": "https://www.nice.org.uk/guidance/HST27/chapter/3-the-technology"
+    },
+    {
+     "name": "Clinuvel US roadshow slides",
+     "date": "2026.06.02",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/06/20260602-clinuvel-us-non-deal-roadshow-presentation.pdf"
+    },
+    {
+     "name": "Clinuvel clinical and financial update slides",
+     "date": "2026.02.02",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/02/20260202-clinical-and-financial-update.pdf"
+    },
+    {
+     "name": "Disc Medicine corporate presentation (8-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+    },
+    {
+     "name": "Disc Medicine Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526073602/iron-20251231.htm"
+    },
+    {
+     "name": "LEO Pharma release: FDA accepts the dersimelagon application with Priority Review; purchase from Tanabe Pharma closed",
+     "date": "2026.09.18",
+     "url": "https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma/"
+    },
+    {
+     "name": "Reserve Bank of Australia daily exchange rates (historical series)",
+     "date": "2026.12.21",
+     "url": "https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv"
+    }
+   ]
+  },
+  {
+   "id": "scenesse-vitiligo",
+   "drug": "afamelanotide with narrow-band UVB light therapy",
+   "brand": "SCENESSE (not approved in vitiligo)",
+   "codes": "CUV105 (NCT06109649); CUV107 (planned, not registered)",
+   "indication": "Non-segmental vitiligo in patients with darker skin (Fitzpatrick types III to VI), added to narrow-band UVB light therapy",
+   "modality": "peptide implant (controlled-release rod placed under the skin), given with narrow-band UVB light",
+   "target": "Melanocortin-1 receptor (MC1R)",
+   "mechanism": "The same implant as in EPP. In vitiligo patches of skin lose their pigment cells. Narrow-band UVB light is the standard way to bring pigment back, and the idea was that an MC1R agonist would speed and deepen the repigmentation that light starts. The Phase 3 trial did not show that.",
+   "stage": "Phase 3",
+   "stageDetail": "CUV105 (NCT06109649) missed its primary endpoint and its first key secondary endpoint on 16 Dec 2026. The company called it a \"non-registration\" Phase III: randomised, two arms, open label (its slides say the drug's skin darkening \"unblinds patients & physicians\" and call a \"placebo controlled study impossible\"), 210 patients aged 12 and over with skin types III to VI. The annual report gives 37 sites on three continents, with most patients enrolled in the US; the registry record lists 30 sites. Group A (106 patients) had up to seven implants, one every 21 days, with narrow-band UVB twice a week for 20 weeks; Group B (104) had the light alone. Primary endpoint, the share of patients with at least 50% improvement in the whole-body score (T-VASI50) at day 140: 16.88% against 13.95% (p=0.6586). At the later visits the control arm was level or ahead: 19.40% against 23.75% at day 224 and 21.67% against 22.37% at day 308. The release names the same measure on the face (F-VASI50) at day 140 as \"the first key secondary endpoint\": 48.05% against 40.70% (p=0.3295), also a miss. F-VASI75, which the 20-F and a July 2026 release had named as the key secondary endpoint, was not reported. Before the result the 20-F had said \"If neither endpoint is met, we will most likely discontinue\" the programme, with no final call until further analysis, and that the board's decision would depend on \"the full analyses of the CUV105 data\", expected in April 2027. The company has since ordered an \"independent expert review\" and expects to report the board's decision in \"mid-January 2027\", about three months before those analyses were due; \"Final results\" are expected \"in the middle of 2027\", and the extension, in which control patients receive the implant, continues. CUV107, the planned registration study (about 300 patients with skin types IV to VI, designed with EMA advice in April 2026), had slipped from the second half of 2026 to a first patient in February 2027 and is now inside the board decision. No filing has been made in any country.",
+   "designations": "None found.",
+   "rights": "Owned outright; no partner, royalty or milestone.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Margin 55% is my estimate for a product launched into dermatology clinics against light therapy alone, creams and tablets. It is below the 70% used in EPP because a vitiligo launch needs a selling and reimbursement effort the EPP business never had, and because the price the company's own figures imply (about $11,000 an implant) is under a quarter of the US EPP list price for the same implant. At 2% odds the margin hardly matters: 45% gives a model value of $5.47 and 65% gives $5.48, against $5.48.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate, US only, and only if a later registration study succeeds: $150M about four years after a 2031 launch. Patients: a peer-reviewed survey puts non-segmental vitiligo at 0.58% of US adults; on about 250M adults (the base implied by the survey's 1.9M cases at 0.76%) that is 1.45M people. The company's own funnel then applies: 25% with skin types IV to VI is about 362,000; 40% with the extent of disease needed is 145,000; 20% seeking treatment is 29,000. I assume 6% of those take the implant with light therapy at peak, against the company's 9% in the first two years, because the trial showed no added benefit and a successful rerun would still launch against creams and tablets: 1,740 patients. Use and price: 7.5 implants a course at $11,000 an implant, the price implied by the company's former claim ($490M to $570M from 47,448 implants; my arithmetic gives $10,300 to $12,000). 1,740 x 7.5 x $11,000 = $144M, rounded to $150M. The company's own figures were 5,931 patients and $490M to $570M by the end of the second year; they started from 1% prevalence where the survey supports 0.58% for the non-segmental form, and were made before the result. A caution on price: the same implant has a US list price of about $49,000 in EPP and the company keeps one price per jurisdiction, so a vitiligo price near $11,000 would undercut the EPP price; the company has not said how it would square the two. At these odds the peak matters little: $75M gives a model value of $5.46 and $300M gives $5.52, against $5.48.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 4,
+   "loeYear": 2034,
+   "loeBasis": "My assumption: 2034. The patents on the vitiligo use expire on 27 Mar 2029 (EP 2278992, EP 2957292, CA 2719707 and US 11,622,994) and 4 Mar 2031 (US 9,801,924), before or at a 2031 launch, so little or no patent life would remain. I allow three years of US protection for a new use backed by new clinical trials, from a 2031 approval. That is an assumption of mine, not a company statement, and the engine needs a date after the launch year. The short protected life is one reason the line is worth little even with success.",
+   "remainingDevCostUSDm": 8,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 2,
+   "posBaseRatePct": 60,
+   "posRationale": "Base 60%, the tracker's usual figure for a drug in Phase 3. It no longer applies: a trial that missed its primary endpoint leaves 0% to 5% under the tracker's rule, and I use 2%. The working: about 40% that the board funds a redesigned registration study, times about 6% that such a study succeeds, times about 85% for approval after success, is 2.0%. Why 40% for the board: it has said \"we will adapt our program\", but the 20-F said that if neither endpoint was met the company would \"most likely discontinue\" the programme, and on the release's own naming both the primary and the first key secondary endpoint missed. The 20-F also tied the decision to full analyses expected in April 2027, and the company now expects to report the decision in mid-January 2027, before those analyses were due. Why 6% and not the usual 60% for a new study: the miss was not narrow. The primary measure was 16.88% against 13.95% (p=0.6586) and light alone was ahead at day 224. The first key secondary endpoint, the same measure on the face at day 140, was 48.05% against 40.70% (p=0.3295). The photographic measures showed nothing. The one favourable trend, on the face at day 224 (52.24% against 37.50%, p=0.0600), comes from a later visit and not from the endpoint's own time point, and F-VASI75, the key secondary endpoint named in July 2026, was not reported at all. The trial was open label, which if anything favours the drug, and it still missed. The percentages imply about 77 and 86 patients analysed of the 106 and 104 randomised (my arithmetic), which would mean more drop-outs on the implant. The company's reading, that patients may need a month of light therapy first, is a new hypothesis and not a result. posNextCatalystPct of 40% is the chance that the board continues; it is not a chance of good news for holders (see the catalyst). Remaining cost $8M is my estimate in two parts: $2M to finish CUV105 (the extension and the final analysis, about half a year of the $4.1M the company spent on direct clinical costs in the year to June 2026), plus $6M, which is the $15M I estimate for the further registration study that any approval would need, times the 40% chance I give that the board continues. The $15M is scaled to 300 patients from about $10.5M of company-wide direct clinical cost in the three years CUV105 ran with 210 patients, most of it that trial on my reading. So the odds and the cost rest on the same event: the 2% counts on that study, and the study's expected cost is on the line. The engine spreads the $8M evenly to the 2031 launch ($2.0M a year, present value $6.7M) and does not weight it by the odds, so the line is worth -$4.5M: 2% of $109.8M is $2.2M, less $6.7M. The spending block takes the same $2.0M a year out of its gap, because the reported cost base already carries clinical work of that size, so the cost is charged once. If the study goes ahead and its whole $15M comes on top of the cost base, the model value is $5.33 and the value after costs $3.66. With the cost unchanged, odds of 0% give a model value of $5.43, 5% give $5.54 and 10% give $5.65.",
+   "keyTrial": "CUV105 (NCT06109649): Phase 3, randomised, open label, two arms, 210 patients aged 12 and over with non-segmental vitiligo (whole-body score of 3 or more) and skin types III to VI; afamelanotide every 21 days for up to seven implants with narrow-band UVB twice a week (106 patients) against narrow-band UVB alone (104); 20 weeks of treatment, follow-up at days 224 and 308; recruitment ended May 2025; sites in the US, UK, France and Kenya (37 according to the annual report; the registry lists 30: 25 in the US, 2 in France, 2 in the UK and 1 in Kenya). Primary endpoint: T-VASI50 at day 140. First key secondary endpoint, as the 16 Dec 2026 release names it: F-VASI50 at day 140. The registry record is out of date (200 estimated patients, no results, last updated 8 Jul 2025) and lists the face measure at day 140 as one of nine secondary outcomes, with no order among them. Earlier studies: CUV102 (proof of concept, 54 recruited), CUV103 and CUV101 (small combination studies), CUV104 (implant alone, no meaningful repigmentation).",
+   "efficacy": "CUV105, implant with light against light alone, share of patients reaching each measure. T-VASI50 (primary endpoint at day 140): 16.88% against 13.95%, p=0.6586, a miss; day 224: 19.40% against 23.75%, p=0.9708; day 308: 21.67% against 22.37%, p=0.8776. F-VASI50 (face; at day 140 \"the first key secondary endpoint\" in the release's words): 48.05% against 40.70%, p=0.3295, also a miss; day 224: 52.24% against 37.50%, p=0.0600; day 308: 46.67% against 34.21%, p=0.0848. F-VASI75, named as the key secondary endpoint in the 20-F and in July 2026, was not reported. On either definition the primary and the key secondary endpoint both missed, the case in which the 20-F said the programme would \"most likely\" be discontinued. Photographs, 50% body repigmentation: 21.3% against 24.4% at day 140, 35.7% against 29.2% at day 224, 31.4% against 24.9% at day 308, none significant. No comparison reached significance. For scale, light alone reached about what the company had quoted for oral JAK drugs' active arms (upadacitinib T-VASI50 of 19.4% and 21.5% at week 48).",
+   "safety": "The company reported \"no serious adverse events related to the study drug\" in CUV105 and gave no adverse-event table. The implant's known effects are in the EPP label: implant-site reactions, nausea, skin darkening and a warning for serious allergic reactions. Vitiligo dosing is heavier than EPP dosing: an implant every 21 days against one every two months.",
+   "evidenceGaps": "Not reported: F-VASI75 (the key secondary endpoint named in the 20-F and in July 2026), T-VASI75 and T-VASI90, the four patient-reported scales, results by skin type or disease activity, drop-outs by arm, the adolescent patients and the extension. The full analyses that the 20-F expected in April 2027 are still to come, and the board is due to report its decision before them. The annual report gives 37 sites and the registry lists 30. No transcript of the 16 Dec 2026 webinar was found. The review's terms and the reviewers are not disclosed. CUV107 has no registry entry, no budget and no FDA agreement; an FDA meeting on vitiligo had been pencilled in for 2027.",
+   "nextCatalyst": "Board decision on the programme, to be reported in mid-January 2027; the full analyses of CUV105, which the 20-F expected in April 2027; CUV105 final results in the middle of 2027.",
+   "competition": "Narrow-band UVB light alone, the control arm, did as well as the combination. Benchmarks the company itself cited in July 2026: ruxolitinib cream (Incyte) F-VASI75 of 50.3% at week 52 in an extension study; upadacitinib (AbbVie) Phase 3 T-VASI50 of 19.4% and 21.5% against 5.9% on placebo at week 48; povorcitinib (Incyte) Phase 3 F-VASI75 of 18.9% against 3.1% to 6.8% at week 52; ritlecitinib (Pfizer) in Phase 3. A redesigned afamelanotide study would report after these.",
+   "categoryName": "Vitiligo",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "narrow-band UVB light therapy alone, ruxolitinib cream (Incyte), upadacitinib (AbbVie, Phase 3), povorcitinib (Incyte, Phase 3), ritlecitinib (Pfizer, Phase 3)",
+   "risks": [
+    "The board funds a larger registration study (about 300 patients) on a hypothesis formed after the miss, and the cost comes on top of the stated spending plan",
+    "The final data in mid-2027 confirm no benefit and the programme is stopped after another half year of cost",
+    "The vitiligo use patents expire in March 2029 and March 2031, before a product could launch",
+    "A vitiligo price near the $11,000 an implant the company's figures imply would sit far below the US EPP list price for the same implant",
+    "Oral JAK drugs and a cream reach or extend their labels first and set the standard a combination with light therapy must beat"
+   ],
+   "sources": [
+    {
+     "name": "Clinuvel release: CUV105 Phase III top-line results in vitiligo (6-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm"
+    },
+    {
+     "name": "Clinuvel slides: CUV105 top-line results (6-K Exhibit 99.2)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov record NCT06109649 (CUV105; last updated 8 Jul 2025, no results posted)",
+     "date": "2025.07.08",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06109649"
+    },
+    {
+     "name": "Clinuvel Form 20-F for the year ended 30 Jun 2026",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/form20-f.htm"
+    },
+    {
+     "name": "Clinuvel release: CUV105 design and endpoints update (6-K Exhibit 99.1)",
+     "date": "2026.07.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226034917/ex99-1.htm"
+    },
+    {
+     "name": "Clinuvel release: final EMA scientific advice for the pivotal Phase III vitiligo study",
+     "date": "2026.04.24",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/04/20260424-clinuvel-receives-final-ema-scientific-advice-for-pivotal-phase-iii-vitiligo.pdf"
+    },
+    {
+     "name": "Clinuvel release: vitiligo market and rival benchmarks (6-K Exhibit 99.1)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226035316/ex99-1.htm"
+    },
+    {
+     "name": "Clinuvel Annual Report 2026 with Appendix 4E (Australian accounts)",
+     "date": "2026.08.27",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/08/20260827-clinuvel-digital-appendix-4e-annual-report.pdf"
+    },
+    {
+     "name": "Clinuvel annual meeting slides of the managing director",
+     "date": "2026.11.06",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-managing-director-address.pdf"
+    },
+    {
+     "name": "Clinuvel results webinar slides for the year to 30 Jun 2026",
+     "date": "2026.08.27",
+     "url": "https://www.clinuvel.com/wp-content/uploads/2026/08/20260827-clinuvel-investor-webinar.pdf"
+    },
+    {
+     "name": "JAMA Dermatology 2022;158(1):43-50, US vitiligo prevalence (PubMed abstract)",
+     "date": "2022.01.01",
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34787670&rettype=abstract&retmode=text"
+    },
+    {
+     "name": "ClinicalTrials.gov records for sponsor Clinuvel (search result)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=Clinuvel"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Clinuvel Form 20-F for the year ended 30 Jun 2026",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049364/form20-f.htm"
+  },
+  {
+   "name": "Clinuvel Form 20-F registration statement (20FR12B), with half-year accounts to 31 Dec 2025",
+   "date": "2026.06.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226028643/form20fr12b.htm"
+  },
+  {
+   "name": "Clinuvel Annual Report 2026 with Appendix 4E (Australian accounts)",
+   "date": "2026.08.27",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/08/20260827-clinuvel-digital-appendix-4e-annual-report.pdf"
+  },
+  {
+   "name": "Clinuvel results release for the year to 30 Jun 2026",
+   "date": "2026.08.27",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/08/20260827-decade-of-profitability.pdf"
+  },
+  {
+   "name": "Clinuvel results webinar slides for the year to 30 Jun 2026",
+   "date": "2026.08.27",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/08/20260827-clinuvel-investor-webinar.pdf"
+  },
+  {
+   "name": "Clinuvel half-year report to 31 Dec 2025 (Appendix 4D)",
+   "date": "2026.02.26",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-appendix-4d-half-year-report.pdf"
+  },
+  {
+   "name": "Clinuvel release: CUV105 Phase III top-line results in vitiligo (6-K Exhibit 99.1)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm"
+  },
+  {
+   "name": "Clinuvel slides: CUV105 top-line results (6-K Exhibit 99.2)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-2.htm"
+  },
+  {
+   "name": "Clinuvel release: scheme implementation deed for re-domiciliation and Nasdaq listing (6-K Exhibit 99.1)",
+   "date": "2026.12.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex99-1.htm"
+  },
+  {
+   "name": "Scheme Implementation Deed (6-K Exhibit 2.1)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex2-1.htm"
+  },
+  {
+   "name": "Clinuvel release: long-acting injectable manufacturing strategy (6-K Exhibit 99.1)",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226054736/ex99-1.htm"
+  },
+  {
+   "name": "Clinuvel release: NEURACTHEL Instant dossier filed in Europe (6-K Exhibit 99.1)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226049334/ex99-1.htm"
+  },
+  {
+   "name": "Clinuvel annual meeting slides of the managing director",
+   "date": "2026.11.06",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-managing-director-address.pdf"
+  },
+  {
+   "name": "Clinuvel annual meeting address of the chair",
+   "date": "2026.11.06",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-chairs-address-amendment.pdf"
+  },
+  {
+   "name": "Clinuvel results of the 2026 annual general meeting",
+   "date": "2026.11.06",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/11/20261106-agm2026-results-of-meeting.pdf"
+  },
+  {
+   "name": "Clinuvel notice of the 2026 annual general meeting",
+   "date": "2026.10.02",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/10/20261002-notice-of-meeting-proxy-form.pdf"
+  },
+  {
+   "name": "Clinuvel release: reorganisation and move of headquarters to the United States (6-K Exhibit 99.1)",
+   "date": "2026.07.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226034387/ex99-1.htm"
+  },
+  {
+   "name": "Clinuvel release: Nasdaq listing of the ADSs (6-K Exhibit 99.1)",
+   "date": "2026.07.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226034136/ex99-1.htm"
+  },
+  {
+   "name": "Clinuvel release: terms of the managing director's employment agreement",
+   "date": "2026.07.02",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/07/20260702-clinuvel-confirms-terms-of-ceo-employment-agreement.pdf"
+  },
+  {
+   "name": "Clinuvel release: SCENESSE approved for EPP in Canada",
+   "date": "2026.07.13",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/07/20260713-scenesse-approved-for-epp-in-canada.pdf"
+  },
+  {
+   "name": "Clinuvel US roadshow slides",
+   "date": "2026.06.02",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/06/20260602-clinuvel-us-non-deal-roadshow-presentation.pdf"
+  },
+  {
+   "name": "ASX Appendix 2A: shares issued on conversion of performance rights (6-K Exhibit 99.1)",
+   "date": "2026.10.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226046056/ex99-1.htm"
+  },
+  {
+   "name": "ASX Appendix 3G: performance rights issued (6-K Exhibit 99.1)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226054091/ex99-1.htm"
+  },
+  {
+   "name": "JPMorgan substantial-holder notice, Form 604 (6-K Exhibit 99.1)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055117/ex99-1.htm"
+  },
+  {
+   "name": "State Street notice of becoming a substantial holder on 1 Dec 2026, Form 603 (6-K Exhibit 99.1)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055217/ex99-1.htm"
+  },
+  {
+   "name": "State Street notice of ceasing to be a substantial holder on 2 Dec 2026, Form 605 (6-K Exhibit 99.1)",
+   "date": "2026.12.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055491/ex99-1.htm"
+  },
+  {
+   "name": "State Street notice of becoming a substantial holder again on 17 Dec 2026",
+   "date": "2026.12.21",
+   "url": "https://www.clinuvel.com/wp-content/uploads/2026/12/20261221-becoming-substantial-holder.pdf"
+  },
+  {
+   "name": "SEC filing index for Clinuvel",
+   "date": "2026.12.21",
+   "url": "https://data.sec.gov/submissions/CIK0001290877.json"
+  },
+  {
+   "name": "Clinuvel 2026 announcement list",
+   "date": "2026.12.21",
+   "url": "https://www.clinuvel.com/category/2026-announcements/"
+  },
+  {
+   "name": "Reserve Bank of Australia daily exchange rates (historical series)",
+   "date": "2026.12.21",
+   "url": "https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv"
+  },
+  {
+   "name": "FDA label for SCENESSE (openFDA, version 11)",
+   "date": "2026.05.11",
+   "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22scenesse%22&limit=1"
+  },
+  {
+   "name": "EMA product information for SCENESSE",
+   "date": "2026.09.25",
+   "url": "https://www.ema.europa.eu/en/documents/product-information/scenesse-epar-product-information_en.pdf"
+  },
+  {
+   "name": "German Federal Joint Committee resolution on afamelanotide",
+   "date": "2021.07.01",
+   "url": "https://www.g-ba.de/downloads/39-261-4906/2021-07-01_AM-RL-XII_Afamelanotid_D-641_BAnz.pdf"
+  },
+  {
+   "name": "NICE guidance HST27: afamelanotide for EPP, recommendations",
+   "date": "2023.07.26",
+   "url": "https://www.nice.org.uk/guidance/hst27/chapter/1-Recommendations"
+  },
+  {
+   "name": "LEO Pharma release: FDA accepts the dersimelagon application with Priority Review; purchase from Tanabe Pharma closed",
+   "date": "2026.09.18",
+   "url": "https://leo-pharma.com/media-center/news/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma/"
+  },
+  {
+   "name": "LEO Pharma nine-month 2026 report release",
+   "date": "2026.11.16",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15290140/leo-pharma-delivers-11percent-revenue-growth-at-cer-and-achieves-strategic-milestones?publisherId=12353927"
+  },
+  {
+   "name": "Tanabe Pharma release: INSPIRE Phase 3 results for dersimelagon",
+   "date": "2026.03.30",
+   "url": "https://www.tanabe-pharma.com/en/news/rel_260330/main/0/link/e_rel_260330.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov record NCT06144840 (INSPIRE, dersimelagon Phase 3) with posted results",
+   "date": "2026.12.10",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06144840"
+  },
+  {
+   "name": "Disc Medicine release: APOLLO Phase 3 results for bitopertin (8-K Exhibit 99.1)",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/d156263dex991.htm"
+  },
+  {
+   "name": "Disc Medicine corporate presentation (8-K Exhibit 99.1)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "name": "Disc Medicine Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/iron-20260930.htm"
+  },
+  {
+   "name": "JAMA Dermatology 2022;158(1):43-50, US vitiligo prevalence (PubMed abstract)",
+   "date": "2022.01.01",
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34787670&rettype=abstract&retmode=text"
+  },
+  {
+   "name": "Broker targets and ratings for the ASX line (aggregator, secondary)",
+   "date": "2026.12.21",
+   "url": "https://www.tipranks.com/stocks/AU:CUV/forecast"
+  },
+  {
+   "name": "Broker summaries for the ASX line (aggregator, secondary)",
+   "date": "2026.12.21",
+   "url": "https://fnarena.com/stock-price-analysis/sector/CUV"
+  },
+  {
+   "name": "News report on the pay votes of 2023 and 2024 (secondary)",
+   "date": "2025.09.15",
+   "url": "https://stockhead.com.au/health/health-check-at-risk-of-a-third-strike-clinuvel-argues-its-executive-pay-is-appropriate"
+  }
+ ],
+ "researchNotes": "Researched on request on 21 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; markets, rivals and analysts) compiled that day from the company's SEC filings (the Form 20-F for the year to 30 Jun 2026, the June 2026 registration statement and the Form 6-K exhibits of 2026), its Australian annual report, half-year report, meeting documents and slides, the FDA label, the EMA product information, the German and English health-technology decisions, ClinicalTrials.gov, the two rivals' own filings and releases, the Australian central bank's exchange-rate tables and two peer-reviewed abstracts, with news sites and broker aggregators as secondary sources. Not read: the scheme booklet and Form F-4 (not yet filed), any transcript of the 16 Dec 2026 webinar (none found), the brokers' own notes (targets come from aggregators), the journal article on the rival's APOLLO trial, and a web page quoting a state Medicaid price, which returned an error. Share prices were supplied with the task. Money is in US dollars unless marked A$.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 9%, tax 21%): SCENESSE in North America $36.4M; SCENESSE in Europe and the rest of the world $80.6M; vitiligo -$4.5M (2% of $109.8M of sales value is $2.2M, less $6.7M of development). Drugs $112.5M plus cash $168.1M and no debt: equity $280.6M, or $5.48 per diluted share on 51.24M shares, +61.6% against $3.39. Value after costs ($21M a year to 2031.9, present value $85.3M, no raise): $195.3M, $3.81 a share, +12.4%. Stress test (every line's commercial value cut by a quarter and the unapproved line's odds by a third): $4.88, +44.1%; after costs $3.22, -5.0%, which is below the price. With every approval certain: $7.58. Cash alone is $3.28 a share, so the drugs add $2.20 before costs and $0.53 after them. The engine's sales by year, North America plus Europe and the rest of the world: 2027 $22.0M + $34.4M = $56.4M; 2028 $52.1M; 2029 $44.8M; 2030 $35.4M; 2031 $27.6M; 2032 $20.6M; then Europe alone to $4.2M in 2035.\n\nJUDGMENT CALLS. (1) Currency. The accounts are in two currencies (US dollars in the 20-F, Australian dollars in the annual report) and the Australian dollar fell 5.9% against the US dollar between 30 Jun and 18 Dec 2026. Cash: $174.0M as reported; restated at 18 Dec rates $168.1M, because only the US dollar balances ($75.9M) hold their dollar value; the arithmetic and its limits are in cashNote and the record uses the restated figure (model value $5.59 on the reported figure and $5.38 if every balance were Australian dollars). Sales: $64.3M as reported; at 18 Dec rates about $61.4M, because Europe's euro sales translate at $1.0730 and not the year's average of about $1.166; the lines' current sales use the restated figures ($27.7M + $33.7M). Costs: $36.4M as reported at the year's average rates; the spending block restates them at 18 Dec rates on a currency mix that is my estimate ($35.1M, $1.3M lower) and converts the plan's extra A$12.4M a year at the 18 Dec rate ($8.0M). Special dividend: A$0.50 a share is A$25.2M, $16.3M or $0.32 a share at $0.6466. (2) One drug, exclusivity ended, two tablets coming. One line could not show a North American business that is about to meet rivals and a European one that meets them later, so SCENESSE is two lines by selling subsidiary: North America (the US and Canada, booked by the US subsidiary) and Europe with the rest of the world (booked in Ireland). For an approved line whose exclusivity date is past the engine ignores the peak and erodes sales from today's level; for one whose date is ahead it glides from current sales to the peak and erodes after the date. The North American line uses the first rule from October 2026 on the engine's slower curve (the modality text names a peptide implant; \"small molecule\" in the first-pass row would have put it on the fast curve, which fits a pill facing generics and not an implant facing rival brands). The European line uses the second, with loss from mid-2029. That date is my estimate of when a tablet reaches European patients, given a European application planned for the second half of 2027; it is not a patent date, because the use patent that runs to 28 Dec 2029 does not block a different molecule. The model's totals fall 27% by 2029 and 55% by 2031. Faster in both markets: model value $4.76, $2.95 after costs. Slower in both: $6.72 and $5.17. The single-market cases are in each line's peakSalesBasis. (3) Vitiligo. The trial missed its primary endpoint and its first key secondary endpoint, so the tracker's rule leaves 0% to 5%. The line stays, at 2%, because the company is still paying for the extension and the final analysis and the board has yet to report whether it goes on. Its cost is $8M: $2M to finish CUV105 plus 40% of the $15M that a further registration study would cost (my estimates), so that the odds and the cost count on the same study. The line is worth -$4.5M, a net cost. The spending block takes the line's yearly charge out of its gap, so the value after costs is the same whether the study's expected cost sits on the line or in the cost base ($3.81 with only the $2M on the line and the estimate redone). With the whole $15M charged on top of the cost base the model value is $5.33 and the value after costs $3.66. (4) Other programmes, none with a line. NEURACTHEL Instant, the company's \"branded generic\" of tetracosactide (a synthetic form of the hormone ACTH), was filed in three unnamed EU states on 30 Oct 2026 through the decentralised procedure. The company expects validation and first feedback in about four months; the procedure then \"is intended to take 300 days\" without clock stops, with a position at day 270, so a position comes in the fourth quarter of 2027 at the earliest (my estimate). It is filed, which would normally earn a line, but nothing needed to model it is disclosed: no price, volume, country, final indication or launch plan, no clinical data (the company expects none to be needed), and the 20-F itself says the opportunity in the two main uses \"is not yet confirmed\". The company's figure is an addressable market of $150M a year. For scale only (my illustration, not an estimate): a line with $15M of peak sales from 2028 at 85% odds would add $0.49 a share at a 50% margin and $0.23 at 25%, and $30M would add $0.99 and $0.49. The lower margin is the likelier end: a branded generic of an old hormone would probably earn far less than 50%. Variegate porphyria: six patients in a Phase 2 study, pivotal study deferred. NEURACTHEL Modified Release: formulation work. VLRX-L liquid depot: preclinical, next study in the first quarter of 2027. ZEROKIN device: design stage. Injectables manufacturing: Singapore upgrade in the first quarter of 2027, validation batches in the second, certification application in the second half; the 16 Dec 2026 slide shows certification in May 2029 for Singapore and June 2030 for a US site, so no revenue for two to three years; the company's milestone list puts an update on a US manufacturing facility in the second quarter of 2027. Xeroderma pigmentosum and stroke: suspended. Cosmetics: on sale, immaterial. Acquisitions: A$30M set aside, nothing signed. (5) Costs. The README's rule for a company with drugs on the market, built from reported costs restated at 18 Dec rates and from the stated plan; the detail is in the spending block. The largest choices: $21M a year (flat costs give $17.1M and a value after costs of $4.12; the five-year plan gives $25.1M and $3.49), five years (to 2030.0 gives $4.42; to 2033.05 gives $3.45) and cost of revenue moving with sales (half fixed gives $3.69; wholly fixed gives $3.58). (6) Tax. The engine's 21% is below the company's 29%; at 30% the model value is $5.21 and the value after costs $3.55. (7) Verdict. \"Value trap risk\" over \"Cheap for a reason\": both fit, and the reason for the stricter one is in verdictReason.\n\nFIRST-PASS ROW (25 Nov 2026, price $4.68). It had cash of $164M at an assumed rate of $0.65 (here $168.1M: the central bank's 18 Dec rate applied only to the part not held in US dollars), debt of $1M (here 0, leases excluded), 50.4M shares (here 50.49M basic and 51.24M diluted) and revenue of $61M (here $64.3M as reported, about $61.4M at 18 Dec rates). SCENESSE in EPP was one line: \"small molecule\" (here a peptide implant, so the engine's slower curve), a 55% margin (here 70%, with research and overhead charged separately in the spending block), growing from $61M to an $85M peak with exclusivity to 2032 (here two lines, a North American decline from 2027 and Europe growing a little to 2028 and declining from mid-2029, because regulatory exclusivity has ended in both markets, two tablets have FDA decisions due in 2027 and one has a European application planned for the second half of 2027), worth $168M (here $36.4M + $80.6M = $117.0M). Vitiligo was Phase 3 at 40% odds, a $300M peak, launch in 2029, exclusivity to 2036 and $30M of development, worth $100M (here 2% after the missed endpoints of 16 Dec 2026, $150M, 2031, 2034 and $8M of cost, worth -$4.5M). Its quick model value was $8.56 a share (here $5.48). The first pass charged no costs (here $21M a year for five years, which takes the value to $3.81). It flagged the balance-sheet date, the exchange rate, the ADS ratio, the patent dates and the vitiligo timing as unverified: here 30 Jun 2026, the central bank's 18 Dec 2026 rate, one ADS per ordinary share, the 20-F's patent table and the 16 Dec 2026 result, each from a primary source.\n\nWHY THE PRICE IS WHERE IT IS. The Nasdaq close fell from $8.75 on 23 Dec 2025 to $3.39 on 18 Dec 2026, the low of the year. The slide to about $5 by October was gradual and ran alongside the rivals' news (bitopertin rejected in February 2026; dersimelagon filed in June, sold to LEO Pharma in a deal announced in August and accepted with Priority Review in September; bitopertin's Phase 3 success on 19 Oct 2026), a half-year profit down 26%, and full-year results on 27 Aug 2026 with revenue down 1% in Australian dollars; the chair told the annual meeting the share price was at a \"ten-year low\" and that \"The recent decline followed news of emerging potential competitors\". Then on 16 Dec 2026 the vitiligo result took 33.9% off in a day ($5.16 to $3.41). Three brokers cut targets to between A$4.60 and A$8.60. Other weights on the price: the pay disputes; the board's refusal of buy-backs; the planned end of the ASX listing, the market for the roughly 93% of shares that are not in ADS form, after which Australian funds and small holders may not keep a Nasdaq-only share (my question, not a reported fact); and large stock-lending positions in the holder notices of JPMorgan and State Street, which fit short selling (my inference; no short-interest figure was found). State Street's holding went above 5% on 1 Dec 2026, below on 2 Dec and above again on 17 Dec, which looks like inventory moving and not a view on the company. For contrast, Disc Medicine, with no approved drug, was worth about $3.77B on 15 Dec 2026 (my arithmetic) and raised $485.9M net in a share sale priced the day after its EPP trial succeeded.\n\nGOVERNANCE, THE SCHEME AND US TAX STATUS. The facts are in statusNote. Three points bear on value. First, the spending plan. The company has said it will spend an average of A$55M a year: A$220M for the four years to June 2030 excluding capital spending and communications and marketing (the managing director's annual-meeting slides, 6 Nov 2026), or A$275M for the five years to June 2030 excluding communications and marketing (release of 1 Dec 2026), which after the A$45.1M spent on that basis in the year to June 2026 leaves about A$57.5M a year. The annual report had put the five-year average at \"no more than\" A$55M. The slides add A$30M for licensing or acquisitions, all against A$252M of cash; holders \"have persisted\" in asking for buy-backs and the slides call a buy-back a sign that the board and management have \"run out of viable ideas\". Most of the spending is the running cost of the existing business, which sales cover today (the year to June 2026 cost A$53.5M in all against A$94.0M of sales), so the plan does not by itself consume the cash; it means the profit is reinvested and not paid out. The 1 Dec 2026 release says the A$55M also funds \"the operation of the expanded VALLAURIX facility\", so only the capital part of the S$30M Singapore plan comes on top, and the company does not give the split. Second, the scheme: holders' rights move from Australian company law and ASX rules to British Virgin Islands law, the new company's constitution and Nasdaq rules for a foreign private issuer. My reading, unconfirmed until the booklet is filed, is that the Australian yearly vote on pay and its board-spill mechanism would not carry over. The announcement says the booklet will set out \"the risks and potential disadvantages\". Third, US tax status. The 20-F says there is no \"assurance that we will not be deemed a passive foreign investment company\"; the tests are at least 75% of gross income passive, or at least 50% of the average quarterly value of assets held to produce passive income; \"we do not believe we are a PFIC for the current year end\"; its status \"will depend in large part on the market price\" of the ADSs or ordinary shares, and price moves \"may cause us to become a PFIC\"; \"We are under no obligation to take steps to reduce the risk\". Figures that bear on it, with no conclusion drawn: at $3.39 the market value ($171.2M) is about equal to the cash and term deposits, and interest was 22% of pre-tax profit in the year to June 2026 (Australian accounts). This record gives no tax advice; the 20-F tells holders to consult their own advisers, and the company says the scheme documents will cover US tax treatment.\n\nCONFLICTS BETWEEN SOURCES. End of European exclusivity: October 2024 in the 20-F, December 2024 at the EMA; EMA used. Implants a year in Europe: the EMA's overview page still shows three recommended and four at most, while the current product information and the company say up to six since September 2025; the product information is used. Adolescent filing: the 20-F says the second half of 2026, the annual report and slides say 2027, nothing has been filed; 2027 used. Vitiligo endpoints: the 20-F and the July 2026 release named F-VASI75 as the key secondary endpoint; the 16 Dec 2026 release names F-VASI50 at day 140 as the first key secondary endpoint and gives no F-VASI75; the registry lists the face measure at day 140 as one of nine secondary outcomes with no order. The release is used for the results, and on either reading the key secondary endpoint was not met. Vitiligo decision: the 20-F tied the board's decision to full analyses expected in April 2027; the 16 Dec 2026 release expects the decision to be reported in mid-January 2027 and final results in the middle of 2027; the release, the later document, is used for the dates. CUV105 sites: 37 in the annual report, 30 on the registry record, which was last updated in July 2025; the annual report is used. Spending plan: A$220M over four years excluding capital spending and marketing (slides), A$275M over five years excluding marketing (release), an average of \"no more than\" A$55M (annual report); the five-year version, the latest, is used for the plan case. US treatment-centre target: the annual report ties the 190 centres to the vitiligo launch in two places and gives the same target in its EPP distribution text in two others. EPP patients: Clinuvel says 5,000 to 10,000 worldwide, a rival says 14,000 diagnosed in the US alone; a genetic study (about 1 in 17,000) against counts of diagnosed patients (about 1 in 109,000) explains the gap, and neither company is neutral. US vitiligo: the company has said about 6 million people and, on a slide, 3.3 million; a peer-reviewed survey gives 1.9 to 2.8 million adults, used here. Operating cash flow: A$36.9M in the audited Australian statement, A$39.6M on the company's web table and $12.9M in the 20-F, which nets a $9.3M currency remeasurement and a tax prepayment; the Australian statement is used for cash generated. The 30 Jun 2026 exchange rate: $0.691195 in the 20-F, $0.6869 at the central bank; each is used with its own accounts. Final dividend: paid 18 Sep 2026 per the ASX documents, 28 Sep per the 20-F. The deed: the Form 6-K dates it 3 Dec 2026, the announcement is dated 4 Dec. European centres: \"about 20\" in the 20-F, more than 30 on a February 2026 slide. Variegate porphyria study: six patients in the 20-F and the registry, 12 on a slide. Broker averages: A$6.57 to A$11.71 depending on which old targets are kept; only the three set after 16 Dec 2026 are used. A news report's market-value figures for the 16 Dec fall do not match the share count and are not used.\n\nNOT FOUND. Patients on treatment and implants per patient; a US retention figure; an official or net US price (Medicare's payment files carry no row for the product) and any Canadian price; sales by country within each selling subsidiary; any sales figure after 30 Jun 2026; costs by currency and employees by country; research cost by programme and a budget for CUV107; how the S$30M Singapore plan splits between capital and operating cost; the cost of the scheme; the banks that hold the deposits, the cash each subsidiary holds and the currency split after June; the F-VASI75 result, drop-outs and subgroups in CUV105; a European filing plan for dersimelagon; prices for either tablet; NEURACTHEL's price, volume, countries and launch plan; a published Australian reimbursement outcome; short interest; any bid, activist or strategic review.\n\nSecond check, 21 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and the balance sheet and one on odds, trials, costs and reads, and a reviewer in Fable decided between their proposals. Four inputs changed: the date from which European sales are lost, 2029.99 to 2029.5 (the draft had pinned it to a use patent that does not block a different molecule; it is now an estimate of when a tablet reaches European patients; the commercial checker); vitiligo's odds of approval 3% to 2% (the first key secondary endpoint named in the 16 Dec 2026 release missed as well; the odds checker) and its remaining cost $2M to $8M (40% of an estimated $15M for a further study added, so that the odds and the cost count on the same study; the reviewer's change); and the yearly spending $22M to $21M (costs restated at 18 Dec 2026 exchange rates as the sales are, and the plan case rebuilt on the five-year version of the company's plan, about A$57.5M a year; the odds checker). Model value $5.72 to $5.48; after costs $3.97 to $3.81; stress test $5.08 to $4.88; both $3.34 to $3.22; every approval certain $7.79 to $7.58. Read and grades kept: the value after costs is 12.4% above the price and the stress test after costs 5.0% below it. Not taken: the commercial checker's steeper central path for North American sales (25%, 50% and 65% lower in 2027 to 2029), which is given beside the record's own path and is worth about $0.14 a share less ($5.34); a fixed cost of revenue in the cost estimate, because the tracker's rule moves it with sales (half fixed gives $3.69 after costs and wholly fixed $3.58, both in the spending block); and 30% in place of 40% for the board continuing the vitiligo programme. Also corrected in the text: an unfilled placeholder in the pipeline risk field, which had to be fixed; the evidence for the US trend, which had used the company-wide half-year in Australian dollars and now uses the US halves in US dollars ($12.7M, down 18.7%, then $15.0M, down 0.8%); Canada, which is booked by the US subsidiary and now sits in the North American line; retention above 90%, which is a European figure; the description of how the cash was restated; the 190-centre target, which the annual report ties to a vitiligo launch; the company's spending plan, which had been misquoted and exists in two versions; the Singapore plan, whose operating part had been counted twice in the verdict's reasoning; the date of a position on the generic hormone product, which counts from validation and not from filing; the sequence of State Street's notices; and the expiry of three patents in August 2027, added as a dated event. Limits: the split of the cash by currency is read from a note whose columns are garbled in the PDF text and is as at 30 Jun 2026 (bounds $163.0M to $174.0M; model value $5.38 to $5.59); the path of sales after the two FDA decisions is a judgment that no data yet test (both markets on the faster paths give $2.95 after costs, below the price); and the cost estimate uses the company's stated plan where the rule's own second case, costs growing 3% a year, would give $4.06 after costs. Checked again at the primary source on 21 Dec 2026, all held: the holder notice dated 21 Dec 2026 (50,487,126 shares); the 20-F (cash $13,914,953 and term deposits $160,096,315; the statement that the programme would \"most likely\" be discontinued if neither endpoint was met); the annual report (the currency note's balances: US dollars 3,447,328 and 72,499,999, euros 4,884,549 and 1,750,000, sterling 1,182,645 and 3,550,000; spending that \"would average no more than $55 million per year\"); the central bank's rate of A$1 = $0.6466 on 18 Dec 2026; the release of 16 Dec 2026 (16.88% against 13.95%, p=0.6586; the face measure at day 140 named \"the first key secondary endpoint\", 48.05% against 40.70%; a board decision expected in mid-January 2027); the release of 1 Dec 2026 (A$55M a year for the five years FY2026 to FY2030, A$275M, which also funds the operation of the Singapore facility); the annual-meeting slides and results (A$220M; 13,294,903 votes, 67.46%, against the pay report); the registration statement (US sales of $12,688,978 against $15,600,946 in the December halves); and the rival's slide of 16 Dec 2026 (\"MAA submission expected in H2 2027\"). Not re-checked: the patent table; the FDA label and the EMA documents; the German and English assessments; the rivals' trial results and FDA dates; the scheme deed and its timetable; holders' notices other than the one above; prices and patient counts; the brokers' targets; share prices.",
+ "valueCase": {
+  "whyCheap": "At $3.39 the market value is $171.2M, $3.1M more than the cash of $168.1M, so the price pays almost nothing for a drug with about $61M of sales at today's exchange rates. The model puts the drugs at $112.5M and the shares at $5.48. Three things account for the gap. First, costs: the model's lines carry no research, administration or overhead, and charging the gap to the company's reported result ($21M a year for five years, $85.3M) leaves $3.81, +12.4%. Second, the rivals: two tablets have FDA decisions due in 2027, US sales fell 9.9% before either was approved, and with sales lost on the faster paths in both markets the value after costs is $2.95, below the price. Third, the cash: $3.28 of the $3.81 is cash that the board has said it will keep for its own plans, four pay votes have gone against it without effect, and the project those plans centred on, vitiligo, failed on 16 Dec 2026, when the shares fell 33.9% in a day.",
+  "marketFears": [
+   "Dersimelagon is approved by the end of February 2027 and bitopertin by mid-2027: two once-daily tablets, both studied from age 12",
+   "US sales keep falling: the year to June 2026 was already down 9.9% on the rivals' free supplies alone",
+   "The cash is spent and not returned: an average of A$55M a year of planned spending to June 2030, A$30M for acquisitions, S$30M for the Singapore facilities (part of it inside the A$55M) and a US plant with no budget",
+   "The board funds a second, larger vitiligo study after the first one missed",
+   "Governance: four straight votes against the pay report, a managing director in post since 2005 with a contract to 2029, and a move to British Virgin Islands law",
+   "Selling when the ASX listing ends in April 2027, by Australian funds and small holders who cannot or will not hold a Nasdaq-only share",
+   "US tax status: the 20-F says it depends \"in large part on the market price\", and the market value is now about equal to the cash"
+  ],
+  "closesGap": [
+   {
+    "event": "Board decision on vitiligo: stopping the programme ends that spending (mid-January 2027, guided)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Scheme booklet: the cost, holders' rights under the new law and the board's intention on the A$0.50 dividend (23 Feb 2027)",
+    "date": "2027-02-23"
+   },
+   {
+    "event": "Half-year results: US sales for July to December 2026 and the cash balance (end of February 2027, guided)",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "FDA decision on dersimelagon and the ages on its label (by the end of February 2027)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Scheme meeting on 2 Apr 2027 and the special dividend of A$0.50 a share on 19 Apr 2027",
+    "date": "2027-04-19"
+   },
+   {
+    "event": "FDA decision on bitopertin (by mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Full-year results: the first year of sales against launched tablets (late August 2027, estimated)",
+    "date": "2027-08-26"
+   }
+  ],
+  "trapRisks": [
+   "Sales go faster than modelled. With the US on the engine's small-molecule curve and Europe eroding from mid-2028 the model value is $4.76 and the value after costs $2.95 (cost estimate redone on those sales), below the price. Once the same costs are counted the price pays $88.4M for the drugs, against the $112.5M modelled.",
+   "The cash is used and not returned. The A$30M acquisition reserve is $19.4M, $0.38 a share; with it spent for nothing the value after costs is $3.43. The capital part of the Singapore plan (up to S$30M, about $23.1M or $0.45 a share; the operating part is inside the A$55M plan and so inside the cost estimate) and a US plant are not in the model's costs.",
+   "Costs follow the plan and not the past. At the plan's level ($25.1M a year) the value after costs is $3.49; charged to the end of the US patent in 2033 it is $3.45; at the company's own tax rate of about 30% it is $3.55; with cost of revenue fixed while sales fall it is $3.58. The stress test after costs is $3.22, under the price.",
+   "A second vitiligo study. The line already carries 40% of my $15M estimate for it. If the board funds CUV107 and the whole cost comes on top of the cost base, the model value falls to $5.33 and the value after costs to $3.66, for a chance of approval I put at 5% once the board has continued and sales the model values at $109.8M if approval were certain.",
+   "Control. Holders have voted against pay four times and changed nothing; the board spill failed 77% to 23%. After the move the company answers to British Virgin Islands law and Nasdaq's rules for foreign issuers, and what replaces the Australian pay vote is not known until the booklet is filed. The A$0.50 dividend, $0.32 a share, is the only return on offer beyond A$0.05 a year and is at the board's discretion."
+  ],
+  "financing": "No raise is needed or planned. Cash and term deposits are $168.1M at 18 Dec 2026 exchange rates ($174.0M as reported at 30 Jun 2026) with no debt, no shelf and no capital raised since 2016, and the business earned $27.9M from operations in the year to June 2026. The Australian accounts show operating cash flow of A$36.9M after A$23.4M of tax, which included a prepayment of about 85% of the year's estimated tax. The 20-F says cash and sales fund \"at least four years\". Known calls on the cash: the final dividend paid in September 2026 ($1.7M); the special dividend in April 2027 if the scheme proceeds ($16.3M); the capital part of the Singapore plan (S$30M over four years, about $23.1M, covers capital and operating cost, and the split is not given); the A$30M ($19.4M) acquisition reserve; a US plant with no budget; and scheme costs that are not given. On the model's sales and the spending block's costs, cash still rises to about $185M by 2031 before those plans (raiseBasis). Dilution is 1.5%: 755,528 performance rights. The question for holders is not funding. It is how much of the cash and the profit is paid out, and so far that is A$0.05 a share a year.",
+  "verdict": "Value trap risk",
+  "verdictReason": "The model's equity value is $280.6M, or $5.48 per diluted share (51.24M shares), against a price of $3.39, a gap of +61.6%. After the company's running costs ($21M a year to 2031.9, $85.3M) the value is $3.81, +12.4%; the stress test gives $4.88 before those costs and $3.22 after them, which is below the price. So the value is there on paper, and $3.28 of the $3.81 is cash. It reaches shareholders only if the board pays it out or the drug keeps earning more than the company spends, and the evidence on both is poor. The board plans to spend an average of A$55M a year to June 2030 (A$220M to A$230M over the four years) plus A$30M for acquisitions, against A$252M of cash. It has told holders that buy-backs show a company has \"run out of viable ideas\", pays A$0.05 a share a year, has lost four pay votes in a row without change and is moving the company to British Virgin Islands law. The project the spending was to build, vitiligo, missed both its primary and its first key secondary endpoint on 16 Dec 2026. And two tablets have FDA decisions due in 2027; on the faster paths for sales the value after costs is $2.95, below the price. \"Cheap for a reason\" is the other reading, with the rivals' decisions as the unresolved risk. I take the stricter verdict because the margin after costs, $0.42 a share, is little more than the A$30M acquisition reserve alone ($0.38 a share) and less than the reserve plus the capital part of the S$30M Singapore plan (up to $0.45 a share more; the company does not split capital from operating cost, and the operating part is inside the A$55M plan and so already in the spending estimate)."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "SCENESSE (afamelanotide 16 mg implant), erythropoietic protoporphyria",
+  "reason": "One product is 100% of revenue and its regulatory exclusivity has ended in both markets (European Union December 2024, United States October 2026). The patents that remain cover the use of afamelanotide, to 28 Dec 2029 in Europe and 20 Jan 2033 in the US; they keep out a copy of the implant but not the two tablets with FDA decisions due in 2027, one of which has a European application planned for the second half of 2027. US sales fell 9.9% in the year to June 2026 before either rival was approved. On the model North American sales roughly halve by 2029 and European sales start to fall in mid-2029, and the two lines are worth $117.0M, $2.28 a share. Nothing behind the drug has proof: vitiligo missed its primary and its first key secondary endpoint on 16 Dec 2026 (its line is worth -$4.5M, a net cost), and the product filed in Europe is a generic hormone with no disclosed price or volume. The drug's strengths are real: the only approved treatment, ten years of use, and retention above 90% in Europe (company slide; no US figure is given). But the tracker's rule gives Short-lived when the main asset loses exclusivity before 2032 or is shrinking, and both hold in the US.",
+  "exclusivityThrough": "2029 (last European use patent, 28 Dec 2029; US use patent to 20 Jan 2033; regulatory exclusivity ended in December 2024 in the EU and October 2026 in the US and never blocked the tablets)",
+  "threats": [
+   "Dersimelagon (LEO Pharma): FDA decision by the end of February 2027 and a US launch planned for 2027",
+   "Bitopertin (Disc Medicine): FDA decision expected by mid-2027, European application in the second half of 2027, US use patent expected to 2042",
+   "Payer pressure on an implant with a US list price of about $47,000 to $53,000 and, at six implants, a cost of about EUR 104,000 a year in Germany",
+   "European use patents expiring on 31 Aug 2027 and 28 Dec 2029, with no label for adolescents",
+   "A sole active-ingredient maker in China and a single US contract manufacturer"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by the odds checker and the reviewer: one product is all of revenue, its regulatory exclusivity has ended in both markets, and US sales fell before either rival tablet was approved. The date from which European sales are lost moved from the last use patent (end of 2029) to mid-2029, an estimate of when a tablet reaches European patients, because a use patent on afamelanotide does not block a different molecule; the European line fell from $86.7M to $80.6M. Retention above 90% is a European figure and no US figure exists. The path of sales after the FDA decisions due in 2027 is a judgment that no data yet test."
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 21,
+  "annualBasis": "My estimate by the tracker's rule for a company with drugs on the market: the gap between the profit the model credits on SCENESSE and the operating result the company reports, followed along the model's own sales. Costs first, at the same exchange rates as the sales. The 20-F translates the year to June 2026 at average rates: cost of revenue $11.0M and operating expenses $25.4M, $36.4M in all, with stock compensation of $1.6M included and no one-off removed (the listing costs in that year are not sized). From that average to 18 Dec 2026 the Australian dollar fell 4.7% against the US dollar, the euro 8.0%, sterling 4.7%, the Swiss franc 8.4% and the Singapore dollar 1.3% (central bank rates). The filings give no split of costs by currency, so the mix is my estimate: 40% US dollars (the implants are made by a US contractor and 45% of sales are North American), 25% euros and 35% Australian dollars, sterling and other currencies, taken at the Australian dollar's fall. That lowers the cost base by 3.6%, $1.3M, to $35.1M: cost of revenue $10.6M and operating expenses $24.5M. If half the costs are in US dollars the cut is $0.9M; on the currency mix of the year-end payables (US dollars 26%, euros 44%, sterling 15%) it is $1.8M. Gap today: the model credits 70% of current sales, 0.70 x $61.4M = $43.0M, and charges $2.0M a year of vitiligo development ($8M spread evenly to the 2031 launch). The company's operating result at today's sales and restated costs is $61.4M - $10.6M - $24.5M = $26.3M. $43.0M - $2.0M - $26.3M = $14.7M. The gap is then followed along the model's sales ($61.4M, $56.4M, $52.1M, $44.8M, $35.4M, $27.6M for 2026 to 2031). Cost of revenue moves in proportion to sales, which is the tracker's rule; the margin note on the North American line says it was largely fixed over the last four years, and that case is priced below. Case A, operating expenses flat at $24.5M: the gap is $14.7M, $15.3M, $15.9M, $16.8M, $18.0M, $21.0M, present value $69.3M to 2031.9, a level $17.1M a year. It widens as sales fall because the model credits 70% of each dollar of sales while the company earns a gross margin of 83% on it, so each dollar of sales lost widens the gap by about 13 cents; it steps up in 2031 because the development the engine charges ends at the modelled launch. Case B, the company's stated plan. The company has said it will spend an average of A$55M a year: A$220M for FY2027 to FY2030 excluding capital spending and marketing (meeting slides, 6 Nov 2026), or A$275M for FY2026 to FY2030 excluding marketing (release of 1 Dec 2026). The year to June 2026 cost A$45.1M on that basis (A$53.5M of costs less A$8.4M of marketing), so the five-year version leaves A$229.9M, about A$57.5M a year to June 2030. That is A$12.4M (28%) more than the year to June 2026, or $8.0M at the 18 Dec rate. Case B adds that $8.0M a year to Case A from now and holds it to 2031.9: gaps of $22.7M, $23.4M, $23.9M, $24.8M, $26.0M, $29.0M, present value $101.9M, a level $25.1M. The estimate is the midpoint: present value $85.6M, $21.07M a year, entered as $21M after rounding to the nearest $0.5M (present value $85.3M; the unrounded figure gives a value after costs of $3.80). The same release says the A$55M funds \"the operation of the expanded VALLAURIX facility\", so the operating part of the Singapore plan is inside Case B and is not charged again. The annual report called A$55M a level the average would not exceed (\"no more than\"), which makes Case B the top of the stated plan. Cross-checks, each as a midpoint with its value after costs. Cost of revenue half fixed: $22.5M, $3.69; wholly fixed: $23.9M, $3.58. The four-year version of the plan (A$55M a year, $6.4M more than the year to June 2026): $20.3M, $3.87. The extra spending ending with the plan in June 2030: $20.1M, $3.88. Costs left at the 20-F's average rates: $22.3M, $3.71. The rule's own second case, costs growing 3% a year, has a present value of $76.5M; its midpoint with Case A is $17.9M a year and $4.06. Without stock compensation: $19.5M and $3.93. Each $1M a year more or less moves the value after costs by about $0.08 a share. The engine gives this charge no tax relief, and it also taxes the lines at 21% where the company pays about 29%; today the two roughly offset: the model's credit after 21% tax, less today's gap and development, is $17.3M a year, and the company's operating profit after 29% tax is $18.7M. Not in it: capital spending ($1.1M in the year to June 2026), the capital part of the S$30M (about $23.1M) Singapore plan, whose split from operating cost is not given, and any US plant; the A$30M ($19.4M) reserve for acquisitions; the cost of the scheme, which is not given; the part of a new vitiligo registration study beyond the $6M already on the line, if the study goes ahead and comes on top of the cost base; and, on the other side, interest on the deposits (about $7M a year) and any saving from the July 2026 staff cut (104 employees to 87).",
+  "untilYear": 2031.9,
+  "untilBasis": "The tracker charges the gap until it closes or to the end of exclusivity of the largest marketed drug, for five years at most. Here the gap does not close: it widens in both cases as the model's sales fall. There is one marketed drug and its regulatory exclusivity has already ended in both markets, so the rule's date has to come from the patents: the last European use patent expires on 28 Dec 2029 and the last US one on 20 Jan 2033. The US date is more than five years away, so the five-year limit sets the charge: 2026.9 + 5 = 2031.9. On the model's sales the company's operating result on a flat cost base falls from $26.3M today to -$1.7M in 2031, and the sales the model still credits after 2031.9 ($20.6M in 2032 falling to $4.2M in 2035) carry no overhead at all; they are worth about $0.30 a share (my arithmetic). Ending the charge with the last European use patent (2030.0, at $19.9M a year) gives a value after costs of $4.42; running it to the US patent (2033.05, at $21.8M a year) gives $3.45.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash schedule from $168.1M: less $1.7M for the dividend paid in September 2026 and $16.3M for the special dividend in April 2027 if the scheme proceeds, $150.1M. Then, on the model's sales with this block's level charge (the $21M less $1.6M of stock compensation, which is not cash), development of $2.0M a year to 2030 and tax at about 29%, cash rises by about $13.3M in 2027, $11.2M in 2028, $7.5M in 2029 and $2.9M in 2030 and is flat in 2031 (-$0.1M), to about $185M before interest. Taking off the acquisition reserve ($19.4M) leaves about $166M, and taking off up to $23.1M more for the capital part of the Singapore plan leaves about $142M or more; the operating part of that plan is already in the charge. On the plan case alone the company's operating result on the model's sales stays positive to 2029 ($4.6M) and turns negative in 2030 (-$3.2M) and 2031 (-$9.7M), before interest. The company has raised no capital since 2016 and has no debt and no shelf. The risk in this record is not a raise; it is what the cash is used for.",
+  "_checkNote": "The yearly charge moved from $22M to $21M. Costs were restated at 18 Dec 2026 exchange rates as the sales are ($1.3M lower, on a currency mix that is an estimate), and the plan case was rebuilt on the five-year version of the company's plan, which leaves about A$57.5M a year to June 2030: $8.0M a year more than the year to June 2026, where the draft had $5.0M. The entry is the midpoint of a flat cost base ($17.1M) and that plan ($25.1M). The rule's own second case, costs growing 3% a year, would give $17.9M and $4.06 after costs, so the entry is the stricter of the two. Five years, to 2031.9, is the rule's limit, because the gap widens as sales fall. The operating part of the Singapore plan is inside the plan case; its capital part and the A$30M acquisition reserve are not charged. No raise."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "scenesse-vitiligo",
+  "drug": "afamelanotide (SCENESSE) with narrow-band UVB light therapy",
+  "indication": "Non-segmental vitiligo in patients with darker skin (Fitzpatrick types III to VI)",
+  "evidence": "CUV105, a randomised open-label Phase 3 trial in 210 patients, missed its primary endpoint on 16 Dec 2026: 16.88% of patients on the implant with light therapy reached at least 50% improvement in the whole-body score at day 140, against 13.95% on light therapy alone (p=0.6586). At days 224 and 308 the control arm was level or ahead. The 16 Dec 2026 release names the same measure on the face (F-VASI50) at day 140 as the first key secondary endpoint; it missed too (48.05% against 40.70%, p=0.3295). At day 224 the face measure leaned towards the implant (52.24% against 37.50%, p=0.0600) without reaching significance, and photographs showed no difference. The F-VASI75 endpoint named as the key secondary in the 20-F and in July 2026 was not reported. On either definition both the primary and the key secondary endpoint missed, the case in which the 20-F said the programme would \"most likely\" be discontinued. Earlier small studies (54 patients in the proof of concept) had pointed the other way.",
+  "vsStandard": "The standard, narrow-band UVB light alone, was the control arm, and it matched the combination on the primary measure and was ahead of it at day 224. Light alone reached about the response rates the company had quoted for oral JAK drugs' active arms. There is no evidence that the implant adds to light therapy in vitiligo.",
+  "mechanism": "Activating MC1R does raise skin pigment: it is how the drug works in EPP and skin darkening is among its known effects. Whether that adds repigmentation of vitiligo patches to what light therapy does was the question the trial asked, and it did not show it. The company now suggests patients need a month of light therapy before the drug, a hypothesis formed after the result.",
+  "path": "No registration path is in place. CUV105 was not designed to support approval. CUV107, the planned registration study (about 300 patients, skin types IV to VI, T-VASI50 as primary endpoint under EMA advice of April 2026), is not registered, has no budget and now depends on a board decision that the company expects to report in mid-January 2027 after an independent expert review; the 20-F had tied that decision to full analyses of CUV105 expected in April 2027. No FDA agreement exists. The use patents expire in March 2029 and March 2031. The only other programme with a regulatory filing, NEURACTHEL Instant, is a generic form of an old hormone product and has no line in the model.",
+  "risk": "The grade rests on a missed Phase 3 trial, so the risk runs the other way from most records: that the company spends on a second, larger study on the strength of a favourable trend at one later visit, on one secondary measure, in an open-label trial. The line carries a 2% chance of approval and $8M of expected cost and is worth -$4.5M: on the model the programme costs more than it is worth.",
+  "provesIt": {
+   "event": "Board decision on the programme (to be reported in mid-January 2027), then CUV105 final results with F-VASI75 and the subgroups (middle of 2027)",
+   "date": "2027-01-15"
+  },
+  "_checkNote": "Kept at Contested by the odds checker and the reviewer: the Phase 3 trial missed its primary endpoint and the first key secondary endpoint named in the 16 Dec 2026 release, the case in which the 20-F said the programme would most likely be discontinued. The odds of approval fell from 3% to 2% and the line now carries $8M of cost ($2M to finish the trial plus 40% of an estimated $15M for a further study), so that the odds and the cost count on the same study; the line is a net cost of $4.5M. The release was read again on 21 Dec 2026: 16.88% against 13.95% (p=0.6586), 48.05% against 40.70% on the face measure, and a board decision expected in mid-January 2027."
+ }
+}

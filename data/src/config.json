@@ -1745,6 +1745,38 @@
    "week52Low": 6.53,
    "name": "Avalo Therapeutics, Inc.",
    "exchange": "NasdaqCM"
+  },
+  "PRTA": {
+   "price": 7.77,
+   "date": "2026-12-18",
+   "week52High": 11.8,
+   "week52Low": 7.55,
+   "name": "Prothena Corporation plc",
+   "exchange": "NasdaqGS"
+  },
+  "CUVL": {
+   "price": 3.39,
+   "date": "2026-12-18",
+   "week52High": 8.92,
+   "week52Low": 3.16,
+   "name": "Clinuvel Pharmaceuticals Limited",
+   "exchange": "NasdaqGS"
+  },
+  "BBOT": {
+   "price": 1.59,
+   "date": "2026-12-18",
+   "week52High": 14.6,
+   "week52Low": 1.3,
+   "name": "BridgeBio Oncology Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "CRBP": {
+   "price": 2.9,
+   "date": "2026-12-18",
+   "week52High": 12.881,
+   "week52Low": 2.01,
+   "name": "Corbus Pharmaceuticals Holdings, Inc.",
+   "exchange": "NasdaqCM"
   }
  },
  "categoryMap": {
@@ -1907,6 +1939,7 @@
   "AVTX",
   "AVZO",
   "AXSM",
+  "BBOT",
   "BCAX",
   "BCRX",
   "BCYC",
@@ -1925,9 +1958,11 @@
   "CLRB",
   "CMPX",
   "CNTX",
+  "CRBP",
   "CRMD",
   "CRSP",
   "CTMX",
+  "CUVL",
   "DBVT",
   "DCTH",
   "DMRA",
@@ -2008,6 +2043,7 @@
   "PRLD",
   "PRME",
   "PRQR",
+  "PRTA",
   "PTCT",
   "PVLA",
   "PYXS",
