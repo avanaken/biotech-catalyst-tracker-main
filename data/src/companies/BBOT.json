@@ -1,0 +1,884 @@
+{
+ "ticker": "BBOT",
+ "name": "BridgeBio Oncology Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.bbotx.com",
+ "status": "independent",
+ "statusNote": "No acquisition proposal, tender offer, strategic review, activist filing, buyback or plan to return cash was found in any filing or opened news page to 21 Dec 2026. Two holders with board seats own about 40.5%: Cormorant Asset Management funds hold 17,878,594 shares (22.3%, Schedule 13D; its managing member is a director; the SPAC sponsor passed its 4,528,186 shares to its members, three Cormorant funds, on 1 Jul 2026 with no change in the total), and BridgeBio Pharma holds 14,589,846 shares and 73,428 vested options (18.3%; the April 2026 proxy statement, which adds 784,720 shares issued to it on 10 Oct 2025 to the 13,805,126 in its Schedule 13D of 18 Aug 2025, filed as an investment holding and not amended since; its founder and chief executive became executive chairman of BBOT's board in April 2026, beside a separate chairman of the board who continues in that role). Deerfield reported 4,885,446 shares (6.1%) in August 2025 and 3,138,167 (3.91%) at 30 Sep 2026 (13G/A filed 13 Nov 2026; when it sold is not disclosed); BC Global Opportunities IX reported 4,365,747 shares (5.4%) on 3 Sep 2025. No officer or director bought shares in the open market in 2026; the only sales found were small and under pre-set plans (the chief executive sold 1,870 shares at $1.84 on 18 Nov 2026, under a plan that allows up to 203,904 shares through October 2027; the principal accounting officer sold 78 shares on 13 Nov 2026). Management and the board changed in 2026. In April the founding chief executive stepped down from the role and from the board and stays as an adviser under a 12-month consulting agreement, and the chief financial officer left (the chief scientific officer became chief executive, and the chief operating officer also acts as principal financial officer). A director left the board at the annual meeting of 16 Jun 2026, at the end of the term and with no disagreement (8-K of 22 Jun 2026). The chief medical and development officer resigned with effect from 8 Jan 2027 (notice given on 30 Oct 2026, disclosed on 5 Nov 2026), with no successor named; the 8-K says the resignation followed no disagreement with the company. The one-year lock-up on sponsor and legacy holders' shares ended about 13 Aug 2026: it ran for a year from the later of the closing (11 Aug 2025) and the filing of the post-closing 8-K, which EDGAR dates 13 Aug 2025. The 63.1M shares that holders may resell have been registered since 10 Sep 2025; an amendment effective 8 Sep 2026 only moved that registration onto Form S-3. The severance plan, amended on 21 Sep 2026, pays the chief executive 150% of salary and target bonus, with full vesting, on a qualifying termination around a change in control. No Nasdaq deficiency notice: the lowest close was $1.34 on 10 Dec 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "BridgeBio Oncology Therapeutics has three oral cancer drugs aimed at the RAS pathway, all in Phase 1: BBO-8520 (KRAS G12C), BBO-11818 (KRAS G12D and G12V) and BBO-10203 (which blocks RAS from switching on PI3K-alpha). No registrational trial is designed or funded, the next data are due in mid-2027, and at $1.59 the company is valued at $127.6M against $315.3M of cash.",
+ "whyOnList": "Added on request on 21 Dec 2026, one of four companies priced near or below their cash that were picked from a screen of US-listed drug developers that day; the tracker had no first-pass row for it, because the earlier screen of small companies did not include it. At $1.59 the market value is $127.6M (80.25M shares), 40% of the $315.3M of cash and securities reported at 30 Sep 2026, with no debt, so the market pays -$188M for the three drugs: less than nothing. About $289M of the cash is left on 21 Dec 2026 at the third quarter's rate of use (my estimate), and the market value equals the cash that would remain in about mid-May 2028 at that rate. The model also puts the drugs below zero: each of the three Phase 1 lines costs more to take to approval than its weighted profits are worth (-$122M together), which leaves $2.40 a share (+50.9% against the price). After $83M a year of overhead and research the lines do not carry, to the start of 2034 (present value $405M), and a $350M raise at today's price, the value is $0.46 a share (-71.0%); with that spending added, the market pays about $217M for the drugs. The stress test, which is the cash alone, is $3.91 a share. With every approval certain the model gives $0.19 a share, because at my peak sales no line repays its development. The company guides cash into 2029 for Phase 1 only; no return of cash, sale or strategic review has been announced.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 1.59,
+  "priceDate": "2026-12-18",
+  "marketCapUSDm": 127.6,
+  "sharesBasicM": 80.25,
+  "sharesDilutedM": 80.62,
+  "sharesNote": "Basic: 80,251,267 common shares at 5 Nov 2026 (Q3 10-Q cover; 80,234,557 at 30 Sep 2026). There are no pre-funded warrants, warrants, convertibles or earn-out shares: the 10-Q's equity note and the shelf prospectus of 1 Sep 2026 list only options, restricted units and plan reserves. Nothing has been sold under the $200M at-the-market programme as far as the filings show: none to 30 Sep 2026, the count rose by only 16,710 shares to 5 Nov 2026, and nothing was filed after 30 Nov 2026. $1.59 x 80.25M = $127.6M. Diluted by the treasury-stock method at $1.59: the 361,832 unvested restricted units count in full. The 12,222,399 options at 30 Sep 2026 have a weighted average exercise price of $8.39 and are almost all out of the money: their total intrinsic value was $47 thousand at the 30 Sep price of $4.10, which caps the options struck below $1.59 at about 18,700 and their effect at about 6,700 shares (my arithmetic: $47,000 / ($4.10 - $1.59), then x (1 - 1.02/1.59) at the lowest strike found, $1.02). Of the two inducement grants since, 90,000 options at $3.31 (October 2026) add nothing and 32,675 at $1.34 (10 Dec 2026) add 32,675 x (1 - 1.34/1.59) = about 5,100. Diluted = 80,251,267 + 361,832 + about 5,100 + at most about 6,700 = about 80.62M. Exercise prices are disclosed only as averages, so the option figure is an upper bound, not a count. At the mean analyst target of $11.50 the diluted count would be about 84.0M: options 12,222,399 x (1 - 8.39/11.50) = 3.31M, the two later grants about 0.09M and the restricted units 0.36M (an approximation from the average exercise price). The simple sum of shares, options and units at 30 Sep 2026 is 92.8M. Plan reserves at 30 Sep 2026: 1,309,064 under the 2025 plan, 1,808,313 under the purchase plan and 969,300 under the inducement plan. At $1.59 the full $200M at-the-market programme would be about 125.8M new shares, more than the present count (my arithmetic).",
+  "cashUSDm": 315.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertibles or royalty financing (Q3 10-Q). The $2.4M sometimes shown as debt is the operating lease on the South San Francisco office ($0.571M current plus $1.810M non-current = $2.381M; the lease ends in April 2030), which the tracker's definition leaves out of debt. The other liabilities at 30 Sep 2026, $50.5M of the $52.8M total, are trade items: accrued research and development $32.7M (more than a quarter's research expense of $29.6M), accounts payable $10.3M, accrued compensation $5.3M, accrued professional services $1.7M, payables to related parties $0.2M and other accrued liabilities $0.4M. They are not deducted from cash here; they are paid out of the spending counted in the cash schedule. Contingent and not accrued: (1) the University of California, San Francisco says a payment of under $5.0M is or will become due, on a date it has not specified, after the closing of the 2025 business combination, under a clause of a licence ended in June 2021 that is triggered by a change of control or a public offering; the company disagrees, and the same clause could bear on a later sale of the company (my reading). (2) Licence milestones of up to $25.9M to Leidos Biomedical Research (clinical and regulatory) and up to $21.8M to Lawrence Livermore National Security (clinical, regulatory and sales), counted in the lines' development cost; the sales milestones would fall due only after approval, so counting all of them before approval is slightly cautious. Cash less all liabilities was $262.5M, or $3.27 a share (my arithmetic).",
+  "quarterlyOpexUSDm": 37.5,
+  "runwayGuidance": "Q3 2026 release and 10-Q (10 Nov 2026): the $315.3M of cash and securities is expected to last into 2029; every earlier statement, the last on 8 Sep 2026, said into 2028. The deck of 30 Nov 2026 says what that covers: \"full phase 1 development across all three clinical programs\". It does not cover a registrational trial, and the 10-Q says existing cash will not be enough to take all the drug candidates through regulatory approval. Cash and securities fell by $42.8M, $36.6M, $44.8M and $28.8M in the last four quarters; operating cash outflow was $28.4M in the third quarter of 2026, after the September prioritisation cut research expense to $29.6M from $49.2M in the second quarter. At $28.8M a quarter the cash lasts 11 quarters from 30 Sep 2026, to about mid-2029 (my arithmetic), which matches the guidance. A $500M shelf with a $200M at-the-market programme (Leerink Partners and Cantor Fitzgerald, commission up to 3.0%) was declared effective on 10 Sep 2026; nothing had been sold under it at 30 Sep 2026 (10-Q) and no later sale is disclosed. At $1.59 the whole $200M would be about 125.8M shares, against 80.25M outstanding (my arithmetic). No guidance on spending, or on the cost or timing of a pivotal trial.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 11.5,
+  "analystRatingSummary": "TipRanks (read 21 Dec 2026, secondary): ten analysts with targets set in the last three months, 9 Buy and 1 Hold; targets $20, $16, $15, $15, $12, $11, $9, $7, $7 and $3, mean and median $11.50. StockAnalysis.com (updated 15 Dec 2026) counts 12 analysts with a mean of $15 and a median of $12, but its range still runs to $50, which none of the ten targets set in the last three months comes near (the highest is $20) and which the researcher took to be stale, so $11.50 is used here. After the 30 Nov 2026 data: Leerink Partners downgraded to Market Perform with a $3 target, from $25 (no reasons published); Raymond James cut $22 to $7 (mixed data, combinations needed, competition); H.C. Wainwright $29 to $7 (assumed peak share of BBO-11818 and BBO-10203 cut from 15% to 10%, launch moved to 2029); Wedbush $25 to $9; J.P. Morgan $17 to $11 on 15 Dec 2026. Canaccord Genuity ($20), Oppenheimer ($16), Piper Sandler and Stifel ($15 each) and Morgan Stanley ($12) kept Buy-equivalent ratings. Short interest was 21.69% of the float in mid-September 2026 (one secondary source; no later figure found). Every target except Leerink's $3 is above the $3.93 of cash per share. On this model the $11.50 mean would need about $11.8B of peak sales from BBO-8520 at my 10% odds on today's share count ($11.49 a share; about $12.4B on the 84.0M shares that would exist at $11.50), or all three approvals certain with peak sales between five and six times mine ($9.93 a share at five times, $12.36 at six, on 84.0M shares).",
+  "cashNote": "Reported at 30 Sep 2026 (Q3 10-Q): cash and cash equivalents $76.479M, short-term marketable securities $117.390M and long-term marketable securities $121.462M = $315.331M. Restricted cash of $0.132M is left out. Nothing has been received since: no financing, debt or at-the-market sale is disclosed in any filing to 21 Dec 2026, and nothing was filed after the 8-K of 30 Nov 2026. Cash used since the balance sheet is not deducted here (it is in the spending block's cash schedule): at the third quarter's $28.8M a quarter about $26M has gone, leaving about $289M on 21 Dec 2026 (my estimate). The securities are money-market funds, corporate debt, certificates of deposit, Treasuries and commercial paper, with an unrealised loss of $1.7M."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: federal net operating losses of about $148.8M at 31 Dec 2025 ($143.9M with no expiry), state losses of about $129.8M and research credits of about $6.7M federal and $1.9M state, under a full valuation allowance and subject to Section 382 limits; the tracker taxes all profit at 21% and does not value tax losses. No stakes in other companies, royalty interests or priority review voucher were found. Not valued for lack of data: a July 2025 research and collaboration agreement under which BBOT licenses its intellectual property to an unnamed related party for a new indication it does not name (the counterparty and any payment to BBOT are not disclosed; $0.8M was booked as a reduction of research expense in the first nine months of 2026; the same month Lawrence Livermore licensed pan-KRAS outside cancer to BBOT, a link the researcher observed and the company does not state); the programmes the company has stopped funding (BBO-8520 in first-line lung cancer, BBO-10203 in breast cancer); and anything a partner might pay for rights, of which Lawrence Livermore would take 45% to 55% of non-royalty income, up to $2.0M a year per indication, and Leidos 5% to 15%.",
+ "thesis": {
+  "bull": [
+   "The market value ($127.6M) is 40% of the $315.3M of cash and securities at 30 Sep 2026, with no debt; cash less all liabilities was $262.5M, or $3.27 a share, against a $1.59 price, and the company guides cash into 2029.",
+   "BBO-8520 is active: 63% of 41 lung cancer patients who had not had a G12C inhibitor responded (confirmed and unconfirmed), and with pembrolizumab 53% of 17 who had already had one (8 of the 9 responses confirmed), 6 of 8 at the 500 mg dose, where docetaxel gives 9% to 13%.",
+   "The three drugs are wholly owned worldwide, with only low single-digit royalties to two national laboratories, and RAS assets drew large sums in 2026: Merck paid $400M upfront for a preclinical KRAS G12D drug and Erasca raised about $1.0B on Phase 1 pan-RAS data. Management says it is open to partnerships.",
+   "BBO-11818 gave responses in 4 of 17 KRAS G12D pancreatic cancer patients with little of the skin toxicity of the pan-RAS class (rash 8%, none severe), and taking it with food roughly doubles exposure; BBO-10203 caused almost no high blood sugar, the side effect that limits PI3K-alpha kinase inhibitors.",
+   "Research spending was cut in September 2026 (R&D $29.6M in the third quarter against $49.2M in the second), which moved the runway from 2028 to 2029; two holders with board seats own about 40.5% of the shares."
+  ],
+  "bear": [
+   "No pivotal trial is designed, discussed with the FDA in public, or funded. On my estimates the three lines need about $715M to reach approval against $315.3M of cash that the company says pays for Phase 1 only; the rest must come from a partner or from new shares, and at $1.59 a $350M raise adds 220M shares to today's 80.6M.",
+   "The data are small, open label and partly unconfirmed, with no progression-free survival or duration of response for any drug: 17 patients for the lead combination (8 at the likely dose), 17 for BBO-11818 in pancreatic cancer (3 confirmed responses, none in G12V), and no response to BBO-10203 alone.",
+   "The lead use was narrowed after the data: first-line lung cancer was dropped on 8 Sep 2026, and the remaining use, patients already treated with a G12C inhibitor, becomes large only if rivals' first-line trials succeed. Lilly says most first-line patients never reach a second line.",
+   "Rivals are years ahead and far better funded: daraxonrasib is approved in pancreatic cancer with a survival benefit (hazard ratio 0.40), four G12D or pan-RAS drugs are in first-line pancreatic Phase 3 trials and a fifth plans one, divarasib won a Phase 3 on survival, and Revolution Medicines held $3.7B of cash at 30 Sep 2026.",
+   "Management has turned over in 2026: the founding chief executive stepped down in April and stays as an adviser, the chief financial officer left, and the chief medical and development officer has resigned with effect from 8 Jan 2027 with no successor named. No officer or director bought shares in the open market in 2026, and a holder of 6% had sold about a third of its stake by 30 Sep 2026.",
+   "On this model each line costs more than it is worth, and at my peak sales none repays its development even if approved: $2.40 a share against $3.91 of cash, $0.46 once overhead to 2034 and a raise are counted, and $0.19 with every approval certain."
+  ],
+  "keyDebate": "Will the cash be spent, or does some of it reach shareholders? The company holds $3.93 of cash a share against a $1.59 price and says it will fund Phase 1 for all three drugs into 2029; nothing public points to a return of cash, a sale or a strategic review. If it spends as guided, about $26M is left at the end of 2028 (my arithmetic) and the shares are then worth what a partner or buyer will pay for mid-2027 data that must compete with an approved pan-RAS drug and several Phase 3 programmes. The price says that outcome is worth less than the cash it consumes. It would be wrong if the mid-2027 data win a partner who pays for the pivotal trials, or if the board changes course on the cash."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-08",
+   "windowEnd": "2027-01-08",
+   "dateLabel": "8 Jan 2027 (fixed: the resignation takes effect)",
+   "certainty": "fixed",
+   "event": "The chief medical and development officer's resignation takes effect; no successor has been named",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "A successor with experience of registrational cancer trials is named by the date or soon after, and the mid-2027 data timing is kept. The bad outcome is the role left open while three Phase 1 studies run and a registrational plan is due.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526449722/d78117d8k.htm"
+  },
+  {
+   "date": "2027-03-04",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early March 2027 (estimated from the 5 Mar 2026 date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 10-K: year-end cash, any use of the at-the-market programme, runway, and any change in the plan for the cash",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Cash and securities of about $285M or more at 31 Dec 2026 (about $286M at the third quarter's rate of use, my estimate), little or nothing sold under the at-the-market programme at these prices, runway still into 2029 and the mid-2027 data timing kept. The 10-K also updates the patents and the headcount.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526094112/bbot-20251231.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided by Lilly, not by the company)",
+   "certainty": "guided",
+   "event": "Lilly's first randomised Phase 3 data for olomorasib in first-line KRAS G12C lung cancer (SUNRAY-01, with chemo-immunotherapy)",
+   "assetId": "bbo-8520-kras-g12c-nsclc-after-g12c-inhibitor",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "The percentage is the chance the trial is positive. For BBOT it cuts both ways. A positive trial is the first step toward G12C inhibitors being used in first line, which creates the previously treated patients BBO-8520 is aimed at; those patients would then have had a newer G12C inhibitor than the sotorasib or adagrasib most of BBOT's 17 patients had, and Lilly says most first-line patients never reach a second line. A failed trial would shrink or delay the setting the lead line depends on.",
+   "sourceUrl": "https://lilly.gcs-web.com/node/55161"
+  },
+  {
+   "date": "2027-05-11",
+   "windowEnd": "2027-05-14",
+   "dateLabel": "Mid-May 2027 (estimated from the 12 May 2026 date)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: cash, spending after the prioritisation, enrolment and timing of the mid-2027 data",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Cash and securities of about $258M or more at 31 Mar 2027 (my estimate at $28.8M a quarter), research spending no higher than the third quarter of 2026, and the mid-2027 readouts on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526219801/bbot-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Expanded data for BBO-8520 with pembrolizumab in KRAS G12C lung cancer after a G12C inhibitor (300 mg and 500 mg cohorts)",
+   "assetId": "bbo-8520-kras-g12c-nsclc-after-g12c-inhibitor",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A confirmed response rate of about 40% or more at the chosen dose in at least 30 patients, a median progression-free survival of six months or more (docetaxel gives about four; elironrasib alone gave 6.2 in a small cohort), fewer dose reductions than the 41.2% seen so far, and a pivotal design named: all four together, which is why the odds are no higher (the confirmed rate today is 8 of 17, and the 300 mg cohort being enlarged gave 2 of 8). A lower or short-lived response rate once more patients are counted is the bad outcome.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526385225/d97546dex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "BBO-11818 in KRAS G12D pancreatic cancer: data with food and in combination with BBO-10203",
+   "assetId": "bbo-11818-kras-g12d-pancreatic-cancer",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 25,
+   "winLooksLike": "A confirmed response rate of about 35% or more in KRAS G12D pancreatic cancer (management hopes for 35% to 40%; the fasted figure is 24% with one response unconfirmed), responses that last, a first response in G12V, and no new safety problem at the higher exposure.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "BBO-10203 with BBO-11818, with and without cetuximab, in KRAS-mutant colorectal cancer: first combination data",
+   "assetId": "bbo-10203-kras-mutant-colorectal-cancer",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 20,
+   "winLooksLike": "Confirmed responses in about half or more of second-line patients on the two-drug regimen (management wants to exceed 50%), with duration, and side effects that allow full doses of both drugs. Responses only when chemotherapy is added would not show what the drugs contribute.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "With or after the mid-2027 data (estimated; management said so at conferences)",
+   "certainty": "estimated",
+   "event": "Registrational plan for the three programmes and how it is paid for (a partner, new shares, or a different use of the cash)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 25,
+   "winLooksLike": "A pivotal design agreed with the FDA for at least one drug, with a source of money that is not shares sold near the present price: a partner who pays for the trial, or a decision to narrow the plan and keep or return cash. A plan for three pivotal programmes funded by an at-the-market programme at these prices is the bad outcome.",
+   "sourceUrl": "https://uk.investing.com/news/stock-market-news/bridgebio-oncology-at-piper-sandler-conference-combo-data-in-focus-93CH-5016712"
+  },
+  {
+   "date": "2027-08-10",
+   "windowEnd": "2027-08-13",
+   "dateLabel": "Mid-August 2027 (estimated from the 11 Aug 2026 date)",
+   "certainty": "estimated",
+   "event": "Second-quarter 2027 results: cash after the mid-2027 readouts and any financing",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Cash and securities of about $229M or more at 30 Jun 2027 (my estimate at $28.8M a quarter) and no shares sold below the cash value per share.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526344608/bbot-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "August 2027 (registry primary completion; the record predates the September 2026 prioritisation)",
+   "certainty": "estimated",
+   "event": "KONQUER-101 (NCT06917079) reaches the primary completion date listed on the registry",
+   "assetId": "bbo-11818-kras-g12d-pancreatic-cancer",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "The date holds and the record is updated to the cohorts the company still funds. More likely it moves out when the record is next updated: the registry still lists 665 patients in 20 arms, and dose and schedule are still being changed.",
+   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06917079"
+  },
+  {
+   "date": "2027-11-09",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Mid-November 2027 (estimated from the 10 Nov 2026 date)",
+   "certainty": "estimated",
+   "event": "Third-quarter 2027 results: cash, runway and spending after the registrational plan",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Cash and securities of about $200M or more at 30 Sep 2027 (my estimate at $28.8M a quarter), runway still into 2029, and no pivotal trial started without the money for it in place.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526455506/bbot-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided by Revolution Medicines, not by the company; registry primary completion 1 Dec 2027)",
+   "certainty": "guided",
+   "event": "Revolution Medicines' first readout of RASolve 301: daraxonrasib against docetaxel in previously treated RAS-mutant lung cancer (635 patients)",
+   "assetId": "bbo-8520-kras-g12c-nsclc-after-g12c-inhibitor",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "The percentage is the chance the trial is positive. A positive trial would make daraxonrasib an approved option in previously treated RAS-mutant lung cancer years before BBO-8520 could launch. Its direct effect on BBO-8520's patients is limited: the trial excludes anyone who has had a RAS-targeted drug (registry), and every patient in BBO-8520's setting has had a G12C inhibitor, so a label resting on the trial would not directly cover them. But US guidelines already list daraxonrasib for lung cancer with KRAS G12 mutations (NCCN Category 2A, not an approved use), so doctors can reach for it without the trial, and an approval would make that easier. A failure would leave the setting more open.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447193/rvmd-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bbo-8520-kras-g12c-nsclc-after-g12c-inhibitor",
+   "drug": "BBO-8520",
+   "brand": "none yet",
+   "codes": "BBO-8520",
+   "indication": "KRAS G12C non-small cell lung cancer previously treated with a KRAS G12C inhibitor, with pembrolizumab (second line or later)",
+   "modality": "oral small molecule",
+   "target": "KRAS G12C (active ON state and inactive OFF state)",
+   "mechanism": "An oral, covalent inhibitor that binds KRAS G12C in both its active (ON, GTP-bound) and inactive (OFF, GDP-bound) states; the approved drugs sotorasib and adagrasib bind only the OFF state. Taken once a day; 100 mg to 700 mg has been tested alone and 200 mg to 500 mg with pembrolizumab. No recommended dose has been announced: management said on 3 Dec 2026 (conference summary, secondary) that 500 mg is the likely dose and that the 300 mg cohort is being enlarged for comparison.",
+   "stage": "Phase 1",
+   "stageDetail": "ONKORAS-101 (NCT06343402) is a Phase 1a/1b, open-label, non-randomised study in advanced KRAS G12C lung cancer: recruiting, 350 patients estimated, 42 sites (United States 25, Australia 6, Spain 6, Canada 4, Denmark 1), started 22 May 2024, registry primary completion April 2031; the primary endpoints are side effects and dose-limiting toxicities. Monotherapy enrolment is complete. Since 8 Sep 2026 the company funds only the pembrolizumab combination in patients already treated with a G12C inhibitor; its deck says first-line lung cancer has been deprioritised with no near-term plan to invest further. The registry also lists arms of BBO-8520 with BBO-10203, with and without pembrolizumab, on which the company has not reported. No registrational trial has a design, a start date or a budget, and no FDA feedback has been disclosed; management said in December 2026 (conference summaries, secondary) that the present expansion is meant to give enough patients and follow-up to move into a Phase 3, and that the registrational plan will be presented with the mid-2027 data. Remaining cost to approval, my estimate from trial size and cost per patient (the company reports no cost by programme and has published no trial budget): $215M. (1) The rest of Phase 1b, about $30M: about 100 more patients in the pembrolizumab cohorts at 300 mg and 500 mg and follow-up into 2028, at about $300,000 a patient. (2) A randomised registrational trial against docetaxel of about 350 patients (Roche's Krascendo 1 enrolled 338 and KRYSTAL-12 453) at about $350,000 a patient: about $125M. (3) Pembrolizumab for the experimental arm of that trial, bought at list price because no supply agreement is disclosed: about 175 patients x about 9.4 three-weekly doses (6.5 months on treatment, the figure used for peak sales) x $12,517 a dose (the maker's US price page, current as of September 2026) = about $21M, entered as $20M; at 8 months on treatment it would be about $25M, and a supply agreement would remove most of it. (4) Manufacturing scale-up, process validation and registration batches, the filing, and the licence milestones due by approval (up to about $16M on this programme): about $40M. $30M + $125M + $20M + $40M = $215M. The company's cash pays for (1) only: its runway statement covers Phase 1. Parts (2) to (4), about $185M, need a partner or new equity, and nothing is committed. If the FDA accepted a single-arm cohort for accelerated approval, which the company says it will ask about where appropriate, the cost to a first approval would be about $115M (parts (1) and (4) and an enlarged single-arm cohort of about $45M) and the launch about a year earlier, with a confirmatory trial still owed: model value $2.74 a share.",
+   "designations": "FDA Fast Track for previously treated KRAS G12C-mutated metastatic non-small cell lung cancer (10-Q; date not given). No Breakthrough Therapy or orphan designation disclosed.",
+   "rights": "Owned worldwide; no partner, co-development or out-licence. Licences-in for KRAS G12C from Leidos Biomedical Research (operator of the Frederick National Laboratory; an exclusive, worldwide, sublicensable patent licence of 5 Aug 2022) and from Lawrence Livermore National Security (7 Jul 2022): a low single-digit royalty on net sales to each (rates redacted in the filed licences; Lawrence Livermore's is tiered and carries a creditable minimum of a few hundred thousand dollars a year after the first sale), milestones, and a share of non-royalty sublicensing income (Leidos 5% to 15%; Lawrence Livermore 45% to 55%, capped at $2.0M a year per indication). The US government keeps a non-exclusive licence and march-in rights. No clinical supply agreement for pembrolizumab is disclosed, so the cost of buying it for a registrational trial is counted in the development cost. Contract manufacturers make the drug.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate. The company has never sold a drug, has no partner and has stated no commercial plan beyond being open to partnerships. I model it as selling in the US itself and through a licensee elsewhere, the basis the tracker's other small cancer companies use. US sales (about 69% of the line, $103M of $149M) at about 50%: the tracker's 55% to 65% for an owned oncology pill, cut for a first launch by a company with no sales force into a use of about 720 patients a year. At $103M of US sales that leaves about $50M a year for cost of goods and a field and medical team, which fits only a small team, so 50% is at the generous end for a line this size. Sales outside the US (about 31%) at about 20% through a licensee (royalty and supply margin, my assumption; nothing is agreed). 0.69 x 50 + 0.31 x 20 = 34.5 + 6.2 = 40.7. Less the royalties owed to the two national laboratories: each is described only as a low single-digit percentage of net sales, with the rate redacted, so I take the cautious end, about 3% each, 6 points in all: 40.7 - 6 = 34.7, entered as 35%. At 1% each the margin would be 39%; with all three lines at that end (39%, 41% and 39%) the model value is $2.42 a share against $2.40. With 8 points less on every line the value is $2.36 and with 8 points more $2.44: the margin matters little while the lines are worth less than they cost. The licence milestones (up to about $16M on this programme: a third of Leidos's $25.9M plus Lawrence Livermore's $7.0M for KRAS G12C, my split) are in the development cost, not in the margin; Lawrence Livermore's include commercial milestones that would fall due after approval, so counting all of them before approval is slightly cautious. If the drug were partnered instead, the laboratories' shares of upfront and milestone income would apply (see rights). Margins on the tracker's other Phase 1 cancer lines owned by small companies: BLSM 32 and 30, AVZO 32 and 36, EIKN 34; ANL (45) is higher, and BDTX uses 30 and RLAY 42 for later-stage lines.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate, bottom up: about $150M worldwide in about 2037 if approved. The line is sized for the narrow first label the current trial could support: with pembrolizumab, in patients already treated with a G12C inhibitor. A wider label (first line, patients who have not had a G12C inhibitor, or use without pembrolizumab) would need trials that are neither planned nor costed here. Patients: the tracker's Revolution Medicines record counts about 12,000 US patients a year starting first-line treatment for KRAS G12C lung cancer (the company's deck gives about 21,000 newly diagnosed at every stage; management spoke of 14,000 to 15,000 first-line metastatic patients). Today they get immunotherapy first and a G12C inhibitor second, and only about 3,400 a year get one at all (roughly: $403M of US sales of Lumakras and Krazati in 2025 at about $20,000 a month for about six months, my arithmetic; Krazati's sales included its colorectal use, so the lung-only count is somewhat lower; this is a cross-check, not an input). The use therefore depends on rivals: if olomorasib, divarasib, calderasib or adagrasib win first-line approval from about 2028 (six first-line Phase 3 trials are due to complete in 2027 to 2029), I assume 80% of first-line patients get a G12C inhibitor and 50% of those go on to another line (Lilly says most first-line patients do not; management says 7,000 to 9,000 of 14,000 to 15,000 will): 12,000 x 0.8 x 0.5 = 4,800 a year. Share 15%. By a launch in 2032 most such patients will have had a newer G12C inhibitor together with a PD-1 drug in first line, a group the 17 patients in the data do not represent (most of them had had sotorasib or adagrasib). Three rivals are nearer the market: elironrasib (42% response after a G12C inhibitor in a small cohort, and already in a first-line Phase 3), ERAS-0015 (a registration-enabling second-line trial planned for the first half of 2027) and daraxonrasib (already listed in US guidelines, NCCN Category 2A, for lung cancer with KRAS G12 mutations, though not approved for it; its Phase 3, RASolve 301, excludes patients who have had a RAS-targeted drug, so a label resting on that trial would not directly cover this group). A label limited to PD-L1 of 1% or more (the only patients in the data) would cut the pool further and is not deducted. 4,800 x 15% = 720 patients. Duration 6.5 months: none is reported for BBO-8520; in the same setting elironrasib alone gave a median progression-free survival of 6.2 months and olomorasib with pembrolizumab 4.3 months, and 41.2% of patients on BBO-8520 with pembrolizumab needed a dose reduction. Net price $22,000 a month, the figure the Revolution Medicines record uses for elironrasib and the high end of what the marketed drugs support: Amgen reported a 9% lower net selling price for Lumakras in the fourth quarter of 2025 (Krazati listed at $19,750 a month at launch; RASONQUE lists at $39,800 for 30 days). 720 x 6.5 x $22,000 = $103M in the US. Outside the US I add 45% ($46M): Lumakras and Krazati sold 41% as much outside the US as inside it in 2025 ($165M against $403M). Total $149M, entered as $150M. Cross-check: the two approved G12C drugs together sold $568M worldwide in 2025, the fifth year after the first was approved (2021), in the larger group that has not had a G12C inhibitor. The company's own figure is a US market of $1B to $2B for the whole setting (its projection; management said $1.0B to $1.5B), of which my US figure is about 5% to 10%. Range: the upper end is $250M (a 20% share and 8 months on treatment), at which the model value is $2.48 a share against $2.40; half my figure gives $2.34 and double gives $2.52. The line breaks even at a peak of about $930M at my odds, and at about $255M if approval were certain: at $150M it does not repay its development even if approved (-$66.6M).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2042.5,
+   "loeBasis": "Mid-2042: the expected expiry of the one granted US patent on BBO-8520, with applications pending elsewhere (10-K, as of 31 Dec 2025; the patent number and its claims were not looked up). No patent term extension is assumed: one could add up to about three and a half years (to 14 years after an approval at the start of 2032, that is the start of 2046), which would lift the model value to $2.42 a share. New-chemical-entity exclusivity, five years from approval, would end earlier and does not govern. No orphan designation. The engine applies its small-molecule erosion after mid-2042. Launch at the start of 2032 is my estimate: data in mid-2027, an FDA meeting and the money in 2028, a randomised trial of about 350 patients starting late in 2028, about two to two and a half years to its readout (Krascendo 1 took 20 months from its start to primary completion and KRYSTAL-12 34 months; registry), a filing in 2031. No registrational trial is announced, so an earlier date is not defensible, and this one assumes the trial is funded in 2028; each year without the money moves it a year. With the launches at mid-2031, mid-2032 and the start of 2033 the model value would be $2.36 a share, and with all three a year later than modelled $2.46: lines worth less than they cost weigh less the further away they are.",
+   "remainingDevCostUSDm": 215,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate 5%: the rule file's generic Phase 1 figure is about 10%, but most of the tracker's other Phase 1 cancer lines start from 5%, and I use the same. I move it up to 10%. Up: the target is validated (two G12C inhibitors are approved and a third, divarasib, beat them on survival in a Phase 3), so the question is degree, not whether the mechanism works; BBO-8520 alone gave responses in 26 of 41 patients (63%, confirmed and unconfirmed together) who had not had a G12C inhibitor, with disease control in all 41; with pembrolizumab 9 of 17 patients (53%) who had already had one responded, 6 of 8 at 500 mg, against 42% for elironrasib alone, 42% for olomorasib with pembrolizumab and 9% to 13% for docetaxel in other trials; Fast Track. Down: 17 patients, 8 at the likely dose (a 95% interval on 6 of 8 runs from about 35% to 97%, and on 9 of 17 from about 28% to 77%, my calculation), and one of the nine responses, at 300 mg, is unconfirmed (8 of 17 confirmed, 47%); no progression-free survival or duration of response has been reported for either setting (the deck marks the median as not available), and the six-month progression-free figure for monotherapy is 66% in one company document and 68% in another; the setting was chosen after the data, when first-line lung cancer was dropped on 8 Sep 2026; with pembrolizumab 29.4% had severe diarrhoea and 41.2% had the dose reduced; among patients who had already had PD-1 or PD-L1 therapy the response rate was 50%, and no cohort shows what pembrolizumab adds; all 17 had PD-L1 of 1% or more; approval in this setting depends, as the company's own risk factor says, on other companies' G12C inhibitors being approved and adopted in first line; daraxonrasib, elironrasib and ERAS-0015 are nearer registration in KRAS-mutant lung cancer; no pivotal design, FDA feedback or funding exists; the chief medical and development officer leaves on 8 Jan 2027. Next event (35%): the expanded data in mid-2027 show a confirmed response rate of about 40% or more at the chosen dose in at least 30 patients, a median progression-free survival of six months or more and fewer dose reductions, and the company names a pivotal design. All four are needed together; today the confirmed rate is 8 of 17, the 300 mg cohort that is being enlarged gave 2 of 8, and no progression-free survival has been reported. Success would lift approval to about 29%: 35% x 29% = 10%. On these odds the line is worth -$48.9M, because the engine charges 36% of the $215M of development (a Phase 1 weight that rises with the odds) while the profits count at 10%; with approval certain it would still be worth -$66.6M, because a $150M peak does not repay $215M of development. A good readout, which raises the odds and the development the engine expects to be spent, lowers the model value by about $0.57 a share; a bad one, which ends the line, raises it by about $0.31. That is how the engine weights the cost of a line worth less than it costs, not a better outlook after bad data. At 5% the model value is $2.55 a share, at 8% $2.46, at 15% $2.25, at 20% $2.09 and at 40%, where the whole cost is charged, $1.48, which is below the price; with this line's approval certain and the other two at my odds it would be $2.18.",
+   "keyTrial": "ONKORAS-101 (NCT06343402): Phase 1a/1b, open label, non-randomised; BBO-8520 once daily alone (dose escalation and expansion; enrolment complete) and with pembrolizumab (escalation and expansion; enrolling at 300 mg and 500 mg in patients already treated with a G12C inhibitor); the registered arms also include BBO-8520 with BBO-10203, with and without pembrolizumab. Entry needs KRAS G12C non-small cell lung cancer, measurable disease and good performance status; the public criteria state no PD-L1 rule. Primary endpoints: side effects and dose-limiting toxicities; secondary: tumour response, survival, drug levels. 350 patients estimated, 42 sites in five countries, started 22 May 2024, registry primary completion April 2031 and study completion September 2031. No results posted on the registry.",
+   "efficacy": "All company-reported and investigator-assessed, open label, single arm; not presented with full tables at a medical meeting as far as found. Cutoff 1 Jun 2026 (release and deck of 8 Sep 2026). With pembrolizumab, second to fifth line after a G12C inhibitor, PD-L1 of 1% or more, at least 12 weeks of follow-up (n=17): response 53% (9/17, one of them, at 300 mg, unconfirmed): 200 mg 1 of 1, 300 mg 2 of 8, 500 mg 6 of 8; 50% in patients who had also had PD-1 or PD-L1 therapy; the earlier G12C inhibitor was mostly sotorasib or adagrasib. Monotherapy in patients who had not had a G12C inhibitor (n=41, 100 mg to 700 mg): response 63% (26/41, confirmed and unconfirmed together), disease control 100%, 21 of 28 patients eligible for six-month follow-up still on treatment. Earlier cut (15 Nov 2025): monotherapy 65% (11/17), six-month progression-free survival 66% (68% in later filings); with pembrolizumab, partial responses in 3 of 3 first-line patients and 2 of 5 treated after a G12C inhibitor. Median progression-free survival, duration of response and overall survival: not reported.",
+   "safety": "With pembrolizumab (n=17): treatment-related side effects in all patients, grade 3 or higher in 41.2% (7); diarrhoea 76.5% (grade 3 or higher 29.4%), nausea 70.6% (5.9%), vomiting 52.9%, fatigue 41.2%; raised AST 11.8% and ALT 5.9% (one grade 3 or higher each); BBO-8520 was interrupted in 52.9% and reduced in 41.2% (for diarrhoea in 5, anaemia in 1, vomiting in 1) and stopped in none; pembrolizumab was stopped in one patient and interrupted in 41.2%. Monotherapy (n=44): any 93.2%, grade 3 or higher 15.9%; diarrhoea 75.0% (11.4%), nausea 75.0% (2.3%), vomiting 52.3%, fatigue 34.1%; no grade 3 liver enzyme rise; no dose-limiting toxicity. Serious adverse events and deaths were not reported at this cut (the January 2026 release said monotherapy had caused no treatment-related serious adverse event and nothing of grade 4 or higher). Oppenheimer said in October 2026 that the main risk had moved from liver safety to gut tolerability (secondary).",
+   "evidenceGaps": "No median progression-free survival, duration of response or survival for any cohort; no confirmed-only response rate for monotherapy; one of nine combination responses unconfirmed; only 8 patients at the likely dose; no control arm and no cohort without pembrolizumab in the same setting, so its contribution is not shown; all 17 patients had PD-L1 of 1% or more; no patient who had a G12C inhibitor together with a PD-1 drug in first line is identified in the data; no update on the first-line patients; total enrolment, serious adverse events and deaths not reported; recommended dose not announced; no registrational design, FDA meeting outcome or filing plan; no independent estimate of how many patients will have had a G12C inhibitor.",
+   "nextCatalyst": "Expanded data for BBO-8520 with pembrolizumab after a G12C inhibitor, mid-2027 (guided), with the registrational plan management says it will present then. Before that, Lilly's first randomised first-line Phase 3 data for olomorasib (first half of 2027, guided by Lilly), which bear on whether the group of patients this line needs will exist.",
+   "competition": "No targeted drug is approved for patients already treated with a G12C inhibitor, and the company says no registrational trial is announced in that group (its statement; not searched exhaustively). Docetaxel gives a 9% to 13% response and 3.8 to 4.5 months of progression-free survival. In the same setting, in other companies' small cohorts as quoted in BBOT's deck: elironrasib (Revolution Medicines, ON state) 42% of 24 with a median progression-free survival of 6.2 months, and with daraxonrasib 62% unconfirmed of 26 with severe side effects in 43%; olomorasib with pembrolizumab 42% of 18 and 4.3 months. Revolution Medicines had started a first-line Phase 3 of elironrasib by 4 Nov 2026, and its daraxonrasib (approved in pancreatic cancer) has a 635-patient Phase 3 against docetaxel, RASolve 301, in previously treated RAS-mutant lung cancer with a first readout expected in 2027. That trial excludes patients who have had a RAS-targeted drug (registry), so a label resting on it would not directly cover BBO-8520's patients; but US guidelines already list daraxonrasib (NCCN Category 2A, not an approved use) for metastatic lung cancer with KRAS G12, G13 or Q61 mutations. Erasca plans a registration-enabling trial of ERAS-0015 in second-line lung cancer in the first half of 2027. The size of the setting depends on first-line G12C inhibitors: olomorasib (Lilly; first Phase 3 data in the first half of 2027), divarasib (Roche; it beat sotorasib and adagrasib on survival in second line, hazard ratio 0.56, and its first-line Phase 3 completes in late 2028), calderasib (Merck; 71% response and 28.8 months of median progression-free survival with pembrolizumab in Phase 1; first Phase 3 completion January 2028), adagrasib (Bristol Myers Squibb; 2028 to 2029). The marketed drugs are small: Lumakras $363M and Krazati $205M worldwide in 2025.",
+   "categoryName": "KRAS G12C non-small cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "sotorasib (Lumakras, Amgen), adagrasib (Krazati, Bristol Myers Squibb), olomorasib (Eli Lilly), calderasib (Merck), divarasib (Roche), elironrasib (Revolution Medicines), daraxonrasib (RASONQUE, Revolution Medicines), ERAS-0015 (Erasca), docetaxel (generic)",
+   "risks": [
+    "The mid-2027 data show a lower or shorter-lived response once more patients and confirmed responses are counted (the 75% at 500 mg rests on 8 patients)",
+    "Severe diarrhoea (29.4%) and dose reductions (41.2%) with pembrolizumab limit the dose or the time on treatment",
+    "First-line G12C inhibitors are delayed or fail, so few patients have had one; or they work so well that few patients reach another line",
+    "Daraxonrasib, elironrasib or ERAS-0015 is approved or adopted for previously treated patients first",
+    "No money for a pivotal trial: a partner takes most of the economics, or the trial is paid for with shares issued near the present price",
+    "The FDA asks for a randomised trial that shows what pembrolizumab and BBO-8520 each add",
+    "The chief medical and development officer leaves on 8 Jan 2027 with no successor named"
+   ],
+   "sources": [
+    {
+     "name": "BBOT release: BBO-8520 data and strategic prioritisation (8-K Exhibit 99.1)",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526385225/d97546dex991.htm"
+    },
+    {
+     "name": "BBOT corporate deck with the BBO-8520 data, market statements and rival benchmarks (8-K Exhibit 99.2)",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526385225/d97546dex992.htm"
+    },
+    {
+     "name": "BBOT release: first clinical data for the three programmes (8-K Exhibit 99.1)",
+     "date": "2026.01.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526005425/d941846dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06343402 (ONKORAS-101), record posted 1 Dec 2026, read 21 Dec 2026",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06343402"
+    },
+    {
+     "name": "BBOT 10-Q for the third quarter of 2026 (Fast Track, risk factors, licences)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526455521/bbot-20260930.htm"
+    },
+    {
+     "name": "BBOT 10-K for 2025 (patents, licences, market description)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526094112/bbot-20251231.htm"
+    },
+    {
+     "name": "Roche release: divarasib Phase 3 Krascendo 1 results",
+     "date": "2026.10.25",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-10-25"
+    },
+    {
+     "name": "Lilly release: olomorasib first-line data and SUNRAY-01 timing",
+     "date": "2026.10.25",
+     "url": "https://lilly.gcs-web.com/node/55161"
+    },
+    {
+     "name": "Revolution Medicines third-quarter 2026 release (elironrasib Phase 3 started; RASolve 301 readout in 2027; guideline listings)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447193/rvmd-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06881784 (RASolve 301, daraxonrasib against docetaxel), record posted 10 Dec 2026, read 21 Dec 2026",
+     "date": "2026.12.10",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06881784"
+    },
+    {
+     "name": "Amgen 2025 results release (Lumakras sales and net selling price)",
+     "date": "2026.02.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000003/amgn-20251231earningsrelea.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb 2025 results release (Krazati sales)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+    },
+    {
+     "name": "Merck: US list price of pembrolizumab per dose, current as of September 2026 (patient page, read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://www.keytruda.com/financial-support/"
+    },
+    {
+     "name": "OncLive: calderasib with pembrolizumab in first-line KRAS G12C lung cancer (secondary)",
+     "date": "2026.11.18",
+     "url": "https://www.onclive.com/news/updated-kandlelit-001-data-show-durable-responses-with-frontline-calderasib-plus-pembrolizumab"
+    },
+    {
+     "name": "Investing.com summary of BBOT at the Piper Sandler conference (secondary)",
+     "date": "2026.12.03",
+     "url": "https://uk.investing.com/news/stock-market-news/bridgebio-oncology-at-piper-sandler-conference-combo-data-in-focus-93CH-5016712"
+    }
+   ]
+  },
+  {
+   "id": "bbo-11818-kras-g12d-pancreatic-cancer",
+   "drug": "BBO-11818",
+   "brand": "none yet",
+   "codes": "BBO-11818",
+   "indication": "KRAS G12D pancreatic cancer after earlier treatment, alone or with BBO-10203",
+   "modality": "oral small molecule",
+   "target": "Mutant KRAS (G12D, G12V and others), ON and OFF states",
+   "mechanism": "An oral, reversible (non-covalent) inhibitor of mutant KRAS in both its active and inactive states, built to spare H-RAS and N-RAS (the company cites more than 500-fold selectivity), which it argues avoids the rash and mouth sores of drugs that block every RAS protein. Taken twice a day; 50 mg to 800 mg has been tested, with activity at 600 mg and 800 mg. No recommended dose: taking it with food roughly doubled exposure in five patients, and fed dosing is now being tested. Laboratory potency against G12V is about 2.5 times lower than against G12D (management, conference summary, secondary).",
+   "stage": "Phase 1",
+   "stageDetail": "KONQUER-101 (NCT06917079) is a Phase 1a/1b, open-label, non-randomised study in advanced KRAS-mutant cancers (G12A, C, D, S or V): recruiting, 665 patients estimated, 17 sites (United States 16, Australia 1), started 31 Mar 2025, registry primary completion August 2027 (the record was last updated in May 2026, before the September prioritisation). It lists ten escalation arms and ten matching expansion arms: monotherapy and combinations with pembrolizumab, cetuximab, chemotherapy and BBO-10203. The deck of 30 Nov 2026 shows pancreatic cohorts enrolling in G12D and G12V with BBO-11818 alone and with BBO-10203. Dosing with BBO-10203 began after 30 Jun 2026; the number of patients is not disclosed. The dose and schedule are not settled, no registrational trial is designed or funded, and no FDA feedback is disclosed. Remaining cost to approval, my estimate from trial size and cost per patient: $220M. (1) The rest of Phase 1, about $45M: fed-dose optimisation and the pancreatic cohorts alone and with BBO-10203 through 2028, about 150 patients at about $300,000. (2) A randomised registrational trial of about 450 patients (RASolute 302, the trial behind daraxonrasib's approval, had 500) at about $300,000: about $135M. (3) Manufacturing scale-up, process validation and registration batches, the filing and the licence milestones due by approval: about $40M. $45M + $135M + $40M = $220M. The company's cash pays for (1) only; parts (2) and (3), about $175M, need a partner or new equity. If the regimen taken forward were BBO-11818 with BBO-10203, a randomised study of what each drug adds (about $45M, as counted in the colorectal line) would be needed here as well; it is not counted. What the control arm would be is itself open: daraxonrasib became the preferred second-line treatment in 2026, so a trial against chemotherapy alone may no longer be acceptable, and a trial against or after daraxonrasib would be larger or harder to win.",
+   "designations": "FDA Fast Track for advanced KRAS-mutant pancreatic ductal adenocarcinoma (announced 20 Apr 2026). No Breakthrough Therapy or orphan designation disclosed.",
+   "rights": "Owned worldwide; no partner. Licences-in for pan-KRAS inhibitors from Leidos Biomedical Research (20 Dec 2023) and Lawrence Livermore National Security (oncology, 20 Dec 2024): a low single-digit royalty to each (rates redacted), milestones, and shares of non-royalty sublicensing income (Leidos 5% to 15%; Lawrence Livermore 45% to 55%, capped at $2.0M a year per indication). In July 2025 Lawrence Livermore also licensed pan-KRAS outside cancer, and in the same month BBOT licensed its intellectual property for a new indication, which it does not name, to an unnamed related party that will own the IND (terms not disclosed; that the two are linked is the researcher's observation, not a company statement).",
+   "econType": "owned",
+   "netMarginPct": 37,
+   "econNote": "My estimate, on the same basis as BBO-8520: US sales by the company, a licensee elsewhere, royalties to the two laboratories at the cautious end of the low single digits. US sales (about 80% of the line, $71.5M of $89M) at about 50% and sales outside the US (about 20%) at about 20%: 0.80 x 50 + 0.20 x 20 = 40 + 4 = 44, less 6 points of royalties = 38. I enter 37%, a point lower: $71.5M of US sales at 50% leaves about $36M a year for cost of goods and a field team, which fits only a very small team or one shared with the colorectal line, so this margin is the most generous of the three (a point more, 38%, moves the model value by less than a tenth of a cent a share). At 1% to each laboratory it would be 41%. If BBO-10203 were sold with it the regimen would carry two drugs' cost of goods; not deducted. The margin moves the model value by about $0.04 a share for 8 points on all three lines (see the BBO-8520 line).",
+   "peakSalesUSDm": 90,
+   "peakSalesBasis": "My estimate, bottom up: about $90M worldwide in about 2038 if approved. The line is sized for the narrow first label the current trial could support: previously treated KRAS G12D pancreatic cancer, the only group in which BBO-11818 has shown responses. Wider labels (first line, G12V, or patients already treated with a RAS inhibitor) would need trials that are neither planned nor costed here. Patients: the tracker's Revolution Medicines record counts about 22,000 US patients a year who are treated after first-line chemotherapy or cannot take it; about 40% of pancreatic cancers carry G12D (10-K): about 8,800. (The company's deck counts about 41,000 pancreatic patients with G12D or G12V, but that is every newly diagnosed patient at every stage; G12V, about 29%, is left out because no G12V patient has responded.) Share 5%. Daraxonrasib is approved, is the guideline-preferred second-line drug and showed a survival benefit. And by the time BBO-11818 could arrive, in 2033, most second-line patients will already have had a drug of that kind in first line: the first-line Phase 3 trials of daraxonrasib, zoldonrasib, INCB161734 and VS-7375 reach primary completion between April 2028 and March 2029 (registry), and the tracker's Revolution Medicines record launches daraxonrasib in first line in early 2029 and zoldonrasib in first-line G12D disease in late 2029, with shares of 60% and 55%. BBO-11818 has no data in patients who have already had a RAS inhibitor, so most of the 8,800 would be patients it has not been tested in; I keep the pool and cut the share. 8,800 x 5% = 440 patients. Duration 6.5 months (daraxonrasib's median progression-free survival was 7.2 months; none is reported for BBO-11818). Net price $25,000 a month, the Revolution Medicines record's figure for a G12D drug (RASONQUE lists at $39,800 for 30 days): 440 x 6.5 x $25,000 = $71.5M in the US. Outside the US I add 25% ($18M), my assumption of lower prices and later use there. Total $89M, entered as $90M. Cross-check: RASONQUE sold $197.6M in its first five weeks, stocking included, so the market is real, but it belongs first to the drug with a survival result; H.C. Wainwright, the one broker whose assumption is public, cut its peak share for BBO-11818 to 10% after the November data (secondary). Range: the upper end is $150M (an 8% share of the same pool and 30% added outside the US), at which the model value is $2.42 a share against $2.40; half my figure gives $2.39 and double gives $2.42. With approval certain the line needs a peak of about $275M to break even, and at 4% odds no peak near these does.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 5,
+   "loeYear": 2043.5,
+   "loeBasis": "Mid-2043: the expected expiry of the pending patent applications on BBO-11818 (10-K, as of 31 Dec 2025); no patent on it has been granted yet, so this assumes they issue. No extension is assumed (one could add up to about four years, to 14 years after an approval in mid-2033: model value $2.41 a share with exclusivity to mid-2047). A pending family on the combination of a KRAS inhibitor with the PI3K-alpha breaker would run to October 2045 if granted. Launch in mid-2033 is my estimate, a year and a half after BBO-8520, because the dose, the schedule and the regimen are not yet chosen and no registrational trial is announced; it assumes a pivotal trial that is funded and starts in 2029.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 4,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate 5%, the tracker's Phase 1 cancer start. I move it down to 4%. Up: the target is validated in this disease (daraxonrasib, which blocks all RAS proteins, was approved in August 2026 on a survival benefit); 4 of 17 G12D patients responded at 600 mg to 800 mg (first to third line, mostly second; two had had no earlier treatment); an exposure analysis points to more responses at higher drug levels (3 of 8 with full target coverage against 1 of 15 without; exploratory, 23 patients); taking the drug with food roughly doubles exposure; the skin and mouth side effects of the pan-RAS class are largely absent (rash 8%, stomatitis 2%, none severe); Fast Track. Down: the response rate, 24% with one of the four unconfirmed (18% confirmed, 3 of 17; a 95% interval on 4 of 17 runs from about 7% to 50%, my calculation), is the lowest reported in 2026 for a G12D drug in this setting (daraxonrasib 30% in a 500-patient randomised trial, INCB161734 37%, VS-7375 41%, zoldonrasib with daraxonrasib 47% to 50%, ERAS-0015 63% of 8; different trials); no G12V patient responded; no duration, progression-free survival or time on treatment is reported; the dose and schedule are still being changed; the plan now rests on combinations with no clinical data; an approved drug with a survival benefit sets the second-line standard and four rivals are in or entering first-line Phase 3; no pivotal design, FDA feedback or funding exists. Next event (25%): the mid-2027 data show a confirmed response rate of about 35% or more in G12D pancreatic cancer with fed dosing or with BBO-10203, responses that last, and no new safety problem (management's own hope is 35% to 40%). Success would lift approval to about 16%: 25% x 16% = 4%. The line is worth -$33.6M: the engine charges 23.5% of the $220M of development while the profits count at 4%, and with approval certain it would still be worth -$102M, because a $90M peak does not repay $220M of development. A good readout therefore lowers the model value by about $0.40 a share and a bad one raises it by about $0.13. At 2% the model value is $2.47 a share, at 8% $2.26 and at 10% $2.20.",
+   "keyTrial": "KONQUER-101 (NCT06917079): Phase 1a/1b, open label, non-randomised; BBO-11818 twice daily alone and in nine combinations (pembrolizumab with or without chemotherapy, cetuximab with or without mFOLFOX6, BBO-10203 alone or with mFOLFOX6 or cetuximab, mFOLFIRINOX, gemcitabine with nab-paclitaxel), each with an escalation and an expansion arm. Entry needs an advanced solid tumour with KRAS G12A, G12C, G12D, G12S or G12V. Primary endpoints: side effects, serious adverse events, dose-limiting toxicities and the recommended combination doses; secondary: response, clinical benefit, duration of response, progression-free and overall survival, drug levels. 665 patients estimated, 17 sites, started 31 Mar 2025, registry primary completion August 2027 and study completion September 2029. No results posted on the registry.",
+   "efficacy": "Company-reported and investigator-assessed, open label, single arm. Cutoff 6 Nov 2026 (release and deck of 30 Nov 2026). KRAS G12D pancreatic cancer at 600 mg to 800 mg twice daily, fasted, first to third line (n=17 evaluable; the release says predominantly second line, and the deck's chart shows two patients who had had no earlier treatment): response 24% (4/17): 3 confirmed and 1 unconfirmed partial responses. KRAS G12V pancreatic cancer, fasted: no responses. Exploratory analysis of 23 G12D pancreatic patients across doses: responses in 3 of 8 with predicted target coverage for the whole 12 hours between doses against 1 of 15 with less (p=0.03 in the deck). Fed dosing roughly doubled exposure in 5 patients. Earlier cut (10 Dec 2025): 13 patients, one partial response in pancreatic cancer, later confirmed (tumour shrinkage given as 44% in January 2026 and as 56% in May 2026). Not reported: duration of response, progression-free survival, time on treatment, any result in colorectal or lung cancer, any result with fed dosing or in combination.",
+   "safety": "Monotherapy (n=63; 600 mg 19, 800 mg 28): no dose-limiting toxicity; treatment-related side effects in 92%, grade 3 or 4 in 19% (12 patients: diarrhoea, nausea, fatigue, anaemia); diarrhoea 70% (grade 3 or higher 6%), nausea 60% (5%), vomiting 49%, fatigue 27% (2%), decreased appetite 16%, anaemia 14% (8%), dry mouth 13%, rash 8% and stomatitis 2% (none grade 3 or higher). Discontinuations, serious adverse events and deaths were not reported. Preventive treatment for gut side effects is being introduced (management, conference summary, secondary). Safety with food, where exposure doubles, and with BBO-10203 is not yet reported.",
+   "evidenceGaps": "Seventeen evaluable patients, two of whom had had no earlier treatment, where the line models previously treated patients; one of four responses unconfirmed; no duration of response, progression-free survival or survival; no result for the fed dosing or the combinations on which the plan now rests; no responses in G12V; no data in patients already treated with a RAS inhibitor, who will be most second-line patients once daraxonrasib and its rivals move to first line; recommended dose not set; number of patients on BBO-11818 with BBO-10203 not disclosed; no registrational design or FDA feedback. One conference summary credits a 30% response rate to fed dosing and mentions a tucatinib combination; neither appears in a company document or on the registry, and both are treated as unverified.",
+   "nextCatalyst": "Combination data for BBO-11818 with BBO-10203 and with standard treatments in pancreatic and colorectal cancer, mid-2027 (guided); management called the BBO-11818 with BBO-10203 data the main point of value and said the registrational plan would follow those readouts (conference summaries, secondary).",
+   "competition": "Daraxonrasib (RASONQUE, Revolution Medicines) was approved on 26 Aug 2026 for metastatic pancreatic cancer after at least one prior systemic therapy, or where multi-agent chemotherapy is not suitable, whatever the RAS mutation: in 500 randomised patients median survival was 13.2 months against 6.7 on chemotherapy (hazard ratio 0.40) and response 30% against 11%; it is the guideline-preferred second-line drug, sold $197.6M in five weeks and lists at $39,800 for 30 days. First-line Phase 3 trials are recruiting for daraxonrasib (900 patients, US enrolment complete, registry primary completion April 2028), zoldonrasib (Revolution Medicines, G12D; two trials, December 2028 and March 2029), INCB161734 (Incyte; 588 patients, September 2028) and VS-7375 (Verastem; 354 patients, March 2029), and Erasca plans one for ERAS-0015 in the first half of 2027. Response rates in previously treated G12D pancreatic cancer, in different and mostly small trials: BBO-11818 24% (18% confirmed, n=17), daraxonrasib 30% (all mutations), INCB161734 37% (n=41), VS-7375 41% (n=22), zoldonrasib with daraxonrasib 47% to 50% (n=60), ERAS-0015 63% (n=8; 80% of 5 in G12V). Erasca's ERAS-4001 is in the same pan-KRAS class and in Phase 1 with no response rate reported yet. Merck paid $400M upfront in September 2026 for a preclinical G12D drug. BBO-11818's claimed edge is tolerability: rash in 8% against 86% on daraxonrasib's label.",
+   "categoryName": "KRAS-mutant pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "daraxonrasib (RASONQUE, Revolution Medicines), gemcitabine + nab-paclitaxel (Abraxane, Bristol Myers Squibb), NALIRIFOX (Onivyde, Ipsen), zoldonrasib (Revolution Medicines), ERAS-0015 (Erasca), VS-7375 (Verastem/GenFleet), INCB161734 (Incyte), ERAS-4001 (Erasca)",
+   "risks": [
+    "Fed dosing or the BBO-10203 combination does not lift the response rate, or lifts the side effects with it",
+    "Responses prove short: no duration or progression-free survival has been reported",
+    "Daraxonrasib and the G12D drugs move to first line by 2028 to 2029, leaving only patients who have already failed a RAS inhibitor, in whom BBO-11818 has no data",
+    "No acceptable control arm, or no money, for a pivotal trial of about 450 patients",
+    "No activity in G12V, about 29% of pancreatic cancers, where ERAS-0015 has responses and a G12V-specific rival is in Phase 1",
+    "Dose and schedule still changing more than a year and a half into Phase 1"
+   ],
+   "sources": [
+    {
+     "name": "BBOT release: BBO-11818 and BBO-10203 clinical data (8-K Exhibit 99.1)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm"
+    },
+    {
+     "name": "BBOT corporate deck with the BBO-11818 and BBO-10203 data (8-K Exhibit 99.2)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex992.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06917079 (KONQUER-101), record posted 2 Jun 2026, read 21 Dec 2026",
+     "date": "2026.06.02",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06917079"
+    },
+    {
+     "name": "BBOT 10-Q for the third quarter of 2026 (Fast Track, licences)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526455521/bbot-20260930.htm"
+    },
+    {
+     "name": "BBOT 10-K for 2025 (patents, mutation shares, licences)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526094112/bbot-20251231.htm"
+    },
+    {
+     "name": "FDA: approval of daraxonrasib for metastatic pancreatic adenocarcinoma",
+     "date": "2026.08.26",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+     "name": "Revolution Medicines third-quarter 2026 release (RASONQUE sales, Phase 3 programme)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447193/rvmd-ex99_1.htm"
+    },
+    {
+     "name": "Revolution Medicines 8-K: RASONQUE approval and list price",
+     "date": "2026.08.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526366931/rvmd-20260826.htm"
+    },
+    {
+     "name": "Erasca 8-K: ERAS-0015 and ERAS-4001 Phase 1 data and plans",
+     "date": "2026.11.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"
+    },
+    {
+     "name": "OncLive: VS-7375 responses in KRAS G12D pancreatic cancer (secondary)",
+     "date": "2026.10.14",
+     "url": "https://www.onclive.com/view/vs-7375-elicits-responses-in-kras-g12d-mutated-pancreatic-cancer"
+    },
+    {
+     "name": "ASCO Post: INCB161734 activity in pancreatic cancer (secondary)",
+     "date": "2026.03.25",
+     "url": "https://ascopost.com/news/march-2026/activity-observed-with-novel-kras-inhibitor-in-pancreatic-cancer/"
+    },
+    {
+     "name": "Targeted Oncology: zoldonrasib combinations in KRAS G12D pancreatic cancer (secondary)",
+     "date": "2026.07.03",
+     "url": "https://www.targetedonc.com/view/zoldonrasib-combos-including-with-daraxonrasib-yield-high-response-rates-in-pdac"
+    },
+    {
+     "name": "Investing.com summary of BBOT at the Evercore conference (secondary)",
+     "date": "2026.12.01",
+     "url": "https://ca.investing.com/news/stock-market-news/bridgebio-oncology-at-evercore-healthconx-dual-ras-strategy-gains-ground-93CH-4988474"
+    }
+   ]
+  },
+  {
+   "id": "bbo-10203-kras-mutant-colorectal-cancer",
+   "drug": "BBO-10203",
+   "brand": "none yet",
+   "codes": "BBO-10203",
+   "indication": "KRAS-mutant colorectal cancer after earlier treatment, in combination with BBO-11818 (with or without cetuximab) or with chemotherapy",
+   "modality": "oral small molecule",
+   "target": "The RAS-binding domain of PI3K-alpha (the RAS to PI3K-alpha interaction)",
+   "mechanism": "An oral, covalent small molecule that binds the part of PI3K-alpha that RAS docks onto and so stops RAS from switching the enzyme on, without blocking the enzyme itself; the aim is to cut one of the two main signals downstream of RAS without the high blood sugar that kinase inhibitors such as alpelisib cause. Taken once a day; 150 mg to 750 mg has been tested and 500 mg chosen for expansion. The company's chief medical officer called combinations the main development opportunity for the drug (January 2026): given with a KRAS inhibitor it would block both arms of RAS signalling.",
+   "stage": "Phase 1",
+   "stageDetail": "BREAKER-101 (NCT06625775) is a Phase 1a/1b, open-label study of BBO-10203 alone and with trastuzumab, fulvestrant with or without ribociclib, or FOLFOX and bevacizumab in advanced solid tumours: 392 patients estimated, 40 sites in six countries, started 29 Oct 2024, registry primary completion November 2028. The registry has shown it as active, not recruiting since the update posted on 2 Dec 2026; the company's release of 30 Nov 2026 calls the study ongoing and its 10-Q of 10 Nov 2026 said it was enrolling, so I take enrolment as closed on the registry's later and more specific word. Breast cancer was dropped on 8 Sep 2026. New patients now get BBO-10203 inside the other two studies: with BBO-11818 (with or without cetuximab or mFOLFOX6) in KONQUER-101 and with BBO-8520 in ONKORAS-101. This line is the colorectal use. It counts the sales of both BBOT drugs in a regimen of BBO-10203 with BBO-11818, because BBO-11818 has no colorectal line of its own, and the cost of the colorectal cohorts is charged here. No registrational trial is designed or funded and no FDA feedback is disclosed. Remaining cost to approval, my estimate from trial size and cost per patient: $280M. (1) The rest of Phase 1, about $45M: the colorectal cohorts of BBO-11818 with BBO-10203, with cetuximab and the planned triplet, and follow-up of the chemotherapy cohort, about 150 patients at about $300,000. (2) A randomised study of what each drug adds, about $45M: the regimen is two unapproved drugs, and the FDA's guidance on developing two new investigational drugs together (June 2013; its summary page was read, not the full text) deals with showing what each drug contributes to the effect of the combination. I assume about 150 patients at about $300,000, before or inside the pivotal trial. (3) A randomised registrational trial of about 500 patients against standard chemotherapy (KRYSTAL-10 enrolled 461; CodeBreaK 301 plans 450, Merck's KANDLELIT-012 477 and BeOne's RASonate 312 520) at about $300,000: about $150M. (4) Manufacturing scale-up, validation and registration batches for two drugs, the filing and the licence milestones due by approval: about $40M. $45M + $45M + $150M + $40M = $280M. The company's cash pays for (1) only; parts (2) to (4), about $235M, need a partner or new equity.",
+   "designations": "None disclosed.",
+   "rights": "Owned worldwide; no partner. Licences-in for the PI3K-alpha breakers from Leidos Biomedical Research (5 Aug 2022) and Lawrence Livermore National Security (7 Jul 2022): a low single-digit royalty to each (rates redacted), milestones, and shares of non-royalty sublicensing income (Leidos 5% to 15%; Lawrence Livermore 45% to 55%, capped at $2.0M a year per indication). The 10-K expects the patent applications licensed from Leidos for the breakers to expire in 2034 if issued (those licensed from Lawrence Livermore in 2043) and the Leidos licence runs to the last of its licensed patents, so the Leidos royalty on BBO-10203 may end about 2034; that is not modelled, and the exclusivity date used here rests on the applications that run to February 2043. BBO-11818, the partner drug in the regimen modelled, is covered by the separate pan-KRAS licences from the same two laboratories.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate, on the same basis as BBO-8520. US sales (about 71% of the line, $86M of $120M) at about 50% and sales outside the US (about 29%) at about 20% through a licensee: 0.71 x 50 + 0.29 x 20 = 35.5 + 5.8 = 41.3, less 6 points for the laboratories' royalties (each drug in the regimen owes a low single-digit royalty to each laboratory on its own sales; rates redacted, cautious end taken) = 35.3, entered as 35%. The regimen is two of the company's drugs, so its cost of goods is roughly double a single pill's, and $86M of US sales at 50% leaves about $43M a year for that and a field team: like the BBO-11818 line, it fits only a small team or one shared between the two lines, so the figure is at the generous end. At 1% to each laboratory the margin would be 39%. Sensitivities are given with the BBO-8520 line.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "My estimate, bottom up: about $120M worldwide in about 2038 if approved. The line is sized for the narrow first label the current cohorts could support: a regimen of BBO-10203 with BBO-11818 in second-line KRAS G12D colorectal cancer. Wider labels (G12V, first line with chemotherapy, every KRAS mutation) would need trials that are neither planned nor costed here. Patients: about 50,000 US patients a year start treatment for metastatic colorectal cancer (the count implied by the tracker's Revolution Medicines record; SEER estimates 158,850 new cases and 55,230 deaths in 2026). G12D is about 15% of colorectal cancers (10-K; the Revolution Medicines record uses about 12%): about 7,500. G12V, about 10%, is left out until a G12V response is reported: no G12V patient has responded to BBO-11818, the partner drug of the regimen, and management puts its laboratory potency against G12V about 2.5 times lower. About 65% reach second-line treatment (my assumption): about 4,875. Share 9%: zoldonrasib has a 520-patient first-line Phase 3 in G12D colorectal cancer run by BeOne (registry primary completion September 2029), which the tracker's Revolution Medicines record launches in mid-2031 with a 40% share, so by 2033 many second-line G12D patients will already have had a RAS inhibitor, a group with no data for this regimen; VS-7375 has a Phase 2 and ERAS-0015 colorectal cohorts, all ahead; BBO-11818 has no reported colorectal result. 4,875 x 9% = about 440 patients. Duration 7 months (BBO-10203 alone held heavily treated disease for a median of 5.3 months; in KRYSTAL-10, the colorectal trial of adagrasib with cetuximab against chemotherapy, the two arms' medians were 7.5 and 8.1 months). Net price $28,000 a month for the two drugs together, my assumption, near the $29,000 net a month that the tracker's Revolution Medicines record assumes for RASONQUE ($39,800 list for 30 days): 440 x 7 x $28,000 = $86M in the US. Outside the US I add 40% ($34M). Total $120M. A label with chemotherapy for all KRAS mutations, the other cohort (4 of 5 first-line patients responded), would reach several times as many patients, but that cohort has closed, FOLFOX and bevacizumab alone give about 50% by management's own benchmark, and a first-line trial would be larger and later; not counted. Cross-check: adagrasib with cetuximab, a KRAS-targeted regimen that had accelerated US approval in colorectal cancer, lost it in 2026 after its confirmatory trial missed (secondary source), and Krazati's sales in all uses were $205M in 2025. Range: the upper end is $200M (G12V patients counted as well), at which the model value is $2.41 a share against $2.40; half my figure gives $2.39 and double gives $2.42. With approval certain the line needs a peak of about $380M to break even.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 5,
+   "loeYear": 2043.1,
+   "loeBasis": "February 2043: the expected expiry of the pending patent applications on BBO-10203 (10-K, as of 31 Dec 2025); none is granted yet, so this assumes they issue. BBO-11818's pending applications run to mid-2043 and a pending family on the combination of a KRAS inhibitor with the breaker to October 2045; I take the earliest of the three, the cautious choice, and no extension. If the combination family were granted and governed, the model value would be less than a cent a share higher. Launch in mid-2033 is my estimate: the two-drug regimen has no reported patient yet, a study of what each drug adds has to come before or inside the pivotal trial, and no registrational trial is announced, so it is the furthest of the three from approval; the date assumes a pivotal trial that is funded and starts in 2029.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 3,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate 5%, the tracker's Phase 1 cancer start. I move it down to 3%. Up: BBO-10203 is well tolerated (grade 3 or higher side effects in 1 of 24 patients alone; high blood sugar in under 2% of all patients, none severe); it lowered KRAS-mutant tumour DNA in the blood; 9 of 16 heavily treated colorectal patients had disease control, with a median progression-free survival of 5.3 months against 1.9 to 3.7 months for late-line standard drugs in other trials; with FOLFOX and bevacizumab 5 of 15 patients responded, 4 of 5 in first line. Down: no patient has responded to BBO-10203 alone; of the five responses with chemotherapy only two are confirmed (13% confirmed; a 95% interval on 5 of 15 runs from about 12% to 62%, my calculation), and the regimen it was added to gives about 50% on its own in first line by management's own benchmark, so nothing yet shows what BBO-10203 adds; no approved drug or controlled trial stands behind the mechanism; the regimen the company now backs, BBO-10203 with BBO-11818, has no reported patient, and BBO-11818 has no reported colorectal result; in KRYSTAL-10 a KRAS-targeted combination tripled the response rate in colorectal cancer (47% against 16%) without improving progression-free or overall survival and lost its US approval (secondary source), which shows how little early response rates can carry in this disease; zoldonrasib is already entering a first-line Phase 3; no pivotal design, FDA feedback or funding exists. Next event (20%): the mid-2027 data show responses in about half or more of second-line patients on the two-drug regimen (management wants to exceed 50%), confirmed and lasting. Success would lift approval to about 15%: 20% x 15% = 3%. The line is worth -$39.4M: the engine charges 21% of the $280M of development while the profits count at 3%, and with approval certain it would still be worth -$132M, because a $120M peak does not repay $280M of development. A good readout lowers the model value by about $0.52 a share and a bad one raises it by about $0.13. At 1% the model value is $2.49 a share, at 6% $2.27 and at 10% $2.10. The line is kept because the company is paying for these cohorts; without it, and with its $45M of Phase 1 cost moved into the spending block at its present value ($91M a year, a $330M raise), the model value would be $2.89 a share and the value after costs $0.41 (the same engine run on the record without this line).",
+   "keyTrial": "BREAKER-101 (NCT06625775; EU CTIS 2024-519445-29-00): Phase 1a/1b, open label, non-randomised, parallel arms; BBO-10203 once daily alone (HER2-positive breast, HR-positive breast, colorectal and lung cancer) and with trastuzumab, fulvestrant, fulvestrant and ribociclib, or FOLFOX and bevacizumab (KRAS-mutant colorectal cancer; one earlier irinotecan-based line allowed; KRAS G12R, BRAF V600E, HER2-amplified and mismatch-repair-deficient tumours excluded). Primary endpoints: recommended dose, side effects, dose-limiting toxicities; secondary: clinical benefit, response, duration, progression-free and overall survival, drug levels. 392 patients estimated (not updated to an actual count), 40 sites (United States 17, Spain 7, Brazil 6, France 6, Australia 2, South Korea 2), started 29 Oct 2024, registry primary completion November 2028; active, not recruiting. The combination with BBO-11818 runs in KONQUER-101 (NCT06917079). No results posted on the registry.",
+   "efficacy": "Company-reported and investigator-assessed, open label, single arm. Cutoff 23 Oct 2026 (release and deck of 30 Nov 2026). Alone, in KRAS-mutant colorectal cancer after a median of three earlier lines, half with both KRAS and PIK3CA mutations (n=16): no objective response; disease control 56% (9/16), tumour shrinkage in 6 of 16, median progression-free survival 5.3 months (95% interval 1.2 to 9.5), median follow-up 13.6 months. With FOLFOX and bevacizumab at 500 mg, first to fifth line (n=15): response 33% (5/15): 2 confirmed and 3 unconfirmed; 4 of 5 first-line patients responded. Falls in KRAS-mutant tumour DNA in the blood in both groups. Earlier cut (10 Dec 2025): disease control 62% (13/21) alone. Not reported: any result with BBO-11818 or BBO-8520, any breast or lung cancer efficacy, duration of response.",
+   "safety": "Alone (n=24): treatment-related side effects in 71%, grade 3 or higher in 4% (one symptomless low potassium); no dose-limiting toxicity, and no dose reductions at the first cut. With FOLFOX and bevacizumab (n=17): any 94%, grade 3 or higher 53% (9 patients), all attributed to the chemotherapy. No patient stopped for a BBO-10203 side effect. High blood sugar in under 2% of all patients enrolled, none grade 3 or higher (the January 2026 release had said none of any grade). No treatment-related serious adverse event and no dose-limiting toxicity were reported in either group (deck of 30 Nov 2026); serious adverse events of any cause were not reported. Safety with BBO-11818, whose own main side effects are diarrhoea and nausea, is not yet reported.",
+   "evidenceGaps": "No response to the drug alone; three of five combination responses unconfirmed; no control arm, so the contribution of BBO-10203 to chemotherapy cannot be separated; no duration of response; no reported patient on BBO-10203 with BBO-11818, the regimen now backed; no colorectal result for BBO-11818; breast cancer cohorts never reported; the actual number enrolled in BREAKER-101 and why enrolment closed are not stated; no registrational design or FDA feedback; no other drug of this mechanism was found in the clinic to compare with (not searched exhaustively).",
+   "nextCatalyst": "Combination data for BBO-10203 with BBO-11818 and with standard treatments in colorectal and pancreatic cancer, mid-2027 (guided). Management has said two second-line patients were close to a partial response and that it wants the combination to exceed a 50% response rate in colorectal cancer (conference summary, secondary); those are aims, not data.",
+   "competition": "Standard treatment for KRAS-mutant colorectal cancer is chemotherapy (FOLFOX or FOLFIRI) with or without bevacizumab; the late-line drugs regorafenib, Lonsurf and fruquintinib give 1.9 to 3.7 months of progression-free survival. KRAS-targeted rivals: zoldonrasib (Revolution Medicines, G12D) with cetuximab and chemotherapy in a 520-patient first-line Phase 3 funded and run by BeOne (not yet recruiting; registry primary completion September 2029); VS-7375 (Verastem, G12D) in a Phase 2 with primary completion June 2027; ERAS-0015 (Erasca) and daraxonrasib across RAS mutations; for G12C only, calderasib (Merck; 477-patient Phase 3, March 2029) and sotorasib (Amgen; first-line Phase 3, September 2028). Adagrasib with cetuximab had accelerated approval for G12C colorectal cancer and lost it from 1 Sep 2026 after KRYSTAL-10 (461 patients) showed a 47% against 16% response rate but no gain in progression-free or overall survival (secondary source). No other RAS to PI3K-alpha breaker was found in the clinic. The PI3K-alpha kinase inhibitors (inavolisib, zovegalisib, tersolisib) are aimed at breast cancer, which BBOT has left.",
+   "categoryName": "KRAS-mutant colorectal cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "FOLFOX or FOLFIRI + bevacizumab (generic/Avastin, Roche), zoldonrasib (Revolution Medicines/BeOne), VS-7375 (Verastem/GenFleet), ERAS-0015 (Erasca), daraxonrasib (RASONQUE, Revolution Medicines), calderasib (Merck), sotorasib (Lumakras, Amgen)",
+   "risks": [
+    "The two-drug regimen adds side effects (both drugs cause gut toxicity or are given with drugs that do) without adding responses",
+    "Responses with chemotherapy turn out to be the chemotherapy: only 2 of 15 are confirmed and there is no control arm",
+    "Response rates do not turn into survival, as in KRYSTAL-10",
+    "Zoldonrasib, VS-7375 or a pan-RAS drug reaches G12D colorectal cancer years earlier",
+    "The FDA asks for a larger or longer study of what each of the two unapproved drugs adds",
+    "No money for a pivotal trial of about 500 patients, or a partner takes most of the economics",
+    "The patents on BBO-10203 and BBO-11818 are still applications"
+   ],
+   "sources": [
+    {
+     "name": "BBOT release: BBO-11818 and BBO-10203 clinical data (8-K Exhibit 99.1)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm"
+    },
+    {
+     "name": "BBOT corporate deck with the BBO-10203 data and late-line benchmarks (8-K Exhibit 99.2)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex992.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06625775 (BREAKER-101), record posted 2 Dec 2026, read 21 Dec 2026",
+     "date": "2026.12.02",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06625775"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06917079 (KONQUER-101, which holds the BBO-10203 with BBO-11818 arms)",
+     "date": "2026.06.02",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06917079"
+    },
+    {
+     "name": "BBOT release: first clinical data for the three programmes (8-K Exhibit 99.1)",
+     "date": "2026.01.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526005425/d941846dex991.htm"
+    },
+    {
+     "name": "BBOT 10-K for 2025 (patents, mutation shares, licences)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526094112/bbot-20251231.htm"
+    },
+    {
+     "name": "BBOT release: strategic prioritisation, breast cancer dropped (8-K Exhibit 99.1)",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526385225/d97546dex991.htm"
+    },
+    {
+     "name": "FDA guidance of June 2013 on developing two or more new investigational drugs together (page current as of 6 May 2020, read 21 Dec 2026)",
+     "date": "2020.05.06",
+     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/codevelopment-two-or-more-new-investigational-drugs-use-combination"
+    },
+    {
+     "name": "Revolution Medicines 10-Q for the third quarter of 2026 (BeOne runs the zoldonrasib colorectal Phase 3)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/rvmd-20260930.htm"
+    },
+    {
+     "name": "US National Cancer Institute, SEER Cancer Stat Facts: colorectal cancer, 2026 estimates (read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://seer.cancer.gov/statfacts/html/colorect.html"
+    },
+    {
+     "name": "Cancer Network: FDA withdraws adagrasib with cetuximab in KRAS G12C colorectal cancer (secondary)",
+     "date": "2026.09.08",
+     "url": "https://www.cancernetwork.com/view/fda-withdraws-adagrasib-cetuximab-approval-in-kras-g12c-mutated-crc"
+    },
+    {
+     "name": "Investing.com summary of BBOT at the Evercore conference (secondary)",
+     "date": "2026.12.01",
+     "url": "https://ca.investing.com/news/stock-market-news/bridgebio-oncology-at-evercore-healthconx-dual-ras-strategy-gains-ground-93CH-4988474"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "BBOT 10-Q for the third quarter of 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526455521/bbot-20260930.htm"
+  },
+  {
+   "name": "BBOT third-quarter 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526455506/bbot-ex99_1.htm"
+  },
+  {
+   "name": "BBOT release: BBO-11818 and BBO-10203 clinical data (8-K Exhibit 99.1)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm"
+  },
+  {
+   "name": "BBOT corporate deck (8-K Exhibit 99.2)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex992.htm"
+  },
+  {
+   "name": "BBOT release: BBO-8520 data and strategic prioritisation (8-K Exhibit 99.1)",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526385225/d97546dex991.htm"
+  },
+  {
+   "name": "BBOT corporate deck (8-K Exhibit 99.2)",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526385225/d97546dex992.htm"
+  },
+  {
+   "name": "BBOT 8-K: resignation of the chief medical and development officer",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526449722/d78117d8k.htm"
+  },
+  {
+   "name": "BBOT 10-K for 2025",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526094112/bbot-20251231.htm"
+  },
+  {
+   "name": "BBOT release: first clinical data for the three programmes (8-K Exhibit 99.1)",
+   "date": "2026.01.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526005425/d941846dex991.htm"
+  },
+  {
+   "name": "BBOT second-quarter 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526344608/bbot-ex99_1.htm"
+  },
+  {
+   "name": "BBOT first-quarter 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526219801/bbot-ex99_1.htm"
+  },
+  {
+   "name": "BBOT Form S-3 shelf registration with the at-the-market prospectus",
+   "date": "2026.09.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526378637/d140634ds3.htm"
+  },
+  {
+   "name": "BBOT post-effective amendment moving the holders' resale registration onto Form S-3",
+   "date": "2026.09.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526378366/d128473dposam.htm"
+  },
+  {
+   "name": "BBOT proxy statement (DEF 14A): holders of 5% or more",
+   "date": "2026.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526186944/d133143ddef14a.htm"
+  },
+  {
+   "name": "BBOT release: management changes (8-K Exhibit 99.1)",
+   "date": "2026.04.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526170888/d253464dex991.htm"
+  },
+  {
+   "name": "Schedule 13D/A: Cormorant funds and the SPAC sponsor",
+   "date": "2026.07.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000121390026075546/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13D: BridgeBio Pharma",
+   "date": "2025.08.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312525182790/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13G/A: Deerfield",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119380526001463/primary_doc.xml"
+  },
+  {
+   "name": "Form 4: chief executive's sale under a pre-set plan",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000119312526470272/ownership.xml"
+  },
+  {
+   "name": "Licence with Leidos Biomedical Research for KRAS G12C (Form S-4 exhibit, redacted)",
+   "date": "2025.06.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000121390025056321/ea023740105ex10-19_helix2.htm"
+  },
+  {
+   "name": "Licence with Lawrence Livermore National Security for KRAS G12C (Form S-4 exhibit, redacted)",
+   "date": "2025.06.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000121390025056321/ea023740105ex10-16_helix2.htm"
+  },
+  {
+   "name": "8-K after the business combination (lock-up terms)",
+   "date": "2025.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869105/000121390025075190/ea0250662-8k_bridge.htm"
+  },
+  {
+   "name": "BBOT release: inducement grants (32,675 options at $1.34)",
+   "date": "2026.12.11",
+   "url": "https://bbotx.gcs-web.com/news-releases/news-release-details/bridgebio-oncology-therapeutics-reports-inducement-grants-5"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06343402 (ONKORAS-101, BBO-8520), record posted 1 Dec 2026, read 21 Dec 2026",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06343402"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06917079 (KONQUER-101, BBO-11818), record posted 2 Jun 2026, read 21 Dec 2026",
+   "date": "2026.06.02",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06917079"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06625775 (BREAKER-101, BBO-10203), record posted 2 Dec 2026, read 21 Dec 2026",
+   "date": "2026.12.02",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06625775"
+  },
+  {
+   "name": "FDA: approval of daraxonrasib for metastatic pancreatic adenocarcinoma",
+   "date": "2026.08.26",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+  },
+  {
+   "name": "Revolution Medicines third-quarter 2026 results release",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447193/rvmd-ex99_1.htm"
+  },
+  {
+   "name": "Roche release: divarasib Phase 3 Krascendo 1 results",
+   "date": "2026.10.25",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-10-25"
+  },
+  {
+   "name": "Lilly release: olomorasib first-line data and SUNRAY-01 timing",
+   "date": "2026.10.25",
+   "url": "https://lilly.gcs-web.com/node/55161"
+  },
+  {
+   "name": "Erasca 8-K: ERAS-0015 and ERAS-4001 Phase 1 data and plans",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526469283/eras-20261120.htm"
+  },
+  {
+   "name": "Erasca third-quarter 2026 results release (July 2026 offering)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526458350/eras-ex99_1.htm"
+  },
+  {
+   "name": "Erasca 8-K: offering of 24,242,425 shares at $16.50",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497472/d245648d8k.htm"
+  },
+  {
+   "name": "Amgen 2025 results release (Lumakras sales)",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000003/amgn-20251231earningsrelea.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb 2025 results release (Krazati sales)",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Investing.com summary of BBOT at the Piper Sandler conference (secondary)",
+   "date": "2026.12.03",
+   "url": "https://uk.investing.com/news/stock-market-news/bridgebio-oncology-at-piper-sandler-conference-combo-data-in-focus-93CH-5016712"
+  },
+  {
+   "name": "Investing.com summary of BBOT at the Evercore conference (secondary)",
+   "date": "2026.12.01",
+   "url": "https://ca.investing.com/news/stock-market-news/bridgebio-oncology-at-evercore-healthconx-dual-ras-strategy-gains-ground-93CH-4988474"
+  },
+  {
+   "name": "TipRanks analyst consensus page for BBOT, read 21 Dec 2026 (secondary)",
+   "date": "2026.12.21",
+   "url": "https://www.tipranks.com/stocks/bbot/forecast"
+  },
+  {
+   "name": "StockAnalysis.com analyst ratings for BBOT (secondary)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/bbot/ratings/"
+  },
+  {
+   "name": "TheFly via TipRanks: Leerink downgrade to Market Perform (secondary)",
+   "date": "2026.12.02",
+   "url": "https://www.tipranks.com/news/the-fly/bridgebio-oncology-downgraded-to-market-perform-from-outperform-at-leerink-thefly-news"
+  },
+  {
+   "name": "TheFly via TipRanks: Raymond James target cut to $7 (secondary)",
+   "date": "2026.12.01",
+   "url": "https://www.tipranks.com/news/the-fly/bridgebio-oncology-price-target-lowered-to-7-from-22-at-raymond-james-thefly-news"
+  },
+  {
+   "name": "TheFly via TipRanks: H.C. Wainwright target cut to $7 (secondary)",
+   "date": "2026.12.04",
+   "url": "https://www.tipranks.com/news/the-fly/bridgebio-oncology-price-target-lowered-to-7-from-29-at-h-c-wainwright-thefly-news"
+  },
+  {
+   "name": "Insider Monkey via Yahoo Finance: short interest and fund holders (secondary)",
+   "date": "2026.09.12",
+   "url": "https://finance.yahoo.com/healthcare/articles/bridgebio-oncology-therapeutics-bbot-bets-074039253.html"
+  },
+  {
+   "name": "BioSpace: BBOT changes its leadership (secondary)",
+   "date": "2026.04.23",
+   "url": "https://www.biospace.com/business/bbot-shakes-up-leadership-as-ras-competitors-get-more-visibility"
+  },
+  {
+   "name": "MedCity News: Merck licenses a preclinical KRAS G12D drug (secondary)",
+   "date": "2026.09.28",
+   "url": "https://medcitynews.com/2026/09/merck-cancer-drug-scibrunch-china-ras-inhibitor-kras-g12d-mrk/"
+  }
+ ],
+ "researchNotes": "Researched on request on 21 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; markets, rivals and analysts) compiled that day from SEC filings and their XBRL data, company releases and investor decks (read as SEC exhibits), the company's news index, ClinicalTrials.gov records, the FDA's approval notice for daraxonrasib, SEER cancer statistics, rivals' filings and releases (Revolution Medicines, Erasca, Roche, Lilly, Amgen, Bristol Myers Squibb) and secondary pages marked as such. Broker views are known only from aggregator summaries (TheFly, StockAnalysis, TipRanks, Investing.com): no broker note was read, and MarketBeat, Morningstar, Seeking Alpha and Benzinga refused automated reading. I also read the two inducement-grant releases, one trade-press report on zoldonrasib, the registry record of Revolution Medicines' lung cancer Phase 3, Merck's US price page for pembrolizumab, the summary page of the FDA's guidance on developing two new drugs together, and a public feed of daily closing prices. People are named by role only. The tracker's first-pass screen held no row for BBOT, so there is no earlier quick figure to compare with. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): BBO-8520 with pembrolizumab in KRAS G12C lung cancer after a G12C inhibitor -$48.9M; BBO-11818 in KRAS G12D pancreatic cancer -$33.6M; BBO-10203 with BBO-11818 in KRAS-mutant colorectal cancer -$39.4M; drugs -$122M; plus cash $315.3M, no debt = equity $193M; $2.40 per diluted share (+50.9% against $1.59). After costs $0.46 (-71.0%; present value of the spending $405M, a $350M raise at the $1.59 price, 220M new shares, 273% of today's diluted count); stress test $3.91 (+146.0%), which is the cash alone because the test drops every line before Phase 3; stress test after costs $0.42 (-73.8%), which also takes off the $135M of development the model sets against the dropped lines. With every approval certain $0.19. How to read the negative lines: the engine counts a Phase 1 line's profits at the odds of approval but its development cost at a weight of 15% plus 85% of the odds divided by 40%, so 36% of BBO-8520's $215M is charged against 10% of its profits. A line worth less than it costs therefore lowers the value further as its odds rise toward 40% (all three at 10%: $1.89; at the odds a good readout would give, 29%, 16% and 15%: $0.89), and a record with no lines would show the cash, $3.91. The value with every approval certain, $0.19, is below the price and far below the cash for the same reason: at my peak sales no line repays its development even when approved (-$66.6M, -$102M and -$132M). The peaks at which each would do so are about $255M, $275M and $380M, against $150M, $90M and $120M. The main judgment calls. Lines: one per drug, in the use the company has paid for since the 8 Sep 2026 prioritisation. Each has patient data and none has a registrational plan; I kept them because the company is spending on them and says the mid-2027 data will set its registrational strategy. Each line carries the whole cost to approval ($215M, $220M and $280M, my estimates from trial size and cost per patient; the company reports no cost by programme). The BBO-8520 figure includes about $20M to buy pembrolizumab for the registrational trial at list price, because no supply agreement is disclosed; the BBO-10203 figure includes about $45M for a randomised study of what each of the two unapproved drugs in the regimen adds; all three allow about $40M for manufacturing scale-up, the filing and licence milestones. The company's cash pays for the Phase 1 parts ($120M); nothing is committed for the rest, which needs a partner or new shares. The tracker's convention leaves modelled development out of the spending block, so that $120M of committed Phase 1 cost is charged at the engine's Phase 1 weights (36%, 23.5% and 21%), not in full; charged in full in the block instead (lines of $185M, $175M and $235M, $105M a year, a $440M raise), the model value would be $2.67 a share and the value after costs $0.40 (stress test after costs $0.36). No line: BBO-8520 in first-line lung cancer and alone in patients who have not had a G12C inhibitor (63% of 41 responded, but the company has stopped investing there); BBO-10203 in breast cancer (dropped; no efficacy ever reported); BBO-11818 in lung cancer and in G12V tumours (no response reported); the registry's arms of BBO-8520 with BBO-10203; and the related-party agreement for an unnamed new indication. Their running costs are in the yearly spending. With no lines and Phase 1 spending to the end of 2028 the engine gives $0.53 a share after costs; if a partner paid for every pivotal trial and took most of the profit (development $30M, $45M and $45M, margin 15%, raise $190M) it gives $3.71 and $0.42 after costs; with BBO-8520 as the only line and the other two drugs' $90M of Phase 1 cost moved into the yearly spending at its present value ($99M a year, a $330M raise), $3.30 and $0.39. Shares: 80,251,267 at 5 Nov 2026, no warrants; diluted 80.62M at $1.59 (restricted units in full, options nearly all out of the money); about 84.0M at the $11.50 mean target; arithmetic in sharesNote. Cash: $315.3M as reported at 30 Sep 2026, nothing received since; the about $26M used to 21 Dec 2026 is in the cash schedule, not deducted. Debt nil: the $2.4M lease is not debt, and the other $50.5M of liabilities are accrued research costs, payables and pay. Peak sales (my estimates, from patients, share, months on drug and net price): $150M, $90M and $120M, each sized for the narrow first label the present trial could support and against the rivals named in each line; wider labels would need trials that are neither planned nor costed. They allow for where the rivals will be at launch: after a G12C inhibitor in lung cancer most patients will by then have had one with a PD-1 drug in first line, and in pancreatic and colorectal cancer the tracker's own Revolution Medicines record puts RAS inhibitors into first line from 2029 and 2031, which leaves BBO-11818 and the two-drug regimen patients in whom they have no data; G12V is left out of the colorectal line until a G12V response is reported. The upper ends of my ranges are $250M, $150M and $200M: with all three there the model value is $2.51 ($0.49 after costs, $1.88 with every approval certain). Halving all three gives $2.32 ($0.44 after costs) and doubling $2.56 ($0.50); the $11.50 mean target would need BBO-8520 alone to peak at about $11.8B at my odds. Margins 35%, 37% and 35%: US sales by the company at about 50%, a licensee elsewhere at about 20%, less 6 points for the two laboratories' royalties, whose rates are redacted (at 1% each: $2.42). At these smaller peaks a 50% US margin fits only a small sales team, so the margins are at the generous end; 8 points less on every line gives $2.36. Odds: from the tracker's Phase 1 cancer start of 5% (the rule file says about 10% for Phase 1 in general; most of the tracker's other Phase 1 cancer lines use 5%), 10% for BBO-8520 (validated class; 9 of 17 responded after a G12C inhibitor), 4% for BBO-11818 (the lowest G12D response rate reported in 2026, none in G12V) and 3% for BBO-10203 (no response alone; no patient reported on the regimen now backed). In each case part of the response rate is unconfirmed (one of nine, one of four, three of five), the denominator is 17 or fewer, no duration is reported, and for BBO-8520 the setting was narrowed after the data. BBO-8520 at 20% gives $2.09, at 8% $2.46 and at 5% $2.55. The odds of a good mid-2027 readout are 35%, 25% and 20%; for BBO-8520 the event needs a confirmed response rate of about 40% in at least 30 patients, six months of progression-free survival, fewer dose reductions and a named pivotal design all together. Dates: launches at the start of 2032 (BBO-8520) and in mid-2033 (the other two) assume pivotal trials that are funded and start in 2028 to 2029 with money not yet found; no registrational trial is announced, so earlier dates are not defensible. A year later on all three, with the block run to the start of 2035 and a $410M raise, gives $2.46 and $0.50 after costs. Exclusivity to 2042 and 2043, set by patent dates and not by the launch dates, no extensions; only BBO-8520 has a granted patent. Development at two-thirds of my figures gives $2.96 ($0.47 after costs, raise $290M) and at one and a half times $1.56 ($0.44, raise $440M), which is below the price before any spending is charged; at $180M, $205M and $220M, without the bought pembrolizumab, the study of what each drug adds and the larger manufacturing allowance, it gives $2.66 ($0.46, raise $320M). Spending: $83M a year to the start of 2034 for overhead ($30M), research staff and facilities ($38M), outside research that belongs to no line ($13M on average) and selling cost before launch ($2M), of which $17.7M is stock compensation; the $350M raise is the shortfall of the cash schedule in raiseBasis. Without stock compensation the value after costs is $0.75. A $250M raise gives $0.16 and a $450M raise $0.66: new shares are counted at $1.59, above the value after costs, so a larger raise lifts the figure toward the price, which is a convention and not a forecast of an offering price. With no raise, or with the new shares priced at the value after the spending, the figure is -$2.62. Why the price is where it is. Known: the shares closed at $13.61 on 27 Jan 2026 (the 12-month high), at $8.80 at the end of August and at $8.86 on 8 Sep 2026; the fall from there to $1.59 is 82%. They fell 23.8% and 18.3% on 9 and 10 Sep, to $5.52, after the release of 8 Sep, issued after the close, gave the BBO-8520 update and the prioritisation (first-line lung cancer and breast cancer dropped, no duration data, next data in mid-2027). The $500M shelf with its $200M at-the-market programme had been filed on 1 Sep and was declared effective after the close on 10 Sep, so its effectiveness followed those two days; the shares fell a further 10.3% on 11 Sep. The 63.1M holder shares were not newly registered for resale in September: that registration has been effective since 10 Sep 2025 and was only moved onto Form S-3 by an amendment effective 8 Sep 2026. What had changed for those holders was the end of the one-year lock-up about 13 Aug 2026. From 10 Sep to the end of October the shares slid from $5.52 to $2.62 with no company news beyond an inducement-grant notice and no one-day move of 12% or more (the largest falls were 10.3% on 11 Sep and 10.7% on 23 Sep). In those weeks Oppenheimer and Morgan Stanley cut targets (20 and 21 Oct) and rivals reported (Merck's $400M licence on 28 Sep, Verastem's G12D data on 14 Oct, Roche's divarasib survival result and Lilly's first-line olomorasib data on 25 Oct); none is shown to be the cause. Two other facts were not public during those weeks: Deerfield's holding at 30 Sep, 1.75M shares below the 4.89M it had reported in August 2025, was disclosed on 13 Nov, and when in those thirteen months it sold is not known; and the chief medical and development officer's notice of 30 Oct was disclosed after the close on 5 Nov. Between the notice and its disclosure the shares fell from $2.62 to $2.17, including 11.8% on 2 Nov, with no company news and no reason found; they fell 6.0% on 6 Nov, the first trading day after the disclosure. They rose 16.4% on 11 Nov after third-quarter results, released after the close on 10 Nov, moved the runway from 2028 to 2029, and fell 29.8% on 1 Dec after the BBO-11818 and BBO-10203 data, released after the close on 30 Nov; Leerink Partners downgraded on 2 Dec with a $3 target and no published reasons. The 10-Q itself ties the volatility to the September data and prioritisation. Cash use was $28.8M in the third quarter; the runway statement (into 2029) covers Phase 1 for the three drugs and no registrational trial; the $200M at-the-market programme, effective since 10 Sep 2026, was unused at 30 Sep 2026 and no later sale is disclosed, and at $1.59 the whole of it would be about 125.8M shares against 80.25M outstanding; two holders with board seats own about 40.5% and neither has filed any plan; no open-market purchase by an officer or director was found in 2026. Not known: whether the board or the two large holders have considered returning cash, selling the company or reviewing strategy (no filing, release or opened news page says so; one blog raised it as its author's speculation); why the chief medical and development officer resigned (the 8-K says only that there was no disagreement); the reasons for the moves of 18 and 19 Aug 2025, 23 Jan, 5 Feb, 2 Nov, 9 Nov and 24 Nov 2026 (5 Dec 2025 coincides with a Morgan Stanley initiation); whether anything was sold under the at-the-market programme after 30 Sep 2026 (the share count rose by only 16,710 to 5 Nov 2026); and current short interest (21.69% of the float in mid-September, one secondary source). Where sources conflict: the six-month progression-free rate for BBO-8520 alone is 66% in the January 2026 release and 68% in later filings; the first BBO-11818 response is given as 44% shrinkage in January and 56% in May; the 10-K gives KRAS G12C as about 10% of non-small cell lung cancer in one place and about 15% in another; the consensus target is $15 on StockAnalysis and $11.50 on TipRanks (used; the other's range still runs to $50); the registry shows BREAKER-101 as active, not recruiting, while the 10-Q of 10 Nov 2026 said it was enrolling (registry taken); BBOT's 30 Nov deck says Revolution Medicines has set no start date for a first-line Phase 3 of elironrasib, while that company said on 4 Nov that it had started one; the deck's rival timings are older than today's registry (calderasib's first Phase 3 completes in January 2028, not February 2029, and Lilly guides first-line Phase 3 data to the first half of 2027); high blood sugar on BBO-10203 was none in January 2026 and under 2% in November; the closing range over 12 months is $1.34 to $13.61 against the intraday range of $1.30 to $14.60 given with the price; and one conference summary credits BBO-11818 with a 30% response rate when taken with food, which no company document shows (treated as unverified). The markets fact file dates the resale registration's effectiveness to 8 Sep 2026; the amendment itself says the registration was first declared effective on 10 Sep 2025 (the amendment is used). EDGAR dates the post-closing 8-K that starts the lock-up year to 13 Aug 2025, while a later company filing calls it filed on 12 Aug 2025, which moves the end of the lock-up by a day (13 Aug 2026 used). The 10-K expects the breaker patent applications licensed from Leidos to expire in 2034 and those licensed from Lawrence Livermore in 2043, a difference it does not explain; the exclusivity date used for BBO-10203 rests on the applications that run to February 2043. Against the tracker's Revolution Medicines record, read for category names, patient counts and its launch assumptions and not for facts about BBOT: it still lists adagrasib with cetuximab as a colorectal comparator, which a trade-press report says the FDA withdrew from 1 Sep 2026 (left out here); it puts G12D at about 12% of colorectal cancer where BBOT's 10-K says about 15% (used here); it records a European approval of daraxonrasib that the fact files do not show (they show a positive CHMP opinion in October 2026; not used); and it says the BeOne colorectal Phase 3 of zoldonrasib is not yet on the registry, where the fact files found it (NCT07989293, 520 patients, not yet recruiting). BBO-10203 is not placed in the Relay record's PI3K-alpha breast cancer category because BBOT has left breast cancer. Not found: any plan to return cash, review strategy or sell the company; any FDA feedback, design, budget or start date for a pivotal trial; a clinical supply agreement for pembrolizumab; duration of response or median progression-free survival for any of the three drugs in the uses modelled; research spending by programme; the royalty rates and milestone triggers (redacted); the related party in the July 2025 agreement and what it pays; headcount after 31 Dec 2025 (92); the range of option exercise prices; an independent count of patients previously treated with a G12C inhibitor; current list prices of Lumakras and Krazati; whether divarasib has been approved; and the brokers' reasons for the Leerink downgrade and the J.P. Morgan and Wedbush cuts. Second check, 21 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and the balance sheet and one on odds, trials, costs and reads, and a reviewer in Fable decided between their proposals. Thirteen inputs changed. Peak sales fell from $250M, $150M and $200M to $150M, $90M and $120M (the commercial checker: each line is now sized for the narrow first label its present trial could support; by the modelled launches most of these patients will have had a newer G12C inhibitor with a PD-1 drug, or a RAS inhibitor, in first line, groups in which these drugs have no data, and G12V is left out of the colorectal line until a G12V response is reported); the draft's figures are kept as the upper ends of the ranges. Development cost rose from $180M, $205M and $220M to $215M, $220M and $280M (the odds checker: pembrolizumab has to be bought for the BBO-8520 pivotal trial because no supply agreement is disclosed, the two-drug colorectal regimen needs a study of what each drug adds, and each line's allowance for manufacturing, the filing and licence milestones rose to about $40M). Launches moved from mid-2031, mid-2032 and the start of 2033 to the start of 2032 and mid-2033 for the other two (the commercial checker), so the spending block runs to the start of 2034 at $83M a year, where the draft had $84M to mid-2033, and the raise rose from $290M to $350M. The odds of a good mid-2027 readout for BBO-8520 fell from 45% to 35% (the odds checker: the event needs four things together). Model value $2.75 to $2.40; after costs $0.46, unchanged, because the lower model value and the longer spending are offset by a larger raise counted at the $1.59 price, which is a convention; stress test $3.91, unchanged, being the cash alone; both $0.37 to $0.42; every approval certain $3.16 to $0.19, since at the new peaks no line repays its development even when approved. Read and grades kept. Not taken: charging the $120M of committed Phase 1 cost in full in the spending block, which the odds checker raised as a matter for the reviewer (the tracker's convention keeps modelled development out of that block; the case is stated instead: model value $2.67, $0.40 after costs, $0.36 with the stress test); lower odds of approval for BBO-8520 (the odds checker would defend 8%, which gives $2.46; 10% kept) and a Phase 1 base rate of 10% from the rule file (5% kept, the start most of the tracker's other Phase 1 cancer lines use, and said openly); and both the draft's reading of an SEC limit on sales under the shelf and the commercial checker's replacement reading of SEC staff guidance, which were removed, so the record states only what the filings say about the at-the-market programme. Also corrected in the text: the resale registration of 63.1M holder shares was not new in September 2026 (effective since 10 Sep 2025 and moved onto Form S-3 by an amendment effective 8 Sep 2026; the lock-up ended about 13 Aug 2026); the chief medical and development officer's notice of 30 Oct 2026 was disclosed on 5 Nov 2026, after the autumn slide, and is no longer given as a cause of it; Deerfield's selling cannot be dated to that slide; which lines repay their cost when approved (none now); the exclusion of patients already treated with a RAS-targeted drug from daraxonrasib's lung cancer Phase 3; the wording on serious adverse events for BBO-10203 and on earlier lines of treatment for BBO-11818; and the source of BridgeBio Pharma's holding (the April 2026 proxy statement, which adds 784,720 shares issued on 10 Oct 2025 to its Schedule 13D). In the review the per-share figures were restated to two decimals, as the tracker's other records give them. Limits: no registrational trial is designed, budgeted by the company or funded, so every development cost, launch date and peak here is an estimate of this record; the royalty rates are redacted; the value after costs depends on counting 220M new shares at today's price (with no raise, or with the new shares priced at the value after the spending, it is -$2.62); and the odds start from 5%. Checked again at the primary source on 21 Dec 2026, all held: the Q3 2026 10-Q (cash and cash equivalents $76,479K, short-term securities $117,390K and long-term securities $121,462K; 80,251,267 shares at 5 Nov 2026; 12,222,399 options at an average of $8.39 and 361,832 restricted units; research expense $29,593K and general and administrative expense $7,895K in the quarter; total liabilities $52,836K, of which accrued research costs $32,681K and the lease $2,381K; operating cash outflow $108,643K in nine months against $80,278K in six; cash into 2029; licence milestones of up to $25.9M and $21.8M; the university's claim of less than $5.0M; the chief executive's trading plan for up to 203,904 shares), the 8-K on the resignation (notice 30 Oct 2026, effective 8 Jan 2027, no disagreement), the releases and decks of 8 Sep and 30 Nov 2026 (26 of 41; 53% across doses and 75% at 500 mg with pembrolizumab; 4 of 17 with three confirmed; 9 of 16 with disease control and 5.3 months on BBO-10203 alone; 5 of 15 with two confirmed, 4 of 5 in first line), the 10-K's licence section (the three Leidos licences and their dates, and 2034 for the breaker applications), the holders' filings (17,878,594 shares for Cormorant; 14,589,846 shares and 73,428 options for BridgeBio Pharma in the proxy statement; 3,138,167 for Deerfield), the resale amendment (63,054,549 shares) and Revolution Medicines' third-quarter release ($197.6M of first sales; $3.7B of cash). More than fifty sensitivities stated in the record were rerun on the engine and matched to the cent. Not re-checked: daily share prices and the reasons given for single-day moves; the registry entries; rivals' trial data, dates and prices; patient counts; the redacted licence terms; the Form 4 figures; analysts' targets; short interest; the conference summaries.",
+ "valueCase": {
+  "whyCheap": "On the drug-by-drug model the price is below the model value, but only because of the cash. At $1.59 the market value is $127.6M against $315.3M of cash and securities at 30 Sep 2026 ($3.91 per diluted share), so the market pays -$188M for the three drugs; the model puts them at -$122M, which leaves $2.40 a share (+50.9%). It is not cheap once the spending the model leaves out is charged: after $83M a year to the start of 2034 and a $350M raise the value is $0.46 (-71.0%). What is known about the fall. The shares closed at $13.61 on 27 Jan 2026, at $8.80 at the end of August and at $8.86 on 8 Sep 2026, and have fallen 82% since then. (1) 9 and 10 Sep: -23.8% and -18.3%, to $5.52, after the company reported, after the close on 8 Sep, BBO-8520 data without duration or progression-free survival, dropped first-line lung cancer and breast cancer, and put the next data at mid-2027. A $500M shelf with a $200M at-the-market programme, filed on 1 Sep, was declared effective after the close on 10 Sep. The 63.1M holder shares registered for resale were not new: that registration has been effective since 10 Sep 2025 and was only moved onto Form S-3 on 8 Sep 2026; what had changed for those holders was the end of the one-year lock-up about 13 Aug 2026. (2) 10 Sep to the end of October: a slide from $5.52 to $2.62 with no company news beyond an inducement-grant notice and no one-day fall of 12% or more. In those weeks two brokers cut targets (20 and 21 Oct) and rivals announced a licence and trial results (28 Sep, 14 Oct, 25 Oct); none is shown to be the cause. Two other facts became public only afterwards: Deerfield's smaller holding at 30 Sep (disclosed on 13 Nov; its earlier, larger holding was reported in August 2025, and when it sold is not known) and the resignation of the chief medical and development officer (notice 30 Oct, disclosed after the close on 5 Nov, effective 8 Jan 2027; the 8-K says there was no disagreement). The shares fell 6.0% the day after that disclosure, to $2.04. (3) 11 Nov: +16.4% after third-quarter results, released after the close on 10 Nov, moved the runway from 2028 to 2029. (4) 1 Dec: -29.8%, to $1.65, after the release of 30 Nov, issued after the close: BBO-11818 gave a 24% response rate in G12D pancreatic cancer and none in G12V, and BBO-10203 gave no response on its own. Cash is used at $28.8M a quarter (third quarter of 2026), about $1.43 a share a year. The company says the cash lasts into 2029 and that this covers Phase 1 for the three drugs; it does not cover a registrational trial. Two holders with board seats own about 40.5%. What is not known: whether any return of cash, sale or strategic review is being considered. None has been announced, no holder has asked for one in a filing, and the stated plan is to spend the cash on Phase 1. Several one-day moves (2 Nov, 9 Nov and 24 Nov 2026 among them) have no reason that could be found.",
+  "marketFears": [
+   "The cash will be spent on Phase 1 studies, not returned: about $129M a year in cash on the present plan (my estimate), against a market value of $127.6M",
+   "No registrational trial is designed or funded, the next data are not due until mid-2027, and pivotal programmes for three drugs would cost several times the market value",
+   "The lead use was narrowed after the data to patients already treated with a G12C inhibitor, a group that depends on rivals' first-line approvals",
+   "The data are small, open label and partly unconfirmed, with no duration; BBO-11818 gave the lowest G12D response rate of the drugs reported in 2026 and BBO-10203 no response on its own",
+   "Rivals are approved or in Phase 3 in every use: daraxonrasib, zoldonrasib, divarasib, olomorasib, calderasib and elironrasib, from companies with far more money",
+   "Dilution: a $200M at-the-market programme has been effective since 10 Sep 2026, and at $1.59 the whole of it would be about 125.8M shares, more than today's count; 63.1M holder shares are registered for resale, and their lock-up ended in August 2026",
+   "Management turnover: the chief executive and chief financial officer changed in April 2026 and the chief medical and development officer leaves on 8 Jan 2027 with no successor named"
+  ],
+  "closesGap": [
+   {
+    "event": "A successor to the chief medical and development officer is named (resignation effective 8 Jan 2027)",
+    "date": "2027-01-08"
+   },
+   {
+    "event": "2026 results and 10-K: year-end cash, at-the-market use and any change in the plan for the cash (estimated)",
+    "date": "2027-03-04"
+   },
+   {
+    "event": "Lilly's first Phase 3 data for olomorasib in first-line KRAS G12C lung cancer (first half of 2027, guided by Lilly)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Expanded BBO-8520 with pembrolizumab data, with duration and progression-free survival (mid-2027, guided)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "BBO-11818 and BBO-10203 combination data in pancreatic and colorectal cancer (mid-2027, guided)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Registrational plan and who pays for it: a partner, new shares, or a different use of the cash (estimated)",
+    "date": "2027-09-30"
+   }
+  ],
+  "trapRisks": [
+   "Each line is worth less than it costs on the model (-$48.9M, -$33.6M and -$39.4M), and at my peak sales none repays its development even when approved (-$66.6M, -$102M and -$132M): with every approval certain the value is $0.19 a share, below the price and far below the $3.91 of cash.",
+   "Good data make the model worse before they make it better: if all three mid-2027 readouts were good (odds of 29%, 16% and 15%) the model value would be $0.89 a share and $0.04 after costs, because the pivotal trials would then be expected to be paid for.",
+   "The cash is being spent: about $129M a year in cash on the present plan leaves about $26M at the end of 2028 (my schedule). Phase 1 only and no lines gives $0.53 a share on the engine; the same stopped a year earlier, at the end of 2027, gives $2.04.",
+   "Dilution: the $350M raise at $1.59 adds 220M shares, 273% of today's count, and the value after costs is $0.46. That assumes the shares can be sold at today's price; with no raise, or with the new shares priced at the value after the spending, it is -$2.62. With the pivotal trials paid in full the shortfall is about $874M.",
+   "Smaller markets: half my peak sales on every line gives $2.32 a share and $0.44 after costs; the upper ends of my ranges ($250M, $150M and $200M) give only $2.51 and $0.49, and double my figures $2.56 and $0.50. The value after costs reaches the price only at about $5.5B of BBO-8520 peak sales.",
+   "Higher costs: at one and a half times my development estimates the model value is $1.56 a share, below the price before any spending is charged.",
+   "Rivals close the uses first: first-line G12C inhibitors; daraxonrasib, already in US guidelines for KRAS G12 lung cancer, with a Phase 3 readout guided for 2027; and four G12D or pan-RAS drugs in first-line pancreatic Phase 3 trials, two of which the tracker's Revolution Medicines record launches in 2029."
+  ],
+  "financing": "Cash and securities were $315.3M at 30 Sep 2026 with no debt; nothing has been received since, and about $289M is left on 21 Dec 2026 at the third quarter's rate (my estimate). Operating cash outflow was $28.4M in the third quarter and $108.6M in nine months; operating expenses were $37.5M in the quarter (research $29.6M, general and administrative $7.9M), including $4.7M of stock compensation, against $3.3M of interest income. The company guides cash into 2029 for Phase 1 of the three programmes. A $500M shelf with a $200M at-the-market programme (Leerink Partners and Cantor Fitzgerald, commission up to 3.0%) was declared effective on 10 Sep 2026; nothing had been sold under it at 30 Sep 2026 (10-Q), and the share count shows nothing sold to 5 Nov 2026. At $1.59 the whole $200M would be about 125.8M shares, against 80.25M outstanding. On my schedule the present plan, Phase 1 for all three drugs, costs about $129M a year in cash and leaves about $26M at the end of 2028; pivotal trials would start only with new money. To take all three lines to approval as the model charges them needs about $664M from 30 Sep 2026 to the start of 2034 against $315.3M: a $350M raise, which at $1.59 is 220M shares (273% of today's count). With the pivotal trials paid in full the need is about $1,189M and the shortfall about $874M. A partner is the other source: management has said it is open to partnerships in the US, outside it or worldwide (conference summary, secondary); none is signed, and the two laboratories take a share of any non-royalty income.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $193M, or $2.40 per diluted share (80.62M shares), against the $1.59 price, a gap of +50.9%. All of it is cash: $315.3M, $3.91 a share, less $122M ($1.51 a share) for three Phase 1 lines that each cost more than their weighted profits are worth (-$48.9M, -$33.6M and -$39.4M). The gap goes once the costs the model leaves out are charged. $83M a year of overhead, research staff and unallocated research to the start of 2034 has a present value of $405M, more than the cash, and the $350M raise that pays for it is 220M new shares at $1.59, 273% of today's count: the value after costs is $0.46 a share (-71.0%). That figure assumes the new shares are sold at today's price; with no raise, or with the new shares priced at the value after the spending, it is -$2.62, and if the company funded only Phase 1 and stopped at the start of 2029, with no lines and no raise, the engine gives $0.53. The stress test gives $3.91 (+146.0%), but that is the cash with every line and its cost dropped, not a downside case; with the costs and the $135M of dropped development it is $0.42 (-73.8%). With every approval certain the model gives $0.19, below the price, because at my peak sales no line repays its development. So the price is below the cash and below the model value, and far above the value after costs on each of those conventions: not cheap on closer look. Where the value goes: $1.51 a share to the lines, and the spending and the dilution take the rest, from $2.40 to $0.46. The value after costs would equal the price only at about $5.5B of BBO-8520 peak sales, about 37 times my figure. The tracker keeps Value trap risk for records whose value after costs is at or near the price; here it is far below. What would change the read is a decision to stop spending and return the cash, which nobody has proposed, or a partner who pays for the pivotal trials."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "BBO-8520, oral KRAS G12C inhibitor (ON and OFF states), with pembrolizumab in lung cancer after a G12C inhibitor",
+  "reason": "The value rests on three Phase 1 drugs with no controlled proof: open-label, single-arm cohorts of 17 patients or fewer in the uses now pursued, responses partly unconfirmed and no duration data. BBO-8520, the anchor, acts on a validated target and has one granted US patent to mid-2042, and all three drugs are wholly owned with low single-digit royalties. But the lead use depends on rivals' first-line approvals, rivals with an approved pan-RAS drug and Phase 3 programmes are ahead in every use, no pivotal trial is designed or funded, and on the model each line is worth less than it costs, and at my peak sales would be even if approved (-$122M together, which leaves $2.40 a share against $3.91 of cash; $0.19 with every approval certain). Graded Unproven; it would move up only with controlled data and a funded pivotal plan.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "First-line G12C inhibitors and the ON-state or pan-RAS rivals (elironrasib, daraxonrasib, ERAS-0015) reach previously treated lung cancer patients first",
+   "Daraxonrasib and the G12D drugs set a standard in pancreatic and colorectal cancer that BBO-11818 has not matched, and move into first line before it could launch",
+   "The cash is spent on Phase 1 before any drug has a funded path to approval; pivotal trials need a partner or shares sold near the present price",
+   "The patents on BBO-11818 and BBO-10203 are still applications"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the odds checker and the reviewer: three Phase 1 drugs with open-label cohorts of 17 patients or fewer in the uses now pursued, no controlled data and no duration of response. Only BBO-8520 has a granted US patent (to mid-2042, the exclusivity date shown, with no extension assumed); the other two rest on applications. Since the draft the peak sales fell to $150M, $90M and $120M and the development costs rose to $215M, $220M and $280M, so no line repays its development even when approved and the value with every approval certain is $0.19 a share. The grade would move up only with controlled data and a funded pivotal plan."
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 83,
+  "annualBasis": "My estimate from the third quarter of 2026, the first after the September prioritisation (10-Q). General and administrative expense: $7.9M in the quarter, $31.6M a year; I use $30M, of which about $11M is stock compensation ($3.1M in the quarter) and $19M is cash. Research staff and facilities: payroll and personnel $7.7M and facilities and other $1.7M in the quarter, about $38M a year, including about $6.7M of stock compensation. The company does not report research cost by programme, and the three lines' trial budgets do not carry a research organisation of this size, so all of it is here and none in the lines. Outside research that belongs to no modelled line: trials and consumables ran at $20.1M in the quarter, about $81M a year. The lines' Phase 1 parts take about $53M a year of that to the end of 2028 ($120M over 2.25 years), which leaves about $27M a year for the cohorts with no line (BBO-8520 with BBO-10203, the lung cancer and G12V cohorts of BBO-11818, the closed arms of BREAKER-101), manufacturing, the two laboratory research agreements and preclinical work. I use $25M a year to the end of 2028 and assume it falls to about $8M a year from 2029, when the Phase 1 studies end: an average of about $13M a year over the 7.25 years. Selling cost before launch and the launch loss, weighted by the odds: about $100M before a line's sales cover a small US field team (my estimate: about $20M in the year before launch and about $40M a year in the first two years of sales), paid only if the drug is approved: $10M for BBO-8520 at 10% and about $3.5M for the other two, which would share a gastrointestinal cancer team (most of theirs would fall after this block ends; counted in full), about $13.5M in all, $2M a year. The engine already takes part of a launch loss, because it gives a new drug 40%, 60% and 80% of its margin in its first three years, so this item is partly counted twice; it is small and errs on the cautious side. Total $30M + $38M + $13M + $2M = $83M a year, of which $17.7M is stock compensation (unrecognised option cost of $49.4M over 2.9 years points to about $17M a year, and it ran at $4.7M in the quarter) and $65.3M is cash. Not in this figure: the development of the three lines ($715M, charged by the model at its Phase 1 weights) and interest income (about $13M a year today, not counted either way). Leaving modelled development out of this block is the tracker's convention; here it means the $120M of Phase 1 cost the company has committed is charged at the engine's weights of 36%, 23.5% and 21%, not in full. Charged in full in this block instead (lines of $185M, $175M and $235M; the $120M spread to the end of 2028 has a present value of about $107M, which is $22M a year over the block, so $105M a year; a $440M raise), the model value would be $2.67 a share, the value after costs $0.40 and the stress test after costs $0.36. Check against today: this charge in cash at its early level (about $75M a year, because the unallocated research is front-loaded) plus about $53M a year of Phase 1 trial cost is about $129M a year, $32M a quarter, against operating cash use of $28.4M in the third quarter after $3.3M of interest income. Without stock compensation the figure is $65M a year and the value after costs $0.75 a share; at $60M a year with a $180M raise it is $0.42, and at $100M with a $470M raise $0.47.",
+  "untilYear": 2034,
+  "untilBasis": "The tracker's rule: the lead line's modelled launch (the start of 2032) plus two years. On the model's own income the company would not cover its costs then: BBO-8520's modelled sales are $4.2M in 2032 and $32.4M in 2033 at a 35% margin and count at 10% odds, against $83M a year of spending, so the rule is generous here. Charged to the start of 2037 with a $540M raise, the value after costs is $0.56 a share (higher, not lower, only because the extra shares are counted at $1.59, above the value after costs). The company's own guidance, cash into 2029, covers Phase 1 only and ends before any pivotal trial could report. If the company only ever funds Phase 1, the spending would end about the start of 2029 instead: that case is set out in raiseBasis.",
+  "raiseUSDm": 350,
+  "raiseBasis": "Cash schedule from the balance sheet to the start of 2034 (my estimates; interest income is not counted, as in the tracker's other records). Start: $315.3M at 30 Sep 2026; the cash used since then is inside the schedule. Out to the end of 2028, the Phase 1 period: spending in cash of about $75.3M a year (general and administrative $19M, research staff and facilities $31.3M, unallocated outside research $25M) and the lines' Phase 1 parts in full, $120M or $53.3M a year: $128.6M a year. Out from 2029 to the end of 2033: spending in cash of about $61.0M a year (the same overhead and staff, unallocated research $8M, selling cost before launch about $2.7M) and the rest of the lines' development as the engine charges it, because no pivotal trial is designed or funded. The engine counts $77.9M of BBO-8520's $215M (36.25%), $51.7M of BBO-11818's $220M (23.5%) and $59.9M of BBO-10203's $280M (21.4%), $189.5M in all, which leaves $69.5M after the Phase 1 parts, about $13.9M a year: $74.9M a year. In: nothing contracted; the profit the model credits before 2034 is under $1M (BBO-8520's first sales, weighted at 10%) and is left out. Cash at the end of each year: $283.1M (2026), $154.5M (2027), $25.9M (2028), -$49.0M (2029), -$123.9M (2030), -$198.8M (2031), -$273.7M (2032) and -$348.6M (2033). Need $663.9M against $315.3M: a shortfall of $348.6M, entered as $350M. Cash runs out about May 2029 on this path, which agrees with the company's guidance of cash into 2029. The share price ($1.59) is below the model value ($2.40), so the tracker counts the new shares at the price: 220M shares, 273% of today's diluted count. That is a convention, not a forecast of what an offering would fetch: a raise of about 2.7 times the market value would in practice come in steps and on worse terms, and with no raise at all, or with the new shares priced at the value after the spending, the figure is -$2.62 a share. A smaller raise lowers the figure ($250M: $0.16; $300M: $0.33) and a larger one lifts it ($450M: $0.66), only because the new shares are counted at $1.59, above the value after costs. If the company only ever funds Phase 1, which is all its runway statement covers, the schedule stops at the end of 2028 with about $26M left ($0.32 a share; about $42M if interest is earned at today's rate), no raise is needed, no pivotal trial has started, and the three lines have no path to approval without a partner or a buyer. The engine run with no lines, $146M a year of spending to the start of 2029 ($128.6M in cash plus $17.7M of stock compensation) and no raise gives $0.53 a share; the same stopped at the end of 2027 gives $2.04. If instead the pivotal trials were paid in full, the need would be about $1,189M (spending $474.4M, development $715M) and the shortfall about $874M: a raise of $875M gives $1.05 a share after costs, higher than the base case only because the new shares are counted at $1.59. Named case: a partner pays for every pivotal trial and takes most of the profit (development $30M, $45M and $45M, margin 15%, raise $190M): model value $3.71 a share, value after costs $0.42.",
+  "_checkNote": "The yearly figure was kept in substance, $83M against the draft's $84M: the odds checker rebuilt its parts from the third quarter of 2026, the first after the September prioritisation (overhead $30M, research staff and facilities $38M, research that belongs to no line about $13M and selling cost before launch $2M; $17.7M of it is stock compensation), and recomputed the cash schedule line by line. The block now runs to the start of 2034, two years after the later BBO-8520 launch, and the raise rose from $290M to $350M, the shortfall of that schedule. The value after costs, $0.46, counts 220M new shares at the $1.59 price, which is the tracker's convention and not a forecast: with no raise, or with the shares priced at the value after the spending, it is -$2.62. Not taken: charging the $120M of committed Phase 1 cost in full in this block, which gives $0.40. The rule runs well past anything the company has guided; its own statement, cash into 2029, covers Phase 1 only."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bbo-8520-kras-g12c-nsclc-after-g12c-inhibitor",
+  "drug": "BBO-8520",
+  "indication": "KRAS G12C non-small cell lung cancer previously treated with a KRAS G12C inhibitor, with pembrolizumab (second line or later)",
+  "evidence": "ONKORAS-101, an open-label, non-randomised Phase 1. With pembrolizumab after a G12C inhibitor, 9 of 17 patients responded (53%, one unconfirmed), 6 of 8 at 500 mg. Alone, in patients who had not had a G12C inhibitor, 26 of 41 responded (63%, confirmed and unconfirmed together) with disease control in all. Investigator-assessed, cutoff 1 Jun 2026; no duration of response or median progression-free survival has been reported.",
+  "vsStandard": "No randomised or head-to-head data. After a G12C inhibitor there is no approved targeted drug; docetaxel gives 9% to 13% and 3.8 to 4.5 months of progression-free survival in other trials. In the same setting, in other companies' small cohorts, elironrasib gave 42% (6.2 months) and olomorasib with pembrolizumab 42% (4.3 months). BBO-8520's rate is numerically higher, on 17 patients and with no duration.",
+  "mechanism": "The target is validated: sotorasib and adagrasib are approved KRAS G12C inhibitors, and divarasib beat them on survival in a Phase 3. What is not validated is the claim that binding the ON state as well overcomes resistance to those drugs; and no cohort shows what pembrolizumab adds.",
+  "path": "None agreed. No pivotal design, FDA feedback, start date or funding is disclosed; the drug has Fast Track only. Management says the registrational plan will come with the mid-2027 data and that the company will ask the FDA about accelerated approval where appropriate. Approval in this setting also depends on rivals' G12C inhibitors being approved and used in first line.",
+  "risk": "The grade rests on 17 open-label patients, 8 at the likely dose, in a setting chosen after the data. It would move to Strong signal only with a result on a pivotal endpoint and an agreed pivotal design; it would move to Contested if the mid-2027 data show short responses or if diarrhoea limits the dose.",
+  "provesIt": {
+   "event": "Expanded BBO-8520 with pembrolizumab data, with duration and progression-free survival, and the registrational plan (mid-2027, guided)",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Kept at Early signal by the odds checker and the reviewer: 9 of 17 patients responded to BBO-8520 with pembrolizumab after a G12C inhibitor (8 confirmed; 6 of 8 at 500 mg) in an open-label, single-arm Phase 1 with no duration of response or progression-free survival reported, and the setting was narrowed after the data. The odds of approval stay at 10%. The odds of a good mid-2027 readout fell from 45% to 35%, because the event needs a confirmed response rate of about 40% in at least 30 patients, six months of progression-free survival, fewer dose reductions and a named pivotal design together. The 53% across doses and 75% at 500 mg were read again in the deck of 8 Sep 2026 on 21 Dec 2026 and held; the patient counts behind them were confirmed by the odds checker."
+ }
+}
