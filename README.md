@@ -22,6 +22,7 @@ The list, holding labels, thesis and notes use local browser storage under `bt.p
 - **AI biotechs**: the US-listed drug developers that use AI the most, ranked by a score of how much they use it, each with the model's value of its pipeline; under the ranking, the drugs with AI in their design that belong to other companies, each with a quick rNPV of the drug.
 - **Candidates**: listed companies working on newer types of medicine that the tracker had no full record for when a sweep of ClinicalTrials.gov found them. Each has a quick value, a spending test, the price check, a newness score and a dose check, sorted into three groups by whether the price is below the quick value and stays below it after two years of spending. A company researched in full since then stays on the tab, which says what its full record found. Five more companies were added on request on 15 Dec 2026 under a group of their own, "Other immunotherapy"; they did not come from the sweep.
 - **Sales pace**: for companies whose drugs on the market carry most of the value, the yearly sales the share price needs after costs, beside the quarterly sales each drug has reported.
+- **Early-stage screen** (`#/early`): drugs before Phase 3 ranked by biology, evidence in people and how little attention the company seems to get, with funding, rivals and the model value shown as warnings.
 - **Owners**: open-market purchases by officers and directors (by role) and what twelve specialist funds held, beside the tracker's price and value.
 - **Trial record changes**: what changed in companies' trial records on ClinicalTrials.gov since the last copy, with a note on what each change at a covered company means.
 - **Method**: how the list was chosen and how each number is built.
@@ -198,6 +199,8 @@ data/src/candidates/candidates.json  the Candidates tab: the registry sweep and 
 data/src/candidates/quick/<TICKER>.json  a quick record, in the first-pass format, for each company on the Candidates tab
 data/src/pace/pace.json          the Sales pace tab: reported quarterly sales of marketed drugs, a read and notes per company
 data/src/registry-watch/        the Trial record changes tab: snapshot.jsonl (the registry copy the next run compares against), events.json (what changed), read.json (what each change means)
+data/src/early-evidence.json     the Early-stage screen: grades of human evidence, with reasons
+data/src/attention.json          the Early-stage screen: trading volume and analyst counts
 data/src/owners/owners.json      the Owners tab: insider purchases by role and twelve specialist funds' holdings
 data/src/rnpv-log.json           the daily update's log: one entry per day, written by scripts/rnpv-log.mjs (Daily changes and All changes tabs)
 data/src/rnpv-baseline.json      the valuation as of the last logged day: the next day's "before"
@@ -378,6 +381,24 @@ The `#/owners` tab sets two public records beside the tracker's price and value:
 - "Where the two meet" is worked out in the browser: companies priced below the tracker's value (after costs for a full record, the quick value otherwise) that insiders bought or that more funds bought than sold. Full records come first.
 
 Limits: no index of insider filings could be filtered to drug companies for the whole six months, so about two dozen companies were looked up one at a time; a 13F shows US-listed shares on the quarter's last day, no short positions, and is 45 days old when filed. Data: `data/src/owners/owners.json`, gathered by hand on 13 December 2026; there is no script that refreshes it.
+
+## Early-stage screen
+
+The `#/early` page asks which drugs before Phase 3 have good biology and some evidence in people, at a company few investors seem to follow. The value screens cannot answer that: the rNPV of most early drugs is near or below zero once trial costs are charged, and the stress test counts every drug before Phase 3 as nothing. Nothing here changes a model input or a model value. Added 1 January 2027.
+
+- **The score** (`js/early.js`) runs from 0 to 100: biology 35, human evidence 35, neglect 30. The weights are a judgment and have not been tested against outcomes. A missing grade counts as the lowest and the row says how high the score could go.
+  - *Biology*: the genetics level of Target evidence; where that does not apply or was not checked, the biology grade in `data/src/mechanisms.json`. An approved drug on the same target in the same disease lifts a lower grade to 4. A drug with no entry in the target scan is matched by drug name and disease to the scan's list of drugs at other companies.
+  - *Human evidence*: the five steps of Scientific opportunities, from `data/src/early-evidence.json` first, then Scientific opportunities, then the pipeline promise of the lead drug.
+  - *Neglect*: the average of the measures on file, at least two of four: enterprise value, how many of the twelve funds on the Owners tab were seen holding the shares, median daily trading and analysts. A missing measure is left out, never read as neglect.
+- **Warnings** never move the score: a model value of zero or less, a large share sale, a price below net cash, approved drugs on the target and anything in `flags`.
+- **`data/src/early-evidence.json`**: one entry per drug, keyed `TICKER:asset-id` (or `TICKER:drug name` for a quick record), with `grade` (1 to 5), `why`, and optionally `lastData`, `flags`, `sources` and `onHold` (the company has paused the programme or will not fund it further: it leaves the main list; it needs a flag that says why). The first grades, of 1 January 2027, were read in one pass from the tracker's own records for the early drugs with strong or supported genetics. A second check the same day compared each with its record and changed 20 of the 50: one grade was raised, and the rest were reasons, dates and warnings. No fresh search was made.
+- **`data/src/attention.json`**: `node scripts/fetch-attention.mjs` writes `dailyUSDm` and `dailyDate` from Yahoo Finance's chart feed. `analysts` and `analystsDate` are entered by hand. A figure that is not on file is left out of the score, and the page says so. Trading was first read on 1 January 2027, for 230 of the 231 companies with an early drug (three months to the close of 31 December 2026); it is not refreshed automatically, and no analyst count is on file yet.
+- **Build**: `scripts/build-early.mjs` checks both files and writes `data/early.js`. A mistake in a file stops the build. A grade for a drug that has moved to Phase 3 or left the tracker is dropped with a warning.
+- **Limits.** Neglect is a guess about attention, not evidence that the price is wrong. The funds' list shows only their largest and newest positions. Most early drugs still have no biology check or no grade for human evidence; the page's first menu counts them.
+
+**Mispricing analysis, same day.** A program can now show more than one category. Value trap was tested before Speculative breakthrough, so a program that met both showed only the first. `categories()` in `js/mispricing.js` returns all of them and `classify()` still returns the first.
+
+**Tenaya (TNYA)** was added to the Value screen's first pass the same day, because the target scan had found its drug TN-401 and the tracker had no record of the company. It is one pass with low confidence. A reverse split is planned before 25 January 2027, after which its price and share count need changing together.
 
 ## Candidates
 

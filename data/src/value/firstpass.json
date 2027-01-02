@@ -48,7 +48,7 @@
     "OBIO (Orchestra BioMed: device therapies)",
     "BLCO (Bausch + Lomb: branded eye drugs are a minority of sales)"
    ],
-   "note": "A second read of the screener on 8 Dec 2026, this time across every health-care category, added 17 companies: eight that the screener files under diagnostics, research services or medical equipment although their value lies in drugs, eight that were under or at the edge of the $200M floor at the first screen and are above it now, and one that had taken a new ticker through a reverse merger three days before it. These 17 are priced at the 7 Dec 2026 close. Celldex, found the same way, was researched in full instead."
+   "note": "A second read of the screener on 8 Dec 2026, this time across every health-care category, added 17 companies: eight that the screener files under diagnostics, research services or medical equipment although their value lies in drugs, eight that were under or at the edge of the $200M floor at the first screen and are above it now, and one that had taken a new ticker through a reverse merger three days before it. These 17 are priced at the 7 Dec 2026 close. Celldex, found the same way, was researched in full instead. Tenaya was added on 1 Jan 2027, although it is worth less than $200M, because the target scan found its drug TN-401 and the tracker had no record of the company."
   }
  },
  "notes": [],
@@ -25370,6 +25370,103 @@
    "country": "United States",
    "_since25Nov": "",
    "_notes": "Trades below its cash. Cash, equivalents and short-term investments were $319.1M at 30 Sep 2026 with no debt, against a market value of about $213M on 51.6M shares (49,432,351 outstanding at 30 Oct 2026 plus 2,170,138 pre-funded warrants counted as shares; the screener's 49.4M leaves the warrants out). The cash came from a May 2026 offering of 23.9M shares at $11.52 plus the pre-funded warrants ($300M gross), sold on six-month rheumatoid arthritis data. On 27 Oct 2026 the company said longer-term durability of response fell short and reported two patient deaths (one judged likely related to fludarabine conditioning, one judged unrelated); the FDA had asked for a pause in the Phase 2a study and the planned Phase 3 will not start. Still to come out of the cash: wind-down costs the company puts at $27M to $35M ($10M to $15M of trial close-out and contract termination, $17M to $20M of severance), mostly in Q4 2026; ordinary Q4 spending (Q3 operating cash outflow was $28.4M); and about $10.2M of remaining lease payments. Stock units held by departing executives accelerate before 31 Dec 2026, which will add shares (7.2M options and stock units were left out of the nine-month diluted share count as anti-dilutive). The chief executive, president and chief technical officer leave on 4 Jan 2027 and the chief operating officer takes over. Leerink Partners is advising on alternatives that include a merger, a sale of assets or dissolution; no decision has been announced. The tracker's drug-by-drug model does not fit a cash shell."
+  },
+  {
+   "ticker": "TNYA",
+   "name": "Tenaya Therapeutics, Inc.",
+   "exclude": false,
+   "businessType": "clinical-stage developer",
+   "confidence": "low",
+   "profitable": false,
+   "balanceSheetDate": "2026-09-30",
+   "cashUSDm": 66.8,
+   "debtUSDm": 0,
+   "sharesBasicM": 227.9,
+   "quarterlyBurnUSDm": 13.5,
+   "revenueTTMUSDm": null,
+   "analystTargetUSD": null,
+   "assets": [
+    {
+     "name": "TN-401",
+     "indication": "Arrhythmogenic right ventricular cardiomyopathy caused by PKP2 variants",
+     "stage": "Phase 2",
+     "modality": "gene therapy",
+     "economics": "No partner has signed. Valued as a 15% royalty from a partner that pays for the late trials",
+     "netMarginPct": 15,
+     "peakSalesUSDm": 500,
+     "peakSalesBasis": "My estimate, below the $700M the tracker uses for Lexeo's LX2020 in the same disease: Tenaya is looking for a partner before a randomised trial, so it would probably reach the market later",
+     "launchYear": 2033,
+     "yearsToPeak": 6,
+     "loeYear": 2045,
+     "posApprovalPct": 10,
+     "remainingDevCostUSDm": 0,
+     "milestonesUSDm": 0
+    },
+    {
+     "name": "TN-201",
+     "indication": "Hypertrophic cardiomyopathy caused by MYBPC3 variants",
+     "stage": "Phase 2",
+     "modality": "gene therapy",
+     "economics": "No partner has signed. Valued as a 15% royalty from a partner that pays for the late trials",
+     "netMarginPct": 15,
+     "peakSalesUSDm": 300,
+     "peakSalesBasis": "My estimate for severely affected children first. Adults are left out because the FDA has not agreed an endpoint for accelerated approval in them",
+     "launchYear": 2032,
+     "yearsToPeak": 6,
+     "loeYear": 2044,
+     "posApprovalPct": 12,
+     "remainingDevCostUSDm": 0,
+     "milestonesUSDm": 0
+    },
+    {
+     "name": "TN-301",
+     "indication": "Heart failure with preserved ejection fraction",
+     "stage": "Phase 1",
+     "modality": "small molecule",
+     "economics": "Owned; assumed to be partnered after Phase 2",
+     "netMarginPct": 25,
+     "peakSalesUSDm": 1000,
+     "peakSalesBasis": "My estimate for a pill in a large, crowded disease, with no result in patients to size it from",
+     "launchYear": 2035,
+     "yearsToPeak": 6,
+     "loeYear": 2045,
+     "posApprovalPct": 4,
+     "remainingDevCostUSDm": 60,
+     "milestonesUSDm": 0
+    }
+   ],
+   "otherValueUSDm": 0,
+   "otherValueNote": "The Alnylam research collaboration of March 2026 ($10M received at the start, up to $1.1B in possible milestones) is not valued.",
+   "thesis": "Two heart gene therapies with early signals in small open-label trials, and a heart failure pill ready for Phase 2. On 17 Dec 2026 the company said it would look for partners for both gene therapies and put its own money into the pill, TN-301.",
+   "whyCheap": "The shares trade near cash. The company wants partners to pay for the late trials of its two gene therapies, the FDA prefers a randomised control arm for an accelerated approval of TN-401, and a reverse split of 1 for 10 to 1 for 25 is planned before a Nasdaq deadline of 25 Jan 2027.",
+   "keyRisk": "No partner may come, and cash lasts only into the fourth quarter of 2027 on the company's guidance, while the Phase 2 trial of TN-301 is not due to start until the second half of that year.",
+   "nextCatalyst": "Development plan for TN-301, due in January 2027; an FDA meeting on TN-201 and further talks with the agency on TN-401 in the first half of 2027",
+   "nextCatalystDate": "2027-01-31",
+   "unverified": "Every peak sales figure, launch year, royalty rate, trial cost and approval chance is my estimate from one pass with no second check. The price is Yahoo Finance's close of 24 Dec 2026. The market value is under the first pass's $200M floor; the record was added because the target scan found the drug. Warrants were sold in December 2025 at a $1.50 exercise price: their number, and any pre-funded warrants, were not found. The release was read in a newspaper's copy, not at the company's site.",
+   "sources": [
+    {
+     "name": "Tenaya portfolio update, 17 Dec 2026 (GlobeNewswire copy)",
+     "url": "https://www.timesargus.com/news/business/tenaya-announces-clinical-stage-portfolio-prioritization-positive-data-and-regulatory-feedback/article_8172eacb-6d4f-5223-8417-d1de754969f1.html"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001858848/000119312526447354/tnya-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results, 4 Nov 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001858848/000119312526447273/tnya-ex99_1.htm"
+    },
+    {
+     "name": "8-K on the reverse split vote, 9 Dec 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001858848/000119312526494515/tnya-20261209.htm"
+    }
+   ],
+   "price": 0.2107,
+   "priceDate": "2026-12-24",
+   "addedOn": "2027-01-01",
+   "marketCapUSDm": 48.0,
+   "country": "United States",
+   "_notes": "Shares: 227,928,240 at 29 Oct 2026 (10-Q cover). Market value = shares x $0.2107. Burn: $40.5M of operating cash used in nine months, a third of it a quarter; the $10.0M Alnylam fee, if received in the period, makes the underlying rate higher. When the reverse split takes effect, multiply the price and divide the share count by the same ratio."
   }
  ]
 }

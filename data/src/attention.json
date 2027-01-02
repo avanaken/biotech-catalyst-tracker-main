@@ -1,0 +1,925 @@
+{
+ "note": "dailyUSDm is written by scripts/fetch-attention.mjs. analysts (with analystsDate) is entered by hand. Leave a figure out when it is not known.",
+ "tickers": {
+  "ABCL": {
+   "dailyUSDm": 33.67,
+   "dailyDate": "2026-12-31"
+  },
+  "ABSI": {
+   "dailyUSDm": 43.09,
+   "dailyDate": "2026-12-31"
+  },
+  "ABUS": {
+   "dailyUSDm": 9.55,
+   "dailyDate": "2026-12-31"
+  },
+  "ABVX": {
+   "dailyUSDm": 79.4,
+   "dailyDate": "2026-12-31"
+  },
+  "ACAD": {
+   "dailyUSDm": 32.33,
+   "dailyDate": "2026-12-31"
+  },
+  "ACET": {
+   "dailyUSDm": 0.79,
+   "dailyDate": "2026-12-31"
+  },
+  "ACIU": {
+   "dailyUSDm": 0.49,
+   "dailyDate": "2026-12-31"
+  },
+  "ACRS": {
+   "dailyUSDm": 7.94,
+   "dailyDate": "2026-12-31"
+  },
+  "ADAG": {
+   "dailyUSDm": 0.61,
+   "dailyDate": "2026-12-31"
+  },
+  "ADCT": {
+   "dailyUSDm": 1.37,
+   "dailyDate": "2026-12-31"
+  },
+  "ADRX": {
+   "dailyUSDm": 7.5,
+   "dailyDate": "2026-12-31"
+  },
+  "AGEN": {
+   "dailyUSDm": 4.67,
+   "dailyDate": "2026-12-31"
+  },
+  "AGIO": {
+   "dailyUSDm": 27.17,
+   "dailyDate": "2026-12-31"
+  },
+  "AGMB": {
+   "dailyUSDm": 0.81,
+   "dailyDate": "2026-12-31"
+  },
+  "AKTS": {
+   "dailyUSDm": 5.34,
+   "dailyDate": "2026-12-31"
+  },
+  "ALKS": {
+   "dailyUSDm": 79.09,
+   "dailyDate": "2026-12-31"
+  },
+  "ALLO": {
+   "dailyUSDm": 7.3,
+   "dailyDate": "2026-12-31"
+  },
+  "ALMS": {
+   "dailyUSDm": 9.13,
+   "dailyDate": "2026-12-31"
+  },
+  "ALNY": {
+   "dailyUSDm": 367.66,
+   "dailyDate": "2026-12-31"
+  },
+  "ANL": {
+   "dailyUSDm": 2.51,
+   "dailyDate": "2026-12-31"
+  },
+  "ANRO": {
+   "dailyUSDm": 15.31,
+   "dailyDate": "2026-12-31"
+  },
+  "ARCT": {
+   "dailyUSDm": 5.57,
+   "dailyDate": "2026-12-31"
+  },
+  "ARGX": {
+   "dailyUSDm": 322.52,
+   "dailyDate": "2026-12-31"
+  },
+  "ARQT": {
+   "dailyUSDm": 45.95,
+   "dailyDate": "2026-12-31"
+  },
+  "ARVN": {
+   "dailyUSDm": 6.15,
+   "dailyDate": "2026-12-31"
+  },
+  "ARWR": {
+   "dailyUSDm": 100.75,
+   "dailyDate": "2026-12-31"
+  },
+  "ATTO": {
+   "dailyUSDm": 5,
+   "dailyDate": "2026-12-31"
+  },
+  "AUPH": {
+   "dailyUSDm": 13.25,
+   "dailyDate": "2026-12-31"
+  },
+  "AURA": {
+   "dailyUSDm": 4.81,
+   "dailyDate": "2026-12-31"
+  },
+  "AVLN": {
+   "dailyUSDm": 11.57,
+   "dailyDate": "2026-12-31"
+  },
+  "AVTX": {
+   "dailyUSDm": 11.32,
+   "dailyDate": "2026-12-31"
+  },
+  "AVZO": {
+   "dailyUSDm": 0.79,
+   "dailyDate": "2026-12-31"
+  },
+  "AXSM": {
+   "dailyUSDm": 128.76,
+   "dailyDate": "2026-12-31"
+  },
+  "BBIO": {
+   "dailyUSDm": 180.66,
+   "dailyDate": "2026-12-31"
+  },
+  "BBOT": {
+   "dailyUSDm": 1.47,
+   "dailyDate": "2026-12-31"
+  },
+  "BCYC": {
+   "dailyUSDm": 1.3,
+   "dailyDate": "2026-12-31"
+  },
+  "BDTX": {
+   "dailyUSDm": 0.96,
+   "dailyDate": "2026-12-31"
+  },
+  "BEAM": {
+   "dailyUSDm": 43.49,
+   "dailyDate": "2026-12-31"
+  },
+  "BHVN": {
+   "dailyUSDm": 25.5,
+   "dailyDate": "2026-12-31"
+  },
+  "BIOA": {
+   "dailyUSDm": 4.58,
+   "dailyDate": "2026-12-31"
+  },
+  "BLSM": {
+   "dailyUSDm": 2.89,
+   "dailyDate": "2026-12-31"
+  },
+  "BMRN": {
+   "dailyUSDm": 136.04,
+   "dailyDate": "2026-12-31"
+  },
+  "BNTC": {
+   "dailyUSDm": 1.36,
+   "dailyDate": "2026-12-31"
+  },
+  "CADL": {
+   "dailyUSDm": 7.33,
+   "dailyDate": "2026-12-31"
+  },
+  "CATX": {
+   "dailyUSDm": 2.61,
+   "dailyDate": "2026-12-31"
+  },
+  "CBIO": {
+   "dailyUSDm": 4.27,
+   "dailyDate": "2026-12-31"
+  },
+  "CELC": {
+   "dailyUSDm": 69.61,
+   "dailyDate": "2026-12-31"
+  },
+  "CGEM": {
+   "dailyUSDm": 9.79,
+   "dailyDate": "2026-12-31"
+  },
+  "CGON": {
+   "dailyUSDm": 73.13,
+   "dailyDate": "2026-12-31"
+  },
+  "CLDX": {
+   "dailyUSDm": 27.47,
+   "dailyDate": "2026-12-31"
+  },
+  "CMPX": {
+   "dailyUSDm": 1.78,
+   "dailyDate": "2026-12-31"
+  },
+  "CNTX": {
+   "dailyUSDm": 0.19,
+   "dailyDate": "2026-12-31"
+  },
+  "COAG": {
+   "dailyUSDm": 14.89,
+   "dailyDate": "2026-12-31"
+  },
+  "CRSP": {
+   "dailyUSDm": 67.79,
+   "dailyDate": "2026-12-31"
+  },
+  "CTMX": {
+   "dailyUSDm": 6.91,
+   "dailyDate": "2026-12-31"
+  },
+  "CTY": {
+   "dailyUSDm": 6.49,
+   "dailyDate": "2026-12-31"
+  },
+  "CYTK": {
+   "dailyUSDm": 101.62,
+   "dailyDate": "2026-12-31"
+  },
+  "DFTX": {
+   "dailyUSDm": 58.97,
+   "dailyDate": "2026-12-31"
+  },
+  "DMRA": {
+   "dailyUSDm": 12.13,
+   "dailyDate": "2026-12-31"
+  },
+  "DNLI": {
+   "dailyUSDm": 31.93,
+   "dailyDate": "2026-12-31"
+  },
+  "DNTH": {
+   "dailyUSDm": 75.32,
+   "dailyDate": "2026-12-31"
+  },
+  "DTIL": {
+   "dailyUSDm": 2.06,
+   "dailyDate": "2026-12-31"
+  },
+  "DYN": {
+   "dailyUSDm": 42.93,
+   "dailyDate": "2026-12-31"
+  },
+  "EDIT": {
+   "dailyUSDm": 4.51,
+   "dailyDate": "2026-12-31"
+  },
+  "EIKN": {
+   "dailyUSDm": 2.59,
+   "dailyDate": "2026-12-31"
+  },
+  "ENTA": {
+   "dailyUSDm": 2.56,
+   "dailyDate": "2026-12-31"
+  },
+  "ERAS": {
+   "dailyUSDm": 77.71,
+   "dailyDate": "2026-12-31"
+  },
+  "EWTX": {
+   "dailyUSDm": 54.9,
+   "dailyDate": "2026-12-31"
+  },
+  "FATE": {
+   "dailyUSDm": 2.27,
+   "dailyDate": "2026-12-31"
+  },
+  "FDMT": {
+   "dailyUSDm": 10.86,
+   "dailyDate": "2026-12-31"
+  },
+  "GENB": {
+   "dailyUSDm": 8.97,
+   "dailyDate": "2026-12-31"
+  },
+  "GHRS": {
+   "dailyUSDm": 5.3,
+   "dailyDate": "2026-12-31"
+  },
+  "GLUE": {
+   "dailyUSDm": 14.49,
+   "dailyDate": "2026-12-31"
+  },
+  "GNLX": {
+   "dailyUSDm": 0.63,
+   "dailyDate": "2026-12-31"
+  },
+  "GPCR": {
+   "dailyUSDm": 21.25,
+   "dailyDate": "2026-12-31"
+  },
+  "HELP": {
+   "dailyUSDm": 12.12,
+   "dailyDate": "2026-12-31"
+  },
+  "HRMY": {
+   "dailyUSDm": 30.48,
+   "dailyDate": "2026-12-31"
+  },
+  "IAM": {
+   "dailyUSDm": 7.27,
+   "dailyDate": "2026-12-31"
+  },
+  "IBRX": {
+   "dailyUSDm": 72.59,
+   "dailyDate": "2026-12-31"
+  },
+  "IDYA": {
+   "dailyUSDm": 26.86,
+   "dailyDate": "2026-12-31"
+  },
+  "IMCR": {
+   "dailyUSDm": 10.02,
+   "dailyDate": "2026-12-31"
+  },
+  "IMNM": {
+   "dailyUSDm": 22.28,
+   "dailyDate": "2026-12-31"
+  },
+  "IMRX": {
+   "dailyUSDm": 2.67,
+   "dailyDate": "2026-12-31"
+  },
+  "IMTX": {
+   "dailyUSDm": 6.39,
+   "dailyDate": "2026-12-31"
+  },
+  "IMVT": {
+   "dailyUSDm": 36.39,
+   "dailyDate": "2026-12-31"
+  },
+  "INBX": {
+   "dailyUSDm": 19.55,
+   "dailyDate": "2026-12-31"
+  },
+  "INCY": {
+   "dailyUSDm": 183.21,
+   "dailyDate": "2026-12-31"
+  },
+  "IONS": {
+   "dailyUSDm": 107.77,
+   "dailyDate": "2026-12-31"
+  },
+  "IOVA": {
+   "dailyUSDm": 80.24,
+   "dailyDate": "2026-12-31"
+  },
+  "IRLA": {
+   "dailyUSDm": 4.72,
+   "dailyDate": "2026-12-31"
+  },
+  "IRON": {
+   "dailyUSDm": 48.29,
+   "dailyDate": "2026-12-31"
+  },
+  "JANX": {
+   "dailyUSDm": 9.24,
+   "dailyDate": "2026-12-31"
+  },
+  "KARD": {
+   "dailyUSDm": 6.75,
+   "dailyDate": "2026-12-31"
+  },
+  "KLRA": {
+   "dailyUSDm": 10.88,
+   "dailyDate": "2026-12-31"
+  },
+  "KROS": {
+   "dailyUSDm": 2.16,
+   "dailyDate": "2026-12-31"
+  },
+  "KRRO": {
+   "dailyUSDm": 1.9,
+   "dailyDate": "2026-12-31"
+  },
+  "KRYS": {
+   "dailyUSDm": 73.31,
+   "dailyDate": "2026-12-31"
+  },
+  "KURA": {
+   "dailyUSDm": 14.94,
+   "dailyDate": "2026-12-31"
+  },
+  "KYMR": {
+   "dailyUSDm": 127.33,
+   "dailyDate": "2026-12-31"
+  },
+  "LBRX": {
+   "dailyUSDm": 15.27,
+   "dailyDate": "2026-12-31"
+  },
+  "LEGN": {
+   "dailyUSDm": 46.9,
+   "dailyDate": "2026-12-31"
+  },
+  "LKFT": {
+   "dailyUSDm": 7.82,
+   "dailyDate": "2026-12-31"
+  },
+  "LTGO": {
+   "dailyUSDm": 3.59,
+   "dailyDate": "2026-12-31"
+  },
+  "LXEO": {
+   "dailyUSDm": 4.33,
+   "dailyDate": "2026-12-31"
+  },
+  "LXRX": {
+   "dailyUSDm": 3.32,
+   "dailyDate": "2026-12-31"
+  },
+  "LYCA": {
+   "dailyUSDm": 12.99,
+   "dailyDate": "2026-12-31"
+  },
+  "LYEL": {
+   "dailyUSDm": 2.38,
+   "dailyDate": "2026-12-31"
+  },
+  "MAZE": {
+   "dailyUSDm": 17.8,
+   "dailyDate": "2026-12-31"
+  },
+  "MBX": {
+   "dailyUSDm": 33.21,
+   "dailyDate": "2026-12-31"
+  },
+  "MDGL": {
+   "dailyUSDm": 147.53,
+   "dailyDate": "2026-12-31"
+  },
+  "MGTX": {
+   "dailyUSDm": 6.38,
+   "dailyDate": "2026-12-31"
+  },
+  "MGX": {
+   "dailyUSDm": 0.14,
+   "dailyDate": "2026-12-31"
+  },
+  "MIRM": {
+   "dailyUSDm": 56.42,
+   "dailyDate": "2026-12-31"
+  },
+  "MNKD": {
+   "dailyUSDm": 12.42,
+   "dailyDate": "2026-12-31"
+  },
+  "MOLN": {
+   "dailyUSDm": 0.01,
+   "dailyDate": "2026-12-31"
+  },
+  "MPLT": {
+   "dailyUSDm": 2.46,
+   "dailyDate": "2026-12-31"
+  },
+  "MSLE": {
+   "dailyUSDm": 0.28,
+   "dailyDate": "2026-12-31"
+  },
+  "NAMS": {
+   "dailyUSDm": 30.52,
+   "dailyDate": "2026-12-31"
+  },
+  "NBP": {
+   "dailyUSDm": 0.38,
+   "dailyDate": "2026-12-31"
+  },
+  "NKTR": {
+   "dailyUSDm": 25.69,
+   "dailyDate": "2026-12-31"
+  },
+  "NKTX": {
+   "dailyUSDm": 1.31,
+   "dailyDate": "2026-12-31"
+  },
+  "NRIX": {
+   "dailyUSDm": 43.01,
+   "dailyDate": "2026-12-31"
+  },
+  "OLMA": {
+   "dailyUSDm": 9.87,
+   "dailyDate": "2026-12-31"
+  },
+  "OMER": {
+   "dailyUSDm": 15.69,
+   "dailyDate": "2026-12-31"
+  },
+  "ORIC": {
+   "dailyUSDm": 12.01,
+   "dailyDate": "2026-12-31"
+  },
+  "ORKA": {
+   "dailyUSDm": 90.46,
+   "dailyDate": "2026-12-31"
+  },
+  "PCVX": {
+   "dailyUSDm": 113.14,
+   "dailyDate": "2026-12-31"
+  },
+  "PEPG": {
+   "dailyUSDm": 4.88,
+   "dailyDate": "2026-12-31"
+  },
+  "PGEN": {
+   "dailyUSDm": 22.7,
+   "dailyDate": "2026-12-31"
+  },
+  "PHAR": {
+   "dailyUSDm": 0.17,
+   "dailyDate": "2026-12-31"
+  },
+  "PHAT": {
+   "dailyUSDm": 6.95,
+   "dailyDate": "2026-12-31"
+  },
+  "PLX": {
+   "dailyUSDm": 2.64,
+   "dailyDate": "2026-12-31"
+  },
+  "PRLD": {
+   "dailyUSDm": 1.33,
+   "dailyDate": "2026-12-31"
+  },
+  "PRME": {
+   "dailyUSDm": 17.42,
+   "dailyDate": "2026-12-31"
+  },
+  "PRQR": {
+   "dailyUSDm": 1.05,
+   "dailyDate": "2026-12-31"
+  },
+  "PRTA": {
+   "dailyUSDm": 3.4,
+   "dailyDate": "2026-12-31"
+  },
+  "PVLA": {
+   "dailyUSDm": 32.84,
+   "dailyDate": "2026-12-31"
+  },
+  "PYXS": {
+   "dailyUSDm": 1.84,
+   "dailyDate": "2026-12-31"
+  },
+  "QTTB": {
+   "dailyUSDm": 3.97,
+   "dailyDate": "2026-12-31"
+  },
+  "QUIT": {
+   "dailyUSDm": 6.7,
+   "dailyDate": "2026-12-31"
+  },
+  "QURE": {
+   "dailyUSDm": 29.33,
+   "dailyDate": "2026-12-31"
+  },
+  "RAPP": {
+   "dailyUSDm": 11.42,
+   "dailyDate": "2026-12-31"
+  },
+  "RCKT": {
+   "dailyUSDm": 4.04,
+   "dailyDate": "2026-12-31"
+  },
+  "REPL": {
+   "dailyUSDm": 46.79,
+   "dailyDate": "2026-12-31"
+  },
+  "RIGL": {
+   "dailyUSDm": 10.48,
+   "dailyDate": "2026-12-31"
+  },
+  "RLAY": {
+   "dailyUSDm": 50.08,
+   "dailyDate": "2026-12-31"
+  },
+  "RMTX": {
+   "dailyUSDm": 0.11,
+   "dailyDate": "2026-12-31"
+  },
+  "RNA": {
+   "dailyUSDm": 1.56,
+   "dailyDate": "2026-12-31"
+  },
+  "ROIV": {
+   "dailyUSDm": 298.32,
+   "dailyDate": "2026-12-31"
+  },
+  "RVMD": {
+   "dailyUSDm": 408.47,
+   "dailyDate": "2026-12-31"
+  },
+  "RXRX": {
+   "dailyUSDm": 70.87,
+   "dailyDate": "2026-12-31"
+  },
+  "RYTM": {
+   "dailyUSDm": 103.69,
+   "dailyDate": "2026-12-31"
+  },
+  "SANA": {
+   "dailyUSDm": 7.11,
+   "dailyDate": "2026-12-31"
+  },
+  "SCTX": {
+   "dailyUSDm": 4.86,
+   "dailyDate": "2026-12-31"
+  },
+  "SDGR": {
+   "dailyUSDm": 35.02,
+   "dailyDate": "2026-12-31"
+  },
+  "SEPN": {
+   "dailyUSDm": 14.68,
+   "dailyDate": "2026-12-31"
+  },
+  "SLDB": {
+   "dailyUSDm": 9.39,
+   "dailyDate": "2026-12-31"
+  },
+  "SLS": {
+   "dailyUSDm": 75.24,
+   "dailyDate": "2026-12-31"
+  },
+  "SPRY": {
+   "dailyUSDm": 6.19,
+   "dailyDate": "2026-12-31"
+  },
+  "SRPT": {
+   "dailyUSDm": 36.58,
+   "dailyDate": "2026-12-31"
+  },
+  "SRRK": {
+   "dailyUSDm": 73.23,
+   "dailyDate": "2026-12-31"
+  },
+  "STOK": {
+   "dailyUSDm": 28.91,
+   "dailyDate": "2026-12-31"
+  },
+  "SUPN": {
+   "dailyUSDm": 77.47,
+   "dailyDate": "2026-12-31"
+  },
+  "SYRE": {
+   "dailyUSDm": 98.71,
+   "dailyDate": "2026-12-31"
+  },
+  "TARA": {
+   "dailyUSDm": 2.26,
+   "dailyDate": "2026-12-31"
+  },
+  "TARS": {
+   "dailyUSDm": 52.92,
+   "dailyDate": "2026-12-31"
+  },
+  "TECX": {
+   "dailyUSDm": 4.09,
+   "dailyDate": "2026-12-31"
+  },
+  "TGTX": {
+   "dailyUSDm": 107.55,
+   "dailyDate": "2026-12-31"
+  },
+  "TNGX": {
+   "dailyUSDm": 71.89,
+   "dailyDate": "2026-12-31"
+  },
+  "TRAX": {
+   "dailyUSDm": 28.79,
+   "dailyDate": "2026-12-31"
+  },
+  "TRDA": {
+   "dailyUSDm": 2.09,
+   "dailyDate": "2026-12-31"
+  },
+  "TRVI": {
+   "dailyUSDm": 22.57,
+   "dailyDate": "2026-12-31"
+  },
+  "TVTX": {
+   "dailyUSDm": 81.3,
+   "dailyDate": "2026-12-31"
+  },
+  "TYRA": {
+   "dailyUSDm": 12.98,
+   "dailyDate": "2026-12-31"
+  },
+  "UPB": {
+   "dailyUSDm": 2.99,
+   "dailyDate": "2026-12-31"
+  },
+  "URGN": {
+   "dailyUSDm": 28.57,
+   "dailyDate": "2026-12-31"
+  },
+  "UTHR": {
+   "dailyUSDm": 266.25,
+   "dailyDate": "2026-12-31"
+  },
+  "VCRE": {
+   "dailyUSDm": 0.09,
+   "dailyDate": "2026-12-31"
+  },
+  "VERA": {
+   "dailyUSDm": 39.81,
+   "dailyDate": "2026-12-31"
+  },
+  "VIR": {
+   "dailyUSDm": 18.58,
+   "dailyDate": "2026-12-31"
+  },
+  "VKTX": {
+   "dailyUSDm": 121.17,
+   "dailyDate": "2026-12-31"
+  },
+  "VRDN": {
+   "dailyUSDm": 59.33,
+   "dailyDate": "2026-12-31"
+  },
+  "VRTX": {
+   "dailyUSDm": 666.66,
+   "dailyDate": "2026-12-31"
+  },
+  "VSTM": {
+   "dailyUSDm": 24.75,
+   "dailyDate": "2026-12-31"
+  },
+  "VYGR": {
+   "dailyUSDm": 1.52,
+   "dailyDate": "2026-12-31"
+  },
+  "WVE": {
+   "dailyUSDm": 8.99,
+   "dailyDate": "2026-12-31"
+  },
+  "WWB": {
+   "dailyUSDm": 2,
+   "dailyDate": "2026-12-31"
+  },
+  "XENE": {
+   "dailyUSDm": 49.98,
+   "dailyDate": "2026-12-31"
+  },
+  "XERS": {
+   "dailyUSDm": 38.13,
+   "dailyDate": "2026-12-31"
+  },
+  "XNCR": {
+   "dailyUSDm": 41.92,
+   "dailyDate": "2026-12-31"
+  },
+  "ZYME": {
+   "dailyUSDm": 23.4,
+   "dailyDate": "2026-12-31"
+  },
+  "SPTX": {
+   "dailyUSDm": 4.87,
+   "dailyDate": "2026-12-31"
+  },
+  "CCCC": {
+   "dailyUSDm": 8.39,
+   "dailyDate": "2026-12-31"
+  },
+  "ODTX": {
+   "dailyUSDm": 5.1,
+   "dailyDate": "2026-12-31"
+  },
+  "CRVS": {
+   "dailyUSDm": 10.8,
+   "dailyDate": "2026-12-31"
+  },
+  "IRD": {
+   "dailyUSDm": 5.53,
+   "dailyDate": "2026-12-31"
+  },
+  "ALEC": {
+   "dailyUSDm": 5.4,
+   "dailyDate": "2026-12-31"
+  },
+  "PBYI": {
+   "dailyUSDm": 3.36,
+   "dailyDate": "2026-12-31"
+  },
+  "YARW": {
+   "dailyUSDm": 2.19,
+   "dailyDate": "2026-12-31"
+  },
+  "CLYM": {
+   "dailyUSDm": 9.43,
+   "dailyDate": "2026-12-31"
+  },
+  "ASPE": {
+   "dailyUSDm": 3.08,
+   "dailyDate": "2026-12-31"
+  },
+  "CTNM": {
+   "dailyUSDm": 3.44,
+   "dailyDate": "2026-12-31"
+  },
+  "CAMP": {
+   "dailyUSDm": 0.64,
+   "dailyDate": "2026-12-31"
+  },
+  "TTRX": {
+   "dailyUSDm": 0.92,
+   "dailyDate": "2026-12-31"
+  },
+  "FTH": {
+   "dailyUSDm": 5.53,
+   "dailyDate": "2026-12-31"
+  },
+  "EVMN": {
+   "dailyUSDm": 3.46,
+   "dailyDate": "2026-12-31"
+  },
+  "MTRI": {
+   "dailyUSDm": 0.34,
+   "dailyDate": "2026-12-31"
+  },
+  "ASMB": {
+   "dailyUSDm": 4.47,
+   "dailyDate": "2026-12-31"
+  },
+  "STTK": {
+   "dailyUSDm": 5.68,
+   "dailyDate": "2026-12-31"
+  },
+  "NVCT": {
+   "dailyUSDm": 3.74,
+   "dailyDate": "2026-12-31"
+  },
+  "DMAC": {
+   "dailyUSDm": 1.97,
+   "dailyDate": "2026-12-31"
+  },
+  "SGMT": {
+   "dailyUSDm": 9.55,
+   "dailyDate": "2026-12-31"
+  },
+  "RLMD": {
+   "dailyUSDm": 5.29,
+   "dailyDate": "2026-12-31"
+  },
+  "OVID": {
+   "dailyUSDm": 4.54,
+   "dailyDate": "2026-12-31"
+  },
+  "DRUG": {
+   "dailyUSDm": 5.21,
+   "dailyDate": "2026-12-31"
+  },
+  "TRXB": {
+   "dailyUSDm": 1.74,
+   "dailyDate": "2026-12-31"
+  },
+  "IPSC": {
+   "dailyUSDm": 1.31,
+   "dailyDate": "2026-12-31"
+  },
+  "ANTX": {
+   "dailyUSDm": 1.3,
+   "dailyDate": "2026-12-31"
+  },
+  "GALT": {
+   "dailyUSDm": 0.62,
+   "dailyDate": "2026-12-31"
+  },
+  "SRZN": {
+   "dailyUSDm": 8.21,
+   "dailyDate": "2026-12-31"
+  },
+  "GYRE": {
+   "dailyUSDm": 1.01,
+   "dailyDate": "2026-12-31"
+  },
+  "SABS": {
+   "dailyUSDm": 1.93,
+   "dailyDate": "2026-12-31"
+  },
+  "LCTX": {
+   "dailyUSDm": 1.35,
+   "dailyDate": "2026-12-31"
+  },
+  "DSGN": {
+   "dailyUSDm": 4.2,
+   "dailyDate": "2026-12-31"
+  },
+  "BBTX": {
+   "dailyUSDm": 4.03,
+   "dailyDate": "2026-12-31"
+  },
+  "TVGN": {
+   "dailyUSDm": 0.04,
+   "dailyDate": "2026-12-31"
+  },
+  "OABI": {
+   "dailyUSDm": 6.17,
+   "dailyDate": "2026-12-31"
+  },
+  "VRXA": {
+   "dailyUSDm": 0.21,
+   "dailyDate": "2026-12-31"
+  },
+  "PALI": {
+   "dailyUSDm": 2.51,
+   "dailyDate": "2026-12-31"
+  },
+  "TNYA": {
+   "dailyUSDm": 0.86,
+   "dailyDate": "2026-12-31"
+  }
+ }
+}

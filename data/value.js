@@ -50,7 +50,7 @@ window.BT.value = {
     "OBIO (Orchestra BioMed: device therapies)",
     "BLCO (Bausch + Lomb: branded eye drugs are a minority of sales)"
    ],
-   "note": "A second read of the screener on 8 Dec 2026, this time across every health-care category, added 17 companies: eight that the screener files under diagnostics, research services or medical equipment although their value lies in drugs, eight that were under or at the edge of the $200M floor at the first screen and are above it now, and one that had taken a new ticker through a reverse merger three days before it. These 17 are priced at the 7 Dec 2026 close. Celldex, found the same way, was researched in full instead."
+   "note": "A second read of the screener on 8 Dec 2026, this time across every health-care category, added 17 companies: eight that the screener files under diagnostics, research services or medical equipment although their value lies in drugs, eight that were under or at the edge of the $200M floor at the first screen and are above it now, and one that had taken a new ticker through a reverse merger three days before it. These 17 are priced at the 7 Dec 2026 close. Celldex, found the same way, was researched in full instead. Tenaya was added on 1 Jan 2027, although it is worth less than $200M, because the target scan found its drug TN-401 and the tracker had no record of the company."
   }
  },
  "notes": [],
@@ -4253,6 +4253,93 @@ window.BT.value = {
    },
    "priceDate": null,
    "addedOn": null
+  },
+  {
+   "ticker": "TNYA",
+   "name": "Tenaya Therapeutics, Inc.",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 0.2107,
+   "marketCapUSDm": 48,
+   "cashUSDm": 66.8,
+   "debtUSDm": 0,
+   "evUSDm": -19,
+   "netCashPct": 1.3916666666666666,
+   "quarterlyBurnUSDm": 13.5,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 0.4198667284154547,
+   "gap": 0.9927229635284989,
+   "pipelineUSDm": 29,
+   "otherUSDm": 0,
+   "drugs": [
+    {
+     "drug": "TN-401",
+     "indication": "Arrhythmogenic right ventricular cardiomyopathy caused by PKP2 variants",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 500,
+     "approvalPct": 10,
+     "rNPVUSDm": 14,
+     "share": 0.49856468096962636,
+     "peakSalesBasis": "My estimate, below the $700M the tracker uses for Lexeo's LX2020 in the same disease: Tenaya is looking for a partner before a randomised trial, so it would probably reach the market later"
+    },
+    {
+     "drug": "TN-201",
+     "indication": "Hypertrophic cardiomyopathy caused by MYBPC3 variants",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 300,
+     "approvalPct": 12,
+     "rNPVUSDm": 12,
+     "share": 0.4020425587339067,
+     "peakSalesBasis": "My estimate for severely affected children first. Adults are left out because the FDA has not agreed an endpoint for accelerated approval in them"
+    },
+    {
+     "drug": "TN-301",
+     "indication": "Heart failure with preserved ejection fraction",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 1000,
+     "approvalPct": 4,
+     "rNPVUSDm": 3,
+     "share": 0.09939276029646697,
+     "peakSalesBasis": "My estimate for a pill in a large, crowded disease, with no result in patients to size it from"
+    }
+   ],
+   "analystTargetUSD": null,
+   "thesis": "Two heart gene therapies with early signals in small open-label trials, and a heart failure pill ready for Phase 2. On 17 Dec 2026 the company said it would look for partners for both gene therapies and put its own money into the pill, TN-301.",
+   "whyCheap": "The shares trade near cash. The company wants partners to pay for the late trials of its two gene therapies, the FDA prefers a randomised control arm for an accelerated approval of TN-401, and a reverse split of 1 for 10 to 1 for 25 is planned before a Nasdaq deadline of 25 Jan 2027.",
+   "keyRisk": "No partner may come, and cash lasts only into the fourth quarter of 2027 on the company's guidance, while the Phase 2 trial of TN-301 is not due to start until the second half of that year.",
+   "nextCatalyst": "Development plan for TN-301, due in January 2027; an FDA meeting on TN-201 and further talks with the agency on TN-401 in the first half of 2027",
+   "nextCatalystDate": "2027-01-31",
+   "confidence": "low",
+   "unverified": "Every peak sales figure, launch year, royalty rate, trial cost and approval chance is my estimate from one pass with no second check. The price is Yahoo Finance's close of 24 Dec 2026. The market value is under the first pass's $200M floor; the record was added because the target scan found the drug. Warrants were sold in December 2025 at a $1.50 exercise price: their number, and any pre-funded warrants, were not found. The release was read in a newspaper's copy, not at the company's site.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "Tenaya portfolio update, 17 Dec 2026 (GlobeNewswire copy)",
+     "date": "",
+     "url": "https://www.timesargus.com/news/business/tenaya-announces-clinical-stage-portfolio-prioritization-positive-data-and-regulatory-feedback/article_8172eacb-6d4f-5223-8417-d1de754969f1.html"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001858848/000119312526447354/tnya-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results, 4 Nov 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001858848/000119312526447273/tnya-ex99_1.htm"
+    },
+    {
+     "name": "8-K on the reverse split vote, 9 Dec 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001858848/000119312526494515/tnya-20261209.htm"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-24",
+   "addedOn": "2027-01-01"
   },
   {
    "ticker": "CADL",

@@ -3792,6 +3792,7 @@
   var paceView = window.createPaceView({ h, mount, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOpts, hasEdits, companies: COMPANIES, data: BT.pace });
   var trialChangesView = window.createTrialChangesView({ h, mount, fmtDate, companies: COMPANIES, quick: QUICK, data: BT.trialChanges });
   var ownersView = window.createOwnersView({ h, mount, fmtM, fmtPrice, fmtDate, withLive, valuationOf, companies: COMPANIES, quick: QUICK, candidates: CANDIDATE_ROWS, data: BT.owners });
+  var earlyView = window.createEarlyView({ h, mount, fmtM, fmtPrice, fmtDate, fmtPct, withLive, valuationOf, data: BT });
   // ---------- router ----------
   // Ask Claude (js/ask.js, js/ask-view.js): questions about the tracker, answered through the Claude API with the reader's own key.
   // Its figures are worked out at the snapshot's prices, so the dates it quotes hold when live quotes are on. A host that serves
@@ -3830,6 +3831,7 @@
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'pace' ? { href: '#/pace', text: '← Sales pace', tab: 'pace' }
         : parts[0] === 'trial-changes' ? { href: '#/trial-changes', text: '← Trial record changes', tab: 'trial-changes' }
+        : parts[0] === 'early' ? { href: '#/early', text: '← Early-stage screen', tab: 'early' }
         : parts[0] === 'owners' ? { href: '#/owners', text: '← Owners', tab: 'owners' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
         : parts[0] === 'ask' ? { href: location.hash, text: '← Ask Claude', tab: 'ask' }
@@ -3849,6 +3851,7 @@
       case 'pace': paceView.view(); break;
       case 'trial-changes': trialChangesView.view(); break;
       case 'owners': ownersView.view(); break;
+      case 'early': earlyView.view(); break;
       case 'watch': viewWatch(); break;
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
