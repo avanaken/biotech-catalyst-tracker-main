@@ -1,0 +1,367 @@
+{
+ "ticker": "QTTB",
+ "name": "Q32 Bio Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://www.q32bio.com",
+ "status": "independent",
+ "statusNote": "Independent. The SEC filing list read on 31 Dec 2026 shows no merger, tender offer or strategic review; its newest entries are ownership reports of 16 Nov 2026. The company came to the market in March 2024 by merging with Homology Medicines, with a 1-for-18 reverse split. It cut staff in February 2025 and was told by Nasdaq in May 2025 that its equity was too low; it has since returned to compliance. A chief medical officer and a chief development officer were appointed on 14 Sep 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Q32 Bio has one drug in trials, bempikibart, an injected antibody that blocks the IL-7 receptor. It regrew hair in some patients with severe alopecia areata in an open-label study, and a programme meant to support approval is planned for the first half of 2027.",
+ "whyOnList": "Added on request on 31 Dec 2026. At $8.60 the market value is $309.9M on 36.031M shares ($329.6M diluted), counting 6.107M pre-funded warrants that data sites leave out. Less $289.6M of cash and with no debt, the market pays about $20.3M to $40.0M for bempikibart. The model puts the drug at -$42.7M: after a 20% chance of approval its profits are worth $60.1M, less than the $102.8M charged for the trials. That gives $6.44 a share (-25%); the cash alone is $7.56. The spending the drug line leaves out has a present value of $195.1M; after it and a $175M raise the value is $3.46 (-60%). The shares closed at $10.86 on 28 Dec and $8.60 on 31 Dec 2026 (-21%). No cause was found in the SEC filing list, on PR Newswire or in web searches, and the outcome of the regulatory talks planned for the fourth quarter has not been published anywhere we looked.",
+ "therapeuticAreas": [
+  "Dermatology",
+  "Immunology and inflammation"
+ ],
+ "market": {
+  "price": 8.6,
+  "priceDate": "2026-12-31",
+  "marketCapUSDm": 309.9,
+  "sharesBasicM": 36.031,
+  "sharesDilutedM": 38.328,
+  "sharesNote": "Basic 36.031M: 29,923,882 common shares at 31 Oct 2026 (10-Q cover) plus 6,107,160 pre-funded warrants (exercise price $0.0001, none exercised at 30 Sep 2026), counted as shares. Diluted 38.328M by the treasury-stock method at $8.60, on the options in the money only: of 2,424,625 options at an average $3.93, the 397,743 granted in 2026 at an average $10.64 are above the price as a group and add nothing; the other 2,026,882, at an implied average of $2.61, add 1.411M. That takes all of the 2026 grants as still outstanding; 73,798 options were cancelled in the period at an average $10.06, and if they came from those grants the figure is 1.398M. On the average of all options it would be 1.317M. 882,864 stock units add 0.883M and 18,144 other warrants add 0.003M. Left out: 381,000 performance units tied to a clinical milestone, whose condition had not been set at 30 Sep 2026. The 31,755 shares added in October match one quarterly instalment of the units earned on the July financing (381,000 / 12 = 31,750), so about 0.03M shares may be counted both as common stock and as units; that is an inference and is not adjusted. On common stock alone the market value would be $257.3M, below the cash; with the pre-funded warrants it is above it. Up to $75M can be sold under an at-the-market programme; none had been by 30 Sep 2026, and whether any has been since is not known.",
+  "cashUSDm": 289.587,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and cash equivalents $289.587M at 30 Sep 2026 (10-Q), nearly all in US Treasury money market funds; no other securities. It already holds the July 2026 offering (6,027,399 shares at $18.25 and 4,931,506 pre-funded warrants at $18.2499, $187.5M net), whose shares are all in the count. No later financing was found. Restricted cash of $0.6M is left out. Spending since 30 September is not deducted, as in the other records.",
+  "debtUSDm": 0,
+  "debtNote": "None. The bank loan (about $6.8M) was repaid in full on 24 Jun 2026. Left out: the $5.1M office lease liability. Milestones owed to Bristol Myers Squibb are in the drug's costs and margin.",
+  "quarterlyOpexUSDm": 10.7,
+  "runwayGuidance": "4 Nov 2026: cash is \"expected to provide financial runway through Phase 3 topline results from planned registration-directed program\". No calendar date is given. It does not claim to cover filing or launch.",
+  "ltmRevenueUSDm": 53.7,
+  "consensusPriceTargetUSD": 39.67,
+  "analystRatingSummary": "StockAnalysis (data site, read 31 Dec 2026, last updated 5 Nov): 7 analysts, average target $39.67, range $29 to $59. The $53.7M of revenue in the last twelve months is a non-cash release of an old Horizon liability in Q4 2025; there are no sales."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Akebia bought ADX-097 (now ebribafusp) in November 2025. The $12.0M it guaranteed is settled and in the cash. It may still owe up to $92.5M of development and regulatory milestones, up to $487.5M of sales milestones and royalties from low single digits to the mid-teens. No trigger or date is disclosed in what was read and the drug is in a 30-patient Phase 2, so they are text only. If 15% of the $92.5M were collected in about five years it would be worth about $6.2M after tax, $0.16 a share (my estimate). ADX-096 and ADX-914-XL have not reached people and are not valued. The engine taxes profit at 21%; the company pays no income tax. Tax losses are not valued: $423.3M federal and $233.4M state at 31 Dec 2025, with use limited by ownership changes.",
+ "thesis": {
+  "bull": [
+   "In the open-label Part B, 10 of 33 enrolled patients (30.3%) reached a SALT score of 20 or less (at most 20% of the scalp bare) at week 36; on placebo in the rivals' trials 1% to 7% did.",
+   "Hair held after the drug was stopped: all 12 patients with regrowth at week 36 kept it 16 weeks later (worsening of less than 20 points).",
+   "The three drugs approved in the US are all JAK inhibitors with a boxed warning. Bempikibart has had no treatment-related serious or Grade 3 or higher event in alopecia areata.",
+   "Cash of $289.6M and no debt, which the company says lasts through Phase 3 results.",
+   "The market pays only about $20.3M to $40.0M for the drug."
+  ],
+  "bear": [
+   "No controlled result has been significant on the full analysis: in Part A the mean fall in SALT was 12% against 5% on placebo.",
+   "The drug failed in atopic dermatitis in 2024 (74% improvement against 76% on placebo).",
+   "The strongest JAK inhibitor clears more patients: upadacitinib took 45% to 55% to a SALT score of 20 or less by week 24.",
+   "Nektar's injected rival began an 850-patient Phase 3 on 22 Dec 2026; Q32 has not announced an agreed design.",
+   "Bristol Myers Squibb is owed royalties of up to 10%, up to $215M of sales milestones and up to 60% of income from a partner.",
+   "The trials will use most of the cash before it is known whether the drug works."
+  ],
+  "keyDebate": "Is the regrowth in Part B the drug or the patients? It had no placebo group, it took only people whose current episode was no longer than four years, and 8 of 33 are left out of the 40% headline. At 20% odds the trials cost more than the drug is worth. It breaks even at about 56% odds; the share price needs about 69%, or about $1040M of peak sales in place of $440M."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "About February 2027 (my estimate: ten months from the filing of 28 Apr 2026)",
+   "certainty": "estimated",
+   "event": "US decision on upadacitinib (Rinvoq, AbbVie) in severe alopecia areata",
+   "assetId": "bempikibart-alopecia-areata",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "The 90% is the chance of approval. For Q32 a win would be a delay or a narrow label; approval would put the strongest pill so far on the US market, with a boxed warning if it carries over from its other uses.",
+   "sourceUrl": "https://news.abbvie.com/2026-07-29-AbbVie-Announces-European-Commission-Approval-of-RINVOQ-R-upadacitinib-for-the-Treatment-of-Adults-and-Adolescents-with-Severe-Alopecia-Areata"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 10 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results, and probably the first word on the regulatory talks planned for the fourth quarter of 2026",
+   "assetId": "bempikibart-alopecia-areata",
+   "type": "Regulatory update",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "An agreed trial design with its size, endpoint and length, at a cost the cash covers.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446183/qttb-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "First half of 2027 (guided; the window allows a slip)",
+   "certainty": "guided",
+   "event": "Start of the registration-directed programme of bempikibart in severe and very severe alopecia areata",
+   "assetId": "bempikibart-alopecia-areata",
+   "type": "Trial milestone",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "First patient dosed in a placebo-controlled trial with SALT of 20 or less as the main measure.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446183/qttb-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (Akebia guidance, no quarter; read on a repost)",
+   "certainty": "guided",
+   "event": "First Phase 2 data for ebribafusp, the kidney drug sold to Akebia",
+   "assetId": "",
+   "type": "Partner readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A clear fall in urine protein, which would make the milestones Akebia may owe more likely.",
+   "sourceUrl": "https://finviz.com/news/391522/akebia-therapeutics-announces-first-patient-dosed-in-phase-2-basket-trial-of-ebribafusp-in-rare-complement-mediated-kidney-diseases"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Longer-term data from the open-label extension of SIGNAL-AA Part B",
+   "assetId": "bempikibart-alopecia-areata",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Most responders still at a SALT score of 20 or less, more late responders, and no new safety finding.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446183/qttb-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bempikibart-alopecia-areata",
+   "drug": "bempikibart",
+   "brand": "none yet",
+   "codes": "ADX-914",
+   "indication": "Severe and very severe alopecia areata",
+   "modality": "Monoclonal antibody (subcutaneous)",
+   "target": "IL-7 receptor alpha (blocks IL-7 and TSLP signalling)",
+   "mechanism": "A human antibody that blocks the IL-7 receptor alpha chain, and with it the signals of IL-7 and TSLP. Those signals keep alive the T cells that attack hair follicles. It is injected under the skin, 200 mg every two weeks after four weekly starting doses. No drug with this target is approved in alopecia areata.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2a (SIGNAL-AA, NCT06018428): Part A placebo-controlled, 44 randomised; Part B open-label, 33 enrolled; an extension is running. No registration trial was on the registry on 31 Dec 2026. The company plans to start one in the first half of 2027, subject to regulatory talks planned for the fourth quarter of 2026 whose outcome was not found. It is therefore a Phase 2 line here.",
+   "designations": "FDA Fast Track for alopecia areata (announced April 2025).",
+   "rights": "Exclusive patent licence from Bristol Myers Squibb (2019). Owed: $32M to $49M of development and regulatory milestones for each of the first three uses, up to $215M of sales milestones, tiered royalties from mid-single digits up to 10% for at least 12 years from first sale, and up to 60% of income from a sublicence, falling as development advances. Milestones and royalties rise if the company is sold before certain stages. Nothing is owed to Amgen (formerly Horizon) since November 2025.",
+   "econType": "mixed",
+   "netMarginPct": 34,
+   "econNote": "My estimate; no cost of goods or selling budget is disclosed. US (80% of sales) at 40%: 100 less about 10 for making the antibody, 40 for a dermatology field force, medical work, patient support and the overhead the product must carry once the yearly spending stops in 2034, 8 for royalties to Bristol Myers Squibb and 2 for its sales milestones. Before what is owed to Bristol Myers Squibb that is 50%, the level the tracker uses for a small company's own launch of an antibody to skin doctors (Avalo 50%, Spyre's hidradenitis line 48%, Nektar 45%). Elsewhere (20%) at about 10%: a partner's royalty of about 20% of sales less what Bristol Myers Squibb takes. Weighted 34%. Each payment to Bristol Myers Squibb is counted once: royalties and sales milestones here, development and regulatory milestones in the cost, and its share of a partner's payments nowhere, because no partner payment is counted. The first draft had 47% in the US, with 33 points for selling and nothing for overhead, and 40% overall: $6.72 a share and $3.69 after costs. The tracker's Nektar record uses 35% in the same disease, with 35% of sales abroad and no royalty taken off. At 30%: $6.26 a share and $3.31 after costs.",
+   "peakSalesUSDm": 440,
+   "peakSalesBasis": "My estimate. US 10,000 patients x $35,000 net = $350M; elsewhere 6,000 x $15,000 = $90M; $440M, 16,000 patients in all. Pool: a published survey puts moderate to severe disease at 0.09% of Americans, about 300,000 people (it rests on 8 confirmed cases, so it is loose). I take 65,000 of them on an advanced drug at peak; the company estimates US sales of JAK inhibitors in this disease at $54M, $153M, $261M, $352M and $500M, probably for 2022 to 2026. At $35,000 each, 65,000 patients is a market of about $2.3B, more than four times today's. Bempikibart gets 15% of them: it is an injection under the skin with no boxed-warning harm seen so far, but it follows four pills, the strongest of which clears more patients, and it did little for people whom a JAK inhibitor had failed (4.8% mean fall in 6 patients). Price: Litfulo was launched at a list price of $49,000 a year; a later list price of about $58,800 was not confirmed (PDF only). No net price was found, and $35,000 is about 40% below the later list price. The tracker's Nektar record has $600M for rezpegaldesleukin in the same disease; I use less because that drug is ahead by about half a year and has a randomised Phase 2b of about 92 patients. At $600M: $7.01 a share and $3.93 after costs. That record sizes its line as 12% of a $5.2B market in seven countries in 2033, Nektar's own projection; on that basis $440M is about 8.5%, against 15% of the smaller market used here, so the two records size the market differently and are not brought into line. Nektar's drug has 27% odds in the tracker, so in most cases where bempikibart is approved it would be the only injection of its kind; where both are sold its share would be lower than 15%. The company expects a US market above $5B by 2037; 15% of that with the same sales abroad is $840M: $7.87 a share and $4.65 after costs.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "US biologic exclusivity of 12 years from approval, modelled at the start of 2032, runs to 2044.0. The issued composition patents, licensed from Bristol Myers Squibb, expire in January 2040 before any extension; patents on the use (2044 and 2046) are applications only. If copies came when the composition patents end: $6.12 a share and $3.20 after costs. The first-pass row used 2042. Medicare: a biologic approved in 2032 could first have a negotiated price in 2045 or 2046 (eleven years on the market before it can be chosen, then two more before the price applies), after this date.",
+   "remainingDevCostUSDm": 225,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 24,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 about 25%. Up: 30.3% of all enrolled patients in Part B reached a SALT score of 20 or less, far above the 1% to 7% seen on placebo in rivals' trials; regrowth held after the drug was stopped; Fast Track. Down: no controlled result has been significant on a full analysis. Part A was planned on 33 against 11 patients; one site was removed for breaking the entry rules, which took out 3 on placebo, and the revised analysis of 32 against 6 gave a mean fall of 12% against 5%, not significant. The 16% against 2% (p=0.045) came from a later analysis of 23 against 4. Part B had no control, capped the episode at four years, and is small. The drug failed outright in atopic dermatitis. No trial design is agreed. Together 20%: 24% for a good Phase 3 result, which includes the chance that the trial starts at all, then about 85% to approval. The tracker has Nektar's drug at 27% here; it also missed its Phase 2b main test, but with a wider gap over placebo (17 to 19 points against 7 here) on more patients, and its Phase 3 is running. At 27%: $6.59 a share and $3.58 after costs.",
+   "keyTrial": "SIGNAL-AA, NCT06018428 (Phase 2a; active, not recruiting). The registration trial is not designed in public. For scale, Nektar's has about 850 patients with SALT of 20 or less at week 52 as the main measure.",
+   "efficacy": "Part B, week 36, open-label: mean SALT fall 35.3% in 25 patients. SALT of 20 or less in 10 of 25 (40.0%) or 10 of 33 enrolled (30.3%); at least a 50% fall in 11 of 25 (44.0%) or 11 of 33 (33.3%). The 25 leave out 5 who stopped before week 18 and 3 with unstable disease, a rule the company says was set in advance. Patients new to JAK inhibitors: 44.1% mean fall; past responders to one 48.3% (4 patients); past non-responders 4.8% (6). Sixteen weeks off the drug, 44% of the 18 who were followed had a SALT of 20 or less. Part A, week 24, drug against placebo: 12% against 5% on the revised modified intention-to-treat analysis (32 against 6, not significant); 16% against 2% per protocol (23 against 4, p=0.045), with SALT of 20 or less in 9% against 0%.",
+   "safety": "Parts A and B: no treatment-related serious or Grade 3 or higher adverse events. In Part B no Grade 3 or higher event of any cause was reported; serious events of any cause are not stated. Part B: injection-site reactions 36.3%, all mild; upper respiratory infection 21.2%; lower lymphocyte count 9.0%, Grade 1. Over 150 people dosed, so rare harms could not have shown.",
+   "evidenceGaps": "No significant controlled result on a full analysis; the result of Part A on the analysis first planned (33 against 11) was not found; no patient treated beyond the extension; no agreed design, endpoint or trial size; no price or cost of goods.",
+   "nextCatalyst": "Outcome of the regulatory talks (planned for Q4 2026, not published), then the start of the registration programme, guided to the first half of 2027. A Phase 3 result about the start of 2030 is my estimate.",
+   "competition": "Approved in the US, all JAK inhibitors with a boxed warning: Olumiant (Lilly; 35% against 5% at week 36 in one adult trial), Litfulo (Pfizer; 23.0% against 1.6% at week 24) and Leqselvi (Sun; about 30% against 1%). Upadacitinib (AbbVie): approved in the EU in July 2026 and filed in the US; 45% and 55% against 1.5% to 3.4%. Rezpegaldesleukin (Nektar), injected, Phase 3 started 22 Dec 2026; 25.8% and 27.6% against 6.7% at week 52 of Phase 2b (trade press). In Phase 2: LAD603 (Almirall) and LY4005130 (Lilly). Figures are from separate trials and cannot be compared safely.",
+   "categoryName": "Alopecia areata: JAK inhibitors and novel mechanisms",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Olumiant, Litfulo, Leqselvi, upadacitinib, rezpegaldesleukin.",
+   "risks": [
+    "A placebo-controlled trial may not repeat an open-label result in 33 selected patients",
+    "The regulator may ask for two trials, a longer one or a larger safety group",
+    "Upadacitinib clears more patients, and the JAK inhibitors will be well established by 2032",
+    "Nektar's drug may reach the market first with the same selling point",
+    "Blocking IL-7 lowers lymphocytes; infections could appear in a larger group"
+   ],
+   "sources": [
+    {
+     "name": "Q32 Bio July 2026 deck: SIGNAL-AA Part B, market (8-K exhibit 99.1)",
+     "date": "2026.07.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526301520/d143274dex991.htm"
+    },
+    {
+     "name": "Q32 Bio release: Part B topline",
+     "date": "2026.07.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526301464/d142528dex991.htm"
+    },
+    {
+     "name": "Q32 Bio release: durability and subgroups, EADV",
+     "date": "2026.09.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526408435/d13352dex991.htm"
+    },
+    {
+     "name": "Q32 Bio release: Part A and atopic dermatitis",
+     "date": "2024.12.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312524274856/d903481dex991.htm"
+    },
+    {
+     "name": "Q32 Bio deck: Part A analyses",
+     "date": "2024.12.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312524274856/d903481dex992.htm"
+    },
+    {
+     "name": "Q32 Bio 2025 Form 10-K (licence, patents, manufacturing)",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526099339/qttb-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06018428 (SIGNAL-AA)",
+     "date": "2026.12.31",
+     "url": "https://clinicaltrials.gov/study/NCT06018428"
+    },
+    {
+     "name": "Nektar: start of Phase 3 ZENITH AA",
+     "date": "2026.12.22",
+     "url": "https://prnewswire.com/news-releases/nektar-therapeutics-announces-start-of-phase-3-zenith-aa-study-evaluating-rezpegaldesleukin-in-severe-to-very-severe-alopecia-areata-302973631.html"
+    },
+    {
+     "name": "AbbVie: EU approval of upadacitinib in alopecia areata",
+     "date": "2026.07.29",
+     "url": "https://news.abbvie.com/2026-07-29-AbbVie-Announces-European-Commission-Approval-of-RINVOQ-R-upadacitinib-for-the-Treatment-of-Adults-and-Adolescents-with-Severe-Alopecia-Areata"
+    },
+    {
+     "name": "Prevalence of alopecia areata in the United States",
+     "date": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7131990/"
+    },
+    {
+     "name": "Managed Healthcare Executive: Litfulo launch price (trade press)",
+     "date": "2023.06.26",
+     "url": "https://managedhealthcareexecutive.com/view/fda-approves-pfizer-s-alopecia-drug"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Q32 Bio Q3 2026 Form 10-Q (balance sheet, cover share count)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/qttb-20260930.htm"
+  },
+  {
+   "name": "Q32 Bio Q3 2026 results release",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446183/qttb-ex99_1.htm"
+  },
+  {
+   "name": "Q32 Bio Q3 2026 10-Q note: financings",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/R9.htm"
+  },
+  {
+   "name": "Q32 Bio Q3 2026 10-Q note: pre-funded warrants",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/R11.htm"
+  },
+  {
+   "name": "Q32 Bio Q3 2026 10-Q note: options and stock units",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/R21.htm"
+  },
+  {
+   "name": "Q32 Bio Q3 2026 10-Q note: commitments and the Bristol Myers Squibb licence",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/R18.htm"
+  },
+  {
+   "name": "Q32 Bio Q3 2026 10-Q note: sale of ADX-097 to Akebia",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/R12.htm"
+  },
+  {
+   "name": "Q32 Bio 8-K: July 2026 offering",
+   "date": "2026.07.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526304964/d150730d8k.htm"
+  },
+  {
+   "name": "Q32 Bio 8-K: sale of ADX-097",
+   "date": "2025.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312525303115/d70163d8k.htm"
+  },
+  {
+   "name": "Q32 Bio 2025 Form 10-K",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526099339/qttb-20251231.htm"
+  },
+  {
+   "name": "SEC filing list for Q32 Bio",
+   "date": "2026.12.31",
+   "url": "https://data.sec.gov/submissions/CIK0001661998.json"
+  },
+  {
+   "name": "StockAnalysis daily closes (data site)",
+   "date": "2026.12.31",
+   "url": "https://stockanalysis.com/stocks/qttb/history/"
+  },
+  {
+   "name": "StockAnalysis analyst targets (data site)",
+   "date": "2026.12.31",
+   "url": "https://stockanalysis.com/stocks/qttb/forecast/"
+  }
+ ],
+ "researchNotes": "Researched on 31 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov, with the main figures opened again at the source by a second researcher and its corrections applied. SEC pages were read through a tool that returns extracts, so wording should be checked before it is quoted. A second model reviewed the draft the same day (next paragraph). Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $8.60, the close of 31 Dec 2026): bempikibart -$42.7M, plus cash $289.6M = $246.9M, $6.44 per diluted share (-25%). After costs $3.46 (-60%); stress test $7.56 (-12%), which is the cash, because a drug before Phase 3 counts for nothing; both $2.55 (-70%).\n\nSecond check, 31 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's Nektar record). Two inputs changed. The share of sales kept fell from 40% to 34%. The draft's US build kept 47% with 33 points for selling and nothing for overhead once the yearly spending stops in 2034; that is 57% before royalties, above every comparable line in the tracker (Avalo 50%, Spyre's hidradenitis line 48%, Nektar 45%). At 50% before royalties, less 10 points for Bristol Myers Squibb, the US keeps 40%, and with 10% elsewhere the blend is 34%. The diluted share count rose from 38.233M to 38.328M. The draft applied the treasury-stock method to the average price of all options; the 10-Q's note shows 397,743 options granted in 2026 at an average $10.64, above the share price, so only the other 2,026,882 are counted (implied average $2.61), and they add 1.411M shares, not 1.317M. With both changes: model value $6.74 to $6.44 a share; value after costs $3.70 to $3.46; stress test $7.57 to $7.56; stress test after costs $2.60 to $2.55. The read does not change. Smaller changes: the window for Akebia's first data is the whole of 2027, since the guidance names no quarter; the $1.2M of stock pay left out of the yearly spending is described as what it is, the first charge for units that vest over three years; the first year of a Medicare price is 2045 or 2046; and the Nektar comparison sets the two records' shares side by side. Kept, each rebuilt or checked. Cash of $289.587M, the filed balance, with no financing found since, and no debt. The 6.107M pre-funded warrants in the share count. Phase 2 as the stage, because no registration trial is registered or announced as started. Odds of 20%, five points below the base rate: up for a response far above the placebo rates in rivals' trials and for regrowth that held off the drug, down because neither controlled test of this antibody met its planned analysis, in alopecia areata or in atopic dermatitis, and because no design is agreed in public. That is seven points below Nektar's drug, which has a randomised Phase 2b and a Phase 3 under way. Ten points fewer give $6.23 a share and ten more $6.66, so the read does not turn on the odds. Peak sales of $440M, launch at 2032.0, exclusivity to 2044.0 and $225M of development. Yearly spending of $40M to 2034.0, which the 10-Q's segment note reproduces, and the $175M raise, which the cash schedule gives as $176M. Akebia's milestones stay at zero because the filing sizes totals ($92.5M and $487.5M) without a trigger or a date. On the fall of 29 to 31 Dec: the second check read the SEC filing list at about 9 pm Eastern on 31 Dec 2026 (nothing after 16 Nov) and the company's release list on PR Newswire (nothing after 11 Nov), and a web search found no report. No cause is known and none is guessed here. Not confirmed from a primary source: the cause of the fall; the outcome of the regulatory talks; any sale at the market since 30 Sep 2026; the exercise price of each option granted in 2026 (the count in the money could be up to about 0.1M higher); what triggers each payment to Bristol Myers Squibb and which end of the $32M to $49M range the first use carries; the size, design and cost of the registration programme; any net price; and the rivals' results, which come from labels, releases and trade press and were not opened again.\n\nWHAT THE MARKET PAYS FOR. Market value $309.9M on common shares and pre-funded warrants, $329.6M diluted; no debt; less cash of $289.6M = $20.3M to $40.0M for bempikibart. In the model its profits would be worth $300.7M if approval were certain and $60.1M at 20%. The programme costs $225M, $168.5M in present value, of which the engine charges 61% for a Phase 2 drug at these odds ($102.8M). The other spending has a present value of $195.1M.\n\nTHE SHARE PRICE. The 52-week range is $3.19 to $23.57. The shares rose more than 80% on 13 Jul 2026 to $20.51 on the Part B result (press reports), and the company sold stock at $18.25 three days later. By 21 Oct they were at $8.67; the daily closes between were not read, so what moved them is not stated here. They reached $11.88 on 4 Dec and $10.86 on 28 Dec, then closed at $10.12 on 29 Dec (-6.9%), $8.81 on 30 Dec (-12.9%) and $8.60 on 31 Dec (-2.4%). NO CAUSE WAS FOUND. Looked at: the SEC filing list (nothing after 16 Nov 2026), the company's releases on PR Newswire (nothing after 11 Nov), and web searches. The second check read the filing list and the release list again at about 9 pm Eastern on 31 Dec 2026, with the same result, and a further web search found no report of the fall. The company's own investor site refused access. An 8-K may be filed up to four business days after an event, so a cause could still appear. Nektar, the nearest rival, moved little on those three days ($27.55 to $26.54). Closes are from a data site.\n\nSENSITIVITIES (model value per share, then after costs). Odds ten points lower $6.23 and $3.29; ten points higher $6.66 and $3.64; approval certain $11.00 and $6.85. Peak sales, or share of treated patients, at half $5.66 and $2.84; at double $8.01 and $4.77. A second Phase 3 trial ($120M more, and a raise larger by the same) $5.01 and $3.00. Discount rate 10.5%, also the tracker's rate for a company selling at a loss, $6.64 and $3.50; 13.5% $6.29 and $3.46. Launch a year later, with exclusivity moved too, a year more of spending and $35M more to raise: $6.42 and $3.44. Yearly spending 20% higher $2.87 after costs, 20% lower $4.06. Akebia's milestones are at zero in the base case; with 15% of the $92.5M counted, $6.61 and $3.60. Cash alone $7.56; cash less the whole Phase 3 programme $1.69 undiscounted; cash less the yearly spending, with no drug, $2.47. If the drug fails with the programme paid for, $3.16. New shares counted at the share price in place of the model value: $3.87 after costs.\n\nWHAT THE PRICE IMPLIES. The model value equals $8.60 at odds of about 69%, or at peak sales of about $1040M (2.4 times the input). With approval certain it takes about $310M. After costs it takes about $2470M at 20% odds. The drug is worth more than its trials only above about 56% odds or about $750M of peak sales. A management that saw the odds as low as 20% would not run the programme as entered; this one plans to.\n\nPART A IN FULL. 44 patients were randomised 3 to 1. One site was removed for breaking the entry rules, taking out 3 placebo patients, and the company said the planned main analysis was no longer appropriate. It ran a new per-protocol analysis, 23 on drug and 4 on placebo: mean SALT fall 16% against 2% at week 24 (p=0.045). The revised modified intention-to-treat analysis, 32 and 6, gave 12% against 5% and was not significant. Part A gave no starting doses and placed no four-year limit on the episode as Part B did; patients on drug had been in the current episode for 58 months on average. So Part B changed the dose and the patients at once.\n\nTIMING. A start about the middle of 2027, 18 months to enrol, 36 to 52 weeks of treatment: a result about the start of 2030, filing by mid-2030 to early 2031 once long-term safety is in hand, a standard twelve-month review, launch at 2032.0. All are my estimates; the company gives no date after the start. The Nektar record launches its drug in this disease at 2031.8 from a start half a year earlier.\n\nDEVELOPMENT, $225M, my estimate because no budget, size or design is disclosed. Phase 3 $130M (about 600 patients at about $215,000 each, in one trial or two small ones); extension and long-term safety $25M; commercial-scale supply and the filing $30M; Bristol Myers Squibb's development and regulatory milestones $40M, the middle of $32M to $49M. Some of the last is due only on approval, so charging it at the Phase 2 weight overstates it a little; if the first use carries the top of the range, $49M, it is understated by $9M. The split by trigger is not disclosed. The Nektar record has $220M for an 850-patient trial, without such milestones.\n\nNOTHING COUNTED TWICE. Direct bempikibart costs are in the line; overhead, other research and launch preparation are in the yearly spending; selling after launch, and overhead after 2034, are in the margin. Bristol Myers Squibb's development milestones are in the line's cost, its royalties and sales milestones in the margin. The July 2026 money is in the cash and its shares and pre-funded warrants in the count. Akebia's settled payments are in the cash and the rest is not valued. The risk of needing more money is in the raise, not in the odds.\n\nCONSISTENCY WITH THE TRACKER. The Nektar record (rezpegaldesleukin in the same disease) has peak sales $600M, margin 35%, odds 27%, $220M of cost and launch at 2031.8. With all of those here the value would be $7.68 and $4.49. Differences are explained beside each input. Its pipeline text predates the start of its Phase 3, announced on 22 Dec 2026. The first-pass row for this company had 29.9M shares (pre-funded warrants left out), peak sales of $1,200M, a 50% margin, $350M of development, launch in 2031 and exclusivity to 2042, with the same 20% odds. $1,200M is more than twice what the company estimates for every JAK inhibitor in this disease in the US today; 50% leaves out the royalty; no source supports 2042. Its figure of $25M for quarterly cash use is not reported anywhere: operations used $4.4M in Q3.\n\nOPEN. Not found: the cause of the December fall; the outcome of the regulatory talks; any sale under the at-the-market programme since September; trial size, endpoint and cost; net prices; Part A on the analysis first planned; serious events of any cause in Part B; which year each JAK sales figure belongs to. The company's deck labels about 300,000 Americans as treated with advanced drugs; that does not fit the sales figures and is not used. The count of 300,000 with moderate to severe disease was seen in search text of the survey's abstract; its 0.09% was read on the page.",
+ "valueCase": {
+  "whyCheap": "It is close to its cash but not cheap on this model: $6.44 a share against $8.60, and $3.46 after costs. Investors paid $18.25 in July 2026 after the Part B result. The price since then suggests doubt that an uncontrolled result in 33 patients will hold, and that the cash will be spent finding out. The fall of 21% from 28 to 31 Dec 2026 has no cause that we could find.",
+  "marketFears": [
+   "The regrowth in Part B fades against a placebo group",
+   "No word yet on the regulatory talks planned for the fourth quarter of 2026",
+   "Stronger pills, with upadacitinib next in the US, and Nektar's injection half a year ahead",
+   "Most of the cash goes into one trial"
+  ],
+  "closesGap": [
+   {
+    "event": "Outcome of the regulatory talks",
+    "date": "2027-03-10"
+   },
+   {
+    "event": "Start of the registration programme",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Extension data from Part B",
+    "date": "2027-12-15"
+   }
+  ],
+  "trapRisks": [
+   "Cash is not a floor: $7.56 a share today is $1.69 once the whole programme is paid for, before overhead.",
+   "With approval certain the value is $11.00 a share and $6.85 after costs, below the price once costs are counted.",
+   "Data sites show about 30 million shares; the count is 36 million with pre-funded warrants, so the market value is above the cash, not below it.",
+   "A second Phase 3 trial would take the value to $5.01 a share and $3.00 after costs."
+  ],
+  "financing": "$289.6M at 30 Sep 2026 and no debt. Operations used $13.8M in nine months, helped by $4.9M from Akebia. About $265M net was raised in 2026. The company says the cash lasts through Phase 3 results; on this record's schedule it does, with about $175M more needed for filing and launch. Up to $75M can be sold at the market at any time.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The price of $8.60 is above the model value ($6.44), the value after costs ($3.46), the stress test ($7.56, which is the cash alone) and both together ($2.55). It takes odds of about 69% or peak sales of about $1040M, 2.4 times those used here, to reach the price before costs. Before costs the model value is 25% below the price, because the cash covers most of it; after costs it is 60% below."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "bempikibart, alopecia areata",
+  "reason": "One drug with a promising open-label result, no significant controlled one on a full analysis, and a failure in atopic dermatitis. It is licensed, with royalties of up to 10%. Issued patents end in January 2040, about eight years after the modelled launch, so protection after that rests on biologic exclusivity. Nothing else owned has reached people.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "Upadacitinib and the three approved JAK inhibitors",
+   "Nektar's rezpegaldesleukin, also injected and ahead",
+   "A failed Phase 3, which would leave only what cash remains"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-31",
+  "checked": true,
+  "annualUSDm": 40,
+  "untilYear": 2034,
+  "raiseUSDm": 175,
+  "annualBasis": "From the Q3 2026 accounts, times four. General and administrative $5.511M plus research not booked directly to bempikibart $2.344M ($5.149M less $2.805M), less the $1.2M booked in the quarter for performance stock units earned on the July financing = $6.655M, $26.6M a year. Those units vest over three years, so part of that charge recurs; it is not added back. The 10-Q's segment note gives the same total another way: staff cost $2.634M, other general cost $2.185M and other items, mostly stock pay, $3.003M, less the $1.2M = $6.622M. Added, my estimates: $2M for the senior hires of September 2026, in the quarter for only two weeks; $3M for work on ADX-914-XL, the longer-acting version; and $60M to prepare a launch, spread over 7.1 years, $8.4M a year. Total $40M. Stock pay of about $6.8M a year is in it; without it the value after costs is $3.97. Interest on the cash ($1.7M of other income in Q3) is not credited, as in the other records. Direct costs of bempikibart are left to the drug line.",
+  "untilBasis": "Bempikibart is the only line. It is modelled to launch at 2032.0, and the tracker charges these costs to two years after that: 2034.0, 7.1 years from the valuation date.",
+  "raiseBasis": "From 30 Sep 2026 to 2034.0 is 7.25 years. Yearly spending in cash $33.2M ($40M less $6.8M of stock pay) x 7.25 = $241M, plus $225M of development not weighted by odds = $466M, against $289.6M of cash: short by about $175M. Margin in the first two years of sales and money from a partner are not credited. Check against the company's statement: to the start of 2030, without launch preparation, about $25M a year in cash for 3.25 years ($81M) plus about $160M of trial and supply cost is about $241M, inside the $289.6M, which fits \"through Phase 3 topline\". The new shares are counted at $6.44, the model value, because the price is above it: 27.2M of them. Because that is more than a share is worth after costs, the raise itself lifts the value after costs; with no raise it would be $1.35.",
+  "_checkNote": "Checked by the review of 31 Dec 2026; no figure changed. The yearly figure was rebuilt from the 10-Q's segment note (read that day): staff cost $2.634M, other general cost $2.185M and other items, mostly stock pay, $3.003M, less the $1.2M booked for the performance units earned on the July financing, is $6.622M a quarter, $26.5M a year, against the draft's $26.6M from the income statement. The direct cost of bempikibart ($2.805M in the quarter) is left to the drug's line, so nothing is in both. The $1.2M is the first charge for units that vest over three years, so part of it recurs; it is not added back. The three additions ($2M for the September hires, $3M for ADX-914-XL and $8.4M a year for $60M of launch preparation) are estimates and are kept. The end year is the modelled launch, 2032.0, plus two years, as the tracker's rule has it. The raise was rebuilt: cash spending of $33.2M a year for 7.25 years from 30 Sep 2026 is $240.7M, plus $225M of development, is $465.7M, less $289.587M of cash = $176M, entered as $175M. Interest on the cash and the margin on the first two years of sales are not credited, as in the tracker's other recent records. The company's statement that the cash lasts through the Phase 3 result was read again in the release of 4 Nov 2026; it fits the schedule and is quoted as written. Because the new shares are counted at the model value ($6.44), which is above the value after costs, a larger raise lifts the value after costs: with no raise it would be $1.35."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-31",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bempikibart-alopecia-areata",
+  "drug": "bempikibart",
+  "indication": "Severe and very severe alopecia areata",
+  "evidence": "Open-label: 30.3% of 33 enrolled patients reached a SALT score of 20 or less at week 36 (40.0% of the 25 in the main analysis). The placebo-controlled part was not significant on its revised full analysis: 12% mean fall against 5%.",
+  "vsStandard": "Below upadacitinib (45% to 55%) and about level with the JAK inhibitors already sold, in separate trials and in patients chosen for shorter episodes. The case is a label without a boxed warning and regrowth that lasts after stopping.",
+  "mechanism": "Blocking the IL-7 receptor is not proven in alopecia areata in a controlled trial; the same drug failed in atopic dermatitis.",
+  "path": "Agreed design, trial start in the first half of 2027 (guided), Phase 3 result about the start of 2030 and launch at the start of 2032 (my estimates).",
+  "risk": "Whether the effect survives a placebo group and patients with longer episodes.",
+  "provesIt": {
+   "event": "Start of the registration programme with an agreed, placebo-controlled design",
+   "date": "2027-06-30"
+  }
+ }
+}

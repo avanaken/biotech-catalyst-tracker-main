@@ -1,0 +1,674 @@
+{
+  "ticker": "EBS",
+  "name": "Emergent BioSolutions Inc.",
+  "exchange": "NYSE",
+  "hq": "Gaithersburg, Maryland, US",
+  "website": "https://www.emergentbiosolutions.com",
+  "status": "independent",
+  "statusNote": "No offer for the company was found. The finance chief gave up the office on 31 Dec 2026 and advises until 31 Mar 2027; an interim starts on 1 Jan 2027. The head of research left in August 2026 and the role was cut.",
+  "profile": "profitable_commercial",
+  "oneLiner": "Emergent sells vaccines and antibodies against smallpox, anthrax and botulism to governments, and Narcan nasal spray against opioid overdose. Sales are falling: $1,043.6M in 2024, $742.9M in 2025 and $600M to $645M guided for 2026. It owes $514.3M and has no drug of its own in trials.",
+  "whyOnList": "Added on request on 31 Dec 2026. At $5.39 the market value is $312M on 57.85M diluted shares, and $659M with net debt of $347M. The model values the four product groups at $1,066M, or $12.43 a share (+130.7%); after $731M of costs the lines do not carry, and a $215M share sale to repay debt, it is $2.08 (-61.4%).",
+  "therapeuticAreas": [
+    "Infectious disease",
+    "Other"
+  ],
+  "market": {
+    "price": 5.39,
+    "priceDate": "2026-12-31",
+    "marketCapUSDm": 277.1,
+    "sharesBasicM": 51.415182,
+    "sharesDilutedM": 57.85,
+    "sharesNote": "Basic: 51,415,182 shares at 26 Oct 2026 (10-Q cover). Diluted at $5.39: about 5.6M stock units and 0.83M for options = 57.85M. The units are my estimate: 3.1M at the end of 2025, plus 4.9M granted and less 1.1M forfeited in nine months of 2026, is 6.9M before vesting; about 1.3M vested (shares issued rose by 1.1M, and $3.4M of tax was paid on awards). With all 6.9M: $12.16 ($2.05). Options: 5.9M at $6.65 at the end of 2025, of which 2.1M at $11.24; the other 3.8M average about $4.11, and I take 3.5M as left after exercises (treasury-stock method). Options granted in 2026 are taken as out of the money. The year-end counts were read on a reposting site. Warrants: 1.0M at $9.8802 and 1.5M at $15.7185, to August 2029, all out of the money at $5.39; at the model value of $12.43 the first lot would add about 0.2M shares.",
+    "cashUSDm": 167.5,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash $175.7M at 30 Sep 2026 (10-Q), less $8.2M of severance booked but not yet paid at that date = $167.5M. Severance is left out of the yearly costs as a one-off, so it comes off here, once. Restricted cash of $1.2M is left out. No securities, and no financing since September was found. Operations brought in $122.4M in nine months, about $100M of it in the third quarter, helped by $62.6M from running down stock; that is not a yearly rate.",
+    "debtUSDm": 514.3,
+    "debtNote": "Face value: $364.7M of 3.875% unsecured notes due 15 Aug 2028 and a $149.6M term loan from OrbiMed due 16 Apr 2031. Nothing large falls due in 2027; $364.7M falls due in August 2028; nothing in 2029 or 2030; $149.6M in April 2031. Both dates fall inside the five years for which costs are charged, so the cash schedule behind the share sale repays both. The loan costs the short-term dollar rate (at least 3.00%) plus 6.25%, so 9.25% or more. It falls due 91 days before the notes, about 16 May 2028, if more than $75M of notes is then left and liquidity is under $75M plus what is needed to repay them. Debt may not exceed 5.25 times yearly profit (EBITDA on the loan's own definition, not read), tested each quarter from 30 Sep 2026; at $514.3M that needs about $98M. Yearly interest from here is about $14M on the notes and at least $14M on the loan; 2026 as a whole is guided at $38M. Unused: a $50M revolver, and a $75M loan that can be drawn to April 2028 if secured debt is at most 1.75 times EBITDA. The notes were valued at $333.6M on 30 Sep 2026, 91.5% of face, a yield of about 9% (my arithmetic); at that value: $12.97 ($2.40). Left out: leases ($6.0M), an $8.0M staff award payable in cash or shares ($12.30 ($2.00) with it), and $474.8M of purchase commitments at 31 Dec 2025 for raw materials and outside manufacturing over five years, $142.9M of it in 2026 (read on a reposting site). Those are not debt but future cost of sales that cannot be cancelled; $88.6M was bought under them in 2025. If a tenth of them bought goods that could not be sold: $11.79 ($1.69).",
+    "quarterlyOpexUSDm": 136.7,
+    "runwayGuidance": "The company says its sources of cash cover at least twelve months from November 2026 (10-Q, read on a reposting site). 2026 guidance, cut on 5 Aug and 2 Nov: revenue $600M to $645M (was $720M to $760M), adjusted EBITDA $110M to $140M (was $155M to $175M), net loss $225M to $255M. No 2027 guidance.",
+    "ltmRevenueUSDm": 649.1,
+    "consensusPriceTargetUSD": 10,
+    "analystRatingSummary": "3 analysts, only one with a target: $10 (stockanalysis.com, updated 22 Dec 2026, secondary). Another started with a negative rating and no target. Revenue estimate for 2026: $624.0M.",
+    "week52High": 14.06,
+    "week52Low": 4.36
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is added. Up to $30.0M may still come from Bavarian Nordic on 2026 sales of two travel vaccines; the sales level needed was not found and nothing has been booked. In full, before tax: $12.95 ($2.39). Up to $5.0M from the sale of RSDL may already have been received: the releases show a $5.0M gain that the notes do not explain. Two shareholder suits brought in the company's name (Delaware and Maryland) were still stayed, and a Justice Department inquiry into nerve agent contracts is open; no loss is sized. No opioid or Narcan suit is listed in the 10-K note. Tax: nine-month tax was $16.8M on a loss, and the company expects about $13M for 2026; the engine takes 21%. Losses carried forward at the end of 2025 ($547.2M federal, about $1.1B state) are not valued, and limits on their use were not checked.",
+  "thesis": {
+    "bull": [
+      "The US renewed or used all six contract changes the company expected for 2026, and the 10-K calls direct competition to its botulism antitoxin limited.",
+      "Debt fell from about $693M to $514M in a year (the first figure from a press report), with $75M of notes bought for $68.1M.",
+      "Before costs outside the product lines the model gives $12.43 a share, more than twice the price.",
+      "A plan of August 2026 aims at about $40M a year of savings when fully in place; part shows in the third-quarter costs."
+    ],
+    "bear": [
+      "The product lines carry only part of the cost: $180M a year is left over, worth $731M, which leaves -$0.21 a share before any share sale and $2.08 with the one assumed.",
+      "Narcan sales have more than halved in two years and the product was written down by $191.3M.",
+      "The yearly US order for ACAM2000 has fallen from $182.2M to $52.7M in five years.",
+      "$364.7M of notes falls due in August 2028; my cash sketch has about $231M by then.",
+      "Nothing is in trials to replace what fades."
+    ],
+    "keyDebate": "Do government orders settle near today's contracts or return to the level of 2024 to 2026? With the three government groups held at 2026 sales the model gives $16.15 ($4.28), after costs in brackets; with the US smallpox and anthrax orders ending by 2028 it gives $4.71 (-$2.36)."
+  },
+  "catalysts": [
+    {
+      "date": "2027-02-25",
+      "windowEnd": "2027-03-05",
+      "dateLabel": "Late February 2027 (my estimate from last year's date, 26 February)",
+      "certainty": "estimated",
+      "event": "Full-year 2026 results and first guidance for 2027",
+      "assetId": "naloxone",
+      "type": "Financial results",
+      "importance": "high",
+      "winLooksLike": "2027 adjusted EBITDA guided at $130M or more, and naloxone down by less than 12%.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000110/ebs202609-30ex99er.htm"
+    },
+    {
+      "date": "2027-03-19",
+      "windowEnd": "2027-03-19",
+      "dateLabel": "19 Mar 2027 (from a search summary)",
+      "certainty": "fixed",
+      "event": "US stopgap funding ends; budget for stockpiles and biodefence",
+      "assetId": "smallpox-mpox",
+      "type": "Other",
+      "importance": "medium",
+      "winLooksLike": "A full-year law near the Senate figures: $1,000M for the stockpile and $860M for Project BioShield.",
+      "sourceUrl": "https://www.astho.org/advocacy/federal-government-affairs/leg-alerts/2026/summary-of-fy27-senate-lhhs-appropriations-bill-nov-2026/"
+    },
+    {
+      "date": "2027-05-28",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "About May or June 2027 (my inference from 2026)",
+      "certainty": "estimated",
+      "event": "Next yearly US order for BAT",
+      "assetId": "botulism-other",
+      "type": "Commercial update",
+      "importance": "medium",
+      "winLooksLike": "An order near the $64.5M of May 2026.",
+      "sourceUrl": "https://finviz.com/news/357926/emergent-biosolutions-receives-645-million-contract-modification-for-bat-botulism-antitoxin-heptavalent-a-b-c-d-e-f-g-equine-to-support-us-biodefense-strategy"
+    },
+    {
+      "date": "2027-06-26",
+      "windowEnd": "2027-08-31",
+      "dateLabel": "About June to August 2027 (my inference from 2026)",
+      "certainty": "estimated",
+      "event": "US decision on the next ACAM2000 option year",
+      "assetId": "smallpox-mpox",
+      "type": "Commercial update",
+      "importance": "high",
+      "winLooksLike": "An option of $53M or more.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000068/ebs-20260626.htm"
+    },
+    {
+      "date": "2028-05-16",
+      "windowEnd": "2028-05-16",
+      "dateLabel": "About 16 May 2028 (91 days before the notes)",
+      "certainty": "estimated",
+      "event": "The term loan falls due early if the notes are not dealt with",
+      "assetId": "naloxone",
+      "type": "Financing",
+      "importance": "high",
+      "winLooksLike": "The notes are refinanced or bought back to $75M or less before this date.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000038/ebs-20260416.htm"
+    },
+    {
+      "date": "2028-08-15",
+      "windowEnd": "2028-08-15",
+      "dateLabel": "15 Aug 2028",
+      "certainty": "fixed",
+      "event": "$364.7M of 3.875% notes due",
+      "assetId": "naloxone",
+      "type": "Financing",
+      "importance": "high",
+      "winLooksLike": "Repaid from cash and the unused loans, without new shares.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000112/ebs-20260930.htm"
+    },
+    {
+      "date": "2029-08-29",
+      "windowEnd": "2029-08-29",
+      "dateLabel": "29 Aug 2029",
+      "certainty": "fixed",
+      "event": "The ACAM2000 contract ends",
+      "assetId": "smallpox-mpox",
+      "type": "Other",
+      "importance": "high",
+      "winLooksLike": "A new multi-year contract at $50M a year or more.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1367644/000136764420000010/ebs20191231exhibit1048.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "smallpox-mpox",
+      "drug": "live smallpox and mpox vaccine, vaccinia antibodies and brincidofovir",
+      "brand": "ACAM2000, CNJ-016 (VIGIV), Tembexa",
+      "codes": "",
+      "indication": "Smallpox and mpox: stockpiles of the US and other governments",
+      "modality": "live vaccine and antibody biologics, with one antiviral tablet",
+      "target": "Orthopoxviruses",
+      "mechanism": "A live vaccine, antibodies for its complications, and an antiviral that blocks the virus copying itself.",
+      "stage": "Approved",
+      "stageDetail": "ACAM2000: FDA approval 2007, mpox added August 2024; Singapore added mpox in April 2026 and Saudi Arabia approved it in May 2026. Tembexa: approved June 2021 for smallpox only. VIGIV: an approved treatment for complications of the vaccine.",
+      "designations": "Tembexa: latest US composition patent to 2034 (10-K). No patent year found for ACAM2000 or VIGIV.",
+      "rights": "Owned. US contracts: ACAM2000 up to about $2.0B over ten years to 29 Aug 2029; VIGIV about $535M over ten years from 2019; Tembexa up to $680M over ten years from August 2022. The government chooses each year whether to use an option.",
+      "econType": "owned",
+      "netMarginPct": 55,
+      "econNote": "My estimate, 55%: 100 less cost of sales 38 and direct selling cost 7. Cost of sales includes 2 points for what Tembexa owes its former owner Chimerix: up to about $31M for each of four US options and 15% of gross profit outside the US, or 20% in the US above 1.7 million courses (terms as of 2022; what has been paid was not found). Reported for all countermeasures together in nine months of 2026: cost of sales $124.1M on $329.2M of sales (38%) on the segment basis, or $129.7M (39%) as charged in the accounts before amortisation. Cost by product is not published; the three lines are set to add to about 39%. Plants are a fixed cost: the group's cost of sales was $40.1M on $59.4M of sales in the third quarter of 2026 and $38.1M on $142.5M a year before. At the lower sales modelled from 2029 the margin would be below the nine-month figure unless plant costs are cut; the margin here assumes they fall in step with sales.",
+      "peakSalesUSDm": 165,
+      "peakSalesBasis": "The company's own sales; end users are governments. Reported: $277.3M in 2024, $266.1M in 2025, $192.5M in nine months of 2026. I put 2026 at $233M. No 2026 figure by product group beyond September is published; the fourth quarter is my split of the middle of guidance. The base is 2026 as a whole, because deliveries are uneven from quarter to quarter. Level of $165M from 2029: about what the contracts of 2026 add up to. ACAM2000 Option Year 7 $52.7M (June 2026), VIGIV about $54M (March 2026, from a search summary), Tembexa about $20M a year (my estimate from $17.1M in September 2025), and about $40M from other countries (my estimate; all countermeasures abroad were $72M in nine months). The yearly ACAM2000 option has fallen from $182.2M (2021) to about $120M (2023), $99.9M (2024), $56.0M (2025) and $52.7M. Sales held at $233M: $15.27 ($3.76) a share, after costs in brackets. ACAM2000's US contract not replaced after August 2029: $10.61 ($1.00). Path: 2027 $210M, 2028 $188M, 2029 $165M, 2030 $165M, 2031 $165M, 2032 $165M, 2033 $165M, 2034 $132M, 2035 $102M, 2036 $79M, 2037 $63M, 2038 $50M, 2039 $40M.",
+      "currentAnnualSalesUSDm": 233,
+      "launchYear": 2007.67,
+      "yearsToPeak": 21.33,
+      "loeYear": 2034,
+      "loeBasis": "2034, my judgement. No patent or exclusivity backs it except Tembexa's patent year. It assumes that the ten-year US contracts of 2019 (ACAM2000 to 29 Aug 2029, VIGIV about then) are followed by new ones at the order sizes of 2026 for about five more years, as stockpiled doses expire and are replaced. The vaccine is hard to copy, but Jynneos, a rival that cannot multiply in the body, is approved for both diseases and a freeze-dried form is being delivered from 2027. After 2034 the engine lets sales fall as a biologic's do. The three government groups fading five years earlier, from the end of today's contracts: $6.41 (-$1.49). All four product groups ending four years later: $16.17 ($4.29); four years earlier: $7.13 (-$1.06).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved and on sale: 100%. The risks are in the orders, the price and the end date.",
+      "keyTrial": "None run by the company. Tembexa in mpox is in MOSA, run by others: 33 people recruited in the year to August 2025, no result found.",
+      "efficacy": "Not read for this record beyond the labels.",
+      "safety": "ACAM2000 has a boxed warning; heart inflammation in about 5.7 per 1,000 first-time recipients.",
+      "evidenceGaps": "Sales and price by product; end dates of the VIGIV and Tembexa contracts; value of the 2026 Tembexa order.",
+      "nextCatalyst": "The next yearly ACAM2000 option, about June 2027 (my inference from 2026).",
+      "competition": "Jynneos (Bavarian Nordic), Tpoxx (SIGA), LC16m8 (KM Biologics).",
+      "categoryName": "Smallpox and mpox countermeasures",
+      "categoryArea": "Infectious disease",
+      "categoryComparators": "Jynneos, Tpoxx, LC16m8.",
+      "risks": [
+        "Yearly options keep shrinking or are skipped",
+        "ACAM2000 contract ends in August 2029",
+        "Jynneos takes more of the stockpile",
+        "Chimerix payments larger than assumed"
+      ],
+      "sources": [
+        {
+          "name": "Emergent 10-Q, Q3 2026",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000112/ebs-20260930.htm"
+        },
+        {
+          "name": "Emergent 10-Q, Q3 2026 (full-text copy on another site)",
+          "date": "2026.11.03",
+          "url": "https://www.boardroomalpha.com/sec/ebs-10-q-2026-11-03-0001367644-26-000112"
+        },
+        {
+          "name": "Emergent 10-K for 2025",
+          "date": "2026.02.27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000015/ebs-20251231.htm"
+        },
+        {
+          "name": "Emergent 8-K: ACAM2000 Option Year 7",
+          "date": "2026.06.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000068/ebs-20260626.htm"
+        },
+        {
+          "name": "ACAM2000 contract (10-K exhibit)",
+          "date": "2020.02.25",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764420000010/ebs20191231exhibit1048.htm"
+        },
+        {
+          "name": "Emergent release: VIGIV award (repost; search summary)",
+          "date": "2026.03.25",
+          "url": "https://finviz.com/news/340074/emergent-biosolutions-secures-over-60-million-in-new-contract-award-with-the-us-government-and-new-orders-with-an-international-government-partner-for-smallpox-medical-countermeasures"
+        },
+        {
+          "name": "Chimerix 10-K for 2022 (Tembexa sale terms)",
+          "date": "2023.03.02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1117480/000111748023000006/cmrx-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "botulism-other",
+      "drug": "botulism antitoxin, with the other countermeasures the company reports beside it",
+      "brand": "BAT and other products",
+      "codes": "",
+      "indication": "Botulism: stockpiles of the US and other governments",
+      "modality": "antibody biologic (horse plasma antitoxin)",
+      "target": "Botulinum toxins A to G",
+      "mechanism": "Antibodies that bind the toxin before it reaches the nerves.",
+      "stage": "Approved",
+      "stageDetail": "FDA approval in 2013 (year not checked at a primary source for this record; it does not affect the value).",
+      "designations": "No patent year found.",
+      "rights": "Owned. US contract up to $550.0M over ten years; the end date was not found.",
+      "econType": "owned",
+      "netMarginPct": 55,
+      "econNote": "My estimate, 55%: 100 less cost of sales 38 and direct selling cost 7. Reported for all countermeasures together in nine months of 2026: cost of sales $124.1M on $329.2M of sales (38%) on the segment basis, or $129.7M (39%) as charged in the accounts before amortisation. Cost by product is not published; the three lines are set to add to about 39%. Plants are a fixed cost: the group's cost of sales was $40.1M on $59.4M of sales in the third quarter of 2026 and $38.1M on $142.5M a year before. At the lower sales modelled from 2029 the margin would be below the nine-month figure unless plant costs are cut; the margin here assumes they fall in step with sales.",
+      "peakSalesUSDm": 80,
+      "peakSalesBasis": "The company's \"other products\", mainly BAT. Reported: $94.0M in 2024 (with RSDL, sold that July), $76.3M in 2025, $77.6M in nine months of 2026 ($54.1M of it in the second quarter). I put 2026 at $97M. No 2026 figure by product group beyond September is published; the fourth quarter is my split of the middle of guidance. The base is 2026 as a whole, because deliveries are uneven from quarter to quarter. Level of $80M from 2029: the US order was $62.4M in 2025 and about $64.5M in May 2026, plus $15M to $20M from other countries (my estimate). The $60M international order of 2025, which the company did not expect to recur, is from a call transcript; which group it fell in was not found. Without this line: $7.88 (-$0.62). Path: 2027 $91M, 2028 $86M, 2029 $80M, 2030 $80M, 2031 $80M, 2032 $80M, 2033 $80M, 2034 $80M, 2035 $80M, 2036 $64M, 2037 $50M, 2038 $38M, 2039 $30M, 2040 $24M, 2041 $19M.",
+      "currentAnnualSalesUSDm": 97,
+      "launchYear": 2013.2,
+      "yearsToPeak": 15.8,
+      "loeYear": 2036,
+      "loeBasis": "2036, my judgement, two years after the vaccines: the 10-K calls direct competition limited, and I found no rival in late trials. Contracts, not patents, hold the sales: the ten-year US contract ends about 2029 (the date was not found), and the year assumes a new one at today's order size.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved and on sale: 100%. The risks are in the orders, the price and the end date.",
+      "keyTrial": "NCT02051062, blood levels in children, 10 planned, main data July 2028: an FDA duty, not a sales driver.",
+      "efficacy": "Not read for this record.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "Sales of BAT alone; contract end date; where sales of Ebanga to the government are booked.",
+      "nextCatalyst": "The next yearly US order, about May 2027 (my inference from 2026).",
+      "competition": "None direct found.",
+      "categoryName": "Botulism antitoxin",
+      "categoryArea": "Infectious disease",
+      "categoryComparators": "None.",
+      "risks": [
+        "One buyer decides most of the sales",
+        "The contract ends around 2029 or 2030 and is not renewed at this size",
+        "One plant makes it"
+      ],
+      "sources": [
+        {
+          "name": "Emergent 10-Q, Q3 2026",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000112/ebs-20260930.htm"
+        },
+        {
+          "name": "Emergent 10-Q, Q3 2026 (full-text copy on another site)",
+          "date": "2026.11.03",
+          "url": "https://www.boardroomalpha.com/sec/ebs-10-q-2026-11-03-0001367644-26-000112"
+        },
+        {
+          "name": "Emergent 10-K for 2025",
+          "date": "2026.02.27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000015/ebs-20251231.htm"
+        },
+        {
+          "name": "Emergent release: BAT modification (repost)",
+          "date": "2026.05.28",
+          "url": "https://finviz.com/news/357926/emergent-biosolutions-receives-645-million-contract-modification-for-bat-botulism-antitoxin-heptavalent-a-b-c-d-e-f-g-equine-to-support-us-biodefense-strategy"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT02051062",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT02051062"
+        }
+      ]
+    },
+    {
+      "id": "anthrax",
+      "drug": "anthrax vaccines and antibodies",
+      "brand": "Cyfendus, BioThrax, Anthrasil, raxibacumab",
+      "codes": "",
+      "indication": "Anthrax, before and after exposure: stockpiles and armed forces",
+      "modality": "vaccine and antibody biologics",
+      "target": "Anthrax protective antigen",
+      "mechanism": "Vaccines raise antibodies to the toxin; the two treatments supply them.",
+      "stage": "Approved",
+      "stageDetail": "Cyfendus: approved July 2023 for use after exposure. BioThrax is much older; the start year in this record (1998) is approximate and does not affect the value. Saudi approval of Anthrasil was announced on 21 Dec 2026 (the release itself could not be opened).",
+      "designations": "No patent year found. Twelve-year US exclusivity for Cyfendus would end in July 2035 if it was granted (my arithmetic).",
+      "rights": "Owned. BioThrax: defence contract up to $235.8M to 30 Sep 2028, with an option to 30 Sep 2033. Cyfendus: BARDA contract of 2016, dates not public.",
+      "econType": "owned",
+      "netMarginPct": 47,
+      "econNote": "My estimate, 47%: 100 less cost of sales 46 and direct selling cost 7. Set lower than the other two because the filing names extra Cyfendus product costs in 2026. Reported for all countermeasures together in nine months of 2026: cost of sales $124.1M on $329.2M of sales (38%) on the segment basis, or $129.7M (39%) as charged in the accounts before amortisation. Cost by product is not published; the three lines are set to add to about 39%. Plants are a fixed cost: the group's cost of sales was $40.1M on $59.4M of sales in the third quarter of 2026 and $38.1M on $142.5M a year before. At the lower sales modelled from 2029 the margin would be below the nine-month figure unless plant costs are cut; the margin here assumes they fall in step with sales.",
+      "peakSalesUSDm": 75,
+      "peakSalesBasis": "The company's own sales. Reported: $138.5M in 2024, $114.3M in 2025, $59.1M in nine months of 2026. I put 2026 at $77M. No 2026 figure by product group beyond September is published; the fourth quarter is my split of the middle of guidance. The base is 2026 as a whole, because deliveries are uneven from quarter to quarter. Level of $75M: Cyfendus about $24M a year and BioThrax about $22M on the orders of 2026, and about $29M from other countries (my estimate). US orders for Cyfendus fell from about $80M (2024) to $30M (2025) and $24M (2026). BioThrax: up to $22.3M was ordered on 4 Nov 2026, $7.4M of it from 2026 and the rest in 2027. Without this line: $9.26 ($0.20). Path: 2027 $76M, 2028 $76M, 2029 $75M, 2030 $75M, 2031 $75M, 2032 $75M, 2033 $75M, 2034 $60M, 2035 $47M, 2036 $36M, 2037 $29M, 2038 $23M, 2039 $18M.",
+      "currentAnnualSalesUSDm": 77,
+      "launchYear": 1998.9,
+      "yearsToPeak": 30.1,
+      "loeYear": 2034,
+      "loeBasis": "2034, my judgement: shortly after the last option on the BioThrax contract (September 2033). The Cyfendus contract's dates are not public, so its part rests on orders continuing at the 2026 size. A recombinant vaccine from GC Biopharma was approved in South Korea in 2025.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved and on sale: 100%. The risks are in the orders, the price and the end date.",
+      "keyTrial": "NCT03877926, Cyfendus Phase 3, completed (3,689 in the registry). The open studies are FDA duties that need a real exposure.",
+      "efficacy": "Not read for this record.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "Doses and prices (blacked out in the contract); the open US contract for raxibacumab, if any.",
+      "nextCatalyst": "The remaining BioThrax deliveries in 2027.",
+      "competition": "Barythrax (GC Biopharma); Blue Willow with Porton; Greffex.",
+      "categoryName": "Anthrax countermeasures",
+      "categoryArea": "Infectious disease",
+      "categoryComparators": "Barythrax, other anthrax vaccines in trials.",
+      "risks": [
+        "Cyfendus orders keep shrinking",
+        "BioThrax contract ends in September 2028",
+        "Liability cover lapses on 31 Dec 2027 unless renewed"
+      ],
+      "sources": [
+        {
+          "name": "Emergent 10-Q, Q3 2026",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000112/ebs-20260930.htm"
+        },
+        {
+          "name": "Emergent 10-Q, Q3 2026 (full-text copy on another site)",
+          "date": "2026.11.03",
+          "url": "https://www.boardroomalpha.com/sec/ebs-10-q-2026-11-03-0001367644-26-000112"
+        },
+        {
+          "name": "Emergent 10-K for 2025",
+          "date": "2026.02.27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000015/ebs-20251231.htm"
+        },
+        {
+          "name": "Emergent release: BioThrax order",
+          "date": "2026.11.04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000116/a1142026biothraxmodpr.htm"
+        },
+        {
+          "name": "Emergent 8-K: Cyfendus modification",
+          "date": "2026.09.01",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000088/ebs-20260818.htm"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT03877926",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT03877926"
+        }
+      ]
+    },
+    {
+      "id": "naloxone",
+      "drug": "naloxone nasal spray",
+      "brand": "Narcan, Kloxxado",
+      "codes": "",
+      "indication": "Opioid overdose, emergency treatment (US and Canada)",
+      "modality": "small molecule (nasal spray)",
+      "target": "Mu-opioid receptor",
+      "mechanism": "Pushes opioids off the receptor and restores breathing.",
+      "stage": "Approved",
+      "stageDetail": "Narcan: over the counter in the US since 2023. Kloxxado: 8 mg prescription spray sold under rights from Hikma since January 2025.",
+      "designations": "Listed Narcan patents run to 2035, but the main ones were ruled obvious and generics have sold since December 2021.",
+      "rights": "Narcan formulations are licensed from Indivior; Kloxxado US and Canadian rights from Hikma.",
+      "econType": "owned",
+      "netMarginPct": 22,
+      "econNote": "My estimate, 22%: 100 less cost of sales 67 and direct selling cost 11. Reported cost of sales before amortisation: $92.6M on $138.8M in nine months of 2026 (67%). Selling cost is my estimate; royalty terms with Indivior (Narcan) and Hikma (Kloxxado) were not found, and are taken to be inside cost of sales.",
+      "peakSalesUSDm": 92,
+      "peakSalesBasis": "The company's own sales. Reported: $497.3M in 2023, $398.9M in 2024, $226.1M in 2025, $138.8M in nine months of 2026 (-26%). The company guides to a fall of 20% to 25% for 2026, $170M to $181M; I take $173M. Then a fall to $92M in 2031, about 12% a year on average, and level to 2034: Canada has a standing offer to September 2029, Narcan is still the best-known name in shops, and US states have opioid settlement money for years. Against that, generic 4 mg sprays sold to California fell from $24 to $19 a pack by January 2026 (search summary), Narcan is about $45 in shops, and a further 4 mg spray went over the counter in June 2026. Falling 15% a year with no end: $12.31 ($2.00); 25% a year: $11.64 ($1.61); held at $173M: $13.37 ($2.63); worth nothing: $10.41 ($0.88). Path: 2027 $157M, 2028 $141M, 2029 $124M, 2030 $108M, 2031 $92M, 2032 $92M, 2033 $92M, 2034 $37M, 2035 $18M, 2036 $9M, 2037 $5M, 2038 $3M, 2039 $2M.",
+      "currentAnnualSalesUSDm": 173,
+      "launchYear": 2016.1,
+      "yearsToPeak": 14.9,
+      "loeYear": 2034,
+      "loeBasis": "2034. There is no exclusivity left to lose; the year marks when I let the brand fade on the engine's small-molecule decline. The fall before it stands for the generics already on sale.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved and on sale: 100%. The risks are in the orders, the price and the end date.",
+      "keyTrial": "None.",
+      "efficacy": "An old and established antidote; not reviewed here.",
+      "safety": "Not read for this record.",
+      "evidenceGaps": "Units, net price, market share, and how much of the fall is price and how much volume: none is published.",
+      "nextCatalyst": "2027 guidance with full-year results.",
+      "competition": "Generics from Teva, Padagis and Amneal; Rextovy, RiVive, Rezenopy, Zimhi, Opvee.",
+      "categoryName": "Opioid overdose reversal",
+      "categoryArea": "Other",
+      "categoryComparators": "Generic naloxone sprays, Rextovy, RiVive, Opvee.",
+      "risks": [
+        "Public programmes move to cheaper generics",
+        "Fewer overdoses",
+        "Fixed purchase commitments while volumes fall"
+      ],
+      "sources": [
+        {
+          "name": "Emergent 10-Q, Q3 2026",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000112/ebs-20260930.htm"
+        },
+        {
+          "name": "Emergent 10-Q, Q3 2026 (full-text copy on another site)",
+          "date": "2026.11.03",
+          "url": "https://www.boardroomalpha.com/sec/ebs-10-q-2026-11-03-0001367644-26-000112"
+        },
+        {
+          "name": "Emergent Q3 2026 results release",
+          "date": "2026.11.02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000110/ebs202609-30ex99er.htm"
+        },
+        {
+          "name": "Emergent Q2 2026 results release",
+          "date": "2026.08.05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000080/ebs202606-30ex99er.htm"
+        },
+        {
+          "name": "Emergent Q2 2026 slides",
+          "date": "2026.08.05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000080/ebs2026-06x30deckfinal.htm"
+        },
+        {
+          "name": "Emergent 10-K for 2025",
+          "date": "2026.02.27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000015/ebs-20251231.htm"
+        },
+        {
+          "name": "Filter: over-the-counter Rextovy and prices (secondary)",
+          "date": "2026.06.17",
+          "url": "https://filtermag.org/fda-rextovy-over-the-counter-naloxone/"
+        },
+        {
+          "name": "FDA: wider over-the-counter naloxone",
+          "date": "2026.06.16",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-broadens-access-over-counter-naloxone-nasal-spray-opioid-overdose"
+        },
+        {
+          "name": "Emergent release: Canada Narcan standing offer (repost)",
+          "date": "2026.08.31",
+          "url": "https://finviz.com/news/386809/emergent-biosolutions-awarded-government-of-canada-standing-offer-for-narcan-nasal-spray"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Emergent 10-Q, Q3 2026",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000112/ebs-20260930.htm"
+    },
+    {
+      "name": "Emergent 10-Q, Q3 2026 (full-text copy on another site)",
+      "date": "2026.11.03",
+      "url": "https://www.boardroomalpha.com/sec/ebs-10-q-2026-11-03-0001367644-26-000112"
+    },
+    {
+      "name": "Emergent Q3 2026 results release",
+      "date": "2026.11.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000110/ebs202609-30ex99er.htm"
+    },
+    {
+      "name": "Emergent Q3 2026 slides",
+      "date": "2026.11.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000110/ebs2026-09x30deckfinal.htm"
+    },
+    {
+      "name": "Emergent Q2 2026 results release",
+      "date": "2026.08.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000080/ebs202606-30ex99er.htm"
+    },
+    {
+      "name": "Emergent Q2 2026 slides",
+      "date": "2026.08.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000080/ebs2026-06x30deckfinal.htm"
+    },
+    {
+      "name": "Emergent Q1 2026 results release",
+      "date": "2026.04.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000059/ebs20260331ex99er.htm"
+    },
+    {
+      "name": "Emergent 10-K for 2025",
+      "date": "2026.02.27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000015/ebs-20251231.htm"
+    },
+    {
+      "name": "Emergent 10-K for 2025 (full-text copy on another site)",
+      "date": "2026.02.27",
+      "url": "https://www.boardroomalpha.com/sec/ebs-10-k-2026-02-27-0001367644-26-000015"
+    },
+    {
+      "name": "Emergent 10-K, litigation note",
+      "date": "2026.02.27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000015/R29.htm"
+    },
+    {
+      "name": "Emergent 8-K: April 2026 refinancing",
+      "date": "2026.04.17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000038/ebs-20260416.htm"
+    },
+    {
+      "name": "Emergent 8-K: August 2026 job cuts",
+      "date": "2026.08.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000080/ebs-20260805.htm"
+    },
+    {
+      "name": "Emergent 8-K: ACAM2000 Option Year 7",
+      "date": "2026.06.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000068/ebs-20260626.htm"
+    },
+    {
+      "name": "ACAM2000 contract (10-K exhibit)",
+      "date": "2020.02.25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764420000010/ebs20191231exhibit1048.htm"
+    },
+    {
+      "name": "Emergent 8-K: Cyfendus modification",
+      "date": "2026.09.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000088/ebs-20260818.htm"
+    },
+    {
+      "name": "Emergent release: BioThrax order",
+      "date": "2026.11.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000116/a1142026biothraxmodpr.htm"
+    },
+    {
+      "name": "Emergent 8-K: finance chief change",
+      "date": "2026.10.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000098/ebs-20261016.htm"
+    },
+    {
+      "name": "Chimerix 10-K for 2022 (Tembexa sale terms)",
+      "date": "2023.03.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1117480/000111748023000006/cmrx-20221231.htm"
+    },
+    {
+      "name": "Emergent release: BAT modification (repost)",
+      "date": "2026.05.28",
+      "url": "https://finviz.com/news/357926/emergent-biosolutions-receives-645-million-contract-modification-for-bat-botulism-antitoxin-heptavalent-a-b-c-d-e-f-g-equine-to-support-us-biodefense-strategy"
+    },
+    {
+      "name": "Emergent release: VIGIV award (repost; search summary)",
+      "date": "2026.03.25",
+      "url": "https://finviz.com/news/340074/emergent-biosolutions-secures-over-60-million-in-new-contract-award-with-the-us-government-and-new-orders-with-an-international-government-partner-for-smallpox-medical-countermeasures"
+    },
+    {
+      "name": "Emergent release: Saudi filings (repost)",
+      "date": "2026.12.15",
+      "url": "https://finviz.com/news/433669/emergent-biosolutions-advances-public-health-preparedness-in-saudi-arabia-through-key-medical-countermeasure-regulatory-milestones"
+    },
+    {
+      "name": "Emergent release: Canada Narcan standing offer (repost)",
+      "date": "2026.08.31",
+      "url": "https://finviz.com/news/386809/emergent-biosolutions-awarded-government-of-canada-standing-offer-for-narcan-nasal-spray"
+    },
+    {
+      "name": "Filter: over-the-counter Rextovy and prices (secondary)",
+      "date": "2026.06.17",
+      "url": "https://filtermag.org/fda-rextovy-over-the-counter-naloxone/"
+    },
+    {
+      "name": "FDA: wider over-the-counter naloxone",
+      "date": "2026.06.16",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-broadens-access-over-counter-naloxone-nasal-spray-opioid-overdose"
+    },
+    {
+      "name": "ASTHO: Senate FY2027 health spending bill (secondary)",
+      "date": "2026.11",
+      "url": "https://www.astho.org/advocacy/federal-government-affairs/leg-alerts/2026/summary-of-fy27-senate-lhhs-appropriations-bill-nov-2026/"
+    },
+    {
+      "name": "ASTHO: federal funding update (search summary)",
+      "date": "2026.12",
+      "url": "https://www.astho.org/advocacy/federal-government-affairs/leg-alerts/2026/federal-funding-update-dec-2026/"
+    },
+    {
+      "name": "Emergent Q3 2026 call, transcript (third party; secondary)",
+      "date": "2026.11.03",
+      "url": "https://www.mitrade.com/insights/news/live-news/article-8-2224662-20261103"
+    },
+    {
+      "name": "Finviz: Q3 2026 results and share price (secondary)",
+      "date": "2026.11.03",
+      "url": "https://finviz.com/news/413778/emergent-biosolutions-narrowly-beats-on-eps-but-a-second-straight-revenue-and-ebitda-guidance-cut-defines-the-quarter"
+    },
+    {
+      "name": "EBS price history (data site; secondary)",
+      "date": "2026.12.31",
+      "url": "https://stockanalysis.com/stocks/ebs/history/"
+    },
+    {
+      "name": "EBS analyst page (data site; secondary)",
+      "date": "2026.12.22",
+      "url": "https://stockanalysis.com/stocks/ebs/forecast/"
+    }
+  ],
+  "researchNotes": "Researched on request on 31 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; parts of the 10-K and 10-Q were read on a reposting site, which is said beside the figure. What the market pays: 57.85M diluted shares x $5.39 = $312M, plus net debt of $347M = $659M. Against that the model has smallpox and mpox $502M, BAT and other products $264M, anthrax $184M, naloxone $117M: $1,066M in all, and $731M of costs outside the lines. That leaves $335M for the businesses, $324M less than the price asks. No drug in trials is being paid for.\n\nThe shares in 2026. The 52-week range is $4.36 to $14.06. They fell 29.6% to $5.31 on 6 Aug, after the first guidance cut and the Narcan write-down (press report; secondary), and reached $4.36 on 10 Aug. They were back at $6.81 before the third-quarter report and fell to $5.90 by 4 Nov, after the second cut. They closed at $4.56 on 16 Dec and rose 12.2% on 21 Dec, the day Saudi approval of Anthrasil was announced (data site; secondary). The company bought 2.0M shares in 2026 at $9.20 on average.\n\nModel check (valuation date 2026.9, 9%, tax 21%): smallpox-mpox $501.5M ($8.67); botulism-other $263.7M ($4.56); anthrax $183.8M ($3.18); naloxone $117.1M ($2.02). Sum $1,066.1M, less net debt $346.8M = $719.3M, $12.43 a share. After costs $2.08 (-$0.21 with no share sale), stress test $7.83, both -$0.65 (-$4.81). Every product is approved, so the value with every approval certain is the same $12.43. Net debt is $5.99 a share, more than the share price, so 10% on the products moves the value by $1.84.\n\nWhy the two cuts. August: new and generic naloxone sprays, sharper pricing and fewer overdoses; $191.3M was written off the Narcan rights, leaving $81.9M on the books at 30 June (reposting site). The model's $117M for naloxone is above that book figure, which is the company's own estimate of what the rights were worth. November: deliveries to the US and other governments moving out of the fourth quarter, some into early 2027 (call transcript). The third quarter shows how uneven orders are: $110.0M of revenue against $231.1M a year before, when $57.5M of other products and $83.6M of smallpox products were delivered; in 2026 most of those deliveries fell in the second quarter ($234.3M). No quarter is annualised here. Unfilled firm orders were $241.9M at 30 Sep 2026, $222.7M of it for the next two years.\n\nUS budget. For fiscal 2027 the President asked for $938.2M for the stockpile (against $1,000M), $725M for Project BioShield ($850M) and $654.4M for BARDA ($1,050M); the Senate committee kept all three about level (the request is from a search summary). Stopgap funding runs to 19 Mar 2027. The model assumes level budgets and smaller orders, as in the contracts of 2026.\n\nRevenue in the model, with $41.5M a year of services, contracts and grants held flat outside the lines: 2027 $576M, 2028 $531M, 2029 $486M, 2031 $454M, against $621.5M in 2026. The services earn no margin worth a line: $32.4M of revenue in nine months against $27.6M of direct cost before $29.1M of research, part of which the grants pay for. They include the contract under which Emergent makes three products for Kamada, to September 2027.\n\nSensitivities, value a share with the value after costs in brackets (yearly costs and the share sale held the same unless stated). Naloxone falling 15% a year: $12.31 ($2.00). US smallpox and anthrax orders ending by 2028, sales abroad kept: $4.71 (-$2.36). ACAM2000 not renewed after August 2029: $10.61 ($1.00). Costs at the low end of 2026 guidance (adjusted EBITDA $110M): $195M a year and $1.45 after costs; at the high end ($140M): $164M and $2.74. No share sale, with both borrowings refinanced at the model's rate: -$0.21 after costs; with the notes refinanced in August 2028 for five years at three points above it: $11.91 (-$0.73). The term loan refinanced and only the notes repaid: a $135M share sale and $1.49 after costs. The share sale lifts the figure after costs only because the engine has the buyers pay $5.39, more than that value. Each group set to zero: smallpox $3.77 (-$2.60); BAT and other $7.88 (-$0.62); anthrax $9.26 ($0.20); naloxone $10.41 ($0.88). All sales 10% higher: $14.28 ($3.17); lower: $10.59 ($0.99). Every margin five points lower: $10.43 ($0.89). End dates four years later: $16.17 ($4.29); earlier: $7.13 (-$1.06). The three government groups fading five years earlier, from 2029 and 2031: $6.41 (-$1.49). Discount rate 7.5%: $13.57 ($2.50); 10.5%, the rate for a company that sells at a loss: $11.41 ($1.71). Yearly spending 20% higher: $0.58; 20% lower: $3.57 after costs.\n\nWhat the price needs. The model value equals $5.39 with every product selling 38% less than modelled, or with the smallpox group 81% lower. After costs it takes 30% more sales, or the smallpox group 65% higher, or costs outside the lines of $100M a year in place of $180M.\n\nProfile. Profitable, 9%, by the letter of the rule and thinly. The reported nine-month operating loss of $151.9M includes the $191.3M write-down, $10.0M of severance and restructuring and a $2.4M charge on stock bought with an acquisition; without them it is a profit of $51.8M (the loss on the office sale is among $11.1M of other items that the release puts below the operating line). For the year, adjusted EBITDA of $125M less about $81M of depreciation and amortisation and $19M of stock pay is a profit of about $25M, and about $10M at the low end of guidance. All of it was earned in the first half: the third quarter was a loss of $25.9M before one-off items and the fourth is guided to about the same. On the model's own sales and costs the operating result before amortisation is $42M in 2028, about one year's amortisation ($42M at the third-quarter rate). At 10.5%: $11.41 ($1.71).\n\nCounted once. Severance still to be paid is off cash and not in the yearly costs. Payments owed on Tembexa are in the smallpox margin and not in debt. The $50.4M paid to Ridgeback for Ebanga in June 2026 had left cash before 30 September. Interest is not a cost in the model because the debt is taken at face value; it appears only in the cash schedule that sizes the share sale. The share sale adds its money and its shares and takes nothing off a second time. No legal reserve is sized, so none is deducted. Purchase commitments are future cost of sales. The Canadian award of about $140M is inside the sales abroad.\n\nText only. No drug of the company is in a trial meant to support approval, so there is no pipeline line. Marburg, Sudan and pan-Ebola antibodies and an equine encephalitis vaccine were put aside at the end of 2025 and a Lassa vaccine was closed; work on two Ebola antibodies resumed in November 2026 at the cell-line stage. Ebanga is approved for the Zaire virus; the large outbreak of 2026 is Bundibugyo virus, which it is not licensed for. BARDA may buy up to $583M of Ebanga in options, one of which ($41.9M) has been used; none is counted beyond today's sales. A Japanese encephalitis vaccine made for Substipharm could be sold to the US government if approved. Research is guided at about 6% of revenue and is in the yearly costs.\n\nNot confirmed: naloxone units and net price; sales by product inside each group; end dates of the VIGIV, BAT, Tembexa, Cyfendus and Ebanga contracts; the loan's own definition of EBITDA; suppliers behind the purchase commitments; stock units and options at 30 Sep 2026; payments already made on Tembexa; 2027 plans; the base and the start date of the $40M of savings, which the 8-K does not give; cost of sales by product. The wording on liquidity, the year-end award counts and the purchase commitments come from copies of the filings.\n\nAgainst the tracker. The first-pass row had naloxone flat at $175M with a 35% margin to 2029, anthrax at $250M and smallpox at $200M with 40%, debt of $520M, basic shares and no costs outside the lines. Here naloxone keeps falling at 22%, because cost of sales alone is 67%; anthrax is at $75M, because the reported figure is $114.3M for 2025 and falling; BAT and other products, missing there, have a line; debt is the $514.3M owed. Its end years for naloxone, anthrax and smallpox had no source. Its consensus revenue ($976.3M in 2028) does not fit guidance of $600M to $645M. The rough row for SIGA puts Tpoxx at $85M a year and expects a new US contract: a rival for antiviral money, not counted against Tembexa here. Kamada's record gives the end of Emergent's supply contract as 27 Sep 2027, as used here.\n\nSecond check, 31 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source, the third-quarter release and the August 8-K read again on sec.gov, and the engine's code). Three things changed, all in the costs and the financing; no product line changed. First, depreciation in the cost base is $26M a year, not $19M: the release has $64.6M of depreciation and amortisation in nine months against $44.3M of amortisation of bought rights. Second, the August savings are counted only as far as the third-quarter accounts show them, $14.5M a year below the 2026 average, not the draft's $30M: the 8-K gives the $40M no base and no date, and it covers posts that were already vacant. Together the cost base rose from $504.5M to $527.0M and the yearly charge from $156M to $180M. Third, the raise went from nothing to $215M: the draft's own sketch was $93M short when the notes fall due and assumed a refinancing; the schedule, rebuilt from 30 Sep 2026 with the fourth quarter in it, is $134M short in August 2028 and $215M short once the term loan falls due in April 2031, and the tracker's checked records repay debt that falls due inside the period. Values a share, draft to checked: model $12.43, unchanged; after costs $1.48 to $2.08, or -$0.21 with no share sale, which is the figure to set beside the draft's; stress test $7.83, unchanged; both together -$3.13 to -$0.65, or -$4.81 with no share sale. The read is the same. Also corrected: the nine-month operating profit before one-off items is $51.8M, not $60.1M, because the release puts the office loss below the operating line; the profile stays profitable at 9% by the letter of the rule. Kept: cash of $167.5M (the unpaid severance comes off once, because restructuring is left out of the costs); debt at face value with interest out of the costs; 57.85M diluted shares (the lenders' warrants are out of the money, and the stock units are an estimate); the four sales paths and their base, 2026 at the middle of guidance; the margins, with what Tembexa owes Chimerix inside the smallpox margin, once; the end years, which rest on one renewal of the ten-year contracts and on no patent (the government groups fading five years earlier: $6.41 (-$1.49)); nothing in other assets; no pipeline line and so no evidence grade, because no drug of the company is in a trial meant to support approval. Not confirmed at a primary source: the fourth-quarter split of sales and costs; stock units and options outstanding at 30 Sep 2026; the loan's own definition of EBITDA; what has been paid to Chimerix; cost of sales by product. One thing the method does not catch: the calculator lets cost of sales fall with sales, and the government group's has not ($1.08 after costs if it stays at the 2026 amount).",
+  "valueCase": {
+    "whyCheap": "The shares look cheap on earnings: with net debt the market pays $659M, 5.3 times the middle of 2026 adjusted EBITDA guidance. The model has $1,066M for the products: smallpox and mpox $502M, BAT and other products $264M, anthrax $184M, naloxone $117M. That is $12.43 a share. But they must also carry about $180M a year of overhead, research, plant and stock pay, worth $731M. After it nothing is left for the shares (-$0.21); with the $215M share sale that the debt repayments would need, counted at $5.39, the figure is $2.08. The multiple is low because sales are falling and the debt comes due in 2028.",
+    "marketFears": [
+      "Another guidance cut when 2027 figures are given",
+      "Narcan losing public programmes to cheaper generics",
+      "Smaller or later US orders; the ACAM2000 contract ends in 2029",
+      "$364.7M of notes due in August 2028, at 3.875% against a market rate near 9%",
+      "A debt limit of 5.25 times EBITDA"
+    ],
+    "closesGap": [
+      {
+        "event": "2026 results and 2027 guidance (my estimate of the date)",
+        "date": "2027-02-25"
+      },
+      {
+        "event": "Next ACAM2000 option year (my inference)",
+        "date": "2027-06-26"
+      },
+      {
+        "event": "The 2028 notes refinanced or repaid",
+        "date": "2028-08-15"
+      }
+    ],
+    "trapRisks": [
+      "US smallpox and anthrax orders end by 2028: $4.71 (-$2.36), after costs in brackets.",
+      "All sales 10% lower: $10.59 ($0.99).",
+      "Plant costs do not fall with sales: $1.08 after costs.",
+      "Profit in the sketch falls below the debt limit: EBITDA of $87M in 2028 against about $98M needed while all the debt is outstanding.",
+      "Buybacks of shares use cash that the 2028 notes will need ($37.3M is still authorised)."
+    ],
+    "financing": "What falls due: $364.7M of notes on 15 Aug 2028 and the $149.6M term loan on 16 Apr 2031; the loan falls due on about 16 May 2028 instead if more than $75M of notes is then left and liquidity is under $75M plus what is needed to repay them. Limit: debt of at most 5.25 times EBITDA, tested each quarter (the loan's own definition was not read). Unused: a $50M revolver, and a $75M loan that can be drawn to April 2028 only if secured debt is at most 1.75 times EBITDA, which needs about $128M against $114M in the sketch for 2027. The sketch is set out in the spending block. It starts from $167.5M at 30 Sep 2026; cash made: the fourth quarter of 2026 -$15M, 2027 $60M, 2028 $38M, 2029 $28M, 2030 $18M, 2031 $20M. It has $231M just before the notes fall due, $134M short, and EBITDA of $87M in 2028 against the $98M the debt limit needs. So on the model's own sales the notes cannot be repaid from cash, and lenders would be asked to refinance while profit falls. The record therefore enters a share sale of $215M at $5.39 (39.9M shares), the shortfall with both borrowings repaid as they fall due. With both refinanced there is none, and the value after costs is -$0.21. The company has not said it will sell shares: it bought 2.0M of its own in 2026, and $37.3M of buybacks is still authorised. Early 2027 deliveries moved from 2026 are not added.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model gives $12.43 a share against $5.39 (+130.7%), but $2.08 after costs (-61.4%), a figure that includes a $215M share sale counted at $5.39; with no share sale it is -$0.21. The stress test gives $7.83 (+45.2%) and both together -$0.65 (-112.0%). The read is taken after costs and under the stress test: the shares pass the second and fail the first. With so much debt the answer moves fast, but even with government sales held at the 2026 level the value after costs is $4.28, below the price, and the contracts of 2026 do not add up to that level. A figure below zero means the business would be worth less than its debt on those inputs; a share cannot be worth less than nothing."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Short-lived",
+    "anchorAsset": "Smallpox and mpox products (ACAM2000, VIGIV, Tembexa)",
+    "reason": "Few others can make these products, and BAT has no direct rival. But the sales rest on US contracts with yearly options, the largest of which ends in August 2029, and the yearly order has shrunk by about 70% in five years. Narcan already has generics. Only Tembexa has a patent date that was found (2034), and nothing is in trials to follow.",
+    "exclusivityThrough": "Contracts: ACAM2000 to August 2029, BioThrax to September 2028 (2033 with the option); Tembexa patent to 2034",
+    "threats": [
+      "Jynneos in the smallpox stockpile",
+      "Smaller yearly US orders",
+      "Cheaper naloxone"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-31",
+    "checked": true,
+    "annualUSDm": 180,
+    "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $527.0M. From the middle of 2026 guidance: adjusted EBITDA $125M less depreciation $26M (the $81M guided less about $55M of amortisation of bought rights: $44.3M in nine months and $10.6M in the third quarter) and stock pay $19M is an operating profit of $80M on $621.5M of revenue, so the year's costs are $541.5M. Less $14.5M: research, selling and administration without restructuring ran at $47.9M in the third quarter against $55.2M a quarter in the first half, and a year at the third-quarter rate costs that much less than 2026. That is the part of the August cuts that a reported quarter shows. The company's $40M a year \"when fully implemented\" has no stated base or date and covers 21 posts that were already vacant and other measures, so no more of it is counted; counted in full from the first-half rate the charge would be $168M a year and the value after costs $2.58, and with costs at the 2026 average $195M and $1.45. Left out as one-offs, as the release names them: the $191.3M write-down, $10.0M of severance and restructuring and $2.4M on stock bought with an acquisition, in nine months; the office loss and the debt costs sit below the operating line. The model credits $256M at today's sales against an operating result of $95M, so the gap today is $161M: head office, research, plants and stock pay. By year with costs flat: 2026 $161M, 2027 $165M, 2028 $169M, 2029 $173M, 2030 $174M, 2031 $176M; growing 3% a year: 2026 $161M, 2027 $170M, 2028 $181M, 2029 $193M, 2030 $203M, 2031 $212M. The level amount with the middle present value is $180M a year, worth $731M. Without stock pay: $160M, $2.91. The calculator lets cost of sales fall with sales. The government group's did not in 2025 and 2026: it was $38M to $45M a quarter (first-half averages and third quarters) on sales of $59M to $143M. With its cost of sales held at the 2026 amount the charge would be $204M a year and the value after costs $1.08. The third quarter at a yearly rate is not used for sales, because few orders were delivered in it.",
+    "untilYear": 2031.9,
+    "untilBasis": "2031.9: the gap does not close, so the charge runs for the rule's limit of five years; the largest line, smallpox, ends later (2034). The gap is then still $176M to $212M a year. Charged to 2034 at the same rate the value after costs is -$0.22. A company whose sales fall this far would cut costs further, which works the other way.",
+    "raiseUSDm": 215,
+    "raiseBasis": "The shortfall of a cash schedule to the end of 2031 in which each borrowing is repaid when it falls due, the practice of the tracker's checked records (Novavax, Valneva, Sarepta). No new borrowing is assumed: the $50M revolver ends with the term loan, and the $75M loan can be drawn only to April 2028 and only if secured debt is at most 1.75 times EBITDA, a test the sketch fails. From $167.5M at 30 Sep 2026: the fourth quarter of 2026 at the middle of guidance (adjusted EBITDA -$2.5M, equipment $8.2M, loan interest $3.8M); then the model's sales and the cost base above (the middle of flat and growing 3%) with depreciation and stock pay added back, $16M a year of equipment, interest of $14.1M on the notes and about $16M on the loan, and 21% tax. Cash made: the fourth quarter of 2026 -$15M, 2027 $60M, 2028 $38M, 2029 $28M, 2030 $18M, 2031 $20M. Just before the notes fall due on 15 Aug 2028 there is $231M, $134M short of $364.7M. By 16 Apr 2031 the cash made since then is $68M, $81M short of the $149.6M loan. Together $214.7M, entered as $215M: 39.9M new shares at $5.39, the lower of the price and the model value. It is an upper figure and it flatters: the engine counts the new shares at $5.39, above the value after costs, so that value is $2.08 with the share sale and -$0.21 with none. With the term loan refinanced in 2031 the raise is $135M and the value after costs $1.49. With the notes refinanced too, for five years at three points above the model's 9%: -$0.73. A refinancing is likelier in practice than a share sale of this size, and the notes' price implies one (91.5% of face at 30 Sep 2026). But on the model's own sales EBITDA falls to $87M in 2028 and $60M in 2029, under the $98M that the 5.25 times limit needs while all the debt is outstanding. Working capital and share buybacks are left out.",
+    "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Cost of sales by line: smallpox 38%, BAT and other 38%, anthrax 46%, naloxone 67%; on 2026 sales $277M. $41.5M of services, contracts and grants has no line and is held flat.",
+    "_checkNote": "Second check, 31 Dec 2026. Changed: the yearly figure from $156M to $180M, still to 2031.9, and the raise from none to $215M. The cost base was rebuilt from the third-quarter release, opened again at the source. The year's costs at the middle of guidance are $541.5M, not $534.5M: depreciation is $26M a year ($64.6M of depreciation and amortisation in nine months less $44.3M of amortisation of bought rights), not $19M; the draft's $62M of amortisation came from a line of the release that also holds amortisation booked in other expense. The August savings are counted as far as a reported quarter shows them ($14.5M a year below the 2026 average), not at $30M of the company's $40M, for which the 8-K gives no base and no date. Cross-check from the income statement: the nine-month operating loss of $151.9M plus 191.3, 44.3, 10.0 and 2.4 is $96.1M before amortisation and one-offs, and the fourth quarter at the middle of guidance is about -$15M: $81M for the year. Checked and kept: stock pay counted; amortisation of bought rights out; interest out, because debt is deducted at face value; cost of sales by line at the reported ratios; the five-year limit. The raise follows the tracker's practice for debt that falls due inside the period; the draft assumed a refinancing although its own sketch was $93M short."
+  }
+}

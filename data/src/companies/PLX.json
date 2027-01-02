@@ -1,0 +1,746 @@
+{
+  "ticker": "PLX",
+  "name": "Protalix BioTherapeutics, Inc.",
+  "exchange": "NYSE American",
+  "hq": "Hackensack, New Jersey; plant and research in Carmiel, Israel",
+  "website": "https://protalix.com",
+  "status": "independent",
+  "statusNote": "No offer, merger filing or strategic review was found to 31 Dec 2026. No filing after 10 Nov 2026 other than ownership forms.",
+  "profile": "commercial_stage",
+  "oneLiner": "Protalix grows enzymes in plant cells and sells them to partners: Elfabrio for Fabry disease to Chiesi, and Elelyso for Gaucher disease to Pfizer and to Brazil. It guides to $78M to $83M of revenue in 2026, of which $25M is a one-off payment. Its own drug PRX-115, for gout that pills do not control, has Phase 2 results due in the second half of 2027.",
+  "whyOnList": "Added on request on 31 Dec 2026. At $3.53 the market value is $316M on 89.43M diluted shares, or $262M after cash of $53.4M. The model values the drugs at $269M, or $3.60 a share (+2.0%); after $134M of costs the lines do not carry it is $2.10 (-40.4%).",
+  "therapeuticAreas": [
+    "Rare disease",
+    "Rheumatology"
+  ],
+  "market": {
+    "price": 3.53,
+    "priceDate": "2026-12-31",
+    "marketCapUSDm": 298,
+    "sharesBasicM": 84.318923,
+    "sharesDilutedM": 89.43,
+    "sharesNote": "Basic: 84,318,923 shares at 1 Nov 2026 (10-Q cover). Diluted at $3.53 by the treasury-stock method, my estimate because the 30 Sep option total was not found: about 6.54M options at an average of about $1.34 (the year-end band of $1.03 to $2.00 less the options exercised since) add 4.06M; 1,317,750 granted in Q3 at $2.59 add 0.35M; 702,925 stock units count in full. 89.43M. Options at $3.55 and above (1.26M) add nothing. The 739,594 unvested restricted shares of the end of 2025 are taken to be in the basic count (not confirmed; counted again they would take off under 1%). No warrants or convertibles.",
+    "cashUSDm": 53.4,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash $22.0M and short-term bank deposits $26.5M at 30 Sep 2026 = $48.5M, plus $4.8M net from 1,798,325 shares sold at the market and $0.05M from options between 1 Oct and 10 Nov (those shares are in the count) = $53.4M. The $25.0M from Chiesi came on 31 March and is inside this figure. $0.7M of restricted deposits is left out. Share sales after 10 Nov are not known.",
+    "debtUSDm": 0,
+    "debtNote": "None: the company reports no debt and no warrants. The convertible notes were repaid in September 2024. Operating leases of $9.1M are left out because the rent is in the running costs.",
+    "quarterlyOpexUSDm": 17.9,
+    "runwayGuidance": "The 10-Q of 10 Nov 2026 says cash covers at least 12 months. Operations brought in $15.5M in nine months of 2026, but used $9.5M without the Chiesi payment, as stock and receivables grew. 2026 guidance: revenue $78M to $83M with the $25M payment; Elfabrio $33M to $35M; Elelyso $20M to $23M. Guidance for 2027 is expected with annual results in March (call transcript only).",
+    "ltmRevenueUSDm": 84.7,
+    "consensusPriceTargetUSD": 9.08,
+    "analystRatingSummary": "3 analysts (stockanalysis.com, read 31 Dec 2026, secondary): mean target $9.08, median $12, range $3.25 to $12. Revenue estimates: $88.4M for 2026, above the top of guidance, and $76.3M for 2027.",
+    "week52High": 3.78,
+    "week52Low": 1.72
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is added. Chiesi could still owe large milestones: up to $740M in the US and, by the filings, up to $270M elsewhere (the filings do not settle whether the $25M already paid is inside that). No trigger, sales level or date is published, so none is counted. If Elfabrio earned $50M more in milestones, half now and half at peak, the value would be $3.94 ($2.44). Tax: the charge was 14.9% of pre-tax profit in nine months of 2026, mostly US tax on the Israeli unit; the Israeli rate is 7.5%. The engine takes 21%; at 15% $3.84 ($2.34). Losses carried forward of $219.8M at the end of 2025 are not valued. A $3.0M research credit owed by Israel is not added; later credits are netted in research costs.",
+  "thesis": {
+    "bull": [
+      "Sales to Chiesi were $30.7M in nine months of 2026, against $18.6M a year earlier.",
+      "Europe approved Elfabrio every four weeks in March 2026, half as many infusions as the other enzymes; the US patent now runs to November 2035.",
+      "No debt, and $53.4M of cash.",
+      "Uricases are proven to work in this kind of gout: Krystexxa sold $1,340M in 2025."
+    ],
+    "bear": [
+      "The $262M the market pays is covered by the drugs ($269M) only before $134M of research and overhead.",
+      "Without the one-off $25M, 2026 is close to break-even.",
+      "Elelyso brings about $22M a year, but about four fifths of that goes on making it.",
+      "Chiesi orders in bulk and publishes no Elfabrio sales, so real demand cannot be seen. Protalix's own finished goods doubled to $20.8M in nine months.",
+      "The FDA label is still every two weeks, and a one-time gene therapy for Fabry could launch in 2027.",
+      "PRX-115 has only single-dose data, in people without active gout."
+    ],
+    "keyDebate": "How large does Elfabrio become? At $300M of Chiesi sales the value is $3.60 ($2.10 after costs). If sales stay at today's estimated $190M it is $2.98 ($1.48); at $480M, the low end of the company's ambition, $4.62 ($3.12)."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "Q1 2027 (call transcript)",
+      "certainty": "guided",
+      "event": "RELEASE trial of PRX-115 fully enrolled",
+      "assetId": "prx-115",
+      "type": "Trial milestone",
+      "importance": "medium",
+      "winLooksLike": "All 150 patients in by March; in August the target was the end of 2026.",
+      "sourceUrl": "https://www.webull.com/news/15903030081613824"
+    },
+    {
+      "date": "2027-03-15",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "Mid to late March 2027 (call transcript)",
+      "certainty": "guided",
+      "event": "2026 results and first 2027 guidance",
+      "assetId": "elfabrio",
+      "type": "Financial results",
+      "importance": "high",
+      "winLooksLike": "Elfabrio guided above $40M without milestones, and stock at the plant falling.",
+      "sourceUrl": "https://www.webull.com/news/15903030081613824"
+    },
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "During 2027 (PTC target)",
+      "certainty": "guided",
+      "event": "Possible US approval and launch of the rival Fabry gene therapy ST-920",
+      "assetId": "elfabrio",
+      "type": "Competitor decision",
+      "importance": "high",
+      "winLooksLike": "For Protalix: a delay, or a label limited to few patients.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001070081/000110465926120200/tmb-ex99d1.htm"
+    },
+    {
+      "date": "2027-07-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "Second half of 2027 (I expect Q4)",
+      "certainty": "guided",
+      "event": "RELEASE: Phase 2 results of PRX-115 in uncontrolled gout",
+      "assetId": "prx-115",
+      "type": "Phase 2 readout",
+      "importance": "high",
+      "posPct": 50,
+      "winLooksLike": "With methotrexate, 60% or more of patients keep urate below 6.0 mg/dL in month 6 on a dose every 6 or 8 weeks, with few infusion reactions. Krystexxa every four weeks reached 56.5%.",
+      "sourceUrl": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-third-quarter-2026-financial-and-business-results-302934734.html"
+    },
+    {
+      "date": "2027-10-01",
+      "windowEnd": "2027-10-31",
+      "dateLabel": "October 2027 (registry estimate)",
+      "certainty": "estimated",
+      "event": "Main data collected in RISE, Elfabrio in Japan",
+      "assetId": "elfabrio",
+      "type": "Trial milestone",
+      "importance": "low",
+      "winLooksLike": "Data that support filing in Japan.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05710692"
+    }
+  ],
+  "assets": [
+    {
+      "id": "elfabrio",
+      "drug": "pegunigalsidase alfa",
+      "brand": "Elfabrio",
+      "codes": "PRX-102",
+      "indication": "Fabry disease in adults",
+      "modality": "biologic (PEGylated enzyme made in plant cells)",
+      "target": "Alpha-galactosidase A (enzyme replacement)",
+      "mechanism": "Infusions replace the enzyme missing in Fabry disease. A PEG coat keeps it in the blood for longer.",
+      "stage": "Approved",
+      "stageDetail": "Approved in the EU and US in May 2023 at every two weeks. The EU added every four weeks, for adults stable on enzyme treatment, on 5 Mar 2026; the UK and Brazil followed. The US label remains every two weeks, and no US filing for four weeks was found.",
+      "designations": "EU orphan status was withdrawn in March 2023. US exclusivity dates were not found.",
+      "rights": "Chiesi has worldwide rights. It pays Protalix 15% to 35% of its net sales outside the US and 15% to 40% in the US, rising with yearly sales. That share is the payment for the drug Protalix supplies, not a royalty on top. Term: the last patent or 15 years from launch, whichever is later.",
+      "econType": "royalty",
+      "netMarginPct": 14.8,
+      "econNote": "14.8%: 18% of Chiesi's net sales, less cost of sales of 18% of that. Both are estimates. The share: the contract gives 15% to 35% outside the US and 15% to 40% in the US, rising with yearly sales, and the steps are not published. In August 2025 the company said it expected more than $100M a year from Elfabrio by 2030, from 15% to 20% of a $3.2B market (call transcript; secondary): that is 16% to 21% of $480M to $640M. Today's sales are far lower, so today's share should be no higher; I take 18%. Cost of sales: the company reports one total for all products. It was 82% of sales in the first quarter of 2025, when nothing was sold to Chiesi. In nine months of 2026 it fell by $2.6M while sales to Chiesi rose $12.1M and Elelyso sales fell $6.2M. Fitted to 2024, 2025 and nine months of 2026, 18% for Elfabrio and 78% for Elelyso give $23.7M, $26.9M and $19.9M against the reported $24.3M, $27.0M and $19.8M. A split of 35% and 50% fits 2026 alone. With today's $34M and the $300M peak held, a share of 15% gives $3.31 ($1.81), 21% gives $3.87 ($2.38) and 28%, a little above the middle of the contract ranges, gives $4.53 ($3.03) (after costs in brackets): a higher share means lower sales today and more growth to the same peak. Cost of sales at 25% for Elfabrio and 68% for Elelyso: $3.50 ($2.00). Milestones: none counted: see the note on other assets.",
+      "peakSalesUSDm": 300,
+      "peakSalesBasis": "Chiesi's end sales, which it does not publish. Today: $34M, the middle of 2026 guidance for sales to Chiesi, divided by 18% = $189M, entered as $190M. This is an estimate: at 15% to 21% it would be $162M to $227M. Orders are uneven: Protalix sold Chiesi $17.5M in 2023, $29.3M in 2024, $22.5M in 2025 and $30.7M in nine months of 2026, and guidance leaves $2.3M to $4.3M for the fourth quarter. The company put the 2025 fall down to a lower price and to Chiesi's stock, and its filings say the bulk orders do not follow the pace of patients. So 2026 may include some stock-building; it cannot be told from what is published. Starting from the three-year average, $28.6M: $3.50 ($2.00). Peak $300M in 2033: about 9% of the $3.2B market the company quotes for 2031, against about 8% of $2.3B today. Protalix would then book $54M a year. The company's ambition is 15% to 20%, or $480M to $640M, and more than $100M a year for itself. At an assumed $180,000 net a patient a year (the UK list price is GBP 118,187; no US list price was confirmed) the entries mean about 1,050 patients now and 1,670 at peak, against about 12,000 treated worldwide in 2024 (secondary). I stay far below the ambition because sales to Chiesi grew only 8% a year from 2024 to 2026, real demand cannot be seen, Galafold is still growing, the US has no four-week dose, the average price fell in 2025, and gene therapies are coming. At $200M, almost no growth: $3.04 ($1.54); 30% lower, $210M: $3.09 ($1.60); at $350M: $3.88 ($2.39); 30% higher, $390M: $4.11 ($2.61); at $560M, which would bring the company's $100M: $5.07 ($3.57). Path: 2027 $196M, 2028 $212M, 2029 $233M, 2030 $257M, 2031 $278M, 2032 $294M, 2033 $300M, 2034 $300M, 2035 $300M, 2036 $240M, 2037 $186M, 2038 $144M, 2039 $114M, 2040 $90M, 2041 $72M.",
+      "currentAnnualSalesUSDm": 190,
+      "launchYear": 2023.35,
+      "yearsToPeak": 9.65,
+      "loeYear": 2036,
+      "loeBasis": "2036. The main US patent was extended to 17 Nov 2035. A European certificate to March 2036 appears in a Dutch register (search extract only), and a dosing patent family runs to 2038. Copies of such enzymes are slow to appear, so the engine's fade after 2036 stands for that. Two years earlier: $3.33 ($1.83); two years later: $3.82 ($2.33).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved and on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "BALANCE (NCT02795676): 77 treated, two years, against Fabrazyme. BRIGHT (NCT03180840): 30 patients, every four weeks, no control group.",
+      "efficacy": "BALANCE: kidney function fell 2.4 a year on Elfabrio and 2.3 on Fabrazyme (mL/min/1.73 m2; difference -0.1, 95% CI -2.3 to 2.1). The EMA says this does not show for certain that it is at least as effective. Every four weeks: median fall 1.9 a year, but 8.4 in the nine patients with antibodies.",
+      "safety": "US boxed warning for hypersensitivity. Infusion reactions in 29% across trials, hypersensitivity 14%, anaphylaxis 3%.",
+      "evidenceGaps": "Chiesi's sales and patient numbers; sales steps in the contract; whether the FDA would accept four-week dosing.",
+      "nextCatalyst": "2027 guidance, March 2027.",
+      "competition": "Fabrazyme (Sanofi, EUR 260M in Q3 2026, secondary), Replagal (Takeda), the pill Galafold (BioMarin, $152M in Q3 2026). PTC's gene therapy ST-920 was due to complete its US filing in Q4 2026 (completion not confirmed). uniQure's AMT-191 and BioMarin's BMN 450 are earlier.",
+      "categoryName": "Fabry disease",
+      "categoryArea": "Rare disease",
+      "categoryComparators": "Fabrazyme, Replagal, Galafold; ST-920, AMT-191, venglustat in development.",
+      "risks": [
+        "Gene therapy takes patients for good",
+        "Chiesi cuts orders after stocking up",
+        "Worse results in patients with antibodies",
+        "US tariffs on drugs made in Israel"
+      ],
+      "sources": [
+        {
+          "name": "Protalix Form 10-Q for Q3 2026 (read in part)",
+          "date": "2026.11.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926124771/plx-20260930x10q.htm"
+        },
+        {
+          "name": "Protalix Q3 2026 results release",
+          "date": "2026.11.10",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-third-quarter-2026-financial-and-business-results-302934734.html"
+        },
+        {
+          "name": "Protalix Form 10-K for 2025 (read in part)",
+          "date": "2026.03.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/plx-20251231x10k.htm"
+        },
+        {
+          "name": "Protalix Q2 2026 results release (patent extension)",
+          "date": "2026.08.12",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-second-quarter-2026-financial-and-business-results-302849539.html"
+        },
+        {
+          "name": "Protalix full-year 2025 results release",
+          "date": "2026.03.18",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-fiscal-year-2025-financial-and-business-results-302717302.html"
+        },
+        {
+          "name": "Protalix Q1 2026 results release (cost of revenues; no sale to Chiesi a year earlier)",
+          "date": "2026.05.13",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-first-quarter-2026-financial-and-business-results-302770790.html"
+        },
+        {
+          "name": "Protalix Q1 2026 call, transcript (third party; secondary)",
+          "date": "2026.05.13",
+          "url": "https://finance.yahoo.com/news/transcript-protalix-biotherapeutics-q1-2026-121950605.html"
+        },
+        {
+          "name": "Protalix Q2 2025 call, transcript (third party; secondary)",
+          "date": "2025.08.14",
+          "url": "https://ng.investing.com/news/transcripts/earnings-call-transcript-protalix-q2-2025-misses-eps-beats-revenue-expectations-93CH-2064424"
+        },
+        {
+          "name": "Protalix Q3 2026 call, transcript (third party; secondary)",
+          "date": "2026.11.10",
+          "url": "https://www.webull.com/news/15903030081613824"
+        },
+        {
+          "name": "DailyMed: Elfabrio US label",
+          "date": "2026.12.31",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fb674bf-744e-431f-92ef-b2a5a66c8cf3"
+        },
+        {
+          "name": "EMA page on Elfabrio",
+          "date": "2026.03.31",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elfabrio"
+        },
+        {
+          "name": "J Inherit Metab Dis: BRIGHT trial, dosing every four weeks",
+          "date": "2025",
+          "url": "https://doi.org/10.1002/jimd.12795"
+        },
+        {
+          "name": "PTC release on ST-920 (Q3 2026 results)",
+          "date": "2026.10.29",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001070081/000110465926120200/tmb-ex99d1.htm"
+        },
+        {
+          "name": "PTC Q2 2026 release (Fabry patients; ST-920)",
+          "date": "2026.08.12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926095424/tmb-20260812xex99d1.htm"
+        },
+        {
+          "name": "BioMarin Q3 2026 results (Galafold sales)",
+          "date": "2026.11.02",
+          "url": "https://biospace.com/press-releases/biomarin-reports-third-quarter-2026-financial-and-operating-results"
+        }
+      ]
+    },
+    {
+      "id": "elelyso-pfizer",
+      "drug": "taliglucerase alfa (supplied to Pfizer)",
+      "brand": "Elelyso",
+      "codes": "",
+      "indication": "Gaucher disease type 1 (all countries but Brazil)",
+      "modality": "biologic (enzyme made in plant cells)",
+      "target": "Glucocerebrosidase (enzyme replacement)",
+      "mechanism": "Infusions every two weeks replace the enzyme missing in Gaucher disease.",
+      "stage": "Approved",
+      "stageDetail": "Approved by the FDA in 2012 (launch date from general knowledge; it does not affect the value). For patients aged 4 and over.",
+      "designations": "The 10-K lists no patent family for this product.",
+      "rights": "Pfizer sells it outside Brazil and keeps all sales. Protalix supplies the drug substance at a fixed price to the end of 2030, with penalties if it falls short.",
+      "econType": "owned",
+      "netMarginPct": 22,
+      "econNote": "22%: what is left after cost of sales of 78%, my split of the one reported total (see Elfabrio). There is no selling cost.",
+      "peakSalesUSDm": 12,
+      "peakSalesBasis": "What Pfizer pays Protalix, not Pfizer's own sales, which were not found. $12.5M in 2023, $12.6M in 2024, $18.2M in 2025 (extra orders to cover a fault at Pfizer's own plant) and $10.1M in nine months of 2026. Entered flat at $12M. Path: 2027 $12M, 2028 $12M, 2029 $12M, 2030 $12M, 2031 $10M, 2032 $7M, 2033 $6M, 2034 $5M, 2035 $4M, 2036 $3M.",
+      "currentAnnualSalesUSDm": 12,
+      "launchYear": 2012.35,
+      "yearsToPeak": 15,
+      "loeYear": 2031,
+      "loeBasis": "2031, when the supply contract ends. The fade after that stands for the chance of a renewal. With nothing from either customer after its end year: $3.54 ($2.04).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved and on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "Nine-month trial in the US label; no trial is open.",
+      "efficacy": "In the label, at 60 units/kg spleen volume fell by 6.6 multiples of normal from 16.7 in nine months, and haemoglobin rose 2.2 g/dL.",
+      "safety": "US boxed warning for hypersensitivity reactions, including anaphylaxis.",
+      "evidenceGaps": "Pfizer's sales; any talks on supply after 2030.",
+      "nextCatalyst": "None dated.",
+      "competition": "Cerezyme and the pill Cerdelga (Sanofi), Vpriv (Takeda); a gene therapy, FLT201 (Spur), is in Phase 3.",
+      "categoryName": "Gaucher disease type 1",
+      "categoryArea": "Rare disease",
+      "categoryComparators": "Cerezyme and Cerdelga (Sanofi), Vpriv (Takeda), Zavesca.",
+      "risks": [
+        "No renewal after 2030",
+        "Supply penalties",
+        "Gene therapy"
+      ],
+      "sources": [
+        {
+          "name": "Protalix Form 10-Q for Q3 2026 (read in part)",
+          "date": "2026.11.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926124771/plx-20260930x10q.htm"
+        },
+        {
+          "name": "Protalix Form 10-K for 2025 (read in part)",
+          "date": "2026.03.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/plx-20251231x10k.htm"
+        },
+        {
+          "name": "Pfizer: Elelyso US label",
+          "date": "2025.12",
+          "url": "https://labeling.pfizer.com/showlabeling.aspx?id=798"
+        },
+        {
+          "name": "Protalix Q3 2026 results release",
+          "date": "2026.11.10",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-third-quarter-2026-financial-and-business-results-302934734.html"
+        },
+        {
+          "name": "Protalix Q1 2026 results release (cost of revenues; no sale to Chiesi a year earlier)",
+          "date": "2026.05.13",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-first-quarter-2026-financial-and-business-results-302770790.html"
+        }
+      ]
+    },
+    {
+      "id": "elelyso-brazil",
+      "drug": "taliglucerase alfa (supplied to Fiocruz)",
+      "brand": "Elelyso (Brazil)",
+      "codes": "",
+      "indication": "Gaucher disease (Brazil)",
+      "modality": "biologic (enzyme made in plant cells)",
+      "target": "Glucocerebrosidase (enzyme replacement)",
+      "mechanism": "Infusions every two weeks replace the enzyme missing in Gaucher disease.",
+      "stage": "Approved",
+      "stageDetail": "Sold to the public health body Fiocruz under an agreement in force since January 2014. It serves about 25% of Brazil's Gaucher patients.",
+      "designations": "None found.",
+      "rights": "Protalix keeps Brazil. Sales are at a fixed price by purchase order. Fiocruz has not met its purchase commitments; Protalix could end the deal but goes on supplying.",
+      "econType": "owned",
+      "netMarginPct": 22,
+      "econNote": "22%: what is left after cost of sales of 78%, my split of the one reported total (see Elfabrio).",
+      "peakSalesUSDm": 10,
+      "peakSalesBasis": "Protalix's sales to Fiocruz: $10.4M in 2023, $11.0M in 2024, $11.1M in 2025, $8.3M in nine months of 2026. Entered flat at $10M. With the Pfizer line this gives $22M, inside 2026 guidance for Elelyso of $20M to $23M. Path: 2027 $10M, 2028 $10M, 2029 $10M, 2030 $10M, 2031 $10M, 2032 $10M, 2033 $8M, 2034 $6M, 2035 $5M, 2036 $4M, 2037 $3M, 2038 $2M.",
+      "currentAnnualSalesUSDm": 10,
+      "launchYear": 2014,
+      "yearsToPeak": 13,
+      "loeYear": 2033,
+      "loeBasis": "2033, my judgement: no end date was found, and the agreement is meant to move production to Brazil in time. Without both Elelyso lines: $3.37 ($1.88).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved and on sale: 100%. The risks are in the sales and the end date.",
+      "keyTrial": "Nine-month trial in the US label; no trial is open.",
+      "efficacy": "In the label, at 60 units/kg spleen volume fell by 6.6 multiples of normal from 16.7 in nine months, and haemoglobin rose 2.2 g/dL.",
+      "safety": "US boxed warning for hypersensitivity reactions, including anaphylaxis.",
+      "evidenceGaps": "End date of the agreement; Brazil's budget for the drug.",
+      "nextCatalyst": "None dated.",
+      "competition": "Cerezyme (Sanofi), Vpriv (Takeda).",
+      "categoryName": "Gaucher disease type 1",
+      "categoryArea": "Rare disease",
+      "categoryComparators": "Cerezyme and Cerdelga (Sanofi), Vpriv (Takeda), Zavesca.",
+      "risks": [
+        "Orders stop or move to a local maker",
+        "Payment delays"
+      ],
+      "sources": [
+        {
+          "name": "Protalix Form 10-Q for Q3 2026 (read in part)",
+          "date": "2026.11.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926124771/plx-20260930x10q.htm"
+        },
+        {
+          "name": "Protalix Form 10-K for 2025 (read in part)",
+          "date": "2026.03.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/plx-20251231x10k.htm"
+        },
+        {
+          "name": "Protalix Q3 2026 results release",
+          "date": "2026.11.10",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-third-quarter-2026-financial-and-business-results-302934734.html"
+        },
+        {
+          "name": "Protalix Q1 2026 results release (cost of revenues; no sale to Chiesi a year earlier)",
+          "date": "2026.05.13",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-first-quarter-2026-financial-and-business-results-302770790.html"
+        }
+      ]
+    },
+    {
+      "id": "prx-115",
+      "drug": "PEGylated uricase",
+      "brand": "none yet",
+      "codes": "PRX-115",
+      "indication": "Gout not controlled by standard treatment",
+      "modality": "biologic (PEGylated enzyme, uricase)",
+      "target": "Uric acid (enzyme that breaks it down)",
+      "mechanism": "Humans lack the enzyme uricase. An infusion breaks uric acid down; the PEG coat is meant to allow longer gaps between doses and fewer antibodies.",
+      "stage": "Phase 2",
+      "stageDetail": "Phase 2. RELEASE (NCT07280156) started on 22 Dec 2025 and is recruiting 150 patients at 35 sites: 36 mg every 4, 6 or 8 weeks with methotrexate, every 4 weeks without, or placebo, for 24 weeks. Entered as Phase 2 because patients are now being dosed repeatedly, but every result so far is from a single dose.",
+      "designations": "No special FDA status was found.",
+      "rights": "Owned worldwide. No partner; the company's website invites enquiries.",
+      "econType": "royalty",
+      "netMarginPct": 22,
+      "econNote": "22%, an assumption: a partner pays for Phase 3 and sells the drug, and Protalix keeps about 15% of sales as royalty and 7% as profit on supply. The company has no sales force and sells both its products this way. No deal exists and no upfront payment is counted. Developed and sold alone (50% kept, $160M of trials and filing): $3.54 ($2.05), before counting the roughly $100M of new shares that would probably be needed. Development still to pay: $25M: the rest of RELEASE to mid-2028 (about $3.3M a quarter more was paid to contractors in Q3 2026 than a year before) and preparation for Phase 3. A partner is assumed to pay for Phase 3.",
+      "peakSalesUSDm": 400,
+      "peakSalesBasis": "My estimate: 2,000 patients a year x $200,000 net = $400M in 2038. The company's survey points to 180,000 US patients with uncontrolled gout; 2,000 is 1.1% of them. Krystexxa sold $1,340M in 2025 and $419M in Q3 2026, mostly from higher prices. Medicare's limit is about $32,900 an infusion (secondary), or about $394,000 for 12 infusions in six months; I take about half, because by 2032 there may be several rivals: an under-the-skin Krystexxa, Sobi's NASP, and new pills. At $800M, the first-pass figure: $4.19 ($2.69); at $200M: $3.31 ($1.81). Path: 2032 $3M, 2033 $48M, 2034 $131M, 2035 $230M, 2036 $322M, 2037 $385M, 2038 $400M, 2039 $400M, 2040 $400M, 2041 $400M, 2042 $400M, 2043 $400M, 2044 $336M, 2045 $262M, 2046 $203M, 2047 $160M, 2048 $126M, 2049 $101M, 2050 $19M.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2032.2,
+      "yearsToPeak": 6,
+      "loeYear": 2044.2,
+      "loeBasis": "2044.2: twelve years of US exclusivity for a new biologic from approval in early 2032. Two US patents granted in 2026 run to about 2042 and 2044 (Google estimates).",
+      "remainingDevCostUSDm": 25,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 50,
+      "posApprovalPct": 25,
+      "posBaseRatePct": 25,
+      "posRationale": "25%, the base rate for Phase 2; 50% for RELEASE and half after that. For: uricases work, the measure is a blood level, and the same one supported Krystexxa. Against: single doses only, six people per group, in people with no flare in the past year and no visible gout lumps; antibodies in about half; one anaphylaxis; and Krystexxa every four weeks failed to match every two weeks. At 35%: $3.81 ($2.31); at 15%: $3.39 ($1.90); without the drug: $3.16 ($1.66).",
+      "keyTrial": "RELEASE (NCT07280156), main data December 2027 by the registry.",
+      "efficacy": "Phase 1 (NCT05745727, 48 on drug, 16 on placebo, one dose): at 36 mg mean uric acid stayed below 6.0 mg/dL for up to 12 weeks.",
+      "safety": "Drug-related side effects in 12 of 48 (25%), mostly mild to moderate. One anaphylactic reaction, which resolved; everyone after that had preventive medicines.",
+      "evidenceGaps": "Any repeat-dose result; response in real patients; cost of the extra plant space.",
+      "nextCatalyst": "RELEASE results, second half of 2027.",
+      "competition": "Krystexxa (Amgen): 71% response with methotrexate every two weeks; every four weeks 56.5% against 70.8%. NASP (Sobi): refused by the FDA in June 2026 over manufacturing, to be refiled. Krystexxa under the skin: Phase 3, main data April 2028. Pills in Phase 3: pozdeutinurad (Sobi), dotinurad (Crystalys).",
+      "categoryName": "Uncontrolled gout",
+      "categoryArea": "Rheumatology",
+      "categoryComparators": "Krystexxa; NASP, pozdeutinurad, dotinurad in development.",
+      "risks": [
+        "Antibodies end the effect on repeat dosing",
+        "Longer gaps do not hold, as with Krystexxa",
+        "No partner, so new shares pay for Phase 3",
+        "Late to a crowded market"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07280156: RELEASE",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07280156"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05745727: PRX-115 Phase 1",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT05745727"
+        },
+        {
+          "name": "Protalix release: PRX-115 single-dose data at ACR",
+          "date": "2026.11.09",
+          "url": "https://www.prnewswire.com/il/news-releases/higher-single-prx-115-doses-kept-plasma-uric-acid-levels-below-therapeutic-target-for-longer-durations-302933198.html"
+        },
+        {
+          "name": "Protalix Form 10-K for 2025 (read in part)",
+          "date": "2026.03.18",
+          "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/plx-20251231x10k.htm"
+        },
+        {
+          "name": "Protalix Q3 2026 results release",
+          "date": "2026.11.10",
+          "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-third-quarter-2026-financial-and-business-results-302934734.html"
+        },
+        {
+          "name": "Protalix Q3 2026 call, transcript (third party; secondary)",
+          "date": "2026.11.10",
+          "url": "https://www.webull.com/news/15903030081613824"
+        },
+        {
+          "name": "Amgen Q4 and full-year 2025 results (repost)",
+          "date": "2026.02",
+          "url": "https://finviz.com/news/298064/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+        },
+        {
+          "name": "Amgen Q3 2026 results (repost)",
+          "date": "2026.11.03",
+          "url": "https://finviz.com/news/414641/amgen-reports-third-quarter-2026-financial-results"
+        },
+        {
+          "name": "DailyMed: Krystexxa US label",
+          "date": "2026.11",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e566303-d93a-4130-b764-25749829aa95"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT06229145: Krystexxa every four weeks",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT06229145"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07388498: Krystexxa under the skin",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07388498"
+        },
+        {
+          "name": "Healio: FDA declines NASP (secondary)",
+          "date": "2026.06.30",
+          "url": "https://www.healio.com/news/rheumatology/20260630/fda-declines-to-approve-novel-infusion-for-uncontrolled-gout-over-manufacturing-concerns"
+        },
+        {
+          "name": "Medicare payment limit for Krystexxa (data site; secondary)",
+          "date": "2026.12.31",
+          "url": "https://buyandbill.com/krystexxa-j2507/"
+        },
+        {
+          "name": "US patent 12,674,146, modified uricase (Google Patents)",
+          "date": "2026.07.07",
+          "url": "https://patents.google.com/patent/US12674146B2/en"
+        },
+        {
+          "name": "US patent 12,703,857, treating raised uric acid (Google Patents)",
+          "date": "2026.08.11",
+          "url": "https://patents.google.com/patent/US12703857B2/en"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Protalix Form 10-Q for Q3 2026 (read in part)",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926124771/plx-20260930x10q.htm"
+    },
+    {
+      "name": "Protalix Q3 2026 results release",
+      "date": "2026.11.10",
+      "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-third-quarter-2026-financial-and-business-results-302934734.html"
+    },
+    {
+      "name": "Protalix Form 10-K for 2025 (read in part)",
+      "date": "2026.03.18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/plx-20251231x10k.htm"
+    },
+    {
+      "name": "Protalix 10-K for 2025, option tables",
+      "date": "2026.03.18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/R58.htm"
+    },
+    {
+      "name": "Protalix Form 10-Q for Q1 2026 (milestone received)",
+      "date": "2026.05.13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926059756/plx-20260331x10q.htm"
+    },
+    {
+      "name": "Protalix Q2 2026 results release (patent extension)",
+      "date": "2026.08.12",
+      "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-second-quarter-2026-financial-and-business-results-302849539.html"
+    },
+    {
+      "name": "Protalix full-year 2025 results release",
+      "date": "2026.03.18",
+      "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-fiscal-year-2025-financial-and-business-results-302717302.html"
+    },
+    {
+      "name": "Protalix letter to shareholders",
+      "date": "2026.01.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926000393/plx-20260105xex99d1.htm"
+    },
+    {
+      "name": "Protalix Q3 2026 call, transcript (third party; secondary)",
+      "date": "2026.11.10",
+      "url": "https://www.webull.com/news/15903030081613824"
+    },
+    {
+      "name": "Protalix Q1 2026 call, transcript (third party; secondary)",
+      "date": "2026.05.13",
+      "url": "https://finance.yahoo.com/news/transcript-protalix-biotherapeutics-q1-2026-121950605.html"
+    },
+    {
+      "name": "Protalix Q2 2025 call, transcript (third party; secondary)",
+      "date": "2025.08.14",
+      "url": "https://ng.investing.com/news/transcripts/earnings-call-transcript-protalix-q2-2025-misses-eps-beats-revenue-expectations-93CH-2064424"
+    },
+    {
+      "name": "Protalix Q1 2026 results release (cost of revenues; no sale to Chiesi a year earlier)",
+      "date": "2026.05.13",
+      "url": "https://www.prnewswire.com/il/news-releases/protalix-biotherapeutics-reports-first-quarter-2026-financial-and-business-results-302770790.html"
+    },
+    {
+      "name": "Protalix release: PRX-115 single-dose data at ACR",
+      "date": "2026.11.09",
+      "url": "https://www.prnewswire.com/il/news-releases/higher-single-prx-115-doses-kept-plasma-uric-acid-levels-below-therapeutic-target-for-longer-durations-302933198.html"
+    },
+    {
+      "name": "DailyMed: Elfabrio US label",
+      "date": "2026.12.31",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fb674bf-744e-431f-92ef-b2a5a66c8cf3"
+    },
+    {
+      "name": "EMA page on Elfabrio",
+      "date": "2026.03.31",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elfabrio"
+    },
+    {
+      "name": "J Inherit Metab Dis: BRIGHT trial, dosing every four weeks",
+      "date": "2025",
+      "url": "https://doi.org/10.1002/jimd.12795"
+    },
+    {
+      "name": "Pfizer: Elelyso US label",
+      "date": "2025.12",
+      "url": "https://labeling.pfizer.com/showlabeling.aspx?id=798"
+    },
+    {
+      "name": "PTC release on ST-920 (Q3 2026 results)",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001070081/000110465926120200/tmb-ex99d1.htm"
+    },
+    {
+      "name": "PTC Q2 2026 release (Fabry patients; ST-920)",
+      "date": "2026.08.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926095424/tmb-20260812xex99d1.htm"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07280156: RELEASE",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07280156"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05745727: PRX-115 Phase 1",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT05745727"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05710692: RISE (Japan)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT05710692"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06229145: Krystexxa every four weeks",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT06229145"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07388498: Krystexxa under the skin",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07388498"
+    },
+    {
+      "name": "Amgen Q4 and full-year 2025 results (repost)",
+      "date": "2026.02",
+      "url": "https://finviz.com/news/298064/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+      "name": "Amgen Q3 2026 results (repost)",
+      "date": "2026.11.03",
+      "url": "https://finviz.com/news/414641/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "name": "DailyMed: Krystexxa US label",
+      "date": "2026.11",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e566303-d93a-4130-b764-25749829aa95"
+    },
+    {
+      "name": "Medicare payment limit for Krystexxa (data site; secondary)",
+      "date": "2026.12.31",
+      "url": "https://buyandbill.com/krystexxa-j2507/"
+    },
+    {
+      "name": "Healio: FDA declines NASP (secondary)",
+      "date": "2026.06.30",
+      "url": "https://www.healio.com/news/rheumatology/20260630/fda-declines-to-approve-novel-infusion-for-uncontrolled-gout-over-manufacturing-concerns"
+    },
+    {
+      "name": "US patent 12,674,146, modified uricase (Google Patents)",
+      "date": "2026.07.07",
+      "url": "https://patents.google.com/patent/US12674146B2/en"
+    },
+    {
+      "name": "US patent 12,703,857, treating raised uric acid (Google Patents)",
+      "date": "2026.08.11",
+      "url": "https://patents.google.com/patent/US12703857B2/en"
+    },
+    {
+      "name": "BioMarin Q3 2026 results (Galafold sales)",
+      "date": "2026.11.02",
+      "url": "https://biospace.com/press-releases/biomarin-reports-third-quarter-2026-financial-and-operating-results"
+    },
+    {
+      "name": "Protalix price history (data site; secondary)",
+      "date": "2026.12.31",
+      "url": "https://stockanalysis.com/stocks/plx/history/"
+    },
+    {
+      "name": "Protalix analyst page (data site; secondary)",
+      "date": "2026.12.31",
+      "url": "https://stockanalysis.com/stocks/plx/forecast/"
+    }
+  ],
+  "researchNotes": "Researched on request on 31 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts. What the market pays: 89.43M diluted shares x $3.53 = $316M, less cash of $53.4M = $262M. Against that the model has Elfabrio $209M, Elelyso to Pfizer $10M, Elelyso to Brazil $10M and PRX-115 $40M: $269M in all, and $134M of costs outside the lines. The shares ranged from $1.72 to $3.78 in a year. They stood at $2.57 on 9 Nov 2026, rose 11.3% and 9.4% on 10 and 11 Nov with the third-quarter results, and were 37% above that at $3.53 (data site; secondary). No company news was found after 10 Nov to explain the later part of the rise.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): elfabrio $208.6M ($2.33); elelyso-pfizer $10.2M ($0.11); elelyso-brazil $10.1M ($0.11); prx-115 $39.8M ($0.44). Sum $268.6M, plus cash $53.4M = $322.0M, $3.60 a share. After costs $2.10, stress test $2.52, both $0.87.\n\nRevenue of 2026. Nine months brought $75.6M: goods $49.1M (Chiesi $30.7M, Pfizer $10.1M, Brazil $8.3M) and $26.5M of licence and research revenue, $25.0M of it the one-off Chiesi payment. Guidance of $78M to $83M leaves only $2.4M to $7.4M for the fourth quarter, against $9.1M a year before; the company expects to meet or exceed it. So I do not multiply the third quarter by four. I start from the middle of guidance by product: $34M from Chiesi and $22M of Elelyso (the lines give $56.2M). Costs for the year: research $23.6M and administration $12.3M (nine months plus a fourth quarter like the third), and cost of sales $23.3M: $59.3M. The operating result is then -$3.1M, before the one-off. That is why the record is rated commercial stage at 10.5% and not profitable at 9%. Nine months alone show a profit of $4.9M without the payment, so this is close: at 9% $3.90 ($2.36); at 12% $3.34 ($1.89).\n\nSensitivities, value a share with the value after costs in brackets (the cost figure is held the same). Elfabrio peak at $390M: $4.11 ($2.61); at $350M: $3.88 ($2.39); at $210M: $3.09 ($1.60); at $200M: $3.04 ($1.54); flat at $190M: $2.98 ($1.48); at $480M: $4.62 ($3.12); at $560M, the company's own target: $5.07 ($3.57). Share of Chiesi's sales at 15%: $3.31 ($1.81); at 21%: $3.87 ($2.38); at 28%: $4.53 ($3.03) (today's $34M and the $300M peak held). Cost of sales at 25% for Elfabrio and 68% for Elelyso: $3.50 ($2.00). No milestone from Chiesi is the base case; $50M more: $3.94 ($2.44). Elelyso ending with its contracts (end of 2030 and, my assumption, 2032) and no fade: $3.54 ($2.04). PRX-115 odds at 35%: $3.81 ($2.31); at 15%: $3.39 ($1.90); without it: $3.16 ($1.66); approval certain: $5.30 ($3.80); sold alone: $3.54 ($2.05). Yearly spending 20% higher: $1.80; 20% lower: $2.40 after costs. Spending charged to 2036: $1.33. Research $12M a year lower from mid-2028, when RELEASE ends: $2.43 after costs. The cost base never contains the $25M, which is revenue and already in cash.\n\nWhat the price needs. The model value equals $3.53 if Elfabrio peaks at $288M. After costs it takes $553M. Without PRX-115 the value is $3.16, below the price; its odds would have to be 22% for the model value to equal the price.\n\nCounted once. The share of Chiesi's sales is the supply price, so no supply revenue is added to it. The $25M is in cash and in no line. Shares sold in October and November are in the count and their money is in cash. Research on PRX-115 is charged by its line only up to $25M; the rest of the company's research is in the yearly costs, and the calculator nets the two.\n\nText only: PRX-119, a long-acting enzyme against DNA released by white blood cells, has not entered trials. The company said on its November call that it is delayed and that a decision would come in the fourth quarter; none was found. An option deal with Secarna (December 2025) covers early drugs for rare kidney diseases; its terms are not published. Older programmes in cystic fibrosis and bowel disease are no longer described.\n\nNot confirmed: Chiesi's sales; the sales steps and milestone triggers; the milestones left outside the US; end of enrolment in RELEASE, the delay of PRX-119 and the date of 2027 guidance (call transcript only); whether PTC completed its filing; options at 30 Sep 2026; share sales after 10 Nov; the effect of the US drug tariffs in force since 29 Sep 2026, which the company says could be material.\n\nAgainst the tracker. The first-pass row had Elfabrio at $170M today, read from total guidance that includes the $25M and Elelyso; here it is $190M, read from the Elfabrio guidance alone and a share of 18%. It kept 25% of sales \"plus supply revenue\", which counts the same money twice; here 14.8%. It had $9M of debt (the leases), no Elelyso value, PRX-115 at $800M with a 2031 launch and 20% odds, and no costs outside the lines. Its peak for Elfabrio, $300M, is the same. BioMarin's record has Galafold rising from $607M to $1,000M, and PTC's has ST-920 at $450M with 55% odds; with Fabrazyme flat these fit a market of about $3.2B with $300M for Elfabrio. That record lets Galafold grow 65% by 2033; this line grows 58%. uniQure's AMT-191 is put at $250M from 2033, after this line's growth. Amgen's record has Krystexxa peaking at $1,700M in 2029 and losing protection in 2032, the year I have PRX-115 launching; that is one reason for half the price.\n\nSecond check, 31 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the company's releases, call transcripts and the engine). Three inputs changed, all in how Protalix's reported sales turn into profit. (1) The share of Chiesi's sales that Protalix books: 28% to 18%, and with it today's end sales from $120M to $190M, because both are read from the same $34M. The draft set 28% a little above the middle of the contract ranges because the rate rises with sales; for that reason it should be near the bottom today. The company's own target, more than $100M a year by 2030 from 15% to 20% of a $3.2B market (third-party transcript of August 2025), works out at 16% to 21% at about three times today's sales. The $300M peak is kept, so Protalix now books $54M a year at the peak and not $84M. (2) Elfabrio's cost of sales: 35% to 18% of what Protalix books, so it keeps 14.8% of end sales (18.2% in the draft). (3) Elelyso's margin: 50% to 22%. The draft split the one reported cost total so that 2026 added up. But the first quarter of 2025 had no sale to Chiesi and cost of sales was 82% of sales (release of 13 May 2026), and the nine-month cost fell $2.6M in 2026 while sales to Chiesi rose $12.1M and Elelyso sales fell $6.2M; at 35% for Elfabrio, Elelyso would have to cost more than it sells for. Together: model value $4.13 to $3.60 a share; after costs $2.64 to $2.10; stress test $2.92 to $2.52; both $1.28 to $0.87. Elfabrio fell from $231M to $209M and the two Elelyso lines from $46M to $20M. Kept: cash of $53.4M (the $4.9M above the reported $48.5M is the net proceeds of shares and options sold between 1 Oct and 10 Nov, and those shares are in the count); no debt; 89.43M diluted shares; the $300M peak and the 2036 end for Elfabrio; Elelyso sales of $12M and $10M a year, which match 2026 guidance, and their end years; PRX-115 as Phase 2 (RELEASE has been enrolling since 22 Dec 2025), its 25% odds, $400M peak, 22% from an assumed partner and its 2032.2 launch, which leaves no slack in the trial calendar (a year later takes off $0.05 a share); the yearly costs, worked again with the calculator on the new lines and unchanged at $34M to 2031.9; no raise; the 10.5% rate, since 2026 shows a small loss without the one-off payment; and the verdict. Not confirmed from a primary source: Chiesi's sales, patients and stock, and so whether 2026 shipments ran ahead of demand; the steps in Chiesi's rate; the $100M target (transcript only); the cost of sales of each product; what follows the Pfizer contract after 2030 and when the Fiocruz agreement ends; share sales after 10 Nov; options at 30 Sep 2026.",
+  "valueCase": {
+    "whyCheap": "On this model the shares are not cheap. The model value is +2.0% against the price, and the lines leave out $134M of research and overhead, $1.50 a share. The market pays $262M net of cash, about 4.7 times 2026 revenue without the one-off payment. The price fits the company's own target for Elfabrio, not this model: at more than $100M a year to Protalix the value is $5.07 ($3.57) (after costs in brackets).",
+    "marketFears": [
+      "A weak fourth quarter and bulk orders that do not repeat in 2027",
+      "One-time gene therapy for Fabry from 2027",
+      "Repeat doses of PRX-115 bringing on antibodies",
+      "More share sales: 3.4M shares went to the market between July and 10 November"
+    ],
+    "closesGap": [
+      {
+        "event": "First 2027 guidance for Elfabrio",
+        "date": "2027-03-31"
+      },
+      {
+        "event": "PRX-115 Phase 2 results",
+        "date": "2027-12-31"
+      },
+      {
+        "event": "Launch or delay of the rival gene therapy ST-920",
+        "date": "2027-12-31"
+      }
+    ],
+    "trapRisks": [
+      "Elfabrio never grows past today's estimated level: $2.98 ($1.48), after costs in brackets.",
+      "PRX-115 fails and is dropped: $3.16 ($1.66).",
+      "Chiesi's sales peak 30% lower, at $210M: $3.09 ($1.60)."
+    ],
+    "financing": "No raise is assumed. Cash is $53.4M with no debt, the products pay for most of the running costs, and a partner is assumed to pay for Phase 3 of PRX-115. The company does sell shares at the market: about $9.2M since July 2026, with about $6.4M left under the programme.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model gives $3.60 a share against $3.53 (+2.0%), $2.10 after costs (-40.4%), $2.52 under the stress test (-28.7%) and $0.87 with both (-75.2%). The read is taken after costs and under the stress test, and the price is above those three. After costs Elfabrio would have to peak at $553M to support the price."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Solid",
+    "anchorAsset": "Elfabrio (pegunigalsidase alfa), Fabry disease",
+    "reason": "Elfabrio is approved in the main markets, is patented in the US to late 2035 and is still growing, and few companies can make such enzymes. But Protalix keeps under a fifth of its sales, a partner controls it, it holds a small share beside larger rivals, and gene therapy is close. I grade it Solid, at the low end.",
+    "exclusivityThrough": "November 2035 (US patent); dosing patents to 2038; Pfizer supply contract to 2030",
+    "threats": [
+      "One-time gene therapy for Fabry",
+      "Dependence on Chiesi and Pfizer",
+      "One plant in Israel makes everything"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-31",
+    "checked": true,
+    "annualUSDm": 34,
+    "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $59.3M for 2026: research $23.6M (after Israeli credits), administration $12.3M and cost of sales $23.3M, against revenue of $56.2M without the $25M payment. The lines credit $33.0M at today's sales. By year with costs flat: 2026 $33M, 2027 $33M, 2028 $33M, 2029 $33M, 2030 $33M, 2031 $33M; with costs growing 3% a year: 2026 $33M, 2027 $33M, 2028 $34M, 2029 $36M, 2030 $37M, 2031 $38M. The level amount is $34M a year, worth $134M. Without stock pay: $32M a year, $2.19 after costs. With research and administration at four times the third quarter, the dearest of the year: $38M, $1.93.",
+    "untilYear": 2031.9,
+    "untilBasis": "2031.9: the rule charges the gap until it closes or the largest product loses protection (Elfabrio, 2036), and for five years at most. It is still open then. Charged to 2036 the value after costs is $1.33. The rule also holds research at today's rate although RELEASE ends in 2028; with $12M a year less from mid-2028 it is $2.43.",
+    "raiseUSDm": 0,
+    "raiseBasis": "No raise. Cash is $53.4M and there is no debt. The year's operating result before the one-off payment is about -$3.1M, and equipment cost $2.1M in nine months, so cash lasts past the Phase 2 results. The plant extension for PRX-115 has no published cost. Phase 3 without a partner would need new shares, roughly $100M (my estimate), which the figures do not include.",
+    "_checkNote": "Checked in the review of 31 Dec 2026: the three figures are unchanged ($34M a year to 2031.9, no raise). The calculator was run again on the corrected lines (Chiesi share 18%; cost of sales 18% for Elfabrio and 78% for Elelyso): revenue $56.2M, costs $59.3M, profit credited by the lines $33.0M, and the same gap. Inputs against the filings: research $16.7M in nine months and $6.9M in the third quarter, administration $9.2M and $3.1M, all four confirmed at the source by the independent checker; 2025 had $19.6M and $11.7M. The $25M payment is in neither the revenue nor the costs. The lines keep gross profit only, so all research and administration falls here, less the $3.2M a year of PRX-115 development that its own line charges. The rule holds research flat although RELEASE ends in 2028; the basis sentence gives the value with it lower. No raise: cash of $53.4M against a loss of about $3.1M a year before one-off payments.",
+    "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay ($2.1M a year) counted. Share of end sales booked and cost of sales as a share of that: elfabrio 18% and 18%; both Elelyso lines 100% and 78%. Base year: nine months of 2026 plus a fourth quarter like the third, and not the third quarter times four, because revenue is taken on the full-year guidance."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-31",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "prx-115",
+    "drug": "PRX-115 (PEGylated uricase)",
+    "indication": "Uncontrolled gout",
+    "evidence": "One placebo-controlled trial of single doses in 64 people with raised uric acid. At the top dose, six people, the mean stayed below the treatment goal for up to 12 weeks. About half formed antibodies. No repeat-dose result exists.",
+    "vsStandard": "Krystexxa needs an infusion every two weeks and works in 71% of patients with methotrexate. PRX-115 aims at every four to eight weeks. Krystexxa every four weeks fell short (56.5% against 70.8%).",
+    "mechanism": "Proven: uricase lowers uric acid, and one is approved.",
+    "path": "Phase 2 results in the second half of 2027, Phase 3 from 2028, approval in early 2032 (my estimate).",
+    "risk": "Antibodies on repeat dosing, which end the effect and cause reactions.",
+    "provesIt": {
+      "event": "RELEASE Phase 2 results",
+      "date": "2027-12-31"
+    }
+  }
+}

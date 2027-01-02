@@ -1899,7 +1899,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/alt/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 48,
     "picked": false,
@@ -3471,7 +3471,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ebs/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 70,
     "picked": false,
@@ -4230,7 +4230,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/plx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 73,
     "picked": false,
@@ -4868,7 +4868,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/quote/asx/CUV/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 16,
     "picked": false,
@@ -5219,7 +5219,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/aciu/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 78,
     "picked": false,
@@ -6804,7 +6804,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ikt/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 50,
     "picked": false,
@@ -7691,7 +7691,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/agmb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 47,
     "picked": false,
@@ -8375,7 +8375,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/qttb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 95,
     "picked": false,
@@ -13983,7 +13983,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/entx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15803,7 +15803,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/atto/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

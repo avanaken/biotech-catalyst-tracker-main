@@ -1,0 +1,580 @@
+{
+  "ticker": "AGMB",
+  "name": "AgomAb Therapeutics NV",
+  "exchange": "NasdaqGS",
+  "hq": "Antwerp, Belgium",
+  "website": "https://agomab.com",
+  "status": "independent",
+  "statusNote": "Independent. The SEC filing list, read on 31 Dec 2026, shows no takeover filing, later offering or listing notice; the last company report is of 13 Oct 2026 and only ownership forms follow. A non-executive director reported repeated open-market purchases from October to 28 Dec 2026 at $8.90 down to $4.95, to 75,650 shares held directly (from a data site's summaries of the forms). The company reports only twice a year and files no 10-Q or 8-K.",
+  "profile": "clinical_stage",
+  "oneLiner": "Agomab makes drugs that block ALK5, a switch for scarring, only where they are needed. Its pill ontunisertib acts in the gut wall against narrowings in Crohn's disease, which no drug is approved to treat; AGMB-447 is breathed in for lung fibrosis. Both are in Phase 2, with results due around the turn of 2029.",
+  "whyOnList": "Added on request on 31 Dec 2026. At $5.73 the shares are 64% below the $16.00 offer price of February. The market value is $282.2M on 49.25M shares, or $310.6M on the 54.20M diluted shares used here. Less $259.3M of cash, the market pays $22.9M to $51.3M for two Phase 2 drugs. The model finds a present value of $514M in ontunisertib's profits and $311M in AGMB-447's if approval were certain. After the odds and the cost of the trials they are worth -$40.7M and -$53.8M: on the protection that can be named today neither repays its trials. So the shares come to $3.04 (-47%), below the $4.78 of cash a share, and $2.27 (-60%) after overhead and launch preparation with a present value of $216.5M.",
+  "therapeuticAreas": [
+    "Gastroenterology",
+    "Crohn's disease",
+    "Respiratory",
+    "Fibrosis"
+  ],
+  "market": {
+    "price": 5.73,
+    "priceDate": "2026-12-31",
+    "marketCapUSDm": 282.2,
+    "sharesBasicM": 49.247975,
+    "sharesDilutedM": 54.2,
+    "sharesNote": "One American depositary share is one common share, so all counts are in both. Basic: 49,247,975 at 31 Mar 2026 (20-F), the latest count found; a holder's filing for 30 Sep 2026 still uses it. Diluted 54.20M: plus 6,177,789 employee warrants (6,206,018 at 31 Dec 2025 less 28,229 used since) at an average of EUR 1.07, which is $1.13, by the treasury-stock method at $5.73 = 4.96M net. About half of them cost next to nothing to use. They are counted in full, vested or not. With every warrant counted and no proceeds (55.43M shares) the value is $2.97. The prospectus counts 347,771 more warrants than the 20-F, a gap that is not explained; they would take about 1 cent to 2 cents off. Not counted: options granted in September 2026 at $13.94, above the price. Argenx's profit share became 2,069,611 shares at the listing and is in the basic count.",
+    "cashUSDm": 259.3,
+    "cashDate": "2026-06-30",
+    "cashNote": "EUR 251.977M at 30 Jun 2026 (cash 221.588M and investments 30.389M), less the EUR 7.0M milestone owed to the former owners of Origo since the first NOV-ERA patient was dosed (announced 13 Oct 2026) = EUR 244.977M, at $1.0585 per euro (the European Central Bank's reference rate for 31 Dec 2026, read again at the second check) = $259.3M. The payment date was not found. No later balance has been published and no new money was found. Ordinary spending since June is not deducted, as in the tracker's other records. Operations used EUR 29.9M in the first half; at that pace about $31.7M more has gone by the year end, $0.58 a share, and more if the two new trials have raised the pace. All euro figures here use the same rate. At the September rate of about $1.16 the same euros were worth about $25M more. The split of the cash by currency is not disclosed; dollars held would be worth more than this.",
+    "debtUSDm": 0,
+    "debtNote": "No borrowings and no unused credit lines. Left out: leases of EUR 1.1M, whose rent is in the yearly spending. The EUR 10.2M owed for Origo on the balance sheet is an estimate of the same milestones that are counted here: EUR 7.0M is taken off cash, and the last EUR 10M is in ontunisertib's costs, each once.",
+    "quarterlyOpexUSDm": 18.6,
+    "runwayGuidance": "6 Aug 2026: cash lasts into the first half of 2029. NOV-ERA's main measurement ends on 31 Dec 2028 and INSPIRIA's on 31 Oct 2028 (registry), so the results land close to the end of the money, and Phase 3 is not funded (my inference).",
+    "ltmRevenueUSDm": 0,
+    "consensusPriceTargetUSD": 37.7,
+    "analystRatingSummary": "Average target about $37.7, range $28 to $60 (data sites and search summaries, December 2026, not confirmed). Coverage was started at a broker in mid-December with a $35 target. The underlying models were not seen."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Zero. No partner owes Agomab anything. AGMB-101, an antibody from argenx that switches on a repair signal (MET), is cleared for a Phase 1 but not started, and the company is looking at \"strategic options\" for it; it has no filed price and no value here. A Belgian research tax credit of EUR 2.2M is receivable, paid after about four years, and is not counted. Tax losses are not valued, as elsewhere in the tracker: the tax note gave EUR 38.2M of losses without expiry, which looks low against a deficit of EUR 212.6M and is unverified. The company pays no tax now; the model taxes future profit at 21% (the rate in Belgium and Spain is 25%).",
+  "thesis": {
+    "bull": [
+      "No drug is approved for narrowings in Crohn's disease; the company puts such patients at about 620,000 in seven countries.",
+      "In a placebo-controlled Phase 2a the narrowing opened enough for a scope in 7 of 22 patients on the higher dose and 2 of 31 on placebo.",
+      "The FDA agreed the design of the Phase 2b, and no heart valve harm, the known danger of this class, has been reported.",
+      "Cash of $259.3M and no debt cover most of the market value of $282.2M."
+    ],
+    "bear": [
+      "That result was exploratory and worked out afterwards, and symptoms were no better than on placebo.",
+      "In the extension only 2 of 13 patients who had a scope at week 48 were passable (call transcript, secondary source).",
+      "No endpoint is established for approval; what Phase 3 must show is still open.",
+      "US protection that can be named today ends in 2042 for both drugs, about eight years after the modelled launches, unless a patent is extended.",
+      "Results come near the end of the cash, with two Phase 3 programmes unpaid for."
+    ],
+    "keyDebate": "Is the market right to pay only $22.9M to $51.3M beyond cash? The model pays less: the two trial programmes cost more than their weighted profits. The price needs ontunisertib to sell about $2,400M a year at 17% odds, against $900M here, or odds of about 64%. The point that matters most is how long the drugs are protected: with patent extensions granted on both the value is $3.87, still below the price."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "Early 2027 (guided by Bristol Myers Squibb)",
+      "certainty": "guided",
+      "event": "Admilparant Phase 3 in progressive pulmonary fibrosis: a rival in lung scarring",
+      "assetId": "",
+      "type": "Competitor readout",
+      "importance": "low",
+      "winLooksLike": "A clear gain in lung capacity would raise the bar for AGMB-447; a miss would leave more room.",
+      "sourceUrl": "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+    },
+    {
+      "date": "2027-01-31",
+      "windowEnd": "2027-01-31",
+      "dateLabel": "31 Jan 2027 (registry)",
+      "certainty": "estimated",
+      "event": "Ontunisertib radiolabelled study in healthy men: last main measurement",
+      "assetId": "ontunisertib-fscd",
+      "type": "Trial milestone",
+      "importance": "low",
+      "winLooksLike": "Very little drug in the blood, which supports the claim that it acts only in the gut.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07672574"
+    },
+    {
+      "date": "2027-04-23",
+      "windowEnd": "2027-04-30",
+      "dateLabel": "Spring 2027 (my estimate, from last year's 23 April; no date announced)",
+      "certainty": "estimated",
+      "event": "Annual results for 2026: the first cash figure since June, and perhaps NOV-ERA enrolment guidance",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "medium",
+      "winLooksLike": "Cash still lasts into the first half of 2029 with two Phase 2 trials running, and a readout date for NOV-ERA inside that time.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926091992/agmb-20260806xex99d1.htm"
+    },
+    {
+      "date": "2027-04-20",
+      "windowEnd": "2027-04-30",
+      "dateLabel": "Late April 2027 (FDA review date)",
+      "certainty": "guided",
+      "event": "FDA decision on inhaled Tyvaso in idiopathic pulmonary fibrosis",
+      "assetId": "",
+      "type": "Competitor decision",
+      "importance": "medium",
+      "winLooksLike": "Approval would show that an inhaled drug can win this label, and would put a strong one on the market about eight years before AGMB-447.",
+      "sourceUrl": "https://ir.unither.com/press-releases/2026/09-02-2026-120033661"
+    },
+    {
+      "date": "2028-08-31",
+      "windowEnd": "2028-12-31",
+      "dateLabel": "Second half of 2028 (guided by Redx)",
+      "certainty": "guided",
+      "event": "RXC008 (Redx) Phase 2 in fibrostenosing Crohn's disease, 180 patients: the nearest rival, due before NOV-ERA",
+      "assetId": "",
+      "type": "Competitor readout",
+      "importance": "medium",
+      "winLooksLike": "A clear effect on strictures would prove that a gut-only drug against scarring can work, but would end the head start.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1516551/000162828026056966/a260814_prxjointxskyexredx.htm"
+    },
+    {
+      "date": "2028-10-31",
+      "windowEnd": "2029-03-31",
+      "dateLabel": "Around the turn of 2029 (registry completion 31 Oct 2028; the result date is my estimate)",
+      "certainty": "estimated",
+      "event": "AGMB-447 INSPIRIA Phase 2 result: lung capacity at week 24 against placebo, 120 patients",
+      "assetId": "agmb-447-ipf",
+      "type": "Phase 2 readout",
+      "importance": "high",
+      "posPct": 40,
+      "winLooksLike": "About 80 mL or more of lung capacity kept over placebo, with cough and airway tightening no reason to stop.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07862634"
+    },
+    {
+      "date": "2028-12-31",
+      "windowEnd": "2029-06-30",
+      "dateLabel": "First half of 2029 (registry completion 31 Dec 2028; the result date is my estimate)",
+      "certainty": "estimated",
+      "event": "Ontunisertib NOV-ERA Phase 2b result: strictures that a scope can pass at week 24, three doses against placebo, 320 patients",
+      "assetId": "ontunisertib-fscd",
+      "type": "Phase 2 readout",
+      "importance": "high",
+      "posPct": 45,
+      "winLooksLike": "At 200 mg or 400 mg twice daily about 20 points more patients passable than on placebo, and symptoms or stricture events better as well. Passability without symptoms would leave the approval path open.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07683325"
+    }
+  ],
+  "assets": [
+    {
+      "id": "ontunisertib-fscd",
+      "drug": "Ontunisertib",
+      "brand": "none yet",
+      "codes": "AGMB-129; earlier ORG-129",
+      "indication": "Crohn's disease with narrowings of the bowel caused by scarring (fibrostenosing Crohn's disease)",
+      "modality": "small molecule",
+      "target": "ALK5 (TGF-beta receptor 1)",
+      "mechanism": "A pill that blocks ALK5, the receptor through which TGF-beta tells cells to lay down scar tissue. It is built to act in the gut wall and be broken down before it reaches the rest of the body, because blocking ALK5 everywhere damaged heart valves in animals.",
+      "stage": "Phase 2",
+      "stageDetail": "Phase 2b NOV-ERA (NCT07683325), recruiting: 320 patients with a narrowing in the last part of the small bowel that a scope cannot pass, 400, 200 or 100 mg twice daily or placebo for 52 weeks on top of their usual treatment; main measure is passability at week 24. First patient dosed by 13 Oct 2026; 62 sites; main measurement complete 31 Dec 2028 and study end June 2029 (registry). The company has given no readout date. In Phase 2a the sites enrolled about 0.2 patients a month each, by management's account (transcript, a secondary source). At that pace the 62 sites listed need about 26 months to enrol 320, to about the end of 2028, with the week 24 reading in mid-2029; the registry date needs about 76 sites or a faster pace (my arithmetic).",
+      "designations": "FDA Fast Track (2023). No orphan status found.",
+      "rights": "Owned outright, worldwide. It came with Origo Biopharma in 2021. Of up to EUR 20M of milestones on all Origo drugs together EUR 3M is paid and EUR 7M fell due in October 2026; EUR 5M follows at the first Phase 3 dose and EUR 5M at the first US approval. Each is paid once, not per drug. Under the 2025 amendment, if a later one comes first the earlier unpaid ones fall due with it; that changes the date, not the EUR 10M total. The sellers stated in 2021 that no royalty is owed to others. They also get an undisclosed share of the proceeds if an Origo drug is sold.",
+      "econType": "owned",
+      "netMarginPct": 51,
+      "econNote": "My estimate; no price, cost of goods or sales plan is published. US ($750M) at 55%, the figure the tracker's Abivax record uses for a bowel disease pill, after making the drug, a sales force for gastroenterologists, overhead and later trials. Elsewhere ($150M) at 30%, lower-priced sales or a partner's royalty. Weighted: 51%. No royalty is owed. At 41%: $2.72 before costs and $2.02 after; at 61%: $3.36 before costs and $2.52 after.",
+      "peakSalesUSDm": 900,
+      "peakSalesBasis": "My estimate, for about 2039; no forecast for this drug alone was found. Patients: the company counts about 620,000 people with this form of Crohn's disease in the US, Japan and five European countries, 46% of 1.4 million treated; it gives no US figure. I take half, about 320,000. The trial takes only people with symptoms and a tight narrowing in the last part of the small bowel; I put them at a quarter, 80,000, with no source for the share. Of these 15,000, about 19%, stay on the drug in a year. Price: $50,000 net a year, my estimate. There is no drug to compare; the tracker uses $45,000 for icotrokinra and about $50,000 for obefazimod in bowel disease. It would be paid on top of a biologic, which payers will resist, but the alternative is surgery. US: 15,000 x $50,000 = $750M. Elsewhere 7,500 patients at $20,000 = $150M. Total $900M, 22,500 patients. With a third fewer patients ($600M): $2.50 before costs and $1.84 after. At twice the sales: $4.65 before costs and $3.58 after. The US price at $30,000 (total $600M) gives about the same as a third fewer patients. The modelled sales reach this level in 2039 and hold it for three years, to the weighted end of protection.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2034.5,
+      "yearsToPeak": 5,
+      "loeYear": 2042.6,
+      "loeBasis": "A weighted date. US (five sixths of sales): the compound patent decides. US patent 12,297,186, granted on 13 May 2025 to the company's Spanish subsidiary, names ontunisertib in its claims (the chemical name matches PubChem's) and its use in Crohn's disease. Google Patents gives its adjusted expiry as 8 Apr 2042: 20 years from the filing of 27 Nov 2020 plus 497 days, which I read as time added for patent office delay. That is the term as granted, not an extension. The filings give 2040 for this family (search extract), the term before that addition, and the first draft used mid-2040. By law a new compound gets five years in the US, to mid-2039, which is shorter. Elsewhere: ten years from approval in the EU, to mid-2044, later than the European patent family's November 2040. Weighted: 2042.6. No patent extension is counted, as in the tracker's other records, because one can be asked for only after approval. One is usual for a new compound: up to five years, to April 2047 in the US and late 2045 in Europe, a weighted 2047.0. With it on both drugs: $3.87 before costs and $2.93 after. With the US patent ending in mid-2040: $2.77 before costs and $2.05 after. An application on physical forms would end in 2045 if granted; whether it covers this drug or AGMB-447 could not be settled.",
+      "remainingDevCostUSDm": 345,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 45,
+      "posApprovalPct": 17,
+      "posBaseRatePct": 25,
+      "posRationale": "Base rate for Phase 2 about 25%. Up, 3 points: there is a placebo-controlled signal. At week 12 a tight narrowing had become passable in 7 of 22 patients on 200 mg twice daily, 2 of 26 on 100 mg once daily and 2 of 31 on placebo; ulcers halved in 29.4%, 11.8% and 11.4%. Taken alone 7 of 22 against 2 of 31 has a p of about 0.025 (my arithmetic, not adjusted for looking at many measures). Down, 11 points: these counts were exploratory and worked out afterwards, the trial was not sized for them, and symptoms did not differ. In the extension only 2 of 13 scoped patients were passable at week 48 (transcript). The 97% in remission had no control, no stated denominator, and about half were in remission at the start. No drug has won approval for this use, the endpoint for approval is not settled, and Phase 3 may have to show fewer operations or blockages. Result 17%: NOV-ERA good enough to go on 45%, then Phase 3 about 45%, then approval about 85%. The missing Phase 3 money is in the raise, not here. Ten points higher (27%): $3.45 before costs and $2.59 after; ten lower (7%): $2.63 before costs and $1.94 after; certain: $9.13 before costs and $5.55 after.",
+      "keyTrial": "STENOVA (NCT05843578), Phase 2a: 103 patients, 34 on 200 mg twice daily, 34 on 100 mg once daily, 35 on placebo, 12 weeks; main measure safety. NOV-ERA is the first trial built to show that the drug works.",
+      "efficacy": "Week 12, 200 mg twice daily / 100 mg once daily / placebo: tight narrowing became passable 7 of 22 (31.8%) / 2 of 26 (7.7%) / 2 of 31 (6.5%); ulcer score halved 29.4% / 11.8% / 11.4%; ulcers gone 23.5% / 5.9% / 8.6%. The figures by arm come from search extracts of the filings and were not seen in place. Symptoms: no significant difference (congress abstract). Extension, no control arm: 49 patients, 94% of those eligible, went on to 200 mg twice daily; 37 completed 48 weeks; 97% of evaluable patients were in remission on a symptom score; one narrowing event (a balloon dilation), 3% a year, which the company sets beside 23% to 35% in published cohorts. Scope data at week 48 were \"too limited for reliable interpretation\".",
+      "safety": "In 12 weeks side effects were no more common than on placebo (61.8% and 64.7% against 71.4%); serious ones in 4, 0 and 4 patients. Five serious events in four patients in the extension, none judged likely related. Earlier ALK5 drugs caused heart valve damage in rats and dogs; none was found here in the company's own animal studies or reported in patients. People with valve disease are kept out of NOV-ERA.",
+      "evidenceGaps": "Any effect on symptoms, operations or blockages; what regulators will accept in Phase 3; the number of US patients with a tight narrowing; price; whether the effect lasts; safety beyond a year.",
+      "nextCatalyst": "NOV-ERA, first half of 2029 (my estimate from the registry date). Before it, a rival's Phase 2 (RXC008) in the second half of 2028.",
+      "competition": "No drug is approved for this use; patients get biologics for the inflammation, balloon dilation and surgery. In trials: RXC008 (Redx), a gut-only pill against another scarring switch, Phase 2 with 180 patients, not yet recruiting, completion August 2028; PALI-2108 (Palisade), five patients in Phase 1b. Antibodies against TL1A (Merck, Sanofi with Teva, Roche) are in Phase 3 in Crohn's disease in general and may claim an effect on scarring; no narrowing result was found.",
+      "categoryName": "Fibrostenosing Crohn's disease",
+      "categoryArea": "Gastroenterology",
+      "categoryComparators": "RXC008 (Redx, Phase 2), PALI-2108 (Palisade, Phase 1b), TL1A antibodies (Phase 3, general Crohn's disease), balloon dilation, surgery",
+      "risks": [
+        "NOV-ERA does not repeat a small exploratory signal",
+        "A wider narrowing without fewer symptoms is not enough for approval",
+        "Heart valve harm, as with earlier drugs of this class",
+        "US patent ends about eight years after launch unless extended",
+        "No money for Phase 3"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07683325 (NOV-ERA)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07683325"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05843578 (STENOVA)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT05843578"
+        },
+        {
+          "name": "ECCO 2026 abstract OP20: STENOVA Part A",
+          "date": "2026.02.01",
+          "url": "https://academic.oup.com/ecco-jcc/article/20/Supplement_1/jjaf231.020/8432757"
+        },
+        {
+          "name": "Agomab F-1/A: STENOVA results by arm (read as a search extract)",
+          "date": "2026.12.31",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926007712/tm2415594-11_f1a.htm"
+        },
+        {
+          "name": "Agomab release: STENOVA 48-week extension (6-K)",
+          "date": "2026.10.01",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926112564/tm2626748d1_ex99-1.htm"
+        },
+        {
+          "name": "Agomab release: first NOV-ERA patient dosed, EUR 7M milestone (6-K)",
+          "date": "2026.10.13",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926115567/tm2627540d1_ex99-1.htm"
+        },
+        {
+          "name": "Agomab release: NOV-ERA design agreed with the FDA (6-K)",
+          "date": "2026.06.23",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926076819/tm2618511d1_ex99-1.htm"
+        },
+        {
+          "name": "Agomab Form 20-F for 2025 (shares at 31 Mar 2026, Origo terms, endpoint risk, patients)",
+          "date": "2026.04.23",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926047872/agmb-20251231x20f.htm"
+        },
+        {
+          "name": "Call on the STENOVA extension (transcript on a data site, secondary)",
+          "date": "2026.10.01",
+          "url": "https://stockanalysis.com/stocks/agmb/transcripts/761824-study-result/"
+        },
+        {
+          "name": "Origo purchase agreement, 2025 amendment (F-1 Exhibit 2.2)",
+          "date": "2026.01.16",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926004558/tm2415594d10_ex2-2.htm"
+        },
+        {
+          "name": "Redx and Skye merger release (RXC008 plans)",
+          "date": "2026.08.14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1516551/000162828026056966/a260814_prxjointxskyexredx.htm"
+        },
+        {
+          "name": "US patent 12,297,186 (ontunisertib: compound and use in Crohn's disease; adjusted expiry 8 Apr 2042), Google Patents",
+          "date": "2026.12.31",
+          "url": "https://patents.google.com/patent/US12297186B2/en"
+        },
+        {
+          "name": "PubChem: ontunisertib, chemical name (CID 156744887)",
+          "date": "2026.12.31",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/156744887"
+        },
+        {
+          "name": "Journal of Medicinal Chemistry, 2026: Discovery of Ontunisertib: A Gut-Restricted Inhibitor of TGF-beta Type I Receptor Kinase (ALK5) for the Treatment of Fibrostenosing Crohn's Disease (FSCD)",
+          "date": "2026.12.24",
+          "url": "https://doi.org/10.1021/acs.jmedchem.6c01566"
+        }
+      ]
+    },
+    {
+      "id": "agmb-447-ipf",
+      "drug": "AGMB-447",
+      "brand": "none yet",
+      "codes": "AGMB-447",
+      "indication": "Idiopathic pulmonary fibrosis (IPF), scarring of the lungs",
+      "modality": "small molecule",
+      "target": "ALK5 (TGF-beta receptor 1)",
+      "mechanism": "The same target as ontunisertib, reached by breathing in a mist from a nebuliser twice a day. It is built to act in the lung and break down quickly in the blood.",
+      "stage": "Phase 2",
+      "stageDetail": "Phase 2 INSPIRIA (NCT07862634), listed as recruiting at three sites in Spain and the UK: 120 patients, 4 mg twice daily or placebo (2 to 1) for 24 weeks on top of usual treatment; main measure is the change in lung capacity (FVC). Main measurement complete 31 Oct 2028 (registry). The registry gives 8 Dec 2026 as the start, but the entry was last verified in November 2026, so that is the sponsor's planned date; no release of a first dose was found, and a first dose is not confirmed. The line is entered as Phase 2 because the trial is listed as recruiting.",
+      "designations": "FDA orphan drug (May 2024). Not found: a US trial application.",
+      "rights": "Owned outright, worldwide; it also came with Origo. The shared milestones are counted once, in ontunisertib's costs. The nebuliser belongs to a third party and may need a licence.",
+      "econType": "owned",
+      "netMarginPct": 49,
+      "econNote": "My estimate. US ($480M) at 55%, after the drug, a third party's nebuliser, selling and overhead; elsewhere ($120M) at 25%. Weighted: 49%, the same as the tracker's Avalyn record for its two nebulised drugs. At 39%: $2.92 before costs and $2.17 after.",
+      "peakSalesUSDm": 600,
+      "peakSalesBasis": "My estimate, for about 2040. US patients: 120,000, the figure in the tracker's Avalyn, Vicore and Trevi records; 40% on a drug that slows scarring by then = 48,000; AGMB-447 with 10% of those = 4,800. Net price $100,000 a year, as in the Avalyn record: Jascayd lists at about $194,600, and pirfenidone and nintedanib are generic. US: $480M. Elsewhere: the company's 255,000 patients in the US, Japan and five European countries less 120,000 = 135,000; 3,300 treated at about $36,000 = $120M. Total $600M. The Avalyn record counts the same US patients, share and price for its inhaled nintedanib and $70M elsewhere; with $70M here: $3.00 before costs and $2.24 after. At half: $2.75 before costs and $2.04 after; at twice: $3.61 before costs and $2.73 after.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2035,
+      "yearsToPeak": 5,
+      "loeYear": 2043.3,
+      "loeBasis": "A weighted date. US (80% of sales): the compound patent decides. US patent 12,577,230, granted on 17 Mar 2026, covers AGMB-447 by the company's account (release of 26 Mar 2026). Google Patents gives its adjusted expiry as 10 Nov 2042: 20 years from the filing of 29 Sep 2021 plus 407 days, which I read as time added for patent office delay. The company says \"through at least 2041\", before any extension, and the first draft used the orphan date. Orphan status gives seven years from approval, to the start of 2042, which is shorter. Elsewhere: ten years from approval in the EU, to 2045. Weighted: 2043.3. No patent extension is counted; one could reach November 2047 in the US, a weighted 2047.6. With the US date at the start of 2042: $3.00 before costs and $2.23 after.",
+      "remainingDevCostUSDm": 280,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 40,
+      "posApprovalPct": 10,
+      "posBaseRatePct": 25,
+      "posRationale": "Base rate for Phase 2 about 25%. Down, 15 points: there is no result on lung capacity or any other benefit, only a marker: in ten patients treated for 14 days the target's signal in lung fluid fell by more than half at 4.5 mg. INSPIRIA is small for so noisy a measure and tests one dose, so a dose trial or a large Phase 3 must follow. Side effects rose at 6 mg twice daily, close to the dose used. Bexotegrast, which works on the same scarring signal one step earlier, did harm in this disease and was stopped in 2025. Result 10%: INSPIRIA 40%, then later trials about 30%, then approval about 85%. The tracker gives 18% to Vicore's pill and Avalyn's inhaled nintedanib and 15% to MannKind's powder; the last two use a drug known to work. At 20%: $3.19 before costs and $2.39 after.",
+      "keyTrial": "INSPIRIA (NCT07862634). Phase 1 (NCT06181370, 143 people) is complete: 108 healthy people and ten patients are reported.",
+      "efficacy": "None. At 4.5 mg twice daily for 14 days the marker pSMAD3 in cells from the lung fell by more than 50%; drug levels in lung fluid stayed above the level that blocks 90% of the target for at least six hours. How many of the ten had placebo was not stated.",
+      "safety": "Generally well tolerated at 4.5 mg; more side effects at 6 mg. Cough and tightening of the airways were the most frequent, a real worry in people whose main complaint is often cough.",
+      "evidenceGaps": "Lung capacity; treatment beyond 14 days; the FDA's view (only the UK regulator has advised); the right dose; the nebuliser licence.",
+      "nextCatalyst": "INSPIRIA result around the turn of 2029 (my estimate from the registry date). Full Phase 1 data at a congress, no date.",
+      "competition": "Approved: nintedanib and pirfenidone (both generic in the US) and Jascayd. Filed: inhaled Tyvaso, +111.8 mL of lung capacity against placebo at a year, FDA review due to end in late April 2027. Phase 3: admilparant, which met its goal at one of two doses in October 2026. At least six more are in Phase 2, two of them inhaled.",
+      "categoryName": "Idiopathic pulmonary fibrosis",
+      "categoryArea": "Respiratory",
+      "categoryComparators": "Nintedanib, pirfenidone, Jascayd (nerandomilast), Tyvaso (inhaled treprostinil), admilparant, AP02 (Avalyn), MNKD-201 (MannKind), buloxibutid (Vicore)",
+      "risks": [
+        "No sign yet that it slows the disease",
+        "Cough and airway tightening limit the dose",
+        "A crowded market by 2035, with Tyvaso ahead",
+        "Long, costly later trials without a partner"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07862634 (INSPIRIA)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07862634"
+        },
+        {
+          "name": "Agomab release: AGMB-447 in lung fibrosis patients and INSPIRIA design (6-K)",
+          "date": "2026.09.14",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926107500/tm2625366d1_ex99-1.htm"
+        },
+        {
+          "name": "Agomab Form 20-F for 2025 (shares at 31 Mar 2026, Origo terms, endpoint risk, patients)",
+          "date": "2026.04.23",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926047872/agmb-20251231x20f.htm"
+        },
+        {
+          "name": "United Therapeutics: inhaled Tyvaso in lung fibrosis, FDA review",
+          "date": "2026.09.02",
+          "url": "https://ir.unither.com/press-releases/2026/09-02-2026-120033661"
+        },
+        {
+          "name": "Bristol Myers Squibb: admilparant Phase 3 in lung fibrosis",
+          "date": "2026.10.12",
+          "url": "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+        },
+        {
+          "name": "Managed Healthcare Executive: Jascayd approval and list price (trade press)",
+          "date": "2025.10.09",
+          "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+        },
+        {
+          "name": "US patent 12,577,230 (AGMB-447 compound; adjusted expiry 10 Nov 2042), Google Patents",
+          "date": "2026.12.31",
+          "url": "https://patents.google.com/patent/US12577230B2/en"
+        },
+        {
+          "name": "Agomab release: US patent for AGMB-447, protection through at least 2041 (repost of the release)",
+          "date": "2026.03.26",
+          "url": "https://finviz.com/news/340152/agomab-receives-us-patent-for-agmb-447-its-inhaled-lung-restricted-small-molecule-inhibitor-of-alk5-in-development-for-the-treatment-of-idiopathic-pulmonary-fibrosis"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Agomab half-year 2026 results (6-K Exhibit 99.1): cash, costs, liabilities, runway",
+      "date": "2026.08.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926091992/agmb-20260806xex99d1.htm"
+    },
+    {
+      "name": "Agomab Form 20-F for 2025 (shares at 31 Mar 2026, Origo terms, endpoint risk, patients)",
+      "date": "2026.04.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926047872/agmb-20251231x20f.htm"
+    },
+    {
+      "name": "Agomab 20-F, warrant note (employee warrants at 31 Dec 2025)",
+      "date": "2026.04.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926047872/R25.htm"
+    },
+    {
+      "name": "Agomab 20-F, operating expense note (trial costs, staff, stock pay)",
+      "date": "2026.04.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926047872/R13.htm"
+    },
+    {
+      "name": "Agomab 20-F, events after the year end (offering, option shares, argenx conversion)",
+      "date": "2026.04.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926047872/R32.htm"
+    },
+    {
+      "name": "Agomab IPO prospectus (424B4): offering, use of proceeds, patients",
+      "date": "2026.02.06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926011523/tm2415594-17_424b4.htm"
+    },
+    {
+      "name": "Agomab F-1/A: STENOVA results by arm (read as a search extract)",
+      "date": "2026.12.31",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926007712/tm2415594-11_f1a.htm"
+    },
+    {
+      "name": "Origo purchase agreement, 2025 amendment (F-1 Exhibit 2.2)",
+      "date": "2026.01.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926004558/tm2415594d10_ex2-2.htm"
+    },
+    {
+      "name": "Agomab release: first NOV-ERA patient dosed, EUR 7M milestone (6-K)",
+      "date": "2026.10.13",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926115567/tm2627540d1_ex99-1.htm"
+    },
+    {
+      "name": "Agomab release: STENOVA 48-week extension (6-K)",
+      "date": "2026.10.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926112564/tm2626748d1_ex99-1.htm"
+    },
+    {
+      "name": "Agomab release: AGMB-447 in lung fibrosis patients and INSPIRIA design (6-K)",
+      "date": "2026.09.14",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926107500/tm2625366d1_ex99-1.htm"
+    },
+    {
+      "name": "Agomab release: NOV-ERA design agreed with the FDA (6-K)",
+      "date": "2026.06.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020932/000110465926076819/tm2618511d1_ex99-1.htm"
+    },
+    {
+      "name": "ECCO 2026 abstract OP20: STENOVA Part A",
+      "date": "2026.02.01",
+      "url": "https://academic.oup.com/ecco-jcc/article/20/Supplement_1/jjaf231.020/8432757"
+    },
+    {
+      "name": "Call on the STENOVA extension (transcript on a data site, secondary)",
+      "date": "2026.10.01",
+      "url": "https://stockanalysis.com/stocks/agmb/transcripts/761824-study-result/"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07683325 (NOV-ERA)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07683325"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05843578 (STENOVA)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT05843578"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07862634 (INSPIRIA)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07862634"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07672574 (radiolabelled study)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07672574"
+    },
+    {
+      "name": "Redx and Skye merger release (RXC008 plans)",
+      "date": "2026.08.14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1516551/000162828026056966/a260814_prxjointxskyexredx.htm"
+    },
+    {
+      "name": "United Therapeutics: inhaled Tyvaso in lung fibrosis, FDA review",
+      "date": "2026.09.02",
+      "url": "https://ir.unither.com/press-releases/2026/09-02-2026-120033661"
+    },
+    {
+      "name": "Bristol Myers Squibb: admilparant Phase 3 in lung fibrosis",
+      "date": "2026.10.12",
+      "url": "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
+    },
+    {
+      "name": "Managed Healthcare Executive: Jascayd approval and list price (trade press)",
+      "date": "2025.10.09",
+      "url": "https://managedhealthcareexecutive.com/view/fda-approves-a-new-option-for-idiopathic-pulmonary-fibrosis"
+    },
+    {
+      "name": "US patent 12,297,186 (ontunisertib: compound and use in Crohn's disease; adjusted expiry 8 Apr 2042), Google Patents",
+      "date": "2026.12.31",
+      "url": "https://patents.google.com/patent/US12297186B2/en"
+    },
+    {
+      "name": "US patent 12,577,230 (AGMB-447 compound; adjusted expiry 10 Nov 2042), Google Patents",
+      "date": "2026.12.31",
+      "url": "https://patents.google.com/patent/US12577230B2/en"
+    },
+    {
+      "name": "Agomab release: US patent for AGMB-447, protection through at least 2041 (repost of the release)",
+      "date": "2026.03.26",
+      "url": "https://finviz.com/news/340152/agomab-receives-us-patent-for-agmb-447-its-inhaled-lung-restricted-small-molecule-inhibitor-of-alk5-in-development-for-the-treatment-of-idiopathic-pulmonary-fibrosis"
+    },
+    {
+      "name": "PubChem: ontunisertib, chemical name (CID 156744887)",
+      "date": "2026.12.31",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/156744887"
+    },
+    {
+      "name": "Journal of Medicinal Chemistry, 2026: Discovery of Ontunisertib: A Gut-Restricted Inhibitor of TGF-beta Type I Receptor Kinase (ALK5) for the Treatment of Fibrostenosing Crohn's Disease (FSCD)",
+      "date": "2026.12.24",
+      "url": "https://doi.org/10.1021/acs.jmedchem.6c01566"
+    },
+    {
+      "name": "European Central Bank: euro reference rate, $1.0585",
+      "date": "2026.12.31",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "name": "Daily share prices (chart feed, a data source)",
+      "date": "2026.12.31",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AGMB"
+    },
+    {
+      "name": "SEC filing list for Agomab",
+      "date": "2026.12.31",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2020932&type=&dateb=&owner=include&count=100"
+    }
+  ],
+  "researchNotes": "Researched on request on 31 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC pages were read through a page tool that stops at about 432,000 characters, so the later parts of the 20-F and the prospectus (full trial data, patents, licences, the financial review) were not read in place. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $5.73, the 31 Dec 2026 close): ontunisertib -$40.7M ($289.6M if approval were certain), AGMB-447 -$53.8M ($134.4M), plus cash $259.3M = equity $164.8M, $3.04 per diluted share (-47%). After costs $2.27 (-60%). Stress test $4.78 (-17%): it drops both Phase 2 drugs with their costs, so what is left is the cash. Stress test after costs $1.84 (-68%). What the market pays for. Market value $282.2M on basic shares ($310.6M diluted), plus no debt, less $259.3M of cash = $22.9M ($51.3M). So the market value is a little above the cash, not below it: euros are worth less in dollars than in the summer, and a milestone has fallen due. Against that the model has, for ontunisertib, $87.4M of profit weighted by the odds less $128.1M of weighted cost, and for AGMB-447 $31.1M less $84.9M. The spending the lines leave out has a present value of $216.5M. Why both drugs are below zero. Profit starts in 2034 or later and US protection ends about eight years after launch, while the trials are paid first. After a good NOV-ERA result ontunisertib's line would be worth $5.5M, so its Phase 3 would just pay. AGMB-447's line would still be below zero after a good INSPIRIA result (-$41.6M): a company would not run later trials that could not pay, so on these inputs that drug needs a partner, an extension or a bigger market. If NOV-ERA succeeds the odds rise to about 38% and the value is $3.89; if it fails, $2.34. Sensitivities (each with the raise worked out again). Ontunisertib's odds ten points higher (27%): $3.45 before costs and $2.59 after; ten lower (7%): $2.63 before costs and $1.94 after; at the plain 25%: $3.37 before costs and $2.53 after. A third fewer stricture patients: $2.50 before costs and $1.84 after. Launch a year later (2035.5, same US patent end, spending to 2037.5): $2.87 before costs and $2.13 after; half a year earlier (2034.0, a faster FDA review): $3.12 before costs and $2.34 after. Without AGMB-447, its trials not run: $4.03 before costs and $2.63 after. Without ontunisertib: $3.79 before costs and $2.29 after. The euro 10% higher ($1.164): $3.53 before costs and $2.58 after; 10% lower ($0.953): $2.56 before costs and $1.94 after. Cash alone: $4.78. Patent extensions on both drugs: $3.87 before costs and $2.93 after; the same with ontunisertib certain: $12.97 before costs and $6.74 after. Ontunisertib certain: $9.13 before costs and $5.55 after; both certain: $12.61 before costs and $6.63 after. Development 20% lower on both: $3.83 before costs and $2.75 after; 20% higher: $2.25 before costs and $1.73 after. Discount rate 10.5%, the rate for a company with sales: $3.25 before costs and $2.39 after; 13.5%: $2.89 before costs and $2.19 after. Yearly spending 20% higher: $2.19 after costs; 20% lower: $2.36. With a partner: if a partner paid for Phase 3, filing and launch of both drugs and paid Agomab a 15% royalty (my assumption; no upfront or milestone payment is counted because no filing sizes one, and the former owners of Origo take an undisclosed share if a drug is sold), Agomab would pay only the two Phase 2 trials and the last EUR 10M for Origo: $4.35 before costs and $2.42 after, with a raise of about $160M. AGMB-447 charged only for the trial now running ($50M, at 4% odds), as the tracker's Alto record treats two drugs whose later trials would not pay: $4.03 before costs and $2.73 after. Ontunisertib launched half a year later (2035.0): $2.92 before costs and $2.16 after. What the price needs. Ontunisertib at about $2,400M of peak sales at 17% odds, $600M if approval were certain; or odds of about 64% at $900M. The share price. Offer $16.00 on 5 Feb 2026 (12.5M shares, $200.0M before costs, and $7.7M more in March); first close $14.65. A one-day spike took it to $17.82 on 29 June and was gone the next day; no reason was found. It closed at $15.78 on 4 Sep and $11.10 on 30 Sep, then fell 22% to $8.65 on 1 Oct, the day of the extension result; the link is an inference. It drifted to $5.45 by 20 Nov without company news, recovered in part, fell 14% on 7 Dec to $5.84 and touched $4.87 on 11 Dec, no reason found, and rose 12.6% on 31 Dec to $5.73, again without news. Closes are from the price feed. The limit on sales by early holders ended on 4 Aug 2026 (36.2M shares). Launch years, my estimates; the company gives none. Ontunisertib: NOV-ERA result in the first half of 2029, talks with regulators, Phase 3 from early 2030, two years to enrol, a year of treatment, result early in 2033, filing later that year, approval about mid-2034. AGMB-447: INSPIRIA result about the turn of 2029, a year-long late-stage programme from 2030, result in 2033, filing and approval by about the start of 2035. Mid-2034 for ontunisertib is the central case with nothing slipping, not a cautious one: it needs the registry date to hold, about 800 patients enrolled in two years and a priority review. A standard review, or the Phase 2a pace of enrolment, gives 2035. Development cost still to pay, my estimates. Ontunisertib $345M: NOV-ERA $110M (320 patients for a year, about $340,000 each; that is above the Phase 3 rate because it is set from the company's own budget, about $120M for the drug through that trial, and holds drug supply and side studies), two Phase 3 trials with about 800 patients at $250,000 = $200M, manufacturing and filing about $24M, and the last EUR 10M owed for Origo = $10.6M. AGMB-447 $280M: INSPIRIA and supply $50M (the prospectus set aside about $80M for the drug), a year-long late-stage programme $210M, filing $20M; the tracker uses $240M to $310M for the Avalyn, MannKind and Vicore drugs. The engine charges 57% and 48% of these, because later trials follow only good earlier ones. Nothing is counted twice: outside trial costs are in the two lines, staff and overhead only in the yearly spending; the EUR 7M milestone is off cash and the last EUR 10M in ontunisertib's cost, so the matching EUR 10.2M liability is not also taken off; argenx and the warrants are in the share count; the need for money is in the raise, not in the odds. Against the tracker's first-pass row. It had $288M of cash (the same June euros at a higher exchange rate, before the milestone), $1.3M of debt (leases), 49.3M shares without the warrants, $1,200M and $1,000M of peak sales at a 65% margin, launches in 2031 and 2032, protection to 2043 and 2044 and AGMB-447 in Phase 1. Here sales and margins are lower, the launches later because both trials only end in late 2028, and protection rests on the two granted US patents and the law, without extensions. Ontunisertib's odds are the same, 17%; AGMB-447 has 10% in place of 8%, because it has moved to Phase 2. Its next event, a report on 8 Dec 2026, was not found. Against other records. Argenx: it lists this company's drug ARGX-114 (now AGMB-101) as not valued; since the listing argenx holds 2,069,611 Agomab shares in place of a profit share, worth $11.9M at this price. Abivax gives obefazimod $1,500M in Crohn's disease in general; $900M here is for a narrower group with no approved drug. Vicore uses $110,000 a year in lung fibrosis, Avalyn $100,000, as here; United Therapeutics $170,000 for Tyvaso. The tracker's page on pulmonary fibrosis does not list AGMB-447. Not confirmed from a primary source: STENOVA results by arm (search extracts of the filings; they are not in the congress abstract, the April 2026 release or PubMed); the adjusted end dates of the two US patents (a patent database, not the patent office); a first INSPIRIA dose; the 2045 patent's product; two patent families on AGMB-101 (2037 and 2039, a search extract); points from the October call (a transcript site); any royalty to argenx; the payment date of the EUR 7M; shares after March and cash after June; analysts' targets. Not found: the number of US patients with narrowings, a reason for the falls of November and December, and the company's own date for either result. People are referred to by role. Second check, 31 Dec 2026 (a review by a second model of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's Avalyn, Vicore, Alto, IRulya, Kardigan, Crescent and Abivax records; opened again for this check: the European Central Bank's rate file, the INSPIRIA registry entry, PubMed, the annual results release of 23 Apr 2026, US patents 12,297,186 and 12,577,230 on Google Patents, the company's release of 26 Mar 2026 and PubChem). What changed. (1) US protection. Ontunisertib: from mid-2040 to 8 Apr 2042, which moves the weighted date from 2041.2 to 2042.6. AGMB-447: from the start of 2042, the orphan date, to 10 Nov 2042, which moves the weighted date from 2042.6 to 2043.3. The draft had the patent years, 2040 and 2041, from search extracts of the filings. The two granted US patents were opened on Google Patents: 12,297,186 names ontunisertib, 12,577,230 is the one the company's release ties to AGMB-447, and their adjusted expiries are 8 Apr 2042 and 10 Nov 2042. Those are the terms as granted, with time added for patent office delay; no extension is counted, so the tracker's rule is kept. The lines moved from -$55.2M and -$56.2M to -$40.7M and -$53.8M. (2) Yearly spending, from $34M to $37M, and the raise, from $655M to $685M: the draft took the whole rise in general costs as one-off, where the company says \"mainly\", so a quarter of it is kept. (3) Text: a partnered case, and the size of the raise beside the market value; NOV-ERA's enrolment arithmetic (62 sites at the Phase 2a pace give a reading in mid-2029, not at the registry date); INSPIRIA's start is a planned date and a first dose is not confirmed; spending since June in figures. Values per share, first draft to now: model $2.73 to $3.04; after costs $2.05 to $2.27; stress test $4.78, unchanged, because it is the cash alone; stress test after costs $1.71 to $1.84. The read and the grades did not change. Kept after checking: cash (the rate of $1.0585 is the European Central Bank's for 31 Dec 2026, and the EUR 7M milestone comes off once); no debt; 54.20M diluted shares (one depositary share is one common share; 6,177,789 warrants at $1.13 leave 4.96M by the treasury-stock method); both stages; odds of 17% and 10% (7 of 22 against 2 of 31 does give a p of about 0.025); peak sales, which for AGMB-447 use the same US patients, share and price as the Avalyn record uses for its inhaled drug; margins; launch years; development cost of $345M and $280M, charged once; spending to 2036.5; no other assets; every dated event. A judgement that moves the value but not the read: both lines stay in at the full cost of their later trials although each is worth less than nothing, as in the Avalyn, Kardigan, Crescent and IRulya records. The Alto record charges two such drugs only for the trials now running and cuts their odds; done here for AGMB-447 the model value would be $4.03. Not confirmed from a primary source at this check: the STENOVA results by arm, a first INSPIRIA dose and the 347,771 extra warrants in the prospectus; the two patent dates rest on a patent database, not on the patent office's own record.",
+  "valueCase": {
+    "whyCheap": "It looks cheap against its cash, but not on this model. The shares have lost 64% since the February offer. At $5.73 the market pays $22.9M to $51.3M beyond cash for two Phase 2 drugs. Results are two years off, and the cash will be largely spent by then.",
+    "marketFears": [
+      "The October extension had no control arm and few scopes, and those were poor",
+      "No endpoint is agreed for approval",
+      "The cash will be largely gone when the results come",
+      "ALK5 drugs have harmed heart valves in animals",
+      "US protection ends in 2042 unless a patent is extended"
+    ],
+    "closesGap": [
+      {
+        "event": "Annual results for 2026: the first cash figure since June, and perhaps NOV-ERA enrolment guidance (Spring 2027 (my estimate, from last year's 23 April; no date announced))",
+        "date": "2027-04-23"
+      },
+      {
+        "event": "RXC008 (Redx) Phase 2 in fibrostenosing Crohn's disease, 180 patients: the nearest rival, due before NOV-ERA (Second half of 2028 (guided by Redx))",
+        "date": "2028-08-31"
+      },
+      {
+        "event": "AGMB-447 INSPIRIA Phase 2 result: lung capacity at week 24 against placebo, 120 patients (Around the turn of 2029 (registry completion 31 Oct 2028; the result date is my estimate))",
+        "date": "2028-10-31"
+      },
+      {
+        "event": "Ontunisertib NOV-ERA Phase 2b result: strictures that a scope can pass at week 24, three doses against placebo, 320 patients (First half of 2029 (registry completion 31 Dec 2028; the result date is my estimate))",
+        "date": "2028-12-31"
+      }
+    ],
+    "trapRisks": [
+      "Cash of $4.78 a share is not a floor: on this record's spending most of it is used by early 2029.",
+      "Even with patent extensions on both drugs the value is $3.87.",
+      "A good NOV-ERA result lifts the model only to $3.89, because Phase 3 must then be paid for.",
+      "Extension figures without a control arm can look good in patients who were already well."
+    ],
+    "financing": "Cash of $259.3M after the milestone, no debt. The company says it lasts into the first half of 2029, about when NOV-ERA reports. To 2036 the need on this record is about $943M, a shortfall of about $683M, mostly for two Phase 3 programmes that would start only after good results. That raise is 2.4 times the market value, so a company in this position would more likely license a drug to a partner than sell that many shares. With a partner paying for Phase 3 and launch of both drugs and leaving Agomab a 15% royalty (my assumption), the raise is about $160M and the value $4.35 before costs and $2.42 after. Dropping AGMB-447 would also cut it (the raise is then about $405M). The last raise was the February 2026 offering at $16.00.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model value is $3.04 a share against $5.73 (-47%), $2.27 after costs (-60%), $4.78 under the stress test (-17%), which is the cash alone, and $1.84 with both (-68%). No reading reaches the price, though the cash comes within 17% of it. Both drug lines are worth less than nothing in the model, which is why the value is below the cash. The read would change if NOV-ERA showed a clear gain in symptoms as well as in the scope and a patent extension followed approval: with extensions and ontunisertib certain the value is $12.97."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Unproven",
+    "anchorAsset": "Ontunisertib, a gut-only ALK5 blocker, in Crohn's disease with narrowings",
+    "reason": "If it works it would be the first drug for a common and lasting complication, taken for years, and wholly owned. But the evidence is a small exploratory signal without a gain in symptoms, the approval path is open, and the US patent ends about eight years after the modelled launch unless extended.",
+    "exclusivityThrough": "US 8 Apr 2042 on the granted compound patent, before an extension that could reach April 2047; EU to about mid-2044 by law",
+    "threats": [
+      "RXC008 or a TL1A antibody gets there first",
+      "No patent extension",
+      "Regulators ask for fewer operations, not wider bowels"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-31",
+    "checked": true,
+    "annualUSDm": 37,
+    "annualBasis": "General and administrative cost was EUR 12.171M in the first half of 2026, EUR 5.489M more than a year before. The company calls the rise mainly one-off listing costs. \"Mainly\" is between half and all, so three quarters is taken as one-off and a quarter as the lasting cost of a listing (the first draft took all of it as one-off): EUR 6.682M + EUR 1.372M = EUR 8.054M, x 2 = EUR 16.1M a year. Research cost outside the trials (staff, stock pay, consultants, patents): EUR 48.877M less EUR 36.921M of clinical trial costs in 2025 = EUR 12.0M. Together EUR 28.1M, $29.7M at $1.0585. Plus $70M to prepare a launch, my estimate, spread over the 9.6 years of the charge = $7.3M a year. Total $37M. Trial costs are left to the two drug lines, though the 2025 figure may hold a little for other work. Stock pay (EUR 4.9M a year, $5.2M) is in it; without it the value after costs is $2.37. With the whole rise taken as one-off the total would be $34M. Not credited: interest, and grants and tax credits of about EUR 2.2M a year.",
+    "untilYear": 2036.5,
+    "untilBasis": "Ontunisertib is the lead drug: it is first to launch and its profits after odds are larger ($87.4M against $31.1M). It is modelled to launch in mid-2034 (2034.5), and the tracker charges these costs to two years after that: 2036.5, 9.6 years from the valuation date. That is long: if NOV-ERA fails the company would cut its costs well before then.",
+    "raiseUSDm": 685,
+    "raiseBasis": "From 30 Jun 2026 to 2036.5 is 10 years. Yearly spending in cash $31.8M ($37M less stock pay) x 10 = $318M, plus $625M of development not weighted by odds = $943M, against $259.3M of cash: short by $683M, entered as $685M. Check: with $160M for the two Phase 2 trials spread over two and a half years the cash lasts to about the spring of 2029, which fits the company's guidance. The new shares are counted at the model value, $3.04, because the price is above it: about 225M of them, against 54.2M today. At the share price it would take 120M. Most of the money is needed only if the trials work, and would then be raised at a better price. With no raise counted the value after costs would be -$0.95. The raise is 2.4 times the market value of $282.2M: a company in this position would more likely license a drug to a partner than sell that many shares, and with a partner paying for Phase 3 and launch (the case in the notes) the raise would be about $160M. Not credited: a partner, interest, and profit in the first two years of sales.",
+    "_checkNote": "Changed by the second check of 31 Dec 2026: the yearly figure from $34M to $37M and the raise from $655M to $685M. The draft took the whole first-half rise in general costs (EUR 5.489M) as one-off; the company calls it mainly one-off, so a quarter is kept as the lasting cost of a listing. Rebuilt and kept: research cost outside the trials (EUR 48.877M less EUR 36.921M of trial costs), the $70M of launch preparation spread over the years charged, the end year (ontunisertib's modelled launch plus two years) and the cash schedule behind the raise (yearly spending without stock pay for 10 years, plus both drugs' development not weighted by odds, less cash). Trial costs sit in the drug lines only, so nothing is charged twice. The check against the company's guidance holds: with the two Phase 2 trials paid, the cash lasts to about the spring of 2029. The size of the raise is the tracker's convention, not a forecast: a partner is the likelier route."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-31",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "ontunisertib-fscd",
+    "drug": "Ontunisertib",
+    "indication": "Crohn's disease with narrowings",
+    "evidence": "Placebo-controlled Phase 2a, 103 patients, 12 weeks: a tight narrowing became passable in 7 of 22 on 200 mg twice daily against 2 of 31 on placebo. Exploratory and worked out afterwards; symptoms no different.",
+    "vsStandard": "No drug is approved for narrowings. Not compared with balloon dilation or surgery. It is added to the usual Crohn's treatment.",
+    "mechanism": "The drug is built to block a well-known scarring signal, and a fall in that signal has been measured in the lungs of patients given its sister drug. No drug of this class is approved for a scarring disease (my knowledge), and a related one did harm in lung fibrosis.",
+    "path": "NOV-ERA to the first half of 2029, then Phase 3 on an endpoint still to be agreed; launch about mid-2034 (my estimate).",
+    "risk": "The scope finding does not repeat, or does not make patients feel better.",
+    "provesIt": {
+      "event": "NOV-ERA Phase 2b result at week 24 (my estimate from the registry date)",
+      "date": "2029-06-30"
+    }
+  }
+}

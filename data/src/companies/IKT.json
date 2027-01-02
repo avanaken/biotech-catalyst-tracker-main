@@ -1,0 +1,570 @@
+{
+  "ticker": "IKT",
+  "name": "Inhibikase Therapeutics, Inc.",
+  "exchange": "NasdaqCM",
+  "hq": "Wilmington, Delaware",
+  "website": "https://www.inhibikase.com",
+  "status": "independent",
+  "statusNote": "Independent. No merger, sale process or listing notice was found in the SEC filing list to 31 Dec 2026. The Series A-1 and B-1 warrants matter in a takeover: the holders can ask for cash at a formula value (Black-Scholes, with volatility of at least 100%). The auditor changed in August 2026 without disagreement; a 2024 control weakness was later remedied.",
+  "profile": "clinical_stage",
+  "oneLiner": "Inhibikase has one live drug: IKT-001, a once-daily pill that turns into the cancer drug imatinib in the body. It is in a 486-patient Phase 3 trial in pulmonary arterial hypertension, with the first efficacy result due in mid-2028.",
+  "whyOnList": "Added on request on 31 Dec 2026. At $1.52 the common shares and pre-funded warrants are worth $305.3M. Take off $193.3M of cash (there is no debt) and the market pays $112.0M for IKT-001. The model finds $259.0M of profits if the drug is approved, $90.6M at 35% odds, against $161.8M of trial cost: -$71.2M. That leaves $0.61 a share (-60%), and $0.18 (-88%) after overhead. Cash alone is $0.96 a share.",
+  "therapeuticAreas": [
+    "Cardiovascular",
+    "Respiratory",
+    "Rare disease"
+  ],
+  "market": {
+    "price": 1.52,
+    "priceDate": "2026-12-31",
+    "marketCapUSDm": 305.3,
+    "sharesBasicM": 200.839,
+    "sharesDilutedM": 200.839,
+    "sharesNote": "Basic and diluted, as used here: 140,269,633 common shares at 2 Nov 2026 (10-Q cover) plus 60,568,910 pre-funded warrants at $0.001 = 200,838,543. Screens that show 140.3M shares, or about $213.2M, miss the pre-funded warrants. No Series A-1 or B-1 warrant is counted: 39,409,474 Series A-1 at $1.37 and 73,813,529 Series B-1 at $1.49. They are $0.15 and $0.03 below the price and well above this record's value of a share, so the base case assumes that none is exercised and that the money comes from a share sale instead (see the raise). The draft had counted them by the treasury-stock method at $1.52 (3.89M and 1.46M more shares, 206.18M in all) and had also put a share sale in place of their cash; the second check of 31 Dec 2026 made it one case. On the draft's count the value would be $0.59 ($0.17) (after costs in brackets). The other case: if every one is paid for in cash there are 314.1M shares, $164.0M more cash and no share sale: $0.91 ($0.27). The 10-Q does not state a balance by series: the A-1 figure is 40,139,474 issued less 730,000 exercised. Left out: 5,428,064 older warrants, of which 3.68M are at $1.68 or more and 1.75M could not be identified; and 51,238,360 options at an average $2.10 (18,231,752 exercisable at $1.85). Some options are below $1.52: the SEC's data service shows $7.7M of option value in the money at the end of 2025. No filing gives a table by price, so they are left out; at a like value today they would add up to about 5M shares net (2.5%). All counts are after the 1-for-6 reverse split of 30 June 2023.",
+    "cashUSDm": 193.321,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash and equivalents $51.701M plus US Treasury securities $141.620M = $193.321M at 30 Sep 2026 (10-Q). The $50.0M July share sale is already in it. No financing since then was found; sales under the at-the-market programme after 2 Nov ($131.5M was left) would not show yet. Spending since September is not deducted, as in the other records: operations used $17.4M in the third quarter. Warrant cash is not in it.",
+    "debtUSDm": 0,
+    "debtNote": "None: no loans, notes, leases or royalty financing. The payment due to the former CorHepta holders lapsed and stands at zero. Left out: ordinary payables and accruals of $13.0M, $8.0M of it for research already done, and $4.4M owed to Pivot if the FDA approves IKT-001, which is in the drug's cost at its odds.",
+    "quarterlyOpexUSDm": 22.2,
+    "runwayGuidance": "Results release of 10 Nov 2026: the company expects its cash to support operations through the topline result of Part B (mid-2029 on the September slides), \"assuming the full and timely exercise of the outstanding Series A and B Warrants\". Those warrants would bring $164.0M, and the base case here counts none of it. How long the cash lasts without the warrants was not found. The 10-Q itself says only that resources are sufficient for the next 12 months.",
+    "ltmRevenueUSDm": 0,
+    "consensusPriceTargetUSD": 5.55,
+    "analystRatingSummary": "StockAnalysis (secondary source, read 31 Dec 2026): 10 analysts, average target $5.55, range $1.50 to $8.00; latest listed 2 Dec 2026. The tracker's first-pass row holds sales forecasts of $218.2M in 2030 and $624.2M in 2032 from a data service (not checked). Sales in 2030 would need an approval earlier than the trial dates allow."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Zero. Risvodetinib, the Parkinson's drug, was licensed to ABLi Therapeutics in May 2025 for $1, up to $47.5M of milestones and double-digit royalties. The milestones have no filed dates, the company calls them not yet probable, and the licence ends by itself if ABLi missed certain steps within 18 months (about 5 Nov 2026); whether it met them was not found. Tax losses at the end of 2025, about $58.4M federal and $45.6M state, are not valued, as in the other records; past changes of ownership limit their use. The company pays no income tax today; the model taxes product profit at 21%.",
+  "thesis": {
+    "bull": [
+      "Imatinib itself worked on walking distance in a 202-patient Phase 3 trial: +32 m against placebo (p=0.002).",
+      "The company reports that the FDA confirmed a single Phase 3 with a walking-distance goal is reasonable.",
+      "If approved it could be the first once-daily pill aimed at cell growth in the lung vessels.",
+      "Cash of $193.3M and no debt cover about 63% of the market value."
+    ],
+    "bear": [
+      "No patient result for IKT-001 exists, and repeated dosing in patients had not been tested before this trial.",
+      "Imatinib failed on tolerability: 33% stopped, and 8 patients on blood thinners bled around the brain.",
+      "The drug has to beat a field with Winrevair in it, and two related drugs missed their main goals.",
+      "The cash reaches the final result only if holders pay for 113.2M warrants.",
+      "Issued patents end in 2033 and 2034, two to three years after the modelled launch."
+    ],
+    "keyDebate": "Is the prodrug gentle enough for patients to stay on a dose that works? If Part A succeeds the model rises to $0.85 a share; if it fails, about $0.54 of cash value is left before overhead. Certain approval gives $1.45, $0.80 after costs, against $1.52."
+  },
+  "catalysts": [
+    {
+      "date": "2027-01-01",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "From Q1 2027 (guided)",
+      "certainty": "guided",
+      "event": "Laboratory and animal results for IKT-001 with a sotatercept-like drug, in stages",
+      "assetId": "ikt-001-pah",
+      "type": "Preclinical data",
+      "importance": "low",
+      "posPct": null,
+      "winLooksLike": "An added effect that helps to open Part B to patients on Winrevair.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455560/d95716dex991.htm"
+    },
+    {
+      "date": "2027-03-25",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "Late March 2027 (my estimate: the last annual report was filed on 26 Mar 2026)",
+      "certainty": "estimated",
+      "event": "Annual report: year-end cash, patients enrolled and any cash guidance without the warrants",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "low",
+      "posPct": null,
+      "winLooksLike": "An enrolment figure that fits a last Part A patient in the second half of 2027.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526126371/ikt-20251231.htm"
+    },
+    {
+      "date": "2027-04-01",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "1H 2027 (guided)",
+      "certainty": "guided",
+      "event": "IMPROVE-PAH Part A: interim safety look, first 50 patients, 12 weeks",
+      "assetId": "ikt-001-pah",
+      "type": "Safety readout",
+      "importance": "medium",
+      "posPct": 85,
+      "winLooksLike": "Few patients stopping, clearly below the 33% seen with imatinib, most reaching 400 mg or more, and no bleeding around the brain. It gives no efficacy result.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455560/d95716dex991.htm"
+    },
+    {
+      "date": "2027-05-01",
+      "windowEnd": "2027-07-30",
+      "dateLabel": "The 30th day after the interim safety result (contract term; the date follows the readout)",
+      "certainty": "estimated",
+      "event": "Series A-1 warrants expire: 39.4M shares at $1.37, up to $54.0M. Holders who let them lapse cannot use their Series B-1",
+      "assetId": "",
+      "type": "Financing",
+      "importance": "high",
+      "posPct": null,
+      "winLooksLike": "The shares stay well above $1.37 and holders pay in full.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R17.htm"
+    },
+    {
+      "date": "2027-06-24",
+      "windowEnd": "2027-06-24",
+      "dateLabel": "24 Jun 2027",
+      "certainty": "fixed",
+      "event": "Rival: FDA decision on ralinepag, a once-daily pill (United Therapeutics)",
+      "assetId": "",
+      "type": "Rival decision",
+      "importance": "medium",
+      "posPct": null,
+      "winLooksLike": "For Inhibikase, a delay. An approval adds a pill with a proven effect on worsening.",
+      "sourceUrl": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+    },
+    {
+      "date": "2027-09-17",
+      "windowEnd": "2027-09-17",
+      "dateLabel": "17 Sep 2027",
+      "certainty": "fixed",
+      "event": "Rival: FDA decision on seralutinib (Gossamer), an inhaled drug of related mechanism",
+      "assetId": "",
+      "type": "Rival decision",
+      "importance": "medium",
+      "posPct": null,
+      "winLooksLike": "For Inhibikase the sign is mixed: approval shows the FDA accepts the mechanism, and adds a rival.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm"
+    },
+    {
+      "date": "2027-07-01",
+      "windowEnd": "2027-12-31",
+      "dateLabel": "2H 2027 (guided)",
+      "certainty": "guided",
+      "event": "Last Part A patient and first Part B patient enrolled",
+      "assetId": "ikt-001-pah",
+      "type": "Enrolment",
+      "importance": "low",
+      "posPct": null,
+      "winLooksLike": "Both by the end of 2027, with close to 180 sites open.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526385293/d152999dex991.htm"
+    },
+    {
+      "date": "2028-04-01",
+      "windowEnd": "2028-08-31",
+      "dateLabel": "Mid-2028 (guided in September 2026; not repeated in November)",
+      "certainty": "guided",
+      "event": "IMPROVE-PAH Part A: resistance in the lung vessels at week 24, 120 patients, IKT-001 against placebo",
+      "assetId": "ikt-001-pah",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 65,
+      "winLooksLike": "A clear fall in resistance against placebo, near the 379 units seen with imatinib, with few patients stopping. The Series B-1 warrants ($1.49, up to $110.0M) expire on the 30th day after it.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526385293/d152999dex991.htm"
+    },
+    {
+      "date": "2029-04-01",
+      "windowEnd": "2029-12-31",
+      "dateLabel": "Mid-2029 (guided); this record allows to the end of 2029",
+      "certainty": "guided",
+      "event": "IMPROVE-PAH Part B: walking distance at week 24, 300 patients",
+      "assetId": "ikt-001-pah",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 65,
+      "winLooksLike": "A gain of 25 m or more against placebo on top of current drugs, and fewer patients getting worse.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526385293/d152999dex991.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "ikt-001-pah",
+      "drug": "IKT-001 (imatinib prodrug)",
+      "brand": "",
+      "codes": "IKT-001, formerly IkT-001Pro",
+      "indication": "Pulmonary arterial hypertension (PAH)",
+      "modality": "small molecule, oral",
+      "target": "PDGFR, c-Kit and BCR-ABL (through imatinib)",
+      "mechanism": "In PAH the small arteries of the lung thicken and narrow until the heart fails. Imatinib, a leukaemia drug since 2001, blocks growth signals (PDGFR and c-Kit) that drive the thickening. IKT-001 is a prodrug: an inactive form that the body turns into imatinib after it is absorbed. The aim is to spare the gut, where imatinib causes nausea, vomiting and diarrhoea. In monkeys the gut tolerated about 2 to 2.5 times more. It should not change effects that imatinib has in the blood, such as swelling or bleeding (my inference).",
+      "stage": "Phase 3",
+      "stageDetail": "IMPROVE-PAH, NCT07365332, registered as Phase 3 and called a two-part adaptive Phase 3 by the company: 486 planned, double-blind, placebo-controlled, 1:1, recruiting. First patient announced on 7 Apr 2026 (the registry says 23 Apr). Part A: about 140 patients, vessel resistance at week 24. Part B: about 346, walking distance at week 24, starting when Part A is full; its size can change after Part A. Doses of 300 to 500 mg are raised over 12 weeks. Patients who need blood thinners and current Winrevair users are excluded. In November 79 of 180 planned sites were open; patients enrolled so far: not found. An earlier Phase 2 was withdrawn with no patients. Entered as Phase 3 under the rule this tracker uses: the trial meant to support approval is recruiting, and Part B follows once Part A is full, without waiting for its result. Part A does the work of the Phase 2b that was dropped, so the odds are the product of both parts.",
+      "designations": "US orphan designation, announced 23 Jul 2026, for the active part, imatinib. Orphan status in Europe, fast track and breakthrough status: none found.",
+      "rights": "Worldwide. The two issued US patents are owned jointly with Pivot (once Sphaera Pharma), with an exclusive licence to the joint rights. Owed to Pivot: $4.4M once on FDA approval and a low single-digit royalty; the exact rate is not public. The US Government part-funded the compounds and keeps march-in rights.",
+      "econType": "owned",
+      "netMarginPct": 54,
+      "econNote": "My estimate; no price or cost is published. US sales of $323M: 100 less 5 for making the pills, 3 for the Pivot royalty, 29 for a specialist sales and patient-support team (about $95M a year, the figure in the tracker's Gossamer record) and 6 for overhead and later trials = 57. Elsewhere, $27M of sales, 20% as a partner's royalty. Weighted: 54%. The tracker uses 38% for seralutinib, which pays about 17% in royalties and 5% in milestones, 60% for Insmed's powder and 65% for United Therapeutics' own drugs. At 44%: $0.52 ($0.13); at 64%: $0.69 ($0.23) (after costs in brackets).",
+      "peakSalesUSDm": 350,
+      "peakSalesBasis": "My estimate, set level with the tracker's seralutinib line, a drug that acts on the same kinases. US: 35,000 diagnosed patients (Insmed's 10-K, the tracker's figure; the company says about 50,000, while the rate in its own 10-K, 15 to 50 per million, gives about 5,000 to 17,000). An average of 1,900 on the drug, 5.4%, at $170,000 a year net = $323M. Other countries $27M: the patents there end in 2033 and no orphan status was found outside the US; the company counts about 26,000 patients in the five largest European markets. $350M. The second check of 31 Dec 2026 cut this from $450M, which had 2,700 US patients at $150,000 and $45M abroad. For more than seralutinib: a pill taken once a day, and an approval would mean that the walking goal was met. For less: a launch about three and a half years later, after ralinepag, another once-daily pill, if that is approved; patients on blood thinners are outside the trial, and a label may follow; and generic imatinib costs from about $45 to $101 a month (secondary sources), so insurers may ask for it first and doctors may prescribe it. I take the two sets to cancel. Insmed's TPIP has 4,000 patients and $750M in the tracker, with an effect shown in its own trial. Winrevair listed at about $240,000 a year at launch and sold $694M in the third quarter of 2026. The company's $250,000 net price is for a whole class and a scenario of its own. At $450M: $0.74 ($0.26) (after costs in brackets). No published forecast could be confirmed.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2031.5,
+      "yearsToPeak": 5,
+      "loeYear": 2038.5,
+      "loeBasis": "Mid-2038: seven years of US orphan exclusivity from an approval in mid-2031. Orphan status decides the date, because the two issued US patents (9,487,500 and 9,907,796) end in 2033 and 2034. It would stop the FDA from approving another imatinib for PAH; it cannot stop doctors from using the generic already sold for cancer. Outside the US nothing found reaches that far: the patents in Europe, Japan, Canada and Australia end in 2033 and no orphan status was found there, which is why little is counted outside the US. Not counted: a patent extension of up to five years, which would reach 2039 at most (the company's 2039) and has not been asked for; and pending applications that the company puts at 2044, 2045 and 2046. Five-year protection as a new chemical would end before the orphan period. To 2039.5: $0.67 ($0.21); to 2045, if the pending patents are granted and hold: $0.91 ($0.38); to 2034.5, if only the issued patents held: $0.30 ($0.03). Medicare price negotiation does not matter here: a drug with only orphan uses is exempt, and nine years from approval falls after the protection ends.",
+      "remainingDevCostUSDm": 210,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 65,
+      "posApprovalPct": 35,
+      "posBaseRatePct": 60,
+      "posRationale": "Base rate for Phase 3 about 60%; I use 35%. It is the product of three steps: 65% that Part A lowers vessel resistance, 65% that Part B then lengthens the walk, and 83% that the FDA approves on one trial: about 35%. The stage is Phase 3 because the trial meant to support approval is recruiting, but no patient had taken IKT-001 before it, so Part A does the work of a Phase 2b. Counted from the Phase 2 base rate of 25%, the figure is 10 points up, for imatinib's own controlled result. For: imatinib did both against placebo in 202 patients (walk +32 m, p=0.002; resistance -379 units, p<0.001), and the FDA is reported to accept one trial. Against, 25 points. Tolerability, 10: a third stopped imatinib, in a 2025 study of 17 patients 400 mg was poorly tolerated and 200 mg was the recommended dose, and IKT-001 starts at the equal of 230 mg and aims for up to 383 mg. Whether a prodrug fixes this is untested in patients. The record of related drugs, 8: inhaled imatinib failed in 202 patients, and seralutinib's Phase 3 missed its bar (13.3 m, p=0.0320 against 0.025). Regulators, 7: Europe's committee was minded to refuse imatinib in 2013 for a small, variable gain, no benefit on worsening or survival, and brain bleeds; today Winrevair shows 41 m and a large cut in worsening. For comparison the tracker has 35% for seralutinib, filed, and 72% for TPIP, which has its own controlled Phase 2b. The need to raise money is not in the odds.",
+      "keyTrial": "IMPROVE-PAH, NCT07365332: 486 patients, two parts, placebo-controlled. Interim safety 1H 2027; Part A mid-2028; Part B mid-2029.",
+      "efficacy": "None yet for IKT-001. Imatinib in IMPRES (202 patients, 24 weeks): walk +32 m (95% interval 12 to 52, p=0.002); resistance -379 units (p<0.001); time to worsening, functional class and deaths did not differ. The company points to +45 m in patients who kept to 400 mg, but only 48 of 103 did, and a group picked after the start is not a fair comparison. In 17 patients (2025), total resistance fell 20.3% at 200 mg.",
+      "safety": "IKT-001: single doses of 300 to 800 mg in healthy volunteers were well tolerated; event rates were not found. Imatinib in IMPRES against placebo: serious events 44% and 30%; stopped 33% and 18%; nausea 55% and 24%; swelling of the limbs 44% and 20%; vomiting 30% and 10%. Eight patients bled under the skull (subdural haematoma), all on imatinib plus a blood thinner.",
+      "evidenceGaps": "Not found: patients enrolled so far, the p-value the FDA wants from a single trial, a trial budget, side-effect rates from Phase 1, a planned price, and the share of PAH patients on blood thinners.",
+      "nextCatalyst": "Part A resistance result, mid-2028, is the first efficacy result. The 1H 2027 look covers safety only.",
+      "competition": "Winrevair (Merck, injection every three weeks): +41 m, and 5.5% against 26.3% for death or worsening; $694M in Q3 2026, up 93%. Ralinepag (United Therapeutics), a once-daily pill: 55% lower risk of worsening, +20.4 m, FDA date 24 Jun 2027. Seralutinib (Gossamer), inhaled, closest in mechanism: +13.3 m, missed its bar, FDA date 17 Sep 2027. TPIP (Insmed), once-daily inhaled: resistance 35% lower and +35.5 m in Phase 2b; Phase 3 to December 2028. Generic imatinib is a cheap alternative without a PAH label. Trials differ, so these comparisons are rough.",
+      "categoryName": "Pulmonary arterial hypertension",
+      "categoryArea": "Respiratory",
+      "categoryComparators": "Winrevair (Merck), ralinepag (United Therapeutics, filed), seralutinib (Gossamer, filed), TPIP (Insmed, Phase 3)",
+      "risks": [
+        "The prodrug is no easier to take than imatinib",
+        "Brain bleeds, or a label that shuts out patients on blood thinners",
+        "Gain too small beside Winrevair and ralinepag",
+        "Insurers or doctors choose generic imatinib",
+        "Warrants lapse and shares are sold at low prices",
+        "Issued patents end in 2034"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07365332 (IMPROVE-PAH, Phase 3)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07365332"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07632898 (open-label extension)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT07632898"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05623774 (Phase 1, healthy volunteers)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT05623774"
+        },
+        {
+          "name": "Inhibikase Form 10-K for 2025 (patents, Pivot terms, FDA contacts, risks)",
+          "date": "2026.03.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526126371/ikt-20251231.htm"
+        },
+        {
+          "name": "Q3 2026 results release (8-K Exhibit 99.1; funding statement and dates)",
+          "date": "2026.11.10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455560/d95716dex991.htm"
+        },
+        {
+          "name": "Company presentation (8-K Exhibit 99.1; trial timeline, side effects, market)",
+          "date": "2026.09.08",
+          "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526385293/d152999dex991.htm"
+        },
+        {
+          "name": "Release: US orphan designation (8-K Exhibit 99.1)",
+          "date": "2026.07.23",
+          "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526313400/d121491dex991.htm"
+        },
+        {
+          "name": "IMPRES: imatinib in pulmonary arterial hypertension, Circulation (PubMed 23403476)",
+          "date": "2013",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.112.000765"
+        },
+        {
+          "name": "EMA page on Ruvise (imatinib), application withdrawn",
+          "date": "2013.04.10",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ruvise"
+        },
+        {
+          "name": "Dose-finding study of oral imatinib, Am J Respir Crit Care Med",
+          "date": "2025",
+          "url": "https://doi.org/10.1164/rccm.202410-1929OC"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05036135 (inhaled imatinib, AV-101, stopped)",
+          "date": "2026.12.31",
+          "url": "https://clinicaltrials.gov/study/NCT05036135"
+        },
+        {
+          "name": "Company presentation, August 2025 (IMPRES reading, European patients)",
+          "date": "2025.08",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001750149/000119312525180889/d946023dex992.htm"
+        },
+        {
+          "name": "Gossamer 8-K: FDA accepts seralutinib, decision date 17 Sep 2027",
+          "date": "2026.11.30",
+          "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm"
+        },
+        {
+          "name": "United Therapeutics release: ralinepag, decision date 24 Jun 2027",
+          "date": "2026.08.24",
+          "url": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+        },
+        {
+          "name": "Insmed Form 10-K for 2025 (35,000 diagnosed US patients, as held in the tracker)",
+          "date": "2026.02.19",
+          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+        },
+        {
+          "name": "Merck Q3 2026 results release (repost; Winrevair sales)",
+          "date": "2026.10.29",
+          "url": "https://investingnews.com/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/"
+        },
+        {
+          "name": "Winrevair list price at launch (press, read as a search extract)",
+          "date": "2024.03",
+          "url": "https://www.fiercepharma.com/pharma/merck-walks-away-key-fda-approval-pah-drug-winrevair"
+        },
+        {
+          "name": "Generic imatinib price guide (secondary)",
+          "date": "2026.12.31",
+          "url": "https://www.drugs.com/price-guide/imatinib"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Inhibikase Q3 2026 Form 10-Q (statements, cover share count; the later part of the page was cut off)",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/ikt-20260930.htm"
+    },
+    {
+      "name": "Q3 2026 10-Q, liquidity note (12-month statement)",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R11.htm"
+    },
+    {
+      "name": "Q3 2026 10-Q, at-the-market programme",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R16.htm"
+    },
+    {
+      "name": "Q3 2026 10-Q, equity note (Series A-1 and B-1 warrants, 2025 and 2026 share sales)",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R17.htm"
+    },
+    {
+      "name": "Q3 2026 10-Q, options and stock pay",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R20.htm"
+    },
+    {
+      "name": "Q3 2026 10-Q, commitments (trial and manufacturing contracts)",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R22.htm"
+    },
+    {
+      "name": "Q3 2026 10-Q, costs by programme",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R23.htm"
+    },
+    {
+      "name": "Q3 2026 10-Q, risvodetinib licence",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455625/R19.htm"
+    },
+    {
+      "name": "Inhibikase Form 10-K for 2025 (patents, Pivot terms, FDA contacts, risks)",
+      "date": "2026.03.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526126371/ikt-20251231.htm"
+    },
+    {
+      "name": "Form 10-K for 2025, income tax note",
+      "date": "2026.03.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526126371/R25.htm"
+    },
+    {
+      "name": "Q3 2026 results release (8-K Exhibit 99.1; funding statement and dates)",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526455560/d95716dex991.htm"
+    },
+    {
+      "name": "Company presentation (8-K Exhibit 99.1; trial timeline, side effects, market)",
+      "date": "2026.09.08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526385293/d152999dex991.htm"
+    },
+    {
+      "name": "8-K on the October 2024 placement and the Pivot settlement",
+      "date": "2024.10.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312524236039/d882121d8k.htm"
+    },
+    {
+      "name": "Form of Series B-1 warrant",
+      "date": "2024.10.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312524236039/d882121dex43.htm"
+    },
+    {
+      "name": "8-K: warrants re-pointed to the Phase 3 Part A results",
+      "date": "2025.11.21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312525291443/d65626d8k.htm"
+    },
+    {
+      "name": "Release: US orphan designation (8-K Exhibit 99.1)",
+      "date": "2026.07.23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526313400/d121491dex991.htm"
+    },
+    {
+      "name": "8-K: 18,030,000 shares exchanged for pre-funded warrants",
+      "date": "2026.07.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526323651/d78217d8k.htm"
+    },
+    {
+      "name": "8-K: 1-for-6 reverse split of 30 June 2023",
+      "date": "2023.06.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312523178328/d517782d8k.htm"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07365332 (IMPROVE-PAH, Phase 3)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07365332"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07632898 (open-label extension)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT07632898"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05623774 (Phase 1, healthy volunteers)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT05623774"
+    },
+    {
+      "name": "IMPRES: imatinib in pulmonary arterial hypertension, Circulation (PubMed 23403476)",
+      "date": "2013",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.112.000765"
+    },
+    {
+      "name": "EMA page on Ruvise (imatinib), application withdrawn",
+      "date": "2013.04.10",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ruvise"
+    },
+    {
+      "name": "Dose-finding study of oral imatinib, Am J Respir Crit Care Med",
+      "date": "2025",
+      "url": "https://doi.org/10.1164/rccm.202410-1929OC"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05036135 (inhaled imatinib, AV-101, stopped)",
+      "date": "2026.12.31",
+      "url": "https://clinicaltrials.gov/study/NCT05036135"
+    },
+    {
+      "name": "Gossamer 8-K: FDA accepts seralutinib, decision date 17 Sep 2027",
+      "date": "2026.11.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm"
+    },
+    {
+      "name": "United Therapeutics release: ralinepag, decision date 24 Jun 2027",
+      "date": "2026.08.24",
+      "url": "https://ir.unither.com/press-releases/2026/08-24-2026-120021913"
+    },
+    {
+      "name": "Insmed Form 10-K for 2025 (35,000 diagnosed US patients, as held in the tracker)",
+      "date": "2026.02.19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm"
+    },
+    {
+      "name": "Merck Q3 2026 results release (repost; Winrevair sales)",
+      "date": "2026.10.29",
+      "url": "https://investingnews.com/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/"
+    },
+    {
+      "name": "Winrevair list price at launch (press, read as a search extract)",
+      "date": "2024.03",
+      "url": "https://www.fiercepharma.com/pharma/merck-walks-away-key-fda-approval-pah-drug-winrevair"
+    },
+    {
+      "name": "Generic imatinib price guide (secondary)",
+      "date": "2026.12.31",
+      "url": "https://www.drugs.com/price-guide/imatinib"
+    },
+    {
+      "name": "Company presentation, August 2025 (IMPRES reading, European patients)",
+      "date": "2025.08",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001750149/000119312525180889/d946023dex992.htm"
+    },
+    {
+      "name": "SEC data service, company facts for Inhibikase (value of options in the money at 31 Dec 2025)",
+      "date": "2026.12.31",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001750149.json"
+    },
+    {
+      "name": "StockAnalysis forecast page (secondary; analyst targets)",
+      "date": "2026.12.31",
+      "url": "https://stockanalysis.com/stocks/ikt/forecast/"
+    },
+    {
+      "name": "StockAnalysis daily closes (secondary)",
+      "date": "2026.12.31",
+      "url": "https://stockanalysis.com/stocks/ikt/history/"
+    },
+    {
+      "name": "SEC EDGAR filing list for Inhibikase, CIK 1750149",
+      "date": "2026.12.31",
+      "url": "https://data.sec.gov/submissions/CIK0001750149.json"
+    }
+  ],
+  "researchNotes": "Researched on request on 31 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a source check that opened the main figures again. The writer also opened the 10-Q pages on costs and commitments, the 10-K tax note and an analyst page. SEC pages were read through a page tool that cuts long documents: the 10-Q's discussion, risk factors and note on later events were not read. Model check (valuation date 2026.9, discount rate 12% because there are no product sales, tax 21%, price $1.52): IKT-001 -$71.2M = 35% of $259.0M of profits ($90.6M) less $161.8M of development, plus cash $193.3M = equity $122.1M; on 200.84M diluted shares $0.61 (-60%). After costs $0.18 (-88%): spending with a present value of $199.8M and a $160M raise, 263.1M new shares at $0.61, the model value, because the price is above it. With nothing raised it would be -$0.39: the spending is worth more than the equity, and the buyers of the new shares carry part of it. Stress test $0.38 (-75%); after costs as well $0.08 (-95%). What the market pays for. Common and pre-funded shares $305.3M, no debt, less $193.3M of cash = $112.0M for IKT-001, against -$71.2M in the model. A holder also pays for $199.8M of spending the drug line leaves out. Cash is 63% of the market value, but it is already spoken for: the trial and overhead need about $354M to 2033.5. A screen on common stock alone shows $213.2M, which makes the shares look priced at little more than cash; the 60.6M pre-funded warrants are left out of it. The drug line is below zero because a Phase 3 drug's cost is charged in full. In practice about $100M of the $210M (my split) would not be spent if Part A failed in mid-2028. Charged that way ($175M): $0.74 ($0.20). If Part A succeeds the odds go to 54% and the value to $0.85; if it fails, after about $110M of development, $0.54 is left before overhead. The warrants. Series A-1: 39,409,474 at $1.37, in the money by $0.15, $54.0M. Series B-1: 73,813,529 at $1.49, in the money by $0.03, $110.0M, and usable only by holders who have exercised all of their Series A-1. Together $164.0M. A-1 end on the 30th day after the interim safety result (1H 2027), B-1 on the 30th day after the Part A resistance result (mid-2028); a second condition, a charter change, appears to have been met in January 2025 (my reading). Exercise is the holders' choice: the company cannot force it, and a holder may not go above 4.99% or 9.99% of the shares. The price has been on both sides of them: between 21 Oct and 31 Dec 2026 the shares closed at or below $1.37 on 3 days and below $1.49 on 12 (a data site). The base case therefore assumes that none is exercised: no warrant share is counted, no warrant cash is credited, and the $160M comes from a share sale, which the engine prices at the model value. That is also the case that fits the model, in which a share is worth $0.61, less than either exercise price. The other case is the company's own plan: it expects its cash to last through the Part B result \"assuming the full and timely exercise of the outstanding Series A and B Warrants\" (release of 10 Nov 2026). With every one exercised for cash there are 314.1M shares, $357.3M of cash and no share sale: $0.91 ($0.27). Between the two, the A-1 only and a share sale of $105M: $0.73 ($0.21). On the draft's count, the treasury-stock method at $1.52 (206.18M shares) with the same share sale: $0.59 ($0.17). In a good outcome the warrants are the cheaper money for today's holders; in a poor one they lapse and less is needed. A conflict in the filings: the 10-K note gives $1.37 for the B-1 in one place; the warrant form and the 10-Q say $1.49, used here. What the price needs: more than certain approval, before costs and after them; or peak sales of about $1,060M at 35% odds, 3.0 times this record's; or $370M with approval certain. With every approval certain: $1.45 ($0.80). Sensitivities (value per share, after costs in brackets). Odds 25% $0.48 ($0.11); 45% $0.74 ($0.26); the plain 60% $0.93 ($0.39). Trial cost 30% higher ($273M, raise $225M) $0.37 ($0.12). Launch a year later (2032.5, orphan protection to 2039.5, one more year of staff and overhead) $0.57 ($0.16); on the dates that follow from the company's own timeline (launch at the end of 2030, protection to the end of 2037) $0.60 ($0.18). Net price $200,000, near Winrevair's list price less a discount (peak $410M) $0.69 ($0.23); $60,000, generic imatinib plus a premium (peak $125M) $0.32 ($0.03). The draft's peak of $450M $0.74 ($0.26). Peak halved $0.38 ($0.06); doubled $1.06 ($0.49). Approval certain and pending patents held to 2045 $2.30 ($1.38). Cash alone $0.96 a share. Discount rate 10.5%, the commercial-stage rate $0.64 ($0.18); 13.5% $0.58 ($0.18). Yearly spending 20% higher (raise $220M) $0.18 after costs; 20% lower (raise $105M) $0.18: the two are alike because the raise moves with the spending and the new shares are counted at the model value. Timing, my estimate. The company aims for the last Part A patient in the second half of 2027, Part B full by the end of 2028 and its result in mid-2029. Part B would then need about 346 patients in little more than a year, against about 18 months for the 140 of Part A while sites opened. I allow six months more: result at the end of 2029, filing in mid-2030 and a standard review of about a year for a new molecule: mid-2031. The company has given no filing or launch date. Development cost $210M, my estimate; no budget is published. Contracts still to pay: $107.6M for the trial, through 2031, and $8.7M for manufacturing. Trial milestones $7.1M. Research staff about $40M over four and a half years. Work not under contract (more supply, small studies, bleeding and interaction work, filing, and the half-year of delay) about $45M. Pivot $4.4M at 35% = $1.5M. Check: research on PAH, staff included and stock pay left out, was $12.5M in the third quarter, $50M a year; over 4.6 years to launch that is about $230M. The filing does not say whether the contracts cover the extension study. The company's funding claim fits the schedule here in direction: to mid-2029 this record has about $57M of overhead in cash and $175M of development, $232M, about $40M more than the cash. Cash of $193.3M at the third-quarter rate of $17.4M would last about 11 quarters, but the 10-Q expects costs to rise. How double counting was avoided: research staff and trial cost are only in the drug line; overhead, stock pay and launch preparation only in the yearly spending; the July share sale is in the cash once and its shares in the count once; no Series A-1 or B-1 warrant is counted as a share and none of its cash as cash, so the raise stands for them once; the Pivot payment is in the development cost and its royalty in the margin. Old and lapsed items. The filings conflict on the shares forfeited in the CorHepta purchase when a condition was missed in February 2026: one note says 1,660,222, the equity statement 1,659,704, and the option note says 996,133 of these had vested and 664,089 were forfeited. No figure is used here, and the share count comes from the cover page. The EU application for imatinib in PAH (Ruvise) was formally withdrawn on 21 Feb 2013, after notice on 17 January. Without value: animal and laboratory work with Winrevair, in heart-failure and in lung-scarring pulmonary hypertension; the old plan for IKT-001 in blood cancers, for which no active trial was found; and risvodetinib at ABLi. Shares in 2026. The 52-week range is $1.28 to $2.61. The November 2025 offering was at $1.45 and 25.0M shares were sold to one fund at $2.00 on 10 July 2026, so the price is 24% below that sale. It closed at $1.30 on 19 Nov and $1.79 on 30 Nov, fell 9% in a day to $1.37 on 14 Dec and closed the year at $1.52 (a data site). No reason for the December fall was found. Differences from the tracker. First-pass row (one unchecked pass, $2.45 a share on 140M shares at $1.63): it has Phase 2, which is wrong (the trial is Phase 3); 20% odds against 35%; peak sales $1,200M against $350M, which fits neither the tracker's other PAH drugs nor a late entrant; exclusivity to 2043, which rests on patents not granted; and it leaves out the pre-funded shares and the warrants. Its next event, a Phase 2 update in June 2027, is a safety look. Gossamer's record names this drug and its June 2029 date, which still hold. The 35,000 patients match the Gossamer and Insmed records; the PAH comparison quotes 30,000 to 40,000, unconfirmed. The patients on the drug, the price and the sales outside the US follow the Gossamer record's seralutinib line. Could not be confirmed from a primary source: the warrant balances by series, whether ABLi met its test, the exact Pivot royalty, and any company news in December 2026. Second check, 31 Dec 2026 (a review in Fable of the draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's Gossamer record; the 10-Q equity note and the results release of 10 Nov 2026 were opened again). Two things changed. First, the warrants are now one case. The draft counted the Series A-1 and B-1 warrants as 5.35M shares by the treasury-stock method and also put a $160M share sale in place of their cash. The base case now assumes that none is exercised: 200.84M shares, no warrant cash, and the share sale. Reasons: they are $0.15 and $0.03 in the money; exercise is the holders' choice; the shares closed at or below $1.37 on 3 days and below $1.49 on 12 between 21 Oct and 31 Dec 2026; the tracker counts only cash that has arrived; and the model's own value of a share is below both prices. The case with every warrant exercised stands beside it: $0.91 ($0.27). Second, peak sales fell from $450M to $350M. The draft gave IKT-001 more patients than the tracker's seralutinib (2,700 against 1,900) at a lower price ($150,000 against $170,000), for being a pill. A later launch, a generic twin and the patients on blood thinners weigh as much the other way, so the line now follows the Gossamer record. The margin stays 54%, rebuilt on that record's $95M a year of selling cost. With both changes the model value went from $0.72 to $0.61 a share, the value after costs from $0.25 to $0.18, the stress test from $0.44 to $0.38 and the stress test after costs from $0.12 to $0.08. Kept: the stage. The trial is registered as Phase 3, it is recruiting, and the release says Part B begins once the last Part A patient is enrolled, so the tracker's rule makes it Phase 3. Entered as Phase 2 with the same odds, the engine would charge 81% of the trial cost and give $0.77 a share, and the stress test would drop the line and show the cash alone, $0.96. Kept: the odds of 35%, which a rebuild of the three steps puts at 31% to 35% (at 30%: $0.54 ($0.14)); cash and no debt; the $210M of development; the $43M a year to 2033.5 and the $160M raise, rebuilt from $141M of overhead in cash and $213M of development and the Pivot payment, less $193.3M; the launch in mid-2031 and protection to mid-2038. One figure in the text was corrected: the value after costs without stock pay. Not confirmed from a primary source: the warrant balances by series, the closing prices quoted, how many options are below the price, any net price, the share of patients on blood thinners, and the 10-Q's discussion section, which could not be opened.",
+  "valueCase": {
+    "whyCheap": "It looks cheap because cash is 91% of the $213.2M that the common stock alone is worth. Counting the pre-funded warrants the market value is $305.3M, and the market pays $112.0M or more for IKT-001. The price is low in dollars because the first efficacy result is 18 months away, more shares are coming, and imatinib's own application in this disease was withdrawn in 2013 after Europe's committee leaned against it. On this model it is not low enough: $0.61 a share.",
+    "marketFears": [
+      "Patients stop the prodrug as they stopped imatinib",
+      "Warrants lapse and the trial needs new shares at low prices",
+      "Winrevair and new once-daily drugs leave little room by 2031",
+      "Short protection: issued patents end in 2034"
+    ],
+    "closesGap": [
+      {
+        "event": "Interim safety in the first 50 patients (guided 1H 2027)",
+        "date": "2027-06-30"
+      },
+      {
+        "event": "Series A-1 warrants exercised or lapsed, 30 days after it",
+        "date": "2027-07-30"
+      },
+      {
+        "event": "Part A resistance result (guided mid-2028)",
+        "date": "2028-08-31"
+      }
+    ],
+    "trapRisks": [
+      "The cash per share, $0.96, will be spent on the trial: about $354M is needed to 2033.5.",
+      "Certain approval gives $1.45 before costs and $0.80 after them.",
+      "Up to 113.2M more shares can be issued at $1.37 and $1.49, which caps what a good early result brings.",
+      "The first result, in 2027, says nothing on whether the drug works.",
+      "Part A failing leaves about $0.54 a share before overhead."
+    ],
+    "financing": "Cash $193.3M, no debt. The company expects its cash to last through the Part B result \"assuming the full and timely exercise of the outstanding Series A and B Warrants\" (release of 10 Nov 2026): $164.0M from warrants that are only $0.15 and $0.03 in the money. The base case counts none of it and is short by about $160M to 2033.5, about $40M of it before the Part B result. With all of it no share sale is needed: $0.91 ($0.27) a share (after costs in brackets). $131.5M was left on the share-sale programme at 30 Sep.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model gives $0.61 a share against $1.52 (-60%), $0.18 after costs (-88%), $0.38 under the stress test (-75%) and $0.08 with both (-95%). Even certain approval gives $1.45 before costs, below the price. A clean safety result, warrants paid in full and a granted patent to 2045 would each narrow the gap. The last two together give $1.10 a share on this model."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Unproven",
+    "anchorAsset": "IKT-001 in pulmonary arterial hypertension",
+    "reason": "One drug with no patient result, built on a molecule that is generic. Protection after a 2031 launch rests on seven years of US orphan status; the issued patents end in 2033 and 2034, and those that would reach 2045 are applications. A granted later patent and a clear Part A result would be the case for a higher grade.",
+    "exclusivityThrough": "Mid-2038 on US orphan exclusivity from a mid-2031 approval. Issued patents 2033 to 2034; pending applications to 2045 and 2046",
+    "threats": [
+      "Generic imatinib",
+      "Winrevair, ralinepag and TPIP",
+      "Side effects that imatinib brings with it"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-31",
+    "checked": true,
+    "annualUSDm": 43,
+    "annualBasis": "From the Q3 2026 accounts, times four: selling, general and administrative cost without stock pay $3.238M, all stock pay $5.528M and other research (travel, training, technology, licence fees) $0.914M = $9.679M a quarter, $38.7M a year. Launch preparation of $30M before mid-2031 (my estimate) adds $4.5M a year. Total $43.2M, entered as $43M. Research on PAH ($12.5M a quarter) is in the drug line. Stock pay is $22.1M of it a year; without it, and with the same raise, the value after costs is $0.40. Interest income ($1.8M in Q3) is not credited. Selling after launch is left to the margin.",
+    "untilYear": 2033.5,
+    "untilBasis": "Two years after the modelled launch of IKT-001, the only drug (2031.5): 2033.5, 6.6 years from the valuation date. If Part A fails in 2028 most of this would stop sooner.",
+    "raiseUSDm": 160,
+    "raiseBasis": "From 30 Sep 2026 to 2033.5 is 6.75 years. Overhead in cash $20.9M a year ($43M less $22.1M of stock pay) = $141M, plus development $210M and the rest of the Pivot payment $2.9M = $354M, against $193.3M of cash: short by $161M, entered as $160M. This assumes that no Series A-1 or B-1 warrant is exercised, and the share count holds none of them, so nothing is counted twice. All of them would bring $164.0M for 113.2M shares, which covers it: $0.27 after costs in place of $0.18. Early sales are not credited, nor is the selling cost beyond the margin. The engine sells the new shares at $0.61, the model value: 263M of them, against 105M at today's price.",
+    "_checkNote": "Checked at the second check of 31 Dec 2026; the yearly figure, the end year and the raise are kept. The yearly figure was rebuilt from the third-quarter accounts, which an independent checker confirmed at the source: selling, general and administrative cost $7.229M plus research $15.000M, less the $12.550M of PAH research without stock pay, which is in the drug line and nowhere else: $9.679M a quarter, $38.7M a year, of which $5.528M a quarter is stock pay. Launch preparation adds $4.5M a year (an estimate). The end year follows the rule: the launch of the only drug (2031.5) plus two years. The cash schedule was rebuilt: $20.9M a year in cash for 6.75 years ($141M), plus $210M of development and $2.9M more for Pivot, less $193.3M: $161M, entered as $160M. What changed is what stands beside the raise: the share count no longer holds warrant shares by the treasury-stock method, so the Series A-1 and B-1 warrants are counted once, as not exercised. One figure in the text was corrected: the value after costs without stock pay had been worked with a $10M raise, and the cash schedule does not change when stock pay is left out, so it now uses the same $160M."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-31",
+    "checked": true,
+    "grade": "Contested",
+    "assetId": "ikt-001-pah",
+    "drug": "IKT-001 (imatinib prodrug)",
+    "indication": "Pulmonary arterial hypertension",
+    "evidence": "No patient result for IKT-001. Imatinib, which it becomes in the body, added 32 m of walking in a 202-patient placebo-controlled Phase 3 (p=0.002) but did not delay worsening; 33% stopped and 8 bled around the brain. It was never approved for this use.",
+    "vsStandard": "Winrevair added 41 m and cut death or worsening to 5.5% from 26.3%; ralinepag added 20.4 m and cut worsening by 55%. Imatinib showed no gain on worsening. These are separate trials.",
+    "mechanism": "Blocking growth signals in the vessel wall has worked on blood flow in people. The prodrug idea, sparing the gut, rests on animals and single doses in volunteers.",
+    "path": "Interim safety in the first half of 2027, Part A in mid-2028, Part B in mid-2029 to the end of 2029, and a launch about mid-2031 (an estimate).",
+    "risk": "Swelling, bleeding and stopping come from imatinib in the blood, which the prodrug does not lower.",
+    "provesIt": {
+      "event": "Part A: vessel resistance at week 24 against placebo (guided mid-2028)",
+      "date": "2028-08-31"
+    }
+  }
+}
