@@ -24,15 +24,15 @@ window.createMispricingView=function(ui){
       const c=withLive(orig),m=M.model(c,valuationOpts(c)),t=c.ticker,d=ui.data[t];
       const review=d&&{base:IV.calc(d,IV.inputs(d),m.price,false).value,bear:IV.calc(d,IV.inputs(d,0),m.price,false).value};
       for(const x of m.lines){
-        const s=m.study(x),category=M.classify(m,s,review);
-        rows.push({c,m,t,x,s,category,review});
+        const s=m.study(x),met=M.categories(m,s,review);
+        rows.push({c,m,t,x,s,met,category:met[0],review});
       }
     }
     const choices=rows.slice().sort((x,y)=>x.t.localeCompare(y.t));
     const chosen=rows.find(r=>r.t===ticker&&r.x.id===id)||rows.find(r=>r.t===ticker)||
       rows.find(r=>r.t==='CELC'&&r.x.id==='gedatolisib-2l-pik3ca-mutant')||rows[0];
     if(!chosen)return mount(para('No programs available.'),'mispricing');
-    const {c,m,t,x,category,review}=chosen,p=m.price,sp=m.base.spending;
+    const {c,m,t,x,met,review}=chosen,p=m.price,sp=m.base.spending;
     const selectRow=select('Program',choices.map(r=>[href(r.t,r.x.id),r.t+' · '+lineName(r.x)]),href(t,x.id),go);
     const root=div('iv mp',div('page-head',h('h1',{text:'Mispricing analysis'}),small(companies.length+' companies · '+rows.length+' indications')),
       para('A quote can reflect many combinations of sales, approval odds and costs. These are model conditions that match the price, not measured investor beliefs.'),
@@ -45,7 +45,7 @@ window.createMispricingView=function(ui){
     basis.append(before,after,small(sp?'After costs includes unallocated spending and financing.':
       m.base.afterCosts?'Only a historical after-cost estimate exists. The tests use the pre-cost model.':'No spending estimate. The tests use the pre-cost model.'));
     const clinical=m.study(x,x,false);
-    const legend=div('iv-footer',h('strong',{text:'Screen · '+M.labels[category]}),small(sp?'Screen uses the after-cost model. Heatmap changes do not affect the category.':'Screen uses the pre-cost model. Cost-dependent categories are unavailable.'));
+    const legend=div('iv-footer',h('strong',{text:'Screen · '+met.map(i=>M.labels[i]).join(' · also ')}),small(sp?'Screen uses the after-cost model. Heatmap changes do not affect the category.':'Screen uses the pre-cost model. Cost-dependent categories are unavailable.'));
     root.append(basis,analysis,legend);
     let sales=t==='CELC'&&x.id==='gedatolisib-2l-pik3ca-mutant'?
       m.lines.find(z=>z.id==='gedatolisib-2l-pik3ca-wt')||x:x;
@@ -139,22 +139,22 @@ window.createMispricingView=function(ui){
     }
     render();
     root.append(h('h2',{text:'Opportunity screen'}),small('One row per indication. Company costs can flag multiple rows. Categories are research prompts, not investment recommendations.'),
-      note('How categories are assigned',para('Value traps take priority, followed by the remaining categories in the order shown. Margin of safety is tested against the independent cases only where available.'),
+      note('How categories are assigned',para('A program can meet more than one category. Value trap is listed first, followed by the others in the order shown. The filter finds every program that meets a category, so the counts can add up to more than the total. Margin of safety is tested against the independent cases only where available.'),
         M.rules.map((r,i)=>para(h('strong',{text:M.labels[i]+' · '}),r))));
-    const counts=M.labels.map((_,i)=>rows.filter(r=>r.category===i).length);
+    const counts=M.labels.map((_,i)=>rows.filter(r=>r.met.includes(i)).length);
     const search=h('input',{type:'search','aria-label':'Search opportunities',placeholder:'Ticker, drug or indication',value:query,oninput:e=>{query=e.target.value;list();}});
     const toolbar=div('iv-tools',search,select('Category',[['','All categories'],...M.labels.map((v,i)=>[i,v+' ('+counts[i]+')'])],filter,v=>{filter=v;list();}),
       select('Order',[['category','Category'],['ticker','Ticker'],['gap','Highest upside'],['odds','Largest odds gap']],order,v=>{order=v;list();}));
     const table=div('iv-scroll'),counter=small();
     function list(){
-      const show=rows.filter(r=>(filter===''||r.category===+filter)&&[r.t,r.c.name,lineName(r.x)].join(' ').toLowerCase().includes(query.trim().toLowerCase()));
+      const show=rows.filter(r=>(filter===''||r.met.includes(+filter))&&[r.t,r.c.name,lineName(r.x)].join(' ').toLowerCase().includes(query.trim().toLowerCase()));
       const score=r=>order==='gap'?r.s.odds.model/r.m.price:order==='odds'?r.s.odds.gap??-Infinity:order==='category'?-r.category:0;
       show.sort((u,v)=>score(v)-score(u)||u.t.localeCompare(v.t));
       const head=['Program','Category','Quote','Value / share','vs quote','Model approval','Implied approval'];
       const trs=show.map(r=>{
         const url=href(r.t,r.x.id),v=r.s.odds.model,q=r.m.price;
         return clickable(h('tr',null,h('td',null,a(url,r.t+' · '+r.x.drug),small(r.x.indication)),
-          h('td',null,M.labels[r.category],small(r.x.stage)),
+          h('td',null,M.labels[r.category],r.met.slice(1).map(i=>small('Also '+M.labels[i].toLowerCase())),small(r.x.stage)),
           h('td',{class:'num r'},money(q)),h('td',{class:'num r'},money(v),small(r.s.costs?'After costs':'Before costs')),
           ...[gap(v,q),pct(r.x.prob),oddText(r.s.odds)].map(z=>h('td',{class:'r num',text:z}))),url);
       });

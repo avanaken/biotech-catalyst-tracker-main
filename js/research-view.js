@@ -8,6 +8,7 @@ window.createResearchView = function (ui) {
   const groups = [
     ['Explore the science', [
       ['opportunities', 'Scientific opportunities', 'Evidence, risks and next milestones'],
+      ['early', 'Early-stage screen', 'Early drugs few investors seem to follow'],
       ['opportunities/dosing', 'Dosing evidence', 'Clinical validation of AI dosing tools'],
       ['categories', 'Therapeutic categories', 'Compare drugs in the same disease'],
       ['watch', 'Best-in-class watch', 'Early results against class benchmarks'],

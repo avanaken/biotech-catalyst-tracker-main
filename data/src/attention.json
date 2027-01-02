@@ -1,0 +1,4 @@
+{
+ "note": "dailyUSDm is written by scripts/fetch-attention.mjs. analysts (with analystsDate) is entered by hand. Leave a figure out when it is not known.",
+ "tickers": {}
+}

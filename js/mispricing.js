@@ -64,22 +64,25 @@
     }
     return {price,shares,lines,base,study,financial};
   }
-  function classify(m,s,review){
-    const {price:p,base:v}=m;
-    if(!(p>0))return 5;
+  // Every category a program meets, in order of priority. A value trap is a fact about the company and a speculative
+  // breakthrough one about the drug, so a program can be both: the first is its main category and the rest are shown beside it.
+  function categories(m,s,review){
+    const {price:p,base:v}=m,out=[];
+    if(!(p>0))return [5];
     const net=v.afterCosts?.perShare;
-    if(v.spending&&v.perShare>p&&net!=null&&net<p)return 3;
+    if(v.spending&&v.perShare>p&&net!=null&&net<p)out.push(3);
     const late=['Phase 3','Filed'].includes(s.a.stage);
     if(v.spending&&net>=1.15*p){
-      if((s.approved||s.a.stage==='Filed')&&review?.base>=1.15*p&&review.bear>=p)return 0;
-      if(late&&s.odds.status==='unique'&&!s.odds.decreasing&&s.odds.gap>=15)return 1;
+      if((s.approved||s.a.stage==='Filed')&&review?.base>=1.15*p&&review.bear>=p)out.push(0);
+      if(late&&s.odds.status==='unique'&&!s.odds.decreasing&&s.odds.gap>=15)out.push(1);
       if(s.approved){
         const peak=s.requiredPeak();
-        if(peak>0&&peak<=.8*s.a.peakSalesUSDm)return 2;
+        if(peak>0&&peak<=.8*s.a.peakSalesUSDm)out.push(2);
       }
     }
-    if(!late&&!s.approved&&s.a.prob<=30&&s.odds.atHundred>=1.5*p&&s.odds.atHundred-s.odds.atZero>=.25*p)return 4;
-    return 5;
+    if(!late&&!s.approved&&s.a.prob<=30&&s.odds.atHundred>=1.5*p&&s.odds.atHundred-s.odds.atZero>=.25*p)out.push(4);
+    return out.length?out:[5];
   }
-  return {model,classify,labels,rules};
+  const classify=(m,s,review)=>categories(m,s,review)[0];
+  return {model,classify,categories,labels,rules};
 });
